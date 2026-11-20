@@ -421,6 +421,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // A switchable drive operating mode does not identify the installed axle.
   const hardwareDrive = /(?:两驱|二驱|四驱|[两二四]轮驱动|\b[24]wd\b)\s*(?:型|机型|车型|版|拖拉机|(?:的)?前(?:轮|桥|驱桥|轴)|tractor|front)/i.test(configurationText);
   const knownDrives = brand && models.length === 1 ? modelDriveTypes.get(brand + '/' + models[0]) : undefined;
+  // A driven front axle is a hardware question. Resolve its type only from a
+  // verified specification for the named model when no drive was supplied.
+  if (!driveConfigurations.length && knownDrives?.size === 1 && knownDrives.has('4WD') &&
+      /前驱桥|前驱动桥/.test(configurationText)) driveConfigurations.push('4WD');
   const driveConflict = hardwareDrive && driveConfigurations.length === 1 && knownDrives?.size === 1 &&
     !knownDrives.has(driveConfigurations[0]);
   const identityConflict = brandConflict || modelConflict || typeConflict || Boolean(driveConflict);

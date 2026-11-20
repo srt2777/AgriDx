@@ -42,3 +42,12 @@ test('原册机型和控制器决定保险丝号，纯资料查询与维修请�
   assert.equal(resolveScope('Case IH Magnum2604', {}).brand, '凯斯');
   assert.equal(resolveScope('Deutz-Fahr FL2204', {}).brand, '道依茨法尔');
 });
+
+test('原厂规格表限定的前驱桥与明示驱动型式分别匹配', () => {
+  loadKnowledgeBase();
+  const model = { brand: '道依茨法尔', model: 'FL1804' };
+  assert.deepEqual(resolveScope('前驱桥转向节润滑点', model).driveConfigurations, ['4WD']);
+  assert.deepEqual(resolveScope('两驱前桥润滑点', model).driveConfigurations, ['2WD']);
+  assert.deepEqual(resolveScope('蓄电池观察窗', model).driveConfigurations, []);
+  assert.deepEqual(resolveScope('前驱桥转向节润滑点', { ...model, model: 'FL1804A' }).driveConfigurations, []);
+});
