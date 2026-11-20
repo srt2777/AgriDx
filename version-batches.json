@@ -1491,6 +1491,13 @@
       "base": "4.1.66",
       "version": "4.1.67",
       "date": "2026-11-20"
+    },
+    {
+      "id": "deere-6e-c2-fault-tables-20261120",
+      "kind": "knowledge",
+      "base": "4.1.67",
+      "version": "4.1.68",
+      "date": "2026-11-20"
     }
   ]
 }

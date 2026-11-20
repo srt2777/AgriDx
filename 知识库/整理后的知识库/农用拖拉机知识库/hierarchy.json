@@ -569,6 +569,29 @@
           "evidence_terms": [
             "变速箱油尺"
           ]
+        },
+        {
+          "id": "shift-linkage",
+          "name": "换挡联动机构",
+          "evidence_terms": [
+            "变速杆联动",
+            "互锁装置拉线"
+          ]
+        },
+        {
+          "id": "transmission-relief-valve",
+          "name": "变速箱泄压阀",
+          "evidence_terms": [
+            "变速箱泄压阀"
+          ]
+        },
+        {
+          "id": "axle-final-drive",
+          "name": "车桥最终传动",
+          "evidence_terms": [
+            "前桥最终传动",
+            "后桥最终传动"
+          ]
         }
       ]
     },
@@ -697,7 +720,9 @@
             "防摆链",
             "悬挂杆件",
             "下拉杆",
-            "提升杆"
+            "提升杆",
+            "中央拉杆",
+            "提升拉杆"
           ]
         },
         {
@@ -792,6 +817,14 @@
           "evidence_terms": [
             "转向器"
           ]
+        },
+        {
+          "id": "steering-joint-seal",
+          "name": "转向系统接合面密封件",
+          "evidence_terms": [
+            "转向系统安装接合面",
+            "转向漏油"
+          ]
         }
       ]
     },
@@ -848,7 +881,8 @@
           "id": "brake-piston-seal",
           "name": "制动活塞密封圈",
           "evidence_terms": [
-            "制动活塞密封圈"
+            "制动活塞密封圈",
+            "制动器活塞密封圈"
           ]
         },
         {
@@ -962,6 +996,14 @@
             "装载机安装紧固件",
             "附件紧固件",
             "中部安装锁销"
+          ]
+        },
+        {
+          "id": "front-axle-seal",
+          "name": "前驱桥密封环",
+          "evidence_terms": [
+            "前轮驱动桥漏油",
+            "前驱桥密封环"
           ]
         }
       ]
@@ -107508,7 +107550,8 @@
         {
           "component_id": "brakes",
           "part_ids": [
-            "brake-pedal"
+            "brake-pedal",
+            "brake-piston-seal"
           ]
         }
       ]
@@ -116310,6 +116353,575 @@
         {
           "component_id": "cooling",
           "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "fuse",
+            "relay",
+            "wiring",
+            "ignition-switch"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank",
+            "fuel-filter",
+            "injector"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-004",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-005",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "fuel-hose",
+            "injector",
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-007",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-008",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-009",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-010",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "radiator-cap",
+            "fan-belt",
+            "thermostat",
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-011",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-012",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-013",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-014",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-015",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transmission-relief-valve"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-016",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-cooler",
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-017",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-pump",
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage",
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-019",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control",
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-020",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-021",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control",
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-022",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-023",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "rockshaft-lever-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-024",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-025",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-hose",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-026",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-027",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-028",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring",
+            "alternator"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-029",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "battery",
+            "alternator"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-030",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay",
+            "diode"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-031",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal",
+            "clutch-release",
+            "clutch-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-032",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-pedal",
+            "clutch-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-033",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-joint-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-034",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-valve",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-035",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-036",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-037",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-FT-038",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "front-axle-seal"
+          ]
         }
       ]
     }
