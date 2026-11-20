@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-21",
-  "repository_version": "4.1.71",
+  "repository_version": "4.1.72",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "536e06adba5244e9960be07731eb8d5df4eef7f43b3796b1d47d49df61559462",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "7da20b35ed86de6c3fb8cccf835d3b224a420a0458165e8b73cd2b2b02b42ea5",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "49b21a607500fda6d7a8a1415cfd7794c3c24e8036bd72d5ff0bf8b734430d7c",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "8ff267771279c75ec2c9965343e9497f744ffb1b3268cb352dc1bef4c286c7b4",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 165,
-    "archived_entries": 10890,
+    "archived_entries": 10946,
     "learning_entries": 6875,
-    "total_library_entries": 17765,
+    "total_library_entries": 17821,
     "knowledge_documents": 213,
     "brand_labels": 33,
     "generic_chunks": 9,
-    "retrieval_chunks": 17774,
+    "retrieval_chunks": 17830,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -88,6 +88,11 @@
       "entries": 96
     },
     {
+      "label": "道依茨法尔",
+      "sources": 1,
+      "entries": 79
+    },
+    {
       "label": "黄海金马",
       "sources": 2,
       "entries": 56
@@ -111,11 +116,6 @@
       "label": "Mahindra",
       "sources": 1,
       "entries": 24
-    },
-    {
-      "label": "道依茨法尔",
-      "sources": 1,
-      "entries": 23
     },
     {
       "label": "时风",
@@ -190,8 +190,8 @@
   ],
   "entry_types": {
     "安全操作": 950,
-    "操作/维护知识": 4403,
-    "维护/故障知识": 4789,
+    "操作/维护知识": 4426,
+    "维护/故障知识": 4822,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -209,7 +209,7 @@
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9450,
+    "整机／维保PDF": 9506,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -227,7 +227,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7286,
+    "PDF链接＋来源记录": 7342,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -312,7 +312,7 @@
     "引用选页已核对，已对照保养表、正文和图号。": 3,
     "引用选页已核对，已对照原厂章节三列、PDF图像及封面机型。": 38,
     "引用选页已核对。已比对封面机型、原页表格、代码及对应配置。": 138,
-    "引用选页已核对。已对照封面、机型、原页正文和图表。": 74
+    "引用选页已核对。已对照封面、机型、原页正文和图表。": 130
   },
   "research": {
     "reports": 3,
@@ -14536,7 +14536,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/道依茨法尔/FL220-CN3-202206-EN/来源记录.md",
       "source_url": "https://www.agroscopio.com/wp-content/uploads/2021/06/TRACTOR-CAIMAN-LA2204-MANUAL-DE-USUARIO.pdf",
-      "entry_count": 23,
+      "entry_count": 79,
       "entry_ids": [
         "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-001",
         "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-002",
@@ -14560,7 +14560,63 @@
         "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-020",
         "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-021",
         "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-022",
-        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-023"
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-023",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-024",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-025",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-026",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-027",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-028",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-029",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-030",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-031",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-032",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-033",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-034",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-035",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-036",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-037",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-038",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-039",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-040",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-041",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-042",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-043",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-044",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-045",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-046",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-047",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-048",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-049",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-050",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-051",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-052",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-053",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-054",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-055",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-056",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-057",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-058",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-059",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-060",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-061",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-062",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-063",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-064",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-065",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-066",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-067",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-068",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-069",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-070",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-071",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-072",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-073",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-074",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-075",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-076",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-077",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-078",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-079"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/道依茨法尔-FL1804-FL2004-FL2204-202206-维修保养.md"

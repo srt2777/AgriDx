@@ -1519,6 +1519,13 @@
       "base": "4.1.70",
       "version": "4.1.71",
       "date": "2026-11-20"
+    },
+    {
+      "id": "tractor-fl220-fault-service-1121",
+      "kind": "knowledge",
+      "base": "4.1.71",
+      "version": "4.1.72",
+      "date": "2026-11-21"
     }
   ]
 }

@@ -28,6 +28,7 @@ export interface DiagnosticReplyInput {
 }
 
 const staticQuestions = [
+  { label: '小保险盒回路额定电流', subject: /小保险盒/i, vocabulary: /^(?:小保险盒|里|中|内|ECU|OBD|KEY|PREHE|保险丝|熔丝|回路|额定|电流|安培|安|是多少|[、，,\s])+$/i },
   { label: '驾驶室滤芯更换周期', subject: /驾驶室.*滤/, vocabulary: /^(?:驾驶室|外滤芯?|空调滤芯|内循环滤芯?|滤芯|更换|周期|一次|工时|小时|月份?)+$/ },
   { label: '转向节润滑点数', subject: /转向节.*润滑点/, vocabulary: /^(?:四驱|四轮驱动|前驱桥|前桥|转向节|每侧|每个|有|几个|两侧|润滑点|油嘴|怎么说)+$/ },
   ...[

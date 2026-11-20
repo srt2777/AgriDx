@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-11-21",
   "purpose": "仅为已有知识条目的分层导航；零件关联不是故障确诊，不新增维修事实、型号或兼容性。",
   "components": [
     {
@@ -120112,6 +120112,689 @@
           "component_id": "chassis",
           "part_ids": [
             "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-024",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-025",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-026",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-027",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat",
+            "fan-belt",
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-028",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat",
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-029",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pump",
+            "oil-pressure-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-030",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger",
+            "air-filter"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-031",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-032",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-033",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-034",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-035",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-036",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gear-synchronizer",
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-037",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-038",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-039",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-040",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-041",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-hose",
+            "brake-piston-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-042",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-043",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-044",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-045",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-046",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-047",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-048",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-049",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-050",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cooler",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-051",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-052",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-053",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-054",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-055",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-056",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-057",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-058",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-059",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-060",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-061",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-062",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "expansion-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-063",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-064",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-065",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-066",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-067",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-068",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim",
+            "wheel-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-069",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-070",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-071",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-072",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-073",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "starter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-074",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-075",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-lock"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-076",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-077",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-078",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "expansion-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-079",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-pump"
           ]
         }
       ]
