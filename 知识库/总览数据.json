@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-21",
-  "repository_version": "4.1.72",
+  "repository_version": "4.1.73",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "9d37b27e5e549182ff30bb29d9768e31d776f7007a16351db30ed3540c6a342f",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "8ff267771279c75ec2c9965343e9497f744ffb1b3268cb352dc1bef4c286c7b4",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "27117e4169b06fe37933d62721e4b5efa8e76ea4c672e9bd285d675e3c8adcd0",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "f37f0ae4de1bb10d414065817be223ba881c47536d6f9699793f36e34f69ecdd",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 165,
-    "archived_entries": 10946,
+    "sources": 166,
+    "archived_entries": 11009,
     "learning_entries": 6875,
-    "total_library_entries": 17821,
-    "knowledge_documents": 213,
+    "total_library_entries": 17884,
+    "knowledge_documents": 214,
     "brand_labels": 33,
     "generic_chunks": 9,
-    "retrieval_chunks": 17830,
+    "retrieval_chunks": 17893,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -69,8 +69,8 @@
     },
     {
       "label": "东风",
-      "sources": 4,
-      "entries": 164
+      "sources": 5,
+      "entries": 227
     },
     {
       "label": "中联",
@@ -190,8 +190,8 @@
   ],
   "entry_types": {
     "安全操作": 950,
-    "操作/维护知识": 4426,
-    "维护/故障知识": 4822,
+    "操作/维护知识": 4463,
+    "维护/故障知识": 4848,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -202,14 +202,14 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 85,
+    "整机／维保PDF": 86,
     "交机培训PDF": 11,
     "配套导航PDF": 3,
     "发动机维护PDF": 3,
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9506,
+    "整机／维保PDF": 9569,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -220,14 +220,14 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 112,
+    "PDF链接＋来源记录": 113,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7342,
+    "PDF链接＋来源记录": 7405,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -312,7 +312,8 @@
     "引用选页已核对，已对照保养表、正文和图号。": 3,
     "引用选页已核对，已对照原厂章节三列、PDF图像及封面机型。": 38,
     "引用选页已核对。已比对封面机型、原页表格、代码及对应配置。": 138,
-    "引用选页已核对。已对照封面、机型、原页正文和图表。": 130
+    "引用选页已核对。已对照封面、机型、原页正文和图表。": 130,
+    "引用选页已核对。已对照手册封面、机型、原页正文和表格。": 63
   },
   "research": {
     "reports": 3,
@@ -14620,6 +14621,89 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/道依茨法尔-FL1804-FL2004-FL2204-202206-维修保养.md"
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-DF804-DF904-RU-AVSPEC",
+      "brand": "东风",
+      "model": "DF804 / DF904",
+      "version": "俄文版，手册编号、出版年和版次待核实",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限东风 DF804、DF904 俄文整机说明书及各节实装配置。排放、生产年款和市场版次待核实，发动机及总成须与实车铭牌和随车资料一致。",
+      "status": "引用选页已核对。已对照手册封面、机型、原页正文和表格。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东风/DF804-DF904-RU/来源记录.md",
+      "source_url": "https://salehard.avspec.ru/upload/iblock/639/uyn14qprlqn6huw1wiy5vebgh9mnpx17.pdf",
+      "entry_count": 63,
+      "entry_ids": [
+        "KB-DONGFENG-DF804-DF904-RU-001",
+        "KB-DONGFENG-DF804-DF904-RU-002",
+        "KB-DONGFENG-DF804-DF904-RU-003",
+        "KB-DONGFENG-DF804-DF904-RU-004",
+        "KB-DONGFENG-DF804-DF904-RU-005",
+        "KB-DONGFENG-DF804-DF904-RU-006",
+        "KB-DONGFENG-DF804-DF904-RU-007",
+        "KB-DONGFENG-DF804-DF904-RU-008",
+        "KB-DONGFENG-DF804-DF904-RU-009",
+        "KB-DONGFENG-DF804-DF904-RU-010",
+        "KB-DONGFENG-DF804-DF904-RU-011",
+        "KB-DONGFENG-DF804-DF904-RU-012",
+        "KB-DONGFENG-DF804-DF904-RU-013",
+        "KB-DONGFENG-DF804-DF904-RU-014",
+        "KB-DONGFENG-DF804-DF904-RU-015",
+        "KB-DONGFENG-DF804-DF904-RU-016",
+        "KB-DONGFENG-DF804-DF904-RU-017",
+        "KB-DONGFENG-DF804-DF904-RU-018",
+        "KB-DONGFENG-DF804-DF904-RU-019",
+        "KB-DONGFENG-DF804-DF904-RU-020",
+        "KB-DONGFENG-DF804-DF904-RU-021",
+        "KB-DONGFENG-DF804-DF904-RU-022",
+        "KB-DONGFENG-DF804-DF904-RU-023",
+        "KB-DONGFENG-DF804-DF904-RU-024",
+        "KB-DONGFENG-DF804-DF904-RU-025",
+        "KB-DONGFENG-DF804-DF904-RU-026",
+        "KB-DONGFENG-DF804-DF904-RU-027",
+        "KB-DONGFENG-DF804-DF904-RU-028",
+        "KB-DONGFENG-DF804-DF904-RU-029",
+        "KB-DONGFENG-DF804-DF904-RU-030",
+        "KB-DONGFENG-DF804-DF904-RU-031",
+        "KB-DONGFENG-DF804-DF904-RU-032",
+        "KB-DONGFENG-DF804-DF904-RU-033",
+        "KB-DONGFENG-DF804-DF904-RU-034",
+        "KB-DONGFENG-DF804-DF904-RU-035",
+        "KB-DONGFENG-DF804-DF904-RU-036",
+        "KB-DONGFENG-DF804-DF904-RU-037",
+        "KB-DONGFENG-DF804-DF904-RU-038",
+        "KB-DONGFENG-DF804-DF904-RU-039",
+        "KB-DONGFENG-DF804-DF904-RU-040",
+        "KB-DONGFENG-DF804-DF904-RU-041",
+        "KB-DONGFENG-DF804-DF904-RU-042",
+        "KB-DONGFENG-DF804-DF904-RU-043",
+        "KB-DONGFENG-DF804-DF904-RU-044",
+        "KB-DONGFENG-DF804-DF904-RU-045",
+        "KB-DONGFENG-DF804-DF904-RU-046",
+        "KB-DONGFENG-DF804-DF904-RU-047",
+        "KB-DONGFENG-DF804-DF904-RU-048",
+        "KB-DONGFENG-DF804-DF904-RU-049",
+        "KB-DONGFENG-DF804-DF904-RU-050",
+        "KB-DONGFENG-DF804-DF904-RU-051",
+        "KB-DONGFENG-DF804-DF904-RU-052",
+        "KB-DONGFENG-DF804-DF904-RU-053",
+        "KB-DONGFENG-DF804-DF904-RU-054",
+        "KB-DONGFENG-DF804-DF904-RU-055",
+        "KB-DONGFENG-DF804-DF904-RU-056",
+        "KB-DONGFENG-DF804-DF904-RU-057",
+        "KB-DONGFENG-DF804-DF904-RU-058",
+        "KB-DONGFENG-DF804-DF904-RU-059",
+        "KB-DONGFENG-DF804-DF904-RU-060",
+        "KB-DONGFENG-DF804-DF904-RU-061",
+        "KB-DONGFENG-DF804-DF904-RU-062",
+        "KB-DONGFENG-DF804-DF904-RU-063"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF804-DF904-俄文整机手册.md"
       ]
     }
   ]
