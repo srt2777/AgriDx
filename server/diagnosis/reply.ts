@@ -28,6 +28,18 @@ export interface DiagnosticReplyInput {
 }
 
 const staticQuestions = [
+  { label: '驾驶室滤芯更换周期', subject: /驾驶室.*滤/, vocabulary: /^(?:驾驶室|外滤芯?|空调滤芯|内循环滤芯?|滤芯|更换|周期|一次|工时|小时|月份?)+$/ },
+  { label: '转向节润滑点数', subject: /转向节.*润滑点/, vocabulary: /^(?:四驱|四轮驱动|前驱桥|前桥|转向节|每侧|每个|有|几个|两侧|润滑点|油嘴|怎么说)+$/ },
+  ...[
+    ['变速箱控制器脱机保险丝', '变速箱控制器'],
+    ['发动机控制器脱机保险丝', '发动机控制器'],
+    ['空调控制器脱机保险丝', '(?:自动温度|空调)控制器'],
+    ['彩色显示脱机保险丝', '彩色显示(?:屏)?'],
+  ].map(([label, module]) => ({
+    label,
+    subject: /脱机.*保险丝/,
+    vocabulary: new RegExp('^' + module + '脱机(?:提示|列了|列出|对应|有关|哪几只|哪几号|哪几根|哪几个|几号|保险丝|熔丝)+$'),
+  })),
   { label: '气门间隙规格', subject: /气门间隙/, vocabulary: /^(?:柴油机|发动机|进气门|排气门|进排气门|气门|间隙)+$/ },
   { label: '转向连接力矩', subject: /转向油缸/, vocabulary: /^(?:转向油缸|油缸|活塞杆|转向臂|螺母|紧固|力矩|扭矩|牛米|销|连接|连|拧)+$/ },
   { label: '制动踏板安装高度', subject: /制动踏板/, vocabulary: /^(?:行驶|驾驶室|制动踏板|制动器|踏板|地板|安装|装回|高度|离|到)+$/ },
@@ -272,7 +284,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const namedEngineMatches = !engineId || first?.scopeBoundary?.toUpperCase().includes(engineId);
   const parameterSubject = (engineId ? specQuestion.replace(engineId, '') : specQuestion)
     .replace(/请问|手册|说明书|规定|分别|应该|应当|各自|各|需要|要|多少|多久|多长时间|的|与|和|是|为/g, '');
-  const staticLabel = namedEngineMatches && /多少|多久|多长时间|几个|什么规格|件号/.test(question)
+  const staticLabel = namedEngineMatches && /多少|多久|多长时间|几个|哪几|几号|什么规格|件号/.test(question)
     ? staticQuestions.find(item => item.subject.test(parameterSubject) && item.vocabulary.test(parameterSubject))?.label
     : undefined;
   const specification = manualFields.find(field =>
