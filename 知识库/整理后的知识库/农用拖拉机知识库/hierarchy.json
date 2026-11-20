@@ -50,6 +50,30 @@
             "飞轮端油封",
             "飞轮末端油封"
           ]
+        },
+        {
+          "id": "exhaust-heat-shield",
+          "name": "排气隔热护罩",
+          "evidence_terms": [
+            "排气隔热护罩",
+            "排气管隔热护罩"
+          ]
+        },
+        {
+          "id": "engine-valve",
+          "name": "发动机气门",
+          "evidence_terms": [
+            "发动机气门间隙",
+            "柴油机气门间隙"
+          ]
+        },
+        {
+          "id": "crankshaft-damper",
+          "name": "曲轴减振器",
+          "evidence_terms": [
+            "曲轴减振器",
+            "曲轴扭转减振器"
+          ]
         }
       ]
     },
@@ -170,6 +194,14 @@
             "水温传感器",
             "温度检测",
             "温度传感器"
+          ]
+        },
+        {
+          "id": "expansion-tank",
+          "name": "冷却液膨胀水箱",
+          "evidence_terms": [
+            "膨胀水箱",
+            "冷却液膨胀箱"
           ]
         }
       ]
@@ -442,6 +474,22 @@
           "name": "离合器摇臂轴",
           "evidence_terms": [
             "离合器摇臂轴"
+          ]
+        },
+        {
+          "id": "transmission-oil-level-window",
+          "name": "变速箱液压油位观察窗",
+          "evidence_terms": [
+            "变速箱液压油位观察窗",
+            "变速箱液压油位指示窗"
+          ]
+        },
+        {
+          "id": "engine-transmission-u-joint",
+          "name": "发动机至变速箱万向节",
+          "evidence_terms": [
+            "发动机与变速箱之间的万向轴",
+            "发动机到变速箱的万向轴"
           ]
         }
       ]
@@ -774,6 +822,15 @@
             "前驱桥",
             "前差速",
             "前驱"
+          ]
+        },
+        {
+          "id": "wheel-fastener",
+          "name": "车轮固定螺栓与螺母",
+          "evidence_terms": [
+            "车轮固定螺母",
+            "前轮固定螺母",
+            "钢制后轮至轮毂螺栓"
           ]
         }
       ]
@@ -114413,7 +114470,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "exhaust-heat-shield"
+          ]
         }
       ]
     },
@@ -114438,7 +114497,8 @@
         {
           "component_id": "chassis",
           "part_ids": [
-            "wheel-rim"
+            "wheel-rim",
+            "wheel-fastener"
           ]
         }
       ]
@@ -114448,7 +114508,9 @@
       "components": [
         {
           "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "wheel-fastener"
+          ]
         }
       ]
     },
@@ -114457,7 +114519,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "transmission-oil-level-window"
+          ]
         },
         {
           "component_id": "hydraulics",
@@ -114565,7 +114629,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "engine-transmission-u-joint"
+          ]
         }
       ]
     },
@@ -114604,11 +114670,15 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "transmission-oil-level-window"
+          ]
         },
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-filter"
+          ]
         }
       ]
     },
@@ -114665,7 +114735,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "engine-valve"
+          ]
         }
       ]
     },
@@ -114674,7 +114746,9 @@
       "components": [
         {
           "component_id": "cooling",
-          "part_ids": []
+          "part_ids": [
+            "expansion-tank"
+          ]
         }
       ]
     },
@@ -114739,7 +114813,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "crankshaft-damper"
+          ]
         }
       ]
     },
