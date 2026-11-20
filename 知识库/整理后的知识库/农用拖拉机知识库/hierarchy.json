@@ -1368,6 +1368,30 @@
           "evidence_terms": [
             "底盘加速度"
           ]
+        },
+        {
+          "id": "front-wheel-hub",
+          "name": "前轮轮毂",
+          "evidence_terms": [
+            "前轮轮毂",
+            "前桥壳体和轮毂"
+          ]
+        },
+        {
+          "id": "front-axle-u-joint",
+          "name": "前桥万向节",
+          "evidence_terms": [
+            "前桥万向节",
+            "前桥的万向节"
+          ]
+        },
+        {
+          "id": "front-axle-pivot",
+          "name": "前桥摆座",
+          "evidence_terms": [
+            "前桥摆座",
+            "前桥的前后摆座"
+          ]
         }
       ]
     },
@@ -122279,6 +122303,312 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-002",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "front-axle-u-joint"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-003",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "front-axle-pivot"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-004",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-005",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "front-wheel-hub"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-006",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "front-wheel-hub"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-gear-case",
+            "rear-axle-gear-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-009",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank",
+            "fuel-filter",
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-010",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-011",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-012",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-013",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector",
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-014",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-015",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-016",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-017",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-018",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "radiator-cap",
+            "fan-belt",
+            "thermostat",
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-019",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
         }
       ]
     }

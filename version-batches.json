@@ -1540,6 +1540,13 @@
       "base": "4.1.73",
       "version": "4.1.74",
       "date": "2026-11-21"
+    },
+    {
+      "id": "ningbo-5e-axle-engine-20261121",
+      "kind": "knowledge",
+      "base": "4.1.74",
+      "version": "4.1.75",
+      "date": "2026-11-21"
     }
   ]
 }
