@@ -74,6 +74,15 @@
             "曲轴减振器",
             "曲轴扭转减振器"
           ]
+        },
+        {
+          "id": "piston-rings",
+          "name": "活塞环组",
+          "evidence_terms": [
+            "活塞环",
+            "气环",
+            "油环"
+          ]
         }
       ]
     },
@@ -239,6 +248,13 @@
           "evidence_terms": [
             "压力开关",
             "压力传感器"
+          ]
+        },
+        {
+          "id": "rocker-oil-feed",
+          "name": "摇臂轴润滑油路",
+          "evidence_terms": [
+            "摇臂轴"
           ]
         }
       ]
@@ -844,6 +860,31 @@
             "摆式牵引杆",
             "牵引杆载荷",
             "牵引杆允许载荷"
+          ]
+        },
+        {
+          "id": "loader-bucket",
+          "name": "前装载机铲斗",
+          "evidence_terms": [
+            "铲斗刃口",
+            "铲斗齿"
+          ]
+        },
+        {
+          "id": "loader-pivot",
+          "name": "前装载机枢轴",
+          "evidence_terms": [
+            "装载机枢轴",
+            "枢轴销"
+          ]
+        },
+        {
+          "id": "loader-mount",
+          "name": "前装载机安装与锁定件",
+          "evidence_terms": [
+            "装载机安装紧固件",
+            "附件紧固件",
+            "中部安装锁销"
           ]
         }
       ]
@@ -115064,6 +115105,310 @@
           "component_id": "pto",
           "part_ids": [
             "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-001",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "fuel-hose",
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-002",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pump",
+            "oil-filter",
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-003",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-004",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "rocker-oil-feed"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JINMA-HHJM-164Y-OM-EN-FT-001",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pump"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-hose",
+            "injection-pump"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JINMA-HHJM-164Y-OM-EN-FT-002",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "piston-rings"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-hose",
+            "hydraulic-pump",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-valve",
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-cylinder",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-007",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre",
+            "loader-bucket"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-008",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "loader-mount"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-pump",
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-011",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-valve",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-seal",
+            "hydraulic-hose",
+            "hydraulic-cylinder",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-015",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "loader-pivot",
+            "loader-mount"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-016",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "loader-mount"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-017",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-cylinder"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "loader-bucket"
           ]
         }
       ]

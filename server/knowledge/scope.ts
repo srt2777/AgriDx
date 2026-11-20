@@ -326,6 +326,7 @@ export interface ResolvedScope {
   configurations: ('CAB' | 'ROPS')[];
   driveConfigurations: ('2WD' | '4WD')[];
   engineModels?: string[];
+  frontLoader?: boolean;
   machineSerial?: string;
   ambiguous: boolean;
   identityConflict: boolean;
@@ -427,7 +428,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const electric = /电动|新能源|无人|electric|autonomous|new-energy/i.test([type, explicitBrand, context.model, queryPowerIdentity].filter(Boolean).join(' ')) ||
     brand === '鸿鹄' || models.includes('t70');
   const ambiguous = queryBrands.length > 1 || contextBrands.length > 1;
-  return { brand, models, emissions, configurations, driveConfigurations, engineModels, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  // Bucket alone can describe a rear excavator. A denial wins over later mentions of the same attachment.
+  const loader = /前(?:置)?装载机|前装机|前铲斗|铲斗|\bfront[ -](?:end[ -])?loader\b|\bloader bucket\b/i;
+  const absentLoader = /(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|配|带|装|挂|是)?(?:相应|配套|该|任何)?(?:前(?:置)?装载机|前装机|前铲斗|铲斗)|(?:前(?:置)?装载机|前装机|前铲斗|铲斗)(?:已|已经)?(?:拆下|拆除|卸下|卸除|没装|未装)|\b(?:no|without) (?:a |the )?(?:front[ -](?:end[ -])?loader|loader bucket)\b/i;
+  const frontLoader = loader.test(configurationText) && !absentLoader.test(configurationText) &&
+    !/后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
+  return { brand, models, emissions, configurations, driveConfigurations, engineModels, frontLoader, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -440,6 +446,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;
   if (chunk.driveConfiguration && scope.driveConfigurations.some((configuration) => configuration !== chunk.driveConfiguration)) return undefined;
+  if (chunk.requiredAttachment === 'front_loader' && !scope.frontLoader) return undefined;
   if (chunk.minimumMachineSerial && (!scope.machineSerial || scope.machineSerial < chunk.minimumMachineSerial)) return undefined;
   const allowed = declaredModels(chunk).map(canonicalModel);
   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined

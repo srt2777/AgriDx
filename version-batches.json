@@ -1463,6 +1463,13 @@
       "base": "4.1.62",
       "version": "4.1.63",
       "date": "2026-11-20"
+    },
+    {
+      "id": "df-jm-fault-tables-20261120",
+      "kind": "knowledge",
+      "base": "4.1.63",
+      "version": "4.1.64",
+      "date": "2026-11-20"
     }
   ]
 }

@@ -1,15 +1,21 @@
 // October snapshots hash the original part definitions, in order. From the
 // Ningbo fault-table and Lovol TD batches onwards these lists have appendices.
 const octoberLengths: Record<string, number> = {
+  machine: 0,
   engine: 3,
   fuel: 5,
   cooling: 6,
-  chassis: 4,
+  lubrication: 4,
   electrical: 8,
   transmission: 7,
   hydraulics: 8,
   steering: 4,
   brakes: 4,
+  chassis: 4,
+  pto: 4,
+  cab: 3,
+  navigation: 5,
+  documents: 0,
 };
 
 // The October hitch-control definition has 23 terms. Later service manuals add aliases.

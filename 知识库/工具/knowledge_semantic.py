@@ -143,7 +143,7 @@ def provenance(entry, source, section, position, features):
             'status_original': entry['status'], 'source_version': source.get('version'),
             'source_url': source.get('url'), 'source_boundary': source.get('scope_boundary'),
             'scope_original': {side: {key: record[key] for key in (
-                'brand', 'model', 'models', 'configuration', 'drive_configuration',
+                'brand', 'model', 'models', 'configuration', 'drive_configuration', 'required_attachment',
                 'emission_stage', 'scope_boundary', 'use') if key in record}
                                for side, record in [('entry', entry), ('source', source)]},
             'evidence': {'path': entry['knowledge_path'], 'line': section['line'] + 1,

@@ -24,6 +24,7 @@ export interface ArchiveEntry {
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
+  required_attachment?: 'front_loader';
   title: string;
   knowledge_path: string;
   locator: string;
@@ -215,6 +216,9 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       (source.configuration !== undefined && entry.configuration !== source.configuration))) {
       throw new Error(`知识条目配置无效或与来源冲突：${entry.entry_id}`);
     }
+    if (entry.required_attachment !== undefined && (entry.required_attachment !== 'front_loader' || !entry.models?.length)) {
+      throw new Error(`知识条目附件须有明确类型和适用机型：${entry.entry_id}`);
+    }
     if (entry.drive_configuration !== undefined && (!['2WD', '4WD'].includes(entry.drive_configuration) ||
       (source.drive_configuration !== undefined && entry.drive_configuration !== source.drive_configuration) ||
       (entry.models ?? source.models ?? []).some(model => source.model_drive_types?.[model] &&
@@ -254,6 +258,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       engineModel: entry.engine_model,
       configuration: entry.configuration ?? source.configuration,
       driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
+      requiredAttachment: entry.required_attachment,
       minimumMachineSerial: source.minimum_machine_serial,
       emissionStage: entry.emission_stage ?? source.emission_stage,
       emissionStageUnknown: source.emission_stage_unknown,

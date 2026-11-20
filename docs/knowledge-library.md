@@ -114,3 +114,5 @@ Belarus `3022ДЦ.1` 的中文问句可直接用铭牌原拼写检索。检索�
 `config/model-registry.json` 记录江苏省农业农村厅 2025-10-28 第三批产品目录来源与摘要。`public/assets/model-registry/` 保留官方原始 XLS 与规范化记录：3,307 行，按 NFKC 企业名称与机具型号去重后 3,304 项；每项保留原表行号。`scripts/import-model-registry.py`（Python + xlrd）可重建，测试检查摘要、去重键、完整行号范围和数量。
 
 产品型号档案与维修资料覆盖分列，不加入 500,007 知识索引合计。该公告只证明当时公开目录列有该产品，不能推断当前证书状态、维修适用范围或整机验证；`diagnosticEvidence=false`，不注入诊断检索器。
+
+东风 ZB25/ZB35/ZB45 英文手册第 10–12 章中的前装载机条目在索引中标注 `required_attachment: front_loader`。按完整机型查目录可浏览附件资料。用于故障问答时还需匹配前装载机或铲斗主题，明确未装及后挖附件描述排除这些条目。
