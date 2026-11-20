@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-20",
-  "repository_version": "4.1.57",
+  "repository_version": "4.1.58",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "fb3c41e477ce8c28e6c255f1e662c93a6594060b371c3dc76ddbddbaa8424682",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "31a5a45b9e6d52245819401381b2cdeccec026488c4b44c80398df7e0aaa776e",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "784319f9305e2bbb41a2e2a3a6083646341ecf3942f43e91312255757619abd5",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "8a8a43025addf42102072e4ebe38580bfdab8a1b860f1c1b93b65328999a7a35",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 160,
-    "archived_entries": 10405,
+    "sources": 161,
+    "archived_entries": 10424,
     "learning_entries": 6875,
-    "total_library_entries": 17280,
-    "knowledge_documents": 203,
+    "total_library_entries": 17299,
+    "knowledge_documents": 204,
     "brand_labels": 31,
     "generic_chunks": 9,
-    "retrieval_chunks": 17289,
+    "retrieval_chunks": 17308,
     "information_or_scope_entries": 696
   },
   "brands": [
     {
       "label": "约翰迪尔",
-      "sources": 21,
-      "entries": 4297
+      "sources": 22,
+      "entries": 4316
     },
     {
       "label": "东方红",
@@ -181,7 +181,7 @@
   "entry_types": {
     "安全操作": 950,
     "操作/维护知识": 4217,
-    "维护/故障知识": 4490,
+    "维护/故障知识": 4509,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -192,14 +192,14 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 82,
+    "整机／维保PDF": 83,
     "交机培训PDF": 11,
     "配套导航PDF": 2,
     "发动机维护PDF": 3,
     "未分类资料": 31
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9158,
+    "整机／维保PDF": 9177,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -210,14 +210,14 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 107,
+    "PDF链接＋来源记录": 108,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 6801,
+    "PDF链接＋来源记录": 6820,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -287,7 +287,8 @@
     "引用选页已核对。已按原表逐项核对原页和配置，以本版适用范围为限。": 89,
     "引用选页已核对。已对照原版排故表或保养条文与配置表，按该版实际机型和配置使用。": 83,
     "引用选页已核对。已对照本版故障表、保养条文或规格表，按实际车型和配置使用。": 160,
-    "引用选页已核对。已对照宁波版 PDF、同一原厂网页章节及实装配置。": 23
+    "引用选页已核对。已对照宁波版 PDF、同一原厂网页章节及实装配置。": 23,
+    "引用选页已核对。已对照中国版原厂手册故障三列表、跨页续行和机型。": 19
   },
   "research": {
     "reports": 3,
@@ -13949,6 +13950,45 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/黄海金马-HHJM-164Y-原厂故障排除.md"
+      ]
+    },
+    {
+      "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+      "brand": "约翰迪尔",
+      "model": "6M-1654 / 6M-1854 / 6M-2104",
+      "version": "OMAL235255 H1 中国版",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限 OMAL235255 H1 中国版所列 6M-1654、6M-1854、6M-2104。核对铭牌、随机手册和所装发动机、液压控制器或农具。",
+      "status": "已核对原件封面、故障表及对应原厂网页章节。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/约翰迪尔/6M-OMAL235255-H1-CN/来源记录.md",
+      "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255",
+      "entry_count": 19,
+      "entry_ids": [
+        "KB-JD-6M-OMAL235255-H1-CN-001",
+        "KB-JD-6M-OMAL235255-H1-CN-002",
+        "KB-JD-6M-OMAL235255-H1-CN-003",
+        "KB-JD-6M-OMAL235255-H1-CN-004",
+        "KB-JD-6M-OMAL235255-H1-CN-005",
+        "KB-JD-6M-OMAL235255-H1-CN-006",
+        "KB-JD-6M-OMAL235255-H1-CN-007",
+        "KB-JD-6M-OMAL235255-H1-CN-008",
+        "KB-JD-6M-OMAL235255-H1-CN-009",
+        "KB-JD-6M-OMAL235255-H1-CN-010",
+        "KB-JD-6M-OMAL235255-H1-CN-011",
+        "KB-JD-6M-OMAL235255-H1-CN-012",
+        "KB-JD-6M-OMAL235255-H1-CN-013",
+        "KB-JD-6M-OMAL235255-H1-CN-014",
+        "KB-JD-6M-OMAL235255-H1-CN-015",
+        "KB-JD-6M-OMAL235255-H1-CN-016",
+        "KB-JD-6M-OMAL235255-H1-CN-017",
+        "KB-JD-6M-OMAL235255-H1-CN-018",
+        "KB-JD-6M-OMAL235255-H1-CN-019"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL235255-H1-故障排除.md"
       ]
     }
   ]
