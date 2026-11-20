@@ -295,15 +295,20 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     /^(?:请问|请查|手册|说明书|规定|发动机|油底壳|机油|油位|油尺|停机|熄火|后|要|应|该|等|待|多久|多长时间|多少分钟|才|可|以|用|检查|读取|读|查|的)+$/.test(specQuestion);
   // A reader can ask what a cover-listed manual says without establishing the
   // vehicle's market or emissions edition. Keep the answer at document level.
-  if (coordination.route === 'local' && first?.entryType === '操作/维护知识' &&
-      hasUnconfirmedPublicationDetails(first) && editionLimitedReference(first, input)) {
+  let publicationValue: { label: string; text: string } | undefined;
+  if (first?.entryType === '操作/维护知识' && hasUnconfirmedPublicationDetails(first) && editionLimitedReference(first, input)) {
     const title = (first.heading.split('｜').at(-1) ?? '').replace(/[\s，、。？！,?.!]/g, '');
-    const remainder = specQuestion.replace(/(?:原表|(?:这本)?(?:手册|说明书))(?:怎么说|如何描述|写了什么)?/g, '');
+    const remainder = specQuestion.replace(/^(?:请问|请查)?(?:这本)?(?:手册|说明书|原表)(?:里|中|上)?(?:说的|说)?/, '')
+      .replace(/(?:手册|说明书|原表)(?:怎么说|如何描述|写了什么)?$/, '');
+    const exactTitle = !!title && remainder === title;
+    const oilLevel = /^(?:请问)?发动机(?:机油)?(?:液位|油位)(?:应在)?停机(?:多久|多少分钟)后读取$/.test(remainder);
+    const clutchRanges = /^(?:主)?离合器踏板自由行程(?:为什么不同|为什么不一样|有哪几个范围|有哪些不同数值)$/.test(remainder);
     const values = fields(first.text);
-    const point = title && remainder === title ? values.find(field => field.label === '手册要点') :
-      /^(?:请问)?发动机(?:机油)?(?:液位|油位)(?:应在)?停机(?:多久|多少分钟)后读取$/.test(remainder)
-        ? values.find(field => field.label === '油位读数条件') : undefined;
-    if (point && !assessSuggestedAction(point.text).restricted) {
+    publicationValue = values.find(field =>
+      (exactTitle || oilLevel) && field.label === '油位读数条件' ||
+      (exactTitle || clutchRanges) && field.label === '离合器自由行程分歧');
+    const point = publicationValue || (exactTitle && values.find(field => field.label === '手册要点'));
+    if (point && coordination.route === 'local' && !assessSuggestedAction(point.text).restricted) {
       reply.supportLevel = 'reference_only';
       reply.understanding = '这本手册记载：' + plain(point.text);
       reply.sourceNote = citation();
@@ -374,10 +379,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    const readOnlyReference = editionSchedule || disagreement || modelRow || codePoint || specification;
+    const readOnlyReference = publicationValue || editionSchedule || disagreement || modelRow || codePoint || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
-      if (editionSchedule) reply.supportLevel = 'reference_only';
+      if (publicationValue || editionSchedule) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }
     if (!readOnlyReference && tableLookup) {
