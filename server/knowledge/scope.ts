@@ -1,5 +1,6 @@
 import { displayFaultCodePattern, threeFieldFaultCodePattern } from './fault-codes';
 import type { KnowledgeChunk } from './retriever';
+import type { ArchiveSource } from './archive';
 
 export interface RetrievalContext {
   machineType?: string;
@@ -36,6 +37,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
 let indexedManualNumbers: string[] = [];
 let indexedReferenceIds = new Set<string>();
 let indexedPowertrainCodes = new Set<string>();
+let modelDriveTypes = new Map<string, Set<string>>();
 
 // Manufacturer English catalog (printed p.150) and the 2015 3022ДЦ.1 manual
 // identify the same BF06M1013FC-equipped model. No spelling rule applies to other models.
@@ -131,7 +133,15 @@ const numericMeasurementUnits = [
 const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+[shval])(?![a-z0-9])`;
 
 /** Rebuilt on reload so source model lists drive recognition as the archive grows. */
-export function configureIndexedModels(chunks: KnowledgeChunk[]): void {
+export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readonly ArchiveSource[] = []): void {
+  modelDriveTypes = new Map();
+  for (const source of sources) {
+    for (const [model, drive] of Object.entries(source.model_drive_types ?? {})) {
+      const key = canonicalBrand(source.brand) + '/' + canonicalModel(normalizeModel(model));
+      if (!modelDriveTypes.has(key)) modelDriveTypes.set(key, new Set());
+      modelDriveTypes.get(key)!.add(drive);
+    }
+  }
   indexedReferenceIds = new Set(chunks.flatMap((chunk) => [chunk.entryId, chunk.sourceId])
     .filter((id): id is string => Boolean(id)));
   // Only registered manual numbers are references; dotted model suffixes remain identities.
@@ -392,7 +402,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       .replace(/(?:收割机|收获机|插秧机|植保机|播种机|无人机|combine|transplanter|sprayer)/gi, ' ');
   const typeConflict = Boolean(type && (tractorContext ? nonTractor.test(queryTypeIdentity)
     : nonTractor.test(type) && /拖拉机|\btractor\b/i.test(queryTypeIdentity)));
-  const identityConflict = brandConflict || modelConflict || typeConflict;
+  // A drive type attached to a front axle or model identifies the hardware.
+  // A switchable drive operating mode does not identify the installed axle.
+  const hardwareDrive = /(?:两驱|二驱|四驱|[两二四]轮驱动|\b[24]wd\b)\s*(?:型|机型|车型|版|拖拉机|(?:的)?前(?:轮|桥|驱桥|轴)|tractor|front)/i.test(configurationText);
+  const knownDrives = brand && models.length === 1 ? modelDriveTypes.get(brand + '/' + models[0]) : undefined;
+  const driveConflict = hardwareDrive && driveConfigurations.length === 1 && knownDrives?.size === 1 &&
+    !knownDrives.has(driveConfigurations[0]);
+  const identityConflict = brandConflict || modelConflict || typeConflict || Boolean(driveConflict);
   // Powered accessories and service tools do not identify the tractor's propulsion system.
   // Electric mirrors are accessories too: 电动(手动)伸缩/折叠/加热/调节后视镜
   // (KB-JD-8RG4-OMTA30801-G3-CN-274《调整后视镜：电动手动伸缩与加热》was

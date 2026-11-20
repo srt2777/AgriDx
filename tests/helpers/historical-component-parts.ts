@@ -1,10 +1,12 @@
 // October snapshots hash the original part definitions, in order. From the
-// Ningbo fault-table batch onwards these five component lists have appendices.
+// Ningbo fault-table and Lovol TD batches onwards these lists have appendices.
 const octoberLengths: Record<string, number> = {
   engine: 3,
+  fuel: 5,
   electrical: 8,
   transmission: 7,
   hydraulics: 8,
+  steering: 4,
   brakes: 4,
 };
 

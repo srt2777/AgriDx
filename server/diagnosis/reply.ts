@@ -126,6 +126,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : '本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。';
     reply.questions = [{ text: coordination.reason === 'identity_required'
       ? '请提供品牌、完整型号和报警或故障码原文；暂时不知道的项目可以说明。'
+      : coordination.reason === 'identity_conflict' && /两驱|二驱|四驱|[两二四]轮驱动|\b[24]wd\b/i.test(input.currentQuery || input.query)
+      ? '请核对铭牌上的完整型号、实际前桥驱动型式，以及要查的是前桥还是后桥。'
       : '请确认本次设备的品牌与完整型号，哪项需要更正？' }];
     reply.supportLevel = reference.length ? 'reference_only' : 'none';
     return reply;
@@ -148,11 +150,15 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     /^(?:请问|请|问|手册|标准|原配|前轮|后轮|前后轮|车轮|轮胎|胎压|前束|压力|气压|前后|运输|田间|作业|工况|时|和|与|的|分别|应该|应|是|为|多少|数值|规定|值)+$/.test(specQuestion);
   const batteryQuestion = /电压|冷[起启]动电流/.test(specQuestion) &&
     /^(?:请问|手册|中|更换蓄电池时|蓄电池|电瓶|替换电池|更换电瓶时|标称|额定|电压|冷[起启]动电流|与|和|的|分别|应该|应|是|为|规定|多少|数值)+$/.test(specQuestion);
+  const oilReadQuestion = /发动机|油底壳/.test(specQuestion) && /油位|油尺/.test(specQuestion) &&
+    /多久|多长时间|多少分钟/.test(specQuestion) &&
+    /^(?:请问|请查|手册|说明书|规定|发动机|油底壳|机油|油位|油尺|停机|熄火|后|要|应|该|等|待|多久|多长时间|多少分钟|才|可|以|用|检查|读取|读|查|的)+$/.test(specQuestion);
   const specification = reviewedPoint.find(field =>
-    tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格');
+    tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格' ||
+    oilReadQuestion && field.label === '油位读数条件');
   if (reviewedPoint.length && coordination.route === 'local' && /怎么|如何|手册|说明书|页码|多长时间|多少|何时/.test(question) &&
       !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
-    const point = reviewedPoint.find(field => field.label === '手册要点') ?? specification;
+    const point = (oilReadQuestion && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
     const title = first.heading.split('｜').at(-1) ?? '';
     const namedTopic = [...question.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
     if (point && namedTopic && !assessSuggestedAction(point.text).restricted) {

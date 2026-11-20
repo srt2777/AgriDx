@@ -187,7 +187,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   // The archive loader's standalone API still configures models by default. Here it
   // is deferred until hierarchy/catalog validation succeeds, preserving old scope
   // recognition as well as old data when any input is invalid.
-  configureIndexedModels(archive.chunks);
+  configureIndexedModels(archive.chunks, archive.sources);
   current = next;
   return next;
 }

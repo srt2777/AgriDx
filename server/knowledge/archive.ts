@@ -108,6 +108,7 @@ export interface ArchiveSource {
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
+  model_drive_types?: Record<string, '2WD' | '4WD'>;
   minimum_machine_serial?: string;
   emission_stage?: '国三' | '国四';
   emission_stage_unknown?: boolean;
@@ -159,6 +160,12 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.drive_configuration !== undefined && !['2WD', '4WD'].includes(source.drive_configuration)) {
       throw new Error(`知识来源驱动配置无效：${source.source_id}`);
     }
+    if (source.model_drive_types !== undefined && (!source.model_drive_types || typeof source.model_drive_types !== 'object' ||
+      Array.isArray(source.model_drive_types) || !Object.keys(source.model_drive_types).length ||
+      Object.entries(source.model_drive_types).some(([model, drive]) => !source.brand?.trim() || !source.models?.includes(model) ||
+        !['2WD', '4WD'].includes(drive) || (source.drive_configuration && source.drive_configuration !== drive)))) {
+      throw new Error(`来源驱动型式表与登记型号不符：${source.source_id}`);
+    }
     if (source.minimum_machine_serial !== undefined &&
         (typeof source.minimum_machine_serial !== 'string' || !/^\d{6}$/.test(source.minimum_machine_serial) || !source.models?.length)) {
       throw new Error(`知识来源整机序列号范围无效：${source.source_id}`);
@@ -207,7 +214,9 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       throw new Error(`知识条目配置无效或与来源冲突：${entry.entry_id}`);
     }
     if (entry.drive_configuration !== undefined && (!['2WD', '4WD'].includes(entry.drive_configuration) ||
-      (source.drive_configuration !== undefined && entry.drive_configuration !== source.drive_configuration))) {
+      (source.drive_configuration !== undefined && entry.drive_configuration !== source.drive_configuration) ||
+      (entry.models ?? source.models ?? []).some(model => source.model_drive_types?.[model] &&
+        source.model_drive_types[model] !== entry.drive_configuration))) {
       throw new Error(`知识条目驱动配置无效或与来源冲突：${entry.entry_id}`);
     }
 
@@ -261,7 +270,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     });
   }
   for (const id of sidecar.keys()) if (!ids.has(id)) throw new Error(`entry-roles.jsonl引用的条目不存在：${id}`);
-  if (options.configureModels !== false) configureIndexedModels(chunks);
+  if (options.configureModels !== false) configureIndexedModels(chunks, [...sourceMap.values()]);
   return { chunks, fileCount: documents.size, sources: [...sourceMap.values()], indexTexts: { 'sources.json': sourcesText, 'entries.jsonl': entriesText } };
 }
 

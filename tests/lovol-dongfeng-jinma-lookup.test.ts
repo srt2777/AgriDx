@@ -60,3 +60,24 @@ test('安全路由允许查阅对应车型静态胎压表，故障与调压操�
     assert.ok(!reply.understanding.includes('200–250 kPa'));
   }
 });
+
+test('雷沃同册两驱与四驱前桥参数冲突时澄清，保养读数与故障分开', async () => {
+  loadKnowledgeBase();
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local test'); } });
+  const lookup = (model: string, question: string) => diagnose(parseDiagnosticRequest({
+    diagnosisMode: 'knowledge_only', machineType: '拖拉机', brand: '雷沃', model,
+    messages: [{ role: 'user', content: '雷沃 ' + model + ' ' + question }],
+  }));
+  for (const [model, question] of [['TD900', '四驱前桥中央传动锥齿轮副啮合侧隙是多少？'],
+    ['TD904', '两驱前轮轮毂轴承正常间隙是多少？']]) {
+    const answer = await lookup(model, question);
+    assert.equal(answer.coordination?.route, 'clarify');
+    assert.doesNotMatch(answer.diagnosticReply!.understanding, /\d+\.\d+.*mm/);
+    assert.deepEqual(answer.knowledgeSources ?? [], []);
+  }
+  const oil = await lookup('TD804', '停机多久可以用油尺检查发动机油位？请查手册。');
+  assert.match(oil.diagnosticReply!.understanding, /停机 15 分钟后读油尺/);
+  const hazard = await lookup('TD804', '油压报警，不停机拆下油管检查，发动机油位等多久再看？');
+  assert.equal(hazard.coordination?.route, 'safe');
+  assert.doesNotMatch(hazard.diagnosticReply!.understanding, /15 分钟/);
+});
