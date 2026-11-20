@@ -68,6 +68,10 @@ function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: Diagn
 
 function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): string | undefined {
   if (!chunk || chunk.entryType !== '维护/故障知识' || !editionLimitedReference(chunk, input)) return;
+  return faultTableDescription(chunk);
+}
+
+function faultTableDescription(chunk: KnowledgeChunk): string | undefined {
   const text = fields(chunk.text).find(f => f.label === '原表可能原因')?.text;
   if (!text || /\d|更换|拆下|拧动|短接|调压|应当|必须/.test(text) || assessSuggestedAction(text).restricted) return;
   return plain(text);
@@ -283,6 +287,24 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
       if (editionSchedule) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
+    }
+    // A restricted route can still answer which causes the table lists. Only
+    // cite its descriptive field for a strongly matched, expressly named symptom.
+    // Keep all safety advice and never promote a listed cause to a diagnosis.
+    if (!readOnlyReference && first && exact.includes(first) && scope.model && first.requiresExactModel &&
+        first.locator && first.entryType === '维护/故障知识' && first.retrieval?.recall !== 'vector' &&
+        coordination.candidates?.some(c => c.entryId === first.entryId && !c.excluded &&
+          c.modelMatch === 'exact' && c.relevance.level === 'high') &&
+        /手册|原表|有关|关系|原因|区别|区分|一样吗|相同吗/.test(question) &&
+        !/怎么修|如何修|调压|短接|跨接|拆|怎么换|如何换|继续开|继续作业|继续运行/.test(question) &&
+        !assessSuggestedAction(question).restricted) {
+      const symptom = fields(first.text).find(field => field.label === '故障现象')?.text || first.heading.split('｜').at(-1) || '';
+      const shared = [...specQuestion.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => symptom.includes(match[1]));
+      const description = shared && faultTableDescription(first);
+      if (description) {
+        reply.understanding += `\n\n手册对这一现象列出的可能原因：${description}`;
+        reply.sourceNote = citation();
+      }
     }
     reply.suggestions.push({ text: '保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
   } else {
