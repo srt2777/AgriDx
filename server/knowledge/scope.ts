@@ -13,6 +13,8 @@ export interface RetrievalContext {
 const BRAND_ALIASES: Record<string, string[]> = {
   久保田: ['久保田', 'kubota'],
   纽荷兰: ['纽荷兰', 'new holland', 'newholland'],
+  凯斯: ['凯斯', 'case ih'],
+  道依茨法尔: ['道依茨法尔', 'deutz-fahr', 'deutz fahr'],
   Mahindra: ['mahindra'],
   中联: ['中联', 'zoomlion'],
   雷沃: ['雷沃', 'lovol', '福田雷沃', '雷沃欧豹', '雷沃阿波斯'],
@@ -79,6 +81,7 @@ function brandsIn(text: string): string[] {
     // “时风” is also the everyday “时 + 风扇/风机” (when the fan/blower …):
     // a bare 时风扇/时风机 is not the Shifeng brand (KB-JD-8RG4-OMTA30801-G3-CN-419
     // 《发动机转速低时风扇传动转速急剧上升》was misread as a Shifeng question).
+    if (alias === '凯斯') return /凯斯(?!纽荷兰)/.test(lower);
     if (alias === '时风') return /时风(?![扇机])/.test(lower);
     return lower.includes(alias);
   })).map(([brand]) => brand);

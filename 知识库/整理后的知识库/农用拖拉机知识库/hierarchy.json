@@ -371,6 +371,13 @@
           "evidence_terms": [
             "机油温度传感"
           ]
+        },
+        {
+          "id": "crankcase-breather-filter",
+          "name": "曲轴箱通风滤芯",
+          "evidence_terms": [
+            "曲轴箱通风滤芯"
+          ]
         }
       ]
     },
@@ -119170,6 +119177,941 @@
           "component_id": "cab",
           "part_ids": [
             "ac-pressure-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-001",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser",
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-003",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-004",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-007",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-008",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-009",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-010",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-011",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-012",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-014",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-015",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        },
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-002",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-003",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-004",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-005",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-007",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "expansion-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-008",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank",
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-009",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-012",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-013",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-015",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-016",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-017",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-018",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-019",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        },
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-020",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-021",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-022",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-023",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-024",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-025",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-026",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-027",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-028",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-029",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "water-separator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-030",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-031",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-032",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-033",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-034",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-035",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-036",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuel-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-001",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "water-separator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-dipstick"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-003",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-005",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-006",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-007",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-008",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-010",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-011",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-012",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-013",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-dipstick"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-014",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-015",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-016",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-017",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork",
+            "gear-synchronizer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-018",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-019",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch",
+            "pto-brake"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-020",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-021",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-022",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-023",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
           ]
         }
       ]

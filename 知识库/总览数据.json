@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "snapshot_date_shanghai": "2026-11-20",
-  "repository_version": "4.1.70",
+  "snapshot_date_shanghai": "2026-11-21",
+  "repository_version": "4.1.71",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "42e1857d94fe0ee69a29bffc51e5f00f6a8b620531052447493b33a824a3aa8f",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "b760e6a193293c361966a229ce12a36e78131de7526d4d854526c3d266800cec",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "536e06adba5244e9960be07731eb8d5df4eef7f43b3796b1d47d49df61559462",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "7da20b35ed86de6c3fb8cccf835d3b224a420a0458165e8b73cd2b2b02b42ea5",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 163,
-    "archived_entries": 10816,
+    "sources": 165,
+    "archived_entries": 10890,
     "learning_entries": 6875,
-    "total_library_entries": 17691,
-    "knowledge_documents": 210,
-    "brand_labels": 31,
+    "total_library_entries": 17765,
+    "knowledge_documents": 213,
+    "brand_labels": 33,
     "generic_chunks": 9,
-    "retrieval_chunks": 17700,
+    "retrieval_chunks": 17774,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -45,7 +45,7 @@
     {
       "label": "纽荷兰",
       "sources": 3,
-      "entries": 734
+      "entries": 749
     },
     {
       "label": "五征",
@@ -98,6 +98,11 @@
       "entries": 55
     },
     {
+      "label": "凯斯",
+      "sources": 1,
+      "entries": 36
+    },
+    {
       "label": "KIOTI",
       "sources": 1,
       "entries": 33
@@ -106,6 +111,11 @@
       "label": "Mahindra",
       "sources": 1,
       "entries": 24
+    },
+    {
+      "label": "道依茨法尔",
+      "sources": 1,
+      "entries": 23
     },
     {
       "label": "时风",
@@ -180,8 +190,8 @@
   ],
   "entry_types": {
     "安全操作": 950,
-    "操作/维护知识": 4355,
-    "维护/故障知识": 4763,
+    "操作/维护知识": 4403,
+    "维护/故障知识": 4789,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -192,32 +202,32 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 84,
+    "整机／维保PDF": 85,
     "交机培训PDF": 11,
-    "配套导航PDF": 2,
+    "配套导航PDF": 3,
     "发动机维护PDF": 3,
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9427,
+    "整机／维保PDF": 9450,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
-    "配套导航PDF": 18,
+    "配套导航PDF": 54,
     "发动机维护PDF": 165,
-    "未分类资料": 350
+    "未分类资料": 365
   },
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 110,
+    "PDF链接＋来源记录": 112,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7212,
+    "PDF链接＋来源记录": 7286,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -301,7 +311,8 @@
     "引用选页已核对，已对照原图现象、原因、处理列和规格页。": 31,
     "引用选页已核对，已对照保养表、正文和图号。": 3,
     "引用选页已核对，已对照原厂章节三列、PDF图像及封面机型。": 38,
-    "引用选页已核对。已比对封面机型、原页表格、代码及对应配置。": 138
+    "引用选页已核对。已比对封面机型、原页表格、代码及对应配置。": 138,
+    "引用选页已核对。已对照封面、机型、原页正文和图表。": 74
   },
   "research": {
     "reports": 3,
@@ -14291,8 +14302,8 @@
       "content_group": "未分类资料",
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/纽荷兰/T6000-CN-2021/来源记录.md",
-      "source_url": "https://assets.cnhindustrial.com/nhag/apac/zh-cn/assets/pdf/agriculture-tractors/t7-swb-om-apac-zh-cn.pdf",
-      "entry_count": 138,
+      "source_url": "https://download.s21i.faiusr.com/12428345/0/12/ABUIABA9GAAguKy-lwYorLu8IA.pdf?f=%E7%BA%BD%E8%8D%B7%E5%85%B0T6000%E7%B3%BB%E5%88%97%E6%8B%96%E6%8B%89%E6%9C%BA%E9%AB%98%E6%95%88%E6%8C%87%E5%8D%97.pdf&v=1659885112",
+      "entry_count": 153,
       "entry_ids": [
         "KB-NH-T6000-CN-2021-EDC-1002",
         "KB-NH-T6000-CN-2021-EDC-1003",
@@ -14431,13 +14442,128 @@
         "KB-NH-T6000-CN-2021-HVAC-16120",
         "KB-NH-T6000-CN-2021-HVAC-16125",
         "KB-NH-T6000-CN-2021-HVAC-16129",
-        "KB-NH-T6000-CN-2021-HVAC-16130"
+        "KB-NH-T6000-CN-2021-HVAC-16130",
+        "KB-NH-T6000-CN-2021-SERVICE-001",
+        "KB-NH-T6000-CN-2021-SERVICE-002",
+        "KB-NH-T6000-CN-2021-SERVICE-003",
+        "KB-NH-T6000-CN-2021-SERVICE-004",
+        "KB-NH-T6000-CN-2021-SERVICE-005",
+        "KB-NH-T6000-CN-2021-SERVICE-006",
+        "KB-NH-T6000-CN-2021-SERVICE-007",
+        "KB-NH-T6000-CN-2021-SERVICE-008",
+        "KB-NH-T6000-CN-2021-SERVICE-009",
+        "KB-NH-T6000-CN-2021-SERVICE-010",
+        "KB-NH-T6000-CN-2021-SERVICE-011",
+        "KB-NH-T6000-CN-2021-SERVICE-012",
+        "KB-NH-T6000-CN-2021-SERVICE-013",
+        "KB-NH-T6000-CN-2021-SERVICE-014",
+        "KB-NH-T6000-CN-2021-SERVICE-015"
       ],
       "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/纽荷兰-T6000-中国版保养与校准诊断.md",
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/纽荷兰-T6000-中国版发动机诊断码.md",
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/纽荷兰-T6000-中国版悬挂与变速箱诊断码.md",
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/纽荷兰-T6000-中国版电控液压远程阀诊断码.md",
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/纽荷兰-T6000-中国版部件控制器诊断码.md"
+      ]
+    },
+    {
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "brand": "凯斯",
+      "model": "Magnum2604 / Magnum3104",
+      "version": "2021 年 1 版",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "适用于本中国版指南封面所列 Magnum2604、Magnum3104 的原册全动力换挡版本。核对铭牌、随车手册和实装选件。",
+      "status": "已核对原文封面、维护正文及仪表警示表",
+      "content_group": "配套导航PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/凯斯/MAGNUM-CN-2021/来源记录.md",
+      "source_url": "https://download.s21i.co99.net/12428345/0/11/ABUIABA9GAAg3-HYlAYoqLKHPw.pdf?f=%E5%87%AF%E6%96%AFMagnum%E7%B3%BB%E5%88%97%E6%93%8D%E4%BD%9C%E4%BF%9D%E5%85%BB%E9%AB%98%E6%95%88%E6%8C%87%E5%8D%97.pdf&v=1654012127",
+      "entry_count": 36,
+      "entry_ids": [
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-001",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-002",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-003",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-004",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-005",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-006",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-007",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-008",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-009",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-010",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-011",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-012",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-013",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-014",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-015",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-016",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-017",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-018",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-019",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-020",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-021",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-022",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-023",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-024",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-025",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-026",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-027",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-028",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-029",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-030",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-031",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-032",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-033",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-034",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-035",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-036"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/凯斯-Magnum-中国版保养与警示诊断.md"
+      ]
+    },
+    {
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "brand": "道依茨法尔",
+      "model": "FL1804 / FL2004 / FL2204",
+      "version": "FL220 U EN CNIII 202206，2022年7月第1版",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限本原厂英文版列明的 FL1804、FL2004、FL2204，国三及章节对应实装配置。海外分发原件，车型名称和部件参数按铭牌及随车手册核对。",
+      "status": "已核对原厂手册封面、版次、PDF页码及技术段",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/道依茨法尔/FL220-CN3-202206-EN/来源记录.md",
+      "source_url": "https://www.agroscopio.com/wp-content/uploads/2021/06/TRACTOR-CAIMAN-LA2204-MANUAL-DE-USUARIO.pdf",
+      "entry_count": 23,
+      "entry_ids": [
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-001",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-002",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-003",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-004",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-005",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-006",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-007",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-008",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-009",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-010",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-011",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-012",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-013",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-014",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-015",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-016",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-017",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-018",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-019",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-020",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-021",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-022",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-023"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/道依茨法尔-FL1804-FL2004-FL2204-202206-维修保养.md"
       ]
     }
   ]
