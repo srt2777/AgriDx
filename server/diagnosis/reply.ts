@@ -26,6 +26,13 @@ export interface DiagnosticReplyInput {
   priorReports?: readonly PriorDeviceReport[];
 }
 
+const staticQuestions = [
+  { label: '气门间隙规格', subject: /气门间隙/, vocabulary: /^(?:柴油机|发动机|进气门|排气门|进排气门|气门|间隙)+$/ },
+  { label: '转向连接力矩', subject: /转向油缸/, vocabulary: /^(?:转向油缸|油缸|活塞杆|转向臂|螺母|紧固|力矩|扭矩|牛米|销|连接|连|拧)+$/ },
+  { label: '制动踏板安装高度', subject: /制动踏板/, vocabulary: /^(?:行驶|驾驶室|制动踏板|制动器|踏板|地板|安装|装回|高度|离|到)+$/ },
+  { label: '动力输出磨合时间', subject: /动力输出轴/, vocabulary: /^(?:动力输出轴|独立挡|同步挡|空转|磨合|转|时间)+$/ },
+];
+
 function plain(text: string): string {
   return text.replace(/[<>]/g, '').replace(/[\r\n]+/g, ' ').replace(/\*\*|`/g, '').trim();
 }
@@ -153,12 +160,21 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const oilReadQuestion = /发动机|油底壳/.test(specQuestion) && /油位|油尺/.test(specQuestion) &&
     /多久|多长时间|多少分钟/.test(specQuestion) &&
     /^(?:请问|请查|手册|说明书|规定|发动机|油底壳|机油|油位|油尺|停机|熄火|后|要|应|该|等|待|多久|多长时间|多少分钟|才|可|以|用|检查|读取|读|查|的)+$/.test(specQuestion);
+  // A pure table-value question may cite a separately reviewed, read-only field.
+  // Keep the allowed nouns specific to the field. Extra fault or action text fails the whole match.
+  const engineId = question.match(/\b[A-Z]{1,5}\d[A-Z\d-]*\/\d+\b/i)?.[0].toUpperCase();
+  const namedEngineMatches = !engineId || first?.scopeBoundary?.toUpperCase().includes(engineId);
+  const parameterSubject = (engineId ? specQuestion.replace(engineId, '') : specQuestion)
+    .replace(/请问|手册|说明书|规定|分别|应该|应当|各自|各|需要|要|多少|多久|多长时间|的|与|和|是|为/g, '');
+  const staticLabel = namedEngineMatches && /多少|多久|多长时间/.test(question)
+    ? staticQuestions.find(item => item.subject.test(parameterSubject) && item.vocabulary.test(parameterSubject))?.label
+    : undefined;
   const specification = reviewedPoint.find(field =>
     tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格' ||
-    oilReadQuestion && field.label === '油位读数条件');
-  if (reviewedPoint.length && coordination.route === 'local' && /怎么|如何|手册|说明书|页码|多长时间|多少|何时/.test(question) &&
+    oilReadQuestion && field.label === '油位读数条件' || field.label === staticLabel);
+  if (namedEngineMatches && reviewedPoint.length && coordination.route === 'local' && /怎么|如何|手册|说明书|页码|多长时间|多久|多少|何时/.test(question) &&
       !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
-    const point = (oilReadQuestion && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
+    const point = ((oilReadQuestion || staticLabel) && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
     const title = first.heading.split('｜').at(-1) ?? '';
     const namedTopic = [...question.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
     if (point && namedTopic && !assessSuggestedAction(point.text).restricted) {

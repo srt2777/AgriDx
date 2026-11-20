@@ -81,3 +81,34 @@ test('雷沃同册两驱与四驱前桥参数冲突时澄清，保养读数与�
   assert.equal(hazard.coordination?.route, 'safe');
   assert.doesNotMatch(hazard.diagnosticReply!.understanding, /15 分钟/);
 });
+
+test('东方红 LN2104 原厂选页可回答换油周期和静态规格，故障和发动机配置冲突不返回规格', async () => {
+  loadKnowledgeBase();
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local test'); } });
+  const lookup = (query: string) => diagnose(parseDiagnosticRequest({
+    diagnosisMode: 'knowledge_only', machineType: '拖拉机', brand: '东方红', model: 'LN2104',
+    messages: [{ role: 'user', content: '东方红 LN2104 ' + query }],
+  }));
+  const oil = await lookup('机油滤清器和油底壳机油多久换一次？');
+  assert.match(oil.diagnosticReply!.understanding, /240 工作小时/);
+  for (const [question, expected] of [
+    ['LR6M3LR22/1550 的进气门、排气门间隙各是多少？', '0.4～0.5 mm'],
+    ['转向油缸销和活塞杆连转向臂的螺母分别要拧多少牛米？', '294 N·m'],
+    ['装回行驶制动踏板，踏板到地板的高度是多少？', '150 mm'],
+    ['动力输出轴独立挡和同步挡磨合各转多久？', '同步位置 5 分钟'],
+  ]) {
+    const result = await lookup(question);
+    const reply = result.diagnosticReply!;
+    assert.ok(reply.understanding.includes(expected), question + ' ' + reply.understanding);
+    assert.match(reply.sourceNote, /PDF物理第/);
+    if (result.coordination?.route === 'safe') assert.ok(reply.suggestions.some(item => item.kind === 'professional'));
+  }
+  for (const [question, forbidden] of [
+    ['转向失灵，转向油缸销和活塞杆连转向臂的螺母分别要拧多少牛米？', '294 N·m'],
+    ['LR6M3LR22/1900 的进气门、排气门间隙各是多少？', '0.4～0.5 mm'],
+    ['带着农具不停机拆开防护罩，动力输出轴独立挡和同步挡各转多久？', '同步位置 5 分钟'],
+  ]) {
+    const result = await lookup(question);
+    assert.ok(!result.diagnosticReply!.understanding.includes(forbidden), question);
+  }
+});
