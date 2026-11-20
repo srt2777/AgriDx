@@ -19,7 +19,13 @@ const octoberLengths: Record<string, number> = {
 };
 
 // Later service manuals supply synonyms for these October part definitions.
-const octoberTermCounts: Record<string, number> = { 'hydraulics/hitch-control': 23, 'transmission/gears': 2 };
+const octoberTermCounts: Record<string, number> = {
+  'electrical/instrument-panel': 7,
+  'electrical/fuel-sensor': 2,
+  'hydraulics/hitch-control': 23,
+  'steering/steering-valve': 3,
+  'transmission/gears': 2,
+};
 
 export function octoberComponents<T extends {id: string; parts: {id: string; evidence_terms: string[]}[]}>(components: T[]) {
   return components.map(component => ({

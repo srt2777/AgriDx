@@ -296,8 +296,7 @@
           "evidence_terms": [
             "水温传感器",
             "温度检测",
-            "温度传感器",
-            "冷却液温度"
+            "温度传感器"
           ]
         },
         {
@@ -349,8 +348,7 @@
           "name": "油压开关与传感器",
           "evidence_terms": [
             "压力开关",
-            "压力传感器",
-            "机油压力传感器"
+            "压力传感器"
           ]
         },
         {
@@ -413,13 +411,7 @@
             "控制线路",
             "接线端",
             "连接器",
-            "线路",
-            "信号地线",
-            "参考线",
-            "五伏参考",
-            "五伏供电",
-            "喷射线束",
-            "起动线路"
+            "线路"
           ]
         },
         {
@@ -474,9 +466,7 @@
           "id": "relay",
           "name": "继电器",
           "evidence_terms": [
-            "继电器",
-            "燃油泵继电器",
-            "加热器及继电器"
+            "继电器"
           ]
         },
         {
@@ -556,6 +546,15 @@
           "evidence_terms": [
             "座椅开关"
           ]
+        },
+        {
+          "id": "reference-voltage",
+          "name": "传感器参考电源回路",
+          "evidence_terms": [
+            "参考线",
+            "五伏参考",
+            "五伏供电"
+          ]
         }
       ]
     },
@@ -597,8 +596,7 @@
           "name": "离合器踏板与行程",
           "evidence_terms": [
             "踏板",
-            "行程",
-            "离合器踏板开关"
+            "行程"
           ]
         },
         {
@@ -614,8 +612,7 @@
           "id": "differential-lock",
           "name": "差速锁",
           "evidence_terms": [
-            "差速锁",
-            "差速锁开关"
+            "差速锁"
           ]
         },
         {
@@ -1398,8 +1395,7 @@
           "id": "pto-brake",
           "name": "动力输出制动装置",
           "evidence_terms": [
-            "动力输出制动",
-            "制动开关"
+            "动力输出制动"
           ]
         },
         {
@@ -117686,7 +117682,7 @@
         {
           "component_id": "electrical",
           "part_ids": [
-            "wiring"
+            "reference-voltage"
           ]
         }
       ]
@@ -117721,7 +117717,7 @@
         {
           "component_id": "electrical",
           "part_ids": [
-            "wiring"
+            "reference-voltage"
           ]
         }
       ]
@@ -119033,7 +119029,7 @@
         {
           "component_id": "electrical",
           "part_ids": [
-            "wiring"
+            "reference-voltage"
           ]
         }
       ]
