@@ -21,6 +21,7 @@ export interface KnowledgeChunk {
   requiresExactModel?: boolean;
   configuration?: 'CAB' | 'ROPS';
   driveConfiguration?: '2WD' | '4WD';
+  powershiftEdition?: 'full' | 'partial';
   requiredAttachment?: 'front_loader';
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;

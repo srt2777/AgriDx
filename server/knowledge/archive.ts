@@ -111,6 +111,7 @@ export interface ArchiveSource {
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
+  powershift_edition?: KnowledgeChunk['powershiftEdition'];
   model_drive_types?: Record<string, '2WD' | '4WD'>;
   minimum_machine_serial?: string;
   emission_stage?: '国三' | '国四';
@@ -159,6 +160,9 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     if (source.configuration !== undefined && !['CAB', 'ROPS'].includes(source.configuration)) {
       throw new Error(`知识来源配置无效：${source.source_id}`);
+    }
+    if (source.powershift_edition !== undefined && !['full', 'partial'].includes(source.powershift_edition)) {
+      throw new Error(`知识来源动力换挡版本无效：${source.source_id}`);
     }
     if (source.drive_configuration !== undefined && !['2WD', '4WD'].includes(source.drive_configuration)) {
       throw new Error(`知识来源驱动配置无效：${source.source_id}`);
@@ -261,6 +265,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       requiresExactModel: entry.models !== undefined,
       engineModel: entry.engine_model,
       configuration: entry.configuration ?? source.configuration,
+      powershiftEdition: source.powershift_edition,
       driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
       requiredAttachment: entry.required_attachment,
       requiredBrakeSystem: entry.required_brake_system,

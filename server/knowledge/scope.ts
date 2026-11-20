@@ -328,6 +328,7 @@ export interface ResolvedScope {
   emissions: string[];
   configurations: ('CAB' | 'ROPS')[];
   driveConfigurations: ('2WD' | '4WD')[];
+  excludedPowershiftEditions?: ('full' | 'partial')[];
   engineModels?: string[];
   frontLoader?: boolean;
   airBrakes?: boolean;
@@ -385,6 +386,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const configurations: ('CAB' | 'ROPS')[] = [];
   if (/\bcab\b|驾驶室/i.test(configurationText)) configurations.push('CAB');
   if (/\brops\b|防翻架|防翻滚架/i.test(configurationText)) configurations.push('ROPS');
+  const excludedPowershiftEditions = new Set<'full' | 'partial'>();
+  for (const match of configurationText.matchAll(/(不是|并非|并不是|非)?(全|半)动力换[挡档]/g)) {
+    const excludeFull = match[1] ? match[2] === '全' : match[2] === '半';
+    excludedPowershiftEditions.add(excludeFull ? 'full' : 'partial');
+  }
   const driveConfigurations: ('2WD' | '4WD')[] = [];
   if (/\b2wd\b|两驱|二驱|两轮驱动|二轮驱动/i.test(configurationText)) driveConfigurations.push('2WD');
   if (/\b4wd\b|四驱|四轮驱动/i.test(configurationText)) driveConfigurations.push('4WD');
@@ -441,7 +447,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|没有(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
   const airBrakes = airBrakeMention && !noAirBrakes;
-  return { brand, models, emissions, configurations, driveConfigurations, engineModels, frontLoader, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { brand, models, emissions, configurations, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, frontLoader, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -453,6 +459,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   const engine = chunk.engineModel?.toUpperCase();
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;
+  if (chunk.powershiftEdition && scope.excludedPowershiftEditions?.includes(chunk.powershiftEdition)) return undefined;
   if (chunk.driveConfiguration && scope.driveConfigurations.some((configuration) => configuration !== chunk.driveConfiguration)) return undefined;
   if (chunk.requiredAttachment === 'front_loader' && !scope.frontLoader) return undefined;
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;

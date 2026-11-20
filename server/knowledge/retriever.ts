@@ -127,7 +127,7 @@ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   return { chunk: { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
     applicabilityKey: JSON.stringify([chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel,
-      chunk.engineModel, chunk.configuration, chunk.driveConfiguration, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial]) };
+      chunk.engineModel, chunk.configuration, chunk.driveConfiguration, chunk.powershiftEdition, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial]) };
 }
 
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
@@ -250,7 +250,6 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       recognized = true;
       const matching = eligible.filter(({ chunk, applicability }) => {
         if (applicability !== 'matched') return false;
-        if (/全动力换[挡档]/.test(query) && /半动力换[挡档]/.test(chunk.scopeBoundary || '')) return false;
         if (/机械(?:式)?发动机/.test(query) && /机械式发动机不套用/.test(chunk.scopeBoundary || '')) return false;
         if (/(?:没(?:有)?|未)(?:安?装|配备|选装)(?:电子)?(?:前|后)?(?:电控(?:液压)?输出阀|远程阀|EHR)/i.test(query) &&
             /远程阀选配/.test(chunk.scopeBoundary || '')) return false;
