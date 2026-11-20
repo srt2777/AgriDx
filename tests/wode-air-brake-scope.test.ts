@@ -17,7 +17,7 @@ test('沃得气刹压力故障表区分缺气与未配气刹，并排除国四�
   }
   for (const query of ['没有安装气刹，气刹系统气压不足这一行可以用吗？',
     '本车只有液压制动，仪表显示气压不足，是否更换气泵？', '没有气刹，怎么检查气压表？',
-    'without air brakes', '轮胎打不进气', '国四拖拉机气刹压力不足']) {
+    '未安装气刹，只有油刹', '本车没配气制动', 'without air brakes', '轮胎打不进气', '国四拖拉机气刹压力不足']) {
     assert.equal(archiveApplicability(page, resolveScope(query, context)), undefined, query);
     assert.ok(retrieve(query, 8, context).every(c => c.entryId !== id), query);
   }
