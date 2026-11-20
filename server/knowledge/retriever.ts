@@ -367,7 +367,6 @@ function tokenize(text: string): string[] {
 /** Vocabulary only: these aliases express symptoms, never infer a failed component. */
 const GENERIC_QUERY_WORDS = /联合收割机|联合收获机|收割机|收获机|拖拉机|插秧机|植保机|播种机|农业机械|农用机械|农机|请问|请帮我|怎么办|怎么修|怎么处理|怎么回事|怎么了|是什么原因|什么原因|我的|这台|那台|这个|那个|\b(?:tractor|combine|transplanter|sprayer)\b/gi;
 const SYMPTOM_ALIASES = [
-  ['防冻液', '冷却液', '抗冻液'],
   ['启动', '起动'],
   ['打不着', '打不着火', '不着车', '不能着车', '打不着车', '无法启动', '无法起动', '不能启动', '不能起动', '启动不了', '起动不了', '启动困难', '起动困难', '不着火'],
   ['启动马达', '起动马达', '启动电机', '起动机'],
@@ -395,7 +394,9 @@ function symptomTokens(query: string): { tokens: Map<string, number>; groups: re
   // “启动前” describes when to do a procedure, not a starting fault.
   const symptomText = text.replace(/(?:启动|起动)(?:之)?前/g, ' ');
   const groups: (readonly string[])[] = [];
-  for (const group of SYMPTOM_ALIASES) {
+  const coolantService = /防冻液|抗冻液|冷却液/.test(text) && /更换|换一次|必须换|有效期|容量|冰点|多久换|换液/.test(text);
+  const aliases = coolantService ? [...SYMPTOM_ALIASES, ['防冻液', '冷却液', '抗冻液']] : SYMPTOM_ALIASES;
+  for (const group of aliases) {
     if (!group.some((term) => symptomText.includes(term))) continue;
     groups.push(group);
     // Expanded aliases must match the whole phrase. Their incidental bigrams
@@ -651,12 +652,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       // archivedAll——归档关键词为空时，仅向量命中的条目会排到结构引用前面，
       // 改写 primary 判定（planner-integration “原故障恢复”回归：向量条目
       // KB2000-20261015-YTOLF1504-011 曾排到 010/005 之前，导致观察未记录）。
-      const reserve = Number(references.length > 0) + Number(supplemental.length > 0) + Number(vectorArchived.length > 0);
+      const reserve = Number(references.length > 0) + Number(learning.length > 0);
       result = archived.slice(0, archived.length ? Math.max(1, limit - reserve) : 0);
-      const componentLimit = Math.max(0, limit - result.length - Number(supplemental.length > 0 && limit > result.length + 1));
+      const componentLimit = Math.max(0, limit - result.length - Number(learning.length > 0 && limit > result.length + 1));
       result.push(...references.slice(0, Math.min(2, componentLimit)));
-      result.push(...supplemental.slice(0, Math.min(1, Math.max(0, limit - result.length))));
+      result.push(...learning.slice(0, Math.min(1, Math.max(0, limit - result.length))));
       result.push(...vectorArchived.slice(0, Math.max(0, limit - result.length)));
+      if (!learning.length && result.length < limit) result.push(...vectorLearning.slice(0, 1));
     } else {
       const primaryLimit = supplemental.length && limit > 1 ? limit - 1 : limit;
       result = [...primary.slice(0, primaryLimit), ...supplemental.slice(0, Math.max(0, limit - Math.min(primary.length, primaryLimit)))];
