@@ -50,6 +50,30 @@ function fields(text: string): { label: string; text: string }[] {
   return out;
 }
 
+// Each table row lists the full model names before the separator. A group on
+// the manual cover does not establish a value for every model in its tables.
+function modelTableReference(query: string, model: string, chunks: readonly KnowledgeChunk[]) {
+  const subject = query.replace(/请问|请查|手册中?|说明书|这台|该机|机型|规定|分别|应为|是多少|多少|几升|多大|什么|如何|怎样|对照|核对|的|与|和|为|是/g, '');
+  const topics = [
+    ['燃油箱容量', /^(?:柴油箱|燃油箱)(?:标称|灌注|加注|容量|容积|能装|可装|升)*$/],
+    ['动力输出轴测功规格', /^(?=.*(?:动力输出轴|PTO))(?=.*(?:功率|测功))(?:动力输出轴|PTO|发动机|标定转速下?|最大|输出|功率|轴端|测功|工况|区间|下限|记录)+$/i],
+    ['悬挂性能规格', /^(?=.*(?:悬挂|提升))(?=.*(?:提升力|行程|沉降))(?:液压|三点悬挂|下悬挂点|悬挂|最大|提升力|提升行程|静沉降率?|记录|30分钟|下限)+$/],
+    ['牵引性能规格', /^(?=.*牵引)(?:标定|最大|牵引力|牵引功率|牵引点高度|检测记录|安全架型?|驾驶室型?)+$/],
+  ] as const;
+  const label = topics.find(([, vocabulary]) => vocabulary.test(subject))?.[0];
+  if (!label) return;
+  for (const chunk of chunks) {
+    if (chunk.entryType !== '操作/维护知识' || !chunk.locator || chunk.retrieval?.recall === 'vector') continue;
+    for (const field of fields(chunk.text)) {
+      if (field.label !== label) continue;
+      const [models, value] = field.text.split('｜');
+      if (value && models.split('、').some(name => name.trim().toUpperCase() === model.toUpperCase())) {
+        return { chunk, text: model + '：' + value };
+      }
+    }
+  }
+}
+
 // A cover-listed model with an unknown serial range may support a description
 // of the book's table. It still cannot authorize a diagnosis or instructions.
 function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): boolean {
@@ -176,26 +200,30 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // A disagreement recorded against the original pages can answer a lookup without selecting either value.
   const disagreementLabel = /防冻液|冷却液/.test(question) && /多久|多少小时|周期|期限|有效期/.test(question) ? '冷却液更换周期分歧'
     : /转向/.test(question) && /油/.test(question) && /多久|多少小时|周期|期限/.test(question) ? '转向换油周期分歧'
-    : /前驱动桥|前桥|轮边/.test(question) && /油品|齿轮油|传动液压油|用什么油/.test(question) ? '前桥油品分歧' : undefined;
+    : /前驱动桥|前桥|轮边/.test(question) && /油品|齿轮油|传动液压油|用什么油/.test(question) ? '前桥油品分歧'
+    : /离合器?/.test(question) && /自由行程|空行程/.test(question) ? '离合器自由行程分歧' : undefined;
   const disagreementSource = scope.model && disagreementLabel
     ? exact.find(chunk => fields(chunk.text).some(field => field.label === disagreementLabel)) : undefined;
-  const first = disagreementSource || chunks[0];
+  const subject = scope.model ? question.toUpperCase().replaceAll(scope.model.toUpperCase(), ' ') : question;
+  const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
+  const modelRow = scope.model && !scope.faultCodes?.length && !scope.engineModel
+    ? modelTableReference(specQuestion, scope.model, exact) : undefined;
+  const first = disagreementSource || modelRow?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => [first.scopeBoundary?.split('\n').filter(Boolean).join(' '), first.sourceTitle || first.heading,
     first.locator, first.entryId].filter(Boolean).join(' ');
-  if (disagreement && coordination.route === 'local') {
-    reply.understanding = plain(disagreement.text);
+  const reviewedReference = disagreement || modelRow;
+  if (reviewedReference && coordination.route === 'local') {
+    reply.understanding = plain(reviewedReference.text);
     reply.sourceNote = citation();
     return reply;
   }
   // These fields contain only source specifications. On a restricted route the
   // entire question must ask about that field; symptoms and requests for repair
   // do not match the vocabulary. The safety response still runs unchanged.
-  const subject = scope.model ? question.toUpperCase().replaceAll(scope.model.toUpperCase(), ' ') : question;
-  const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
   // Only cite a reviewed schedule for a single-topic, read-only lookup. A
   // model's inclusion in a book does not establish its serial range or edition.
   let editionSchedule: { label: string; text: string } | undefined;
@@ -291,7 +319,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    const readOnlyReference = editionSchedule || disagreement || specification;
+    const readOnlyReference = editionSchedule || disagreement || modelRow || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
       if (editionSchedule) reply.supportLevel = 'reference_only';

@@ -1498,6 +1498,13 @@
       "base": "4.1.67",
       "version": "4.1.68",
       "date": "2026-11-20"
+    },
+    {
+      "id": "deere-jd5-5e-manual-evidence-20261120",
+      "kind": "knowledge",
+      "base": "4.1.68",
+      "version": "4.1.69",
+      "date": "2026-11-20"
     }
   ]
 }

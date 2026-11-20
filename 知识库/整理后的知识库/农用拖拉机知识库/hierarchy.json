@@ -592,6 +592,20 @@
             "前桥最终传动",
             "后桥最终传动"
           ]
+        },
+        {
+          "id": "rear-axle-gear-case",
+          "name": "后桥齿轮箱",
+          "evidence_terms": [
+            "后桥齿轮箱"
+          ]
+        },
+        {
+          "id": "rear-axle-gear-bearing",
+          "name": "后桥齿轮箱轴承",
+          "evidence_terms": [
+            "后桥齿轮箱轴承"
+          ]
         }
       ]
     },
@@ -1005,6 +1019,13 @@
             "前轮驱动桥漏油",
             "前驱桥密封环"
           ]
+        },
+        {
+          "id": "traction-point",
+          "name": "牵引点",
+          "evidence_terms": [
+            "牵引点高度"
+          ]
         }
       ]
     },
@@ -1047,6 +1068,13 @@
           "name": "动力输出活塞",
           "evidence_terms": [
             "活塞"
+          ]
+        },
+        {
+          "id": "pto-control-lever",
+          "name": "动力输出轴操纵杆",
+          "evidence_terms": [
+            "动力输出轴操纵杆"
           ]
         }
       ]
@@ -116921,6 +116949,138 @@
           "part_ids": [
             "front-axle",
             "front-axle-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-D7-REF-CLUTCH",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-D7-REF-FUEL",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-G9-REF-FUEL",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-D7-REF-GEAR-OIL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-gear-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-D7-REF-GEAR-BEARING",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-gear-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-G9-REF-PTO-LEVER",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-control-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-D7-REF-PTO-POWER",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-G9-REF-PTO-POWER",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-D7-REF-HITCH",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-G9-REF-HITCH",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-D7-REF-TRACTION",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "traction-point"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-G9-REF-TRACTION",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "traction-point"
           ]
         }
       ]
