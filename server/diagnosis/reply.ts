@@ -50,6 +50,20 @@ const staticQuestions = [
   { label: '动力输出磨合时间', subject: /动力输出轴/, vocabulary: /^(?:动力输出轴|独立挡|同步挡|空转|磨合|转|时间)+$/ },
 ];
 
+// These separately reviewed fields give positions and intervals only. Match the
+// complete question so a second symptom or requested repair keeps its normal route.
+function axleReferenceLabel(question: string): string | undefined {
+  const text = question.replace(/^(?:四轮驱动型?|四驱型?|4WD)/i, '').replace(/^(?:请问|请查)?(?:操作手册|手册|说明书)?/, '');
+  if (/主销/.test(text) && /间隔|周期|多久/.test(text) &&
+      /^(?:前桥|转向|主销|加脂|润滑|间隔|周期|多久|DANA|ZF|一拖|和|与|的|有|什么|区别|各|分别|多少|小时|是|为)+$/i.test(text)) return '主销润滑周期';
+  if (/前桥摆座/.test(text) && /几处|多久|周期|间隔/.test(text) &&
+      /^(?:前桥|摆座|有|几处|几个|油嘴|泥泞|潮湿|工况|多久|润滑|多长时间|保养|周期|间隔|的|是|为|多少|小时)+$/.test(text)) return '前桥摆座润滑周期';
+  if (/轮毂/.test(text) && /标记|刻度线/.test(text) && /油位/.test(text) &&
+      /^(?:ZF|一拖|DANA|前桥|前轮|轮毂|检查|查看|油位|时|要|把|什么|哪个|标记|刻度线|如何|怎么|摆平|水平|对准|的)+$/i.test(text)) return '前轮轮毂油位标记';
+  if (/^DANA/i.test(text) && /换油/.test(text) && /多久|多少分钟|半小时|多长时间/.test(text) &&
+      /^(?:DANA|前桥|壳体|和|与|轮毂|换油|加注|后|为什么|为何|要|等|半小时|多久|多长时间|多少分钟|才|复查|油位)+$/i.test(text)) return '前桥换油复查时间';
+}
+
 function plain(text: string): string {
   return text.replace(/[<>]/g, '').replace(/[\r\n]+/g, ' ').replace(/\*\*|`/g, '').trim();
 }
@@ -321,9 +335,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const namedEngineMatches = !engineId || first?.scopeBoundary?.toUpperCase().includes(engineId);
   const parameterSubject = (engineId ? specQuestion.replace(engineId, '') : specQuestion)
     .replace(/请问|手册|说明书|规定|分别|应该|应当|各自|各|需要|要|多少|多久|多长时间|的|与|和|是|为/g, '');
-  const staticLabel = namedEngineMatches && /多少|多久|多长时间|几个|哪几|几号|什么规格|件号/.test(question)
-    ? staticQuestions.find(item => item.subject.test(parameterSubject) && item.vocabulary.test(parameterSubject))?.label
-    : undefined;
+  const staticLabel = namedEngineMatches ? axleReferenceLabel(specQuestion) ||
+    (/多少|多久|多长时间|几个|哪几|几号|什么规格|件号/.test(question)
+      ? staticQuestions.find(item => item.subject.test(parameterSubject) && item.vocabulary.test(parameterSubject))?.label
+      : undefined) : undefined;
   const specification = manualFields.find(field =>
     tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格' ||
     oilReadQuestion && field.label === '油位读数条件' || lightCircuitQuestion && field.label === '灯光回路编号' || field.label === staticLabel);
