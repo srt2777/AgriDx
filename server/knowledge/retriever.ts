@@ -610,9 +610,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // Manual-specific hits take precedence; sample parameters must not contradict their instructions.
   // Overlapping editions can share every query token. A complete matching heading
   // should win a tie before the Agent applies its response-size limit.
-  const queryHeading = symptomText.trim().toLowerCase();
+  const headingQuery = symptomText.toLowerCase();
+  const completeHeadingLength = (chunk: KnowledgeChunk) => {
+    const heading = headingWithoutId(chunk).toLowerCase();
+    return headingQuery.includes(heading) ? heading.length : 0;
+  };
   const byScore = (a: KnowledgeChunk, b: KnowledgeChunk) => b.relevance!.score - a.relevance!.score ||
-    Number(headingWithoutId(b).toLowerCase() === queryHeading) - Number(headingWithoutId(a).toLowerCase() === queryHeading);
+    completeHeadingLength(b) - completeHeadingLength(a);
   // 关键词命中（分 > 0）与仅向量命中（分 = 0）分开：向量候选只补位，不改变
   // 主路的主题覆盖判定与 primary 选择，不挤掉无编号通用片段。
   const learning = scored.filter(chunk => chunk.entryType === '通识学习' && chunk.relevance!.score > 0).sort(byScore);

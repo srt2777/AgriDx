@@ -2,11 +2,15 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
+import { resolveDiagnosticContext } from '../server/knowledge/conversation';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 
 test('同品牌两册都列 TT500-D 时，等分的完整故障标题进入 Agent 引用', async () => {
   loadKnowledgeBase();
+  const scope = { machineType: '拖拉机', brand: '潍泰', model: 'TT500-D' };
+  const chat = resolveDiagnosticContext([{ role: 'user', content: '潍泰 TT500-D 后桥中央传动噪声增大' }], scope);
+  assert.equal(retrieve(chat.query, 5, scope)[0]?.entryId, 'KB-WT-TYTE-FT-004');
   const agent = new ToolExecutor(buildContextRegistry());
   const result = await agent.execute('search_knowledge', {
     query: '后桥中央传动噪声增大', context: { brand: '潍泰', model: 'TT500-D' }, limit: 5,
