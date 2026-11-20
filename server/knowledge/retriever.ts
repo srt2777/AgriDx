@@ -15,7 +15,7 @@ import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } 
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
-import { requestedFaultCodes, faultCodeKey } from './fault-codes';
+import { requestedFaultCodes, faultCodeKey, integerDisplayCode } from './fault-codes';
 
 interface IndexedChunk {
   chunk: KnowledgeChunk;
@@ -41,6 +41,7 @@ let preparedSnapshot: KnowledgeSnapshot | undefined;
 let manualScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
 let threeFieldCodeScopes: KnowledgeChunk[] = [];
+let integerCodeScopes: KnowledgeChunk[] = [];
 let displayCodeScopes: KnowledgeChunk[] = [];
 let retrievalRequests = 0;
 let cacheHits = 0;
@@ -158,6 +159,7 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   positionsByEntryId = new Map();
   const displayScopes = new Map<string, KnowledgeChunk>();
   const threeFieldScopes = new Map<string, KnowledgeChunk>();
+  const integerScopes = new Map<string, KnowledgeChunk>();
   for (const [position, { chunk, applicabilityKey }] of nextIndex.entries()) {
     if (chunk.entryId) {
       const positions = positionsByEntryId.get(chunk.entryId) ?? [];
@@ -174,10 +176,12 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
       chunksByFaultNumber.set(key, matching);
       if (key.startsWith('ERROR-')) displayScopes.set(applicabilityKey, chunk);
       if (key.includes('/')) threeFieldScopes.set(applicabilityKey, chunk);
+      if (integerDisplayCode.test(key)) integerScopes.set(applicabilityKey, chunk);
     }
   }
   displayCodeScopes = [...displayScopes.values()];
   threeFieldCodeScopes = [...threeFieldScopes.values()];
+  integerCodeScopes = [...integerScopes.values()];
   generation++;
   retrievalCache.clear();
   manualAvailabilityCache.clear();
@@ -241,6 +245,18 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       const applicability = archiveApplicability(chunk, scope);
       return applicability ? [{ controller, chunk, applicability }] : [];
     });
+    if (integerDisplayCode.test(request.number)) {
+      if (!request.explicit || !integerCodeScopes.some(chunk => archiveApplicability(chunk, scope) === 'matched')) continue;
+      recognized = true;
+      const matching = eligible.filter(({ chunk, applicability }) => {
+        if (applicability !== 'matched') return false;
+        if (/全动力换[挡档]/.test(query) && /半动力换[挡档]/.test(chunk.scopeBoundary || '')) return false;
+        const subsystem = query.match(/\b(?:ECM|EDC|EHR|ADIC|PTO)\b/i)?.[0];
+        return !subsystem || chunk.heading.toUpperCase().includes(subsystem.toUpperCase());
+      });
+      if (scope.brand && scope.models.length === 1 && matching.length === 1) resolved.set(matching[0].chunk, 'matched');
+      continue;
+    }
     if (isThreeFieldCode) {
       // Keep all three printed fields, including zero padding. Different editions
       // can assign different meanings to the same tuple even on related models.

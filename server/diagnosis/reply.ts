@@ -3,6 +3,7 @@ import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { queryWithoutIdentity, type RetrievalContext } from '../knowledge/scope';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+import { integerDisplayCode, requestedFaultCodes } from '../knowledge/fault-codes';
 import { assessSuggestedAction } from './answerGuard';
 
 const BACKGROUND = new Set(['机型资料', '资料缺口', '资料索引', '资料核验', '系统适用边界', '通识学习']);
@@ -208,14 +209,24 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
   const modelRow = scope.model && !scope.faultCodes?.length && !scope.engineModel
     ? modelTableReference(specQuestion, scope.model, exact) : undefined;
-  const first = disagreementSource || modelRow?.chunk || chunks[0];
+  const requested = scope.model ? requestedFaultCodes(question, scope.faultCodes ?? []) : [];
+  const reportedCode = requested.length === 1 && integerDisplayCode.test(requested[0].number) ? requested[0].number : undefined;
+  const codeSource = reportedCode && exact.find(chunk => chunk.faultCodes?.includes(reportedCode) && chunk.locator &&
+    fields(chunk.text).some(field => field.label === '码组解读'));
+  const codeFields = codeSource ? fields(codeSource.text) : [];
+  const page = reportedCode && codeFields.find(field => field.label === '代码原页' &&
+    field.text.split('｜')[1]?.split('、').includes(reportedCode))?.text.split('｜')[0];
+  const meaning = codeFields.find(field => field.label === '码组解读');
+  const codePoint = page && /^\d+$/.test(page) && meaning && !assessSuggestedAction(meaning.text).restricted
+    ? { text: `报码 ${reportedCode} 见本册 PDF 物理第${page}页。${meaning.text}` } : undefined;
+  const first = disagreementSource || modelRow?.chunk || codeSource || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => [first.scopeBoundary?.split('\n').filter(Boolean).join(' '), first.sourceTitle || first.heading,
     first.locator, first.entryId].filter(Boolean).join(' ');
-  const reviewedReference = disagreement || modelRow;
+  const reviewedReference = disagreement || modelRow || codePoint;
   if (reviewedReference && coordination.route === 'local') {
     reply.understanding = plain(reviewedReference.text);
     reply.sourceNote = citation();
@@ -319,7 +330,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    const readOnlyReference = editionSchedule || disagreement || modelRow || specification;
+    const readOnlyReference = editionSchedule || disagreement || modelRow || codePoint || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
       if (editionSchedule) reply.supportLevel = 'reference_only';

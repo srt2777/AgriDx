@@ -1505,6 +1505,13 @@
       "base": "4.1.68",
       "version": "4.1.69",
       "date": "2026-11-20"
+    },
+    {
+      "id": "nh-t6000-chinese-manual-codes-20261120",
+      "kind": "knowledge",
+      "base": "4.1.69",
+      "version": "4.1.70",
+      "date": "2026-11-20"
     }
   ]
 }

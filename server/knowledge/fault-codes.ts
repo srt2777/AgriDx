@@ -1,4 +1,5 @@
 const dottedCode = '\\d{1,7}\\.\\d{1,2}';
+export const integerDisplayCode = /^\d{4,5}$/;
 const controller = '[A-Z][A-Z0-9]{1,7}';
 const powertrainCode = 'P[A-F0-9]{4}';
 const displayCode = 'ERROR[-‐‑–]\\s*(?:[0-9]{1,3}|ENG|ECU|ACU|NET)';
@@ -16,7 +17,7 @@ export function documentedFaultCodes(body: string): string[] {
   for (const field of body.matchAll(/^[-*]\s+(?:故障码|诊断故障码)[：:]([^\r\n]+)$/gm)) {
     for (const value of field[1].split(/[、，,；;]/)) {
       const code = value.trim().replace(/。$/, '');
-      if (isThreeFieldFaultCode(code)) {
+      if (isThreeFieldFaultCode(code) || integerDisplayCode.test(code)) {
         codes.add(faultCodeKey(code));
         continue;
       }
@@ -71,6 +72,9 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
   const labeledCode = new RegExp(`^(?:(?:${controller}[ \\t]+)?${dottedCode}|${namedCode})(?![a-z0-9_.-])`, 'i');
   for (const match of query.matchAll(label)) {
     const suffix = query.slice(match.index + match[0].length);
+    // Ordinary measurements and model numbers must not become display codes.
+    const integer = /^(\d{4,5})(?![a-z\d._/／-]|\s*(?:转|小时|分钟|毫米|伏|千帕|升|rpm|kPa|mm))/i.exec(suffix);
+    if (integer) requests.set(' ' + integer[1], { number: integer[1], explicit: true });
     const value = labeledCode.exec(suffix);
     if (value) read(value[0], true);
     const incomplete = incompleteFaultCodePattern.exec(suffix);
@@ -87,7 +91,7 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
   if (incompleteFaultCodePattern.exec(bare)?.[0] === bare) readIncomplete(bare);
   for (const value of reported) {
     const text = value.replace(label, '').trim();
-    if (isThreeFieldFaultCode(text)) {
+    if (isThreeFieldFaultCode(text) || integerDisplayCode.test(text)) {
       const number = faultCodeKey(text);
       requests.set(` ${number}`, { number, explicit: true });
     } else if (incompleteFaultCodePattern.exec(text)?.[0] === text) readIncomplete(text);

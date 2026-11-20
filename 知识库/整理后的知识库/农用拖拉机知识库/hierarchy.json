@@ -84,6 +84,20 @@
             "气环",
             "油环"
           ]
+        },
+        {
+          "id": "crank-position-sensor",
+          "name": "曲轴传感器",
+          "evidence_terms": [
+            "曲轴传感器"
+          ]
+        },
+        {
+          "id": "cam-position-sensor",
+          "name": "凸轮轴传感器",
+          "evidence_terms": [
+            "凸轮轴传感器"
+          ]
         }
       ]
     },
@@ -212,6 +226,13 @@
           "evidence_terms": [
             "膨胀水箱",
             "冷却液膨胀箱"
+          ]
+        },
+        {
+          "id": "coolant-temp-sensor",
+          "name": "冷却液温度传感器",
+          "evidence_terms": [
+            "冷却液温度"
           ]
         }
       ]
@@ -396,6 +417,42 @@
           "name": "后灯开关",
           "evidence_terms": [
             "后灯开关"
+          ]
+        },
+        {
+          "id": "electric-potentiometer",
+          "name": "电位器",
+          "evidence_terms": [
+            "电位器"
+          ]
+        },
+        {
+          "id": "wire-harness",
+          "name": "线束",
+          "evidence_terms": [
+            "线束"
+          ]
+        },
+        {
+          "id": "speed-sensor",
+          "name": "转速或速度传感器",
+          "evidence_terms": [
+            "速度传感器"
+          ]
+        },
+        {
+          "id": "engine-controller",
+          "name": "发动机控制器",
+          "evidence_terms": [
+            "ECM",
+            "发动机控制器"
+          ]
+        },
+        {
+          "id": "can-bus",
+          "name": "CAN 总线",
+          "evidence_terms": [
+            "CAN"
           ]
         }
       ]
@@ -606,6 +663,13 @@
           "evidence_terms": [
             "后桥齿轮箱轴承"
           ]
+        },
+        {
+          "id": "transmission-pressure-sensor",
+          "name": "变速箱油压传感器",
+          "evidence_terms": [
+            "变速箱机油压力传感器"
+          ]
         }
       ]
     },
@@ -773,6 +837,20 @@
           "evidence_terms": [
             "分配器安全阀"
           ]
+        },
+        {
+          "id": "load-pin",
+          "name": "牵引负载传感销",
+          "evidence_terms": [
+            "传感销"
+          ]
+        },
+        {
+          "id": "ehr-remote-valve",
+          "name": "电控液压输出阀",
+          "evidence_terms": [
+            "电控输出阀"
+          ]
         }
       ]
     },
@@ -838,6 +916,13 @@
           "evidence_terms": [
             "转向系统安装接合面",
             "转向漏油"
+          ]
+        },
+        {
+          "id": "steering-angle-sensor",
+          "name": "转向角传感器",
+          "evidence_terms": [
+            "转向角"
           ]
         }
       ]
@@ -1025,6 +1110,13 @@
           "name": "牵引点",
           "evidence_terms": [
             "牵引点高度"
+          ]
+        },
+        {
+          "id": "front-axle-position",
+          "name": "前桥位置传感器",
+          "evidence_terms": [
+            "前轴位置传感器"
           ]
         }
       ]
@@ -117082,6 +117174,1481 @@
           "part_ids": [
             "traction-point"
           ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1012",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "load-pin"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1019",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "load-pin"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1021",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1023",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wire-harness"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1025",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1027",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1029",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1030",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1032",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1053",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1063",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-EDC-1070",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2021",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wire-harness"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2024",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2026",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2037",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2046",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2049",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2051",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2055",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2059",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2075",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "speed-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2300",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2302",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2303",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2310",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2316",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transmission-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2328",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "speed-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2331",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2336",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2342",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2347",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2351",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2377",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2400",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2403",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2415",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-TCU-2421",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "coolant-temp-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3010",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3015",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3019",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3023",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3028",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3033",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3047",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3051",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3060",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3088",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "crank-position-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3090",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "cam-position-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3093",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3096",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller",
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3102",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3104",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3107",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3120",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3124",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3131",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3145",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3160",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3177",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3179",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3210",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3227",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3238",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3239",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3245",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3253",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3278",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3297",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3316",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3334",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3375",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ECM-3376",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4100",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4102",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4104",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4106",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4110",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4112",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4500",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4502",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4504",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4506",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4510",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4512",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4170",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4171",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4176",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4184",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4190",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4194",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4199",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-REHR-4300",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4560",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4564",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FEHR-4565",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-RPTO-5003",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-RPTO-5007",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-RPTO-5027",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "speed-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-RPTO-5033",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-RPTO-5034",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FWD-6020",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-DLOCK-7014",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-DLOCK-7024",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-angle-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FPTO-8007",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FPTO-8033",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FHTCH-9001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FHTCH-9003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FSUSP-10001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FSUSP-10004",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle-position"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FSUSP-10008",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-FSUSP-10010",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ADIC-14013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-angle-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ADIC-14015",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ADIC-14021",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ADIC-14051",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ADIC-14061",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-ADIC-14900",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-STR-15002",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-STR-15008",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-STR-15012",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-HVAC-16111",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-HVAC-16120",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "electric-potentiometer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-HVAC-16125",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-HVAC-16129",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-HVAC-16130",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": []
         }
       ]
     }
