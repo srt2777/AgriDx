@@ -598,7 +598,9 @@
             "远置控制",
             "牵引力",
             "提升行程",
-            "下降控制旋钮"
+            "下降控制旋钮",
+            "力位综合控制",
+            "灵敏度控制"
           ]
         },
         {
@@ -615,7 +617,9 @@
             "上拉杆",
             "斜拉杆",
             "防摆链",
-            "悬挂杆件"
+            "悬挂杆件",
+            "下拉杆",
+            "提升杆"
           ]
         },
         {
@@ -831,6 +835,15 @@
             "车轮固定螺母",
             "前轮固定螺母",
             "钢制后轮至轮毂螺栓"
+          ]
+        },
+        {
+          "id": "drawbar",
+          "name": "牵引杆",
+          "evidence_terms": [
+            "摆式牵引杆",
+            "牵引杆载荷",
+            "牵引杆允许载荷"
           ]
         }
       ]
@@ -114900,6 +114913,158 @@
         {
           "component_id": "fuel",
           "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-pump",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-005",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-011",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "drawbar"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-012",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "drawbar"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-IM-013",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
         }
       ]
     }

@@ -3,6 +3,8 @@
 const octoberLengths: Record<string, number> = {
   engine: 3,
   fuel: 5,
+  cooling: 6,
+  chassis: 4,
   electrical: 8,
   transmission: 7,
   hydraulics: 8,
@@ -10,9 +12,13 @@ const octoberLengths: Record<string, number> = {
   brakes: 4,
 };
 
-export function octoberComponents<T extends {id: string; parts: unknown[]}>(components: T[]) {
+// The October hitch-control definition has 23 terms. Later service manuals add aliases.
+export function octoberComponents<T extends {id: string; parts: {id: string; evidence_terms: string[]}[]}>(components: T[]) {
   return components.map(component => ({
     ...component,
-    parts: component.parts.slice(0, octoberLengths[component.id] ?? component.parts.length),
+    parts: component.parts.slice(0, octoberLengths[component.id] ?? component.parts.length).map(part =>
+      component.id === 'hydraulics' && part.id === 'hitch-control'
+        ? { ...part, evidence_terms: part.evidence_terms.slice(0, 23) }
+        : part),
   }));
 }
