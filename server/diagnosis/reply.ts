@@ -30,6 +30,9 @@ const staticQuestions = [
   { label: '气门间隙规格', subject: /气门间隙/, vocabulary: /^(?:柴油机|发动机|进气门|排气门|进排气门|气门|间隙)+$/ },
   { label: '转向连接力矩', subject: /转向油缸/, vocabulary: /^(?:转向油缸|油缸|活塞杆|转向臂|螺母|紧固|力矩|扭矩|牛米|销|连接|连|拧)+$/ },
   { label: '制动踏板安装高度', subject: /制动踏板/, vocabulary: /^(?:行驶|驾驶室|制动踏板|制动器|踏板|地板|安装|装回|高度|离|到)+$/ },
+  { label: '旋耕传动轴夹角', subject: /(?:万向|动力输出)传动轴.*夹角/, vocabulary: /^(?:配套|旋耕机|万向传动轴|动力输出传动轴|耕作|提升|位置|状态|夹角|上限|最大|角度)+$/ },
+  { label: '液压输出接头规格', subject: /快换接头/, vocabulary: /^(?:液压|输出阀|控制阀|多路阀|每片|配|几个|几只|快换接头|螺纹|什么|规格|型号|怎么说)+$/ },
+  { label: '吸回油滤芯件号', subject: /(?:吸油|回油|吸回油).*件号/, vocabulary: /^(?:液压油滤|报警后|怎样区分|如何区分|吸回油|吸油|回油|滤芯|件号|什么|哪个|哪些|型号)+$/ },
   { label: '动力输出磨合时间', subject: /动力输出轴/, vocabulary: /^(?:动力输出轴|独立挡|同步挡|空转|磨合|转|时间)+$/ },
 ];
 
@@ -150,8 +153,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const disagreementSource = scope.model && disagreementLabel
     ? exact.find(chunk => fields(chunk.text).some(field => field.label === disagreementLabel)) : undefined;
   const first = disagreementSource || chunks[0];
-  const reviewedPoint = first && exact.includes(first) && scope.model && first.locator &&
-    first.entryType === '操作/维护知识' ? fields(first.text) : [];
+  const manualFields = first && exact.includes(first) && scope.model && first.locator &&
+    (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
+  const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => [first.scopeBoundary?.split('\n').filter(Boolean).join(' '), first.sourceTitle || first.heading,
     first.locator, first.entryId].filter(Boolean).join(' ');
@@ -181,13 +185,13 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const namedEngineMatches = !engineId || first?.scopeBoundary?.toUpperCase().includes(engineId);
   const parameterSubject = (engineId ? specQuestion.replace(engineId, '') : specQuestion)
     .replace(/请问|手册|说明书|规定|分别|应该|应当|各自|各|需要|要|多少|多久|多长时间|的|与|和|是|为/g, '');
-  const staticLabel = namedEngineMatches && /多少|多久|多长时间/.test(question)
+  const staticLabel = namedEngineMatches && /多少|多久|多长时间|几个|什么规格|件号/.test(question)
     ? staticQuestions.find(item => item.subject.test(parameterSubject) && item.vocabulary.test(parameterSubject))?.label
     : undefined;
-  const specification = reviewedPoint.find(field =>
+  const specification = manualFields.find(field =>
     tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格' ||
     oilReadQuestion && field.label === '油位读数条件' || lightCircuitQuestion && field.label === '灯光回路编号' || field.label === staticLabel);
-  if (namedEngineMatches && reviewedPoint.length && coordination.route === 'local' && (lightCircuitQuestion || /怎么|怎样|如何|手册|说明书|页码|多长时间|多久|多少|何时/.test(question)) &&
+  if (namedEngineMatches && (reviewedPoint.length || specification) && coordination.route === 'local' && (staticLabel || lightCircuitQuestion || /怎么|怎样|如何|手册|说明书|页码|多长时间|多久|多少|何时/.test(question)) &&
       !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
     const point = ((oilReadQuestion || lightCircuitQuestion || staticLabel) && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
     const title = first.heading.split('｜').at(-1) ?? '';
