@@ -169,6 +169,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     /^(?:请问|请|问|手册|标准|原配|前轮|后轮|前后轮|车轮|轮胎|胎压|前束|压力|气压|前后|运输|田间|作业|工况|时|和|与|的|分别|应该|应|是|为|多少|数值|规定|值)+$/.test(specQuestion);
   const batteryQuestion = /电压|冷[起启]动电流/.test(specQuestion) &&
     /^(?:请问|手册|中|更换蓄电池时|蓄电池|电瓶|替换电池|更换电瓶时|标称|额定|电压|冷[起启]动电流|与|和|的|分别|应该|应|是|为|规定|多少|数值)+$/.test(specQuestion);
+  const lightCircuitQuestion = /(?:近光|远光|尾)灯|[近远]光前大灯/.test(specQuestion) &&
+    /保险丝|继电器/.test(specQuestion) &&
+    /^(?:请问|请查|手册|电路图|驾驶室|左侧|右侧|左右|左|右|侧|近光|远光|前大灯|尾灯|灯|保险丝|继电器|开关|编号|位置|对应|分别|是哪|哪个|哪些|个|是什么|为|多少|的|和|与)+$/.test(specQuestion);
   const oilReadQuestion = /发动机|油底壳/.test(specQuestion) && /油位|油尺/.test(specQuestion) &&
     /多久|多长时间|多少分钟/.test(specQuestion) &&
     /^(?:请问|请查|手册|说明书|规定|发动机|油底壳|机油|油位|油尺|停机|熄火|后|要|应|该|等|待|多久|多长时间|多少分钟|才|可|以|用|检查|读取|读|查|的)+$/.test(specQuestion);
@@ -183,10 +186,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     : undefined;
   const specification = reviewedPoint.find(field =>
     tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格' ||
-    oilReadQuestion && field.label === '油位读数条件' || field.label === staticLabel);
-  if (namedEngineMatches && reviewedPoint.length && coordination.route === 'local' && /怎么|如何|手册|说明书|页码|多长时间|多久|多少|何时/.test(question) &&
+    oilReadQuestion && field.label === '油位读数条件' || lightCircuitQuestion && field.label === '灯光回路编号' || field.label === staticLabel);
+  if (namedEngineMatches && reviewedPoint.length && coordination.route === 'local' && (lightCircuitQuestion || /怎么|怎样|如何|手册|说明书|页码|多长时间|多久|多少|何时/.test(question)) &&
       !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
-    const point = ((oilReadQuestion || staticLabel) && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
+    const point = ((oilReadQuestion || lightCircuitQuestion || staticLabel) && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
     const title = first.heading.split('｜').at(-1) ?? '';
     const subjectTerms = question.replace(/多少(?:个|工作)?(?:小时|分钟|次|天)?|几个|多久|多长时间|什么时候|工作小时|如何检查|怎么检查|换一次/g, ' ');
     const namedTopic = [...subjectTerms.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
