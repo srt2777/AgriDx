@@ -29,6 +29,8 @@ export const DEFAULT_PROMPT_CONTEXT_MAX_CHARS = 8000;
 const CACHE_TTL_MS = 30_000;
 const CACHE_MAX_ENTRIES = 128;
 const NON_DIAGNOSTIC_TYPES = new Set(['机型资料', '资料缺口', '资料索引', '资料核验', '系统适用边界', '通识学习']);
+const COMMON_RAIL = /共轨|common[\s‐‑–-]*rail/i;
+const HIGH_PRESSURE_FUEL = /高压(?:燃油|柴油|喷射|喷油)|high[\s‐‑–-]*pressure\s+(?:fuel|diesel|injection)/i;
 
 // ---- 启动时索引 ----
 let chunks: KnowledgeChunk[] = [];
@@ -507,6 +509,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const idPattern = /(?<![a-z0-9_-])(?:TK-\d{4}|(?:KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+)(?![a-z0-9_-])/gi;
   const lookup = /查阅|查找|查看|查询|摘录|解释|解读|学习/.test(lookupText) || !lookupText.replace(idPattern, '').replace(/[\s\p{P}]/gu, '');
   const requestedIds = new Set(lookup ? lookupText.match(idPattern)?.map(id => id.toUpperCase()) ?? [] : []);
+  const commonRailService = !requestedIds.size && COMMON_RAIL.test(symptomText)
+    && /拆|松开|拧松|断开|卸压|放气|排气|disconnect|loosen|disassembl|remov|bleed|depressuri/i.test(symptomText);
   const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope);
   if (faultCodeEvidence) {
     const exactMatches: KnowledgeChunk[] = [];
@@ -544,6 +548,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const c = indexed.chunk;
     // A failed review cannot consume a top-k slot or reach either answer path.
     if (referenceVerification(c.status) === 'failed') continue;
+    // Fuel filter and exhaust-smoke cards can share 燃油 with a common-rail line question.
+    // Require evidence about the named high-pressure circuit before lexical and vector ranking.
+    if (commonRailService && !COMMON_RAIL.test(indexed.haystack) && !HIGH_PRESSURE_FUEL.test(indexed.haystack)) continue;
     if (requestedIds.size && (!c.entryId || !requestedIds.has(c.entryId) || !mentionsEntryId(query, c.entryId))) continue;
     // The local file preamble describes editing the sample, not diagnostic evidence.
     if (!c.entryId && c.heading === '(概述)') continue;
