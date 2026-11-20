@@ -194,18 +194,23 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
   // Only cite a reviewed schedule for a single-topic, read-only lookup. A
   // model's inclusion in a book does not establish its serial range or edition.
-  if (first?.entryType === '操作/维护知识' && coordination.route === 'local' && editionLimitedReference(first, input)) {
+  let editionSchedule: { label: string; text: string } | undefined;
+  const scheduleCitation = () => `${first.sourceTitle}，${first.locator}（${first.entryId}）。该册列有此型号，实车采用的手册版次和序列号覆盖仍须核对。`;
+  if (first?.entryType === '操作/维护知识' && (coordination.route === 'local' || coordination.route === 'safe') && editionLimitedReference(first, input)) {
     const subjects = specQuestion.match(/风扇皮带|变速箱油位|防冻液/g) ?? [];
     const title = first.heading.split('｜').at(-1) ?? '';
     const schedule = fields(first.text).find(field => field.label === '保养周期原文核对');
     const remainder = specQuestion.replace(/风扇皮带|变速箱油位|防冻液/g, '');
     const lookup = remainder.replace(/请问|请查|请|问|这本|英文|手册|说明书|规定|写的|写法|哪一项|如何|怎么|为什么|为何|什么时候|多久|多长时间|多少|每隔|隔|每|一次|保养|检查|更换|张紧度|有效期|期限|年限|周期|时间|按|还是|工作小时|小时|计算|年|两种|说法|不同|不一样|和|与|或|是|为|的|有|[0-9]+/gu, '') === '';
-    if (schedule && lookup && new Set(subjects).size === 1 && title.includes(subjects[0]) &&
+    if (schedule && lookup && subjects[0] && subjects.every(term => term === subjects[0]) && title.includes(subjects[0]) &&
         /周期|有效期|期限|每隔|多久|多长时间|多少|什么时候/.test(remainder) && !assessSuggestedAction(schedule.text).restricted) {
-      reply.supportLevel = 'reference_only';
-      reply.understanding = plain(schedule.text);
-      reply.sourceNote = `${first.sourceTitle}，${first.locator}（${first.entryId}）。该册列有此型号，实车采用的手册版次和序列号覆盖仍须核对。`;
-      return reply;
+      editionSchedule = schedule;
+      if (coordination.route === 'local') {
+        reply.supportLevel = 'reference_only';
+        reply.understanding = plain(schedule.text);
+        reply.sourceNote = scheduleCitation();
+        return reply;
+      }
     }
   }
   const tyreQuestion = /胎压|轮胎(?:气压|压力)|前束/.test(specQuestion) &&
@@ -273,10 +278,11 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    const readOnlyReference = disagreement || specification;
+    const readOnlyReference = editionSchedule || disagreement || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
-      reply.sourceNote = citation();
+      if (editionSchedule) reply.supportLevel = 'reference_only';
+      reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }
     reply.suggestions.push({ text: '保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
   } else {
