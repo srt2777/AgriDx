@@ -327,6 +327,7 @@ export interface ResolvedScope {
   driveConfigurations: ('2WD' | '4WD')[];
   engineModels?: string[];
   frontLoader?: boolean;
+  airBrakes?: boolean;
   machineSerial?: string;
   ambiguous: boolean;
   identityConflict: boolean;
@@ -433,7 +434,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const absentLoader = /(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|配|带|装|挂|是)?(?:相应|配套|该|任何)?(?:前(?:置)?装载机|前装机|前铲斗|铲斗)|(?:前(?:置)?装载机|前装机|前铲斗|铲斗)(?:已|已经)?(?:拆下|拆除|卸下|卸除|没装|未装)|\b(?:no|without) (?:a |the )?(?:front[ -](?:end[ -])?loader|loader bucket)\b/i;
   const frontLoader = loader.test(configurationText) && !absentLoader.test(configurationText) &&
     !/后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
-  return { brand, models, emissions, configurations, driveConfigurations, engineModels, frontLoader, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
+  // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
+  const noAirBrakes = /(?:未装|没装|没有安装|不带|未配备|没有配备)\s*(?:气刹|气制动|气压制动)|没有(?:气刹|气制动|气压制动)(?:系统)?(?=[，,。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
+  const airBrakes = airBrakeMention && !noAirBrakes;
+  return { brand, models, emissions, configurations, driveConfigurations, engineModels, frontLoader, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -447,6 +452,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;
   if (chunk.driveConfiguration && scope.driveConfigurations.some((configuration) => configuration !== chunk.driveConfiguration)) return undefined;
   if (chunk.requiredAttachment === 'front_loader' && !scope.frontLoader) return undefined;
+  if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
   if (chunk.minimumMachineSerial && (!scope.machineSerial || scope.machineSerial < chunk.minimumMachineSerial)) return undefined;
   const allowed = declaredModels(chunk).map(canonicalModel);
   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined

@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-20",
-  "repository_version": "4.1.64",
+  "repository_version": "4.1.65",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "86201406545c97c226e82d61ba296a1df500086fa661986a8c56e1246623ccfc",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "24dbea7504a1564f7948ea498094961085e04d18422768aa466153ee8b0a4b65",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "e32ac5266ac6777ff8b436a0bb4ae3d043fd7aca2d6d9f6d58d9f3f4547ed0f7",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "6df5e1e44de20b9ed2d2fb09a590f42fbbfdb9d915e71c4b143222d0a7b958b2",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 161,
-    "archived_entries": 10565,
+    "archived_entries": 10594,
     "learning_entries": 6875,
-    "total_library_entries": 17440,
+    "total_library_entries": 17469,
     "knowledge_documents": 204,
     "brand_labels": 31,
     "generic_chunks": 9,
-    "retrieval_chunks": 17449,
+    "retrieval_chunks": 17478,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -58,14 +58,14 @@
       "entries": 395
     },
     {
+      "label": "沃得",
+      "sources": 3,
+      "entries": 286
+    },
+    {
       "label": "潍泰",
       "sources": 1,
       "entries": 263
-    },
-    {
-      "label": "沃得",
-      "sources": 3,
-      "entries": 257
     },
     {
       "label": "东风",
@@ -181,7 +181,7 @@
   "entry_types": {
     "安全操作": 950,
     "操作/维护知识": 4340,
-    "维护/故障知识": 4527,
+    "维护/故障知识": 4556,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -199,7 +199,7 @@
     "未分类资料": 31
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9314,
+    "整机／维保PDF": 9343,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -217,7 +217,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 6961,
+    "PDF链接＋来源记录": 6990,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -294,7 +294,8 @@
     "引用选页已核对。已对照原厂中文手册图表和相应网页工序。": 35,
     "引用选页已核对，已对照原件图、表头、行列和适用配置。": 13,
     "引用选页已核对，已对照原页的现象、原因和处置栏。": 18,
-    "引用选页已核对，已核对保养项目、周期和配置。": 5
+    "引用选页已核对，已核对保养项目、周期和配置。": 5,
+    "引用选页已核对，已逐行核对现象、原因、排除方法及续页。": 29
   },
   "research": {
     "reports": 3,
@@ -3808,7 +3809,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/沃得/WF系列/来源记录_WF1404-1804_2022.md",
       "source_url": "http://njpx.njztc.com/r/cms/2022-WF1304-WF1604.pdf",
-      "entry_count": 124,
+      "entry_count": 153,
       "entry_ids": [
         "KB-WD-WF-101",
         "KB-WD-WF-102",
@@ -3933,7 +3934,36 @@
         "KB2000-20261015-WDWF22-114",
         "KB2000-20261015-WDWF22-115",
         "KB2000-20261015-WDWF22-116",
-        "KB2000-20261015-WDWF22-117"
+        "KB2000-20261015-WDWF22-117",
+        "KB-WD-WF22-FT-001",
+        "KB-WD-WF22-FT-002",
+        "KB-WD-WF22-FT-003",
+        "KB-WD-WF22-FT-004",
+        "KB-WD-WF22-FT-005",
+        "KB-WD-WF22-FT-006",
+        "KB-WD-WF22-FT-007",
+        "KB-WD-WF22-FT-008",
+        "KB-WD-WF22-FT-009",
+        "KB-WD-WF22-FT-010",
+        "KB-WD-WF22-FT-011",
+        "KB-WD-WF22-FT-012",
+        "KB-WD-WF22-FT-013",
+        "KB-WD-WF22-FT-014",
+        "KB-WD-WF22-FT-015",
+        "KB-WD-WF22-FT-016",
+        "KB-WD-WF22-FT-017",
+        "KB-WD-WF22-FT-018",
+        "KB-WD-WF22-FT-019",
+        "KB-WD-WF22-FT-020",
+        "KB-WD-WF22-FT-021",
+        "KB-WD-WF22-FT-022",
+        "KB-WD-WF22-FT-023",
+        "KB-WD-WF22-FT-024",
+        "KB-WD-WF22-FT-025",
+        "KB-WD-WF22-FT-026",
+        "KB-WD-WF22-FT-027",
+        "KB-WD-WF22-FT-028",
+        "KB-WD-WF22-FT-029"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_WDWF22_20261015.md",

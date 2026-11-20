@@ -25,6 +25,7 @@ export interface ArchiveEntry {
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
   required_attachment?: 'front_loader';
+  required_brake_system?: 'air';
   title: string;
   knowledge_path: string;
   locator: string;
@@ -219,6 +220,9 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (entry.required_attachment !== undefined && (entry.required_attachment !== 'front_loader' || !entry.models?.length)) {
       throw new Error(`知识条目附件须有明确类型和适用机型：${entry.entry_id}`);
     }
+    if (entry.required_brake_system !== undefined && (entry.required_brake_system !== 'air' || !entry.models?.length)) {
+      throw new Error(`制动系统限定条目须有明确类型及适用机型：${entry.entry_id}`);
+    }
     if (entry.drive_configuration !== undefined && (!['2WD', '4WD'].includes(entry.drive_configuration) ||
       (source.drive_configuration !== undefined && entry.drive_configuration !== source.drive_configuration) ||
       (entry.models ?? source.models ?? []).some(model => source.model_drive_types?.[model] &&
@@ -259,6 +263,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       configuration: entry.configuration ?? source.configuration,
       driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
       requiredAttachment: entry.required_attachment,
+      requiredBrakeSystem: entry.required_brake_system,
       minimumMachineSerial: source.minimum_machine_serial,
       emissionStage: entry.emission_stage ?? source.emission_stage,
       emissionStageUnknown: source.emission_stage_unknown,

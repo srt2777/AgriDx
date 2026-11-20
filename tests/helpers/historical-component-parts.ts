@@ -18,13 +18,15 @@ const octoberLengths: Record<string, number> = {
   documents: 0,
 };
 
-// The October hitch-control definition has 23 terms. Later service manuals add aliases.
+// Later service manuals supply synonyms for these October part definitions.
+const octoberTermCounts: Record<string, number> = { 'hydraulics/hitch-control': 23, 'transmission/gears': 2 };
+
 export function octoberComponents<T extends {id: string; parts: {id: string; evidence_terms: string[]}[]}>(components: T[]) {
   return components.map(component => ({
     ...component,
-    parts: component.parts.slice(0, octoberLengths[component.id] ?? component.parts.length).map(part =>
-      component.id === 'hydraulics' && part.id === 'hitch-control'
-        ? { ...part, evidence_terms: part.evidence_terms.slice(0, 23) }
-        : part),
+    parts: component.parts.slice(0, octoberLengths[component.id] ?? component.parts.length).map(part => ({
+      ...part,
+      evidence_terms: part.evidence_terms.slice(0, octoberTermCounts[component.id + '/' + part.id]),
+    })),
   }));
 }

@@ -392,6 +392,9 @@ class ArchiveAudit:
             if 'required_attachment' in entry:
                 require(entry['required_attachment'] == 'front_loader' and check_models(entry.get('models')),
                         'scope.condition', '附件条目须标注前装载机及精确适用机型', 'required_attachment')
+            if 'required_brake_system' in entry:
+                require(entry['required_brake_system'] == 'air' and check_models(entry.get('models')),
+                        'scope.condition', '气刹条目须标注已知制动系统及精确适用机型', 'required_brake_system')
             check_conditions(entry)
             for field in ['configuration', 'drive_configuration', 'emission_stage']:
                 require(not entry.get(field) or not source.get(field) or entry[field] == source[field],

@@ -48,7 +48,8 @@
           "name": "飞轮端油封",
           "evidence_terms": [
             "飞轮端油封",
-            "飞轮末端油封"
+            "飞轮末端油封",
+            "曲轴后油封"
           ]
         },
         {
@@ -256,6 +257,13 @@
           "evidence_terms": [
             "摇臂轴"
           ]
+        },
+        {
+          "id": "crankcase-breather",
+          "name": "曲轴箱通风管",
+          "evidence_terms": [
+            "曲轴箱通风管"
+          ]
         }
       ]
     },
@@ -367,6 +375,28 @@
             "发电机故障",
             "发电机本体"
           ]
+        },
+        {
+          "id": "charge-regulator",
+          "name": "充电调节器",
+          "evidence_terms": [
+            "充电调节器",
+            "调节器"
+          ]
+        },
+        {
+          "id": "headlamp",
+          "name": "前照灯",
+          "evidence_terms": [
+            "前照灯"
+          ]
+        },
+        {
+          "id": "rear-lamp-switch",
+          "name": "后灯开关",
+          "evidence_terms": [
+            "后灯开关"
+          ]
         }
       ]
     },
@@ -416,7 +446,8 @@
           "name": "齿轮与啮合套",
           "evidence_terms": [
             "啮合套",
-            "齿轮端面"
+            "齿轮端面",
+            "变速箱齿轮"
           ]
         },
         {
@@ -452,7 +483,8 @@
           "id": "gearbox-bearing",
           "name": "变速箱轴承",
           "evidence_terms": [
-            "滚柱轴承"
+            "滚柱轴承",
+            "变速箱轴承"
           ]
         },
         {
@@ -468,7 +500,8 @@
           "evidence_terms": [
             "主动锥齿轮",
             "后桥锥齿轮",
-            "后桥主传动锥齿轮"
+            "后桥主传动锥齿轮",
+            "圆锥齿轮副"
           ]
         },
         {
@@ -506,6 +539,21 @@
           "evidence_terms": [
             "发动机与变速箱之间的万向轴",
             "发动机到变速箱的万向轴"
+          ]
+        },
+        {
+          "id": "input-shaft-seal",
+          "name": "变速箱输入轴油封",
+          "evidence_terms": [
+            "变速箱输入轴油封"
+          ]
+        },
+        {
+          "id": "final-drive-carrier",
+          "name": "最终传动行星架与止退件",
+          "evidence_terms": [
+            "行星架固定螺栓",
+            "行星架的紧固"
           ]
         }
       ]
@@ -801,6 +849,14 @@
           "name": "驻车制动手柄",
           "evidence_terms": [
             "驻车制动手柄"
+          ]
+        },
+        {
+          "id": "air-brake-compressor",
+          "name": "气制动空气压缩机",
+          "evidence_terms": [
+            "气泵进排气阀片",
+            "气刹系统气压"
           ]
         }
       ]
@@ -115409,6 +115465,403 @@
           "component_id": "chassis",
           "part_ids": [
             "loader-bucket"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "aux-clutch-lever"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft",
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-003",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "flywheel-end-seal"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "input-shaft-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-006",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "final-drive-carrier"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-008",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction",
+            "brake-hose"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-009",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-010",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-011",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-012",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control",
+            "hydraulic-filter",
+            "hydraulic-pump",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-015",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-hose",
+            "air-brake-compressor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-016",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-017",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-018",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "wiring",
+            "diode"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-019",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-020",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "charge-regulator",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-021",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-022",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "wiring",
+            "headlamp"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-023",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring",
+            "rear-lamp-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-024",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-025",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-026",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-027",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-028",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WD-WF22-FT-029",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
           ]
         }
       ]
