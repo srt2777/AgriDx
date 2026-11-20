@@ -121529,6 +121529,758 @@
           ]
         }
       ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-spring",
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-006",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork",
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-007",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "input-shaft-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing",
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-012",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-013",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-014",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-015",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-016",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-017",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-018",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-019",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-020",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-021",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-022",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder",
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-023",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-024",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-025",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-026",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-027",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-028",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-029",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-030",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-031",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-032",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-033",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-034",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-035",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-036",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "diode",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-037",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "battery",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-038",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-039",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-040",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-041",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-042",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-043",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-044",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "rear-lamp-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-045",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-046",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-047",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-048",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-049",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-050",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-051",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-052",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-053",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-054",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-055",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-056",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-057",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-058",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-059",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-060",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-061",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-062",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-063",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "aux-clutch-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-064",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-065",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

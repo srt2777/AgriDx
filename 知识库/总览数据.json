@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-21",
-  "repository_version": "4.1.73",
+  "repository_version": "4.1.74",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "aaad3177ab03486b51469abe82ec018b08b650d040a2c563367e14fb89f2cdf5",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "a1d2e8d9bf296ce4d28a5afc6547ebf9d42c0a45a72eca7677f89bdd72192174",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "272cb03f92ceb96c09ad6b48f418ebfbd039e092c2d7afda8313c45bddd84731",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "61db67799c1bca33835c5c22a2457524b1bde1d10f4e6b3d92bb4b3685df594d",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 166,
-    "archived_entries": 11009,
+    "sources": 167,
+    "archived_entries": 11074,
     "learning_entries": 6875,
-    "total_library_entries": 17884,
-    "knowledge_documents": 214,
-    "brand_labels": 33,
+    "total_library_entries": 17949,
+    "knowledge_documents": 215,
+    "brand_labels": 34,
     "generic_chunks": 9,
-    "retrieval_chunks": 17893,
+    "retrieval_chunks": 17958,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -91,6 +91,11 @@
       "label": "道依茨法尔",
       "sources": 1,
       "entries": 79
+    },
+    {
+      "label": "沭河",
+      "sources": 1,
+      "entries": 65
     },
     {
       "label": "黄海金马",
@@ -190,8 +195,8 @@
   ],
   "entry_types": {
     "安全操作": 950,
-    "操作/维护知识": 4463,
-    "维护/故障知识": 4848,
+    "操作/维护知识": 4484,
+    "维护/故障知识": 4892,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -202,14 +207,14 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 86,
+    "整机／维保PDF": 87,
     "交机培训PDF": 11,
     "配套导航PDF": 3,
     "发动机维护PDF": 3,
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9569,
+    "整机／维保PDF": 9634,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -220,14 +225,14 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 113,
+    "PDF链接＋来源记录": 114,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7405,
+    "PDF链接＋来源记录": 7470,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -313,7 +318,8 @@
     "引用选页已核对，已对照原厂章节三列、PDF图像及封面机型。": 38,
     "引用选页已核对。已比对封面机型、原页表格、代码及对应配置。": 138,
     "引用选页已核对。已对照封面、机型、原页正文和图表。": 130,
-    "引用选页已核对。已对照手册封面、机型、原页正文和表格。": 63
+    "引用选页已核对。已对照手册封面、机型、原页正文和表格。": 63,
+    "引用选页已核对。已对照中文版技术正文、双语原表、机型列和选装条件。": 65
   },
   "research": {
     "reports": 3,
@@ -14704,6 +14710,91 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF804-DF904-俄文整机手册.md"
+      ]
+    },
+    {
+      "source_id": "SRC-SHUHE-SH90-AGRISON-CDF-CN-EN",
+      "brand": "沭河",
+      "model": "SH800 / SH804 / SH850 / SH854 / SH900 / SH904 / SH950 / SH954 / SH1000 / SH1004",
+      "version": "中英双语分发版，出版年和文件编号待核实",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限本册正文列名的沭河 SH90 系列及章节所述实装机构。发动机、制动和转向配置须与铭牌及随车资料一致。排放、生产年款和市场版次待核实。",
+      "status": "引用选页已核对。已对照中文版技术正文、双语原表、机型列和选装条件。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/沭河/SH90-Agrison-CDF/来源记录.md",
+      "source_url": "https://www.agrison.com.au/wp-content/uploads/2018/06/Agrison-CDF-80HP-CDF-100HP-Operation-Manual.pdf",
+      "entry_count": 65,
+      "entry_ids": [
+        "KB-SHUHE-SH90-AGRISON-001",
+        "KB-SHUHE-SH90-AGRISON-002",
+        "KB-SHUHE-SH90-AGRISON-003",
+        "KB-SHUHE-SH90-AGRISON-004",
+        "KB-SHUHE-SH90-AGRISON-005",
+        "KB-SHUHE-SH90-AGRISON-006",
+        "KB-SHUHE-SH90-AGRISON-007",
+        "KB-SHUHE-SH90-AGRISON-008",
+        "KB-SHUHE-SH90-AGRISON-009",
+        "KB-SHUHE-SH90-AGRISON-010",
+        "KB-SHUHE-SH90-AGRISON-011",
+        "KB-SHUHE-SH90-AGRISON-012",
+        "KB-SHUHE-SH90-AGRISON-013",
+        "KB-SHUHE-SH90-AGRISON-014",
+        "KB-SHUHE-SH90-AGRISON-015",
+        "KB-SHUHE-SH90-AGRISON-016",
+        "KB-SHUHE-SH90-AGRISON-017",
+        "KB-SHUHE-SH90-AGRISON-018",
+        "KB-SHUHE-SH90-AGRISON-019",
+        "KB-SHUHE-SH90-AGRISON-020",
+        "KB-SHUHE-SH90-AGRISON-021",
+        "KB-SHUHE-SH90-AGRISON-022",
+        "KB-SHUHE-SH90-AGRISON-023",
+        "KB-SHUHE-SH90-AGRISON-024",
+        "KB-SHUHE-SH90-AGRISON-025",
+        "KB-SHUHE-SH90-AGRISON-026",
+        "KB-SHUHE-SH90-AGRISON-027",
+        "KB-SHUHE-SH90-AGRISON-028",
+        "KB-SHUHE-SH90-AGRISON-029",
+        "KB-SHUHE-SH90-AGRISON-030",
+        "KB-SHUHE-SH90-AGRISON-031",
+        "KB-SHUHE-SH90-AGRISON-032",
+        "KB-SHUHE-SH90-AGRISON-033",
+        "KB-SHUHE-SH90-AGRISON-034",
+        "KB-SHUHE-SH90-AGRISON-035",
+        "KB-SHUHE-SH90-AGRISON-036",
+        "KB-SHUHE-SH90-AGRISON-037",
+        "KB-SHUHE-SH90-AGRISON-038",
+        "KB-SHUHE-SH90-AGRISON-039",
+        "KB-SHUHE-SH90-AGRISON-040",
+        "KB-SHUHE-SH90-AGRISON-041",
+        "KB-SHUHE-SH90-AGRISON-042",
+        "KB-SHUHE-SH90-AGRISON-043",
+        "KB-SHUHE-SH90-AGRISON-044",
+        "KB-SHUHE-SH90-AGRISON-045",
+        "KB-SHUHE-SH90-AGRISON-046",
+        "KB-SHUHE-SH90-AGRISON-047",
+        "KB-SHUHE-SH90-AGRISON-048",
+        "KB-SHUHE-SH90-AGRISON-049",
+        "KB-SHUHE-SH90-AGRISON-050",
+        "KB-SHUHE-SH90-AGRISON-051",
+        "KB-SHUHE-SH90-AGRISON-052",
+        "KB-SHUHE-SH90-AGRISON-053",
+        "KB-SHUHE-SH90-AGRISON-054",
+        "KB-SHUHE-SH90-AGRISON-055",
+        "KB-SHUHE-SH90-AGRISON-056",
+        "KB-SHUHE-SH90-AGRISON-057",
+        "KB-SHUHE-SH90-AGRISON-058",
+        "KB-SHUHE-SH90-AGRISON-059",
+        "KB-SHUHE-SH90-AGRISON-060",
+        "KB-SHUHE-SH90-AGRISON-061",
+        "KB-SHUHE-SH90-AGRISON-062",
+        "KB-SHUHE-SH90-AGRISON-063",
+        "KB-SHUHE-SH90-AGRISON-064",
+        "KB-SHUHE-SH90-AGRISON-065"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沭河-SH90系列-双语整机手册.md"
       ]
     }
   ]

@@ -19,6 +19,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
   中联: ['中联', 'zoomlion'],
   雷沃: ['雷沃', 'lovol', '福田雷沃', '雷沃欧豹', '雷沃阿波斯'],
   东风: ['东风', 'dongfeng', 'dong feng'],
+  沭河: ['沭河', 'shuhe'],
   鸿鹄: ['鸿鹄', '国科鸿鹄', 'honghu'],
   东方红: ['东方红', 'yto'],
   常发: ['常发', 'changfa'],
