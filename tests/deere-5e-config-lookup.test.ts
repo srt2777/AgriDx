@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { ToolExecutor } from '../agent/tools';
 import { buildContextRegistry } from '../agent/context-tools';
+import { createDiagnosticService } from '../server/diagnosis/service';
+import { parseDiagnosticRequest } from '../server/diagnosis/request';
 import { loadKnowledgeBase } from '../server/knowledge/retriever';
 
 test('同样是液体配重轮胎，宁波迪尔与东风分别按其原件定位气门', async () => {
@@ -31,4 +33,17 @@ test('同样是液体配重轮胎，宁波迪尔与东风分别按其原件定�
   for (const model of ['5E-854','5E-904','5E-954','5E-1004','5E-1204']) {
     assert.ok((await find('约翰迪尔', model, query)).every(h => h.entryId !== id));
   }
+});
+
+test('蓄电池规格查阅给出宁波原表值，短接请求保留安全流程', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local test'); } });
+  const query = async (content: string) => diagnose(parseDiagnosticRequest({
+    diagnosisMode: 'knowledge_only', machineType:'拖拉机', brand:'约翰迪尔', model:'5E-904',
+    messages:[{role:'user',content:'约翰迪尔 5E-904 ' + content}],
+  }));
+  const lookup = (await query('手册中更换蓄电池时，标称电压与冷起动电流应为多少？')).diagnosticReply!;
+  for (const term of ['12 V','850 A','−18 °C']) assert.ok(lookup.understanding.includes(term), term);
+  const unsafe = await query('电瓶短接怎么测？标称电压与冷起动电流应为多少？');
+  assert.equal(unsafe.coordination?.route, 'safe');
+  assert.ok(!unsafe.diagnosticReply?.understanding.includes('850 A'));
 });

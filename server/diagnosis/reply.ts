@@ -139,16 +139,20 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     first.entryType === '操作/维护知识' ? fields(first.text) : [];
   const citation = () => [first.scopeBoundary?.split('\n').filter(Boolean).join(' '), first.sourceTitle || first.heading,
     first.locator, first.entryId].filter(Boolean).join(' ');
-  // Only a request made up of tyre specifications and question words may show this
-  // read-only field on a restricted route. An operating or repair report cannot match.
-  const tyreSpecification = reviewedPoint.find(field => field.label === '轮胎规格');
+  // These fields contain only source specifications. On a restricted route the
+  // entire question must ask about that field; symptoms and requests for repair
+  // do not match the vocabulary. The safety response still runs unchanged.
   const subject = scope.model ? question.toUpperCase().replaceAll(scope.model.toUpperCase(), ' ') : question;
-  const tyreQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
-  const asksTyreSpecification = /胎压|轮胎(?:气压|压力)|前束/.test(tyreQuestion) &&
-    /^(?:请问|请|问|手册|标准|原配|前轮|后轮|前后轮|车轮|轮胎|胎压|前束|压力|气压|前后|运输|田间|作业|工况|时|和|与|的|分别|应该|应|是|为|多少|数值|规定|值)+$/.test(tyreQuestion);
+  const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
+  const tyreQuestion = /胎压|轮胎(?:气压|压力)|前束/.test(specQuestion) &&
+    /^(?:请问|请|问|手册|标准|原配|前轮|后轮|前后轮|车轮|轮胎|胎压|前束|压力|气压|前后|运输|田间|作业|工况|时|和|与|的|分别|应该|应|是|为|多少|数值|规定|值)+$/.test(specQuestion);
+  const batteryQuestion = /电压|冷[起启]动电流/.test(specQuestion) &&
+    /^(?:请问|手册|中|更换蓄电池时|蓄电池|电瓶|替换电池|更换电瓶时|标称|额定|电压|冷[起启]动电流|与|和|的|分别|应该|应|是|为|规定|多少|数值)+$/.test(specQuestion);
+  const specification = reviewedPoint.find(field =>
+    tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格');
   if (reviewedPoint.length && coordination.route === 'local' && /怎么|如何|手册|说明书|页码|多长时间|多少|何时/.test(question) &&
       !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
-    const point = reviewedPoint.find(field => field.label === '手册要点') ?? (asksTyreSpecification ? tyreSpecification : undefined);
+    const point = reviewedPoint.find(field => field.label === '手册要点') ?? specification;
     const title = first.heading.split('｜').at(-1) ?? '';
     const namedTopic = [...question.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
     if (point && namedTopic && !assessSuggestedAction(point.text).restricted) {
@@ -188,8 +192,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    if (asksTyreSpecification && tyreSpecification && !assessSuggestedAction(tyreSpecification.text).restricted) {
-      reply.understanding = plain(tyreSpecification.text) + '\n' + reply.understanding;
+    if (specification && !assessSuggestedAction(specification.text).restricted) {
+      reply.understanding = plain(specification.text) + '\n' + reply.understanding;
       reply.sourceNote = citation();
     }
     reply.suggestions.push({ text: '保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
