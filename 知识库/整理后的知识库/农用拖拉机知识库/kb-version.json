@@ -10,8 +10,8 @@
     "markdown_files": 279
   },
   "content_hash": {
-    "entries": "f37f0ae4de1bb10d414065817be223ba881c47536d6f9699793f36e34f69ecdd",
-    "sources": "27117e4169b06fe37933d62721e4b5efa8e76ea4c672e9bd285d675e3c8adcd0",
+    "entries": "a1d2e8d9bf296ce4d28a5afc6547ebf9d42c0a45a72eca7677f89bdd72192174",
+    "sources": "aaad3177ab03486b51469abe82ec018b08b650d040a2c563367e14fb89f2cdf5",
     "hierarchy": "042e17396396d3da732f2bac09961a4ba9a39368e5d4e48180660a319532d14a",
     "entry_roles": "d721675d47ff0b849249ef18a2075299ca2067d003c182486705166651272328",
     "role_review_queue": "0b648c3480f2280adf6d4bcaaccf298970a59e61ba6265ee6325a0f89b3981fd",
@@ -19,7 +19,7 @@
     "learning_expansion": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "learning_terminology": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e",
     "terminology_source": "4e46f51952a624aaf64564699e56e31ba8bca070e7ed826d0513192c89dac0bd",
-    "markdown": "19e565d86470f8a178e35fe8234aca704adc2cb65406274ffba3dd78869d6ae9",
+    "markdown": "b23341a0b5c27df197bbba56612f554e591aca34246b2660616892fc1c314971",
     "learning_markdown": "1984a5f0c25b88b85bd5ceef6c9633c942d7776d51e08afaa6579fe293889c4b"
   }
 }

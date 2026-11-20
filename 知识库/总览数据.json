@@ -4,8 +4,8 @@
   "repository_version": "4.1.73",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "27117e4169b06fe37933d62721e4b5efa8e76ea4c672e9bd285d675e3c8adcd0",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "f37f0ae4de1bb10d414065817be223ba881c47536d6f9699793f36e34f69ecdd",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "aaad3177ab03486b51469abe82ec018b08b650d040a2c563367e14fb89f2cdf5",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "a1d2e8d9bf296ce4d28a5afc6547ebf9d42c0a45a72eca7677f89bdd72192174",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
@@ -14630,7 +14630,7 @@
       "version": "俄文版，手册编号、出版年和版次待核实",
       "version_date": null,
       "pdf_metadata_date": null,
-      "scope_boundary": "限东风 DF804、DF904 俄文整机说明书及各节实装配置。排放、生产年款和市场版次待核实，发动机及总成须与实车铭牌和随车资料一致。",
+      "scope_boundary": "限东风 DF804、DF904 俄文整机说明书及各节实装配置。发动机及总成须与实车铭牌和随车资料一致。排放、生产年款和市场版次待核实。",
       "status": "引用选页已核对。已对照手册封面、机型、原页正文和表格。",
       "content_group": "整机／维保PDF",
       "storage_group": "PDF链接＋来源记录",

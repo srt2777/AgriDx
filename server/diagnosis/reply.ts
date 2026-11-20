@@ -88,6 +88,11 @@ function modelTableReference(query: string, model: string, chunks: readonly Know
   }
 }
 
+function hasUnconfirmedPublicationDetails(chunk: KnowledgeChunk): boolean {
+  return chunk.emissionStageUnknown === true &&
+    (chunk.scopeBoundary ?? '').split(/[；;。\n]/).some(part => part.trim() === '排放、生产年款和市场版次待核实');
+}
+
 // A cover-listed model with an unknown serial range may support a description
 // of the book's table. It still cannot authorize a diagnosis or instructions.
 function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): boolean {
@@ -100,12 +105,21 @@ function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: Diagn
   const candidate = coordination.candidates?.find(row => row.entryId === chunk.entryId);
   if (!candidate || candidate.excluded || candidate.relevance.level !== 'high') return false;
   const unresolved = chunk.scopeBoundary?.split(/[；;。\n]/).map(s => s.trim()).filter(s => UNCERTAIN.test(s));
+  if (unresolved && new Set(unresolved).size === 1 && hasUnconfirmedPublicationDetails(chunk)) {
+    return /手册|说明书|原表/.test(input.currentQuery || input.query);
+  }
   if (!unresolved?.length || !unresolved.every(s => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(s))) return false;
   return true;
 }
 
 function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): string | undefined {
   if (!chunk || chunk.entryType !== '维护/故障知识' || !editionLimitedReference(chunk, input)) return;
+  if (hasUnconfirmedPublicationDetails(chunk)) {
+    const question = input.currentQuery || input.query;
+    const title = chunk.heading.split('｜').at(-1) ?? '';
+    if (!/原因|区分|区别|哪些可能/.test(question) || /怎么修|如何修|怎么换|如何换|试车|调压|拆卸|继续开|另外|同时还/.test(question) ||
+        ![...question.matchAll(/(?=([\p{Script=Han}]{4}))/gu)].some(match => title.includes(match[1]))) return;
+  }
   return faultTableDescription(chunk);
 }
 
@@ -237,7 +251,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
-  const citation = () => [first.scopeBoundary?.split('\n').filter(Boolean).join(' '), first.sourceTitle || first.heading,
+  const citation = () => [[...new Set(first.scopeBoundary?.split('\n').filter(Boolean))].join(' '), first.sourceTitle || first.heading,
     first.locator, first.entryId].filter(Boolean).join(' ');
   const reviewedReference = disagreement || modelRow || codePoint;
   if (reviewedReference && coordination.route === 'local') {
@@ -279,6 +293,23 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const oilReadQuestion = /发动机|油底壳/.test(specQuestion) && /油位|油尺/.test(specQuestion) &&
     /多久|多长时间|多少分钟/.test(specQuestion) &&
     /^(?:请问|请查|手册|说明书|规定|发动机|油底壳|机油|油位|油尺|停机|熄火|后|要|应|该|等|待|多久|多长时间|多少分钟|才|可|以|用|检查|读取|读|查|的)+$/.test(specQuestion);
+  // A reader can ask what a cover-listed manual says without establishing the
+  // vehicle's market or emissions edition. Keep the answer at document level.
+  if (coordination.route === 'local' && first?.entryType === '操作/维护知识' &&
+      hasUnconfirmedPublicationDetails(first) && editionLimitedReference(first, input)) {
+    const title = (first.heading.split('｜').at(-1) ?? '').replace(/[\s，、。？！,?.!]/g, '');
+    const remainder = specQuestion.replace(/(?:原表|(?:这本)?(?:手册|说明书))(?:怎么说|如何描述|写了什么)?/g, '');
+    const values = fields(first.text);
+    const point = title && remainder === title ? values.find(field => field.label === '手册要点') :
+      /^(?:请问)?发动机(?:机油)?(?:液位|油位)(?:应在)?停机(?:多久|多少分钟)后读取$/.test(remainder)
+        ? values.find(field => field.label === '油位读数条件') : undefined;
+    if (point && !assessSuggestedAction(point.text).restricted) {
+      reply.supportLevel = 'reference_only';
+      reply.understanding = '这本手册记载：' + plain(point.text);
+      reply.sourceNote = citation();
+      return reply;
+    }
+  }
   // A pure table-value question may cite a separately reviewed, read-only field.
   // Keep the allowed nouns specific to the field. Extra fault or action text fails the whole match.
   const engineId = question.match(/\b[A-Z]{1,5}\d[A-Z\d-]*\/\d+\b/i)?.[0].toUpperCase();
@@ -412,7 +443,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.supportLevel = 'reference_only';
     reply.background = undefined;
     reply.understanding += `\n\n手册故障表供核对（${source.emissionStage ?? source.brand}）：${bookReference}`;
-    reply.sourceNote = `${source.sourceTitle}，${source.locator}（${source.entryId}）。该册列有此型号，实际车辆的版次与序列号覆盖仍须核实。`;
+    reply.sourceNote = `${source.sourceTitle}，${source.locator}（${source.entryId}）。${hasUnconfirmedPublicationDetails(source) ? [...new Set(source.scopeBoundary?.split('\n'))].join(' ') : '该册列有此型号，实际车辆的版次与序列号覆盖仍须核实。'}`;
     reply.questions.push({ text: '能否用随车说明书的版次或整机铭牌核对这些列项的适用范围？' });
   }
   const observation = observedQuestion(query, progress);
