@@ -263,9 +263,18 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.sourceNote = '来源：FAO AGROVOC，2026-10-29取得。上位和关联词只表示词表关系，不表示部件组成、故障原因或具体机型适配；本次仅作术语参考。';
     return reply;
   }
+  const symptom = manualFields.find(field => field.label === '故障现象')?.text || first?.heading.split('｜').at(-1);
+  const tableLookup = Boolean(symptom && first.entryType === '维护/故障知识' && first.requiresExactModel && first.retrieval?.recall !== 'vector' &&
+    manualFields.some(field => field.label === '原表可能原因') &&
+    coordination.candidates?.some(c => c.entryId === first.entryId && !c.excluded &&
+      c.modelMatch === 'exact' && c.relevance.level === 'high') &&
+    /手册|原表|有关|关系|原因|区别|区分|一样吗|相同吗|可能是什么问题/.test(question) &&
+    !/怎么修|如何修|调压|短接|跨接|拆|怎么换|如何换|继续开|继续作业|继续运行|另外|同时还|还伴随|还出现/.test(question) &&
+    !assessSuggestedAction(question).restricted &&
+    [...specQuestion.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => symptom.includes(match[1])));
   const reported = progress.split(/[。；;\n]/).filter(text => /已(?:经)?检查|检查.*(?:正常|异常|完成)/.test(text) && !assessSuggestedAction(text).restricted).slice(-2).map(plain).join('；').slice(0, 180);
   if (reported) reply.understanding += `你已报告“${reported}”（用户观察，尚未独立核验），后续不把它当作手册事实。`;
-  if (coordination.route !== 'safe') {
+  if (coordination.route !== 'safe' && !tableLookup) {
     const background = general.flatMap(chunk => chunk.text.split(/[。\n]/).map(plain)
       .filter(text => text.length >= 12 && text.length <= 260 && !/^[#*]|参数|标准值|\d|调至|更换|拆卸|开启|短接|故障码/.test(text) && !assessSuggestedAction(text).restricted)
       .slice(0, 1).map(text => ({ text, evidenceIds: [chunk.entryId!] }))).slice(0, 2);
@@ -288,19 +297,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       if (editionSchedule) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }
-    // A restricted route can still answer which causes the table lists. Only
-    // cite its descriptive field for a strongly matched, expressly named symptom.
-    // Keep all safety advice and never promote a listed cause to a diagnosis.
-    if (!readOnlyReference && first && exact.includes(first) && scope.model && first.requiresExactModel &&
-        first.locator && first.entryType === '维护/故障知识' && first.retrieval?.recall !== 'vector' &&
-        coordination.candidates?.some(c => c.entryId === first.entryId && !c.excluded &&
-          c.modelMatch === 'exact' && c.relevance.level === 'high') &&
-        /手册|原表|有关|关系|原因|区别|区分|一样吗|相同吗/.test(question) &&
-        !/怎么修|如何修|调压|短接|跨接|拆|怎么换|如何换|继续开|继续作业|继续运行/.test(question) &&
-        !assessSuggestedAction(question).restricted) {
-      const symptom = fields(first.text).find(field => field.label === '故障现象')?.text || first.heading.split('｜').at(-1) || '';
-      const shared = [...specQuestion.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => symptom.includes(match[1]));
-      const description = shared && faultTableDescription(first);
+    if (!readOnlyReference && tableLookup) {
+      const description = faultTableDescription(first);
       if (description) {
         reply.understanding += `\n\n手册对这一现象列出的可能原因：${description}`;
         reply.sourceNote = citation();
@@ -308,7 +306,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     }
     reply.suggestions.push({ text: '保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
   } else {
-    for (const chunk of exact) {
+    // An explicit fault-table lookup is about the matched symptom. Other
+    // candidates can concern a different system on the very same tractor.
+    if (tableLookup) reply.sourceNote = citation();
+    for (const chunk of tableLookup ? [first] : exact) {
       for (const field of fields(chunk.text)) {
         if (/^(?:可能原因(?:选摘)?|原表可能原因|故障原因|故障表.*原因)$/.test(field.label)) {
           for (const text of clauses(field.text)) {

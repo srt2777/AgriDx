@@ -26,3 +26,20 @@ test('天津 6E 故障表的风险提示同时保留原页，错误机型和危�
   const outOfScope = retrieve(query, 8, { ...scope, model: '6E-1404-N' });
   assert.ok(outOfScope.every(c => c.sourceId !== 'SRC-JD-6E-OMSU64123-C2-CN'));
 });
+
+test('查变速箱卡空挡的原因只引用对应原表和页码', () => {
+  loadKnowledgeBase();
+  const scope = { brand: '约翰迪尔', model: '6E-1404' };
+  const query = '变速箱卡在空挡，很难换入其他挡，联动机构可能是什么问题？';
+  const chunks = retrieve(query, 8, scope);
+  const input = { query, currentQuery: query, scope, retrieved: chunks, clarificationNeeded: false, llmConfigured: false };
+  const coordination = decideDiagnosisRoute({ ...input, requestedMode: 'knowledge_only' });
+  const reply = buildDiagnosticReply({ ...input, coordination, chunks });
+  assert.equal(coordination.route, 'local');
+  assert.equal(chunks[0].entryId, 'KB-JD-6E-C2-FT-014');
+  assert.match(reply.causes.map(c => c.text).join(' '), /联动装置/);
+  assert.ok(reply.causes.every(c => c.evidenceIds.every(id => id === chunks[0].entryId)));
+  assert.equal(reply.background, undefined);
+  assert.match(reply.sourceNote, /300-4/);
+  assert.doesNotMatch(JSON.stringify(reply), /空气滤清器|发动机正时|黏度过高/);
+});
