@@ -555,6 +555,13 @@
             "行星架固定螺栓",
             "行星架的紧固"
           ]
+        },
+        {
+          "id": "4wd-intermediate-bearing",
+          "name": "四驱中间传动轴承",
+          "evidence_terms": [
+            "中间传动轴承"
+          ]
         }
       ]
     },
@@ -857,6 +864,13 @@
           "evidence_terms": [
             "气泵进排气阀片",
             "气刹系统气压"
+          ]
+        },
+        {
+          "id": "air-brake-exhaust-valve",
+          "name": "气制动排气阀",
+          "evidence_terms": [
+            "排气阀"
           ]
         }
       ]
@@ -115862,6 +115876,401 @@
           "component_id": "fuel",
           "part_ids": [
             "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-006",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-007",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-008",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-009",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing",
+            "wheel-rim"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "4wd-intermediate-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-011",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-012",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir",
+            "steering-valve",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-013",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-014",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-filter",
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-016",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-filter",
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-017",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-019",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor",
+            "brake-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-020",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-exhaust-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-021",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-exhaust-valve",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-022",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-023",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "relay",
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-024",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "wiring",
+            "diode",
+            "brush",
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-025",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "brush",
+            "charge-regulator",
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-026",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-027",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-028",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-029",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pressure-switch"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-030",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-031",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "rear-lamp-switch",
+            "wiring"
           ]
         }
       ]

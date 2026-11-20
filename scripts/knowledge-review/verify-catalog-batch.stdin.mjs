@@ -39,7 +39,17 @@ for (const row of rows) {
   }
 }
 for (const { filters, expected, excluded } of groups.values()) {
-  const entries = new Map(getKnowledgeCatalog(filters).selected.entries.map(e => [e.entryId, e]));
+  let selected;
+  try {
+    selected = getKnowledgeCatalog(filters).selected.entries;
+  } catch (error) {
+    if (expected.length || !(error instanceof RangeError) || !filters.component) throw error;
+    // A part or component exclusive to a different drive type may be absent from
+    // the menu entirely. Require the model itself to resolve and prove that
+    // each excluded record is absent even without the component/part filter.
+    selected = getKnowledgeCatalog({ brand: filters.brand, model: filters.model }).selected.entries;
+  }
+  const entries = new Map(selected.map(e => [e.entryId, e]));
   for (const row of expected) {
     const entry = entries.get(row.entry_id);
     assert.ok(entry?.content?.trim() && entry.sourceId === row.source_id && entry.locator === row.locator && entry.title === row.title, row.entry_id + ' ' + JSON.stringify(filters));

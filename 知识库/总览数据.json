@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-20",
-  "repository_version": "4.1.65",
+  "repository_version": "4.1.66",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "55a3c00828382977e42d0201133699e63f18ba88398cf9ccd65d42a8687cc918",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "23072387ced6960e3fcb0530e7430280872ccda8c37d541f57326f1557a5f8cb",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "cb062ec0d5708a93752d4ea92d37ea00131d932ddb031c7dde4c380e8833e9e6",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "5a5b8494c474b50242391ad9dc93cfd5f169432350054b40b608f5802ce08401",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 161,
-    "archived_entries": 10594,
+    "sources": 162,
+    "archived_entries": 10625,
     "learning_entries": 6875,
-    "total_library_entries": 17469,
-    "knowledge_documents": 204,
+    "total_library_entries": 17500,
+    "knowledge_documents": 205,
     "brand_labels": 31,
     "generic_chunks": 9,
-    "retrieval_chunks": 17478,
+    "retrieval_chunks": 17509,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -58,14 +58,14 @@
       "entries": 395
     },
     {
+      "label": "潍泰",
+      "sources": 2,
+      "entries": 294
+    },
+    {
       "label": "沃得",
       "sources": 3,
       "entries": 286
-    },
-    {
-      "label": "潍泰",
-      "sources": 1,
-      "entries": 263
     },
     {
       "label": "东风",
@@ -181,7 +181,7 @@
   "entry_types": {
     "安全操作": 950,
     "操作/维护知识": 4340,
-    "维护/故障知识": 4556,
+    "维护/故障知识": 4587,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -192,14 +192,14 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 83,
+    "整机／维保PDF": 84,
     "交机培训PDF": 11,
     "配套导航PDF": 2,
     "发动机维护PDF": 3,
     "未分类资料": 31
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9343,
+    "整机／维保PDF": 9374,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -210,14 +210,14 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 108,
+    "PDF链接＋来源记录": 109,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 6990,
+    "PDF链接＋来源记录": 7021,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -295,7 +295,8 @@
     "引用选页已核对，已对照原件图、表头、行列和适用配置。": 13,
     "引用选页已核对，已对照原页的现象、原因和处置栏。": 18,
     "引用选页已核对，已核对保养项目、周期和配置。": 5,
-    "引用选页已核对，已逐行核对现象、原因、排除方法及续页。": 29
+    "引用选页已核对，已逐行核对现象、原因、排除方法及续页。": 29,
+    "引用选页已核对，已对照原图现象、原因、处理列和规格页。": 31
   },
   "research": {
     "reports": 3,
@@ -14166,6 +14167,57 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL235255-H1-故障排除.md"
+      ]
+    },
+    {
+      "source_id": "SRC-WT-TYTE-20-70HP-EN",
+      "brand": "潍泰",
+      "model": "TT500/TT600/TT700/TT504/TT604/TT704/TT400/TT450/TT404/TT454/TT250/TT300/TT350/TT254/TT304/TT354/TT450-D/TT500-D/TT600-D/TT454-D/TT504-D/TT604-D/TT704-D",
+      "version": "未标明手册编号和纸面版次",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限潍泰本册 TY/TE 底盘所列型号与实装系统。核对铭牌、配置、手册版次及序列号；其他后缀和排放版本须查对应资料。 手册编号/版次/序列号覆盖待核实。",
+      "status": "已核对原件封面、正文用途、机型编码图、故障表和规格表。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/潍泰/TY-TE底盘/20-70hp英文说明书来源.md",
+      "source_url": "https://www.weifangtaishan.com/download.html",
+      "entry_count": 31,
+      "entry_ids": [
+        "KB-WT-TYTE-FT-001",
+        "KB-WT-TYTE-FT-002",
+        "KB-WT-TYTE-FT-003",
+        "KB-WT-TYTE-FT-004",
+        "KB-WT-TYTE-FT-005",
+        "KB-WT-TYTE-FT-006",
+        "KB-WT-TYTE-FT-007",
+        "KB-WT-TYTE-FT-008",
+        "KB-WT-TYTE-FT-009",
+        "KB-WT-TYTE-FT-010",
+        "KB-WT-TYTE-FT-011",
+        "KB-WT-TYTE-FT-012",
+        "KB-WT-TYTE-FT-013",
+        "KB-WT-TYTE-FT-014",
+        "KB-WT-TYTE-FT-015",
+        "KB-WT-TYTE-FT-016",
+        "KB-WT-TYTE-FT-017",
+        "KB-WT-TYTE-FT-018",
+        "KB-WT-TYTE-FT-019",
+        "KB-WT-TYTE-FT-020",
+        "KB-WT-TYTE-FT-021",
+        "KB-WT-TYTE-FT-022",
+        "KB-WT-TYTE-FT-023",
+        "KB-WT-TYTE-FT-024",
+        "KB-WT-TYTE-FT-025",
+        "KB-WT-TYTE-FT-026",
+        "KB-WT-TYTE-FT-027",
+        "KB-WT-TYTE-FT-028",
+        "KB-WT-TYTE-FT-029",
+        "KB-WT-TYTE-FT-030",
+        "KB-WT-TYTE-FT-031"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/潍泰_TY-TE底盘20-70hp英文手册故障表.md"
       ]
     }
   ]

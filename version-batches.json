@@ -1477,6 +1477,13 @@
       "base": "4.1.64",
       "version": "4.1.65",
       "date": "2026-11-20"
+    },
+    {
+      "id": "weitai-ty-te-faults-20261120",
+      "kind": "knowledge",
+      "base": "4.1.65",
+      "version": "4.1.66",
+      "date": "2026-11-20"
     }
   ]
 }
