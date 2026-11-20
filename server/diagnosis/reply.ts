@@ -142,12 +142,24 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // A reviewed handbook answer can carry its own conditions and page. Keep a
   // procedural lookup on the first matching source instead of combining advice
   // from loosely related parts. Fault reports retain the normal diagnostic path.
-  const first = chunks[0];
   const question = input.currentQuery || input.query;
+  // A disagreement recorded against the original pages can answer a lookup without selecting either value.
+  const disagreementLabel = /防冻液|冷却液/.test(question) && /多久|多少小时|周期|期限|有效期/.test(question) ? '冷却液更换周期分歧'
+    : /转向/.test(question) && /油/.test(question) && /多久|多少小时|周期|期限/.test(question) ? '转向换油周期分歧'
+    : /前驱动桥|前桥|轮边/.test(question) && /油品|齿轮油|传动液压油|用什么油/.test(question) ? '前桥油品分歧' : undefined;
+  const disagreementSource = scope.model && disagreementLabel
+    ? exact.find(chunk => fields(chunk.text).some(field => field.label === disagreementLabel)) : undefined;
+  const first = disagreementSource || chunks[0];
   const reviewedPoint = first && exact.includes(first) && scope.model && first.locator &&
     first.entryType === '操作/维护知识' ? fields(first.text) : [];
+  const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => [first.scopeBoundary?.split('\n').filter(Boolean).join(' '), first.sourceTitle || first.heading,
     first.locator, first.entryId].filter(Boolean).join(' ');
+  if (disagreement && coordination.route === 'local') {
+    reply.understanding = plain(disagreement.text);
+    reply.sourceNote = citation();
+    return reply;
+  }
   // These fields contain only source specifications. On a restricted route the
   // entire question must ask about that field; symptoms and requests for repair
   // do not match the vocabulary. The safety response still runs unchanged.
@@ -176,7 +188,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
     const point = ((oilReadQuestion || staticLabel) && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
     const title = first.heading.split('｜').at(-1) ?? '';
-    const namedTopic = [...question.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
+    const subjectTerms = question.replace(/多少(?:个|工作)?(?:小时|分钟|次|天)?|几个|多久|多长时间|什么时候|工作小时|如何检查|怎么检查|换一次/g, ' ');
+    const namedTopic = [...subjectTerms.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
     if (point && namedTopic && !assessSuggestedAction(point.text).restricted) {
       reply.understanding = plain(point.text);
       reply.sourceNote = citation();
@@ -214,8 +227,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    if (specification && !assessSuggestedAction(specification.text).restricted) {
-      reply.understanding = plain(specification.text) + '\n' + reply.understanding;
+    const readOnlyReference = disagreement || specification;
+    if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
+      reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
       reply.sourceNote = citation();
     }
     reply.suggestions.push({ text: '保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。', kind: 'professional', evidenceIds: [], priority: 1 });

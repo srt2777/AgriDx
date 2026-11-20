@@ -124,6 +124,9 @@ def require(condition, rule, message, field=''):
 
 
 def check_conditions(record):
+    if 'engine_model' in record:
+        require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),
+                'scope.condition', '发动机型号须为非空原厂型号', 'engine_model')
     if 'emission_stage_unknown' in record:
         require(isinstance(record['emission_stage_unknown'], bool) and
                 not (record['emission_stage_unknown'] and record.get('emission_stage') is not None),

@@ -16,6 +16,7 @@ const RISK_LEVELS = ['high', 'medium', 'low'];
 const NON_DIAGNOSTIC_ENTRY_TYPES = ['系统适用边界', '资料索引', '资料核验', '机型资料', '资料缺口'];
 
 export interface ArchiveEntry {
+  engine_model?: string;
   entry_id: string;
   source_id: string;
   brand: string;
@@ -192,6 +193,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     if (!isArchiveId(entry.entry_id) || !isArchiveId(entry.source_id)) throw new Error(`知识条目编号无效：${entry.entry_id}`);
     if (!ENTRY_TYPES.includes(entry.entry_type!)) throw new Error(`知识条目类别无效：${entry.entry_id}`);
+    if (entry.engine_model !== undefined && (typeof entry.engine_model !== 'string' || !entry.engine_model.trim())) throw new Error(`知识条目发动机型号无效：${entry.entry_id}`);
     if (entry.emission_stage !== undefined && !['国三', '国四'].includes(entry.emission_stage)) {
       throw new Error(`知识条目排放阶段无效：${entry.entry_id}`);
     }
@@ -249,6 +251,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       model: entry.model,
       models: entry.models ? [...entry.models] : source.models ? [...source.models] : undefined,
       requiresExactModel: entry.models !== undefined,
+      engineModel: entry.engine_model,
       configuration: entry.configuration ?? source.configuration,
       driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
       minimumMachineSerial: source.minimum_machine_serial,

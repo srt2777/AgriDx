@@ -325,6 +325,7 @@ export interface ResolvedScope {
   emissions: string[];
   configurations: ('CAB' | 'ROPS')[];
   driveConfigurations: ('2WD' | '4WD')[];
+  engineModels?: string[];
   machineSerial?: string;
   ambiguous: boolean;
   identityConflict: boolean;
@@ -352,6 +353,9 @@ function explicitMachineSerial(text: string): string | undefined {
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
   const queryIdentity = withoutReferences(query);
+  // The full LR nameplate includes its slash suffix. Keep variants distinct.
+  const namedEngines = queryIdentity.match(/\bLR[A-Z0-9-]*\d[A-Z0-9-]*\/\d+\b/gi) ?? [];
+  const engineModels = [context.engineModel, ...namedEngines].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
   const queryBrands = brandsIn(queryIdentity);
   const explicitBrand = context.brand?.trim();
   const contextBrands = brandsIn(explicitBrand || '');
@@ -423,7 +427,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const electric = /电动|新能源|无人|electric|autonomous|new-energy/i.test([type, explicitBrand, context.model, queryPowerIdentity].filter(Boolean).join(' ')) ||
     brand === '鸿鹄' || models.includes('t70');
   const ambiguous = queryBrands.length > 1 || contextBrands.length > 1;
-  return { brand, models, emissions, configurations, driveConfigurations, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { brand, models, emissions, configurations, driveConfigurations, engineModels, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -432,6 +436,8 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   const brand = canonicalBrand(chunk.brand);
   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || (scope.brand && scope.brand !== brand)) return undefined;
   if (scope.electric && brand !== '鸿鹄' && brand !== '千寻位置') return undefined;
+  const engine = chunk.engineModel?.toUpperCase();
+  if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;
   if (chunk.driveConfiguration && scope.driveConfigurations.some((configuration) => configuration !== chunk.driveConfiguration)) return undefined;
   if (chunk.minimumMachineSerial && (!scope.machineSerial || scope.machineSerial < chunk.minimumMachineSerial)) return undefined;

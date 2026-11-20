@@ -112,3 +112,32 @@ test('东方红 LN2104 原厂选页可回答换油周期和静态规格，故障
     assert.ok(!result.diagnosticReply!.understanding.includes(forbidden), question);
   }
 });
+
+test('同册冷却液、前桥和转向用油有分歧时说明原页，同时排除不匹配的发动机限定条目', async () => {
+  loadKnowledgeBase();
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local test'); } });
+  for (const [question, expected, forbidden] of [
+    ['防冻液按多少小时必须换？', ['1500', '1600', '第 54 页', '第 60 页'], ['240 工作小时', '30 L']],
+    ['转向油箱多久换一次油？手册有没有一致的周期？', ['1000', '1500', '不一致'], ['75 L']],
+    ['前驱动桥到底该用齿轮油还是传动液压油？', ['GL-4', 'YTDH', '核实'], ['接合前驱动桥']],
+  ] as const) {
+    const response = await diagnose(parseDiagnosticRequest({
+      diagnosisMode: 'knowledge_only', machineType: '拖拉机', brand: '东方红', model: 'LN2104',
+      messages: [{ role: 'user', content: '东方红 LN2104 ' + question }],
+    }));
+    for (const term of expected) assert.ok(response.diagnosticReply!.understanding.includes(term), question + ' ' + response.diagnosticReply!.understanding);
+    for (const term of forbidden) assert.ok(!response.diagnosticReply!.understanding.includes(term), question);
+    assert.match(response.diagnosticReply!.sourceNote, /PDF物理第/);
+  }
+  const agent = new ToolExecutor(buildContextRegistry());
+  for (const [engineModel, query, expected] of [
+    ['LR6M3LR22/1550', '柴油机进排气门间隙各为多少、何时检查', true],
+    ['LR6M3LR22/1900', '柴油机进排气门间隙各为多少、何时检查', false],
+    ['', 'LR6M3LR22/1900 的进排气门间隙是多少？', false],
+  ] as const) {
+    const result = await agent.execute('search_knowledge', { query, context: { brand: '东方红', model: 'LN2104', engineModel }, limit: 5 });
+    assert.equal(result.ok, true);
+    const hits = JSON.parse(result.content).chunks as {entryId: string}[];
+    assert.equal(hits.some(chunk => chunk.entryId === 'KB-YTO-LN2104-OM2018-MT-018'), expected);
+  }
+});
