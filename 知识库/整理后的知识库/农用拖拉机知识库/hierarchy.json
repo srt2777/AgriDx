@@ -101,6 +101,20 @@
             "燃油阀",
             "燃油切断电磁阀"
           ]
+        },
+        {
+          "id": "fuel-tank",
+          "name": "燃油箱",
+          "evidence_terms": [
+            "燃油箱"
+          ]
+        },
+        {
+          "id": "injection-pump",
+          "name": "喷油泵",
+          "evidence_terms": [
+            "喷油泵"
+          ]
         }
       ]
     },
@@ -392,6 +406,43 @@
           "evidence_terms": [
             "滚柱轴承"
           ]
+        },
+        {
+          "id": "drivetrain-dipstick",
+          "name": "传动系油尺",
+          "evidence_terms": [
+            "后桥油尺"
+          ]
+        },
+        {
+          "id": "rear-bevel-drive",
+          "name": "后桥主传动锥齿轮",
+          "evidence_terms": [
+            "主动锥齿轮",
+            "后桥锥齿轮",
+            "后桥主传动锥齿轮"
+          ]
+        },
+        {
+          "id": "differential-bearing",
+          "name": "差速器轴承",
+          "evidence_terms": [
+            "差速器轴承"
+          ]
+        },
+        {
+          "id": "aux-clutch-lever",
+          "name": "副离合器操纵手柄",
+          "evidence_terms": [
+            "副离合器手柄"
+          ]
+        },
+        {
+          "id": "clutch-rocker-shaft",
+          "name": "离合器摇臂轴",
+          "evidence_terms": [
+            "离合器摇臂轴"
+          ]
         }
       ]
     },
@@ -524,6 +575,34 @@
           "evidence_terms": [
             "控制杆摩擦力"
           ]
+        },
+        {
+          "id": "lift-dipstick",
+          "name": "提升器油尺",
+          "evidence_terms": [
+            "提升器盖上的油尺"
+          ]
+        },
+        {
+          "id": "lift-feedback-arm",
+          "name": "提升器反馈臂",
+          "evidence_terms": [
+            "反馈臂"
+          ]
+        },
+        {
+          "id": "lift-lowering-valve",
+          "name": "提升器下降阀",
+          "evidence_terms": [
+            "下降阀"
+          ]
+        },
+        {
+          "id": "distributor-relief-valve",
+          "name": "分配器安全阀",
+          "evidence_terms": [
+            "分配器安全阀"
+          ]
         }
       ]
     },
@@ -567,6 +646,20 @@
             "球销",
             "枢轴销",
             "主轴"
+          ]
+        },
+        {
+          "id": "steering-reservoir",
+          "name": "转向油箱",
+          "evidence_terms": [
+            "转向油箱"
+          ]
+        },
+        {
+          "id": "steering-gear",
+          "name": "液压转向器",
+          "evidence_terms": [
+            "转向器"
           ]
         }
       ]
@@ -625,6 +718,20 @@
           "name": "制动活塞密封圈",
           "evidence_terms": [
             "制动活塞密封圈"
+          ]
+        },
+        {
+          "id": "brake-reservoir",
+          "name": "制动储液罐",
+          "evidence_terms": [
+            "制动储液罐"
+          ]
+        },
+        {
+          "id": "parking-brake-lever",
+          "name": "驻车制动手柄",
+          "evidence_terms": [
+            "驻车制动手柄"
           ]
         }
       ]
@@ -113492,6 +113599,492 @@
         {
           "component_id": "lubrication",
           "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-003",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-004",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-006",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-009",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-010",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-015",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-016",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-017",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "drivetrain-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-021",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-022",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-023",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-hose",
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-024",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-025",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "aux-clutch-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-026",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-027",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-rocker-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-028",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-029",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-030",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-031",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-032",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-033",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-034",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-035",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-036",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-feedback-arm"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-037",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-lowering-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-038",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "distributor-relief-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-039",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-040",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-041",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-042",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-043",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
         }
       ]
     }

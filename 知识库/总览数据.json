@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-20",
-  "repository_version": "4.1.59",
+  "repository_version": "4.1.60",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "784319f9305e2bbb41a2e2a3a6083646341ecf3942f43e91312255757619abd5",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "8a8a43025addf42102072e4ebe38580bfdab8a1b860f1c1b93b65328999a7a35",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "c45fe0a5cc103241df0e3bab1d124bbfb8535def960babb1a5d5f6414f7876a1",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "e828e76a910d39a4ac1af973a0a6dba3f9100206d412f9b5428f1277504bf0ca",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 161,
-    "archived_entries": 10424,
+    "archived_entries": 10467,
     "learning_entries": 6875,
-    "total_library_entries": 17299,
+    "total_library_entries": 17342,
     "knowledge_documents": 204,
     "brand_labels": 31,
     "generic_chunks": 9,
-    "retrieval_chunks": 17308,
+    "retrieval_chunks": 17351,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -55,7 +55,7 @@
     {
       "label": "雷沃",
       "sources": 20,
-      "entries": 352
+      "entries": 395
     },
     {
       "label": "潍泰",
@@ -180,7 +180,7 @@
   ],
   "entry_types": {
     "安全操作": 950,
-    "操作/维护知识": 4217,
+    "操作/维护知识": 4260,
     "维护/故障知识": 4509,
     "机型资料": 115,
     "资料缺口": 8,
@@ -199,7 +199,7 @@
     "未分类资料": 31
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9177,
+    "整机／维保PDF": 9220,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -217,7 +217,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 6820,
+    "PDF链接＋来源记录": 6863,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -288,7 +288,8 @@
     "引用选页已核对。已对照原版排故表或保养条文与配置表，按该版实际机型和配置使用。": 83,
     "引用选页已核对。已对照本版故障表、保养条文或规格表，按实际车型和配置使用。": 160,
     "引用选页已核对。已对照宁波版 PDF、同一原厂网页章节及实装配置。": 23,
-    "引用选页已核对。已对照中国版原厂手册故障三列表、跨页续行和机型。": 19
+    "引用选页已核对。已对照中国版原厂手册故障三列表、跨页续行和机型。": 19,
+    "引用选页已核对。保养表和对应操作章按本版配置使用。": 43
   },
   "research": {
     "reports": 3,
@@ -13720,12 +13721,12 @@
       "version_date": null,
       "pdf_metadata_date": null,
       "scope_boundary": "适用 TL2-SM-02 第 10 版封面所列型号，按实装离合器、四驱、悬挂、转向及气路选择条目。先核对铭牌和同版随机手册。",
-      "status": "已核对雷沃原厂手册封面、版权页及故障三列表",
+      "status": "引用选页已核对。含封面、版权页、故障表、技术规格、保养检修及封存。",
       "content_group": "整机／维保PDF",
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/雷沃/TD-TL2-SM-02-EN/来源记录.md",
       "source_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
-      "entry_count": 54,
+      "entry_count": 97,
       "entry_ids": [
         "KB-LOVOL-TD-TL2-SM-02-EN-001",
         "KB-LOVOL-TD-TL2-SM-02-EN-002",
@@ -13780,7 +13781,50 @@
         "KB-LOVOL-TD-TL2-SM-02-EN-SUP-007",
         "KB-LOVOL-TD-TL2-SM-02-EN-SUP-008",
         "KB-LOVOL-TD-TL2-SM-02-EN-SUP-009",
-        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-010"
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-010",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-003",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-004",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-006",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-007",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-008",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-009",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-010",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-013",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-015",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-016",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-017",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-018",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-021",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-022",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-023",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-024",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-025",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-026",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-027",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-028",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-029",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-030",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-031",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-032",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-033",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-034",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-035",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-036",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-037",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-038",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-039",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-040",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-041",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-042",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-043"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md"
