@@ -1449,6 +1449,13 @@
       "base": "4.1.60",
       "version": "4.1.61",
       "date": "2026-11-20"
+    },
+    {
+      "id": "deere-6m-h1-service-20261120",
+      "kind": "knowledge",
+      "base": "4.1.61",
+      "version": "4.1.62",
+      "date": "2026-11-20"
     }
   ]
 }
