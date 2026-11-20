@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-20",
-  "repository_version": "4.1.58",
+  "repository_version": "4.1.59",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
     "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "784319f9305e2bbb41a2e2a3a6083646341ecf3942f43e91312255757619abd5",
