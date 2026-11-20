@@ -1,3 +1,4 @@
+import { beforeWodeFaultCard, beforeWodeFaultReview } from './helpers/historical-wode-source';
 import { octoberComponents } from './helpers/historical-component-parts';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -51,7 +52,7 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
     '30373e8cffe3633fea6a05b3c45bd0cf7a017ad386c2902a77ea185b5fce05aa': '95aaee2bbf257339f1c182259b55b3aee7a8fc561d7677cc5abdb4a6e21481bf',
   };
   for (const [file, expected] of Object.entries(baseline.baseline_files as Record<string, string>)) {
-    let content = beforeJd1404TitleCorrection(fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n'));
+    let content = beforeWodeFaultCard(beforeJd1404TitleCorrection(fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n')));
     // The 2026-10-29 snapshot is an immutable prefix, not a ban on future additions.
     if (file.endsWith('/农用拖拉机知识库/entries.jsonl')) {
       content = content.split('\n').slice(0, 6125 - 8).join('\n') + '\n';
@@ -84,6 +85,7 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
       // 起首次追加队列表行（+339），前缀哈希须保持不变。
       content = content.split('\n').slice(0, 3346 - 8).join('\n') + '\n';
     } else if (file.endsWith('/农用拖拉机知识库/sources.json')) {
+      content = beforeWodeFaultReview(content);
       const nextSource = content.indexOf(',\n  {\n    "source_id": "SRC-NH-T1254B-T1404B-91783224"');
       assert.ok(nextSource > 0);
       content = content.slice(0, nextSource) + '\n]\n';

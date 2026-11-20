@@ -50,6 +50,24 @@ function fields(text: string): { label: string; text: string }[] {
   return out;
 }
 
+// A cover-listed model with an unknown serial range may support a description
+// of the book's table. It still cannot authorize a diagnosis or instructions.
+function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): string | undefined {
+  const { scope, coordination } = input;
+  if (!chunk || !scope.model || scope.engineModel || scope.faultCodes?.length || !chunk.requiresExactModel ||
+      !chunk.locator || chunk.entryType !== '维护/故障知识' || chunk.applicability !== 'matched' ||
+      chunk.diagnosticEvidence === false || chunk.retrieval?.referenceOnly || chunk.retrieval?.recall === 'vector' ||
+      !hasIndexedReference(chunk) || referenceVerification(chunk.status) !== 'verified' ||
+      assessSuggestedAction(input.currentQuery || input.query).restricted) return;
+  const candidate = coordination.candidates?.find(row => row.entryId === chunk.entryId);
+  if (!candidate || candidate.excluded || candidate.relevance.level !== 'high') return;
+  const unresolved = chunk.scopeBoundary?.split(/[；;。\n]/).map(s => s.trim()).filter(s => UNCERTAIN.test(s));
+  if (!unresolved?.length || !unresolved.every(s => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(s))) return;
+  const text = fields(chunk.text).find(f => f.label === '原表可能原因')?.text;
+  if (!text || /\d|更换|拆下|拧动|短接|调压|应当|必须/.test(text) || assessSuggestedAction(text).restricted) return;
+  return plain(text);
+}
+
 const clauses = (text: string) => text.split(/[；;\n]/).map(plain).filter(value => value.length >= 4 &&
   !/^(?:未知|暂无|资料不足|待补|未提供|未记录|不提供|没有提供|仅资料|整理边界)/.test(value));
 
@@ -285,6 +303,16 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     kind: 'observe', evidenceIds: [], priority: 1,
   });
   reply.suggestions = reply.suggestions.sort((a, b) => a.priority - b.priority).filter((item, index, all) => all.findIndex(other => other.text === item.text) === index).slice(0, 3);
+  const bookReference = !exact.length && (coordination.route === 'local' || coordination.route === 'safe') &&
+    editionLimitedFaultReference(chunks[0], input);
+  if (bookReference) {
+    const source = chunks[0];
+    reply.supportLevel = 'reference_only';
+    reply.background = undefined;
+    reply.understanding += `\n\n手册故障表供核对（${source.emissionStage ?? source.brand}）：${bookReference}`;
+    reply.sourceNote = `${source.sourceTitle}，${source.locator}（${source.entryId}）。该册列有此型号，实际车辆的版次与序列号覆盖仍须核实。`;
+    reply.questions.push({ text: '能否用随车说明书的版次或整机铭牌核对这些列项的适用范围？' });
+  }
   const observation = observedQuestion(query, progress);
   if (!scope.model && !/型号.{0,5}(?:不知|未知|不知道|不清楚)|暂时不知道型号/.test(progress)) reply.questions.push({ text: '铭牌上的完整型号是什么？暂时不知道也可以，先描述已有现象。' });
   if (!alreadyReported(observation.text, progress)) reply.questions.push(observation);
