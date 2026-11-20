@@ -251,6 +251,9 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       const matching = eligible.filter(({ chunk, applicability }) => {
         if (applicability !== 'matched') return false;
         if (/全动力换[挡档]/.test(query) && /半动力换[挡档]/.test(chunk.scopeBoundary || '')) return false;
+        if (/机械(?:式)?发动机/.test(query) && /机械式发动机不套用/.test(chunk.scopeBoundary || '')) return false;
+        if (/(?:没(?:有)?|未)(?:安?装|配备|选装)(?:电子)?(?:前|后)?(?:电控(?:液压)?输出阀|远程阀|EHR)/i.test(query) &&
+            /远程阀选配/.test(chunk.scopeBoundary || '')) return false;
         const subsystem = query.match(/\b(?:ECM|EDC|EHR|ADIC|PTO)\b/i)?.[0];
         return !subsystem || chunk.heading.toUpperCase().includes(subsystem.toUpperCase());
       });

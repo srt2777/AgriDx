@@ -89,14 +89,65 @@
           "id": "crank-position-sensor",
           "name": "曲轴传感器",
           "evidence_terms": [
-            "曲轴传感器"
+            "曲轴传感器",
+            "曲轴"
           ]
         },
         {
           "id": "cam-position-sensor",
           "name": "凸轮轴传感器",
           "evidence_terms": [
-            "凸轮轴传感器"
+            "凸轮轴传感器",
+            "凸轮轴"
+          ]
+        },
+        {
+          "id": "accelerator-pedal-sensor",
+          "name": "脚油门传感器",
+          "evidence_terms": [
+            "脚油门传感器"
+          ]
+        },
+        {
+          "id": "intake-temperature-sensor",
+          "name": "进气温度传感器",
+          "evidence_terms": [
+            "进气温度传感器"
+          ]
+        },
+        {
+          "id": "boost-pressure-sensor",
+          "name": "增压压力传感器",
+          "evidence_terms": [
+            "增压压力"
+          ]
+        },
+        {
+          "id": "atmospheric-pressure-sensor",
+          "name": "大气压力传感器",
+          "evidence_terms": [
+            "大气压力"
+          ]
+        },
+        {
+          "id": "hand-throttle",
+          "name": "手油门",
+          "evidence_terms": [
+            "手油门"
+          ]
+        },
+        {
+          "id": "injection-processor",
+          "name": "喷射处理器",
+          "evidence_terms": [
+            "喷射处理器"
+          ]
+        },
+        {
+          "id": "constant-rpm-switch",
+          "name": "发动机恒转速开关",
+          "evidence_terms": [
+            "恒转速开关"
           ]
         }
       ]
@@ -163,6 +214,34 @@
           "evidence_terms": [
             "喷油泵"
           ]
+        },
+        {
+          "id": "fuel-temperature-sensor",
+          "name": "燃油温度传感器",
+          "evidence_terms": [
+            "燃油温度传感器"
+          ]
+        },
+        {
+          "id": "fuel-rail-pressure-sensor",
+          "name": "共轨压力传感器",
+          "evidence_terms": [
+            "共轨压力传感器"
+          ]
+        },
+        {
+          "id": "rail-pressure-relief-valve",
+          "name": "共轨压力释放阀",
+          "evidence_terms": [
+            "共轨压力释放阀"
+          ]
+        },
+        {
+          "id": "fuel-metering-unit",
+          "name": "燃油计量单元",
+          "evidence_terms": [
+            "燃油计量单元"
+          ]
         }
       ]
     },
@@ -217,7 +296,8 @@
           "evidence_terms": [
             "水温传感器",
             "温度检测",
-            "温度传感器"
+            "温度传感器",
+            "冷却液温度"
           ]
         },
         {
@@ -229,10 +309,10 @@
           ]
         },
         {
-          "id": "coolant-temp-sensor",
-          "name": "冷却液温度传感器",
+          "id": "fan-actuator",
+          "name": "冷却风扇执行器",
           "evidence_terms": [
-            "冷却液温度"
+            "风扇执行器"
           ]
         }
       ]
@@ -269,7 +349,8 @@
           "name": "油压开关与传感器",
           "evidence_terms": [
             "压力开关",
-            "压力传感器"
+            "压力传感器",
+            "机油压力传感器"
           ]
         },
         {
@@ -284,6 +365,13 @@
           "name": "曲轴箱通风管",
           "evidence_terms": [
             "曲轴箱通风管"
+          ]
+        },
+        {
+          "id": "oil-temperature-sensor",
+          "name": "机油温度传感器",
+          "evidence_terms": [
+            "机油温度传感"
           ]
         }
       ]
@@ -325,7 +413,13 @@
             "控制线路",
             "接线端",
             "连接器",
-            "线路"
+            "线路",
+            "信号地线",
+            "参考线",
+            "五伏参考",
+            "五伏供电",
+            "喷射线束",
+            "起动线路"
           ]
         },
         {
@@ -363,7 +457,8 @@
             "仪表面板",
             "主警告灯",
             "故障图标",
-            "指示灯"
+            "指示灯",
+            "ADIC仪表"
           ]
         },
         {
@@ -371,14 +466,17 @@
           "name": "燃油传感器",
           "evidence_terms": [
             "燃油传感器",
-            "油量传感器"
+            "油量传感器",
+            "燃油液位传感器"
           ]
         },
         {
           "id": "relay",
           "name": "继电器",
           "evidence_terms": [
-            "继电器"
+            "继电器",
+            "燃油泵继电器",
+            "加热器及继电器"
           ]
         },
         {
@@ -427,17 +525,14 @@
           ]
         },
         {
-          "id": "wire-harness",
-          "name": "线束",
-          "evidence_terms": [
-            "线束"
-          ]
-        },
-        {
           "id": "speed-sensor",
           "name": "转速或速度传感器",
           "evidence_terms": [
-            "速度传感器"
+            "速度传感器",
+            "轮速",
+            "轮速传感器",
+            "输出转速",
+            "输出转速反馈"
           ]
         },
         {
@@ -453,6 +548,13 @@
           "name": "CAN 总线",
           "evidence_terms": [
             "CAN"
+          ]
+        },
+        {
+          "id": "seat-switch",
+          "name": "座椅开关",
+          "evidence_terms": [
+            "座椅开关"
           ]
         }
       ]
@@ -495,7 +597,8 @@
           "name": "离合器踏板与行程",
           "evidence_terms": [
             "踏板",
-            "行程"
+            "行程",
+            "离合器踏板开关"
           ]
         },
         {
@@ -511,7 +614,8 @@
           "id": "differential-lock",
           "name": "差速锁",
           "evidence_terms": [
-            "差速锁"
+            "差速锁",
+            "差速锁开关"
           ]
         },
         {
@@ -670,6 +774,67 @@
           "evidence_terms": [
             "变速箱机油压力传感器"
           ]
+        },
+        {
+          "id": "transmission-oil-temperature-sensor",
+          "name": "变速箱油温传感器",
+          "evidence_terms": [
+            "油温传感器"
+          ]
+        },
+        {
+          "id": "shift-control-switch",
+          "name": "换挡控制开关",
+          "evidence_terms": [
+            "换向杆开关",
+            "换挡按钮",
+            "档域开关"
+          ]
+        },
+        {
+          "id": "gear-clutch-solenoid",
+          "name": "挡位与离合器电磁阀",
+          "evidence_terms": [
+            "离合器电磁阀",
+            "档域电磁阀",
+            "缓行挡电磁阀"
+          ]
+        },
+        {
+          "id": "gear-dump-valve",
+          "name": "挡位离合器卸荷阀",
+          "evidence_terms": [
+            "卸荷阀"
+          ]
+        },
+        {
+          "id": "torsion-disc",
+          "name": "扭矩盘",
+          "evidence_terms": [
+            "扭矩盘"
+          ]
+        },
+        {
+          "id": "gear-safety-valve",
+          "name": "变速箱安全阀",
+          "evidence_terms": [
+            "变速箱安全阀"
+          ]
+        },
+        {
+          "id": "gear-synchronizer",
+          "name": "换挡同步器",
+          "evidence_terms": [
+            "换挡同步器",
+            "同步器"
+          ]
+        },
+        {
+          "id": "four-wheel-drive-control",
+          "name": "四驱控制开关与阀件",
+          "evidence_terms": [
+            "四驱开关"
+          ]
         }
       ]
     },
@@ -779,7 +944,8 @@
             "提升行程",
             "下降控制旋钮",
             "力位综合控制",
-            "灵敏度控制"
+            "灵敏度控制",
+            "提升臂位置传感器"
           ]
         },
         {
@@ -849,7 +1015,56 @@
           "id": "ehr-remote-valve",
           "name": "电控液压输出阀",
           "evidence_terms": [
-            "电控输出阀"
+            "电控输出阀",
+            "电控输出控制"
+          ]
+        },
+        {
+          "id": "hitch-radar",
+          "name": "悬挂控制雷达",
+          "evidence_terms": [
+            "悬挂雷达",
+            "雷达连接"
+          ]
+        },
+        {
+          "id": "hitch-control-switch",
+          "name": "悬挂控制开关",
+          "evidence_terms": [
+            "工作开关",
+            "悬挂开关",
+            "挡板控制开关"
+          ]
+        },
+        {
+          "id": "hitch-valve",
+          "name": "悬挂控制阀",
+          "evidence_terms": [
+            "悬挂液压控制阀",
+            "液压提升阀"
+          ]
+        },
+        {
+          "id": "ehr-operator-control",
+          "name": "电控输出操纵杆与开关",
+          "evidence_terms": [
+            "计时器开关",
+            "马达模式开关",
+            "操纵杆"
+          ]
+        },
+        {
+          "id": "hitch-linkage-switch",
+          "name": "悬挂连杆开关",
+          "evidence_terms": [
+            "上连杆或侧连杆开关"
+          ]
+        },
+        {
+          "id": "high-flow-pump",
+          "name": "高流量液压泵",
+          "evidence_terms": [
+            "高流量泵"
           ]
         }
       ]
@@ -871,7 +1086,9 @@
           "evidence_terms": [
             "单向阀",
             "安全阀",
-            "优先阀"
+            "优先阀",
+            "转向切换电磁阀",
+            "转向阀芯"
           ]
         },
         {
@@ -923,6 +1140,14 @@
           "name": "转向角传感器",
           "evidence_terms": [
             "转向角"
+          ]
+        },
+        {
+          "id": "steering-proximity-sensor",
+          "name": "方向盘接近传感器",
+          "evidence_terms": [
+            "转向接近传感器",
+            "方向盘"
           ]
         }
       ]
@@ -1011,6 +1236,13 @@
           "name": "气制动排气阀",
           "evidence_terms": [
             "排气阀"
+          ]
+        },
+        {
+          "id": "air-brake-pressure-sensor",
+          "name": "气制动压力传感器",
+          "evidence_terms": [
+            "气制动压力传感器"
           ]
         }
       ]
@@ -1118,6 +1350,20 @@
           "evidence_terms": [
             "前轴位置传感器"
           ]
+        },
+        {
+          "id": "suspended-axle-valve",
+          "name": "悬浮前桥电磁阀",
+          "evidence_terms": [
+            "升降阀"
+          ]
+        },
+        {
+          "id": "axle-acceleration-sensor",
+          "name": "底盘加速度传感器",
+          "evidence_terms": [
+            "底盘加速度"
+          ]
         }
       ]
     },
@@ -1152,7 +1398,8 @@
           "id": "pto-brake",
           "name": "动力输出制动装置",
           "evidence_terms": [
-            "动力输出制动"
+            "动力输出制动",
+            "制动开关"
           ]
         },
         {
@@ -1167,6 +1414,30 @@
           "name": "动力输出轴操纵杆",
           "evidence_terms": [
             "动力输出轴操纵杆"
+          ]
+        },
+        {
+          "id": "pto-torque-sensor",
+          "name": "动力输出扭矩传感器",
+          "evidence_terms": [
+            "动力输出扭矩"
+          ]
+        },
+        {
+          "id": "pto-solenoid",
+          "name": "动力输出电磁阀",
+          "evidence_terms": [
+            "动力输出电磁阀",
+            "动力输出阀"
+          ]
+        },
+        {
+          "id": "pto-switch",
+          "name": "动力输出控制开关",
+          "evidence_terms": [
+            "驾驶室开关",
+            "管理开关",
+            "挡板开关"
           ]
         }
       ]
@@ -1210,6 +1481,22 @@
             "安全带",
             "ROPS",
             "翻车防护架"
+          ]
+        },
+        {
+          "id": "cab-temperature-sensor",
+          "name": "驾驶室温度传感器",
+          "evidence_terms": [
+            "温度传感器"
+          ]
+        },
+        {
+          "id": "ac-pressure-switch",
+          "name": "空调压力开关",
+          "evidence_terms": [
+            "空调高低压开关",
+            "空调压力开关",
+            "空调低压开关"
           ]
         }
       ]
@@ -117182,7 +117469,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-radar"
+          ]
         }
       ]
     },
@@ -117192,6 +117481,12 @@
         {
           "component_id": "hydraulics",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "speed-sensor"
+          ]
         }
       ]
     },
@@ -117215,7 +117510,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-control-switch"
+          ]
         }
       ]
     },
@@ -117224,7 +117521,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-control-switch"
+          ]
         }
       ]
     },
@@ -117305,7 +117604,7 @@
         {
           "component_id": "electrical",
           "part_ids": [
-            "wire-harness"
+            "wiring"
           ]
         }
       ]
@@ -117330,7 +117629,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -117339,7 +117640,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-valve"
+          ]
         }
       ]
     },
@@ -117349,6 +117652,12 @@
         {
           "component_id": "hydraulics",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
         }
       ]
     },
@@ -117373,6 +117682,12 @@
         {
           "component_id": "hydraulics",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
         }
       ]
     },
@@ -117381,7 +117696,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-valve"
+          ]
         }
       ]
     },
@@ -117400,6 +117717,12 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
         }
       ]
     },
@@ -117409,6 +117732,12 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "seat-switch"
+          ]
         }
       ]
     },
@@ -117437,7 +117766,7 @@
         {
           "component_id": "electrical",
           "part_ids": [
-            "wire-harness"
+            "wiring"
           ]
         }
       ]
@@ -117465,7 +117794,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "clutch-pedal"
+          ]
         }
       ]
     },
@@ -117475,6 +117806,12 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
         }
       ]
     },
@@ -117484,6 +117821,12 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "speed-sensor"
+          ]
         }
       ]
     },
@@ -117492,7 +117835,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "transmission-oil-temperature-sensor"
+          ]
         }
       ]
     },
@@ -117502,6 +117847,12 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "speed-sensor"
+          ]
         }
       ]
     },
@@ -117510,7 +117861,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "shift-control-switch"
+          ]
         }
       ]
     },
@@ -117534,7 +117887,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-clutch-solenoid"
+          ]
         }
       ]
     },
@@ -117543,7 +117898,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-dump-valve"
+          ]
         }
       ]
     },
@@ -117552,7 +117909,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "torsion-disc"
+          ]
         }
       ]
     },
@@ -117561,7 +117920,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "shift-control-switch"
+          ]
         }
       ]
     },
@@ -117620,7 +117981,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-clutch-solenoid"
+          ]
         }
       ]
     },
@@ -117629,7 +117992,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-clutch-solenoid"
+          ]
         }
       ]
     },
@@ -117638,7 +118003,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-clutch-solenoid"
+          ]
         }
       ]
     },
@@ -117647,7 +118014,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-safety-valve"
+          ]
         }
       ]
     },
@@ -117656,7 +118025,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-synchronizer"
+          ]
         }
       ]
     },
@@ -117665,7 +118036,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gear-synchronizer"
+          ]
         }
       ]
     },
@@ -117689,7 +118062,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "shift-control-switch"
+          ]
         }
       ]
     },
@@ -117698,7 +118073,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "accelerator-pedal-sensor"
+          ]
         }
       ]
     },
@@ -117712,7 +118089,7 @@
         {
           "component_id": "cooling",
           "part_ids": [
-            "coolant-temp-sensor"
+            "temperature-sensor"
           ]
         }
       ]
@@ -117722,7 +118099,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "intake-temperature-sensor"
+          ]
         }
       ]
     },
@@ -117732,6 +118111,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-temperature-sensor"
+          ]
         }
       ]
     },
@@ -117740,7 +118125,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "boost-pressure-sensor"
+          ]
         }
       ]
     },
@@ -117749,7 +118136,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "atmospheric-pressure-sensor"
+          ]
         }
       ]
     },
@@ -117759,6 +118148,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pressure-switch"
+          ]
         }
       ]
     },
@@ -117768,6 +118163,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-temperature-sensor"
+          ]
         }
       ]
     },
@@ -117777,6 +118178,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay"
+          ]
         }
       ]
     },
@@ -117801,6 +118208,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
         }
       ]
     },
@@ -117831,7 +118244,10 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "crank-position-sensor",
+            "cam-position-sensor"
+          ]
         }
       ]
     },
@@ -117857,6 +118273,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-rail-pressure-sensor"
+          ]
         }
       ]
     },
@@ -117866,6 +118288,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "rail-pressure-relief-valve"
+          ]
         }
       ]
     },
@@ -117875,6 +118303,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-metering-unit"
+          ]
         }
       ]
     },
@@ -117884,6 +118318,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-torque-sensor"
+          ]
         }
       ]
     },
@@ -117892,7 +118332,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "hand-throttle"
+          ]
         }
       ]
     },
@@ -117902,6 +118344,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay"
+          ]
         }
       ]
     },
@@ -117920,6 +118368,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-actuator"
+          ]
         }
       ]
     },
@@ -117953,6 +118407,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
         }
       ]
     },
@@ -117961,7 +118421,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "injection-processor"
+          ]
         }
       ]
     },
@@ -118016,6 +118478,12 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
         }
       ]
     },
@@ -118072,7 +118540,9 @@
       "components": [
         {
           "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "constant-rpm-switch"
+          ]
         }
       ]
     },
@@ -118096,7 +118566,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
         }
       ]
     },
@@ -118105,7 +118577,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
         }
       ]
     },
@@ -118164,7 +118638,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
         }
       ]
     },
@@ -118173,7 +118649,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-remote-valve"
+          ]
         }
       ]
     },
@@ -118250,7 +118728,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-operator-control"
+          ]
         }
       ]
     },
@@ -118285,7 +118765,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-operator-control"
+          ]
         }
       ]
     },
@@ -118294,7 +118776,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-operator-control"
+          ]
         }
       ]
     },
@@ -118303,7 +118787,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-linkage-switch"
+          ]
         }
       ]
     },
@@ -118323,7 +118809,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "ehr-operator-control"
+          ]
         }
       ]
     },
@@ -118332,7 +118820,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "high-flow-pump"
+          ]
         }
       ]
     },
@@ -118342,7 +118832,7 @@
         {
           "component_id": "pto",
           "part_ids": [
-            "pto-shaft"
+            "pto-brake"
           ]
         }
       ]
@@ -118353,7 +118843,7 @@
         {
           "component_id": "pto",
           "part_ids": [
-            "pto-shaft"
+            "pto-solenoid"
           ]
         }
       ]
@@ -118363,9 +118853,7 @@
       "components": [
         {
           "component_id": "pto",
-          "part_ids": [
-            "pto-shaft"
-          ]
+          "part_ids": []
         },
         {
           "component_id": "electrical",
@@ -118381,7 +118869,7 @@
         {
           "component_id": "pto",
           "part_ids": [
-            "pto-shaft"
+            "pto-switch"
           ]
         }
       ]
@@ -118392,7 +118880,7 @@
         {
           "component_id": "pto",
           "part_ids": [
-            "pto-shaft"
+            "pto-switch"
           ]
         }
       ]
@@ -118402,7 +118890,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "four-wheel-drive-control"
+          ]
         }
       ]
     },
@@ -118411,7 +118901,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "differential-lock"
+          ]
         }
       ]
     },
@@ -118436,7 +118928,7 @@
         {
           "component_id": "pto",
           "part_ids": [
-            "pto-shaft"
+            "pto-solenoid"
           ]
         }
       ]
@@ -118447,7 +118939,7 @@
         {
           "component_id": "pto",
           "part_ids": [
-            "pto-shaft"
+            "pto-switch"
           ]
         }
       ]
@@ -118472,7 +118964,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-control-switch"
+          ]
         }
       ]
     },
@@ -118481,7 +118975,9 @@
       "components": [
         {
           "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "suspended-axle-valve"
+          ]
         }
       ]
     },
@@ -118510,7 +119006,9 @@
       "components": [
         {
           "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "axle-acceleration-sensor"
+          ]
         }
       ]
     },
@@ -118534,7 +119032,9 @@
       "components": [
         {
           "component_id": "electrical",
-          "part_ids": []
+          "part_ids": [
+            "wiring"
+          ]
         }
       ]
     },
@@ -118543,7 +119043,9 @@
       "components": [
         {
           "component_id": "electrical",
-          "part_ids": []
+          "part_ids": [
+            "wiring"
+          ]
         }
       ]
     },
@@ -118552,7 +119054,9 @@
       "components": [
         {
           "component_id": "electrical",
-          "part_ids": []
+          "part_ids": [
+            "fuel-sensor"
+          ]
         }
       ]
     },
@@ -118562,6 +119066,12 @@
         {
           "component_id": "electrical",
           "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-pressure-sensor"
+          ]
         }
       ]
     },
@@ -118570,7 +119080,9 @@
       "components": [
         {
           "component_id": "electrical",
-          "part_ids": []
+          "part_ids": [
+            "instrument-panel"
+          ]
         }
       ]
     },
@@ -118579,7 +119091,9 @@
       "components": [
         {
           "component_id": "steering",
-          "part_ids": []
+          "part_ids": [
+            "steering-proximity-sensor"
+          ]
         }
       ]
     },
@@ -118588,7 +119102,9 @@
       "components": [
         {
           "component_id": "steering",
-          "part_ids": []
+          "part_ids": [
+            "steering-valve"
+          ]
         }
       ]
     },
@@ -118597,7 +119113,9 @@
       "components": [
         {
           "component_id": "steering",
-          "part_ids": []
+          "part_ids": [
+            "steering-valve"
+          ]
         }
       ]
     },
@@ -118606,7 +119124,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "cab-temperature-sensor"
+          ]
         }
       ]
     },
@@ -118630,7 +119150,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "ac-pressure-switch"
+          ]
         }
       ]
     },
@@ -118639,7 +119161,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "ac-pressure-switch"
+          ]
         }
       ]
     },
@@ -118648,7 +119172,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "ac-pressure-switch"
+          ]
         }
       ]
     }

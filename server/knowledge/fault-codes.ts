@@ -49,7 +49,7 @@ export function faultCodeKey(code: string) {
 
 export function requestedFaultCodes(query: string, reported: readonly string[]): FaultCodeQuery[] {
   const requests = new Map<string, FaultCodeQuery>();
-  const label = /(?:故障码|报码|报警码|错误码|\b(?:dtc|fault code|error code)\b)\s*[：:=]?\s*/gi;
+  const label = /(?:故障代码|错误代码|故障码|报码|报警码|错误码|\b(?:dtc|fault code|error code)\b)\s*[：:=]?\s*/gi;
   const codePattern = new RegExp(`(?<![a-z0-9_.-])(?:(?:(${controller})[ \\t]+)?(${dottedCode})|(${namedCode}))(?![a-z0-9_.-])`, 'gi');
   function read(text: string, explicit: boolean) {
     const standalone = text.trim().replace(/[?？。！!]+$/u, '');
@@ -73,8 +73,8 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
   for (const match of query.matchAll(label)) {
     const suffix = query.slice(match.index + match[0].length);
     // Ordinary measurements and model numbers must not become display codes.
-    const integer = /^(\d{4,5})(?![a-z\d._/／-]|\s*(?:转|小时|分钟|毫米|伏|千帕|升|rpm|kPa|mm))/i.exec(suffix);
-    if (integer) requests.set(' ' + integer[1], { number: integer[1], explicit: true });
+    const integers = /^(?:(?:ECM|EDC|EHR|ADIC|PTO)[ \t]+)?(\d{4,5}(?:[、，,][ \t]*\d{4,5})*)(?![a-z\d._/／-]|\s*(?:转|小时|分钟|毫米|伏|千帕|升|rpm|kPa|mm))/i.exec(suffix);
+    for (const number of integers?.[1].split(/[、，,]\s*/) ?? []) requests.set(' ' + number, { number, explicit: true });
     const value = labeledCode.exec(suffix);
     if (value) read(value[0], true);
     const incomplete = incompleteFaultCodePattern.exec(suffix);

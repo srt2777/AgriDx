@@ -10,11 +10,13 @@ test('纯数字表只接收明确报码，按整机型号、换挡配置和控�
   assert.equal(requestedFaultCodes('转速 3002 rpm、机型 T1404', []).length, 0);
   assert.equal(requestedFaultCodes('报码3002小时', []).length, 0);
   assert.equal(requestedFaultCodes('报码3002', [])[0].number, '3002');
+  assert.deepEqual(requestedFaultCodes('故障代码 ECM 3002、3003', []).map(x => x.number), ['3002', '3003']);
   const match = 'KB-NH-T6000-CN-2021-ECM-3001';
   const find = (q: string, model: string) => retrieve(q, 5, {brand:'纽荷兰', model});
   assert.equal(find('报码3002','T1554')[0]?.entryId, match);
   for (const [q,model] of [['报码3002','T1404-B'],['报码3002 EDC','T1554'],
-    ['全动力换挡 报码2347','T1554'],['报码99999','T1654']]) {
+    ['全动力换挡 报码2347','T1554'],['机械式发动机 报码3002','T1554'],
+    ['未安装前电控输出阀 报码4501','T1554'],['报码99999','T1654']]) {
     assert.ok(find(q,model).every(x=>!x.entryId?.startsWith('KB-NH-T6000-CN-2021-')), q);
   }
   const diagnose = createDiagnosticService({hasAnyConfigured:()=>false,chat:async()=>{throw Error('local');}});
