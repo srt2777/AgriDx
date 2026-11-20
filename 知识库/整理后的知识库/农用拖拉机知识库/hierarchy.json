@@ -562,6 +562,13 @@
           "evidence_terms": [
             "中间传动轴承"
           ]
+        },
+        {
+          "id": "gearbox-dipstick",
+          "name": "变速箱油尺",
+          "evidence_terms": [
+            "变速箱油尺"
+          ]
         }
       ]
     },
@@ -116272,6 +116279,37 @@
             "rear-lamp-switch",
             "wiring"
           ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-MT-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-MT-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-MT-003",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
         }
       ]
     }

@@ -52,17 +52,22 @@ function fields(text: string): { label: string; text: string }[] {
 
 // A cover-listed model with an unknown serial range may support a description
 // of the book's table. It still cannot authorize a diagnosis or instructions.
-function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): string | undefined {
+function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): boolean {
   const { scope, coordination } = input;
   if (!chunk || !scope.model || scope.engineModel || scope.faultCodes?.length || !chunk.requiresExactModel ||
-      !chunk.locator || chunk.entryType !== '维护/故障知识' || chunk.applicability !== 'matched' ||
+      !chunk.locator || chunk.applicability !== 'matched' ||
       chunk.diagnosticEvidence === false || chunk.retrieval?.referenceOnly || chunk.retrieval?.recall === 'vector' ||
       !hasIndexedReference(chunk) || referenceVerification(chunk.status) !== 'verified' ||
-      assessSuggestedAction(input.currentQuery || input.query).restricted) return;
+      assessSuggestedAction(input.currentQuery || input.query).restricted) return false;
   const candidate = coordination.candidates?.find(row => row.entryId === chunk.entryId);
-  if (!candidate || candidate.excluded || candidate.relevance.level !== 'high') return;
+  if (!candidate || candidate.excluded || candidate.relevance.level !== 'high') return false;
   const unresolved = chunk.scopeBoundary?.split(/[；;。\n]/).map(s => s.trim()).filter(s => UNCERTAIN.test(s));
-  if (!unresolved?.length || !unresolved.every(s => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(s))) return;
+  if (!unresolved?.length || !unresolved.every(s => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(s))) return false;
+  return true;
+}
+
+function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): string | undefined {
+  if (!chunk || chunk.entryType !== '维护/故障知识' || !editionLimitedReference(chunk, input)) return;
   const text = fields(chunk.text).find(f => f.label === '原表可能原因')?.text;
   if (!text || /\d|更换|拆下|拧动|短接|调压|应当|必须/.test(text) || assessSuggestedAction(text).restricted) return;
   return plain(text);
@@ -187,6 +192,22 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // do not match the vocabulary. The safety response still runs unchanged.
   const subject = scope.model ? question.toUpperCase().replaceAll(scope.model.toUpperCase(), ' ') : question;
   const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
+  // Only cite a reviewed schedule for a single-topic, read-only lookup. A
+  // model's inclusion in a book does not establish its serial range or edition.
+  if (first?.entryType === '操作/维护知识' && coordination.route === 'local' && editionLimitedReference(first, input)) {
+    const subjects = specQuestion.match(/风扇皮带|变速箱油位|防冻液/g) ?? [];
+    const title = first.heading.split('｜').at(-1) ?? '';
+    const schedule = fields(first.text).find(field => field.label === '保养周期原文核对');
+    const remainder = specQuestion.replace(/风扇皮带|变速箱油位|防冻液/g, '');
+    const lookup = /^(?:请问|请查|请|问|这本|英文|手册|说明书|规定|写的|写法|哪一项|如何|怎么|为什么|为何|什么时候|多久|多长时间|多少|每隔|隔|每|一次|保养|检查|更换|张紧度|有效期|期限|年限|周期|时间|按|还是|工作小时|小时|计算|年|两种|说法|不同|不一样|和|与|或|是|为|的|有|[0-9]+)*$/u.test(remainder);
+    if (schedule && lookup && new Set(subjects).size === 1 && title.includes(subjects[0]) &&
+        /周期|有效期|期限|每隔|多久|多长时间|多少|什么时候/.test(remainder) && !assessSuggestedAction(schedule.text).restricted) {
+      reply.supportLevel = 'reference_only';
+      reply.understanding = plain(schedule.text);
+      reply.sourceNote = `${first.sourceTitle}，${first.locator}（${first.entryId}）。该册列有此型号，实车采用的手册版次和序列号覆盖仍须核对。`;
+      return reply;
+    }
+  }
   const tyreQuestion = /胎压|轮胎(?:气压|压力)|前束/.test(specQuestion) &&
     /^(?:请问|请|问|手册|标准|原配|前轮|后轮|前后轮|车轮|轮胎|胎压|前束|压力|气压|前后|运输|田间|作业|工况|时|和|与|的|分别|应该|应|是|为|多少|数值|规定|值)+$/.test(specQuestion);
   const batteryQuestion = /电压|冷[起启]动电流/.test(specQuestion) &&
