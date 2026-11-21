@@ -116,6 +116,7 @@ export interface ArchiveSource {
   minimum_machine_serial?: string;
   emission_stage?: '国三' | '国四';
   emission_stage_unknown?: boolean;
+  require_explicit_brand?: boolean;
 }
 
 function requireStrings(value: unknown, fields: string[], label: string): void {
@@ -153,6 +154,10 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     if (source.emission_stage !== undefined && !['国三', '国四'].includes(source.emission_stage)) {
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
+    }
+    if (source.require_explicit_brand !== undefined && (typeof source.require_explicit_brand !== 'boolean' ||
+      source.require_explicit_brand && !source.brand?.trim())) {
+      throw new Error(`require_explicit_brand 须为布尔值且来源有明确品牌：${source.source_id}`);
     }
     if (source.emission_stage_unknown !== undefined && (typeof source.emission_stage_unknown !== 'boolean' ||
       source.emission_stage_unknown && source.emission_stage !== undefined)) {
@@ -272,6 +277,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       minimumMachineSerial: source.minimum_machine_serial,
       emissionStage: entry.emission_stage ?? source.emission_stage,
       emissionStageUnknown: source.emission_stage_unknown,
+      requiresBrand: source.require_explicit_brand,
       sourceUrl: source.url,
       originalPath: source.path,
       locator: entry.locator,

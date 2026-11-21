@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-21",
-  "repository_version": "4.1.75",
+  "repository_version": "4.1.76",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "aba7394412d605d345b68a7f8d0ec24dc8b2b44287fc6bc8b41bf5cce6f58d86",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "ffe1ea93fbee03537d98685a563b11bcef8980c53596bc148e4c04c459de8079",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "ca87405d09b13b3ff115509284617e06861adc94440a8848438719a604ca27d6",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "0be45583b4bbdf7a30b167c48a6971ec6adc60439ee39d27a95bbfbd8f489850",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 167,
-    "archived_entries": 11093,
+    "sources": 168,
+    "archived_entries": 11108,
     "learning_entries": 6875,
-    "total_library_entries": 17968,
-    "knowledge_documents": 215,
-    "brand_labels": 34,
+    "total_library_entries": 17983,
+    "knowledge_documents": 216,
+    "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 17977,
+    "retrieval_chunks": 17992,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -138,6 +138,11 @@
       "entries": 19
     },
     {
+      "label": "潍河",
+      "sources": 1,
+      "entries": 15
+    },
+    {
       "label": "力王",
       "sources": 1,
       "entries": 10
@@ -195,7 +200,7 @@
   ],
   "entry_types": {
     "安全操作": 950,
-    "操作/维护知识": 4492,
+    "操作/维护知识": 4507,
     "维护/故障知识": 4903,
     "机型资料": 115,
     "资料缺口": 8,
@@ -207,14 +212,14 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 87,
+    "整机／维保PDF": 88,
     "交机培训PDF": 11,
     "配套导航PDF": 3,
     "发动机维护PDF": 3,
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9653,
+    "整机／维保PDF": 9668,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -225,14 +230,14 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 114,
+    "PDF链接＋来源记录": 115,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7489,
+    "PDF链接＋来源记录": 7504,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -320,7 +325,8 @@
     "引用选页已核对。已对照封面、机型、原页正文和图表。": 130,
     "引用选页已核对。已对照手册封面、机型、原页正文和表格。": 63,
     "引用选页已核对。已对照中文版技术正文、双语原表、机型列和选装条件。": 65,
-    "引用选页已核对。已对照同一版次整本 PDF 与官方章节。": 19
+    "引用选页已核对。已对照同一版次整本 PDF 与官方章节。": 19,
+    "引用选页已核对。执行者逐项对照俄文正文、实物配置、保养表和页脚。": 15
   },
   "research": {
     "reports": 3,
@@ -14815,6 +14821,41 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沭河-SH90系列-双语整机手册.md"
+      ]
+    },
+    {
+      "source_id": "SRC-WEIHE-804-904-1004-RU",
+      "brand": "潍河",
+      "model": "804 / 904 / 1004",
+      "version": "俄文分发版，文号和出版日期待核实",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限潍河 804、904、1004 俄文说明书所列车型及对应实装配置。年款、出版版次和中国排放阶段待核实。",
+      "status": "引用选页已核对。执行者逐项对照俄文正文、实物配置、保养表和页脚。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/潍河/804-904-1004-RU/来源记录.md",
+      "source_url": "https://weihe.ru/files/804_9041004.pdf",
+      "entry_count": 15,
+      "entry_ids": [
+        "KB-WEIHE-804RU-001",
+        "KB-WEIHE-804RU-002",
+        "KB-WEIHE-804RU-003",
+        "KB-WEIHE-804RU-004",
+        "KB-WEIHE-804RU-005",
+        "KB-WEIHE-804RU-006",
+        "KB-WEIHE-804RU-007",
+        "KB-WEIHE-804RU-008",
+        "KB-WEIHE-804RU-009",
+        "KB-WEIHE-804RU-010",
+        "KB-WEIHE-804RU-011",
+        "KB-WEIHE-804RU-012",
+        "KB-WEIHE-804RU-013",
+        "KB-WEIHE-804RU-014",
+        "KB-WEIHE-804RU-015"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/潍河-804系列-俄文使用说明书.md"
       ]
     }
   ]

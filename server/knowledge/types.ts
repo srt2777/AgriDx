@@ -19,6 +19,8 @@ export interface KnowledgeChunk {
   models?: string[];
   /** Entry-specific subsets require an exact identity rather than a brand-only match. */
   requiresExactModel?: boolean;
+  /** Some manuals use numeric names shared by unrelated manufacturers. */
+  requiresBrand?: boolean;
   configuration?: 'CAB' | 'ROPS';
   driveConfiguration?: '2WD' | '4WD';
   powershiftEdition?: 'full' | 'partial';

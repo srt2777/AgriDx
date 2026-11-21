@@ -28,6 +28,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
   黄海金马: ['黄海金马', '金马', 'jinma'],
   时风: ['时风', 'shifeng'],
   潍泰: ['潍泰', 'weitai'],
+  潍河: ['潍河', 'weihe'],
   五征: ['五征', '山拖'],
   玉柴: ['玉柴', 'yuchai'],
   约翰迪尔: ['约翰迪尔', 'john deere', 'johndeere'],
@@ -118,6 +119,7 @@ function declaredModels(chunk: KnowledgeChunk): string[] {
 }
 
 let indexedModels: string[] = [];
+let ambiguousNumericModels = new Set<string>();
 let modelPatterns: { model: string; pattern: RegExp }[] = [];
 let modelFamilies: string[] = ['workmaster', 'lx', 't', 'pl', 'tg'];
 let numericModelPattern: RegExp | undefined;
@@ -138,6 +140,18 @@ const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+
 
 /** Rebuilt on reload so source model lists drive recognition as the archive grows. */
 export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readonly ArchiveSource[] = []): void {
+  const numericBrands = new Map<string, Set<string>>();
+  for (const source of sources) {
+    const brand = source.brand && canonicalBrand(source.brand);
+    if (!brand) continue;
+    for (const name of source.models ?? []) {
+      if (!/^\d{3,4}$/.test(name)) continue;
+      const brands = numericBrands.get(name) ?? new Set<string>();
+      brands.add(brand);
+      numericBrands.set(name, brands);
+    }
+  }
+  ambiguousNumericModels = new Set([...numericBrands].filter(([, brands]) => brands.size > 1).map(([name]) => name));
   modelDriveTypes = new Map();
   for (const source of sources) {
     for (const [model, drive] of Object.entries(source.model_drive_types ?? {})) {
@@ -166,7 +180,7 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
   // Three-digit names need an explicit suffix, brand, or type label to avoid bare measurement values.
   const shortBases = [...new Set(indexedModels.flatMap((model) => /^(\d{3})(?:g\d+)?$/.exec(model)?.[1] ?? []))];
   const shortBase = `(?:${shortBases.join('|')})(?!${numericMeasurementUnit})`;
-  const shortIdentity = '(?:奔野|(?<![a-z])benye|(?:型号|机型)[ \t]*[:：=]?[ \t]*(?:为|是)?)[ \t:：-]*';
+  const shortIdentity = '(?:奔野|(?<![a-z])benye|潍河|(?<![a-z])weihe|约翰迪尔|(?<![a-z])john[ \t]*deere|(?:型号|机型)[ \t]*[:：=]?[ \t]*(?:为|是)?)[ \t:：-]*';
   const shortSuffix = `(?:${numericModelSuffix}|[ \t]*-[ \t]*\\d+(?:${parenthesizedEdition})?)`;
   const shortWithSuffix = `${shortBase}${shortSuffix}(?:[.-][a-z0-9]+)*`;
   shortNumericModelPattern = shortBases.length
@@ -331,6 +345,7 @@ export interface ResolvedScope {
   driveConfigurations: ('2WD' | '4WD')[];
   excludedPowershiftEditions?: ('full' | 'partial')[];
   engineModels?: string[];
+  cabExcluded?: boolean;
   frontLoader?: boolean;
   airBrakes?: boolean;
   machineSerial?: string;
@@ -385,7 +400,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const emissions = ['国三', '国四'].filter((stage) => emissionText.includes(stage));
   const configurationText = [queryIdentity, explicitModel].filter(Boolean).join(' ');
   const configurations: ('CAB' | 'ROPS')[] = [];
-  if (/\bcab\b|驾驶室/i.test(configurationText)) configurations.push('CAB');
+  const cabExcluded = /(?:没有|没装|未装|不带|无|拆除)\s*(?:封闭式)?驾驶室|\b(?:no|without)\s+(?:a\s+)?cab\b/i.test(configurationText);
+  if (!cabExcluded && /\bcab\b|驾驶室/i.test(configurationText)) configurations.push('CAB');
   if (/\brops\b|防翻架|防翻滚架/i.test(configurationText)) configurations.push('ROPS');
   const excludedPowershiftEditions = new Set<'full' | 'partial'>();
   for (const match of configurationText.matchAll(/(不是|并非|并不是|非)?(全|半)动力换[挡档]/g)) {
@@ -452,7 +468,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|没有(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
   const airBrakes = airBrakeMention && !noAirBrakes;
-  return { brand, models, emissions, configurations, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, frontLoader, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, frontLoader, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -460,6 +476,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
 export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope): 'matched' | 'pending' | undefined {
   const brand = canonicalBrand(chunk.brand);
   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || (scope.brand && scope.brand !== brand)) return undefined;
+  if (!scope.brand && (chunk.requiresBrand || scope.models.some(name => ambiguousNumericModels.has(name)))) return undefined;
+  if (chunk.configuration === 'CAB' && scope.cabExcluded) return undefined;
   if (scope.electric && brand !== '鸿鹄' && brand !== '千寻位置') return undefined;
   const engine = chunk.engineModel?.toUpperCase();
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
