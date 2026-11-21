@@ -40,3 +40,28 @@ test('纯数字型号须区分品牌、后缀、排放和驾乘配置', () => {
   const hits = retrieve('潍河804两驱前桥主销润滑', 50, {});
   assert.ok(!hits.some(chunk => chunk.entryId === prefix + '005'));
 });
+
+test('俄文手册可回答单项保养读数，带故障的复合问题保留原诊断路径', async () => {
+  const { createDiagnosticService } = await import('../server/diagnosis/service');
+  const { parseDiagnosticRequest } = await import('../server/diagnosis/request');
+  const service = createDiagnosticService({ hasAnyConfigured: () => false,
+    chat: async () => { throw new Error('只使用本机手册'); } }, { config: { logDecisions: false } });
+  const ask = async (model: string, question: string) => {
+    const result = await service(parseDiagnosticRequest({ diagnosisMode: 'knowledge_only', machineType: '拖拉机',
+      brand: '潍河', model, messages: [{ role: 'user', content: '潍河' + model + ' ' + question }] }));
+    return result.diagnosticReply;
+  };
+  for (const [model, question, id, value] of [
+    ['804', '风扇皮带按多大力检查张力，下挠量是多少？', '001', '15±3 mm'],
+    ['904', '传动系油尺加油后多久复测，怎么找油尺？', '006', '5分钟'],
+    ['1004', '驾驶室空气滤芯多久清洁和更换？', '012', '每800小时'],
+    ['804', '驻车制动手柄自由行程多久检查？', '015', '每400小时'],
+  ]) {
+    const reply = await ask(model, question);
+    assert.ok(reply?.understanding.includes(value), question);
+    assert.ok(reply?.sourceNote.includes(prefix + id), question);
+    assert.equal(reply?.supportLevel, 'reference_only');
+  }
+  const mixed = await ask('804', '驻车制动手柄自由行程多久检查，现在刹车失灵怎么修？');
+  assert.ok(mixed && !mixed.understanding.includes('每400小时'));
+});

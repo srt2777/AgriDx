@@ -102,14 +102,28 @@ function modelTableReference(query: string, model: string, chunks: readonly Know
   }
 }
 
+// These four fields contain inspection values only. A second topic or requested
+// repair leaves the document lookup and follows the existing diagnosis route.
+function publishedMaintenanceLabel(question: string, fullQuestion: string): string | undefined {
+  const subject = question.replace(/^(?:请问|请查)?(?:这本)?(?:手册|说明书|原表)?(?:规定|记载|中的)?/, '');
+  if (/风扇皮带/.test(subject) && /挠量|挠度|多大力|检测载荷/.test(subject) &&
+      /^(?:风扇皮带|张力|张紧度|检查|检测|载荷|挠量|挠度|压力|按|多大力|是多少|多少|下|为|和|与|的)+$/.test(subject)) return '风扇皮带张力读数';
+  if (/传动系油尺|传动系油位/.test(subject) && /多久|几分钟|多少分钟|位置|哪里/.test(subject) &&
+      /^(?:传动系油尺|传动系油位|油尺|加油|补油|加注|后|要|等|待|多久|多长时间|几分钟|多少分钟|复测|读数|再测|怎么找|位置|在哪里|和|与|的)+$/.test(subject)) return '传动系油尺读数条件';
+  if (/驾驶室/.test(fullQuestion) && /滤芯/.test(subject) && /多久|周期|多少小时/.test(subject) &&
+      /^(?:驾驶室|空气滤芯|滤芯|多久|周期|多少小时|检查|清洁|更换|一次|与|和|的)+$/.test(subject)) return '驾驶室空气滤芯保养周期';
+  if (/驻车(?:制动)?手柄/.test(subject) && /多久|周期|多少小时/.test(subject) &&
+      /^(?:驻车制动|驻车|手柄|自由行程|多久|周期|多少小时|检查|一次|的)+$/.test(subject)) return '驻车手柄检查周期';
+}
+
 function hasUnconfirmedPublicationDetails(chunk: KnowledgeChunk): boolean {
   return chunk.emissionStageUnknown === true &&
-    (chunk.scopeBoundary ?? '').split(/[；;。\n]/).some(part => part.trim() === '排放、生产年款和市场版次待核实');
+    (chunk.scopeBoundary ?? '').split(/[；;。\n]/).some(part => ['排放、生产年款和市场版次待核实', '年款、出版版次和中国排放阶段待核实'].includes(part.trim()));
 }
 
 // A cover-listed model with an unknown serial range may support a description
 // of the book's table. It still cannot authorize a diagnosis or instructions.
-function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): boolean {
+function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput, tableLookup = false): boolean {
   const { scope, coordination } = input;
   if (!chunk || !scope.model || scope.engineModel || scope.faultCodes?.length || !chunk.requiresExactModel ||
       !chunk.locator || chunk.applicability !== 'matched' ||
@@ -120,7 +134,7 @@ function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: Diagn
   if (!candidate || candidate.excluded || candidate.relevance.level !== 'high') return false;
   const unresolved = chunk.scopeBoundary?.split(/[；;。\n]/).map(s => s.trim()).filter(s => UNCERTAIN.test(s));
   if (unresolved && new Set(unresolved).size === 1 && hasUnconfirmedPublicationDetails(chunk)) {
-    return /手册|说明书|原表/.test(input.currentQuery || input.query);
+    return tableLookup || /手册|说明书|原表/.test(input.currentQuery || input.query);
   }
   if (!unresolved?.length || !unresolved.every(s => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(s))) return false;
   return true;
@@ -310,7 +324,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // A reader can ask what a cover-listed manual says without establishing the
   // vehicle's market or emissions edition. Keep the answer at document level.
   let publicationValue: { label: string; text: string } | undefined;
-  if (first?.entryType === '操作/维护知识' && hasUnconfirmedPublicationDetails(first) && editionLimitedReference(first, input)) {
+  const maintenanceLabel = publishedMaintenanceLabel(specQuestion, question);
+  if (first?.entryType === '操作/维护知识' && hasUnconfirmedPublicationDetails(first) && editionLimitedReference(first, input, !!maintenanceLabel)) {
     const title = (first.heading.split('｜').at(-1) ?? '').replace(/[\s，、。？！,?.!]/g, '');
     const remainder = specQuestion.replace(/^(?:请问|请查)?(?:这本)?(?:手册|说明书|原表)(?:里|中|上)?(?:说的|说)?/, '')
       .replace(/(?:手册|说明书|原表)(?:怎么说|如何描述|写了什么)?$/, '');
@@ -319,6 +334,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     const clutchRanges = /^(?:主)?离合器踏板自由行程(?:为什么不同|为什么不一样|有哪几个范围|有哪些不同数值)$/.test(remainder);
     const values = fields(first.text);
     publicationValue = values.find(field =>
+      maintenanceLabel !== undefined && field.label === maintenanceLabel ||
       (exactTitle || oilLevel) && field.label === '油位读数条件' ||
       (exactTitle || clutchRanges) && field.label === '离合器自由行程分歧');
     const point = publicationValue || (exactTitle && values.find(field => field.label === '手册要点'));
