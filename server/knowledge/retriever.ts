@@ -127,7 +127,7 @@ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   return { chunk: { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
     applicabilityKey: JSON.stringify([chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel,
-      chunk.engineModel, chunk.configuration, chunk.driveConfiguration, chunk.powershiftEdition, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial]) };
+      chunk.engineModel, chunk.configuration, chunk.driveConfiguration, chunk.powershiftEdition, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */

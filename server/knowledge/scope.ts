@@ -486,7 +486,9 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.driveConfiguration && scope.driveConfigurations.some((configuration) => configuration !== chunk.driveConfiguration)) return undefined;
   if (chunk.requiredAttachment === 'front_loader' && !scope.frontLoader) return undefined;
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
-  if (chunk.minimumMachineSerial && (!scope.machineSerial || scope.machineSerial < chunk.minimumMachineSerial)) return undefined;
+  const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
+  if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;
+  if (chunk.minimumMachineSerial && scope.machineSerial && scope.machineSerial < chunk.minimumMachineSerial) return undefined;
   const allowed = declaredModels(chunk).map(canonicalModel);
   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined
     : chunk.model === '国三拖拉机' ? '国三'
@@ -500,5 +502,5 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.model === '具体系列待核实') return scope.brand === brand ? 'pending' : undefined;
   if (chunk.model === '国三拖拉机' && scope.brand !== brand) return undefined;
   if (!models.every((model) => allowed.includes(model))) return undefined;
-  return models.some((model) => /\d/.test(model)) ? 'matched' : 'pending';
+  return !missingSerial && models.some((model) => /\d/.test(model)) ? 'matched' : 'pending';
 }

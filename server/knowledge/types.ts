@@ -27,6 +27,7 @@ export interface KnowledgeChunk {
   requiredAttachment?: 'front_loader';
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;
+  allowReferenceWithoutMachineSerial?: boolean;
   emissionStage?: '国三' | '国四';
   /** Unresolved source evidence forbids inferring emissions from a model suffix. */
   emissionStageUnknown?: boolean;

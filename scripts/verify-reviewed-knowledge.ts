@@ -60,15 +60,15 @@ for (let i = 0; i < changes.length; i += 2) {
 }
 
 const sourceRows = JSON.parse(readFileSync(indexPath.replace('entries.jsonl', 'sources.json'), 'utf8')) as
-  { source_id: string; minimum_machine_serial?: string }[];
-const serialMinimums = new Map(sourceRows.map(source => [source.source_id, source.minimum_machine_serial]));
+  { source_id: string; minimum_machine_serial?: string; allow_reference_without_machine_serial?: boolean }[];
+const serialPolicies = new Map(sourceRows.map(source => [source.source_id, source]));
 
 const agent = new ToolExecutor(buildContextRegistry());
 
 async function search(query: string, brand: string, model: string) {
   const result = await agent.execute('search_knowledge', { query, context: { brand, model }, limit: 5 });
   assert.ok(result.ok, result.content);
-  return (JSON.parse(result.content) as {chunks: {entryId: string; sourceId: string; locator: string}[]}).chunks;
+  return (JSON.parse(result.content) as {chunks: {entryId: string; sourceId: string; locator: string; applicability?: string; retrieval?: { referenceOnly?: boolean }}[]}).chunks;
 }
 
 let checkedEntries = 0;
@@ -104,7 +104,8 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
     assert.ok(expected, id + ' 的索引仍指向已移除的正文');
     assert.equal(detail.content.replace(/\r\n/g, '\n'), expected, id + ' 的 Agent 正文与手册卡片不一致');
   }
-  const minimumSerial = serialMinimums.get(sourceId);
+  const serialPolicy = serialPolicies.get(sourceId);
+  const minimumSerial = serialPolicy?.minimum_machine_serial;
   const prefix = minimumSerial ? `整机序列号 ${minimumSerial}，` : '';
   for (const model of models) {
     const hits = await search(prefix + title, brand, model);
@@ -112,9 +113,15 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
       `${id}: ${brand} ${model} 未检索到正确来源和定位`);
     if (minimumSerial) {
       const earlier = String(Number(minimumSerial) - 1).padStart(6, '0');
-      for (const excluded of [title, `整机序列号 ${earlier}，${title}`, `零件号 ${minimumSerial}，${title}`]) {
-        const incorrect = await search(excluded, brand, model);
-        assert.ok(incorrect.every(hit => hit.sourceId !== sourceId), `${id}: ${excluded}`);
+      const outside = await search(`整机序列号 ${earlier}，${title}`, brand, model);
+      assert.ok(outside.every(hit => hit.sourceId !== sourceId), id + '：早于起始序列号');
+      for (const query of [title, `零件号 ${minimumSerial}，${title}`]) {
+        const sameSource = (await search(query, brand, model)).filter(hit => hit.sourceId === sourceId);
+        if (serialPolicy?.allow_reference_without_machine_serial) {
+          assert.ok(sameSource.every(hit => hit.applicability === 'pending' && hit.retrieval?.referenceOnly), id);
+        } else {
+          assert.equal(sameSource.length, 0, id + '：未提供整机序列号');
+        }
       }
     }
     matchedModels++;

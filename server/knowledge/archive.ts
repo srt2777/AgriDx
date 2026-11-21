@@ -114,6 +114,7 @@ export interface ArchiveSource {
   powershift_edition?: KnowledgeChunk['powershiftEdition'];
   model_drive_types?: Record<string, '2WD' | '4WD'>;
   minimum_machine_serial?: string;
+  allow_reference_without_machine_serial?: boolean;
   emission_stage?: '国三' | '国四';
   emission_stage_unknown?: boolean;
   require_explicit_brand?: boolean;
@@ -177,6 +178,10 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       Object.entries(source.model_drive_types).some(([model, drive]) => !source.brand?.trim() || !source.models?.includes(model) ||
         !['2WD', '4WD'].includes(drive) || (source.drive_configuration && source.drive_configuration !== drive)))) {
       throw new Error(`来源驱动型式表与登记型号不符：${source.source_id}`);
+    }
+    if (source.allow_reference_without_machine_serial !== undefined &&
+        (typeof source.allow_reference_without_machine_serial !== 'boolean' || !source.minimum_machine_serial)) {
+      throw new Error(`缺少整机序列号时的资料引用设置无效：${source.source_id}`);
     }
     if (source.minimum_machine_serial !== undefined &&
         (typeof source.minimum_machine_serial !== 'string' || !/^\d{6}$/.test(source.minimum_machine_serial) || !source.models?.length)) {
@@ -275,6 +280,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       requiredAttachment: entry.required_attachment,
       requiredBrakeSystem: entry.required_brake_system,
       minimumMachineSerial: source.minimum_machine_serial,
+      allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,
       emissionStage: entry.emission_stage ?? source.emission_stage,
       emissionStageUnknown: source.emission_stage_unknown,
       requiresBrand: source.require_explicit_brand,

@@ -378,6 +378,14 @@
           "evidence_terms": [
             "曲轴箱通风滤芯"
           ]
+        },
+        {
+          "id": "engine-oil-sump",
+          "name": "发动机曲轴箱储油部位",
+          "evidence_terms": [
+            "曲轴箱旧油",
+            "曲轴箱机油"
+          ]
         }
       ]
     },
@@ -1070,6 +1078,14 @@
           "evidence_terms": [
             "高流量泵"
           ]
+        },
+        {
+          "id": "scv-metering-control",
+          "name": "选择控制阀计量旋钮",
+          "evidence_terms": [
+            "计量阀旋钮",
+            "计量旋钮"
+          ]
         }
       ]
     },
@@ -1524,6 +1540,37 @@
             "空调高低压开关",
             "空调压力开关",
             "空调低压开关"
+          ]
+        },
+        {
+          "id": "cab-heater-hose",
+          "name": "暖风加热器软管",
+          "evidence_terms": [
+            "加热器软管",
+            "暖风软管"
+          ]
+        },
+        {
+          "id": "cab-drain-hose",
+          "name": "空调冷凝排水管",
+          "evidence_terms": [
+            "冷凝排水管",
+            "冷凝水排放管"
+          ]
+        },
+        {
+          "id": "cab-seat-suspension",
+          "name": "座椅避振机构",
+          "evidence_terms": [
+            "座椅避振"
+          ]
+        },
+        {
+          "id": "cab-weatherstrip",
+          "name": "驾驶室门窗密封条",
+          "evidence_terms": [
+            "门窗密封条",
+            "车门或车窗密封条"
           ]
         }
       ]
@@ -122781,6 +122828,359 @@
           "component_id": "brakes",
           "part_ids": [
             "parking-brake-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-001",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-piston-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cooler"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage",
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-010",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-011",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-012",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-013",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-014",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "scv-metering-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-016",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-heater-hose",
+            "cab-drain-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-017",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-seat-suspension"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-018",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-019",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-020",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter",
+            "cab-weatherstrip"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-021",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat",
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-022",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "turbocharger"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-023",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-024",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "fuel-tank",
+            "injector"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-025",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "engine-oil-sump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-TS-026",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
           ]
         }
       ]

@@ -1554,6 +1554,13 @@
       "base": "4.1.75",
       "version": "4.1.76",
       "date": "2026-11-21"
+    },
+    {
+      "id": "tianjin-7m-k5-table-20261121",
+      "kind": "knowledge",
+      "base": "4.1.76",
+      "version": "4.1.77",
+      "date": "2026-11-21"
     }
   ]
 }

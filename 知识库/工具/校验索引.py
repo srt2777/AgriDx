@@ -303,6 +303,9 @@ class ArchiveAudit:
                     'source.model_ids', 'model_ids须为非空、无重复的规范型号编号列表', 'model_ids')
             if 'models' in source:
                 require(check_models(source['models']), 'scope.models', '精确型号列表无效或重复', 'models')
+            if 'allow_reference_without_machine_serial' in source:
+                require(type(source['allow_reference_without_machine_serial']) is bool and bool(source.get('minimum_machine_serial')),
+                        'scope.serial_reference', '缺少序列号时的引用规则须为布尔值且声明序列号下限', 'allow_reference_without_machine_serial')
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
                 require(isinstance(serial, str) and bool(re.fullmatch('[0-9]{6}', serial)) and check_models(source.get('models')),

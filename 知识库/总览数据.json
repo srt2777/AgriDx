@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-21",
-  "repository_version": "4.1.76",
+  "repository_version": "4.1.77",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "ca87405d09b13b3ff115509284617e06861adc94440a8848438719a604ca27d6",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "b2813325e339d110dfbfb5eaaba1dee8636aa08a3fdb889b589736e05fb3fc2b",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "ece07eace2a8e765b4cc4af54dba153a3ac7dbf8eeab8cbffcd4d09acced0214",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "1eafd42e8318ae044169ad0fa385c0ad16038bd4052cc9ded1907c660f0daf01",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 168,
-    "archived_entries": 11108,
+    "archived_entries": 11134,
     "learning_entries": 6875,
-    "total_library_entries": 17983,
+    "total_library_entries": 18009,
     "knowledge_documents": 216,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 17992,
+    "retrieval_chunks": 18018,
     "information_or_scope_entries": 696
   },
   "brands": [
     {
       "label": "约翰迪尔",
       "sources": 22,
-      "entries": 4420
+      "entries": 4446
     },
     {
       "label": "东方红",
@@ -201,7 +201,7 @@
   "entry_types": {
     "安全操作": 950,
     "操作/维护知识": 4507,
-    "维护/故障知识": 4903,
+    "维护/故障知识": 4929,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -219,7 +219,7 @@
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9668,
+    "整机／维保PDF": 9694,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -237,7 +237,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7504,
+    "PDF链接＋来源记录": 7530,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -326,7 +326,8 @@
     "引用选页已核对。已对照手册封面、机型、原页正文和表格。": 63,
     "引用选页已核对。已对照中文版技术正文、双语原表、机型列和选装条件。": 65,
     "引用选页已核对。已对照同一版次整本 PDF 与官方章节。": 19,
-    "引用选页已核对。执行者逐项对照俄文正文、实物配置、保养表和页脚。": 15
+    "引用选页已核对。执行者逐项对照俄文正文、实物配置、保养表和页脚。": 15,
+    "引用选页已核对。已对照 K5 中文原件、I7 与 G9 同组原厂章节和原表三栏。": 26
   },
   "research": {
     "reports": 3,
@@ -7995,7 +7996,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/7M2204-OMRE578526-K5-CN/来源记录.md",
       "source_url": "https://secure.viewer.zmags.com/services/DownloadPDF?publicationID=3fb193ed&selectedPages=all",
-      "entry_count": 18,
+      "entry_count": 44,
       "entry_ids": [
         "KB-JD-7M2204-OMRE578526-K5-CN-001",
         "KB-JD-7M2204-OMRE578526-K5-CN-002",
@@ -8014,7 +8015,33 @@
         "KB-JD-7M2204-OMRE578526-K5-CN-025",
         "KB-JD-7M2204-OMRE578526-K5-CN-026",
         "KB-JD-7M2204-OMRE578526-K5-CN-027",
-        "KB-JD-7M2204-OMRE578526-K5-CN-028"
+        "KB-JD-7M2204-OMRE578526-K5-CN-028",
+        "KB-JD-7M-K5-TS-001",
+        "KB-JD-7M-K5-TS-002",
+        "KB-JD-7M-K5-TS-003",
+        "KB-JD-7M-K5-TS-004",
+        "KB-JD-7M-K5-TS-005",
+        "KB-JD-7M-K5-TS-006",
+        "KB-JD-7M-K5-TS-007",
+        "KB-JD-7M-K5-TS-008",
+        "KB-JD-7M-K5-TS-009",
+        "KB-JD-7M-K5-TS-010",
+        "KB-JD-7M-K5-TS-011",
+        "KB-JD-7M-K5-TS-012",
+        "KB-JD-7M-K5-TS-013",
+        "KB-JD-7M-K5-TS-014",
+        "KB-JD-7M-K5-TS-015",
+        "KB-JD-7M-K5-TS-016",
+        "KB-JD-7M-K5-TS-017",
+        "KB-JD-7M-K5-TS-018",
+        "KB-JD-7M-K5-TS-019",
+        "KB-JD-7M-K5-TS-020",
+        "KB-JD-7M-K5-TS-021",
+        "KB-JD-7M-K5-TS-022",
+        "KB-JD-7M-K5-TS-023",
+        "KB-JD-7M-K5-TS-024",
+        "KB-JD-7M-K5-TS-025",
+        "KB-JD-7M-K5-TS-026"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md"
