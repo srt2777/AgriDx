@@ -23,8 +23,10 @@ const octoberTermCounts: Record<string, number> = {
   'electrical/instrument-panel': 7,
   'electrical/fuel-sensor': 2,
   'hydraulics/hitch-control': 23,
+  'hydraulics/hydraulic-seal': 2,
   'steering/steering-valve': 3,
   'transmission/gears': 2,
+  'transmission/clutch-friction': 5,
 };
 
 export function octoberComponents<T extends {id: string; parts: {id: string; evidence_terms: string[]}[]}>(components: T[]) {
