@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "kb_version": "2026.11.60",
+  "kb_version": "2026.11.61",
   "released": "2026-11-22",
   "project_version": "4.1.79",
   "counts": {
@@ -11,7 +11,7 @@
   },
   "content_hash": {
     "entries": "251549871ee17d43cd2d15755f4c99dd9b9592e28050e7402814ddc63ae15ac9",
-    "sources": "6c5d6ec1b48efe4b9cce1afc7b6d8ff6b739c0bab42ee0ce21a6ecad82c654d6",
+    "sources": "81d00de1e7d769c7da935cb3c670282f267ba0e1857d43362b74c9a6257b72d3",
     "hierarchy": "e87a9a6366defa563827bd9e36217286768c9da95336c29a2271d36c14ed6e8d",
     "entry_roles": "d721675d47ff0b849249ef18a2075299ca2067d003c182486705166651272328",
     "role_review_queue": "0b648c3480f2280adf6d4bcaaccf298970a59e61ba6265ee6325a0f89b3981fd",
