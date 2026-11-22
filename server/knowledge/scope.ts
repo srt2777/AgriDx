@@ -360,6 +360,7 @@ export interface ResolvedScope {
   frontLoader?: boolean;
   frontPto?: boolean;
   frontAxleSuspension?: boolean;
+  airConditioning?: boolean;
   airBrakes?: boolean;
   machineSerial?: string;
   manualNumbers?: string[];
@@ -496,11 +497,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     !/后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
   const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出轴|\s*PTO)|\bfront[ -]PTO\b/i);
   const frontAxleSuspension = equipmentMentioned(configurationText, /前(?:驱动)?桥悬架|前桥悬挂|\bfront[ -]axle suspension\b/i);
+  const airConditioning = equipmentMentioned(configurationText, /空调(?:系统)?|\bair[ -]condition(?:er|ing)\b/i);
   const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|(?:没有|无)(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
   const airBrakes = airBrakeMention && !noAirBrakes;
-  return { brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, frontLoader, frontPto, frontAxleSuspension, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), manualNumbers: manualNumbersIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, frontLoader, frontPto, frontAxleSuspension, airConditioning, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), manualNumbers: manualNumbersIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -521,6 +523,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.requiredAttachment === 'front_loader' && !scope.frontLoader) return undefined;
   if (chunk.requiredAttachment === 'front_pto' && !scope.frontPto) return undefined;
   if (chunk.requiredAttachment === 'front_axle_suspension' && !scope.frontAxleSuspension) return undefined;
+  if (chunk.requiredAttachment === 'air_conditioning' && !scope.airConditioning) return undefined;
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
   if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;

@@ -396,7 +396,7 @@ class ArchiveAudit:
                 require(entry['required_manual_number'] in re.findall(r'\bOM[A-Z]+\d+\b', source.get('version', '').upper()),
                         'scope.condition', '手册编号须与来源版本一致', 'required_manual_number')
             if 'required_attachment' in entry:
-                require(entry['required_attachment'] in ('front_loader', 'front_pto', 'front_axle_suspension') and check_models(entry.get('models')),
+                require(entry['required_attachment'] in ('front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning') and check_models(entry.get('models')),
                         'scope.condition', '附件条目须标注已登记的附件类型及精确适用机型', 'required_attachment')
             if 'required_brake_system' in entry:
                 require(entry['required_brake_system'] == 'air' and check_models(entry.get('models')),

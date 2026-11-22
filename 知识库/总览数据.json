@@ -5,7 +5,7 @@
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
     "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "573aba01d859289c3deb0aaa038ab937edafabefc5ebf41a26f380d64ba03025",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "63415088826efd4c449bac5e90259c8fdbb9adaf58027e33ed0f2ce900e30291",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "63fe7766dbbc8f14143c64a7bd1288fe59d3af12c78fa025b2c98491ec26fd70",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"

@@ -233,7 +233,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       (source.configuration !== undefined && entry.configuration !== source.configuration))) {
       throw new Error(`知识条目配置无效或与来源冲突：${entry.entry_id}`);
     }
-    if (entry.required_attachment !== undefined && (!['front_loader', 'front_pto', 'front_axle_suspension'].includes(entry.required_attachment) || !entry.models?.length)) {
+    if (entry.required_attachment !== undefined && (!['front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning'].includes(entry.required_attachment) || !entry.models?.length)) {
       throw new Error(`知识条目附件须有明确类型和适用机型：${entry.entry_id}`);
     }
     if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {

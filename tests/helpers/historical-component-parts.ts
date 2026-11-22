@@ -24,6 +24,7 @@ const octoberTermCounts: Record<string, number> = {
   'electrical/fuel-sensor': 2,
   'hydraulics/hitch-control': 23,
   'hydraulics/hydraulic-seal': 2,
+  'hydraulics/hydraulic-hose': 11,
   'steering/steering-valve': 3,
   'transmission/gears': 2,
   'transmission/clutch-friction': 5,

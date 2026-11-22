@@ -96,7 +96,7 @@ function reviewedMaintenanceList(question: string, manualFields: { label: string
  * Only attach a factual table answer to a matching manual and a maintenance lookup. */
 function maintenanceTableAnswer(question: string, manualFields: { label: string; text: string }[]) {
   if (!/保养|工时|维护|周期|手册|日检|小时|每年|每天|几年|多久|到期|几档|用什么脂|哪种脂|送去查|次级滤芯|要查什么|几处|几安|多少安|几分钟|在哪|哪里|哪几个盒|哪一槽|编号|离多远/i.test(question) ||
-      /怎么拆|怎样拆|如何拆|短接|跨接|跳过|绕过|失灵|失控|不起动|无法启动|不工作|漏油|受伤|事故|调压/.test(question)) return;
+      /怎么拆|怎样拆|如何拆|短接|跨接|跳过|绕过|失灵|失控|不起动|无法启动|不工作|不制冷|漏油|受伤|事故|调压/.test(question)) return;
   const text = question.toUpperCase().replace(/\s/g, '');
   const hours = new Set(text.match(/[0-9]+/g) ?? []);
   const matches = manualFields.filter(field => field.label === '查表答疑').flatMap(field => {
