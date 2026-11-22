@@ -65,12 +65,15 @@ export function faultCodeKey(code: string) {
 }
 
 /** Documentary restrictions are evaluated on the original question, including explicit manual editions. */
-export function controllerTableMatches(query: string, version: string, body: string): boolean {
+export function controllerTableMatches(query: string, version: string, body: string, code?: string): boolean {
   const text = query.toUpperCase();
   const book = version.toUpperCase();
   const publications = text.match(/\bOM[A-Z]+\d+\b/g) ?? [];
   if (publications.some(id => !book.includes(id))) return false;
   for (const hit of text.matchAll(/(?:版次|版本)\s*[：:]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)) {
+    if (!book.includes(hit[1] || hit[2])) return false;
+  }
+  for (const hit of text.matchAll(/\bOM[A-Z]+\d+\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|\b(?:ISSUE|EDITION)\s+([A-Z]\d{1,2})\b/g)) {
     if (!book.includes(hit[1] || hit[2])) return false;
   }
   const values = (label: string) => body.split('\n').find(line => line.startsWith('- ' + label + '：'))?.split('：')[1]?.split('、') ?? [];
@@ -85,6 +88,29 @@ export function controllerTableMatches(query: string, version: string, body: str
     }
     return false;
   };
+  if (body.includes('- 报码所需配置：') && code) {
+    const equipment = body.split('\n').filter(line => line.startsWith('- 报码所需配置：')).map(line => line.slice('- 报码所需配置：'.length).split('｜'))
+      .find(([codes]) => codes.split('、').some(printed => faultCodeKey(printed) === faultCodeKey(code)))?.[1];
+    if (equipment) {
+      const normalized = text.normalize('NFKC').replace(/\s+/g, '');
+      const descriptions: Record<string, string[]> = {
+        'AutoPowr 无级变速箱': ['AUTOPOWR', '无级变速箱', 'IVT'],
+        'PowerShift 变速箱': ['POWERSHIFT', '全动力换挡变速箱'],
+        'ActiveSeat 主动座椅': ['ACTIVESEAT', '主动座椅'],
+        'AutoTrac 自动转向': ['AUTOTRAC', '自动转向系统'],
+        'GreenStar 显示器': ['GREENSTAR'], '悬浮前桥': ['悬浮前桥', '前桥悬架', '悬架前桥'],
+        '空调系统': ['空调'], '气制动系统': ['气制动', '气刹'], '选择控制阀系统': ['选择控制阀', 'SCV'],
+      };
+      for (const name of equipment.split('、')) {
+        const choices = descriptions[name] ?? [name.normalize('NFKC').toUpperCase().replace(/\s+/g, '')];
+        if (!choices.some(alias => normalized.includes(alias))) return false;
+        if (choices.some(alias => {
+          const pos = normalized.indexOf(alias);
+          return pos >= 0 && /(?:无|非|没有|未|未装|没装|未配|没配|未安装|没安装|未配备|不带|不是|并非|WITHOUT|NO)$/.test(normalized.slice(0, pos));
+        })) return false;
+      }
+    }
+  }
   return !values('互斥配置').some(term => mentioned(term, false)) &&
     !values('所需配置').some(term => mentioned(term, true));
 }

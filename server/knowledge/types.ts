@@ -9,12 +9,15 @@ export interface KnowledgeChunk {
   text: string;
   entryId?: string;
   sourceId?: string;
+  /** Independently reviewed editions of this fact. Only the chosen view reaches an answer. */
+  editionEvidence?: KnowledgeChunk[];
   /** Bound by the archive loader after checking the entry, source and section. */
   indexedReference?: Readonly<{ entryId: string; sourceId: string }>;
   brand?: string;
   model?: string;
   /** Only populated when declared by the source; never inferred from the model name. */
   engineModel?: string;
+  requiredEngineBrand?: '上柴' | '东方红';
   faultCodes?: string[];
   /** A qualified code selects an independently reviewed row within this table. */
   controllerCodeTable?: true;
@@ -27,8 +30,10 @@ export interface KnowledgeChunk {
   driveConfiguration?: '2WD' | '4WD';
   requiresExplicitDrive?: boolean;
   powershiftEdition?: 'full' | 'partial';
-  requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning';
+  requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
   requiredManualNumber?: string;
+  requiredMarket?: 'EU';
+  requiredManualIssue?: string;
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;
   allowReferenceWithoutMachineSerial?: boolean;
@@ -75,3 +80,10 @@ export interface DiagnosticMetadata {
   riskLevel: 'low' | 'high' | 'unknown';
 }
 
+
+/** One archive row per fact. Each answerable view has exactly one source and its own body. */
+export function evidenceEditions(chunk: KnowledgeChunk): KnowledgeChunk[] {
+  if (!chunk.editionEvidence) return [chunk];
+  const { editionEvidence, ...primary } = chunk;
+  return [primary, ...editionEvidence];
+}

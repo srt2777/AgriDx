@@ -19,6 +19,7 @@ type Entry = {
   model: string;
   models?: string[];
   required_manual_number?: string;
+  edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string }[];
   title: string;
   locator: string;
   knowledge_path: string;
@@ -61,7 +62,7 @@ for (let i = 0; i < changes.length; i += 2) {
 }
 
 const sourceRows = JSON.parse(readFileSync(indexPath.replace('entries.jsonl', 'sources.json'), 'utf8')) as
-  { source_id: string; minimum_machine_serial?: string; allow_reference_without_machine_serial?: boolean }[];
+  { source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string; allow_reference_without_machine_serial?: boolean }[];
 const serialPolicies = new Map(sourceRows.map(source => [source.source_id, source]));
 
 const agent = new ToolExecutor(buildContextRegistry());
@@ -88,7 +89,7 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
   }
   if (previous !== undefined) modifiedEntries++;
   const { entry_id: id, source_id: sourceId, brand, title, locator } = entry;
-  const models = entry.models ?? [entry.model];
+  const models = entry.models ?? serialPolicies.get(sourceId)?.models ?? [entry.model];
   assert.ok(models.length, id);
   const detailResult = await agent.execute('get_knowledge_entry', { entryId: id });
   assert.ok(detailResult.ok, detailResult.content);
@@ -103,22 +104,24 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
   if (changedSections.has(sectionKey)) {
     const expected = changedSections.get(sectionKey);
     assert.ok(expected, id + ' 的索引仍指向已移除的正文');
-    assert.equal(detail.content.replace(/\r\n/g, '\n'), expected, id + ' 的 Agent 正文与手册卡片不一致');
+    const primary = entry.edition_evidence ? expected.split('\n').filter(line => !line.startsWith('- 分册依据：')).join('\n').trim() : expected;
+    assert.equal(detail.content.replace(/\r\n/g, '\n'), primary, id + ' 的 Agent 正文与手册卡片不一致');
   }
   const serialPolicy = serialPolicies.get(sourceId);
   const minimumSerial = serialPolicy?.minimum_machine_serial;
   const edition = entry.required_manual_number ? `随车手册 ${entry.required_manual_number}，` : '';
-  const prefix = edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '');
+  const market = serialPolicies.get(sourceId)?.required_market === 'EU' ? '欧洲版，版次 ' + (serialPolicy.required_manual_issue ?? '') + '，' : '';
+  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '');
   for (const model of models) {
     const hits = await search(prefix + title, brand, model);
     assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === sourceId && hit.locator === locator),
       `${id}: ${brand} ${model} 未检索到正确来源和定位`);
     if (minimumSerial) {
       const earlier = String(Number(minimumSerial) - 1).padStart(6, '0');
-      const outside = await search(edition + `整机序列号 ${earlier}，${title}`, brand, model);
+      const outside = await search(market + edition + `整机序列号 ${earlier}，${title}`, brand, model);
       assert.ok(outside.every(hit => hit.sourceId !== sourceId), id + '：早于起始序列号');
       for (const query of [title, `零件号 ${minimumSerial}，${title}`]) {
-        const sameSource = (await search(edition + query, brand, model)).filter(hit => hit.sourceId === sourceId);
+        const sameSource = (await search(market + edition + query, brand, model)).filter(hit => hit.sourceId === sourceId);
         if (serialPolicy?.allow_reference_without_machine_serial) {
           assert.ok(sameSource.every(hit => hit.applicability === 'pending' && hit.retrieval?.referenceOnly), id);
         } else {
@@ -131,6 +134,22 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
       assert.ok(missingEdition.every(hit => hit.entryId !== id), id + ' 需要确认随车手册编号');
     }
     matchedModels++;
+  }
+  for (const alternative of entry.edition_evidence ?? []) {
+    const result = await agent.execute('get_knowledge_entry', { entryId: id, sourceId: alternative.source_id });
+    assert.ok(result.ok, result.content);
+    const view = JSON.parse(result.content);
+    assert.equal(view.sourceId, alternative.source_id);
+    assert.ok(view.content.includes(alternative.summary) && view.content.includes(alternative.locator), id);
+    const serial = serialPolicies.get(alternative.source_id)?.minimum_machine_serial;
+    const query = [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
+      serial && '整机序列号 ' + serial, title].filter(Boolean).join('，');
+    for (const model of alternative.models) {
+      const hits = await search(query, brand, model);
+      assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === alternative.source_id && hit.locator === alternative.locator),
+        id + ' 缺少该车型的分册正文：' + model);
+      matchedModels++;
+    }
   }
   const wrong = /\(G4\)$/i.test(models[0]) ? models[0].replace(/\(G4\)$/i, '') : `${models[0]}(G4A)`;
   if (!models.includes(wrong)) {

@@ -56,16 +56,18 @@ before(() => {
 test('indexes each archived entry exactly once and preserves the 9 existing chunks', () => {
   const indexed = fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', 'utf8')
     .trim().split(/\r?\n/).map((line) => JSON.parse(line) as {
-      entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string;
+      entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string; required_manual_number?: string;
     });
   const sources = JSON.parse(fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/sources.json', 'utf8')) as {
-    source_id: string; models?: string[]; minimum_machine_serial?: string;
+    source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string;
   }[];
   const sourceModels = new Map(sources.map((source) => [source.source_id, source.models]));
   const serialLimits = new Map(sources.map(source => [source.source_id, source.minimum_machine_serial]));
+  const markets = new Map(sources.map(source => [source.source_id, source.required_market]));
+  const issues = new Map(sources.map(source => [source.source_id, source.required_manual_issue]));
   assert.equal(stats().archivedEntries, indexed.length);
   assert.equal(stats().chunks, indexed.length + stats().learningEntries + 9);
-  const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type }) => {
+  const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type, required_manual_number }) => {
     let exactModel = models?.[0] ?? sourceModels.get(source_id)?.[0] ?? model;
     const range = sourceModels.get(source_id);
     const titleModels = resolveScope(title, {}).models.filter((item) => !['国三', '国四'].includes(item));
@@ -80,7 +82,8 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
       exactModel = titleModels.join('/');
     }
     const minimum = serialLimits.get(source_id);
-    const query = minimum ? `整机序列号 ${minimum}，${title}` : title;
+    const query = [required_manual_number && '随车手册 ' + required_manual_number,
+      markets.get(source_id) === 'EU' && '欧洲版', issues.get(source_id) && '版次 ' + issues.get(source_id), minimum && '整机序列号 ' + minimum, title].filter(Boolean).join('，');
     const found = retrieve(query, indexed.length, { ...tractor, brand, model: exactModel });
     const chunk = expectEntry(found, entry_id);
     assert.ok(chunk.sourceId);

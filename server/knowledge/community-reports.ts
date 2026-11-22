@@ -11,7 +11,7 @@ import {
   type CommunityReportSet,
   type CommunityReportSource,
 } from '../../shared/knowledge-community-reports';
-import type { KnowledgeChunk } from './types';
+import { evidenceEditions, type KnowledgeChunk } from './types';
 import { loadKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 
 const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界']);
@@ -62,12 +62,13 @@ export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityRep
     if (!chunk.brand || !chunk.sourceId) continue;
     if (chunk.brand === COMMUNITY_REPORT_EXCLUDED_BRAND) continue;
     const models = snapshot.entryModels.get(chunk.entryId!) ?? [];
+    const editions = evidenceEditions(chunk);
     const components = snapshot.retrievalOrganization.entryComponents[chunk.entryId!] ?? [];
     for (const model of models) {
       for (const componentId of components) {
         const key = JSON.stringify([chunk.brand, model, componentId]);
         const list = grouped.get(key) ?? [];
-        list.push(chunk);
+        list.push(editions.find(view => view.models?.includes(model)) ?? chunk);
         grouped.set(key, list);
       }
     }

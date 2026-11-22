@@ -62,7 +62,7 @@ export interface CatalogEntry {
   entryId: string;
   title: string;
   entryType: string;
-  /** Read directly from the sole archived Markdown body; never a second knowledge copy. */
+  /** The indexed fact's primary or independently reviewed, model-matched edition body. */
   content: string;
   sourceId: string;
   sourceUrl: string;

@@ -149,6 +149,34 @@
           "evidence_terms": [
             "恒转速开关"
           ]
+        },
+        {
+          "id": "intake-manifold-pressure-sensor",
+          "name": "进气歧管压力传感器",
+          "evidence_terms": [
+            "进气歧管压力传感器"
+          ]
+        },
+        {
+          "id": "turbocharger-speed-sensor",
+          "name": "涡轮增压器转速传感器",
+          "evidence_terms": [
+            "涡轮增压器转速传感器"
+          ]
+        },
+        {
+          "id": "egr-temperature-sensor",
+          "name": "废气再循环温度传感器",
+          "evidence_terms": [
+            "废气再循环温度传感器"
+          ]
+        },
+        {
+          "id": "egr-valve",
+          "name": "废气再循环阀",
+          "evidence_terms": [
+            "废气再循环阀"
+          ]
         }
       ]
     },
@@ -242,6 +270,27 @@
           "evidence_terms": [
             "燃油计量单元"
           ]
+        },
+        {
+          "id": "fuel-pressure-sensor",
+          "name": "燃油压力传感器",
+          "evidence_terms": [
+            "燃油压力传感器"
+          ]
+        },
+        {
+          "id": "high-pressure-fuel-pump",
+          "name": "高压燃油泵",
+          "evidence_terms": [
+            "高压燃油泵"
+          ]
+        },
+        {
+          "id": "fuel-lift-pump",
+          "name": "燃油输油泵",
+          "evidence_terms": [
+            "燃油输油泵"
+          ]
         }
       ]
     },
@@ -322,6 +371,20 @@
             "冷却液种类",
             "冷却液品种",
             "冷却液的种类"
+          ]
+        },
+        {
+          "id": "charge-air-cooler",
+          "name": "增压空气冷却器",
+          "evidence_terms": [
+            "增压空气冷却器"
+          ]
+        },
+        {
+          "id": "cooling-fan-drive",
+          "name": "冷却风扇驱动机构",
+          "evidence_terms": [
+            "冷却风扇驱动机构"
           ]
         }
       ]
@@ -412,6 +475,13 @@
           "evidence_terms": [
             "多用途润滑脂",
             "多用途锂基脂"
+          ]
+        },
+        {
+          "id": "engine-oil-pressure-sensor",
+          "name": "发动机机油压力传感器",
+          "evidence_terms": [
+            "发动机机油压力传感器"
           ]
         }
       ]
@@ -639,6 +709,36 @@
           "evidence_terms": [
             "保养计数器",
             "保养工时计数器"
+          ]
+        },
+        {
+          "id": "lamp-bulb",
+          "name": "照明灯泡与灯座",
+          "evidence_terms": [
+            "灯泡",
+            "灯座"
+          ]
+        },
+        {
+          "id": "primary-display-unit",
+          "name": "主显示单元",
+          "evidence_terms": [
+            "主显示单元"
+          ]
+        },
+        {
+          "id": "engine-starting-aid",
+          "name": "发动机起动辅助装置",
+          "evidence_terms": [
+            "发动机起动辅助装置"
+          ]
+        },
+        {
+          "id": "commandcenter-display",
+          "name": "CommandCenter 显示器",
+          "evidence_terms": [
+            "CommandCenter 显示器",
+            "CommandCenter"
           ]
         }
       ]
@@ -957,6 +1057,90 @@
           "evidence_terms": [
             "PowrQuad Plus 和 AutoQuad Plus 变速箱控制单元"
           ]
+        },
+        {
+          "id": "autopowr-speed-lever",
+          "name": "AutoPowr 调速操纵杆",
+          "evidence_terms": [
+            "AutoPowr 调速操纵杆"
+          ]
+        },
+        {
+          "id": "reverser-lever",
+          "name": "换向操纵杆",
+          "evidence_terms": [
+            "换向操纵杆"
+          ]
+        },
+        {
+          "id": "transmission-clutch",
+          "name": "变速箱离合器",
+          "evidence_terms": [
+            "变速箱离合器"
+          ]
+        },
+        {
+          "id": "park-sump-block",
+          "name": "驻车油路阀块",
+          "evidence_terms": [
+            "驻车油路阀块"
+          ]
+        },
+        {
+          "id": "gear-selector",
+          "name": "换挡选择器",
+          "evidence_terms": [
+            "换挡选择器"
+          ]
+        },
+        {
+          "id": "autopowr-controller",
+          "name": "AutoPowr 变速箱控制器",
+          "evidence_terms": [
+            "AutoPowr 变速箱控制器"
+          ]
+        },
+        {
+          "id": "reverse-brake-solenoid",
+          "name": "倒挡制动电磁阀",
+          "evidence_terms": [
+            "倒挡制动电磁阀"
+          ]
+        },
+        {
+          "id": "transmission-speed-sensor",
+          "name": "变速箱转速传感器",
+          "evidence_terms": [
+            "变速箱转速传感器"
+          ]
+        },
+        {
+          "id": "powershift-controller",
+          "name": "PowerShift 变速箱控制器",
+          "evidence_terms": [
+            "PowerShift 变速箱控制器"
+          ]
+        },
+        {
+          "id": "clutch-pressure-sensor",
+          "name": "离合器压力传感器",
+          "evidence_terms": [
+            "离合器压力传感器"
+          ]
+        },
+        {
+          "id": "countershaft-speed-sensor",
+          "name": "中间轴转速传感器",
+          "evidence_terms": [
+            "中间轴转速传感器"
+          ]
+        },
+        {
+          "id": "powershift-clutch",
+          "name": "PowerShift 变速箱离合器",
+          "evidence_terms": [
+            "PowerShift 变速箱离合器"
+          ]
         }
       ]
     },
@@ -1069,7 +1253,11 @@
             "下降控制旋钮",
             "力位综合控制",
             "灵敏度控制",
-            "提升臂位置传感器"
+            "提升臂位置传感器",
+            "前悬挂机具操纵杆",
+            "后悬挂机具操纵杆",
+            "前悬挂操纵杆",
+            "悬挂位置检测装置"
           ]
         },
         {
@@ -1166,7 +1354,8 @@
           "name": "悬挂控制阀",
           "evidence_terms": [
             "悬挂液压控制阀",
-            "液压提升阀"
+            "液压提升阀",
+            "后悬挂控制阀"
           ]
         },
         {
@@ -1228,6 +1417,35 @@
             "悬挂架黄油嘴",
             "液压悬挂架系统的各个黄油嘴"
           ]
+        },
+        {
+          "id": "hydraulic-oil-drain-container",
+          "name": "漏油容器",
+          "evidence_terms": [
+            "漏油容器",
+            "漏泄油容器"
+          ]
+        },
+        {
+          "id": "hydraulic-oil-reservoir",
+          "name": "液压储油箱",
+          "evidence_terms": [
+            "液压储油箱"
+          ]
+        },
+        {
+          "id": "hydraulic-oil-temperature-sensor",
+          "name": "液压油温度传感器",
+          "evidence_terms": [
+            "液压油温度传感器"
+          ]
+        },
+        {
+          "id": "scv-remote-position-sensor",
+          "name": "选择控制阀远程位置传感器",
+          "evidence_terms": [
+            "选择控制阀远程位置传感器"
+          ]
         }
       ]
     },
@@ -1250,7 +1468,8 @@
             "安全阀",
             "优先阀",
             "转向切换电磁阀",
-            "转向阀芯"
+            "转向阀芯",
+            "转向阀"
           ]
         },
         {
@@ -1317,6 +1536,20 @@
           "name": "AutoTrac 转向系统控制单元",
           "evidence_terms": [
             "AutoTrac 转向系统控制单元"
+          ]
+        },
+        {
+          "id": "steering-wheel-position-sensor",
+          "name": "方向盘位置传感器",
+          "evidence_terms": [
+            "方向盘位置传感器"
+          ]
+        },
+        {
+          "id": "steering-flow-meter",
+          "name": "转向流量计传感器",
+          "evidence_terms": [
+            "转向流量计传感器"
           ]
         }
       ]
@@ -1427,6 +1660,41 @@
           "evidence_terms": [
             "制动控制单元"
           ]
+        },
+        {
+          "id": "auxiliary-brake-control-valve",
+          "name": "辅助制动控制阀",
+          "evidence_terms": [
+            "辅助制动控制阀"
+          ]
+        },
+        {
+          "id": "brake-pressure-sensor",
+          "name": "辅助制动压力传感器",
+          "evidence_terms": [
+            "辅助制动压力传感器"
+          ]
+        },
+        {
+          "id": "brake-cooling-valve",
+          "name": "制动冷却控制阀",
+          "evidence_terms": [
+            "制动冷却控制阀"
+          ]
+        },
+        {
+          "id": "front-brake-control-valve",
+          "name": "前制动控制阀",
+          "evidence_terms": [
+            "前制动控制阀"
+          ]
+        },
+        {
+          "id": "parking-brake-pressure-sensor",
+          "name": "驻车制动压力传感器",
+          "evidence_terms": [
+            "驻车制动压力传感器"
+          ]
         }
       ]
     },
@@ -1532,14 +1800,16 @@
           "id": "front-axle-position",
           "name": "前桥位置传感器",
           "evidence_terms": [
-            "前轴位置传感器"
+            "前轴位置传感器",
+            "前桥悬架位置传感器"
           ]
         },
         {
           "id": "suspended-axle-valve",
           "name": "悬浮前桥电磁阀",
           "evidence_terms": [
-            "升降阀"
+            "升降阀",
+            "悬浮前桥锁止及解锁阀"
           ]
         },
         {
@@ -1571,6 +1841,37 @@
           "evidence_terms": [
             "前桥摆座",
             "前桥的前后摆座"
+          ]
+        },
+        {
+          "id": "front-hitch-mount-fastener",
+          "name": "前悬挂装置至主车架的固定螺栓",
+          "evidence_terms": [
+            "前悬挂装置至主车架",
+            "金色螺栓",
+            "灰蓝色螺栓"
+          ]
+        },
+        {
+          "id": "drawbar-mount-fastener",
+          "name": "牵引杆固定螺钉",
+          "evidence_terms": [
+            "牵引杆固定螺钉",
+            "牵引杆固定螺栓"
+          ]
+        },
+        {
+          "id": "front-suspension-controller",
+          "name": "前桥悬架控制单元",
+          "evidence_terms": [
+            "前桥悬架控制单元"
+          ]
+        },
+        {
+          "id": "front-suspension-pressure-sensor",
+          "name": "前桥悬架压力传感器",
+          "evidence_terms": [
+            "前桥悬架压力传感器"
           ]
         }
       ]
@@ -1644,7 +1945,8 @@
           "evidence_terms": [
             "驾驶室开关",
             "管理开关",
-            "挡板开关"
+            "挡板开关",
+            "后动力输出轴开关"
           ]
         }
       ]
@@ -1773,6 +2075,27 @@
           "evidence_terms": [
             "座椅导轨",
             "导轨"
+          ]
+        },
+        {
+          "id": "active-seat",
+          "name": "主动座椅",
+          "evidence_terms": [
+            "主动座椅"
+          ]
+        },
+        {
+          "id": "cab-switch-module",
+          "name": "驾驶室开关模块",
+          "evidence_terms": [
+            "驾驶室开关模块"
+          ]
+        },
+        {
+          "id": "single-lever-control",
+          "name": "驾驶室单杆操纵装置",
+          "evidence_terms": [
+            "驾驶室单杆操纵装置"
           ]
         }
       ]
@@ -70535,7 +70858,10 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
         }
       ]
     },
@@ -70544,7 +70870,9 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
         }
       ]
     },
@@ -70553,7 +70881,10 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "differential-bearing",
+            "rear-bevel-drive"
+          ]
         }
       ]
     },
@@ -108250,7 +108581,9 @@
         {
           "component_id": "electrical",
           "part_ids": [
-            "starter"
+            "starter",
+            "battery",
+            "wiring"
           ]
         }
       ]
@@ -108381,7 +108714,9 @@
         {
           "component_id": "chassis",
           "part_ids": [
-            "wheel-rim"
+            "wheel-rim",
+            "wheel-fastener",
+            "tyre"
           ]
         }
       ]
@@ -126118,7 +126453,20 @@
           "component_id": "transmission",
           "part_ids": [
             "engine-transmission-u-joint",
-            "rear-axle-bearing"
+            "rear-axle-bearing",
+            "transmission-oil-level-window"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-oil-drain-container"
+          ]
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
           ]
         }
       ]
@@ -126298,6 +126646,12 @@
           "part_ids": [
             "air-filter"
           ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
         }
       ]
     },
@@ -126343,6 +126697,1589 @@
           "component_id": "electrical",
           "part_ids": [
             "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-004",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-005",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay",
+            "starter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R015-011",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "lamp-bulb",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R016-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "lamp-bulb"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R016-004",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "lamp-bulb",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R016-005",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "lamp-bulb"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R016-006",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "lamp-bulb",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R016-007",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R017-001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-hitch-mount-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R017-002",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "drawbar-mount-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R019-005",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "water-separator"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R019-007",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-EL01",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay",
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-EL02",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-EL03",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring",
+            "can-bus",
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-EL04",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-EL05",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-EL06",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-WATER",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "water-separator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-OIL-PRESS",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "engine-oil-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-PRESS",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "intake-manifold-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-SPEED",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger-speed-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "intake-temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-AIR-FILTER",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-RAIL",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-rail-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-TEMP",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EXHAUST-TEMP",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAC",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "charge-air-cooler"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FAN",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "cooling-fan-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ID-VIN",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller",
+            "central-controller",
+            "engine-controller"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-CAL",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-HAND-THROTTLE",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "hand-throttle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SUPPLY",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-COMM",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "autopowr-speed-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-FRONT-HITCH",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-REAR-HITCH",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ASU-SEAT",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "active-seat"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SUPPLY",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SECONDARY-VALVE",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "auxiliary-brake-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SECONDARY-PRESS",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COOLING-VALVE",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-cooling-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-HARNESS",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-VALVE",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "front-brake-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-PEDAL",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COMM",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HYD-LEVEL",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-oil-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-THROTTLE",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "accelerator-pedal-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SUPPLY",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SEAT",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "seat-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-REVERSER",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "reverser-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-CLUTCH-PEDAL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-FUEL-LEVEL",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuel-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-DIFF-LOCK",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-lock"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-SUPPLY",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-AIR-BRAKE",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-TEMP",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-oil-temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-FILTER",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-PTO-SWITCH",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-PTO-CLUTCH",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-SUPPLY",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-switch-module"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "single-lever-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-BARO",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "atmospheric-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR-TEMP",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "egr-temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAM",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "cam-position-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CRANK",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "crank-position-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-ACT",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-HIGH-PUMP",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "high-pressure-fuel-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "egr-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-TEMP",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-LIFT-PUMP",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-lift-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-ARMREST",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-SUPPLY",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-CAL",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-POSITION",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-MESSAGES",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-SUPPLY",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-POSITION",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-CAN",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-CAL",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "primary-display-unit"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-START-AID",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-starting-aid"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-PRESS",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transmission-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-VALVE",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "park-sump-block"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-PRESS",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-MOTION",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gear-selector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-OIL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "autopowr-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SUPPLY",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "autopowr-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-SOL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gear-clutch-solenoid"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-REVERSE-SOL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "reverse-brake-solenoid"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-COMM",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "autopowr-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SPEED",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transmission-speed-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-OIL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powershift-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SUPPLY",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powershift-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-PRESS",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-COMM",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powershift-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-VALVE",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "park-sump-block"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gear-clutch-solenoid"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-REV-BRAKE",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "reverse-brake-solenoid"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-COUNTERSHAFT",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "countershaft-speed-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-PRESS",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-MOTION",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gear-selector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SLIP",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powershift-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-COMM",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-suspension-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-POS",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle-position"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-HARNESS",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-PRESS",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-suspension-pressure-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-LOCK-VALVES",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "suspended-axle-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-IMPLEMENT-CONNECTOR",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "ehr-operator-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-REMOTE-POS",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-remote-position-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-EXTERNAL",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-FRONT-HITCH",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-angle-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-wheel-position-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-VALVE",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-FLOW",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-flow-meter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-MOTION",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "implement-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-COMM",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-AC",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-ac-compressor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R022-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "commandcenter-display"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing",
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing",
+            "rear-bevel-drive"
           ]
         }
       ]

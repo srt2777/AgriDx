@@ -142,7 +142,7 @@ export function causalEdgesForChunks(chunks: readonly KnowledgeChunk[], causal: 
   }
   const out: CausalEdge[] = [];
   for (const chunk of chunks) {
-    if (chunk.entryId) out.push(...(byEntry.get(chunk.entryId) ?? []));
+    if (chunk.entryId) out.push(...(byEntry.get(chunk.entryId) ?? []).filter(edge => edge.sourceId === chunk.sourceId));
   }
   return out;
 }

@@ -5,7 +5,7 @@ import type {
 } from '../../shared/knowledge-catalog';
 import { canonicalCatalogBrand } from '../../shared/knowledge-catalog';
 import type { ArchiveSource } from './archive';
-import type { KnowledgeChunk } from './types';
+import { evidenceEditions, type KnowledgeChunk } from './types';
 import { buildCommonFramework, commonEntryIds, validateCommonDefinition } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 
@@ -24,13 +24,14 @@ interface SourceMetadata {
   model: string;
   document_type: string;
 }
+interface SearchableLibraryEntry { entry: LibraryEntry; searchable: string }
 interface CatalogState {
   catalog: KnowledgeCatalog;
   chunks: KnowledgeChunk[];
   links: Map<string, EntryLink[]>;
   chunksByModel: Map<string, Map<string, KnowledgeChunk[]>>;
   commonDefinition: CommonFrameworkDefinition;
-  library: { entry: LibraryEntry; searchable: string }[];
+  library: (SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] })[];
 }
 
 /** Group the existing records exactly once; no facts, causal edges or applicability are inferred. */
@@ -83,7 +84,7 @@ function counts(chunks: KnowledgeChunk[]): CatalogCounts {
     roleCoverage: roleCoverage(chunks),
     riskCoverage,
     entryCount: new Set(chunks.map((chunk) => chunk.entryId)).size,
-    faultCount: chunks.filter((chunk) => chunk.entryType === '维护/故障知识').length,
+    faultCount: new Set(chunks.filter((chunk) => chunk.entryType === '维护/故障知识').map(chunk => chunk.entryId)).size,
     sourceCount: new Set(chunks.map((chunk) => chunk.sourceId)).size,
     entryTypes: [...new Set(chunks.map((chunk) => chunk.entryType).filter((type): type is string => Boolean(type)))].sort((a, b) => a.localeCompare(b, 'zh-CN')),
   };
@@ -142,7 +143,7 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
         const part = component.parts.find((candidate) => candidate.id === partId);
         // Presence is necessary, not sufficient: these manually maintained links express
         // a lookup relation only, never a diagnosis or a confirmed damaged part.
-        if (!part || !part.evidence_terms.some((term) => `${chunk.heading}\n${chunk.text}`.includes(term))) {
+        if (!part || evidenceEditions(chunk).some(view => !part.evidence_terms.some(term => `${view.heading}\n${view.text}`.includes(term)))) {
           throw new Error(`零件关联须在原知识段中有依据：${record.entry_id}/${partId}`);
         }
       }
@@ -172,7 +173,8 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
   // strings remain independent so names shared across manufacturers cannot mix.
   const chunksByBrand = new Map<string, KnowledgeChunk[]>();
   const chunksByModel = new Map<string, Map<string, KnowledgeChunk[]>>();
-  for (const chunk of chunks) {
+  const views = chunks.flatMap(evidenceEditions);
+  for (const chunk of views) {
     const brand = chunk.brand!;
     const brandChunks = chunksByBrand.get(brand) ?? [];
     brandChunks.push(chunk);
@@ -220,7 +222,7 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
   const catalog: KnowledgeCatalog = {
     totals: {
       entries: chunks.length + learning.length, archivedEntries: chunks.length, learningEntries: learning.length,
-      sources: new Set(chunks.map((chunk) => chunk.sourceId)).size,
+      sources: new Set(views.map(chunk => chunk.sourceId)).size,
       brands: brands.length, models: brands.reduce((total, brand) => total + brand.models.length, 0),
       faultEntries: chunks.filter((chunk) => chunk.entryType === '维护/故障知识').length,
       mappedEntries: links.size,
@@ -237,8 +239,9 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
       '1w+按可独立定位的索引条目累计；数量达到目标不代表独立故障种类、机型覆盖或实车验证程度。',
     ],
   };
-  const archived: LibraryEntry[] = chunks.map(chunk => ({ ...asEntry(chunk), collection: 'archive',
-    brand: chunk.brand!, models: modelsOf(chunk, sources) }));
+  const archiveEntry = (chunk: KnowledgeChunk): LibraryEntry => ({ ...asEntry(chunk), collection: 'archive',
+    brand: chunk.brand!, models: modelsOf(chunk, sources) });
+  const archived = chunks.map(archiveEntry);
   catalog.organization = organizeLibrary(archived, learning);
   // Interleave both collections so the common entrance immediately exposes both.
   const combined: LibraryEntry[] = [];
@@ -246,11 +249,14 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
     if (archived[index]) combined.push(archived[index]);
     if (learning[index]) combined.push(learning[index]);
   }
-  const library = combined.map(entry => ({ entry, searchable: normalizeSearch([
+  const searchable = (entry: LibraryEntry): SearchableLibraryEntry => ({ entry, searchable: normalizeSearch([
     entry.entryId, entry.title, entry.entryType, entry.content,
     ...(entry.collection === 'archive' ? [entry.brand, ...entry.models, entry.sourceId] : [entry.topic]),
-  ].join('\n')) }));
-  const state = { catalog, chunks, links, chunksByModel, commonDefinition, library };
+  ].join('\n')) });
+  const editions = new Map(chunks.filter(chunk => chunk.editionEvidence).map(chunk =>
+    [chunk.entryId, chunk.editionEvidence!.map(view => searchable(archiveEntry(view)))]));
+  const library = combined.map(entry => ({ ...searchable(entry), editions: editions.get(entry.entryId) }));
+  const state = { catalog, chunks: views, links, chunksByModel, commonDefinition, library };
   return (filters = {}) => {
     const selected = selectKnowledgeCatalog(state, filters);
     return filters.collection || filters.kind || filters.topic || filters.entryType || filters.q || filters.page || filters.role
@@ -264,12 +270,18 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const collection = filters.collection ?? 'all';
   const query = filters.q?.trim() ?? '';
   const terms = normalizeSearch(query).split(/\s+/).filter(Boolean);
-  const matches = state.library.filter(({ entry, searchable }) =>
+  const matchesView = ({ entry, searchable }: SearchableLibraryEntry) =>
     (collection === 'all' || entry.collection === collection) &&
+    (!filters.model || (entry.collection === 'archive' && entry.models.includes(filters.model) && entry.brand === canonicalCatalogBrand(filters.brand!))) &&
     (!filters.kind || libraryKind(entry) === filters.kind) &&
     (!filters.topic || (entry.collection === 'learning' && entry.topic === filters.topic)) &&
     (!filters.entryType || (entry.collection === 'archive' && entry.entryType === filters.entryType)) &&
-    (!filters.role || (entry.collection === 'archive' && Boolean(entry.roles?.includes(filters.role)))) && terms.every(term => searchable.includes(term)));
+    (!filters.role || (entry.collection === 'archive' && Boolean(entry.roles?.includes(filters.role)))) && terms.every(term => searchable.includes(term));
+  const matches: SearchableLibraryEntry[] = [];
+  for (const row of state.library) {
+    const match = matchesView(row) ? row : row.editions?.find(matchesView);
+    if (match) matches.push(match);
+  }
   const pageSize = 20;
   const requested = Number(filters.page ?? '1');
   const page = Math.min(Number.isSafeInteger(requested) && requested > 0 ? requested : 1, Math.max(1, Math.ceil(matches.length / pageSize)));

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import type { KnowledgeChunk } from './types';
-import { configureIndexedModels, manualNumbersIn } from './scope';
+import { evidenceEditions, type KnowledgeChunk } from './types';
+import { configureIndexedModels, archiveModelKey, manualNumbersIn } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes } from './fault-codes';
 
@@ -15,12 +15,11 @@ const ROLE_BASES = ['原文标记', '人工核对'];
 const RISK_LEVELS = ['high', 'medium', 'low'];
 const NON_DIAGNOSTIC_ENTRY_TYPES = ['系统适用边界', '资料索引', '资料核验', '机型资料', '资料缺口'];
 
-export interface ArchiveEntry {
-  engine_model?: string;
-  entry_id: string;
+interface EvidenceScope {
   source_id: string;
-  brand: string;
-  model: string;
+  engine_model?: string;
+  required_engine_brand?: '上柴' | '东方红';
+  emission_stage?: '国三' | '国四';
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
@@ -28,6 +27,20 @@ export interface ArchiveEntry {
   required_attachment?: KnowledgeChunk['requiredAttachment'];
   required_manual_number?: string;
   required_brake_system?: 'air';
+}
+
+interface EditionEvidence extends EvidenceScope {
+  models: string[];
+  locator: string;
+  summary: string;
+  scope_boundary: string;
+}
+
+export interface ArchiveEntry extends EvidenceScope {
+  entry_id: string;
+  brand: string;
+  model: string;
+  edition_evidence?: EditionEvidence[];
   title: string;
   knowledge_path: string;
   locator: string;
@@ -35,7 +48,6 @@ export interface ArchiveEntry {
   scope_boundary?: string;
   use?: string;
   entry_type?: string;
-  emission_stage?: '国三' | '国四';
   roles?: EntryRole[];
   role_basis?: '原文标记' | '人工核对';
   risk_level?: 'high' | 'medium' | 'low';
@@ -91,7 +103,7 @@ export function loadRoleSidecar(indexRoot: string): Map<string, RoleFields> {
 /** Page numbers exactly as written in the locator; absent when the locator gives none. */
 export function parsePages(locator: string): { pdf?: string; printed?: string } | undefined {
   const pdf = locator.match(/PDF\s*(?:物理)?\s*第?\s*(\d[\d、，,～~\-–\s]*?)\s*页/)?.[1]?.trim();
-  const printed = locator.match(/印刷(?:页码|页脚)?\s*第?\s*((?:[A-Z]+-\d+(?:[、，,～~–-][A-Z]+-\d+)*|\d[\d、，,～~\-–]*))/i)?.[1]?.trim();
+  const printed = locator.match(/印刷(?:页码|页脚)?\s*第?\s*((?:(?:\d+[A-Z]+|[A-Z]+)-\d+(?:[、，,～~–-](?:\d+[A-Z]*|[A-Z]+)-\d+)*|\d[\d、，,～~\-–]*(?:[A-Z]+-\d+)?))/i)?.[1]?.trim();
   return pdf || printed ? { ...(pdf ? { pdf } : {}), ...(printed ? { printed } : {}) } : undefined;
 }
 
@@ -106,6 +118,9 @@ export interface ArchiveSource {
   model?: string;
   document_type?: string;
   source_id: string;
+  manual_pdf_pages?: number;
+  pdf_pages?: number;
+  verified_pdf_pages?: Record<string, string>;
   path: string;
   url: string;
   version: string;
@@ -116,6 +131,8 @@ export interface ArchiveSource {
   powershift_edition?: KnowledgeChunk['powershiftEdition'];
   model_drive_types?: Record<string, '2WD' | '4WD'>;
   minimum_machine_serial?: string;
+  required_market?: 'EU';
+  required_manual_issue?: string;
   allow_reference_without_machine_serial?: boolean;
   emission_stage?: '国三' | '国四';
   emission_stage_unknown?: boolean;
@@ -140,6 +157,147 @@ export function parseArchiveSections(text: string) {
   return sections;
 }
 
+function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: string): void {
+  if (entry.required_engine_brand !== undefined && (!['上柴', '东方红'].includes(entry.required_engine_brand) || !entry.models?.length)) throw new Error('发动机厂家限定须注明精确整机型号：' + id);
+  if (entry.engine_model !== undefined && (typeof entry.engine_model !== 'string' || !entry.engine_model.trim())) throw new Error(`知识条目发动机型号无效：${id}`);
+  if (entry.emission_stage !== undefined && !['国三', '国四'].includes(entry.emission_stage)) {
+    throw new Error(`知识条目排放阶段无效：${id}`);
+  }
+  if (entry.models !== undefined && (!Array.isArray(entry.models) || !entry.models.length ||
+    entry.models.some((model) => typeof model !== 'string' || !model.trim() || !source.models?.includes(model)) ||
+    new Set(entry.models).size !== entry.models.length)) {
+    throw new Error(`知识条目机型须为来源明确型号的非空子集：${id}`);
+  }
+  if (entry.configuration !== undefined && (!['CAB', 'ROPS'].includes(entry.configuration) ||
+    (source.configuration !== undefined && entry.configuration !== source.configuration))) {
+    throw new Error(`知识条目配置无效或与来源冲突：${id}`);
+  }
+  if (entry.required_attachment !== undefined && (!['front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning', 'front_hitch', 'category_iii_drawbar'].includes(entry.required_attachment) || !entry.models?.length)) {
+    throw new Error(`知识条目附件须有明确类型和适用机型：${id}`);
+  }
+  if (entry.required_brake_system !== undefined && (entry.required_brake_system !== 'air' || !entry.models?.length)) {
+    throw new Error(`制动系统限定条目须有明确类型及适用机型：${id}`);
+  }
+  if (entry.require_explicit_drive_configuration !== undefined &&
+      (typeof entry.require_explicit_drive_configuration !== 'boolean' || entry.require_explicit_drive_configuration && !entry.drive_configuration)) {
+    throw new Error(`需实车确认的驱动型式须明确登记：${id}`);
+  }
+  if (entry.drive_configuration !== undefined && (!['2WD', '4WD'].includes(entry.drive_configuration) ||
+    (source.drive_configuration !== undefined && entry.drive_configuration !== source.drive_configuration) ||
+    (entry.models ?? source.models ?? []).some(model => source.model_drive_types?.[model] &&
+      source.model_drive_types[model] !== entry.drive_configuration))) {
+    throw new Error(`知识条目驱动配置无效或与来源冲突：${id}`);
+  }
+
+  if (entry.emission_stage && source.emission_stage && entry.emission_stage !== source.emission_stage) {
+    throw new Error(`知识条目排放阶段与来源冲突：${id}`);
+  }
+  if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
+    throw new Error(`分册必须确认的手册编号须与来源版本一致：${id}`);
+  }
+}
+
+function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
+  const faultCodes = documentedFaultCodes(text);
+  return {
+    source: entry.knowledge_path.replace(/\\/g, '/'),
+    heading,
+    text,
+    entryId: entry.entry_id,
+    sourceId: entry.source_id,
+    indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: entry.source_id }),
+    // 条目保留历史品牌标签以维持既有批次字节基线；检索与目录统一使用来源主品牌。
+    brand: source.brand ?? entry.brand,
+    model: entry.model,
+    models: entry.models ? [...entry.models] : source.models ? [...source.models] : undefined,
+    requiresExactModel: entry.models !== undefined,
+    engineModel: entry.engine_model,
+    requiredEngineBrand: entry.required_engine_brand,
+    configuration: entry.configuration ?? source.configuration,
+    powershiftEdition: source.powershift_edition,
+    driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
+    requiresExplicitDrive: entry.require_explicit_drive_configuration,
+    requiredAttachment: entry.required_attachment,
+    requiredBrakeSystem: entry.required_brake_system,
+    requiredManualNumber: entry.required_manual_number,
+    minimumMachineSerial: source.minimum_machine_serial,
+    requiredMarket: source.required_market,
+    requiredManualIssue: source.required_manual_issue,
+    allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,
+    emissionStage: entry.emission_stage ?? source.emission_stage,
+    emissionStageUnknown: source.emission_stage_unknown,
+    requiresBrand: source.require_explicit_brand,
+    sourceUrl: source.url,
+    originalPath: source.path,
+    locator: entry.locator,
+    version: source.version,
+    scopeBoundary: [source.scope_boundary, inheritedScope, entry.scope_boundary, entry.use].filter(Boolean).join('\n'),
+    status: entry.status,
+    entryType: entry.entry_type,
+    sourceTitle: source.title,
+    sourceDocumentType: source.document_type,
+    ...(faultCodes.length ? { faultCodes } : {}),
+    ...(faultCodes.length && /^- 报码释义：[A-Z][A-Z0-9]+[ \t]+\d+\.\d+/m.test(text) ? { controllerCodeTable: true as const } : {}),
+    pages: parsePages(entry.locator),
+    ...(entry.roles ? { roles: [...entry.roles], roleBasis: entry.role_basis } : {}),
+    ...(entry.risk_level ? { riskLevel: entry.risk_level, riskBasis: entry.risk_basis } : {}),
+  };
+}
+
+const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
+  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
+  'required_attachment', 'required_brake_system', 'required_manual_number']);
+
+function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
+  heading: string, citations: string[]): KnowledgeChunk[] {
+  const editions = entry.edition_evidence;
+  const primaryModels = entry.models ?? primary.models;
+  if (!primaryModels?.length || !Array.isArray(editions) || !editions.length || editions.length !== citations.length) {
+    throw new Error(`分册证据须有主册精确机型以及逐册一一对应的引用：${entry.entry_id}`);
+  }
+  const sourceIds = new Set([entry.source_id]);
+  const modelEditions = new Map(primaryModels.map(model => [archiveModelKey(model), new Set(manualNumbersIn(primary.version))]));
+  return editions.map(edition => {
+    requireStrings(edition, ['source_id', 'summary', 'scope_boundary', 'locator'], entry.entry_id);
+    const source = sources.get(edition.source_id);
+    if (!source?.brand || source.brand !== primary.brand || sourceIds.has(edition.source_id) ||
+        Object.keys(edition).some(key => !EDITION_FIELDS.has(key)) || !Array.isArray(edition.models) || !edition.models.length) {
+      throw new Error(`分册证据来源、机型或字段无效：${entry.entry_id}/${edition.source_id}`);
+    }
+    validateEvidenceScope(edition, source, entry.entry_id);
+    for (const model of edition.models) {
+      const key = archiveModelKey(model);
+      const previous = modelEditions.get(key);
+      const numbers = manualNumbersIn(source.version);
+      if (previous && (!edition.required_manual_number || !previous.size || numbers.some(number => previous.has(number)))) {
+        throw new Error(`同型号的补充分册须以独立手册编号区分：${entry.entry_id}/${model}`);
+      }
+      modelEditions.set(key, new Set([...(previous ?? []), ...numbers]));
+    }
+    sourceIds.add(edition.source_id);
+    // Enumerate physical and printed pages in matching order. Every page must have a recorded review.
+    const pageList = edition.locator.match(/^PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页$/);
+    const pages = pageList?.[1].split('、') ?? [];
+    const count = source.manual_pdf_pages ?? source.pdf_pages;
+    if (!pageList || !Number.isInteger(count) || pages.length !== pageList[2].split('、').length || new Set(pages).size !== pages.length ||
+        pages.some(page => Number(page) > count! || !source.verified_pdf_pages?.[page]?.trim())) {
+      throw new Error(`分册物理页或印刷页缺失、越界或未登记核对：${entry.entry_id}/${edition.source_id}`);
+    }
+    const prefix = `- 分册依据：${edition.source_id}｜${edition.locator}`;
+    const citation = citations.find(line => line === prefix || line.startsWith(prefix + '｜'));
+    if (!citation) throw new Error(`知识卡缺少对应的分册依据及准确页码：${entry.entry_id}/${edition.source_id}`);
+    const root = source.url.replace(/\/$/, '');
+    if ([...citation.matchAll(/\]\(([^)]+)\)/g)].some(([, url]) => url !== root && !url.startsWith(root + '/'))) {
+      throw new Error(`分册章节链接不属于所引手册：${entry.entry_id}/${edition.source_id}`);
+    }
+    const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
+      model: edition.models.join(' / '), knowledge_path: entry.knowledge_path, entry_type: entry.entry_type, status: '引用选页已核对。' };
+    const text = [`- 手册要点：${edition.summary}`, `- 适用范围：${edition.scope_boundary}`,
+      citation.replace('- 分册依据：', '- 依据 ')].join('\n');
+    return evidenceChunk(projection, source, heading, text);
+  });
+}
+
 /** Only indexed entry sections are loaded; raw manuals, READMEs and pending lists are excluded. */
 export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureModels?: boolean } = {}): { chunks: KnowledgeChunk[]; fileCount: number; sources: ArchiveSource[]; indexTexts: Record<'sources.json' | 'entries.jsonl', string> } {
   const INDEX_ROOT = path.join(archiveRoot, '农用拖拉机知识库');
@@ -157,6 +315,10 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     if (source.emission_stage !== undefined && !['国三', '国四'].includes(source.emission_stage)) {
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
+    }
+    if (source.required_manual_issue !== undefined && (!/^[A-Z][0-9]{1,2}$/.test(source.required_manual_issue) || !source.version.includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
+    if (source.required_market !== undefined && (source.required_market !== 'EU' || !source.models?.length || !manualNumbersIn(source.version).length)) {
+      throw new Error('市场限定须登记机型与可识别的手册版号：' + source.source_id);
     }
     if (source.require_explicit_brand !== undefined && (typeof source.require_explicit_brand !== 'boolean' ||
       source.require_explicit_brand && !source.brand?.trim())) {
@@ -211,10 +373,6 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     if (!isArchiveId(entry.entry_id) || !isArchiveId(entry.source_id)) throw new Error(`知识条目编号无效：${entry.entry_id}`);
     if (!ENTRY_TYPES.includes(entry.entry_type!)) throw new Error(`知识条目类别无效：${entry.entry_id}`);
-    if (entry.engine_model !== undefined && (typeof entry.engine_model !== 'string' || !entry.engine_model.trim())) throw new Error(`知识条目发动机型号无效：${entry.entry_id}`);
-    if (entry.emission_stage !== undefined && !['国三', '国四'].includes(entry.emission_stage)) {
-      throw new Error(`知识条目排放阶段无效：${entry.entry_id}`);
-    }
     const roleError = entryRoleSchemaError(entry);
     if (roleError) throw new Error(`知识条目角色/风险字段无效：${entry.entry_id}：${roleError}`);
     if (ids.has(entry.entry_id)) throw new Error(`知识条目编号重复：${entry.entry_id}`);
@@ -224,35 +382,8 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.brand !== undefined && entry.brand !== source.brand && entry.brand !== source.brand_label) {
       throw new Error(`知识条目品牌须与来源主品牌或原标签一致：${entry.entry_id}`);
     }
-    if (entry.models !== undefined && (!Array.isArray(entry.models) || !entry.models.length ||
-      entry.models.some((model) => typeof model !== 'string' || !model.trim() || !source.models?.includes(model)) ||
-      new Set(entry.models).size !== entry.models.length)) {
-      throw new Error(`知识条目机型须为来源明确型号的非空子集：${entry.entry_id}`);
-    }
-    if (entry.configuration !== undefined && (!['CAB', 'ROPS'].includes(entry.configuration) ||
-      (source.configuration !== undefined && entry.configuration !== source.configuration))) {
-      throw new Error(`知识条目配置无效或与来源冲突：${entry.entry_id}`);
-    }
-    if (entry.required_attachment !== undefined && (!['front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning'].includes(entry.required_attachment) || !entry.models?.length)) {
-      throw new Error(`知识条目附件须有明确类型和适用机型：${entry.entry_id}`);
-    }
-    if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
-      throw new Error(`手册编号与来源版本不符：${entry.entry_id}`);
-    }
-    if (entry.required_brake_system !== undefined && (entry.required_brake_system !== 'air' || !entry.models?.length)) {
-      throw new Error(`制动系统限定条目须有明确类型及适用机型：${entry.entry_id}`);
-    }
-    if (entry.require_explicit_drive_configuration !== undefined &&
-        (typeof entry.require_explicit_drive_configuration !== 'boolean' || entry.require_explicit_drive_configuration && !entry.drive_configuration)) {
-      throw new Error(`需实车确认的驱动型式须明确登记：${entry.entry_id}`);
-    }
-    if (entry.drive_configuration !== undefined && (!['2WD', '4WD'].includes(entry.drive_configuration) ||
-      (source.drive_configuration !== undefined && entry.drive_configuration !== source.drive_configuration) ||
-      (entry.models ?? source.models ?? []).some(model => source.model_drive_types?.[model] &&
-        source.model_drive_types[model] !== entry.drive_configuration))) {
-      throw new Error(`知识条目驱动配置无效或与来源冲突：${entry.entry_id}`);
-    }
 
+    validateEvidenceScope(entry, source, entry.entry_id);
     const file = path.resolve(process.cwd(), entry.knowledge_path);
     const relative = path.relative(archiveRoot, file);
     const realRelative = path.relative(fs.realpathSync(archiveRoot), fs.realpathSync(file));
@@ -266,53 +397,19 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     }
     const section = sections.get(entry.entry_id);
     if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
-    const faultCodes = documentedFaultCodes(section.text);
     // Inherited market/configuration limits in the manual's introduction apply to every entry.
     const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
       .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
-    chunks.push({
-      source: entry.knowledge_path.replace(/\\/g, '/'),
-      heading: section.heading,
-      text: section.text,
-      entryId: entry.entry_id,
-      sourceId: entry.source_id,
-      indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: entry.source_id }),
-      // 条目保留历史品牌标签以维持既有批次字节基线；检索与目录统一使用来源主品牌。
-      brand: source.brand ?? entry.brand,
-      model: entry.model,
-      models: entry.models ? [...entry.models] : source.models ? [...source.models] : undefined,
-      requiresExactModel: entry.models !== undefined,
-      engineModel: entry.engine_model,
-      configuration: entry.configuration ?? source.configuration,
-      powershiftEdition: source.powershift_edition,
-      driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
-      requiresExplicitDrive: entry.require_explicit_drive_configuration,
-      requiredAttachment: entry.required_attachment,
-      requiredManualNumber: entry.required_manual_number,
-      requiredBrakeSystem: entry.required_brake_system,
-      minimumMachineSerial: source.minimum_machine_serial,
-      allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,
-      emissionStage: entry.emission_stage ?? source.emission_stage,
-      emissionStageUnknown: source.emission_stage_unknown,
-      requiresBrand: source.require_explicit_brand,
-      sourceUrl: source.url,
-      originalPath: source.path,
-      locator: entry.locator,
-      version: source.version,
-      scopeBoundary: [source.scope_boundary, inheritedScope, entry.scope_boundary, entry.use].filter(Boolean).join('\n'),
-      status: entry.status,
-      entryType: entry.entry_type,
-      sourceTitle: source.title,
-      sourceDocumentType: source.document_type,
-      ...(faultCodes.length ? { faultCodes } : {}),
-      ...(faultCodes.length && /^- 报码释义：[A-Z][A-Z0-9]+[ \t]+\d+\.\d+/m.test(section.text) ? { controllerCodeTable: true as const } : {}),
-      pages: parsePages(entry.locator),
-      ...(entry.roles ? { roles: [...entry.roles], roleBasis: entry.role_basis } : {}),
-      ...(entry.risk_level ? { riskLevel: entry.risk_level, riskBasis: entry.risk_basis } : {}),
-    });
+    const citations = section.text.split('\n').filter(line => line.startsWith('- 分册依据：'));
+    const primaryText = citations.length ? section.text.split('\n').filter(line => !line.startsWith('- 分册依据：')).join('\n').trim() : section.text;
+    const primary = evidenceChunk(entry, source, section.heading, primaryText, inheritedScope);
+    if (entry.edition_evidence !== undefined || citations.length) {
+      primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations);
+    }
+    chunks.push(primary);
   }
   for (const id of sidecar.keys()) if (!ids.has(id)) throw new Error(`entry-roles.jsonl引用的条目不存在：${id}`);
-  if (options.configureModels !== false) configureIndexedModels(chunks, [...sourceMap.values()]);
+  if (options.configureModels !== false) configureIndexedModels(chunks.flatMap(evidenceEditions), [...sourceMap.values()]);
   return { chunks, fileCount: documents.size, sources: [...sourceMap.values()], indexTexts: { 'sources.json': sourcesText, 'entries.jsonl': entriesText } };
 }
 

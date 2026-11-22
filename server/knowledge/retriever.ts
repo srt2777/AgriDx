@@ -9,7 +9,7 @@
  * - 未来接入 PDF/Word 时，只需在 loadAll() 里加新解析器，返回 {path, heading, text}。
  */
 import crypto from 'node:crypto';
-import type { KnowledgeChunk, DiagnosticMetadata } from './types';
+import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from './types';
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
@@ -37,6 +37,7 @@ const HIGH_PRESSURE_FUEL = /高压(?:燃油|柴油|喷射|喷油)|high[\s‐‑�
 // ---- 启动时索引 ----
 let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
+let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new Map<string, number[]>();
 let generation = 0;
 let preparedSnapshot: KnowledgeSnapshot | undefined;
@@ -58,7 +59,9 @@ let vectorIndexGeneration = -1;
 /** 供测试与阈值校准直接对生产索引做召回探查；诊断服务仍只走 retrieve()。 */
 export function getVectorIndex(): VectorIndex {
   if (!vectorIndex || vectorIndexGeneration !== generation) {
-    vectorIndex = buildVectorIndex(index.map(item => item.haystack));
+    // A multi-edition fact has one vector position. Its shared heading can recall it,
+    // while its edition-specific body contributes only after the machine scope is known.
+    vectorIndex = buildVectorIndex(index.map((item, position) => editionsByPosition.has(position) ? item.heading : item.haystack));
     vectorIndexGeneration = generation;
   }
   return vectorIndex;
@@ -130,8 +133,8 @@ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
-    applicabilityKey: JSON.stringify([chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel,
-      chunk.engineModel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredManualNumber, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
+    applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel,
+      chunk.engineModel, chunk.requiredEngineBrand, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
@@ -152,24 +155,34 @@ function cloneChunk(chunk: KnowledgeChunk): KnowledgeChunk {
 /** Prepare scoring metadata once for each successfully published immutable snapshot. */
 function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   if (preparedSnapshot === snapshot) return;
-  const nextIndex = snapshot.chunks.map(prepareChunk);
+  const editions = new Map<number, IndexedChunk[]>();
+  const nextIndex = snapshot.chunks.map((chunk, position) => {
+    if (!chunk.editionEvidence) return prepareChunk(chunk);
+    const views = evidenceEditions(chunk).map(prepareChunk);
+    editions.set(position, views);
+    return views[0];
+  });
+  editionsByPosition = editions;
   index = nextIndex;
   chunks = nextIndex.map(item => item.chunk);
   preparedSnapshot = snapshot;
   const manualIds = new Set(snapshot.manualSourceIds);
-  manualScopes = [...new Map(nextIndex.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
+  const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
+  manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
     .map(item => [item.applicabilityKey, item.chunk])).values()];
   chunksByFaultNumber = new Map();
   positionsByEntryId = new Map();
   const displayScopes = new Map<string, KnowledgeChunk>();
   const threeFieldScopes = new Map<string, KnowledgeChunk>();
   const integerScopes = new Map<string, KnowledgeChunk>();
-  for (const [position, { chunk, applicabilityKey }] of nextIndex.entries()) {
+  for (const [position, { chunk }] of nextIndex.entries()) {
     if (chunk.entryId) {
       const positions = positionsByEntryId.get(chunk.entryId) ?? [];
       positions.push(position);
       positionsByEntryId.set(chunk.entryId, positions);
     }
+  }
+  for (const { chunk, applicabilityKey } of allViews) {
     if (referenceVerification(chunk.status) === 'failed') continue;
     for (const code of chunk.faultCodes ?? []) {
       const [prefixOrCode, number] = code.split(' ');
@@ -246,7 +259,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
     const known = chunksByFaultNumber.get(isDotted ? faultCodeKey(request.number) : request.number);
     const eligible = (known ?? []).flatMap(({ controller, chunk }) => {
       if (request.controller && controller !== request.controller) return [];
-      if (chunk.controllerCodeTable && !controllerTableMatches(query, chunk.version ?? '', chunk.text)) return [];
+      if (chunk.controllerCodeTable && !controllerTableMatches(query, chunk.version ?? '', chunk.text, controller ? controller + ' ' + request.number : undefined)) return [];
       const applicability = archiveApplicability(chunk, scope);
       return applicability ? [{ controller, chunk, applicability }] : [];
     });
@@ -292,6 +305,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       continue;
     }
     for (const { chunk, applicability } of eligible) {
+      if (!request.controller && isDotted && chunk.text.includes('- 报码识别：须提供控制器前缀')) continue;
       resolved.set(chunk, request.controller || !isDotted ? applicability : 'pending');
     }
   }
@@ -325,6 +339,7 @@ function applyVectorRecall(args: {
   scoredByPosition: Map<number, KnowledgeChunk>;
   scoredSources: Set<KnowledgeChunk>;
   componentSources: Set<KnowledgeChunk>;
+  selectedEditions: Map<number, IndexedChunk>;
 }): void {
   const { query, scope, scored, eligiblePositions, keywordScoreByPosition, scoredByPosition, scoredSources, componentSources } = args;
   // 身份词（品牌/型号）与机型通用词已在主路用掉，这里去掉，避免它们主导相似度：
@@ -336,7 +351,7 @@ function applyVectorRecall(args: {
   let archiveAdded = 0;
   let learningAdded = 0;
   for (const candidate of ranked) {
-    const indexed = index[candidate.index];
+    const indexed = args.selectedEditions.get(candidate.index) ?? index[candidate.index];
     if (!indexed) continue;
     const c = indexed.chunk;
     const keywordScore = keywordScoreByPosition.get(candidate.index) ?? 0;
@@ -546,14 +561,17 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope);
   if (faultCodeEvidence) {
     const exactMatches: KnowledgeChunk[] = [];
-    const qualified = new Set(faultCodeEvidence.requests.filter(request => request.controller)
-      .map(request => faultCodeKey(`${request.controller} ${request.number}`)));
+    const requests = faultCodeEvidence.requests.filter(request => request.controller)
+      .map(request => `${request.controller} ${request.number}`);
     for (const [chunk, applicability] of faultCodeEvidence.resolved) {
+      if (exactMatches.some(hit => hit.entryId === chunk.entryId)) continue;
+      const qualified = new Set(requests.filter(code => !chunk.controllerCodeTable ||
+        controllerTableMatches(query, chunk.version ?? '', chunk.text, code)).map(faultCodeKey));
       // Send only the reported branches to the answering Agent. Direct entry
       // lookup still exposes the complete, independently reviewed table.
       const selected = chunk.controllerCodeTable && qualified.size
         ? chunk.text.split('\n').flatMap(line => {
-          if (/^- (?:故障码|诊断步骤)：/.test(line)) return [];
+          if (/^- (?:故障码|诊断步骤|报码所需配置)：/.test(line)) return [];
           const match = /^(- (?:代码原页|报码释义)：)([^｜]+)｜(.+)$/.exec(line);
           if (!match) return [line];
           const pageRow = match[1] === '- 代码原页：';
@@ -585,13 +603,25 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const componentSources = new Set<KnowledgeChunk>();
   // Many sections share one source/configuration scope. Resolve each distinct scope once.
   const applicabilityByScope = new Map<string, KnowledgeChunk['applicability']>();
+  const selectedEditions = new Map<number, IndexedChunk>();
   // Keep snapshot order for equally ranked ID lookups and the original
   // position used by the keyword/vector indexes.
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
     : index.keys();
   for (const position of positions) {
-    const indexed = index[position];
+    let indexed = index[position];
+    const editions = editionsByPosition.get(position);
+    if (editions) {
+      // Disjoint model ranges give at most one matched view. For an open question,
+      // rank only eligible bodies and retain the first edition when scores tie.
+      const eligible = editions.filter(view => referenceVerification(view.chunk.status) !== 'failed' && archiveApplicability(view.chunk, scope));
+      if (!eligible.length) continue;
+      indexed = eligible.length === 1 ? eligible[0] : eligible.map(view => ({
+        view, score: scoreChunk(view, qTokens, groups, symptomPhrases),
+      })).sort((a, b) => b.score - a.score)[0].view;
+      selectedEditions.set(position, indexed);
+    }
     const c = indexed.chunk;
     // A failed review cannot consume a top-k slot or reach either answer path.
     if (referenceVerification(c.status) === 'failed') continue;
@@ -653,7 +683,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // 显式编号查找，不改关键词命中分数与排序，只把漏掉的候选补进 scored 尾部。
   if (vectorEnabled && !requestedIds.size && qTokens.size > 0) {
     applyVectorRecall({ query, scope, scored, eligiblePositions, keywordScoreByPosition,
-      scoredByPosition, scoredSources, componentSources });
+      scoredByPosition, scoredSources, componentSources, selectedEditions });
   }
   // Manual-specific hits take precedence; sample parameters must not contradict their instructions.
   // Overlapping editions can share every query token. A complete matching heading

@@ -22,7 +22,7 @@ const object = (properties: Record<string, InputSchema>, required: string[] = []
 export function build_default_registry(): ToolRegistry {
   const reg = new ToolRegistry();
   reg.register('calculator', '计算基础四则运算和取余；需要精确算术时使用，不用于查询厂家参数或执行代码。返回有限数字 JSON。', object({ expression: { type: 'string', description: '算式，例如 (12 + 3) * 2，仅支持 + - * / % 和括号', minLength: 1, maxLength: 2000 } }, ['expression']), ({ expression }) => calculator(expression));
-  reg.register('search_knowledge', '需要查找农机症状与手册依据时使用，保留来源、适用范围及核验状态。不要用于确诊坏件、生成无依据参数或实车操作。若返回 faultCodeAmbiguity，先向用户核对仪表显示的控制器前缀。按相关性返回含来源、范围和正文的 JSON；若条目标记 detailRequired，用 get_knowledge_entry 按编号读取完整正文。', object({
+  reg.register('search_knowledge', '需要查找农机症状与手册依据时使用，保留来源、适用范围及核验状态。不要用于确诊坏件、生成无依据参数或实车操作。若返回 faultCodeAmbiguity，先向用户核对仪表显示的控制器前缀。按相关性返回含来源、范围和正文的 JSON；若条目标记 detailRequired，将 entryId 和 sourceId 一并传给 get_knowledge_entry 读取该册完整正文。', object({
     query: { type: 'string', minLength: 1, maxLength: 2000, description: '症状与问题，尽量包含完整机型' },
     limit: { type: 'integer', minimum: 1, maximum: 5, description: '最多返回条数，默认1' }, context,
   }, ['query']), ({ query, limit = 1, context = {} }) => {
@@ -127,11 +127,11 @@ export function build_default_registry(): ToolRegistry {
   }, ['brand', 'model']);
   reg.register('model_fault_index', '需要按品牌型号列出该机型的故障表类知识条目时使用。只返回条目 ID、标题与来源 ID，不返回全文；适用性与核验状态须另行核对，不要当作已确诊故障。', modelSchema(), ({ brand, model, limit = 10 }) => {
     const { entries, sources } = modelEntries('维护/故障知识', brand, model, limit);
-    return { brand, model, entries, sources, note: entries.length ? '仅为条目索引，正文请用 get_knowledge_entry 读取并核对适用范围。' : '该品牌型号下没有故障表类条目，或型号写法与知识条目不一致。' };
+    return { brand, model, entries, sources, note: entries.length ? '仅为条目索引，正文请用命中条目的 entryId 和 sourceId 调用 get_knowledge_entry 读取并核对适用范围。' : '该品牌型号下没有故障表类条目，或型号写法与知识条目不一致。' };
   });
   reg.register('maintenance_schedule', '需要按品牌型号列出该机型的操作/维护类知识条目（检查、保养类线索）时使用。返回的只是知识库条目索引，不是厂家发布的保养计划；条目适用性须另行核对，不返回全文。', modelSchema(), ({ brand, model, limit = 10 }) => {
     const { entries, sources } = modelEntries('操作/维护知识', brand, model, limit);
-    return { brand, model, entries, sources, note: entries.length ? '仅为条目索引，正文请用 get_knowledge_entry 读取并核对适用范围。' : '该品牌型号下没有操作/维护类条目，或型号写法与知识条目不一致。' };
+    return { brand, model, entries, sources, note: entries.length ? '仅为条目索引，正文请用命中条目的 entryId 和 sourceId 调用 get_knowledge_entry 读取并核对适用范围。' : '该品牌型号下没有操作/维护类条目，或型号写法与知识条目不一致。' };
   });
   return reg;
 }

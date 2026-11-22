@@ -7,7 +7,7 @@ import { configureIndexedModels } from './scope';
 import { loadLearningEntries, learningChunks } from './learning';
 import { buildRetrievalOrganization, type RetrievalOrganization } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
-import type { KnowledgeChunk } from './types';
+import { evidenceEditions, type KnowledgeChunk } from './types';
 import type { CatalogFilters, KnowledgeCatalog } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
 import { computeSnapshotSha256FromContents } from './snapshot-sha';
@@ -51,6 +51,7 @@ function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], entryCom
   // browser bundle, where node:crypto is externalized and unusable.
   const archived = chunks
     .filter((chunk) => chunk.entryId && chunk.diagnosticEvidence !== false)
+    .flatMap(evidenceEditions)
     .map((chunk) => [chunk.entryId, chunk.sourceId, chunk.brand, chunk.model, chunk.models ?? null,
       chunk.entryType, chunk.locator, chunk.roles ?? null, chunk.roleBasis ?? null,
       chunk.riskLevel ?? null, chunk.riskBasis ?? null, chunk.pages ?? null, chunk.sourceTitle ?? null])
@@ -158,7 +159,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   const entryModels = new Map<string, readonly string[]>();
   for (const chunk of archive.chunks) {
     if (!chunk.entryId) continue;
-    const models = chunk.models ?? [sourceModels.get(chunk.sourceId!)].filter((model): model is string => Boolean(model));
+    const models = evidenceEditions(chunk).flatMap(view => view.models ?? [sourceModels.get(view.sourceId!)].filter((model): model is string => Boolean(model)));
     entryModels.set(chunk.entryId, Object.freeze(models));
   }
   if (semantic.report) {
@@ -187,7 +188,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   // The archive loader's standalone API still configures models by default. Here it
   // is deferred until hierarchy/catalog validation succeeds, preserving old scope
   // recognition as well as old data when any input is invalid.
-  configureIndexedModels(archive.chunks, archive.sources);
+  configureIndexedModels(archive.chunks.flatMap(evidenceEditions), archive.sources);
   current = next;
   return next;
 }
