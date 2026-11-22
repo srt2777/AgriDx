@@ -15,7 +15,7 @@ import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } 
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
-import { requestedFaultCodes, faultCodeKey, integerDisplayCode } from './fault-codes';
+import { requestedFaultCodes, faultCodeKey, integerDisplayCode, controllerTableMatches } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
 
 interface IndexedChunk {
@@ -246,6 +246,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
     const known = chunksByFaultNumber.get(isDotted ? faultCodeKey(request.number) : request.number);
     const eligible = (known ?? []).flatMap(({ controller, chunk }) => {
       if (request.controller && controller !== request.controller) return [];
+      if (chunk.controllerCodeTable && !controllerTableMatches(query, chunk.version ?? '', chunk.text)) return [];
       const applicability = archiveApplicability(chunk, scope);
       return applicability ? [{ controller, chunk, applicability }] : [];
     });
@@ -280,7 +281,8 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
         applicableDisplayTable ??= displayCodeScopes.some(chunk => archiveApplicability(chunk, scope) === 'matched');
         if (!applicableDisplayTable) continue;
       }
-    } else if (!(request.explicit && isDotted) &&
+    } else if (!(isDotted && (request.explicit || request.controller && known?.some(item =>
+        item.chunk.controllerCodeTable && archiveApplicability(item.chunk, scope)))) &&
         (!known || (request.controller && !known.some(item => item.controller === request.controller)))) continue;
     // An unlisted code in an applicable table must not recall a differently numbered card.
     recognized = true;
@@ -293,7 +295,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       resolved.set(chunk, request.controller || !isDotted ? applicability : 'pending');
     }
   }
-  return recognized ? { resolved, ambiguity } : undefined;
+  return recognized ? { resolved, ambiguity, requests } : undefined;
 }
 
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */
@@ -544,8 +546,23 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const faultCodeEvidence = requestedIds.size ? undefined : findFaultCodeEvidence(query, context, scope);
   if (faultCodeEvidence) {
     const exactMatches: KnowledgeChunk[] = [];
+    const qualified = new Set(faultCodeEvidence.requests.filter(request => request.controller)
+      .map(request => faultCodeKey(`${request.controller} ${request.number}`)));
     for (const [chunk, applicability] of faultCodeEvidence.resolved) {
-      exactMatches.push(cloneChunk({ ...chunk, applicability,
+      // Send only the reported branches to the answering Agent. Direct entry
+      // lookup still exposes the complete, independently reviewed table.
+      const selected = chunk.controllerCodeTable && qualified.size
+        ? chunk.text.split('\n').flatMap(line => {
+          if (/^- (?:故障码|诊断步骤)：/.test(line)) return [];
+          const match = /^(- (?:代码原页|报码释义)：)([^｜]+)｜(.+)$/.exec(line);
+          if (!match) return [line];
+          const pageRow = match[1] === '- 代码原页：';
+          const codes = (pageRow ? match[3] : match[2]).split('、').filter(code => qualified.has(faultCodeKey(code)));
+          return codes.length ? [match[1] + (pageRow ? match[2] + '｜' + codes.join('、') : codes.join('、') + '｜' + match[3])] : [];
+        }).join('\n') : chunk.text;
+      const codes = chunk.controllerCodeTable && qualified.size
+        ? chunk.faultCodes?.filter(code => qualified.has(faultCodeKey(code))) : chunk.faultCodes;
+      exactMatches.push(cloneChunk({ ...chunk, text: selected, faultCodes: codes, applicability,
         retrieval: { tier: (chunk.models?.length ?? 0) > 1 ? 'series' : 'exact',
           basis: [applicability === 'matched' ? '完整故障码精确匹配，车型已筛选' : '资料记录了该故障码，控制器或整机配置需核对'],
           referenceOnly: applicability !== 'matched', recall: 'keyword' },
@@ -592,7 +609,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (!learning && c.entryId && !applicabilityByScope.has(indexed.applicabilityKey)) {
       applicabilityByScope.set(indexed.applicabilityKey, archiveApplicability(c, scope));
     }
-    const applicability = learning ? undefined : applicabilityByScope.get(indexed.applicabilityKey);
+    const modelApplicability = learning ? undefined : applicabilityByScope.get(indexed.applicabilityKey);
+    // Without a controller-qualified code this is a document reference, even
+    // if the machine model and serial happen to match the book exactly.
+    const applicability = c.controllerCodeTable && modelApplicability ? 'pending' : modelApplicability;
     // A named machine may receive explicitly labelled general references when
     // its applicable documents do not cover this question. Explicit IDs remain isolated lookups.
     if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
@@ -622,7 +642,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
           : { tier: c.models && c.models.length > 1 ? 'series' : 'exact',
             basis: [applicability === 'pending' ? '机型专用资料可作为通用排查参考，尚未证明适用于当前设备' :
               c.models && c.models.length > 1 ? '来源明确列出的车型范围覆盖当前选择；未通过前缀推断' : '归档品牌与明确型号适用性筛选',
-              ...(applicability === 'pending' ? ['具体机型或配置仍待核对'] : [])], referenceOnly: applicability !== 'matched', recall: 'keyword' },
+              ...(applicability === 'pending' ? [c.controllerCodeTable ? '需提供控制单元及完整报码才能引用码义' : '具体机型或配置仍待核对'] : [])], referenceOnly: applicability !== 'matched', recall: 'keyword' },
         relevance: { score, method: 'keyword-weighted-overlap', calibrated: false } };
       scored.push(entry);
       scoredByPosition.set(position, entry);
@@ -700,6 +720,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       result = [...primary.slice(0, primaryLimit), ...supplemental.slice(0, Math.max(0, limit - Math.min(primary.length, primaryLimit)))];
     }
   }
+  // An uncoded title or symptom can locate a table, but cannot select any
+  // circuit within it. Keep this reference within the Agent search budget.
+  result = result.map(chunk => chunk.controllerCodeTable ? { ...chunk,
+    text: chunk.text.split('\n').filter(line => !/^- (?:故障码|诊断步骤|代码原页|报码释义)：/.test(line)).join('\n') +
+      '\n- 查阅说明：提供仪表上的控制器前缀和完整报码后可查询对应的原表行。',
+  } : chunk);
   // Opportunistic expiration bounds memory as well as reuse time.
   for (const [key, entry] of retrievalCache) {
     if (entry.expiresAt <= now) retrievalCache.delete(key);

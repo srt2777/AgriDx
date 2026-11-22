@@ -570,6 +570,41 @@
             "五伏参考",
             "五伏供电"
           ]
+        },
+        {
+          "id": "armrest-controller",
+          "name": "扶手控制单元",
+          "evidence_terms": [
+            "扶手控制单元"
+          ]
+        },
+        {
+          "id": "central-controller",
+          "name": "中央控制单元",
+          "evidence_terms": [
+            "中央控制单元"
+          ]
+        },
+        {
+          "id": "instrument-controller",
+          "name": "仪表控制单元",
+          "evidence_terms": [
+            "仪表控制单元"
+          ]
+        },
+        {
+          "id": "implement-controller",
+          "name": "拖拉机设备控制单元",
+          "evidence_terms": [
+            "拖拉机设备控制单元"
+          ]
+        },
+        {
+          "id": "vehicle-load-center",
+          "name": "车辆负载中心控制单元",
+          "evidence_terms": [
+            "车辆负载中心控制单元"
+          ]
         }
       ]
     },
@@ -879,6 +914,13 @@
           "evidence_terms": [
             "后桥轴承"
           ]
+        },
+        {
+          "id": "powrquad-controller",
+          "name": "PowrQuad Plus 和 AutoQuad Plus 变速箱控制单元",
+          "evidence_terms": [
+            "PowrQuad Plus 和 AutoQuad Plus 变速箱控制单元"
+          ]
         }
       ]
     },
@@ -1120,6 +1162,35 @@
             "计量阀旋钮",
             "计量旋钮"
           ]
+        },
+        {
+          "id": "hitch-controller",
+          "name": "悬挂架控制单元",
+          "evidence_terms": [
+            "悬挂架控制单元"
+          ]
+        },
+        {
+          "id": "optional-scv-controller",
+          "name": "选装选择控制阀控制单元",
+          "evidence_terms": [
+            "选装选择控制阀控制单元"
+          ]
+        },
+        {
+          "id": "scv-controller",
+          "name": "选择控制阀控制单元",
+          "evidence_terms": [
+            "选择控制阀控制单元"
+          ]
+        },
+        {
+          "id": "hitch-grease-fitting",
+          "name": "悬挂架黄油嘴",
+          "evidence_terms": [
+            "悬挂架黄油嘴",
+            "液压悬挂架系统的各个黄油嘴"
+          ]
         }
       ]
     },
@@ -1202,6 +1273,13 @@
           "evidence_terms": [
             "转向接近传感器",
             "方向盘"
+          ]
+        },
+        {
+          "id": "autotrac-steering-controller",
+          "name": "AutoTrac 转向系统控制单元",
+          "evidence_terms": [
+            "AutoTrac 转向系统控制单元"
           ]
         }
       ]
@@ -1304,6 +1382,13 @@
           "name": "断气制动阀",
           "evidence_terms": [
             "断气制动阀"
+          ]
+        },
+        {
+          "id": "brake-controller",
+          "name": "制动控制单元",
+          "evidence_terms": [
+            "制动控制单元"
           ]
         }
       ]
@@ -1620,6 +1705,20 @@
           "evidence_terms": [
             "空调压缩机",
             "冷冻机油"
+          ]
+        },
+        {
+          "id": "cab-controller",
+          "name": "驾驶室控制单元",
+          "evidence_terms": [
+            "驾驶室控制单元"
+          ]
+        },
+        {
+          "id": "cab-load-center",
+          "name": "驾驶室负载中心",
+          "evidence_terms": [
+            "驾驶室负载中心"
           ]
         }
       ]
@@ -124538,6 +124637,1740 @@
           "part_ids": [
             "cab-ac-compressor"
           ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-01",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-02",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-03",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-04",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-05",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-06",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-08",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-12",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-14",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-15",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-16",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-17",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-18",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-19",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-21",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-23",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-24",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-304-25",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-305-04",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-305-07",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-305-08",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-306-01",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-306-04",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-306-06",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-306-07",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-306-12",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-01",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-02",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-03",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-04",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-05",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-06",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-07",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-11",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-307-15",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-01",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-02",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-04",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-08",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-09",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-10",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-11",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-12",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-15",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-16",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-19",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-20",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-23",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-308-24",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "central-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-01",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-03",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-07",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-11",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-12",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-14",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-15",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-16",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-19",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-309-21",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-03",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-07",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-09",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-11",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-16",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-24",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-30",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-31",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-310-33",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-01",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-04",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-09",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-14",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-15",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-17",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-19",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-311-20",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-312-02",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-312-04",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-312-07",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-312-08",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-313-01",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-313-02",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-313-06",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-313-07",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-313-10",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-313-12",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-314-01",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-314-03",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-314-09",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-314-08",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-314-20",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-314-21",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-315-01",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powrquad-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-315-02",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powrquad-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-315-04",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powrquad-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-315-08",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powrquad-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-315-13",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powrquad-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-315-17",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powrquad-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-315-18",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powrquad-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-316-01",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "optional-scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-316-02",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "optional-scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-316-03",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "optional-scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-316-05",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "optional-scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-316-13",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "optional-scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-317-01",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-317-03",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-317-04",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-317-07",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-317-12",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-317-15",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-01",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-02",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-05",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-07",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-09",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-11",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-12",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-318-18",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "autotrac-steering-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-319-01",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "implement-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-319-02",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "vehicle-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-319-04",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "vehicle-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-319-05",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "vehicle-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-DTC-319-11",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "vehicle-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F01",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-spring",
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F02",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-release",
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F03",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release",
+            "clutch-spring"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F04",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F05",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch",
+            "pto-piston"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F06",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork",
+            "gears",
+            "gear-synchronizer"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F07",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F08",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F09",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing",
+            "front-axle",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F10",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-joint-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F11",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pump",
+            "steering-valve",
+            "steering-cylinder",
+            "steering-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F12",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "fuse",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F13",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F14",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F15",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-F16",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-M01",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-M02",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-M03",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "coolant-pump"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "wheel-bearing"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R005-001",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R005-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R005-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-grease-fitting"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R005-004",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R005-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R005-006",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
         }
       ]
     }

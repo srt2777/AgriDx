@@ -6,6 +6,23 @@ const displayCode = 'ERROR[-‐‑–]\\s*(?:[0-9]{1,3}|ENG|ECU|ACU|NET)';
 const threeFieldCode = '\\d[ \\t]*[/／][ \\t]*\\d{3}[ \\t]*[/／][ \\t]*\\d{2}';
 const namedCode = `(?:${powertrainCode}|${displayCode})`;
 const partialThreeFieldCode = '(?:\\d[ \\t]*[/／][ \\t]*\\d{1,3}[ \\t]*[/／][ \\t]*\\d{1,2}|\\d{3}[ \\t]*[/／][ \\t]*\\d{2}|\\d[ \\t]*[/／][ \\t]*\\d{3})';
+const compactDotted = /(?<![a-z0-9_.-])([a-z]{2,8})(\d{1,7}\.\d{1,2})(?![a-z0-9_.-])/gi;
+let knownCompactDotted = new Set<string>();
+
+export function configureCompactControllerCodes(codes: string[], modelNames: ReadonlySet<string>) {
+  knownCompactDotted = new Set(codes.filter(code => /^[A-Z]{2,8} \d+\.\d+$/.test(code) &&
+    !modelNames.has(code.toLowerCase().replace(' ', ''))).map(faultCodeKey));
+}
+
+// Several displays print ICU523971.14 without a space. Unknown model-like
+// strings stay intact; only a code actually present in the archive is split.
+export function readCompactControllerCodes(text: string, mask = false): string {
+  return text.replace(compactDotted, (value, controller: string, number: string) => {
+    const code = controller.toUpperCase() + ' ' + number;
+    if (!knownCompactDotted.has(faultCodeKey(code))) return value;
+    return mask ? ' '.repeat(value.length) : code;
+  });
+}
 const fullCode = new RegExp(`^(?:(${controller})[ \\t]+(${dottedCode})|(${namedCode}))$`, 'i');
 export const displayFaultCodePattern = new RegExp(`(?<![a-z0-9_.-])${displayCode}(?![a-z0-9_.-])`, 'gi');
 export const threeFieldFaultCodePattern = new RegExp(`(?<![a-z0-9_./／-])${threeFieldCode}(?![a-z0-9_./／-])`, 'gi');
@@ -47,7 +64,33 @@ export function faultCodeKey(code: string) {
     code.toUpperCase().replace(/^ERROR[-‐‑–]\s*/, 'ERROR-');
 }
 
+/** Documentary restrictions are evaluated on the original question, including explicit manual editions. */
+export function controllerTableMatches(query: string, version: string, body: string): boolean {
+  const text = query.toUpperCase();
+  const book = version.toUpperCase();
+  const publications = text.match(/\bOM[A-Z]+\d+\b/g) ?? [];
+  if (publications.some(id => !book.includes(id))) return false;
+  for (const hit of text.matchAll(/(?:版次|版本)\s*[：:]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)) {
+    if (!book.includes(hit[1] || hit[2])) return false;
+  }
+  const values = (label: string) => body.split('\n').find(line => line.startsWith('- ' + label + '：'))?.split('：')[1]?.split('、') ?? [];
+  const absent = /(?:未(?:安装|配备|选装|装|配)?|没(?:有)?(?:安装|配备|选装|装|配)?|不(?:带|配备|具备)|无)\s*$/;
+  const mentioned = (name: string, negative: boolean) => {
+    const term = name.trim().toUpperCase();
+    if (!term) return false;
+    let at = text.indexOf(term);
+    while (at >= 0) {
+      if (absent.test(text.slice(0, at)) === negative) return true;
+      at = text.indexOf(term, at + term.length);
+    }
+    return false;
+  };
+  return !values('互斥配置').some(term => mentioned(term, false)) &&
+    !values('所需配置').some(term => mentioned(term, true));
+}
+
 export function requestedFaultCodes(query: string, reported: readonly string[]): FaultCodeQuery[] {
+  query = readCompactControllerCodes(query);
   const requests = new Map<string, FaultCodeQuery>();
   const label = /(?:故障代码|错误代码|故障码|报码|报警码|错误码|\b(?:dtc|fault code|error code)\b)\s*[：:=]?\s*/gi;
   const codePattern = new RegExp(`(?<![a-z0-9_.-])(?:(?:(${controller})[ \\t]+)?(${dottedCode})|(${namedCode}))(?![a-z0-9_.-])`, 'gi');
@@ -58,7 +101,7 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
       const wholeCode = explicit || match[0] === standalone;
       if (!prefix && !wholeCode && !match[3]) continue;
       const number = match[3] ? faultCodeKey(match[3]) : match[2];
-      const key = `${prefix ?? ''} ${number}`;
+      const key = `${prefix ?? ''} ${faultCodeKey(number)}`;
       requests.set(key, { number, controller: prefix, explicit: wholeCode || requests.get(key)?.explicit === true });
     }
   }
@@ -90,7 +133,7 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
   }
   if (incompleteFaultCodePattern.exec(bare)?.[0] === bare) readIncomplete(bare);
   for (const value of reported) {
-    const text = value.replace(label, '').trim();
+    const text = readCompactControllerCodes(value).replace(label, '').trim();
     if (isThreeFieldFaultCode(text) || integerDisplayCode.test(text)) {
       const number = faultCodeKey(text);
       requests.set(` ${number}`, { number, explicit: true });

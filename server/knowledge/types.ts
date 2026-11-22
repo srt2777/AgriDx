@@ -16,6 +16,8 @@ export interface KnowledgeChunk {
   /** Only populated when declared by the source; never inferred from the model name. */
   engineModel?: string;
   faultCodes?: string[];
+  /** A qualified code selects an independently reviewed row within this table. */
+  controllerCodeTable?: true;
   models?: string[];
   /** Entry-specific subsets require an exact identity rather than a brand-only match. */
   requiresExactModel?: boolean;

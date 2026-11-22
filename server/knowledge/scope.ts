@@ -1,4 +1,4 @@
-import { displayFaultCodePattern, threeFieldFaultCodePattern } from './fault-codes';
+import { configureCompactControllerCodes, displayFaultCodePattern, readCompactControllerCodes, threeFieldFaultCodePattern } from './fault-codes';
 import type { KnowledgeChunk } from './retriever';
 import type { ArchiveSource } from './archive';
 
@@ -188,7 +188,9 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
     : undefined;
   modelPatterns = modelPatterns.filter(({ model }) => !/^(?:\d{3}(?:g\d+)?|\d{4})$/.test(model));
   const modelNames = new Set(indexedModels);
-  indexedPowertrainCodes = new Set(chunks.flatMap(chunk => chunk.faultCodes ?? [])
+  const faultCodes = chunks.flatMap(chunk => chunk.faultCodes ?? []);
+  configureCompactControllerCodes(faultCodes, modelNames);
+  indexedPowertrainCodes = new Set(faultCodes
     .map(code => code.toLowerCase()).filter(code => /^p[a-f0-9]{4}$/.test(code) && !modelNames.has(code)));
   modelFamilies = [...new Set([
     'workmaster', 'lx', 't', 'pl', 'tg',
@@ -245,7 +247,7 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
 
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
-  const scanText = withoutHydraulicTestPortLabels(withoutReferences(text)).replace(/-(?=lx\s*\d)/gi, '/')
+  const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(withoutReferences(text)), true).replace(/-(?=lx\s*\d)/gi, '/')
     // B-series model families overlap biodiesel blends such as B5 and B20.
     // Ignore the code only when nearby text identifies it as a fuel blend.
     // The topic pattern runs first: it strips a whole grade list after a

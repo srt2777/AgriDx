@@ -3,7 +3,7 @@ import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { queryWithoutIdentity, type RetrievalContext } from '../knowledge/scope';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { integerDisplayCode, requestedFaultCodes } from '../knowledge/fault-codes';
+import { faultCodeKey, integerDisplayCode, requestedFaultCodes } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
 
@@ -77,6 +77,26 @@ function fields(text: string): { label: string; text: string }[] {
     else if (line.trim() && !/^\s*(?:[-*+]|#|\|)/.test(line) && out.length) out[out.length - 1].text += ' ' + line.trim();
   }
   return out;
+}
+
+function reviewedCodeRow(chunks: readonly KnowledgeChunk[], request: ReturnType<typeof requestedFaultCodes>[number]) {
+  const qualified = request.controller && request.number.includes('.');
+  if (!qualified && !integerDisplayCode.test(request.number)) return;
+  const code = qualified ? `${request.controller} ${request.number}` : request.number;
+  const key = faultCodeKey(code);
+  const contains = (list: string | undefined) => list?.split('、').some(item => faultCodeKey(item.trim()) === key);
+  const matches = chunks.filter(chunk => chunk.locator && chunk.faultCodes?.some(value => faultCodeKey(value) === key) &&
+    (qualified ? chunk.controllerCodeTable : chunk.text.includes('码组解读')));
+  if (matches.length !== 1) return;
+  const chunk = matches[0];
+  const doc = fields(chunk.text);
+  const pages = doc.filter(f => f.label === '代码原页' && contains(f.text.split('｜')[1])).map(f => f.text.split('｜')[0]);
+  const meanings = qualified
+    ? doc.filter(f => f.label === '报码释义' && contains(f.text.split('｜')[0])).map(f => f.text.split('｜')[1])
+    : doc.filter(f => f.label === '码组解读').map(f => f.text);
+  if (pages.length !== 1 || !/^\d+$/.test(pages[0]) || meanings.length !== 1 ||
+      !meanings[0] || assessSuggestedAction(meanings[0]).restricted) return;
+  return { chunk, text: `报码 ${code} 见本册 PDF 物理第${pages[0]}页。${meanings[0]}` };
 }
 
 // Each table row lists the full model names before the separator. A group on
@@ -272,16 +292,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const modelRow = scope.model && !scope.faultCodes?.length && !scope.engineModel
     ? modelTableReference(specQuestion, scope.model, exact) : undefined;
   const requested = scope.model ? requestedFaultCodes(question, scope.faultCodes ?? []) : [];
-  const reportedCode = requested.length === 1 && integerDisplayCode.test(requested[0].number) ? requested[0].number : undefined;
-  const codeSource = reportedCode && exact.find(chunk => chunk.faultCodes?.includes(reportedCode) && chunk.locator &&
-    fields(chunk.text).some(field => field.label === '码组解读'));
-  const codeFields = codeSource ? fields(codeSource.text) : [];
-  const page = reportedCode && codeFields.find(field => field.label === '代码原页' &&
-    field.text.split('｜')[1]?.split('、').includes(reportedCode))?.text.split('｜')[0];
-  const meaning = codeFields.find(field => field.label === '码组解读');
-  const codePoint = page && /^\d+$/.test(page) && meaning && !assessSuggestedAction(meaning.text).restricted
-    ? { text: `报码 ${reportedCode} 见本册 PDF 物理第${page}页。${meaning.text}` } : undefined;
-  const first = disagreementSource || modelRow?.chunk || codeSource || chunks[0];
+  const codePoint = requested.length === 1 && !assessSuggestedAction(question).restricted
+    ? reviewedCodeRow(exact, requested[0]) : undefined;
+  const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];

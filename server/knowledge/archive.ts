@@ -300,6 +300,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       sourceTitle: source.title,
       sourceDocumentType: source.document_type,
       ...(faultCodes.length ? { faultCodes } : {}),
+      ...(faultCodes.length && /^- 报码释义：[A-Z][A-Z0-9]+[ \t]+\d+\.\d+/m.test(section.text) ? { controllerCodeTable: true as const } : {}),
       pages: parsePages(entry.locator),
       ...(entry.roles ? { roles: [...entry.roles], roleBasis: entry.role_basis } : {}),
       ...(entry.risk_level ? { riskLevel: entry.risk_level, riskBasis: entry.risk_basis } : {}),
