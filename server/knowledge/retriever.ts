@@ -131,7 +131,7 @@ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
     applicabilityKey: JSON.stringify([chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel,
-      chunk.engineModel, chunk.configuration, chunk.driveConfiguration, chunk.powershiftEdition, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
+      chunk.engineModel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */

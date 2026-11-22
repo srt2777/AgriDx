@@ -23,6 +23,7 @@ export interface KnowledgeChunk {
   requiresBrand?: boolean;
   configuration?: 'CAB' | 'ROPS';
   driveConfiguration?: '2WD' | '4WD';
+  requiresExplicitDrive?: boolean;
   powershiftEdition?: 'full' | 'partial';
   requiredAttachment?: 'front_loader';
   requiredBrakeSystem?: 'air';

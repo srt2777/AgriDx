@@ -864,6 +864,21 @@
             "箱盖通气口",
             "后桥通气口"
           ]
+        },
+        {
+          "id": "front-drive-shaft-sleeve",
+          "name": "前驱动传动轴护套",
+          "evidence_terms": [
+            "四驱传动轴护套",
+            "前驱动传动轴护套"
+          ]
+        },
+        {
+          "id": "rear-axle-bearing",
+          "name": "后桥轴承",
+          "evidence_terms": [
+            "后桥轴承"
+          ]
         }
       ]
     },
@@ -1597,6 +1612,14 @@
           "evidence_terms": [
             "门窗密封条",
             "车门或车窗密封条"
+          ]
+        },
+        {
+          "id": "cab-ac-compressor",
+          "name": "空调压缩机",
+          "evidence_terms": [
+            "空调压缩机",
+            "冷冻机油"
           ]
         }
       ]
@@ -123805,6 +123828,715 @@
           "component_id": "brakes",
           "part_ids": [
             "air-cutoff-brake-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal",
+            "clutch-release",
+            "clutch-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork",
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-006",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork",
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-bearing",
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-013",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-014",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre",
+            "wheel-rim",
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-015",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-017",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "front-drive-shaft-sleeve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-023",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-024",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-025",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-cylinder",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-026",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-028",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-hose",
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-029",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-cylinder",
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-030",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-TS-047",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "fuse",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-FT-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-FT-002",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-FT-003",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-FT-004",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-FT-005",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-FT-006",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-joint-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-FT-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-002",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "hand-throttle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-003",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-004",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-005",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-006",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "crankcase-breather"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-007",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-008",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "expansion-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-009",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat",
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-010",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "expansion-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-011",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "engine-controller",
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-012",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-014",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-015",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-016",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-017",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-018",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-019",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-020",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-021",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-022",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-023",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage",
+            "hitch-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-024",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-025",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-026",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim",
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-027",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-028",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-029",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser",
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6E-C2-MA-030",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-ac-compressor"
           ]
         }
       ]

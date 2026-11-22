@@ -119,7 +119,7 @@ function publishedMaintenanceLabel(question: string, fullQuestion: string): stri
 
 function hasUnconfirmedPublicationDetails(chunk: KnowledgeChunk): boolean {
   return chunk.emissionStageUnknown === true &&
-    (chunk.scopeBoundary ?? '').split(/[；;。\n]/).some(part => ['排放、生产年款和市场版次待核实', '年款、出版版次和中国排放阶段待核实'].includes(part.trim()));
+    (chunk.scopeBoundary ?? '').split(/[；;。\n]/).some(part => ['排放、生产年款和市场版次待核实', '年款、出版版次和中国排放阶段待核实', '实车年款及中国排放阶段待核实'].includes(part.trim()));
 }
 
 // A cover-listed model with an unknown serial range may support a description
@@ -147,6 +147,9 @@ function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: 
   if (hasUnconfirmedPublicationDetails(chunk)) {
     const question = input.currentQuery || input.query;
     const title = chunk.heading.split('｜').at(-1) ?? '';
+    const requestsTable = /手册|说明书|原表/.test(question);
+    const comparesSymptoms = /区分|区别|差异|有何不同/.test(question);
+    if (!requestsTable && !comparesSymptoms) return;
     if (!/原因|区分|区别|哪些[\p{Script=Han}]{0,5}可能/u.test(question) || /怎么修|如何修|怎么换|如何换|试车|调压|拆卸|继续开|继续作业|继续运行|另外|同时还|还伴随|还出现/.test(question) ||
         ![...question.matchAll(/(?=([\p{Script=Han}]{4}))/gu)].some(match => title.includes(match[1]))) return;
     matchedLookup = true;

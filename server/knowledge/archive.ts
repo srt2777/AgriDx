@@ -24,6 +24,7 @@ export interface ArchiveEntry {
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
+  require_explicit_drive_configuration?: boolean;
   required_attachment?: 'front_loader';
   required_brake_system?: 'air';
   title: string;
@@ -237,6 +238,10 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (entry.required_brake_system !== undefined && (entry.required_brake_system !== 'air' || !entry.models?.length)) {
       throw new Error(`制动系统限定条目须有明确类型及适用机型：${entry.entry_id}`);
     }
+    if (entry.require_explicit_drive_configuration !== undefined &&
+        (typeof entry.require_explicit_drive_configuration !== 'boolean' || entry.require_explicit_drive_configuration && !entry.drive_configuration)) {
+      throw new Error(`需实车确认的驱动型式须明确登记：${entry.entry_id}`);
+    }
     if (entry.drive_configuration !== undefined && (!['2WD', '4WD'].includes(entry.drive_configuration) ||
       (source.drive_configuration !== undefined && entry.drive_configuration !== source.drive_configuration) ||
       (entry.models ?? source.models ?? []).some(model => source.model_drive_types?.[model] &&
@@ -277,6 +282,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       configuration: entry.configuration ?? source.configuration,
       powershiftEdition: source.powershift_edition,
       driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
+      requiresExplicitDrive: entry.require_explicit_drive_configuration,
       requiredAttachment: entry.required_attachment,
       requiredBrakeSystem: entry.required_brake_system,
       minimumMachineSerial: source.minimum_machine_serial,

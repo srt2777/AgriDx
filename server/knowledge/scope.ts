@@ -502,5 +502,6 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.model === '具体系列待核实') return scope.brand === brand ? 'pending' : undefined;
   if (chunk.model === '国三拖拉机' && scope.brand !== brand) return undefined;
   if (!models.every((model) => allowed.includes(model))) return undefined;
-  return !missingSerial && models.some((model) => /\d/.test(model)) ? 'matched' : 'pending';
+  const missingDrive = chunk.requiresExplicitDrive && !scope.driveConfigurations.includes(chunk.driveConfiguration!);
+  return !missingSerial && !missingDrive && models.some((model) => /\d/.test(model)) ? 'matched' : 'pending';
 }
