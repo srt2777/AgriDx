@@ -394,7 +394,8 @@
           "name": "发动机曲轴箱储油部位",
           "evidence_terms": [
             "曲轴箱旧油",
-            "曲轴箱机油"
+            "曲轴箱机油",
+            "油底壳容量"
           ]
         },
         {
@@ -631,6 +632,14 @@
           "evidence_terms": [
             "车辆负载中心控制单元"
           ]
+        },
+        {
+          "id": "service-hour-meter",
+          "name": "保养计数器",
+          "evidence_terms": [
+            "保养计数器",
+            "保养工时计数器"
+          ]
         }
       ]
     },
@@ -773,7 +782,8 @@
           "name": "发动机至变速箱万向节",
           "evidence_terms": [
             "发动机与变速箱之间的万向轴",
-            "发动机到变速箱的万向轴"
+            "发动机到变速箱的万向轴",
+            "发动机通向变速箱和前动力输出轴的万向节轴"
           ]
         },
         {
@@ -992,7 +1002,8 @@
             "拆接管路",
             "液压软管",
             "钢管",
-            "液压接管"
+            "液压接管",
+            "液压管路"
           ]
         },
         {
@@ -1464,7 +1475,8 @@
           "evidence_terms": [
             "车轮固定螺母",
             "前轮固定螺母",
-            "钢制后轮至轮毂螺栓"
+            "钢制后轮至轮毂螺栓",
+            "轮盘与轮辋"
           ]
         },
         {
@@ -126048,6 +126060,289 @@
           "component_id": "electrical",
           "part_ids": [
             "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R008-002",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R008-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "service-hour-meter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R009-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "water-separator"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle-u-joint"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "engine-transmission-u-joint",
+            "rear-axle-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R009-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-hose"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "rops",
+            "cab-filter"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "exhaust-aftertreatment"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R009-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring",
+            "instrument-panel"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R009-004",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter",
+            "engine-oil-sump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R010-004",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat",
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R010-006",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "front-axle-u-joint"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive",
+            "gearbox-oil-filter"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R010-007",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R010-008",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R012-005",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "crankshaft-damper"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R013-005",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R013-006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R014-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R014-005",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R014-006",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R014-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
           ]
         }
       ]

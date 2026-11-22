@@ -27,7 +27,8 @@ export interface KnowledgeChunk {
   driveConfiguration?: '2WD' | '4WD';
   requiresExplicitDrive?: boolean;
   powershiftEdition?: 'full' | 'partial';
-  requiredAttachment?: 'front_loader';
+  requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension';
+  requiredManualNumber?: string;
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;
   allowReferenceWithoutMachineSerial?: boolean;

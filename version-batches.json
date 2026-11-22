@@ -1575,6 +1575,13 @@
       "base": "4.1.78",
       "version": "4.1.79",
       "date": "2026-11-22"
+    },
+    {
+      "id": "domestic-manual-service-20261122-02",
+      "kind": "knowledge",
+      "base": "4.1.79",
+      "version": "4.1.80",
+      "date": "2026-11-22"
     }
   ]
 }

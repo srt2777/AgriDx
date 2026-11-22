@@ -79,6 +79,37 @@ function fields(text: string): { label: string; text: string }[] {
   return out;
 }
 
+/** Identify questions asking for a schedule, checklist, or service provider. The
+ * entire question must be about the subjects actually reviewed for this row. */
+function reviewedMaintenanceList(question: string, manualFields: { label: string; text: string }[]) {
+  const topics = manualFields.find(field => field.label === '保养清单主题')?.text.split('、') ?? [];
+  const answer = manualFields.find(field => field.label === '保养清单答复');
+  if (!answer || !topics.some(topic => question.includes(topic)) ||
+      !/多久|周期|多少小时|几小时|哪些|由谁|谁来|要查什么|几个小时/.test(question)) return;
+  let rest = question;
+  for (const topic of topics.sort((a, b) => b.length - a.length)) rest = rest.replaceAll(topic, '');
+  rest = rest.replace(/请问|请查|手册|说明书|规定|保养清单|保养表|正常工况|正常|一般|特别|极湿|泥泞|作业|工况|遇到|情况|分别|调整周期|怎样调整|需要|应该|应当|工作小时|多少小时|几小时|小时|多久|哪些|由谁|谁来|什么时候|什么|清洁|检查|润滑|加润滑脂|加脂|周期|保养|列在|机型|时|哪|在|每|的|中|和|与|或|要|查|把|由|[0-9]+/gu, '');
+  if (!rest && !assessSuggestedAction(answer.text).restricted) return answer;
+}
+
+/** These author-reviewed fields describe intervals, table differences and service responsibility.
+ * Only attach a factual table answer to a matching manual and a maintenance lookup. */
+function maintenanceTableAnswer(question: string, manualFields: { label: string; text: string }[]) {
+  if (!/保养|工时|维护|周期|手册|日检|小时|每年|每天|几年|多久|到期|几档|用什么脂|哪种脂|送去查|次级滤芯|要查什么|几处|几安|多少安|几分钟|在哪|哪里|哪几个盒|哪一槽|编号|离多远/i.test(question) ||
+      /怎么拆|怎样拆|如何拆|短接|跨接|跳过|绕过|失灵|失控|不起动|无法启动|不工作|漏油|受伤|事故|调压/.test(question)) return;
+  const text = question.toUpperCase().replace(/\s/g, '');
+  const hours = new Set(text.match(/[0-9]+/g) ?? []);
+  const matches = manualFields.filter(field => field.label === '查表答疑').flatMap(field => {
+    const [topics, answer] = field.text.split('｜');
+    if (!answer || assessSuggestedAction(answer).restricted) return [];
+    const matched = topics.split('、').filter(term =>
+      /^\d+$/.test(term) ? hours.has(term) : text.includes(term.toUpperCase().replace(/\s/g, '')));
+    if (!matched.length) return [];
+    return [{ text: answer, score: Math.max(...matched.map(t => t.length)) + matched.length / 10 }];
+  }).sort((a, b) => b.score - a.score);
+  return matches[0];
+}
+
 function reviewedCodeRow(chunks: readonly KnowledgeChunk[], request: ReturnType<typeof requestedFaultCodes>[number]) {
   const qualified = request.controller && request.number.includes('.');
   if (!qualified && !integerDisplayCode.test(request.number)) return;
@@ -301,7 +332,9 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
   const citation = () => [[...new Set(first.scopeBoundary?.split('\n').filter(Boolean))].join(' '), first.sourceTitle || first.heading,
     first.locator, first.entryId].filter(Boolean).join(' ');
-  const reviewedReference = disagreement || modelRow || codePoint;
+  const maintenanceList = !scope.engineModel && !scope.faultCodes?.length && !assessSuggestedAction(question).restricted
+    ? reviewedMaintenanceList(specQuestion, reviewedPoint) || maintenanceTableAnswer(specQuestion, reviewedPoint) : undefined;
+  const reviewedReference = disagreement || modelRow || codePoint || maintenanceList;
   if (reviewedReference && coordination.route === 'local') {
     reply.understanding = plain(reviewedReference.text);
     reply.sourceNote = citation();
@@ -430,7 +463,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    const readOnlyReference = publicationValue || editionSchedule || disagreement || modelRow || codePoint || specification;
+    const readOnlyReference = publicationValue || editionSchedule || disagreement || modelRow || codePoint || maintenanceList || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
       if (publicationValue || editionSchedule) reply.supportLevel = 'reference_only';

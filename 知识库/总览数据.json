@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-22",
-  "repository_version": "4.1.79",
+  "repository_version": "4.1.80",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "81d00de1e7d769c7da935cb3c670282f267ba0e1857d43362b74c9a6257b72d3",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "251549871ee17d43cd2d15755f4c99dd9b9592e28050e7402814ddc63ae15ac9",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "573aba01d859289c3deb0aaa038ab937edafabefc5ebf41a26f380d64ba03025",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "63415088826efd4c449bac5e90259c8fdbb9adaf58027e33ed0f2ce900e30291",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 172,
-    "archived_entries": 11383,
+    "sources": 173,
+    "archived_entries": 11416,
     "learning_entries": 6875,
-    "total_library_entries": 18258,
-    "knowledge_documents": 222,
+    "total_library_entries": 18291,
+    "knowledge_documents": 231,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18267,
+    "retrieval_chunks": 18300,
     "information_or_scope_entries": 696
   },
   "brands": [
     {
       "label": "约翰迪尔",
-      "sources": 22,
-      "entries": 4605
+      "sources": 23,
+      "entries": 4638
     },
     {
       "label": "东方红",
@@ -199,8 +199,8 @@
     }
   ],
   "entry_types": {
-    "安全操作": 950,
-    "操作/维护知识": 4546,
+    "安全操作": 951,
+    "操作/维护知识": 4578,
     "维护/故障知识": 5139,
     "机型资料": 115,
     "资料缺口": 8,
@@ -212,15 +212,15 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 92,
+    "整机／维保PDF": 93,
     "交机培训PDF": 11,
     "配套导航PDF": 3,
     "发动机维护PDF": 3,
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9943,
-    "维护网页": 592,
+    "整机／维保PDF": 10024,
+    "维护网页": 544,
     "报道背景": 2,
     "交机培训PDF": 262,
     "配套导航PDF": 54,
@@ -230,15 +230,15 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 119,
+    "PDF链接＋来源记录": 120,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7779,
-    "网页链接＋来源记录": 583,
+    "PDF链接＋来源记录": 7860,
+    "网页链接＋来源记录": 535,
     "其他存放方式": 54
   },
   "verification_status_raw": {
@@ -282,7 +282,8 @@
     "证据选页图像已核对；未厂家复核、实车验证或全书审校": 38,
     "官方预览目录文本已核对；未取得完整正文；未厂家复核/全书审校/实车验证": 500,
     "已目视核对引用选页扫描图像、表格行对应及实际印刷页；仅选页核对，未全书审校、未厂家复核、未实车维修验证。": 100,
-    "已对照网页正文；未厂家复核；未实车验证；未全书审校。": 583,
+    "已对照网页正文；未厂家复核；未实车验证；未全书审校。": 535,
+    "引用选页已核对，已核对原页图像、页脚及表格对应关系。": 67,
     "部分核对文字层；未逐页图像审校；未厂家复核；未实车验证": 657,
     "已核对引用页原文；仅核对所列选页；未作全书审校、厂家复核及实车验证": 236,
     "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。": 3190,
@@ -333,8 +334,9 @@
     "引用选页已核对，已逐项对照原表的现象、原因与对应处置栏。": 7,
     "引用选页已核对。已核对原厂中文章节、同版PDF及纸面页码。": 30,
     "证据页文本及图像已核验。原厂中文 K5 稿印有 PROOF，实车以配套手册为准。": 123,
-    "引用选页已核对，已核对原页图像、页脚及表格对应关系。": 19,
-    "引用选页已核对。已核对原厂中文工序、同版 PDF 图文及印刷页。": 6
+    "引用选页已核对。已核对原厂中文工序、同版 PDF 图文及印刷页。": 6,
+    "引用选页已核对。已比对厂家原文、同版PDF及纸面页码。": 31,
+    "引用选页已核对。原厂中文PDF与对应厂家数字手册章节已核对。": 2
   },
   "research": {
     "reports": 3,
@@ -5959,46 +5961,9 @@
       "storage_group": "网页链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/e购网页/来源记录_LGFL.md",
       "source_url": "http://ytobuy.nongji360.com/service/view/82",
-      "entry_count": 34,
-      "entry_ids": [
-        "KB-YTO-EBUY-LGFL-001",
-        "KB-YTO-EBUY-LGFL-002",
-        "KB-YTO-EBUY-LGFL-003",
-        "KB-YTO-EBUY-LGFL-004",
-        "KB-YTO-EBUY-LGFL-005",
-        "KB-YTO-EBUY-LGFL-006",
-        "KB-YTO-EBUY-LGFL-007",
-        "KB-YTO-EBUY-LGFL-008",
-        "KB-YTO-EBUY-LGFL-009",
-        "KB-YTO-EBUY-LGFL-010",
-        "KB-YTO-EBUY-LGFL-011",
-        "KB-YTO-EBUY-LGFL-012",
-        "KB-YTO-EBUY-LGFL-013",
-        "KB-YTO-EBUY-LGFL-014",
-        "KB-YTO-EBUY-LGFL-015",
-        "KB-YTO-EBUY-LGFL-016",
-        "KB-YTO-EBUY-LGFL-017",
-        "KB-YTO-EBUY-LGFL-018",
-        "KB-YTO-EBUY-LGFL-019",
-        "KB-YTO-EBUY-LGFL-020",
-        "KB-YTO-EBUY-LGFL-021",
-        "KB-YTO-EBUY-LGFL-022",
-        "KB-YTO-EBUY-LGFL-023",
-        "KB-YTO-EBUY-LGFL-024",
-        "KB-YTO-EBUY-LGFL-025",
-        "KB-YTO-EBUY-LGFL-026",
-        "KB-YTO-EBUY-LGFL-027",
-        "KB-YTO-EBUY-LGFL-028",
-        "KB-YTO-EBUY-LGFL-029",
-        "KB-YTO-EBUY-LGFL-030",
-        "KB-YTO-EBUY-LGFL-031",
-        "KB-YTO-EBUY-LGFL-032",
-        "KB-YTO-EBUY-LGFL-033",
-        "KB-YTO-EBUY-LGFL-034"
-      ],
-      "knowledge_paths": [
-        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md"
-      ]
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
     },
     {
       "source_id": "SRC-YTO-EBUY-LDFL",
@@ -6632,7 +6597,7 @@
       "storage_group": "网页链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/e购网页/来源记录_LGOM.md",
       "source_url": "http://ytobuy.nongji360.com/service/view/79",
-      "entry_count": 28,
+      "entry_count": 27,
       "entry_ids": [
         "KB-YTO-EBUY-LGOM-001",
         "KB-YTO-EBUY-LGOM-002",
@@ -6652,7 +6617,6 @@
         "KB-YTO-EBUY-LGOM-016",
         "KB-YTO-EBUY-LGOM-017",
         "KB-YTO-EBUY-LGOM-018",
-        "KB-YTO-EBUY-LGOM-019",
         "KB-YTO-EBUY-LGOM-020",
         "KB-YTO-EBUY-LGOM-021",
         "KB-YTO-EBUY-LGOM-022",
@@ -6680,31 +6644,18 @@
       "storage_group": "网页链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/e购网页/来源记录_LGMT.md",
       "source_url": "http://ytobuy.nongji360.com/service/view/80",
-      "entry_count": 27,
+      "entry_count": 14,
       "entry_ids": [
         "KB-YTO-EBUY-LGMT-001",
-        "KB-YTO-EBUY-LGMT-002",
         "KB-YTO-EBUY-LGMT-003",
-        "KB-YTO-EBUY-LGMT-004",
-        "KB-YTO-EBUY-LGMT-005",
-        "KB-YTO-EBUY-LGMT-006",
-        "KB-YTO-EBUY-LGMT-007",
-        "KB-YTO-EBUY-LGMT-008",
         "KB-YTO-EBUY-LGMT-009",
         "KB-YTO-EBUY-LGMT-010",
-        "KB-YTO-EBUY-LGMT-011",
-        "KB-YTO-EBUY-LGMT-012",
-        "KB-YTO-EBUY-LGMT-013",
-        "KB-YTO-EBUY-LGMT-014",
         "KB-YTO-EBUY-LGMT-015",
         "KB-YTO-EBUY-LGMT-016",
         "KB-YTO-EBUY-LGMT-017",
         "KB-YTO-EBUY-LGMT-018",
         "KB-YTO-EBUY-LGMT-019",
         "KB-YTO-EBUY-LGMT-020",
-        "KB-YTO-EBUY-LGMT-021",
-        "KB-YTO-EBUY-LGMT-022",
-        "KB-YTO-EBUY-LGMT-023",
         "KB-YTO-EBUY-LGMT-024",
         "KB-YTO-EBUY-LGMT-025",
         "KB-YTO-EBUY-LGMT-026",
@@ -13678,7 +13629,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/7M-OMAL249107-100001-CN/来源记录.md",
       "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107",
-      "entry_count": 56,
+      "entry_count": 58,
       "entry_ids": [
         "KB-JD-7M-OMAL249107-100001-CN-001",
         "KB-JD-7M-OMAL249107-100001-CN-002",
@@ -13735,10 +13686,13 @@
         "KB-JD-7M-OMAL249107-100001-CN-054",
         "KB-JD-7M-OMAL249107-100001-CN-055",
         "KB-JD-7M-OMAL249107-100001-CN-056",
-        "KB-JD-7M-OMAL249107-100001-CN-057"
+        "KB-JD-7M-OMAL249107-100001-CN-057",
+        "KB-CNOM-R007-007",
+        "KB-CNOM-R007-008"
       ],
       "knowledge_paths": [
-        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md"
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R007.md"
       ]
     },
     {
@@ -14395,7 +14349,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/6M-OMAL235255-H1-CN/来源记录.md",
       "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255",
-      "entry_count": 60,
+      "entry_count": 72,
       "entry_ids": [
         "KB-JD-6M-OMAL235255-H1-CN-001",
         "KB-JD-6M-OMAL235255-H1-CN-002",
@@ -14456,11 +14410,25 @@
         "KB-CNOM-R005-003",
         "KB-CNOM-R005-004",
         "KB-CNOM-R005-005",
-        "KB-CNOM-R005-006"
+        "KB-CNOM-R005-006",
+        "KB-CNOM-R006-001",
+        "KB-CNOM-R006-003",
+        "KB-CNOM-R006-004",
+        "KB-CNOM-R006-006",
+        "KB-CNOM-R006-010",
+        "KB-CNOM-R006-013",
+        "KB-CNOM-R006-014",
+        "KB-CNOM-R006-015",
+        "KB-CNOM-R007-001",
+        "KB-CNOM-R007-003",
+        "KB-CNOM-R007-004",
+        "KB-CNOM-R007-005"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL235255-H1-保养补充R005.md",
-        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL235255-H1-故障排除.md"
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL235255-H1-故障排除.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R006.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R007.md"
       ]
     },
     {
@@ -15197,8 +15165,56 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/LG1404-LG1504-LG1604-201701/来源记录.md",
       "source_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
-      "entry_count": 19,
+      "entry_count": 67,
       "entry_ids": [
+        "KB-YTO-EBUY-LGFL-001",
+        "KB-YTO-EBUY-LGFL-002",
+        "KB-YTO-EBUY-LGFL-003",
+        "KB-YTO-EBUY-LGFL-004",
+        "KB-YTO-EBUY-LGFL-005",
+        "KB-YTO-EBUY-LGFL-006",
+        "KB-YTO-EBUY-LGFL-007",
+        "KB-YTO-EBUY-LGFL-008",
+        "KB-YTO-EBUY-LGFL-009",
+        "KB-YTO-EBUY-LGFL-010",
+        "KB-YTO-EBUY-LGFL-011",
+        "KB-YTO-EBUY-LGFL-012",
+        "KB-YTO-EBUY-LGFL-013",
+        "KB-YTO-EBUY-LGFL-014",
+        "KB-YTO-EBUY-LGFL-015",
+        "KB-YTO-EBUY-LGFL-016",
+        "KB-YTO-EBUY-LGFL-017",
+        "KB-YTO-EBUY-LGFL-018",
+        "KB-YTO-EBUY-LGFL-019",
+        "KB-YTO-EBUY-LGFL-020",
+        "KB-YTO-EBUY-LGFL-021",
+        "KB-YTO-EBUY-LGFL-022",
+        "KB-YTO-EBUY-LGFL-023",
+        "KB-YTO-EBUY-LGFL-024",
+        "KB-YTO-EBUY-LGFL-025",
+        "KB-YTO-EBUY-LGFL-026",
+        "KB-YTO-EBUY-LGFL-027",
+        "KB-YTO-EBUY-LGFL-028",
+        "KB-YTO-EBUY-LGFL-029",
+        "KB-YTO-EBUY-LGFL-030",
+        "KB-YTO-EBUY-LGFL-031",
+        "KB-YTO-EBUY-LGFL-032",
+        "KB-YTO-EBUY-LGFL-033",
+        "KB-YTO-EBUY-LGFL-034",
+        "KB-YTO-EBUY-LGOM-019",
+        "KB-YTO-EBUY-LGMT-002",
+        "KB-YTO-EBUY-LGMT-004",
+        "KB-YTO-EBUY-LGMT-005",
+        "KB-YTO-EBUY-LGMT-006",
+        "KB-YTO-EBUY-LGMT-007",
+        "KB-YTO-EBUY-LGMT-008",
+        "KB-YTO-EBUY-LGMT-011",
+        "KB-YTO-EBUY-LGMT-012",
+        "KB-YTO-EBUY-LGMT-013",
+        "KB-YTO-EBUY-LGMT-014",
+        "KB-YTO-EBUY-LGMT-021",
+        "KB-YTO-EBUY-LGMT-022",
+        "KB-YTO-EBUY-LGMT-023",
         "KB-YTO-LG17-F01",
         "KB-YTO-LG17-F02",
         "KB-YTO-LG17-F03",
@@ -15220,7 +15236,55 @@
         "KB-YTO-LG17-M03"
       ],
       "knowledge_paths": [
-        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LG1404-LG1504-LG1604-201701整机说明书.md"
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LG1404-LG1504-LG1604-201701整机说明书.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md"
+      ]
+    },
+    {
+      "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "version": "OMAL249104 15SEP2026，中国版，从序列号100001起。",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "仅约翰迪尔天津中国版 OMAL249104 所列 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，封面序列号从100001起。核对整机铭牌、原始配装和软件。",
+      "status": "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/约翰迪尔/6M-OMAL249104-100001-CN/来源记录.md",
+      "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104",
+      "entry_count": 19,
+      "entry_ids": [
+        "KB-JD-6M-OMAL249104-100001-CN-015",
+        "KB-JD-6M-OMAL249104-100001-CN-017",
+        "KB-CNOM-R008-002",
+        "KB-CNOM-R008-003",
+        "KB-CNOM-R009-001",
+        "KB-CNOM-R009-002",
+        "KB-CNOM-R009-003",
+        "KB-CNOM-R009-004",
+        "KB-CNOM-R010-004",
+        "KB-CNOM-R010-006",
+        "KB-CNOM-R010-007",
+        "KB-CNOM-R010-008",
+        "KB-CNOM-R012-005",
+        "KB-CNOM-R013-005",
+        "KB-CNOM-R013-006",
+        "KB-CNOM-R014-003",
+        "KB-CNOM-R014-005",
+        "KB-CNOM-R014-006",
+        "KB-CNOM-R014-007"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL249104-100001-CN.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R008.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R009.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R010.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R012.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R013.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R014.md"
       ]
     }
   ]

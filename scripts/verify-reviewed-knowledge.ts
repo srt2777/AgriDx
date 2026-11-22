@@ -18,6 +18,7 @@ type Entry = {
   brand: string;
   model: string;
   models?: string[];
+  required_manual_number?: string;
   title: string;
   locator: string;
   knowledge_path: string;
@@ -106,23 +107,28 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
   }
   const serialPolicy = serialPolicies.get(sourceId);
   const minimumSerial = serialPolicy?.minimum_machine_serial;
-  const prefix = minimumSerial ? `整机序列号 ${minimumSerial}，` : '';
+  const edition = entry.required_manual_number ? `随车手册 ${entry.required_manual_number}，` : '';
+  const prefix = edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '');
   for (const model of models) {
     const hits = await search(prefix + title, brand, model);
     assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === sourceId && hit.locator === locator),
       `${id}: ${brand} ${model} 未检索到正确来源和定位`);
     if (minimumSerial) {
       const earlier = String(Number(minimumSerial) - 1).padStart(6, '0');
-      const outside = await search(`整机序列号 ${earlier}，${title}`, brand, model);
+      const outside = await search(edition + `整机序列号 ${earlier}，${title}`, brand, model);
       assert.ok(outside.every(hit => hit.sourceId !== sourceId), id + '：早于起始序列号');
       for (const query of [title, `零件号 ${minimumSerial}，${title}`]) {
-        const sameSource = (await search(query, brand, model)).filter(hit => hit.sourceId === sourceId);
+        const sameSource = (await search(edition + query, brand, model)).filter(hit => hit.sourceId === sourceId);
         if (serialPolicy?.allow_reference_without_machine_serial) {
           assert.ok(sameSource.every(hit => hit.applicability === 'pending' && hit.retrieval?.referenceOnly), id);
         } else {
           assert.equal(sameSource.length, 0, id + '：未提供整机序列号');
         }
       }
+    }
+    if (entry.required_manual_number) {
+      const missingEdition = await search(`整机序列号 ${minimumSerial}，${title}`, brand, model);
+      assert.ok(missingEdition.every(hit => hit.entryId !== id), id + ' 需要确认随车手册编号');
     }
     matchedModels++;
   }

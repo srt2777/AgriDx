@@ -22,12 +22,12 @@ const object = (properties: Record<string, InputSchema>, required: string[] = []
 export function build_default_registry(): ToolRegistry {
   const reg = new ToolRegistry();
   reg.register('calculator', '计算基础四则运算和取余；需要精确算术时使用，不用于查询厂家参数或执行代码。返回有限数字 JSON。', object({ expression: { type: 'string', description: '算式，例如 (12 + 3) * 2，仅支持 + - * / % 和括号', minLength: 1, maxLength: 2000 } }, ['expression']), ({ expression }) => calculator(expression));
-  reg.register('search_knowledge', '需要查找农机症状与手册依据时使用，保留来源、适用范围及核验状态。不要用于确诊坏件、生成无依据参数或实车操作。若返回 faultCodeAmbiguity，先向用户核对仪表显示的控制器前缀。按相关性返回含来源、范围和正文的 JSON；有省略条数时可缩小查询或按编号查阅。', object({
+  reg.register('search_knowledge', '需要查找农机症状与手册依据时使用，保留来源、适用范围及核验状态。不要用于确诊坏件、生成无依据参数或实车操作。若返回 faultCodeAmbiguity，先向用户核对仪表显示的控制器前缀。按相关性返回含来源、范围和正文的 JSON；若条目标记 detailRequired，用 get_knowledge_entry 按编号读取完整正文。', object({
     query: { type: 'string', minLength: 1, maxLength: 2000, description: '症状与问题，尽量包含完整机型' },
     limit: { type: 'integer', minimum: 1, maximum: 5, description: '最多返回条数，默认1' }, context,
   }, ['query']), ({ query, limit = 1, context = {} }) => {
     const { chunks, ...result } = retrieveWithDiagnostics(query, limit, context);
-    const response = { ...result, chunks: [] as typeof chunks, omittedEntries: chunks.length };
+    const response = { ...result, chunks: [] as ((typeof chunks)[number] & { detailRequired?: true })[], omittedEntries: chunks.length };
     // Keep whole, ranked citations. Generic executor truncation would break JSON mid-record.
     for (const { text, ...metadata } of chunks) {
       const candidate = { ...metadata, text };
@@ -36,6 +36,21 @@ export function build_default_registry(): ToolRegistry {
       if (Array.from(serialize(response)).length > MAX_TOOL_OUTPUT) {
         response.chunks.pop();
         response.omittedEntries++;
+        // A long first hit still needs a resolvable citation. Keep the complete
+        // source text when it fits without scoring metadata, otherwise return its ID.
+        if (!response.chunks.length && metadata.entryId && metadata.sourceId) {
+          const { source, heading, entryId, sourceId, status, locator, applicability, scopeBoundary, indexedReference } = metadata;
+          const compact = { source, heading, entryId, sourceId, status, locator, applicability, scopeBoundary, indexedReference,
+            retrieval: metadata.retrieval, text };
+          response.chunks.push(compact);
+          response.omittedEntries--;
+          if (Array.from(serialize(response)).length > MAX_TOOL_OUTPUT) {
+            response.chunks[0] = { ...compact, text: '', detailRequired: true };
+            if (Array.from(serialize(response)).length > MAX_TOOL_OUTPUT) {
+              response.chunks[0] = { source, heading, entryId, sourceId, locator, applicability, text: '', detailRequired: true };
+            }
+          }
+        }
         break;
       }
     }

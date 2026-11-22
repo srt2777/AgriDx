@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { KnowledgeChunk } from './types';
-import { configureIndexedModels } from './scope';
+import { configureIndexedModels, manualNumbersIn } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes } from './fault-codes';
 
@@ -25,7 +25,8 @@ export interface ArchiveEntry {
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
   require_explicit_drive_configuration?: boolean;
-  required_attachment?: 'front_loader';
+  required_attachment?: KnowledgeChunk['requiredAttachment'];
+  required_manual_number?: string;
   required_brake_system?: 'air';
   title: string;
   knowledge_path: string;
@@ -232,8 +233,11 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       (source.configuration !== undefined && entry.configuration !== source.configuration))) {
       throw new Error(`知识条目配置无效或与来源冲突：${entry.entry_id}`);
     }
-    if (entry.required_attachment !== undefined && (entry.required_attachment !== 'front_loader' || !entry.models?.length)) {
+    if (entry.required_attachment !== undefined && (!['front_loader', 'front_pto', 'front_axle_suspension'].includes(entry.required_attachment) || !entry.models?.length)) {
       throw new Error(`知识条目附件须有明确类型和适用机型：${entry.entry_id}`);
+    }
+    if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
+      throw new Error(`手册编号与来源版本不符：${entry.entry_id}`);
     }
     if (entry.required_brake_system !== undefined && (entry.required_brake_system !== 'air' || !entry.models?.length)) {
       throw new Error(`制动系统限定条目须有明确类型及适用机型：${entry.entry_id}`);
@@ -284,6 +288,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
       requiresExplicitDrive: entry.require_explicit_drive_configuration,
       requiredAttachment: entry.required_attachment,
+      requiredManualNumber: entry.required_manual_number,
       requiredBrakeSystem: entry.required_brake_system,
       minimumMachineSerial: source.minimum_machine_serial,
       allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,

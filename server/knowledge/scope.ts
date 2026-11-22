@@ -103,6 +103,11 @@ function canonicalModel(model: string): string {
   return MODEL_ALIASES.get(model) ?? model;
 }
 
+/** John Deere publication numbers identify an edition independently of a model or serial. */
+export function manualNumbersIn(text: string): string[] {
+  return [...new Set(text.toUpperCase().match(/\bOM[A-Z]+\d+\b/g) ?? [])];
+}
+
 /** Only Chinese national-emission labels are aliases; Tier/Stage IV is a separate standard. */
 function normalizeNationalEmissions(text: string): string {
   return text.replace(/国\s*(三|3|iii|Ⅲ|四|4|iv|Ⅳ)(?![a-z0-9])/gi, (_label, stage: string) =>
@@ -324,7 +329,7 @@ function modelsIn(text: string): string[] {
 
 /** Identity selects eligible documents without inflating their symptom relevance. */
 export function queryWithoutIdentity(query: string): string {
-  let text = normalizeNationalEmissions(withoutReferences(query)).replace(/(?:整机序列号|拖拉机序列号|整机编号)\s*[:：=#]?\s*(?:为|是)?\s*\d{6}(?![a-z\d._-])/gi, ' ');
+  let text = normalizeNationalEmissions(withoutReferences(query)).replace(/(?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:：=#]?\s*(?:为|是)?\s*\d{6}(?![a-z\d._-])/gi, ' ');
   for (const aliases of Object.values(BRAND_ALIASES)) {
     for (const alias of [...aliases].sort((a, b) => b.length - a.length)) {
       text = /^[a-z ]+$/.test(alias)
@@ -353,8 +358,11 @@ export interface ResolvedScope {
   engineModels?: string[];
   cabExcluded?: boolean;
   frontLoader?: boolean;
+  frontPto?: boolean;
+  frontAxleSuspension?: boolean;
   airBrakes?: boolean;
   machineSerial?: string;
+  manualNumbers?: string[];
   ambiguous: boolean;
   identityConflict: boolean;
   tractorArchive: boolean;
@@ -364,9 +372,25 @@ export interface ResolvedScope {
   electric: boolean;
 }
 
+// A part can have a fault on an equipped vehicle. Only a denial of the assembly
+// itself, or a statement it was removed, excludes a later mention of that assembly.
+function equipmentMentioned(text: string, name: RegExp): boolean {
+  if (!name.test(text)) return false;
+  const equipment = '(?:' + name.source + ')';
+  const absence = new RegExp('(?:没(?:有)?|未|不)(?:安装|装配|配备|配|带|装|选装)?(?:相应|该|任何)?\\s*' + equipment +
+    '|无(?:此|该)?\\s*' + equipment + '|' + equipment + '(?:总成)?(?:已|已经)?(?:拆下|拆除|卸下|卸除|没安装|未安装|没装|未装)' +
+    '|\\b(?:no|without|not equipped with)\\s+(?:a |the )?' + equipment, 'i');
+  return !absence.test(text);
+}
+
 /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
 function explicitMachineSerial(text: string): string | undefined {
-  const labels = [...text.matchAll(/(?:整机序列号|拖拉机序列号|整机编号)/g)];
+  const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号/g)].filter(label => {
+    if (label[0] !== '序列号') return true;
+    const before = text.slice(0, label.index).replace(/[\s，,。]*$/, '');
+    const model = modelMentions(before).find(mention => mention.end === before.length);
+    return !!model && !/(?:如果|假设|手册(?:注明|标注|规定)?)\s*$/.test(before.slice(0, model.start));
+  });
   if (labels.length !== 1) return undefined;
   const label = labels[0];
   const before = text.slice(0, label.index);
@@ -470,11 +494,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const absentLoader = /(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|配|带|装|挂|是)?(?:相应|配套|该|任何)?(?:前(?:置)?装载机|前装机|前铲斗|铲斗)|(?:前(?:置)?装载机|前装机|前铲斗|铲斗)(?:已|已经)?(?:拆下|拆除|卸下|卸除|没装|未装)|\b(?:no|without) (?:a |the )?(?:front[ -](?:end[ -])?loader|loader bucket)\b/i;
   const frontLoader = loader.test(configurationText) && !absentLoader.test(configurationText) &&
     !/后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
+  const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出轴|\s*PTO)|\bfront[ -]PTO\b/i);
+  const frontAxleSuspension = equipmentMentioned(configurationText, /前(?:驱动)?桥悬架|前桥悬挂|\bfront[ -]axle suspension\b/i);
   const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|(?:没有|无)(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
   const airBrakes = airBrakeMention && !noAirBrakes;
-  return { brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, frontLoader, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, frontLoader, frontPto, frontAxleSuspension, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), manualNumbers: manualNumbersIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -482,6 +508,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
 export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope): 'matched' | 'pending' | undefined {
   const brand = canonicalBrand(chunk.brand);
   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || (scope.brand && scope.brand !== brand)) return undefined;
+  if (chunk.requiredManualNumber && !scope.manualNumbers?.includes(chunk.requiredManualNumber)) return undefined;
+  if (scope.manualNumbers?.length && !scope.manualNumbers.every(number => manualNumbersIn(chunk.version ?? '').includes(number))) return undefined;
   if (!scope.brand && (chunk.requiresBrand || scope.models.some(name => ambiguousNumericModels.has(name)))) return undefined;
   if (chunk.configuration === 'CAB' && scope.cabExcluded) return undefined;
   if (scope.electric && brand !== '鸿鹄' && brand !== '千寻位置') return undefined;
@@ -491,6 +519,8 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.powershiftEdition && scope.excludedPowershiftEditions?.includes(chunk.powershiftEdition)) return undefined;
   if (chunk.driveConfiguration && scope.driveConfigurations.some((configuration) => configuration !== chunk.driveConfiguration)) return undefined;
   if (chunk.requiredAttachment === 'front_loader' && !scope.frontLoader) return undefined;
+  if (chunk.requiredAttachment === 'front_pto' && !scope.frontPto) return undefined;
+  if (chunk.requiredAttachment === 'front_axle_suspension' && !scope.frontAxleSuspension) return undefined;
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
   if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;

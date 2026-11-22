@@ -40,3 +40,18 @@ test('knowledge search fits complete citations into the tool output budget', asy
   assert.deepEqual(full.chunks[0], first.chunks[0]);
   assert.ok(full.chunks[0].sourceId && full.chunks[0].locator && full.chunks[0].text);
 });
+
+test('a long maintenance schedule remains retrievable with its complete original pages', async () => {
+  const id = 'KB-CNOM-R009-003';
+  const executor = new ToolExecutor(buildContextRegistry());
+  const query = '整机序列号 100001，工作满 4500、6000 或 9000 小时要合并做哪几档保养';
+  const response = await executor.execute('search_knowledge', { query, context: { brand: '约翰迪尔', model: '6M-1654(G4)' }, limit: 5 });
+  assert.ok(response.ok && Array.from(response.content).length <= MAX_TOOL_OUTPUT);
+  const hit = JSON.parse(response.content).chunks[0];
+  assert.equal(hit.entryId, id);
+  assert.match(hit.locator, /210B-28/);
+  const detail = await executor.execute('get_knowledge_entry', { entryId: hit.entryId });
+  const entry = JSON.parse(detail.content);
+  assert.ok(detail.ok && entry.content.includes('18000') && entry.content.includes('气门挺杆'));
+  assert.ok(hit.detailRequired || hit.text === entry.content);
+});

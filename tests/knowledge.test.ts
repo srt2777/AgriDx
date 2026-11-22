@@ -106,7 +106,11 @@ test('7M conditional manual only applies to an exact machine and an eligible ind
     const matches = lookup(`我的整机序列号是 ${serial}`);
     assert.ok(matches.some(chunk => chunk.entryId === id && chunk.applicability === 'matched'));
   }
-  for (const label of ['', '零件号100001', '整机序列号100000', '整机序列号100001起',
+  for (const label of ['整机号100001', '7M-2304 序列号 100001']) {
+    assert.ok(lookup(label).some(chunk => chunk.entryId === id && chunk.applicability === 'matched'), label);
+  }
+  for (const label of ['', '零件号100001', '发动机序列号100001', '序列号100001', '整机号100000',
+    '如果7M-2304 序列号100001', '整机序列号100000', '整机序列号100001起',
     '整机序列号100001到110001', '整机序列号100001或099999', '整机序列号100001及以后',
     '整机序列号100001，整机编号099999', '整机序列号100001A', '手册注明整机序列号100001']) {
     assert.equal(lookup(label).length, 0, label);

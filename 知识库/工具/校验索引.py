@@ -392,9 +392,12 @@ class ArchiveAudit:
                 models = entry['models']
                 require(check_models(models) and isinstance(source.get('models'), list) and all(model in source['models'] for model in models),
                         'scope.models', '条目精确型号须为来源型号列表的非空、无重复子集', 'models')
+            if 'required_manual_number' in entry:
+                require(entry['required_manual_number'] in re.findall(r'\bOM[A-Z]+\d+\b', source.get('version', '').upper()),
+                        'scope.condition', '手册编号须与来源版本一致', 'required_manual_number')
             if 'required_attachment' in entry:
-                require(entry['required_attachment'] == 'front_loader' and check_models(entry.get('models')),
-                        'scope.condition', '附件条目须标注前装载机及精确适用机型', 'required_attachment')
+                require(entry['required_attachment'] in ('front_loader', 'front_pto', 'front_axle_suspension') and check_models(entry.get('models')),
+                        'scope.condition', '附件条目须标注已登记的附件类型及精确适用机型', 'required_attachment')
             if 'required_brake_system' in entry:
                 require(entry['required_brake_system'] == 'air' and check_models(entry.get('models')),
                         'scope.condition', '气刹条目须标注已知制动系统及精确适用机型', 'required_brake_system')
