@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "snapshot_date_shanghai": "2026-11-21",
-  "repository_version": "4.1.77",
+  "snapshot_date_shanghai": "2026-11-22",
+  "repository_version": "4.1.78",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "ece07eace2a8e765b4cc4af54dba153a3ac7dbf8eeab8cbffcd4d09acced0214",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "1eafd42e8318ae044169ad0fa385c0ad16038bd4052cc9ded1907c660f0daf01",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "303c6178866d93538a104751cf34b35be31fdb7896dbbb4e3d87e1a252aa6588",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "870d263d3073db41ddcb19ffe22dcff1eac3aadea14e0d49045528c8c5d8a926",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 168,
-    "archived_entries": 11134,
+    "sources": 169,
+    "archived_entries": 11180,
     "learning_entries": 6875,
-    "total_library_entries": 18009,
-    "knowledge_documents": 216,
+    "total_library_entries": 18055,
+    "knowledge_documents": 217,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18018,
+    "retrieval_chunks": 18064,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -54,8 +54,8 @@
     },
     {
       "label": "雷沃",
-      "sources": 20,
-      "entries": 395
+      "sources": 21,
+      "entries": 441
     },
     {
       "label": "潍泰",
@@ -201,7 +201,7 @@
   "entry_types": {
     "安全操作": 950,
     "操作/维护知识": 4507,
-    "维护/故障知识": 4929,
+    "维护/故障知识": 4975,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -212,14 +212,14 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 88,
+    "整机／维保PDF": 89,
     "交机培训PDF": 11,
     "配套导航PDF": 3,
     "发动机维护PDF": 3,
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 9694,
+    "整机／维保PDF": 9740,
     "维护网页": 592,
     "报道背景": 2,
     "交机培训PDF": 262,
@@ -230,14 +230,14 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 115,
+    "PDF链接＋来源记录": 116,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 7530,
+    "PDF链接＋来源记录": 7576,
     "网页链接＋来源记录": 583,
     "其他存放方式": 54
   },
@@ -327,7 +327,8 @@
     "引用选页已核对。已对照中文版技术正文、双语原表、机型列和选装条件。": 65,
     "引用选页已核对。已对照同一版次整本 PDF 与官方章节。": 19,
     "引用选页已核对。执行者逐项对照俄文正文、实物配置、保养表和页脚。": 15,
-    "引用选页已核对。已对照 K5 中文原件、I7 与 G9 同组原厂章节和原表三栏。": 26
+    "引用选页已核对。已对照 K5 中文原件、I7 与 G9 同组原厂章节和原表三栏。": 26,
+    "引用选页已核对。逐页对照故障、原因、排除三栏及机型规格表。": 46
   },
   "research": {
     "reports": 3,
@@ -14883,6 +14884,72 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/潍河-804系列-俄文使用说明书.md"
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TA550-854-EN",
+      "brand": "雷沃",
+      "model": "TA550 / TA554 / TA600 / TA604 / TA650 / TA654 / TA700 / TA704 / TA750 / TA754 / TA800 / TA804 / TA820 / TA824 / TA850 / TA854",
+      "version": "英文分发版，出版年月及文号待核实",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限雷沃 TA 英文说明书封面列名机型及对应实装配置。年款、出版版次和中国排放阶段待核实。",
+      "status": "引用选页已核对。逐页对照故障、原因、排除三栏及机型规格表。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/雷沃/TA550至TA854-英文操作手册/来源记录.md",
+      "source_url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf",
+      "entry_count": 46,
+      "entry_ids": [
+        "KB-LOVOL-TA-EN-TS-001",
+        "KB-LOVOL-TA-EN-TS-002",
+        "KB-LOVOL-TA-EN-TS-003",
+        "KB-LOVOL-TA-EN-TS-004",
+        "KB-LOVOL-TA-EN-TS-006",
+        "KB-LOVOL-TA-EN-TS-007",
+        "KB-LOVOL-TA-EN-TS-008",
+        "KB-LOVOL-TA-EN-TS-009",
+        "KB-LOVOL-TA-EN-TS-010",
+        "KB-LOVOL-TA-EN-TS-011",
+        "KB-LOVOL-TA-EN-TS-012",
+        "KB-LOVOL-TA-EN-TS-013",
+        "KB-LOVOL-TA-EN-TS-014",
+        "KB-LOVOL-TA-EN-TS-015",
+        "KB-LOVOL-TA-EN-TS-016",
+        "KB-LOVOL-TA-EN-TS-018",
+        "KB-LOVOL-TA-EN-TS-019",
+        "KB-LOVOL-TA-EN-TS-020",
+        "KB-LOVOL-TA-EN-TS-021",
+        "KB-LOVOL-TA-EN-TS-022",
+        "KB-LOVOL-TA-EN-TS-023",
+        "KB-LOVOL-TA-EN-TS-024",
+        "KB-LOVOL-TA-EN-TS-025",
+        "KB-LOVOL-TA-EN-TS-026",
+        "KB-LOVOL-TA-EN-TS-027",
+        "KB-LOVOL-TA-EN-TS-028",
+        "KB-LOVOL-TA-EN-TS-030",
+        "KB-LOVOL-TA-EN-TS-031",
+        "KB-LOVOL-TA-EN-TS-032",
+        "KB-LOVOL-TA-EN-TS-033",
+        "KB-LOVOL-TA-EN-TS-034",
+        "KB-LOVOL-TA-EN-TS-035",
+        "KB-LOVOL-TA-EN-TS-036",
+        "KB-LOVOL-TA-EN-TS-037",
+        "KB-LOVOL-TA-EN-TS-038",
+        "KB-LOVOL-TA-EN-TS-039",
+        "KB-LOVOL-TA-EN-TS-041",
+        "KB-LOVOL-TA-EN-TS-043",
+        "KB-LOVOL-TA-EN-TS-044",
+        "KB-LOVOL-TA-EN-TS-046",
+        "KB-LOVOL-TA-EN-TS-047",
+        "KB-LOVOL-TA-EN-TS-048",
+        "KB-LOVOL-TA-EN-TS-049",
+        "KB-LOVOL-TA-EN-TS-052",
+        "KB-LOVOL-TA-EN-TS-053",
+        "KB-LOVOL-TA-EN-TS-054"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TA550至TA854-英文操作手册故障表.md"
       ]
     }
   ]

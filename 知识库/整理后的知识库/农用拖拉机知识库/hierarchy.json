@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-21",
+  "updated_at": "2026-11-22",
   "purpose": "仅为已有知识条目的分层导航；零件关联不是故障确诊，不新增维修事实、型号或兼容性。",
   "components": [
     {
@@ -585,7 +585,8 @@
             "摩擦部件",
             "摩擦件",
             "离合器片",
-            "压盘"
+            "压盘",
+            "离合器从动盘"
           ]
         },
         {
@@ -748,7 +749,8 @@
           "name": "换挡联动机构",
           "evidence_terms": [
             "变速杆联动",
-            "互锁装置拉线"
+            "互锁装置拉线",
+            "换挡轴自锁"
           ]
         },
         {
@@ -847,6 +849,21 @@
           "evidence_terms": [
             "四驱开关"
           ]
+        },
+        {
+          "id": "shift-shaft-stop",
+          "name": "换挡轴行程限位板",
+          "evidence_terms": [
+            "换挡轴行程限位板"
+          ]
+        },
+        {
+          "id": "gearcase-breather",
+          "name": "变速箱及后桥通气口",
+          "evidence_terms": [
+            "箱盖通气口",
+            "后桥通气口"
+          ]
         }
       ]
     },
@@ -916,7 +933,8 @@
           "name": "液压密封与O形圈",
           "evidence_terms": [
             "O 形圈",
-            "O形圈"
+            "O形圈",
+            "阀片密封圈"
           ]
         },
         {
@@ -999,7 +1017,8 @@
           "id": "lift-feedback-arm",
           "name": "提升器反馈臂",
           "evidence_terms": [
-            "反馈臂"
+            "反馈臂",
+            "提升器反馈杆"
           ]
         },
         {
@@ -1263,6 +1282,13 @@
           "name": "气制动压力传感器",
           "evidence_terms": [
             "气制动压力传感器"
+          ]
+        },
+        {
+          "id": "air-cutoff-brake-valve",
+          "name": "断气制动阀",
+          "evidence_terms": [
+            "断气制动阀"
           ]
         }
       ]
@@ -123181,6 +123207,604 @@
           "component_id": "engine",
           "part_ids": [
             "turbocharger"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-spring",
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal",
+            "clutch-friction",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft",
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-006",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "shift-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-shaft-stop"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release",
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "input-shaft-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearcase-breather"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-012",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-013",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-gear-case",
+            "rear-axle-gear-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-014",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-lock"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-015",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-016",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-018",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "wheel-rim"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-019",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-020",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-joint-seal",
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-021",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir",
+            "steering-valve",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-022",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-023",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-024",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-025",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-026",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-valve",
+            "lift-feedback-arm"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-027",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-feedback-arm",
+            "hydraulic-cylinder",
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-028",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-030",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring",
+            "ignition-switch",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-031",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-032",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "ignition-switch",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-033",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "wiring",
+            "diode",
+            "brush",
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-034",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "brush",
+            "charge-regulator",
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-035",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "charge-regulator",
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-036",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-037",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-038",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-039",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-041",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuel-sensor",
+            "instrument-panel",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-043",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pressure-switch"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-044",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "rear-lamp-switch",
+            "fuse",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-046",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing",
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-047",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "4wd-intermediate-bearing"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-048",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre",
+            "wheel-rim",
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-049",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-052",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-053",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor",
+            "brake-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-TS-054",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-cutoff-brake-valve"
           ]
         }
       ]

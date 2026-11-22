@@ -12,11 +12,11 @@ test('沃得气刹压力故障表区分缺气与未配气刹，并排除国四�
   const page = retrieve('气刹系统气压不足', 8, context).find(c => c.entryId === id);
   assert.ok(page);
   assert.equal(page.requiredBrakeSystem, 'air');
-  for (const query of ['气刹没有压力', '制动气压太低', '气压制动的安全阀关不严']) {
+  for (const query of ['气刹没有压力', '气制动无气压', '制动气压太低', '气压制动的安全阀关不严']) {
     assert.equal(archiveApplicability(page, resolveScope(query, context)), 'matched', query);
   }
   for (const query of ['没有安装气刹，气刹系统气压不足这一行可以用吗？',
-    '本车只有液压制动，仪表显示气压不足，是否更换气泵？', '没有气刹，怎么检查气压表？',
+    '本车只有液压制动，仪表显示气压不足，是否更换气泵？', '没有气刹，怎么检查气压表？', '无气制动，断气制动阀的表适用吗？',
     '未安装气刹，只有油刹', '本车没配气制动', 'without air brakes', '轮胎打不进气', '国四拖拉机气刹压力不足']) {
     assert.equal(archiveApplicability(page, resolveScope(query, context)), undefined, query);
     assert.ok(retrieve(query, 8, context).every(c => c.entryId !== id), query);

@@ -142,13 +142,16 @@ function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: Diagn
 }
 
 function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): string | undefined {
-  if (!chunk || chunk.entryType !== '维护/故障知识' || !editionLimitedReference(chunk, input)) return;
+  if (!chunk || chunk.entryType !== '维护/故障知识') return;
+  let matchedLookup = false;
   if (hasUnconfirmedPublicationDetails(chunk)) {
     const question = input.currentQuery || input.query;
     const title = chunk.heading.split('｜').at(-1) ?? '';
-    if (!/原因|区分|区别|哪些可能/.test(question) || /怎么修|如何修|怎么换|如何换|试车|调压|拆卸|继续开|另外|同时还/.test(question) ||
+    if (!/原因|区分|区别|哪些[\p{Script=Han}]{0,5}可能/u.test(question) || /怎么修|如何修|怎么换|如何换|试车|调压|拆卸|继续开|继续作业|继续运行|另外|同时还|还伴随|还出现/.test(question) ||
         ![...question.matchAll(/(?=([\p{Script=Han}]{4}))/gu)].some(match => title.includes(match[1]))) return;
+    matchedLookup = true;
   }
+  if (!editionLimitedReference(chunk, input, matchedLookup)) return;
   return faultTableDescription(chunk);
 }
 
