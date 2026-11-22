@@ -1,3 +1,4 @@
+import { octoberLgIndex, octoberLgHierarchy, octoberLgCardHash } from './helpers/historical-yto-lg';
 import { beforeWodeFaultCard, beforeWodeFaultReview } from './helpers/historical-wode-source';
 import { octoberComponents } from './helpers/historical-component-parts';
 import assert from 'node:assert/strict';
@@ -58,6 +59,7 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
       content = content.split('\n').slice(0, 6125 - 8).join('\n') + '\n';
       // Six legacy titles were deliberately completed in 2026-11-14; reconstruct only
       // those exact old titles when comparing against the immutable 2026-10-29 snapshot.
+      content = octoberLgIndex(content);
       const corrected = new Set<string>();
       content = content.split('\n').map(line => {
         if (!line) return line;
@@ -93,10 +95,10 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
       const hierarchy = JSON.parse(content);
       hierarchy.updated_at = '2026-10-29';
       hierarchy.components = octoberComponents(hierarchy.components);
-      hierarchy.entries = hierarchy.entries.slice(0, 6125 - 8);
+      hierarchy.entries = octoberLgHierarchy(hierarchy.entries.slice(0, 6125 - 8));
       content = JSON.stringify(hierarchy, null, 2) + '\n';
     }
-    assert.equal(createHash('sha256').update(content).digest('hex'), afterNoticeRemoval[expected] ?? expected, file);
+    assert.equal(octoberLgCardHash(file, createHash('sha256').update(content).digest('hex')), afterNoticeRemoval[expected] ?? expected, file);
   }
 });
 

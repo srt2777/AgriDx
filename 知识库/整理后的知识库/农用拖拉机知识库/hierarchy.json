@@ -313,6 +313,16 @@
           "evidence_terms": [
             "风扇执行器"
           ]
+        },
+        {
+          "id": "engine-coolant",
+          "name": "发动机冷却液",
+          "evidence_terms": [
+            "发动机冷却液",
+            "冷却液种类",
+            "冷却液品种",
+            "冷却液的种类"
+          ]
         }
       ]
     },
@@ -385,6 +395,22 @@
           "evidence_terms": [
             "曲轴箱旧油",
             "曲轴箱机油"
+          ]
+        },
+        {
+          "id": "moly-grease",
+          "name": "含二硫化钼润滑脂",
+          "evidence_terms": [
+            "二硫化钼",
+            "钼润滑脂"
+          ]
+        },
+        {
+          "id": "multipurpose-grease",
+          "name": "多用途润滑脂",
+          "evidence_terms": [
+            "多用途润滑脂",
+            "多用途锂基脂"
           ]
         }
       ]
@@ -1719,6 +1745,22 @@
           "name": "驾驶室负载中心",
           "evidence_terms": [
             "驾驶室负载中心"
+          ]
+        },
+        {
+          "id": "air-conditioning-system",
+          "name": "空调系统",
+          "evidence_terms": [
+            "空调系统",
+            "空调工作状态"
+          ]
+        },
+        {
+          "id": "seat-rail",
+          "name": "座椅导轨",
+          "evidence_terms": [
+            "座椅导轨",
+            "导轨"
           ]
         }
       ]
@@ -50530,32 +50572,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-001",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "clutch-friction",
+            "clutch-release"
+          ]
         }
       ]
     },
@@ -50563,32 +50584,16 @@
       "entry_id": "KB-YTO-EBUY-LGFL-002",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
         },
         {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "clutch-friction"
+          ]
         }
       ]
     },
@@ -50596,32 +50601,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-003",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "gears",
+            "gear-synchronizer"
+          ]
         }
       ]
     },
@@ -50629,31 +50613,17 @@
       "entry_id": "KB-YTO-EBUY-LGFL-004",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
           "part_ids": []
         },
         {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
           "component_id": "pto",
-          "part_ids": []
+          "part_ids": [
+            "pto-clutch"
+          ]
         },
         {
-          "component_id": "chassis",
+          "component_id": "engine",
           "part_ids": []
         }
       ]
@@ -50662,32 +50632,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-005",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "gears",
+            "gearbox-bearing"
+          ]
         }
       ]
     },
@@ -50695,31 +50644,7 @@
       "entry_id": "KB-YTO-EBUY-LGFL-006",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
           "part_ids": []
         }
       ]
@@ -50728,32 +50653,10 @@
       "entry_id": "KB-YTO-EBUY-LGFL-007",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "differential-bearing"
+          ]
         }
       ]
     },
@@ -50761,32 +50664,10 @@
       "entry_id": "KB-YTO-EBUY-LGFL-008",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "axle-final-drive"
+          ]
         }
       ]
     },
@@ -50794,32 +50675,17 @@
       "entry_id": "KB-YTO-EBUY-LGFL-009",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
           "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
+          "part_ids": [
+            "brake-friction",
+            "brake-pedal"
+          ]
         },
         {
           "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "tyre"
+          ]
         }
       ]
     },
@@ -50827,32 +50693,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-010",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
           "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "brake-pedal",
+            "brake-return-spring"
+          ]
         }
       ]
     },
@@ -50860,32 +50705,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-011",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
           "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "brake-pedal",
+            "brake-return-spring"
+          ]
         }
       ]
     },
@@ -50893,32 +50717,10 @@
       "entry_id": "KB-YTO-EBUY-LGFL-012",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
           "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "tyre"
+          ]
         }
       ]
     },
@@ -50926,32 +50728,16 @@
       "entry_id": "KB-YTO-EBUY-LGFL-013",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
         },
         {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "axle-final-drive"
+          ]
         }
       ]
     },
@@ -50959,31 +50745,7 @@
       "entry_id": "KB-YTO-EBUY-LGFL-014",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
           "part_ids": []
         }
       ]
@@ -50993,31 +50755,12 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-pump",
+            "hydraulic-valve",
+            "hydraulic-filter"
+          ]
         }
       ]
     },
@@ -51026,31 +50769,11 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-pump",
+            "hydraulic-filter"
+          ]
         }
       ]
     },
@@ -51059,31 +50782,11 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-seal",
+            "hydraulic-cylinder"
+          ]
         }
       ]
     },
@@ -51092,31 +50795,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
         }
       ]
     },
@@ -51125,31 +50806,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -51158,31 +50817,10 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-valve",
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -51190,32 +50828,12 @@
       "entry_id": "KB-YTO-EBUY-LGFL-021",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring"
+          ]
         }
       ]
     },
@@ -51223,32 +50841,12 @@
       "entry_id": "KB-YTO-EBUY-LGFL-022",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "starter",
+            "battery",
+            "brush"
+          ]
         }
       ]
     },
@@ -51256,32 +50854,10 @@
       "entry_id": "KB-YTO-EBUY-LGFL-023",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "starter"
+          ]
         }
       ]
     },
@@ -51289,32 +50865,12 @@
       "entry_id": "KB-YTO-EBUY-LGFL-024",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "fuse",
+            "wiring",
+            "alternator"
+          ]
         }
       ]
     },
@@ -51322,36 +50878,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-025",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
-        },
-        {
-          "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "alternator",
+            "diode"
+          ]
         }
       ]
     },
@@ -51359,32 +50890,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-026",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "alternator",
+            "battery"
+          ]
         }
       ]
     },
@@ -51392,32 +50902,10 @@
       "entry_id": "KB-YTO-EBUY-LGFL-027",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "charge-regulator"
+          ]
         }
       ]
     },
@@ -51425,32 +50913,10 @@
       "entry_id": "KB-YTO-EBUY-LGFL-028",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "alternator"
+          ]
         }
       ]
     },
@@ -51458,36 +50924,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-029",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
-        },
-        {
-          "component_id": "engine",
-          "part_ids": []
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
         }
       ]
     },
@@ -51495,32 +50936,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-030",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "battery",
+            "starter"
+          ]
         }
       ]
     },
@@ -51528,32 +50948,11 @@
       "entry_id": "KB-YTO-EBUY-LGFL-031",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
         }
       ]
     },
@@ -51561,36 +50960,16 @@
       "entry_id": "KB-YTO-EBUY-LGFL-032",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
         },
         {
           "component_id": "cooling",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "temperature-sensor"
+          ]
         }
       ]
     },
@@ -51598,36 +50977,17 @@
       "entry_id": "KB-YTO-EBUY-LGFL-033",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "wiring"
+          ]
         },
         {
           "component_id": "cooling",
-          "part_ids": []
-        },
-        {
-          "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "temperature-sensor"
+          ]
         }
       ]
     },
@@ -51635,36 +50995,12 @@
       "entry_id": "KB-YTO-EBUY-LGFL-034",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "transmission",
-          "part_ids": []
-        },
-        {
-          "component_id": "brakes",
-          "part_ids": []
-        },
-        {
-          "component_id": "steering",
-          "part_ids": []
-        },
-        {
           "component_id": "electrical",
-          "part_ids": []
-        },
-        {
-          "component_id": "pto",
-          "part_ids": []
-        },
-        {
-          "component_id": "chassis",
-          "part_ids": []
-        },
-        {
-          "component_id": "fuel",
-          "part_ids": []
+          "part_ids": [
+            "fuel-sensor",
+            "instrument-panel",
+            "wiring"
+          ]
         }
       ]
     },
@@ -58037,8 +57373,18 @@
       "entry_id": "KB-YTO-EBUY-LGOM-019",
       "components": [
         {
-          "component_id": "machine",
-          "part_ids": []
+          "component_id": "cab",
+          "part_ids": [
+            "condenser",
+            "ac-pressure-switch",
+            "cab-drain-hose"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
         }
       ]
     },
@@ -58140,8 +57486,40 @@
       "entry_id": "KB-YTO-EBUY-LGMT-002",
       "components": [
         {
-          "component_id": "machine",
-          "part_ids": []
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
         }
       ]
     },
@@ -58158,8 +57536,14 @@
       "entry_id": "KB-YTO-EBUY-LGMT-004",
       "components": [
         {
-          "component_id": "machine",
+          "component_id": "lubrication",
           "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -58167,8 +57551,34 @@
       "entry_id": "KB-YTO-EBUY-LGMT-005",
       "components": [
         {
-          "component_id": "machine",
-          "part_ids": []
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-lever"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
         }
       ]
     },
@@ -58176,16 +57586,20 @@
       "entry_id": "KB-YTO-EBUY-LGMT-006",
       "components": [
         {
-          "component_id": "fuel",
-          "part_ids": []
-        },
-        {
           "component_id": "lubrication",
           "part_ids": []
         },
         {
-          "component_id": "engine",
-          "part_ids": []
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
         }
       ]
     },
@@ -58193,8 +57607,41 @@
       "entry_id": "KB-YTO-EBUY-LGMT-007",
       "components": [
         {
-          "component_id": "machine",
-          "part_ids": []
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "starter"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -58202,8 +57649,32 @@
       "entry_id": "KB-YTO-EBUY-LGMT-008",
       "components": [
         {
-          "component_id": "machine",
+          "component_id": "cooling",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -58237,12 +57708,14 @@
       "entry_id": "KB-YTO-EBUY-LGMT-011",
       "components": [
         {
-          "component_id": "hydraulics",
+          "component_id": "transmission",
           "part_ids": []
         },
         {
-          "component_id": "steering",
-          "part_ids": []
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
         }
       ]
     },
@@ -58250,11 +57723,25 @@
       "entry_id": "KB-YTO-EBUY-LGMT-012",
       "components": [
         {
-          "component_id": "fuel",
-          "part_ids": []
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
         },
         {
-          "component_id": "engine",
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        },
+        {
+          "component_id": "lubrication",
           "part_ids": []
         }
       ]
@@ -58263,11 +57750,7 @@
       "entry_id": "KB-YTO-EBUY-LGMT-013",
       "components": [
         {
-          "component_id": "fuel",
-          "part_ids": []
-        },
-        {
-          "component_id": "engine",
+          "component_id": "cooling",
           "part_ids": []
         },
         {
@@ -58281,7 +57764,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "cab-filter"
+          ]
         }
       ]
     },
@@ -58376,11 +57861,10 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
-          "component_id": "lubrication",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-filter",
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -58388,12 +57872,11 @@
       "entry_id": "KB-YTO-EBUY-LGMT-022",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
-        },
-        {
           "component_id": "steering",
-          "part_ids": []
+          "part_ids": [
+            "steering-reservoir",
+            "steering-cylinder"
+          ]
         }
       ]
     },
@@ -58401,12 +57884,16 @@
       "entry_id": "KB-YTO-EBUY-LGMT-023",
       "components": [
         {
-          "component_id": "hydraulics",
-          "part_ids": []
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
         },
         {
-          "component_id": "engine",
-          "part_ids": []
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -115285,7 +114772,8 @@
         {
           "component_id": "chassis",
           "part_ids": [
-            "front-axle"
+            "front-axle",
+            "loader-mount"
           ]
         },
         {
@@ -126371,6 +125859,196 @@
         {
           "component_id": "lubrication",
           "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-001",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "air-conditioning-system"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-003",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-004",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator-cap",
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-006",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator-cap",
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-010",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-013",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-014",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "seat-rail"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R006-015",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-seal"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R007-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R007-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R007-004",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R007-005",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R007-007",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "moly-grease"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CNOM-R007-008",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "multipurpose-grease"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL249104-100001-CN-015",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL249104-100001-CN-017",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
         }
       ]
     }

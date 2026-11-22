@@ -248,6 +248,10 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(withoutReferences(text)), true).replace(/-(?=lx\s*\d)/gi, '/')
+    // LG manual table 2-2 and table 5-1a identify 6A3L as an engine family.
+    // Preserve the tractor brand and do not consume a stand-alone or longer model.
+    .replace(/(东方红\s*)6A3L(?=\s*(?:(?:或|和|与|、|\/)\s*(?:上柴\s*)?7H\s*)?(?:系列\s*)?(?:柴油机|发动机|配套说明))/gi,
+      (_match, brand: string) => brand + '    ')
     // B-series model families overlap biodiesel blends such as B5 and B20.
     // Ignore the code only when nearby text identifies it as a fuel blend.
     // The topic pattern runs first: it strips a whole grade list after a
