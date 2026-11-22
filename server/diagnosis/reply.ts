@@ -4,6 +4,7 @@ import type { KnowledgeChunk } from '../knowledge/types';
 import { queryWithoutIdentity, type RetrievalContext } from '../knowledge/scope';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { integerDisplayCode, requestedFaultCodes } from '../knowledge/fault-codes';
+import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
 
 const BACKGROUND = new Set(['机型资料', '资料缺口', '资料索引', '资料核验', '系统适用边界', '通识学习']);
@@ -105,13 +106,13 @@ function modelTableReference(query: string, model: string, chunks: readonly Know
 // These four fields contain inspection values only. A second topic or requested
 // repair leaves the document lookup and follows the existing diagnosis route.
 function publishedMaintenanceLabel(question: string, fullQuestion: string): string | undefined {
-  const subject = question.replace(/^(?:请问|请查)?(?:这本)?(?:手册|说明书|原表)?(?:规定|记载|中的)?/, '');
+  const subject = question.replace(/^(?:请问|请查)?(?:这本)?(?:俄文|中文|英文)?(?:手册|说明书|原表)?(?:规定|记载|中的)?/, '');
   if (/风扇皮带/.test(subject) && /挠量|挠度|多大力|检测载荷/.test(subject) &&
-      /^(?:风扇皮带|张力|张紧度|检查|检测|载荷|挠量|挠度|压力|按|多大力|是多少|多少|下|为|和|与|的)+$/.test(subject)) return '风扇皮带张力读数';
+      /^(?:风扇皮带|中段|张力|张紧度|检查|检测|载荷|挠量|挠度|压力|按|多大力|是多少|多少|下|为|和|与|的)+$/.test(subject)) return '风扇皮带张力读数';
   if (/传动系油尺|传动系油位/.test(subject) && /多久|几分钟|多少分钟|位置|哪里/.test(subject) &&
       /^(?:传动系油尺|传动系油位|油尺|加油|补油|加注|后|要|等|待|多久|多长时间|几分钟|多少分钟|复测|读数|再测|怎么找|位置|在哪里|和|与|的)+$/.test(subject)) return '传动系油尺读数条件';
   if (/驾驶室/.test(fullQuestion) && /滤芯/.test(subject) && /多久|周期|多少小时/.test(subject) &&
-      /^(?:驾驶室|空气滤芯|滤芯|多久|周期|多少小时|检查|清洁|更换|一次|与|和|的)+$/.test(subject)) return '驾驶室空气滤芯保养周期';
+      /^(?:配(?:备|有)?|舒适|驾驶室|空气滤芯|滤芯|多久|周期|多少小时|检查|清洁|更换|一次|与|和|的)+$/.test(subject)) return '驾驶室空气滤芯保养周期';
   if (/驻车(?:制动)?手柄/.test(subject) && /多久|周期|多少小时/.test(subject) &&
       /^(?:驻车制动|驻车|手柄|自由行程|多久|周期|多少小时|检查|一次|的)+$/.test(subject)) return '驻车手柄检查周期';
 }
@@ -390,7 +391,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     /手册|原表|有关|关系|原因|区别|区分|一样吗|相同吗|可能是什么问题/.test(question) &&
     !/怎么修|如何修|调压|短接|跨接|拆|怎么换|如何换|继续开|继续作业|继续运行|另外|同时还|还伴随|还出现/.test(question) &&
     !assessSuggestedAction(question).restricted &&
-    [...specQuestion.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => symptom.includes(match[1])));
+    faultSymptomPhrases(specQuestion).some(phrase => normalizeFaultSymptom(symptom).includes(phrase)));
   const reported = progress.split(/[。；;\n]/).filter(text => /已(?:经)?检查|检查.*(?:正常|异常|完成)/.test(text) && !assessSuggestedAction(text).restricted).slice(-2).map(plain).join('；').slice(0, 180);
   if (reported) reply.understanding += `你已报告“${reported}”（用户观察，尚未独立核验），后续不把它当作手册事实。`;
   if (coordination.route !== 'safe' && !tableLookup) {
