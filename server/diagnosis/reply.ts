@@ -110,6 +110,33 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
   return matches[0];
 }
 
+/** Match the subject of a published figure across all eligible editions. Each
+ * group names one required feature; alternatives are the terms a reader uses for it. */
+function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
+  if (!/哪|多少|几针|几安|几组|几路|多大|区别|区分|对应|同样紧|查表|图上|图中|往哪边/.test(question) ||
+      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤/.test(question) ||
+      assessSuggestedAction(question).restricted) return;
+  const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
+  const query = normalize(question);
+  const candidates: { chunk: KnowledgeChunk; text: string; score: number }[] = [];
+  for (const chunk of chunks) {
+    if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
+    for (const field of fields(chunk.text)) {
+      if (field.label !== '图表查值') continue;
+      const [terms, answer] = field.text.split('｜');
+      if (!answer || assessSuggestedAction(answer).restricted) continue;
+      const groups = terms.split('＋').map(group => group.split('、').map(normalize)
+        .filter(term => term.length > 1 && query.includes(term)));
+      if (groups.some(group => !group.length)) continue;
+      const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
+      candidates.push({ chunk, text: answer, score });
+    }
+  }
+  candidates.sort((a, b) => b.score - a.score);
+  const best = candidates[0];
+  if (best && !candidates.some(other => other.score === best.score && other.chunk.entryId !== best.chunk.entryId)) return best;
+}
+
 function reviewedCodeRow(chunks: readonly KnowledgeChunk[], request: ReturnType<typeof requestedFaultCodes>[number]) {
   const qualified = request.controller && request.number.includes('.');
   if (!qualified && !integerDisplayCode.test(request.number)) return;
@@ -325,7 +352,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const requested = scope.model ? requestedFaultCodes(question, scope.faultCodes ?? []) : [];
   const codePoint = requested.length === 1 && !assessSuggestedAction(question).restricted
     ? reviewedCodeRow(exact, requested[0]) : undefined;
-  const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || chunks[0];
+  const diagram = scope.model && !requested.length ? diagramReference(question, exact) : undefined;
+  const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
@@ -334,7 +362,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     first.locator, first.entryId].filter(Boolean).join(' ');
   const maintenanceList = !scope.engineModel && !scope.faultCodes?.length && !assessSuggestedAction(question).restricted
     ? reviewedMaintenanceList(specQuestion, reviewedPoint) || maintenanceTableAnswer(specQuestion, reviewedPoint) : undefined;
-  const reviewedReference = disagreement || modelRow || codePoint || maintenanceList;
+  const reviewedReference = disagreement || modelRow || codePoint || diagram || maintenanceList;
   if (reviewedReference && coordination.route === 'local') {
     reply.understanding = plain(reviewedReference.text);
     reply.sourceNote = citation();
@@ -463,7 +491,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
-    const readOnlyReference = publicationValue || editionSchedule || disagreement || modelRow || codePoint || maintenanceList || specification;
+    const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
       if (publicationValue || editionSchedule) reply.supportLevel = 'reference_only';

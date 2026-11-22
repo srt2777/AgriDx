@@ -403,16 +403,18 @@ function explicitMachineSerial(text: string): string | undefined {
     const model = modelMentions(before).find(mention => mention.end === before.length);
     return !!model && !/(?:如果|假设|手册(?:注明|标注|规定)?)\s*$/.test(before.slice(0, model.start));
   });
-  if (labels.length !== 1) return undefined;
-  const label = labels[0];
-  const before = text.slice(0, label.index);
-  if (/(?:排除|不适用|假设|如果|手册(?:注明|标注)?|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
-  const suffix = text.slice(label.index + label[0].length);
-  const value = /^\s*[:：=#]?\s*(?:为|是)?\s*(\d{6})(?![a-z\d._-])/i.exec(suffix);
-  if (!value) return undefined;
-  const after = suffix.slice(value[0].length);
-  if (/^\s*(?:起|以上|以下|以前|以后|及以|之前|之后|[~～–—至到]|(?:或|和|与|、|，|,|\/)\s*\d{6}(?![a-z\d]))/.test(after)) return undefined;
-  return value[1];
+  let serial: string | undefined;
+  for (const label of labels) {
+    const before = text.slice(0, label.index);
+    if (/(?:排除|不适用|假设|如果|手册(?:注明|标注)?|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
+    const suffix = text.slice(label.index + label[0].length);
+    const value = /^\s*[:：=#]?\s*(?:为|是)?\s*(\d{6})(?![a-z\d._-])/i.exec(suffix);
+    if (!value || (serial && serial !== value[1])) return undefined;
+    const after = suffix.slice(value[0].length);
+    if (/^\s*(?:起|以上|以下|以前|以后|及以|之前|之后|[~～–—至到]|(?:或|和|与|、|，|,|\/)\s*\d{6}(?![a-z\d]))/.test(after)) return undefined;
+    serial = value[1];
+  }
+  return serial;
 }
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {

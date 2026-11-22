@@ -3,8 +3,18 @@ import { before, test } from 'node:test';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
+import { resolveScope } from '../server/knowledge/scope';
 
 before(() => { loadKnowledgeBase(); });
+
+test('repeated declarations of the same machine serial are usable, conflicting or qualified ones are not', () => {
+  const serial = (question: string) => resolveScope(question, {brand: '约翰迪尔', model: '6M-1854(G4)'}).machineSerial;
+  assert.equal(serial('整机号 100001，整机序列号是 100001。'), '100001');
+  for (const question of ['整机号 100001，整机号 100002', '整机号 100001，整机号 100001 以上',
+    '整机号 100001，假设整机号 100001', '零件号 100001', '整机号不清楚，整机号 100001']) {
+    assert.equal(serial(question), undefined, question);
+  }
+});
 
 test('a shared rear lamp question returns the source and turning direction of the actual lamp assembly', async () => {
   const query = '后挡泥板组合灯转向灯座往哪边转才能取下？';
