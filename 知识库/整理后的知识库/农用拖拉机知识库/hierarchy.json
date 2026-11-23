@@ -1141,6 +1141,13 @@
           "evidence_terms": [
             "PowerShift 变速箱离合器"
           ]
+        },
+        {
+          "id": "transfer-case",
+          "name": "分动箱",
+          "evidence_terms": [
+            "分动箱"
+          ]
         }
       ]
     },
@@ -128394,6 +128401,140 @@
           "part_ids": [
             "radiator"
           ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-006",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener",
+            "tyre",
+            "front-wheel-hub",
+            "wheel-bearing"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-009",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-013",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "coolant-pump"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder",
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-014",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-015",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-PM-016",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
         }
       ]
     }
