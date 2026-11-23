@@ -118,6 +118,11 @@ function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
   const query = normalize(question);
+  // The same device can receive IGN and BAT through different load centers.
+  // A named box or subtable in the question must occur in the selected figure.
+  const boxIds = (text: string) => [...text.matchAll(/\bPLB-([A-Z])(?:-(\d+))?\b/gi)]
+    .map(match => [match[1].toUpperCase(), match[2]] as const);
+  const requestedBoxes = boxIds(question);
   const candidates: { chunk: KnowledgeChunk; text: string; score: number }[] = [];
   for (const chunk of chunks) {
     if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
@@ -125,6 +130,8 @@ function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
       if (field.label !== '图表查值') continue;
       const [terms, answer] = field.text.split('｜');
       if (!answer || assessSuggestedAction(answer).restricted) continue;
+      const figureBoxes = boxIds(answer);
+      if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
       const groups = terms.split('＋').map(group => group.split('、').map(normalize)
         .filter(term => term.length > 1 && query.includes(term)));
       if (groups.some(group => !group.length)) continue;

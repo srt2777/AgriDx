@@ -4,8 +4,24 @@ import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
 import { resolveScope } from '../server/knowledge/scope';
+import { createDiagnosticService } from '../server/diagnosis/service';
+import { parseDiagnosticRequest } from '../server/diagnosis/request';
 
 before(() => { loadKnowledgeBase(); });
+
+test('the battery feed in PLB-B and the ignition feed in PLB-C-3 do not substitute for each other', async () => {
+  const diagnose = createDiagnosticService({hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); }});
+  const ask = async (query: string) => (await diagnose(parseDiagnosticRequest({machineType: '拖拉机', brand: '约翰迪尔',
+    model: '6M-1854(G4)', diagnosisMode: 'knowledge_only', messages: [{role: 'user',
+      content: '我的 6M-1854(G4) 整机号 100001，随车手册 OMAL249104。' + query}]}))).choices[0].message.content;
+  const battery = await ask('PLB-B 里无线电、角柱显示器和 JDLink、转向控制单元、处理器分别接哪一槽？四个保险丝各是多少安？');
+  assert.match(battery, /F031/);
+  assert.match(battery, /A155-1/);
+  assert.doesNotMatch(battery, /F03\/4_PLBC/);
+  const ignition = await ask('PLB-C-3 里的 USB 充电器、角柱显示器和带加热器的座椅各用哪只保险丝？');
+  assert.match(ignition, /F03\/7_PLBC/);
+  assert.doesNotMatch(ignition, /F031/);
+});
 
 test('repeated declarations of the same machine serial are usable, conflicting or qualified ones are not', () => {
   const serial = (question: string) => resolveScope(question, {brand: '约翰迪尔', model: '6M-1854(G4)'}).machineSerial;
