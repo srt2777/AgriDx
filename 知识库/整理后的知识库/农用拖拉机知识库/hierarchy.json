@@ -70894,7 +70894,8 @@
         {
           "component_id": "pto",
           "part_ids": [
-            "pto-shaft"
+            "pto-shaft",
+            "pto-clutch"
           ]
         }
       ]
@@ -128280,6 +128281,17 @@
           "part_ids": [
             "differential-bearing",
             "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-lock"
           ]
         }
       ]
