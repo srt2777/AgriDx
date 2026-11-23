@@ -3,21 +3,21 @@ import type {
   CatalogModel, CatalogPart, KnowledgeCatalog,
   KnowledgeLibrary, KnowledgeOrganization, LearningEntry, LibraryEntry, LibraryKind, RoleCoverage, RiskCoverage,
 } from '../../shared/knowledge-catalog';
-import { canonicalCatalogBrand } from '../../shared/knowledge-catalog';
+import { canonicalCatalogBrand, KNOWLEDGE_ROLES } from '../../shared/knowledge-catalog';
 import type { ArchiveSource } from './archive';
 import { evidenceEditions, type KnowledgeChunk } from './types';
-import { buildCommonFramework, commonEntryIds, validateCommonDefinition } from './common';
+import { buildCommonFramework, commonEntryIds, distinctFactCount, linksForSource, validateCommonDefinition,
+  type HierarchyLink, type HierarchyRecord } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 
 const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界']);
 
 interface PartDefinition { id: string; name: string; evidence_terms: string[] }
 interface ComponentDefinition { id: string; name: string; parts: PartDefinition[] }
-interface EntryLink { component_id: string; part_ids: string[] }
 interface HierarchyIndex {
   schema_version: number;
   components: ComponentDefinition[];
-  entries: { entry_id: string; components: EntryLink[] }[];
+  entries: HierarchyRecord[];
 }
 interface SourceMetadata {
   source_id: string;
@@ -28,7 +28,7 @@ interface SearchableLibraryEntry { entry: LibraryEntry; searchable: string }
 interface CatalogState {
   catalog: KnowledgeCatalog;
   chunks: KnowledgeChunk[];
-  links: Map<string, EntryLink[]>;
+  links: Map<string, HierarchyRecord>;
   chunksByModel: Map<string, Map<string, KnowledgeChunk[]>>;
   commonDefinition: CommonFrameworkDefinition;
   library: (SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] })[];
@@ -60,31 +60,39 @@ function libraryKind(entry: LibraryEntry): LibraryKind {
 }
 
 function roleCoverage(chunks: KnowledgeChunk[]): RoleCoverage {
-  const result: RoleCoverage = { symptom: 0, cause: 0, check: 0, action: 0, retest: 0, tagged: 0, untagged: 0 };
-  for (const chunk of new Map(chunks.map((c) => [c.entryId, c])).values()) {
-    if (chunk.roles?.length) {
-      result.tagged++;
-      for (const role of chunk.roles) result[role]++;
-    } else if (!INFORMATION_TYPES.has(chunk.entryType!)) result.untagged++;
+  const tagged = chunks.filter(chunk => chunk.roles?.length);
+  const taggedIds = new Set(tagged.map(chunk => chunk.entryId));
+  const result: RoleCoverage = {
+    symptom: 0, cause: 0, check: 0, action: 0, retest: 0, tagged: taggedIds.size,
+    untagged: distinctFactCount(chunks.filter(chunk => !INFORMATION_TYPES.has(chunk.entryType!) && !taggedIds.has(chunk.entryId))),
+  };
+  for (const role of KNOWLEDGE_ROLES) {
+    result[role] = distinctFactCount(tagged.filter(chunk => chunk.roles!.includes(role)));
   }
   return result;
 }
 
 function counts(chunks: KnowledgeChunk[]): CatalogCounts {
   const riskCoverage: RiskCoverage = { high: 0, medium: 0, low: 0, reviewed: 0, unreviewed: 0 };
-  for (const chunk of new Map(chunks.map(chunk => [chunk.entryId, chunk])).values()) {
+  const eligible = new Set<string>();
+  const reviewed = new Set<string>();
+  for (const chunk of chunks) {
     if (INFORMATION_TYPES.has(chunk.entryType!) || chunk.diagnosticEvidence === false) continue;
+    const id = chunk.entryId!;
+    eligible.add(id);
     // Only archive metadata with a recorded basis counts. Runtime risk heuristics are not annotations.
-    if (chunk.riskLevel && chunk.riskBasis?.trim()) {
+    if (chunk.riskLevel && chunk.riskBasis?.trim() && !reviewed.has(id)) {
+      reviewed.add(id);
       riskCoverage[chunk.riskLevel]++;
-      riskCoverage.reviewed++;
-    } else riskCoverage.unreviewed++;
+    }
   }
+  riskCoverage.reviewed = reviewed.size;
+  riskCoverage.unreviewed = eligible.size - reviewed.size;
   return {
     roleCoverage: roleCoverage(chunks),
     riskCoverage,
-    entryCount: new Set(chunks.map((chunk) => chunk.entryId)).size,
-    faultCount: new Set(chunks.filter((chunk) => chunk.entryType === '维护/故障知识').map(chunk => chunk.entryId)).size,
+    entryCount: distinctFactCount(chunks),
+    faultCount: distinctFactCount(chunks.filter(chunk => chunk.entryType === '维护/故障知识')),
     sourceCount: new Set(chunks.map((chunk) => chunk.sourceId)).size,
     entryTypes: [...new Set(chunks.map((chunk) => chunk.entryType).filter((type): type is string => Boolean(type)))].sort((a, b) => a.localeCompare(b, 'zh-CN')),
   };
@@ -101,11 +109,11 @@ function modelsOf(chunk: KnowledgeChunk, sources: Map<string, SourceMetadata>): 
   return chunk.models ?? [sources.get(chunk.sourceId!)!.model];
 }
 
-function includesLink(links: EntryLink[], component: string, part?: string): boolean {
+function includesLink(links: HierarchyLink[], component: string, part?: string): boolean {
   return links.some((link) => link.component_id === component && (!part || link.part_ids.includes(part)));
 }
 
-function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map<string, EntryLink[]> {
+function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map<string, HierarchyRecord> {
   if (index.schema_version !== 1 || !Array.isArray(index.components) || !Array.isArray(index.entries)) {
     throw new Error('分层导航索引格式无效');
   }
@@ -125,30 +133,37 @@ function validateHierarchy(index: HierarchyIndex, chunks: KnowledgeChunk[]): Map
     components.set(component.id, component);
   }
   const byId = new Map(chunks.map((chunk) => [chunk.entryId!, chunk]));
-  const links = new Map<string, EntryLink[]>();
+  const links = new Map<string, HierarchyRecord>();
   for (const record of index.entries) {
     const chunk = byId.get(record.entry_id);
     if (!chunk || links.has(record.entry_id) || !Array.isArray(record.components) || !record.components.length) {
       throw new Error(`分层导航条目无效或重复：${record.entry_id}`);
     }
-    const seen = new Set<string>();
-    for (const link of record.components) {
-      const component = components.get(link.component_id);
-      if (!component || seen.has(link.component_id) || !Array.isArray(link.part_ids) ||
-        new Set(link.part_ids).size !== link.part_ids.length) {
-        throw new Error(`分层导航组件关联无效：${record.entry_id}`);
-      }
-      seen.add(link.component_id);
-      for (const partId of link.part_ids) {
-        const part = component.parts.find((candidate) => candidate.id === partId);
-        // Presence is necessary, not sufficient: these manually maintained links express
-        // a lookup relation only, never a diagnosis or a confirmed damaged part.
-        if (!part || evidenceEditions(chunk).some(view => !part.evidence_terms.some(term => `${view.heading}\n${view.text}`.includes(term)))) {
-          throw new Error(`零件关联须在原知识段中有依据：${record.entry_id}/${partId}`);
+    if (record.edition_components !== undefined && (!record.edition_components ||
+        typeof record.edition_components !== 'object' || Array.isArray(record.edition_components) ||
+        !Object.keys(record.edition_components).length || Object.entries(record.edition_components).some(([id, items]) =>
+          !chunk.editionEvidence?.some(view => view.sourceId === id) || !Array.isArray(items) || !items.length))) {
+      throw new Error(`分册导航须有对应分册证据及组件：${record.entry_id}`);
+    }
+    for (const view of evidenceEditions(chunk)) {
+      const seen = new Set<string>();
+      const text = `${view.heading}\n${view.text}`;
+      for (const link of linksForSource(record, view.sourceId!)) {
+        const component = components.get(link.component_id);
+        if (!component || seen.has(link.component_id) || !Array.isArray(link.part_ids) ||
+            new Set(link.part_ids).size !== link.part_ids.length) {
+          throw new Error(`分层导航组件关联无效：${record.entry_id}`);
+        }
+        seen.add(link.component_id);
+        for (const partId of link.part_ids) {
+          const part = component.parts.find(candidate => candidate.id === partId);
+          if (!part?.evidence_terms.some(term => text.includes(term))) {
+            throw new Error(`零件关联须在原知识段中有依据：${record.entry_id}/${view.sourceId}/${partId}`);
+          }
         }
       }
     }
-    links.set(record.entry_id, record.components);
+    links.set(record.entry_id, record);
   }
   for (const id of byId.keys()) {
     if (!links.has(id)) throw new Error(`新知识条目尚未维护分层导航：${id}`);
@@ -200,15 +215,16 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
           ? ['navigation', 'documents'].includes(definition.id)
           : definition.id !== 'navigation')
         .map((definition) => {
-          const componentChunks = modelChunks.filter((chunk) => includesLink(links.get(chunk.entryId!)!, definition.id));
+          const componentChunks = modelChunks.filter(chunk => includesLink(linksForSource(links.get(chunk.entryId!)!, chunk.sourceId!), definition.id));
+          const componentCounts = counts(componentChunks);
           const parts: CatalogPart[] = definition.parts.map((part) => {
-            const partChunks = componentChunks.filter((chunk) => includesLink(links.get(chunk.entryId!)!, definition.id, part.id));
+            const partChunks = componentChunks.filter(chunk => includesLink(linksForSource(links.get(chunk.entryId!)!, chunk.sourceId!), definition.id, part.id));
             return { id: part.id, name: part.name, ...counts(partChunks) };
           }).filter((part) => part.entryCount > 0);
           return {
-            id: definition.id, name: definition.name, ...counts(componentChunks), parts,
-            unresolvedPartCount: componentChunks.filter((chunk) =>
-              links.get(chunk.entryId!)!.some((link) => link.component_id === definition.id && !link.part_ids.length)).length,
+            id: definition.id, name: definition.name, ...componentCounts, parts,
+            unresolvedPartCount: componentCounts.entryCount - distinctFactCount(componentChunks.filter(chunk =>
+              linksForSource(links.get(chunk.entryId!)!, chunk.sourceId!).some(link => link.component_id === definition.id && link.part_ids.length))),
           };
         });
       return {
@@ -326,7 +342,7 @@ function selectKnowledgeCatalog(current: CatalogState, requested: CatalogFilters
     throw new RangeError('零部件没有该型号的关联证据，请重新选择。');
   }
   const selectedChunks = current.chunksByModel.get(brand.name)!.get(model.name)!.filter((chunk) => applicable(chunk) && (!filters.component ||
-      includesLink(current.links.get(chunk.entryId!)!, filters.component, filters.part)));
+      includesLink(linksForSource(current.links.get(chunk.entryId!)!, chunk.sourceId!), filters.component, filters.part)));
   const symptomChunks = selectedChunks.filter(chunk => !symptomIds || symptomIds.has(chunk.entryId!));
   const missing = model.components.filter((item) => !['documents', 'machine'].includes(item.id) && item.faultCount === 0);
   const gaps = [

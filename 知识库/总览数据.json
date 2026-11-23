@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "snapshot_date_shanghai": "2026-11-22",
-  "repository_version": "4.1.81",
+  "snapshot_date_shanghai": "2026-11-23",
+  "repository_version": "4.1.82",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "b8f30801bbeb2afd43a7fe5cc33402a17fbd39477cb2fbfb6fb727704e13b119",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "487bc9d68aaf078bb21b1fc8f0b66e3e38dee0b763594dab5d2b3f93eb07b4ec",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "568299c130812bf29a25572932623e0a9f762ede41251b8b7902ec32e62f98ca",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "775d25e380223ad63c5e8d94541747788f12a7a309c5aba3a8c731a11e767931",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 174,
-    "archived_entries": 11557,
+    "archived_entries": 11581,
     "learning_entries": 6875,
-    "total_library_entries": 18432,
+    "total_library_entries": 18456,
     "knowledge_documents": 237,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18441,
+    "retrieval_chunks": 18465,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -30,7 +30,7 @@
     {
       "label": "东方红",
       "sources": 39,
-      "entries": 1456
+      "entries": 1457
     },
     {
       "label": "ISEKI",
@@ -55,7 +55,7 @@
     {
       "label": "雷沃",
       "sources": 22,
-      "entries": 459
+      "entries": 475
     },
     {
       "label": "潍泰",
@@ -70,7 +70,7 @@
     {
       "label": "东风",
       "sources": 6,
-      "entries": 234
+      "entries": 241
     },
     {
       "label": "中联",
@@ -200,7 +200,7 @@
   ],
   "entry_types": {
     "安全操作": 951,
-    "操作/维护知识": 4603,
+    "操作/维护知识": 4627,
     "维护/故障知识": 5255,
     "机型资料": 115,
     "资料缺口": 8,
@@ -219,10 +219,10 @@
     "未分类资料": 32
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10163,
+    "整机／维保PDF": 10186,
     "维护网页": 544,
     "报道背景": 2,
-    "交机培训PDF": 264,
+    "交机培训PDF": 265,
     "配套导航PDF": 54,
     "发动机维护PDF": 165,
     "未分类资料": 365
@@ -237,7 +237,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8001,
+    "PDF链接＋来源记录": 8025,
     "网页链接＋来源记录": 535,
     "其他存放方式": 54
   },
@@ -286,7 +286,7 @@
     "引用选页已核对，已核对原页图像、页脚及表格对应关系。": 67,
     "部分核对文字层；未逐页图像审校；未厂家复核；未实车验证": 657,
     "已核对引用页原文；仅核对所列选页；未作全书审校、厂家复核及实车验证": 236,
-    "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。": 3192,
+    "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。": 3216,
     "证据页文本及图像已核验。厂家公开 K5 件带 PROOF 字样，维修时核对随机版次与实机。": 18,
     "证据图像及文字说明已核验。仅限所列内容和型号，未开展厂家复核及实车试验。": 35,
     "已目视核对引用页原文。仅适于对应试验样机故障对照。": 69,
@@ -8636,7 +8636,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/YTO-1604-1804-TRANS2015/来源记录.md",
       "source_url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf",
-      "entry_count": 12,
+      "entry_count": 13,
       "entry_ids": [
         "KB-YTO-1604-1804-TRANS2015-001",
         "KB-YTO-1604-1804-TRANS2015-002",
@@ -8649,7 +8649,8 @@
         "KB-YTO-1604-1804-TRANS2015-009",
         "KB-YTO-1604-1804-TRANS2015-010",
         "KB-YTO-1604-1804-TRANS2015-011",
-        "KB-YTO-1604-1804-TRANS2015-012"
+        "KB-YTO-1604-1804-TRANS2015-012",
+        "KB-YTO-1604-1804-TRANS2015-013"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-TRANS2015_2026-11-14.md"
@@ -15106,7 +15107,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/雷沃/TE-SM-03.4-2015-EN/来源记录.md",
       "source_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
-      "entry_count": 18,
+      "entry_count": 34,
       "entry_ids": [
         "KB-LOVOL-TE-SM034-TS-002",
         "KB-LOVOL-TE-SM034-TS-003",
@@ -15125,7 +15126,23 @@
         "KB-LOVOL-TE-SM034-TS-028",
         "KB-LOVOL-TE-SM034-TS-029",
         "KB-LOVOL-TE-SM034-TS-030",
-        "KB-LOVOL-TE-SM034-TS-047"
+        "KB-LOVOL-TE-SM034-TS-047",
+        "KB-LOVOL-TE-SM034-MD-001",
+        "KB-LOVOL-TE-SM034-MD-002",
+        "KB-LOVOL-TE-SM034-MD-003",
+        "KB-LOVOL-TE-SM034-MD-004",
+        "KB-LOVOL-TE-SM034-MD-005",
+        "KB-LOVOL-TE-SM034-MD-006",
+        "KB-LOVOL-TE-SM034-PM-003",
+        "KB-LOVOL-TE-SM034-PM-004",
+        "KB-LOVOL-TE-SM034-PM-007",
+        "KB-LOVOL-TE-SM034-PM-006",
+        "KB-LOVOL-TE-SM034-PM-008",
+        "KB-LOVOL-TE-SM034-PM-009",
+        "KB-LOVOL-TE-SM034-PM-013",
+        "KB-LOVOL-TE-SM034-PM-014",
+        "KB-LOVOL-TE-SM034-PM-015",
+        "KB-LOVOL-TE-SM034-PM-016"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md"
@@ -15144,7 +15161,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东风/DF254-DF404-G2-DEVONN-EN/来源记录.md",
       "source_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
-      "entry_count": 7,
+      "entry_count": 14,
       "entry_ids": [
         "KB-DF-G2-DEVONN-FT-001",
         "KB-DF-G2-DEVONN-FT-002",
@@ -15152,7 +15169,14 @@
         "KB-DF-G2-DEVONN-FT-004",
         "KB-DF-G2-DEVONN-FT-005",
         "KB-DF-G2-DEVONN-FT-006",
-        "KB-DF-G2-DEVONN-FT-007"
+        "KB-DF-G2-DEVONN-FT-007",
+        "KB-DF-G2-DEVONN-MT-001",
+        "KB-DF-G2-DEVONN-MT-002",
+        "KB-DF-G2-DEVONN-MT-003",
+        "KB-DF-G2-DEVONN-HY-001",
+        "KB-DF-G2-DEVONN-HY-002",
+        "KB-DF-G2-DEVONN-HY-003",
+        "KB-DF-G2-DEVONN-HY-004"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF254G2至DF404G2-英文车主手册故障表.md"

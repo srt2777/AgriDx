@@ -100,11 +100,20 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
     assert.equal(referenceVerification(detail.status), 'verified', id + ' 的原页复核状态未被 Agent 识别');
   }
   if (entry.models) assert.deepEqual(new Set(detail.models), new Set(entry.models), id);
-  assert.ok(detail.content.includes(locator), id);
+  assert.equal(detail.locator, locator, id + ' 的 Agent 定位与归档不符');
+  if (!detail.content.includes(locator)) {
+    // Older cards cite the complete physical and printed pagination together,
+    // and place the chapter title outside that citation in the catalog.
+    const pages = locator.split(/[；;]/).filter(piece => /^(?:PDF物理第|印刷页脚)/.test(piece));
+    assert.equal(pages.length, 2, id + ' 的正文缺少完整页码');
+    assert.ok(detail.content.split('\n').some((s: string) => s.includes(sourceId) && pages.every(p => s.includes(p))), id);
+  }
   if (changedSections.has(sectionKey)) {
     const expected = changedSections.get(sectionKey);
     assert.ok(expected, id + ' 的索引仍指向已移除的正文');
-    const primary = entry.edition_evidence ? expected.split('\n').filter(line => !line.startsWith('- 分册依据：')).join('\n').trim() : expected;
+    const primary = entry.edition_evidence
+      ? expected.split('\n').filter(line => !/^- 分册(?:依据|图表查值)：/.test(line)).join('\n').trim()
+      : expected;
     assert.equal(detail.content.replace(/\r\n/g, '\n'), primary, id + ' 的 Agent 正文与手册卡片不一致');
   }
   const serialPolicy = serialPolicies.get(sourceId);
@@ -140,7 +149,14 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
     assert.ok(result.ok, result.content);
     const view = JSON.parse(result.content);
     assert.equal(view.sourceId, alternative.source_id);
+    assert.equal(view.locator, alternative.locator, id);
     assert.ok(view.content.includes(alternative.summary) && view.content.includes(alternative.locator), id);
+    for (const line of changedSections.get(sectionKey)?.split('\n') ?? []) {
+      if (!line.startsWith('- 分册图表查值：')) continue;
+      const [sid, terms, answer] = line.slice('- 分册图表查值：'.length).split('｜');
+      const lookup = '- 图表查值：' + terms + '｜' + answer;
+      assert.equal(view.content.split('\n').includes(lookup), sid === alternative.source_id, id + ' 图表所属手册不一致');
+    }
     const serial = serialPolicies.get(alternative.source_id)?.minimum_machine_serial;
     const query = [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
       serial && '整机序列号 ' + serial, title].filter(Boolean).join('，');

@@ -20,7 +20,7 @@ export function buildContextRegistry(memory?:{session:SessionDetail;priorReports
     const entry = loadKnowledgeSnapshot().chunks.find(item => item.entryId === entryId);
     const chunk = sourceId && entry ? evidenceEditions(entry).find(view => view.sourceId === sourceId) : entry;
     if (!chunk) return { error: 'NOT_FOUND' };
-    return { entryId: chunk.entryId, content: chunk.text, source: chunk.sourceTitle ?? chunk.source, sourceId: chunk.sourceId, pages: chunk.pages,
+    return { entryId: chunk.entryId, content: chunk.text, source: chunk.sourceTitle ?? chunk.source, sourceId: chunk.sourceId, locator: chunk.locator, pages: chunk.pages,
       models: chunk.models, brand: chunk.brand, scopeBoundary: chunk.scopeBoundary, status: chunk.status, applicability: '待核实', entryType: chunk.entryType,
       sourceType: chunk.entryType === '通识学习' ? '通识（无手册页码）' : chunk.entryType ?? '归档资料' };
   });

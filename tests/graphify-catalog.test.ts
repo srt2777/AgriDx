@@ -4,6 +4,8 @@ import { loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { graphTaxonomyNodes, taxonomyNodes, type TaxonomyNode } from '../src/pages/KnowledgePage/knowledge-taxonomy-data';
 import { membershipPath } from '../src/pages/KnowledgePage/knowledge-graph-path';
 import { buildGraphifyCatalog } from '../scripts/export-graphify';
+import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
+import { evidenceEditions } from '../server/knowledge/types';
 
 const sample = (id: string, parent?: string): TaxonomyNode => ({ id, parent, label: id, level: 'part', order: 0, count: 1, query: {} });
 test('catalog path joins branches through the nearest parent and never invents a cross-brand path', () => {
@@ -32,4 +34,22 @@ test('Graphify export preserves visible catalog identities and evidence without 
   assert.ok(graph.nodes.some(node => node.node_type === 'evidence' && node.source_id && node.source_file && node.source_location));
   assert.ok(graph.nodes.filter(node => node.node_type === 'evidence').every(node => !Object.hasOwn(node, 'content')));
   assert.ok(graph.links.every(edge => edge.confidence === 'EXTRACTED'));
+
+  const evidenceNodes = graph.nodes.filter(node => node.node_type === 'evidence');
+  const bySource = new Map(evidenceNodes.map(node => [JSON.stringify([node.entry_id, node.source_id]), node]));
+  assert.equal(bySource.size, evidenceNodes.length);
+  const edgeKeys = new Set(graph.links.map(edge => JSON.stringify([edge.source, edge.target])));
+  const snapshot = loadKnowledgeSnapshot();
+  for (const fact of snapshot.chunks.filter(chunk => chunk.entryId && chunk.sourceId && chunk.brand !== '千寻位置' && chunk.diagnosticEvidence !== false)) {
+    for (const view of evidenceEditions(fact)) {
+      const node = bySource.get(JSON.stringify([view.entryId, view.sourceId]));
+      assert.ok(node, `missing manual evidence ${view.entryId}/${view.sourceId}`);
+      assert.equal(node.source_location, view.locator);
+      assert.deepEqual(node.pages, view.pages ?? null);
+      if (view.sourceId === fact.sourceId) assert.equal(node.id, `entry:${fact.entryId}`);
+      for (const model of view.models ?? snapshot.entryModels.get(view.entryId!)!) {
+        assert.ok(edgeKeys.has(JSON.stringify([JSON.stringify([view.brand, model]), node.id])));
+      }
+    }
+  }
 });

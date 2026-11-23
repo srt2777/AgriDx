@@ -38,7 +38,28 @@ function verifyLibraryRecords() {
       assert.equal(entry.title, index.title);
       assert.equal(entry.knowledgePath, index.knowledge_path);
       if (!documents.has(entry.knowledgePath)) documents.set(entry.knowledgePath, fs.readFileSync(entry.knowledgePath, 'utf8').replace(/\r\n/g, '\n'));
-      assert.ok(documents.get(entry.knowledgePath)!.includes(entry.content.replace(/\r\n/g, '\n')), `sole Markdown body: ${entry.entryId}`);
+      const document = documents.get(entry.knowledgePath)!;
+      const body = entry.content.replace(/\r\n/g, '\n');
+      if (index.edition_evidence?.length) {
+        const heading = `## ${entry.entryId}｜${entry.title}\n`;
+        const start = document.indexOf(heading);
+        assert.ok(start >= 0, entry.entryId);
+        const section = document.slice(start + heading.length).split('\n## ')[0];
+        const citations = section.split('\n').filter(line => line.startsWith('- 分册依据：'));
+        assert.equal(citations.length, index.edition_evidence.length);
+        for (const edition of index.edition_evidence) {
+          const reference = `- 分册依据：${edition.source_id}｜${edition.locator}`;
+          assert.ok(citations.some(line => line === reference || line.startsWith(reference + '｜')), reference);
+        }
+        const otherFigures = section.split('\n').filter(line => line.startsWith('- 分册图表查值：'));
+        for (const line of otherFigures) {
+          const [sourceId, , answer] = line.slice('- 分册图表查值：'.length).split('｜');
+          assert.ok(index.edition_evidence.some((view: {source_id: string; summary: string}) => view.source_id === sourceId && answer && view.summary.includes(answer)), line);
+        }
+        assert.equal(body, section.split('\n').filter(line => !citations.includes(line) && !otherFigures.includes(line)).join('\n').trim(), entry.entryId);
+      } else {
+        assert.ok(document.includes(body), `sole Markdown body: ${entry.entryId}`);
+      }
       if (entry.collection === 'learning') assert.equal(entry.diagnosticEvidence, false);
     }
   }

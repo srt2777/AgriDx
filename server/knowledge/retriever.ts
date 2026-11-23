@@ -17,6 +17,7 @@ import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } fr
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, faultCodeKey, integerDisplayCode, controllerTableMatches } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
+import { componentsForEvidence } from './common';
 
 interface IndexedChunk {
   chunk: KnowledgeChunk;
@@ -654,12 +655,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const termMatch = term && query.includes(term) ? term.length * 10 : 0;
     const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch;
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
-      organization.entryComponents[c.entryId]?.some(component => componentIds.has(component)) && score === 0 &&
+      score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&
       !NON_DIAGNOSTIC_TYPES.has(c.entryType ?? '')) {
       // Structural recall is a reference, not a fabricated symptom match score.
       componentCandidates.push({ ...c, applicability,
         retrieval: { tier: 'component', referenceOnly: true, recall: 'keyword',
-          basis: [`本机适用资料中的关联组件：${organization.entryComponents[c.entryId].filter(id => componentIds.has(id)).join('、')}`,
+          basis: [`本机适用资料中的关联组件：${componentsForEvidence(organization, c).filter(id => componentIds.has(id)).join('、')}`,
             `运行表现关联：${symptomMatches.map(symptom => symptom.id).join('、')}`] },
         relevance: { score: scoreChunk(indexed, qTokens, []), method: 'keyword-weighted-overlap', calibrated: false } });
       componentSources.add(c);

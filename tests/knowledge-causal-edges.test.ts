@@ -9,6 +9,7 @@ import { buildKnowledgeRelations } from '../server/knowledge/relations';
 import { computeSnapshotSha256, computeSnapshotSha256FromContents } from '../server/knowledge/snapshot-sha';
 import { sha256Hex } from '../shared/sha256';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
+import { evidenceEditions } from '../server/knowledge/types';
 import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
 import { graphTaxonomyNodes } from '../src/pages/KnowledgePage/knowledge-taxonomy-data';
 import { parseKnowledgeRelations, relationsMatchCatalog } from '../src/features/knowledge/relations-api';
@@ -24,6 +25,8 @@ test('causal edges load from the same snapshot: every edge validates, none claim
   const withThreshold = causal.edges.filter(edge => edge.threshold);
   console.log(`[causal] ${causal.edges.length} edges, ${symptoms.size} symptoms, ${withThreshold.length} with threshold, sha ${causal.snapshotSha256?.slice(0, 12)}`);
   assert.ok(causal.edges.length >= 2000);
+  const archivedEdges = JSON.parse(readFileSync(path.join(INDEX_ROOT, 'causal-edges.json'), 'utf8')).edges;
+  assert.deepEqual(causal.edges.map(edge => edge.edgeId), archivedEdges.map((edge: { edge_id: string }) => edge.edge_id));
   assert.deepEqual(causal.degraded, []);
   assert.match(causal.snapshotSha256 ?? '', SHA);
   assert.equal(causal.snapshotSha256, snapshot.snapshotSha256);
@@ -34,10 +37,14 @@ test('causal edges load from the same snapshot: every edge validates, none claim
     assert.ok(edge.evidenceKind === '故障表' || edge.evidenceKind === '知识卡选摘');
     assert.ok(!('strength' in edge), 'causal edges carry no numeric strength');
     assert.ok(edge.threshold === null || (typeof edge.threshold === 'string' && edge.remedy.includes(edge.threshold)));
-    const chunk = byId.get(edge.symptomEntryId);
+    const fact = byId.get(edge.symptomEntryId);
+    assert.ok(fact);
+    const chunk = evidenceEditions(fact).find(view => view.sourceId === edge.sourceId);
     assert.ok(chunk && chunk.entryType === '维护/故障知识');
     assert.equal(edge.sourceId, chunk.sourceId);
+    assert.deepEqual(edge.pages, chunk.pages);
   }
+  assert.deepEqual(causal.edges.find(edge => edge.edgeId === 'CE-000284')?.pages, { pdf: '252', printed: '300A-1' });
 });
 
 test('shared SHA-256 matches the standard vectors and the disk computation', () => {
@@ -93,6 +100,20 @@ test('causal loader drops edges that no longer match the snapshot instead of ser
   const empty = buildCausalEdges([], snapshot.kbVersion, snapshot.snapshotSha256);
   assert.equal(empty.edges.length, 0);
   assert.ok(empty.degraded.length > 0);
+});
+
+test('a causal edge resolves only the cited edition of a shared fact', () => {
+  const snapshot = loadKnowledgeSnapshot();
+  const view = snapshot.chunks.find(chunk => chunk.entryId === 'KB-LX2620-003')!;
+  const anotherManual = { ...view, sourceId: 'SRC-OTHER-MANUAL', text: '其他手册正文', pages: { pdf: '1' } };
+  const fact = { ...anotherManual, editionEvidence: [view] };
+  const scoped = buildCausalEdges([fact], snapshot.kbVersion, snapshot.snapshotSha256);
+  assert.ok(scoped.edges.length > 0);
+  assert.ok(scoped.edges.every(edge => edge.sourceId === view.sourceId && edge.symptomEntryId === view.entryId));
+  assert.deepEqual(causalEdgesForChunks([anotherManual], scoped), []);
+  assert.deepEqual(causalEdgesForChunks([view], scoped), scoped.edges);
+  assert.deepEqual(buildCausalEdges([{ ...fact, editionEvidence: [{ ...view, pages: { pdf: '1' } }] }],
+    snapshot.kbVersion, snapshot.snapshotSha256).edges, []);
 });
 
 test('diagnosis expansion only follows retrieved, already hard-filtered chunks', () => {

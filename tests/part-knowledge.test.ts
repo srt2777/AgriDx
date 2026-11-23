@@ -55,8 +55,11 @@ test('every offered model and physical part has either a validated directory que
       assert.notEqual(lookup.kind, 'choose');
       if (lookup.kind === 'choose') continue;
       const result = getKnowledgeCatalog(Object.fromEntries(new URLSearchParams(lookup.query)));
-      if (lookup.kind === 'query') assert.equal(partKnowledgeCount(result, lookup), result.selected!.entries.length);
-      else assert.equal(partKnowledgeCount(result, lookup), null);
+      if (lookup.kind === 'query') {
+        const entries = result.selected!.entries;
+        assert.equal(partKnowledgeCount(result, lookup), new Set(entries.map(entry => entry.entryId)).size);
+        assert.equal(new Set(entries.map(entry => JSON.stringify([entry.entryId, entry.sourceId]))).size, entries.length);
+      } else assert.equal(partKnowledgeCount(result, lookup), null);
     }
   }
 });

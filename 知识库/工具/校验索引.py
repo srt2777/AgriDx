@@ -7,6 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import unicodedata
 import shutil
 import subprocess
 import sys
@@ -55,7 +56,7 @@ CAUSAL_EVIDENCE_KINDS = {'故障表', '知识卡选摘'}
 CAUSAL_EDGE_ID = re.compile(r'CE-\d{6}')
 # 与 server/knowledge/archive.ts parsePages 及抽取脚本同一规则解析定位页码。
 CAUSAL_PDF_RE = re.compile(r"PDF\s*(?:物理)?\s*第?\s*(\d[\d、，,～~\-\–\s]*?)\s*页")
-CAUSAL_PRINTED_RE = re.compile(r"印刷(?:页码|页脚)?\s*第?\s*([A-Z]+-\d+(?:[、，,～~–-][A-Z]+-\d+)*|\d[\d、，,～~\-–]*)", re.I)
+CAUSAL_PRINTED_RE = re.compile(r"印刷(?:页码|页脚)?\s*第?\s*((?:\d+[A-Z]+|[A-Z]+)-\d+(?:[、，,～~–-](?:\d+[A-Z]*|[A-Z]+)-\d+)*|\d[\d、，,～~\-–]*(?:[A-Z]+-\d+)?)", re.I)
 
 
 def _norm(text):
@@ -177,6 +178,13 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
                   'required_attachment', 'required_brake_system', 'required_manual_number'}
 
 
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+
+
+def manual_numbers(source):
+    return set(MANUAL_NUMBER_RE.findall(unicodedata.normalize('NFKC', source.get('version', '')).upper()))
+
+
 def edition_model_key(model):
     key = re.sub(r'欧豹|系列|平台|拖拉机|[\s\-_/()（）]', '', model.lower())
     return '3022dc.1' if key == '3022дц.1' else key
@@ -184,14 +192,21 @@ def edition_model_key(model):
 
 def check_editions(entry, primary, sources, body):
     citations = [line for line in body.splitlines() if line.startswith('- 分册依据：')]
-    if 'edition_evidence' not in entry and not citations:
+    figure_rows = [line.removeprefix('- 分册图表查值：') for line in body.splitlines() if line.startswith('- 分册图表查值：')]
+    if 'edition_evidence' not in entry and not citations and not figure_rows:
         return
     editions = entry.get('edition_evidence')
     primary_models = entry.get('models', primary.get('models'))
     require(check_models(primary_models) and isinstance(editions, list) and editions and len(editions) == len(citations),
             'entry.evidence', '分册证据须有主册精确机型以及逐册一一对应的引用', 'edition_evidence')
-    def manual_numbers(source):
-        return set(re.findall(r'\bOM[A-Z]+\d+\b', source.get('version', '').upper(), flags=re.ASCII))
+    require(len(figure_rows) == len(set(figure_rows)), 'entry.evidence', '分册图表查值重复', 'edition_evidence')
+    for line in figure_rows:
+        fields = line.split('｜')
+        require(len(fields) == 3, 'entry.evidence', '分册图表查值须注明来源、主题及已核读数', 'edition_evidence')
+        sid, terms, answer = fields
+        edition = next((view for view in editions if isinstance(view, dict) and view.get('source_id') == sid), {})
+        valid = answer and answer in edition.get('summary', '') and all(len(term.strip()) >= 2 for group in terms.split('＋') for term in group.split('、'))
+        require(valid, 'entry.evidence', f'分册图表答复须出自该分册已核正文：{sid}', 'edition_evidence')
     used_models = {edition_model_key(model): manual_numbers(primary) for model in primary_models}
     used_sources = {entry['source_id']}
     for edition in editions:
@@ -226,7 +241,7 @@ def check_editions(entry, primary, sources, body):
                 'scope.condition', f'分册需实车确认的驱动型式须明确登记：{sid}', 'edition_evidence')
         require(edition.get('required_attachment', 'front_loader') in ('front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning', 'front_hitch', 'category_iii_drawbar') and edition.get('required_brake_system', 'air') == 'air',
                 'scope.condition', f'分册附件或制动系统条件无效：{sid}', 'edition_evidence')
-        require('required_manual_number' not in edition or edition['required_manual_number'] in re.findall(r'\bOM[A-Z]+\d+\b', source['version'].upper(), flags=re.ASCII),
+        require('required_manual_number' not in edition or edition['required_manual_number'] in manual_numbers(source),
                 'scope.condition', f'必须确认的手册编号与来源不符：{sid}', 'edition_evidence')
         match = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页', edition['locator'])
         pages = match[1].split('、') if match else []
@@ -237,9 +252,14 @@ def check_editions(entry, primary, sources, body):
         prefix = f"- 分册依据：{sid}｜{edition['locator']}"
         citation = next((line for line in citations if line == prefix or line.startswith(prefix + '｜')), None)
         require(citation, 'entry.evidence', f'知识卡缺少对应的分册依据及页码：{sid}', 'edition_evidence')
-        for url in re.findall(r'\]\(([^)]+)\)', citation):
-            root = source['url'].rstrip('/')
-            require(url == root or url.startswith(root + '/'), 'entry.evidence', f'分册章节链接不属于所引手册：{sid}', 'edition_evidence')
+        links = re.findall(r'\]\(([^)]+)\)', citation)
+        root = source['url'].rstrip('/')
+        if urlparse(root).path.lower().endswith('.pdf'):
+            allowed = {f'{root}#page={page}' for page in pages}
+            valid = bool(links) and all(url in allowed for url in links)
+        else:
+            valid = all(url == root or url.startswith(root + '/') for url in links)
+        require(valid, 'entry.evidence', f'分册章节链接不属于所引手册：{sid}', 'edition_evidence')
 
 
 class ArchiveAudit:
@@ -472,7 +492,7 @@ class ArchiveAudit:
                 require(entry['required_engine_brand'] in ('上柴','东方红') and check_models(entry.get('models')),
                         'scope.condition', '发动机厂家限定须注明精确整机型号', 'required_engine_brand')
             if 'required_manual_number' in entry:
-                require(entry['required_manual_number'] in re.findall(r'\bOM[A-Z]+\d+\b', source.get('version', '').upper()),
+                require(entry['required_manual_number'] in manual_numbers(source),
                         'scope.condition', '手册编号须与来源版本一致', 'required_manual_number')
             if 'required_attachment' in entry:
                 require(entry['required_attachment'] in ('front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning', 'front_hitch', 'category_iii_drawbar') and check_models(entry.get('models')),

@@ -1,8 +1,12 @@
 import assert from 'node:assert/strict';
 import http from 'node:http';
+import { readFileSync } from 'node:fs';
 import { after, before, test } from 'node:test';
-import type { KnowledgeCatalog } from '../shared/knowledge-catalog';
+import type { CatalogCounts, CatalogEntry, KnowledgeCatalog } from '../shared/knowledge-catalog';
+import { KNOWLEDGE_ROLES } from '../shared/knowledge-catalog';
 import { loadArchive } from '../server/knowledge/archive';
+import type { HierarchyRecord } from '../server/knowledge/common';
+import { evidenceEditions } from '../server/knowledge/types';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 
 process.env.NODE_ENV = 'test';
@@ -10,7 +14,7 @@ process.env.GEMINI_API_KEY = '';
 process.env.DEEPSEEK_API_KEY = '';
 process.env.LLM_PROVIDER = 'auto';
 
-const archive = loadArchive().chunks;
+const { chunks: archive, sources } = loadArchive();
 const catalog = loadKnowledgeCatalog();
 const { default: app } = await import('../server/index');
 let server: http.Server;
@@ -45,7 +49,7 @@ test('catalogue adds learning and archive counts while preserving archive-only h
   assert.equal(catalog.totals.archivedEntries, archive.length);
   assert.equal(catalog.totals.learningEntries, 6875);
   assert.equal(catalog.totals.mappedEntries, archive.length);
-  assert.equal(catalog.totals.sources, new Set(archive.map((chunk) => chunk.sourceId)).size);
+  assert.equal(catalog.totals.sources, new Set(archive.flatMap(evidenceEditions).map(chunk => chunk.sourceId)).size);
   assert.equal(catalog.totals.faultEntries, archive.filter((chunk) => chunk.entryType === '维护/故障知识').length);
   assert.ok(catalog.brands.every(brand => brand.entryTypes?.length));
   assert.equal(catalog.expansion.status, 'reached');
@@ -65,7 +69,8 @@ test('part browsing returns original evidence paragraphs and their applicability
   assert.ok(['KB-YTO-LF-MANUAL-007', 'KB-YTO-LF-MANUAL-008'].every((id) => entryIds.includes(id)),
     'existing starter evidence remains available as the archive grows');
   for (const entry of selected.entries) {
-    const chunk = archive.find((item) => item.entryId === entry.entryId)!;
+    const fact = archive.find(item => item.entryId === entry.entryId)!;
+    const chunk = evidenceEditions(fact).find(view => view.sourceId === entry.sourceId)!;
     assert.equal(entry.content, chunk.text);
     assert.equal(entry.sourceId, chunk.sourceId);
     assert.equal(entry.sourceUrl, chunk.sourceUrl);
@@ -104,18 +109,75 @@ test('series ranges, missing manuals and navigation systems remain distinct from
 });
 
 test('every advertised part has matching evidence and counts are independently deduplicated', () => {
+  const hierarchy: { entries: HierarchyRecord[] } = JSON.parse(readFileSync('知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json', 'utf8'));
+  const byId = new Map(hierarchy.entries.map(record => [record.entry_id, record]));
+  const sourceModels = new Map(sources.map(source => [source.source_id, source.model]));
+  const expected = new Map<string, Set<string>>();
+  const visited = new Set<string>();
+  function index(path: string[], pair: string) {
+    const key = JSON.stringify(path);
+    const set = expected.get(key) ?? new Set<string>();
+    set.add(pair);
+    expected.set(key, set);
+  }
+  for (const fact of archive) for (const view of evidenceEditions(fact)) {
+    const pair = JSON.stringify([view.entryId, view.sourceId]);
+    const row = byId.get(view.entryId!)!;
+    for (const model of view.models ?? [sourceModels.get(view.sourceId!)!]) {
+      const path = [view.brand!, model];
+      index(path, pair);
+      for (const link of row.edition_components?.[view.sourceId!] ?? row.components) {
+        index([...path, link.component_id], pair);
+        for (const part of link.part_ids) index([...path, link.component_id, part], pair);
+      }
+    }
+  }
+  function check(node: CatalogCounts, entries: CatalogEntry[], path: string[]) {
+    const pairs = new Set(entries.map(entry => JSON.stringify([entry.entryId, entry.sourceId])));
+    const key = JSON.stringify(path);
+    visited.add(key);
+    assert.deepEqual(pairs, expected.get(key) ?? new Set(), key);
+    assert.equal(entries.length, pairs.size);
+    assert.equal(node.entryCount, new Set(entries.map(entry => entry.entryId)).size);
+    assert.equal(node.faultCount, new Set(entries.filter(entry => entry.entryType === '维护/故障知识').map(entry => entry.entryId)).size);
+    assert.equal(node.sourceCount, new Set(entries.map(entry => entry.sourceId)).size);
+    const tagged = new Set(entries.filter(entry => entry.roles?.length).map(entry => entry.entryId));
+    assert.equal(node.roleCoverage.tagged, tagged.size);
+    for (const role of KNOWLEDGE_ROLES) {
+      assert.equal(node.roleCoverage[role], new Set(entries.filter(entry => entry.roles?.includes(role)).map(entry => entry.entryId)).size);
+    }
+  }
   for (const brand of catalog.brands) {
     for (const model of brand.models) {
-      const modelEntries = getKnowledgeCatalog({ brand: brand.name, model: model.name }).selected!.entries;
-      assert.equal(model.entryCount, modelEntries.length);
-      assert.equal(model.sourceCount, new Set(modelEntries.map((entry) => entry.sourceId)).size);
+      const filters = { brand: brand.name, model: model.name };
+      const path = [brand.name, model.name];
+      check(model, getKnowledgeCatalog(filters).selected!.entries, path);
       for (const component of model.components) {
+        const componentPath = [...path, component.id];
+        check(component, getKnowledgeCatalog({ ...filters, component: component.id }).selected!.entries, componentPath);
         for (const part of component.parts) {
-          const partEntries = getKnowledgeCatalog({ brand: brand.name, model: model.name, component: component.id, part: part.id }).selected!.entries;
-          assert.equal(part.entryCount, partEntries.length);
-          assert.equal(part.faultCount, partEntries.filter((entry) => entry.entryType === '维护/故障知识').length);
+          const partEntries = getKnowledgeCatalog({ ...filters, component: component.id, part: part.id }).selected!.entries;
+          check(part, partEntries, [...componentPath, part.id]);
           assert.ok(partEntries.length > 0);
         }
+      }
+    }
+  }
+  for (const key of expected.keys()) assert.ok(visited.has(key), `evidence has no directory node: ${key}`);
+});
+
+test('search for a shared fact and manual returns the cited body and locator on each applicable model', () => {
+  for (const fact of archive.filter(chunk => chunk.editionEvidence?.length)) {
+    for (const view of evidenceEditions(fact)) {
+      const q = `${view.entryId} ${view.sourceId}`;
+      for (const model of view.models!) {
+        const result = getKnowledgeCatalog({ brand: view.brand, model, collection: 'archive', q }).library!;
+        assert.equal(result.total, 1, q);
+        const entry = result.entries[0];
+        assert.ok(entry.collection === 'archive');
+        assert.equal(entry.sourceId, view.sourceId, q);
+        assert.equal(entry.locator, view.locator, q);
+        assert.equal(entry.content, view.text, q);
       }
     }
   }

@@ -1453,6 +1453,14 @@
           "evidence_terms": [
             "选择控制阀远程位置传感器"
           ]
+        },
+        {
+          "id": "lift-external-lock-valve",
+          "name": "提升器外供油锁阀",
+          "evidence_terms": [
+            "外供油锁阀",
+            "液压锁阀"
+          ]
         }
       ]
     },
@@ -114314,7 +114322,19 @@
             "oil-dipstick"
           ]
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "lubrication",
+            "part_ids": [
+              "oil-dipstick",
+              "engine-oil-sump",
+              "oil-filter"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
@@ -114325,7 +114345,17 @@
             "air-filter"
           ]
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "engine",
+            "part_ids": [
+              "air-filter"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-003",
@@ -114358,7 +114388,23 @@
             "fan-belt"
           ]
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "cooling",
+            "part_ids": [
+              "fan-belt"
+            ]
+          },
+          {
+            "component_id": "electrical",
+            "part_ids": [
+              "alternator"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-006",
@@ -114424,7 +114470,17 @@
             "fuel-filter"
           ]
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "fuel",
+            "part_ids": [
+              "fuel-filter"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
@@ -114435,7 +114491,17 @@
             "oil-filter"
           ]
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "lubrication",
+            "part_ids": [
+              "oil-filter"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-013",
@@ -114457,7 +114523,29 @@
             "front-axle"
           ]
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "chassis",
+            "part_ids": [
+              "front-axle"
+            ]
+          },
+          {
+            "component_id": "transmission",
+            "part_ids": [
+              "axle-final-drive"
+            ]
+          },
+          {
+            "component_id": "steering",
+            "part_ids": [
+              "steering-pins"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-015",
@@ -114519,7 +114607,18 @@
             "fuel-tank"
           ]
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "fuel",
+            "part_ids": [
+              "fuel-filter",
+              "fuel-tank"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
@@ -114528,7 +114627,18 @@
           "component_id": "cooling",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-LOVOL-TE-SM-03-4-2015-EN": [
+          {
+            "component_id": "cooling",
+            "part_ids": [
+              "radiator",
+              "engine-coolant"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-021",
@@ -128535,6 +128645,51 @@
         {
           "component_id": "machine",
           "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-HY-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-HY-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-HY-003",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-HY-004",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control",
+            "lift-external-lock-valve"
+          ]
         }
       ]
     }

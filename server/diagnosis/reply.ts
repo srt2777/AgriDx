@@ -113,8 +113,8 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
 /** Match the subject of a published figure across all eligible editions. Each
  * group names one required feature; alternatives are the terms a reader uses for it. */
 function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
-  if (!/哪|多少|几针|几安|几组|几路|多大|区别|区分|对应|同样紧|查表|图上|图中|往哪边/.test(question) ||
-      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤/.test(question) ||
+  if (!/哪|多少|几(?:针|安|组|路|处|只|点)|多大|多久|何时|什么|为何|怎么(?:安排|处理)|怎样|如何|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(question) ||
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
   const query = normalize(question);
@@ -141,7 +141,8 @@ function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
   }
   candidates.sort((a, b) => b.score - a.score);
   const best = candidates[0];
-  if (best && !candidates.some(other => other.score === best.score && other.chunk.entryId !== best.chunk.entryId)) return best;
+  if (best && !candidates.some(other => other.score === best.score &&
+    (other.chunk.entryId !== best.chunk.entryId || other.text !== best.text))) return best;
 }
 
 function reviewedCodeRow(chunks: readonly KnowledgeChunk[], request: ReturnType<typeof requestedFaultCodes>[number]) {
@@ -359,7 +360,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const requested = scope.model ? requestedFaultCodes(question, scope.faultCodes ?? []) : [];
   const codePoint = requested.length === 1 && !assessSuggestedAction(question).restricted
     ? reviewedCodeRow(exact, requested[0]) : undefined;
-  const diagram = scope.model && !requested.length ? diagramReference(question, exact) : undefined;
+  const diagram = scope.model && !requested.length ? diagramReference(question,
+    chunks.filter(chunk => exact.includes(chunk) || hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
@@ -370,8 +372,10 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const maintenanceList = !scope.engineModel && !scope.faultCodes?.length && !assessSuggestedAction(question).restricted
     ? reviewedMaintenanceList(specQuestion, reviewedPoint) || maintenanceTableAnswer(specQuestion, reviewedPoint) : undefined;
   const reviewedReference = disagreement || modelRow || codePoint || diagram || maintenanceList;
+  const bookOnly = !!diagram && first === diagram.chunk && !exact.includes(first);
   if (reviewedReference && coordination.route === 'local') {
-    reply.understanding = plain(reviewedReference.text);
+    reply.understanding = (bookOnly ? '这本手册的图表记载，' : '') + plain(reviewedReference.text);
+    if (bookOnly) reply.supportLevel = 'reference_only';
     reply.sourceNote = citation();
     return reply;
   }
@@ -500,8 +504,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
     const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
-      reply.understanding = plain(readOnlyReference.text) + '\n' + reply.understanding;
-      if (publicationValue || editionSchedule) reply.supportLevel = 'reference_only';
+      reply.understanding = (bookOnly ? '这本手册的图表记载，' : '') + plain(readOnlyReference.text) + '\n' + reply.understanding;
+      if (publicationValue || editionSchedule || bookOnly) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }
     if (!readOnlyReference && tableLookup) {

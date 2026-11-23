@@ -335,12 +335,18 @@
 - 油位读数条件：检查发动机油位时应停在平地，停机 15 分钟后读油尺。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第96、97、104页；印刷第87、88、95页；5.1.1、5.1.3、5.2.2.7。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=96)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第20页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=20) [第61页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61) [第62页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64) [第80页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜油底壳、机油、发动机油位、油尺、停机＋熄火、停机、等多久、吸油盘、机油滤网、等待、读数｜每班（10小时）查发动机油底壳的油位，停机等待30分钟再读油尺。每200小时更换机油，清洗油底壳、吸油盘和机油滤网。表5-1第18项另列每200小时更换机油滤清器。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜机油、油面、油位、油尺、图5-19＋两张照片、都标A、哪一个、哪把、上下刻线、左前方、下刻线、油尺在哪｜图5-19的 A 是发动机油底壳左前方的机油尺，正常油面在上下刻线之间。图5-20的 A 是底部放油螺塞。第5.11(1)的补油条件译文有歧义，油面在规定范围内时无需据此追加机油。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜机油、油底壳、换油、放油螺塞＋预热、水温、油温、掺回、混用、不同等级、拧紧｜换发动机机油时先预热，使机油温度达到 50～60 ℃。停机并拔下启动钥匙，旋出图5-20中 A 所指的油底壳底部放油螺塞，放出曲轴箱旧油，清洁油底壳后加新油。禁止混用新旧机油或不同等级的机油。油品及换油细节按配套柴油机说明书，第5.11节未给放油螺塞的拧紧扭矩。
 
 ## KB-LOVOL-TD-TL2-SM-02-EN-MT-002｜油浴式空气滤清器怎样检查油位和清理油盆
 
 - 手册要点：每班查油位，50 小时保养时除尘，200 小时清洗油盆。卸下底部油盆，排掉脏油，同时清洁油盆和滤芯，再加新油到规定油位并装好。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型，并核对实装配置（油浴式空气滤清器）。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第97、98、103页；印刷第88、89、94页；表5-1、5.1.2～5.1.3、5.2.2.4。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=97)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第61、62、64页，印刷第50、51、53页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第61页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61) [第62页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜油浴、油盆、空滤、空气滤清器＋油位、油面、多尘、灰大、保养、洗油盆、干式、清洗｜这组工时只适用于带油盆的油浴式空气滤清器。每班（10小时）查油位，多尘作业每班清洁空滤。每50小时检查油面并清除尘土，每200小时清洁和保养油盆。干式纸滤芯须按实装滤清器说明保养。
 
 ## KB-LOVOL-TD-TL2-SM-02-EN-MT-003｜干式空气滤清器报警或进气接头开裂怎样处理
 
@@ -359,6 +365,10 @@
 - 手册要点：每 50 工作小时检查。停机后在风扇皮带中段施加 29.4～49.0 N，挠度应为 15 ± 3 mm。若不符，通过发电机支架调节皮带张紧度，再锁紧支架。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第99、104页；印刷第90、95页；表5-1第13项、5.2.2.6。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=99)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第20页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=20) [第61页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64) [第79页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=79) [第80页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜风扇皮带、皮带＋多久、每隔、第5.1.2、50小时、手按、多少毫米｜每50小时检查风扇皮带张紧度。第5.1.2(3)要求用手指按压皮带，挠度为15～20毫米，超出该范围需调整。表5-1第11项列同一周期。这一段未给出按压力。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜风扇皮带、皮带、发电机＋多大力、定力、跨中、张紧、固定螺母、调整架、过松、图5-18｜按第5.10节及图5-18，停机并拔下启动钥匙，待皮带静止，在两带轮之间的皮带跨中附近用手指施加 29.4～49.0 N，挠度应为 15±3 mm。需要张紧时，松开发电机调整架固定螺母，向外推发电机本体使皮带张紧，再紧固支架固定螺母。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜皮带、张紧度、图5-18＋19mm、两种、两处、两种检查、直接判定、照TD｜第5.1.2(3)每50小时手按检查给出15～20毫米，未注明按压力。第5.10节图5-18要求在跨中施加 29.4～49.0 N，再按 15±3 mm 判读。一次未测力的手按读数无法判定图5-18检查是否合格。
 
 ## KB-LOVOL-TD-TL2-SM-02-EN-MT-006｜液压转向油箱油尺无油迹时怎样检查
 
@@ -390,17 +400,21 @@
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型，并核对实装配置（液压行车制动）。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第100、102、103页；印刷第91、93、94页；表5-1第43项、5.2.2.2。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=100)
 
-## KB-LOVOL-TD-TL2-SM-02-EN-MT-011｜串联柴油滤清器的级次和纸滤芯保养周期
+## KB-LOVOL-TD-TL2-SM-02-EN-MT-011｜柴油滤清器的纸滤芯能否清洗，多久更换
 
 - 手册要点：按图5-3识别燃油滤清器，左侧为第一级，右侧为第二级。纸质滤芯不能洗后复用。磨合期结束后，每 200 发动机工作小时按本节要求更换第一级滤芯。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型，并核对实装配置（图5-3所示两级串联燃油滤清器）。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第99、105页；印刷第90、96页；表5-1、5.2.2.9、图5-3。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=99)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第81页，印刷第69页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第81页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜柴油滤清器、燃油滤清器、柴油滤芯、纸滤芯、纸质滤芯、左前侧、两级串联＋清洗、洗干净、多久、200小时、滤芯、左边、第一级｜图5-21所示燃油滤清器在发动机左前侧。纸质滤芯禁止清洗，每 200 小时更换滤芯，更换细节按滤清器制造商说明。第5.12节没有给出串联级次或滤芯零件号。
 
-## KB-LOVOL-TD-TL2-SM-02-EN-MT-012｜旋装机油滤清器在什么位置，何时整体更换
+## KB-LOVOL-TD-TL2-SM-02-EN-MT-012｜发动机机油滤清器在什么位置，何时整体更换
 
 - 手册要点：旋装机油滤清器位于发动机左下方，磨合结束后每 200 发动机工作小时整体更换，安装时固定可靠。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型，并核对实装配置（发动机左下方旋装机油滤清器）。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第99、105页；印刷第90、96页；表5-1、5.2.2.10。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=99)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第81页，印刷第69页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第81页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜机油滤清器、机油滤芯、机滤、图5-22＋左下方、滤芯、整体、整件、固定、扭矩、多久｜图5-22的 A 指发动机左下方的机油滤清器。每 200 小时整体更换，安装时固定牢靠，更换细节按滤清器制造商说明。第5.13节未给出安装扭矩。
 
 ## KB-LOVOL-TD-TL2-SM-02-EN-MT-013｜提升器吸油滤网与回油滤网在哪里，多久维护
 
@@ -408,11 +422,15 @@
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型，并核对实装配置（本册所示提升器吸油和回油滤网）。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第97、99、105页；印刷第88、90、96页；表5-1、5.2.2.11。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=97)
 
-## KB-LOVOL-TD-TL2-SM-02-EN-MT-014｜四驱前桥轮端与中央壳体油位应从哪里查
+## KB-LOVOL-TD-TL2-SM-02-EN-MT-014｜四驱前桥如何检查油位和更换润滑油
 
 - 手册要点：四驱前桥轮端将轮毂检查孔转到水平位置，油应到孔口。中央壳体从图5-4的 A 孔查油或加油，B 孔排油。两处每 400 小时查油位，1600 小时按本版规定更换润滑油。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的四轮驱动机型。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第97、100、105、106页；印刷第88、91、96、97页；5.1.4、5.1.6、5.2.2.12～5.2.2.13、图5-4。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=97)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第62、64、81、87页，印刷第51、53、69、82页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第62页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64) [第81页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81) [第87页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=87)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜四驱、前桥、前驱动桥＋摆动轴、主销油杯、打脂、1600小时、主传动和最终传动｜实装四驱前桥时，表5-1第14项列前桥摆动轴每50小时两处加脂，第28项列主销油杯每400小时两处加脂。每400小时检查前驱动桥油位，必要时补油。每1600小时更换前桥主传动和最终传动的润滑油。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜前驱动桥、前桥、图5-23＋油尺、日常、刻度、日常查油、油量够｜图5-23的 A 是前驱动桥壳油尺。查油位时抽出 A，读油面是否在油尺刻度范围内，油量不足时补加润滑油。B 处用于观察换油后是否加足。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜四驱前桥、前驱动桥、图5-23＋放油、换油、换润滑油、从中间放、加足、加油、几分钟、通气｜图5-23所示四驱前桥换油时，旋出主传动及左、右两侧前桥最终传动的放油螺塞，排出旧油，再拧紧各放油螺塞。从 A 处加油，稍候见 B 处有油溢出即表示加足。原文未给具体等候分钟数，也未将 B 指作放油或通气螺塞。
 
 ## KB-LOVOL-TD-TL2-SM-02-EN-MT-015｜四驱前桥中部摆动轴两端如何润滑
 
@@ -438,17 +456,22 @@
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型，并核对实装配置（带提升器盖油尺的配置）。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第97、106页；印刷第88、97页；5.1.4～5.1.5、5.2.2.17。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=97)
 
-## KB-LOVOL-TD-TL2-SM-02-EN-MT-019｜清除柴油箱底部沉积物从哪里排放
+## KB-LOVOL-TD-TL2-SM-02-EN-MT-019｜燃油箱多久清洗
 
 - 手册要点：在水平地面停机，通过燃油箱底部放油塞排出沉积物。清洗燃油箱列入每 800 工作小时的保养。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第97、100、107页；印刷第88、91、98页；5.1.5、表5-1、5.2.2.18。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=97)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第62、64页，印刷第51、53页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第62页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜柴油滤芯、柴油滤清器、燃油滤清器、油箱、燃油箱＋油箱上的、油箱滤器、柴油滤芯、多久、清洗、换新｜表5-1第17项要求每200小时更换柴油滤清器滤芯。每800小时清洗燃油箱及其滤器，见第5.1.5(8)及表5-1第29项。这里的燃油滤清器滤芯和油箱上的滤器是不同部位。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜柴油滤芯、柴油滤清器、燃油滤清器＋燃油箱、柴油箱、油箱滤器、油箱上的滤器＋滤器、换新、清洗、200小时、800小时｜表5-1第17项要求每200小时更换柴油滤清器滤芯。每800小时清洗燃油箱及其滤器，见第5.1.5(8)及表5-1第29项。这里的燃油滤清器滤芯和油箱上的滤器是不同部位。
 
-## KB-LOVOL-TD-TL2-SM-02-EN-MT-020｜防冻液多久更换，入冬如何检查
+## KB-LOVOL-TD-TL2-SM-02-EN-MT-020｜发动机冷却系统怎样保养，防冻液多久更换
 
 - 手册要点：本版给出的更换期限为 2 年或 1600 工作小时，到期排掉旧液并冲洗冷却系统后再加新液。冬季还需按环境温度检查防冻液浓度。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型，并核对实装配置（使用防冻液的冷却系统）。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第100、107、108页；印刷第91、98、99页；表5-1、5.2.2.20。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=100)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第61、62、64页，印刷第50、51、53页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第61页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61) [第62页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64)
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜散热器、冷却系统、防冻液＋800小时、1600小时、多久、每班、液位、加机油、清洗｜每班（10小时）查散热器内的发动机冷却液液位，表5-1第5项油位字样应对照第5.1.1(3)的液位说明。每800小时清洗散热器。表5-1第33项列每1600小时维护清洁整个发动机冷却系统，第34项要求采用防冻液的系统每1600小时更换防冻液。
 
 ## KB-LOVOL-TD-TL2-SM-02-EN-MT-021｜换柴油滤清器后难启动，如何识别低压供油进气
 

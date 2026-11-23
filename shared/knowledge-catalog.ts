@@ -86,6 +86,7 @@ export interface CatalogSelection {
   model: string;
   component?: string;
   part?: string;
+  /** One row per applicable (fact, manual). Distinct fact counts are published on the directory nodes. */
   entries: CatalogEntry[];
   gaps: string[];
   configuration?: 'CAB' | 'ROPS';

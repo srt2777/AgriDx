@@ -91,11 +91,12 @@ export function buildCausalEdges(chunks: readonly KnowledgeChunk[], kbVersion: s
     }
     seen.add(value.edge_id);
     const edge = toCausalEdge(value);
-    const chunk = byId.get(edge.symptomEntryId);
+    const fact = byId.get(edge.symptomEntryId);
+    const chunk = fact?.sourceId === edge.sourceId ? fact : fact?.editionEvidence?.find(view => view.sourceId === edge.sourceId);
     const headingTitle = chunk?.heading.includes('｜') ? chunk.heading.split('｜').slice(1).join('｜') : chunk?.heading;
     const pagesMatch = chunk?.pages?.pdf === edge.pages.pdf && chunk?.pages?.printed === edge.pages.printed;
     const text = norm(chunk?.text);
-    const ok = chunk && chunk.entryType === '维护/故障知识' && chunk.sourceId === edge.sourceId &&
+    const ok = chunk && chunk.entryType === '维护/故障知识' &&
       chunk.brand === edge.brand && chunk.model === edge.model && pagesMatch &&
       (norm(edge.symptom) === norm(headingTitle) || norm(edge.symptom) === symptomField(chunk.text)) &&
       text.includes(norm(edge.cause)) && text.includes(norm(edge.remedy)) &&

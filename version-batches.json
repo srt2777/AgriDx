@@ -1589,6 +1589,13 @@
       "base": "4.1.80",
       "version": "4.1.81",
       "date": "2026-11-22"
+    },
+    {
+      "id": "tractor-multi-edition-service-20261123",
+      "kind": "knowledge",
+      "base": "4.1.81",
+      "version": "4.1.82",
+      "date": "2026-11-23"
     }
   ]
 }
