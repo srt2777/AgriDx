@@ -1,4 +1,5 @@
 import { octoberLgIndex, octoberLgHierarchy, octoberLgCardHash } from './helpers/historical-yto-lg';
+import { readBeforeNovemberEditionReview } from './helpers/historical-manual-editions-20261122';
 import { beforeWodeFaultCard, beforeWodeFaultReview } from './helpers/historical-wode-source';
 import { octoberComponents } from './helpers/historical-component-parts';
 import assert from 'node:assert/strict';
@@ -53,7 +54,7 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
     '30373e8cffe3633fea6a05b3c45bd0cf7a017ad386c2902a77ea185b5fce05aa': '95aaee2bbf257339f1c182259b55b3aee7a8fc561d7677cc5abdb4a6e21481bf',
   };
   for (const [file, expected] of Object.entries(baseline.baseline_files as Record<string, string>)) {
-    let content = beforeWodeFaultCard(beforeJd1404TitleCorrection(fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n')));
+    let content = beforeWodeFaultCard(beforeJd1404TitleCorrection(readBeforeNovemberEditionReview(file)));
     // The 2026-10-29 snapshot is an immutable prefix, not a ban on future additions.
     if (file.endsWith('/农用拖拉机知识库/entries.jsonl')) {
       content = content.split('\n').slice(0, 6125 - 8).join('\n') + '\n';

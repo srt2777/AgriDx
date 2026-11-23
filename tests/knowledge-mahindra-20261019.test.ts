@@ -1,4 +1,5 @@
 import { beforeWodeFaultCard, beforeWodeFaultReview } from './helpers/historical-wode-source';
+import { readBeforeNovemberEditionReview as readHistorical } from './helpers/historical-manual-editions-20261122';
 import { octoberComponents } from './helpers/historical-component-parts';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -26,23 +27,22 @@ const before3510 = <T extends Record<string, unknown>>(source: T): T => {
   return copy as T;
 };
 const hash = (value: string | Buffer) => createHash('sha256').update(value).digest('hex');
-const read = (path: string) => fs.readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
 const batch = loadArchive().chunks.filter(c => manifest.entry_ids.includes(c.entryId ?? ''));
 loadKnowledgeBase();
 
 test('续补四条保持4873行旧索引、67份正文、其他来源及原导航不变', () => {
   const base = manifest.baseline_integrity;
-  const prefix = Buffer.from(beforeJd1404TitleCorrection(read(`${index}/entries.jsonl`))).subarray(0, base.entries_bytes);
+  const prefix = Buffer.from(beforeJd1404TitleCorrection(readHistorical(`${index}/entries.jsonl`))).subarray(0, base.entries_bytes);
   assert.equal(hash(prefix), base.entries_sha256);
   const old = prefix.toString('utf8').trim().split('\n').map(line => JSON.parse(line) as { knowledge_path: string });
   assert.equal(old.length, 4873);
   const paths = [...new Set(old.map(e => e.knowledge_path))].sort();
   assert.equal(paths.length, base.knowledge_documents);
-  assert.equal(hash(paths.map(p => `${p}\0${hash(beforeWodeFaultCard(beforeJd1404TitleCorrection(read(p))))}`).join('\n')), base.knowledge_sha256);
-  const hierarchy = JSON.parse(read(`${index}/hierarchy.json`));
+  assert.equal(hash(paths.map(p => `${p}\0${hash(beforeWodeFaultCard(beforeJd1404TitleCorrection(readHistorical(p))))}`).join('\n')), base.knowledge_sha256);
+  const hierarchy = JSON.parse(readHistorical(`${index}/hierarchy.json`));
   assert.equal(hash(JSON.stringify(hierarchy.entries.slice(0, 4873))), base.hierarchy_sha256);
   assert.equal(hash(JSON.stringify(octoberComponents(hierarchy.components))), base.components_sha256);
-  const sources = JSON.parse(beforeWodeFaultReview(read(`${index}/sources.json`))) as { source_id: string }[];
+  const sources = JSON.parse(beforeWodeFaultReview(readHistorical(`${index}/sources.json`))) as { source_id: string }[];
   const historical = sources.slice(0, 28);
   assert.equal(historical.at(-1)?.source_id, 'SRC-MH-6065-6075-CAB-REV01');
   assert.equal(hash(JSON.stringify(historical.filter(s => s.source_id !== 'SRC-MH-6065-6075-CAB-REV01').map(before3510))), base.other_sources_sha256);

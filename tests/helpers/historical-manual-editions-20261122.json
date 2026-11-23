@@ -1,0 +1,448 @@
+{
+  "baselineCommit": "b5d413302496e35679dab5f8e91e42c2463d33d9",
+  "reviewedCommit": "3ecb3f96bb28f5abd6a08208a1c749c65858a755",
+  "files": {
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": {
+      "KB-JD-6M-20261013-028": {
+        "reviewedSha256": "5645f07c04d343fff859d830f10796760d3af4fc2401e6841f2b09e5e71e2dcf",
+        "originalSha256": "a03c9a482741db544476c3cebd505a89a17b4694723ec199e002f0488fdfaafd",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-028\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"燃油滤清器排水后使输送泵运行\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：燃油滤清器排水后使输送泵运行；PDF第217-218页／印刷第220A-2／220A-3页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-029": {
+        "reviewedSha256": "67e78ecc2dcf0be95007ee8af99d5d95d84148ec123b71a22a6a1b19d5fde57f",
+        "originalSha256": "c0e3eb83b8cbfc09254e0c59c800e82ec5e4129bc209e267e2e1bcf17375294a",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-029\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"燃油滤清器有水时同时处理油箱沉淀\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：燃油滤清器有水时同时处理油箱沉淀；PDF第218页／印刷第220A-3页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-030": {
+        "reviewedSha256": "4452833e7a42581f46cc402f61e3f72f1dcc0c3e631265c604b90795a76d7023",
+        "originalSha256": "83cbe1a1a7416ac2d29cdb4aae9bd58798f9f7d7ceed4335e026e745c16db57f",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-030\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"蓄电池隔离后的搭铁线防意外接触\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：蓄电池隔离后的搭铁线防意外接触；PDF第219页／印刷第220B-1页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-039": {
+        "reviewedSha256": "e16048183214a2e5e8ee59b23a459b424895a6fd5bf9e10f6ef4ae5a51e50264",
+        "originalSha256": "18289c26d8b3baf26c3f270b942dbc33fe4955155a1d98f1cd95278087cf27fe",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-039\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"挡泥板尾刹车灯与转向灯灯座旋向不同\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：挡泥板尾刹车灯与转向灯灯座旋向不同；PDF第231-232页／印刷第220B-13／220B-14页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-040": {
+        "reviewedSha256": "db59bcdacf5a0e7c9fafeb0b49591492aba8f68865c6c3f8a64ddba3018d8c61",
+        "originalSha256": "8727de91e889b7b0a65c535d277ed4e177f7615f5e9f45b8a4f16547bd73f820",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-040\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"六缸发动机冷热油位检查等待不同\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：六缸发动机冷热油位检查等待不同；PDF第236页／印刷第220D-1页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-042": {
+        "reviewedSha256": "ceeb90c260a91f78252c7c7caf17fc5cfd8894da5b0873ce7b0255c9afbb0597",
+        "originalSha256": "d2f45f9a5c3924f6f349842294aec5edd6ecbb5ae9e0d64019f8a1ef7fd1b952",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-042\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"发动机传动皮带磨损应转服务检查\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：发动机传动皮带磨损应转服务检查；PDF第236页／印刷第220D-1页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-044": {
+        "reviewedSha256": "a0bd335dc784ce95299e152bc11bf6666b2cffb266bf07ce2c0b701c25592917",
+        "originalSha256": "6aca8ceb1c562a11ee71e2ae3a7cd52d5706576ed0b4ee777058d2f4c26b8d39",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-044\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"六缸冷却液液位上下限检查\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：六缸冷却液液位上下限检查；PDF第236页／印刷第220D-1页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-046": {
+        "reviewedSha256": "2b93f370078bbb22133f2c8e8cf67531c97227095356a3ce85904a4687c2f12f",
+        "originalSha256": "79724b6a21b7222697da83118c5342df1008edf32e3e198bf240fdd3fa8b915e",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-046\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"前驱桥桥壳油位按本桥油位孔核对\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：前驱桥桥壳油位按本桥油位孔核对；PDF第237页／印刷第220D-2页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅对应四轮驱动前桥。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\",\"drive_configuration\":\"4WD\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-047": {
+        "reviewedSha256": "340d77e6fec1c6795793f3b6a2d36edd3b96cb64a89670fb0940abe71bf2c8f9",
+        "originalSha256": "fa71fb8430c56b67f9b267f2b80c71ed5dfbd776595e5339679a2d82c632865e",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-047\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"不带制动器的前驱终传动油位姿态\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：不带制动器的前驱终传动油位姿态；PDF第237-238页／印刷第220D-2／220D-3页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅对应四轮驱动前桥。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\",\"drive_configuration\":\"4WD\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-049": {
+        "reviewedSha256": "dc84f94e292abe3534d5d54b7369febb6519d8ee59785a8aca09e19bb0d40f75",
+        "originalSha256": "1be81297f2b0154d2ee8810960404821180cc5b67c3d26d7fd16ee9d88f9e17c",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-049\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"液压软管年度外观检查与立即更换条件\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：液压软管年度外观检查与立即更换条件；PDF第238页／印刷第220D-3页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-054": {
+        "reviewedSha256": "f9967e2df72436972ece8ed5b4230e51136bb2566f22eafae01ed38af279e8af",
+        "originalSha256": "0f3a746ae6d1b1c3e80900e6a929f977165ef5bce0eed86a45c81ffeab49dc37",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-054\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"牵引销和销孔磨损应按类别检查\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：牵引销和销孔磨损应按类别检查；PDF第239页／印刷第220D-4页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-055": {
+        "reviewedSha256": "7bf845338582f0db950e4589c32b589131838ee802ba9ce9120a5e04dbc8cac8",
+        "originalSha256": "914b0aecf9bf052b4063d09debb979f36f9bce507f6b0d7d7876280cfdd4ac9e",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-055\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"机油滤芯装配前清洁密封安装面\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：机油滤芯装配前清洁密封安装面；PDF第240页／印刷第220E-1页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-057": {
+        "reviewedSha256": "75d5c870d297a735462f84c426a3b1ff9e5e9d8fd1405c56c1bc68ce8c487604",
+        "originalSha256": "2a1066ad62551c9472f4b892726a98bad0493f7ac135554b58ff6804039c29b1",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-057\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"换机油后检查滤座及放油处漏油\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：换机油后检查滤座及放油处漏油；PDF第240-241页／印刷第220E-1／220E-2页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-062": {
+        "reviewedSha256": "bff4c1e9431d95b4bed5e4ea5076ef4ca9b95e5544670db50e9b4bcfc695f1d0",
+        "originalSha256": "899a95af4936a0960837543317672e57000a6a4980e98f2c5e332e4593ed1632",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-062\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"换燃油滤芯后恢复燃油系统运行\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：换燃油滤芯后恢复燃油系统运行；PDF第241-242页／印刷第220E-2／220E-3页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-072": {
+        "reviewedSha256": "2a8c5b76991225370682532d1d8b07125778345a5d383fa0e7a38b1c4f8ec9ad",
+        "originalSha256": "57957e0a33fe265c2781c29d1a6e40cc1ae0cc2404a9f3688486a58a11ee7608",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-072\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"变速箱液压换油前将抽油机具全部降下\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：变速箱液压换油前将抽油机具全部降下；PDF第247页／印刷第220E-8页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-B2-096": {
+        "reviewedSha256": "b8b21b8628e941df176c43ff7999cc94f982fa864fc1ffe11e686e98e24f061a",
+        "originalSha256": "00be89e64a4987e23b1027ce1508052202ea28dec38ff79f766edb57db289f04",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\": \"KB-JD-6M-20261013-B2-096\", \"source_id\": \"SRC-JD-6M-OMAL232272-03AUG2026\", \"brand\": \"约翰迪尔\", \"model\": \"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\", \"title\": \"改轮距或前部附件后停机检验干涉\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013第二批.md\", \"locator\": \"车轮和轮胎：改轮距或前部附件后停机检验干涉；PDF第121页／印刷第80-2页\", \"entry_type\": \"操作/维护知识\", \"scope_boundary\": \"仅OMAL232272中国版6M三个完整G4型号；须核PIN、变速箱及实际选装，不扩展裸6M或其他版本。仅实际配备本条所指机构与附件时使用。\", \"status\": \"已核对引用页原文文字及本条所引表格／配置图像；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB2000-20261015-JD6M-110": {
+        "reviewedSha256": "58e38b684725423c75d11f0dc73b373afa759d84e1f9825a26a5b70f70cbe30b",
+        "originalSha256": "dabf2c3120313cc073d0a3573d56488079fc9428ce03af313579776a0ff3ad26",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\": \"KB2000-20261015-JD6M-110\", \"source_id\": \"SRC-JD-6M-OMAL232272-03AUG2026\", \"brand\": \"约翰迪尔\", \"model\": \"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\", \"title\": \"钢制轮盘至铸铁轮毂螺栓紧固扭矩与检查周期\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_JD6M_20261015.md\", \"locator\": \"正文主题：钢制轮盘至铸铁轮毂螺栓紧固扭矩与检查周期；PDF物理第135页；印刷页码80C-1\", \"entry_type\": \"维护/故障知识\", \"status\": \"原页图文提取并二次自动图像复核；未全书人工审校、厂家复核或实车验证\", \"scope_boundary\": \"安装钢制轮盘至铸铁轮毂后轮螺栓后\"}"
+          }
+        ]
+      },
+      "KB2000-20261015-JD6M-184": {
+        "reviewedSha256": "195a2a15858fb46816d6c54905863910e6f5ae95b5e0a093f26a13eba284e8f6",
+        "originalSha256": "6914b2898a9ac4d568066d2357c8582dcd9b3df709e78b83b6621ee6de6fd3fa",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\": \"KB2000-20261015-JD6M-184\", \"source_id\": \"SRC-JD-6M-OMAL232272-03AUG2026\", \"brand\": \"约翰迪尔\", \"model\": \"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\", \"title\": \"初次起动和长时间停放后的准备工作\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_JD6M_20261015.md\", \"locator\": \"正文主题：初次起动和长时间停放后的准备工作；PDF物理第185页；印刷页码210-7\", \"entry_type\": \"操作/维护知识\", \"status\": \"原页图文提取并二次自动图像复核；未全书人工审校、厂家复核或实车验证\", \"scope_boundary\": \"拖拉机初次起动前或长时间停放后\"}"
+          }
+        ]
+      }
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_JD6M_20261015.md": {
+      "KB2000-20261015-JD6M-110": {
+        "reviewedSha256": "01502b4d5cf732bed3e65a82777623b41a71836f9ed338debd982465c8e5c019",
+        "originalSha256": "32ca7b6133d5b0c5eddeced1007ce07dec322da33552b2e5389138a953a7097d",
+        "changes": [
+          {
+            "line": 6,
+            "reviewedLines": 4,
+            "original": "- 证据：SRC-JD-6M-OMAL232272-03AUG2026；正文主题：钢制轮盘至铸铁轮毂螺栓紧固扭矩与检查周期；PDF物理第135页；印刷页码80C-1。\n"
+          }
+        ]
+      },
+      "KB2000-20261015-JD6M-184": {
+        "reviewedSha256": "9cb203ad8b1f7761357298af7f43b8c4cfb5fa6b3f275f94be9c1a739dffda0c",
+        "originalSha256": "a51f4440ac16939783ca71126e389897b44e8ad6ef0d8f7bfd577263518ca232",
+        "changes": [
+          {
+            "line": 7,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      }
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md": {
+      "KB-JD-6M-20261013-028": {
+        "reviewedSha256": "a78866c9a508a404e790a6bee83cf435ae3a3000d95487c5f4327530565a8c7d",
+        "originalSha256": "75530d75d6d7ad7c739e2054d9441f364d3b3f50af52323a57847702c5417530",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-029": {
+        "reviewedSha256": "3f05845a777a8dc1f383610ef69be31cd1c8d5b5255e9afb3f4511169ffe2015",
+        "originalSha256": "fedd62921095d1dd531601bcc6450ead62018a4e3676aad1098e09aaba37448b",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-030": {
+        "reviewedSha256": "7a084c88121bf6c0ef931fbdc72f7dcb36bccf11a12541c691acaa2b70a016aa",
+        "originalSha256": "9a60282fc8c329aede2ad8b0ec06fb84231ec5f121f82de2fb517e639085f9d2",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-039": {
+        "reviewedSha256": "f72d7d6a2f0b73280a3fb28db617f632c55924f4548fcfa5ae30c19a33732824",
+        "originalSha256": "01a7fa0a8e75e077336601b292fb1d083bbcf9c7552b87712756ce47c4f2cbd3",
+        "changes": [
+          {
+            "line": 7,
+            "reviewedLines": 1,
+            "original": "- 资料来源：SRC-JD-6M-OMAL232272-03AUG2026；OMAL232272；03AUG2026；中文中国版本；操作／保养对应主题：挡泥板尾刹车灯与转向灯灯座旋向不同；PDF第231-232页／印刷第220B-13／220B-14页；[原件／记录](../../../原始农机说明书/约翰迪尔/6M_OMAL232272/来源记录.md)；[公开入口](https://techpubs.deere.com/zh-CHS/Search/Equipment?st=model&kw=2104)。\n"
+          },
+          {
+            "line": 10,
+            "reviewedLines": 2,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-040": {
+        "reviewedSha256": "7bf0b3a0d57c567232198f4d5baeeba8b1be8eb96a003dd74df56f3bc27dd36b",
+        "originalSha256": "9911af058aefd639d9c2aa9c3c42b521c50a4a72d23ec79af92e19535a26c088",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-042": {
+        "reviewedSha256": "145fd1651181d66f87271cefcb2127ab20d4dffd5cb2dbc63234b9fe4bab6d7d",
+        "originalSha256": "0c2796c77a2418ca92ff90b48c5a4066c56360b414e97e49aa3e87b07273b466",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-044": {
+        "reviewedSha256": "0038fcccbc4d9436d27b9557644f9983c7d194966e33fd934768a3f9268cd09e",
+        "originalSha256": "6074a71c9ffceb0e459b22adc7293021aebef7df37de80be0dc53f2bdeee4bea",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-046": {
+        "reviewedSha256": "6403c6cae93f82536687b7204261807f90c872b8f5d8308a41e35c54dfd28f64",
+        "originalSha256": "ee902199962d4373b23fc5fd36aa2080d09f9a4c5687a8e1c2ba8f798e2c34a8",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-047": {
+        "reviewedSha256": "0e4bd8588633891e86cdd81f6092d21f6496aa10c71214d52c8c640d60f8e874",
+        "originalSha256": "486ae3cbed8107b8b038fca55a0e6c4441798e68a9f465b969df7ff679374a3a",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-049": {
+        "reviewedSha256": "a319d4189221011ff1f3aaed1b124caf6a12b539de425c709567c91f4386c589",
+        "originalSha256": "2b51d64ac90587af0a625d45b45fb8b08054de7a55453fb1f45533b50c256bc1",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-054": {
+        "reviewedSha256": "0def63591c09e18246d86121700f38137395ae0305d306052e2f3e8836fbabcc",
+        "originalSha256": "4abcdc9e6660a945c66d7ba60118e2bccf5f46a565be131b38bc3ce35b29e860",
+        "changes": [
+          {
+            "line": 7,
+            "reviewedLines": 1,
+            "original": "- 资料来源：SRC-JD-6M-OMAL232272-03AUG2026；OMAL232272；03AUG2026；中文中国版本；操作／保养对应主题：牵引销和销孔磨损应按类别检查；PDF第239页／印刷第220D-4页；[原件／记录](../../../原始农机说明书/约翰迪尔/6M_OMAL232272/来源记录.md)；[公开入口](https://techpubs.deere.com/zh-CHS/Search/Equipment?st=model&kw=2104)。\n"
+          },
+          {
+            "line": 10,
+            "reviewedLines": 3,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-055": {
+        "reviewedSha256": "13470786c457f73b6207d9500f4052ccfe8b8dff4e49c8866808a4e795f62684",
+        "originalSha256": "074fb74bbc9ba2eeefa71b31b762e12a4da55d3834f4e979cc6f1ce10a79d4f1",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-057": {
+        "reviewedSha256": "b4b1dd0f82a2927a85eb5ac98d060e4d5e01c90daeb3c18be22ba965bea3f1bb",
+        "originalSha256": "d8b649e8b4da380e7be32bb38dfe6f15c00291e1815c485dd4348c20995092bc",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-062": {
+        "reviewedSha256": "60349d372978071d14f43d773cb49977d8617181bef8d6bf97a5cfd733fc25a4",
+        "originalSha256": "8cf7a138565a8006dd3d1f265f4927024c218d6a77570a2467c60b575c04aa13",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 2,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-072": {
+        "reviewedSha256": "97d4e02b4091d5891376402f594ee43f3da39e6a96f8f156c6e8b8c2afb698ff",
+        "originalSha256": "b9c55b5e6a52478526862960d255a2d3a83a52211c797006ddceb712d3fcdb44",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 2,
+            "original": ""
+          }
+        ]
+      }
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013第二批.md": {
+      "KB-JD-6M-20261013-B2-096": {
+        "reviewedSha256": "e79f77094391b41b34c51b3287da19a347413376d2446188d0bc19fcb5c9d11a",
+        "originalSha256": "8d97da14453c0bd36dab4d25d80a04324e3c65fe0b4d92ef903ba8d40bd19278",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 2,
+            "original": ""
+          }
+        ]
+      }
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": {
+      "SRC-JD-6M-OMAL232272-03AUG2026": {
+        "reviewedSha256": "639d14d514e000bb2c1d522a484de56731d30ddee8712994a439b0acc5ceb989",
+        "originalSha256": "d00c45e29550b32146d9262c8c4cfcb1ed14524fd03827683fb7ebbe5196b63e",
+        "changes": [
+          {
+            "line": 112,
+            "reviewedLines": 2,
+            "original": "      \"231\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n      \"232\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n"
+          },
+          {
+            "line": 117,
+            "reviewedLines": 1,
+            "original": "      \"239\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n"
+          },
+          {
+            "line": 167,
+            "reviewedLines": 1,
+            "original": "      \"135\": \"2026-10-15两轮自动图文复核；所引条目编号与正文主题见本批知识卡\",\n"
+          },
+          {
+            "line": 201,
+            "reviewedLines": 2,
+            "original": "      \"204\": \"2026-10-15两轮自动图文复核；所引条目编号与正文主题见本批知识卡\"\n"
+          }
+        ]
+      }
+    }
+  }
+}
