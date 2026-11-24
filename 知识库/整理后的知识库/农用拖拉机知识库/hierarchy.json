@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-11-24",
   "purpose": "仅为已有知识条目的分层导航；零件关联不是故障确诊，不新增维修事实、型号或兼容性。",
   "components": [
     {
@@ -740,6 +740,20 @@
             "CommandCenter 显示器",
             "CommandCenter"
           ]
+        },
+        {
+          "id": "jdlink-controller",
+          "name": "JDLink 控制单元",
+          "evidence_terms": [
+            "JDLink 控制单元"
+          ]
+        },
+        {
+          "id": "warning-horn",
+          "name": "喇叭",
+          "evidence_terms": [
+            "喇叭"
+          ]
         }
       ]
     },
@@ -1210,7 +1224,8 @@
             "SCV",
             "控制阀",
             "输出阀",
-            "机械阀"
+            "机械阀",
+            "分配器卡阀"
           ]
         },
         {
@@ -1710,6 +1725,13 @@
           "evidence_terms": [
             "驻车制动压力传感器"
           ]
+        },
+        {
+          "id": "secondary-brake-lever",
+          "name": "辅助制动操纵杆",
+          "evidence_terms": [
+            "辅助制动操纵杆"
+          ]
         }
       ]
     },
@@ -2111,6 +2133,13 @@
           "name": "驾驶室单杆操纵装置",
           "evidence_terms": [
             "驾驶室单杆操纵装置"
+          ]
+        },
+        {
+          "id": "window-washer-pump",
+          "name": "玻璃清洗泵",
+          "evidence_terms": [
+            "玻璃清洗泵"
           ]
         }
       ]
@@ -128689,6 +128718,353 @@
           "part_ids": [
             "hitch-control",
             "lift-external-lock-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "window-washer-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "fan-belt"
+          ]
+        }
+      ],
+      "edition_components": {
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7": [
+          {
+            "component_id": "cooling",
+            "part_ids": [
+              "radiator",
+              "fan-belt"
+            ]
+          }
+        ],
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7": [
+          {
+            "component_id": "cooling",
+            "part_ids": [
+              "radiator",
+              "fan-belt"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ],
+      "edition_components": {
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7": [
+          {
+            "component_id": "electrical",
+            "part_ids": [
+              "battery"
+            ]
+          }
+        ],
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7": [
+          {
+            "component_id": "electrical",
+            "part_ids": [
+              "battery"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ],
+      "edition_components": {
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7": [
+          {
+            "component_id": "electrical",
+            "part_ids": [
+              "battery"
+            ]
+          }
+        ],
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7": [
+          {
+            "component_id": "electrical",
+            "part_ids": [
+              "battery"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "secondary-brake-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "jdlink-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "warning-horn"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-002",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-003",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-004",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-005",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-006",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-007",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-012",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release",
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-013",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-dipstick"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-014",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-015",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
           ]
         }
       ]

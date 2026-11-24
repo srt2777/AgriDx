@@ -8228,7 +8228,9 @@
       "321": "220B-12 发动机罩近光前照灯怎样拆装灯泡，LED 型该换哪一件",
       "323": "220B-14 后挡泥板组合灯的转向灯和尾刹车灯，灯座各往哪边转才能拆下",
       "324": "220B-15 后挡泥板组合灯的转向灯和尾刹车灯，灯座各往哪边转才能拆下",
-      "320": "220B-11 6R-2304 发动机搭铁线应检查哪些部位，固定螺钉仍很紧时怎样处理损坏的电缆"
+      "320": "220B-11 6R-2304 发动机搭铁线应检查哪些部位，固定螺钉仍很紧时怎样处理损坏的电缆",
+      "326": "220C-2 6R-2304 的 III 类牵引杆，四组螺钉怎样认，100 工时保养怎样核对",
+      "282": "210B-16 6R-2304 的 III 类牵引杆，四组螺钉怎样认，100 工时保养怎样核对"
     }
   },
   {
@@ -11190,11 +11192,11 @@
     "title_evidence": "PDF物理第1页封面、第2页制造商署名前言和第5页规格表。",
     "publisher": "DEVONN 经销分发，前言署名常州东风农机集团",
     "document_type": "整机使用说明书",
-    "source_level": "制造商署名前言，第三方公开分发英文原件",
+    "source_level": "制造商署名前言，DEVONN 经销方公开原册与登记镜像逐页核对",
     "role": "整机故障表",
     "path": "知识库/原始农机说明书/东风/DF254-DF404-G2-DEVONN-EN/来源记录.md",
     "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF254G2至DF404G2-英文车主手册故障表.md",
-    "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
     "download_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
     "listing_url": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
     "version": "DEVONN 英文经销分发本，出版日期和版次待核",
@@ -11207,8 +11209,8 @@
     "manual_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
     "manual_pdf_pages": 76,
     "manual_bytes": 3502806,
-    "sha256": "12c6eb46a15878e270c803bc9a1ee64f827ae55468cb7fb4b287d69acc1fba10",
-    "bytes": 2354,
+    "sha256": "8cf42d52d9956099c9a08c4bdd25ddaac74cbc84390ebc3a37b81ed096cf0bb9",
+    "bytes": 5291,
     "hash_scope": "来源记录与 PDF 原件分别登记。",
     "verified_pdf_pages": {
       "59": "已核对原件章节及印刷页脚。",
@@ -11225,14 +11227,30 @@
       "70": "已核对原件章节及印刷页脚。",
       "1": "封面标明 DEVONN Owner’s Manual 和三个型号。",
       "2": "制造商署名前言列明四个型号。",
-      "5": "规格表和轮胎表列四个机型，确认液压转向及封闭蹄式制动配置。",
+      "5": "规格表和轮胎表列四个机型，确认液压转向及封闭蹄式制动配置。 整机规格表 Capacities 栏变速箱与后桥对应的合并单元格（实印页脚21）；整机规格表 Wheel types of the tractors 的前轮行，按同列机型核实收录的三种尺寸（实印页脚21）。",
       "50": "7.1 Fuel，右栏 Checking fuel pipe 第2、3项，第3项续至下一页。",
       "51": "左栏页首接第3项，第4项及 Safety precautions 第1项。",
-      "52": "7.2 Engine Oil 续页，左栏 Engine Oil Change 第1、2项和 Safety precaution，左栏照片及图注。",
-      "54": "7.5 Radiator 续页，左栏下部 Checking radiator hose 开头及第1项。",
+      "52": "7.2 Engine Oil 续页，左栏 Engine Oil Change 第1、2项和 Safety precaution，左栏照片及图注。 第7.3节，变速箱顶部油尺、四机型25 L容量栏、共用油路及箱体后部放油。",
+      "54": "7.5 Radiator 续页，左栏下部 Checking radiator hose 开头及第1项。 第7.6节右栏页末胎压标题及转页首句。",
       "10": "高压油液安全及停车，页脚实印21。",
       "31": "第4.6.1节图4-1件1至4与a项第一段；第4.6.1节b项，带地轮机具的落下及深度控制；第4.6.1节图4-1件6、7及c项外供油。",
-      "32": "第4.6.1节注意事项(b)，提升至最高位置后的手柄与安全阀；第4.6.1节e项首段，纵横调平和第二趟复检；第4.6.1节e项防摆链调整段，犁耕、旋耕和卸具三种状态；第4.6.1节注意事项(b)，退出外供油后的复位。"
+      "32": "第4.6.1节注意事项(b)，提升至最高位置后的手柄与安全阀；第4.6.1节e项首段，纵横调平和第二趟复检；第4.6.1节e项防摆链调整段，犁耕、旋耕和卸具三种状态；第4.6.1节注意事项(b)，退出外供油后的复位。",
+      "34": "第5.2节图5-1图注及右栏a项，飞轮端面基准、三杠杆高度与共面误差；第5.2节图5-1件5、6、10、11、12，分离杠杆、分离轴承和踏板拉杆。",
+      "35": "第5.3节图5-2及a至d项，前束的几何基准、读数方向和两端锁紧；第5.2节c项，左栏上部转右栏上部，踏板自由行程、分离间隙及分离顺序。",
+      "36": "第5.5节图5-5图注，前驱桥三对锥齿轮及垫片件号。",
+      "37": "第5.5节左栏首段及a项，前桥中央主传动接触印痕、侧隙和差速器轴承预紧；第5.5节左栏首段及b项转右栏，右栏c项，前桥中间和末级齿轮副；第5.6.1节图5-7图注，转向器件4、转向油滤件9。",
+      "38": "第5.6.2节右栏d项，转向轴与转向器装配；第5.6.2节右栏f项，管路清洁、过滤精度及更换油液；第5.6.2节右栏g项，液压油温的保持范围和正常工作区间；第5.6.1节发动机运转段与第5.6.2节b项，左栏末转右栏首。",
+      "41": "第5.8节图5-10、左栏轴承预紧段及右栏1.176～1.764 N·m续文；第5.8节图5-10件7、8及右栏末段，两侧轴承座垫片；第5.8节，后桥主传动装配时先校正轴承预紧，再调主从锥齿轮啮合。",
+      "42": "第5.8节左栏首段，大锥齿轮垫片调整与轴承预紧力矩；第5.8节左栏涂色判断段及图5-11，大齿轮印痕和最终侧隙。",
+      "53": "第7.3节左栏更换液压滤清器段，吸油管端及变速箱换油时的处理；第7.4节左栏前桥与轮边两幅照片及下方操作段。",
+      "55": "第7.6节每日检查段及 Tire Pressures 表 Front 两行，按列核对型号、胎规和气压。"
+    },
+    "distributor_manual": {
+      "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+      "sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+      "bytes": 3503058,
+      "pdf_pages": 76,
+      "distributor": "DEVONN / Hillman Implements"
     }
   },
   {
@@ -11502,5 +11520,231 @@
       "419": "130-36 第130章原厂控制器诊断故障表"
     },
     "required_manual_issue": "D1"
+  },
+  {
+    "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+    "brand": "久保田",
+    "model": "M7-131 / M7-151 / M7-171",
+    "models": [
+      "M7-131",
+      "M7-151",
+      "M7-171"
+    ],
+    "model_ids": [
+      "M7-131",
+      "M7-151",
+      "M7-171"
+    ],
+    "title": "クボタトラクタ 取扱説明書",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面所印书名、型号和品番。",
+    "document_type": "拖拉机整机操作说明书",
+    "publisher": "株式会社クボタ",
+    "role": "整机操作和仪表故障查询",
+    "path": "知识库/原始农机说明书/久保田/M7-131-171-JP/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田-M7-134-174-报码.md",
+    "url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=193002e668758ea9762904da1a22337c",
+    "download_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=193002e668758ea9762904da1a22337c",
+    "version": "3J070-1011-7",
+    "language": "日语",
+    "required_market": "JP",
+    "scope_boundary": "日本市场久保田 3J070-1011-7（日文），封面机型 M7-131、M7-151、M7-171。",
+    "status": "引用选页已核对。",
+    "source_level": "厂家日本国内农机手册目录和原厂整册 PDF",
+    "storage_type": "link_and_source_record",
+    "collected_at": "2026-11-23",
+    "manual_sha256": "3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa",
+    "manual_bytes": 79064125,
+    "manual_pdf_pages": 328,
+    "hash_scope": "sha256 和 bytes 指本地来源记录，manual_* 指原厂整册 PDF。",
+    "verified_pdf_pages": {
+      "1": "封面、品番及三款机型。",
+      "2": "日本国内农机服务联系信息。",
+      "127": "日本国内排气法规。",
+      "301": "仪表和手册的故障码表示。",
+      "302": "印刷第258页，厂家故障码表，已核本页所引行。",
+      "303": "印刷第259页，厂家故障码表，已核本页所引行。"
+    },
+    "bytes": 1813,
+    "sha256": "cbe3a13f5c46536ca6cbed630ea1c547b4adb584792c47f364d50f808ea037d8"
+  },
+  {
+    "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+    "brand": "久保田",
+    "model": "M7-132 / M7-152 / M7-172",
+    "models": [
+      "M7-132",
+      "M7-152",
+      "M7-172"
+    ],
+    "model_ids": [
+      "M7-132",
+      "M7-152",
+      "M7-172"
+    ],
+    "title": "クボタトラクタ 取扱説明書",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面所印书名、型号和品番。",
+    "document_type": "拖拉机整机操作说明书",
+    "publisher": "株式会社クボタ",
+    "role": "整机操作和仪表故障查询",
+    "path": "知识库/原始农机说明书/久保田/M7-132-172-JP/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田-M7-134-174-报码.md",
+    "url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+    "download_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+    "version": "3J036-9413-7",
+    "language": "日语",
+    "required_market": "JP",
+    "scope_boundary": "日本市场久保田 3J036-9413-7（日文），封面机型 M7-132、M7-152、M7-172。",
+    "status": "引用选页已核对。",
+    "source_level": "厂家日本国内农机手册目录和原厂整册 PDF",
+    "storage_type": "link_and_source_record",
+    "collected_at": "2026-11-23",
+    "manual_sha256": "bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067",
+    "manual_bytes": 90885678,
+    "manual_pdf_pages": 338,
+    "hash_scope": "sha256 和 bytes 指本地来源记录，manual_* 指原厂整册 PDF。",
+    "verified_pdf_pages": {
+      "1": "封面、品番及三款机型。",
+      "2": "日本国内农机服务联系信息。",
+      "135": "日本国内排气法规。",
+      "314": "仪表和手册的故障码表示。",
+      "315": "印刷第271页，厂家故障码表，已核本页所引行。",
+      "316": "印刷第272页，厂家故障码表，已核本页所引行。"
+    },
+    "bytes": 1813,
+    "sha256": "d31ef3e0f65c36e3327fece20b3f5359720896262f7d8d7cef6e0f501d8d4368"
+  },
+  {
+    "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+    "brand": "久保田",
+    "model": "M7-134 / M7-154 / M7-174",
+    "models": [
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "model_ids": [
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "title": "クボタトラクタ 取扱説明書",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面所印书名、型号和品番。",
+    "document_type": "拖拉机整机操作说明书",
+    "publisher": "株式会社クボタ",
+    "role": "整机操作和仪表故障查询",
+    "path": "知识库/原始农机说明书/久保田/M7-134-174-JP/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田-M7-134-174-报码.md",
+    "url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+    "download_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+    "version": "3J037-3430-6",
+    "language": "日语",
+    "required_market": "JP",
+    "scope_boundary": "日本市场久保田 3J037-3430-6（日文），封面机型 M7-134、M7-154、M7-174。",
+    "status": "引用选页已核对。",
+    "source_level": "厂家日本国内农机手册目录和原厂整册 PDF",
+    "storage_type": "link_and_source_record",
+    "collected_at": "2026-11-23",
+    "manual_sha256": "2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5",
+    "manual_bytes": 46876672,
+    "manual_pdf_pages": 336,
+    "hash_scope": "sha256 和 bytes 指本地来源记录，manual_* 指原厂整册 PDF。",
+    "verified_pdf_pages": {
+      "1": "封面、品番及三款机型。",
+      "2": "日本国内农机服务联系信息。",
+      "66": "日本国内排气法规。",
+      "311": "仪表和手册的故障码表示。",
+      "312": "印刷第304页，厂家故障码表，已核本页所引行。",
+      "313": "印刷第305页，厂家故障码表，已核本页所引行。"
+    },
+    "bytes": 1812,
+    "sha256": "ed4ec02a904c29f1126d525fa8e19fe36dc6680484f920d83c744fb266c839ab"
+  },
+  {
+    "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+    "brand": "东方红",
+    "model": "SK604",
+    "models": [
+      "SK604"
+    ],
+    "model_ids": [
+      "SK604"
+    ],
+    "title": "检验报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面所印标题、型号及报告号。",
+    "publisher": "国家拖拉机质量监督检验中心",
+    "document_type": "原厂委托的样机可靠性使用试验报告",
+    "source_level": "国家质检机构受托检验报告",
+    "role": "样机可靠性试验故障行及试验后测量",
+    "path": "知识库/原始农机说明书/东方红/SK604-LT19GK0071/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-SK604-LT19GK0071-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2020/21b7c09e-882a-4988-b646-3b5f8a898834.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2020/21b7c09e-882a-4988-b646-3b5f8a898834.pdf",
+    "version": "LT19GK0071",
+    "version_date": "2019-07-31",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "manual_pdf_pages": 11,
+    "manual_bytes": 2415506,
+    "manual_sha256": "5a88a43e4ceac35bd0dd934981ebbc58a141b9244b8b7db41a43b527c4f62ec2",
+    "sha256": "c047d0255d33715d2c8663376152c52a7a06c4f03ba0d5907642abab11d3d7c8",
+    "bytes": 1457,
+    "verified_pdf_pages": {
+      "1": "封面，受检型号、生产和委托单位、出具单位及检验专用章",
+      "3": "印刷第1页，检验结论表，整机编号①/②对应关系和签发日期",
+      "8": "印刷第6页，下半页第八表“液压悬挂试验结果汇总表”，①号“试验后”行",
+      "9": "印刷第7页，下半页第十表“拖拉机可靠性试验故障汇总表”，数据第2行，①号467.7 h",
+      "10": "印刷第8页，第十一表“拖拉机可靠性使用试验综合汇总表”，①号累计工作时间"
+    },
+    "trial_samples": {
+      "1": "41909393",
+      "2": "41909392"
+    }
+  },
+  {
+    "source_id": "SRC-APPRAISAL-YTO-SK604-GT201941086",
+    "brand": "东方红",
+    "model": "SK604",
+    "models": [
+      "SK604"
+    ],
+    "model_ids": [
+      "SK604"
+    ],
+    "title": "推广鉴定报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面所印标题、型号及报告号。",
+    "publisher": "河南省农业机械试验鉴定站",
+    "document_type": "省级农机推广鉴定原报告",
+    "source_level": "省级农业机械试验鉴定机构推广鉴定报告",
+    "role": "采信关系及可靠性评价的主机型范围",
+    "path": "知识库/原始农机说明书/东方红/SK604-GT201941086/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-SK604-LT19GK0071-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf",
+    "version": "GT201941086",
+    "version_date": "2020-06-15",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "GT201941086 第6节仅评价主机型 SK604 的可靠性，采信 LT19GK0071。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "manual_pdf_pages": 12,
+    "manual_bytes": 4041451,
+    "manual_sha256": "46aa44886184ce508256e1f2e0224df6e063ff70232b00238253ca57e9cd2283",
+    "sha256": "d897187d04a4fc8670eb56ca573d217869d6e8fa8e10a697da1cdefbd68ed61c",
+    "bytes": 1142,
+    "verified_pdf_pages": {
+      "1": "封面，报告号、主机型、生产者、鉴定类别和鉴定站",
+      "2": "印刷第1页，主机型SK604、同单元SK504-2、机构章及签发日期",
+      "12": "印刷第11页，第6节“可靠性评价”，第一段明确仅评价主机型SK604并采信 LT19GK0071；页末为编写日期2020-06-04"
+    },
+    "cites_trial_source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071"
   }
 ]

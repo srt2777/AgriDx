@@ -1,6 +1,6 @@
 {
   "baselineCommit": "b5d413302496e35679dab5f8e91e42c2463d33d9",
-  "reviewedCommit": "3ecb3f96bb28f5abd6a08208a1c749c65858a755",
+  "reviewedCommit": "af96584dccd324bb5f09fef6730f03c286329c26",
   "files": {
     "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": {
       "KB-JD-6M-20261013-028": {
@@ -33,6 +33,17 @@
             "line": 1,
             "reviewedLines": 1,
             "original": "{\"entry_id\":\"KB-JD-6M-20261013-030\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"蓄电池隔离后的搭铁线防意外接触\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：蓄电池隔离后的搭铁线防意外接触；PDF第219页／印刷第220B-1页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-033": {
+        "reviewedSha256": "0055f59f2a7f006826233606310224ce1083f1234af84ca56d759148575825b7",
+        "originalSha256": "3de92bdc543263db75cd38c3dcbacd4bc10f05b579cfd232c06e15c1886ea057",
+        "changes": [
+          {
+            "line": 1,
+            "reviewedLines": 1,
+            "original": "{\"entry_id\":\"KB-JD-6M-20261013-033\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"发动机搭铁电缆磨损及紧固检查\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：发动机搭铁电缆磨损及紧固检查；PDF第228页／印刷第220B-10页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
           }
         ]
       },
@@ -256,6 +267,17 @@
           {
             "line": 10,
             "reviewedLines": 1,
+            "original": ""
+          }
+        ]
+      },
+      "KB-JD-6M-20261013-033": {
+        "reviewedSha256": "601a6cba83c3163caafcc3660a8db98a593df38bfdb9dc32def7fa4d899c186c",
+        "originalSha256": "d273207adbaf77068130a0abf99afa444ec2e1f5cfe62bd5f649e8920a65326e",
+        "changes": [
+          {
+            "line": 10,
+            "reviewedLines": 2,
             "original": ""
           }
         ]

@@ -4,6 +4,7 @@ import { evidenceEditions, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, manualNumbersIn } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes } from './fault-codes';
+import { trialSampleFor } from './trial-reports';
 
 const ARCHIVE_ROOT = path.resolve(process.cwd(), '知识库/整理后的知识库');
 const ENTRY_TYPES = ['维护/故障知识', '操作/维护知识', '安全操作', '系统安装/调试',
@@ -17,6 +18,7 @@ const NON_DIAGNOSTIC_ENTRY_TYPES = ['系统适用边界', '资料索引', '资�
 
 interface EvidenceScope {
   source_id: string;
+  same_row_codes?: string[];
   engine_model?: string;
   required_engine_brand?: '上柴' | '东方红';
   emission_stage?: '国三' | '国四';
@@ -38,6 +40,7 @@ interface EditionEvidence extends EvidenceScope {
 
 export interface ArchiveEntry extends EvidenceScope {
   entry_id: string;
+  trial_sample_number?: number;
   brand: string;
   model: string;
   edition_evidence?: EditionEvidence[];
@@ -108,6 +111,8 @@ export function parsePages(locator: string): { pdf?: string; printed?: string } 
 }
 
 export interface ArchiveSource {
+  cites_trial_source_id?: string;
+  trial_samples?: Record<string, string>;
   brand?: string;
   sub_brand?: string;
   product_line?: string;
@@ -131,7 +136,7 @@ export interface ArchiveSource {
   powershift_edition?: KnowledgeChunk['powershiftEdition'];
   model_drive_types?: Record<string, '2WD' | '4WD'>;
   minimum_machine_serial?: string;
-  required_market?: 'EU';
+  required_market?: KnowledgeChunk['requiredMarket'];
   required_manual_issue?: string;
   allow_reference_without_machine_serial?: boolean;
   emission_stage?: '国三' | '国四';
@@ -198,13 +203,25 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
 }
 
 function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
-  const faultCodes = documentedFaultCodes(text);
+  let faultCodes = documentedFaultCodes(text);
+  if (entry.same_row_codes !== undefined) {
+    const codes = entry.same_row_codes;
+    const point = text.split('\n').find(line => line.startsWith('- 手册要点：'));
+    const hasCode = (code: string) => point?.split(code).some((left, i, parts) =>
+      i < parts.length - 1 && !/[a-z0-9_.-]$/i.test(left) && !/^[a-z0-9_.-]/i.test(parts[i + 1]));
+    if (!Array.isArray(codes) || !entry.models?.length || !codes.length || codes.length > 2 ||
+        codes.some(code => typeof code !== 'string' || !/^(?:[A-Z][A-Z0-9]{1,7} \d{1,7}\.\d{1,2}|P[A-F0-9]{4})$/.test(code) || !hasCode(code)) ||
+        codes.filter(code => code.includes('.')).length !== 1 || !parsePages(entry.locator)?.printed ||
+        faultCodes.some(code => !codes.includes(code))) throw new Error('同一原表行须列出已核完整报码、机型及页码：' + entry.entry_id);
+    faultCodes = [...codes];
+  }
   return {
     source: entry.knowledge_path.replace(/\\/g, '/'),
     heading,
     text,
     entryId: entry.entry_id,
     sourceId: entry.source_id,
+    trialSample: trialSampleFor(source, entry.trial_sample_number, text),
     indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: entry.source_id }),
     // 条目保留历史品牌标签以维持既有批次字节基线；检索与目录统一使用来源主品牌。
     brand: source.brand ?? entry.brand,
@@ -237,6 +254,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     sourceTitle: source.title,
     sourceDocumentType: source.document_type,
     ...(faultCodes.length ? { faultCodes } : {}),
+    ...(entry.same_row_codes ? { singleFaultRow: true as const } : {}),
     ...(faultCodes.length && /^- 报码释义：[A-Z][A-Z0-9]+[ \t]+\d+\.\d+/m.test(text) ? { controllerCodeTable: true as const } : {}),
     pages: parsePages(entry.locator),
     ...(entry.roles ? { roles: [...entry.roles], roleBasis: entry.role_basis } : {}),
@@ -246,7 +264,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
-  'required_attachment', 'required_brake_system', 'required_manual_number']);
+  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
   heading: string, citations: string[], figureRows: string[]): KnowledgeChunk[] {
@@ -334,7 +352,8 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
     }
     if (source.required_manual_issue !== undefined && (!/^[A-Z][0-9]{1,2}$/.test(source.required_manual_issue) || !source.version.includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
-    if (source.required_market !== undefined && (source.required_market !== 'EU' || !source.models?.length || !manualNumbersIn(source.version).length)) {
+    if (source.required_market !== undefined && (!source.models?.length || !manualNumbersIn(source.version).some(id =>
+        source.required_market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : source.required_market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id)))) {
       throw new Error('市场限定须登记机型与可识别的手册版号：' + source.source_id);
     }
     if (source.require_explicit_brand !== undefined && (typeof source.require_explicit_brand !== 'boolean' ||

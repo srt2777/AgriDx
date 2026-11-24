@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
-  "snapshot_date_shanghai": "2026-11-23",
-  "repository_version": "4.1.82",
+  "snapshot_date_shanghai": "2026-11-24",
+  "repository_version": "4.1.83",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "568299c130812bf29a25572932623e0a9f762ede41251b8b7902ec32e62f98ca",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "775d25e380223ad63c5e8d94541747788f12a7a309c5aba3a8c731a11e767931",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "c3abde91a219d3dfbce9307d30e3f5176244a9da775a5f9de4d87f2dd776c4cd",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "53d8a4c61552fa6e0b97d97dbe1b466bde10d271d36cd2e079fb63b6a8061866",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 174,
-    "archived_entries": 11581,
+    "sources": 179,
+    "archived_entries": 11605,
     "learning_entries": 6875,
-    "total_library_entries": 18456,
-    "knowledge_documents": 237,
+    "total_library_entries": 18480,
+    "knowledge_documents": 239,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18465,
+    "retrieval_chunks": 18489,
     "information_or_scope_entries": 696
   },
   "brands": [
     {
       "label": "约翰迪尔",
       "sources": 24,
-      "entries": 4771
+      "entries": 4776
     },
     {
       "label": "东方红",
-      "sources": 39,
-      "entries": 1457
+      "sources": 41,
+      "entries": 1458
     },
     {
       "label": "ISEKI",
@@ -39,8 +39,8 @@
     },
     {
       "label": "久保田",
-      "sources": 8,
-      "entries": 792
+      "sources": 11,
+      "entries": 795
     },
     {
       "label": "纽荷兰",
@@ -70,7 +70,7 @@
     {
       "label": "东风",
       "sources": 6,
-      "entries": 241
+      "entries": 256
     },
     {
       "label": "中联",
@@ -200,8 +200,8 @@
   ],
   "entry_types": {
     "安全操作": 951,
-    "操作/维护知识": 4627,
-    "维护/故障知识": 5255,
+    "操作/维护知识": 4642,
+    "维护/故障知识": 5264,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -212,32 +212,32 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 94,
+    "整机／维保PDF": 97,
     "交机培训PDF": 11,
     "配套导航PDF": 3,
     "发动机维护PDF": 3,
-    "未分类资料": 32
+    "未分类资料": 34
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10186,
+    "整机／维保PDF": 10209,
     "维护网页": 544,
     "报道背景": 2,
     "交机培训PDF": 265,
     "配套导航PDF": 54,
     "发动机维护PDF": 165,
-    "未分类资料": 365
+    "未分类资料": 366
   },
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 121,
+    "PDF链接＋来源记录": 126,
     "网页链接＋来源记录": 27,
     "其他存放方式": 7
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8025,
+    "PDF链接＋来源记录": 8049,
     "网页链接＋来源记录": 535,
     "其他存放方式": 54
   },
@@ -286,7 +286,7 @@
     "引用选页已核对，已核对原页图像、页脚及表格对应关系。": 67,
     "部分核对文字层；未逐页图像审校；未厂家复核；未实车验证": 657,
     "已核对引用页原文；仅核对所列选页；未作全书审校、厂家复核及实车验证": 236,
-    "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。": 3216,
+    "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。": 3231,
     "证据页文本及图像已核验。厂家公开 K5 件带 PROOF 字样，维修时核对随机版次与实机。": 18,
     "证据图像及文字说明已核验。仅限所列内容和型号，未开展厂家复核及实车试验。": 35,
     "已目视核对引用页原文。仅适于对应试验样机故障对照。": 69,
@@ -338,7 +338,9 @@
     "引用选页已核对。已比对厂家原文、同版PDF及纸面页码。": 49,
     "引用选页已核对。原厂中文PDF与对应厂家数字手册章节已核对。": 2,
     "引用选页已核对。已逐图对照厂家整机使用保养说明书。": 6,
-    "证据页文本及图像已核验。厂家电子章与纸本表行已核对。": 115
+    "证据页文本及图像已核验。厂家电子章与纸本表行已核对。": 120,
+    "引用选页已核对。": 3,
+    "已目视核对引用页原文。已对照样机编号、故障表和试验后液压悬挂测量。": 1
   },
   "research": {
     "reports": 3,
@@ -15160,8 +15162,8 @@
       "content_group": "整机／维保PDF",
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东风/DF254-DF404-G2-DEVONN-EN/来源记录.md",
-      "source_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
-      "entry_count": 14,
+      "source_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+      "entry_count": 29,
       "entry_ids": [
         "KB-DF-G2-DEVONN-FT-001",
         "KB-DF-G2-DEVONN-FT-002",
@@ -15176,7 +15178,22 @@
         "KB-DF-G2-DEVONN-HY-001",
         "KB-DF-G2-DEVONN-HY-002",
         "KB-DF-G2-DEVONN-HY-003",
-        "KB-DF-G2-DEVONN-HY-004"
+        "KB-DF-G2-DEVONN-HY-004",
+        "KB-DF-G2-DEVONN-SVC-001",
+        "KB-DF-G2-DEVONN-SVC-002",
+        "KB-DF-G2-DEVONN-SVC-003",
+        "KB-DF-G2-DEVONN-SVC-004",
+        "KB-DF-G2-DEVONN-SVC-005",
+        "KB-DF-G2-DEVONN-SVC-006",
+        "KB-DF-G2-DEVONN-SVC-007",
+        "KB-DF-G2-DEVONN-SVC-008",
+        "KB-DF-G2-DEVONN-SVC-009",
+        "KB-DF-G2-DEVONN-SVC-010",
+        "KB-DF-G2-DEVONN-SVC-011",
+        "KB-DF-G2-DEVONN-SVC-012",
+        "KB-DF-G2-DEVONN-SVC-013",
+        "KB-DF-G2-DEVONN-SVC-014",
+        "KB-DF-G2-DEVONN-SVC-015"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF254G2至DF404G2-英文车主手册故障表.md"
@@ -15357,7 +15374,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/8R-OMRE314063-D1-EU/来源记录.md",
       "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063",
-      "entry_count": 115,
+      "entry_count": 120,
       "entry_ids": [
         "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS",
         "KB-JD-8R-EU-D1-DTC-ECU-WATER",
@@ -15473,11 +15490,111 @@
         "KB-JD-8R-EU-D1-DTC-TEC-COMM",
         "KB-JD-8R-EU-D1-DTC-VLC-COMM",
         "KB-JD-8R-EU-D1-DTC-VLC-AC",
-        "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS"
+        "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS",
+        "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+        "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+        "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+        "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+        "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-8R-OMRE314063-D1-欧洲版诊断故障码.md"
       ]
+    },
+    {
+      "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "brand": "久保田",
+      "model": "M7-131 / M7-151 / M7-171",
+      "version": "3J070-1011-7",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "日本市场久保田 3J070-1011-7（日文），封面机型 M7-131、M7-151、M7-171。",
+      "status": "引用选页已核对。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/久保田/M7-131-171-JP/来源记录.md",
+      "source_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=193002e668758ea9762904da1a22337c",
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
+    },
+    {
+      "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "brand": "久保田",
+      "model": "M7-132 / M7-152 / M7-172",
+      "version": "3J036-9413-7",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "日本市场久保田 3J036-9413-7（日文），封面机型 M7-132、M7-152、M7-172。",
+      "status": "引用选页已核对。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/久保田/M7-132-172-JP/来源记录.md",
+      "source_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
+    },
+    {
+      "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "brand": "久保田",
+      "model": "M7-134 / M7-154 / M7-174",
+      "version": "3J037-3430-6",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "日本市场久保田 3J037-3430-6（日文），封面机型 M7-134、M7-154、M7-174。",
+      "status": "引用选页已核对。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/久保田/M7-134-174-JP/来源记录.md",
+      "source_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+      "entry_count": 3,
+      "entry_ids": [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "KB-KUBOTA-M7-134-174-JP-013"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田-M7-134-174-报码.md"
+      ]
+    },
+    {
+      "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+      "brand": "东方红",
+      "model": "SK604",
+      "version": "LT19GK0071",
+      "version_date": "2019-07-31",
+      "pdf_metadata_date": null,
+      "scope_boundary": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东方红/SK604-LT19GK0071/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2020/21b7c09e-882a-4988-b646-3b5f8a898834.pdf",
+      "entry_count": 1,
+      "entry_ids": [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-SK604-LT19GK0071-可靠性试验.md"
+      ]
+    },
+    {
+      "source_id": "SRC-APPRAISAL-YTO-SK604-GT201941086",
+      "brand": "东方红",
+      "model": "SK604",
+      "version": "GT201941086",
+      "version_date": "2020-06-15",
+      "pdf_metadata_date": null,
+      "scope_boundary": "GT201941086 第6节仅评价主机型 SK604 的可靠性，采信 LT19GK0071。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东方红/SK604-GT201941086/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf",
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
     }
   ]
 }

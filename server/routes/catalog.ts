@@ -1,16 +1,19 @@
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
+import { catalogJsonParts } from '../../shared/catalog-json';
 import { relationJsonChunks } from '../../shared/relation-json';
 import { getLiterature } from '../knowledge/literature';
 import { Router } from 'express';
-import { CATALOG_FILTER_KEYS, canonicalCatalogBrand, validCatalogCondition, type CatalogFilters } from '../../shared/knowledge-catalog';
+import { CATALOG_FILTER_KEYS, canonicalCatalogBrand, validCatalogCondition, type CatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
 import type { ServerRuntime } from '../runtime';
+import { peekKnowledgeSnapshot } from '../knowledge/snapshot';
 import { getCausalEdges } from '../knowledge/causal';
-import { pageKnowledgeRelations, relationsForCatalog } from '../knowledge/relations';
+import { readCatalogRelations } from '../knowledge/relations';
 import { getCommunityReports, pageCommunityReports } from '../knowledge/community-reports';
 
 export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Router {
   const router = Router();
+  const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Buffer>();
   router.get('/knowledge/literature', async (req, res) => {
     res.set('Cache-Control', 'no-store');
     try { res.json(await getLiterature(new URL(req.originalUrl, 'http://localhost').searchParams)); }
@@ -28,7 +31,7 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Ro
     res.set('Cache-Control', 'no-store');
     let relations;
     try {
-      relations = pageKnowledgeRelations(relationsForCatalog(getCatalog()), new URL(req.originalUrl, 'http://localhost').searchParams);
+      relations = readCatalogRelations(getCatalog(), new URL(req.originalUrl, 'http://localhost').searchParams);
     } catch (error) {
       if (error instanceof RangeError) { res.status(400).json({ error: error.message, code: 'bad_request' }); return; }
       console.error('[relations] unexpected error:', error);
@@ -100,7 +103,21 @@ export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Ro
       return;
     }
     try {
-      res.json(getCatalog(filters));
+      const catalog = getCatalog(filters);
+      // Only canonical snapshots own a deeply immutable brand tree. Keep Express's
+      // JSON settings for alternate runtimes and its normal send/ETag/HEAD handling.
+      if (catalog.brands !== peekKnowledgeSnapshot()?.getCatalog().brands || res.get('Content-Type') ||
+          req.app.get('json replacer') || req.app.get('json spaces') || req.app.get('json escape')) {
+        res.json(catalog);
+        return;
+      }
+      let tree = encodedBrandTrees.get(catalog.brands);
+      if (!tree) {
+        tree = Buffer.from(JSON.stringify(catalog.brands));
+        encodedBrandTrees.set(catalog.brands, tree);
+      }
+      const parts = catalogJsonParts(catalog, tree).map(part => typeof part === 'string' ? Buffer.from(part) : part);
+      res.type('application/json; charset=utf-8').send(Buffer.concat(parts));
     } catch (error) {
       if (error instanceof RangeError) {
         res.status(404).json({ error: error.message, code: 'knowledge_not_found' });

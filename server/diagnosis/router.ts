@@ -2,7 +2,8 @@ import type { CoordinationDecision, DiagnosisCandidateAssessment, DiagnosticCove
 import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
 import { hasIndexedReference, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
-import { faultCodeKey } from '../knowledge/fault-codes';
+import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes } from '../knowledge/fault-codes';
+import { diagramReference } from './reply';
 export { requiredDiagnosticCoverage } from '../knowledge/evidence';
 
 export interface DiagnosisRouterConfig {
@@ -41,6 +42,22 @@ const PARAMETER_REQUEST = /故障码.*(?:含义|意思|解释)|(?:含义|解释)
 const SYNTHESIS_REQUEST = /综合|比较|对比|多种故障|多个故障|一起分析/;
 
 function exactLookup(question: string, found: KnowledgeChunk[], scope: RetrievalContext, resolved: ResolvedScope): KnowledgeChunk | undefined {
+  const samples = found.filter(chunk => chunk.trialSample && hasIndexedReference(chunk) &&
+    referenceVerification(chunk.status) === 'verified' && chunk.applicability === 'matched' &&
+    !chunk.retrieval?.referenceOnly && archiveApplicability(chunk, resolved) === 'matched');
+  if (samples.length && !SYNTHESIS_REQUEST.test(question)) {
+    const record = diagramReference(question, samples);
+    if (record) return record.chunk;
+  }
+  // A unique reviewed code row is a direct documentary lookup even when its manual
+  // gives an operator action and leaves root-cause diagnosis to a separate procedure.
+  const row = found.length === 1 && found[0].singleFaultRow ? found[0] : undefined;
+  if (row && scope.model && row.applicability === 'matched' && !row.retrieval?.referenceOnly &&
+      hasIndexedReference(row) && referenceVerification(row.status) === 'verified' && archiveApplicability(row, resolved) === 'matched' &&
+      !/为什么|根本原因|分析|比较|综合|还伴随|还出现|另外|短接|绕过|拆卸|怎么拆|如何拆/.test(question)) {
+    const requests = requestedFaultCodes(question, scope.faultCodes ?? []);
+    if (requests.length && requests.every(request => matchesSingleFaultRow(row.faultCodes ?? [], request))) return row;
+  }
   if (!/查阅|查找|查看|原文|摘录|手册|资料|说明书/.test(question) || /为什么|原因|分析|比较|综合|诊断|怎么办/.test(question) || !scope.brand || !scope.model || resolved.identityConflict) return;
   const normalize = (s: string) => queryWithoutIdentity(s).toLowerCase().replace(/[\s\p{P}]/gu, '');
   const normalizedQuestion = normalize(question);
@@ -65,7 +82,11 @@ function candidateMatch(chunk: KnowledgeChunk, input: DiagnosisRouterInput, reso
   const engineIdentity = (value: string) => value.trim().toUpperCase().replace(/\s+/g, ' ');
   const codeIdentity = (value: string) => faultCodeKey(value.trim().replace(/\s+/g, '')).toUpperCase();
   if (input.scope.engineModel && chunk.engineModel && engineIdentity(input.scope.engineModel) !== engineIdentity(chunk.engineModel)) return 'conflict';
-  if (input.scope.faultCodes?.length && chunk.faultCodes?.length && !input.scope.faultCodes.every(code => chunk.faultCodes!.some(known => codeIdentity(known) === codeIdentity(code)))) return 'conflict';
+  if (input.scope.faultCodes?.length && chunk.faultCodes?.length && !input.scope.faultCodes.every(code => {
+    if (!chunk.singleFaultRow) return chunk.faultCodes!.some(known => codeIdentity(known) === codeIdentity(code));
+    const requests = requestedFaultCodes('', [code]);
+    return requests.length === 1 && matchesSingleFaultRow(chunk.faultCodes!, requests[0]);
+  })) return 'conflict';
   if (chunk.configuration && !resolved.configurations.includes(chunk.configuration)) return 'unknown';
   if (chunk.driveConfiguration && !resolved.driveConfigurations.includes(chunk.driveConfiguration)) return 'unknown';
   if (input.scope.engineModel && !chunk.engineModel) return 'unknown';
@@ -165,6 +186,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   if (riskLevel === 'unknown' && INTRUSIVE_REQUEST.test(`${input.query}\n${input.currentQuery}`)) return result('safe', 'unknown_operation_risk');
   if (input.clarificationNeeded || resolved.identityConflict || resolved.ambiguous) return result('clarify', 'identity_conflict');
   if (evidenceConflict) return result('clarify', 'knowledge_conflict');
+  if (resolved.trial?.sourceIds && !usable.some(candidate => candidate.sourceIndexed)) return result('local', 'insufficient_evidence');
   if ((!resolved.brand || !resolved.models.length) && PARAMETER_REQUEST.test(input.currentQuery)) return result('clarify', 'identity_required');
   if (!config.configValid || !validThresholds) return result('local', 'invalid_config');
   if (!config.allowExternalAi) return result('local', 'server_local_only');

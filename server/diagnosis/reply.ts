@@ -1,9 +1,10 @@
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
-import { queryWithoutIdentity, type RetrievalContext } from '../knowledge/scope';
+import { queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
+import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { faultCodeKey, integerDisplayCode, requestedFaultCodes } from '../knowledge/fault-codes';
+import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
 
@@ -112,7 +113,7 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
 
 /** Match the subject of a published figure across all eligible editions. Each
  * group names one required feature; alternatives are the terms a reader uses for it. */
-function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
+export function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
   if (!/哪|多少|几(?:针|安|组|路|处|只|点)|多大|多久|何时|什么|为何|怎么(?:安排|处理)|怎样|如何|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(question) ||
       assessSuggestedAction(question).restricted) return;
@@ -330,6 +331,15 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : coordination.retrievalOutcome === 'no_results' ? '本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。'
       : '目前没有能直接支持本次机型诊断的匹配手册依据，不能据此确定部件故障或专用参数。',
   };
+  const codeHint = !exact.length && (coordination.route === 'local' || coordination.route === 'clarify') &&
+    japaneseCodeScopeHint(input.query, scope);
+  if (codeHint) {
+    reply.understanding = codeHint.text;
+    reply.questions = [{ text: codeHint.question }];
+    reply.supportLevel = 'none';
+    reply.sourceNote = '当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。';
+    return reply;
+  }
   if (coordination.route === 'clarify') {
     reply.understanding = coordination.reason === 'knowledge_conflict'
       ? '本次资料之间存在尚未解决的差异，先核对适用条件，避免把不同范围的说法混在一起。'
@@ -346,6 +356,15 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // procedural lookup on the first matching source instead of combining advice
   // from loosely related parts. Fault reports retain the normal diagnostic path.
   const question = input.currentQuery || input.query;
+  const trial = trialScopeForQuery(input.query).trial;
+  const trialSources = trial?.sourceIds;
+  if (coordination.route === 'local' && trialSources && !chunks.some(chunk => chunk.sourceId && trialSources.includes(chunk.sourceId))) {
+    reply.understanding = '按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。';
+    reply.supportLevel = 'none';
+    reply.questions = [{ text: '请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。' }];
+    reply.sourceNote = '此次没有引用其他报告或样机的故障行。';
+    return reply;
+  }
   // A disagreement recorded against the original pages can answer a lookup without selecting either value.
   const disagreementLabel = /防冻液|冷却液/.test(question) && /多久|多少小时|周期|期限|有效期/.test(question) ? '冷却液更换周期分歧'
     : /转向/.test(question) && /油/.test(question) && /多久|多少小时|周期|期限/.test(question) ? '转向换油周期分歧'
@@ -358,24 +377,35 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const modelRow = scope.model && !scope.faultCodes?.length && !scope.engineModel
     ? modelTableReference(specQuestion, scope.model, exact) : undefined;
   const requested = scope.model ? requestedFaultCodes(question, scope.faultCodes ?? []) : [];
-  const codePoint = requested.length === 1 && !assessSuggestedAction(question).restricted
-    ? reviewedCodeRow(exact, requested[0]) : undefined;
-  const diagram = scope.model && !requested.length ? diagramReference(question,
-    chunks.filter(chunk => exact.includes(chunk) || hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+  const row = requested.length && exact.length === 1 && exact[0].singleFaultRow &&
+    requested.every(item => matchesSingleFaultRow(exact[0].faultCodes ?? [], item)) ? exact[0] : undefined;
+  const rowText = row && fields(row.text).find(field => field.label === '手册要点')?.text;
+  const codePoint = !assessSuggestedAction(question).restricted
+    ? row && rowText && !assessSuggestedAction(rowText).restricted ? { chunk: row, text: rowText }
+      : requested.length === 1 ? reviewedCodeRow(exact, requested[0]) : undefined
+    : undefined;
+  // A report number identifies a historical event even when the reader has not specified a vehicle.
+  const trialDocuments = trialSources ? chunks.filter(chunk => chunk.trialSample && chunk.sourceId && trialSources.includes(chunk.sourceId) &&
+    hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified') : [];
+  const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
+    chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
   const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
-  const citation = () => [[...new Set(first.scopeBoundary?.split('\n').filter(Boolean))].join(' '), first.sourceTitle || first.heading,
-    first.locator, first.entryId].filter(Boolean).join(' ');
+  const citation = () => {
+    const scopeLines = [...new Set(first.scopeBoundary?.split('\n').filter(Boolean))];
+    const conditions = first.singleFaultRow ? scopeLines.filter(line => !scopeLines.some(other => other !== line && other.startsWith(line))) : scopeLines;
+    return [conditions.join(' '), first.sourceTitle || first.heading, first.locator, first.entryId].filter(Boolean).join(' ');
+  };
   const maintenanceList = !scope.engineModel && !scope.faultCodes?.length && !assessSuggestedAction(question).restricted
     ? reviewedMaintenanceList(specQuestion, reviewedPoint) || maintenanceTableAnswer(specQuestion, reviewedPoint) : undefined;
   const reviewedReference = disagreement || modelRow || codePoint || diagram || maintenanceList;
   const bookOnly = !!diagram && first === diagram.chunk && !exact.includes(first);
   if (reviewedReference && coordination.route === 'local') {
-    reply.understanding = (bookOnly ? '这本手册的图表记载，' : '') + plain(reviewedReference.text);
-    if (bookOnly) reply.supportLevel = 'reference_only';
+    reply.understanding = (bookOnly && !first.trialSample ? '这本手册的图表记载，' : '') + plain(reviewedReference.text);
+    if (bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
     reply.sourceNote = citation();
     return reply;
   }

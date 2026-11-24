@@ -12,10 +12,10 @@ import crypto from 'node:crypto';
 import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from './types';
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
-import { archiveApplicability, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+import { archiveApplicability, archiveModelKey, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
-import { requestedFaultCodes, faultCodeKey, integerDisplayCode, controllerTableMatches } from './fault-codes';
+import { requestedFaultCodes, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
 import { componentsForEvidence } from './common';
 
@@ -44,6 +44,7 @@ let generation = 0;
 let preparedSnapshot: KnowledgeSnapshot | undefined;
 let manualScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
+let singleRowViews: KnowledgeChunk[] = [];
 let threeFieldCodeScopes: KnowledgeChunk[] = [];
 let integerCodeScopes: KnowledgeChunk[] = [];
 let displayCodeScopes: KnowledgeChunk[] = [];
@@ -134,7 +135,7 @@ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
-    applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel,
+    applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample,
       chunk.engineModel, chunk.requiredEngineBrand, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
@@ -169,6 +170,7 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   preparedSnapshot = snapshot;
   const manualIds = new Set(snapshot.manualSourceIds);
   const allViews = [...nextIndex, ...[...editions.values()].flatMap(views => views.slice(1))];
+  singleRowViews = allViews.map(item => item.chunk).filter(chunk => chunk.singleFaultRow && referenceVerification(chunk.status) === 'verified');
   manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
     .map(item => [item.applicabilityKey, item.chunk])).values()];
   chunksByFaultNumber = new Map();
@@ -246,6 +248,53 @@ export function getFaultCodeAmbiguity(query: string, context: RetrievalContext) 
   return findFaultCodeEvidence(query, context, resolveScope(query, context))?.ambiguity ?? [];
 }
 
+/** Explain a missing identity field without returning an inapplicable row's condition or action. */
+export function japaneseCodeScopeHint(query: string, context: RetrievalContext) {
+  if (!singleRowViews.length || !context.faultCodes?.length &&
+      !/(?:SPN|FMI)\s*[:：=#]?\s*\d|\bP[A-F0-9]{4}\b|\b3J\d{3}-\d{4}-\d\b|\d{1,7}\.\d{1,2}\b/i.test(query)) return;
+  const scope = resolveScope(query, context);
+  if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || scope.electric) return;
+  const views = singleRowViews.filter(view => view.requiredMarket === 'JP' && (!scope.brand || view.brand === scope.brand));
+  if (!views.length) return;
+  const requests = requestedFaultCodes(queryWithoutIdentity(query), context.faultCodes ?? []);
+  const partial = /(?<![a-z0-9])SPN\s*[:：=#]?\s*(\d{1,7})(?![a-z0-9.])/i.exec(query);
+  const namedManual = scope.manualNumbers?.some(number => views.some(view => view.version === number));
+  if (!requests.length && !partial && !namedManual) return;
+  const knownNumber = requests.some(r => views.some(v => v.faultCodes?.some(code => faultCodeKey(code.split(' ').at(-1)!) === faultCodeKey(r.number)))) ||
+    !!partial && views.some(v => v.faultCodes?.some(code => code.split(' ')[1]?.split('.')[0] === String(Number(partial[1]))));
+  const model = scope.models.length === 1 ? scope.models[0] : undefined;
+  const applicableModels = model ? views.filter(v => v.models?.some(m => archiveModelKey(m) === model)) : [];
+  if (!applicableModels.length) {
+    if (!scope.brand || !knownNumber && !namedManual) return;
+    const book = views[0].brand + '日本版故障表';
+    return {text: model ? `这些已核${book}的封面没有列出${context.model ?? model.toUpperCase()}。` :
+      `要选定${book}的原页，需要完整机型。`, question:'请核对铭牌型号、销售市场或随车手册品番，以及仪表显示的控制器、完整 SPN/FMI 或 P 码。'};
+  }
+  const view = applicableModels[0];
+  const book = `${view.brand} ${context.model ?? view.models?.find(m => archiveModelKey(m) === model)} 的日本版手册品番为 ${view.version}`;
+  if (scope.incompatibleJapaneseMarket || !scope.japaneseEdition && !scope.matchedOnboardManual) {
+    return {text: book + '。这些表行只适用于所列日本市场版本。', question:'请核对实车交付市场、随车手册品番和仪表控制器。中国交付版本需要相应的原厂表。'};
+  }
+  if (scope.manualNumbers?.length && !scope.manualNumbers.every(id => applicableModels.some(v => v.version === id))) {
+    const printed = /印刷(?:页脚)?\s*第?\s*(\d+)\s*页/.exec(query)?.[1];
+    const ids = new Set(views.filter(v => scope.manualNumbers!.includes(v.version!) && printed && v.pages?.printed === printed).map(v=>v.entryId));
+    const matching = applicableModels.filter(v => ids.has(v.entryId) || requests.some(r => matchesSingleFaultRow(v.faultCodes!,r)));
+    const locators = [...new Set(matching.map(v => v.locator))];
+    return {text: book + '。' + (locators.length === 1 ? '本机型对应的原表见' + locators[0] + '。' : ''),
+      question:'请确认手中手册封面的型号与品番，再按该册页脚定位。'};
+  }
+  if (!requests.length || requests.some(r => r.incomplete || r.number.includes('.') && !r.controller && !r.spnFmi)) {
+    if (!requests.length && !partial) return;
+    return {text:'目前抄录的信息不足以选定同一个故障表行。',question:'请完整记录仪表的控制器、SPN 和 FMI，或原表列出的完整 P 码。'};
+  }
+  if (applicableModels.some(v => requests.every(r => matchesSingleFaultRow(v.faultCodes!,r)))) return;
+  const owners = new Set(applicableModels.flatMap(v => (v.faultCodes ?? []).filter(code => code.includes('.')).filter(code =>
+    requests.some(r => faultCodeKey(code.split(' ')[1]) === faultCodeKey(r.number) || v.faultCodes?.includes(r.number))).map(code => code.split(' ')[0])));
+  return {text: (owners.size === 1 ? `相关已核表行的控制器是 ${[...owners][0]}。` : '') +
+    '这组报码无法与所选手册中的同一条已核原表行对应。',
+    question:'请按仪表复核控制器、完整报码和 FMI，并在本机型、本品番的对应行查处置。'};
+}
+
 function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: ResolvedScope) {
   if (!chunksByFaultNumber.size) return undefined;
   const requests = requestedFaultCodes(queryWithoutIdentity(query), context.faultCodes ?? []);
@@ -259,7 +308,9 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
     const isThreeFieldCode = request.number.includes('/');
     const known = chunksByFaultNumber.get(isDotted ? faultCodeKey(request.number) : request.number);
     const eligible = (known ?? []).flatMap(({ controller, chunk }) => {
-      if (request.controller && controller !== request.controller) return [];
+      if (chunk.singleFaultRow) {
+        if (!requests.every(item => matchesSingleFaultRow(chunk.faultCodes!, item)) || archiveApplicability(chunk, scope) !== 'matched') return [];
+      } else if (request.controller && controller !== request.controller) return [];
       if (chunk.controllerCodeTable && !controllerTableMatches(query, chunk.version ?? '', chunk.text, controller ? controller + ' ' + request.number : undefined)) return [];
       const applicability = archiveApplicability(chunk, scope);
       return applicability ? [{ controller, chunk, applicability }] : [];
@@ -297,7 +348,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       }
     } else if (!(isDotted && (request.explicit || request.controller && known?.some(item =>
         item.chunk.controllerCodeTable && archiveApplicability(item.chunk, scope)))) &&
-        (!known || (request.controller && !known.some(item => item.controller === request.controller)))) continue;
+        (!known || (request.controller && !eligible.some(item => item.chunk.singleFaultRow) && !known.some(item => item.controller === request.controller)))) continue;
     // An unlisted code in an applicable table must not recall a differently numbered card.
     recognized = true;
     const controllers = [...new Set(eligible.flatMap(item => item.controller ?? []))].sort();
@@ -307,7 +358,7 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
     }
     for (const { chunk, applicability } of eligible) {
       if (!request.controller && isDotted && chunk.text.includes('- 报码识别：须提供控制器前缀')) continue;
-      resolved.set(chunk, request.controller || !isDotted ? applicability : 'pending');
+      resolved.set(chunk, chunk.singleFaultRow || request.controller || !isDotted ? applicability : 'pending');
     }
   }
   return recognized ? { resolved, ambiguity, requests } : undefined;
@@ -612,6 +663,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     : index.keys();
   for (const position of positions) {
     let indexed = index[position];
+    // These entries interpret a particular printed code row. An unrecognized or incomplete
+    // display value must not fall through to a nearby row by shared words or vector similarity.
+    if (indexed.chunk.singleFaultRow && !requestedIds.size) continue;
     const editions = editionsByPosition.get(position);
     if (editions) {
       // Disjoint model ranges give at most one matched view. For an open question,
@@ -626,6 +680,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const c = indexed.chunk;
     // A failed review cannot consume a top-k slot or reach either answer path.
     if (referenceVerification(c.status) === 'failed') continue;
+    if (scope.trial?.sourceIds && !c.sourceId) continue;
     // Fuel filter and exhaust-smoke cards can share 燃油 with a common-rail line question.
     // Require evidence about the named high-pressure circuit before lexical and vector ranking.
     if (commonRailService && !COMMON_RAIL.test(indexed.haystack) && !HIGH_PRESSURE_FUEL.test(indexed.haystack)) continue;
@@ -710,7 +765,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     requiredCoverage.every(key => chunk.diagnosticMetadata?.coverage[key] === true));
   // Supplement real content gaps, not just empty results. Structural references
   // preserve exact/declared-series order and can never cross a scope boundary.
-  const needsSupplement = namedScope && !requestedIds.size && !topicCovered;
+  const trialLookup = /样机|试验|报告/.test(query) && archived.some(chunk => chunk.trialSample && chunk.applicability === 'matched');
+  const needsSupplement = namedScope && !requestedIds.size && !topicCovered && !trialLookup;
   const scopedArchive = needsSupplement ? [...archived, ...componentCandidates.sort(byScore)] : archived;
   const primaryBase = scopedArchive.length ? scopedArchive : scored.filter(chunk => !chunk.entryId).sort(byScore);
   // 向量候选只补在主路结果之后：不改变 primary 的选择，不挤掉无编号通用片段。

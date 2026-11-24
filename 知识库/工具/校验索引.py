@@ -175,10 +175,21 @@ def check_models(models):
 
 EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
                   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
-                  'required_attachment', 'required_brake_system', 'required_manual_number'}
+                  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes'}
 
 
-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+
+
+def check_single_row(view, point):
+    if 'same_row_codes' not in view:
+        return
+    codes = view['same_row_codes']
+    valid = (check_models(view.get('models')) and isinstance(codes, list) and 1 <= len(codes) <= 2
+             and all(isinstance(code, str) and re.fullmatch(r'(?:[A-Z][A-Z0-9]{1,7} \d{1,7}\.\d{1,2}|P[A-F0-9]{4})', code)
+                     and re.search(r'(?<![A-Za-z0-9_.-])' + re.escape(code) + r'(?![A-Za-z0-9_.-])', point) for code in codes)
+             and sum('.' in code for code in codes) == 1 and '印刷第' in view.get('locator', ''))
+    require(valid, 'entry.evidence', '同一原表行须列出已核完整报码、机型及印刷页', 'same_row_codes')
 
 
 def manual_numbers(source):
@@ -219,6 +230,7 @@ def check_editions(entry, primary, sources, body):
         require(source and source.get('brand') == primary.get('brand') and sid not in used_sources,
                 'entry.source', f'分册来源未登记、重复或品牌不同：{sid}', 'edition_evidence')
         used_sources.add(sid)
+        check_single_row(edition, edition['summary'])
         models = edition.get('models')
         require(check_models(models) and check_models(source.get('models')) and set(models) <= set(source['models']),
                 'scope.models', f'分册机型须为该册精确机型的非空子集：{sid}', 'edition_evidence')
@@ -400,7 +412,10 @@ class ArchiveAudit:
                 require(re.fullmatch(r'[A-Z]\d{1,2}',source['required_manual_issue']) and source['required_manual_issue'] in source['version'],
                         'scope.condition', '手册版次与来源不符', 'required_manual_issue')
             if 'required_market' in source:
-                require(source['required_market'] == 'EU' and check_models(source.get('models')) and re.search(r'\bOM[A-Z]+\d+\b', source.get('version',''), flags=re.ASCII),
+                patterns = {'EU': r'OM[A-Z]+\d+', 'JP': r'3J\d{3}-\d{4}-\d'}
+                market = source['required_market']
+                pattern = patterns.get(market) if isinstance(market, str) else None
+                require(pattern and check_models(source.get('models')) and any(re.fullmatch(pattern, n) for n in manual_numbers(source)),
                         'scope.condition', '市场限定须登记机型及手册编号', 'required_market')
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
@@ -510,6 +525,7 @@ class ArchiveAudit:
             require(section.get('heading') == f"{entry['entry_id']}｜{entry['title']}" and bool(body),
                     'entry.section', 'Markdown编号/标题/正文缺失或不一致', 'heading')
             check_editions(entry, source, edition_sources, body)
+            check_single_row(entry, next((line for line in body.splitlines() if line.startswith('- 手册要点：')), ''))
             require(bool(re.search(r'(?<![A-Za-z0-9_-])' + re.escape(entry['source_id']) + r'(?![A-Za-z0-9_-])', body)),
                     'entry.evidence', '正文没有确切来源编号', 'source_id')
             count = source_result.get('page_count') if source_result else None

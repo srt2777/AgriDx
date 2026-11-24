@@ -50,6 +50,17 @@ export interface FaultCodeQuery {
   controller?: string;
   explicit: boolean;
   incomplete?: true;
+  spnFmi?: true;
+}
+
+/** A P code and an SPN/FMI code may be printed in one row. A different controller or FMI selects a different row. */
+export function matchesSingleFaultRow(codes: readonly string[], request: FaultCodeQuery): boolean {
+  if (request.incomplete) return false;
+  const number = faultCodeKey(request.number);
+  const qualified = codes.find(code => code.includes('.'))?.split(' ');
+  if (!qualified || request.controller && qualified[0] !== request.controller) return false;
+  if (request.number.includes('.')) return Boolean(request.controller || request.spnFmi) && faultCodeKey(qualified[1]) === number;
+  return codes.some(code => faultCodeKey(code) === number);
 }
 
 const exactThreeFieldPattern = new RegExp(`^${threeFieldCode}$`);
@@ -116,10 +127,39 @@ export function controllerTableMatches(query: string, version: string, body: str
 }
 
 export function requestedFaultCodes(query: string, reported: readonly string[]): FaultCodeQuery[] {
-  query = readCompactControllerCodes(query);
+  const normalizeReport = (value: string) => readCompactControllerCodes(value).replace(
+    /\b([A-Z][A-Z0-9]{1,7})\s*(?:报(?:出|了)?|显示)\s*[:：]?\s*(?=\d{1,7}\.\d{1,2})/gi, '$1 ');
+  query = normalizeReport(query);
   const requests = new Map<string, FaultCodeQuery>();
   const label = /(?:故障代码|错误代码|故障码|报码|报警码|错误码|\b(?:dtc|fault code|error code)\b)\s*[：:=]?\s*/gi;
   const codePattern = new RegExp(`(?<![a-z0-9_.-])(?:(?:(${controller})[ \\t]+)?(${dottedCode})|(${namedCode}))(?![a-z0-9_.-])`, 'gi');
+  function readPrintedFields(text: string) {
+    const owner = (position: number, end: number) => {
+      const before = /\b([A-Z]{2,7}\d?)\s*(?:(?:仪表|控制器|单元)?(?:的|报(?:码|出|了)?|显示)\s*)?[:：,，、]?\s*$/i.exec(text.slice(0, position));
+      const after = /^\s*[,，、（(]?\s*(?:控制器|控制单元|前缀)\s*(?:显示|是|为)?\s*[:：]?\s*([A-Z]{2,7}\d?)(?![A-Z\d])/i.exec(text.slice(end));
+      const name = before?.[1];
+      const prefix = name && !/^(?:SPN|FMI|DTC|CODE|FAULT|ERROR|REPORTS?|SHOWS?|READS?|IS|AND|OR|JP|KUBOTA)$/i.test(name)
+        ? name.toUpperCase() : undefined;
+      if (prefix && after && prefix !== after[1].toUpperCase()) return 'CONFLICT';
+      return prefix ?? after?.[1].toUpperCase();
+    };
+    const pair = /(?<![a-z0-9_.-])SPN\s*[:：=#]?\s*(\d{1,7})(?![.\da-z_])(?:[\s、,，/／;；:：-]*(?:和|与|及)?\s*)FMI\s*[:：=#]?\s*(\d{1,2})(?![.\da-z_])/gi;
+    for (const match of text.matchAll(pair)) {
+      const controller = owner(match.index, match.index + match[0].length);
+      const number = match[1] + '.' + match[2];
+      requests.set(`${controller ?? ''} ${faultCodeKey(number)}`, { number, controller, explicit: true, spnFmi: true });
+    }
+    for (const match of text.replace(pair, ' ').matchAll(/(?<![a-z0-9_.-])(SPN|FMI)\s*[:：=#]?\s*(\d{1,7})(?![.\da-z_])/gi)) {
+      const field = match[1].toUpperCase() + ' ' + match[2];
+      requests.set(field, {number:field, explicit:true, incomplete:true});
+    }
+    for (const match of text.matchAll(/(?<![a-z0-9_.-])P[A-F0-9]{4}(?![a-z0-9_.-])/gi)) {
+      const controller = owner(match.index, match.index + match[0].length);
+      if (!controller) continue;
+      const number = faultCodeKey(match[0]);
+      requests.set(controller + ' ' + number, { number, controller, explicit: true });
+    }
+  }
   function read(text: string, explicit: boolean) {
     const standalone = text.trim().replace(/[?？。！!]+$/u, '');
     for (const match of text.matchAll(codePattern)) {
@@ -150,6 +190,7 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
     if (incomplete) readIncomplete(incomplete[0]);
   }
   read(query.replace(label, ' '), false);
+  readPrintedFields(query);
   const bare = query.trim().replace(/[?？。！!]+$/u, '');
   for (const match of query.matchAll(threeFieldFaultCodePattern)) {
     const [code] = match;
@@ -159,7 +200,8 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
   }
   if (incompleteFaultCodePattern.exec(bare)?.[0] === bare) readIncomplete(bare);
   for (const value of reported) {
-    const text = readCompactControllerCodes(value).replace(label, '').trim();
+    const text = normalizeReport(value).replace(label, '').trim();
+    readPrintedFields(text);
     if (isThreeFieldFaultCode(text) || integerDisplayCode.test(text)) {
       const number = faultCodeKey(text);
       requests.set(` ${number}`, { number, explicit: true });

@@ -8,6 +8,7 @@ import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
 import { parseArchiveSections } from '../server/knowledge/archive';
 import { referenceVerification } from '../server/knowledge/evidence';
+import { faultCodeKey, requestedFaultCodes } from '../server/knowledge/fault-codes';
 
 const indexPath = '知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl';
 
@@ -65,6 +66,28 @@ const sourceRows = JSON.parse(readFileSync(indexPath.replace('entries.jsonl', 's
   { source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string; allow_reference_without_machine_serial?: boolean }[];
 const serialPolicies = new Map(sourceRows.map(source => [source.source_id, source]));
 
+function marketContext(source: typeof sourceRows[number] | undefined): string {
+  if (!source?.required_market) return '';
+  const markets: Record<string, string> = { EU: '欧洲版', JP: '日本版', CN: '中国版' };
+  const region = markets[source.required_market];
+  assert.ok(region, '未登记检索核验地区：' + source.required_market);
+  return region + '，' + (source.required_manual_issue ? '版次 ' + source.required_manual_issue + '，' : '');
+}
+
+function equipmentContext(title: string, content: string): string {
+  const requested = new Set(requestedFaultCodes(title, []).filter(code => code.controller)
+    .map(code => code.controller + ' ' + faultCodeKey(code.number)));
+  const equipment = new Set<string>();
+  for (const line of content.split('\n')) {
+    if (!line.startsWith('- 报码所需配置：')) continue;
+    const [codes, names] = line.slice('- 报码所需配置：'.length).split('｜');
+    if (codes.split('、').some(code => requested.has(faultCodeKey(code)))) {
+      for (const name of names.split('、')) equipment.add(name);
+    }
+  }
+  return equipment.size ? '实机装有' + [...equipment].join('、') + '，' : '';
+}
+
 const agent = new ToolExecutor(buildContextRegistry());
 
 async function search(query: string, brand: string, model: string) {
@@ -119,10 +142,15 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
   const serialPolicy = serialPolicies.get(sourceId);
   const minimumSerial = serialPolicy?.minimum_machine_serial;
   const edition = entry.required_manual_number ? `随车手册 ${entry.required_manual_number}，` : '';
-  const market = serialPolicies.get(sourceId)?.required_market === 'EU' ? '欧洲版，版次 ' + (serialPolicy.required_manual_issue ?? '') + '，' : '';
-  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '');
+  const market = marketContext(serialPolicy);
+  const equipment = equipmentContext(title, detail.content);
+  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + equipment;
   for (const model of models) {
     const hits = await search(prefix + title, brand, model);
+    if (equipment) {
+      const missing = await search(prefix.slice(0, -equipment.length) + title, brand, model);
+      assert.ok(missing.every(hit => hit.entryId !== id), id + ' 未提供报码所需设备');
+    }
     assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === sourceId && hit.locator === locator),
       `${id}: ${brand} ${model} 未检索到正确来源和定位`);
     if (minimumSerial) {
@@ -157,8 +185,9 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
       const lookup = '- 图表查值：' + terms + '｜' + answer;
       assert.equal(view.content.split('\n').includes(lookup), sid === alternative.source_id, id + ' 图表所属手册不一致');
     }
-    const serial = serialPolicies.get(alternative.source_id)?.minimum_machine_serial;
-    const query = [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
+    const alternativePolicy = serialPolicies.get(alternative.source_id);
+    const serial = alternativePolicy?.minimum_machine_serial;
+    const query = marketContext(alternativePolicy) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
       serial && '整机序列号 ' + serial, title].filter(Boolean).join('，');
     for (const model of alternative.models) {
       const hits = await search(query, brand, model);

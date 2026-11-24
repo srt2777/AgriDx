@@ -9,6 +9,8 @@ export interface KnowledgeChunk {
   text: string;
   entryId?: string;
   sourceId?: string;
+  /** The published sample number and whole-machine serial of a specific trial event. */
+  trialSample?: Readonly<{ number: number; serial: string }>;
   /** Independently reviewed editions of this fact. Only the chosen view reaches an answer. */
   editionEvidence?: KnowledgeChunk[];
   /** Bound by the archive loader after checking the entry, source and section. */
@@ -19,6 +21,8 @@ export interface KnowledgeChunk {
   engineModel?: string;
   requiredEngineBrand?: '上柴' | '东方红';
   faultCodes?: string[];
+  /** One reviewed table row. Its display variants describe a single condition and action. */
+  singleFaultRow?: true;
   /** A qualified code selects an independently reviewed row within this table. */
   controllerCodeTable?: true;
   models?: string[];
@@ -32,7 +36,7 @@ export interface KnowledgeChunk {
   powershiftEdition?: 'full' | 'partial';
   requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
   requiredManualNumber?: string;
-  requiredMarket?: 'EU';
+  requiredMarket?: 'EU' | 'JP';
   requiredManualIssue?: string;
   requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;
