@@ -20,6 +20,7 @@ type Entry = {
   model: string;
   models?: string[];
   required_manual_number?: string;
+  required_brake_system?: 'air';
   edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string }[];
   title: string;
   locator: string;
@@ -103,11 +104,21 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
   if (entry.models) assert.deepEqual(new Set(detail.models), new Set(entry.models), id);
   assert.equal(detail.locator, locator, id + ' 的 Agent 定位与归档不符');
   if (!detail.content.includes(locator)) {
-    // Older cards cite the complete physical and printed pagination together,
-    // and place the chapter title outside that citation in the catalog.
-    const pages = locator.split(/[；;]/).filter(piece => /^(?:PDF物理第|印刷页脚)/.test(piece));
-    assert.equal(pages.length, 2, id + ' 的正文缺少完整页码');
-    assert.ok(detail.content.split('\n').some((s: string) => s.includes(sourceId) && pages.every(p => s.includes(p))), id);
+    const sections = locator.split(/[；;]/);
+    const grouped = /^PDF物理第([\d、]+)页，印刷第([\d、]+)页$/.exec(sections[0]);
+    const evidence = detail.content.split('\n').filter((s: string) => s.includes(sourceId));
+    if (grouped && sections.length > 2) {
+      // Check every physical/printed pair and its caption, in the order in the book.
+      const rows = sections.slice(1).map(s => /^PDF物理第(\d+)页，印刷第(\d+)页，.+$/.exec(s));
+      assert.deepEqual(rows.map(row => row?.[1]), grouped[1].split('、'), id);
+      assert.deepEqual(rows.map(row => row?.[2]), grouped[2].split('、'), id);
+      assert.ok(evidence.some((s: string) => s.includes(sections.slice(1).join('；'))), id);
+    } else {
+      // Older cards place the chapter title outside the physical and printed page citation.
+      const pages = sections.filter(piece => /^(?:PDF物理第|印刷页脚)/.test(piece));
+      assert.equal(pages.length, 2, id + ' 的正文缺少完整页码');
+      assert.ok(evidence.some((s: string) => pages.every(p => s.includes(p))), id);
+    }
   }
   if (changedSections.has(sectionKey)) {
     const expected = changedSections.get(sectionKey);
@@ -122,9 +133,14 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
   const edition = entry.required_manual_number ? `随车手册 ${entry.required_manual_number}，` : '';
   const market = marketContext(serialPolicy);
   const equipment = equipmentContext(title, detail.content);
-  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + equipment;
+  const brakes = entry.required_brake_system === 'air' ? '实车装有气制动，' : '';
+  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + brakes + equipment;
   for (const model of models) {
     const hits = await search(prefix + title, brand, model);
+    if (brakes) {
+      const without = await search(market + edition + '实车未装气制动，' + title, brand, model);
+      assert.ok(without.every(hit => hit.entryId !== id), id + ' 无气制动实车召回了选装部件资料');
+    }
     if (equipment) {
       const missing = await search(prefix.slice(0, -equipment.length) + title, brand, model);
       assert.ok(missing.every(hit => hit.entryId !== id), id + ' 未提供报码所需设备');

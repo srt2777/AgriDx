@@ -57,7 +57,7 @@ before(() => {
 test('indexes each archived entry exactly once and preserves the 9 existing chunks', () => {
   const indexed = fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', 'utf8')
     .trim().split(/\r?\n/).map((line) => JSON.parse(line) as {
-      entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string; required_manual_number?: string;
+      entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string; required_manual_number?: string; required_brake_system?: 'air';
     });
   const sources = JSON.parse(fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/sources.json', 'utf8')) as {
     source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string;
@@ -68,7 +68,7 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   const entryText = new Map(peekKnowledgeSnapshot()!.chunks.map(chunk => [chunk.entryId, chunk.text]));
   assert.equal(stats().archivedEntries, indexed.length);
   assert.equal(stats().chunks, indexed.length + stats().learningEntries + 9);
-  const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type, required_manual_number }) => {
+  const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type, required_manual_number, required_brake_system }) => {
     let exactModel = models?.[0] ?? sourceModels.get(source_id)?.[0] ?? model;
     const range = sourceModels.get(source_id);
     const titleModels = resolveScope(title, {}).models.filter((item) => !['国三', '国四'].includes(item));
@@ -84,7 +84,8 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     }
     const minimum = serialLimits.get(source_id);
     const query = marketContext(sourceById.get(source_id)) + [required_manual_number && '随车手册 ' + required_manual_number,
-      minimum && '整机序列号 ' + minimum, equipmentContext(title, entryText.get(entry_id) ?? '') + title].filter(Boolean).join('，');
+      minimum && '整机序列号 ' + minimum, required_brake_system === 'air' && '实车装有气制动',
+      equipmentContext(title, entryText.get(entry_id) ?? '') + title].filter(Boolean).join('，');
     const found = retrieve(query, indexed.length, { ...tractor, brand, model: exactModel });
     const chunk = expectEntry(found, entry_id);
     assert.ok(chunk.sourceId);
