@@ -5,6 +5,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { tmpdir } from 'node:os';
 import { pathToFileURL } from 'node:url';
+import { isDeepStrictEqual } from 'node:util';
 import { createHash } from 'node:crypto';
 import { once } from 'node:events';
 import express from 'express';
@@ -143,6 +144,8 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         assert.deepEqual(await preview.json(), await node.json(), query);
       }
       await assertCatalogSelection({});
+      assert.ok(isDeepStrictEqual(await (await previewFetch('/api/knowledge/catalog')).json(), catalog),
+        'the decoded unfiltered preview must also match the original server object');
       const [nodeResponse, previewResponse] = await Promise.all([
         fetch(`${origin}/api/knowledge/relations`), previewFetch('/api/knowledge/relations'),
       ]);
