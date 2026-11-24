@@ -1,4 +1,5 @@
 import { queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
+import { requestedFaultCodes } from './fault-codes';
 
 export interface DiagnosticHistoryMessage {
   role: string;
@@ -106,8 +107,21 @@ function modelFromText(text: string, hasBrand: boolean, hasModel: boolean): stri
   if (explicit) return explicit;
   // Short model answers are common after the user has supplied the brand.
   const bare = text.trim().replace(/[，,。！!？?；;]+$/g, '').trim();
-  if (hasBrand && (!hasModel || /[a-z]/i.test(bare)) && /^(?=.*\d)[a-z0-9][a-z0-9.\-_ /()（）]*$/i.test(bare)) return bare;
+  if (hasBrand && (!hasModel || /[a-z]/i.test(bare)) && !/^(?:SPN|FMI)\s*\d/i.test(bare) &&
+      /^(?=.*\d)[a-z0-9][a-z0-9.\-_ /()（）]*$/i.test(bare)) return bare;
   return undefined;
+}
+
+/** A field-only user reply can complete one earlier user report on the same machine. */
+function completedPrintedReport(previous: string, answer: string) {
+  const field = /^(?:补充[，,:：]?\s*)?(SPN|FMI)\s*(?:是|为|[:：=#])?\s*(\d{1,7})[。.!！]?$/i.exec(answer);
+  if (!field || field[1].toUpperCase() === 'FMI' && field[2].length > 2) return;
+  const prior = requestedFaultCodes(previous, []);
+  if (prior.length !== 1 || !prior[0].incomplete || !/^(?:SPN|FMI) /.test(prior[0].number)) return;
+  const [label, digits] = prior[0].number.split(' ');
+  if (label === field[1].toUpperCase() || label === 'FMI' && digits.length > 2) return;
+  const code = label === 'SPN' ? `SPN ${digits} FMI ${field[2]}` : `SPN ${field[2]} FMI ${digits}`;
+  return { code, topic: previous.replace(/(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d{1,7}(?![.\da-z_])/i, code) };
 }
 
 type IdentityField = 'machineType' | 'brand' | 'model';
@@ -242,6 +256,12 @@ export function resolveDiagnosticContext(
 
     const body = withoutSelection(text);
     if (!body || identityOnly(text, model)) continue;
+    const report = !changed && !pendingIdentity.size && symptoms.length === 1 && completedPrintedReport(symptoms[0], body);
+    if (report) {
+      symptoms = [report.topic];
+      currentDeclaration = report.code;
+      continue;
+    }
     if (symptoms.length && !hints?.isNewTopic(text, symptoms[0]) && (isContinuation(body) || hints?.isFeedback(text))) symptoms = [symptoms[0], ...(symptoms.length > 1 ? symptoms.slice(-1) : []), body];
     else symptoms = [body];
   }

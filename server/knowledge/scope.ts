@@ -39,6 +39,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
   华测: ['华测', 'chcnav', '华测导航', 'huace'],
 };
 
+let indexedEngineNames = new Set<string>();
 let indexedManualNumbers: string[] = [];
 let indexedReferenceIds = new Set<string>();
 let trialReports = indexTrialReports([]);
@@ -111,7 +112,7 @@ export function archiveModelKey(model: string): string {
 
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
 }
 
 function publicationIdsIn(text: string): string[] {
@@ -157,7 +158,8 @@ const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+
 
 /** Rebuilt on reload so source model lists drive recognition as the archive grows. */
 export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readonly ArchiveSource[] = []): void {
-  const nextReportIndex = indexTrialReports(sources);
+  const nextReportIndex = indexTrialReports(sources, chunks);
+  indexedEngineNames = new Set(chunks.flatMap(chunk => chunk.engineModel ? [chunk.engineModel.toUpperCase()] : []));
   const numericBrands = new Map<string, Set<string>>();
   for (const source of sources) {
     const brand = source.brand && canonicalBrand(source.brand);
@@ -264,11 +266,48 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
     .replace(engineSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
 }
 
+// Metric thread sizes overlap tractor model names. Mask a size only where the
+// text identifies it as fastener hardware, preserving the offsets of real models.
+const metricThread = /(?<![a-z0-9_.-])[mｍ][ \t]*[0-9０-９]{1,2}(?:[ \t]*[×xｘ＊*][ \t]*[0-9０-９]+(?:[.．][0-9０-９]+)?){0,2}(?![a-z0-9０-９_.．-])/giu;
+function withoutFastenerSizes(text: string): string {
+  return text.replace(metricThread, (size: string, start: number) => {
+    const before = text.slice(0, start);
+    const after = text.slice(start + size.length);
+    if (/(?:机型|型号|拖拉机)[ \t:：]*(?:为|是)?[ \t]*$/u.test(before)) return size;
+    const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
+      /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
+    return part ? ' '.repeat(size.length) : size;
+  });
+}
+
+// A confirmed engine code can share a prefix with tractor models. Preserve offsets
+// and mask only a registered engine identified as an installed component in this text.
+function readInstalledEngines(text: string) {
+  const names: string[] = [];
+  if (!/配|搭载|装用|换装|发动机|柴油机/.test(text)) return { names, identity: text };
+  const identity = text.replace(/(?<![a-z0-9._/-])[a-z][a-z0-9]*(?:[./-][a-z0-9]+)*(?![a-z0-9._/-])/gi,
+    (token: string, start: number) => {
+      if (!/\d/.test(token)) return token;
+      const name = token.toUpperCase();
+      const known = indexedEngineNames.has(name);
+      const before = text.slice(0, start);
+      const after = text.slice(start + token.length);
+      const labelled = /(?:发动机|柴油机)(?:型号|机型|代号)?\s*[:：=]?\s*(?:为|是|采用)?\s*$/.test(before);
+      const equipped = /(?:配(?:套|备|装|有)?|搭载|装用|换装)\s*$/.test(before);
+      const engineAfter = /^\s*(?:型|系列)?(?:柴油机|发动机)/.test(after);
+      if (!labelled && !(known && engineAfter) &&
+          !(equipped && (engineAfter || known && !/^\s*(?:整机|拖拉机|变速箱|农具)/.test(after)))) return token;
+      names.push(name);
+      return known ? ' '.repeat(token.length) : token;
+    });
+  return { names, identity };
+}
+
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
-  const identity = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
-  const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(identity), true).replace(/-(?=lx\s*\d)/gi, '/')
-    .replace(/\b3J\d{3}-\d{4}-\d\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+  const identity = withoutFastenerSizes(readTrialReportNumbers(withoutReferences(text), trialReports).clean);
+  const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
+    .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
       (_match, unit:string, code:string) => unit + ' '.repeat(code.length))
     // LG manual table 2-2 and table 5-1a identify 6A3L as an engine family.
@@ -392,6 +431,7 @@ export interface ResolvedScope {
   manualIssues?: string[];
   matchedOnboardManual?: boolean;
   otherMarketEdition?: boolean;
+  nonEnglishManual?: boolean;
   ambiguous: boolean;
   identityConflict: boolean;
   tractorArchive: boolean;
@@ -443,7 +483,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const { identity: queryIdentity, trial } = trialScopeForQuery(query);
   // The full LR nameplate includes its slash suffix. Keep variants distinct.
   const namedEngines = queryIdentity.match(/\bLR[A-Z0-9-]*\d[A-Z0-9-]*\/\d+\b/gi) ?? [];
-  const engineModels = [context.engineModel, ...namedEngines].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
+  const engineModels = [context.engineModel, ...namedEngines, ...readInstalledEngines(queryIdentity).names].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
   const queryBrands = brandsIn(queryIdentity);
   const explicitBrand = context.brand?.trim();
   const contextBrands = brandsIn(explicitBrand || '');
@@ -543,12 +583,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
   const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:edition|版)\b/i);
   const otherMarketEdition = /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚)版|国行|美版|非欧(?:洲|盟)?版|(?:并非|不是|不是按|不属于)欧(?:洲|盟)?版|\b(?:North American|US|Chinese)\s+edition/i.test(queryIdentity);
+  const nonEnglishManual = /(?:中文|日文|日语|德文|法文|俄文)(?:版|手册|说明书)|\b(?:Chinese|Japanese|German|French|Russian)[ -]language\s+manual\b/i.test(queryIdentity);
   const airConditioning = equipmentMentioned(configurationText, /空调(?:系统)?|\bair[ -]condition(?:er|ing)\b/i);
   const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
   const noAirBrakes = /(?:未安装|未装|没安装|没装|没有安装|不带|未配(?:备)?|没配(?:备)?|没有配备)\s*(?:气刹|气制动|气压制动)|(?:没有|无)(?:气刹|气制动|气压制动)(?:系统)?(?=[，,、。；;？！?!\s]|$)|只(?:有|装有|配备)\s*(?:油刹|液压制动)|\b(?:without|not equipped with) air brakes?\b/i.test(configurationText);
   const airBrakes = airBrakeMention && !noAirBrakes;
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, japaneseEdition, incompatibleJapaneseMarket, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -564,6 +605,9 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
       !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
   if (chunk.requiredManualNumber && !scope.manualNumbers?.includes(chunk.requiredManualNumber)) return undefined;
   if (scope.manualNumbers?.length && !scope.manualNumbers.every(number => publicationIdsIn(chunk.version ?? '').includes(number))) return undefined;
+  // An English export table verifies its publication, not a separately named national edition.
+  if (chunk.spnFmiTable && chunk.scopeBoundary?.includes('英文出口版') && (scope.nonEnglishManual ||
+      !scope.manualNumbers?.length && (scope.europeanEdition || scope.japaneseEdition || scope.otherMarketEdition))) return undefined;
   if (!scope.brand && (chunk.requiresBrand || scope.models.some(name => ambiguousNumericModels.has(name)))) return undefined;
   if (chunk.configuration === 'CAB' && scope.cabExcluded) return undefined;
   if (scope.electric && brand !== '鸿鹄' && brand !== '千寻位置') return undefined;

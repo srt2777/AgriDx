@@ -79,3 +79,34 @@ test('a corroborating report must declare a verified link to the same model prim
   assert.throws(() => indexTrialReports([original, { ...appraisal, verified_pdf_pages: {} }]), /采信/);
   assert.throws(() => indexTrialReports([original, { ...appraisal, cites_trial_source_id: 'SRC-OTHER' }]), /采信/);
 });
+
+test('cross-model appraisal scope and a signed correction preserve the identity of the trial', () => {
+  const original: ArchiveSource = { source_id: 'SRC-ORIGINAL', brand: '雷沃', model: 'M1404-X', models: ['M1404-X'],
+    version: 'NJJC20180802-BK', document_type: '可靠性试验报告', path: 'trial.md', url: 'test', scope_boundary: '样机',
+    trial_samples: { '1': '63321TX51J3105162' }, superseded_trial_numbers: ['NJJC201800802-BK'],
+    verified_pdf_pages: { 1: '盖章更正，NJJC201800802-BK 改为 NJJC20180802-BK。' } };
+  const appraisal: ArchiveSource = { source_id: 'SRC-APPRAISAL', brand: '雷沃', model: 'M1404-5X', models: ['M1404-5X'],
+    version: 'GT202037225', document_type: '推广鉴定报告', path: 'appraisal.md', url: 'test', scope_boundary: '评价',
+    cites_trial_source_id: original.source_id, cited_trial_model: 'M1404-X',
+    verified_pdf_pages: { 9: '第六节采信 M1404-X 样机的 NJJC20180802-BK。' } };
+  const registry = indexTrialReports([original, appraisal]);
+  assert.deepEqual(readTrialReportNumbers('GT202037225 和 NJJC201800802-BK', registry).allowed, [original.source_id]);
+  assert.throws(() => indexTrialReports([original, { ...appraisal, cited_trial_model: 'M1404-X1' }]), /采信/);
+  assert.throws(() => indexTrialReports([original, { ...appraisal, verified_pdf_pages: { 9: '采信 M1404-X1 的 NJJC20180802-BK。' } }]), /采信/);
+  assert.throws(() => indexTrialReports([{ ...original, verified_pdf_pages: { 1: '仅列 NJJC20180802-BK。' } }]), /误印/);
+});
+
+test('the fault row matches the documented machine, hour and event without transferring the trial to the appraised model', () => {
+  const wanted = 'KB-TRIAL-WD-WG2604-202001032-S1R3';
+  const machine = { machineType: '拖拉机', brand: '沃得', model: 'WG2604' };
+  const hits = (query: string, model = 'WG2604') => retrieve(query, 5, { ...machine, model }).map(x => x.entryId);
+  assert.deepEqual(hits('JS2020TJ01046 的 1 号样机在 430.5 小时提升抖动，原因是什么？'), [wanted]);
+  assert.deepEqual(hits('202001032 的 2 号样机提升抖动，原因是什么？'), []);
+  assert.deepEqual(hits('202001032 的 1 号样机在 110.5 小时提升抖动，原因是什么？'), []);
+  assert.deepEqual(hits('JS2020TJ01046 的 1 号样机在 430.5 小时提升抖动，原因是什么？', 'WG2404'), []);
+  assert.deepEqual(hits('报告号 202001033 的 1 号样机在 430.5 小时提升抖动，原因是什么？'), []);
+  for (const number of ['报告编号 20200103', '试验号 2020010319', '202001033 的', '2020010320 报告的']) {
+    assert.deepEqual(hits(number + ' 1号样机在 430.5 小时提升抖动，发生了什么？'), []);
+  }
+  assert.equal(resolveScope('我查零件号 123456789，机罩怎么关？', machine).trial, undefined);
+});

@@ -4,7 +4,7 @@ import type { KnowledgeChunk } from '../knowledge/types';
 import { queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes } from '../knowledge/fault-codes';
+import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
 
@@ -25,6 +25,7 @@ export interface DiagnosticReplyInput {
   chunks: readonly KnowledgeChunk[];
   scope: RetrievalContext;
   coordination: CoordinationDecision;
+  faultCodeClarification?: FaultCodeClarification;
   progress?: string;
   priorReports?: readonly PriorDeviceReport[];
 }
@@ -114,7 +115,7 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
 /** Match the subject of a published figure across all eligible editions. Each
  * group names one required feature; alternatives are the terms a reader uses for it. */
 export function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
-  if (!/哪|多少|几(?:针|安|组|路|处|只|点)|多大|多久|何时|什么|为何|怎么(?:安排|处理)|怎样|如何|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+  if (!/哪|多少|几(?:针|安|组|路|处|只|点|次|圈|槽|分钟)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁控深|怎么(?:安排|处理|插销)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(question) ||
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
@@ -332,7 +333,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : '目前没有能直接支持本次机型诊断的匹配手册依据，不能据此确定部件故障或专用参数。',
   };
   const codeHint = !exact.length && (coordination.route === 'local' || coordination.route === 'clarify') &&
-    japaneseCodeScopeHint(input.query, scope);
+    (input.faultCodeClarification ?? japaneseCodeScopeHint(input.query, scope));
   if (codeHint) {
     reply.understanding = codeHint.text;
     reply.questions = [{ text: codeHint.question }];
@@ -376,7 +377,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
   const modelRow = scope.model && !scope.faultCodes?.length && !scope.engineModel
     ? modelTableReference(specQuestion, scope.model, exact) : undefined;
-  const requested = scope.model ? requestedFaultCodes(question, scope.faultCodes ?? []) : [];
+  const reportedQuery = exact.length === 1 && exact[0].spnFmiTable ? input.query : question;
+  const requested = scope.model ? requestedFaultCodes(queryWithoutIdentity(reportedQuery), scope.faultCodes ?? []) : [];
   const row = requested.length && exact.length === 1 && exact[0].singleFaultRow &&
     requested.every(item => matchesSingleFaultRow(exact[0].faultCodes ?? [], item)) ? exact[0] : undefined;
   const rowText = row && fields(row.text).find(field => field.label === '手册要点')?.text;
@@ -534,8 +536,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
     const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
-      reply.understanding = (bookOnly ? '这本手册的图表记载，' : '') + plain(readOnlyReference.text) + '\n' + reply.understanding;
-      if (publicationValue || editionSchedule || bookOnly) reply.supportLevel = 'reference_only';
+      reply.understanding = (bookOnly && !first.trialSample ? '这本手册的图表记载，' : '') + plain(readOnlyReference.text) + '\n' + reply.understanding;
+      if (publicationValue || editionSchedule || bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }
     if (!readOnlyReference && tableLookup) {

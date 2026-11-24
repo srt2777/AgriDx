@@ -3,7 +3,7 @@ import path from 'node:path';
 import { evidenceEditions, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, manualNumbersIn } from './scope';
 import { isArchiveId } from './evidence';
-import { documentedFaultCodes } from './fault-codes';
+import { documentedFaultCodes, documentedSpnFmiRows } from './fault-codes';
 import { trialSampleFor } from './trial-reports';
 
 const ARCHIVE_ROOT = path.resolve(process.cwd(), '知识库/整理后的知识库');
@@ -41,6 +41,7 @@ interface EditionEvidence extends EvidenceScope {
 export interface ArchiveEntry extends EvidenceScope {
   entry_id: string;
   trial_sample_number?: number;
+  trial_event?: { hours: string; fault: string };
   brand: string;
   model: string;
   edition_evidence?: EditionEvidence[];
@@ -112,6 +113,8 @@ export function parsePages(locator: string): { pdf?: string; printed?: string } 
 
 export interface ArchiveSource {
   cites_trial_source_id?: string;
+  cited_trial_model?: string;
+  superseded_trial_numbers?: string[];
   trial_samples?: Record<string, string>;
   brand?: string;
   sub_brand?: string;
@@ -204,6 +207,15 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
 
 function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
   let faultCodes = documentedFaultCodes(text);
+  const pages = parsePages(entry.locator);
+  const rows = documentedSpnFmiRows(text);
+  if (rows.length) {
+    if (faultCodes.length || entry.same_row_codes || !entry.models?.length || !pages?.printed ||
+        !pages.pdf || !source.verified_pdf_pages?.[pages.pdf]) {
+      throw new Error('SPN/FMI 原表须有精确机型、单一已核物理页及印刷页：' + entry.entry_id);
+    }
+    faultCodes = rows.map(row => row.code);
+  }
   if (entry.same_row_codes !== undefined) {
     const codes = entry.same_row_codes;
     const point = text.split('\n').find(line => line.startsWith('- 手册要点：'));
@@ -221,7 +233,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     text,
     entryId: entry.entry_id,
     sourceId: entry.source_id,
-    trialSample: trialSampleFor(source, entry.trial_sample_number, text),
+    trialSample: trialSampleFor(source, entry.trial_sample_number, text, entry.trial_event),
     indexedReference: Object.freeze({ entryId: entry.entry_id, sourceId: entry.source_id }),
     // 条目保留历史品牌标签以维持既有批次字节基线；检索与目录统一使用来源主品牌。
     brand: source.brand ?? entry.brand,
@@ -255,8 +267,9 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     sourceDocumentType: source.document_type,
     ...(faultCodes.length ? { faultCodes } : {}),
     ...(entry.same_row_codes ? { singleFaultRow: true as const } : {}),
+    ...(rows.length ? { spnFmiTable: true as const } : {}),
     ...(faultCodes.length && /^- 报码释义：[A-Z][A-Z0-9]+[ \t]+\d+\.\d+/m.test(text) ? { controllerCodeTable: true as const } : {}),
-    pages: parsePages(entry.locator),
+    pages,
     ...(entry.roles ? { roles: [...entry.roles], roleBasis: entry.role_basis } : {}),
     ...(entry.risk_level ? { riskLevel: entry.risk_level, riskBasis: entry.risk_basis } : {}),
   };

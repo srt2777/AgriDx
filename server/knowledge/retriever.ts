@@ -15,7 +15,7 @@ import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } 
 import { archiveApplicability, archiveModelKey, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
-import { requestedFaultCodes, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow } from './fault-codes';
+import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
 import { componentsForEvidence } from './common';
 
@@ -24,6 +24,7 @@ interface IndexedChunk {
   heading: string;
   haystack: string;
   tableSymptom?: string;
+  requiredSubjects?: string[][];
   applicabilityKey: string;
 }
 
@@ -45,6 +46,7 @@ let preparedSnapshot: KnowledgeSnapshot | undefined;
 let manualScopes: KnowledgeChunk[] = [];
 let chunksByFaultNumber = new Map<string, { controller?: string; chunk: KnowledgeChunk }[]>();
 let singleRowViews: KnowledgeChunk[] = [];
+let spnFmiTables: KnowledgeChunk[] = [];
 let threeFieldCodeScopes: KnowledgeChunk[] = [];
 let integerCodeScopes: KnowledgeChunk[] = [];
 let displayCodeScopes: KnowledgeChunk[] = [];
@@ -127,15 +129,17 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
 
 function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
+  const subject = /^- 检索对象：([^\r\n]+)$/m.exec(chunk.text)?.[1];
   // Precompute lexical text once, keeping citations/identity from inflating symptom scores.
   const body = chunk.entryId ? chunk.text.split('\n')
     .filter((line) => !/^(?:- )?(?:证据|故障证据|来源|来源编号|资料来源|原始|定位|适用|状态|验证状态)[^：:]*[：:]/.test(line))
     .join('\n').replace(/\b(?:SRC|KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+\b/g, '') : chunk.text;
   return { chunk: { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
+    requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
-    applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample,
+    applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample, chunk.spnFmiTable,
       chunk.engineModel, chunk.requiredEngineBrand, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
@@ -174,6 +178,7 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   manualScopes = [...new Map(allViews.filter(item => item.chunk.sourceId && manualIds.has(item.chunk.sourceId))
     .map(item => [item.applicabilityKey, item.chunk])).values()];
   chunksByFaultNumber = new Map();
+  spnFmiTables = [];
   positionsByEntryId = new Map();
   const displayScopes = new Map<string, KnowledgeChunk>();
   const threeFieldScopes = new Map<string, KnowledgeChunk>();
@@ -187,6 +192,20 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   }
   for (const { chunk, applicabilityKey } of allViews) {
     if (referenceVerification(chunk.status) === 'failed') continue;
+    if (chunk.spnFmiTable) {
+      if (referenceVerification(chunk.status) !== 'verified') continue;
+      spnFmiTables.push(chunk);
+      const source = chunk.text.split('\n').filter(line => !line.startsWith('- 报码释义：')).join('\n');
+      for (const { code, meaning } of documentedSpnFmiRows(chunk.text)) {
+        const key = faultCodeKey(code);
+        const matching = chunksByFaultNumber.get(key) ?? [];
+        // A code match exposes just the selected row, under the original archive ID and page.
+        matching.push({ chunk: { ...chunk, singleFaultRow: true, faultCodes: [code],
+          text: '- 手册要点：' + code + '，' + meaning + '\n' + source } });
+        chunksByFaultNumber.set(key, matching);
+      }
+      continue;
+    }
     for (const code of chunk.faultCodes ?? []) {
       const [prefixOrCode, number] = code.split(' ');
       const controller = number ? prefixOrCode : undefined;
@@ -239,13 +258,18 @@ export function retrieveWithDiagnostics(query: string, k = MAX_CHUNKS_IN_PROMPT,
   const found = retrieve(query, k, context, options);
   const manualAvailable = hasApplicableManual(query, context);
   const outcome = manualAvailable === false ? 'no_manual' as const : found.length ? 'insufficient_evidence' as const : 'no_results' as const;
-  const ambiguity = getFaultCodeAmbiguity(query, context);
-  return { chunks: found, manualAvailable, outcome, ...(ambiguity.length ? { faultCodeAmbiguity: ambiguity } : {}) };
+  const { ambiguity, clarification } = getFaultCodeDiagnostics(query, context);
+  return { chunks: found, manualAvailable, outcome, ...(ambiguity.length ? { faultCodeAmbiguity: ambiguity } : {}),
+    ...(clarification ? { faultCodeClarification: clarification } : {}) };
 }
 
 export function getFaultCodeAmbiguity(query: string, context: RetrievalContext) {
-  if (!chunksByFaultNumber.size) return [];
-  return findFaultCodeEvidence(query, context, resolveScope(query, context))?.ambiguity ?? [];
+  return getFaultCodeDiagnostics(query, context).ambiguity;
+}
+
+export function getFaultCodeDiagnostics(query: string, context: RetrievalContext) {
+  const evidence = chunksByFaultNumber.size ? findFaultCodeEvidence(query, context, resolveScope(query, context)) : undefined;
+  return { ambiguity: evidence?.ambiguity ?? [], clarification: evidence?.clarification };
 }
 
 /** Explain a missing identity field without returning an inapplicable row's condition or action. */
@@ -293,6 +317,39 @@ export function japaneseCodeScopeHint(query: string, context: RetrievalContext) 
   return {text: (owners.size === 1 ? `相关已核表行的控制器是 ${[...owners][0]}。` : '') +
     '这组报码无法与所选手册中的同一条已核原表行对应。',
     question:'请按仪表复核控制器、完整报码和 FMI，并在本机型、本品番的对应行查处置。'};
+}
+
+function spnFmiTableGap(requests: readonly FaultCodeQuery[], scope: ResolvedScope) {
+  if (!requests.length) return;
+  if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || scope.electric) return;
+  const spns = new Set(requests.flatMap(r => r.number.startsWith('SPN ') ? String(Number(r.number.slice(4))) :
+    r.number.includes('.') ? String(Number(r.number.split('.')[0])) : []));
+  const knownSpn = spns.size > 0 && spnFmiTables.some(table => (!scope.brand || table.brand === scope.brand) &&
+    table.faultCodes?.some(code => spns.has(faultCodeKey(code).split('.')[0])));
+  // A unit followed by a decimal, such as MPa 1.25, can resemble a controller code.
+  // An entry in an SPN/FMI table is relevant only when labelled or when the SPN is documented.
+  if (!knownSpn && !requests.some(r => r.spnFmi || /^(?:SPN|FMI) /.test(r.number))) return;
+  const tables = spnFmiTables.filter(table => archiveApplicability(table, scope) === 'matched');
+  if (!tables.length) {
+    if (scope.brand && knownSpn) {
+      return { text: '尚未找到与所报机型和手册版本均相符的故障表行。',
+        question: '请核对铭牌完整型号、随车手册编号和语言版本，再抄录同一条报码的 SPN 和 FMI。' };
+    }
+    return;
+  }
+  const request = requests[0];
+  const text = '这组信息还不能定位到本册故障码表的同一行。';
+  if (requests.length === 1 && !request.controller && request.incomplete) {
+    const [field, value] = request.number.split(' ');
+    if (field === 'SPN') {
+      const references = tables.filter(table => table.faultCodes?.some(code => faultCodeKey(code).split('.')[0] === String(Number(value))));
+      return { text, question: '请抄录仪表上与 SPN ' + value + ' 同一条报码的 FMI。', references };
+    }
+    if (field === 'FMI') return { text, question: '请抄录仪表上与 FMI ' + value + ' 同一条报码的 SPN。' };
+  }
+  if (requests.some(r => r.controller)) return { text: '本册故障表只列 SPN 和 FMI，无法核实所报控制器与这行的对应关系。',
+    question: '请核对仪表显示的控制器名称、同一条 SPN/FMI 及随车手册编号。' };
+  return { text, question: '请按仪表逐条抄录成对的 SPN 和 FMI，并核对随车手册编号。' };
 }
 
 function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: ResolvedScope) {
@@ -361,7 +418,19 @@ function findFaultCodeEvidence(query: string, context: RetrievalContext, scope: 
       resolved.set(chunk, chunk.singleFaultRow || request.controller || !isDotted ? applicability : 'pending');
     }
   }
-  return recognized ? { resolved, ambiguity, requests } : undefined;
+  let clarification: FaultCodeClarification | undefined;
+  const gap = !resolved.size && spnFmiTableGap(requests, scope);
+  if (gap) {
+    recognized = true;
+    clarification = { text: gap.text, question: gap.question };
+    // A known SPN can locate a page. Keep all unreported FMI values and meanings out of the Agent context.
+    for (const table of gap.references ?? []) {
+      const reference = { ...table, faultCodes: undefined, heading: table.entryId + '｜' + requests[0].number + ' 故障表位置',
+        text: '- 查阅说明：' + gap.question + '\n- 证据：' + table.locator };
+      resolved.set(reference, 'pending');
+    }
+  }
+  return recognized ? { resolved, ambiguity, requests, clarification } : undefined;
 }
 
 /** Compatibility entry: retrieval, catalog and health share one validated generation. */
@@ -600,6 +669,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const namedScope = Boolean(scope.brand || scope.models.some(model => !['国三', '国四'].includes(model)));
   const organization = snapshot.retrievalOrganization;
   const symptomText = queryWithoutIdentity(query);
+  const subjectText = symptomText.normalize('NFKC').toLowerCase().replace(/\s/g, '');
   const symptomPhrases = /手册|原表|原因|为何|为什么|怎么回事/.test(symptomText) ? faultSymptomPhrases(symptomText) : [];
   const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
@@ -634,7 +704,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
         ? chunk.faultCodes?.filter(code => qualified.has(faultCodeKey(code))) : chunk.faultCodes;
       exactMatches.push(cloneChunk({ ...chunk, text: selected, faultCodes: codes, applicability,
         retrieval: { tier: (chunk.models?.length ?? 0) > 1 ? 'series' : 'exact',
-          basis: [applicability === 'matched' ? '完整故障码精确匹配，车型已筛选' : '资料记录了该故障码，控制器或整机配置需核对'],
+          basis: [applicability === 'matched' ? '完整故障码精确匹配，车型已筛选' :
+            faultCodeEvidence.clarification?.question ?? '资料记录了该故障码，控制器或整机配置需核对'],
           referenceOnly: applicability !== 'matched', recall: 'keyword' },
         relevance: { score: 100, method: 'keyword-weighted-overlap', calibrated: false } }));
       if (exactMatches.length === limit) break;
@@ -678,6 +749,9 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       selectedEditions.set(position, indexed);
     }
     const c = indexed.chunk;
+    // An alarm colour or start-up condition alone can match unrelated instruments.
+    // On a card with explicit subject groups, require one name from each group.
+    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => subjectText.includes(name)))) continue;
     // A failed review cannot consume a top-k slot or reach either answer path.
     if (referenceVerification(c.status) === 'failed') continue;
     if (scope.trial?.sourceIds && !c.sourceId) continue;
@@ -698,7 +772,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     const modelApplicability = learning ? undefined : applicabilityByScope.get(indexed.applicabilityKey);
     // Without a controller-qualified code this is a document reference, even
     // if the machine model and serial happen to match the book exactly.
-    const applicability = c.controllerCodeTable && modelApplicability ? 'pending' : modelApplicability;
+    const tableReference = c.controllerCodeTable || c.spnFmiTable && !requestedIds.size;
+    const applicability = tableReference && modelApplicability ? 'pending' : modelApplicability;
     // A named machine may receive explicitly labelled general references when
     // its applicable documents do not cover this question. Explicit IDs remain isolated lookups.
     if (learning ? !(scope.openArchive || generalAllowed && namedScope || (requestedIds.size && generalAllowed))
@@ -728,7 +803,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
           : { tier: c.models && c.models.length > 1 ? 'series' : 'exact',
             basis: [applicability === 'pending' ? '机型专用资料可作为通用排查参考，尚未证明适用于当前设备' :
               c.models && c.models.length > 1 ? '来源明确列出的车型范围覆盖当前选择；未通过前缀推断' : '归档品牌与明确型号适用性筛选',
-              ...(applicability === 'pending' ? [c.controllerCodeTable ? '需提供控制单元及完整报码才能引用码义' : '具体机型或配置仍待核对'] : [])], referenceOnly: applicability !== 'matched', recall: 'keyword' },
+              ...(applicability === 'pending' ? [c.controllerCodeTable ? '需提供控制单元及完整报码才能引用码义' :
+                c.spnFmiTable ? '需提供同一条报码的 SPN 和 FMI 才能选定表行' : '具体机型或配置仍待核对'] : [])], referenceOnly: applicability !== 'matched', recall: 'keyword' },
         relevance: { score, method: 'keyword-weighted-overlap', calibrated: false } };
       scored.push(entry);
       scoredByPosition.set(position, entry);
@@ -809,7 +885,10 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   }
   // An uncoded title or symptom can locate a table, but cannot select any
   // circuit within it. Keep this reference within the Agent search budget.
-  result = result.map(chunk => chunk.controllerCodeTable ? { ...chunk,
+  result = result.map(chunk => chunk.spnFmiTable && !requestedIds.size ? { ...chunk, applicability: 'pending', faultCodes: undefined,
+    heading: chunk.heading.replace(/\bSPN \d+(?: FMI \d+)?\s*/g, ''),
+    text: '- 查阅说明：请提供同一条报码的 SPN 和 FMI，以便定位原表行。\n- 证据：' + chunk.locator,
+  } : chunk.controllerCodeTable ? { ...chunk,
     text: chunk.text.split('\n').filter(line => !/^- (?:故障码|诊断步骤|代码原页|报码释义)：/.test(line)).join('\n') +
       '\n- 查阅说明：提供仪表上的控制器前缀和完整报码后可查询对应的原表行。',
   } : chunk);

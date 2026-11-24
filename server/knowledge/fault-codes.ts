@@ -1,4 +1,5 @@
 const dottedCode = '\\d{1,7}\\.\\d{1,2}';
+const printedSpnFmi = /^SPN (\d{1,7}) FMI (\d{1,2})$/;
 export const integerDisplayCode = /^\d{4,5}$/;
 const controller = '[A-Z][A-Z0-9]{1,7}';
 const powertrainCode = 'P[A-F0-9]{4}';
@@ -45,6 +46,23 @@ export function documentedFaultCodes(body: string): string[] {
   return [...codes];
 }
 
+/** A handbook may print just SPN and FMI, without a controller or an alternate P code. */
+export function documentedSpnFmiRows(body: string) {
+  const rows: { code: string; meaning: string }[] = [];
+  if (!body.includes('- 报码释义：SPN')) return rows;
+  const seen = new Set<string>();
+  for (const line of body.split('\n').filter(line => line.startsWith('- 报码释义：'))) {
+    const [code, meaning, extra] = line.slice('- 报码释义：'.length).split('｜');
+    const key = faultCodeKey(code);
+    if (!printedSpnFmi.test(code) || !meaning?.trim() || extra !== undefined || seen.has(key)) {
+      throw new Error('SPN/FMI 原表每行须有唯一的完整报码和释义：' + line);
+    }
+    seen.add(key);
+    rows.push({ code, meaning: meaning.trim() });
+  }
+  return rows;
+}
+
 export interface FaultCodeQuery {
   number: string;
   controller?: string;
@@ -53,10 +71,18 @@ export interface FaultCodeQuery {
   spnFmi?: true;
 }
 
+export interface FaultCodeClarification {
+  text: string;
+  question: string;
+}
+
 /** A P code and an SPN/FMI code may be printed in one row. A different controller or FMI selects a different row. */
 export function matchesSingleFaultRow(codes: readonly string[], request: FaultCodeQuery): boolean {
   if (request.incomplete) return false;
   const number = faultCodeKey(request.number);
+  if (codes.length === 1 && printedSpnFmi.test(codes[0])) {
+    return request.spnFmi === true && !request.controller && faultCodeKey(codes[0]) === number;
+  }
   const qualified = codes.find(code => code.includes('.'))?.split(' ');
   if (!qualified || request.controller && qualified[0] !== request.controller) return false;
   if (request.number.includes('.')) return Boolean(request.controller || request.spnFmi) && faultCodeKey(qualified[1]) === number;
@@ -70,6 +96,8 @@ function isThreeFieldFaultCode(text: string) {
 
 /** Normalize lookup punctuation while keeping zero padding in three-field display codes. */
 export function faultCodeKey(code: string) {
+  const pair = printedSpnFmi.exec(code);
+  if (pair) return Number(pair[1]) + '.' + Number(pair[2]);
   if (code.includes('/') || code.includes('／')) return code.replace(/[ \t]/g, '').replaceAll('／', '/');
   return code.includes('.') ? code.replace(/\d+/g, digits => String(Number(digits))) :
     code.toUpperCase().replace(/^ERROR[-‐‑–]\s*/, 'ERROR-');
@@ -133,43 +161,71 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
   const requests = new Map<string, FaultCodeQuery>();
   const label = /(?:故障代码|错误代码|故障码|报码|报警码|错误码|\b(?:dtc|fault code|error code)\b)\s*[：:=]?\s*/gi;
   const codePattern = new RegExp(`(?<![a-z0-9_.-])(?:(?:(${controller})[ \\t]+)?(${dottedCode})|(${namedCode}))(?![a-z0-9_.-])`, 'gi');
-  function readPrintedFields(text: string) {
-    const owner = (position: number, end: number) => {
-      const before = /\b([A-Z]{2,7}\d?)\s*(?:(?:仪表|控制器|单元)?(?:的|报(?:码|出|了)?|显示)\s*)?[:：,，、]?\s*$/i.exec(text.slice(0, position));
-      const after = /^\s*[,，、（(]?\s*(?:控制器|控制单元|前缀)\s*(?:显示|是|为)?\s*[:：]?\s*([A-Z]{2,7}\d?)(?![A-Z\d])/i.exec(text.slice(end));
-      const name = before?.[1];
-      const prefix = name && !/^(?:SPN|FMI|DTC|CODE|FAULT|ERROR|REPORTS?|SHOWS?|READS?|IS|AND|OR|JP|KUBOTA)$/i.test(name)
-        ? name.toUpperCase() : undefined;
-      if (prefix && after && prefix !== after[1].toUpperCase()) return 'CONFLICT';
-      return prefix ?? after?.[1].toUpperCase();
-    };
-    const pair = /(?<![a-z0-9_.-])SPN\s*[:：=#]?\s*(\d{1,7})(?![.\da-z_])(?:[\s、,，/／;；:：-]*(?:和|与|及)?\s*)FMI\s*[:：=#]?\s*(\d{1,2})(?![.\da-z_])/gi;
-    for (const match of text.matchAll(pair)) {
-      const controller = owner(match.index, match.index + match[0].length);
-      const number = match[1] + '.' + match[2];
-      requests.set(`${controller ?? ''} ${faultCodeKey(number)}`, { number, controller, explicit: true, spnFmi: true });
+  const controllerName = (word?: string) => word &&
+    !/^(?:SPN|FMI|DTC|CODE|FAULT|ERROR|REPORTS?|SHOWS?|READS?|IS|AND|OR|JP|KUBOTA)$/i.test(word) ? word.toUpperCase() : undefined;
+  const declarations = new Set<string>();
+  for (const value of reported) {
+    const name = controllerName(value.trim());
+    if (name && /^[A-Z]{2,7}\d?$/.test(name)) declarations.add(name);
+  }
+  for (const text of [query, ...reported]) {
+    for (const match of text.matchAll(/(?:控制器|控制单元|前缀|\bcontroller)\s*(?:名称|型号)?\s*(?:显示|是|为|is)?\s*[:：=]?\s*([A-Z]{2,7}\d?)(?![A-Z\d])|(?<![a-z0-9_.-])([A-Z]{2,7}\d?)\s*(?:控制器|控制单元)/gi)) {
+      const name = controllerName(match[1] ?? match[2]);
+      if (name) declarations.add(name);
     }
-    for (const match of text.replace(pair, ' ').matchAll(/(?<![a-z0-9_.-])(SPN|FMI)\s*[:：=#]?\s*(\d{1,7})(?![.\da-z_])/gi)) {
+  }
+  // A subsystem name on its own does not identify the abbreviation used by another manual.
+  if (!declarations.size) {
+    for (const text of [query, ...reported]) {
+      for (const match of text.matchAll(/(?:发动机|变速箱|车身|液压|制动|后处理|仪表)(?:电子)?控制(?:器|单元)(?!\s*[A-Z]{2,7}\b)/gi)) declarations.add(match[0]);
+    }
+  }
+  function readPrintedFields(text: string) {
+    let found = false;
+    const owner = (position: number) => {
+      const before = /(?<![a-z0-9_.-])([A-Z]{2,7}\d?)\s*(?:(?:仪表|控制器|单元)?(?:的|报(?:码|出|了)?|显示)\s*)?[:：,，、]?\s*$/i.exec(text.slice(0, position));
+      const prefix = controllerName(before?.[1]);
+      const owners = new Set(declarations);
+      if (prefix) owners.add(prefix);
+      return owners.size > 1 ? 'CONFLICT' : [...owners][0];
+    };
+    const pair = /(?<![a-z0-9_.-])(?:SPN\s*[:：=#]?\s*(\d{1,7})(?![.\da-z_])[\s、,，/／;；:：-]*(?:和|与|及)?\s*FMI\s*[:：=#]?\s*(\d{1,2})|FMI\s*[:：=#]?\s*(\d{1,2})(?![.\da-z_])[\s、,，/／;；:：-]*(?:和|与|及)?\s*SPN\s*[:：=#]?\s*(\d{1,7}))(?![.\da-z_])/gi;
+    for (const match of text.matchAll(pair)) {
+      found = true;
+      const controller = owner(match.index);
+      const number = (match[1] ?? match[4]) + '.' + (match[2] ?? match[3]);
+      const record = (value: string) => requests.set(`${controller ?? ''} ${faultCodeKey(value)}`, { number: value, controller, explicit: true, spnFmi: true });
+      record(number);
+      // Keep shorthand lists distinct, e.g. SPN 3071 FMI 01/02. They cannot select one row.
+      const tail = /^(?:\s*(?:[/／、,，~～-]|或|和|与|至)\s*\d{1,7}(?![.\da-z_]|\s*(?:分钟|小时|秒|年|月|日|次|伏|转)))+/i.exec(text.slice(match.index + match[0].length));
+      for (const digits of tail?.[0].match(/\d+/g) ?? []) record(match[1] ? match[1] + '.' + digits : digits + '.' + match[3]);
+    }
+    for (const match of text.replace(pair, value => ' '.repeat(value.length)).matchAll(/(?<![a-z0-9_.-])(SPN|FMI)\s*[:：=#]?\s*(\d{1,7})(?![.\da-z_])/gi)) {
+      found = true;
       const field = match[1].toUpperCase() + ' ' + match[2];
-      requests.set(field, {number:field, explicit:true, incomplete:true});
+      requests.set(field, {number:field, controller:owner(match.index), explicit:true, incomplete:true});
     }
     for (const match of text.matchAll(/(?<![a-z0-9_.-])P[A-F0-9]{4}(?![a-z0-9_.-])/gi)) {
-      const controller = owner(match.index, match.index + match[0].length);
+      const controller = owner(match.index);
       if (!controller) continue;
       const number = faultCodeKey(match[0]);
       requests.set(controller + ' ' + number, { number, controller, explicit: true });
     }
+    return found;
   }
   function read(text: string, explicit: boolean) {
     const standalone = text.trim().replace(/[?？。！!]+$/u, '');
+    let found = false;
     for (const match of text.matchAll(codePattern)) {
       const prefix = match[1]?.toUpperCase();
       const wholeCode = explicit || match[0] === standalone;
       if (!prefix && !wholeCode && !match[3]) continue;
+      found = true;
       const number = match[3] ? faultCodeKey(match[3]) : match[2];
       const key = `${prefix ?? ''} ${faultCodeKey(number)}`;
       requests.set(key, { number, controller: prefix, explicit: wholeCode || requests.get(key)?.explicit === true });
     }
+    return found;
   }
   function readIncomplete(text: string) {
     if (isThreeFieldFaultCode(text)) return;
@@ -199,14 +255,20 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
     requests.set(` ${number}`, { number, explicit: code === bare || labelBeforeCode.test(query.slice(0, match.index)) });
   }
   if (incompleteFaultCodePattern.exec(bare)?.[0] === bare) readIncomplete(bare);
+  const unrecognizedReports: string[] = [];
   for (const value of reported) {
     const text = normalizeReport(value).replace(label, '').trim();
-    readPrintedFields(text);
+    const hasCode = read(text, false);
+    const hasPrintedField = readPrintedFields(text);
     if (isThreeFieldFaultCode(text) || integerDisplayCode.test(text)) {
       const number = faultCodeKey(text);
       requests.set(` ${number}`, { number, explicit: true });
     } else if (incompleteFaultCodePattern.exec(text)?.[0] === text) readIncomplete(text);
-    if (fullCode.test(text) || new RegExp(`^${dottedCode}$`).test(text)) read(text, true);
+    else if (fullCode.test(text) || new RegExp(`^${dottedCode}$`).test(text)) read(text, true);
+    else if (text && !hasCode && !hasPrintedField) unrecognizedReports.push(text);
+  }
+  if ([...requests.values()].some(request => request.spnFmi)) {
+    for (const number of unrecognizedReports) requests.set('reported ' + number, { number, explicit: true, incomplete: true });
   }
   // When both the query and the structured context carry the same code, use the
   // explicitly supplied controller instead of adding a second bare request.

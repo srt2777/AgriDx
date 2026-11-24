@@ -2,7 +2,7 @@ import type { CoordinationDecision, DiagnosisCandidateAssessment, DiagnosticCove
 import type { KnowledgeChunk } from '../knowledge/retriever';
 import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext, type ResolvedScope } from '../knowledge/scope';
 import { hasIndexedReference, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from '../knowledge/evidence';
-import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes } from '../knowledge/fault-codes';
+import { faultCodeKey, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { diagramReference } from './reply';
 export { requiredDiagnosticCoverage } from '../knowledge/evidence';
 
@@ -24,6 +24,7 @@ export interface DiagnosisRouterInput {
   scope: RetrievalContext & { engineModel?: string; faultCodes?: string[] };
   retrieved: KnowledgeChunk[];
   clarificationNeeded: boolean;
+  faultCodeClarification?: FaultCodeClarification;
   requestedMode?: DiagnosisMode;
   llmConfigured: boolean;
   llmConfigValid?: boolean;
@@ -41,7 +42,7 @@ const INTRUSIVE_REQUEST = /拆卸|拆装|怎么拆|如何拆|怎么换|如何换
 const PARAMETER_REQUEST = /故障码.*(?:含义|意思|解释)|(?:含义|解释).*故障码|(?:压力|扭矩|间隙|电压|温度).*(?:标准|多少|参数)|(?:标准|规定).*(?:压力|扭矩|间隙|电压|温度)/;
 const SYNTHESIS_REQUEST = /综合|比较|对比|多种故障|多个故障|一起分析/;
 
-function exactLookup(question: string, found: KnowledgeChunk[], scope: RetrievalContext, resolved: ResolvedScope): KnowledgeChunk | undefined {
+function exactLookup(question: string, found: KnowledgeChunk[], scope: RetrievalContext, resolved: ResolvedScope, query: string): KnowledgeChunk | undefined {
   const samples = found.filter(chunk => chunk.trialSample && hasIndexedReference(chunk) &&
     referenceVerification(chunk.status) === 'verified' && chunk.applicability === 'matched' &&
     !chunk.retrieval?.referenceOnly && archiveApplicability(chunk, resolved) === 'matched');
@@ -55,7 +56,7 @@ function exactLookup(question: string, found: KnowledgeChunk[], scope: Retrieval
   if (row && scope.model && row.applicability === 'matched' && !row.retrieval?.referenceOnly &&
       hasIndexedReference(row) && referenceVerification(row.status) === 'verified' && archiveApplicability(row, resolved) === 'matched' &&
       !/为什么|根本原因|分析|比较|综合|还伴随|还出现|另外|短接|绕过|拆卸|怎么拆|如何拆/.test(question)) {
-    const requests = requestedFaultCodes(question, scope.faultCodes ?? []);
+    const requests = requestedFaultCodes(queryWithoutIdentity(row.spnFmiTable ? query : question), scope.faultCodes ?? []);
     if (requests.length && requests.every(request => matchesSingleFaultRow(row.faultCodes ?? [], request))) return row;
   }
   if (!/查阅|查找|查看|原文|摘录|手册|资料|说明书/.test(question) || /为什么|原因|分析|比较|综合|诊断|怎么办/.test(question) || !scope.brand || !scope.model || resolved.identityConflict) return;
@@ -108,7 +109,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   const requiredCoverage = requiredDiagnosticCoverage(input.currentQuery);
   const validThresholds = Number.isFinite(config.highRelevanceThreshold) && Number.isFinite(config.mediumRelevanceThreshold) && config.mediumRelevanceThreshold > 0 && config.highRelevanceThreshold >= config.mediumRelevanceThreshold;
   const isAssisted = effectiveMode === 'ai_assisted';
-  const exact = isAssisted ? undefined : exactLookup(input.currentQuery, input.retrieved, input.scope, resolved);
+  const exact = isAssisted ? undefined : exactLookup(input.currentQuery, input.retrieved, input.scope, resolved, input.query);
   const indexedDocuments = new Map<string, string>();
   const conflictingEntryIds = new Set<string>();
   const candidates: DiagnosisCandidateAssessment[] = input.retrieved.map(chunk => {
@@ -186,6 +187,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
   if (riskLevel === 'unknown' && INTRUSIVE_REQUEST.test(`${input.query}\n${input.currentQuery}`)) return result('safe', 'unknown_operation_risk');
   if (input.clarificationNeeded || resolved.identityConflict || resolved.ambiguous) return result('clarify', 'identity_conflict');
   if (evidenceConflict) return result('clarify', 'knowledge_conflict');
+  if (input.faultCodeClarification) return result('clarify', 'insufficient_evidence');
   if (resolved.trial?.sourceIds && !usable.some(candidate => candidate.sourceIndexed)) return result('local', 'insufficient_evidence');
   if ((!resolved.brand || !resolved.models.length) && PARAMETER_REQUEST.test(input.currentQuery)) return result('clarify', 'identity_required');
   if (!config.configValid || !validThresholds) return result('local', 'invalid_config');

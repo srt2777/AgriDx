@@ -12,6 +12,7 @@ import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
 import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
 import { resolveScope, type RetrievalContext } from '../server/knowledge/scope';
 import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
+import { marketContext, equipmentContext } from '../scripts/knowledge-review/manual-query-context';
 
 const tractor = { machineType: '拖拉机' };
 const workmaster = { ...tractor, brand: '纽荷兰', model: 'WORKMASTER25' };
@@ -63,8 +64,8 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   }[];
   const sourceModels = new Map(sources.map((source) => [source.source_id, source.models]));
   const serialLimits = new Map(sources.map(source => [source.source_id, source.minimum_machine_serial]));
-  const markets = new Map(sources.map(source => [source.source_id, source.required_market]));
-  const issues = new Map(sources.map(source => [source.source_id, source.required_manual_issue]));
+  const sourceById = new Map(sources.map(source => [source.source_id, source]));
+  const entryText = new Map(peekKnowledgeSnapshot()!.chunks.map(chunk => [chunk.entryId, chunk.text]));
   assert.equal(stats().archivedEntries, indexed.length);
   assert.equal(stats().chunks, indexed.length + stats().learningEntries + 9);
   const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type, required_manual_number }) => {
@@ -82,8 +83,8 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
       exactModel = titleModels.join('/');
     }
     const minimum = serialLimits.get(source_id);
-    const query = [required_manual_number && '随车手册 ' + required_manual_number,
-      markets.get(source_id) === 'EU' && '欧洲版', issues.get(source_id) && '版次 ' + issues.get(source_id), minimum && '整机序列号 ' + minimum, title].filter(Boolean).join('，');
+    const query = marketContext(sourceById.get(source_id)) + [required_manual_number && '随车手册 ' + required_manual_number,
+      minimum && '整机序列号 ' + minimum, equipmentContext(title, entryText.get(entry_id) ?? '') + title].filter(Boolean).join('，');
     const found = retrieve(query, indexed.length, { ...tractor, brand, model: exactModel });
     const chunk = expectEntry(found, entry_id);
     assert.ok(chunk.sourceId);
@@ -397,6 +398,34 @@ test('biodiesel blend labels preserve the manual scope after loading Kubota B-se
   // family reads B20/B100 as models and the 8R context conflicts.
   assert.deepEqual(resolveScope('生物柴油使用要求与限制：B20与B100功率经济性影响', tractor).models, []);
   assert.equal(resolveScope('生物柴油使用要求与限制：B20与B100功率经济性影响', { ...tractor, brand: '约翰迪尔', model: '8R-2304(G4)' }).identityConflict, false);
+});
+
+test('metric fastener specifications preserve the tractor identity in a service question', () => {
+  const td = { ...tractor, brand: '雷沃', model: 'TD904' };
+  for (const query of [
+    '雷沃TD904发动机接变速箱的M12螺栓和变速箱接后桥的M12×1.5锁紧螺母各用多少扭矩？',
+    '雷沃TD904转向盘固定螺母也是M16，能直接取发动机至变速箱的数值吗？',
+    '雷沃TD904螺栓规格为 Ｍ１２ｘ１．５，其紧固条件是什么？',
+  ]) {
+    assert.deepEqual(resolveScope(query, td).models, ['td904'], query);
+    assert.equal(resolveScope(query, td).identityConflict, false, query);
+  }
+  assert.equal(resolveScope('机型 M12 使用哪个螺栓？', td).identityConflict, true);
+  assert.equal(resolveScope('久保田 M704K 的 M12 螺栓', td).identityConflict, true);
+  assert.equal(resolveScope('雷沃TA854使用M12螺丝', td).identityConflict, true);
+});
+
+test('indicator diagrams require their documented circuit when the lamp colour and operating condition match', () => {
+  const context = { ...tractor, brand: '东方红', model: '1604' };
+  const id = 'KB-YTO-1604-1804-HYD2015-010';
+  expectEntry(retrieve('起动后蓄电池充电报警灯常亮，建议查哪两个对象？', 6, context), id);
+  for (const query of ['起动后水温报警灯常亮，建议查哪两个对象？','起动后液压油压力灯常亮，建议查哪些东西？']) {
+    for (const vectorRecall of [false, true]) {
+      assert.equal(retrieveAll(query, 100, context, { vectorRecall }).some(hit => hit.entryId === id), false, query);
+    }
+  }
+  expectEntry(retrieve(id, 6, context), id);
+  assert.ok(!retrieve(id, 6, { ...context, model:'LG1604' }).some(hit => hit.entryId === id));
 });
 
 test('does not apply WORKMASTER25 entries to WORKMASTER25S or an unsupported model', () => {

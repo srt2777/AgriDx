@@ -10,7 +10,7 @@ export interface KnowledgeChunk {
   entryId?: string;
   sourceId?: string;
   /** The published sample number and whole-machine serial of a specific trial event. */
-  trialSample?: Readonly<{ number: number; serial: string }>;
+  trialSample?: Readonly<{ number: number; serial: string; event?: Readonly<{ hours: number; fault: string }> }>;
   /** Independently reviewed editions of this fact. Only the chosen view reaches an answer. */
   editionEvidence?: KnowledgeChunk[];
   /** Bound by the archive loader after checking the entry, source and section. */
@@ -23,6 +23,8 @@ export interface KnowledgeChunk {
   faultCodes?: string[];
   /** One reviewed table row. Its display variants describe a single condition and action. */
   singleFaultRow?: true;
+  /** Each printed SPN/FMI pair selects a separate row on this cited page. No controller is documented. */
+  spnFmiTable?: true;
   /** A qualified code selects an independently reviewed row within this table. */
   controllerCodeTable?: true;
   models?: string[];

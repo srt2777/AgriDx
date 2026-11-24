@@ -4616,8 +4616,8 @@
     "source_level": "中国一拖第三装配厂署名的原始培训材料，由农机360公开提供原件",
     "collected_at": "2026-11-14",
     "storage_type": "link_and_source_record",
-    "sha256": "e0672488d0865126ae8ab515c0fdeb996b0fde703a984dcf701b4ca6d7aae202",
-    "bytes": 3151,
+    "sha256": "7a3533d5f16b33cae956d1b26dd4acedd7390fc8308d69a2b2563d33e5bdba15",
+    "bytes": 4601,
     "manual_sha256": "4726a83104d8f82e6accb30719d905e6e6a3972eaccc41d519e2ecfd27320191",
     "manual_bytes": 2683380,
     "manual_pdf_pages": 50,
@@ -4629,8 +4629,8 @@
       "19": "目视核对原件正文或图表，该页无印刷页码。",
       "25": "目视核对原件正文或图表，该页无印刷页码。",
       "26": "目视核对原件正文或图表，该页无印刷页码。",
-      "29": "目视核对原件正文或图表，该页无印刷页码。",
-      "30": "目视核对原件正文或图表，该页无印刷页码。",
+      "29": "目视核对原件正文或图表，该页无印刷页码。 核对“起动后蓄电池充电报警灯仍亮时，先查哪两个对象”、“发动机机油压力指示灯闪红时，怎样区分压力偏低和偏高”、“区分停车制动指示灯与制动储液罐液位报警”、“备用的油滤堵塞灯与液压油压力报警灯分别提示什么”的原页图文。",
+      "30": "目视核对原件正文或图表，该页无印刷页码。 核对“起动后蓄电池充电报警灯仍亮时，先查哪两个对象”、“区分停车制动指示灯与制动储液罐液位报警”、“备用的油滤堵塞灯与液压油压力报警灯分别提示什么”的原页图文。",
       "37": "目视核对原件正文或图表，该页无印刷页码。",
       "6": "目视核对原件正文或图表，该页无印刷页码。",
       "15": "目视核对原件正文或图表，该页无印刷页码。",
@@ -4650,7 +4650,12 @@
       "44": "目视核对原件正文或图表，该页无印刷页码。",
       "45": "目视核对原件正文或图表，该页无印刷页码。",
       "46": "目视核对原件正文或图表，该页无印刷页码。",
-      "47": "目视核对原件正文或图表，该页无印刷页码。"
+      "47": "目视核对原件正文或图表，该页无印刷页码。",
+      "9": "核对“核对湿式制动器图，手制动与行车制动用的是哪套制动器”的原页图文。",
+      "16": "核对“核对湿式制动器图，手制动与行车制动用的是哪套制动器”的原页图文。",
+      "17": "核对“核对湿式制动器图，手制动与行车制动用的是哪套制动器”的原页图文。",
+      "18": "核对“制动泵剖面图中，怎样辨认主缸活塞、平衡阀、止回阀和节流阀”的原页图文。",
+      "31": "核对“发动机机油压力指示灯闪红时，怎样区分压力偏低和偏高”的原页图文。"
     }
   },
   {
@@ -10034,19 +10039,32 @@
     "manual_sha256": "270b2bf964152c1bc27d131c35ff4c7619fa6ce19f551a08b91de9264fc56092",
     "manual_bytes": 1662032,
     "manual_pdf_pages": 58,
-    "sha256": "0cc27783f36306999659eb1dd2e148b45f6d97efcb5b3be9604c4b0272f90ee1",
-    "bytes": 1253,
+    "sha256": "710e80e47e1a6a122eab313fe687473569ba9e2b31579026dac77fd1828b860a",
+    "bytes": 4567,
     "hash_scope": "sha256/bytes为本地来源记录，manual_*为已取得原件。",
     "verified_pdf_pages": {
-      "1": "核对山东时风、SF系列俄文手册封面。",
-      "2": "核对两个铭牌型号、2WD/4WD与共同的发动机型式。",
+      "1": "核对山东时风、SF系列俄文手册封面。 封面为俄文 SF 系列使用说明书，署名 SHANDONG SHIFENG (GROUP) CO.,LTD。",
+      "2": "核对两个铭牌型号、2WD/4WD与共同的发动机型式。 SF240 两驱、SF244 四驱，均列 SF138-2。变速箱分别为 (3+1)×2 和 (4+1)×2。",
       "47": "目视复核印刷第47页的保养条文或排故表。",
       "48": "目视复核印刷第48页的保养条文或排故表。",
       "49": "目视复核印刷第49页的保养条文或排故表。",
-      "45": "目视复核印刷第45页的保养条文或排故表。",
-      "46": "目视复核印刷第46页的保养条文或排故表。"
+      "45": "目视复核印刷第45页的保养条文或排故表。 第4.1.1节第2项，柴油静置、从储油容器底部上方取油、加注工具及过滤。",
+      "46": "目视复核印刷第46页的保养条文或排故表。",
+      "3": "第2.1.2节发动机空载磨合的三个转速阶段、观察项目及异常停机要求。",
+      "4": "第2.1.5节表2列Ⅱ、Ⅲ、Ⅳ挡有载磨合，三行合计4、8、10小时，总计22小时。",
+      "12": "第3.1.1节及图3-1，发动机至离合器的四根主传动V带、受力挠度及成组更换。",
+      "13": "第3.1.2节图3-2，分离轴承与杠杆的间隙为0.50 mm，上偏差+0.20 mm、下偏差0。",
+      "14": "图3-3示离合踏板端20～30 mm自由行程和件4拉杆。",
+      "19": "第3.2.1节第2项，蜗杆轴向、啮合间隙、方向盘自由转角不超过30°。",
+      "20": "图3-10图注列调整垫片2和调整套12。与第19页对照，后续锁紧件术语有出入。",
+      "22": "第3.2.3节气制动的建压、停机压降、传动带挠度、空压机油尺、储气筒排水及滤清器。",
+      "23": "图3-14列带轮1、压缩机2、排水阀10、储气筒11及压力表连接管12。"
     },
-    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/时风-SF240-SF244-俄文手册.md"
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/时风-SF240-SF244-俄文手册.md",
+    "model_drive_types": {
+      "SF240": "2WD",
+      "SF244": "4WD"
+    }
   },
   {
     "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
@@ -10100,8 +10118,8 @@
     "download_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
     "version": "TL2-SM-02 2015-01 第10版",
     "language": "英文",
-    "sha256": "d4d3de64a0fb58e8e772e0f7844a7ea067e8f27f6aaecfe88cdb5943adc0d92c",
-    "bytes": 4546,
+    "sha256": "24129d5f2bbfce06ff194d217c4d8d7380694d7f1ee32b4ea16af16d66e10f6c",
+    "bytes": 7841,
     "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
     "manual_pdf_pages": 159,
     "manual_bytes": 5505038,
@@ -10132,8 +10150,8 @@
       "104": "印刷第95页。5.1.1、5.1.3、5.2.2.7；5.2.2.5、图5-2；表5-1第13项、5.2.2.6。",
       "105": "印刷第96页。表5-1、5.2.2.9、图5-3；表5-1、5.2.2.10；表5-1、5.2.2.11；5.1.4、5.1.6、5.2.2.12～5.2.2.13、图5-4；表5-1、5.2.2.8。",
       "106": "印刷第97页。5.1.4、5.1.6、5.2.2.12～5.2.2.13、图5-4；5.2.2.15 正文；5.1.4～5.1.5、5.2.2.16；5.1.4～5.1.5、5.2.2.17。",
-      "107": "印刷第98页。5.1.5、表5-1、5.2.2.18；表5-1、5.2.2.20。",
-      "108": "印刷第99页。表5-1、5.2.2.20；5.2.2.22。",
+      "107": "印刷第98页。5.1.5、表5-1、5.2.2.18；表5-1、5.2.2.20。 第5.2.2.20节，散热器芯体污物检查、外洗和拆洗。",
+      "108": "印刷第99页。表5-1、5.2.2.20；5.2.2.22。 第5.2.2.20节注意事项第3、4项，腐蚀及机械损伤。",
       "109": "印刷第100页。5.2.2.22 后注意事项第2项；5.2.2.23、图5-6；5.3.1、图5-7。",
       "110": "印刷第101页。5.3.1、图5-7；5.3.1、图5-8。",
       "111": "印刷第102页。5.3.1、图5-8。",
@@ -10151,9 +10169,34 @@
       "126": "印刷第117页。6.2.7、6.4.5；6.1.3、6.2.11。",
       "127": "印刷第118页。6.1.3、6.2.11。",
       "128": "印刷第119页。6.2.7、6.4.5。",
-      "131": "表8-1中两驱及四驱的型号顺序与前桥型式。",
+      "131": "表8-1中两驱及四驱的型号顺序与前桥型式。 表8-1，封面16个型号的两驱、四驱分栏。",
       "133": "表8-1 行走系统两驱栏。 表8-1 行走系统四驱栏。 表8-1 后轮胎压栏。 表8-1 工作装置与油泵。 表8-1 液压油缸与提升器。 表8-1 悬挂机构。",
-      "134": "表8-1 液压输出规格。 表8-1 动力输出轴规格及转速。 表8-1 电气仪表系统。 表8-1 灯具规格。"
+      "134": "表8-1 液压输出规格。 表8-1 动力输出轴规格及转速。 表8-1 电气仪表系统。 表8-1 灯具规格。",
+      "44": "第3.11.2节图3-36，非无级后轮距的调节方式和1608 mm配重限制；第3.11.3.1节图3-37，两驱前桥翻转和未翻转轮辐的两组位置。",
+      "45": "第3.11.3.1节图3-38，四驱原轮辐组合及加装连接套的六对轮距。",
+      "46": "第3.11.3.2节及图3-39，13.6-38后胎的常用轮距及图内七组范围。",
+      "47": "第3.11.3.3节及图3-40，16.9-34后胎、调节次序与胎纹方向。",
+      "49": "第3.13.1节图3-44，后轮配重装置。",
+      "50": "第3.13.1节续，拆带配重后轮的注意事项。",
+      "54": "第3.15.10.1至3.15.10.2节及图3-56、3-57，通风与制冷。",
+      "55": "第3.15.10.3节，暖风器水路及压缩机开关。",
+      "56": "第3.16.1.1节标题和适用装置。",
+      "57": "第3.16.1.1节，图3-60旁力位综合调节和浮动两段。",
+      "59": "第3.16.3节图3-64，选装阀数、C/D手柄和A/B端口对应。",
+      "60": "第3.16.3节图3-65，E螺钉、接头卸压和使用后的中位。",
+      "61": "第3.16.4.1、3.16.4.4节，图3-66的A/B/C孔与干涉检查。",
+      "62": "第3.16.4.6节，上拉杆三孔支座和机具立柱高度；第3.16.4.5节悬挂犁调整示例之耕幅段。",
+      "63": "第3.16.4.7节图3-69，限位套、销及按机具选择活动或固定；承接第3.16.4.6节的图3-68上拉杆支座示意，图题截断，以前页正文定值。",
+      "66": "第3.16.4节末注意事项第2项，未挂机具或拖车时的限位。",
+      "68": "第3.16.7节图3-74，下方断气系统说明及两项压力判据。",
+      "75": "第3.17.4节，悬挂试载和静止转向两段。",
+      "76": "表3-4表头、牵引负荷及油门开度。",
+      "77": "表3-4末行与表3-5标题、负荷及油门行。",
+      "78": "表3-5续表，负荷表头和末行工时。",
+      "144": "表11-2表头和前五行，发动机至变速箱壳、变速箱至后桥壳。",
+      "145": "表11-2后注，主紧固件必须用扭矩扳手；表11-3，动力输出轴及动力输出轴头两行；表11-4标题及滚动轴承字段。",
+      "146": "表11-4续表，副离合器轴承座、主分离轴承座相邻两行。",
+      "147": "表11-5，制动泵堵头、阀杆、出油管接头及两个制动活塞圈位置。"
     },
     "hash_scope": "sha256 与 bytes 对应来源记录，manual_* 对应整本原件。",
     "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md",
@@ -11517,7 +11560,8 @@
       "415": "130-32 第130章原厂控制器诊断故障表",
       "416": "130-33 第130章原厂控制器诊断故障表",
       "418": "130-35 第130章原厂控制器诊断故障表",
-      "419": "130-36 第130章原厂控制器诊断故障表"
+      "419": "130-36 第130章原厂控制器诊断故障表",
+      "393": "130-10 第130章原厂控制器诊断故障表"
     },
     "required_manual_issue": "D1"
   },
@@ -11746,5 +11790,537 @@
       "12": "印刷第11页，第6节“可靠性评价”，第一段明确仅评价主机型SK604并采信 LT19GK0071；页末为编写日期2020-06-04"
     },
     "cites_trial_source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071"
+  },
+  {
+    "source_id": "SRC-TRIAL-YTO-LX1200-LT11GK0121",
+    "brand": "东方红",
+    "model": "LX1200",
+    "models": [
+      "LX1200"
+    ],
+    "model_ids": [
+      "LX1200"
+    ],
+    "title": "检验报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第2页封面的标题、型号及报告号。",
+    "publisher": "国家拖拉机质量监督检验中心",
+    "document_type": "生产企业委托的可靠性使用试验原报告",
+    "role": "第一拖拉机股份有限公司委托，国家拖拉机质量监督检验中心记载实际样机、故障行和小时数。",
+    "path": "知识库/原始农机说明书/东方红/LX1200-LT11GK0121/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LX1200-LT11GK0121-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/14/a0b46f01-1b4e-4a25-b204-d16e4612017d.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/14/a0b46f01-1b4e-4a25-b204-d16e4612017d.pdf",
+    "version": "LT11GK0121",
+    "version_date": null,
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "LT11GK0121 的样机为 LX1200。PDF 第 1 页是 2023 年随 LX1200(G4) 投档的企业承诺书，检验报告封面在第 2 页。鉴定合订件第 2 页另为 LX1300 的换证报告。两种投档或换证机型均无本列样机故障记录。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "7f84de3cd0e40d3f7265d0138173cfad7c2163075ff413c68ca0da7f5b5b818e",
+    "bytes": 1376,
+    "manual_pdf_pages": 11,
+    "manual_bytes": 1958516,
+    "manual_sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+    "verified_pdf_pages": {
+      "1": "2023年制造商提交LX1200(G4)的投档承诺书",
+      "2": "LT11GK0121检验报告封面",
+      "4": "印刷1，检验结论及签发栏，MTBF 250.00 h，Q 82.01分",
+      "7": "印刷4，表一，①/②整机编号与出厂日期",
+      "8": "印刷5，表三，两台样机试验前后液压悬挂测量",
+      "9": "印刷6，表五，8条逐次故障，另有表四制动试验",
+      "10": "印刷7，表六，两台累计工作时间及田间负荷系数"
+    },
+    "source_level": "国家拖拉机质检机构受托检验报告",
+    "trial_samples": {
+      "1": "31241509",
+      "2": "31241510"
+    }
+  },
+  {
+    "source_id": "SRC-APPRAISAL-YTO-LX1200-B2013TJ02086",
+    "brand": "东方红",
+    "model": "LX1200",
+    "models": [
+      "LX1200"
+    ],
+    "model_ids": [
+      "LX1200"
+    ],
+    "title": "推广鉴定报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第34页封面的标题、型号及报告号。",
+    "publisher": "农业部农业机械试验鉴定总站",
+    "document_type": "部级农业机械推广鉴定原报告",
+    "role": "部级鉴定，型号、机构、日期和多项试验结果交叉吻合；逐台说明只见原试验。",
+    "path": "知识库/原始农机说明书/东方红/LX1200-B2013TJ02086/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LX1200-LT11GK0121-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/14/168fdc0e-85a6-47da-a3f5-9d4450e5253b.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/14/168fdc0e-85a6-47da-a3f5-9d4450e5253b.pdf",
+    "version": "B2013TJ02086",
+    "version_date": "2013-10-10",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "部级推广鉴定 B2013TJ02086 在合订件第 34 至 38 页。第 37 页（印刷第 3 页）第 2.3 节列出的受试机型、承检机构、试验日期、两台样机田间负荷系数 62.3% 和 62.7%、MTBF 250 h 及可靠性评分 82.01 分均与原试验相符。该节未列试验报告号。投档页登记了 LT11GK0121，并同时链接两份文件。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "450f9639ed62a2681f131e1ec4d829c4c3f49a4f41fcd2ee7b81a356d9b18fc5",
+    "bytes": 1327,
+    "manual_pdf_pages": 38,
+    "manual_bytes": 5481958,
+    "manual_sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+    "verified_pdf_pages": {
+      "2": "较新LX1300换证报告封面，用于辨认合订件",
+      "34": "B2013TJ02086部级LX1200鉴定报告封面",
+      "35": "B2013TJ02086印刷1，签发栏",
+      "37": "B2013TJ02086印刷3，第2.3节可靠性评价，机型、中心、试验日期、负荷系数和结果"
+    },
+    "source_level": "部级农业机械推广鉴定报告"
+  },
+  {
+    "source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+    "brand": "雷沃",
+    "model": "M1404-X",
+    "models": [
+      "M1404-X"
+    ],
+    "model_ids": [
+      "M1404-X"
+    ],
+    "title": "检验报告（可靠性使用检验）",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第2页封面的标题、型号及报告号。",
+    "publisher": "山东宝鼎农业机械检测有限公司",
+    "document_type": "生产企业委托的可靠性使用试验原报告",
+    "role": "雷沃重工股份有限公司委托，山东宝鼎农业机械检测有限公司记载实际样机、故障行和小时数。",
+    "path": "知识库/原始农机说明书/雷沃/M1404-X-NJJC20180802-BK/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-M1404-X-NJJC20180802-BK-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/7a2f70ee-15d7-490d-8f5f-ad2fa185b48b.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/7a2f70ee-15d7-490d-8f5f-ad2fa185b48b.pdf",
+    "version": "NJJC20180802-BK",
+    "version_date": "2018-11-09",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "2020-10-28 的盖章更正说明位于原件第 1 页，将正文误印的 NJJC201800802-BK 更正为 NJJC20180802-BK。附表 1 商标栏为斜杠，品牌按制造商雷沃重工股份有限公司归类。故障只属 M1404-X 样机。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "d52ddd7b3d50bbc97bbb1a0b983be0aaad7d290fced88a7f7f3133283e24fc54",
+    "bytes": 1324,
+    "manual_pdf_pages": 11,
+    "manual_bytes": 2893511,
+    "manual_sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+    "verified_pdf_pages": {
+      "1": "检测机构2020-10-28盖章更正说明，正文NJJC201800802-BK改为NJJC20180802-BK",
+      "2": "M1404-X委托检验封面",
+      "4": "印刷1，检验结论、机构章及2018-11-09签发日",
+      "7": "印刷4，第3节及附表1，原机型、两台出厂编号与750 h总时数",
+      "9": "印刷6，附表5，按出厂编号列出负荷时数与修复小时；附表4给出制动后测"
+    },
+    "source_level": "农业机械检测机构受托检验报告",
+    "trial_samples": {
+      "1": "63321TX51J3105162",
+      "2": "63321TX51J3105168"
+    },
+    "superseded_trial_numbers": [
+      "NJJC201800802-BK"
+    ]
+  },
+  {
+    "source_id": "SRC-APPRAISAL-LV-M1404-X-GT202037225",
+    "brand": "雷沃",
+    "model": "M1404-5X",
+    "models": [
+      "M1404-5X"
+    ],
+    "model_ids": [
+      "M1404-5X"
+    ],
+    "title": "推广鉴定报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面的标题、型号及报告号。",
+    "publisher": "山东省农业机械试验鉴定站",
+    "document_type": "国家支持农业机械推广鉴定原报告",
+    "role": "省站承办国家支持的鉴定并采信同功率代号M1404-X的试验。",
+    "path": "知识库/原始农机说明书/雷沃/M1404-5X-GT202037225/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-M1404-X-NJJC20180802-BK-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2022/781d3a7a-0cf0-498b-a48e-4399fb45e51b.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2022/781d3a7a-0cf0-498b-a48e-4399fb45e51b.pdf",
+    "version": "GT202037225",
+    "version_date": "2020-12-20",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "国家支持的推广鉴定 GT202037225 第 6 节（PDF 第 9 页，印刷第 7 页）明确采用 NJJC20180802-BK 的可靠性结果。山东省农业机械试验鉴定站评价的主机型为 M1404-5X，原检验的两台样机为同功率代号 M1404-X。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "d0baf89301ce2a5caf3d80d22a6c8c7177c3b9579b8bbb6d810eeed6be6ef898",
+    "bytes": 1162,
+    "manual_pdf_pages": 9,
+    "manual_bytes": 1342956,
+    "manual_sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+    "verified_pdf_pages": {
+      "1": "国家支持的推广鉴定封面、主机型与省站",
+      "3": "印刷1，M1404-5X鉴定结论及签发日",
+      "9": "印刷第7页，第6节，M1404-5X 的鉴定明确采信受试机型 M1404-X 的试验 NJJC20180802-BK。"
+    },
+    "source_level": "省级鉴定站承办国家支持的农业机械推广鉴定报告",
+    "cites_trial_source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+    "cited_trial_model": "M1404-X"
+  },
+  {
+    "source_id": "SRC-TRIAL-WD-WG2604-202001032",
+    "brand": "沃得",
+    "model": "WG2604",
+    "models": [
+      "WG2604"
+    ],
+    "model_ids": [
+      "WG2604"
+    ],
+    "title": "可靠性检验报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面的标题、型号及报告号。",
+    "publisher": "江苏省农业机械试验鉴定站",
+    "document_type": "生产企业委托的可靠性使用试验原报告",
+    "role": "江苏沃得高新农业装备有限公司委托，江苏省农业机械试验鉴定站记载实际样机、故障行和小时数。",
+    "path": "知识库/原始农机说明书/沃得/WG2604-202001032/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/9049260e-6828-4774-bd41-1e8db3f37824.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/9049260e-6828-4774-bd41-1e8db3f37824.pdf",
+    "version": "202001032",
+    "version_date": "2020-06-03",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "09c8bfba0d3b22e29244c4f1c1206e8930033808ed75dad086656f9b41719f54",
+    "bytes": 1177,
+    "manual_pdf_pages": 13,
+    "manual_bytes": 864074,
+    "manual_sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+    "verified_pdf_pages": {
+      "1": "盖章封面与报告号",
+      "4": "印刷2，受托可靠性检验、结论与签发栏",
+      "5": "印刷3，综述及两台WG2604样机与底盘号对应",
+      "10": "印刷8，附表3，2020-05-21考核后的悬挂测量",
+      "11": "印刷9，附表5，各机实际累计工作时间",
+      "12": "印刷10，附表6，负荷小时和以分钟表示的修复时间"
+    },
+    "source_level": "省级农业机械试验鉴定机构受托检验报告",
+    "trial_samples": {
+      "1": "HYZ06845",
+      "2": "HYZ06574"
+    }
+  },
+  {
+    "source_id": "SRC-APPRAISAL-WD-WG2604-JS2020TJ01046",
+    "brand": "沃得",
+    "model": "WG2404 / WG2204 / WG2004",
+    "models": [
+      "WG2404",
+      "WG2204",
+      "WG2004"
+    ],
+    "model_ids": [
+      "WG2404",
+      "WG2204",
+      "WG2004"
+    ],
+    "title": "推广鉴定报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面的标题、型号及报告号。",
+    "publisher": "江苏省农业机械试验鉴定站",
+    "document_type": "省级农业机械推广鉴定原报告",
+    "role": "省站以同底盘WG2604的试验进行WG2404鉴定单元的可靠性评价。",
+    "path": "知识库/原始农机说明书/沃得/WG2404-JS2020TJ01046/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2021/fc024ad9-1916-4c12-b5c9-2c04c7281507.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2021/fc024ad9-1916-4c12-b5c9-2c04c7281507.pdf",
+    "version": "JS2020TJ01046",
+    "version_date": null,
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "江苏省推广鉴定 JS2020TJ01046 的主机型为 WG2404，同单元另列 WG2204、WG2004。第 6 节（PDF 第 14 页，印刷第 12 页）明确引用委托检验报告 202001032 中两台同底盘 WG2604 的结果。鉴定写 2×750 h，原试验附表 5 记录两台实际累计工作 751.2 h 和 751.0 h。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "e98d66c44a31eec7c110cb94eb2fc52415fa38504a3c309b376be2ac27c53e0a",
+    "bytes": 1180,
+    "manual_pdf_pages": 14,
+    "manual_bytes": 1008080,
+    "manual_sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+    "verified_pdf_pages": {
+      "1": "WG2404推广鉴定封面",
+      "3": "印刷1，主机型与同单元机型、鉴定结论及签章",
+      "14": "印刷12，第6节，逐字引用202001032及同底盘WG2604"
+    },
+    "source_level": "省级农业机械推广鉴定报告",
+    "cites_trial_source_id": "SRC-TRIAL-WD-WG2604-202001032",
+    "cited_trial_model": "WG2604"
+  },
+  {
+    "source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+    "brand": "东风",
+    "model": "DF1404-X1",
+    "models": [
+      "DF1404-X1"
+    ],
+    "model_ids": [
+      "DF1404-X1"
+    ],
+    "title": "可靠性试验报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面的标题、型号及报告号。",
+    "publisher": "江苏沿海农业机械检测有限公司",
+    "document_type": "生产企业委托的可靠性使用试验原报告",
+    "role": "常州东风农机集团有限公司委托，江苏沿海农业机械检测有限公司记载实际样机、故障行和小时数。",
+    "path": "知识库/原始农机说明书/东风/DF1404-X1-YH2021WJ01225/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF1404-X1-YH2021WJ01225-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/df29910e-d671-4946-9d6f-ee6bb554d602.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/df29910e-d671-4946-9d6f-ee6bb554d602.pdf",
+    "version": "YH2021WJ01225",
+    "version_date": "2021-12-13",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "原试验的两台样机均登记为 DF1404-X1。投档名称另带 (G4)。全项检验期为 2021-06-30 至 12-06，附表 5 可靠性故障记录期为 07-05 至 12-03，附表 3 考核后制动试验在 12-06。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "a1863d5dfd2cee2d28e42ea05a5556216f5ab29e2c3da755e7600d85ca32873a",
+    "bytes": 1258,
+    "manual_pdf_pages": 13,
+    "manual_bytes": 2609159,
+    "manual_sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+    "verified_pdf_pages": {
+      "1": "盖章封面、型号、受托单位与报告号",
+      "4": "印刷2，委托单位、样品编号、全程检验日期及签发栏",
+      "9": "印刷7，第3节样机信息与第4节2台各完成750 h",
+      "11": "印刷9，附表3，2021-12-06两驱考核后制动测量",
+      "13": "印刷11，附表5九个实际故障；下方附表6及7分别是汇总和整项指标"
+    },
+    "source_level": "农业机械检测机构受托检验报告",
+    "trial_samples": {
+      "1": "21A00XD09712",
+      "2": "21A00XD09711"
+    }
+  },
+  {
+    "source_id": "SRC-APPRAISAL-DF-DF1404-X1-JS2022TJ01042",
+    "brand": "东风",
+    "model": "DF1404-X1",
+    "models": [
+      "DF1404-X1"
+    ],
+    "model_ids": [
+      "DF1404-X1"
+    ],
+    "title": "推广鉴定报告",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页封面的标题、型号及报告号。",
+    "publisher": "江苏省农业机械试验鉴定站",
+    "document_type": "省级农业机械推广鉴定原报告",
+    "role": "江苏省站在省级推广鉴定中直接引用受托机构报告。",
+    "path": "知识库/原始农机说明书/东风/DF1404-X1-JS2022TJ01042/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF1404-X1-YH2021WJ01225-可靠性试验.md",
+    "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/77a51545-87d5-46d5-9511-b0efe8c244d6.pdf",
+    "download_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/77a51545-87d5-46d5-9511-b0efe8c244d6.pdf",
+    "version": "JS2022TJ01042",
+    "version_date": "2022-06-16",
+    "language": "中文",
+    "collected_at": "2026-11-24",
+    "scope_boundary": "江苏省推广鉴定 JS2022TJ01042 第 6 节（PDF 第 9 页，印刷第 7 页）列出原报告号 YH2021WJ01225 及两台受试的 DF1404-X1。",
+    "status": "已目视核对引用页原文。",
+    "storage_type": "link_and_source_record",
+    "sha256": "a7362fce494ed97acb9ac84b5be51977568b89433b604d0041bb872059f10745",
+    "bytes": 1006,
+    "manual_pdf_pages": 9,
+    "manual_bytes": 520175,
+    "manual_sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+    "verified_pdf_pages": {
+      "1": "省站推广鉴定封面、产品型号及申请企业",
+      "3": "印刷1，鉴定结论和签发日",
+      "9": "印刷7，第6节直接引用YH2021WJ01225、试验样机型号和时间"
+    },
+    "source_level": "省级农业机械推广鉴定报告",
+    "cites_trial_source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225"
+  },
+  {
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1199",
+    "brand": "常发",
+    "model": "CFH1804-M",
+    "models": [
+      "CFH1804-M"
+    ],
+    "model_ids": [
+      "CFH1804-M"
+    ],
+    "title": "轮拖H系列第13集：前轮前束的检查与调整",
+    "title_status": "已核对",
+    "title_evidence": "官网课程标题与原片 00:14.45 字幕“常发CFH1804-M轮式拖拉机”及示教车。",
+    "publisher": "江苏常发农业装备股份有限公司",
+    "source_level": "中国原厂官网培训视频",
+    "document_type": "原厂维护保养培训视频",
+    "role": "原厂维修保养说明",
+    "path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1199/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1199.md",
+    "url": "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4",
+    "source_pages": [
+      "https://www.changfanz.com/archives/vtlj/1199.html"
+    ],
+    "version": "常发产品知识小课堂 H系列；官网档案1199，课程页发布2025-05-12。",
+    "language": "中文",
+    "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+    "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+    "collected_at": "2026-11-24",
+    "sha256": "9e403629e47eb748089ac9c0d2cc039b950b383cfa45adf9ee3546c809b32366",
+    "bytes": 1212,
+    "hash_scope": "sha256/bytes 为来源记录，original_media_* 为原厂 MP4。",
+    "original_media_type": "video/mp4",
+    "original_media_sha256": "d6217f393ff24608dff51a59af3747f9aa0e73c6981bc9be1220b893c5b103ac",
+    "original_media_bytes": 21734655,
+    "duration_seconds": 145.05
+  },
+  {
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1200",
+    "brand": "常发",
+    "model": "CFH1804-M",
+    "models": [
+      "CFH1804-M"
+    ],
+    "model_ids": [
+      "CFH1804-M"
+    ],
+    "title": "轮拖H系列第11集：离合器的正确使用与检查调整",
+    "title_status": "已核对",
+    "title_evidence": "官网课程标题与原片 00:14.45 字幕“常发CFH1804-M轮式拖拉机”及示教车。",
+    "publisher": "江苏常发农业装备股份有限公司",
+    "source_level": "中国原厂官网培训视频",
+    "document_type": "原厂维护保养培训视频",
+    "role": "原厂维修保养说明",
+    "path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1200/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1200.md",
+    "url": "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4",
+    "source_pages": [
+      "https://www.changfanz.com/archives/vtlj/1200.html"
+    ],
+    "version": "常发产品知识小课堂 H系列；官网档案1200，课程页发布2025-05-12。",
+    "language": "中文",
+    "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+    "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+    "collected_at": "2026-11-24",
+    "sha256": "b78bcf6d73555a0e6355110b4dc72c45c1353f607cad3db2c7fbc9794a8be9ce",
+    "bytes": 1506,
+    "hash_scope": "sha256/bytes 为来源记录，original_media_* 为原厂 MP4。",
+    "original_media_type": "video/mp4",
+    "original_media_sha256": "283bd7b7ccf60942dabda18ec64eb01f13f4db585c404baa449472385a5703e3",
+    "original_media_bytes": 19286724,
+    "duration_seconds": 228.35
+  },
+  {
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1201",
+    "brand": "常发",
+    "model": "CFH1804-M",
+    "models": [
+      "CFH1804-M"
+    ],
+    "model_ids": [
+      "CFH1804-M"
+    ],
+    "title": "轮拖H系列第12集：制动系统的正确使用与检查调整",
+    "title_status": "已核对",
+    "title_evidence": "官网课程标题与原片 00:14.45 字幕“常发CFH1804-M轮式拖拉机”及示教车。",
+    "publisher": "江苏常发农业装备股份有限公司",
+    "source_level": "中国原厂官网培训视频",
+    "document_type": "原厂维护保养培训视频",
+    "role": "原厂维修保养说明",
+    "path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1201/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1201.md",
+    "url": "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4",
+    "source_pages": [
+      "https://www.changfanz.com/archives/vtlj/1201.html"
+    ],
+    "version": "常发产品知识小课堂 H系列；官网档案1201，课程页发布2025-05-12。",
+    "language": "中文",
+    "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+    "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+    "collected_at": "2026-11-24",
+    "sha256": "1c900ba35d5d59920705113a44122108e43d598c202c1d7f7524da786ad4eb15",
+    "bytes": 1412,
+    "hash_scope": "sha256/bytes 为来源记录，original_media_* 为原厂 MP4。",
+    "original_media_type": "video/mp4",
+    "original_media_sha256": "ceb6afd1de029c23a1f6ca824591c64799fbed51485d8dc19ad076e5bf8e1c1d",
+    "original_media_bytes": 20987832,
+    "duration_seconds": 233.95
+  },
+  {
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "brand": "常发",
+    "model": "CFH1804-M",
+    "models": [
+      "CFH1804-M"
+    ],
+    "model_ids": [
+      "CFH1804-M"
+    ],
+    "title": "轮拖H系列第16集：空气滤清器的日常维护与保养",
+    "title_status": "已核对",
+    "title_evidence": "官网课程标题与原片 00:14.45 字幕“常发CFH1804-M轮式拖拉机”及示教车。",
+    "publisher": "江苏常发农业装备股份有限公司",
+    "source_level": "中国原厂官网培训视频",
+    "document_type": "原厂维护保养培训视频",
+    "role": "原厂维修保养说明",
+    "path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1203/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1203.md",
+    "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4",
+    "source_pages": [
+      "https://www.changfanz.com/archives/vtlj/1203.html"
+    ],
+    "version": "常发产品知识小课堂 H系列；官网档案1203，课程页发布2025-05-12。",
+    "language": "中文",
+    "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+    "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+    "collected_at": "2026-11-24",
+    "sha256": "be27e227193ae4b89f8968ad827ca0c36432df2c34882517dcf8ecbc3f1fdb5e",
+    "bytes": 1911,
+    "hash_scope": "sha256/bytes 为来源记录，original_media_* 为原厂 MP4。",
+    "original_media_type": "video/mp4",
+    "original_media_sha256": "9b2796f68e1d07fe3ec68443795e5e125b5736cd0309881773f1e0b4610c1a35",
+    "original_media_bytes": 20025575,
+    "duration_seconds": 251.5
+  },
+  {
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1206",
+    "brand": "常发",
+    "model": "CFH1804-M",
+    "models": [
+      "CFH1804-M"
+    ],
+    "model_ids": [
+      "CFH1804-M"
+    ],
+    "title": "轮拖H系列第19集：冷却系统的日常维护与保养",
+    "title_status": "已核对",
+    "title_evidence": "官网课程标题与原片 00:14.45 字幕“常发CFH1804-M轮式拖拉机”及示教车。",
+    "publisher": "江苏常发农业装备股份有限公司",
+    "source_level": "中国原厂官网培训视频",
+    "document_type": "原厂维护保养培训视频",
+    "role": "原厂维修保养说明",
+    "path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1206/来源记录.md",
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1206.md",
+    "url": "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4",
+    "source_pages": [
+      "https://www.changfanz.com/archives/vtlj/1206.html"
+    ],
+    "version": "常发产品知识小课堂 H系列；官网档案1206，课程页发布2025-05-12。",
+    "language": "中文",
+    "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+    "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+    "collected_at": "2026-11-24",
+    "sha256": "1df7881ad5cd02630bfb3eaf51e169cab880df636e64f934608f93b1de562f54",
+    "bytes": 1617,
+    "hash_scope": "sha256/bytes 为来源记录，original_media_* 为原厂 MP4。",
+    "original_media_type": "video/mp4",
+    "original_media_sha256": "3b3069533979dac412f10e81c5700ea5ea6cc1e716c71d587308108bcc1dbf19",
+    "original_media_bytes": 17310702,
+    "duration_seconds": 168.35
   }
 ]

@@ -754,6 +754,20 @@
           "evidence_terms": [
             "喇叭"
           ]
+        },
+        {
+          "id": "greenstar-display",
+          "name": "GreenStar 显示器",
+          "evidence_terms": [
+            "GreenStar 显示器"
+          ]
+        },
+        {
+          "id": "implement-wiring-harness",
+          "name": "机具线束",
+          "evidence_terms": [
+            "机具线束"
+          ]
         }
       ]
     },
@@ -1162,6 +1176,13 @@
           "evidence_terms": [
             "分动箱"
           ]
+        },
+        {
+          "id": "autopowr-transmission",
+          "name": "AutoPowr 无级变速箱",
+          "evidence_terms": [
+            "AutoPowr 无级变速箱"
+          ]
         }
       ]
     },
@@ -1208,7 +1229,9 @@
             "液压软管",
             "钢管",
             "液压接管",
-            "液压管路"
+            "液压管路",
+            "齿轮泵回油管",
+            "油管漏油"
           ]
         },
         {
@@ -1475,6 +1498,13 @@
           "evidence_terms": [
             "外供油锁阀",
             "液压锁阀"
+          ]
+        },
+        {
+          "id": "selective-control-valve",
+          "name": "选择控制阀",
+          "evidence_terms": [
+            "选择控制阀"
           ]
         }
       ]
@@ -129066,6 +129096,773 @@
           "part_ids": [
             "tyre"
           ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-003",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-004",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-cutoff-brake-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-005",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-006",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-007",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "drawbar"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-008",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-009",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-010",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-011",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-ac-compressor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-013",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-014",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-015",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-valve",
+            "brake-piston-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR-MODE-RATIO",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "autopowr-transmission"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-RIGHT-REVERSER",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "reverser-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-CAB-REAR-PTO-SWITCH",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-REAR-PTO-SPEED",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-GREENSTAR-CONNECTION",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "greenstar-display"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-CLC-IMPLEMENT-POWER",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "implement-wiring-harness"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-REVERSE-LOAD-DOWNSHIFT",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "powershift-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-suspension-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "selective-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-HYD2015-010",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "alternator",
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-HYD2015-011",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-HYD2015-012",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-lever",
+            "brake-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-HYD2015-013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-HYD2015-014",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-HYD2015-015",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R2",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "distributor-relief-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S1R4",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R5",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R1",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R5",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-WD-WG2604-202001032-S1R1",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-WD-WG2604-202001032-S1R3",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-WD-WG2604-202001032-S2R3",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R1",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R3",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S2R2",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "aux-clutch-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "aux-clutch-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator-cap"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release",
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
         }
       ]
     }

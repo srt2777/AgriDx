@@ -1603,6 +1603,13 @@
       "base": "4.1.82",
       "version": "4.1.83",
       "date": "2026-11-24"
+    },
+    {
+      "id": "tractor-manuals-trials-instrument-service-20261124-wave6",
+      "kind": "knowledge",
+      "base": "4.1.83",
+      "version": "4.1.84",
+      "date": "2026-11-24"
     }
   ]
 }

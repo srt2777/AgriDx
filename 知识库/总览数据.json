@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-24",
-  "repository_version": "4.1.83",
+  "repository_version": "4.1.84",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "c3abde91a219d3dfbce9307d30e3f5176244a9da775a5f9de4d87f2dd776c4cd",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "53d8a4c61552fa6e0b97d97dbe1b466bde10d271d36cd2e079fb63b6a8061866",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "07ba2fec86053979e99926ec85fae87f9f9c70fb15f35ed86ce18b5ec43ac30e",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "a7a1782a7538d9264e901e2d045d716b88d0ed56f402e7ad35045f5afb4b8258",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 179,
-    "archived_entries": 11605,
+    "sources": 192,
+    "archived_entries": 11672,
     "learning_entries": 6875,
-    "total_library_entries": 18480,
-    "knowledge_documents": 239,
+    "total_library_entries": 18547,
+    "knowledge_documents": 248,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18489,
+    "retrieval_chunks": 18556,
     "information_or_scope_entries": 696
   },
   "brands": [
     {
       "label": "约翰迪尔",
       "sources": 24,
-      "entries": 4776
+      "entries": 4785
     },
     {
       "label": "东方红",
-      "sources": 41,
-      "entries": 1458
+      "sources": 43,
+      "entries": 1467
     },
     {
       "label": "ISEKI",
@@ -54,8 +54,8 @@
     },
     {
       "label": "雷沃",
-      "sources": 22,
-      "entries": 475
+      "sources": 24,
+      "entries": 496
     },
     {
       "label": "潍泰",
@@ -64,13 +64,13 @@
     },
     {
       "label": "沃得",
-      "sources": 3,
-      "entries": 286
+      "sources": 5,
+      "entries": 289
     },
     {
       "label": "东风",
-      "sources": 6,
-      "entries": 256
+      "sources": 8,
+      "entries": 259
     },
     {
       "label": "中联",
@@ -118,24 +118,24 @@
       "entries": 33
     },
     {
+      "label": "常发",
+      "sources": 9,
+      "entries": 32
+    },
+    {
+      "label": "时风",
+      "sources": 1,
+      "entries": 31
+    },
+    {
       "label": "Mahindra",
       "sources": 1,
       "entries": 24
     },
     {
-      "label": "时风",
-      "sources": 1,
-      "entries": 22
-    },
-    {
       "label": "Branson",
       "sources": 2,
       "entries": 20
-    },
-    {
-      "label": "常发",
-      "sources": 4,
-      "entries": 19
     },
     {
       "label": "潍河",
@@ -200,8 +200,8 @@
   ],
   "entry_types": {
     "安全操作": 951,
-    "操作/维护知识": 4642,
-    "维护/故障知识": 5264,
+    "操作/维护知识": 4684,
+    "维护/故障知识": 5289,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -213,33 +213,33 @@
     "维护网页": 30,
     "报道背景": 1,
     "整机／维保PDF": 97,
-    "交机培训PDF": 11,
+    "交机培训PDF": 16,
     "配套导航PDF": 3,
     "发动机维护PDF": 3,
-    "未分类资料": 34
+    "未分类资料": 42
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10209,
+    "整机／维保PDF": 10245,
     "维护网页": 544,
     "报道背景": 2,
-    "交机培训PDF": 265,
+    "交机培训PDF": 284,
     "配套导航PDF": 54,
     "发动机维护PDF": 165,
-    "未分类资料": 366
+    "未分类资料": 378
   },
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 126,
+    "PDF链接＋来源记录": 134,
     "网页链接＋来源记录": 27,
-    "其他存放方式": 7
+    "其他存放方式": 12
   },
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8049,
+    "PDF链接＋来源记录": 8103,
     "网页链接＋来源记录": 535,
-    "其他存放方式": 54
+    "其他存放方式": 67
   },
   "verification_status_raw": {
     "沿用既有原文核对条目": 24,
@@ -286,7 +286,7 @@
     "引用选页已核对，已核对原页图像、页脚及表格对应关系。": 67,
     "部分核对文字层；未逐页图像审校；未厂家复核；未实车验证": 657,
     "已核对引用页原文；仅核对所列选页；未作全书审校、厂家复核及实车验证": 236,
-    "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。": 3231,
+    "证据页文本及图像已核验。仅限所列选页；未开展厂家复核及实车试验。": 3249,
     "证据页文本及图像已核验。厂家公开 K5 件带 PROOF 字样，维修时核对随机版次与实机。": 18,
     "证据图像及文字说明已核验。仅限所列内容和型号，未开展厂家复核及实车试验。": 35,
     "已目视核对引用页原文。仅适于对应试验样机故障对照。": 69,
@@ -338,9 +338,13 @@
     "引用选页已核对。已比对厂家原文、同版PDF及纸面页码。": 49,
     "引用选页已核对。原厂中文PDF与对应厂家数字手册章节已核对。": 2,
     "引用选页已核对。已逐图对照厂家整机使用保养说明书。": 6,
-    "证据页文本及图像已核验。厂家电子章与纸本表行已核对。": 120,
+    "证据页文本及图像已核验。厂家电子章与纸本表行已核对。": 129,
     "引用选页已核对。": 3,
-    "已目视核对引用页原文。已对照样机编号、故障表和试验后液压悬挂测量。": 1
+    "已目视核对引用页原文。已对照样机编号、故障表和试验后液压悬挂测量。": 1,
+    "证据页文本及图像已核验。": 6,
+    "已目视核对引用页原文。逐行核对样机、故障、处置和后续考核。": 12,
+    "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。": 13,
+    "引用选页已核对。已对照本册俄文正文、图表与印刷页脚。": 9
   },
   "research": {
     "reports": 3,
@@ -8609,7 +8613,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/YTO-1604-1804-HYD2015/来源记录.md",
       "source_url": "https://img.nongji360.com/f/2015/04/15/102227688393.pdf",
-      "entry_count": 9,
+      "entry_count": 15,
       "entry_ids": [
         "KB-YTO-1604-1804-HYD2015-001",
         "KB-YTO-1604-1804-HYD2015-002",
@@ -8619,7 +8623,13 @@
         "KB-YTO-1604-1804-HYD2015-006",
         "KB-YTO-1604-1804-HYD2015-007",
         "KB-YTO-1604-1804-HYD2015-008",
-        "KB-YTO-1604-1804-HYD2015-009"
+        "KB-YTO-1604-1804-HYD2015-009",
+        "KB-YTO-1604-1804-HYD2015-010",
+        "KB-YTO-1604-1804-HYD2015-011",
+        "KB-YTO-1604-1804-HYD2015-012",
+        "KB-YTO-1604-1804-HYD2015-013",
+        "KB-YTO-1604-1804-HYD2015-014",
+        "KB-YTO-1604-1804-HYD2015-015"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md"
@@ -14014,7 +14024,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/时风/SF240-SF244-RU/来源记录.md",
       "source_url": "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf",
-      "entry_count": 22,
+      "entry_count": 31,
       "entry_ids": [
         "KB-SHIFENG-SF240-SF244-RU-001",
         "KB-SHIFENG-SF240-SF244-RU-002",
@@ -14037,7 +14047,16 @@
         "KB-SHIFENG-SF240-SF244-RU-019",
         "KB-SHIFENG-SF240-SF244-RU-020",
         "KB-SHIFENG-SF240-SF244-RU-021",
-        "KB-SHIFENG-SF240-SF244-RU-022"
+        "KB-SHIFENG-SF240-SF244-RU-022",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-009"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/时风-SF240-SF244-俄文手册.md"
@@ -14056,7 +14075,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/雷沃/TD-TL2-SM-02-EN/来源记录.md",
       "source_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
-      "entry_count": 97,
+      "entry_count": 115,
       "entry_ids": [
         "KB-LOVOL-TD-TL2-SM-02-EN-001",
         "KB-LOVOL-TD-TL2-SM-02-EN-002",
@@ -14154,7 +14173,25 @@
         "KB-LOVOL-TD-TL2-SM-02-EN-MT-040",
         "KB-LOVOL-TD-TL2-SM-02-EN-MT-041",
         "KB-LOVOL-TD-TL2-SM-02-EN-MT-042",
-        "KB-LOVOL-TD-TL2-SM-02-EN-MT-043"
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-043",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-001",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-002",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-003",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-004",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-005",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-006",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-007",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-008",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-009",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-010",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-011",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-013",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-014",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-015",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md"
@@ -15374,7 +15411,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/8R-OMRE314063-D1-EU/来源记录.md",
       "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063",
-      "entry_count": 120,
+      "entry_count": 129,
       "entry_ids": [
         "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS",
         "KB-JD-8R-EU-D1-DTC-ECU-WATER",
@@ -15495,7 +15532,16 @@
         "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
         "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
         "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
-        "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT"
+        "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+        "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR-MODE-RATIO",
+        "KB-JD-8R-EU-D1-DTC-ACU-RIGHT-REVERSER",
+        "KB-JD-8R-EU-D1-DTC-ACU-CAB-REAR-PTO-SWITCH",
+        "KB-JD-8R-EU-D1-DTC-CCU-REAR-PTO-SPEED",
+        "KB-JD-8R-EU-D1-DTC-CCU-GREENSTAR-CONNECTION",
+        "KB-JD-8R-EU-D1-DTC-CLC-IMPLEMENT-POWER",
+        "KB-JD-8R-EU-D1-DTC-PTP-REVERSE-LOAD-DOWNSHIFT",
+        "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER",
+        "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-8R-OMRE314063-D1-欧洲版诊断故障码.md"
@@ -15595,6 +15641,279 @@
       "entry_count": 0,
       "entry_ids": [],
       "knowledge_paths": []
+    },
+    {
+      "source_id": "SRC-TRIAL-YTO-LX1200-LT11GK0121",
+      "brand": "东方红",
+      "model": "LX1200",
+      "version": "LT11GK0121",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "LT11GK0121 的样机为 LX1200。PDF 第 1 页是 2023 年随 LX1200(G4) 投档的企业承诺书，检验报告封面在第 2 页。鉴定合订件第 2 页另为 LX1300 的换证报告。两种投档或换证机型均无本列样机故障记录。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东方红/LX1200-LT11GK0121/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/14/a0b46f01-1b4e-4a25-b204-d16e4612017d.pdf",
+      "entry_count": 3,
+      "entry_ids": [
+        "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R2",
+        "KB-TRIAL-YTO-LX1200-LT11GK0121-S1R4",
+        "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R5"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LX1200-LT11GK0121-可靠性试验.md"
+      ]
+    },
+    {
+      "source_id": "SRC-APPRAISAL-YTO-LX1200-B2013TJ02086",
+      "brand": "东方红",
+      "model": "LX1200",
+      "version": "B2013TJ02086",
+      "version_date": "2013-10-10",
+      "pdf_metadata_date": null,
+      "scope_boundary": "部级推广鉴定 B2013TJ02086 在合订件第 34 至 38 页。第 37 页（印刷第 3 页）第 2.3 节列出的受试机型、承检机构、试验日期、两台样机田间负荷系数 62.3% 和 62.7%、MTBF 250 h 及可靠性评分 82.01 分均与原试验相符。该节未列试验报告号。投档页登记了 LT11GK0121，并同时链接两份文件。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东方红/LX1200-B2013TJ02086/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/14/168fdc0e-85a6-47da-a3f5-9d4450e5253b.pdf",
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
+    },
+    {
+      "source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+      "brand": "雷沃",
+      "model": "M1404-X",
+      "version": "NJJC20180802-BK",
+      "version_date": "2018-11-09",
+      "pdf_metadata_date": null,
+      "scope_boundary": "2020-10-28 的盖章更正说明位于原件第 1 页，将正文误印的 NJJC201800802-BK 更正为 NJJC20180802-BK。附表 1 商标栏为斜杠，品牌按制造商雷沃重工股份有限公司归类。故障只属 M1404-X 样机。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/雷沃/M1404-X-NJJC20180802-BK/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/7a2f70ee-15d7-490d-8f5f-ad2fa185b48b.pdf",
+      "entry_count": 3,
+      "entry_ids": [
+        "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R1",
+        "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R5",
+        "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-M1404-X-NJJC20180802-BK-可靠性试验.md"
+      ]
+    },
+    {
+      "source_id": "SRC-APPRAISAL-LV-M1404-X-GT202037225",
+      "brand": "雷沃",
+      "model": "M1404-5X",
+      "version": "GT202037225",
+      "version_date": "2020-12-20",
+      "pdf_metadata_date": null,
+      "scope_boundary": "国家支持的推广鉴定 GT202037225 第 6 节（PDF 第 9 页，印刷第 7 页）明确采用 NJJC20180802-BK 的可靠性结果。山东省农业机械试验鉴定站评价的主机型为 M1404-5X，原检验的两台样机为同功率代号 M1404-X。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/雷沃/M1404-5X-GT202037225/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2022/781d3a7a-0cf0-498b-a48e-4399fb45e51b.pdf",
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
+    },
+    {
+      "source_id": "SRC-TRIAL-WD-WG2604-202001032",
+      "brand": "沃得",
+      "model": "WG2604",
+      "version": "202001032",
+      "version_date": "2020-06-03",
+      "pdf_metadata_date": null,
+      "scope_boundary": "投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/沃得/WG2604-202001032/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/9049260e-6828-4774-bd41-1e8db3f37824.pdf",
+      "entry_count": 3,
+      "entry_ids": [
+        "KB-TRIAL-WD-WG2604-202001032-S1R1",
+        "KB-TRIAL-WD-WG2604-202001032-S1R3",
+        "KB-TRIAL-WD-WG2604-202001032-S2R3"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md"
+      ]
+    },
+    {
+      "source_id": "SRC-APPRAISAL-WD-WG2604-JS2020TJ01046",
+      "brand": "沃得",
+      "model": "WG2404 / WG2204 / WG2004",
+      "version": "JS2020TJ01046",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "江苏省推广鉴定 JS2020TJ01046 的主机型为 WG2404，同单元另列 WG2204、WG2004。第 6 节（PDF 第 14 页，印刷第 12 页）明确引用委托检验报告 202001032 中两台同底盘 WG2604 的结果。鉴定写 2×750 h，原试验附表 5 记录两台实际累计工作 751.2 h 和 751.0 h。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/沃得/WG2404-JS2020TJ01046/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2021/fc024ad9-1916-4c12-b5c9-2c04c7281507.pdf",
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
+    },
+    {
+      "source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+      "brand": "东风",
+      "model": "DF1404-X1",
+      "version": "YH2021WJ01225",
+      "version_date": "2021-12-13",
+      "pdf_metadata_date": null,
+      "scope_boundary": "原试验的两台样机均登记为 DF1404-X1。投档名称另带 (G4)。全项检验期为 2021-06-30 至 12-06，附表 5 可靠性故障记录期为 07-05 至 12-03，附表 3 考核后制动试验在 12-06。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东风/DF1404-X1-YH2021WJ01225/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/df29910e-d671-4946-9d6f-ee6bb554d602.pdf",
+      "entry_count": 3,
+      "entry_ids": [
+        "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R1",
+        "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R3",
+        "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S2R2"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF1404-X1-YH2021WJ01225-可靠性试验.md"
+      ]
+    },
+    {
+      "source_id": "SRC-APPRAISAL-DF-DF1404-X1-JS2022TJ01042",
+      "brand": "东风",
+      "model": "DF1404-X1",
+      "version": "JS2022TJ01042",
+      "version_date": "2022-06-16",
+      "pdf_metadata_date": null,
+      "scope_boundary": "江苏省推广鉴定 JS2022TJ01042 第 6 节（PDF 第 9 页，印刷第 7 页）列出原报告号 YH2021WJ01225 及两台受试的 DF1404-X1。",
+      "status": "已目视核对引用页原文。",
+      "content_group": "未分类资料",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东风/DF1404-X1-JS2022TJ01042/来源记录.md",
+      "source_url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/77a51545-87d5-46d5-9511-b0efe8c244d6.pdf",
+      "entry_count": 0,
+      "entry_ids": [],
+      "knowledge_paths": []
+    },
+    {
+      "source_id": "SRC-CF-CN-CFH1804-M-HVT-1199",
+      "brand": "常发",
+      "model": "CFH1804-M",
+      "version": "常发产品知识小课堂 H系列；官网档案1199，课程页发布2025-05-12。",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+      "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+      "content_group": "交机培训PDF",
+      "storage_group": "其他存放方式",
+      "source_path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1199/来源记录.md",
+      "source_url": "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4",
+      "entry_count": 1,
+      "entry_ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1199-001"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1199.md"
+      ]
+    },
+    {
+      "source_id": "SRC-CF-CN-CFH1804-M-HVT-1200",
+      "brand": "常发",
+      "model": "CFH1804-M",
+      "version": "常发产品知识小课堂 H系列；官网档案1200，课程页发布2025-05-12。",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+      "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+      "content_group": "交机培训PDF",
+      "storage_group": "其他存放方式",
+      "source_path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1200/来源记录.md",
+      "source_url": "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4",
+      "entry_count": 3,
+      "entry_ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1200-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-002",
+        "KB-CF-CN-CFH1804-M-HVT-1200-003"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1200.md"
+      ]
+    },
+    {
+      "source_id": "SRC-CF-CN-CFH1804-M-HVT-1201",
+      "brand": "常发",
+      "model": "CFH1804-M",
+      "version": "常发产品知识小课堂 H系列；官网档案1201，课程页发布2025-05-12。",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+      "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+      "content_group": "交机培训PDF",
+      "storage_group": "其他存放方式",
+      "source_path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1201/来源记录.md",
+      "source_url": "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4",
+      "entry_count": 2,
+      "entry_ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1201-001",
+        "KB-CF-CN-CFH1804-M-HVT-1201-002"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1201.md"
+      ]
+    },
+    {
+      "source_id": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "brand": "常发",
+      "model": "CFH1804-M",
+      "version": "常发产品知识小课堂 H系列；官网档案1203，课程页发布2025-05-12。",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+      "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+      "content_group": "交机培训PDF",
+      "storage_group": "其他存放方式",
+      "source_path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1203/来源记录.md",
+      "source_url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4",
+      "entry_count": 4,
+      "entry_ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1203-001",
+        "KB-CF-CN-CFH1804-M-HVT-1203-002",
+        "KB-CF-CN-CFH1804-M-HVT-1203-003",
+        "KB-CF-CN-CFH1804-M-HVT-1203-004"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1203.md"
+      ]
+    },
+    {
+      "source_id": "SRC-CF-CN-CFH1804-M-HVT-1206",
+      "brand": "常发",
+      "model": "CFH1804-M",
+      "version": "常发产品知识小课堂 H系列；官网档案1206，课程页发布2025-05-12。",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限片头点名的常发 CFH1804-M 与片中实际部件。其他整机、年款、排放、发动机及改装配置应核对对应资料。",
+      "status": "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。",
+      "content_group": "交机培训PDF",
+      "storage_group": "其他存放方式",
+      "source_path": "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1206/来源记录.md",
+      "source_url": "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4",
+      "entry_count": 3,
+      "entry_ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1206-001",
+        "KB-CF-CN-CFH1804-M-HVT-1206-002",
+        "KB-CF-CN-CFH1804-M-HVT-1206-003"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1206.md"
+      ]
     }
   ]
 }
