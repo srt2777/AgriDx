@@ -18,6 +18,8 @@ INFO_TYPES = {'机型资料', '资料缺口', '资料索引', '资料核验', '�
 
 def content_group(source):
     description = source.get('document_type', '') + source.get('role', '')
+    if source.get('original_media_type', '').startswith('video/'):
+        return '培训视频' if '培训' in description else '视频资料'
     if '培训' in description:
         return '交机培训PDF'
     if '配套' in description or '辅助转向' in description:
@@ -34,6 +36,8 @@ def content_group(source):
 
 
 def storage_group(source):
+    if source.get('original_media_type', '').startswith('video/') and Path(source['path']).suffix.lower() == '.md':
+        return '视频链接＋来源记录'
     if source.get('storage_type') == 'link_and_source_record':
         return 'PDF链接＋来源记录'
     if Path(source['path']).suffix.lower() == '.pdf':
@@ -134,7 +138,7 @@ def generate(date, visuals):
 
 **{totals['sources']}个来源 → {totals['knowledge_documents']}个人读归档知识正文文件 → {totals['archived_entries']}条归档索引。** 另有{totals['learning_entries']}条通识学习资料，共{totals['total_library_entries']}条统一知识目录记录；加{generic_count}个通用信息收集片段，当前预期加载{totals['retrieval_chunks']}个片段。通识保留原核验状态与diagnostic_evidence=false，不作为本机维修操作或参数依据；来源、正文文件、条目和片段是不同单位。
 
-存放形式为**{storage['仓库PDF原件']}份PDF原件＋{storage['PDF链接＋来源记录']}份外链PDF来源记录＋{storage['仓库网页快照']}份网页快照＋{storage.get('网页链接＋来源记录', 0)}份网页链接及来源记录**；{storage['仓库PDF原件'] + storage['PDF链接＋来源记录']}个PDF资料来源包含{storage['PDF链接＋来源记录']}个仅链接记录，不能将PDF资料来源数当作仓库PDF全文数。
+存放形式为**{storage['仓库PDF原件']}份PDF原件＋{storage['PDF链接＋来源记录']}份外链PDF来源记录＋{storage['仓库网页快照']}份网页快照＋{storage.get('网页链接＋来源记录', 0)}份网页链接及来源记录＋{storage.get('视频链接＋来源记录', 0)}份视频链接及来源记录＋{storage.get('其他存放方式', 0)}份其他存放记录**；{storage['仓库PDF原件'] + storage['PDF链接＋来源记录']}个PDF资料来源包含{storage['PDF链接＋来源记录']}个仅链接记录，不能将PDF资料来源数当作仓库PDF全文数。
 
 {totals['archived_entries']}条中有**{totals['information_or_scope_entries']}条资料信息或系统适用边界**（资料索引、资料核验、机型资料、资料缺口、系统适用边界），不能全部作为维修步骤或已验证结论。
 
@@ -273,7 +277,7 @@ def render(data, date):
     for spine in ax.spines.values():
         spine.set_visible(False)
     store = data['storage']
-    fig.text(.06, .115, f"存放：{store['仓库PDF原件']}份PDF原件  ＋  {store['PDF链接＋来源记录']}份外链PDF来源记录  ＋  {store['仓库网页快照']}份网页快照", fontsize=14, color=ink)
+    fig.text(.06, .115, f"存放：{store['仓库PDF原件']}份PDF原件  ＋  {store['PDF链接＋来源记录']}份外链PDF来源记录  ＋  {store['仓库网页快照']}份网页快照  ＋  {store.get('视频链接＋来源记录', 0)}份视频记录", fontsize=14, color=ink)
     fig.text(.06, .075, f"{t['information_or_scope_entries']}条属于资料信息或系统边界；条目数量不是维修结论或诊断准确率。", fontsize=12, color=muted)
     fig.text(.06, .042, '统计依据：sources.json、entries.jsonl；原始品牌标签不合并，研究候选不计入维修检索。', fontsize=10, color=muted)
     fig.savefig(out / '知识库概览.png', dpi=170, facecolor=fig.get_facecolor())
@@ -288,7 +292,7 @@ def render(data, date):
                   '机器索引只定位同一个Markdown正文，sources.json保存版本和适用限制。',
                   '原件、来源记录、知识卡、条目索引、采集研究分别存放；概要不进入维修检索。']),
         ('数量口径', [f"{t['sources']}来源、{t['knowledge_documents']}个人读正文、{t['archived_entries']}条归档索引；另有{t['generic_chunks']}个信息收集片段，共{t['retrieval_chunks']}片段。",
-                    f"{store['仓库PDF原件']+store['PDF链接＋来源记录']}个PDF资料来源包含{store['仓库PDF原件']}份仓库原件和{store['PDF链接＋来源记录']}份链接记录；另有{store['仓库网页快照']}份网页。",
+                    f"{store['仓库PDF原件']+store['PDF链接＋来源记录']}个PDF资料来源包含{store['仓库PDF原件']}份仓库原件和{store['PDF链接＋来源记录']}份链接记录，另有{store['仓库网页快照']}份网页快照、{store.get('视频链接＋来源记录', 0)}份视频链接。",
                     f"{t['information_or_scope_entries']}条为资料信息或适用边界，不把所有条目当作维修事实。"]),
         ('不能省略的条件', ['国三、旧版和培训资料不能替代近期国四随车整机手册。',
                          '美国／北美手册须核对市场、CAB／ROPS、驱动、变速和机型后缀。',
