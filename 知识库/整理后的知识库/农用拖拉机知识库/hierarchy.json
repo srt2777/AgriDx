@@ -131685,6 +131685,57 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
     }
   ]
 }

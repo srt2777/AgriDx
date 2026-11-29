@@ -149,7 +149,7 @@ function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
     applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample, chunk.spnFmiTable,
-      chunk.engineModel, chunk.requiredEngineBrand, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
+      chunk.engineModel, chunk.requiredEngineBrand, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
 }
 
 /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
@@ -814,7 +814,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       (c.corroboratesWebSource && !asksForWebArticle));
     const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
-    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch + (figureMatch || namedBox ? 30 : 0);
+    // A verbatim manual heading is a document lookup. Keep all identity and
+    // configuration gates above it, even when its words trigger a different symptom group.
+    const exactHeading = applicability === 'matched' && !!c.entryId && indexed.heading.length >= 8 &&
+      normalizedSourceQuery.endsWith(indexed.heading.normalize('NFKC').replace(/\s/g, ''));
+    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch +
+      (figureMatch || namedBox ? 30 : 0) + (exactHeading ? 20 : 0);
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
       score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&
       !NON_DIAGNOSTIC_TYPES.has(c.entryType ?? '')) {

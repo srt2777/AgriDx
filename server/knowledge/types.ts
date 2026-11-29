@@ -1,5 +1,8 @@
 import type { RetrievalBasis } from '../../shared/diagnosis';
 
+export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch'] as const;
+export type ServiceOption = typeof SERVICE_OPTIONS[number];
+
 export interface KnowledgeChunk {
   /** 通用文档相对 server/knowledge；归档文档相对仓库根目录 */
   source: string;
@@ -38,6 +41,7 @@ export interface KnowledgeChunk {
   driveConfiguration?: '2WD' | '4WD';
   requiresExplicitDrive?: boolean;
   powershiftEdition?: 'full' | 'partial';
+  requiredServiceOption?: ServiceOption;
   requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
   requiredManualNumber?: string;
   requiredMarket?: 'EU' | 'JP';
