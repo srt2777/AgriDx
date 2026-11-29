@@ -131535,6 +131535,156 @@
           ]
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-CAB-ACTIVE-CARBON",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-oil-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AC-REFRIGERANT",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "air-conditioning-system"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-HITCH-LIFT-LOAD",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }
