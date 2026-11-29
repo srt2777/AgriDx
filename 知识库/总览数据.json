@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-29",
-  "repository_version": "4.1.89",
+  "repository_version": "4.1.90",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "aa1de2ecc8b8cac94d0116e81138280bcb6fd301a09ece732e51510fdaff0d90",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "a0c835e5a3f7fa1272f6fcc41c416d42ea2f8d6cb77d132446837796d64cd97b",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "0ac9f952ff7c50a2ce97ad8f7c1425109a4aa4eb5d79325fb728fb8c43a5637c",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "5f2683d9d6d4a35733b7a424bf5e532f2079ba7fd621d5441f515c62d84f9c6c",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 195,
-    "archived_entries": 11801,
+    "archived_entries": 11804,
     "learning_entries": 6875,
-    "total_library_entries": 18676,
+    "total_library_entries": 18679,
     "knowledge_documents": 250,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18685,
+    "retrieval_chunks": 18688,
     "information_or_scope_entries": 696
   },
   "brands": [
     {
       "label": "约翰迪尔",
       "sources": 27,
-      "entries": 4831
+      "entries": 4834
     },
     {
       "label": "东方红",
@@ -200,7 +200,7 @@
   ],
   "entry_types": {
     "安全操作": 951,
-    "操作/维护知识": 4798,
+    "操作/维护知识": 4801,
     "维护/故障知识": 5304,
     "机型资料": 115,
     "资料缺口": 8,
@@ -220,7 +220,7 @@
     "培训视频": 9
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10371,
+    "整机／维保PDF": 10374,
     "维护网页": 544,
     "报道背景": 2,
     "交机培训PDF": 255,
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2959,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8224,
+    "PDF链接＋来源记录": 8227,
     "网页链接＋来源记录": 535,
     "其他存放方式": 40,
     "视频链接＋来源记录": 32
@@ -359,7 +359,7 @@
     "引用选页已核对，原件校验值一致，扫描页图文已复核。": 3,
     "引用选页已核对。已对照原厂手册正文、图表及印刷页。": 18,
     "引用选页已核对，已复核原厂手册图表、版面和适用部件。": 5,
-    "引用选页的原厂 PDF 图表和文字已核对。": 14,
+    "引用选页的原厂 PDF 图表和文字已核对。": 17,
     "已对照网页正文。": 5
   },
   "research": {
@@ -13708,7 +13708,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/7M-OMAL249107-100001-CN/来源记录.md",
       "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107",
-      "entry_count": 59,
+      "entry_count": 62,
       "entry_ids": [
         "KB-JD-7M-OMAL249107-100001-CN-001",
         "KB-JD-7M-OMAL249107-100001-CN-002",
@@ -13768,7 +13768,10 @@
         "KB-JD-7M-OMAL249107-100001-CN-057",
         "KB-CNOM-R007-007",
         "KB-CNOM-R007-008",
-        "KB-CNOM-R022-002"
+        "KB-CNOM-R022-002",
+        "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+        "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+        "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",

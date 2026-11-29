@@ -131736,6 +131736,39 @@
           ]
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }
