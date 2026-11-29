@@ -53,6 +53,11 @@ function restoreReviewedFile(file: string, text: string, records: Record<string,
 export function beforeNovemberEditionReview(file: string, contents: string): string {
   const path = file.replaceAll('\\', '/');
   let text = contents.replace(/\r\n/g, '\n');
+  if (path.endsWith('/机型知识卡/东方红_LF1504_20261016续补.md')) {
+    // This card file is shared with a November batch. Keep the original October bytes.
+    const november = text.indexOf('\n## KB-YTO-LF1504-044A｜');
+    if (november >= 0) text = text.slice(0, november);
+  }
   const change = faultReview.files[path];
   if (change && text.includes(change.marker)) text = restoreReviewedFile(path, text, change.records);
   if (path.endsWith('/entries.jsonl') && text.includes('KB-YTO-LG17-SVC-001')) text = restoreReviewedFile(path, text, lgReview.entries);
