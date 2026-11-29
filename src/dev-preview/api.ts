@@ -1,4 +1,5 @@
 /// <reference types="node" />
+import { catalogJsonParts } from '../../shared/catalog-json';
 import { relationJsonChunks } from '../../shared/relation-json';
 import { requestLiterature } from '../features/knowledge/literature-api';
 import { createDiagnosticService } from '../../server/diagnosis/service';
@@ -9,7 +10,7 @@ import { MemoryError, summarizeReports } from '../../shared/memory-validation';
 import { loadKnowledgeBase, stats } from '../../server/knowledge/retriever';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../../server/knowledge/catalog';
 import { getCausalEdges } from '../../server/knowledge/causal';
-import { getKnowledgeRelations, pageKnowledgeRelations } from '../../server/knowledge/relations';
+import { readCatalogRelations } from '../../server/knowledge/relations';
 import { renderDiagnosticReply } from '../../server/diagnosis/reply';
 import { DiagnosticInputError, parseDiagnosticRequest, type DiagnosticRequest } from '../../server/diagnosis/request';
 import type { ChatResponse } from '../../shared/chat';
@@ -50,14 +51,7 @@ function catalogResponse(catalog: KnowledgeCatalog): Response {
     tree = new Blob([JSON.stringify(catalog.brands)]);
     encodedBrandTrees.set(catalog.brands, tree);
   }
-  const parts: BlobPart[] = ['{'];
-  for (const [key, value] of Object.entries(catalog)) {
-    if (value === undefined) continue;
-    if (parts.length > 1) parts.push(',');
-    parts.push(JSON.stringify(key), ':', key === 'brands' ? tree : JSON.stringify(value));
-  }
-  parts.push('}');
-  return new Response(new Blob(parts, { type: 'application/json' }));
+  return new Response(new Blob(catalogJsonParts(catalog, tree), { type: 'application/json' }));
 }
 
 /** Reuse the actual catalog and local RAG without sending preview traffic to production. */
@@ -79,7 +73,7 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
       });
     } else if (url.pathname === '/api/knowledge/relations' && method === 'GET') {
       try {
-        const chunks = relationJsonChunks(pageKnowledgeRelations(getKnowledgeRelations(), url.searchParams));
+        const chunks = relationJsonChunks(readCatalogRelations(getKnowledgeCatalog(), url.searchParams));
         const encoder = new TextEncoder();
         const body = new ReadableStream<Uint8Array>({
           pull(controller) {

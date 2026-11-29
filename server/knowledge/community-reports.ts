@@ -11,7 +11,8 @@ import {
   type CommunityReportSet,
   type CommunityReportSource,
 } from '../../shared/knowledge-community-reports';
-import type { KnowledgeChunk } from './types';
+import { evidenceEditions, type KnowledgeChunk } from './types';
+import { componentsForEvidence, distinctFactCount } from './common';
 import { loadKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 
 const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界']);
@@ -35,7 +36,12 @@ function toSource(chunk: KnowledgeChunk): CommunityReportSource {
 
 /** At most two example titles; the full cited set stays in `sources`. */
 function examples(chunks: readonly KnowledgeChunk[]): string {
-  return chunks.slice(0, 2).map((chunk) => `《${entryTitle(chunk)}》`).join('');
+  const titles = new Map<string, string>();
+  for (const chunk of chunks) {
+    if (!titles.has(chunk.entryId!)) titles.set(chunk.entryId!, `《${entryTitle(chunk)}》`);
+    if (titles.size === 2) break;
+  }
+  return [...titles.values()].join('');
 }
 
 function sentence(kind: CommunityReportSentence['kind'], text: string, chunks: readonly KnowledgeChunk[]): CommunityReportSentence {
@@ -61,14 +67,15 @@ export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityRep
   for (const chunk of entries) {
     if (!chunk.brand || !chunk.sourceId) continue;
     if (chunk.brand === COMMUNITY_REPORT_EXCLUDED_BRAND) continue;
-    const models = snapshot.entryModels.get(chunk.entryId!) ?? [];
-    const components = snapshot.retrievalOrganization.entryComponents[chunk.entryId!] ?? [];
-    for (const model of models) {
-      for (const componentId of components) {
-        const key = JSON.stringify([chunk.brand, model, componentId]);
-        const list = grouped.get(key) ?? [];
-        list.push(chunk);
-        grouped.set(key, list);
+    for (const view of evidenceEditions(chunk)) {
+      const models = view.models ?? snapshot.entryModels.get(chunk.entryId!) ?? [];
+      for (const model of models) {
+        for (const component of componentsForEvidence(snapshot.retrievalOrganization, view)) {
+          const key = JSON.stringify([chunk.brand, model, component]);
+          const list = grouped.get(key) ?? [];
+          list.push(view);
+          grouped.set(key, list);
+        }
       }
     }
   }
@@ -83,10 +90,11 @@ export function buildCommunityReports(snapshot: KnowledgeSnapshot): CommunityRep
         const key = JSON.stringify([brand.name, model.name, component.id]);
         const group = grouped.get(key) ?? [];
         if (group.length === 0) throw new Error(`社区报告分组与目录不一致：${key} 在目录中有条目但未聚合到条目`);
-        if (group.length !== component.entryCount) {
-          throw new Error(`社区报告分组计数与目录不一致：${key} 目录 ${component.entryCount} 条，聚合 ${group.length} 条`);
+        const entryCount = distinctFactCount(group);
+        if (entryCount !== component.entryCount) {
+          throw new Error(`社区报告分组计数与目录不一致：${key} 目录 ${component.entryCount} 条，聚合 ${entryCount} 条`);
         }
-        reports.push(buildReport(snapshot, brand.name, model.name, component.id, component.name, group));
+        reports.push(buildReport(snapshot, brand.name, model.name, component.id, component.name, group, entryCount));
         for (const chunk of group) covered.add(chunk.entryId!);
       }
     }
@@ -119,11 +127,12 @@ function buildReport(
   componentId: string,
   componentName: string,
   group: KnowledgeChunk[],
+  entryCount: number,
 ): CommunityReport {
   const sentences: CommunityReportSentence[] = [];
   const sources = new Set(group.map((chunk) => chunk.sourceId!));
   sentences.push(sentence('overview',
-    `本组共收录 ${group.length} 条归档条目，来自 ${sources.size} 份来源。`, group));
+    `本组共收录 ${entryCount} 条归档条目，来自 ${sources.size} 份来源。`, group));
 
   const byType = new Map<string, KnowledgeChunk[]>();
   for (const chunk of group) {
@@ -135,14 +144,14 @@ function buildReport(
   for (const type of [...byType.keys()].sort((a, b) => a.localeCompare(b, 'zh-CN'))) {
     const list = byType.get(type)!;
     sentences.push(sentence('entry-type',
-      `其中「${type}」${list.length} 条，例如${examples(list)}。`, list));
+      `其中「${type}」${distinctFactCount(list)} 条，例如${examples(list)}。`, list));
   }
 
   for (const role of KNOWLEDGE_ROLES) {
     const list = group.filter((chunk) => chunk.roles?.includes(role));
     if (!list.length) continue;
     sentences.push(sentence('role',
-      `已标注角色的条目中，「${COMMUNITY_REPORT_ROLE_LABELS[role]}」${list.length} 条，例如${examples(list)}。`, list));
+      `已标注角色的条目中，「${COMMUNITY_REPORT_ROLE_LABELS[role]}」${distinctFactCount(list)} 条，例如${examples(list)}。`, list));
   }
 
   const bySource = new Map<string, KnowledgeChunk[]>();
@@ -169,7 +178,7 @@ function buildReport(
   const risked = group.filter((chunk) => chunk.riskLevel && chunk.riskBasis?.trim());
   if (risked.length) {
     const parts = riskLevels
-      .map(({ level, label }) => ({ label, count: risked.filter((chunk) => chunk.riskLevel === level).length }))
+      .map(({ level, label }) => ({ label, count: distinctFactCount(risked.filter((chunk) => chunk.riskLevel === level)) }))
       .filter((item) => item.count > 0)
       .map((item) => `${item.label}${item.count} 条`)
       .join('、');
@@ -177,11 +186,11 @@ function buildReport(
       `已评审风险标注中，${parts}，例如${examples(risked)}。`, risked));
   }
 
-  const untagged = group.filter((chunk) =>
-    !INFORMATION_TYPES.has(chunk.entryType ?? '') && !(chunk.roles?.length));
+  const taggedIds = new Set(group.filter(chunk => chunk.roles?.length).map(chunk => chunk.entryId));
+  const untagged = group.filter(chunk => !INFORMATION_TYPES.has(chunk.entryType ?? '') && !taggedIds.has(chunk.entryId));
   if (untagged.length) {
     sentences.push(sentence('untagged',
-      `其余 ${untagged.length} 条诊断条目尚未标注角色，未标注不表示没有该角色。`, untagged));
+      `其余 ${distinctFactCount(untagged)} 条诊断条目尚未标注角色，未标注不表示没有该角色。`, untagged));
   }
 
   const report: CommunityReport = {
@@ -191,7 +200,7 @@ function buildReport(
     componentId,
     componentName,
     title: `${brand} ${model} · ${componentName}常见问题摘要`,
-    entryCount: group.length,
+    entryCount,
     sourceCount: sources.size,
     sentences,
     kbVersion: snapshot.kbVersion,

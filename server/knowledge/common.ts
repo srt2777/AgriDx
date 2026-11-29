@@ -3,10 +3,30 @@ import path from 'node:path';
 import { isCommonDefinition, KNOWLEDGE_STAGES, type CommonFrameworkDefinition, type CommonKnowledgeFramework } from '../../shared/common-knowledge';
 import type { KnowledgeChunk } from './retriever';
 
-interface HierarchyRecord { entry_id: string; components: { component_id: string; part_ids: string[] }[] }
+export interface HierarchyLink { component_id: string; part_ids: string[] }
+export interface HierarchyRecord {
+  entry_id: string;
+  components: HierarchyLink[];
+  edition_components?: Record<string, HierarchyLink[]>;
+}
+
+export function linksForSource(record: HierarchyRecord, sourceId: string): HierarchyLink[] {
+  return record.edition_components?.[sourceId] ?? record.components;
+}
+
+/** Count facts after filtering the manual evidence to the requested scope. */
+export function distinctFactCount(views: readonly KnowledgeChunk[]): number {
+  return new Set(views.map(view => view.entryId)).size;
+}
+
 export interface RetrievalOrganization {
   entryComponents: Readonly<Record<string, readonly string[]>>;
+  editionComponents?: Readonly<Record<string, Readonly<Record<string, readonly string[]>>>>;
   symptoms: readonly { id: string; terms: readonly string[]; componentIds: readonly string[] }[];
+}
+
+export function componentsForEvidence(organization: RetrievalOrganization, view: KnowledgeChunk): readonly string[] {
+  return organization.editionComponents?.[view.entryId!]?.[view.sourceId!] ?? organization.entryComponents[view.entryId!] ?? [];
 }
 const INDEX_ROOT = path.resolve(process.cwd(), '知识库/整理后的知识库/农用拖拉机知识库');
 const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界']);
@@ -73,9 +93,15 @@ export function commonEntryIds(definition: CommonFrameworkDefinition, symptomId:
 /** Called only after the catalog has validated these same hierarchy/framework inputs. */
 export function buildRetrievalOrganization(hierarchy: HierarchyRecord[], definition: CommonFrameworkDefinition): RetrievalOrganization {
   const systems = new Map(definition.systems.map(system => [system.id, system]));
+  const editionComponents = Object.fromEntries(hierarchy.filter(record => record.edition_components).map(record => [
+    record.entry_id, Object.fromEntries(Object.entries(record.edition_components!).map(([source, links]) => [
+      source, links.map(link => link.component_id),
+    ])),
+  ]));
   return {
     entryComponents: Object.fromEntries(hierarchy.map(record => [record.entry_id,
       record.components.map(link => link.component_id)])),
+    ...(Object.keys(editionComponents).length ? { editionComponents } : {}),
     symptoms: definition.symptoms.map(symptom => ({ id: symptom.id,
       terms: [symptom.name, ...symptom.aliases],
       componentIds: [...new Set(symptom.systemIds.flatMap(id => systems.get(id)!.componentIds))],

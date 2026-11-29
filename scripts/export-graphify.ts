@@ -1,13 +1,16 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
+import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { graphTaxonomyNodes } from '../src/pages/KnowledgePage/knowledge-taxonomy-data';
 import { learningTaxonomy } from '../src/pages/KnowledgePage/knowledge-learning-graph';
 
 /** Export the current local catalog in Graphify/NetworkX node-link format. */
 export function buildGraphifyCatalog() {
-  const catalog = loadKnowledgeCatalog();
+  const snapshot = loadKnowledgeSnapshot();
+  const catalog = snapshot.getCatalog();
+  const primarySources = new Map(snapshot.chunks.filter(chunk => chunk.editionEvidence?.length)
+    .map(chunk => [chunk.entryId!, chunk.sourceId!]));
   const taxonomy = [...graphTaxonomyNodes(catalog), ...(catalog.organization ? learningTaxonomy(catalog.organization, { general: '通用原理', terminology: '农业术语' }) : [])];
   const nodes: Record<string, unknown>[] = taxonomy.map(node => ({
     id: node.id, label: node.label, node_type: node.level, count: node.count,
@@ -22,12 +25,13 @@ export function buildGraphifyCatalog() {
   for (const brand of catalog.brands) for (const model of brand.models) {
     const modelId = JSON.stringify([brand.id, model.id]);
     if (!includedModels.has(modelId)) continue;
-    const selection = getKnowledgeCatalog({ brand: brand.id, model: model.id }).selected;
+    const selection = snapshot.getCatalog({ brand: brand.id, model: model.id }).selected;
     for (const entry of selection?.entries ?? []) {
-      const id = `entry:${entry.entryId}`;
+      const primary = primarySources.get(entry.entryId);
+      const id = primary && primary !== entry.sourceId ? `entry:${entry.entryId}:${entry.sourceId}` : `entry:${entry.entryId}`;
       if (!seenEntries.has(id)) {
         seenEntries.add(id);
-        nodes.push({ id, label: entry.title, node_type: 'evidence', file_type: 'document',
+        nodes.push({ id, entry_id: entry.entryId, label: entry.title, node_type: 'evidence', file_type: 'document',
           source_file: entry.knowledgePath, source_id: entry.sourceId, source_title: entry.sourceTitle ?? null,
           source_location: entry.locator, pages: entry.pages ?? null, version: entry.version,
           applicability: entry.scopeBoundary, review_status: entry.status });

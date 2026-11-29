@@ -1,3 +1,6 @@
+import { octoberLgIndex, octoberLgHierarchy, octoberLgCardHash } from './helpers/historical-yto-lg';
+import { readBeforeNovemberEditionReview } from './helpers/historical-manual-editions-20261122';
+import { beforeWodeFaultCard, beforeWodeFaultReview } from './helpers/historical-wode-source';
 import { octoberComponents } from './helpers/historical-component-parts';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -51,12 +54,13 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
     '30373e8cffe3633fea6a05b3c45bd0cf7a017ad386c2902a77ea185b5fce05aa': '95aaee2bbf257339f1c182259b55b3aee7a8fc561d7677cc5abdb4a6e21481bf',
   };
   for (const [file, expected] of Object.entries(baseline.baseline_files as Record<string, string>)) {
-    let content = beforeJd1404TitleCorrection(fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n'));
+    let content = beforeWodeFaultCard(beforeJd1404TitleCorrection(readBeforeNovemberEditionReview(file)));
     // The 2026-10-29 snapshot is an immutable prefix, not a ban on future additions.
     if (file.endsWith('/农用拖拉机知识库/entries.jsonl')) {
       content = content.split('\n').slice(0, 6125 - 8).join('\n') + '\n';
       // Six legacy titles were deliberately completed in 2026-11-14; reconstruct only
       // those exact old titles when comparing against the immutable 2026-10-29 snapshot.
+      content = octoberLgIndex(content);
       const corrected = new Set<string>();
       content = content.split('\n').map(line => {
         if (!line) return line;
@@ -84,6 +88,7 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
       // 起首次追加队列表行（+339），前缀哈希须保持不变。
       content = content.split('\n').slice(0, 3346 - 8).join('\n') + '\n';
     } else if (file.endsWith('/农用拖拉机知识库/sources.json')) {
+      content = beforeWodeFaultReview(content);
       const nextSource = content.indexOf(',\n  {\n    "source_id": "SRC-NH-T1254B-T1404B-91783224"');
       assert.ok(nextSource > 0);
       content = content.slice(0, nextSource) + '\n]\n';
@@ -91,10 +96,10 @@ test('875条FAO术语逐条对应官方来源子集，累计目录包含原13000
       const hierarchy = JSON.parse(content);
       hierarchy.updated_at = '2026-10-29';
       hierarchy.components = octoberComponents(hierarchy.components);
-      hierarchy.entries = hierarchy.entries.slice(0, 6125 - 8);
+      hierarchy.entries = octoberLgHierarchy(hierarchy.entries.slice(0, 6125 - 8));
       content = JSON.stringify(hierarchy, null, 2) + '\n';
     }
-    assert.equal(createHash('sha256').update(content).digest('hex'), afterNoticeRemoval[expected] ?? expected, file);
+    assert.equal(octoberLgCardHash(file, createHash('sha256').update(content).digest('hex')), afterNoticeRemoval[expected] ?? expected, file);
   }
 });
 

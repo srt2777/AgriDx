@@ -1,0 +1,497 @@
+{
+  "source": "SRC-YTO-LG-201701-OM-CN",
+  "oldIndexGroups": [
+    [
+      "SRC-YTO-EBUY-LGFL",
+      "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+      "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+    ],
+    [
+      "SRC-YTO-EBUY-LGMT",
+      "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+      "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+    ],
+    [
+      "SRC-YTO-EBUY-LGOM",
+      "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+      "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+    ]
+  ],
+  "oldHierarchyGroups": [
+    [
+      "hydraulics",
+      "transmission",
+      "brakes",
+      "steering",
+      "electrical",
+      "pto",
+      "chassis"
+    ],
+    [
+      "hydraulics",
+      "transmission",
+      "brakes",
+      "steering",
+      "electrical",
+      "pto",
+      "chassis",
+      "engine"
+    ],
+    [
+      "hydraulics",
+      "transmission",
+      "brakes",
+      "steering",
+      "cooling",
+      "electrical",
+      "pto",
+      "chassis"
+    ],
+    [
+      "hydraulics",
+      "transmission",
+      "brakes",
+      "steering",
+      "electrical",
+      "pto",
+      "chassis",
+      "fuel"
+    ],
+    [
+      "machine"
+    ],
+    [
+      "fuel",
+      "lubrication",
+      "engine"
+    ],
+    [
+      "hydraulics",
+      "steering"
+    ],
+    [
+      "fuel",
+      "engine"
+    ],
+    [
+      "fuel",
+      "engine",
+      "cab"
+    ],
+    [
+      "cab"
+    ],
+    [
+      "hydraulics",
+      "lubrication"
+    ],
+    [
+      "hydraulics",
+      "engine"
+    ]
+  ],
+  "entries": {
+    "KB-YTO-EBUY-LGFL-001": [
+      "拖拉机起步抖动",
+      "故障表2；原行号3",
+      0,
+      0,
+      "dd3cec8b95e99e035bd1a6b5e5706d277d6a1b57d94517f64d3659109a0a1e06",
+      "ab9d203d399af3519d2c69e466c45f4c83495e11594cf35fb8d6f93040dc72bd"
+    ],
+    "KB-YTO-EBUY-LGFL-002": [
+      "离合器分离不彻底",
+      "故障表3；原行号2",
+      0,
+      0,
+      "c55a80a7b339a4c8bf9383341819a19c2b86217bb857a689e1707f1fcf3768b4",
+      "1fa706591b23d2e905b62ccbd2913b7477268a7a002504f8da1e595d358f8748"
+    ],
+    "KB-YTO-EBUY-LGFL-003": [
+      "挂档困难或挂不上档",
+      "故障表4；原行号1",
+      0,
+      0,
+      "cfdbfade7f5748217ee47bc9f58d1453ce0b5d0169759e6a33926e3b44bae1c9",
+      "52b91b9b0b258dbee161d868052eb33b90310045ed3e4f3cb548e0a6a264872f"
+    ],
+    "KB-YTO-EBUY-LGFL-004": [
+      "变速箱内离合器处进油",
+      "故障表4；原行号4",
+      0,
+      0,
+      "cdf4099c3797f1d7ed0c4b4bb4d1a3317bdd220730fd0fe23e6dff747f95ac21",
+      "941fc16dbb76d59a6505773ac6a8e94939fe271aa4d231cd497cf6c12db54411"
+    ],
+    "KB-YTO-EBUY-LGFL-005": [
+      "变速箱有异响",
+      "故障表4；原行号5",
+      0,
+      0,
+      "ffc47c6c8a4b2e7ec5de2de6b1fa70a3c3470f9e6ea3241ec4780d8369b68d8a",
+      "244ea2467fe0251730753e8bc0654f46ef04d61aa7eab99b41bad1916cfb5ffa"
+    ],
+    "KB-YTO-EBUY-LGFL-006": [
+      "后桥壳体过热",
+      "故障表5；原行号1",
+      0,
+      0,
+      "55f73c859016ecc506146a0b8a9fce823b9aae27ccd4182f7cb06677a07158f1",
+      "3eb7be5e0c6eea20d765c6d0bec52f3f778ce5f803a9b84ec22789b87c48c05e"
+    ],
+    "KB-YTO-EBUY-LGFL-007": [
+      "中央传动噪声增大",
+      "故障表5；原行号2",
+      0,
+      0,
+      "3b2cd6f47d8e6a1205407ca757120d7208dc19d5ca799617c601af6040cfd109",
+      "a3e027ae9c2afe72242db34ee997e9595a32ca56d992e5a8f11cf5d1dd0c0101"
+    ],
+    "KB-YTO-EBUY-LGFL-008": [
+      "最终传动声音异常",
+      "故障表5；原行号3",
+      0,
+      0,
+      "f2d4120b98780afbf0f1d66a45b911e4ec07423eba5720f51c41c8d94e153a32",
+      "e9d2ba32e46e9fd264737e332a8a2bc2878feaff691729c2957bdcf1e110e6da"
+    ],
+    "KB-YTO-EBUY-LGFL-009": [
+      "制动时拖拉机跑偏",
+      "故障表6；原行号2",
+      0,
+      0,
+      "4d4d7759263b5e6f7971baf3dbc9a063e07c61134b71b8154b82692b409d07c3",
+      "ddf6e8b7ad728fb25352f2beecec1979503e27c50077dba987b77f828d498bb6"
+    ],
+    "KB-YTO-EBUY-LGFL-010": [
+      "拖拉机起步时有抖动现象",
+      "故障表6；原行号3",
+      0,
+      0,
+      "2c187321ab44d950d5a24c112dea60eae13a5e666d20acbf86cb3a72cca6428b",
+      "7536049032cafbafc3708e6507464c71bd7feee818c8b7c9eee88d6fe780cbca"
+    ],
+    "KB-YTO-EBUY-LGFL-011": [
+      "制动器分离不彻底",
+      "故障表6；原行号4",
+      0,
+      0,
+      "b105cbc714a887e20d68e86868df2a8a887ed33a551fb6d0aa852f1149ac8553",
+      "7536049032cafbafc3708e6507464c71bd7feee818c8b7c9eee88d6fe780cbca"
+    ],
+    "KB-YTO-EBUY-LGFL-012": [
+      "轮胎早期磨损",
+      "故障表7；原行号2",
+      0,
+      0,
+      "de018394170458b5b39972c77e6adf4857229948140c38e8462a1105db9caddb",
+      "cad569a843774f3a60169e167ab889399102c3f1908ca056394dad62f94444fb"
+    ],
+    "KB-YTO-EBUY-LGFL-013": [
+      "前驱动桥噪声大",
+      "故障表7；原行号3",
+      0,
+      0,
+      "ecb4547d9d35b92bb113817be86704c58ba285060b9dd63c74cc6058f1398172",
+      "ee578a4a877f587f82fa3e8f6439d483d8814585ad649ba9786497dc03d3d3da"
+    ],
+    "KB-YTO-EBUY-LGFL-014": [
+      "分动箱传动轴发热",
+      "故障表7；原行号4",
+      0,
+      0,
+      "58088f17cd1169007ee01e0da463f4cb929fe6e3a7233f8d72e6e0455f3a4100",
+      "3eb7be5e0c6eea20d765c6d0bec52f3f778ce5f803a9b84ec22789b87c48c05e"
+    ],
+    "KB-YTO-EBUY-LGFL-015": [
+      "农具不能提升",
+      "故障表9；原行号1",
+      0,
+      0,
+      "95b760b199fdaf2ed607ba96ddeea18cd549b7da4c29de8eb5e7b0e32f015324",
+      "4072723e8cae11485950128b1457a7e07d5b8eb23d6b8121ebd04ab0ace4c1b2"
+    ],
+    "KB-YTO-EBUY-LGFL-016": [
+      "农具提升过程抖动",
+      "故障表9；原行号2",
+      0,
+      0,
+      "b88ba3aca494ff717501885064a2ada7a15e4d15ae92a55c7fc1590bf2589ee8",
+      "fd8d47c7688a5830f50a065ab62219df58f10813fdc25b80a7abe7104d33b010"
+    ],
+    "KB-YTO-EBUY-LGFL-017": [
+      "农具提升后频繁“抖动”",
+      "故障表9；原行号3",
+      0,
+      0,
+      "2a6983df03fcf3afec539308402568232f5f1c7efbba99959179a479b1927834",
+      "6e152573152f6c8abbec181e015836f8a80b584b8c222473d3067d9e4e71fdf1"
+    ],
+    "KB-YTO-EBUY-LGFL-018": [
+      "轻负荷能提升",
+      "故障表9；原行号4",
+      0,
+      0,
+      "0dbd6f361705b0583777839e574f53239a7c705f00124fff5522e506a3d4c028",
+      "310aab788b86cd310aa7a139d19a4a7c524270934d511c88f4c728cb9f7ed436"
+    ],
+    "KB-YTO-EBUY-LGFL-019": [
+      "提升处于最高位置时安全阀开启",
+      "故障表9；原行号5",
+      0,
+      0,
+      "f71338669139f439741688150974de2e3d2fef1ed22b126b29ff5e5bd9419ffc",
+      "67154736bc599d68ef06f45a753e1b97dd491f8e90c9699aa4627f9db4d367e0"
+    ],
+    "KB-YTO-EBUY-LGFL-020": [
+      "农具不能下降",
+      "故障表9；原行号6",
+      0,
+      0,
+      "dd59e6c4a381b244a732d3f72a6b419cf2b7c0819cbe6022064599c1448232f2",
+      "e25cd77f9ef7d72f0184c2da54b4bdf72b02f487ee3dea52369af90680226096"
+    ],
+    "KB-YTO-EBUY-LGFL-021": [
+      "起动机不运转",
+      "故障表10；原行号1",
+      0,
+      0,
+      "30e2be51280409e0f31ee8a005b44bad047d1e72da8cebaaf69ed0f2f6d1c73f",
+      "f28210a86581d17e02d13b60d7d57c924ed562e061d50cd22da3db7c4d7fad62"
+    ],
+    "KB-YTO-EBUY-LGFL-022": [
+      "起动机转速低",
+      "故障表10；原行号2",
+      0,
+      0,
+      "dad7744b8ebb258540c15504bac0ae2c7eb946b642730317429433d51f0a1b4c",
+      "4a03582dce4b36b898762760edb2b92485b544d87ff23fec0251830bb4fb95cb"
+    ],
+    "KB-YTO-EBUY-LGFL-023": [
+      "松开启动开关后",
+      "故障表10；原行号3",
+      0,
+      0,
+      "79682cc2bd7f031f7626496713f9889f20468bffe21a2dc2ac07ec3aea0c2eb4",
+      "42b20dfb28e0f6d9cc9255bf270ab41c0fe11e5d3f9b619d578960b45e999c1a"
+    ],
+    "KB-YTO-EBUY-LGFL-024": [
+      "打开点火起动开关后蓄电池充电报警灯不亮",
+      "故障表11；原行号1",
+      0,
+      0,
+      "f81352944a7500895bcccabbf18f8a19e3bf110b369fa90f52497bca1dbbe934",
+      "e7fb0f1356d398dd212ac6fe9b42d6a41a4f732e34f414d25c5714c457348468"
+    ],
+    "KB-YTO-EBUY-LGFL-025": [
+      "打开点火起动开关启动发动机后",
+      "故障表11；原行号2",
+      0,
+      1,
+      "27e5cd28c0a70074755bf1daa8c25c9c2f5ba0cb1988682c6ffaa319898e11a6",
+      "a57bbb9274a3e198768a3c7d82601a28c1d704b9f80eb8d34ee01c8f4b7f9fdb"
+    ],
+    "KB-YTO-EBUY-LGFL-026": [
+      "发电机充电不足",
+      "故障表11；原行号3",
+      0,
+      0,
+      "189a763e03ad1334e90726d5ba4a53c0f9baf868e76a0e07674be4cc1d5d5b57",
+      "9ea7243bb04a20e7ea1308367a0a0ea746dfb6f54bf2da48143cd6e872b93aa6"
+    ],
+    "KB-YTO-EBUY-LGFL-027": [
+      "拖拉机易烧灯泡",
+      "故障表11；原行号4",
+      0,
+      0,
+      "0e18cce78a023e77180e0e97e0cee951993a805d0f348f8f49add29c1ef1590f",
+      "b3ac33bb399cfef2c3054b14707d9dc9671009b670e1017cd68dda68da52cae0"
+    ],
+    "KB-YTO-EBUY-LGFL-028": [
+      "发电机有不正常响声",
+      "故障表11；原行号5",
+      0,
+      0,
+      "8f50d15f5f428b462b786f951a134d038d7836dab64e4d53a437966d475df4bc",
+      "71edfcaae5dcbf83e705c1d3ce1ca5602106eb345db53c3d1d901ce4e5387504"
+    ],
+    "KB-YTO-EBUY-LGFL-029": [
+      "容量不足",
+      "故障表12；原行号1",
+      0,
+      1,
+      "153307cc8d75e403c245fdba26e6fad55222998a1b5ac07a832b44b6940b00f8",
+      "042f33eae91b0f7d6d5db2a824bf08834cd6ef570822bf0888b9433db42b13d9"
+    ],
+    "KB-YTO-EBUY-LGFL-030": [
+      "充电时蓄电池电解液中有褐色物质",
+      "故障表12；原行号2",
+      0,
+      0,
+      "ce69c7b775ca03b81b8b484ade469003d8f1fe57214290cf756ea606ef9b9a78",
+      "48cdfc5a8c63407e36d65dadd46b87305c44c05d20fefabf3b62ecafef351f78"
+    ],
+    "KB-YTO-EBUY-LGFL-031": [
+      "蓄电池外壳破裂",
+      "故障表12；原行号3",
+      0,
+      0,
+      "8936694def400178d211eadbdaf4b8d334a7d3a08fb3f27d6e64be07dfec47ee",
+      "042f33eae91b0f7d6d5db2a824bf08834cd6ef570822bf0888b9433db42b13d9"
+    ],
+    "KB-YTO-EBUY-LGFL-032": [
+      "水温表总指示低温",
+      "故障表13；原行号1",
+      0,
+      2,
+      "8a9e56ab33cda33d620338a2d4a313480ca50c12636b22368f2ccc96fe5c4f38",
+      "c1cf0e91fccf93379f14e341e849f16b2cf201a81ec2e6c270b55479491b1142"
+    ],
+    "KB-YTO-EBUY-LGFL-033": [
+      "水温表总指示高温",
+      "故障表13；原行号2",
+      0,
+      2,
+      "824df263ee65cc8b8e5618e6ca44a77f20985e21f71e4ef5f1019245422e0cdc",
+      "1fa62cee3385276d7c704d350626dd2fc703f27571026198d00f8bfae0d0087e"
+    ],
+    "KB-YTO-EBUY-LGFL-034": [
+      "燃油表指示不正常",
+      "故障表13；原行号3",
+      0,
+      3,
+      "2a0a1e5c3874da063cec4590fdf010ad46cbcd02454f3f69f9d34b62e5b19dfb",
+      "ad680fd5b1af4e5cabcb044246a3319a7991c1b06bb63c48772cf6f57b437781"
+    ],
+    "KB-YTO-EBUY-LGMT-002": [
+      "一、 每班技术保养",
+      "栏目：一、 每班技术保养",
+      1,
+      4,
+      "a6696cdff7fc15976b71c9ca440afa6b035c10a15faf8d92fff9a6a830db6081",
+      "f05326bd74684861d6f70dea17d37ba1ea588055abfb48e66996488084942c90"
+    ],
+    "KB-YTO-EBUY-LGMT-004": [
+      "三、 200小时技术保养",
+      "栏目：三、 200小时技术保养",
+      1,
+      4,
+      "5d0398e7207c50bf5be6e36009308f2db64d46f61834f30168c7d42b86cec7c9",
+      "3d2fcd9c36d3c630b60cbb4f33edb906586dcadf8e597077a0d6ec741c54f6bf"
+    ],
+    "KB-YTO-EBUY-LGMT-005": [
+      "四、 400小时技术保养",
+      "栏目：四、 400小时技术保养",
+      1,
+      4,
+      "58e191e405fc78a532533c74f249ace65478d969f6c6da42dd96eafb940af2c6",
+      "7004f0835d9289f26ec34b051c15517ebb2eb41c3b83be61ec15213ffd41efab"
+    ],
+    "KB-YTO-EBUY-LGMT-006": [
+      "严禁使用普通柴油机机油代替",
+      "栏目：注意：",
+      1,
+      5,
+      "48464720e2bab0937d50ae1f862c0df7678c10765a9186a556a3090734c6a93b",
+      "89dfeebb6c2820c24cae72a9e5291e3632544a177fe5662451383ad0b855fe24"
+    ],
+    "KB-YTO-EBUY-LGMT-007": [
+      "五、 800小时技术保养",
+      "栏目：五、 800小时技术保养",
+      1,
+      4,
+      "f9c65c70d539166ede3851667730ff348e3106e276a09d7a7b591e46226707eb",
+      "627c87ff7168b66bb04fe2bbc98f21835f36705a938d7422d3fce4b5518e46f3"
+    ],
+    "KB-YTO-EBUY-LGMT-008": [
+      "六、 1600 小时技术保养",
+      "栏目：六、 1600 小时技术保养",
+      1,
+      4,
+      "99f38857931ba5c6b3aca03417d1eea4bb392f4aea80c48d032ebdea6c2f22a6",
+      "950fdecf685f34e7be156fb3eb036f16a2ee341a9a3cdb5795625f52034f198e"
+    ],
+    "KB-YTO-EBUY-LGMT-011": [
+      "注意：1.本拖拉机传动、液压、转向系统用油使用的是",
+      "栏目：注意：",
+      1,
+      6,
+      "4c2c299f00e922fa27d7fe8fe4ba637c94299215ad3f6f9a7b1858079eefbfd2",
+      "14a1b4ef7bb7483a436db71e9a8301ccf6275ced91dd78c00ba2e7ceb399da76"
+    ],
+    "KB-YTO-EBUY-LGMT-012": [
+      "二、技术维护保养操作",
+      "栏目：二、技术维护保养操作",
+      1,
+      7,
+      "3b05bcf106dd433aa2b9f5f1234e3bc20aaba94075a2d22ea46e3cef613e3a64",
+      "070cd567d40c7bd87f3a9807d5b6aaf831d46f76b6e1ee5f33afa797951253c8"
+    ],
+    "KB-YTO-EBUY-LGMT-013": [
+      "注：空调系统的维护与保养见表5-2",
+      "栏目：注：空调系统的维护与保养见表5-2",
+      1,
+      8,
+      "b2b5602f0cf31776b9437435c2acd9b8e00265b1a07687a52cb115e3c65ef6aa",
+      "2b58652f325b4377191af64ce6d032039a1e051acf2351626823558a64235203"
+    ],
+    "KB-YTO-EBUY-LGMT-014": [
+      "⒊ 驾驶室空气滤清器及空调器的保养",
+      "栏目：⒊ 驾驶室空气滤清器及空调器的保养",
+      1,
+      9,
+      "3116a18c0892e5f1ae81c75d9e276e821f040c7cddb80e65983f9fb10076c4d0",
+      "553714297f50feba09c49504732e6f0d0b7199369bb33d64547e5cc78ee38a87"
+    ],
+    "KB-YTO-EBUY-LGMT-021": [
+      "⒓ 提升器机油滤清器的保养",
+      "栏目：⒓ 提升器机油滤清器的保养",
+      1,
+      10,
+      "b9aa0298b1871622c15f97ee98097f7ce9a64c1d8c5bc340ba0c0246040fbc69",
+      "a6b03db3a9f8d41331c3bf66086217c79c3cc87c3077ad1dbca109cd8de977c3"
+    ],
+    "KB-YTO-EBUY-LGMT-022": [
+      "⒕液压转向油箱的保养",
+      "栏目：⒕液压转向油箱的保养",
+      1,
+      6,
+      "e4b9fd96b8643b06511ccc76a3c83a2ab9ff71a3f302ab197bbe76427ccb67d7",
+      "31cab1a5438bb067478645d629cc8bcec668983104295b7498c60f6a24efa43f"
+    ],
+    "KB-YTO-EBUY-LGMT-023": [
+      "⒖ 传动箱和提升器、后桥最终传动的保养",
+      "栏目：⒖ 传动箱和提升器、后桥最终传动的保养",
+      1,
+      11,
+      "2d655b8cfabcdb63bf61945ca9ccef9f9880ff1ee2eaf1140f626dcc7acd0799",
+      "910eb4cc14e13eda5029350aa2220b37380a6d8d87ed13a245fc140f5efe97dc"
+    ],
+    "KB-YTO-EBUY-LGOM-019": [
+      "保养：1、日常保养",
+      "栏目：保养：",
+      2,
+      4,
+      "dcbdb929aa9aa4428729398b0c7f7e10bbba2b455c2d805856a0bfd2c42a6336",
+      "ab316bef74784b98083ddefd3e58a3a49dcb0966bd67902b6df1cb9be3d4b5f2"
+    ]
+  },
+  "cards": {
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md": {
+      "historical": "c4810df00aab6fd48543494fc34277fd5e899c239661d69d60abef1f5a86d0da",
+      "reviewed": "520c752436282864f7fa757537eae09be8d7643e7e4cca17262df9276ece69ad"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md": {
+      "historical": "7804f7fc4ba1b278466939af29fe800cde6044f9d0065db8fe9cf7a2808fc065",
+      "reviewed": "40565c56c8dcc78082271064c4afbbe08e708d9cc5ec2d5cc46de077574c33b1"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md": {
+      "historical": "4c8aa9d92b3dc6bee4312a86d6797d34ab02f7839ccfbd399d3cce312977602c",
+      "reviewed": "7d090b33d3adc6544937303c8b81916b06d2485336285bf5944282243cd1e6ce"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGAD.md": {
+      "historical": "011875a04506504a71515895d113bd06f30dd954992b25e5a6564b1b1b7b8d28",
+      "reviewed": "0a36b6c580d73bfbfb444d1636df0d19de91bef2d08473b52d28556cbd274981"
+    }
+  }
+}

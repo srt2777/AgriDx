@@ -1414,6 +1414,209 @@
       "base": "4.1.55",
       "version": "4.1.56",
       "date": "2026-11-20"
+    },
+    {
+      "id": "lovol-dongfeng-jinma-20261120",
+      "kind": "knowledge",
+      "base": "4.1.56",
+      "version": "4.1.57",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "deere-5e-cn-config-20261120",
+      "kind": "knowledge",
+      "base": "4.1.57",
+      "version": "4.1.58",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "deere-cn-6m-h1-20261120",
+      "kind": "knowledge",
+      "base": "4.1.58",
+      "version": "4.1.59",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "lovol-td-maintenance-20261120",
+      "kind": "knowledge",
+      "base": "4.1.59",
+      "version": "4.1.60",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "yto-ln2104-maintenance-20261120",
+      "kind": "knowledge",
+      "base": "4.1.60",
+      "version": "4.1.61",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "deere-6m-h1-service-20261120",
+      "kind": "knowledge",
+      "base": "4.1.61",
+      "version": "4.1.62",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "ln2104-implements-20261120",
+      "kind": "knowledge",
+      "base": "4.1.62",
+      "version": "4.1.63",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "df-jm-fault-tables-20261120",
+      "kind": "knowledge",
+      "base": "4.1.63",
+      "version": "4.1.64",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "wode-wf-faults-20261120",
+      "kind": "knowledge",
+      "base": "4.1.64",
+      "version": "4.1.65",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "weitai-ty-te-faults-20261120",
+      "kind": "knowledge",
+      "base": "4.1.65",
+      "version": "4.1.66",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "weitai-maintenance-20261120",
+      "kind": "knowledge",
+      "base": "4.1.66",
+      "version": "4.1.67",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "deere-6e-c2-fault-tables-20261120",
+      "kind": "knowledge",
+      "base": "4.1.67",
+      "version": "4.1.68",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "deere-jd5-5e-manual-evidence-20261120",
+      "kind": "knowledge",
+      "base": "4.1.68",
+      "version": "4.1.69",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "nh-t6000-chinese-manual-codes-20261120",
+      "kind": "knowledge",
+      "base": "4.1.69",
+      "version": "4.1.70",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "tractor-manual-three-editions-1120",
+      "kind": "knowledge",
+      "base": "4.1.70",
+      "version": "4.1.71",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "tractor-fl220-fault-service-1121",
+      "kind": "knowledge",
+      "base": "4.1.71",
+      "version": "4.1.72",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "tractor-df804-df904-1121",
+      "kind": "knowledge",
+      "base": "4.1.72",
+      "version": "4.1.73",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "tractor-shuhe-sh90-1121",
+      "kind": "knowledge",
+      "base": "4.1.73",
+      "version": "4.1.74",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "ningbo-5e-axle-engine-20261121",
+      "kind": "knowledge",
+      "base": "4.1.74",
+      "version": "4.1.75",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "weihe-804-ru-service-1121",
+      "kind": "knowledge",
+      "base": "4.1.75",
+      "version": "4.1.76",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "tianjin-7m-k5-table-20261121",
+      "kind": "knowledge",
+      "base": "4.1.76",
+      "version": "4.1.77",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "lovol-ta-manual-20261122",
+      "kind": "knowledge",
+      "base": "4.1.77",
+      "version": "4.1.78",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "domestic-manual-parallel-20261122",
+      "kind": "knowledge",
+      "base": "4.1.78",
+      "version": "4.1.79",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "domestic-manual-service-20261122-02",
+      "kind": "knowledge",
+      "base": "4.1.79",
+      "version": "4.1.80",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "tractor-service-reviewed-eu-and-cn-20261122",
+      "kind": "knowledge",
+      "base": "4.1.80",
+      "version": "4.1.81",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "tractor-multi-edition-service-20261123",
+      "kind": "knowledge",
+      "base": "4.1.81",
+      "version": "4.1.82",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "tractor-reviewed-manuals-cases-20261124",
+      "kind": "knowledge",
+      "base": "4.1.82",
+      "version": "4.1.83",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "tractor-manuals-trials-instrument-service-20261124-wave6",
+      "kind": "knowledge",
+      "base": "4.1.83",
+      "version": "4.1.84",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "tractor-manuals-dev-wave7-20261124",
+      "kind": "knowledge",
+      "base": "4.1.84",
+      "version": "4.1.85",
+      "date": "2026-11-24"
     }
   ]
 }

@@ -126,3 +126,19 @@ test('verified handbook lookups cite the first matching topic and preserve scope
   assert.notEqual(buildDiagnosticReply({ ...input, chunks: [{ ...chunk, applicability: 'pending' }] }).understanding, point);
   assert.notEqual(buildDiagnosticReply({ ...input, coordination: { ...route, route: 'safe' } }).understanding, point);
 });
+
+test('front axle maintenance intervals stay scoped to a read-only question and the fitted axle', () => {
+  const value = 'DANA 主销正常间隔 50 小时，ZF 一拖为 200 小时。';
+  const chunk = { ...manual, entryType: '操作/维护知识', heading: 'TEST-001｜前桥转向主销的加脂间隔',
+    locator: '95-2', text: '- 主销润滑周期：' + value + '\n- 手册要点：维修人员核对铭牌与实装件。' };
+  const input = { scope: { model: 'M1' }, chunks: [chunk], coordination: { ...route, route: 'safe' as const } };
+  const ask = (query: string) => buildDiagnosticReply({ ...input, query });
+  assert.ok(ask('前桥转向主销的加脂间隔，DANA 和 ZF 一拖有什么区别？').understanding.includes(value));
+  assert.ok(!ask('前桥转向主销的加脂间隔，转向突然失灵还能继续开吗？').understanding.includes(value));
+  const pending = buildDiagnosticReply({ ...input, query: '转向主销的加脂间隔是多少小时？',
+    chunks: [{ ...chunk, applicability: 'pending' }] });
+  assert.ok(!pending.understanding.includes(value));
+  const wrongAxle = buildDiagnosticReply({ ...input, query: 'ZF一拖前桥壳体和轮毂换油后为什么要等半小时复查？',
+    chunks: [{ ...chunk, text: '- 前桥换油复查时间：DANA 等 30 分钟。' }] });
+  assert.ok(!wrongAxle.understanding.includes('30 分钟'));
+});

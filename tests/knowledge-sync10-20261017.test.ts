@@ -1,3 +1,5 @@
+import { beforeWodeFaultCard, beforeWodeFaultReview } from './helpers/historical-wode-source';
+import { readBeforeNovemberEditionReview } from './helpers/historical-manual-editions-20261122';
 import { octoberComponents } from './helpers/historical-component-parts';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -31,7 +33,7 @@ loadKnowledgeCatalog();
 
 test('十条同步批次保留4853行索引、65份正文、旧来源和旧导航', () => {
   const base = manifest.baseline_integrity;
-  const readHistorical = (file: string) => beforeJd1404TitleCorrection(fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n'));
+  const readHistorical = (file: string) => beforeWodeFaultCard(beforeJd1404TitleCorrection(readBeforeNovemberEditionReview(file)));
   const prefix = Buffer.from(readHistorical(`${index}/entries.jsonl`)).subarray(0, base.entries_bytes);
   assert.equal(hash(prefix), base.entries_sha256);
   const entries = prefix.toString('utf8').trim().split(/\r?\n/).map(line => JSON.parse(line) as { knowledge_path: string });
@@ -39,8 +41,8 @@ test('十条同步批次保留4853行索引、65份正文、旧来源和旧导�
   const paths = [...new Set(entries.map(e => e.knowledge_path))].sort();
   assert.equal(paths.length, base.knowledge_documents);
   assert.equal(hash(paths.map(p => `${p}\0${hash(readHistorical(p))}`).join('\n')), base.knowledge_sha256);
-  const sources = JSON.parse(fs.readFileSync(`${index}/sources.json`, 'utf8'));
-  const hierarchy = JSON.parse(fs.readFileSync(`${index}/hierarchy.json`, 'utf8'));
+  const sources = JSON.parse(beforeWodeFaultReview(readBeforeNovemberEditionReview(`${index}/sources.json`)));
+  const hierarchy = JSON.parse(readBeforeNovemberEditionReview(`${index}/hierarchy.json`));
   assert.equal(hash(JSON.stringify(sources.slice(0, 27).map(before3510))), base.sources_sha256);
   assert.equal(hash(JSON.stringify(hierarchy.entries.slice(0, 4853))), base.hierarchy_sha256);
   assert.equal(hash(JSON.stringify(octoberComponents(hierarchy.components))), base.components_sha256);

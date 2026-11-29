@@ -7,6 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import unicodedata
 import shutil
 import subprocess
 import sys
@@ -55,7 +56,7 @@ CAUSAL_EVIDENCE_KINDS = {'故障表', '知识卡选摘'}
 CAUSAL_EDGE_ID = re.compile(r'CE-\d{6}')
 # 与 server/knowledge/archive.ts parsePages 及抽取脚本同一规则解析定位页码。
 CAUSAL_PDF_RE = re.compile(r"PDF\s*(?:物理)?\s*第?\s*(\d[\d、，,～~\-\–\s]*?)\s*页")
-CAUSAL_PRINTED_RE = re.compile(r"印刷(?:页码|页脚)?\s*第?\s*([A-Z]+-\d+(?:[、，,～~–-][A-Z]+-\d+)*|\d[\d、，,～~\-–]*)", re.I)
+CAUSAL_PRINTED_RE = re.compile(r"印刷(?:页码|页脚)?\s*第?\s*((?:\d+[A-Z]+|[A-Z]+)-\d+(?:[、，,～~–-](?:\d+[A-Z]*|[A-Z]+)-\d+)*|\d[\d、，,～~\-–]*(?:[A-Z]+-\d+)?)", re.I)
 
 
 def _norm(text):
@@ -124,6 +125,9 @@ def require(condition, rule, message, field=''):
 
 
 def check_conditions(record):
+    if 'engine_model' in record:
+        require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),
+                'scope.condition', '发动机型号须为非空原厂型号', 'engine_model')
     if 'emission_stage_unknown' in record:
         require(isinstance(record['emission_stage_unknown'], bool) and
                 not (record['emission_stage_unknown'] and record.get('emission_stage') is not None),
@@ -167,6 +171,117 @@ def check_models(models):
     return (isinstance(models, list) and bool(models) and
             all(isinstance(model, str) and model.strip() for model in models) and
             len(set(models)) == len(models))
+
+
+EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
+                  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
+                  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
+
+
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+
+
+def check_single_row(view, point):
+    if 'same_row_codes' not in view:
+        return
+    codes = view['same_row_codes']
+    valid = (check_models(view.get('models')) and isinstance(codes, list) and 1 <= len(codes) <= 2
+             and all(isinstance(code, str) and re.fullmatch(r'(?:[A-Z][A-Z0-9]{1,7} \d{1,7}\.\d{1,2}|P[A-F0-9]{4})', code)
+                     and re.search(r'(?<![A-Za-z0-9_.-])' + re.escape(code) + r'(?![A-Za-z0-9_.-])', point) for code in codes)
+             and sum('.' in code for code in codes) == 1 and '印刷第' in view.get('locator', ''))
+    require(valid, 'entry.evidence', '同一原表行须列出已核完整报码、机型及印刷页', 'same_row_codes')
+
+
+def manual_numbers(source):
+    return set(MANUAL_NUMBER_RE.findall(unicodedata.normalize('NFKC', source.get('version', '')).upper()))
+
+
+def edition_model_key(model):
+    key = re.sub(r'欧豹|系列|平台|拖拉机|[\s\-_/()（）]', '', model.lower())
+    return '3022dc.1' if key == '3022дц.1' else key
+
+
+def check_editions(entry, primary, sources, body):
+    citations = [line for line in body.splitlines() if line.startswith('- 分册依据：')]
+    figure_rows = [line.split('：', 1)[1] for line in body.splitlines() if line.startswith(('- 分册图表查值：', '- 分册图表边界：'))]
+    if 'edition_evidence' not in entry and not citations and not figure_rows:
+        return
+    editions = entry.get('edition_evidence')
+    primary_models = entry.get('models', primary.get('models'))
+    require(check_models(primary_models) and isinstance(editions, list) and editions and len(editions) == len(citations),
+            'entry.evidence', '分册证据须有主册精确机型以及逐册一一对应的引用', 'edition_evidence')
+    require(len(figure_rows) == len(set(figure_rows)), 'entry.evidence', '分册图表查值重复', 'edition_evidence')
+    for line in figure_rows:
+        fields = line.split('｜')
+        require(len(fields) == 3, 'entry.evidence', '分册图表查值须注明来源、主题及已核读数', 'edition_evidence')
+        sid, terms, answer = fields
+        edition = next((view for view in editions if isinstance(view, dict) and view.get('source_id') == sid), {})
+        valid = answer and answer in edition.get('summary', '') and all(len(term.strip()) >= 2 for group in terms.split('＋') for term in group.split('、'))
+        require(valid, 'entry.evidence', f'分册图表答复须出自该分册已核正文：{sid}', 'edition_evidence')
+    used_models = {edition_model_key(model): manual_numbers(primary) for model in primary_models}
+    used_sources = {entry['source_id']}
+    for edition in editions:
+        require(isinstance(edition, dict) and not set(edition) - EDITION_FIELDS and
+                all(isinstance(edition.get(key), str) and edition[key].strip()
+                    for key in ['source_id', 'summary', 'scope_boundary', 'locator']),
+                'entry.evidence', '分册字段无效或缺少独立的正文和适用范围', 'edition_evidence')
+        sid = edition['source_id']
+        source = sources.get(sid)
+        require(source and source.get('brand') == primary.get('brand') and sid not in used_sources,
+                'entry.source', f'分册来源未登记、重复或品牌不同：{sid}', 'edition_evidence')
+        used_sources.add(sid)
+        check_single_row(edition, edition['summary'])
+        models = edition.get('models')
+        require(check_models(models) and check_models(source.get('models')) and set(models) <= set(source['models']),
+                'scope.models', f'分册机型须为该册精确机型的非空子集：{sid}', 'edition_evidence')
+        model_keys = {edition_model_key(model) for model in models}
+        numbers = manual_numbers(source)
+        web_supplement = edition.get('corroborates_web_source') is True
+        if 'corroborates_web_source' in edition:
+            require(web_supplement and len(editions) == 1 and not edition.get('required_manual_number') and
+                    not primary.get('manual_pdf_pages') and not urlparse(primary['url']).path.lower().endswith('.pdf') and
+                    re.fullmatch(r'[a-f0-9]{64}', primary.get('html_sha256', '')) and
+                    re.fullmatch(r'[a-f0-9]{64}', source.get('manual_sha256', '')) and source.get('manual_pdf_pages') and
+                    urlparse(source['url']).path.lower().endswith('.pdf') and model_keys == set(used_models) and
+                    model_keys == {edition_model_key(model) for model in primary.get('models', [])} and
+                    model_keys == {edition_model_key(model) for model in source['models']}, 'entry.evidence',
+                    f'厂家网页补充纸本证据须核实原网页、原PDF及完全相同的机型：{sid}', 'edition_evidence')
+        require(len(model_keys) == len(models) and all(key not in used_models or web_supplement or
+                edition.get('required_manual_number') and used_models[key] and used_models[key].isdisjoint(numbers) for key in model_keys),
+                'scope.models', f'同型号的补充分册须以独立手册编号区分：{sid}', 'edition_evidence')
+        for key in model_keys:
+            used_models[key] = used_models.get(key, set()) | numbers
+        check_conditions(edition)
+        for field in ['configuration', 'drive_configuration', 'emission_stage']:
+            require(not edition.get(field) or not source.get(field) or edition[field] == source[field],
+                    'scope.condition', f'分册与来源的{field}冲突：{sid}', 'edition_evidence')
+        drive = edition.get('drive_configuration')
+        require(not drive or all(source.get('model_drive_types', {}).get(model, drive) == drive for model in models),
+                'scope.condition', f'分册驱动配置与来源机型冲突：{sid}', 'edition_evidence')
+        require('require_explicit_drive_configuration' not in edition or
+                type(edition['require_explicit_drive_configuration']) is bool and (not edition['require_explicit_drive_configuration'] or drive),
+                'scope.condition', f'分册需实车确认的驱动型式须明确登记：{sid}', 'edition_evidence')
+        require(edition.get('required_attachment', 'front_loader') in ('front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning', 'front_hitch', 'category_iii_drawbar') and edition.get('required_brake_system', 'air') == 'air',
+                'scope.condition', f'分册附件或制动系统条件无效：{sid}', 'edition_evidence')
+        require('required_manual_number' not in edition or edition['required_manual_number'] in manual_numbers(source),
+                'scope.condition', f'必须确认的手册编号与来源不符：{sid}', 'edition_evidence')
+        match = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页', edition['locator'])
+        pages = match[1].split('、') if match else []
+        count = source.get('manual_pdf_pages', source.get('pdf_pages'))
+        require(pages and len(pages) == len(match[2].split('、')) and len(set(pages)) == len(pages) and
+                type(count) is int and all(int(page) <= count and source.get('verified_pdf_pages', {}).get(page) for page in pages),
+                'entry.evidence', f'分册物理页或印刷页缺失、越界或未登记核对：{sid}', 'edition_evidence')
+        prefix = f"- 分册依据：{sid}｜{edition['locator']}"
+        citation = next((line for line in citations if line == prefix or line.startswith(prefix + '｜')), None)
+        require(citation, 'entry.evidence', f'知识卡缺少对应的分册依据及页码：{sid}', 'edition_evidence')
+        links = re.findall(r'\]\(([^)]+)\)', citation)
+        root = source['url'].rstrip('/')
+        if urlparse(root).path.lower().endswith('.pdf'):
+            allowed = {f'{root}#page={page}' for page in pages}
+            valid = bool(links) and set(links) <= allowed and (not web_supplement or set(links) == allowed)
+        else:
+            valid = all(url == root or url.startswith(root + '/') for url in links)
+        require(valid, 'entry.evidence', f'分册章节链接不属于所引手册：{sid}', 'edition_evidence')
 
 
 class ArchiveAudit:
@@ -300,6 +415,18 @@ class ArchiveAudit:
                     'source.model_ids', 'model_ids须为非空、无重复的规范型号编号列表', 'model_ids')
             if 'models' in source:
                 require(check_models(source['models']), 'scope.models', '精确型号列表无效或重复', 'models')
+            if 'allow_reference_without_machine_serial' in source:
+                require(type(source['allow_reference_without_machine_serial']) is bool and bool(source.get('minimum_machine_serial')),
+                        'scope.serial_reference', '缺少序列号时的引用规则须为布尔值且声明序列号下限', 'allow_reference_without_machine_serial')
+            if 'required_manual_issue' in source:
+                require(re.fullmatch(r'[A-Z]\d{1,2}',source['required_manual_issue']) and source['required_manual_issue'] in source['version'],
+                        'scope.condition', '手册版次与来源不符', 'required_manual_issue')
+            if 'required_market' in source:
+                patterns = {'EU': r'OM[A-Z]+\d+', 'JP': r'3J\d{3}-\d{4}-\d'}
+                market = source['required_market']
+                pattern = patterns.get(market) if isinstance(market, str) else None
+                require(pattern and check_models(source.get('models')) and any(re.fullmatch(pattern, n) for n in manual_numbers(source)),
+                        'scope.condition', '市场限定须登记机型及手册编号', 'required_market')
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
                 require(isinstance(serial, str) and bool(re.fullmatch('[0-9]{6}', serial)) and check_models(source.get('models')),
@@ -367,7 +494,7 @@ class ArchiveAudit:
             self.documents[path] = sections
         return self.documents[path]
 
-    def entry_checks(self, entry, position, source, source_result, document):
+    def entry_checks(self, entry, position, source, source_result, document, edition_sources):
         start = len(self.findings)
         location = (INDEX_PATH / 'entries.jsonl').as_posix()
         result = {'verification': reference_verification(entry.get('status')), 'body_format': None}
@@ -386,6 +513,18 @@ class ArchiveAudit:
                 models = entry['models']
                 require(check_models(models) and isinstance(source.get('models'), list) and all(model in source['models'] for model in models),
                         'scope.models', '条目精确型号须为来源型号列表的非空、无重复子集', 'models')
+            if 'required_engine_brand' in entry:
+                require(entry['required_engine_brand'] in ('上柴','东方红') and check_models(entry.get('models')),
+                        'scope.condition', '发动机厂家限定须注明精确整机型号', 'required_engine_brand')
+            if 'required_manual_number' in entry:
+                require(entry['required_manual_number'] in manual_numbers(source),
+                        'scope.condition', '手册编号须与来源版本一致', 'required_manual_number')
+            if 'required_attachment' in entry:
+                require(entry['required_attachment'] in ('front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning', 'front_hitch', 'category_iii_drawbar') and check_models(entry.get('models')),
+                        'scope.condition', '附件条目须标注已登记的附件类型及精确适用机型', 'required_attachment')
+            if 'required_brake_system' in entry:
+                require(entry['required_brake_system'] == 'air' and check_models(entry.get('models')),
+                        'scope.condition', '气刹条目须标注已知制动系统及精确适用机型', 'required_brake_system')
             check_conditions(entry)
             for field in ['configuration', 'drive_configuration', 'emission_stage']:
                 require(not entry.get(field) or not source.get(field) or entry[field] == source[field],
@@ -395,6 +534,8 @@ class ArchiveAudit:
             body = section.get('body', '')
             require(section.get('heading') == f"{entry['entry_id']}｜{entry['title']}" and bool(body),
                     'entry.section', 'Markdown编号/标题/正文缺失或不一致', 'heading')
+            check_editions(entry, source, edition_sources, body)
+            check_single_row(entry, next((line for line in body.splitlines() if line.startswith('- 手册要点：')), ''))
             require(bool(re.search(r'(?<![A-Za-z0-9_-])' + re.escape(entry['source_id']) + r'(?![A-Za-z0-9_-])', body)),
                     'entry.evidence', '正文没有确切来源编号', 'source_id')
             count = source_result.get('page_count') if source_result else None
@@ -589,10 +730,12 @@ class ArchiveAudit:
             source = source_map.get(source_id) if isinstance(source_id, str) else None
             source_result = source_results.get(source_id) if isinstance(source_id, str) else None
             dependency = self.dependency(entry.get('knowledge_path'), '知识库/整理后的知识库')
+            edition_sources = {item['source_id']: source_map.get(item['source_id']) for item in entry['edition_evidence']
+                               if isinstance(item, dict) and isinstance(item.get('source_id'), str)} if isinstance(entry.get('edition_evidence'), list) else {}
             start = len(self.findings)
-            result = self.cache.run('entries', f'entry:{position}', [entry, dependency, source, source_result],
+            result = self.cache.run('entries', f'entry:{position}', [entry, dependency, source, source_result, edition_sources],
                                     lambda: self.entry_checks(entry, position, source, source_result,
-                                                             lambda: self.document(entry.get('knowledge_path'))))
+                                                             lambda: self.document(entry.get('knowledge_path')), edition_sources))
             self.findings[start:] = result['findings']
             states[result['verification']] += 1
             if isinstance(entry.get('entry_type'), str):

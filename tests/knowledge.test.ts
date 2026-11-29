@@ -12,6 +12,7 @@ import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
 import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
 import { resolveScope, type RetrievalContext } from '../server/knowledge/scope';
 import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
+import { marketContext, equipmentContext } from '../scripts/knowledge-review/manual-query-context';
 
 const tractor = { machineType: '拖拉机' };
 const workmaster = { ...tractor, brand: '纽荷兰', model: 'WORKMASTER25' };
@@ -56,16 +57,18 @@ before(() => {
 test('indexes each archived entry exactly once and preserves the 9 existing chunks', () => {
   const indexed = fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', 'utf8')
     .trim().split(/\r?\n/).map((line) => JSON.parse(line) as {
-      entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string;
+      entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string; required_manual_number?: string; required_brake_system?: 'air';
     });
   const sources = JSON.parse(fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/sources.json', 'utf8')) as {
-    source_id: string; models?: string[]; minimum_machine_serial?: string;
+    source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string;
   }[];
   const sourceModels = new Map(sources.map((source) => [source.source_id, source.models]));
   const serialLimits = new Map(sources.map(source => [source.source_id, source.minimum_machine_serial]));
+  const sourceById = new Map(sources.map(source => [source.source_id, source]));
+  const entryText = new Map(peekKnowledgeSnapshot()!.chunks.map(chunk => [chunk.entryId, chunk.text]));
   assert.equal(stats().archivedEntries, indexed.length);
   assert.equal(stats().chunks, indexed.length + stats().learningEntries + 9);
-  const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type }) => {
+  const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type, required_manual_number, required_brake_system }) => {
     let exactModel = models?.[0] ?? sourceModels.get(source_id)?.[0] ?? model;
     const range = sourceModels.get(source_id);
     const titleModels = resolveScope(title, {}).models.filter((item) => !['国三', '国四'].includes(item));
@@ -80,7 +83,9 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
       exactModel = titleModels.join('/');
     }
     const minimum = serialLimits.get(source_id);
-    const query = minimum ? `整机序列号 ${minimum}，${title}` : title;
+    const query = marketContext(sourceById.get(source_id)) + [required_manual_number && '随车手册 ' + required_manual_number,
+      minimum && '整机序列号 ' + minimum, required_brake_system === 'air' && '实车装有气制动',
+      equipmentContext(title, entryText.get(entry_id) ?? '') + title].filter(Boolean).join('，');
     const found = retrieve(query, indexed.length, { ...tractor, brand, model: exactModel });
     const chunk = expectEntry(found, entry_id);
     assert.ok(chunk.sourceId);
@@ -106,7 +111,11 @@ test('7M conditional manual only applies to an exact machine and an eligible ind
     const matches = lookup(`我的整机序列号是 ${serial}`);
     assert.ok(matches.some(chunk => chunk.entryId === id && chunk.applicability === 'matched'));
   }
-  for (const label of ['', '零件号100001', '整机序列号100000', '整机序列号100001起',
+  for (const label of ['整机号100001', '7M-2304 序列号 100001']) {
+    assert.ok(lookup(label).some(chunk => chunk.entryId === id && chunk.applicability === 'matched'), label);
+  }
+  for (const label of ['', '零件号100001', '发动机序列号100001', '序列号100001', '整机号100000',
+    '如果7M-2304 序列号100001', '整机序列号100000', '整机序列号100001起',
     '整机序列号100001到110001', '整机序列号100001或099999', '整机序列号100001及以后',
     '整机序列号100001，整机编号099999', '整机序列号100001A', '手册注明整机序列号100001']) {
     assert.equal(lookup(label).length, 0, label);
@@ -390,6 +399,34 @@ test('biodiesel blend labels preserve the manual scope after loading Kubota B-se
   // family reads B20/B100 as models and the 8R context conflicts.
   assert.deepEqual(resolveScope('生物柴油使用要求与限制：B20与B100功率经济性影响', tractor).models, []);
   assert.equal(resolveScope('生物柴油使用要求与限制：B20与B100功率经济性影响', { ...tractor, brand: '约翰迪尔', model: '8R-2304(G4)' }).identityConflict, false);
+});
+
+test('metric fastener specifications preserve the tractor identity in a service question', () => {
+  const td = { ...tractor, brand: '雷沃', model: 'TD904' };
+  for (const query of [
+    '雷沃TD904发动机接变速箱的M12螺栓和变速箱接后桥的M12×1.5锁紧螺母各用多少扭矩？',
+    '雷沃TD904转向盘固定螺母也是M16，能直接取发动机至变速箱的数值吗？',
+    '雷沃TD904螺栓规格为 Ｍ１２ｘ１．５，其紧固条件是什么？',
+  ]) {
+    assert.deepEqual(resolveScope(query, td).models, ['td904'], query);
+    assert.equal(resolveScope(query, td).identityConflict, false, query);
+  }
+  assert.equal(resolveScope('机型 M12 使用哪个螺栓？', td).identityConflict, true);
+  assert.equal(resolveScope('久保田 M704K 的 M12 螺栓', td).identityConflict, true);
+  assert.equal(resolveScope('雷沃TA854使用M12螺丝', td).identityConflict, true);
+});
+
+test('indicator diagrams require their documented circuit when the lamp colour and operating condition match', () => {
+  const context = { ...tractor, brand: '东方红', model: '1604' };
+  const id = 'KB-YTO-1604-1804-HYD2015-010';
+  expectEntry(retrieve('起动后蓄电池充电报警灯常亮，建议查哪两个对象？', 6, context), id);
+  for (const query of ['起动后水温报警灯常亮，建议查哪两个对象？','起动后液压油压力灯常亮，建议查哪些东西？']) {
+    for (const vectorRecall of [false, true]) {
+      assert.equal(retrieveAll(query, 100, context, { vectorRecall }).some(hit => hit.entryId === id), false, query);
+    }
+  }
+  expectEntry(retrieve(id, 6, context), id);
+  assert.ok(!retrieve(id, 6, { ...context, model:'LG1604' }).some(hit => hit.entryId === id));
 });
 
 test('does not apply WORKMASTER25 entries to WORKMASTER25S or an unsupported model', () => {

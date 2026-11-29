@@ -4817,15 +4817,15 @@
       "edge_id": "CE-000284",
       "symptom_entry_id": "KB-JD-6M-20261013-079",
       "symptom": "6M变速箱油过热",
-      "cause": "供油少",
-      "remedy": "按油位、气道和滤芯检查",
+      "cause": "供给变速箱的油量不足",
+      "remedy": "将油位恢复到规定位置",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -4834,15 +4834,15 @@
       "edge_id": "CE-000285",
       "symptom_entry_id": "KB-JD-6M-20261013-079",
       "symptom": "6M变速箱油过热",
-      "cause": "油冷却器气道堵塞或油滤堵塞",
-      "remedy": "按油位、气道和滤芯检查",
+      "cause": "油冷却器的进风通路被堵",
+      "remedy": "清理油冷却器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -4851,15 +4851,15 @@
       "edge_id": "CE-000286",
       "symptom_entry_id": "KB-JD-6M-20261013-080",
       "symptom": "6M变速箱低油压",
-      "cause": "供油少",
-      "remedy": "核对正确油位与滤芯",
+      "cause": "供油量不足",
+      "remedy": "校正油位",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -4868,15 +4868,15 @@
       "edge_id": "CE-000287",
       "symptom_entry_id": "KB-JD-6M-20261013-080",
       "symptom": "6M变速箱低油压",
-      "cause": "变速箱液压油滤清器阻塞",
-      "remedy": "核对正确油位与滤芯",
+      "cause": "变速箱和液压油滤清器堵住",
+      "remedy": "更换堵塞的滤清器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -4885,15 +4885,15 @@
       "edge_id": "CE-000288",
       "symptom_entry_id": "KB-JD-6M-20261013-081",
       "symptom": "6M冷态换挡缓慢并转向迟滞",
-      "cause": "油过冷",
-      "remedy": "核对实际温度及助起动配置",
+      "cause": "油温太低",
+      "remedy": "使用寒冷天气助起动装置及冷却液加热器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -4902,32 +4902,15 @@
       "edge_id": "CE-000289",
       "symptom_entry_id": "KB-JD-6M-20261013-082",
       "symptom": "6M起步挡过高或过低",
-      "cause": "可以通过仪表更改起步挡",
-      "remedy": "设置后仍异常应联系服务提供商",
+      "cause": "起步挡设置本身可以调整",
+      "remedy": "通过仪表单元更改起步挡。调整后问题仍持续，联系迪尔经销商或服务人员",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
-      "strength_basis": "故障表候选",
-      "brand": "约翰迪尔",
-      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
-    },
-    {
-      "edge_id": "CE-000290",
-      "symptom_entry_id": "KB-JD-6M-20261013-082",
-      "symptom": "6M起步挡过高或过低",
-      "cause": "未必属于故障",
-      "remedy": "设置后仍异常应联系服务提供商",
-      "threshold": null,
-      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
-      "pages": {
-        "pdf": "252",
-        "printed": "300"
-      },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -4936,15 +4919,15 @@
       "edge_id": "CE-000291",
       "symptom_entry_id": "KB-JD-6M-20261013-083",
       "symptom": "6M整个液压系统不工作",
-      "cause": "液压油不足或电路开路",
-      "remedy": "检查油位及保险丝",
+      "cause": "系统内的液压油量不够",
+      "remedy": "校正液压油位",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -4953,49 +4936,15 @@
       "edge_id": "CE-000292",
       "symptom_entry_id": "KB-JD-6M-20261013-085",
       "symptom": "6M液压油过热",
-      "cause": "SCV意外锁在工作位",
-      "remedy": "检查冷却条件并将相应阀回中立",
+      "cause": "选择控制阀意外锁在作业位置",
+      "remedy": "把阀调回中立",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
-      "strength_basis": "故障表候选",
-      "brand": "约翰迪尔",
-      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
-    },
-    {
-      "edge_id": "CE-000293",
-      "symptom_entry_id": "KB-JD-6M-20261013-085",
-      "symptom": "6M液压油过热",
-      "cause": "冷却液低",
-      "remedy": "检查冷却条件并将相应阀回中立",
-      "threshold": null,
-      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
-      "pages": {
-        "pdf": "252",
-        "printed": "300"
-      },
-      "evidence_kind": "知识卡选摘",
-      "strength_basis": "故障表候选",
-      "brand": "约翰迪尔",
-      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
-    },
-    {
-      "edge_id": "CE-000294",
-      "symptom_entry_id": "KB-JD-6M-20261013-085",
-      "symptom": "6M液压油过热",
-      "cause": "油冷却器污损",
-      "remedy": "检查冷却条件并将相应阀回中立",
-      "threshold": null,
-      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
-      "pages": {
-        "pdf": "252",
-        "printed": "300"
-      },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5004,15 +4953,15 @@
       "edge_id": "CE-000295",
       "symptom_entry_id": "KB-JD-6M-20261013-086",
       "symptom": "6M悬挂架不跟随杆或旋钮",
-      "cause": "控制杆位置或悬挂传感器电路故障",
-      "remedy": "不生成未提供的传感器调校值",
+      "cause": "原表指向控制杆位置或悬挂架的传感器电路",
+      "remedy": "交迪尔经销商或其他服务人员检查",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5021,15 +4970,15 @@
       "edge_id": "CE-000296",
       "symptom_entry_id": "KB-JD-6M-20261013-087",
       "symptom": "6M悬挂带载不能升降",
-      "cause": "悬挂负荷过大",
-      "remedy": "核对负荷后减少负荷",
+      "cause": "悬挂架承受的负荷过大",
+      "remedy": "减小悬挂负荷",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5038,15 +4987,15 @@
       "edge_id": "CE-000297",
       "symptom_entry_id": "KB-JD-6M-20261013-088",
       "symptom": "6M悬挂升起缓慢",
-      "cause": "提升速度设置太慢",
-      "remedy": "核对速度设置",
+      "cause": "提升速度设得过低",
+      "remedy": "按本册第60D或60E节对应装置调整提升速度",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5055,15 +5004,15 @@
       "edge_id": "CE-000298",
       "symptom_entry_id": "KB-JD-6M-20261013-089",
       "symptom": "6M悬挂下降过慢",
-      "cause": "下降速度调整不当",
-      "remedy": "先核对下降速度设置",
+      "cause": "下降速度的设定不合适",
+      "remedy": "调整下降速度",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5072,15 +5021,15 @@
       "edge_id": "CE-000299",
       "symptom_entry_id": "KB-JD-6M-20261013-090",
       "symptom": "6M负载控制感应不足",
-      "cause": "系统调节器在深度或混合控制位",
-      "remedy": "核对当前模式并按作业需要移至负载控制",
+      "cause": "系统调节器处于深度控制或混合控制",
+      "remedy": "移到负载控制位置",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5089,15 +5038,15 @@
       "edge_id": "CE-000300",
       "symptom_entry_id": "KB-JD-6M-20261013-091",
       "symptom": "6M连接农具时控制过敏",
-      "cause": "系统处于负载控制位",
-      "remedy": "连接农具时按表改用深度控制",
+      "cause": "系统调节器处于负载控制",
+      "remedy": "挂接农具时设为深度控制",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5106,15 +5055,15 @@
       "edge_id": "CE-000301",
       "symptom_entry_id": "KB-JD-6M-20261013-092",
       "symptom": "6M选择控制阀失灵",
-      "cause": "软管连接不正确",
-      "remedy": "核对连接位置并按机具和拖拉机说明正确连接",
+      "cause": "选择控制阀处的软管接错",
+      "remedy": "核对接口并按正确位置连接",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "252",
-        "printed": "300"
+        "printed": "300A-1"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5123,15 +5072,15 @@
       "edge_id": "CE-000302",
       "symptom_entry_id": "KB-JD-6M-20261013-093",
       "symptom": "6M外置油缸不能提升负荷",
-      "cause": "SCV锁定",
-      "remedy": "分别检查",
+      "cause": "SCV 锁定按钮已启用",
+      "remedy": "解除该按钮的锁定",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5140,15 +5089,15 @@
       "edge_id": "CE-000303",
       "symptom_entry_id": "KB-JD-6M-20261013-093",
       "symptom": "6M外置油缸不能提升负荷",
-      "cause": "失去流量",
-      "remedy": "分别检查",
+      "cause": "缺少流量",
+      "remedy": "移动 SCV 操纵杆",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5157,15 +5106,15 @@
       "edge_id": "CE-000304",
       "symptom_entry_id": "KB-JD-6M-20261013-093",
       "symptom": "6M外置油缸不能提升负荷",
-      "cause": "接头错误损坏",
-      "remedy": "分别检查",
+      "cause": "软管接头规格不对或已经损坏",
+      "remedy": "更换相应的软管连接件",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5174,15 +5123,15 @@
       "edge_id": "CE-000305",
       "symptom_entry_id": "KB-JD-6M-20261013-093",
       "symptom": "6M外置油缸不能提升负荷",
-      "cause": "油缸规格不符",
-      "remedy": "分别检查",
+      "cause": "油缸规格不适合",
+      "remedy": "使用规格合适的油缸",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5191,15 +5140,15 @@
       "edge_id": "CE-000306",
       "symptom_entry_id": "KB-JD-6M-20261013-093",
       "symptom": "6M外置油缸不能提升负荷",
-      "cause": "负荷过大",
-      "remedy": "分别检查",
+      "cause": "所需提升的负荷太重",
+      "remedy": "减小负荷",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5208,15 +5157,15 @@
       "edge_id": "CE-000307",
       "symptom_entry_id": "KB-JD-6M-20261013-093",
       "symptom": "6M外置油缸不能提升负荷",
-      "cause": "软管错误",
-      "remedy": "分别检查",
+      "cause": "油缸软管接错",
+      "remedy": "按正确接口接好软管",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5225,15 +5174,15 @@
       "edge_id": "CE-000308",
       "symptom_entry_id": "KB-JD-6M-20261013-095",
       "symptom": "6M外置油缸动作方向不正确",
-      "cause": "软管连接不正确",
-      "remedy": "核对后按原机具回路调换连接",
+      "cause": "油缸软管接反",
+      "remedy": "对调软管连接",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5242,32 +5191,15 @@
       "edge_id": "CE-000309",
       "symptom_entry_id": "KB-JD-6M-20261013-096",
       "symptom": "6M外置软管无法接入",
-      "cause": "接头规格错误",
-      "remedy": "本条不补造接口尺寸或跨品牌兼容",
+      "cause": "软管接头不匹配",
+      "remedy": "改用符合 ISO 标准的连接器。该表未列接头尺寸",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
-      "strength_basis": "故障表候选",
-      "brand": "约翰迪尔",
-      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
-    },
-    {
-      "edge_id": "CE-000310",
-      "symptom_entry_id": "KB-JD-6M-20261013-096",
-      "symptom": "6M外置软管无法接入",
-      "cause": "要求匹配ISO标准连接器",
-      "remedy": "本条不补造接口尺寸或跨品牌兼容",
-      "threshold": null,
-      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
-      "pages": {
-        "pdf": "253",
-        "printed": "300"
-      },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5276,15 +5208,15 @@
       "edge_id": "CE-000311",
       "symptom_entry_id": "KB-JD-6M-20261013-097",
       "symptom": "6M选择控制阀锁止提前释放",
-      "cause": "控制杆回中立未释放",
-      "remedy": "核对设置和操作",
+      "cause": "操纵杆没有在中立位置释放",
+      "remedy": "在少于 0.8 秒内，将 SCV 操纵杆从锁止位释放回中立",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5293,15 +5225,15 @@
       "edge_id": "CE-000312",
       "symptom_entry_id": "KB-JD-6M-20261013-097",
       "symptom": "6M选择控制阀锁止提前释放",
-      "cause": "锁止时间设置不对",
-      "remedy": "核对设置和操作",
+      "cause": "锁止持续时间的设定有误",
+      "remedy": "改正锁止时间设定",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5311,14 +5243,14 @@
       "symptom_entry_id": "KB-JD-6M-20261013-098",
       "symptom": "6M选择控制阀控制杆不释放",
       "cause": "控制杆机构失效",
-      "remedy": "按本表避免推入浮动锁止",
+      "remedy": "请迪尔经销商或其他服务人员处理",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5327,15 +5259,15 @@
       "edge_id": "CE-000314",
       "symptom_entry_id": "KB-JD-6M-20261013-098",
       "symptom": "6M选择控制阀控制杆不释放",
-      "cause": "锁在浮动位",
-      "remedy": "按本表避免推入浮动锁止",
+      "cause": "控制杆进入浮动锁止位",
+      "remedy": "避免把操纵杆继续向下推到浮动锁止位置",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "253",
-        "printed": "300"
+        "printed": "300A-2"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5344,15 +5276,15 @@
       "edge_id": "CE-000315",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "保险丝",
-      "remedy": "核对症状后逐项检查",
+      "cause": "电气系统异常",
+      "remedy": "检查保险丝",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5361,15 +5293,15 @@
       "edge_id": "CE-000316",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "寒冷",
-      "remedy": "核对症状后逐项检查",
+      "cause": "环境寒冷",
+      "remedy": "使用寒冷天气助起动装置",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5378,15 +5310,15 @@
       "edge_id": "CE-000317",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "机油黏度",
-      "remedy": "核对症状后逐项检查",
+      "cause": "发动机机油黏度过高",
+      "remedy": "使用黏度符合要求的机油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5395,15 +5327,15 @@
       "edge_id": "CE-000318",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "燃油不足或含空气",
-      "remedy": "核对症状后逐项检查",
+      "cause": "燃油箱已空",
+      "remedy": "添加燃油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5412,15 +5344,15 @@
       "edge_id": "CE-000319",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "电热塞",
-      "remedy": "核对症状后逐项检查",
+      "cause": "电热塞故障",
+      "remedy": "交迪尔经销商或其他服务人员处理",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5429,15 +5361,15 @@
       "edge_id": "CE-000320",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "脏燃油滤",
-      "remedy": "核对症状后逐项检查",
+      "cause": "燃油滤清器脏污",
+      "remedy": "更换燃油滤清器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5446,15 +5378,15 @@
       "edge_id": "CE-000321",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "输送泵",
-      "remedy": "核对症状后逐项检查",
+      "cause": "燃油泵没有运转",
+      "remedy": "先将钥匙转到接通位置，听燃油泵是否运转",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5463,15 +5395,15 @@
       "edge_id": "CE-000322",
       "symptom_entry_id": "KB-JD-6M-20261013-099",
       "symptom": "6M发动机困难起动或不能起动",
-      "cause": "钥匙防盗匹配",
-      "remedy": "核对症状后逐项检查",
+      "cause": "防盗锁止系统使用的钥匙开关不匹配",
+      "remedy": "核对是否使用了正确的钥匙开关",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "253-254",
-        "printed": "300"
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5481,14 +5413,14 @@
       "symptom_entry_id": "KB-JD-6M-20261013-100",
       "symptom": "6M发动机爆震",
       "cause": "发动机机油不足",
-      "remedy": "先按油位章节核对并纠正",
+      "remedy": "补充发动机机油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5497,15 +5429,15 @@
       "edge_id": "CE-000324",
       "symptom_entry_id": "KB-JD-6M-20261013-101",
       "symptom": "6M发动机过热",
-      "cause": "冷却污染",
-      "remedy": "冷却后分项核对",
+      "cause": "冷却系统受到污染",
+      "remedy": "排出冷却液，冲洗系统后重新加注",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5514,15 +5446,15 @@
       "edge_id": "CE-000325",
       "symptom_entry_id": "KB-JD-6M-20261013-101",
       "symptom": "6M发动机过热",
-      "cause": "冷却液不足漏液",
-      "remedy": "冷却后分项核对",
+      "cause": "冷却液不足",
+      "remedy": "按规定液位补充冷却液，同时检查冷却系统是否泄漏",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5531,15 +5463,15 @@
       "edge_id": "CE-000326",
       "symptom_entry_id": "KB-JD-6M-20261013-101",
       "symptom": "6M发动机过热",
-      "cause": "油冷却器滤网",
-      "remedy": "冷却后分项核对",
+      "cause": "油冷却器或防护网有污物",
+      "remedy": "把两处清理干净",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5548,15 +5480,15 @@
       "edge_id": "CE-000327",
       "symptom_entry_id": "KB-JD-6M-20261013-101",
       "symptom": "6M发动机过热",
-      "cause": "皮带",
-      "remedy": "冷却后分项核对",
+      "cause": "风扇皮带松弛或损坏",
+      "remedy": "检查皮带，按需要更换",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5565,15 +5497,15 @@
       "edge_id": "CE-000328",
       "symptom_entry_id": "KB-JD-6M-20261013-101",
       "symptom": "6M发动机过热",
-      "cause": "粘性风扇脏污或损坏",
-      "remedy": "冷却后分项核对",
+      "cause": "电磁硅油风扇积尘",
+      "remedy": "用压缩空气吹净双金属弹簧",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5582,15 +5514,15 @@
       "edge_id": "CE-000329",
       "symptom_entry_id": "KB-JD-6M-20261013-101",
       "symptom": "6M发动机过热",
-      "cause": "节温器",
-      "remedy": "冷却后分项核对",
+      "cause": "节温器损坏",
+      "remedy": "拆下检查节温器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5599,15 +5531,15 @@
       "edge_id": "CE-000330",
       "symptom_entry_id": "KB-JD-6M-20261013-102",
       "symptom": "6M发动机机油压力低",
-      "cause": "机油油位过低",
-      "remedy": "停止风险运行并按本机油位条件核对",
+      "cause": "发动机机油液位太低",
+      "remedy": "补充发动机机油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5616,15 +5548,15 @@
       "edge_id": "CE-000331",
       "symptom_entry_id": "KB-JD-6M-20261013-103",
       "symptom": "6M发动机机油消耗过大",
-      "cause": "机油黏度低",
-      "remedy": "核对用油及油管、垫圈",
+      "cause": "机油黏度太低",
+      "remedy": "换用黏度符合要求的机油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5633,15 +5565,15 @@
       "edge_id": "CE-000332",
       "symptom_entry_id": "KB-JD-6M-20261013-103",
       "symptom": "6M发动机机油消耗过大",
-      "cause": "泄漏",
-      "remedy": "核对用油及油管、垫圈",
+      "cause": "机油泄漏",
+      "remedy": "检查油管和垫圈",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5650,15 +5582,15 @@
       "edge_id": "CE-000333",
       "symptom_entry_id": "KB-JD-6M-20261013-104",
       "symptom": "6M燃油消耗过高",
-      "cause": "喷油器",
-      "remedy": "用户核对燃油和滤芯",
+      "cause": "喷油器脏污或损坏",
+      "remedy": "联系迪尔经销商或其他服务人员",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5667,15 +5599,15 @@
       "edge_id": "CE-000334",
       "symptom_entry_id": "KB-JD-6M-20261013-104",
       "symptom": "6M燃油消耗过高",
-      "cause": "喷油时间",
-      "remedy": "用户核对燃油和滤芯",
+      "cause": "喷油时间设定不正确",
+      "remedy": "联系迪尔经销商或其他服务人员",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5684,15 +5616,15 @@
       "edge_id": "CE-000335",
       "symptom_entry_id": "KB-JD-6M-20261013-104",
       "symptom": "6M燃油消耗过高",
-      "cause": "气门间隙",
-      "remedy": "用户核对燃油和滤芯",
+      "cause": "气门间隙不合适",
+      "remedy": "联系迪尔经销商或其他服务人员",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5701,15 +5633,15 @@
       "edge_id": "CE-000336",
       "symptom_entry_id": "KB-JD-6M-20261013-104",
       "symptom": "6M燃油消耗过高",
-      "cause": "燃油",
-      "remedy": "用户核对燃油和滤芯",
+      "cause": "燃油品种不合适",
+      "remedy": "改用正确燃油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5718,15 +5650,15 @@
       "edge_id": "CE-000337",
       "symptom_entry_id": "KB-JD-6M-20261013-104",
       "symptom": "6M燃油消耗过高",
-      "cause": "空气过滤器",
-      "remedy": "用户核对燃油和滤芯",
+      "cause": "空气滤清器积污或堵塞",
+      "remedy": "清洁空气滤清器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "254",
-        "printed": "300"
+        "printed": "300A-3"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5735,15 +5667,15 @@
       "edge_id": "CE-000338",
       "symptom_entry_id": "KB-JD-6M-20261013-105",
       "symptom": "6M发动机黑烟或灰烟",
-      "cause": "喷油器脏或损坏",
-      "remedy": "检查燃油和空滤",
+      "cause": "喷油器脏污或损坏",
+      "remedy": "联系迪尔经销商或其他服务人员",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "254-255",
-        "printed": "300"
+        "pdf": "254、255",
+        "printed": "300A-3、300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5752,15 +5684,15 @@
       "edge_id": "CE-000339",
       "symptom_entry_id": "KB-JD-6M-20261013-105",
       "symptom": "6M发动机黑烟或灰烟",
-      "cause": "燃油不正确",
-      "remedy": "检查燃油和空滤",
+      "cause": "燃油不合适",
+      "remedy": "改用正确燃油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "254-255",
-        "printed": "300"
+        "pdf": "254、255",
+        "printed": "300A-3、300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5769,15 +5701,15 @@
       "edge_id": "CE-000340",
       "symptom_entry_id": "KB-JD-6M-20261013-105",
       "symptom": "6M发动机黑烟或灰烟",
-      "cause": "空气滤芯堵塞",
-      "remedy": "检查燃油和空滤",
+      "cause": "空气滤清器堵塞",
+      "remedy": "清洁空气滤清器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
-        "pdf": "254-255",
-        "printed": "300"
+        "pdf": "254、255",
+        "printed": "300A-3、300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5786,15 +5718,15 @@
       "edge_id": "CE-000341",
       "symptom_entry_id": "KB-JD-6M-20261013-106",
       "symptom": "6M发动机白烟",
-      "cause": "喷油时间或电热塞",
-      "remedy": "区分冷机与持续白烟",
+      "cause": "喷油时间不正确",
+      "remedy": "请迪尔经销商或其他服务人员处理",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5803,15 +5735,15 @@
       "edge_id": "CE-000342",
       "symptom_entry_id": "KB-JD-6M-20261013-106",
       "symptom": "6M发动机白烟",
-      "cause": "温度低",
-      "remedy": "区分冷机与持续白烟",
+      "cause": "发动机温度偏低",
+      "remedy": "将发动机运转至正常工作温度",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5820,15 +5752,15 @@
       "edge_id": "CE-000343",
       "symptom_entry_id": "KB-JD-6M-20261013-106",
       "symptom": "6M发动机白烟",
-      "cause": "燃油错误",
-      "remedy": "区分冷机与持续白烟",
+      "cause": "燃油不合适",
+      "remedy": "改用正确燃油",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5837,15 +5769,15 @@
       "edge_id": "CE-000344",
       "symptom_entry_id": "KB-JD-6M-20261013-106",
       "symptom": "6M发动机白烟",
-      "cause": "节温器",
-      "remedy": "区分冷机与持续白烟",
+      "cause": "节温器损坏",
+      "remedy": "更换节温器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5854,15 +5786,15 @@
       "edge_id": "CE-000345",
       "symptom_entry_id": "KB-JD-6M-20261013-107",
       "symptom": "6M电瓶不能充电",
-      "cause": "三角皮带",
-      "remedy": "检查接线、电瓶及皮带",
+      "cause": "三角皮带松动或损坏",
+      "remedy": "调整张紧度或更换皮带",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5871,15 +5803,15 @@
       "edge_id": "CE-000346",
       "symptom_entry_id": "KB-JD-6M-20261013-107",
       "symptom": "6M电瓶不能充电",
-      "cause": "交流发电机",
-      "remedy": "检查接线、电瓶及皮带",
+      "cause": "交流发电机有故障",
+      "remedy": "请迪尔经销商或其他服务人员检修",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5888,15 +5820,15 @@
       "edge_id": "CE-000347",
       "symptom_entry_id": "KB-JD-6M-20261013-107",
       "symptom": "6M电瓶不能充电",
-      "cause": "接线松动氧化",
-      "remedy": "检查接线、电瓶及皮带",
+      "cause": "电瓶连接电缆松动或接头氧化",
+      "remedy": "清洁或紧固接线",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5906,14 +5838,14 @@
       "symptom_entry_id": "KB-JD-6M-20261013-107",
       "symptom": "6M电瓶不能充电",
       "cause": "电瓶硫化",
-      "remedy": "检查接线、电瓶及皮带",
+      "remedy": "检查电解液比重及液位",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5922,15 +5854,15 @@
       "edge_id": "CE-000349",
       "symptom_entry_id": "KB-JD-6M-20261013-109",
       "symptom": "6M起动电机转动缓慢",
-      "cause": "电瓶不足",
-      "remedy": "区分转速慢与完全不转",
+      "cause": "电瓶电量不足",
+      "remedy": "检查并给电瓶充电",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5939,15 +5871,15 @@
       "edge_id": "CE-000350",
       "symptom_entry_id": "KB-JD-6M-20261013-109",
       "symptom": "6M起动电机转动缓慢",
-      "cause": "起动电机损坏",
-      "remedy": "区分转速慢与完全不转",
+      "cause": "起动电机受损",
+      "remedy": "请迪尔经销商或其他服务人员处理",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5956,32 +5888,15 @@
       "edge_id": "CE-000351",
       "symptom_entry_id": "KB-JD-6M-20261013-109",
       "symptom": "6M起动电机转动缓慢",
-      "cause": "连接松动氧化",
-      "remedy": "区分转速慢与完全不转",
+      "cause": "连接电缆松动或接头氧化",
+      "remedy": "清洁或紧固接线",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "255",
-        "printed": "300"
+        "printed": "300A-4"
       },
-      "evidence_kind": "知识卡选摘",
-      "strength_basis": "故障表候选",
-      "brand": "约翰迪尔",
-      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
-    },
-    {
-      "edge_id": "CE-000352",
-      "symptom_entry_id": "KB-JD-6M-20261013-110",
-      "symptom": "6M驾驶室持续进尘",
-      "cause": "严重漏气",
-      "remedy": "分别检查密封、滤芯和送风",
-      "threshold": null,
-      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
-      "pages": {
-        "pdf": "256",
-        "printed": "300"
-      },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -5990,15 +5905,15 @@
       "edge_id": "CE-000353",
       "symptom_entry_id": "KB-JD-6M-20261013-110",
       "symptom": "6M驾驶室持续进尘",
-      "cause": "滤芯周边密封损坏",
-      "remedy": "分别检查密封、滤芯和送风",
+      "cause": "驾驶室滤芯周围的密封件损坏",
+      "remedy": "检查密封件状况，同时确认滤芯装到位",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6007,15 +5922,15 @@
       "edge_id": "CE-000354",
       "symptom_entry_id": "KB-JD-6M-20261013-110",
       "symptom": "6M驾驶室持续进尘",
-      "cause": "滤芯未正确安装或损坏",
-      "remedy": "分别检查密封、滤芯和送风",
+      "cause": "滤芯本身损坏",
+      "remedy": "更换滤芯",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6024,15 +5939,15 @@
       "edge_id": "CE-000355",
       "symptom_entry_id": "KB-JD-6M-20261013-110",
       "symptom": "6M驾驶室持续进尘",
-      "cause": "风量小",
-      "remedy": "分别检查密封、滤芯和送风",
+      "cause": "鼓风机的送风量太小",
+      "remedy": "转查本表有关鼓风机风量低的症状行",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6041,15 +5956,15 @@
       "edge_id": "CE-000356",
       "symptom_entry_id": "KB-JD-6M-20261013-111",
       "symptom": "6M空调送风量过小",
-      "cause": "加热器芯或蒸发器芯堵塞",
-      "remedy": "按本册清洁或更换对应部位",
+      "cause": "暖风芯或蒸发器芯堵塞",
+      "remedy": "清洁对应芯体",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6058,15 +5973,15 @@
       "edge_id": "CE-000357",
       "symptom_entry_id": "KB-JD-6M-20261013-111",
       "symptom": "6M空调送风量过小",
-      "cause": "滤芯或进气网堵塞",
-      "remedy": "按本册清洁或更换对应部位",
+      "cause": "滤芯或进气口的滤网被堵",
+      "remedy": "检查相应部件，按需要更换",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6075,15 +5990,15 @@
       "edge_id": "CE-000358",
       "symptom_entry_id": "KB-JD-6M-20261013-112",
       "symptom": "6M加热器不能关闭",
-      "cause": "软管连接或博登拉线水阀调整问题",
-      "remedy": "联系服务提供商核对",
+      "cause": "暖风系统的软管接错",
+      "remedy": "请迪尔经销商或其他服务人员处理",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6092,15 +6007,15 @@
       "edge_id": "CE-000359",
       "symptom_entry_id": "KB-JD-6M-20261013-113",
       "symptom": "6M空调不制冷",
-      "cause": "低电压",
-      "remedy": "核对开关和皮带",
+      "cause": "供电电压偏低",
+      "remedy": "联系迪尔经销商或其他服务人员",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6109,15 +6024,15 @@
       "edge_id": "CE-000360",
       "symptom_entry_id": "KB-JD-6M-20261013-113",
       "symptom": "6M空调不制冷",
-      "cause": "冷媒不足",
-      "remedy": "核对开关和皮带",
+      "cause": "制冷剂量不足",
+      "remedy": "联系迪尔经销商或其他服务人员",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6126,15 +6041,15 @@
       "edge_id": "CE-000361",
       "symptom_entry_id": "KB-JD-6M-20261013-113",
       "symptom": "6M空调不制冷",
-      "cause": "皮带打滑或压缩机开关未开",
-      "remedy": "核对开关和皮带",
+      "cause": "驱动皮带打滑",
+      "remedy": "检查皮带张紧度",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6143,15 +6058,15 @@
       "edge_id": "CE-000362",
       "symptom_entry_id": "KB-JD-6M-20261013-114",
       "symptom": "6M空调制冷时有时无",
-      "cause": "前部空气供应受阻",
-      "remedy": "检查并清洁散热器、油冷却器及空调冷凝器",
+      "cause": "前部空气通路被阻挡",
+      "remedy": "清理散热器、油冷却器及空调冷凝器",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6160,15 +6075,15 @@
       "edge_id": "CE-000363",
       "symptom_entry_id": "KB-JD-6M-20261013-115",
       "symptom": "6M座椅悬架失灵",
-      "cause": "保险丝熔断",
-      "remedy": "核对相应保险丝",
+      "cause": "座椅悬架的保险丝熔断",
+      "remedy": "更换对应保险丝",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6177,15 +6092,15 @@
       "edge_id": "CE-000364",
       "symptom_entry_id": "KB-JD-6M-20261013-116",
       "symptom": "6M无线电不工作",
-      "cause": "保险丝烧坏",
-      "remedy": "仅实车配有无线电时核对相应保险丝回路",
+      "cause": "无线电回路的保险丝已烧断",
+      "remedy": "更换对应保险丝",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6194,32 +6109,15 @@
       "edge_id": "CE-000365",
       "symptom_entry_id": "KB-JD-6M-20261013-117",
       "symptom": "6M拖拉机颠簸或跳动",
-      "cause": "胎压和紧固件松动",
-      "remedy": "核对这些条件并按本机要求处理",
+      "cause": "车轮紧固件松动",
+      "remedy": "按车轮和紧固件对应的规定扭矩紧固",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
-      "strength_basis": "故障表候选",
-      "brand": "约翰迪尔",
-      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
-    },
-    {
-      "edge_id": "CE-000366",
-      "symptom_entry_id": "KB-JD-6M-20261013-117",
-      "symptom": "6M拖拉机颠簸或跳动",
-      "cause": "负荷分布",
-      "remedy": "核对这些条件并按本机要求处理",
-      "threshold": null,
-      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
-      "pages": {
-        "pdf": "256",
-        "printed": "300"
-      },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -6228,32 +6126,15 @@
       "edge_id": "CE-000367",
       "symptom_entry_id": "KB-JD-6M-20261013-117",
       "symptom": "6M拖拉机颠簸或跳动",
-      "cause": "车轮跳动",
-      "remedy": "核对这些条件并按本机要求处理",
+      "cause": "车轮上下跳动",
+      "remedy": "检查载荷分布、现有配重和胎压，选用合适的配重",
       "threshold": null,
       "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
       "pages": {
         "pdf": "256",
-        "printed": "300"
+        "printed": "300A-5"
       },
-      "evidence_kind": "知识卡选摘",
-      "strength_basis": "故障表候选",
-      "brand": "约翰迪尔",
-      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
-    },
-    {
-      "edge_id": "CE-000368",
-      "symptom_entry_id": "KB-JD-6M-20261013-117",
-      "symptom": "6M拖拉机颠簸或跳动",
-      "cause": "配重",
-      "remedy": "核对这些条件并按本机要求处理",
-      "threshold": null,
-      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
-      "pages": {
-        "pdf": "256",
-        "printed": "300"
-      },
-      "evidence_kind": "知识卡选摘",
+      "evidence_kind": "故障表",
       "strength_basis": "故障表候选",
       "brand": "约翰迪尔",
       "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
@@ -34685,6 +34566,295 @@
       "strength_basis": "故障表候选",
       "brand": "中联",
       "model": "PL系列"
+    },
+    {
+      "edge_id": "CE-002051",
+      "symptom_entry_id": "KB-JD-6M-20261013-079",
+      "symptom": "6M变速箱油过热",
+      "cause": "变速箱和液压油滤清器堵住",
+      "remedy": "更换堵塞的滤清器",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "252",
+        "printed": "300A-1"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002052",
+      "symptom_entry_id": "KB-JD-6M-20261013-083",
+      "symptom": "6M整个液压系统不工作",
+      "cause": "电路断开",
+      "remedy": "检查保险丝",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "252",
+        "printed": "300A-1"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002053",
+      "symptom_entry_id": "KB-JD-6M-20261013-084",
+      "symptom": "6M液压滤清器旁路报警",
+      "cause": "滤清器已堵塞",
+      "remedy": "更换滤清器",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "252",
+        "printed": "300A-1"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002054",
+      "symptom_entry_id": "KB-JD-6M-20261013-094",
+      "symptom": "6M外置油缸动作太快或太慢",
+      "cause": "调节流量的设定不合适",
+      "remedy": "机械式 M-SCV 调流量控制阀。电子式选择控制阀在 CommandCenter 上改流量",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "253",
+        "printed": "300A-2"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002055",
+      "symptom_entry_id": "KB-JD-6M-20261013-094",
+      "symptom": "6M外置油缸动作太快或太慢",
+      "cause": "输往油缸的流量不合适",
+      "remedy": "调整流量",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "253",
+        "printed": "300A-2"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002056",
+      "symptom_entry_id": "KB-JD-6M-G4-R057-FAULT-001",
+      "symptom": "外接液压农具不工作或动作不正常，应按哪本手册核对软管",
+      "cause": "农具的液压软管连接不正确",
+      "remedy": "按所挂农具的操作手册核对连接。拖拉机本表没有给出农具接口次序或内部检修步骤",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "253",
+        "printed": "300A-2"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002057",
+      "symptom_entry_id": "KB-JD-6M-20261013-099",
+      "symptom": "6M发动机困难起动或不能起动",
+      "cause": "燃油系统进空气",
+      "remedy": "按相应燃油系统说明排气",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "253、254",
+        "printed": "300A-2、300A-3"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002058",
+      "symptom_entry_id": "KB-JD-6M-20261013-101",
+      "symptom": "6M发动机过热",
+      "cause": "电磁硅油风扇损坏",
+      "remedy": "联系迪尔经销商或其他服务人员",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "254",
+        "printed": "300A-3"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002059",
+      "symptom_entry_id": "KB-JD-6M-20261013-106",
+      "symptom": "6M发动机白烟",
+      "cause": "电热塞故障",
+      "remedy": "请迪尔经销商或其他服务人员处理",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "255",
+        "printed": "300A-4"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002060",
+      "symptom_entry_id": "KB-JD-6M-20261013-108",
+      "symptom": "6M起动电机失灵",
+      "cause": "电缆连接松动或氧化",
+      "remedy": "清洁或紧固接线",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "255",
+        "printed": "300A-4"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002061",
+      "symptom_entry_id": "KB-JD-6M-20261013-108",
+      "symptom": "6M起动电机失灵",
+      "cause": "电瓶电量不足",
+      "remedy": "检查电瓶并充电",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "255",
+        "printed": "300A-4"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002062",
+      "symptom_entry_id": "KB-JD-6M-20261013-108",
+      "symptom": "6M起动电机失灵",
+      "cause": "保险丝熔断",
+      "remedy": "更换对应保险丝",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "255",
+        "printed": "300A-4"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002063",
+      "symptom_entry_id": "KB-JD-6M-20261013-108",
+      "symptom": "6M起动电机失灵",
+      "cause": "起动时起动机没有咔哒声",
+      "remedy": "查看起动过热保护的倒计时",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "255",
+        "printed": "300A-4"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002064",
+      "symptom_entry_id": "KB-JD-6M-20261013-108",
+      "symptom": "6M起动电机失灵",
+      "cause": "起动机控制系统有故障码",
+      "remedy": "查阅起动机控制故障码",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "255",
+        "printed": "300A-4"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002065",
+      "symptom_entry_id": "KB-JD-6M-20261013-108",
+      "symptom": "6M起动电机失灵",
+      "cause": "起动电机本体损坏",
+      "remedy": "联系迪尔经销商或其他服务人员",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "255",
+        "printed": "300A-4"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002066",
+      "symptom_entry_id": "KB-JD-6M-20261013-112",
+      "symptom": "6M加热器不能关闭",
+      "cause": "博登拉线或水阀调整有误",
+      "remedy": "请迪尔经销商或其他服务人员处理",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "256",
+        "printed": "300A-5"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
+    },
+    {
+      "edge_id": "CE-002067",
+      "symptom_entry_id": "KB-JD-6M-20261013-113",
+      "symptom": "6M空调不制冷",
+      "cause": "压缩机开关还未接通",
+      "remedy": "接通压缩机开关",
+      "threshold": null,
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "pages": {
+        "pdf": "256",
+        "printed": "300A-5"
+      },
+      "evidence_kind": "故障表",
+      "strength_basis": "故障表候选",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)"
     }
   ]
 }

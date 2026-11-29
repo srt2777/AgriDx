@@ -5,9 +5,9 @@ import { sha256Hex } from '../../shared/sha256';
 import { buildKnowledgeCatalog } from './catalog-data';
 import { configureIndexedModels } from './scope';
 import { loadLearningEntries, learningChunks } from './learning';
-import { buildRetrievalOrganization, type RetrievalOrganization } from './common';
+import { buildRetrievalOrganization, linksForSource, type HierarchyRecord, type RetrievalOrganization } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
-import type { KnowledgeChunk } from './types';
+import { evidenceEditions, type KnowledgeChunk } from './types';
 import type { CatalogFilters, KnowledgeCatalog } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
 import { computeSnapshotSha256FromContents } from './snapshot-sha';
@@ -46,19 +46,22 @@ function readVersionMetadata(): string | null {
 }
 
 /** Hash exactly the archived input community reports are built from: entries plus their hierarchy links. */
-function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], entryComponents: Readonly<Record<string, readonly string[]>>): string {
+function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], organization: RetrievalOrganization): string {
   // Pure-TS SHA-256 (shared/sha256.ts): the hash must also work inside the
   // browser bundle, where node:crypto is externalized and unusable.
   const archived = chunks
     .filter((chunk) => chunk.entryId && chunk.diagnosticEvidence !== false)
+    .flatMap(evidenceEditions)
     .map((chunk) => [chunk.entryId, chunk.sourceId, chunk.brand, chunk.model, chunk.models ?? null,
-      chunk.entryType, chunk.locator, chunk.roles ?? null, chunk.roleBasis ?? null,
+      chunk.entryType, chunk.heading, chunk.locator, chunk.roles ?? null, chunk.roleBasis ?? null,
       chunk.riskLevel ?? null, chunk.riskBasis ?? null, chunk.pages ?? null, chunk.sourceTitle ?? null])
     .sort((a, b) => String(a[0]).localeCompare(String(b[0])));
-  const links: [string, string[]][] = Object.entries(entryComponents)
+  const links: [string, string[]][] = Object.entries(organization.entryComponents)
     .map(([entryId, components]): [string, string[]] => [entryId, [...components].sort()])
     .sort((a, b) => a[0].localeCompare(b[0]));
-  return sha256Hex(JSON.stringify(archived) + JSON.stringify(links));
+  const editions = Object.entries(organization.editionComponents ?? {}).flatMap(([id, sources]) =>
+    Object.entries(sources).map(([source, components]) => JSON.stringify([id, source, [...components].sort()]))).sort();
+  return sha256Hex(JSON.stringify(archived) + JSON.stringify(links) + (editions.length ? JSON.stringify(editions) : ''));
 }
 
 /** Freeze plain data recursively so response consumers cannot corrupt cached evidence. */
@@ -132,9 +135,8 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   const selectCatalog = buildKnowledgeCatalog(archive.chunks, archive.sources, hierarchy, commonData, learning);
   // buildKnowledgeCatalog already validates both structures. Reuse that generation,
   // without additional disk reads or an independent hierarchy/alias registry.
-  const retrievalOrganization = freezeData(buildRetrievalOrganization(
-    (hierarchy as { entries: { entry_id: string; components: { component_id: string; part_ids: string[] }[] }[] }).entries,
-    commonData as CommonFrameworkDefinition));
+  const hierarchyEntries = (hierarchy as { entries: HierarchyRecord[] }).entries;
+  const retrievalOrganization = freezeData(buildRetrievalOrganization(hierarchyEntries, commonData as CommonFrameworkDefinition));
   const manualSourceIds = freezeData(archive.sources.filter(source =>
     /整机|使用.*(?:说明|手册)|维修手册|保养说明书|保养手册/.test(source.document_type ?? ''))
     .map(source => source.source_id));
@@ -158,24 +160,27 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   const entryModels = new Map<string, readonly string[]>();
   for (const chunk of archive.chunks) {
     if (!chunk.entryId) continue;
-    const models = chunk.models ?? [sourceModels.get(chunk.sourceId!)].filter((model): model is string => Boolean(model));
-    entryModels.set(chunk.entryId, Object.freeze(models));
+    const models = evidenceEditions(chunk).flatMap(view => view.models ?? [sourceModels.get(view.sourceId!)].filter((model): model is string => Boolean(model)));
+    entryModels.set(chunk.entryId, Object.freeze([...new Set(models)]));
   }
   if (semantic.report) {
-    const byEntry = new Map((hierarchy as { entries: { entry_id: string; components: { component_id: string; part_ids: string[] }[] }[] }).entries.map(item => [item.entry_id, item.components]));
+    const byEntry = new Map(hierarchyEntries.map(item => [item.entry_id, item]));
     for (const chunk of archive.chunks) {
       if (!chunk.entryId || !chunk.brand || !chunk.sourceId) continue;
-      const models = entryModels.get(chunk.entryId) ?? [];
-      const ids: string[] = [];
-      for (const model of models) for (const item of byEntry.get(chunk.entryId) ?? []) {
-        if (item.part_ids.length) ids.push(...item.part_ids.map(part => JSON.stringify([chunk.brand, model, item.component_id, part])));
-        else ids.push(JSON.stringify([chunk.brand, model, item.component_id]));
+      const ids = new Set<string>();
+      for (const view of evidenceEditions(chunk)) {
+        const links = linksForSource(byEntry.get(chunk.entryId)!, view.sourceId!);
+        for (const model of view.models ?? [sourceModels.get(view.sourceId!)!]) for (const item of links) {
+          const node = [chunk.brand, model, item.component_id];
+          if (item.part_ids.length) item.part_ids.forEach(part => ids.add(JSON.stringify([...node, part])));
+          else ids.add(JSON.stringify(node));
+        }
       }
-      entryNodes.set(chunk.entryId, ids);
+      entryNodes.set(chunk.entryId, [...ids]);
     }
   }
   const next: KnowledgeSnapshot = Object.freeze({
-    kbVersion, snapshotSha256, snapshotSha: computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization.entryComponents), entryModels,
+    kbVersion, snapshotSha256, snapshotSha: computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization), entryModels,
     chunks, fileCount: fileCount + archive.fileCount + new Set(learning.map(entry => entry.knowledgePath)).size, archivedEntries: archive.chunks.length,
     learningEntries: learning.length,
     retrievalOrganization, manualSourceIds, semantic: { ...semantic, entryNodes },
@@ -187,7 +192,7 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   // The archive loader's standalone API still configures models by default. Here it
   // is deferred until hierarchy/catalog validation succeeds, preserving old scope
   // recognition as well as old data when any input is invalid.
-  configureIndexedModels(archive.chunks);
+  configureIndexedModels(archive.chunks.flatMap(evidenceEditions), archive.sources);
   current = next;
   return next;
 }

@@ -1,8 +1,11 @@
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
-import type { RetrievalContext } from '../knowledge/scope';
+import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
+import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
+import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
 
 const BACKGROUND = new Set(['机型资料', '资料缺口', '资料索引', '资料核验', '系统适用边界', '通识学习']);
@@ -22,8 +25,46 @@ export interface DiagnosticReplyInput {
   chunks: readonly KnowledgeChunk[];
   scope: RetrievalContext;
   coordination: CoordinationDecision;
+  faultCodeClarification?: FaultCodeClarification;
   progress?: string;
   priorReports?: readonly PriorDeviceReport[];
+}
+
+const staticQuestions = [
+  { label: '小保险盒回路额定电流', subject: /小保险盒/i, vocabulary: /^(?:小保险盒|里|中|内|ECU|OBD|KEY|PREHE|保险丝|熔丝|回路|额定|电流|安培|安|是多少|[、，,\s])+$/i },
+  { label: '驾驶室滤芯更换周期', subject: /驾驶室.*滤/, vocabulary: /^(?:驾驶室|外滤芯?|空调滤芯|内循环滤芯?|滤芯|更换|周期|一次|工时|小时|月份?)+$/ },
+  { label: '转向节润滑点数', subject: /转向节.*润滑点/, vocabulary: /^(?:四驱|四轮驱动|前驱桥|前桥|转向节|每侧|每个|有|几个|两侧|润滑点|油嘴|怎么说)+$/ },
+  ...[
+    ['变速箱控制器脱机保险丝', '变速箱控制器'],
+    ['发动机控制器脱机保险丝', '发动机控制器'],
+    ['空调控制器脱机保险丝', '(?:自动温度|空调)控制器'],
+    ['彩色显示脱机保险丝', '彩色显示(?:屏)?'],
+  ].map(([label, module]) => ({
+    label,
+    subject: /脱机.*保险丝/,
+    vocabulary: new RegExp('^' + module + '脱机(?:提示|列了|列出|对应|有关|哪几只|哪几号|哪几根|哪几个|几号|保险丝|熔丝)+$'),
+  })),
+  { label: '气门间隙规格', subject: /气门间隙/, vocabulary: /^(?:柴油机|发动机|进气门|排气门|进排气门|气门|间隙)+$/ },
+  { label: '转向连接力矩', subject: /转向油缸/, vocabulary: /^(?:转向油缸|油缸|活塞杆|转向臂|螺母|紧固|力矩|扭矩|牛米|销|连接|连|拧)+$/ },
+  { label: '制动踏板安装高度', subject: /制动踏板/, vocabulary: /^(?:行驶|驾驶室|制动踏板|制动器|踏板|地板|安装|装回|高度|离|到)+$/ },
+  { label: '旋耕传动轴夹角', subject: /(?:万向|动力输出)传动轴.*夹角/, vocabulary: /^(?:配套|旋耕机|万向传动轴|动力输出传动轴|耕作|提升|位置|状态|夹角|上限|最大|角度)+$/ },
+  { label: '液压输出接头规格', subject: /快换接头/, vocabulary: /^(?:液压|输出阀|控制阀|多路阀|每片|配|几个|几只|快换接头|螺纹|什么|规格|型号|怎么说)+$/ },
+  { label: '吸回油滤芯件号', subject: /(?:吸油|回油|吸回油).*件号/, vocabulary: /^(?:液压油滤|报警后|怎样区分|如何区分|吸回油|吸油|回油|滤芯|件号|什么|哪个|哪些|型号)+$/ },
+  { label: '动力输出磨合时间', subject: /动力输出轴/, vocabulary: /^(?:动力输出轴|独立挡|同步挡|空转|磨合|转|时间)+$/ },
+];
+
+// These separately reviewed fields give positions and intervals only. Match the
+// complete question so a second symptom or requested repair keeps its normal route.
+function axleReferenceLabel(question: string): string | undefined {
+  const text = question.replace(/^(?:四轮驱动型?|四驱型?|4WD)/i, '').replace(/^(?:请问|请查)?(?:操作手册|手册|说明书)?/, '');
+  if (/主销/.test(text) && /间隔|周期|多久/.test(text) &&
+      /^(?:前桥|转向|主销|加脂|润滑|间隔|周期|多久|DANA|ZF|一拖|和|与|的|有|什么|区别|各|分别|多少|小时|是|为)+$/i.test(text)) return '主销润滑周期';
+  if (/前桥摆座/.test(text) && /几处|多久|周期|间隔/.test(text) &&
+      /^(?:前桥|摆座|有|几处|几个|油嘴|泥泞|潮湿|工况|多久|润滑|多长时间|保养|周期|间隔|的|是|为|多少|小时)+$/.test(text)) return '前桥摆座润滑周期';
+  if (/轮毂/.test(text) && /标记|刻度线/.test(text) && /油位/.test(text) &&
+      /^(?:ZF|一拖|DANA|前桥|前轮|轮毂|检查|查看|油位|时|要|把|什么|哪个|标记|刻度线|如何|怎么|摆平|水平|对准|的)+$/i.test(text)) return '前轮轮毂油位标记';
+  if (/^DANA/i.test(text) && /换油/.test(text) && /多久|多少分钟|半小时|多长时间/.test(text) &&
+      /^(?:DANA|前桥|壳体|和|与|轮毂|换油|加注|后|为什么|为何|要|等|半小时|多久|多长时间|多少分钟|才|复查|油位)+$/i.test(text)) return '前桥换油复查时间';
 }
 
 function plain(text: string): string {
@@ -38,6 +79,190 @@ function fields(text: string): { label: string; text: string }[] {
     else if (line.trim() && !/^\s*(?:[-*+]|#|\|)/.test(line) && out.length) out[out.length - 1].text += ' ' + line.trim();
   }
   return out;
+}
+
+/** Identify questions asking for a schedule, checklist, or service provider. The
+ * entire question must be about the subjects actually reviewed for this row. */
+function reviewedMaintenanceList(question: string, manualFields: { label: string; text: string }[]) {
+  const topics = manualFields.find(field => field.label === '保养清单主题')?.text.split('、') ?? [];
+  const answer = manualFields.find(field => field.label === '保养清单答复');
+  if (!answer || !topics.some(topic => question.includes(topic)) ||
+      !/多久|周期|多少小时|几小时|哪些|由谁|谁来|要查什么|几个小时/.test(question)) return;
+  let rest = question;
+  for (const topic of topics.sort((a, b) => b.length - a.length)) rest = rest.replaceAll(topic, '');
+  rest = rest.replace(/请问|请查|手册|说明书|规定|保养清单|保养表|正常工况|正常|一般|特别|极湿|泥泞|作业|工况|遇到|情况|分别|调整周期|怎样调整|需要|应该|应当|工作小时|多少小时|几小时|小时|多久|哪些|由谁|谁来|什么时候|什么|清洁|检查|润滑|加润滑脂|加脂|周期|保养|列在|机型|时|哪|在|每|的|中|和|与|或|要|查|把|由|[0-9]+/gu, '');
+  if (!rest && !assessSuggestedAction(answer.text).restricted) return answer;
+}
+
+/** These author-reviewed fields describe intervals, table differences and service responsibility.
+ * Only attach a factual table answer to a matching manual and a maintenance lookup. */
+function maintenanceTableAnswer(question: string, manualFields: { label: string; text: string }[]) {
+  if (!/保养|工时|维护|周期|手册|日检|小时|每年|每天|几年|多久|到期|几档|用什么脂|哪种脂|送去查|次级滤芯|要查什么|几处|几安|多少安|几分钟|在哪|哪里|哪几个盒|哪一槽|编号|离多远/i.test(question) ||
+      /怎么拆|怎样拆|如何拆|短接|跨接|跳过|绕过|失灵|失控|不起动|无法启动|不工作|不制冷|漏油|受伤|事故|调压/.test(question)) return;
+  const text = question.toUpperCase().replace(/\s/g, '');
+  const hours = new Set(text.match(/[0-9]+/g) ?? []);
+  const matches = manualFields.filter(field => field.label === '查表答疑').flatMap(field => {
+    const [topics, answer] = field.text.split('｜');
+    if (!answer || assessSuggestedAction(answer).restricted) return [];
+    const matched = topics.split('、').filter(term =>
+      /^\d+$/.test(term) ? hours.has(term) : text.includes(term.toUpperCase().replace(/\s/g, '')));
+    if (!matched.length) return [];
+    return [{ text: answer, score: Math.max(...matched.map(t => t.length)) + matched.length / 10 }];
+  }).sort((a, b) => b.score - a.score);
+  return matches[0];
+}
+
+/** Match the subject of a published figure across all eligible editions. Each
+ * group names one required feature; alternatives are the terms a reader uses for it. */
+export function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
+  // A parked machine's next scheduled use sets the storage duration. Keep a request to
+  // operate through a fault subject to the usual action exclusions.
+  const storageQuestion = /长期封存|封存处理/.test(question) && /拆下(?:蓄电池|电瓶)/.test(question)
+    ? question.replace(/(?:停到明天|正常停放一晚)继续作业(?=[，,])/, '短期停放') : question;
+  const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
+    .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
+  if (!/哪|多少|几(?:号|个|根|针|安|组|路|处|只|点|次|圈|槽|秒|分钟)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|对(?:应|照)?|操作|看|说|分)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
+      assessSuggestedAction(question).restricted) return;
+  const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
+  const query = normalize(question);
+  // The same device can receive IGN and BAT through different load centers.
+  // A named box or subtable in the question must occur in the selected figure.
+  const boxIds = (text: string) => [...text.matchAll(/\bPLB-([A-Z])(?:-(\d+))?\b/gi)]
+    .map(match => [match[1].toUpperCase(), match[2]] as const);
+  const requestedBoxes = boxIds(question);
+  const candidates: { chunk: KnowledgeChunk; text: string; score: number; boundary: boolean }[] = [];
+  for (const chunk of chunks) {
+    if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
+    for (const field of fields(chunk.text)) {
+      if (field.label !== '图表查值' && field.label !== '图表边界') continue;
+      const [terms, answer] = field.text.split('｜');
+      if (!answer || assessSuggestedAction(answer).restricted) continue;
+      const figureBoxes = boxIds(answer);
+      if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
+      const groups = terms.split('＋').map(group => group.split('、').map(normalize)
+        .filter(term => term.length > 1 && query.includes(term)));
+      if (groups.some(group => !group.length)) continue;
+      const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
+      candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界' });
+    }
+  }
+  candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) || b.score - a.score);
+  const best = candidates[0];
+  if (best && !candidates.some(other => other.boundary === best.boundary && other.score === best.score &&
+    (other.chunk.entryId !== best.chunk.entryId || other.text !== best.text))) return best;
+}
+
+function reviewedCodeRow(chunks: readonly KnowledgeChunk[], request: ReturnType<typeof requestedFaultCodes>[number]) {
+  const qualified = request.controller && request.number.includes('.');
+  if (!qualified && !integerDisplayCode.test(request.number)) return;
+  const code = qualified ? `${request.controller} ${request.number}` : request.number;
+  const key = faultCodeKey(code);
+  const contains = (list: string | undefined) => list?.split('、').some(item => faultCodeKey(item.trim()) === key);
+  const matches = chunks.filter(chunk => chunk.locator && chunk.faultCodes?.some(value => faultCodeKey(value) === key) &&
+    (qualified ? chunk.controllerCodeTable : chunk.text.includes('码组解读')));
+  if (matches.length !== 1) return;
+  const chunk = matches[0];
+  const doc = fields(chunk.text);
+  const pages = doc.filter(f => f.label === '代码原页' && contains(f.text.split('｜')[1])).map(f => f.text.split('｜')[0]);
+  const meanings = qualified
+    ? doc.filter(f => f.label === '报码释义' && contains(f.text.split('｜')[0])).map(f => f.text.split('｜')[1])
+    : doc.filter(f => f.label === '码组解读').map(f => f.text);
+  if (pages.length !== 1 || !/^\d+$/.test(pages[0]) || meanings.length !== 1 ||
+      !meanings[0] || assessSuggestedAction(meanings[0]).restricted) return;
+  return { chunk, text: `报码 ${code} 见本册 PDF 物理第${pages[0]}页。${meanings[0]}` };
+}
+
+// Each table row lists the full model names before the separator. A group on
+// the manual cover does not establish a value for every model in its tables.
+function modelTableReference(query: string, model: string, chunks: readonly KnowledgeChunk[]) {
+  const subject = query.replace(/请问|请查|手册中?|说明书|这台|该机|机型|规定|分别|应为|是多少|多少|几升|多大|什么|如何|怎样|对照|核对|的|与|和|为|是/g, '');
+  const topics = [
+    ['燃油箱容量', /^(?:柴油箱|燃油箱)(?:标称|灌注|加注|容量|容积|能装|可装|升)*$/],
+    ['动力输出轴测功规格', /^(?=.*(?:动力输出轴|PTO))(?=.*(?:功率|测功))(?:动力输出轴|PTO|发动机|标定转速下?|最大|输出|功率|轴端|测功|工况|区间|下限|记录)+$/i],
+    ['悬挂性能规格', /^(?=.*(?:悬挂|提升))(?=.*(?:提升力|行程|沉降))(?:液压|三点悬挂|下悬挂点|悬挂|最大|提升力|提升行程|静沉降率?|记录|30分钟|下限)+$/],
+    ['牵引性能规格', /^(?=.*牵引)(?:标定|最大|牵引力|牵引功率|牵引点高度|检测记录|安全架型?|驾驶室型?)+$/],
+  ] as const;
+  const label = topics.find(([, vocabulary]) => vocabulary.test(subject))?.[0];
+  if (!label) return;
+  for (const chunk of chunks) {
+    if (chunk.entryType !== '操作/维护知识' || !chunk.locator || chunk.retrieval?.recall === 'vector') continue;
+    for (const field of fields(chunk.text)) {
+      if (field.label !== label) continue;
+      const [models, value] = field.text.split('｜');
+      if (value && models.split('、').some(name => name.trim().toUpperCase() === model.toUpperCase())) {
+        return { chunk, text: model + '：' + value };
+      }
+    }
+  }
+}
+
+// These four fields contain inspection values only. A second topic or requested
+// repair leaves the document lookup and follows the existing diagnosis route.
+function publishedMaintenanceLabel(question: string, fullQuestion: string): string | undefined {
+  const subject = question.replace(/^(?:请问|请查)?(?:这本)?(?:俄文|中文|英文)?(?:手册|说明书|原表)?(?:规定|记载|中的)?/, '');
+  if (/风扇皮带/.test(subject) && /挠量|挠度|多大力|检测载荷/.test(subject) &&
+      /^(?:风扇皮带|中段|张力|张紧度|检查|检测|载荷|挠量|挠度|压力|按|多大力|是多少|多少|下|为|和|与|的)+$/.test(subject)) return '风扇皮带张力读数';
+  if (/传动系油尺|传动系油位/.test(subject) && /多久|几分钟|多少分钟|位置|哪里/.test(subject) &&
+      /^(?:传动系油尺|传动系油位|油尺|加油|补油|加注|后|要|等|待|多久|多长时间|几分钟|多少分钟|复测|读数|再测|怎么找|位置|在哪里|和|与|的)+$/.test(subject)) return '传动系油尺读数条件';
+  if (/驾驶室/.test(fullQuestion) && /滤芯/.test(subject) && /多久|周期|多少小时/.test(subject) &&
+      /^(?:配(?:备|有)?|舒适|驾驶室|空气滤芯|滤芯|多久|周期|多少小时|检查|清洁|更换|一次|与|和|的)+$/.test(subject)) return '驾驶室空气滤芯保养周期';
+  if (/驻车(?:制动)?手柄/.test(subject) && /多久|周期|多少小时/.test(subject) &&
+      /^(?:驻车制动|驻车|手柄|自由行程|多久|周期|多少小时|检查|一次|的)+$/.test(subject)) return '驻车手柄检查周期';
+}
+
+function hasUnconfirmedPublicationDetails(chunk: KnowledgeChunk): boolean {
+  return chunk.emissionStageUnknown === true &&
+    (chunk.scopeBoundary ?? '').split(/[；;。\n]/).some(part => ['排放、生产年款和市场版次待核实', '年款、出版版次和中国排放阶段待核实', '实车年款及中国排放阶段待核实'].includes(part.trim()));
+}
+
+// A cover-listed model with an unknown serial range may support a description
+// of the book's table. It still cannot authorize a diagnosis or instructions.
+function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput, tableLookup = false): boolean {
+  const { scope, coordination } = input;
+  if (!chunk || !scope.model || scope.engineModel || scope.faultCodes?.length || !chunk.requiresExactModel ||
+      !chunk.locator || chunk.applicability !== 'matched' ||
+      chunk.diagnosticEvidence === false || chunk.retrieval?.referenceOnly || chunk.retrieval?.recall === 'vector' ||
+      !hasIndexedReference(chunk) || referenceVerification(chunk.status) !== 'verified' ||
+      assessSuggestedAction(input.currentQuery || input.query).restricted) return false;
+  const candidate = coordination.candidates?.find(row => row.entryId === chunk.entryId);
+  if (!candidate || candidate.excluded) return false;
+  if (candidate.relevance.level !== 'high') {
+    if (!tableLookup || candidate.relevance.level !== 'medium') return false;
+    // An authored configuration limit may be requested by its part number alone. Match all
+    // groups on that same reviewed card; a medium-relevance positive value remains excluded.
+    const explicitBoundary = diagramReference(input.currentQuery || input.query, [chunk]);
+    if (!explicitBoundary?.boundary || !/不能|不可|未列|未提供|不作|不代表|没有给出|需要对应|数值不同/.test(explicitBoundary.text)) return false;
+  }
+  const unresolved = chunk.scopeBoundary?.split(/[；;。\n]/).map(s => s.trim()).filter(s => UNCERTAIN.test(s));
+  if (unresolved && new Set(unresolved).size === 1 && hasUnconfirmedPublicationDetails(chunk)) {
+    return tableLookup || /手册|说明书|原表/.test(input.currentQuery || input.query);
+  }
+  if (!unresolved?.length || !unresolved.every(s => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(s))) return false;
+  return true;
+}
+
+function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: DiagnosticReplyInput): string | undefined {
+  if (!chunk || chunk.entryType !== '维护/故障知识') return;
+  let matchedLookup = false;
+  if (hasUnconfirmedPublicationDetails(chunk)) {
+    const question = input.currentQuery || input.query;
+    const title = chunk.heading.split('｜').at(-1) ?? '';
+    const requestsTable = /手册|说明书|原表/.test(question);
+    const comparesSymptoms = /区分|区别|差异|有何不同/.test(question);
+    if (!requestsTable && !comparesSymptoms) return;
+    if (!/原因|区分|区别|哪些[\p{Script=Han}]{0,5}可能/u.test(question) || /怎么修|如何修|怎么换|如何换|试车|调压|拆卸|继续开|继续作业|继续运行|另外|同时还|还伴随|还出现/.test(question) ||
+        ![...question.matchAll(/(?=([\p{Script=Han}]{4}))/gu)].some(match => title.includes(match[1]))) return;
+    matchedLookup = true;
+  }
+  if (!editionLimitedReference(chunk, input, matchedLookup)) return;
+  return faultTableDescription(chunk);
+}
+
+function faultTableDescription(chunk: KnowledgeChunk): string | undefined {
+  const text = fields(chunk.text).find(f => f.label === '原表可能原因')?.text;
+  if (!text || /\d|更换|拆下|拧动|短接|调压|应当|必须/.test(text) || assessSuggestedAction(text).restricted) return;
+  return plain(text);
 }
 
 const clauses = (text: string) => text.split(/[；;\n]/).map(plain).filter(value => value.length >= 4 &&
@@ -120,12 +345,23 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : coordination.retrievalOutcome === 'no_results' ? '本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。'
       : '目前没有能直接支持本次机型诊断的匹配手册依据，不能据此确定部件故障或专用参数。',
   };
+  const codeHint = !exact.length && (coordination.route === 'local' || coordination.route === 'clarify') &&
+    (input.faultCodeClarification ?? japaneseCodeScopeHint(input.query, scope));
+  if (codeHint) {
+    reply.understanding = codeHint.text;
+    reply.questions = [{ text: codeHint.question }];
+    reply.supportLevel = 'none';
+    reply.sourceNote = '当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。';
+    return reply;
+  }
   if (coordination.route === 'clarify') {
     reply.understanding = coordination.reason === 'knowledge_conflict'
       ? '本次资料之间存在尚未解决的差异，先核对适用条件，避免把不同范围的说法混在一起。'
       : '本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。';
     reply.questions = [{ text: coordination.reason === 'identity_required'
       ? '请提供品牌、完整型号和报警或故障码原文；暂时不知道的项目可以说明。'
+      : coordination.reason === 'identity_conflict' && /两驱|二驱|四驱|[两二四]轮驱动|\b[24]wd\b/i.test(input.currentQuery || input.query)
+      ? '请核对铭牌上的完整型号、实际前桥驱动型式，以及要查的是前桥还是后桥。'
       : '请确认本次设备的品牌与完整型号，哪项需要更正？' }];
     reply.supportLevel = reference.length ? 'reference_only' : 'none';
     return reply;
@@ -133,18 +369,153 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // A reviewed handbook answer can carry its own conditions and page. Keep a
   // procedural lookup on the first matching source instead of combining advice
   // from loosely related parts. Fault reports retain the normal diagnostic path.
-  const first = chunks[0];
   const question = input.currentQuery || input.query;
-  if (coordination.route === 'local' && first && exact.includes(first) && scope.model && first.locator &&
-      first.entryType === '操作/维护知识' && /怎么|如何|手册|说明书|页码|多长时间|多少分钟/.test(question) &&
-      !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
-    const point = fields(first.text).find(field => field.label === '手册要点');
+  const trial = trialScopeForQuery(input.query).trial;
+  const trialSources = trial?.sourceIds;
+  if (coordination.route === 'local' && trialSources && !chunks.some(chunk => chunk.sourceId && trialSources.includes(chunk.sourceId))) {
+    reply.understanding = '按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。';
+    reply.supportLevel = 'none';
+    reply.questions = [{ text: '请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。' }];
+    reply.sourceNote = '此次没有引用其他报告或样机的故障行。';
+    return reply;
+  }
+  // A disagreement recorded against the original pages can answer a lookup without selecting either value.
+  const disagreementLabel = /防冻液|冷却液/.test(question) && /多久|多少小时|周期|期限|有效期/.test(question) ? '冷却液更换周期分歧'
+    : /转向/.test(question) && /油/.test(question) && /多久|多少小时|周期|期限/.test(question) ? '转向换油周期分歧'
+    : /前驱动桥|前桥|轮边/.test(question) && /油品|齿轮油|传动液压油|用什么油/.test(question) ? '前桥油品分歧'
+    : /离合器?/.test(question) && /自由行程|空行程/.test(question) ? '离合器自由行程分歧' : undefined;
+  const disagreementSource = scope.model && disagreementLabel
+    ? exact.find(chunk => fields(chunk.text).some(field => field.label === disagreementLabel)) : undefined;
+  const subject = scope.model ? question.toUpperCase().replaceAll(scope.model.toUpperCase(), ' ') : question;
+  const specQuestion = queryWithoutIdentity(subject).replace(/[\s，、。？！,?.!]/g, '');
+  const modelRow = scope.model && !scope.faultCodes?.length && !scope.engineModel
+    ? modelTableReference(specQuestion, scope.model, exact) : undefined;
+  const reportedQuery = exact.length === 1 && exact[0].spnFmiTable ? input.query : question;
+  const requested = scope.model ? requestedFaultCodes(queryWithoutIdentity(reportedQuery), scope.faultCodes ?? []) : [];
+  const row = requested.length && exact.length === 1 && exact[0].singleFaultRow &&
+    requested.every(item => matchesSingleFaultRow(exact[0].faultCodes ?? [], item)) ? exact[0] : undefined;
+  const rowText = row && fields(row.text).find(field => field.label === '手册要点')?.text;
+  const codePoint = !assessSuggestedAction(question).restricted
+    ? row && rowText && !assessSuggestedAction(rowText).restricted ? { chunk: row, text: rowText }
+      : requested.length === 1 ? reviewedCodeRow(exact, requested[0]) : undefined
+    : undefined;
+  // A report number identifies a historical event even when the reader has not specified a vehicle.
+  const trialDocuments = trialSources ? chunks.filter(chunk => chunk.trialSample && chunk.sourceId && trialSources.includes(chunk.sourceId) &&
+    hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified') : [];
+  const namedManuals = manualNumbersIn(question);
+  // A reader can look up a specific manual's table before confirming a cab or driven axle.
+  // Cite its configuration as a condition, and keep the route's safety advice.
+  const configurationReferences = namedManuals.length === 1 && !scope.engineModel && !scope.faultCodes?.length
+    ? chunks.filter(chunk => (chunk.configuration || chunk.driveConfiguration) && hasReliableManualEvidence([chunk]) &&
+      chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]) && coordination.candidates?.some(candidate =>
+        candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'unknown' && candidate.relevance.level === 'high'))
+    : [];
+  const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
+    chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
+      hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+  const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
+  const manualFields = first && exact.includes(first) && scope.model && first.locator &&
+    (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
+  const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
+  const disagreement = disagreementSource && fields(disagreementSource.text).find(field => field.label === disagreementLabel);
+  const citation = () => {
+    const scopeLines = [...new Set(first.scopeBoundary?.split('\n').filter(Boolean))];
+    const conditions = first.singleFaultRow ? scopeLines.filter(line => !scopeLines.some(other => other !== line && other.startsWith(line))) : scopeLines;
+    return [conditions.join(' '), first.sourceTitle || first.heading, first.locator, first.entryId].filter(Boolean).join(' ');
+  };
+  const maintenanceList = !scope.engineModel && !scope.faultCodes?.length && !assessSuggestedAction(question).restricted
+    ? reviewedMaintenanceList(specQuestion, reviewedPoint) || maintenanceTableAnswer(specQuestion, reviewedPoint) : undefined;
+  const reviewedReference = disagreement || modelRow || codePoint || diagram || maintenanceList;
+  const bookOnly = !!diagram && first === diagram.chunk && !exact.includes(first);
+  const figureCondition = bookOnly && configurationReferences.includes(first)
+    ? `这本手册的图表仅用于${first.configuration === 'CAB' ? '驾驶室' : first.configuration === 'ROPS' ? '防翻架' : first.driveConfiguration === '4WD' ? '四轮驱动' : '两轮驱动'}配置，须先核对实车。`
+    : bookOnly && !first.trialSample ? '这本手册的图表记载，' : '';
+  if (reviewedReference && coordination.route === 'local') {
+    reply.understanding = figureCondition + plain(reviewedReference.text);
+    if (bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
+    reply.sourceNote = citation();
+    return reply;
+  }
+  // These fields contain only source specifications. On a restricted route the
+  // entire question must ask about that field; symptoms and requests for repair
+  // do not match the vocabulary. The safety response still runs unchanged.
+  // Only cite a reviewed schedule for a single-topic, read-only lookup. A
+  // model's inclusion in a book does not establish its serial range or edition.
+  let editionSchedule: { label: string; text: string } | undefined;
+  const scheduleCitation = () => `${first.sourceTitle}，${first.locator}（${first.entryId}）。该册列有此型号，实车采用的手册版次和序列号覆盖仍须核对。`;
+  if (first?.entryType === '操作/维护知识' && (coordination.route === 'local' || coordination.route === 'safe') && editionLimitedReference(first, input)) {
+    const subjects = specQuestion.match(/风扇皮带|变速箱油位|防冻液/g) ?? [];
     const title = first.heading.split('｜').at(-1) ?? '';
-    const namedTopic = [...question.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
+    const schedule = fields(first.text).find(field => field.label === '保养周期原文核对');
+    const remainder = specQuestion.replace(/风扇皮带|变速箱油位|防冻液/g, '');
+    const lookup = remainder.replace(/请问|请查|请|问|这本|本册|英文|手册[上中里]?|说明书[上中里]?|规定|写的|写法|哪一项|如何|怎么|为什么|为何|什么时候|多久|多长时间|多少|每隔|隔|每|一次|保养|检查|更换|张紧度|有效期|期限|年限|周期|时间|按|还是|工作小时|小时|计算|年|两种|说法|不同|不一样|和|与|或|是|为|的|有|[0-9]+/gu, '') === '';
+    if (schedule && lookup && subjects[0] && subjects.every(term => term === subjects[0]) && title.includes(subjects[0]) &&
+        /周期|有效期|期限|每隔|多久|多长时间|多少|什么时候/.test(remainder) && !assessSuggestedAction(schedule.text).restricted) {
+      editionSchedule = schedule;
+      if (coordination.route === 'local') {
+        reply.supportLevel = 'reference_only';
+        reply.understanding = plain(schedule.text);
+        reply.sourceNote = scheduleCitation();
+        return reply;
+      }
+    }
+  }
+  const tyreQuestion = /胎压|轮胎(?:气压|压力)|前束/.test(specQuestion) &&
+    /^(?:请问|请|问|手册|标准|原配|前轮|后轮|前后轮|车轮|轮胎|胎压|前束|压力|气压|前后|运输|田间|作业|工况|时|和|与|的|分别|应该|应|是|为|多少|数值|规定|值)+$/.test(specQuestion);
+  const batteryQuestion = /电压|冷[起启]动电流/.test(specQuestion) &&
+    /^(?:请问|手册|中|更换蓄电池时|蓄电池|电瓶|替换电池|更换电瓶时|标称|额定|电压|冷[起启]动电流|与|和|的|分别|应该|应|是|为|规定|多少|数值)+$/.test(specQuestion);
+  const lightCircuitQuestion = /(?:近光|远光|尾)灯|[近远]光前大灯/.test(specQuestion) &&
+    /保险丝|继电器/.test(specQuestion) &&
+    /^(?:请问|请查|手册|电路图|驾驶室|左侧|右侧|左右|左|右|侧|近光|远光|前大灯|尾灯|灯|保险丝|继电器|开关|编号|位置|对应|分别|是哪|哪个|哪些|个|是什么|为|多少|的|和|与)+$/.test(specQuestion);
+  const oilReadQuestion = /发动机|油底壳/.test(specQuestion) && /油位|油尺/.test(specQuestion) &&
+    /多久|多长时间|多少分钟/.test(specQuestion) &&
+    /^(?:请问|请查|手册|说明书|规定|发动机|油底壳|机油|油位|油尺|停机|熄火|后|要|应|该|等|待|多久|多长时间|多少分钟|才|可|以|用|检查|读取|读|查|的)+$/.test(specQuestion);
+  // A reader can ask what a cover-listed manual says without establishing the
+  // vehicle's market or emissions edition. Keep the answer at document level.
+  let publicationValue: { label: string; text: string } | undefined;
+  const maintenanceLabel = publishedMaintenanceLabel(specQuestion, question);
+  if (first?.entryType === '操作/维护知识' && hasUnconfirmedPublicationDetails(first) && editionLimitedReference(first, input, !!maintenanceLabel)) {
+    const title = (first.heading.split('｜').at(-1) ?? '').replace(/[\s，、。？！,?.!]/g, '');
+    const remainder = specQuestion.replace(/^(?:请问|请查)?(?:这本)?(?:手册|说明书|原表)(?:里|中|上)?(?:说的|说)?/, '')
+      .replace(/(?:手册|说明书|原表)(?:怎么说|如何描述|写了什么)?$/, '');
+    const exactTitle = !!title && remainder === title;
+    const oilLevel = /^(?:请问)?发动机(?:机油)?(?:液位|油位)(?:应在)?停机(?:多久|多少分钟)后读取$/.test(remainder);
+    const clutchRanges = /^(?:主)?离合器踏板自由行程(?:为什么不同|为什么不一样|有哪几个范围|有哪些不同数值)$/.test(remainder);
+    const values = fields(first.text);
+    publicationValue = values.find(field =>
+      maintenanceLabel !== undefined && field.label === maintenanceLabel ||
+      (exactTitle || oilLevel) && field.label === '油位读数条件' ||
+      (exactTitle || clutchRanges) && field.label === '离合器自由行程分歧');
+    const point = publicationValue || (exactTitle && values.find(field => field.label === '手册要点'));
+    if (point && coordination.route === 'local' && !assessSuggestedAction(point.text).restricted) {
+      reply.supportLevel = 'reference_only';
+      reply.understanding = '这本手册记载：' + plain(point.text);
+      reply.sourceNote = citation();
+      return reply;
+    }
+  }
+  // A pure table-value question may cite a separately reviewed, read-only field.
+  // Keep the allowed nouns specific to the field. Extra fault or action text fails the whole match.
+  const engineId = question.match(/\b[A-Z]{1,5}\d[A-Z\d-]*\/\d+\b/i)?.[0].toUpperCase();
+  const namedEngineMatches = !engineId || first?.scopeBoundary?.toUpperCase().includes(engineId);
+  const parameterSubject = (engineId ? specQuestion.replace(engineId, '') : specQuestion)
+    .replace(/请问|手册|说明书|规定|分别|应该|应当|各自|各|需要|要|多少|多久|多长时间|的|与|和|是|为/g, '');
+  const staticLabel = namedEngineMatches ? axleReferenceLabel(specQuestion) ||
+    (/多少|多久|多长时间|几个|哪几|几号|什么规格|件号/.test(question)
+      ? staticQuestions.find(item => item.subject.test(parameterSubject) && item.vocabulary.test(parameterSubject))?.label
+      : undefined) : undefined;
+  const specification = manualFields.find(field =>
+    tyreQuestion && field.label === '轮胎规格' || batteryQuestion && field.label === '蓄电池规格' ||
+    oilReadQuestion && field.label === '油位读数条件' || lightCircuitQuestion && field.label === '灯光回路编号' || field.label === staticLabel);
+  if (namedEngineMatches && (reviewedPoint.length || specification) && coordination.route === 'local' && (staticLabel || lightCircuitQuestion || /怎么|怎样|如何|手册|说明书|页码|多长时间|多久|多少|何时/.test(question)) &&
+      !/故障|失灵|失效|报警|异常|过热|不亮|无效|不起动|无法|不工作|损坏|冒烟|漏电/.test(question)) {
+    const point = ((oilReadQuestion || lightCircuitQuestion || staticLabel) && specification) || reviewedPoint.find(field => field.label === '手册要点') || specification;
+    const title = first.heading.split('｜').at(-1) ?? '';
+    const subjectTerms = question.replace(/多少(?:个|工作)?(?:小时|分钟|次|天)?|几个|多久|多长时间|什么时候|工作小时|如何检查|怎么检查|换一次/g, ' ');
+    const namedTopic = [...subjectTerms.matchAll(/(?=([\p{Script=Han}]{3}))/gu)].some(match => title.includes(match[1]));
     if (point && namedTopic && !assessSuggestedAction(point.text).restricted) {
       reply.understanding = plain(point.text);
-      reply.sourceNote = [first.scopeBoundary?.split('\n').filter(Boolean).join(' '), first.sourceTitle || first.heading,
-        first.locator, first.entryId].filter(Boolean).join(' ');
+      reply.sourceNote = citation();
       return reply;
     }
   }
@@ -160,9 +531,18 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.sourceNote = '来源：FAO AGROVOC，2026-10-29取得。上位和关联词只表示词表关系，不表示部件组成、故障原因或具体机型适配；本次仅作术语参考。';
     return reply;
   }
+  const symptom = manualFields.find(field => field.label === '故障现象')?.text || first?.heading.split('｜').at(-1);
+  const tableLookup = Boolean(symptom && first.entryType === '维护/故障知识' && first.requiresExactModel && first.retrieval?.recall !== 'vector' &&
+    manualFields.some(field => field.label === '原表可能原因') &&
+    coordination.candidates?.some(c => c.entryId === first.entryId && !c.excluded &&
+      c.modelMatch === 'exact' && c.relevance.level === 'high') &&
+    /手册|原表|有关|关系|原因|区别|区分|一样吗|相同吗|可能是什么问题/.test(question) &&
+    !/怎么修|如何修|调压|短接|跨接|拆|怎么换|如何换|继续开|继续作业|继续运行|另外|同时还|还伴随|还出现/.test(question) &&
+    !assessSuggestedAction(question).restricted &&
+    faultSymptomPhrases(specQuestion).some(phrase => normalizeFaultSymptom(symptom).includes(phrase)));
   const reported = progress.split(/[。；;\n]/).filter(text => /已(?:经)?检查|检查.*(?:正常|异常|完成)/.test(text) && !assessSuggestedAction(text).restricted).slice(-2).map(plain).join('；').slice(0, 180);
   if (reported) reply.understanding += `你已报告“${reported}”（用户观察，尚未独立核验），后续不把它当作手册事实。`;
-  if (coordination.route !== 'safe') {
+  if (coordination.route !== 'safe' && !tableLookup) {
     const background = general.flatMap(chunk => chunk.text.split(/[。\n]/).map(plain)
       .filter(text => text.length >= 12 && text.length <= 260 && !/^[#*]|参数|标准值|\d|调至|更换|拆卸|开启|短接|故障码/.test(text) && !assessSuggestedAction(text).restricted)
       .slice(0, 1).map(text => ({ text, evidenceIds: [chunk.entryId!] }))).slice(0, 2);
@@ -179,9 +559,25 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       : /水温|冷却|热车|水箱|过热/.test(query) ? '高温或冷却异常需要先排除烫伤与继续运行的风险'
       : /PTO|动力输出|传动轴/i.test(query) ? '动力输出或传动部件异常有卷入和意外运动风险' : '当前情况还涉及未排除的操作风险';
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
+    const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
+    if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
+      reply.understanding = figureCondition + plain(readOnlyReference.text) + '\n' + reply.understanding;
+      if (publicationValue || editionSchedule || bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
+      reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
+    }
+    if (!readOnlyReference && tableLookup) {
+      const description = faultTableDescription(first);
+      if (description) {
+        reply.understanding += `\n\n手册对这一现象列出的可能原因：${description}`;
+        reply.sourceNote = citation();
+      }
+    }
     reply.suggestions.push({ text: '保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。', kind: 'professional', evidenceIds: [], priority: 1 });
   } else {
-    for (const chunk of exact) {
+    // An explicit fault-table lookup is about the matched symptom. Other
+    // candidates can concern a different system on the very same tractor.
+    if (tableLookup) reply.sourceNote = citation();
+    for (const chunk of tableLookup ? [first] : exact) {
       for (const field of fields(chunk.text)) {
         if (/^(?:可能原因(?:选摘)?|原表可能原因|故障原因|故障表.*原因)$/.test(field.label)) {
           for (const text of clauses(field.text)) {
@@ -225,6 +621,16 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     kind: 'observe', evidenceIds: [], priority: 1,
   });
   reply.suggestions = reply.suggestions.sort((a, b) => a.priority - b.priority).filter((item, index, all) => all.findIndex(other => other.text === item.text) === index).slice(0, 3);
+  const bookReference = !exact.length && (coordination.route === 'local' || coordination.route === 'safe') &&
+    editionLimitedFaultReference(chunks[0], input);
+  if (bookReference) {
+    const source = chunks[0];
+    reply.supportLevel = 'reference_only';
+    reply.background = undefined;
+    reply.understanding += `\n\n手册故障表供核对（${source.emissionStage ?? source.brand}）：${bookReference}`;
+    reply.sourceNote = `${source.sourceTitle}，${source.locator}（${source.entryId}）。${hasUnconfirmedPublicationDetails(source) ? [...new Set(source.scopeBoundary?.split('\n'))].join(' ') : '该册列有此型号，实际车辆的版次与序列号覆盖仍须核实。'}`;
+    reply.questions.push({ text: '能否用随车说明书的版次或整机铭牌核对这些列项的适用范围？' });
+  }
   const observation = observedQuestion(query, progress);
   if (!scope.model && !/型号.{0,5}(?:不知|未知|不知道|不清楚)|暂时不知道型号/.test(progress)) reply.questions.push({ text: '铭牌上的完整型号是什么？暂时不知道也可以，先描述已有现象。' });
   if (!alreadyReported(observation.text, progress)) reply.questions.push(observation);

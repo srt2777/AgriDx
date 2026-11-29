@@ -9,7 +9,7 @@ import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 test('3B-604 manual topics resolve to their source and exclude 3B-554', async () => {
   const snapshot = loadKnowledgeSnapshot();
   const chunks = snapshot.chunks.filter(c => c.sourceId === 'SRC-JD-3B604-OMSU37974-I8-CN');
-  assert.equal(chunks.length, 14);
+  assert.equal(chunks.length, 18);
   const executor = new ToolExecutor(buildContextRegistry());
   for (const chunk of chunks) {
     assert.equal(referenceVerification(chunk.status), 'verified');

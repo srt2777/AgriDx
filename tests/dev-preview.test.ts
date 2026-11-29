@@ -5,6 +5,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { tmpdir } from 'node:os';
 import { pathToFileURL } from 'node:url';
+import { isDeepStrictEqual } from 'node:util';
 import { createHash } from 'node:crypto';
 import { once } from 'node:events';
 import express from 'express';
@@ -17,9 +18,46 @@ import { parseDiagnosticRequest } from '../server/diagnosis/request';
 import { createReadOnlyFileSystem } from '../src/dev-preview/filesystem.mjs';
 import browserPath from '../src/dev-preview/path.mjs';
 import type { ChatResponse } from '../shared/chat';
-import type { CatalogFilters } from '../shared/knowledge-catalog';
+import type { CatalogFilters, KnowledgeCatalog } from '../shared/knowledge-catalog';
 import { createCatalogRoutes } from '../server/routes/catalog';
 const transported = (value: unknown) => JSON.parse(JSON.stringify(value));
+
+type ExpectedField = { field: string; bytes: Buffer };
+
+/** Compare the complete HTTP entity as it arrives. A mismatch reports its field
+ * and byte offset without asking assert to render a multi-megabyte object diff. */
+async function assertCatalogBody(response: Response, expected: ExpectedField[], label: string) {
+  assert.equal(response.status, 200, label);
+  assert.match(response.headers.get('content-type') ?? '', /^application\/json\b/, label);
+  assert.ok(response.body, label);
+  const reader = response.body.getReader();
+  let index = 0, fieldOffset = 0, offset = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      const bytes = Buffer.from(value.buffer, value.byteOffset, value.byteLength);
+      let start = 0;
+      while (start < bytes.length) {
+        const field = expected[index];
+        if (!field) assert.fail(`${label} has trailing bytes at ${offset}`);
+        const count = Math.min(bytes.length - start, field.bytes.length - fieldOffset);
+        const actual = bytes.subarray(start, start + count);
+        const wanted = field.bytes.subarray(fieldOffset, fieldOffset + count);
+        if (!actual.equals(wanted)) {
+          const mismatch = actual.findIndex((byte, i) => byte !== wanted[i]);
+          assert.fail(`${label} differs in ${field.field} at byte ${offset + mismatch}`);
+        }
+        start += count; fieldOffset += count; offset += count;
+        if (fieldOffset === field.bytes.length) { index++; fieldOffset = 0; }
+      }
+    }
+    assert.equal(index, expected.length, `${label} ended at byte ${offset} in ${expected[index]?.field}`);
+  } finally {
+    await reader.cancel();
+    reader.releaseLock();
+  }
+}
 
 /** Durations differ by runtime; every other response field must match the server contract. */
 function responseWithoutTimings(response: ChatResponse) {
@@ -54,7 +92,7 @@ test('开发快照只包含已索引资料，路径不会暴露本机文件或�
   assert.equal(browserPath.relative('/知识库/整理后的知识库', '/etc/agridx.env'), '../../etc/agridx.env');
 });
 
-test('实际浏览器构建保持完整知识目录、诊断来源与型号隔离，且无需生产接口', async () => {
+test('实际浏览器构建保持完整知识目录、诊断来源与型号隔离，且无需生产接口', async (t) => {
   const directory = mkdtempSync(path.join(tmpdir(), 'agridx-preview-'));
   try {
     await build({
@@ -65,102 +103,113 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
     const { previewFetch } = await import(pathToFileURL(path.join(directory, 'api.mjs')).href);
     loadKnowledgeBase();
     loadKnowledgeCatalog();
-    const catalog = await (await previewFetch('/api/knowledge/catalog')).json();
-    assert.match(catalog.kbVersion, /^20\d{2}\.\d{2}\.\d+$/);
-    const serverCatalog = getKnowledgeCatalog();
-    assert.deepEqual(catalog, serverCatalog);
-    // The response repeats the same catalog tree for every scope. Serialize its
-    // immutable fields once and compare the complete response bytes for every selection.
-    const baseFields = new Map(Object.entries(serverCatalog));
-    const baseJson = new Map(Array.from(baseFields, ([key, value]) => [key, Buffer.from(JSON.stringify(value))]));
-    async function assertCatalogSelection(filters: CatalogFilters) {
-      const query = new URLSearchParams(Object.entries(filters));
-      const response = await previewFetch(`/api/knowledge/catalog?${query}`);
-      assert.equal(response.status, 200, query.toString());
-      const bytes = Buffer.from(await response.arrayBuffer());
-      let offset = 0;
-      function expectBytes(expected: Buffer) {
-        assert.ok(bytes.subarray(offset, offset + expected.length).equals(expected), `目录字节不符：${query} @${offset}`);
-        offset += expected.length;
-      }
-      expectBytes(Buffer.from('{'));
-      for (const [key, value] of Object.entries(getKnowledgeCatalog(filters))) {
+    const catalog = getKnowledgeCatalog();
+    assert.match(catalog.kbVersion!, /^20\d{2}\.\d{2}\.\d+$/);
+    const baseFields = new Map(Object.entries(catalog).filter(([, value]) => value !== undefined)
+      .map(([key, value]) => [key, { value, bytes: Buffer.from(JSON.stringify(value)) }]));
+    // Use the canonical service result as an independent oracle for BOTH wire
+    // encoders. Reuse expected bytes only for unchanged snapshot fields.
+    function expectedFields(selection: KnowledgeCatalog): ExpectedField[] {
+      const parts: ExpectedField[] = [];
+      for (const [field, value] of Object.entries(selection)) {
         if (value === undefined) continue;
-        expectBytes(Buffer.from(`${offset > 1 ? ',' : ''}${JSON.stringify(key)}:`));
-        expectBytes(value === baseFields.get(key) ? baseJson.get(key)! : Buffer.from(JSON.stringify(value)));
+        const base = baseFields.get(field);
+        parts.push({ field, bytes: Buffer.from((parts.length ? ',' : '{') + JSON.stringify(field) + ':') });
+        parts.push({ field, bytes: base && base.value === value ? base.bytes : Buffer.from(JSON.stringify(value)) });
       }
-      expectBytes(Buffer.from('}'));
-      assert.equal(offset, bytes.length, query.toString());
+      parts.push({ field: '}', bytes: Buffer.from('}') });
+      return parts;
     }
     const app = express(); app.use('/api', createCatalogRoutes(getKnowledgeCatalog));
     const server = app.listen(0, '127.0.0.1'); await once(server, 'listening');
     try {
       const address = server.address(); assert.ok(address && typeof address !== 'string');
+      const origin = `http://127.0.0.1:${address.port}`;
+      let bytesPerTransport = 0;
+      async function assertCatalogSelection(filters: CatalogFilters) {
+        const query = new URLSearchParams(Object.entries(filters));
+        const url = '/api/knowledge/catalog?' + query;
+        const expected = expectedFields(getKnowledgeCatalog(filters));
+        await Promise.all([
+          previewFetch(url).then((response: Response) => assertCatalogBody(response, expected, 'preview ' + url)),
+          fetch(origin + url).then(response => assertCatalogBody(response, expected, 'server ' + url)),
+        ]);
+        bytesPerTransport += expected.reduce((size, field) => size + field.bytes.length, 0);
+      }
+      async function assertCatalogError(query: string, status: number) {
+        const url = '/api/knowledge/catalog?' + query;
+        const [preview, node] = await Promise.all([previewFetch(url), fetch(origin + url)]);
+        assert.equal(preview.status, status, query);
+        assert.equal(node.status, status, query);
+        assert.deepEqual(await preview.json(), await node.json(), query);
+      }
+      await assertCatalogSelection({});
+      assert.ok(isDeepStrictEqual(await (await previewFetch('/api/knowledge/catalog')).json(), catalog),
+        'the decoded unfiltered preview must also match the original server object');
       const [nodeResponse, previewResponse] = await Promise.all([
-        fetch(`http://127.0.0.1:${address.port}/api/knowledge/relations`), previewFetch('/api/knowledge/relations'),
+        fetch(`${origin}/api/knowledge/relations`), previewFetch('/api/knowledge/relations'),
       ]);
       assert.equal(nodeResponse.status, 200); assert.equal(previewResponse.status, 200);
       async function digest(response: Response) {
         const hash = createHash('sha256');
+        let bytes = 0;
         assert.ok(response.body);
         const reader = response.body.getReader();
         for (;;) {
           const chunk = await reader.read();
           if (chunk.done) break;
           hash.update(chunk.value);
+          bytes += chunk.value.byteLength;
         }
-        return hash.digest('hex');
+        return { sha256: hash.digest('hex'), bytes };
       }
       const [nodeHash, previewHash] = await Promise.all([digest(nodeResponse), digest(previewResponse)]);
-      assert.equal(previewHash, nodeHash);
+      assert.deepEqual(previewHash, nodeHash);
       const [nodePage, previewPage] = await Promise.all([
-        fetch(`http://127.0.0.1:${address.port}/api/knowledge/relations?offset=42&limit=20`), previewFetch('/api/knowledge/relations?offset=42&limit=20'),
+        fetch(`${origin}/api/knowledge/relations?offset=42&limit=20`), previewFetch('/api/knowledge/relations?offset=42&limit=20'),
       ]);
-      assert.deepEqual(await previewPage.json(), await nodePage.json());
+      const page = await nodePage.json();
+      assert.deepEqual(await previewPage.json(), page);
+      t.diagnostic(JSON.stringify({ relationNodes: page.nodes.length, relationEdges: page.page.total, ...nodeHash }));
       assert.equal((await previewFetch('/api/knowledge/relations?limit=10001')).status, 400);
-    } finally { await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve())); }
-    let selections = 0;
-    for (const brand of catalog.brands) {
-      for (const model of brand.models) {
-        const filters = { brand: brand.name, model: model.name };
-        await assertCatalogSelection(filters);
-        selections++;
-        for (const component of model.components) {
-          for (const part of component.parts) {
-            await assertCatalogSelection({ ...filters, component: component.id, part: part.id });
-            selections++;
+      const coverage = { brands: 0, models: 0, components: 0, parts: 0 };
+      for (const brand of catalog.brands) {
+        await assertCatalogSelection({ brand: brand.name });
+        coverage.brands++;
+        for (const model of brand.models) {
+          const filters = { brand: brand.name, model: model.name };
+          await assertCatalogSelection(filters);
+          coverage.models++;
+          for (const component of model.components) {
+            const componentFilters = { ...filters, component: component.id };
+            await assertCatalogSelection(componentFilters);
+            coverage.components++;
+            for (const part of component.parts) {
+              await assertCatalogSelection({ ...componentFilters, part: part.id });
+              coverage.parts++;
+            }
           }
         }
       }
-    }
-    assert.ok(selections > 500);
-    assert.equal((await previewFetch('/api/knowledge/catalog?model=5E')).status, 400);
-    assert.equal((await previewFetch('/api/knowledge/catalog?brand=a&brand=b')).status, 400);
-    assert.equal((await previewFetch('/api/knowledge/catalog?brand=unknown&model=unknown')).status, 404);
-    for (const filters of [
-      { symptom: 'starter-stopped' },
-      { brand: '东方红', model: 'LF804S', symptom: 'starter-stopped' },
-      { brand: '约翰迪尔', model: '5E-1004', symptom: 'engine-power', emissionStage: '国四' as const },
-    ]) {
-      const actual = await (await previewFetch(`/api/knowledge/catalog?${new URLSearchParams(filters)}`)).json();
-      assert.deepEqual(actual, transported(getKnowledgeCatalog(filters)));
-    }
-    assert.equal((await previewFetch('/api/knowledge/catalog?symptom=unknown')).status, 404);
-    assert.equal((await previewFetch('/api/knowledge/catalog?configuration=unknown')).status, 400);
-    for (const filters of [
-      { collection: 'all' as const }, { collection: 'learning' as const, q: 'TK-6000' },
-      { collection: 'archive' as const, q: 'KB-YTO-LF-MANUAL-007' }, { collection: 'learning' as const, page: '300' },
-      { collection: 'learning' as const, kind: 'general' as const, topic: '冷却与热管理' },
-      { collection: 'learning' as const, kind: 'terminology' as const, topic: '农业机械与设备' },
-      { collection: 'archive' as const, kind: 'archive' as const, entryType: '维护/故障知识' },
-    ]) {
-      const response = await previewFetch(`/api/knowledge/catalog?${new URLSearchParams(filters)}`);
-      assert.equal(response.status, 200);
-      assert.deepEqual(await response.json(), transported(getKnowledgeCatalog(filters)));
-    }
-    for (const query of ['collection=unknown', 'kind=unknown', 'kind=general&kind=archive', 'topic=', 'page=0', 'page=1.5', 'page=1&page=2']) {
-      assert.equal((await previewFetch(`/api/knowledge/catalog?${query}`)).status, 400);
-    }
+      assert.equal(coverage.brands, catalog.totals.brands);
+      assert.equal(coverage.models, catalog.totals.models);
+      assert.ok(coverage.models + coverage.parts > 500);
+      for (const filters of [
+        { symptom: 'starter-stopped' },
+        { brand: '东方红', model: 'LF804S', symptom: 'starter-stopped' },
+        { brand: '约翰迪尔', model: '5E-1004', symptom: 'engine-power', emissionStage: '国四' as const },
+        { collection: 'all' as const }, { collection: 'learning' as const, q: 'TK-6000' },
+        { collection: 'archive' as const, q: 'KB-YTO-LF-MANUAL-007' }, { collection: 'learning' as const, page: '300' },
+        { collection: 'learning' as const, kind: 'general' as const, topic: '冷却与热管理' },
+        { collection: 'learning' as const, kind: 'terminology' as const, topic: '农业机械与设备' },
+        { collection: 'archive' as const, kind: 'archive' as const, entryType: '维护/故障知识' },
+      ]) await assertCatalogSelection(filters);
+      for (const query of ['model=5E', 'brand=a&brand=b', 'configuration=unknown', 'collection=unknown', 'kind=unknown',
+        'kind=general&kind=archive', 'topic=', 'page=0', 'page=1.5', 'page=1&page=2']) await assertCatalogError(query, 400);
+      await assertCatalogError('brand=unknown&model=unknown', 404);
+      await assertCatalogError('symptom=unknown', 404);
+      t.diagnostic(JSON.stringify({ snapshot: catalog.snapshotSha256, totals: catalog.totals, coverage, bytesPerTransport }));
+    } finally { await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve())); }
     const provider = { hasAnyConfigured: () => false, chat: async () => { throw new Error('Must not call an external model'); } };
     const diagnose = createDiagnosticService(provider);
     for (const model of ['5E-1004', '不存在的型号']) {

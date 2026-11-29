@@ -6,7 +6,8 @@ import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
-import { buildKnowledgeRelations, pageKnowledgeRelations } from '../server/knowledge/relations';
+import type { KnowledgeCatalog } from '../shared/knowledge-catalog';
+import { buildKnowledgeRelations, pageKnowledgeRelations, readCatalogRelations } from '../server/knowledge/relations';
 import { semanticRelations } from '../server/knowledge/relations-semantic';
 import { membershipStrength, componentStrength } from '../shared/relation-strength';
 import { parseKnowledgeRelations } from '../src/features/knowledge/relations-api';
@@ -32,6 +33,31 @@ test('heuristic membership and shared components remain bounded and deterministi
   assert.equal([...relationJsonChunks(emptyWindow)].join(''), JSON.stringify(emptyWindow));
   assert.throws(()=>pageKnowledgeRelations(data,new URLSearchParams('limit=10001')),/分页/);
 });
+test('streamed windows retain cross-model order, same-name part exclusions and exact page totals', () => {
+  const counts = { entryCount: 2, faultCount: 0, sourceCount: 1,
+    roleCoverage: { symptom: 1, cause: 0, check: 0, action: 0, retest: 0, tagged: 1, untagged: 1 } };
+  const model = (id: string) => ({ ...counts, id, name: id, scope: 'exact' as const, machineType: '拖拉机' as const,
+    components: [{ ...counts, id: 'c', name: '组件', unresolvedPartCount: 0,
+      parts: ['p', 'q'].map(id => ({ ...counts, id, name: '同名零件' })) }] });
+  const brands = [['A', ['X', 'Y']], ['B', ['X']]] as const;
+  const catalog: KnowledgeCatalog = {
+    totals: { entries: 6, archivedEntries: 6, learningEntries: 0, sources: 3, brands: 2, models: 3, faultEntries: 0, mappedEntries: 6 },
+    expansion: { targetLabel: '1w+', countingUnit: 'indexed-entry', status: 'planned' }, limitations: [],
+    brands: brands.map(([id, models]) => ({ ...counts, id, name: id, models: models.map(model) })),
+  };
+  const all = buildKnowledgeRelations(catalog);
+  const partIds = brands.flatMap(([brand, models]) => models.map(name => ['p', 'q'].map(part => JSON.stringify([brand, name, 'c', part]))));
+  const pairs = partIds.flatMap((parts, modelIndex) => parts.flatMap(left =>
+    partIds.slice(modelIndex + 1).flat().map(right => [left, right])));
+  assert.deepEqual(all.edges.filter(edge => edge.evidence.name === '同名零件').map(edge => [edge.from, edge.to]), pairs);
+  for (let offset = 0; offset <= all.edges.length; offset++) {
+    const params = new URLSearchParams({ offset: String(offset), limit: '3' });
+    const streamed = [...relationJsonChunks(readCatalogRelations(catalog, params))].join('');
+    assert.equal(streamed, JSON.stringify(pageKnowledgeRelations(all, params)));
+  }
+  assert.throws(() => readCatalogRelations(catalog, new URLSearchParams({ offset: String(all.edges.length + 1) })), /分页/);
+});
+
 test('client rejects invalid nodes, duplicates and unsafe strength', () => {
   const value={kbVersion:null,formulaVersion:'1.0.0',nodes:['a','b'],edges:[{from:'a',to:'b',type:'membership',strength:.5,basis:'目录',evidence:{count:1}}],degraded:[],limitations:['仅资料关联']};
   const ids=new Set(['a','b']);

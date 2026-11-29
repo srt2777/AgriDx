@@ -100,7 +100,7 @@ test('failed references override affirmative review clauses and are excluded', (
 });
 
 test('high-risk queries return restricted safety replies before all modes, identity checks or AI credentials', () => {
-  for (const currentQuery of ['刹车不灵', '方向盘很重', '高压液压油管漏油怎么拆', 'PTO有异响', '运转中拆传动轴', '短接起动联锁', '发动机飞车', '液压油喷射', 'brakes failed', 'steering fault', 'high-pressure hydraulic line leak', 'hydraulic hose spraying oil', '油管爆裂', '热车拧水箱盖']) {
+  for (const currentQuery of ['刹车不灵', '方向盘很重', '高压液压油管漏油怎么拆', 'PTO有异响', '万向轴能折多少度', '运转中拆传动轴', '短接起动联锁', '发动机飞车', '液压油喷射', 'brakes failed', 'steering fault', 'high-pressure hydraulic line leak', 'hydraulic hose spraying oil', '油管爆裂', '热车拧水箱盖']) {
     for (const requestedMode of ['auto', 'knowledge_only', 'ai_assisted'] as const) {
       const decision = decide({ currentQuery, query: currentQuery, requestedMode, scope: {}, retrieved: [] });
       assert.equal(decision.route, 'safe', `${requestedMode}:${currentQuery}`);

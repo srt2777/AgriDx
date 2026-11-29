@@ -8,7 +8,12 @@ import { createDiagnosticService } from '../server/diagnosis/service';
 test('1604 and 1804 original training entries keep exact model boundaries', () => {
   const snapshot = loadKnowledgeSnapshot();
   const chunks = snapshot.chunks.filter(c => c.sourceId === 'SRC-YTO-1604-1804-HYD2015' || c.sourceId === 'SRC-YTO-1604-1804-TRANS2015');
-  assert.equal(chunks.length, 19);
+  const ids = new Set(chunks.map(chunk => chunk.entryId));
+  assert.equal(ids.size, chunks.length);
+  // Preserve every original training record as later source-verified additions arrive.
+  for (const [series, count] of [['HYD2015', 9], ['TRANS2015', 10]] as const) {
+    for (let n = 1; n <= count; n++) assert.ok(ids.has(`KB-YTO-1604-1804-${series}-${String(n).padStart(3, '0')}`));
+  }
   assert.ok(!snapshot.manualSourceIds.includes('SRC-YTO-1604-1804-HYD2015'));
   assert.ok(!snapshot.manualSourceIds.includes('SRC-YTO-1604-1804-TRANS2015'));
   assert.ok(chunks.every(chunk => referenceVerification(chunk.status) === 'verified'));

@@ -62,7 +62,7 @@ export interface CatalogEntry {
   entryId: string;
   title: string;
   entryType: string;
-  /** Read directly from the sole archived Markdown body; never a second knowledge copy. */
+  /** The indexed fact's primary or independently reviewed, model-matched edition body. */
   content: string;
   sourceId: string;
   sourceUrl: string;
@@ -86,6 +86,7 @@ export interface CatalogSelection {
   model: string;
   component?: string;
   part?: string;
+  /** One row per applicable (fact, manual). Distinct fact counts are published on the directory nodes. */
   entries: CatalogEntry[];
   gaps: string[];
   configuration?: 'CAB' | 'ROPS';

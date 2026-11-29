@@ -1,0 +1,171 @@
+{
+  "entries": {
+    "KB-YTO-EBUY-LGFL-012": {
+      "reviewedSha256": "d474e0a5754ebda03bb7d3ff6436c27cdb145fefe6a1f2daf07989639c086b04",
+      "originalSha256": "de018394170458b5b39972c77e6adf4857229948140c38e8462a1105db9caddb",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGFL-012\", \"source_id\": \"SRC-YTO-LG-201701-OM-CN\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"轮胎早期磨损时核对前束和充气压力\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md\", \"locator\": \"PDF物理第95页，印刷第89页，表7-7第2组\", \"entry_type\": \"维护/故障知识\", \"status\": \"引用选页已核对，已核对原页图像、页脚及表格对应关系。\", \"scope_boundary\": \"限行走系轮胎早期磨损。\"}"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGOM-007": {
+      "reviewedSha256": "eab6f2a25447f438b5bf1d25cf2d9bfeee98d9878561029b1e1d9b4ac7d01180",
+      "originalSha256": "cb4b8b3405b8b18f56f659ac563955cf0ed224c2a3d6db615f0d546eb60838c9",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGOM-007\", \"source_id\": \"SRC-YTO-EBUY-LGOM\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"起动部分：由起动起动机、起动开关等组成\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md\", \"locator\": \"栏目：起动部分：由起动电动机、起动开关等组成。\", \"entry_type\": \"操作/维护知识\", \"status\": \"已对照网页正文；未厂家复核；未实车验证；未全书审校。\", \"scope_boundary\": \"仅LG1404、LG1504、LG1604。页面未标注版次和排放。\"}"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGOM-022": {
+      "reviewedSha256": "f80106495179fca4f830aabd01509eae305e5ee14af06ac2dc356560fd7d463a",
+      "originalSha256": "2b083e8844c44cd82a6e927122d44a66a488fa53a7c86da01721e3f6495f1a16",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGOM-022\", \"source_id\": \"SRC-YTO-EBUY-LGOM\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"四、牵引拖挂装置的使用\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md\", \"locator\": \"栏目：四、牵引拖挂装置的使用\", \"entry_type\": \"操作/维护知识\", \"status\": \"已对照网页正文；未厂家复核；未实车验证；未全书审校。\", \"scope_boundary\": \"仅LG1404、LG1504、LG1604。页面未标注版次和排放。\"}"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGOM-023": {
+      "reviewedSha256": "03b7dffe8113f6f86c92ffe94655072e69804a2dfb7cafc4650edfc760e11caf",
+      "originalSha256": "198373f81a5a9d90f165ef73782a54712553eb93e4a435f5bdb8ea399f737cb9",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGOM-023\", \"source_id\": \"SRC-YTO-EBUY-LGOM\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"注意：1.不用快换接头时\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md\", \"locator\": \"栏目：注意：\", \"entry_type\": \"操作/维护知识\", \"status\": \"已对照网页正文；未厂家复核；未实车验证；未全书审校。\", \"scope_boundary\": \"仅LG1404、LG1504、LG1604。页面未标注版次和排放。\"}"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-004": {
+      "reviewedSha256": "85f790c6dd4cc7330f0879c05cf2d87396249dbad62f716839df8cceddc3a54a",
+      "originalSha256": "acfa3900b5272f3c91b60057b3806fd4c58721cc68141de4c9615aa0f1fc1441",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGAD-004\", \"source_id\": \"SRC-YTO-EBUY-LGAD\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"⒉ 调整中应注意以下几点\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGAD.md\", \"locator\": \"栏目：⒉ 调整中应注意以下几点：\", \"entry_type\": \"操作/维护知识\", \"status\": \"已对照网页正文；未厂家复核；未实车验证；未全书审校。\", \"scope_boundary\": \"仅LG1404、LG1504、LG1604。页面未标注版次和排放。\"}"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-008": {
+      "reviewedSha256": "1718ea457026d6abc631b1057d0d1613f0d37f5649e002e2a8f53c675048f117",
+      "originalSha256": "db43be49ca4ebefbc9947acef95c374e9e4a67dce4cb75df8672996007240b48",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGAD-008\", \"source_id\": \"SRC-YTO-EBUY-LGAD\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"一、小锥齿轮轴承的预紧和安装距的调整\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGAD.md\", \"locator\": \"栏目：一、小锥齿轮轴承的预紧和安装距的调整\", \"entry_type\": \"操作/维护知识\", \"status\": \"已对照网页正文；未厂家复核；未实车验证；未全书审校。\", \"scope_boundary\": \"仅LG1404、LG1504、LG1604。页面未标注版次和排放。\"}"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-011": {
+      "reviewedSha256": "a26d60d1d15389f1ec76d9a0a71354119fdc8a1d9f112fd10244ea8e43082220",
+      "originalSha256": "36744535d96389db95b77448e7776ebedcd08ec56ff7930b8d74ec98fa5b77f7",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGAD-011\", \"source_id\": \"SRC-YTO-EBUY-LGAD\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"一、制动器踏板自由行程的调整\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGAD.md\", \"locator\": \"栏目：一、制动器踏板自由行程的调整\", \"entry_type\": \"操作/维护知识\", \"status\": \"已对照网页正文；未厂家复核；未实车验证；未全书审校。\", \"scope_boundary\": \"仅LG1404、LG1504、LG1604。页面未标注版次和排放。\"}"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-012": {
+      "reviewedSha256": "2d7d1432dbb82fc94f35696ba0a279299c0a5f85449c9b88aab9b1db77b850db",
+      "originalSha256": "8b5cb545abb11fdc48008727130e3cbe9dce3e23cf8cf56b36a5469b7aa6061f",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 1,
+          "original": "{\"entry_id\": \"KB-YTO-EBUY-LGAD-012\", \"source_id\": \"SRC-YTO-EBUY-LGAD\", \"brand\": \"东方红\", \"model\": \"LG1404/LG1504/LG1604\", \"models\": [\"LG1404\", \"LG1504\", \"LG1604\"], \"title\": \"注意：(分配器检查由专业人员完成)\", \"knowledge_path\": \"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGAD.md\", \"locator\": \"栏目：注意：(分配器检查由专业人员完成)\", \"entry_type\": \"操作/维护知识\", \"status\": \"已对照网页正文；未厂家复核；未实车验证；未全书审校。\", \"scope_boundary\": \"仅LG1404、LG1504、LG1604。页面未标注版次和排放。\"}"
+        }
+      ]
+    }
+  },
+  "hierarchy": {
+    "KB-YTO-EBUY-LGOM-007": {
+      "reviewedSha256": "fd7e97300b4efe8b5a55ad5f2b7b514e80e838f51716b261ea7bfb682e67425c",
+      "originalSha256": "46f5bf3df3c186dbf1cfd5e975b5358a9082c783397f27d61b609d52f9fe4bee",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 32,
+          "original": "    {\n      \"entry_id\": \"KB-YTO-EBUY-LGOM-007\",\n      \"components\": [\n        {\n          \"component_id\": \"cooling\",\n          \"part_ids\": []\n        },\n        {\n          \"component_id\": \"electrical\",\n          \"part_ids\": []\n        },\n        {\n          \"component_id\": \"lubrication\",\n          \"part_ids\": []\n        },\n        {\n          \"component_id\": \"engine\",\n          \"part_ids\": []\n        }\n      ]\n    }"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGOM-022": {
+      "reviewedSha256": "eed56b47b4e7a6666009225f2b43d58fe93c3e989fe7d68d9ef74dc0f235d672",
+      "originalSha256": "112bf5750e88ee84cf277d79996ff2e23b0651a0abf1927cb40d33db5df8eb37",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 23,
+          "original": "    {\n      \"entry_id\": \"KB-YTO-EBUY-LGOM-022\",\n      \"components\": [\n        {\n          \"component_id\": \"hydraulics\",\n          \"part_ids\": []\n        }\n      ]\n    }"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGOM-023": {
+      "reviewedSha256": "063d4b8793d046f5709a1a42c83cd66bcb6f72de4b627a720cd45134b2fc64da",
+      "originalSha256": "fbe2bfafbfa8d1f0158bef19470ba992416f1c42c44815cd873fbdaf5cd7b199",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 19,
+          "original": "    {\n      \"entry_id\": \"KB-YTO-EBUY-LGOM-023\",\n      \"components\": [\n        {\n          \"component_id\": \"machine\",\n          \"part_ids\": []\n        }\n      ]\n    }"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-004": {
+      "reviewedSha256": "ce8ff435191eade07232599b431eb01ec78cbd65bf6199428a3f853aa81ea0fe",
+      "originalSha256": "37cea5b5927b7f7f763a3078f2a08f4029edd8ec923b0dc80dde40f1ec0f7618",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 23,
+          "original": "    {\n      \"entry_id\": \"KB-YTO-EBUY-LGAD-004\",\n      \"components\": [\n        {\n          \"component_id\": \"transmission\",\n          \"part_ids\": []\n        },\n        {\n          \"component_id\": \"engine\",\n          \"part_ids\": []\n        }\n      ]\n    }"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-008": {
+      "reviewedSha256": "9e81f3e9d0744229c27d8f63d95f1082381bf3d3d7fcc8c8a2631dfd22b2fb9e",
+      "originalSha256": "c64f932af6ded6537e26a33fe5e492d812593a2aec6ad65beed9a5f6d9659565",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 17,
+          "original": "    {\n      \"entry_id\": \"KB-YTO-EBUY-LGAD-008\",\n      \"components\": [\n        {\n          \"component_id\": \"machine\",\n          \"part_ids\": []\n        }\n      ]\n    }"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-011": {
+      "reviewedSha256": "7820830ea368615f13ea754be693f85a54bd39f6fbf632ae93e9574ce12f6e59",
+      "originalSha256": "c80575ddd1899c2a51216104298e4187de6a822e58f0f83c62ba7272a36cef4d",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 20,
+          "original": "    {\n      \"entry_id\": \"KB-YTO-EBUY-LGAD-011\",\n      \"components\": [\n        {\n          \"component_id\": \"brakes\",\n          \"part_ids\": []\n        }\n      ]\n    }"
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGAD-012": {
+      "reviewedSha256": "1665291391903814742b0181d6031f99ccc99087fbf5ce93dbe1d4b6ccd8d5db",
+      "originalSha256": "4b9b8f3d3c9c2f3f4178f47765c6dd652f982ce745294c0f9660297d044c297b",
+      "changes": [
+        {
+          "line": 1,
+          "reviewedLines": 20,
+          "original": "    {\n      \"entry_id\": \"KB-YTO-EBUY-LGAD-012\",\n      \"components\": [\n        {\n          \"component_id\": \"hydraulics\",\n          \"part_ids\": []\n        }\n      ]\n    }"
+        }
+      ]
+    }
+  }
+}

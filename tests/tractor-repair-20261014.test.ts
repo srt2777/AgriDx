@@ -5,6 +5,7 @@ import { before, test } from 'node:test';
 import { loadArchive } from '../server/knowledge/archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
+import { beforeNovemberEditionReview } from './helpers/historical-manual-editions-20261122';
 
 const indexRoot = '知识库/整理后的知识库/农用拖拉机知识库';
 const batchMarker = '-20261014-R100-';
@@ -90,7 +91,8 @@ before(() => {
 });
 
 test('20261014 repair addition preserves the complete baseline and adds 100 unique factual entries', () => {
-  const originalPrefix = indexText.replace(/\r\n/g, '\n').split(/(?<=\n)/).slice(0, baselineLines).join('');
+  const priorIndex = beforeNovemberEditionReview(`${indexRoot}/entries.jsonl`, indexText);
+  const originalPrefix = priorIndex.split(/(?<=\n)/).slice(0, baselineLines).join('');
   assert.equal(crypto.createHash('sha256').update(originalPrefix).digest('hex'), baselineSha256,
     'the original 1213 JSONL entries must remain byte-for-byte unchanged');
   assert.equal(batch.length, 100);

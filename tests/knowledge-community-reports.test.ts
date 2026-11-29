@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { sha256Hex } from '../shared/sha256';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
-import type { KnowledgeChunk } from '../server/knowledge/types';
+import { evidenceEditions, type KnowledgeChunk } from '../server/knowledge/types';
 import {
   buildCommunityReports,
   checkCommunityReportSet,
@@ -47,8 +47,10 @@ function checkSources(set: CommunityReportSet, chunks: Map<string, KnowledgeChun
       assert.ok(sentence.sources.length >= 1, `sentence without sources in ${report.id}: ${sentence.text}`);
       for (const source of sentence.sources) {
         sources++;
-        const chunk = chunks.get(source.entry_id);
-        assert.ok(chunk, `unknown entry_id ${source.entry_id} in ${report.id}`);
+        const fact = chunks.get(source.entry_id);
+        assert.ok(fact, `unknown entry_id ${source.entry_id} in ${report.id}`);
+        const chunk = evidenceEditions(fact).find(view => view.sourceId === source.source_id);
+        assert.ok(chunk, `unknown manual ${source.entry_id}/${source.source_id} in ${report.id}`);
         assert.equal(source.source_id, chunk.sourceId, `source_id mismatch for ${source.entry_id}`);
         assert.deepEqual(source.pages, chunk.pages ?? null, `pages mismatch for ${source.entry_id}`);
         assert.equal(source.locator, chunk.locator ?? '', `locator mismatch for ${source.entry_id}`);
@@ -93,6 +95,12 @@ test('community reports group exactly like the catalog and cover every archived 
   assert.equal(reportIds.size, set.reports.length);
   for (const report of set.reports) {
     assert.equal(report.entryCount, catalogGroups.get(report.id), `entryCount mismatch for ${report.id}`);
+    const selected = snapshot.getCatalog({ brand: report.brand, model: report.model, component: report.componentId }).selected!;
+    const overview = report.sentences.find(sentence => sentence.kind === 'overview')!;
+    const expected = new Set(selected.entries.map(entry => JSON.stringify([entry.entryId, entry.sourceId])));
+    const actual = new Set(overview.sources.map(source => JSON.stringify([source.entry_id, source.source_id])));
+    assert.deepEqual(actual, expected, `missing or extra manual in ${report.id}`);
+    assert.equal(actual.size, overview.sources.length);
   }
 
   const covered = new Set<string>();
@@ -120,15 +128,17 @@ test('report counts are consistent with the cited entries', () => {
   for (const report of set.reports) {
     const overview = report.sentences.find((sentence) => sentence.kind === 'overview');
     assert.ok(overview);
-    assert.equal(overview.sources.length, report.entryCount);
+    assert.equal(new Set(overview.sources.map(source => source.entry_id)).size, report.entryCount);
+    assert.ok(overview.text.includes(`${report.entryCount} 条归档条目，来自 ${report.sourceCount} 份来源`));
     assert.equal(new Set(overview.sources.map((source) => source.source_id)).size, report.sourceCount);
     const typeTotal = report.sentences.filter((sentence) => sentence.kind === 'entry-type')
-      .reduce((total, sentence) => total + sentence.sources.length, 0);
+      .reduce((total, sentence) => total + new Set(sentence.sources.map(source => source.entry_id)).size, 0);
     assert.equal(typeTotal, report.entryCount, `entry-type counts must add up in ${report.id}`);
     for (const sentence of report.sentences.filter((sentence) => sentence.kind === 'role')) {
       for (const source of sentence.sources) {
-        const chunk = chunks.get(source.entry_id)!;
-        assert.ok(chunk.roles?.length, `role sentence cites untagged entry ${source.entry_id}`);
+        const fact = chunks.get(source.entry_id)!;
+        const chunk = evidenceEditions(fact).find(view => view.sourceId === source.source_id);
+        assert.ok(chunk?.roles?.length, `role sentence cites untagged manual ${source.entry_id}/${source.source_id}`);
       }
     }
     const sourceSentences = report.sentences.filter((sentence) => sentence.kind === 'source');

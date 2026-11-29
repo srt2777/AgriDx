@@ -12,7 +12,7 @@ import { planDiagnosticTurn, plannerConversationHints } from './plannerIntegrati
 import { identifyPlannerTopic, isPlannerTopic, plannerStepAliases } from './plannerPlans';
 import type { PlannerCheckpoint, PlannerCheckpointCommit } from '../memory/store';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
-import { retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeAmbiguity, type KnowledgeChunk } from '../knowledge/retriever';
+import { retrieve, selectPromptChunks, formatForPrompt, hasApplicableManual, getFaultCodeDiagnostics, type KnowledgeChunk } from '../knowledge/retriever';
 import { buildRoleFlow } from '../knowledge/roles';
 import { memoryPrompt, recentMessages } from '../memory/context';
 import type { LlmRouter } from '../llm/router';
@@ -197,11 +197,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     const retrievalStart = now();
     // A denied identity is an explicit exception: do not query or cite the old machine.
     const retrieved = clarificationNeeded ? [] : search(query, config.topK, scope);
-    const faultCodeAmbiguity = dependencies.retrieve || clarificationNeeded
-      ? [] : getFaultCodeAmbiguity(query, scope);
+    const { ambiguity: faultCodeAmbiguity, clarification: faultCodeClarification } = dependencies.retrieve || clarificationNeeded
+      ? { ambiguity: [], clarification: undefined } : getFaultCodeDiagnostics(query, scope);
     const retrievalMs = now() - retrievalStart;
     const decisionStart = now();
-    const routerInput = { query, currentQuery, scope, retrieved, clarificationNeeded,
+    const routerInput = { query, currentQuery, scope, retrieved, clarificationNeeded, faultCodeClarification,
       requestedMode: diagnosisMode, llmConfigured: llm.hasAnyConfigured(), llmConfigValid: llm.getStatus?.().configValid,
       manualAvailable: dependencies.retrieve || clarificationNeeded ? undefined : hasApplicableManual(query, scope) };
     let coordination = decideCoordination(routerInput);
@@ -324,7 +324,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return payload;
     };
     const replyPlan = (route = coordination) => buildDiagnosticReply({
-      query, currentQuery, symptomQuery, chunks: displayed, scope, coordination: route,
+      query, currentQuery, symptomQuery, chunks: displayed, scope, coordination: route, faultCodeClarification,
       // User observations guide follow-up selection; they are not verified repair evidence.
       progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
       priorReports: memory?.priorReports,

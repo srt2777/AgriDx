@@ -4,12 +4,13 @@ import { checkKbVersion } from './kb-version.mjs';
 import { checkTractorLearning } from './check-tractor-learning.mjs';
 import { typecheck } from './typecheck.mjs';
 import { runTests } from './run-tests.mjs';
-import { main, runPackageBin } from './lib/process.mjs';
+import { main, run, runPackageBin } from './lib/process.mjs';
 
 main(() => {
   checkVersion();
   checkKbVersion();
   checkTractorLearning();
+  run(process.execPath, ['--import', 'tsx', 'scripts/knowledge-review/verify-component-history.ts']);
   typecheck();
   runTests();
   runPackageBin('eslint', 'eslint', [

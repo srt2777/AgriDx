@@ -9,19 +9,42 @@ export interface KnowledgeChunk {
   text: string;
   entryId?: string;
   sourceId?: string;
+  /** The published sample number and whole-machine serial of a specific trial event. */
+  trialSample?: Readonly<{ number: number; serial: string; event?: Readonly<{ hours: number; fault: string }> }>;
+  /** Independently reviewed editions of this fact. Only the chosen view reaches an answer. */
+  editionEvidence?: KnowledgeChunk[];
+  /** A verified paper manual supplements an existing manufacturer web article for exactly the same machines. */
+  corroboratesWebSource?: true;
   /** Bound by the archive loader after checking the entry, source and section. */
   indexedReference?: Readonly<{ entryId: string; sourceId: string }>;
   brand?: string;
   model?: string;
   /** Only populated when declared by the source; never inferred from the model name. */
   engineModel?: string;
+  requiredEngineBrand?: '上柴' | '东方红';
   faultCodes?: string[];
+  /** One reviewed table row. Its display variants describe a single condition and action. */
+  singleFaultRow?: true;
+  /** Each printed SPN/FMI pair selects a separate row on this cited page. No controller is documented. */
+  spnFmiTable?: true;
+  /** A qualified code selects an independently reviewed row within this table. */
+  controllerCodeTable?: true;
   models?: string[];
   /** Entry-specific subsets require an exact identity rather than a brand-only match. */
   requiresExactModel?: boolean;
+  /** Some manuals use numeric names shared by unrelated manufacturers. */
+  requiresBrand?: boolean;
   configuration?: 'CAB' | 'ROPS';
   driveConfiguration?: '2WD' | '4WD';
+  requiresExplicitDrive?: boolean;
+  powershiftEdition?: 'full' | 'partial';
+  requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
+  requiredManualNumber?: string;
+  requiredMarket?: 'EU' | 'JP';
+  requiredManualIssue?: string;
+  requiredBrakeSystem?: 'air';
   minimumMachineSerial?: string;
+  allowReferenceWithoutMachineSerial?: boolean;
   emissionStage?: '国三' | '国四';
   /** Unresolved source evidence forbids inferring emissions from a model suffix. */
   emissionStageUnknown?: boolean;
@@ -65,3 +88,10 @@ export interface DiagnosticMetadata {
   riskLevel: 'low' | 'high' | 'unknown';
 }
 
+
+/** One archive row per fact. Each answerable view has exactly one source and its own body. */
+export function evidenceEditions(chunk: KnowledgeChunk): KnowledgeChunk[] {
+  if (!chunk.editionEvidence) return [chunk];
+  const { editionEvidence, ...primary } = chunk;
+  return [primary, ...editionEvidence];
+}

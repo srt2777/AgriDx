@@ -75,6 +75,7 @@ function ArchiveKnowledgeGraph({ catalog, lang, selectedId, onSelect: setSelecte
   const details = useKnowledgeCatalog(query);
   const detailEntries = details.catalog?.selected?.entries ?? [];
   const filteredEntries = detailEntries.filter(entry => (!entryTypeFilter || entry.entryType === entryTypeFilter) && (!roleFilter || entry.roles?.includes(roleFilter)));
+  const matchedFacts = new Set(filteredEntries.map(entry => entry.entryId)).size;
   const model = catalog.brands.find(brand => brand.id === selectedBrand?.query.brand)?.models.find(model => model.id === selectedModel?.query.model);
   const component = model?.components.find(item => item.id === selectedComponent?.query.component);
   const state = { brand: selectedBrand?.label, model: model?.scope === 'exact' ? model.name : '', question: t('请先核对完整机型、配置与资料适用范围，再结合已有证据分析。', 'Confirm the model, configuration and applicability before reviewing evidence.') };
@@ -122,7 +123,7 @@ function ArchiveKnowledgeGraph({ catalog, lang, selectedId, onSelect: setSelecte
         {component && <p>{t(`${component.unresolvedPartCount} 条资料尚未明确零件，保留在组件层级。`, `${component.unresolvedPartCount} entries identify no specific part and remain at component level.`)}</p>}
         {details.loading && <p role="status">{t('正在读取原始知识…', 'Loading evidence…')}</p>}
         {details.failed && <div role="alert"><p>{t('资料加载失败', 'Evidence failed to load')}</p><button onClick={details.retry}>{t('重试', 'Retry')}</button></div>}
-        {!details.loading && !details.failed && <><p>{filteredEntries.length} {t('条匹配资料', 'matching entries')}{filteredEntries.length !== detailEntries.length && ` · ${t('已按图谱过滤', 'filtered from graph controls')}`}</p>{details.catalog?.selected?.gaps.map(gap => <p className="taxonomy-gap-note" key={gap}>{gap}</p>)}{filteredEntries.map(entry => <EvidenceEntry key={entry.entryId} entry={entry} diagnosisState={state} />)}{!filteredEntries.length && <p>{detailEntries.length ? t('所选类型或角色暂无已核对资料。', 'No reviewed evidence matches the selected type or role.') : t('暂无匹配资料，不补造关系。', 'No matching evidence; no relations invented.')}</p>}</>}
+        {!details.loading && !details.failed && <><p>{matchedFacts} {t('条匹配资料', 'matching entries')}{filteredEntries.length !== detailEntries.length && ` · ${t('已按图谱过滤', 'filtered from graph controls')}`}</p>{details.catalog?.selected?.gaps.map(gap => <p className="taxonomy-gap-note" key={gap}>{gap}</p>)}{filteredEntries.map(entry => <EvidenceEntry key={JSON.stringify([entry.entryId, entry.sourceId])} entry={entry} diagnosisState={state} />)}{!filteredEntries.length && <p>{detailEntries.length ? t('所选类型或角色暂无已核对资料。', 'No reviewed evidence matches the selected type or role.') : t('暂无匹配资料，不补造关系。', 'No matching evidence; no relations invented.')}</p>}</>}
       </>}
     </section>
 
