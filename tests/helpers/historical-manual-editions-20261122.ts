@@ -59,7 +59,7 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
     if (november >= 0) text = text.slice(0, november);
   }
   if (path.endsWith('/机型知识卡/雷沃_交机培训手册索引.md')) {
-    const november = text.indexOf('\n## KB-LV-P5000-OP-WHEEL-TORQUE｜');
+    const november = text.indexOf('\n\n## KB-LV-P5000-OP-WHEEL-TORQUE｜');
     if (november >= 0) text = text.slice(0, november);
   }
   if (path.endsWith('/sources.json')) {
