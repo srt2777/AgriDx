@@ -13,5 +13,25 @@
     "path": "AgriDx-300k-work/development-knowledge-wave16-20261129",
     "ref": "refs/heads/codex/development-knowledge-wave16-20261129",
     "sha": "37a22d6b55477d4dabbed521e2e9bfe0d1a88ff1"
+  },
+  {
+    "path": "AgriDx-300k-work/development-knowledge-wave15-20261129",
+    "ref": "refs/heads/codex/development-knowledge-wave15-20261129",
+    "sha": "3c4ca8c99149ad422f5145fe3fa7d112b761b38f"
+  },
+  {
+    "path": "AgriDx-300k-work/development-knowledge-wave17-20261129",
+    "ref": "refs/heads/codex/development-knowledge-wave17-20261129",
+    "sha": "207b37cf61eb930b2d4c3d09fcdb75a36d4485d5"
+  },
+  {
+    "path": "AgriDx-300k-work/tractor-knowledge-main-4.1.92-20261129",
+    "ref": "refs/pull/325/head",
+    "sha": "deb5afe65a8a107a00511eb3dc1246b101ea6ceb"
+  },
+  {
+    "path": "AgriDx-300k-work/tractor-knowledge-main-4.1.95-20261129",
+    "ref": "release-draft:AgriDx-4.1.95-superseded-integration.bundle",
+    "sha": "f0ca078e2ee95c7005459d8dd8031cddfddb4046"
   }
 ]
