@@ -1617,6 +1617,13 @@
       "base": "4.1.84",
       "version": "4.1.85",
       "date": "2026-11-24"
+    },
+    {
+      "id": "tractor-manuals-dev-wave8-20261129",
+      "kind": "knowledge",
+      "base": "4.1.85",
+      "version": "4.1.86",
+      "date": "2026-11-29"
     }
   ]
 }

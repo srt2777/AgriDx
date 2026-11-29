@@ -461,9 +461,10 @@
 - 手册要点：在水平地面停机，通过燃油箱底部放油塞排出沉积物。清洗燃油箱列入每 800 工作小时的保养。
 - 适用范围：限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型。
 - 依据 SRC-LOVOL-TD-TL2-SM-02-EN，PDF物理第97、100、107页；印刷第88、91、98页；5.1.5、表5-1、5.2.2.18。[手册对应页](https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=97)
-- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第62、64页，印刷第51、53页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第62页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64)
+- 分册依据：SRC-LOVOL-TE-SM-03-4-2015-EN｜PDF物理第62、64、82页，印刷第51、53、70页｜TE254 / TE304 / TE354，TE-SM-03.4，2015年11月第一版第一次印刷。[第62页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62) [第64页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64) [原件第82页](https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=82)
 - 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜柴油滤芯、柴油滤清器、燃油滤清器、油箱、燃油箱＋油箱上的、油箱滤器、柴油滤芯、多久、清洗、换新｜表5-1第17项要求每200小时更换柴油滤清器滤芯。每800小时清洗燃油箱及其滤器，见第5.1.5(8)及表5-1第29项。这里的燃油滤清器滤芯和油箱上的滤器是不同部位。
 - 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜柴油滤芯、柴油滤清器、燃油滤清器＋燃油箱、柴油箱、油箱滤器、油箱上的滤器＋滤器、换新、清洗、200小时、800小时｜表5-1第17项要求每200小时更换柴油滤清器滤芯。每800小时清洗燃油箱及其滤器，见第5.1.5(8)及表5-1第29项。这里的燃油滤清器滤芯和油箱上的滤器是不同部位。
+- 分册图表查值：SRC-LOVOL-TE-SM-03-4-2015-EN｜油箱、燃油箱、柴油箱＋沉淀杯、排污、沉积物＋在哪、哪里、怎么查、怎样、如何、如何查｜在平地停机后，原册图中A为油箱底部排污放油口，B为油箱底部沉淀杯。保养时分别清除油箱沉积及沉淀杯积水和杂质。
 
 ## KB-LOVOL-TD-TL2-SM-02-EN-MT-020｜发动机冷却系统怎样保养，防冻液多久更换
 
