@@ -4,7 +4,7 @@ import { faultCodeKey, requestedFaultCodes } from '../../server/knowledge/fault-
 // A positive retrieval fixture must supply the market and installed configuration printed in the manual.
 export function marketContext(source?: { required_market?: string; required_manual_issue?: string }): string {
   if (!source?.required_market) return '';
-  const markets: Record<string, string> = { EU: '欧洲版', JP: '日本版', CN: '中国版' };
+  const markets: Record<string, string> = { EU: '欧洲版', JP: '日本版', AU: '澳大利亚版', CN: '中国版' };
   const region = markets[source.required_market];
   assert.ok(region, '未登记检索核验地区：' + source.required_market);
   return region + '，' + (source.required_manual_issue ? '版次 ' + source.required_manual_issue + '，' : '');

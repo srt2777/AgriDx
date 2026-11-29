@@ -177,6 +177,41 @@
           "evidence_terms": [
             "废气再循环阀"
           ]
+        },
+        {
+          "id": "cylinder-head-gasket",
+          "name": "气缸垫",
+          "evidence_terms": [
+            "气缸垫"
+          ]
+        },
+        {
+          "id": "valve-guide",
+          "name": "气门导管",
+          "evidence_terms": [
+            "气门导管"
+          ]
+        },
+        {
+          "id": "connecting-rod-bearing",
+          "name": "连杆轴承",
+          "evidence_terms": [
+            "连杆轴承"
+          ]
+        },
+        {
+          "id": "engine-mount-fastener",
+          "name": "发动机固定螺栓",
+          "evidence_terms": [
+            "固定螺栓松动"
+          ]
+        },
+        {
+          "id": "engine-core-plug",
+          "name": "机体水堵",
+          "evidence_terms": [
+            "机体水堵"
+          ]
         }
       ]
     },
@@ -290,6 +325,21 @@
           "name": "燃油输油泵",
           "evidence_terms": [
             "燃油输油泵"
+          ]
+        },
+        {
+          "id": "diesel-governor",
+          "name": "调速器",
+          "evidence_terms": [
+            "调速器",
+            "滑盘套"
+          ]
+        },
+        {
+          "id": "injection-pump-rack",
+          "name": "喷油泵供油齿条",
+          "evidence_terms": [
+            "供油齿条"
           ]
         }
       ]
@@ -482,6 +532,14 @@
           "name": "发动机机油压力传感器",
           "evidence_terms": [
             "发动机机油压力传感器"
+          ]
+        },
+        {
+          "id": "oil-filter-pressure-regulator",
+          "name": "机油滤清器调压阀",
+          "evidence_terms": [
+            "机油滤清器调压阀",
+            "滤清器调压阀"
           ]
         }
       ]
@@ -132320,6 +132378,240 @@
           "part_ids": [
             "air-cutoff-brake-valve",
             "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-NO-START",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injection-pump",
+            "injector"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve",
+            "cylinder-head-gasket",
+            "piston-rings"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pump",
+            "oil-filter",
+            "oil-filter-pressure-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter",
+            "oil-filter-pressure-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "rocker-oil-feed"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector",
+            "injection-pump"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "piston-rings"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "piston-rings",
+            "valve-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "injector",
+            "injection-pump",
+            "diesel-governor"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-KNOCK",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve",
+            "connecting-rod-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-mount-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "coolant-pump",
+            "thermostat",
+            "engine-coolant"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "cylinder-head-gasket",
+            "piston-rings"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "piston-rings",
+            "flywheel-end-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "cylinder-head-gasket",
+            "engine-core-plug"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump",
+            "diesel-governor",
+            "injection-pump-rack"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-HUNTING",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "diesel-governor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-STALL",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "diesel-governor"
           ]
         }
       ]

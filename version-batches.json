@@ -1687,6 +1687,13 @@
       "base": "4.1.94",
       "version": "4.1.95",
       "date": "2026-11-29"
+    },
+    {
+      "id": "dongfeng-zb75c-au-engine-20261129",
+      "kind": "knowledge",
+      "base": "4.1.95",
+      "version": "4.1.96",
+      "date": "2026-11-29"
     }
   ]
 }
