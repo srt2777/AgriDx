@@ -1,0 +1,16 @@
+{
+  "site": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site",
+  "productVersion": "4.1.91",
+  "productCommit": "22250b57a504b66a8c0765a41e367305ede599d1",
+  "sitesCommit": "4752c22a23293ce998f86d56fe63a6bd8c1c5789",
+  "deployment": "appgdep_6b0c19b7850081918dd2df484f4e0893",
+  "deployedAt": "2026-11-29T12:25:41.024156+00:00",
+  "onlineCatalogTotal": 18684,
+  "onlineTechnical": 10110,
+  "typedTechnicalAdditions": 5,
+  "onlineCases": 1581,
+  "onlineFailures": 0,
+  "modelPaths": 10,
+  "componentPaths": 10,
+  "partPaths": 10
+}

@@ -1,0 +1,1092 @@
+[
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+    "answer": "PTP 522197.31 对应换档拨叉轴 3 卡在分离状态、朝向位置 1，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 1 至 5 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522197-31｜e19 PTP 522197.31 换档拨叉轴 3 分离卡滞并朝向位置 1",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522197.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522197.31",
+      "拨叉轴 3",
+      "位置 1",
+      "1 至 5 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，配 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+    "answer": "PTP 522197.31 对应换档拨叉轴 3 卡在分离状态、朝向位置 1，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 1 至 5 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522197-31｜e19 PTP 522197.31 换档拨叉轴 3 分离卡滞并朝向位置 1",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522197.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522197.31",
+      "拨叉轴 3",
+      "位置 1",
+      "1 至 5 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，配 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，配 e19 PowerShift，手册里 PTP 522197.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 ECU 522197.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 ECU 522197.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+    "answer": "PTP 522198.31 对应换档拨叉轴 2 卡在分离状态、朝向位置 2，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 12 至 13 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522198-31｜e19 PTP 522198.31 换档拨叉轴 2 分离卡滞并朝向位置 2",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522198.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522198.31",
+      "拨叉轴 2",
+      "位置 2",
+      "12 至 13 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，配 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+    "answer": "PTP 522198.31 对应换档拨叉轴 2 卡在分离状态、朝向位置 2，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 12 至 13 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522198-31｜e19 PTP 522198.31 换档拨叉轴 2 分离卡滞并朝向位置 2",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522198.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522198.31",
+      "拨叉轴 2",
+      "位置 2",
+      "12 至 13 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，配 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，配 e19 PowerShift，手册里 PTP 522198.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 ECU 522198.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 ECU 522198.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+    "answer": "PTP 522199.31 对应换档拨叉轴 2 卡在分离状态、朝向位置 1，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 6 至 11 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522199-31｜e19 PTP 522199.31 换档拨叉轴 2 分离卡滞并朝向位置 1",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522199.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522199.31",
+      "拨叉轴 2",
+      "位置 1",
+      "6 至 11 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，配 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+    "answer": "PTP 522199.31 对应换档拨叉轴 2 卡在分离状态、朝向位置 1，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 6 至 11 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522199-31｜e19 PTP 522199.31 换档拨叉轴 2 分离卡滞并朝向位置 1",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522199.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522199.31",
+      "拨叉轴 2",
+      "位置 1",
+      "6 至 11 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，配 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，配 e19 PowerShift，手册里 PTP 522199.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 ECU 522199.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 ECU 522199.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+    "answer": "PTP 522200.31 对应换档拨叉轴 1 卡在分离状态、朝向位置 2，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 9 至 13 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522200-31｜e19 PTP 522200.31 换档拨叉轴 1 分离卡滞并朝向位置 2",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522200.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522200.31",
+      "拨叉轴 1",
+      "位置 2",
+      "9 至 13 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，配 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+    "answer": "PTP 522200.31 对应换档拨叉轴 1 卡在分离状态、朝向位置 2，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 9 至 13 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522200-31｜e19 PTP 522200.31 换档拨叉轴 1 分离卡滞并朝向位置 2",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522200.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522200.31",
+      "拨叉轴 1",
+      "位置 2",
+      "9 至 13 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，配 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，配 e19 PowerShift，手册里 PTP 522200.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 ECU 522200.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 ECU 522200.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+    "answer": "PTP 522201.31 对应换档拨叉轴 1 卡在分离状态、朝向位置 1，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 1 至 8 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522201-31｜e19 PTP 522201.31 换档拨叉轴 1 分离卡滞并朝向位置 1",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522201.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522201.31",
+      "拨叉轴 1",
+      "位置 1",
+      "1 至 8 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，配 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+    "answer": "PTP 522201.31 对应换档拨叉轴 1 卡在分离状态、朝向位置 1，原表列为 STOP；此时无法执行变速箱操作，牵引可能严重损坏变速箱。原表所列恢复试验的起动挡范围为 1 至 8 挡。停止作业，由维修人员按原册核查能否进行恢复试验。故障仍存在时，由专业救援人员按原册实施紧急移车。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-E19-PTP-522201-31｜e19 PTP 522201.31 换档拨叉轴 1 分离卡滞并朝向位置 1",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第313页，印刷第110-7页",
+        "locator": "PDF物理第313页，印刷第110-7页",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n限约翰迪尔中国产 7M-2304、7M-2504，整机序列号 100001 起，实装 e19 PowerShift 变速箱，随车手册 OMAL249107。须核对 PTP 控制器及完整报码。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "faultCodes": [
+          "PTP 522201.31"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "110-7"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "PTP 522201.31",
+      "拨叉轴 1",
+      "位置 1",
+      "1 至 8 挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，配 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 AutoPowr 而非 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，配 e19 PowerShift，手册里 PTP 522201.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，配 e19 PowerShift，手册里 ECU 522201.31 的含义和起动挡范围是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，配 e19 PowerShift，手册里 ECU 522201.31 的含义和起动挡范围是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  }
+]
