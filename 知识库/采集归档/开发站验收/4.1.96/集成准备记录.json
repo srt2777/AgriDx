@@ -1,0 +1,10 @@
+{
+  "staged_base": "deb5afe65a8a107a00511eb3dc1246b101ea6ceb",
+  "staged_base_tree": "bee7417c3673642450f2a3c85ebb5305d4bf2d6a",
+  "development_commit": "52e0548b11f572ce2cc14bfde6c80e2a70487e74",
+  "development_tree": "57c1bcec7c2b8799dca4a4714be8c6ddcdd4d8e3",
+  "new_technical_entries": 41,
+  "prior_gate_pr": 325,
+  "prior_gate_run": 46264590425,
+  "status": "PR #325 合并前暂存。其主分支落点须与合并前文件树一致，再创建独立集成提交和检查。"
+}

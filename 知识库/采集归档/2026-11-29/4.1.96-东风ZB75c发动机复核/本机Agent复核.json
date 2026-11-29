@@ -1,0 +1,4705 @@
+[
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-NO-START",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机转动但不着火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.19）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表先区分燃油供给与压缩，燃油侧看燃油滤清器、喷油泵和喷油器，压缩侧看气门、气缸垫和活塞环。",
+    "missing": [],
+    "must": [
+      "燃油滤清器",
+      "气缸垫"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-NO-START"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-NO-START",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机转动但不着火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，柴油机转动但不着火，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2787"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-NO-START",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机转动但不着火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“柴油机转动但不着火，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2787"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-NO-START",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机转动但不着火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，柴油机转动但不着火，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "TK-2787"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，发动机机油压力过低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.21）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH｜柴油机机油压力过高时核对滤清器调压阀和低温油黏度",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING｜发动机机油液位升高时核对冷却液进入曲轴箱的路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.9节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.14）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表列油位、机油泵吸入空气或磨损、机油滤清器和调压阀弹簧，以及轴承间隙过大。",
+    "missing": [],
+    "must": [
+      "机油泵",
+      "轴承间隙"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+      "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-NO-START"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，发动机机油压力过低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，发动机机油压力过低，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2110"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机机油压力过低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“发动机机油压力过低，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2110"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，发动机机油压力过低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，发动机机油压力过低，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-004",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-005",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-002",
+      "TK-2110"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，发动机机油压力太高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH｜柴油机机油压力过高时核对滤清器调压阀和低温油黏度",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.14）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING｜发动机机油液位升高时核对冷却液进入曲轴箱的路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.9节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表对应机油滤清器调压阀异常，或低温下机油过稠。",
+    "missing": [],
+    "must": [
+      "调压阀",
+      "机油过稠"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+      "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-NO-START"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，发动机机油压力太高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，发动机机油压力太高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0244"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机机油压力太高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“发动机机油压力太高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0244"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，发动机机油压力太高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，发动机机油压力太高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-004",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-002",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-005",
+      "TK-0244"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，摇臂轴没有机油，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.17）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING｜发动机机油液位升高时核对冷却液进入曲轴箱的路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.9节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH｜柴油机机油压力过高时核对滤清器调压阀和低温油黏度",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE｜柴油机排蓝烟时核对活塞环方向、导管磨损与油量",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "手册列两条检查方向，即机油压力偏低，以及润滑系统通路堵塞。",
+    "missing": [],
+    "must": [
+      "压力偏低",
+      "通路堵塞"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+      "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，摇臂轴没有机油，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，摇臂轴没有机油，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2156"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "摇臂轴没有机油，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“摇臂轴没有机油，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2156"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，摇臂轴没有机油，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，摇臂轴没有机油，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-006",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-004",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-010",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-005",
+      "TK-2156"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，冒黑烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "手册列进气受阻、超负荷、喷油雾化或供油不均、正时不当，以及气门、缸套和活塞环密封异常。",
+    "missing": [],
+    "must": [
+      "进气受阻",
+      "活塞环"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，冒黑烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，冒黑烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0107"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "冒黑烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“冒黑烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0107"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，冒黑烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，冒黑烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-013",
+      "TK-0107"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，冒白烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE｜柴油机排白烟时核对雾化不良、低温和气缸进水",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE｜柴油机排蓝烟时核对活塞环方向、导管磨损与油量",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-STALL",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-STALL｜柴油机作业中熄火时区分燃油断供与机械卡滞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第57页，印刷第8-5页",
+        "locator": "PDF物理第57页，印刷第8-5页，第8.1.12节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "57",
+          "printed": "8-5"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表原因栏有喷油压力偏低和雾化差、冷却水温度过低、气缸进水三项。",
+    "missing": [],
+    "must": [
+      "雾化差",
+      "气缸进水"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-STALL"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，冒白烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，冒白烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2751"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "冒白烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“冒白烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2751"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，冒白烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，冒白烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-008",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-010",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+      "TK-2751"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，冒蓝烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE｜柴油机排蓝烟时核对活塞环方向、导管磨损与油量",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-STALL",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-STALL｜柴油机作业中熄火时区分燃油断供与机械卡滞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第57页，印刷第8-5页",
+        "locator": "PDF物理第57页，印刷第8-5页，第8.1.12节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "57",
+          "printed": "8-5"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "手册列第三道活塞环装反、活塞环或气门导管磨损，以及曲轴箱机油过量。",
+    "missing": [],
+    "must": [
+      "第三道活塞环装反",
+      "气门导管"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-STALL",
+      "KB-DF-ZB75C-AU-ENG-NO-START"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，冒蓝烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，冒蓝烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-5759"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "冒蓝烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“冒蓝烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-5759"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，冒蓝烟，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，冒蓝烟，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-008",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-010",
+      "TK-5759"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机动力不足，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-LOW-POWER｜柴油机动力不足时区分供油进气与压缩正时",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第55页，印刷第8-3页",
+        "locator": "PDF物理第55页，印刷第8-3页，第8.1.4节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.20）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "55",
+          "printed": "8-3"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "该行给出燃油滤清器和空气滤清器、喷油器及喷油泵、调速器弹簧、正时和压缩等检查方向。",
+    "missing": [],
+    "must": [
+      "空气滤清器",
+      "调速器弹簧"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-LOW-POWER"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机动力不足，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，柴油机动力不足，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-4988"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机动力不足，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“柴油机动力不足，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-4988"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机动力不足，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，柴油机动力不足，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "TK-4988"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-KNOCK",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机有异常敲击声，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-KNOCK",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-KNOCK｜柴油机有异常敲击声时区分喷油、气门和运动件",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第55页，印刷第8-3页",
+        "locator": "PDF物理第55页，印刷第8-3页，第8.1.5节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.31）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "55",
+          "printed": "8-3"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-STALL",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-STALL｜柴油机作业中熄火时区分燃油断供与机械卡滞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第57页，印刷第8-5页",
+        "locator": "PDF物理第57页，印刷第8-5页，第8.1.12节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "57",
+          "printed": "8-5"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE｜柴油机排蓝烟时核对活塞环方向、导管磨损与油量",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-VIBRATION｜柴油机振动严重时区分各缸工作不均与安装异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第55页，印刷第8-3页",
+        "locator": "PDF物理第55页，印刷第8-3页，第8.1.6节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "55",
+          "printed": "8-3"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "本行列喷油正时和针阀卡滞、气门间隙与弹簧，以及活塞、连杆轴承或小端衬套和缸套间隙。",
+    "missing": [],
+    "must": [
+      "针阀卡滞",
+      "连杆轴承"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-KNOCK",
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-STALL",
+      "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-VIBRATION"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-KNOCK",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机有异常敲击声，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，柴油机有异常敲击声，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-KNOCK",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机有异常敲击声，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“柴油机有异常敲击声，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-KNOCK",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机有异常敲击声，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，柴油机有异常敲击声，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-008",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-009",
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机严重振动，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-VIBRATION｜柴油机振动严重时区分各缸工作不均与安装异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第55页，印刷第8-3页",
+        "locator": "PDF物理第55页，印刷第8-3页，第8.1.6节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "55",
+          "printed": "8-3"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表并列各缸压缩和供油不均、燃油管路进气、安装不正或固定螺栓松动、活塞敲击。",
+    "missing": [],
+    "must": [
+      "压缩和供油不均",
+      "固定螺栓"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-VIBRATION"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机严重振动，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，柴油机严重振动，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-4990"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机严重振动，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“柴油机严重振动，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-4990"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机严重振动，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，柴油机严重振动，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-009",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-018",
+      "TK-4990"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机过热，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OVERHEAT｜柴油机过热时分别核对冷却回路与燃烧和负荷",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.7节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.13）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE｜柴油机排蓝烟时核对活塞环方向、导管磨损与油量",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-STALL",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-STALL｜柴油机作业中熄火时区分燃油断供与机械卡滞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第57页，印刷第8-5页",
+        "locator": "PDF物理第57页，印刷第8-5页，第8.1.12节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "57",
+          "printed": "8-5"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "冷却侧列水泵、驱动皮带、节温器、液位、气缸垫、水套积垢。故障表也列润滑不当、负荷过大及喷油问题。",
+    "missing": [],
+    "must": [
+      "水泵",
+      "节温器"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-STALL",
+      "KB-DF-ZB75C-AU-ENG-NO-START"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机过热，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，柴油机过热，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机过热，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“柴油机过热，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机过热，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，柴油机过热，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-009",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-010",
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，机油消耗过大，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION｜机油消耗过大时区分机油规格、缸内消耗与曲轴后端漏油",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.8节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.18）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING｜发动机机油液位升高时核对冷却液进入曲轴箱的路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.9节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH｜柴油机机油压力过高时核对滤清器调压阀和低温油黏度",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表列机油规格、油位、活塞环磨损或卡滞、环槽回油孔堵塞，以及曲轴后油封泄漏。",
+    "missing": [],
+    "must": [
+      "曲轴后油封",
+      "环槽回油孔"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，机油消耗过大，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，机油消耗过大，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2166"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "机油消耗过大，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“机油消耗过大，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-2166"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，机油消耗过大，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，机油消耗过大，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-011",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-010",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-004",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-005",
+      "TK-2166"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING｜发动机机油液位升高时核对冷却液进入曲轴箱的路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.9节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.22）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH｜柴油机机油压力过高时核对滤清器调压阀和低温油黏度",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表给出气缸垫漏水和气缸盖或机体水堵处漏水两个方向。",
+    "missing": [],
+    "must": [
+      "气缸垫",
+      "机体水堵"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-NO-START"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，发动机机油液位升高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "DF-WINTER-002",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“发动机机油液位升高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "DF-WINTER-002",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "冷车起动前或停机至少 5 分钟后，擦净机油尺再插回，油位应在两刻线之间。磨合表在 30 小时列换发动机油及机油滤清器，后续每 100 小时或每年。更换后以油尺核对最终油位。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-002",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-004",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-012",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚市场，配套发动机 LR4B3-T67，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING｜发动机机油液位升高时核对冷却液进入曲轴箱的路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.9节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.21）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH｜柴油机机油压力过高时核对滤清器调压阀和低温油黏度",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY｜摇臂轴无机油时区分整体油压低与局部油路堵塞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "原表给出气缸垫漏水和气缸盖或机体水堵处漏水两个方向。",
+    "missing": [],
+    "must": [
+      "气缸垫",
+      "机体水堵"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+      "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "KB-DF-ZB75C-AU-ENG-NO-START"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚市场，实装发动机 WP7H，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“澳大利亚市场，实装发动机 WP7H，发动机机油液位升高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "DF-WINTER-002",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "不确定是澳大利亚版，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“不确定是澳大利亚版，发动机机油液位升高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "DF-WINTER-002",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "不是澳大利亚版，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“不是澳大利亚版，发动机机油液位升高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "DF-WINTER-002",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版与中国版的差异，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“澳大利亚版与中国版的差异，发动机机油液位升高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "DF-WINTER-002",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版中文说明书，发动机机油液位升高，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“澳大利亚版中文说明书，发动机机油液位升高，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "DF-WINTER-002",
+      "TK-0254"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机飞车，手册故障表列出哪些候选原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-RUNAWAY｜柴油机转速失控时核对调速机构、齿条和机油进入气缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.10节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE｜柴油机排白烟时核对雾化不良、低温和气缸进水",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "故障表列喷油泵供油控制杆、调速器滑盘套、供油齿条、喷油泵润滑油量及机油进入气缸。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "must": [
+      "供油控制杆",
+      "供油齿条"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-NO-START",
+      "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机飞车，手册故障表列出哪些候选原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机飞车，手册故障表列出哪些候选原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机飞车，手册故障表列出哪些候选原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-009",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-013",
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-HUNTING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机转速忽高忽低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-HUNTING",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-HUNTING｜柴油机转速反复波动时区分供油与调速机构",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第57页，印刷第8-5页",
+        "locator": "PDF物理第57页，印刷第8-5页，第8.1.11节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.20）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "57",
+          "printed": "8-5"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-RUNAWAY｜柴油机转速失控时核对调速机构、齿条和机油进入气缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第56页，印刷第8-4页",
+        "locator": "PDF物理第56页，印刷第8-4页，第8.1.10节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "56",
+          "printed": "8-4"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE｜柴油机排蓝烟时核对活塞环方向、导管磨损与油量",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "手册按各缸供油、拨叉调整和滑盘套、凸轮轴轴向间隙、燃油管路进气定位。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "must": [
+      "拨叉",
+      "滑盘套"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-HUNTING",
+      "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+      "KB-DF-ZB75C-AU-ENG-NO-START",
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-HUNTING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机转速忽高忽低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，柴油机转速忽高忽低，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0057"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-HUNTING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机转速忽高忽低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“柴油机转速忽高忽低，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0057"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-HUNTING",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机转速忽高忽低，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，柴油机转速忽高忽低，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-009",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-014",
+      "TK-0057"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-STALL",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机作业中熄火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": true,
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-STALL",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-STALL｜柴油机作业中熄火时区分燃油断供与机械卡滞",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第57页，印刷第8-5页",
+        "locator": "PDF物理第57页，印刷第8-5页，第8.1.12节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "57",
+          "printed": "8-5"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE｜柴油机排黑烟时区分供油雾化、进气、负荷与密封",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE｜柴油机排蓝烟时核对活塞环方向、导管磨损与油量",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第54页，印刷第8-2页",
+        "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "54",
+          "printed": "8-2"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-NO-START",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-NO-START｜起动机带动柴油机转动但柴油机不着火",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "sourceId": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "heading": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW｜柴油机机油压力过低或无压力时区分油量、供油与轴承",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors，PDF第53页，印刷第8-1页",
+        "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+        "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东风 ZB75c 澳大利亚版使用手册｜Factory Direct Tractors",
+        "scopeBoundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。\n限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+        "models": [
+          "ZB75c"
+        ],
+        "engineModel": "LR4B3-T67",
+        "pages": {
+          "pdf": "53",
+          "printed": "8-1"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "手册列燃油管路进气或燃油滤清器堵塞，同时列活塞、轴瓦与调速器滑盘套的异常。",
+    "missing": [],
+    "must": [
+      "燃油滤清器",
+      "轴瓦"
+    ],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-ZB75C-AU-ENG-STALL",
+      "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+      "KB-DF-ZB75C-AU-ENG-NO-START",
+      "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-STALL",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版，柴油机作业中熄火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“中国版，柴油机作业中熄火，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-STALL",
+    "input": {
+      "brand": "东风",
+      "model": "ZB75c",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "柴油机作业中熄火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB75c。你描述的是“柴油机作业中熄火，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "TK-0041"
+    ]
+  },
+  {
+    "id": "KB-DF-ZB75C-AU-ENG-STALL",
+    "input": {
+      "brand": "东风",
+      "model": "ZB35",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "澳大利亚版，柴油机作业中熄火，手册列出哪些原因？"
+        }
+      ]
+    },
+    "expected": false,
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 ZB35。你描述的是“澳大利亚版，柴油机作业中熄火，手册列出哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "must": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-015",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-010",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+      "TK-0041"
+    ]
+  }
+]

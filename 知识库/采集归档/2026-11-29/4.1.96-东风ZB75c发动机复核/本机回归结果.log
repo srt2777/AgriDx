@@ -1,0 +1,12 @@
+✔ ZB75c engine evidence requires the Australian manual market and matching engine (4288.772542ms)
+✔ TE chassis evidence distinguishes four-wheel drive and installed air brakes (4214.189125ms)
+✔ 每个来源都有书名或明确待核实状态，并有规范型号编号 (0.401417ms)
+✔ 子品牌归入主品牌，旧品牌标签筛选仍映射到主品牌 (2583.676459ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4455.394709

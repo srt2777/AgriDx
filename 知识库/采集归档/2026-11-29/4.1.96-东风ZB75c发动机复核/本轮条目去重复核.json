@@ -1,0 +1,104 @@
+{
+  "baseline": "207b37cf61eb930b2d4c3d09fcdb75a36d4485d5",
+  "product": "f6923b0647362a19985525b3083ac31a18b42900",
+  "new_items": [
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-HUNTING",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第57页，印刷第8-5页，第8.1.11节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-KNOCK",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第55页，印刷第8-3页，第8.1.5节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第55页，印刷第8-3页，第8.1.4节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-NO-START",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第53页，印刷第8-1页，第8.1.1节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第56页，印刷第8-4页，第8.1.8节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第56页，印刷第8-4页，第8.1.9节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第53页，印刷第8-1页，第8.1.2(a)节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第56页，印刷第8-4页，第8.1.7节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第54页，印刷第8-2页，第8.1.2(c)节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第56页，印刷第8-4页，第8.1.10节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-STALL",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第57页，印刷第8-5页，第8.1.12节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-VIBRATION",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第55页，印刷第8-3页，第8.1.6节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "locator": "PDF物理第54页，印刷第8-2页，第8.1.3(b)节；发动机配套见PDF物理第7页，印刷第S-1页",
+      "engine_model": "LR4B3-T67"
+    }
+  ],
+  "new_pairs": [],
+  "repository_legacy_unreviewed": 123
+}

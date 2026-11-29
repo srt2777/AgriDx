@@ -1,0 +1,14 @@
+{
+  "version": "4.1.96",
+  "url": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site",
+  "deployment_id": "appgdep_6b0c2a4467a08191b2d2c833a5e3ab5b",
+  "version_id": "appgprj_6adf3b38eac48191a7139d92f2e1a357~appgver_da46ff6040bc8191bf707b51975502a0",
+  "saved_source_commit": "31ac4aa710f4fb724809ac210da67d94a4053ce9",
+  "product_commit": "52e0548b11f572ce2cc14bfde6c80e2a70487e74",
+  "published_at": "2026-11-29T13:36:18.100864+00:00",
+  "prior_development_commit": "f6923b0647362a19985525b3083ac31a18b42900",
+  "total": 18733,
+  "technical": 10159,
+  "browser_cases": 1803,
+  "browser_failures": 0
+}
