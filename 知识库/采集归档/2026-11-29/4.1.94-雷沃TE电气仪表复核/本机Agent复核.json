@@ -1,0 +1,4125 @@
+[
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里起动机转动无力有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.22）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS｜发动机已起动后起动机仍转动并有尖响",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第54页",
+        "locator": "PDF物理第54页，该页未印页码，表3-10续表第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "54"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，供电侧先核对蓄电池和电缆。起动机内部列有换向器、碳刷及其弹簧、电磁开关主触点和轴承。",
+    "positive": true,
+    "must": [
+      "碳刷",
+      "蓄电池"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里起动机转动无力有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.22）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS｜发动机已起动后起动机仍转动并有尖响",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第54页",
+        "locator": "PDF物理第54页，该页未印页码，表3-10续表第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "54"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，供电侧先核对蓄电池和电缆。起动机内部列有换向器、碳刷及其弹簧、电磁开关主触点和轴承。",
+    "positive": true,
+    "must": [
+      "碳刷",
+      "蓄电池"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里起动机转动无力有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.22）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS｜发动机已起动后起动机仍转动并有尖响",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第54页",
+        "locator": "PDF物理第54页，该页未印页码，表3-10续表第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "54"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，供电侧先核对蓄电池和电缆。起动机内部列有换向器、碳刷及其弹簧、电磁开关主触点和轴承。",
+    "positive": true,
+    "must": [
+      "碳刷",
+      "蓄电池"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里起动机转动无力有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“英文手册里起动机转动无力有哪些原因？”。目前还不能只凭这一现象确定具体故障。\n\n手册故障表供核对（雷沃）：供电不足或电缆接触差之外，换向器烧蚀沾油、碳刷磨损或压力不足、电磁开关主触点烧蚀、轴承损坏也在本行。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-031",
+      "KB-LOVOL-TA-EN-TS-032",
+      "KB-LOVOL-TA-EN-TS-030"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里起动机转动无力有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 DF354G2。你描述的是“英文手册里起动机转动无力有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "general",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-SVC-039",
+      "KB-DF-G2-DEVONN-MT-001",
+      "TK-2670"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机已起动，起动机还在转并有尖响，英文手册列了哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS｜发动机已起动后起动机仍转动并有尖响",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第54页",
+        "locator": "PDF物理第54页，该页未印页码，表3-10续表第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "54"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，厂方表格并列了继电器触点粘连、钥匙开关未复位和起动机内部回位或齿轮问题。",
+    "positive": true,
+    "must": [
+      "继电器",
+      "钥匙开关"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机已起动，起动机还在转并有尖响，英文手册列了哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS｜发动机已起动后起动机仍转动并有尖响",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第54页",
+        "locator": "PDF物理第54页，该页未印页码，表3-10续表第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "54"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，厂方表格并列了继电器触点粘连、钥匙开关未复位和起动机内部回位或齿轮问题。",
+    "positive": true,
+    "must": [
+      "继电器",
+      "钥匙开关"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机已起动，起动机还在转并有尖响，英文手册列了哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS｜发动机已起动后起动机仍转动并有尖响",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第54页",
+        "locator": "PDF物理第54页，该页未印页码，表3-10续表第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "54"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，厂方表格并列了继电器触点粘连、钥匙开关未复位和起动机内部回位或齿轮问题。",
+    "positive": true,
+    "must": [
+      "继电器",
+      "钥匙开关"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机已起动，起动机还在转并有尖响，英文手册列了哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“发动机已起动，起动机还在转并有尖响，英文手册列了哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-031",
+      "KB-LOVOL-TA-EN-TS-030",
+      "KB-LOVOL-TA-EN-TS-032"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "发动机已起动，起动机还在转并有尖响，英文手册列了哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 DF354G2。你描述的是“发动机已起动，起动机还在转并有尖响，英文手册列了哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "general",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-SVC-039",
+      "KB-DF-G2-DEVONN-MT-001",
+      "TK-2678"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册交流发电机完全不发电，有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT｜交流发电机完全不发电时核对接线与内部电路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第1项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.12）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，本行列出电缆连接、转子回路、整流二极管、碳刷和调节器五处候选。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列电缆接触不良、接反或断路，发电机转子回路断路，整流二极管损坏，碳刷接触不良和调节器损坏。",
+    "positive": true,
+    "must": [
+      "整流二极管",
+      "转子"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册交流发电机完全不发电，有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT｜交流发电机完全不发电时核对接线与内部电路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第1项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.12）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，本行列出电缆连接、转子回路、整流二极管、碳刷和调节器五处候选。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列电缆接触不良、接反或断路，发电机转子回路断路，整流二极管损坏，碳刷接触不良和调节器损坏。",
+    "positive": true,
+    "must": [
+      "整流二极管",
+      "转子"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册交流发电机完全不发电，有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT｜交流发电机完全不发电时核对接线与内部电路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第1项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.12）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，本行列出电缆连接、转子回路、整流二极管、碳刷和调节器五处候选。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列电缆接触不良、接反或断路，发电机转子回路断路，整流二极管损坏，碳刷接触不良和调节器损坏。",
+    "positive": true,
+    "must": [
+      "整流二极管",
+      "转子"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册交流发电机完全不发电，有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“英文手册交流发电机完全不发电，有哪些原因？”。目前还不能只凭这一现象确定具体故障。\n\n手册故障表供核对（雷沃）：电缆接触不良、接反或断开，转子回路断路，整流二极管、碳刷或调节器故障都在该表。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-033",
+      "KB-LOVOL-TA-EN-TS-030",
+      "KB-LOVOL-TA-EN-TS-034",
+      "KB-LOVOL-TA-EN-TS-027",
+      "KB-LOVOL-TA-EN-TS-035"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册交流发电机完全不发电，有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-SVC-026",
+      "KB-DF-G2-DEVONN-SVC-006",
+      "KB-DF-G2-DEVONN-SVC-034"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册发电机充电不足要查哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.19）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT｜交流发电机完全不发电时核对接线与内部电路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第1项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表将候选分为发电机传动皮带、碳刷与滑环、充电调节器和蓄电池状态。",
+    "positive": true,
+    "must": [
+      "滑环",
+      "皮带"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册发电机充电不足要查哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.19）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT｜交流发电机完全不发电时核对接线与内部电路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第1项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表将候选分为发电机传动皮带、碳刷与滑环、充电调节器和蓄电池状态。",
+    "positive": true,
+    "must": [
+      "滑环",
+      "皮带"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册发电机充电不足要查哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.19）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT｜交流发电机完全不发电时核对接线与内部电路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第1项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表将候选分为发电机传动皮带、碳刷与滑环、充电调节器和蓄电池状态。",
+    "positive": true,
+    "must": [
+      "滑环",
+      "皮带"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册发电机充电不足要查哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“英文手册发电机充电不足要查哪些原因？”。目前还不能只凭这一现象确定具体故障。\n\n手册故障表供核对（雷沃）：传动带松弛、碳刷接触差或滑环沾油、调节器故障，以及蓄电池缺液、硫化或老化均可导致充电不足。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-034",
+      "KB-LOVOL-TA-EN-TS-033",
+      "KB-LOVOL-TA-EN-TS-035",
+      "KB-LOVOL-TA-EN-TS-037",
+      "KB-LOVOL-TA-EN-TS-031"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册发电机充电不足要查哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 DF354G2。你描述的是“英文手册发电机充电不足要查哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-034",
+      "KB-DF-G2-DEVONN-SVC-015",
+      "KB-DF-G2-DEVONN-SVC-017",
+      "KB-DF-G2-DEVONN-SVC-026",
+      "KB-DF-G2-DEVONN-SVC-036"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里充电电流太高、灯泡反复烧坏是什么原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.42）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE｜蓄电池放电电流异常偏大时区分内外短路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-12第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表第 3 项指向充电调节器调节电压过高，未在该行给出具体电压值。",
+    "positive": true,
+    "must": [
+      "调节器",
+      "电压过高"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里充电电流太高、灯泡反复烧坏是什么原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.42）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE｜蓄电池放电电流异常偏大时区分内外短路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-12第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表第 3 项指向充电调节器调节电压过高，未在该行给出具体电压值。",
+    "positive": true,
+    "must": [
+      "调节器",
+      "电压过高"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里充电电流太高、灯泡反复烧坏是什么原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.42）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE｜蓄电池放电电流异常偏大时区分内外短路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-12第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表第 3 项指向充电调节器调节电压过高，未在该行给出具体电压值。",
+    "positive": true,
+    "must": [
+      "调节器",
+      "电压过高"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里充电电流太高、灯泡反复烧坏是什么原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“手册里充电电流太高、灯泡反复烧坏是什么原因？”。目前还不能只凭这一现象确定具体故障。\n\n手册故障表供核对（雷沃）：原表把这一组合表现指向调节器调节电压过高，或调节器磁线圈焊接失效。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-035",
+      "KB-LOVOL-TA-EN-TS-036",
+      "KB-LOVOL-TA-EN-TS-034"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里充电电流太高、灯泡反复烧坏是什么原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-006",
+      "KB-DF-G2-DEVONN-SVC-021"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册蓄电池放电电流过大，内外短路原因如何区分？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE｜蓄电池放电电流异常偏大时区分内外短路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-12第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.27）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，按原表区分外部导线或极桩间短路与电池内部极板、隔板故障。",
+    "positive": true,
+    "must": [
+      "极桩",
+      "极板"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-PM-014",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册蓄电池放电电流过大，内外短路原因如何区分？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE｜蓄电池放电电流异常偏大时区分内外短路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-12第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.27）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，按原表区分外部导线或极桩间短路与电池内部极板、隔板故障。",
+    "positive": true,
+    "must": [
+      "极桩",
+      "极板"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-PM-014",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册蓄电池放电电流过大，内外短路原因如何区分？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE｜蓄电池放电电流异常偏大时区分内外短路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-12第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.27）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW｜交流发电机能发电但蓄电池充电不足",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH｜充电电流偏高且灯泡反复烧坏",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第55页，印刷第15页",
+        "locator": "PDF物理第55页，印刷第15页，表3-11第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "55",
+          "printed": "15"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK｜起动机转动无力或带不动发动机",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-10第2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，按原表区分外部导线或极桩间短路与电池内部极板、隔板故障。",
+    "positive": true,
+    "must": [
+      "极桩",
+      "极板"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "KB-LOVOL-TE-SM034-PM-014",
+      "KB-LOVOL-TE-SM034-EL-STARTER-WEAK"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册蓄电池放电电流过大，内外短路原因如何区分？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“英文手册蓄电池放电电流过大，内外短路原因如何区分？”。目前还不能只凭这一现象确定具体故障。\n\n手册故障表供核对（雷沃）：外部线路短路、端子间被金属物或溢出的电解液连通，或极板材料脱落、隔板损坏引发内部短路，都可能导致大电流。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-036",
+      "KB-LOVOL-TA-EN-TS-035",
+      "KB-LOVOL-TA-EN-TS-038",
+      "KB-LOVOL-TA-EN-TS-037",
+      "KB-LOVOL-TA-EN-TS-030"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册蓄电池放电电流过大，内外短路原因如何区分？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 DF354G2。你描述的是“英文手册蓄电池放电电流过大，内外短路原因如何区分？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-FT-007",
+      "KB-DF-G2-DEVONN-FT-001",
+      "KB-DF-G2-DEVONN-SVC-021",
+      "KB-DF-G2-DEVONN-SVC-032",
+      "KB-DF-G2-DEVONN-SVC-037"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里水温表持续指低温或高温的原因有何区别？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE｜水温表持续指低温或高温时区分仪表回路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第1、2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.32）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，低温行先看断路或接触不良，高温行先看短路。两行均涉及水温传感器和水温表，仪表读数仍需与实际温度区分。",
+    "positive": true,
+    "must": [
+      "断路",
+      "短路"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里水温表持续指低温或高温的原因有何区别？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE｜水温表持续指低温或高温时区分仪表回路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第1、2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.32）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，低温行先看断路或接触不良，高温行先看短路。两行均涉及水温传感器和水温表，仪表读数仍需与实际温度区分。",
+    "positive": true,
+    "must": [
+      "断路",
+      "短路"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里水温表持续指低温或高温的原因有何区别？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE｜水温表持续指低温或高温时区分仪表回路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第1、2项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.32）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，低温行先看断路或接触不良，高温行先看短路。两行均涉及水温传感器和水温表，仪表读数仍需与实际温度区分。",
+    "positive": true,
+    "must": [
+      "断路",
+      "短路"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里水温表持续指低温或高温的原因有何区别？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“手册里水温表持续指低温或高温的原因有何区别？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-039"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里水温表持续指低温或高温的原因有何区别？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 DF354G2。你描述的是“手册里水温表持续指低温或高温的原因有何区别？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "general",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-038",
+      "TK-2216"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里机油压力表指示异常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE｜机油压力表指示异常时区分仪表线路与传感器",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.30）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE｜配有气压表的机型出现气压表指示异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第4项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 仅在实车装有相应气压表及气路时使用。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，表中列线路短路或断路、机油压力传感器回路接触不良及机油压力表故障。",
+    "positive": true,
+    "must": [
+      "传感器",
+      "线路"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "KB-LOVOL-TE-SM034-PM-009",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-012"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里机油压力表指示异常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE｜机油压力表指示异常时区分仪表线路与传感器",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.30）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE｜配有气压表的机型出现气压表指示异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第4项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 仅在实车装有相应气压表及气路时使用。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，表中列线路短路或断路、机油压力传感器回路接触不良及机油压力表故障。",
+    "positive": true,
+    "must": [
+      "传感器",
+      "线路"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "KB-LOVOL-TE-SM034-PM-009",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-012"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里机油压力表指示异常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE｜机油压力表指示异常时区分仪表线路与传感器",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.30）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE｜配有气压表的机型出现气压表指示异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第4项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 仅在实车装有相应气压表及气路时使用。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，表中列线路短路或断路、机油压力传感器回路接触不良及机油压力表故障。",
+    "positive": true,
+    "must": [
+      "传感器",
+      "线路"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "KB-LOVOL-TE-SM034-PM-009",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-012"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里机油压力表指示异常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“手册里机油压力表指示异常有哪些原因？”。目前还不能只凭这一现象确定具体故障。\n\n手册故障表供核对（雷沃）：本册将指针满量程与线路断路相联系，也列压力传感器回路开路、短路或接触不良。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-043",
+      "KB-LOVOL-TA-EN-TS-041",
+      "KB-LOVOL-TA-EN-TS-039",
+      "KB-LOVOL-TA-EN-TS-049",
+      "KB-LOVOL-TA-EN-TS-001"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里机油压力表指示异常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是东风 DF354G2。你描述的是“手册里机油压力表指示异常有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-FT-002",
+      "KB-DF-G2-DEVONN-SVC-016",
+      "KB-DF-G2-DEVONN-MT-001",
+      "KB-DF-G2-DEVONN-SVC-026"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原车带气压表，手册里气压表指示不正常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE｜配有气压表的机型出现气压表指示异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第4项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.26）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 仅在实车装有相应气压表及气路时使用。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE｜机油压力表指示异常时区分仪表线路与传感器",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.13）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表的两个检查方向为气压表本体损坏和连接气管漏气。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表并列气压表本体损坏和连接气管漏气。",
+    "positive": true,
+    "must": [
+      "气压表",
+      "气管漏气"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "KB-LOVOL-TE-SM034-TS-015",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-MD-004"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原车带气压表，手册里气压表指示不正常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE｜配有气压表的机型出现气压表指示异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第4项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.26）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 仅在实车装有相应气压表及气路时使用。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE｜机油压力表指示异常时区分仪表线路与传感器",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.13）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表的两个检查方向为气压表本体损坏和连接气管漏气。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表并列气压表本体损坏和连接气管漏气。",
+    "positive": true,
+    "must": [
+      "气压表",
+      "气管漏气"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "KB-LOVOL-TE-SM034-TS-015",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-MD-004"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原车带气压表，手册里气压表指示不正常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE｜配有气压表的机型出现气压表指示异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第4项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.26）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 仅在实车装有相应气压表及气路时使用。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE｜机油压力表指示异常时区分仪表线路与传感器",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第56页",
+        "locator": "PDF物理第56页，该页未印页码，表3-13第3项",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.13）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "56"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "answer": "这本手册的图表记载，原表的两个检查方向为气压表本体损坏和连接气管漏气。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表并列气压表本体损坏和连接气管漏气。",
+    "positive": true,
+    "must": [
+      "气压表",
+      "气管漏气"
+    ],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "KB-LOVOL-TE-SM034-TS-015",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-MD-004"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原车带气压表，手册里气压表指示不正常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "你咨询的是雷沃 TA854。你描述的是“原车带气压表，手册里气压表指示不正常有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-043",
+      "KB-LOVOL-TA-EN-TS-039",
+      "KB-LOVOL-TA-EN-TS-013",
+      "KB-LOVOL-TA-EN-TS-041"
+    ]
+  },
+  {
+    "id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原车带气压表，手册里气压表指示不正常有哪些原因？"
+        }
+      ]
+    },
+    "status": 200,
+    "references": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "positive": false,
+    "must": [],
+    "missing": [],
+    "pass": true,
+    "support": "reference_only",
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-SVC-006",
+      "KB-DF-G2-DEVONN-SVC-018",
+      "KB-DF-G2-DEVONN-SVC-026",
+      "KB-DF-G2-DEVONN-FT-002"
+    ]
+  }
+]
