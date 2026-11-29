@@ -5,20 +5,20 @@
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
     "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "d39390c8e4c6c44293d8eb8c27d7e347bb6b885662829c145367ba7bd29fe66c",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "b35dc8e1d9a336baa71aed81b3bc3570286a305ce942893d8ca44e7e76f1808e",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "60e813389b02aac78f16b9ac1d5cbade092446dbc154d9c7b6651bd966f1b924",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 192,
-    "archived_entries": 11746,
+    "archived_entries": 11747,
     "learning_entries": 6875,
-    "total_library_entries": 18621,
+    "total_library_entries": 18622,
     "knowledge_documents": 248,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18630,
+    "retrieval_chunks": 18631,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -30,7 +30,7 @@
     {
       "label": "东方红",
       "sources": 43,
-      "entries": 1490
+      "entries": 1491
     },
     {
       "label": "ISEKI",
@@ -201,7 +201,7 @@
   "entry_types": {
     "安全操作": 951,
     "操作/维护知识": 4755,
-    "维护/故障知识": 5292,
+    "维护/故障知识": 5293,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -220,7 +220,7 @@
     "培训视频": 9
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10319,
+    "整机／维保PDF": 10320,
     "维护网页": 544,
     "报道背景": 2,
     "交机培训PDF": 252,
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8177,
+    "PDF链接＋来源记录": 8178,
     "网页链接＋来源记录": 535,
     "其他存放方式": 35,
     "视频链接＋来源记录": 32
@@ -354,7 +354,8 @@
     "已核对所列原册页的图文及印刷页码。": 23,
     "证据页文本及图像已核验。仅限引用选页及对应实装部件。": 24,
     "已核对引用页原文和原厂电子章节。": 1,
-    "引用选页已核对。已对照原厂电子章节及纸册图文。": 5
+    "引用选页已核对。已对照原厂电子章节及纸册图文。": 5,
+    "引用选页已核对，已核对原厂手册表格对应关系。": 1
   },
   "research": {
     "reports": 3,
@@ -2941,7 +2942,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/LF1504/来源记录.md",
       "source_url": "https://www.nongjitong.com/product/yto_lf1504_tractor.html",
-      "entry_count": 204,
+      "entry_count": 205,
       "entry_ids": [
         "KB-YTO-LF1504-001",
         "KB-YTO-LF1504-002",
@@ -3146,7 +3147,8 @@
         "KB-YTO-LF1504-ELEC-013",
         "KB-YTO-LF1504-ELEC-014",
         "KB-YTO-LF1504-ELEC-015",
-        "KB-YTO-LF1504-ELEC-016"
+        "KB-YTO-LF1504-ELEC-016",
+        "KB-YTO-LF1504-044A"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_LF1504.md",

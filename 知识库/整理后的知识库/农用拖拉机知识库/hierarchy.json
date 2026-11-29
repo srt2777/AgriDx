@@ -768,6 +768,14 @@
           "evidence_terms": [
             "机具线束"
           ]
+        },
+        {
+          "id": "cab-dome-light",
+          "name": "驾驶室顶灯",
+          "evidence_terms": [
+            "驾驶室顶灯",
+            "顶灯开关"
+          ]
         }
       ]
     },
@@ -131088,6 +131096,18 @@
           "part_ids": [
             "fuel-filter",
             "fuel-lift-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LF1504-044A",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "cab-dome-light",
+            "fuse"
           ]
         }
       ]
