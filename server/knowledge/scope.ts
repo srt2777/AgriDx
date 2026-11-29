@@ -616,6 +616,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const airBrakes = airBrakeMention && !noAirBrakes;
   const directDrive = /\bDirect\s*Drive\b/i;
   const autoQuad = /\bAutoQuad\s*(?:Plus\b|\+)/i;
+  const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
   const premiumFrontHitch = /增强型前(?:部|置)?悬挂|\bPremium Front Hitch\b/i;
   const deniedOption = (option: RegExp) => new RegExp('(?:不是|并非|不属于|未确认|不确定)\\s*(?:' + option.source + ')', 'i').test(configurationText);
   const optionSignals: [ServiceOption, boolean][] = [
@@ -623,6 +624,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['autoquad_plus', equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
     ['rated_50_kmh', equipmentMentioned(configurationText, /(?:额定|标称|最高车速|是)\s*50\s*(?:km\/h|公里\/小时)|50\s*(?:km\/h|公里\/小时)\s*(?:配置|版)|rated(?: speed)?\s*50\s*km\/h/i) &&
       !/(?:额定|标称|最高车速)\s*40\s*(?:km\/h|公里\/小时)/i.test(configurationText) && !deniedOption(/50\s*(?:km\/h|公里\/小时)/i)],
+    ['e19_powershift', equipmentMentioned(configurationText, e19PowerShift) && !deniedOption(e19PowerShift) &&
+      !/\b(?:AutoPowr|IVT)\b|无级变速/i.test(configurationText)],
     ['rear_hitch', equipmentMentioned(configurationText, /后(?:部|置)?悬挂|\brear hitch\b/i) && !frontHitch],
     ['premium_front_hitch', equipmentMentioned(configurationText, premiumFrontHitch) && !deniedOption(premiumFrontHitch) &&
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],

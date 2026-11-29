@@ -131769,6 +131769,61 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
     }
   ]
 }
