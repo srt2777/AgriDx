@@ -1,0 +1,17 @@
+[
+  {
+    "path": "AgriDx-300k-work/development-knowledge-wave13-20261129",
+    "ref": "refs/heads/codex/development-knowledge-wave13-20261129",
+    "sha": "22250b57a504b66a8c0765a41e367305ede599d1"
+  },
+  {
+    "path": "AgriDx-300k-work/development-knowledge-wave14-20261129",
+    "ref": "refs/heads/codex/development-knowledge-wave14-20261129",
+    "sha": "0e5c0fc77257272afe3fdcd615611f536306c651"
+  },
+  {
+    "path": "AgriDx-300k-work/development-knowledge-wave16-20261129",
+    "ref": "refs/heads/codex/development-knowledge-wave16-20261129",
+    "sha": "37a22d6b55477d4dabbed521e2e9bfe0d1a88ff1"
+  }
+]

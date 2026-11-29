@@ -1,0 +1,38 @@
+{
+  "github_blob_working_copies": {
+    "files": 3855,
+    "bytes": 9804529664
+  },
+  "exact_local_duplicates": {
+    "files": 111,
+    "bytes": 235020288
+  },
+  "reproducible_dependencies_and_builds": {
+    "files": 46,
+    "bytes": 576471040
+  },
+  "exact_github_branch_checkouts": {
+    "files": 3,
+    "bytes": 1233956864
+  },
+  "authenticated_git_bundle_checkouts": {
+    "files": 34,
+    "bytes": 9981964288
+  },
+  "authenticated_knowledge_curated_files": {
+    "files": 0,
+    "bytes": 0
+  },
+  "authenticated_primary_pdfs": {
+    "parts": 0,
+    "files": 0,
+    "bytes": 0
+  },
+  "authenticated_supplemental_pdfs": {
+    "parts": 0,
+    "files": 0,
+    "bytes": 0
+  },
+  "archive_release_published": false,
+  "total_allocated_bytes": 21831942144
+}
