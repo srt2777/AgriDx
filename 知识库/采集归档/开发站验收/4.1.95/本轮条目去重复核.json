@@ -1,0 +1,351 @@
+{
+  "product": "207b37cf61eb930b2d4c3d09fcdb75a36d4485d5",
+  "comparison_main": "623fe7a64214ef2f04431dd6a800af1d54424f63",
+  "new_technical_entries": 46,
+  "new_entries": [
+    {
+      "entry_id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+      "source_id": "SRC-JD-6R-OMAL234820"
+    },
+    {
+      "entry_id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+      "source_id": "SRC-JD-6R-OMAL234820"
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+      "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936"
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+      "source_id": "SRC-JD-6R-OMAL234820"
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+      "source_id": "SRC-JD-6R-OMAL234820"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ACU-523966-31",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-000190-00",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-000627-01",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-001110-31",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-002005-14",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-600006-31",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-HCU-523910-02",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-SCU-523910-02",
+      "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN"
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-LOWER-PATH",
+      "source_id": "SRC-YTO-1604-1804-HYD2015"
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+      "source_id": "SRC-YTO-1604-1804-HYD2015"
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-PUMP-IDENTITY",
+      "source_id": "SRC-YTO-1604-1804-HYD2015"
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-RAISE-BYPASS",
+      "source_id": "SRC-YTO-1604-1804-HYD2015"
+    }
+  ],
+  "relation_counts": {
+    "same_source_similar": 11
+  },
+  "review": [
+    {
+      "pair_id": "DP-13570dfc53aacb77",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+      "jaccard": 0.9115,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522199.31 换档拨叉轴 2 分离卡滞并朝向位置 1",
+      "b_title": "e19 PTP 522201.31 换档拨叉轴 1 分离卡滞并朝向位置 1",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-1ba3dd386e1a0bf4",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+      "jaccard": 0.9241,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522200.31 换档拨叉轴 1 分离卡滞并朝向位置 2",
+      "b_title": "e19 PTP 522201.31 换档拨叉轴 1 分离卡滞并朝向位置 1",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-1e1031a5fe174ec7",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+      "jaccard": 0.8929,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522197.31 换档拨叉轴 3 分离卡滞并朝向位置 1",
+      "b_title": "e19 PTP 522200.31 换档拨叉轴 1 分离卡滞并朝向位置 2",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-5028e9fe866f516d",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+      "jaccard": 0.8961,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522198.31 换档拨叉轴 2 分离卡滞并朝向位置 2",
+      "b_title": "e19 PTP 522201.31 换档拨叉轴 1 分离卡滞并朝向位置 1",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-649eb4a91341f67e",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+      "jaccard": 0.89,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522199.31 换档拨叉轴 2 分离卡滞并朝向位置 1",
+      "b_title": "e19 PTP 522200.31 换档拨叉轴 1 分离卡滞并朝向位置 2",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-7497b387e8d57106",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+      "jaccard": 0.9243,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522198.31 换档拨叉轴 2 分离卡滞并朝向位置 2",
+      "b_title": "e19 PTP 522200.31 换档拨叉轴 1 分离卡滞并朝向位置 2",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-b1821377a82316fb",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+      "jaccard": 0.9272,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522197.31 换档拨叉轴 3 分离卡滞并朝向位置 1",
+      "b_title": "e19 PTP 522201.31 换档拨叉轴 1 分离卡滞并朝向位置 1",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-b697484786463d21",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+      "jaccard": 0.9085,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522197.31 换档拨叉轴 3 分离卡滞并朝向位置 1",
+      "b_title": "e19 PTP 522198.31 换档拨叉轴 2 分离卡滞并朝向位置 2",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-e00ead07bc0d6c5c",
+      "a": "KB-JD-7M-K5-ROW-HCU-523910-02",
+      "b": "KB-JD-7M-K5-ROW-SCU-523910-02",
+      "jaccard": 0.8111,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "HCU 523910.02 后悬挂架控制单元故障",
+      "b_title": "SCU 523910.02 选择控制阀控制单元故障",
+      "a_locator": "PDF物理第313页，印刷第155-11页",
+      "b_locator": "PDF物理第317页，印刷第155-15页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-e6e921ab028faec3",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+      "jaccard": 0.918,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522198.31 换档拨叉轴 2 分离卡滞并朝向位置 2",
+      "b_title": "e19 PTP 522199.31 换档拨叉轴 2 分离卡滞并朝向位置 1",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    },
+    {
+      "pair_id": "DP-f7635f57e641c633",
+      "a": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+      "b": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+      "jaccard": 0.9241,
+      "cosine": null,
+      "cross_source": false,
+      "tier": "same_source_similar",
+      "a_title": "e19 PTP 522197.31 换档拨叉轴 3 分离卡滞并朝向位置 1",
+      "b_title": "e19 PTP 522199.31 换档拨叉轴 2 分离卡滞并朝向位置 1",
+      "a_locator": "PDF物理第313页，印刷第110-7页",
+      "b_locator": "PDF物理第313页，印刷第110-7页",
+      "decision": "保留独立报码原表行。PTP 报码按各拨叉轴和挡位记录。HCU 与 SCU 同号分别属于后悬挂和选择控制阀。"
+    }
+  ],
+  "remaining_repository_legacy_warnings": 123
+}
