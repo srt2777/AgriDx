@@ -1,0 +1,1538 @@
+{
+  "baselineCommit": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+  "generatedAt": "2026-11-24T04:41:55.406Z",
+  "scope": "本地产品 Agent 与 localhost Express /api/chat",
+  "version": "4.1.83",
+  "manual": {
+    "sha256": "37aca9cc22a9da40f1c3a0a0ce3122068f6e5b84458a94140d7424e186859397",
+    "bytes": 42732963,
+    "pages": 172
+  },
+  "originalEntryCount": 3,
+  "addedEntries": 0,
+  "totals": {
+    "archiveDetails": 3,
+    "agentSearch": 24,
+    "http": 30,
+    "agentModelRowPairs": 20,
+    "httpStatus200": 30,
+    "externalModelAttempts": 0
+  },
+  "originals": [
+    {
+      "entry": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "source": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "checkedRows": [
+        33,
+        34,
+        35
+      ],
+      "content": "- 报码释义：SPN 3071 FMI 01｜原表第33行，油门手柄传感器读数低于规定值。\n- 报码释义：SPN 3071 FMI 02｜原表第34行，油门手柄传感器读数高于规定值。\n- 报码释义：SPN 3071 FMI 03｜原表第35行，油门手柄传感器读数异常。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "entry": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "source": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "pages": {
+        "pdf": "151",
+        "printed": "150"
+      },
+      "checkedRows": [
+        60
+      ],
+      "content": "- 报码释义：SPN 9501 FMI 00｜原表第60行，故障描述为车型分类设定数据（Class setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第151页；印刷第150页；故障排查·SPN/FMI表。"
+    },
+    {
+      "entry": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "source": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "pages": {
+        "pdf": "152",
+        "printed": "151"
+      },
+      "checkedRows": [
+        61
+      ],
+      "content": "- 报码释义：SPN 9502 FMI 00｜原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第152页；印刷第151页；故障排查·SPN/FMI表。"
+    }
+  ],
+  "agentSearch": [
+    {
+      "query": "井关TG6407 仪表显示 SPN 3071 FMI 01，手册这行怎么写？",
+      "model": "TG6407",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 01"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6407 仪表显示 SPN 3071 FMI 02，手册这行怎么写？",
+      "model": "TG6407",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 02"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6407 仪表显示 SPN 3071 FMI 03，手册这行怎么写？",
+      "model": "TG6407",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 03"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6407 仪表显示 SPN 9501 FMI 00，手册这行怎么写？",
+      "model": "TG6407",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "151",
+        "printed": "150"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9501 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第151页；印刷第150页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6407 仪表显示 SPN 9502 FMI 00，手册这行怎么写？",
+      "model": "TG6407",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "152",
+        "printed": "151"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9502 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第152页；印刷第151页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "SPN 3071 油门手柄传感器告警",
+      "model": "TG6407",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "pending",
+      "referenceOnly": true,
+      "clarification": {
+        "text": "这组信息还不能定位到本册故障码表的同一行。",
+        "question": "请抄录仪表上与 SPN 3071 同一条报码的 FMI。"
+      }
+    },
+    {
+      "query": "井关TG6507 仪表显示 SPN 3071 FMI 01，手册这行怎么写？",
+      "model": "TG6507",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 01"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6507 仪表显示 SPN 3071 FMI 02，手册这行怎么写？",
+      "model": "TG6507",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 02"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6507 仪表显示 SPN 3071 FMI 03，手册这行怎么写？",
+      "model": "TG6507",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 03"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6507 仪表显示 SPN 9501 FMI 00，手册这行怎么写？",
+      "model": "TG6507",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "151",
+        "printed": "150"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9501 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第151页；印刷第150页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6507 仪表显示 SPN 9502 FMI 00，手册这行怎么写？",
+      "model": "TG6507",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "152",
+        "printed": "151"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9502 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第152页；印刷第151页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "SPN 3071 油门手柄传感器告警",
+      "model": "TG6507",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "pending",
+      "referenceOnly": true,
+      "clarification": {
+        "text": "这组信息还不能定位到本册故障码表的同一行。",
+        "question": "请抄录仪表上与 SPN 3071 同一条报码的 FMI。"
+      }
+    },
+    {
+      "query": "井关TG6557 仪表显示 SPN 3071 FMI 01，手册这行怎么写？",
+      "model": "TG6557",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 01"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6557 仪表显示 SPN 3071 FMI 02，手册这行怎么写？",
+      "model": "TG6557",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 02"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6557 仪表显示 SPN 3071 FMI 03，手册这行怎么写？",
+      "model": "TG6557",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 03"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6557 仪表显示 SPN 9501 FMI 00，手册这行怎么写？",
+      "model": "TG6557",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "151",
+        "printed": "150"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9501 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第151页；印刷第150页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6557 仪表显示 SPN 9502 FMI 00，手册这行怎么写？",
+      "model": "TG6557",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "152",
+        "printed": "151"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9502 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第152页；印刷第151页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "SPN 3071 油门手柄传感器告警",
+      "model": "TG6557",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "pending",
+      "referenceOnly": true,
+      "clarification": {
+        "text": "这组信息还不能定位到本册故障码表的同一行。",
+        "question": "请抄录仪表上与 SPN 3071 同一条报码的 FMI。"
+      }
+    },
+    {
+      "query": "井关TG6687 仪表显示 SPN 3071 FMI 01，手册这行怎么写？",
+      "model": "TG6687",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 01"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6687 仪表显示 SPN 3071 FMI 02，手册这行怎么写？",
+      "model": "TG6687",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 02"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6687 仪表显示 SPN 3071 FMI 03，手册这行怎么写？",
+      "model": "TG6687",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 3071 FMI 03"
+      ],
+      "text": "- 手册要点：SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或更换部件的判据。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第150页；印刷第149页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6687 仪表显示 SPN 9501 FMI 00，手册这行怎么写？",
+      "model": "TG6687",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "151",
+        "printed": "150"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9501 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第151页；印刷第150页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "井关TG6687 仪表显示 SPN 9502 FMI 00，手册这行怎么写？",
+      "model": "TG6687",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "152",
+        "printed": "151"
+      },
+      "applicability": "matched",
+      "referenceOnly": false,
+      "faultCodes": [
+        "SPN 9502 FMI 00"
+      ],
+      "text": "- 手册要点：SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。\n- 适用限制：本册故障码表的四列均标适用，包括 TG6407/TG6507 双离合器、TG6507/TG6687 HST、TG6557 标准型、TG6687 标准型。原表按 SPN 和 FMI 两列查值，未列控制器前缀或设定操作。\n- 证据：SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN；PDF物理第152页；印刷第151页；故障排查·SPN/FMI表。"
+    },
+    {
+      "query": "SPN 3071 油门手柄传感器告警",
+      "model": "TG6687",
+      "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+      "pages": {
+        "pdf": "150",
+        "printed": "149"
+      },
+      "applicability": "pending",
+      "referenceOnly": true,
+      "clarification": {
+        "text": "这组信息还不能定位到本册故障码表的同一行。",
+        "question": "请抄录仪表上与 SPN 3071 同一条报码的 FMI。"
+      }
+    }
+  ],
+  "http": [
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6407 仪表显示 SPN 3071 FMI 01，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 01"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6407 仪表显示 SPN 3071 FMI 02，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 02"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6407 仪表显示 SPN 3071 FMI 03，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 03"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6407 仪表显示 SPN 9501 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第151页；印刷第150页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "151",
+            "printed": "150"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9501 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6407 仪表显示 SPN 9502 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第152页；印刷第151页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "152",
+            "printed": "151"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9502 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6507 仪表显示 SPN 3071 FMI 01，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 01"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6507 仪表显示 SPN 3071 FMI 02，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 02"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6507 仪表显示 SPN 3071 FMI 03，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 03"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6507 仪表显示 SPN 9501 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第151页；印刷第150页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "151",
+            "printed": "150"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9501 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6507 仪表显示 SPN 9502 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第152页；印刷第151页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "152",
+            "printed": "151"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9502 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6557",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6557 仪表显示 SPN 3071 FMI 01，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 01"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6557",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6557 仪表显示 SPN 3071 FMI 02，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 02"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6557",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6557 仪表显示 SPN 3071 FMI 03，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 03"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6557",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6557 仪表显示 SPN 9501 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第151页；印刷第150页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "151",
+            "printed": "150"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9501 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6557",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6557 仪表显示 SPN 9502 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第152页；印刷第151页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "152",
+            "printed": "151"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9502 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6687",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6687 仪表显示 SPN 3071 FMI 01，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 01，原表第33行，油门手柄传感器读数低于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 01"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6687",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6687 仪表显示 SPN 3071 FMI 02，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 02"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6687",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6687 仪表显示 SPN 3071 FMI 03，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 03，原表第35行，油门手柄传感器读数异常。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 03"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6687",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6687 仪表显示 SPN 9501 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9501 FMI 00，原表第60行，故障描述为车型分类设定数据（Class setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第151页；印刷第150页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "151",
+            "printed": "150"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9501 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "完整报码",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6687",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关TG6687 仪表显示 SPN 9502 FMI 00，手册这行怎么写？"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 9502 FMI 00，原表第61行，故障描述为轮胎直径设定数据（Tire diameter setting data）。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第152页；印刷第151页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第152页；印刷第151页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "152",
+            "printed": "151"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 9502 FMI 00"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "仅有 SPN",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "只记得 SPN 9501"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "这组信息还不能定位到本册故障码表的同一行。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请抄录仪表上与 SPN 9501 同一条报码的 FMI。"
+        }
+      ],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第151页；印刷第150页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "151",
+            "printed": "150"
+          },
+          "applicability": "pending",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "category": "仅有 FMI",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "仪表上 FMI 02"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "这组信息还不能定位到本册故障码表的同一行。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请抄录仪表上与 FMI 02 同一条报码的 SPN。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "控制器",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6557",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "控制器是 ACU，仪表显示 SPN 9501 FMI 00"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "本册故障表只列 SPN 和 FMI，无法核实所报控制器与这行的对应关系。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请核对仪表显示的控制器名称、同一条 SPN/FMI 及随车手册编号。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "错误 FMI",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6687",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "SPN 3071 FMI 00"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "这组信息还不能定位到本册故障码表的同一行。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请按仪表逐条抄录成对的 SPN 和 FMI，并核对随车手册编号。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "多报冲突",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "SPN 9501 FMI 00 和 SPN 9502 FMI 00"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "这组信息还不能定位到本册故障码表的同一行。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请按仪表逐条抄录成对的 SPN 和 FMI，并核对随车手册编号。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "错手册",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "随车手册 1815-912-104-0-EN，SPN 9501 FMI 00"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "尚未找到与所报机型和手册版本均相符的故障表行。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请核对铭牌完整型号、随车手册编号和语言版本，再抄录同一条报码的 SPN 和 FMI。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "错型号",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6657",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "SPN 9501 FMI 00"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "尚未找到与所报机型和手册版本均相符的故障表行。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请核对铭牌完整型号、随车手册编号和语言版本，再抄录同一条报码的 SPN 和 FMI。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "错品牌",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "久保田",
+        "model": "TG6407",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "SPN 9501 FMI 00"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "你咨询的是久保田 TG6407。你描述的是“SPN 9501 FMI 00”。目前还不能只凭这一现象确定具体故障。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "目前已登记来源中没有匹配本次车型的手册范围；不能据此确定部件故障或专用参数。",
+      "questions": [
+        {
+          "text": "异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "结构字段冲突",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6557",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "屏幕报错"
+          }
+        ],
+        "faultCodes": [
+          "SPN 9502 FMI 00",
+          "E-999"
+        ]
+      },
+      "code": 200,
+      "route": "clarify",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "这组信息还不能定位到本册故障码表的同一行。",
+      "sourceNote": "当前信息仅用于核对手册范围及报码，尚未选定可用于本机的故障表行。",
+      "questions": [
+        {
+          "text": "请按仪表逐条抄录成对的 SPN 和 FMI，并核对随车手册编号。"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "category": "补报 FMI",
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "井关",
+        "model": "TG6507",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "井关 TG6507，仪表上只记到 SPN 3071"
+          },
+          {
+            "role": "assistant",
+            "content": "请抄录与 SPN 3071 同一条报码的 FMI。"
+          },
+          {
+            "role": "user",
+            "content": "FMI 02"
+          }
+        ]
+      },
+      "code": 200,
+      "route": "local",
+      "provider": "knowledge-base",
+      "aiAttempts": 0,
+      "understanding": "SPN 3071 FMI 02，原表第34行，油门手柄传感器读数高于规定值。当前环境只启用本地知识检索，本次没有调用外部模型。",
+      "sourceNote": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 型号：TG6407 / TG6507 / TG6557 / TG6687 - 仅适用：限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。 - 资料性质：原厂手册选页，保留原件适用范围及定位。 ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文） PDF物理第150页；印刷第149页；故障排查·SPN/FMI表 KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+      "questions": [],
+      "sources": [
+        {
+          "entryId": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+          "sourceId": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+          "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表",
+          "pages": {
+            "pdf": "150",
+            "printed": "149"
+          },
+          "applicability": "matched",
+          "referenceOnly": false,
+          "faultCodes": [
+            "SPN 3071 FMI 02"
+          ]
+        }
+      ]
+    }
+  ]
+}

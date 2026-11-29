@@ -1,0 +1,1803 @@
+{
+  "archive_commit": "a9585e9dc81553e19e38e647dbb3290815e965a5",
+  "accepted_knowledge_entries": 0,
+  "counts": {
+    "text_pages_checked": 1565,
+    "manuals_checked": 20,
+    "pages_with_paired_headings": 66,
+    "paired_headings": 146,
+    "pages_without_same_page_index_entries": 4,
+    "unindexed_pages_missed_by_topic_keywords": 0
+  },
+  "pages": [
+    {
+      "source_id": "SRC-YTO-LF1504-SMLF150449010",
+      "manual_sha256": "39f55e63e7f50b6e3e51df1502221efdda56dede6ad637ed6ed212c52896d2d9",
+      "page": 100,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-YTO-LF1504-013",
+        "KB-YTO-LF1504-014",
+        "KB-YTO-LF1504-015",
+        "KB-YTO-LF1504-016",
+        "KB-YTO-LF1504-017",
+        "KB-YTO-LF1504-018",
+        "KB-YTO-LF1504-019",
+        "KB-YTO-LF1504-020",
+        "KB-YTO-LF1504-021",
+        "KB2000-20261015-YTOLF1504-138",
+        "KB2000-20261015-YTOLF1504-139"
+      ],
+      "headers": [
+        {
+          "y_pt": 149.3,
+          "cause_x_pt": 275.0,
+          "remedy_x_pt": 428.2,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YTO-LF1504-SMLF150449010",
+      "manual_sha256": "39f55e63e7f50b6e3e51df1502221efdda56dede6ad637ed6ed212c52896d2d9",
+      "page": 103,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-YTO-LF1504-008",
+        "KB-YTO-LF1504-009",
+        "KB-YTO-LF1504-034",
+        "KB-YTO-LF1504-035",
+        "KB-YTO-LF1504-036",
+        "KB2000-20261015-YTOLF1504-141"
+      ],
+      "headers": [
+        {
+          "y_pt": 556.9,
+          "cause_x_pt": 263.8,
+          "remedy_x_pt": 409.1,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YTO-LF1504-SMLF150449010",
+      "manual_sha256": "39f55e63e7f50b6e3e51df1502221efdda56dede6ad637ed6ed212c52896d2d9",
+      "page": 104,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-YTO-LF1504-007",
+        "KB-YTO-LF1504-010",
+        "KB2000-20261015-YTOLF1504-142"
+      ],
+      "headers": [
+        {
+          "y_pt": 213.5,
+          "cause_x_pt": 241.0,
+          "remedy_x_pt": 367.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 562.9,
+          "cause_x_pt": 189.8,
+          "remedy_x_pt": 336.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YTO-LF1504-SMLF150449010",
+      "manual_sha256": "39f55e63e7f50b6e3e51df1502221efdda56dede6ad637ed6ed212c52896d2d9",
+      "page": 105,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-YTO-LF1504-037",
+        "KB-YTO-LF1504-038",
+        "KB-YTO-LF1504-039",
+        "KB-YTO-LF1504-040",
+        "KB-YTO-LF1504-041",
+        "KB2000-20261015-YTOLF1504-143",
+        "KB2000-20261015-YTOLF1504-144",
+        "KB2000-20261015-YTOLF1504-145"
+      ],
+      "headers": [
+        {
+          "y_pt": 166.3,
+          "cause_x_pt": 206.7,
+          "remedy_x_pt": 340.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 511.6,
+          "cause_x_pt": 207.0,
+          "remedy_x_pt": 352.1,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YTO-LF1504-SMLF150449010",
+      "manual_sha256": "39f55e63e7f50b6e3e51df1502221efdda56dede6ad637ed6ed212c52896d2d9",
+      "page": 106,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-YTOLF1504-146",
+        "KB2000-20261015-YTOLF1504-147"
+      ],
+      "headers": [
+        {
+          "y_pt": 334.8,
+          "cause_x_pt": 205.5,
+          "remedy_x_pt": 352.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 595.0,
+          "cause_x_pt": 205.5,
+          "remedy_x_pt": 352.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YTO-LF1504-SMLF150449010",
+      "manual_sha256": "39f55e63e7f50b6e3e51df1502221efdda56dede6ad637ed6ed212c52896d2d9",
+      "page": 107,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-YTO-LF1504-042",
+        "KB-YTO-LF1504-043",
+        "KB2000-20261015-YTOLF1504-148"
+      ],
+      "headers": [
+        {
+          "y_pt": 341.6,
+          "cause_x_pt": 205.9,
+          "remedy_x_pt": 341.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1604-2021",
+      "manual_sha256": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+      "page": 66,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WD-WF-007",
+        "KB2000-20261015-WDWF21-102"
+      ],
+      "headers": [
+        {
+          "y_pt": 187.0,
+          "cause_x_pt": 235.9,
+          "remedy_x_pt": 434.4,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 517.6,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1604-2021",
+      "manual_sha256": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+      "page": 67,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-WDWF21-103",
+        "KB2000-20261015-WDWF21-104"
+      ],
+      "headers": [
+        {
+          "y_pt": 219.7,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 644.3,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1604-2021",
+      "manual_sha256": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+      "page": 68,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WD-WF-008",
+        "KB2000-20261015-WDWF21-105",
+        "KB2000-20261015-WDWF21-106",
+        "KB2000-20261015-WDWF21-107"
+      ],
+      "headers": [
+        {
+          "y_pt": 423.5,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1604-2021",
+      "manual_sha256": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+      "page": 69,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-WDWF21-108",
+        "KB2000-20261015-WDWF21-109"
+      ],
+      "headers": [
+        {
+          "y_pt": 301.7,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 710.3,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1604-2021",
+      "manual_sha256": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+      "page": 70,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-WDWF21-110",
+        "KB2000-20261015-WDWF21-111"
+      ],
+      "headers": [
+        {
+          "y_pt": 298.1,
+          "cause_x_pt": 151.9,
+          "remedy_x_pt": 374.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 659.5,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1604-2021",
+      "manual_sha256": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+      "page": 71,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-WDWF21-112"
+      ],
+      "headers": [
+        {
+          "y_pt": 439.1,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 628.7,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1604-2021",
+      "manual_sha256": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+      "page": 72,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [],
+      "headers": [
+        {
+          "y_pt": 124.6,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1804-2022",
+      "manual_sha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8",
+      "page": 70,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WD-WF-105",
+        "KB2000-20261015-WDWF22-110"
+      ],
+      "headers": [
+        {
+          "y_pt": 186.9,
+          "cause_x_pt": 236.0,
+          "remedy_x_pt": 434.4,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 517.5,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1804-2022",
+      "manual_sha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8",
+      "page": 71,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [],
+      "headers": [
+        {
+          "y_pt": 219.5,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 644.4,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1804-2022",
+      "manual_sha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8",
+      "page": 72,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [],
+      "headers": [
+        {
+          "y_pt": 423.4,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1804-2022",
+      "manual_sha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8",
+      "page": 73,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [],
+      "headers": [
+        {
+          "y_pt": 301.6,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 710.3,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1804-2022",
+      "manual_sha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8",
+      "page": 74,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-WDWF22-111",
+        "KB2000-20261015-WDWF22-112",
+        "KB2000-20261015-WDWF22-113"
+      ],
+      "headers": [
+        {
+          "y_pt": 298.1,
+          "cause_x_pt": 151.9,
+          "remedy_x_pt": 374.2,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 659.4,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1804-2022",
+      "manual_sha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8",
+      "page": 75,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-WDWF22-114",
+        "KB2000-20261015-WDWF22-115"
+      ],
+      "headers": [
+        {
+          "y_pt": 439.0,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 628.8,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WD-WF1404-1804-2022",
+      "manual_sha256": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8",
+      "page": 76,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB2000-20261015-WDWF22-116"
+      ],
+      "headers": [
+        {
+          "y_pt": 124.5,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 435.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WZ-TSME-201803",
+      "manual_sha256": "deb2e5e410475c00ba5e8f2a3fef65c8de85e4b8cc446a33e8893d148e5e7e3a",
+      "page": 55,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WZ-TSME-0298",
+        "KB-WZ-TSME-0299",
+        "KB-WZ-TSME-0300",
+        "KB-WZ-TSME-0301",
+        "KB-WZ-TSME-0302",
+        "KB-WZ-TSME-0303",
+        "KB-WZ-TSME-0304",
+        "KB-WZ-TSME-0305"
+      ],
+      "headers": [
+        {
+          "y_pt": 171.3,
+          "cause_x_pt": 221.4,
+          "remedy_x_pt": 416.3,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 418.5,
+          "cause_x_pt": 231.7,
+          "remedy_x_pt": 425.3,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WZ-TSME-201803",
+      "manual_sha256": "deb2e5e410475c00ba5e8f2a3fef65c8de85e4b8cc446a33e8893d148e5e7e3a",
+      "page": 56,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WZ-TSME-0306",
+        "KB-WZ-TSME-0307",
+        "KB-WZ-TSME-0308",
+        "KB-WZ-TSME-0309",
+        "KB-WZ-TSME-0310"
+      ],
+      "headers": [
+        {
+          "y_pt": 124.8,
+          "cause_x_pt": 222.3,
+          "remedy_x_pt": 419.1,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WZ-TSME-201803",
+      "manual_sha256": "deb2e5e410475c00ba5e8f2a3fef65c8de85e4b8cc446a33e8893d148e5e7e3a",
+      "page": 57,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WZ-TSME-0311",
+        "KB-WZ-TSME-0312",
+        "KB-WZ-TSME-0313",
+        "KB-WZ-TSME-0314",
+        "KB-WZ-TSME-0315"
+      ],
+      "headers": [
+        {
+          "y_pt": 121.5,
+          "cause_x_pt": 235.5,
+          "remedy_x_pt": 425.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WZ-TSME-201803",
+      "manual_sha256": "deb2e5e410475c00ba5e8f2a3fef65c8de85e4b8cc446a33e8893d148e5e7e3a",
+      "page": 58,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WZ-TSME-0316",
+        "KB-WZ-TSME-0317",
+        "KB-WZ-TSME-0318",
+        "KB-WZ-TSME-0319",
+        "KB-WZ-TSME-0320"
+      ],
+      "headers": [
+        {
+          "y_pt": 121.1,
+          "cause_x_pt": 217.1,
+          "remedy_x_pt": 416.3,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WZ-TSME-201803",
+      "manual_sha256": "deb2e5e410475c00ba5e8f2a3fef65c8de85e4b8cc446a33e8893d148e5e7e3a",
+      "page": 59,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WZ-TSME-0321",
+        "KB-WZ-TSME-0322",
+        "KB-WZ-TSME-0323",
+        "KB-WZ-TSME-0324",
+        "KB-WZ-TSME-0325"
+      ],
+      "headers": [
+        {
+          "y_pt": 119.4,
+          "cause_x_pt": 229.8,
+          "remedy_x_pt": 424.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WZ-TSME-201803",
+      "manual_sha256": "deb2e5e410475c00ba5e8f2a3fef65c8de85e4b8cc446a33e8893d148e5e7e3a",
+      "page": 60,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WZ-TSME-0326",
+        "KB-WZ-TSME-0327",
+        "KB-WZ-TSME-0328",
+        "KB-WZ-TSME-0329",
+        "KB-WZ-TSME-0330",
+        "KB-WZ-TSME-0331"
+      ],
+      "headers": [
+        {
+          "y_pt": 117.8,
+          "cause_x_pt": 230.3,
+          "remedy_x_pt": 419.1,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 364.1,
+          "cause_x_pt": 224.6,
+          "remedy_x_pt": 421.4,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-WZ-TSME-201803",
+      "manual_sha256": "deb2e5e410475c00ba5e8f2a3fef65c8de85e4b8cc446a33e8893d148e5e7e3a",
+      "page": 61,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-WZ-TSME-0332",
+        "KB-WZ-TSME-0333",
+        "KB-WZ-TSME-0334",
+        "KB-WZ-TSME-0335",
+        "KB-WZ-TSME-0336",
+        "KB-WZ-TSME-0337"
+      ],
+      "headers": [
+        {
+          "y_pt": 119.0,
+          "cause_x_pt": 222.8,
+          "remedy_x_pt": 421.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 395.7,
+          "cause_x_pt": 244.1,
+          "remedy_x_pt": 425.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 575.1,
+          "cause_x_pt": 244.1,
+          "remedy_x_pt": 425.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YTO-LN2104-OM2018",
+      "manual_sha256": "3345a270e36ff204ad9df4da575a064b5edcd7a5e80d99c79c44459d8d9bf6d3",
+      "page": 69,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-YTO-LN2104-OM2018-039",
+        "KB-YTO-LN2104-OM2018-040",
+        "KB-YTO-LN2104-OM2018-041",
+        "KB-YTO-LN2104-OM2018-042",
+        "KB-YTO-LN2104-OM2018-043",
+        "KB-YTO-LN2104-OM2018-044",
+        "KB-YTO-LN2104-OM2018-045",
+        "KB-YTO-LN2104-OM2018-063"
+      ],
+      "headers": [
+        {
+          "y_pt": 173.9,
+          "cause_x_pt": 189.7,
+          "remedy_x_pt": 336.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 493.1,
+          "cause_x_pt": 206.6,
+          "remedy_x_pt": 340.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-YTO-LN2104-OM2018",
+      "manual_sha256": "3345a270e36ff204ad9df4da575a064b5edcd7a5e80d99c79c44459d8d9bf6d3",
+      "page": 70,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-YTO-LN2104-OM2018-045",
+        "KB-YTO-LN2104-OM2018-063"
+      ],
+      "headers": [
+        {
+          "y_pt": 181.6,
+          "cause_x_pt": 207.0,
+          "remedy_x_pt": 352.2,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-CN-G4-202211",
+      "manual_sha256": "4af64a7e7f52f288966e21e853405f579c6cd379a5231eae87a23a87c932f8fb",
+      "page": 60,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-CN-G4-202211-015",
+        "KB-BENYE-CN-G4-202211-029",
+        "KB-BENYE-CN-G4-202211-030",
+        "KB-BENYE-CN-G4-202211-031"
+      ],
+      "headers": [
+        {
+          "y_pt": 111.2,
+          "cause_x_pt": 186.2,
+          "remedy_x_pt": 403.2,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 367.2,
+          "cause_x_pt": 191.0,
+          "remedy_x_pt": 404.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 551.5,
+          "cause_x_pt": 192.4,
+          "remedy_x_pt": 404.0,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-CN-G4-202211",
+      "manual_sha256": "4af64a7e7f52f288966e21e853405f579c6cd379a5231eae87a23a87c932f8fb",
+      "page": 61,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-CN-G4-202211-032",
+        "KB-BENYE-CN-G4-202211-033",
+        "KB-BENYE-CN-G4-202211-034",
+        "KB-BENYE-CN-G4-202211-035",
+        "KB-BENYE-CN-G4-202211-036",
+        "KB-BENYE-CN-G4-202211-037"
+      ],
+      "headers": [
+        {
+          "y_pt": 89.4,
+          "cause_x_pt": 193.8,
+          "remedy_x_pt": 395.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 409.1,
+          "cause_x_pt": 193.8,
+          "remedy_x_pt": 395.9,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 574.1,
+          "cause_x_pt": 193.8,
+          "remedy_x_pt": 395.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 709.1,
+          "cause_x_pt": 195.7,
+          "remedy_x_pt": 396.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-CN-G4-202211",
+      "manual_sha256": "4af64a7e7f52f288966e21e853405f579c6cd379a5231eae87a23a87c932f8fb",
+      "page": 62,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-CN-G4-202211-012",
+        "KB-BENYE-CN-G4-202211-037",
+        "KB-BENYE-CN-G4-202211-038",
+        "KB-BENYE-CN-G4-202211-039",
+        "KB-BENYE-CN-G4-202211-040"
+      ],
+      "headers": [
+        {
+          "y_pt": 302.9,
+          "cause_x_pt": 209.0,
+          "remedy_x_pt": 410.3,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 500.3,
+          "cause_x_pt": 159.8,
+          "remedy_x_pt": 356.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-CN-G4-202211",
+      "manual_sha256": "4af64a7e7f52f288966e21e853405f579c6cd379a5231eae87a23a87c932f8fb",
+      "page": 63,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-CN-G4-202211-039",
+        "KB-BENYE-CN-G4-202211-041",
+        "KB-BENYE-CN-G4-202211-042",
+        "KB-BENYE-CN-G4-202211-043",
+        "KB-BENYE-CN-G4-202211-044"
+      ],
+      "headers": [
+        {
+          "y_pt": 107.0,
+          "cause_x_pt": 168.6,
+          "remedy_x_pt": 366.1,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 667.4,
+          "cause_x_pt": 231.6,
+          "remedy_x_pt": 411.4,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-CN-G4-202211",
+      "manual_sha256": "4af64a7e7f52f288966e21e853405f579c6cd379a5231eae87a23a87c932f8fb",
+      "page": 64,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-CN-G4-202211-019",
+        "KB-BENYE-CN-G4-202211-045",
+        "KB-BENYE-CN-G4-202211-046",
+        "KB-BENYE-CN-G4-202211-047",
+        "KB-BENYE-CN-G4-202211-048",
+        "KB-BENYE-CN-G4-202211-049"
+      ],
+      "headers": [
+        {
+          "y_pt": 161.3,
+          "cause_x_pt": 223.1,
+          "remedy_x_pt": 403.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 245.9,
+          "cause_x_pt": 233.6,
+          "remedy_x_pt": 413.3,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 424.0,
+          "cause_x_pt": 193.9,
+          "remedy_x_pt": 391.1,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-CN-G4-202211",
+      "manual_sha256": "4af64a7e7f52f288966e21e853405f579c6cd379a5231eae87a23a87c932f8fb",
+      "page": 66,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-CN-G4-202211-053",
+        "KB-BENYE-CN-G4-202211-054",
+        "KB-BENYE-CN-G4-202211-055"
+      ],
+      "headers": [
+        {
+          "y_pt": 63.8,
+          "cause_x_pt": 204.1,
+          "remedy_x_pt": 401.9,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-BY350-BY404-35-40-EN",
+      "manual_sha256": "e5ade71e0113ffef152f722639b0405c121f54639db2a99a6e8d3fe007028e94",
+      "page": 44,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-BY350-BY404-35-40-EN-027",
+        "KB-BENYE-BY350-BY404-35-40-EN-028",
+        "KB-BENYE-BY350-BY404-35-40-EN-029",
+        "KB-BENYE-BY350-BY404-35-40-EN-030",
+        "KB-BENYE-BY350-BY404-35-40-EN-031"
+      ],
+      "headers": [
+        {
+          "y_pt": 177.5,
+          "cause_x_pt": 253.3,
+          "remedy_x_pt": 411.1,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 492.4,
+          "cause_x_pt": 253.2,
+          "remedy_x_pt": 384.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-BY350-BY404-35-40-EN",
+      "manual_sha256": "e5ade71e0113ffef152f722639b0405c121f54639db2a99a6e8d3fe007028e94",
+      "page": 45,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-BY350-BY404-35-40-EN-031",
+        "KB-BENYE-BY350-BY404-35-40-EN-032",
+        "KB-BENYE-BY350-BY404-35-40-EN-033",
+        "KB-BENYE-BY350-BY404-35-40-EN-034"
+      ],
+      "headers": [
+        {
+          "y_pt": 236.2,
+          "cause_x_pt": 242.8,
+          "remedy_x_pt": 395.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 606.0,
+          "cause_x_pt": 248.1,
+          "remedy_x_pt": 405.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-BENYE-BY350-BY404-35-40-EN",
+      "manual_sha256": "e5ade71e0113ffef152f722639b0405c121f54639db2a99a6e8d3fe007028e94",
+      "page": 46,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-BENYE-BY350-BY404-35-40-EN-035",
+        "KB-BENYE-BY350-BY404-35-40-EN-036",
+        "KB-BENYE-BY350-BY404-35-40-EN-037"
+      ],
+      "headers": [
+        {
+          "y_pt": 304.7,
+          "cause_x_pt": 248.1,
+          "remedy_x_pt": 395.3,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 654.5,
+          "cause_x_pt": 221.7,
+          "remedy_x_pt": 416.0,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "manual_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+      "page": 46,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-001",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-002",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-003"
+      ],
+      "headers": [
+        {
+          "y_pt": 134.2,
+          "cause_x_pt": 172.6,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 274.6,
+          "cause_x_pt": 172.6,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 415.1,
+          "cause_x_pt": 172.6,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 544.2,
+          "cause_x_pt": 172.6,
+          "remedy_x_pt": 372.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 733.7,
+          "cause_x_pt": 170.0,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": true
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "manual_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+      "page": 47,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-003",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-004",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-018",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-019"
+      ],
+      "headers": [
+        {
+          "y_pt": 131.2,
+          "cause_x_pt": 170.0,
+          "remedy_x_pt": 379.4,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 274.4,
+          "cause_x_pt": 177.4,
+          "remedy_x_pt": 386.8,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 440.8,
+          "cause_x_pt": 172.6,
+          "remedy_x_pt": 382.0,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "manual_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+      "page": 48,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-014",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-020"
+      ],
+      "headers": [
+        {
+          "y_pt": 75.5,
+          "cause_x_pt": 175.0,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 222.8,
+          "cause_x_pt": 162.6,
+          "remedy_x_pt": 368.8,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 455.7,
+          "cause_x_pt": 160.3,
+          "remedy_x_pt": 366.2,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "manual_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+      "page": 49,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-015",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-021",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-022"
+      ],
+      "headers": [
+        {
+          "y_pt": 89.0,
+          "cause_x_pt": 170.0,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 252.0,
+          "cause_x_pt": 170.0,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 497.3,
+          "cause_x_pt": 170.0,
+          "remedy_x_pt": 378.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "manual_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+      "page": 50,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-016",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-017",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-023",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-024"
+      ],
+      "headers": [
+        {
+          "y_pt": 74.2,
+          "cause_x_pt": 187.3,
+          "remedy_x_pt": 393.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 159.5,
+          "cause_x_pt": 207.1,
+          "remedy_x_pt": 412.3,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 308.0,
+          "cause_x_pt": 187.3,
+          "remedy_x_pt": 393.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 484.2,
+          "cause_x_pt": 187.3,
+          "remedy_x_pt": 393.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 79,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-001",
+        "KB-LOVOL-TD-TL2-SM-02-EN-002",
+        "KB-LOVOL-TD-TL2-SM-02-EN-003",
+        "KB-LOVOL-TD-TL2-SM-02-EN-004",
+        "KB-LOVOL-TD-TL2-SM-02-EN-005",
+        "KB-LOVOL-TD-TL2-SM-02-EN-006"
+      ],
+      "headers": [
+        {
+          "y_pt": 96.1,
+          "cause_x_pt": 221.4,
+          "remedy_x_pt": 404.4,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 513.4,
+          "cause_x_pt": 223.6,
+          "remedy_x_pt": 406.3,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 80,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-006",
+        "KB-LOVOL-TD-TL2-SM-02-EN-007",
+        "KB-LOVOL-TD-TL2-SM-02-EN-008",
+        "KB-LOVOL-TD-TL2-SM-02-EN-009",
+        "KB-LOVOL-TD-TL2-SM-02-EN-010",
+        "KB-LOVOL-TD-TL2-SM-02-EN-011"
+      ],
+      "headers": [
+        {
+          "y_pt": 70.8,
+          "cause_x_pt": 223.6,
+          "remedy_x_pt": 406.3,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 400.2,
+          "cause_x_pt": 224.3,
+          "remedy_x_pt": 403.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 81,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-012",
+        "KB-LOVOL-TD-TL2-SM-02-EN-013",
+        "KB-LOVOL-TD-TL2-SM-02-EN-014",
+        "KB-LOVOL-TD-TL2-SM-02-EN-015",
+        "KB-LOVOL-TD-TL2-SM-02-EN-016"
+      ],
+      "headers": [
+        {
+          "y_pt": 67.1,
+          "cause_x_pt": 224.3,
+          "remedy_x_pt": 403.7,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 374.3,
+          "cause_x_pt": 247.2,
+          "remedy_x_pt": 412.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 82,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-017",
+        "KB-LOVOL-TD-TL2-SM-02-EN-018",
+        "KB-LOVOL-TD-TL2-SM-02-EN-019",
+        "KB-LOVOL-TD-TL2-SM-02-EN-020",
+        "KB-LOVOL-TD-TL2-SM-02-EN-021",
+        "KB-LOVOL-TD-TL2-SM-02-EN-022"
+      ],
+      "headers": [
+        {
+          "y_pt": 67.1,
+          "cause_x_pt": 247.2,
+          "remedy_x_pt": 412.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 233.9,
+          "cause_x_pt": 233.8,
+          "remedy_x_pt": 439.9,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 83,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-023",
+        "KB-LOVOL-TD-TL2-SM-02-EN-024",
+        "KB-LOVOL-TD-TL2-SM-02-EN-025",
+        "KB-LOVOL-TD-TL2-SM-02-EN-026"
+      ],
+      "headers": [
+        {
+          "y_pt": 67.1,
+          "cause_x_pt": 233.8,
+          "remedy_x_pt": 439.9,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 202.2,
+          "cause_x_pt": 212.9,
+          "remedy_x_pt": 403.4,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 84,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-027",
+        "KB-LOVOL-TD-TL2-SM-02-EN-028",
+        "KB-LOVOL-TD-TL2-SM-02-EN-029",
+        "KB-LOVOL-TD-TL2-SM-02-EN-030",
+        "KB-LOVOL-TD-TL2-SM-02-EN-031"
+      ],
+      "headers": [
+        {
+          "y_pt": 67.1,
+          "cause_x_pt": 212.9,
+          "remedy_x_pt": 403.4,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 624.4,
+          "cause_x_pt": 221.4,
+          "remedy_x_pt": 398.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 85,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-032",
+        "KB-LOVOL-TD-TL2-SM-02-EN-033",
+        "KB-LOVOL-TD-TL2-SM-02-EN-034",
+        "KB-LOVOL-TD-TL2-SM-02-EN-035"
+      ],
+      "headers": [
+        {
+          "y_pt": 178.3,
+          "cause_x_pt": 223.3,
+          "remedy_x_pt": 399.2,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 86,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-036",
+        "KB-LOVOL-TD-TL2-SM-02-EN-037",
+        "KB-LOVOL-TD-TL2-SM-02-EN-038",
+        "KB-LOVOL-TD-TL2-SM-02-EN-039",
+        "KB-LOVOL-TD-TL2-SM-02-EN-040"
+      ],
+      "headers": [
+        {
+          "y_pt": 72.4,
+          "cause_x_pt": 239.8,
+          "remedy_x_pt": 408.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 463.5,
+          "cause_x_pt": 222.1,
+          "remedy_x_pt": 402.1,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+      "page": 87,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-040",
+        "KB-LOVOL-TD-TL2-SM-02-EN-041",
+        "KB-LOVOL-TD-TL2-SM-02-EN-042",
+        "KB-LOVOL-TD-TL2-SM-02-EN-043",
+        "KB-LOVOL-TD-TL2-SM-02-EN-044"
+      ],
+      "headers": [
+        {
+          "y_pt": 249.1,
+          "cause_x_pt": 282.4,
+          "remedy_x_pt": 423.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 463.2,
+          "cause_x_pt": 208.2,
+          "remedy_x_pt": 407.0,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 69,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-001",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-004"
+      ],
+      "headers": [
+        {
+          "y_pt": 196.9,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 336.5,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 479.2,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 636.1,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 70,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-005",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-006",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007"
+      ],
+      "headers": [
+        {
+          "y_pt": 123.0,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 201.4,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 343.6,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 513.1,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 617.1,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 71,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-007",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-008",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-009"
+      ],
+      "headers": [
+        {
+          "y_pt": 101.0,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 324.5,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 597.8,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 72,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-010",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-011",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-012",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-013"
+      ],
+      "headers": [
+        {
+          "y_pt": 123.0,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 368.6,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 511.2,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 600.7,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 73,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-014",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-015",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-016",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-017"
+      ],
+      "headers": [
+        {
+          "y_pt": 120.6,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 276.5,
+          "cause_x_pt": 74.9,
+          "remedy_x_pt": 301.6,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 88,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-001",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-002"
+      ],
+      "headers": [
+        {
+          "y_pt": 138.7,
+          "cause_x_pt": 254.8,
+          "remedy_x_pt": 426.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 89,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-003",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-004",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-005",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-006",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-007",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-008"
+      ],
+      "headers": [
+        {
+          "y_pt": 104.7,
+          "cause_x_pt": 254.8,
+          "remedy_x_pt": 426.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "page": 90,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-009",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-010",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-011",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-FT-012"
+      ],
+      "headers": [
+        {
+          "y_pt": 104.7,
+          "cause_x_pt": 256.7,
+          "remedy_x_pt": 428.4,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JINMA-HHJM-164Y-OM-EN",
+      "manual_sha256": "a0e4343a9d27df938f6cf51794f3997ea4bb5628b77873bb65ea1bff1bc064f7",
+      "page": 51,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-JINMA-HHJM-164Y-OM-EN-001",
+        "KB-JINMA-HHJM-164Y-OM-EN-004"
+      ],
+      "headers": [
+        {
+          "y_pt": 165.6,
+          "cause_x_pt": 173.9,
+          "remedy_x_pt": 390.2,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 418.3,
+          "cause_x_pt": 62.9,
+          "remedy_x_pt": 273.9,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JINMA-HHJM-164Y-OM-EN",
+      "manual_sha256": "a0e4343a9d27df938f6cf51794f3997ea4bb5628b77873bb65ea1bff1bc064f7",
+      "page": 52,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-JINMA-HHJM-164Y-OM-EN-FT-001",
+        "KB-JINMA-HHJM-164Y-OM-EN-FT-002"
+      ],
+      "headers": [
+        {
+          "y_pt": 124.3,
+          "cause_x_pt": 146.7,
+          "remedy_x_pt": 363.9,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 312.5,
+          "cause_x_pt": 60.8,
+          "remedy_x_pt": 284.2,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 436.0,
+          "cause_x_pt": 146.7,
+          "remedy_x_pt": 363.9,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 545.8,
+          "cause_x_pt": 146.7,
+          "remedy_x_pt": 363.9,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JINMA-HHJM-164Y-OM-EN",
+      "manual_sha256": "a0e4343a9d27df938f6cf51794f3997ea4bb5628b77873bb65ea1bff1bc064f7",
+      "page": 53,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-JINMA-HHJM-164Y-OM-EN-007",
+        "KB-JINMA-HHJM-164Y-OM-EN-008",
+        "KB-JINMA-HHJM-164Y-OM-EN-009",
+        "KB-JINMA-HHJM-164Y-OM-EN-010",
+        "KB-JINMA-HHJM-164Y-OM-EN-011"
+      ],
+      "headers": [
+        {
+          "y_pt": 94.3,
+          "cause_x_pt": 151.7,
+          "remedy_x_pt": 368.4,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 217.8,
+          "cause_x_pt": 146.7,
+          "remedy_x_pt": 363.9,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 345.5,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 437.3,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 553.1,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JINMA-HHJM-164Y-OM-EN",
+      "manual_sha256": "a0e4343a9d27df938f6cf51794f3997ea4bb5628b77873bb65ea1bff1bc064f7",
+      "page": 54,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-JINMA-HHJM-164Y-OM-EN-012",
+        "KB-JINMA-HHJM-164Y-OM-EN-013",
+        "KB-JINMA-HHJM-164Y-OM-EN-014",
+        "KB-JINMA-HHJM-164Y-OM-EN-015",
+        "KB-JINMA-HHJM-164Y-OM-EN-016"
+      ],
+      "headers": [
+        {
+          "y_pt": 108.1,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 211.9,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 327.7,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 439.2,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 591.3,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.1,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JINMA-HHJM-164Y-OM-EN",
+      "manual_sha256": "a0e4343a9d27df938f6cf51794f3997ea4bb5628b77873bb65ea1bff1bc064f7",
+      "page": 55,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-JINMA-HHJM-164Y-OM-EN-017",
+        "KB-JINMA-HHJM-164Y-OM-EN-018",
+        "KB-JINMA-HHJM-164Y-OM-EN-019",
+        "KB-JINMA-HHJM-164Y-OM-EN-020"
+      ],
+      "headers": [
+        {
+          "y_pt": 112.3,
+          "cause_x_pt": 62.9,
+          "remedy_x_pt": 294.5,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 252.2,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 369.7,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 437.3,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-JINMA-HHJM-164Y-OM-EN",
+      "manual_sha256": "a0e4343a9d27df938f6cf51794f3997ea4bb5628b77873bb65ea1bff1bc064f7",
+      "page": 56,
+      "previous_triage": "technical_candidate",
+      "indexed_ids": [
+        "KB-JINMA-HHJM-164Y-OM-EN-021",
+        "KB-JINMA-HHJM-164Y-OM-EN-022",
+        "KB-JINMA-HHJM-164Y-OM-EN-023",
+        "KB-JINMA-HHJM-164Y-OM-EN-024"
+      ],
+      "headers": [
+        {
+          "y_pt": 142.3,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.1,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 409.2,
+          "cause_x_pt": 152.9,
+          "remedy_x_pt": 368.0,
+          "near_page_bottom": false
+        }
+      ]
+    }
+  ]
+}

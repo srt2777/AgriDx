@@ -1,0 +1,127 @@
+[
+  {
+    "reviewer": "046",
+    "proposed_entry_id": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+    "title": "SK604 样机在 467.7 小时提升器不提升，报告记录分配器卡阀和换件处置",
+    "question": "东方红 SK604 的①号样机在 467.7 小时时提升器不动，原报告记了什么原因和处置？试验结束后它还能提升多少载荷？",
+    "expected_facts": [
+      "样机①、整机41909393，累计467.7 h。",
+      "故障为提升器不提升，故障原因栏为分配器卡阀，Ⅱ类，排除方法为更换。",
+      "同一机器最后一次记录的液压悬挂试验是2019-07-27，9.93 kN为试验载荷，提升2.05 s，30分钟静沉降16 mm。",
+      "同一台机累计达750.0 h。具体换件、检查步骤及当天复测均未披露。"
+    ],
+    "positive_models": [
+      "SK604"
+    ],
+    "positive_test_machine": "41909393",
+    "negative_models": [
+      "SK504-2",
+      "LX804",
+      "ME704",
+      "M1004-B"
+    ],
+    "scope_checks": [
+      {
+        "claim": "将①号事件归到同型号②号41909392",
+        "supported": false,
+        "why": "故障表第2行的样机编号为①。"
+      },
+      {
+        "claim": "SK504-2 也出现了这个故障",
+        "supported": false,
+        "why": "推广鉴定明确仅评价主机型可靠性。"
+      },
+      {
+        "claim": "故障确认是回油阀芯脏污，试验组更换了整个分配器总成",
+        "supported": false,
+        "why": "故障原因写分配器卡阀，排除方法仅写更换。"
+      },
+      {
+        "claim": "2.05 s 是即时维修验收值，9.93 kN 是所有车的排故阈值",
+        "supported": false,
+        "why": "第八表按试验前、试验后两种状态实测；9.93 kN 属本次框架上试验载荷。"
+      },
+      {
+        "claim": "真实服务工单、交车日或无需再检验即可给同型号车判定故障",
+        "supported": false,
+        "why": "来源为两台样机的受托可靠性试验。"
+      }
+    ],
+    "evidence_check": {
+      "physical_pages": {
+        "SRC-TRIAL-YTO-SK604-LT19GK0071": [
+          3,
+          8,
+          9,
+          10
+        ],
+        "SRC-APPRAISAL-YTO-SK604-GT201941086": [
+          2,
+          12
+        ]
+      },
+      "fault_row_sha256": "ecd2cacf4a639e6c5e1051c82c6ae2cec03993ed9fd5139b5757cb3416149b39",
+      "post_test_row_sha256": "00ebaae2f771afef79eef2b3cea65c224892fc576b4196ecb821b2b727e4dad1",
+      "machine_identity_sha256": "43a8c727709c741c2849df4f285173ac75ed539457c6954f35489a0d1cff3670",
+      "complete_row_evidence_sha256": "3cdfbb152623bc502579ef71e4276d93fff136130d4dbc62bb9fa097b1039376",
+      "summary_utf8_sha256": "8def4c9de2da812747b7ccf52d1ad02bcab6b74ea8b7e3229166988af8eb0cc2",
+      "pdf_files": [
+        {
+          "path": "evidence/LT19GK0071.pdf",
+          "sha256": "5a88a43e4ceac35bd0dd934981ebbc58a141b9244b8b7db41a43b527c4f62ec2",
+          "bytes": 2415506,
+          "pages": 11
+        },
+        {
+          "path": "evidence/GT201941086.pdf",
+          "sha256": "46aa44886184ce508256e1f2e0224df6e063ff70232b00238253ca57e9cd2283",
+          "bytes": 4041451,
+          "pages": 12
+        }
+      ],
+      "visually_read": true,
+      "cross_document_report_id": "LT19GK0071",
+      "handwritten_issue_dates": {
+        "LT19GK0071": "2019-07-31",
+        "GT201941086": "2020-06-15"
+      }
+    },
+    "current_baseline_dedup": {
+      "markers": [
+        "SK604",
+        "LT19GK0071",
+        "GT201941086",
+        "41909393",
+        "21b7c09e",
+        "46683be7"
+      ],
+      "all_identity_matches_in_index_sources_and_cards": 0,
+      "prior_proof_ocr_matches": 0,
+      "compared_existing_ids": [
+        "KB-TRIAL-YTO-LX804-2009KSS047-001",
+        "KB-LV-CN-M754-B-W2010-293-II-S1R2",
+        "KB-LV-CN-M1004-B-YC2017-009-S1R3",
+        "KB-YTO-1002-CASE202103050-001",
+        "KB-YTO-LX-MANUAL-006",
+        "KB-YTO-EBUY-WFAQ-005"
+      ]
+    },
+    "validation_status": "两份公开PDF已下载并计算原件与对应页指纹，已对扫描图核对样机、表行、签发日和省级采信条文。检索验收问句供合入后执行。",
+    "retrieval_executed": false,
+    "product_written": false,
+    "executed_local_checks": {
+      "result": "pass",
+      "timestamp": "2026-11-24T11:08:33+08:00",
+      "both_raw_pdf_hashes_match": true,
+      "lengths_and_page_counts_match": true,
+      "page_bitmaps_recomputed": 8,
+      "fault_and_result_fields_exact_match": true,
+      "sample_1_and_2_distinguished": true,
+      "canonical_row_and_summary_hashes_match": true,
+      "separate_test_and_repair_timing": true,
+      "source_and_negative_model_scope_consistent": true,
+      "duplicate_identity_hits_in_audited_files": 0,
+      "review_json_sha256": "b5f2af4b68c4a40f56fbe9f864989e609bfa82adf7741efd782f4e9f02330f44"
+    }
+  }
+]

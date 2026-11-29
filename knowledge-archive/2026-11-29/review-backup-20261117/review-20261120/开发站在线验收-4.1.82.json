@@ -1,0 +1,196 @@
+{
+  "首选开发站": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site",
+  "发布更新UTC": "2026-11-23T13:28:49.211089+00:00",
+  "产品版本": "4.1.82",
+  "产品提交": "af96584dccd324bb5f09fef6730f03c286329c26",
+  "Sites源提交": "3b44a38d7cc38c1c0b6de29a22db9e3734495b25",
+  "Sites保存版本": "appgprj_6adf3b38eac48191a7139d92f2e1a357~appgver_dc067f6678d08191b554f703c4015ece",
+  "开发站发布编号": "appgdep_6b043f81bf2481919545d8afa75dd3c9",
+  "归档和学习目录总数": 18456,
+  "在线维修知识": 9882,
+  "故障知识": 5255,
+  "保养操作知识": 4627,
+  "相对原基线累计新增维修知识": 4904,
+  "较上版新增": 24,
+  "补证的已有条目": 15,
+  "原基线中已移除的失效技术条目": [
+    "KB-WZ-TSME-0003",
+    "KB-WZ-TSME-0005",
+    "KB-WZ-TSME-0006",
+    "KB-WZ-TSME-0010",
+    "KB-WZ-TSME-0011",
+    "KB-WZ-TSME-0012",
+    "KB-WZ-TSME-0015",
+    "KB-WZ-TSME-0016"
+  ],
+  "距三十万新增尚缺": 295096,
+  "距五十万新增尚缺": 495096,
+  "逐条正文比对": {
+    "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+    "counts": {
+      "archive": {
+        "pages": 580,
+        "expected": 11581,
+        "checked": 11581
+      },
+      "learning": {
+        "pages": 344,
+        "expected": 6875,
+        "checked": 6875
+      }
+    },
+    "types": {
+      "安全操作": 951,
+      "操作/维护知识": 4627,
+      "维护/故障知识": 5255,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52,
+      "通识学习": 6875
+    },
+    "total": 18456,
+    "failures": [],
+    "missing": [],
+    "technical": 9882
+  },
+  "线上机型与零部件": {
+    "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+    "version": "4.1.82",
+    "removedVisible": [],
+    "entries": 39,
+    "sourceViews": 49,
+    "matchedPairs": 241,
+    "matchedPartPaths": 276,
+    "excludedPartPaths": 112,
+    "failedPairs": 0,
+    "failures": []
+  },
+  "线上中文手册控制器报码": {
+    "sha": "af96584dccd324bb5f09fef6730f03c286329c26",
+    "codes": 555,
+    "cited": 555,
+    "fullyAnswered": 555,
+    "failures": []
+  },
+  "线上欧洲D1版控制器报码": {
+    "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+    "codes": 531,
+    "cited": 531,
+    "answered": 531,
+    "negatives": 4530,
+    "excluded": 4530,
+    "failures": []
+  },
+  "线上用户问答": {
+    "数量": 110,
+    "逐题记录": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/82-questions-public.json"
+  },
+  "本地检索": {
+    "baseCommit": "e8aa351d01001f71c44041e25a8192441af6a980",
+    "checkedEntries": 39,
+    "addedEntries": 24,
+    "modifiedEntries": 15,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 241,
+    "rejectedModels": 39
+  },
+  "在线发布资源": {
+    "url": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site",
+    "effective_url": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site/",
+    "release": {
+      "version": "4.1.82",
+      "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+      "branch": "codex/development-knowledge-wave4-20261122",
+      "repository": "srt2777/AgriDx",
+      "builtAt": "2026-11-23T13:19:48.340Z"
+    },
+    "endpoints": {
+      "dev-preview.json": {
+        "version": "4.1.82",
+        "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+        "branch": "codex/development-knowledge-wave4-20261122"
+      },
+      "api/health": {
+        "version": "4.1.82",
+        "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+        "branch": "codex/development-knowledge-wave4-20261122"
+      }
+    },
+    "html_entrypoints": [
+      "/assets/index-DAjQky7g.js",
+      "/assets/three-pMn_nKf8.js",
+      "/assets/r3f-DjLV461-.js",
+      "/assets/index-AyCrOS0Q.css"
+    ],
+    "live_hashed_assets": [
+      {
+        "path": "assets/ChatPage-Cp-EQ5YP.js",
+        "bytes": 118620,
+        "sha256": "be3c7cf3cf074da1f409f5dac6b4b3edde524e141082de2d12962071242a002a"
+      },
+      {
+        "path": "assets/KnowledgePage-DoYeJwjx.js",
+        "bytes": 107826,
+        "sha256": "da1e53953ee2c46727ecab75a8028e1593c3cb5b566a20528d43ae6252e43c4c"
+      },
+      {
+        "path": "assets/api-OeDcvXPS.js",
+        "bytes": 16164,
+        "sha256": "5e581e07ae3cd2d46ecac7f94f01f717c035c65cc650fb70673a806c0bc67ffa"
+      },
+      {
+        "path": "assets/api-jIXwI44k.js",
+        "bytes": 28306867,
+        "sha256": "9a07bbf1457883c0cdbb092a0c804dfad2d97493627dd87fcbeaedd8163b8a7c"
+      },
+      {
+        "path": "assets/index-AyCrOS0Q.css",
+        "bytes": 305709,
+        "sha256": "86cfeed941b89f47f7f5cc621186e8b931f9e4224b97797f4d59eacec0eccdb1"
+      },
+      {
+        "path": "assets/index-DAjQky7g.js",
+        "bytes": 309857,
+        "sha256": "059cb23a54d2d6a00e02842d605f81dbb0865bb71cbce23f6c9fa5a12f229935"
+      },
+      {
+        "path": "assets/r3f-DjLV461-.js",
+        "bytes": 414002,
+        "sha256": "c69b6995e42fe7e7bbbfdfea565fad78854164e135b201351baac2197b56913f"
+      },
+      {
+        "path": "assets/three-pMn_nKf8.js",
+        "bytes": 1538593,
+        "sha256": "b1b155f243ef7f948ecc8a788de7b7eb5a1248b0b96e61f59cc21d064ae7bcb6"
+      }
+    ]
+  },
+  "运行完整回归的日志": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/82-full-verify-frozen.log",
+  "全库回归": {
+    "tests": 1250,
+    "pass": 1218,
+    "fail": 7,
+    "skipped": 25,
+    "日志": "82-full-verify-frozen.log"
+  },
+  "页面合计检查": {
+    "version": "4.1.82",
+    "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+    "stats": [
+      "18,463 归档与学习记录（不含书目）",
+      "7 正文研究知识（非维修规程）",
+      "1,995 农业文献（未核验全文）",
+      "18,456 归档与学习条目"
+    ],
+    "visible": [
+      "18,463",
+      "7",
+      "1,995",
+      "18,456"
+    ],
+    "checkedAt": "2026-11-24T03:08:13.324Z"
+  }
+}

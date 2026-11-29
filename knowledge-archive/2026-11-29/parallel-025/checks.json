@@ -1,0 +1,502 @@
+[
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-025-01",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "一侧后轮严重滑转、车速下降时怎样接合和分离差速锁",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+    "question": "东方红1804一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？",
+    "expected_facts": [
+      "通常保持差速锁分离。单侧后轮严重滑转并使车速下降时，可按下仪表板差速锁翘板开关接合。",
+      "电磁阀控制液压油，活塞压紧摩擦离合器，两后轮同速。需解除时手动推到分离位置，使电磁阀断电。"
+    ],
+    "expected_terms": [
+      "翘板开关",
+      "两后轮同速",
+      "分离位置",
+      "电磁阀"
+    ],
+    "reference_answer": "正常作业保持分离。题述工况可按下仪表板的差速锁翘板开关，电磁阀接通油路，活塞压紧离合器，使两后轮同速。驶出打滑处、需要解除时，把开关推到分离位置，使电磁阀断电、差速锁分离。",
+    "expected_pages": [
+      {
+        "page": 59,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 20,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 42,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1804",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》所列东方红1604、1804四轮驱动机型。仅用于图示仪表板翘板开关控制的后桥湿式多片电液差速锁。接合条件为后轮单边严重滑转并导致车速降低。",
+    "negative_models": [
+      "LG1604",
+      "LD1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1804",
+        "question": "东方红1804的后桥差速锁需要等仪表到1.6 MPa才能接合吗？离开打滑处会自动松开吗？",
+        "expected": "第58页1.6～2.0 MPa对应动力输出。第59页未指定差速锁压力，需分离时将翘板开关推到分离位置。"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604可以照本册1604的差速锁开关方法操作吗？",
+        "expected": "LG1604是另列的型号，应核其手册及实装差速锁型式。"
+      }
+    ],
+    "retrieval_executed": true,
+    "source_review": "原页渲染目视及现库知识卡去重已完成，问答项列出审阅期望。",
+    "runtime_result": {
+      "scope": "完整本地归档隔离副本包含本包候选。调用项目知识问答服务，knowledge_only。正问按精确型号和显式四轮驱动两种形式跑，镜像替换型号和材料列出的边界反问分别跑。",
+      "snapshot_sha256": "23914aa2669b2defd15a82ba20109178e13ff58fd3bb907e5c1e8db02503d807",
+      "natural_question_runs": 8,
+      "first_target": 4,
+      "target_cited": 4,
+      "answer_contains_all_checked_terms": 0,
+      "positive_runs": 4,
+      "out_of_model_source_absent": 2,
+      "out_of_model_runs": 2,
+      "positive_results": [
+        {
+          "model": "1604",
+          "form": "exact_model",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+          "missing_expected_terms": [
+            "翘板开关",
+            "两后轮同速",
+            "分离位置",
+            "电磁阀"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "exact_model",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+          "missing_expected_terms": [
+            "翘板开关",
+            "两后轮同速",
+            "分离位置",
+            "电磁阀"
+          ]
+        },
+        {
+          "model": "1604",
+          "form": "explicit_4wd",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+          "missing_expected_terms": [
+            "翘板开关",
+            "两后轮同速",
+            "分离位置",
+            "电磁阀"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "explicit_4wd",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+          "missing_expected_terms": [
+            "翘板开关",
+            "两后轮同速",
+            "分离位置",
+            "电磁阀"
+          ]
+        }
+      ],
+      "boundary_and_pressure_questions_run": [
+        "东方红1804的后桥差速锁需要等仪表到1.6 MPa才能接合吗？离开打滑处会自动松开吗？",
+        "东方红LG1604可以照本册1604的差速锁开关方法操作吗？"
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "observed_answer": "返回的knowledgeSources含目标ID。正答正文主要给出通用差速锁原理或诊断提醒，没有说明翘板开关的接合及手动分离动作。",
+      "local_qa_sha256": "95d3881b54dd54219196b5d1ea440f0b1b5b2679555cd53a288ce55db2e11672"
+    }
+  },
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-025-02",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么",
+    "decision": "enrich",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+    "question": "东方红1604要接540转机具。教程说出厂装的是哪根动力输出轴，另一根放在哪，调整由它带动的农具前要先做什么？",
+    "expected_facts": [
+      "出厂装1000 r/min动力输出轴，540 r/min轴头备在备件箱。",
+      "调整由动力输出轴驱动的农具前先分离动力输出离合器。"
+    ],
+    "expected_terms": [
+      "1000",
+      "540",
+      "备件箱",
+      "分离动力输出离合器"
+    ],
+    "reference_answer": "出厂装1000 r/min动力输出轴。540 r/min轴头在随车备件箱，可按35 mm、6齿矩形花键辨认。调整由动力输出轴驱动的农具前先分离动力输出离合器，在用机按实装轴头核对。",
+    "expected_pages": [
+      {
+        "page": 58,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 23,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1604",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》所列东方红1604、1804四轮驱动机型。限本册所示通过更换轴头切换转速的后置独立动力输出。出厂位置限交付时状态，在用机以实装轴头核对。",
+    "negative_models": [
+      "LG1604",
+      "LD1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1604",
+        "question": "这台东方红1604已换过轴头，可只看出厂记录就认定它是1000转吗？",
+        "expected": "应结合实装轴头及农具额定转速核对。出厂说明仅表示交付时配置。"
+      },
+      {
+        "model": "LD1804",
+        "question": "东方红LD1804的备用轴头也放在同一位置吗？",
+        "expected": "本册列1604和1804，LD1804的出厂配置应查其配套资料。"
+      }
+    ],
+    "retrieval_executed": true,
+    "source_review": "原页渲染目视及现库知识卡去重已完成，问答项列出审阅期望。",
+    "additional_source_checks": [
+      {
+        "question": "东方红1804仪表盘液压油压力表显示2.1 MPa，能按第58页接通动力输出吗？",
+        "expected": "读数超过2.0 MPa，原页禁止使用动力输出。",
+        "expected_existing_id": "KB-YTO-1604-1804-HYD2015-002",
+        "source_page": 58,
+        "new_entry": false
+      }
+    ],
+    "runtime_result": {
+      "scope": "完整本地归档隔离副本包含本包候选。调用项目知识问答服务，knowledge_only。正问按精确型号和显式四轮驱动两种形式跑，镜像替换型号和材料列出的边界反问分别跑。",
+      "snapshot_sha256": "23914aa2669b2defd15a82ba20109178e13ff58fd3bb907e5c1e8db02503d807",
+      "natural_question_runs": 9,
+      "first_target": 4,
+      "target_cited": 4,
+      "answer_contains_all_checked_terms": 0,
+      "positive_runs": 4,
+      "out_of_model_source_absent": 2,
+      "out_of_model_runs": 2,
+      "positive_results": [
+        {
+          "model": "1604",
+          "form": "exact_model",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+          "missing_expected_terms": [
+            "1000",
+            "540",
+            "备件箱",
+            "分离动力输出离合器"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "exact_model",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+          "missing_expected_terms": [
+            "1000",
+            "540",
+            "备件箱",
+            "分离动力输出离合器"
+          ]
+        },
+        {
+          "model": "1604",
+          "form": "explicit_4wd",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+          "missing_expected_terms": [
+            "1000",
+            "540",
+            "备件箱",
+            "分离动力输出离合器"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "explicit_4wd",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+          "missing_expected_terms": [
+            "1000",
+            "540",
+            "备件箱",
+            "分离动力输出离合器"
+          ]
+        }
+      ],
+      "boundary_and_pressure_questions_run": [
+        "这台东方红1604已换过轴头，可只看出厂记录就认定它是1000转吗？",
+        "东方红LD1804的备用轴头也放在同一位置吗？",
+        "东方红1804仪表盘液压油压力表显示2.1 MPa，能按第58页接通动力输出吗？"
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "observed_answer": "正答正文提示安全停机，但未交代两根轴头的出厂位置。2.1 MPa交叉题在knowledgeSources首引液压分册HYD-002，正文未解释2.0 MPa上限。",
+      "local_qa_sha256": "95d3881b54dd54219196b5d1ea440f0b1b5b2679555cd53a288ce55db2e11672"
+    }
+  },
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-025-03",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11",
+    "decision": "enrich",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+    "question": "东方红1804准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？",
+    "expected_facts": [
+      "8为固定螺栓，9为配重连接螺栓。",
+      "右侧小图中10为螺杆，11为定位销。"
+    ],
+    "expected_terms": [
+      "固定螺栓",
+      "配重连接螺栓",
+      "螺杆",
+      "定位销"
+    ],
+    "reference_answer": "8为固定螺栓，9为配重连接螺栓。右侧小图10为螺杆、11为定位销，主图5标小齿轮，6和7分别标上轴瓦与下轴瓦。",
+    "expected_pages": [
+      {
+        "page": 47,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1804",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》所列东方红1604、1804四轮驱动机型。限图示带小齿轮及上、下轴瓦的后轮轮毂。部件编号是该剖视图的标号，前轮轮毂和其他装配需使用各自图纸。",
+    "negative_models": [
+      "LG1604",
+      "LD1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1804",
+        "question": "能按图给东方红1804后轮配重连接螺栓9一个紧固扭矩，或者卸掉定位销11吗？",
+        "expected": "第47页只给零件标号，未规定该扭矩或拆销工序。"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604前轮毂上的11也一定是这个定位销吗？",
+        "expected": "本图对象是1604、1804图示后轮轮毂，LG1604前轮毂需查本车前轮装配图。"
+      }
+    ],
+    "retrieval_executed": true,
+    "source_review": "原页渲染目视及现库知识卡去重已完成，问答项列出审阅期望。",
+    "runtime_result": {
+      "scope": "完整本地归档隔离副本包含本包候选。调用项目知识问答服务，knowledge_only。正问按精确型号和显式四轮驱动两种形式跑，镜像替换型号和材料列出的边界反问分别跑。",
+      "snapshot_sha256": "23914aa2669b2defd15a82ba20109178e13ff58fd3bb907e5c1e8db02503d807",
+      "natural_question_runs": 8,
+      "first_target": 4,
+      "target_cited": 4,
+      "answer_contains_all_checked_terms": 0,
+      "positive_runs": 4,
+      "out_of_model_source_absent": 2,
+      "out_of_model_runs": 2,
+      "positive_results": [
+        {
+          "model": "1604",
+          "form": "exact_model",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+          "missing_expected_terms": [
+            "固定螺栓",
+            "配重连接螺栓",
+            "螺杆",
+            "定位销"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "exact_model",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+          "missing_expected_terms": [
+            "固定螺栓",
+            "配重连接螺栓",
+            "螺杆",
+            "定位销"
+          ]
+        },
+        {
+          "model": "1604",
+          "form": "explicit_4wd",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+          "missing_expected_terms": [
+            "固定螺栓",
+            "配重连接螺栓",
+            "螺杆",
+            "定位销"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "explicit_4wd",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+          "missing_expected_terms": [
+            "固定螺栓",
+            "配重连接螺栓",
+            "螺杆",
+            "定位销"
+          ]
+        }
+      ],
+      "boundary_and_pressure_questions_run": [
+        "能按图给东方红1804后轮配重连接螺栓9一个紧固扭矩，或者卸掉定位销11吗？",
+        "东方红LG1604前轮毂上的11也一定是这个定位销吗？"
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "observed_answer": "正答正文给出安全提示与参考ID，未交代8与9、10与11的图号对照。",
+      "local_qa_sha256": "95d3881b54dd54219196b5d1ea440f0b1b5b2679555cd53a288ce55db2e11672"
+    }
+  },
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-025-04",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗",
+    "decision": "enrich",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+    "question": "东方红1604查前轮轮距，出厂的1904在装配图哪一幅？左上还有一个1604，可以直接当成最小前轮距吗？",
+    "expected_facts": [
+      "第49页上排从左数第四幅为1904，第17页规格表把1904列作出厂前轮距。",
+      "首幅图标1604，但第17页前轮距规格写1704～2200，无法据图确认实车允许1604。"
+    ],
+    "expected_terms": [
+      "1904",
+      "上排",
+      "1604",
+      "1704"
+    ],
+    "reference_answer": "1904在第49页上排从左数第4幅。第17页前轮距规格写1704～2200，括号内出厂值是1904。图上首幅虽标1604，原页没有说明其具体适用配置，不能直接认定为实车允许的最小前轮距。",
+    "expected_pages": [
+      {
+        "page": 49,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 17,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 48,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1604",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》所列东方红1604、1804四轮驱动机型。限图示前驱动桥和前轮辋装配。第49页数值照图记录，第17页前轮距规格另列。用于核对装配位置及资料范围。",
+    "negative_models": [
+      "LG1604",
+      "LD1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1604",
+        "question": "能从1904这幅图直接选55°最大转向角，把前桥限位螺钉X设为19 mm吗？",
+        "expected": "两页未给出轮距与角度的逐项映射，表4-1也未标X单位。须按实车轮辋与前桥文件确认。"
+      },
+      {
+        "model": "LD1804",
+        "question": "东方红LD1804也可采用图中七个前轮距位置吗？",
+        "expected": "本册未列LD1804，须按LD1804实装规格和手册核对。"
+      }
+    ],
+    "retrieval_executed": true,
+    "source_review": "原页渲染目视及现库知识卡去重已完成，问答项列出审阅期望。",
+    "runtime_result": {
+      "scope": "完整本地归档隔离副本包含本包候选。调用项目知识问答服务，knowledge_only。正问按精确型号和显式四轮驱动两种形式跑，镜像替换型号和材料列出的边界反问分别跑。",
+      "snapshot_sha256": "23914aa2669b2defd15a82ba20109178e13ff58fd3bb907e5c1e8db02503d807",
+      "natural_question_runs": 8,
+      "first_target": 2,
+      "target_cited": 2,
+      "answer_contains_all_checked_terms": 0,
+      "positive_runs": 4,
+      "out_of_model_source_absent": 2,
+      "out_of_model_runs": 2,
+      "positive_results": [
+        {
+          "model": "1604",
+          "form": "exact_model",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-003",
+          "missing_expected_terms": [
+            "1904",
+            "上排",
+            "1704"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "exact_model",
+          "expected_id_cited": false,
+          "first_id": null,
+          "missing_expected_terms": [
+            "1904",
+            "上排",
+            "1604",
+            "1704"
+          ]
+        },
+        {
+          "model": "1604",
+          "form": "explicit_4wd",
+          "expected_id_cited": true,
+          "first_id": "KB-YTO-1604-1804-TRANS2015-003",
+          "missing_expected_terms": [
+            "1904",
+            "上排",
+            "1704"
+          ]
+        },
+        {
+          "model": "1804",
+          "form": "explicit_4wd",
+          "expected_id_cited": false,
+          "first_id": null,
+          "missing_expected_terms": [
+            "1904",
+            "上排",
+            "1604",
+            "1704"
+          ]
+        }
+      ],
+      "boundary_and_pressure_questions_run": [
+        "能从1904这幅图直接选55°最大转向角，把前桥限位螺钉X设为19 mm吗？",
+        "东方红LD1804也可采用图中七个前轮距位置吗？"
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "observed_answer": "1604的两次正问首引003，但正文未列图中位置与下限冲突。1804的两种问法均含装配图尺寸1604，服务要求重新确认设备且未返回引文。",
+      "local_qa_sha256": "95d3881b54dd54219196b5d1ea440f0b1b5b2679555cd53a288ce55db2e11672"
+    }
+  }
+]

@@ -1,0 +1,454 @@
+[
+  {
+    "candidate_id": "CAND-020-CRAWLER-01",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=58",
+    "printed_page": 57,
+    "pdf_physical_page": 58,
+    "section_row": "8.1，表中第2项",
+    "short_anchor": "离合器分离后，万向节继续转动",
+    "title": "万向节在主离合器分离后仍转",
+    "candidate_summary": "小制动器调整不合适时，复核调整。若制动带严重磨损或破损，换制动带。另一条分支是主离合器自身分离不完全，表格指向紧接的第3项。",
+    "part_names": [
+      "小制动器",
+      "制动带",
+      "主离合器",
+      "万向节"
+    ],
+    "positive_question": "C1002主离合器分离后万向节还在转，为什么除了制动带还要查离合器？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-02",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=58",
+    "printed_page": 57,
+    "pdf_physical_page": 58,
+    "section_row": "8.1，表中第3项",
+    "short_anchor": "将踏板踩到底",
+    "title": "主离合器踏板到底仍分不开",
+    "candidate_summary": "分离杆到轴承的间隙过大或三个杆头不共面，对应重新调整。若从动盘翘曲，按状况校正或换件；若踏板总行程偏小，按说明书规定调整。表还列出从动盘粘连压盘或飞轮，交由维修人员依原书处理。",
+    "part_names": [
+      "分离杆",
+      "分离轴承",
+      "从动盘",
+      "压盘",
+      "飞轮",
+      "主离合器踏板"
+    ],
+    "positive_question": "C1202踏板已经踩到底，主离合器还分不开，要分别核对哪几处？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-03",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=59",
+    "printed_page": 58,
+    "pdf_physical_page": 59,
+    "section_row": "8.2，表中第1项",
+    "short_anchor": "挂档困难",
+    "title": "变速箱挂挡困难",
+    "candidate_summary": "核实联锁装置装配并查推杆长度。表规定调整后离合器踏板与地板上平面平行。另查小制动摩擦片、齿端与主离合器分离间隙，分别按磨损情况换片、修整或更换齿端损坏件、校核分离杠杆与轴承间隙。",
+    "part_names": [
+      "联锁装置",
+      "小制动摩擦片",
+      "齿端",
+      "分离杠杆",
+      "分离轴承"
+    ],
+    "positive_question": "C1302挂挡费劲，联锁推杆、小制动和主离合器分别怎么区分？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-04",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=59",
+    "printed_page": 58,
+    "pdf_physical_page": 59,
+    "section_row": "8.2，表中第3项",
+    "short_anchor": "变速箱声音",
+    "title": "变速箱异响时的停车检查",
+    "candidate_summary": "听到异常声响先停车检查。候选部位包括轴承及其配合、第二轴前端的锁紧螺母和花键。查明损坏或松动部位后再调整、修理或换件。",
+    "part_names": [
+      "变速箱轴承",
+      "第二轴前端锁紧螺母",
+      "花键"
+    ],
+    "positive_question": "C1002变速箱传出异常响声，该先停车还是边走边听？停车后表里提到了哪些部位？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-05",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=60",
+    "printed_page": 59,
+    "pdf_physical_page": 60,
+    "section_row": "8.3，续表第4项",
+    "short_anchor": "转向离合器打",
+    "title": "转向离合器打滑使履带拖拉机跑偏",
+    "candidate_summary": "从动盘沾油时，除清洗外还要消除渗漏。摩擦片严重磨损或损坏时检查盘组并按表处置，随后重调操纵手柄行程。若是摩擦面压紧力不足，检查转向离合器弹簧是否永久变形或退火，按状况更换。",
+    "part_names": [
+      "转向离合器",
+      "从动盘",
+      "摩擦片",
+      "弹簧",
+      "操纵手柄"
+    ],
+    "positive_question": "C1202履带机跑偏，怀疑转向离合器打滑，从动盘、摩擦片和弹簧分别查什么？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-06",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=60",
+    "printed_page": 59,
+    "pdf_physical_page": 60,
+    "section_row": "8.3，续表第5项",
+    "short_anchor": "拖拉机不能转",
+    "title": "履带拖拉机能转向但转不了急弯",
+    "candidate_summary": "表中指向制动带。油污、磨损和间隙过大分别对应清洗、换带和按规定重调间隙。应按实际查到的分支处理。",
+    "part_names": [
+      "制动带",
+      "制动带间隙"
+    ],
+    "positive_question": "C1302一般转向还有，急弯转不了，为什么要区分制动带沾油、磨损和间隙？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-07",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=60",
+    "printed_page": 59,
+    "pdf_physical_page": 60,
+    "section_row": "8.4，表中第1项",
+    "short_anchor": "最终传动漏油",
+    "title": "最终传动漏油",
+    "candidate_summary": "结合部位的紧固螺栓若松动，应紧固。密封件磨损或损坏则核查相应密封面，表内列出纸垫、密封胶及更换密封件的处理；具体按渗漏部位核定。",
+    "part_names": [
+      "最终传动壳体",
+      "紧固螺栓",
+      "纸垫",
+      "密封件"
+    ],
+    "positive_question": "C1002最终传动壳接合处渗油，该查紧固件还是密封件？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-08",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=61",
+    "printed_page": 60,
+    "pdf_physical_page": 61,
+    "section_row": "8.5，表中第1项",
+    "short_anchor": "泡沫并从油箱",
+    "title": "液压油箱内起泡并从箱盖溢出",
+    "candidate_summary": "装油过多时放出多余油液；若从油路吸入空气，要核实油面，并检查各接头，重点为齿轮油泵吸油端。泵轴骨架油封损坏时更换。油箱盖通气孔堵塞时清理箱盖填料。",
+    "part_names": [
+      "液压油箱",
+      "齿轮油泵吸油管接头",
+      "泵轴骨架油封",
+      "油箱盖通气孔"
+    ],
+    "positive_question": "C1202液压油从箱盖冒泡溢出来，什么情况下放油，什么时候反而要查吸油接头？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-09",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=61",
+    "printed_page": 60,
+    "pdf_physical_page": 61,
+    "section_row": "8.5，表中第2项",
+    "short_anchor": "柴油机曲轴箱中",
+    "title": "液压油消耗增多且柴油机曲轴箱机油上涨",
+    "candidate_summary": "液压油耗量增大时，若柴油机曲轴箱机油同时增多，表列齿轮油泵轴骨架油封损坏，处理为换油封。若油在各连接处外漏，则紧固渗漏连接处并更换损坏的密封件。",
+    "part_names": [
+      "齿轮油泵轴骨架油封",
+      "柴油机曲轴箱",
+      "连接处密封件"
+    ],
+    "positive_question": "C1002液压油越用越少，曲轴箱机油反而多了，这和管接头外漏如何区别？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-10",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=61",
+    "printed_page": 60,
+    "pdf_physical_page": 61,
+    "section_row": "8.5，表中第4项",
+    "short_anchor": "滑阀定位弹簧",
+    "title": "分配器操纵手柄不能定位在中立或浮动",
+    "candidate_summary": "表把油温异常与滑阀定位弹簧故障分开。低于30℃或高于80℃时，先使油温回到40～70℃；如定位弹簧太弱或折断，对应更换弹簧。本条只对应中立、浮动两位置的定位问题。",
+    "part_names": [
+      "分配器操纵手柄",
+      "滑阀定位弹簧"
+    ],
+    "positive_question": "C1302分配器手柄在中立或浮动位置卡不住，该先排除油温还是直接换弹簧？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-11",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=62",
+    "printed_page": 61,
+    "pdf_physical_page": 62,
+    "section_row": "8.5，续表第6项",
+    "short_anchor": "悬挂农具提升",
+    "title": "悬挂农具提升时抖动",
+    "candidate_summary": "液压油量不足时补到规定油位。油温超过80℃时待温度恢复。若油路进气，检查并紧固接头后排气；若齿轮油泵骨架油封损坏，按表更换。",
+    "part_names": [
+      "液压油箱",
+      "油管接头",
+      "齿轮油泵骨架油封"
+    ],
+    "positive_question": "C1002农具还能升起来但一抖一抖，油量、温度、进气和油封各怎样排查？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  },
+  {
+    "candidate_id": "CAND-020-CRAWLER-12",
+    "decision": "hold",
+    "diagnostic_evidence": false,
+    "brand": "东方红",
+    "models": [
+      "C1002",
+      "C1202",
+      "C1302"
+    ],
+    "scope": "封面所列C1002、C1202、C1302履带拖拉机。1002、1202、C1002J、CB1002、CH1002等另核本机手册。",
+    "source_title": "东方红—C1002/C1202/C1302型履带拖拉机使用保养说明书",
+    "source_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF",
+    "page_url": "https://www.manuallib.com/download/pdf9/EAST-C1002-C1202-C1302-PULL-MACHINE-MAKEUSE-MANUAL.PDF#page=62",
+    "printed_page": 61,
+    "pdf_physical_page": 62,
+    "section_row": "8.5，续表第8项",
+    "short_anchor": "悬挂农具下降",
+    "title": "悬挂农具下降太快",
+    "candidate_summary": "油温超过80℃时待油温恢复再工作。另一分支为油缸缓冲阀损坏或装错位置，前者对应修理或更换，后者须复核油缸接头与缓冲阀的装配位置。",
+    "part_names": [
+      "油缸",
+      "缓冲阀",
+      "油缸接头"
+    ],
+    "positive_question": "C1202悬挂机具下落过快，热油工况与油缸缓冲阀问题如何区分？",
+    "negative_question": "机型只有东方红1002、铭牌没有C，能直接引用这本手册吗？",
+    "negative_expected": "封面精确型号没有1002，须另核相应原书。",
+    "dedup": {
+      "matching_exact_model_entries": 0,
+      "nearby_other_model": "KB-YTO-1002-CASE202103050-001",
+      "generic_service": "KB-YTO-EBUY-CUSE-001至007"
+    },
+    "verification": "已逐条阅读联网工具返回的手册正文及表格对应行。当前本地下载人机验证，未取得可复查页图字节或完整PDF，须目视比对表头、续行、排除方法列以及印刷页脚后才能送正式库。",
+    "manual_sha256": null,
+    "original_page_image_sha256": null
+  }
+]

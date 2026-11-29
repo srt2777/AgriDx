@@ -1,0 +1,182 @@
+{
+  "archive_commit": "a9585e9dc81553e19e38e647dbb3290815e965a5",
+  "accepted_entries": 0,
+  "source_sha256": {
+    "SRC-WD-WF1404-1604-2021": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+    "SRC-WD-WF1404-1804-2022": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8"
+  },
+  "models_by_edition": {
+    "SRC-WD-WF1404-1604-2021": [
+      "WF1404-3",
+      "WF1404-2",
+      "WF1504-2",
+      "WF1604-2"
+    ],
+    "SRC-WD-WF1404-1804-2022": [
+      "WF1404-3",
+      "WF1504-1",
+      "WF1604-1",
+      "WF1404",
+      "WF1504",
+      "WF1604",
+      "WF1804"
+    ]
+  },
+  "scope": "仅比较两版实物第八章。去除相同页边区域、空白与已辨认的淡色水印，保留正文内的数字、符号和单位。同文页须逐版核对表格行列及适用机型。",
+  "compared_pages": 16,
+  "body_groups": [
+    {
+      "body_sha256": "eef78c58b9ce34d5a41f8219bc560f81a7e61798b4d98b7024e83cdd3b83c19a",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 66,
+          "indexed_ids": [
+            "KB-WD-WF-007",
+            "KB2000-20261015-WDWF21-102"
+          ]
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 70,
+          "indexed_ids": [
+            "KB-WD-WF-105",
+            "KB2000-20261015-WDWF22-110"
+          ]
+        }
+      ]
+    },
+    {
+      "body_sha256": "89c10f12c173e7869f465937f1761471494487541745376dec61818a61a892cd",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 67,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF21-103",
+            "KB2000-20261015-WDWF21-104"
+          ]
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 71,
+          "indexed_ids": []
+        }
+      ]
+    },
+    {
+      "body_sha256": "cd130b82543fb8365e43656df431eddd239638b993eaf2762cb2c19efd0e7ec5",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 68,
+          "indexed_ids": [
+            "KB-WD-WF-008",
+            "KB2000-20261015-WDWF21-105",
+            "KB2000-20261015-WDWF21-106",
+            "KB2000-20261015-WDWF21-107"
+          ]
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 72,
+          "indexed_ids": []
+        }
+      ]
+    },
+    {
+      "body_sha256": "4a2f4d10d6b43106651bc84df5d0dac0b51038f8abaf3102ea48c798e2bda2cd",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 69,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF21-108",
+            "KB2000-20261015-WDWF21-109"
+          ]
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 73,
+          "indexed_ids": []
+        }
+      ]
+    },
+    {
+      "body_sha256": "16855ccb31d6091fed4944e1ad45932fbe3a5097a6b5526bdbc10416e03c728d",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 70,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF21-110",
+            "KB2000-20261015-WDWF21-111"
+          ]
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 74,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF22-111",
+            "KB2000-20261015-WDWF22-112",
+            "KB2000-20261015-WDWF22-113"
+          ]
+        }
+      ]
+    },
+    {
+      "body_sha256": "f889d8f11172fd9d09d6e0635664bff72a51eee08003ebfdcf9b19d0e5d455f6",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 71,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF21-112"
+          ]
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 75,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF22-114",
+            "KB2000-20261015-WDWF22-115"
+          ]
+        }
+      ]
+    },
+    {
+      "body_sha256": "781f9ed539fb8606c753e95db544db7a242b8ab33bc9f92058f9cadef6511615",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 72,
+          "indexed_ids": []
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 76,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF22-116"
+          ]
+        }
+      ]
+    },
+    {
+      "body_sha256": "6f2dc64c1b9c2fab3a7092b883f3f5f600117e5043717e51fc926f5eb3891442",
+      "pages": [
+        {
+          "source_id": "SRC-WD-WF1404-1604-2021",
+          "physical_page": 73,
+          "indexed_ids": []
+        },
+        {
+          "source_id": "SRC-WD-WF1404-1804-2022",
+          "physical_page": 77,
+          "indexed_ids": [
+            "KB2000-20261015-WDWF22-117"
+          ]
+        }
+      ]
+    }
+  ]
+}

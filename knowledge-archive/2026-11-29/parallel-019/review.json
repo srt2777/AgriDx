@@ -1,0 +1,1171 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "220E,MP02,6CYL,OULXA64,1702378891722",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa86117d19",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_09001faa86117d19.html",
+    "revision_date": "2024-09-16",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "e6d005dc746220f57bcfb240cb3121ad87f26efcf3454bf5abeb57df2d1a3e90",
+    "title": "换发动机机油滤芯时，密封圈的凸耳怎样就位，装好后怎样查漏",
+    "summary": "避开热油和高温部件，待机油温度约为 40 °C 时拧下机油滤清器 A。清洁安装面 B，按需更换防尘密封圈，让其凸耳嵌入安装面的凹处。在新滤芯密封圈 C 上薄涂一层油，旋上滤芯后用手拧紧。加好机油后起动检查滤座是否渗漏，停机复查油位。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。适用于手册图 LX515573、LX515574 所示旋装式发动机机油滤清器。",
+    "pages": [
+      {
+        "page": 283,
+        "printed": "220E-1",
+        "anchors": [
+          "在油温大约为40 °C",
+          "拧下机油滤清器（A）",
+          "清洁固定表面（B）",
+          "防尘密封圈上的凸耳位于滤清器滤芯安装面上的凹处",
+          "LX515574",
+          "用手拧紧",
+          "检查滤清器底座是否漏油",
+          "关闭发动机并检查机油油位"
+        ]
+      }
+    ],
+    "part_ids": [
+      "oil-filter"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-055",
+    "reason": "旧 G4 卡 055 已收安装面、凸耳和手紧，056 已收换油时换芯及检漏。旧册自己的 220E-1 也给出约 40 °C，可按原册补足作业温度，并分版本挂接本包两个相同操作的来源。6M 网页标题错接上一节电气系统，PDF 亦有相同标题错位。正文步骤、图号及两册相同的工序末标定位到机油滤芯。薄涂机油见两册原厂电子章节图注 LX515574。本版印刷图旁只写“密封环”。",
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 240,
+            "printed": "220E-1",
+            "anchors": [
+              "更换发动机机油滤芯",
+              "油温大约为40 °C",
+              "防尘密封圈上的凸耳",
+              "给新过滤器的密封圈（C）涂上薄薄一层油",
+              "用手拧紧",
+              "检查滤清器底座是否漏油"
+            ]
+          }
+        ],
+        "finding": "原册与本包的滤芯固定面、密封圈凸耳、手紧和检漏一致。旧卡补充可独立引用本册第 240 页。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa849cf19e",
+        "existing_id": "KB-JD-6M-20261013-055"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 331,
+            "printed": "220E-1",
+            "anchors": [
+              "更换发动机机油滤芯",
+              "给新过滤器的密封圈（C）涂上薄薄一层油",
+              "用手拧紧"
+            ]
+          }
+        ],
+        "finding": "042 包的 6R 文字给出同一基本操作，示意图为 LX514874、LX1029276，机型和章节另列。",
+        "procedure": "LX25458,OOS,SP,0000B86",
+        "packet": "042",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf19e",
+        "html_sha256": "92a28699185f8b85387bf59090b8730a62d45e793933209928c53dc80affd56d"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-055",
+      "KB-JD-6M-20261013-056",
+      "KB-CNOM-R009-004",
+      "KB-JD-7M-OMAL249107-100001-CN-047",
+      "KB-JD-6M-OMAL235255-H1-MT-013"
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "机油滤芯装配前清洁密封安装面",
+    "existing_locator": "操作／保养对应主题：机油滤芯装配前清洁密封安装面；PDF第240页／印刷第220E-1页",
+    "matched_editions": [
+      {
+        "book": "omal249107",
+        "procedure": "220E,MP02,6CYL,OULXA64,1702378891722",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107，15SEP2026。限整机序列号 100001 起的 7M-2304、7M-2504，并核对实车配装。限两幅同号示图中的机油滤芯。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa86117d19",
+        "html_sha256": "9926d323a0fbc704fb2631e37e4486c31ac2d54a9db7e137fd415ed4de8bba1c",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 403,
+            "printed": "220E-1",
+            "anchors": [
+              "在油温大约为40 °C",
+              "拧下机油滤清器（A）",
+              "清洁固定表面（B）",
+              "防尘密封圈上的凸耳位于滤清器滤芯安装面上的凹处",
+              "LX515574",
+              "用手拧紧",
+              "检查滤清器底座是否漏油",
+              "关闭发动机并检查机油油位"
+            ]
+          }
+        ],
+        "minimum_machine_serial": "100001",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa86117d19.html",
+        "revision_date": "2024-09-16"
+      }
+    ],
+    "source_heading": "请参阅第 220B 部分中的保养 — 电气系统。",
+    "html_anchors": [
+      "LX515574-UN: 给新过滤器的密封圈（C）涂上薄薄一层油。"
+    ],
+    "existing_edition_pages": [
+      {
+        "page": 240,
+        "printed": "220E-1",
+        "anchors": [
+          "更换发动机机油滤芯",
+          "油温大约为40 °C",
+          "防尘密封圈上的凸耳",
+          "给新过滤器的密封圈（C）涂上薄薄一层油",
+          "用手拧紧",
+          "检查滤清器底座是否漏油"
+        ]
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "page": 311,
+        "printed": "500A-2"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 434,
+        "printed": "500A-1"
+      }
+    ],
+    "existing_edition_update": {
+      "book": "omal232272",
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "existing_id": "KB-JD-6M-20261013-055",
+      "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa849cf19e",
+      "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+      "pages": [
+        {
+          "page": 240,
+          "printed": "220E-1",
+          "anchors": [
+            "更换发动机机油滤芯",
+            "油温大约为40 °C",
+            "防尘密封圈上的凸耳",
+            "给新过滤器的密封圈（C）涂上薄薄一层油",
+            "用手拧紧",
+            "检查滤清器底座是否漏油"
+          ]
+        }
+      ],
+      "summary": "原册规定油温约 40 °C 时换机油滤清器。防尘圈凸耳须嵌入安装面凹处，新的滤芯密封圈薄涂油，手拧紧。加油后运行检查滤座，停机复查机油油位。",
+      "scope": "OMAL232272（03AUG2026）封面所列三款 G4，按该册及实车配置核对。该封面未列整机序列号起点。"
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1786106810384",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005411249",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005411249.html",
+    "revision_date": "2026-08-07",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "b8dc499f2d7250285fdd5dad739d7b7fe2f0303e95ac95432f11a74df16936b3",
+    "title": "换发动机机油时放油螺钉要拧多紧，加多少油，怎样复查油位",
+    "summary": "油温约 40 °C 时停机，用容器接油，拆下 A 放油，同时更换机油滤清器。装新密封垫圈，将放油螺钉紧至 50 N·m。从 B 口加入适合季节黏度的新油，手册给出的加注量约 23.5 升。先用油尺 C 确认油位在网纹上半部。短时运转，检查滤座与放油螺钉有无渗漏，停机拔钥匙，再查油尺并按需补至上限标记。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本册图 LX515575 的六缸发动机曲轴箱、放油螺钉及相应油尺。保养时点另按本册 210B 的柴油含硫量、油品、滤芯和工况条件核定。",
+    "pages": [
+      {
+        "page": 283,
+        "printed": "220E-1",
+        "anchors": [
+          "更换发动机机油",
+          "油温大约为40 C",
+          "根据季节不同使用粘度适宜的机油"
+        ]
+      },
+      {
+        "page": 284,
+        "printed": "220E-2",
+        "anchors": [
+          "6 缸发动机上的放油螺钉",
+          "在排油时更换过滤器",
+          "紧固至50 N m",
+          "使用新密封垫圈",
+          "大约23.5 升",
+          "阴影线区域的上半部",
+          "检查过滤器座和排油螺钉处是否漏油",
+          "关闭发动机，拔下点火钥匙",
+          "油尺上的上限标记处"
+        ]
+      }
+    ],
+    "part_ids": [
+      "engine-oil-sump",
+      "oil-filter",
+      "oil-dipstick"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-057",
+    "reason": "旧卡 057 已收放油、换芯、检漏、复查，尚可据旧卡自己的 OMAL232272 第 241 页补入相同的 50 N·m、约 23.5 升和读尺位置。两册换油时点不同，009 已有本版工况与周期。031 包 7M 第 404 页有相同加注量与力矩，042 包 6R 第 332 页为另一加注量。按各册机型保留。",
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 240,
+            "printed": "220E-1",
+            "anchors": [
+              "在第一个100 工作小时后和第一个500 工作小时后更换机油",
+              "之后每500 个工作小时后更换一次"
+            ]
+          },
+          {
+            "page": 241,
+            "printed": "220E-2",
+            "anchors": [
+              "50 牛米",
+              "使用新密封垫圈",
+              "约23.5 升",
+              "阴影线区域的上半部",
+              "排油螺钉处是否漏油",
+              "油尺上的上限标记处"
+            ]
+          }
+        ],
+        "finding": "早版 G4 的同一作业值能独立支持旧卡补充，但该页换油时点书写不同。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa85659aed",
+        "existing_id": "KB-JD-6M-20261013-057"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 404,
+            "printed": "220E-2",
+            "anchors": [
+              "紧固至50 N m",
+              "使用新密封垫圈",
+              "大约23.5 升",
+              "用油尺（C）检查油位"
+            ]
+          }
+        ],
+        "finding": "031 的 7M 同为约 23.5 升、50 N·m。该册 PDF 图例的 B/C 文字与同页步骤、图及 HTML 不一致，不能移植其图例文字。",
+        "procedure": "OUYC278,1786351171975",
+        "packet": "031",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411688",
+        "html_sha256": "86580c60f041446282404d7c13e15bc697dd52039dc537db3b07695a15edd94e"
+      },
+      {
+        "book": "omal235255",
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+        "pages": [
+          {
+            "page": 102,
+            "printed": "105-1",
+            "anchors": [
+              "70 牛·米",
+              "等待5 分钟后，检查油位"
+            ]
+          }
+        ],
+        "finding": "裸型号 H1 的排放塞为 70 N·m，停机后等 5 分钟读尺。",
+        "existing_id": "KB-JD-6M-OMAL235255-H1-MT-012"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 332,
+            "printed": "220E-2",
+            "anchors": [
+              "紧固至50 N m",
+              "约24 升"
+            ]
+          }
+        ],
+        "finding": "6R-2304 E6 的放油螺钉同为 50 N·m，参考加注量约 24 升。",
+        "procedure": "XL90995,1668998501261",
+        "packet": "042",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85a4ff4b",
+        "html_sha256": "04d6f752646e640d05a68670f6fb15f501eb37677739318b8c3b42dc86c0da89"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-057",
+      "KB-JD-6M-20261013-056",
+      "KB-CNOM-R009-004",
+      "KB-CNOM-R008-002",
+      "KB-JD-6M-OMAL235255-H1-MT-012"
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "换机油后检查滤座及放油处漏油",
+    "existing_locator": "操作／保养对应主题：换机油后检查滤座及放油处漏油；PDF第240-241页／印刷第220E-1／220E-2页",
+    "existing_edition_pages": [
+      {
+        "page": 241,
+        "printed": "220E-2",
+        "anchors": [
+          "50 牛米",
+          "使用新密封垫圈",
+          "约23.5 升",
+          "阴影线区域的上半部",
+          "排油螺钉处是否漏油",
+          "油尺上的上限标记处"
+        ]
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "page": 311,
+        "printed": "500A-2"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "page": 313,
+        "printed": "500A-4"
+      }
+    ],
+    "existing_edition_update": {
+      "book": "omal232272",
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "existing_id": "KB-JD-6M-20261013-057",
+      "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa85659aed",
+      "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+      "pages": [
+        {
+          "page": 241,
+          "printed": "220E-2",
+          "anchors": [
+            "50 牛米",
+            "使用新密封垫圈",
+            "约23.5 升",
+            "阴影线区域的上半部",
+            "排油螺钉处是否漏油",
+            "油尺上的上限标记处"
+          ]
+        }
+      ],
+      "summary": "原册该页列放油螺钉 50 N·m、曲轴箱参考加注量约 23.5 升。油尺初读应在网纹上半部。运转检漏后停机拔钥匙，复查至上限标记。旧册有关新密封垫圈的注记和第 240 页的换油周期保留原版表述。",
+      "scope": "OMAL232272（03AUG2026）封面所列三款 G4，按该册及实车配置核对。该封面未列整机序列号起点。"
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787905403821",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005427906",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005427906.html",
+    "revision_date": "2026-08-28",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "7bfa70e107f01f65f8e41baedeb88bdb1024c49bdb2ded35337457730ba8c433",
+    "title": "发动机扭转减振器到期后由谁更换",
+    "summary": "10000 个工作小时保养表将发动机扭转减振器列在更换栏。执行更换时联系约翰迪尔经销商或其他服务提供商。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本版六缸发动机的扭转减振器。",
+    "pages": [
+      {
+        "page": 252,
+        "printed": "210B-27",
+        "anchors": [
+          "10000 个工作小时后的保养",
+          "更换：",
+          "发动机扭转减振器"
+        ]
+      },
+      {
+        "page": 284,
+        "printed": "220E-2",
+        "anchors": [
+          "更换发动机扭转减振器",
+          "请与John Deere 经销商或其他服务提供商联系"
+        ]
+      }
+    ],
+    "part_ids": [
+      "crankshaft-damper"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R012-005",
+    "reason": "012 已用本册同一第 284 页配合第 252 页收全更换时点和服务承办方。019 只含服务转交句，未给拆装步骤或紧固值。031、042 的同文也只给出服务转交。H1 裸型号另有小时及年限条件。",
+    "edition_comparisons": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 404,
+            "printed": "220E-2",
+            "anchors": [
+              "更换发动机扭转减振器",
+              "其他服务提供商联系"
+            ]
+          }
+        ],
+        "finding": "031 同为联系经销商或其他服务提供商。",
+        "procedure": "OUYC278,1786351226645",
+        "packet": "031",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411689",
+        "html_sha256": "16c90c440b57bf49e470c4d623dadf7549c1557730c6698a02f18756bdd2e769"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 332,
+            "printed": "220E-2",
+            "anchors": [
+              "仅适用于6 缸发动机",
+              "其他服务提供商联系"
+            ]
+          }
+        ],
+        "finding": "042 的 6R 标题明列六缸，正文同样转交服务方。",
+        "procedure": "OULXA64,0005A6C",
+        "packet": "042",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5b6a4",
+        "html_sha256": "23cf1e4b66e55a56b181546c1fe7248e1c6f31dd95d7a9170934a299c4f3bc85"
+      },
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 242,
+            "printed": "220E-3",
+            "anchors": [
+              "仅适用于6 缸发动机",
+              "其他服务提供商联系"
+            ]
+          }
+        ],
+        "finding": "旧 G4 卡 063 也收该服务转交。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa84e5b6a4",
+        "existing_id": "KB-JD-6M-20261013-063"
+      },
+      {
+        "book": "omal235255",
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+        "pages": [
+          {
+            "page": 114,
+            "printed": "130-4",
+            "anchors": [
+              "曲轴减振器套件（A）属于不可修理件",
+              "4500 个工作小时或者每5 年必须更换一次"
+            ]
+          }
+        ],
+        "finding": "裸型号 H1 的时限为 4500 小时或 5 年，先到者为准。",
+        "existing_id": "KB-JD-6M-OMAL235255-H1-MT-029"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-CNOM-R012-005",
+      "KB-JD-6M-20261013-063",
+      "KB-JD-6M-OMAL235255-H1-MT-029"
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_title": "10000 小时保养时，发动机扭转减振器和前桥悬架蓄能器要怎样处理",
+    "existing_locator": "PDF物理第252页，印刷第210B-27页；PDF物理第284页，印刷第220E-2页；PDF物理第29页，印刷第05-15页；PDF物理第33页，印刷第05A-2页"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788408864615",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005431369",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005431369.html",
+    "revision_date": "2026-09-02",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "6ed3c3928b5e81431f671525f72bf3b6c369e07f1c18144483ca4dd7762bf3ec",
+    "title": "曲轴箱通气系统的机油分离器滤芯怎样更换",
+    "summary": "识别发动机曲轴箱通气机油分离器。松开卡箍 A，开盖 B 取出旧滤芯。清洁壳体、装入新滤芯，把盖装回并紧固，再把壳体摆正、紧固卡箍 A。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限车上装有与图 LX515581 一致的曲轴箱通气机油分离器。",
+    "pages": [
+      {
+        "page": 284,
+        "printed": "220E-2",
+        "anchors": [
+          "更换曲轴箱通气机油分离器过滤器",
+          "松开卡箍（A）",
+          "LX515581",
+          "打开盖子（B）并拆下过滤器",
+          "清洁壳体并安装新滤清器",
+          "定位壳体并紧固卡箍（A）"
+        ]
+      }
+    ],
+    "part_ids": [
+      "crankcase-breather-filter"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-JD-6M-20261013-058",
+    "reason": "旧 G4 卡 058 已收相同的松箍、开盖、清洁壳体、换芯和固定。早版注明“如果配备”。019 保留本车分离器的图号和本册页码。031 的 7M 有同一示意图，042 的 6R 和旧 G4 则用 LX364638。该部件与柴油滤清器下方的油水分离器分属不同系统。",
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 241,
+            "printed": "220E-2",
+            "anchors": [
+              "更换曲轴箱通气口中的油水分离器过滤器",
+              "如果配备",
+              "LX364638",
+              "定位壳体并紧固卡箍（A）"
+            ]
+          }
+        ],
+        "finding": "旧 G4 标题列装配条件，五个动作与本次相同。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa84bfdce2",
+        "existing_id": "KB-JD-6M-20261013-058"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 404,
+            "printed": "220E-2",
+            "anchors": [
+              "LX515581",
+              "清洁壳体并安装新滤清器",
+              "定位壳体并紧固卡箍（A）"
+            ]
+          }
+        ],
+        "finding": "031 的 7M 图 LX515581 指出卡箍和罩盖，按图和正文核件。PDF 小图例有错位。",
+        "procedure": "OUYC278,1786351250503",
+        "packet": "031",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411690",
+        "html_sha256": "f1cfa32b3be82cf14a1b132d6673f3e7e54749b386933eecfecdeb0ab7c2548b"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 332,
+            "printed": "220E-2",
+            "anchors": [
+              "更换曲轴箱通气口中的油水分离器过滤器",
+              "如果配备",
+              "LX364638",
+              "定位壳体并紧固卡箍（A）"
+            ]
+          }
+        ],
+        "finding": "042 的 6R 相同操作只用于实车配有此总成时。",
+        "procedure": "OULXA64,6CYL,0005714",
+        "packet": "042",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84bfdce2",
+        "html_sha256": "0858ce6fbb9f93b1868a5a138bd66aeaf1395a1b8ca04f6379d10480658f76b5"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-058",
+      "KB-JD-6M-20261013-060"
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "选装曲轴箱通气分离器滤芯更换",
+    "existing_locator": "操作／保养对应主题：选装曲轴箱通气分离器滤芯更换；PDF第241页／印刷第220E-2页"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1786523271680",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005415725",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005415725.html",
+    "revision_date": "2026-09-03",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "e3781d071290f7f6305e110c36abcc7fe95b178836cc894c7521905fbb1194c4",
+    "title": "更换柴油初滤和次滤时，选装的附加滤清器与油水分离杯怎样拆装",
+    "summary": "停机拔钥匙，同时更换初级 D 和次级 E，禁止往新滤芯内预灌柴油。清洁外部，在初级断开水分传感器插头 C，开阀接住燃油，旋下 D 并转装油水分离器。清洁分离器密封圈，用燃油润滑分离器和新滤芯的密封圈。初级滤芯旋至密封圈贴座后加拧 3/4 圈，接回 C。拆次级 E 时接液，用燃油润滑新密封圈，装好并拧紧。实车若另装附加滤清器 F，开阀接油，拆 F、取下分离杯 G，清洁并以燃油润滑其密封圈，转装 G、润滑新 F 的密封圈，贴座后加拧 3/4 圈。钥匙接通第一档，输油泵运行约 120 秒，必要时重复。起动后高怠速至少 2 分钟。废燃油及旧滤芯按当地规定处置。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本版图 LX515587、LX515588 的旋装式初级、次级燃油滤清器。图 CPA0014274 的 F/G 步骤仅在另装该附加滤清器及油水分离器时执行。本页对次级 E 只写安装并拧紧。",
+    "pages": [
+      {
+        "page": 284,
+        "printed": "220E-2",
+        "anchors": [
+          "更换燃油滤清器",
+          "关掉发动机并拔下钥匙",
+          "务必将两个滤清器都更换",
+          "禁止用燃油给燃油过滤器注油"
+        ]
+      },
+      {
+        "page": 285,
+        "printed": "220E-3",
+        "anchors": [
+          "断开水分传感器连接器（C）的连接",
+          "重新连接连接器（C）",
+          "放置新滤清器(E) 并拧紧",
+          "带油水分离器的附加燃油滤清器（如果配备）",
+          "F—辅助燃油滤清器",
+          "G—油水分离器",
+          "用燃油润滑新滤清器的密封环",
+          "密封圈接触到固定表面后，再拧紧3/4 圈",
+          "运转大约120 秒钟",
+          "以高怠速运转至少2 分钟"
+        ]
+      }
+    ],
+    "part_ids": [
+      "fuel-filter",
+      "water-separator",
+      "ignition-switch"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "旧 G4 卡 059–062 覆盖 D/E 双滤芯与恢复供油，008 补查换芯后排气，014 核对日常除水。旧册第 242 页在 E 后直接进入恢复供油。本版另有图 CPA0014274 的 F/G 选配分支和独立密封操作，把同一次保养合为一条。031 的 7M 附加滤清器图和标题不同，且其 PDF 初级滤芯的 C/D 图例与图箭头、正文、HTML 冲突，须以该册分别核对。H1 的挡圈与输油泵时间另列。",
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 241,
+            "printed": "220E-2",
+            "anchors": [
+              "务必将两个滤清器都更换",
+              "禁止用燃油给燃油过滤器注油"
+            ]
+          },
+          {
+            "page": 242,
+            "printed": "220E-3",
+            "anchors": [
+              "重新连接连接器（C）",
+              "定位新次级燃油滤清器（E）并紧固",
+              "将燃油系统投入使用"
+            ]
+          }
+        ],
+        "finding": "旧版 G4 的次级 E 后直接是投用步骤，未给附加 F/G 拆装。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa8562c21c",
+        "existing_id": "KB-JD-6M-20261013-059"
+      },
+      {
+        "book": "omal235255",
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+        "pages": [
+          {
+            "page": 103,
+            "printed": "105-2",
+            "anchors": [
+              "滤清器上的标记必须与壳体上的标记对正",
+              "拧紧挡圈（B），直到其卡到位为止",
+              "运转大约40 秒钟"
+            ]
+          }
+        ],
+        "finding": "裸型号 H1 为装件标记与壳体对正，挡圈锁住，泵约 40 秒。",
+        "existing_id": "KB-JD-6M-OMAL235255-H1-MT-014"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 405,
+            "printed": "220E-3",
+            "anchors": [
+              "CPA0014297",
+              "C—初级燃油滤清器",
+              "D—连接器",
+              "拆卸初级燃油滤清器（D）",
+              "重新连接连接器（C）",
+              "LX665705",
+              "运转大约120 秒钟"
+            ]
+          }
+        ],
+        "finding": "031 的初级照片标 D 指滤芯、C 指插接处，PDF 图例文字标注反。电子章和换件步骤识别 D 为初级滤芯、C 为接头。7M 附加总成图 LX665705，章节标题未写“如果配备”。本条只以 6M 第 285 页确定其为选装。",
+        "procedure": "OUYC278,1786351271541",
+        "packet": "031",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411691",
+        "html_sha256": "7b10802d1a2f879dec057ffb84c834997e08614b0d187afaadb21508cf6e1502"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 333,
+            "printed": "220E-3",
+            "anchors": [
+              "A—连接器",
+              "B—初级燃油滤清器",
+              "C—次级燃油滤清器",
+              "将燃油过滤器投入使用"
+            ]
+          }
+        ],
+        "finding": "6R 第 333 页的图上 A 是插头，B/C 是初、次级。未收 6M 的选配 F/G 分支。",
+        "procedure": "XL90995,1669000304719",
+        "packet": "042",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85a4ff4c",
+        "html_sha256": "40b2b9e41575afc282e553e7e3afd78a948e5ab849e456e7b2e8793bff7da265"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-059",
+      "KB-JD-6M-20261013-060",
+      "KB-JD-6M-20261013-061",
+      "KB-JD-6M-20261013-062",
+      "KB-JD-6M-20261013-028",
+      "KB-JD-6M-OMAL235255-H1-MT-014"
+    ],
+    "configuration": {
+      "optional_auxiliary_fuel_filter": "F/G 分支须实车配装。D/E 为基本双滤芯。"
+    },
+    "required_manual_number": "OMAL249104"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1788759061926",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005432706",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005432706.html",
+    "revision_date": "2026-09-07",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "aa75d117d01456e374cda31cc0a438c13da7a90b2773ee9ea1ca2db57144c8a0",
+    "title": "主空滤出现阻塞提示后，何时停机换芯，挡板和滤芯怎样拆装",
+    "summary": "数字显示屏第一次提示发动机空气滤清器阻塞时，可完成当天作业，但须当天换主滤芯。第二次提示即停止作业并更换。常规期限为 1500 小时或 2 年，先到者执行。翻开挡板 A，抽出初级滤芯 B，装入新主滤芯并关闭挡板。每次换发动机主空滤还要同时更换驾驶室空气滤清器。初级滤芯未装好时禁止运转发动机。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本版图 LX515589 的翻盖式发动机干式空气滤清器及实际配套的驾驶室滤芯。方向要求以实车总成和对应版图示核对。",
+    "pages": [
+      {
+        "page": 285,
+        "printed": "220E-3",
+        "anchors": [
+          "更换发动机空气滤清器主滤芯",
+          "每次更换发动机初级空气滤清器时，必须同时更换驾驶室空气过滤器",
+          "当天必须更换初级滤清器",
+          "第一条信息",
+          "第二条消息",
+          "1500 小时或2 年"
+        ]
+      },
+      {
+        "page": 286,
+        "printed": "220E-4",
+        "anchors": [
+          "打开挡板（A），拆下初级滤芯（B）",
+          "LX515589",
+          "安装新初级滤清器并关上挡板"
+        ]
+      }
+    ],
+    "part_ids": [
+      "air-filter",
+      "cab-filter"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R013-006",
+    "reason": "同册 013 已收清洁次数、首条与第二条阻塞提示及常规期限，009 已收联换驾驶室滤芯。补 220E-4 的翻开 A、抽换 B、关闭挡板。该页没有箭头朝向规定。H1 主空滤要求标牌箭头朝滤座，早版 G4 和 6R 对首次提示均写当天清洁。均保留各自范围。",
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 242,
+            "printed": "220E-3",
+            "anchors": [
+              "清洁6 次或1500 小时后更换",
+              "当天必须清洁初级滤清器滤芯",
+              "将新的初级空气滤清器滤芯（B）安装到片中"
+            ]
+          }
+        ],
+        "finding": "早版 G4 的堵塞提示要求当天清洁，换件与清洁次数另有规定。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa85f2511f",
+        "existing_id": "KB-JD-6M-20261013-021"
+      },
+      {
+        "book": "omal235255",
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+        "pages": [
+          {
+            "page": 112,
+            "printed": "130-2",
+            "anchors": [
+              "橡胶密封圈在前",
+              "标牌上的箭头指向滤清器座",
+              "将卡箍锁紧到位"
+            ]
+          }
+        ],
+        "finding": "裸型号 H1 对该滤芯明确密封圈在前、箭头指向滤清器座。G4 的 A/B 图并未标此安装方向。",
+        "existing_id": "KB-JD-6M-OMAL235255-H1-MT-026"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 405,
+            "printed": "220E-3",
+            "anchors": [
+              "第二条消息起",
+              "当天必须更换初级滤清器"
+            ]
+          },
+          {
+            "page": 406,
+            "printed": "220E-4",
+            "anchors": [
+              "打开卡子，拆下盖（A）",
+              "正确定位盖并合上卡子"
+            ]
+          }
+        ],
+        "finding": "031 的 7M 同样在首条提示当日换、第二条停用，但用不同的卡扣盖及图 CPA0014298/4299。",
+        "procedure": "OUYC278,1786351306743",
+        "packet": "031",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411700",
+        "html_sha256": "29f8622338727b5eb8b4ecae4d067e856ad54f5129b3fdfaaea2d5f882ec0f0b"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 333,
+            "printed": "220E-3",
+            "anchors": [
+              "当天必须清洁初级空气滤清器滤芯",
+              "打开卡子，拆下盖（A）"
+            ]
+          }
+        ],
+        "finding": "042 的 6R CommandCenter 提示写当天清洁，不能替代本册的当天换新。",
+        "procedure": "CO00263,1691980448326",
+        "packet": "042",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85f251b1",
+        "html_sha256": "180a0361d372b2c5ec05d0b66885da2189278bd50ce66d40ec14dcb6fe5ef5b1"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-CNOM-R013-006",
+      "KB-CNOM-R009-002",
+      "KB-JD-6M-20261013-021",
+      "KB-JD-6M-20261013-023",
+      "KB-JD-6M-OMAL235255-H1-MT-026"
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_title": "发动机主空滤怎么用压缩空气吹，清洁到第六次该怎么处理",
+    "existing_locator": "PDF物理第259页，印刷第220A-1页；PDF物理第260页，印刷第220A-2页；PDF物理第285页，印刷第220E-3页"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1788761537883",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005432745",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005432745.html",
+    "revision_date": "2026-09-07",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "16b896a831fbbe0101295990291ac56d0b366f6661693931ab37c2f3aafb99c9",
+    "title": "更换发动机次级安全空气滤芯时，主滤芯怎样拆装，内芯能否清洁",
+    "summary": "两级滤芯都须装好才能运转发动机。翻开挡板 A、取下初级滤芯 B，用新次级滤芯 C 替换旧件，确认就位，再装好初级滤芯并关闭挡板。次级安全滤芯只能换新。该版 220E-4 只要求装好初级滤芯。主滤芯本身若达到报警或常规更换条件，应一并换新。次级滤芯的小时和年限上限为 4500 小时或 3 年，先到者执行。按主滤芯更换次数触发时，本册 220E 写最迟第三次，210B 写第四次，须凭实车资料向服务提供商核定。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本册 LX515589、LX515590 所示双级干式空气滤清器。计数条件保留原厂章节分歧，只作拆装、换新及两处共同截止条件的依据。",
+    "pages": [
+      {
+        "page": 286,
+        "printed": "220E-4",
+        "anchors": [
+          "更换发动机空气滤清器的次级滤清器",
+          "禁止在未安装初级和/或次级滤清器的情况下运转发动机",
+          "不要试图清洁次级滤芯",
+          "每更换三次初级滤清器",
+          "每4500 小时或3 年",
+          "打开挡板（A），拆下初级滤芯（B）",
+          "更换次级滤清器(C)，确认已正确就位",
+          "安装初级滤芯并关上挡板"
+        ]
+      },
+      {
+        "page": 227,
+        "printed": "210B-2",
+        "anchors": [
+          "每更换四次初级滤芯更换一次",
+          "每4500 小时更换一次"
+        ]
+      },
+      {
+        "page": 232,
+        "printed": "210B-7",
+        "anchors": [
+          "每4500 工作小时更换一次次级滤芯",
+          "每四次更换初级滤芯时一起更换",
+          "每3 年更换一次次级滤芯"
+        ]
+      },
+      {
+        "page": 285,
+        "printed": "220E-3",
+        "anchors": [
+          "当天必须更换初级滤清器",
+          "1500 小时或2 年"
+        ]
+      }
+    ],
+    "part_ids": [
+      "air-filter"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "既有旧 G4 卡 064 的原册原文明写装“新的”初级滤芯，次级对应第四次或 4500 小时。019 的 220E-4 换 C 后只写装初级 B。同版 R009-002 已存周期冲突，R013-006 只提安全滤芯不能清洁。两条都未写该外壳的 A/B/C 次序。按本版总成独立建换件工序，计数问题继续沿用原有暂缓记录。031 的 7M 图例 B 与图中 C 同样有出入，且其 210B 与 220E 也分别写第四次与第三次。",
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 242,
+            "printed": "220E-3",
+            "anchors": [
+              "切勿清洁次级空气滤清器滤芯"
+            ]
+          },
+          {
+            "page": 243,
+            "printed": "220E-4",
+            "anchors": [
+              "每更换四次初级空气滤清器滤芯",
+              "安装新的初级空气滤清器滤芯（B）"
+            ]
+          }
+        ],
+        "finding": "旧 G4 的设计与指示按旧册，正文要求装新的主滤芯。旧卡 064 由其原页支持。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa85f25120",
+        "existing_id": "KB-JD-6M-20261013-064"
+      },
+      {
+        "book": "omal235255",
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+        "pages": [
+          {
+            "page": 111,
+            "printed": "130-1",
+            "anchors": [
+              "每更换四次初级滤清器滤芯或每4500 个工作小时",
+              "次级（安全）滤芯只能更换"
+            ]
+          }
+        ],
+        "finding": "裸型号 H1 的滤芯保养页写每四次或 4500 小时。",
+        "existing_id": "KB-JD-6M-OMAL235255-H1-MT-026"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 340,
+            "printed": "210B-2",
+            "anchors": [
+              "每更换四次初级滤清器更换一次"
+            ]
+          },
+          {
+            "page": 406,
+            "printed": "220E-4",
+            "anchors": [
+              "每更换三次初级滤清器",
+              "B—次级滤清器",
+              "CPA0014300"
+            ]
+          },
+          {
+            "page": 407,
+            "printed": "220E-5",
+            "anchors": [
+              "更换次级滤清器(C)",
+              "安装初级滤清器(B)"
+            ]
+          }
+        ],
+        "finding": "031 的 7M 同样存在计数冲突。406 页图箭头标 C，图下文字为 B，407 页操作用 C。该册卡扣盖和图号另行核对。既有 7M 卡 043 引 210B，只凭该卡不能裁定换件次数。",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+        "procedure": "OUYC278,1786351326804",
+        "packet": "031",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411692",
+        "html_sha256": "4a01991c7c477129a220994a46edd6a20c2b0594bb43c6d5121936a2218a41de"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-064",
+      "KB-JD-6M-20261013-022",
+      "KB-CNOM-R009-002",
+      "KB-CNOM-R013-006",
+      "KB-JD-7M-OMAL249107-100001-CN-043"
+    ],
+    "held_claims": [
+      {
+        "subject": "按初级换新次数触发次级滤芯更换",
+        "decision": "hold",
+        "reason": "同册 210B 与 220E 的计数不同，已有 009/010 审阅保留分歧。按主滤芯计数不能给单一可执行值。",
+        "pages": [
+          {
+            "page": 227,
+            "printed": "210B-2",
+            "anchors": [
+              "每更换四次初级滤芯更换一次",
+              "每4500 小时更换一次"
+            ]
+          },
+          {
+            "page": 232,
+            "printed": "210B-7",
+            "anchors": [
+              "每4500 工作小时更换一次次级滤芯",
+              "每四次更换初级滤芯时一起更换",
+              "每3 年更换一次次级滤芯"
+            ]
+          },
+          {
+            "page": 233,
+            "printed": "210B-8",
+            "anchors": [
+              "每四次更换初级滤芯时一起更换",
+              "每3 年更换一次次级滤芯"
+            ]
+          },
+          {
+            "page": 234,
+            "printed": "210B-9",
+            "anchors": [
+              "每四次更换初级滤芯时一起更换",
+              "每3 年更换一次次级滤芯"
+            ]
+          },
+          {
+            "page": 286,
+            "printed": "220E-4",
+            "anchors": [
+              "更换发动机空气滤清器的次级滤清器",
+              "禁止在未安装初级和/或次级滤清器的情况下运转发动机",
+              "不要试图清洁次级滤芯",
+              "每更换三次初级滤清器",
+              "每4500 小时或3 年",
+              "打开挡板（A），拆下初级滤芯（B）",
+              "更换次级滤清器(C)，确认已正确就位",
+              "安装初级滤芯并关上挡板"
+            ]
+          }
+        ]
+      }
+    ],
+    "required_manual_number": "OMAL249104"
+  }
+]

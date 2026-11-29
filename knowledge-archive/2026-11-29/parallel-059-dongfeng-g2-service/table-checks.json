@@ -1,0 +1,151 @@
+[
+  {
+    "ref": "fuse",
+    "page": 43,
+    "table": 0,
+    "row": 0,
+    "expect": {
+      "0": "Fuse No.",
+      "1": "Electric circuits to be protected",
+      "2": "Current rating"
+    }
+  },
+  {
+    "ref": "fuse",
+    "page": 43,
+    "table": 0,
+    "row": 1,
+    "expect": {
+      "0": "1",
+      "1": "General electric circuit",
+      "2": "40 A"
+    }
+  },
+  {
+    "ref": "fuse",
+    "page": 43,
+    "table": 0,
+    "row": 2,
+    "expect": {
+      "0": "2",
+      "1": "Oil pressure gauge, water thermometer, RPM meter, oil meter",
+      "2": "10 A"
+    }
+  },
+  {
+    "ref": "fuse",
+    "page": 43,
+    "table": 0,
+    "row": 3,
+    "expect": {
+      "0": "3",
+      "1": "Electronic voltage regulator",
+      "2": "10 A"
+    }
+  },
+  {
+    "ref": "fuse",
+    "page": 43,
+    "table": 0,
+    "row": 4,
+    "expect": {
+      "0": "4",
+      "1": "Headlamp",
+      "2": "25 A"
+    }
+  },
+  {
+    "ref": "fuse",
+    "page": 43,
+    "table": 0,
+    "row": 5,
+    "expect": {
+      "0": "",
+      "1": "left & right turning indicator lamp & Brake indicator lamp & horn",
+      "2": "20 A"
+    }
+  },
+  {
+    "ref": "fuse",
+    "page": 43,
+    "table": 0,
+    "row": 6,
+    "expect": {
+      "0": "5",
+      "1": "Marker lamp, Rear working light",
+      "2": "20 A"
+    }
+  },
+  {
+    "ref": "run50",
+    "page": 23,
+    "table": 0,
+    "row": 2,
+    "expect": {
+      "0": "1",
+      "1": "130",
+      "8": "20"
+    }
+  },
+  {
+    "ref": "run50",
+    "page": 23,
+    "table": 0,
+    "row": 3,
+    "expect": {
+      "0": "2",
+      "1": "250",
+      "8": "14"
+    }
+  },
+  {
+    "ref": "run50",
+    "page": 23,
+    "table": 0,
+    "row": 4,
+    "expect": {
+      "0": "3",
+      "1": "400",
+      "8": "16"
+    }
+  },
+  {
+    "ref": "torqueaxle",
+    "page": 75,
+    "table": 1,
+    "row": 5,
+    "expect": {
+      "0": "5",
+      "1": "Differential gear / bolts",
+      "2": "M 10",
+      "3": "40 - 50",
+      "4": "8.8"
+    }
+  },
+  {
+    "ref": "torqueaxle",
+    "page": 75,
+    "table": 1,
+    "row": 7,
+    "expect": {
+      "0": "7",
+      "1": "Rear-axle shaft housing and rear axle case / connecting bolts",
+      "2": "M 12",
+      "3": "70 - 80",
+      "4": "8.8"
+    }
+  },
+  {
+    "ref": "torqueaxle",
+    "page": 75,
+    "table": 1,
+    "row": 8,
+    "expect": {
+      "0": "8",
+      "1": "Main drive gear bearing seat and rear-axle case / connecting bolts",
+      "2": "M12",
+      "3": "60 - 70",
+      "4": "8.8"
+    }
+  }
+]

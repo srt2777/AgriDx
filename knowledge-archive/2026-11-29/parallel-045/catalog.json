@@ -1,0 +1,257 @@
+{
+  "passed": 36,
+  "checks": [
+    {
+      "model": "M7-131",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第302页，印刷第258页"
+    },
+    {
+      "model": "M7-131",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第302页，印刷第258页"
+    },
+    {
+      "model": "M7-151",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第302页，印刷第258页"
+    },
+    {
+      "model": "M7-151",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第302页，印刷第258页"
+    },
+    {
+      "model": "M7-171",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第302页，印刷第258页"
+    },
+    {
+      "model": "M7-171",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第302页，印刷第258页"
+    },
+    {
+      "model": "M7-132",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第315页，印刷第271页"
+    },
+    {
+      "model": "M7-132",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第315页，印刷第271页"
+    },
+    {
+      "model": "M7-152",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第315页，印刷第271页"
+    },
+    {
+      "model": "M7-152",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第315页，印刷第271页"
+    },
+    {
+      "model": "M7-172",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第315页，印刷第271页"
+    },
+    {
+      "model": "M7-172",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第315页，印刷第271页"
+    },
+    {
+      "model": "M7-134",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第312页，印刷第304页"
+    },
+    {
+      "model": "M7-134",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第312页，印刷第304页"
+    },
+    {
+      "model": "M7-154",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第312页，印刷第304页"
+    },
+    {
+      "model": "M7-154",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第312页，印刷第304页"
+    },
+    {
+      "model": "M7-174",
+      "part": "radiator",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第312页，印刷第304页"
+    },
+    {
+      "model": "M7-174",
+      "part": "fan-belt",
+      "id": "KB-KUBOTA-M7-134-174-JP-001",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第312页，印刷第304页"
+    },
+    {
+      "model": "M7-131",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第303页，印刷第259页"
+    },
+    {
+      "model": "M7-151",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第303页，印刷第259页"
+    },
+    {
+      "model": "M7-171",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第303页，印刷第259页"
+    },
+    {
+      "model": "M7-132",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第316页，印刷第272页"
+    },
+    {
+      "model": "M7-152",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第316页，印刷第272页"
+    },
+    {
+      "model": "M7-172",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第316页，印刷第272页"
+    },
+    {
+      "model": "M7-134",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第313页，印刷第305页"
+    },
+    {
+      "model": "M7-154",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第313页，印刷第305页"
+    },
+    {
+      "model": "M7-174",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第313页，印刷第305页"
+    },
+    {
+      "model": "M7-131",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第303页，印刷第259页"
+    },
+    {
+      "model": "M7-151",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第303页，印刷第259页"
+    },
+    {
+      "model": "M7-171",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "locator": "PDF物理第303页，印刷第259页"
+    },
+    {
+      "model": "M7-132",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第316页，印刷第272页"
+    },
+    {
+      "model": "M7-152",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第316页，印刷第272页"
+    },
+    {
+      "model": "M7-172",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "locator": "PDF物理第316页，印刷第272页"
+    },
+    {
+      "model": "M7-134",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第313页，印刷第305页"
+    },
+    {
+      "model": "M7-154",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第313页，印刷第305页"
+    },
+    {
+      "model": "M7-174",
+      "part": "battery",
+      "id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "locator": "PDF物理第313页，印刷第305页"
+    }
+  ]
+}

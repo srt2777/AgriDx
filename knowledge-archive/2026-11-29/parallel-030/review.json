@@ -1,0 +1,375 @@
+[
+  {
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "manufacturer_url": null,
+    "source_distribution": "DEVONN 经销分发的英文版，前言署名常州东风农机集团，登记的 PDF 由 TruckManualsHub 托管。",
+    "packet": "030",
+    "procedure": "DFG2-030-01",
+    "entry_id": "KB-DF-G2-DEVONN-HY-001",
+    "decision": "new",
+    "title": "液压提升图中，耕深和提升高度分别由哪只挡块控制，销碰到挡块后手柄应在哪个位置",
+    "summary": "图4-1中，件1是耕深挡块，件2是销，件3是提升限位挡块，件4是操纵手柄。手柄前推使机具下降，销碰到耕深挡块时将手柄回中位。手柄后拉使机具上升，销碰到提升限位挡块时也回中位。改变件3的位置可改变提升高度。机具已升至最高并回中后，继续后拉手柄会使安全阀开启。",
+    "lookup_answer": "图4-1中，件1是耕深挡块，件2是销，件3是提升限位挡块，件4是操纵手柄。手柄前推使机具下降，销碰到耕深挡块时将手柄回中位。手柄后拉使机具上升，销碰到提升限位挡块时也回中位。改变件3的位置可改变提升高度。机具已升至最高并回中后，继续后拉手柄会使安全阀开启。",
+    "lookup_terms": "耕深挡块、耕深、深度挡块、提升限位、提升高度＋挡块、碰销、销碰、件2＋手柄、中位、件1、件3",
+    "scope": "限 DEVONN 英文手册前言列出的东风 DF254G2、DF304G2、DF354G2、DF404G2。适用于图4-1所示机械手柄、销和两只可移动挡块。图中件号仅用于识别此结构。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hitch-control"
+    ],
+    "pages": [
+      {
+        "page": 31,
+        "printed": "31",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=31",
+        "evidence_location": "第4.6.1节图4-1件1至4与a项第一段",
+        "anchors": [
+          "Depth stop block",
+          "Lift stop block",
+          "control handle",
+          "desired working depth",
+          "neutral position",
+          "Different lifting height"
+        ],
+        "clip_pdf_points": [
+          48,
+          200,
+          543,
+          421
+        ],
+        "page_text_sha256": "164057b30c15dca161f731b00de4d0f78009ecc3fa33c1637fdff8b105171380",
+        "clip_normalized_text_sha256": "d8e5d48213f133133092a35edd4bce32e6c660ea64e7f7f7051ddf18f7bfbaf1"
+      },
+      {
+        "page": 32,
+        "printed": "32",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=32",
+        "evidence_location": "第4.6.1节注意事项(b)，提升至最高位置后的手柄与安全阀",
+        "anchors": [
+          "opening the safety valve",
+          "highest position",
+          "neutralized automatically"
+        ],
+        "clip_pdf_points": [
+          45,
+          489,
+          535,
+          555
+        ],
+        "page_text_sha256": "bc334eb0909023c0e23bf9cea4491f82521c938fd698c89b321db1fa01c00d6e",
+        "clip_normalized_text_sha256": "a7d4973c9eca91265eb6049991489147efe564a9c3cbaf0d88c67e1d948dff79"
+      }
+    ],
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=31",
+    "sample": "东风DF304G2 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "expected_terms": [
+      "件1",
+      "件3",
+      "中位",
+      "提升高度"
+    ],
+    "packet_evidence": {
+      "source_title": "东风 DF254G2、DF304G2、DF354G2、DF404G2 英文车主手册",
+      "publisher": "DEVONN 经销分发，前言署名常州东风农机集团",
+      "version": "DEVONN 英文经销分发本，出版日期和版次待核",
+      "pdf_pages": 76,
+      "pdf_bytes": 3502806,
+      "model_evidence_note": "封面列254G2、304G2、404G2，前言及规格表均明列DF354G2在内四个型号。第5页DF254G2分列两种发动机，作业还需核对实物。",
+      "model_evidence_pdf_pages": [
+        1,
+        2,
+        5
+      ],
+      "reviewed_section": "第4.6.1节，图4-1及机械液压提升器的限位、农具调平、防摆和外供油",
+      "proposed_record_count": 4,
+      "evidence_physical_pages": [
+        10,
+        31,
+        32
+      ],
+      "verification": "核对PDF全文SHA、物理10、31、32页的印刷页脚、图4-1标号与图像，以及每段独立坐标和文字。物理10页下方印作21，两名先前审核员另行核读了液压挡块部分。",
+      "same_source_prior_titles": [
+        "发动机发出有节奏的敲击声，怎样区分配气、喷油与活塞敲碰",
+        "柴油发动机转速不受控制自行升高时，检查喷油泵调速机构和机油来源",
+        "制动无力时检查制动蹄摩擦片、制动鼓、凸轮和踏板自由行程",
+        "左右制动力不一致、刹车跑偏时区分踏板行程差与单侧摩擦片沾油",
+        "松开制动踏板仍拖滞发热时核对制动蹄、踏板回位及自由行程",
+        "全液压转向漏油时区分接头密封圈、连接紧固件与焊缝",
+        "蓄电池容量明显下降时区分极板腐蚀、活性物质脱落与隔板损坏",
+        "更换发动机机油时，油底壳左右两只放油螺塞怎样处理",
+        "橡胶燃油管和卡箍何时一起更换，发现损伤怎样处理",
+        "散热器软管卡箍按多少小时检查，用车少时多久检查一次"
+      ],
+      "physical_machine_inspected": false
+    }
+  },
+  {
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "manufacturer_url": null,
+    "source_distribution": "DEVONN 经销分发的英文版，前言署名常州东风农机集团，登记的 PDF 由 TruckManualsHub 托管。",
+    "packet": "030",
+    "procedure": "DFG2-030-02",
+    "entry_id": "KB-DF-G2-DEVONN-HY-002",
+    "decision": "new",
+    "title": "带地轮的犁各靠什么调耕深、纵向和横向水平，第二趟右轮入沟后为何复查",
+    "summary": "带地轮的犁靠地轮控制耕深。上拉杆负责犁架的纵向水平和犁铧入土性能，左右提升杆负责横向水平。开始时先定地轮，当一只犁铧达到所需深度后，再调上拉杆使犁架与地面平行，然后用左右提升杆使各铧耕深一致。第二趟右车轮进入犁沟会使右侧铧突然变深，需要重新核对右提升杆和上拉杆长度。",
+    "lookup_answer": "带地轮的犁靠地轮控制耕深。上拉杆负责犁架的纵向水平和犁铧入土性能，左右提升杆负责横向水平。开始时先定地轮，当一只犁铧达到所需深度后，再调上拉杆使犁架与地面平行，然后用左右提升杆使各铧耕深一致。第二趟右车轮进入犁沟会使右侧铧突然变深，需要重新核对右提升杆和上拉杆长度。",
+    "lookup_terms": "地轮、犁铧、犁架＋上拉杆、提升杆、右轮入沟、第二趟＋耕深、横向、纵向、水平",
+    "scope": "限 DEVONN 英文手册前言列出的东风 DF254G2、DF304G2、DF354G2、DF404G2。须配带地轮且可调上拉杆及左右提升杆的犁具，所述第二趟以右轮入沟为条件。调整前避免机具意外运动。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hitch-linkage"
+    ],
+    "pages": [
+      {
+        "page": 31,
+        "printed": "31",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=31",
+        "evidence_location": "第4.6.1节b项，带地轮机具的落下及深度控制",
+        "anchors": [
+          "Farm implement with land-wheel",
+          "controlled by its",
+          "land-wheel"
+        ],
+        "clip_pdf_points": [
+          46,
+          478,
+          540,
+          565
+        ],
+        "page_text_sha256": "164057b30c15dca161f731b00de4d0f78009ecc3fa33c1637fdff8b105171380",
+        "clip_normalized_text_sha256": "788b07480ff16ebc31bad6037ae1f2703dbf683f157022d4f34fbba2b7a3a3ec"
+      },
+      {
+        "page": 32,
+        "printed": "32",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=32",
+        "evidence_location": "第4.6.1节e项首段，纵横调平和第二趟复检",
+        "anchors": [
+          "upper link",
+          "crosswise leveling",
+          "right wheels",
+          "second bout",
+          "same plowing depth"
+        ],
+        "clip_pdf_points": [
+          46,
+          217,
+          541,
+          357
+        ],
+        "page_text_sha256": "bc334eb0909023c0e23bf9cea4491f82521c938fd698c89b321db1fa01c00d6e",
+        "clip_normalized_text_sha256": "0a736ab43a0781137ae9818b3951d46a11a0745c6ba97116a3f8e3bc756efacd"
+      }
+    ],
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=31",
+    "sample": "东风DF254G2的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "expected_terms": [
+      "地轮控制耕深",
+      "上拉杆",
+      "横向水平",
+      "右提升杆"
+    ]
+  },
+  {
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "manufacturer_url": null,
+    "source_distribution": "DEVONN 经销分发的英文版，前言署名常州东风农机集团，登记的 PDF 由 TruckManualsHub 托管。",
+    "packet": "030",
+    "procedure": "DFG2-030-03",
+    "entry_id": "KB-DF-G2-DEVONN-HY-003",
+    "decision": "new",
+    "title": "犁耕和旋耕时悬挂防摆链的横向余量各怎样设置，卸下机具后下拉杆如何保护轮胎",
+    "summary": "犁耕时防摆链应允许机具约5 cm的横向活动量，使犁能自行回中。活动量过大会让犁碰到后轮。旋耕时无需这段横向活动量，调妥后用螺母锁紧。卸下机具后，手册要求用止摆弹簧连接两根下拉杆，防止下拉杆碰到轮胎。",
+    "lookup_answer": "犁耕时防摆链应允许机具约5 cm的横向活动量，使犁能自行回中。活动量过大会让犁碰到后轮。旋耕时无需这段横向活动量，调妥后用螺母锁紧。卸下机具后，手册要求用止摆弹簧连接两根下拉杆，防止下拉杆碰到轮胎。",
+    "lookup_terms": "防摆链、止摆链、下拉杆＋旋耕、犁耕、卸下机具＋余量、活动量、轮胎、后轮、回中",
+    "scope": "限 DEVONN 英文手册前言列出的东风 DF254G2、DF304G2、DF354G2、DF404G2。限本册图示悬挂防摆链、调节螺母和止摆弹簧。约5 cm属于犁耕的横向活动量，不能作为旋耕参数。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hitch-linkage"
+    ],
+    "pages": [
+      {
+        "page": 32,
+        "printed": "32",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=32",
+        "evidence_location": "第4.6.1节e项防摆链调整段，犁耕、旋耕和卸具三种状态",
+        "anchors": [
+          "check chain",
+          "about 5 cm",
+          "rototilling",
+          "check spring",
+          "tyres"
+        ],
+        "clip_pdf_points": [
+          48,
+          357,
+          542,
+          463
+        ],
+        "page_text_sha256": "bc334eb0909023c0e23bf9cea4491f82521c938fd698c89b321db1fa01c00d6e",
+        "clip_normalized_text_sha256": "c740efbdfec9946d1f79063e319933d600dfea928ddba2b45f627132879fffa7"
+      }
+    ],
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=32",
+    "sample": "东风DF354G2上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "expected_terms": [
+      "约5 cm",
+      "螺母锁紧",
+      "止摆弹簧"
+    ]
+  },
+  {
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "manufacturer_url": null,
+    "source_distribution": "DEVONN 经销分发的英文版，前言署名常州东风农机集团，登记的 PDF 由 TruckManualsHub 托管。",
+    "packet": "030",
+    "procedure": "DFG2-030-04",
+    "entry_id": "KB-DF-G2-DEVONN-HY-004",
+    "decision": "new",
+    "title": "外接单作用油缸用完后提升器不工作，图4-1说明锁阀和堵头各对应什么位置",
+    "summary": "图4-1中，件6是液压锁阀，件7是外供油口堵头。外接单作用油缸时，手册将锁阀的最低位置列为把压力油送往外部的设置。退出外供油后要恢复堵头，锁阀恢复到最高位置，原车液压提升器才有供油。先按本机规程安全落下机具、停机并解除液压，再处理接头。",
+    "lookup_answer": "图4-1中，件6是液压锁阀，件7是外供油口堵头。外接单作用油缸时，手册将锁阀的最低位置列为把压力油送往外部的设置。退出外供油后要恢复堵头，锁阀恢复到最高位置，原车液压提升器才有供油。先按本机规程安全落下机具、停机并解除液压，再处理接头。",
+    "lookup_terms": "锁阀、锁紧阀＋外供油、外接、外部油缸＋提升器、堵头、单作用",
+    "scope": "限 DEVONN 英文手册前言列出的东风 DF254G2、DF304G2、DF354G2、DF404G2。限有图4-1锁阀及外供油口的单作用油缸配置。外供油后的阀位是本册列出的一项检查条件，不能据此排定其他原因。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hitch-control",
+      "lift-external-lock-valve"
+    ],
+    "pages": [
+      {
+        "page": 31,
+        "printed": "31",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=31",
+        "evidence_location": "第4.6.1节图4-1件6、7及c项外供油",
+        "anchors": [
+          "Lock valve",
+          "External delivery point plug",
+          "lowest position",
+          "single-action ram"
+        ],
+        "clip_pdf_points": [
+          43,
+          201,
+          545,
+          673
+        ],
+        "page_text_sha256": "164057b30c15dca161f731b00de4d0f78009ecc3fa33c1637fdff8b105171380",
+        "clip_normalized_text_sha256": "8ef5090225645dce732c3c12e50e61177e5daa6514d7532de58a15d1e24f3848"
+      },
+      {
+        "page": 32,
+        "printed": "32",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=32",
+        "evidence_location": "第4.6.1节注意事项(b)，退出外供油后的复位",
+        "anchors": [
+          "reassemble the plug",
+          "highest position",
+          "hydraulic lift system will not work"
+        ],
+        "clip_pdf_points": [
+          45,
+          59,
+          545,
+          110
+        ],
+        "page_text_sha256": "bc334eb0909023c0e23bf9cea4491f82521c938fd698c89b321db1fa01c00d6e",
+        "clip_normalized_text_sha256": "b27c8554b8afbd1fb40995f9ed8816af1aee4e72e9bb2a0870d0ef5e0368e5a8"
+      },
+      {
+        "page": 10,
+        "printed": "21",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=10",
+        "evidence_location": "高压油液安全及停车，页脚实印21",
+        "anchors": [
+          "relieving pressure before disconnecting hydraulic",
+          "Lower equipment to the ground",
+          "STOP the engine"
+        ],
+        "clip_pdf_points": [
+          47,
+          380,
+          540,
+          660
+        ],
+        "page_text_sha256": "48bca038cb9a7e99c8e757cb83aafe9225611096797b7386a04811a4dd0ea07f",
+        "clip_normalized_text_sha256": "819f7fa2e56a66b35a4781bca462e89abe66ca98c1c73a312d98dab085cf151a"
+      }
+    ],
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=31",
+    "sample": "东风DF404G2用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "expected_terms": [
+      "件6",
+      "件7",
+      "最高位置",
+      "外部"
+    ],
+    "part_definitions": [
+      {
+        "component": "hydraulics",
+        "id": "lift-external-lock-valve",
+        "name": "提升器外供油锁阀",
+        "evidence_terms": [
+          "外供油锁阀",
+          "液压锁阀"
+        ]
+      }
+    ]
+  }
+]

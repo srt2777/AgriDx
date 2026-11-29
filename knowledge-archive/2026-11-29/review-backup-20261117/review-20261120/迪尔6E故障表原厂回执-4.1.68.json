@@ -1,0 +1,82 @@
+[
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e2",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6e2.html",
+    "status": 200,
+    "bytes": 1785,
+    "match": true,
+    "observed_sha256": "98814da4e9943f9ffe388ee622e3d4dd208557691aab2985dfcbd7b533c56aad"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6de",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6de.html",
+    "status": 200,
+    "bytes": 2255,
+    "match": true,
+    "observed_sha256": "a4814e5a36f42eef43452796f45966cd2a1bf03a838bf587d7a7176dfec8fa88"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6dd",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6dd.html",
+    "status": 200,
+    "bytes": 15567,
+    "match": true,
+    "observed_sha256": "d4751660d19c61a7c6a75696acf46b6a0e1151865db86339519b313b6d9764b7"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e1",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6e1.html",
+    "status": 200,
+    "bytes": 5331,
+    "match": true,
+    "observed_sha256": "4fc4612e76bff25d82f318a2d4bd55fe86b85bc813c2e3bbf621bb774fb52e0d"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e6",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6e6.html",
+    "status": 200,
+    "bytes": 2344,
+    "match": true,
+    "observed_sha256": "33475ae0e765ffaaf20a3f4e753b3e338a4e91133929453e0ce5d3f194cd560a"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e3",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6e3.html",
+    "status": 200,
+    "bytes": 4465,
+    "match": true,
+    "observed_sha256": "4c91d1f87af1479c5e2e75951c4fa97a46a4732552394ed41ed9c00717c0a2be"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e0",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6e0.html",
+    "status": 200,
+    "bytes": 1476,
+    "match": true,
+    "observed_sha256": "4a2154d4e898f883dcc67d09fee1922852c500311f3a29b871c40308e71390aa"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6df",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6df.html",
+    "status": 200,
+    "bytes": 2170,
+    "match": true,
+    "observed_sha256": "e34053e57658f293bfb5c9cfc89e9e115a2431d3775291715a376394f3cf0dfa"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e5",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6e5.html",
+    "status": 200,
+    "bytes": 2359,
+    "match": true,
+    "observed_sha256": "d1e40476acc681fa19828344096b9b8357f87e1f39a763fc42394631a38e2ba6"
+  },
+  {
+    "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e4",
+    "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu64123/omsu64123_09001faa84e4b6e4.html",
+    "status": 200,
+    "bytes": 1835,
+    "match": true,
+    "observed_sha256": "7dddc20f53018b5b2f6d1484b1779a2a910972a0fd093009aa9fc9763aaac858"
+  }
+]

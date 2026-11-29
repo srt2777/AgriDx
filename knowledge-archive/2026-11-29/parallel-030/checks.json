@@ -1,0 +1,73 @@
+[
+  {
+    "question": "东风DF304G2 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "brand": "东风",
+    "positive_model": "DF304G2",
+    "procedure": "DFG2-030-01",
+    "expected_entry_id": "KB-DF-G2-DEVONN-HY-001",
+    "expected_terms": [
+      "件1",
+      "件3",
+      "中位",
+      "提升高度"
+    ],
+    "expected_pages": [
+      31,
+      32
+    ],
+    "negative_model": "DF304G2-6"
+  },
+  {
+    "question": "东风DF254G2的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "brand": "东风",
+    "positive_model": "DF254G2",
+    "procedure": "DFG2-030-02",
+    "expected_entry_id": "KB-DF-G2-DEVONN-HY-002",
+    "expected_terms": [
+      "地轮控制耕深",
+      "上拉杆",
+      "横向水平",
+      "右提升杆"
+    ],
+    "expected_pages": [
+      31,
+      32
+    ],
+    "negative_model": "DF254G2-6"
+  },
+  {
+    "question": "东风DF354G2上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "brand": "东风",
+    "positive_model": "DF354G2",
+    "procedure": "DFG2-030-03",
+    "expected_entry_id": "KB-DF-G2-DEVONN-HY-003",
+    "expected_terms": [
+      "约5 cm",
+      "螺母锁紧",
+      "止摆弹簧"
+    ],
+    "expected_pages": [
+      32
+    ],
+    "negative_model": "DF354G2-6"
+  },
+  {
+    "question": "东风DF404G2用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "brand": "东风",
+    "positive_model": "DF404G2",
+    "procedure": "DFG2-030-04",
+    "expected_entry_id": "KB-DF-G2-DEVONN-HY-004",
+    "expected_terms": [
+      "件6",
+      "件7",
+      "最高位置",
+      "外部"
+    ],
+    "expected_pages": [
+      31,
+      32,
+      10
+    ],
+    "negative_model": "DF404G2-6"
+  }
+]

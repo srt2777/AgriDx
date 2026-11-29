@@ -1,0 +1,222 @@
+{
+  "reviewer": "045",
+  "local_wave": "development-knowledge-wave5-20261123",
+  "recorded_at": "2026-11-24T11:22:50.134117+08:00",
+  "applied_packets": {
+    "041": {
+      "added_ids": [
+        "KB-KUBOTA-M7-134-174-JP-001"
+      ],
+      "before_entries": 11582,
+      "after_entries": 11583,
+      "sources": 177,
+      "files": [
+        "知识库/原始农机说明书/久保田/M7-131-171-JP/来源记录.md",
+        "知识库/原始农机说明书/久保田/M7-132-172-JP/来源记录.md",
+        "知识库/原始农机说明书/久保田/M7-134-174-JP/来源记录.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田-M7-134-174-报码.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+        "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json",
+        "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl"
+      ],
+      "packet": "041",
+      "written": true,
+      "reviewed_ids": [
+        "KB-KUBOTA-M7-134-174-JP-001"
+      ],
+      "checked_manuals": 3
+    },
+    "044": {
+      "added_ids": [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "KB-KUBOTA-M7-134-174-JP-013"
+      ],
+      "before_entries": 11583,
+      "after_entries": 11585,
+      "sources": 177,
+      "files": [
+        "知识库/原始农机说明书/久保田/M7-131-171-JP/来源记录.md",
+        "知识库/原始农机说明书/久保田/M7-132-172-JP/来源记录.md",
+        "知识库/原始农机说明书/久保田/M7-134-174-JP/来源记录.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田-M7-134-174-报码.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+        "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json",
+        "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl"
+      ],
+      "packet": "044",
+      "written": true,
+      "reviewed_ids": [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "KB-KUBOTA-M7-134-174-JP-013"
+      ],
+      "checked_manuals": 3
+    }
+  },
+  "new_distinct_faults": 3,
+  "distinct_manuals": 3,
+  "distinct_models": 9,
+  "facts": [
+    {
+      "entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+      "aliases": [
+        "P0217",
+        "ECU 110.0"
+      ],
+      "sources": {
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7": {
+          "models": [
+            "M7-131",
+            "M7-151",
+            "M7-171"
+          ],
+          "physical": 302,
+          "printed": 258
+        },
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7": {
+          "models": [
+            "M7-132",
+            "M7-152",
+            "M7-172"
+          ],
+          "physical": 315,
+          "printed": 271
+        },
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6": {
+          "models": [
+            "M7-134",
+            "M7-154",
+            "M7-174"
+          ],
+          "physical": 312,
+          "printed": 304
+        }
+      }
+    },
+    {
+      "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+      "aliases": [
+        "ARU 168.0"
+      ],
+      "sources": {
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7": {
+          "models": [
+            "M7-131",
+            "M7-151",
+            "M7-171"
+          ],
+          "physical": 303,
+          "printed": 259
+        },
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7": {
+          "models": [
+            "M7-132",
+            "M7-152",
+            "M7-172"
+          ],
+          "physical": 316,
+          "printed": 272
+        },
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6": {
+          "models": [
+            "M7-134",
+            "M7-154",
+            "M7-174"
+          ],
+          "physical": 313,
+          "printed": 305
+        }
+      }
+    },
+    {
+      "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+      "aliases": [
+        "ARU 168.1"
+      ],
+      "sources": {
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7": {
+          "models": [
+            "M7-131",
+            "M7-151",
+            "M7-171"
+          ],
+          "physical": 303,
+          "printed": 259
+        },
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7": {
+          "models": [
+            "M7-132",
+            "M7-152",
+            "M7-172"
+          ],
+          "physical": 316,
+          "printed": 272
+        },
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6": {
+          "models": [
+            "M7-134",
+            "M7-154",
+            "M7-174"
+          ],
+          "physical": 313,
+          "printed": 305
+        }
+      }
+    }
+  ],
+  "checks": {
+    "positive_passed": 61,
+    "negative_passed": 15,
+    "actual_http": {
+      "health": {
+        "ok": true,
+        "version": "4.1.82",
+        "knowledge": {
+          "chunks": 18474,
+          "archivedEntries": 11590,
+          "learningEntries": 6875,
+          "totalEntries": 18465
+        }
+      },
+      "posts": 5
+    },
+    "same_model_part_source_checks": 36,
+    "d1": {
+      "positives": 535,
+      "negatives": 4590,
+      "failures": []
+    },
+    "automated_product_tests": 13,
+    "old_verification_and_m7_tests_passed": true,
+    "index_errors": 0,
+    "index_warnings": 55,
+    "all_three_external_pdfs_verified": true,
+    "typescript_lint_server_build": true,
+    "current_reruns": {
+      "041": [],
+      "044": []
+    },
+    "crash_recovery": {
+      "injected_exit_status": 19,
+      "completed_renames_before_exit": 1,
+      "restored_preimages": true,
+      "retry_completed": true
+    }
+  },
+  "boundaries": "日本版封面九型号及本册原表。跨品牌条目按原品牌、版次和序列号单独检索。HTTP 仅本机回环，未运行公网部署或实车验证。完整 npm verify 由主任务统一执行。",
+  "artifacts": [
+    "install.py",
+    "verify.mts",
+    "verify-d1.mts",
+    "verify-http.mts",
+    "runtime.json",
+    "http.json",
+    "catalog.json",
+    "d1-all.json",
+    "index.json",
+    "product-final.log",
+    "lint.log",
+    "typecheck.log",
+    "server-build.log",
+    "transaction-recovery.json"
+  ]
+}

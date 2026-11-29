@@ -1,0 +1,417 @@
+[
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "四轮驱动",
+    "query": "四驱传动轴护套工作时发热，手册列出的可能原因是什么？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-017",
+    "page": "表3-6",
+    "answerTerms": [
+      "摩擦",
+      "传动轴"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "挂挡困难与自动跳挡，互锁连杆的影响有何不同，手册里这两种原因怎么区分？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-004",
+    "page": "表3-4",
+    "answerTerms": [
+      "过长",
+      "过短"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "提升后农具频繁点头，熄火后仅靠自重也下降很快，原表列了哪些原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-029",
+    "page": "表3-8",
+    "answerTerms": [
+      "单向阀",
+      "密封"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "农具轻载能升，重载时升得慢或不升，手册有哪些可能原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-026",
+    "page": "物理第52页",
+    "answerTerms": [
+      "含气",
+      "油缸密封圈"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "两轮驱动",
+    "query": "传动轴护套工作时发热，手册列什么原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-017",
+    "expected": "KB-LOVOL-TE-SM034-TS-017",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354H",
+    "identity": "",
+    "query": "农具频繁点头，手册列什么原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "发动机发出有节奏的敲击声，手册怎样区分配气和喷油的原因？",
+    "prefix": "KB-DF-G2-DEVONN-FT-",
+    "expected": "KB-DF-G2-DEVONN-FT-001",
+    "page": "第62页",
+    "answerTerms": [
+      "气门间隙",
+      "喷油"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "蓄电池容量明显下降，手册列出的可能原因是什么？",
+    "prefix": "KB-DF-G2-DEVONN-FT-",
+    "expected": "KB-DF-G2-DEVONN-FT-007",
+    "page": "第",
+    "answerTerms": [
+      "极板",
+      "隔板"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "踩下制动踏板后制动无力，手册怎么区分？",
+    "prefix": "KB-DF-G2-DEVONN-FT-",
+    "expected": "KB-DF-G2-DEVONN-FT-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1404-P",
+    "identity": "",
+    "query": "手油门自己回落时，按手册怎么判断摩擦片松紧？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-002",
+    "page": "220-2",
+    "answerTerms": [
+      "锁紧螺母",
+      "转向柱右侧"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1204-P",
+    "identity": "",
+    "query": "燃油箱从哪里排水和沉淀物，多久一次？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-007",
+    "page": "230-5",
+    "answerTerms": [
+      "250小时",
+      "左前角"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1404-L",
+    "identity": "",
+    "query": "请问手册中蓄电池标称电压和冷起动电流分别是多少？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-012",
+    "page": "240-2",
+    "answerTerms": [
+      "12伏",
+      "960安培"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1404-P(G4A)",
+    "identity": "",
+    "query": "手油门自己回落时，按手册怎么判断摩擦片松紧？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004001",
+    "query": "仪表报码 ICU 2003.9 是什么意思？",
+    "prefix": "KB-JD-7M-K5-DTC-",
+    "expected": "KB-JD-7M-K5-DTC-314-01",
+    "page": "155-12",
+    "answerTerms": [
+      "PTQ",
+      "F35",
+      "F6"
+    ],
+    "forbiddenTerms": [
+      "F13"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004001",
+    "query": "仪表报码 SCO 158.4 是什么意思？",
+    "prefix": "KB-JD-7M-K5-DTC-",
+    "expected": "KB-JD-7M-K5-DTC-316-01",
+    "page": "155-14",
+    "answerTerms": [
+      "F12",
+      "F24",
+      "F51"
+    ],
+    "forbiddenTerms": [
+      "F44"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004001",
+    "query": "仪表报码 SCU 158.4 是什么意思？",
+    "prefix": "KB-JD-7M-K5-DTC-",
+    "expected": "KB-JD-7M-K5-DTC-317-01",
+    "page": "155-15",
+    "answerTerms": [
+      "F24",
+      "F44",
+      "F51"
+    ],
+    "forbiddenTerms": [
+      "F12"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004000",
+    "query": "仪表报码 ICU 2003.9 是什么意思？",
+    "prefix": "KB-JD-7M-K5-DTC-",
+    "expected": "",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2004",
+    "identity": "整机序列号 004001",
+    "query": "仪表报码 ICU 2003.9 是什么意思？",
+    "prefix": "KB-JD-7M-K5-DTC-",
+    "expected": "",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004001",
+    "query": "仪表报码 ECU 002005.09 是什么意思？",
+    "prefix": "KB-JD-7M-K5-DTC-",
+    "expected": "",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "KB-CNOM-R005-001",
+    "page": "90-1",
+    "answerTerms": [
+      "插到底",
+      "下限"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "每日保养时，除了交流发电机皮带和轮胎，手册还让查看哪两项液位？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "KB-CNOM-R005-002",
+    "page": "90-2",
+    "answerTerms": [
+      "冷却液",
+      "变速箱"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104",
+    "identity": "",
+    "query": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "KB-CNOM-R005-003",
+    "page": "100-3",
+    "answerTerms": [
+      "安全"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "手册把动力输出轴润滑和空挡起动电路检查列在每多少小时的保养中？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "KB-CNOM-R005-004",
+    "page": "100-3",
+    "answerTerms": [
+      "安全"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104",
+    "identity": "",
+    "query": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "KB-CNOM-R005-005",
+    "page": "105-2",
+    "answerTerms": [
+      "500小时",
+      "10小时"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "每750小时要由经销商清洁哪些通气部件，车轮轴承要查什么？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "KB-CNOM-R005-006",
+    "page": "110-1",
+    "answerTerms": [
+      "安全"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "",
+    "query": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "JD1654",
+    "identity": "",
+    "query": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4A)",
+    "identity": "",
+    "query": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "prefix": "KB-CNOM-R005-",
+    "expected": "",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1404",
+    "identity": "",
+    "query": "主离合器打滑，压盘和碟形弹簧从哪里查？",
+    "prefix": "KB-YTO-LG17-",
+    "expected": "KB-YTO-LG17-F01",
+    "page": "PDF物理第92页",
+    "answerTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1404",
+    "identity": "",
+    "query": "踩刹车后制动灯不亮，灯泡还是制动灯开关坏了？",
+    "prefix": "KB-YTO-LG17-",
+    "expected": "KB-YTO-LG17-F13",
+    "page": "PDF物理第99页",
+    "answerTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1404",
+    "identity": "",
+    "query": "前驱动桥中央和末端传动首次100小时、500小时换油与油位检查怎么对应？",
+    "prefix": "KB-YTO-LG17-",
+    "expected": "KB-YTO-LG17-M02",
+    "page": "PDF物理第61页",
+    "answerTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504(G4)",
+    "identity": "",
+    "query": "主离合器打滑时压盘和碟形弹簧从哪里查？",
+    "prefix": "KB-YTO-LG17-",
+    "expected": "",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  }
+]

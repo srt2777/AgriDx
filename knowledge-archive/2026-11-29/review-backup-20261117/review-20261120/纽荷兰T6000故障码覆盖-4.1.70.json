@@ -1,0 +1,1132 @@
+{
+  "commit": "231052d006322eb3a9d0aa975e22dd727ba05edd",
+  "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+  "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+  "indexed_groups": 138,
+  "checked_rows": 505,
+  "all_table_rows": 591,
+  "remaining_states": {
+    "not_accepted": 63,
+    "full_power_only": 23
+  },
+  "remaining": [
+    {
+      "page": 54,
+      "code": "1024",
+      "row": 23,
+      "rect": [
+        50.02,
+        459.46,
+        517.77,
+        476.26
+      ],
+      "state": "not_accepted",
+      "description_sha256": "2c599252dd72039c5bb70960bd7c94e8b15e6dc2559862954ab548b80ddfab06"
+    },
+    {
+      "page": 55,
+      "code": "1068",
+      "row": 3,
+      "rect": [
+        50.01,
+        97.88,
+        517.75,
+        115.06
+      ],
+      "state": "not_accepted",
+      "description_sha256": "a14e9c2bd07f48eea406505a3babad5902a16391d198bf95d8728a506ee89d28"
+    },
+    {
+      "page": 55,
+      "code": "2058",
+      "row": 23,
+      "rect": [
+        50.01,
+        548.98,
+        517.75,
+        566.02
+      ],
+      "state": "not_accepted",
+      "description_sha256": "e38e76ac0e87aa948e10cb025c9e043c0b73194b1321cc8fc2b1c1c6f021a0a3"
+    },
+    {
+      "page": 56,
+      "code": "2308",
+      "row": 5,
+      "rect": [
+        50.02,
+        138.82,
+        517.77,
+        155.86
+      ],
+      "state": "not_accepted",
+      "description_sha256": "3611570a5eec59dfc5d1b32c4e0ca05a5a1b6020ff588ecb69051c9ddb8d8b1c"
+    },
+    {
+      "page": 56,
+      "code": "2314",
+      "row": 10,
+      "rect": [
+        50.02,
+        223.78,
+        517.77,
+        240.82
+      ],
+      "state": "full_power_only",
+      "description_sha256": "14b7deb0fabf4d31d0f69f4b23133ae0e67386c269b3997f2b9b9f7974cab4d9"
+    },
+    {
+      "page": 56,
+      "code": "2315",
+      "row": 11,
+      "rect": [
+        50.02,
+        240.82,
+        517.77,
+        257.86
+      ],
+      "state": "full_power_only",
+      "description_sha256": "388d2866f847e452faa07fc1010a20f306437c7fc395bd02659a23008c2bc62e"
+    },
+    {
+      "page": 56,
+      "code": "2323",
+      "row": 14,
+      "rect": [
+        50.02,
+        291.7,
+        517.77,
+        308.74
+      ],
+      "state": "full_power_only",
+      "description_sha256": "17810f53175dc244cc070c830d88c39bc77ee4108d4f481f61c38cd17232a460"
+    },
+    {
+      "page": 56,
+      "code": "2323",
+      "row": 15,
+      "rect": [
+        50.02,
+        308.74,
+        517.77,
+        325.78
+      ],
+      "state": "full_power_only",
+      "description_sha256": "1bf1390b26492f6d51c0129e5a7d73d90ecb3f8298564a5b43479a832c78fece"
+    },
+    {
+      "page": 56,
+      "code": "2324",
+      "row": 16,
+      "rect": [
+        50.02,
+        325.78,
+        517.77,
+        342.82
+      ],
+      "state": "full_power_only",
+      "description_sha256": "4840e611dd61186657dbdc74e212146964c6b586afe1b099628e862521fdd335"
+    },
+    {
+      "page": 56,
+      "code": "2324",
+      "row": 17,
+      "rect": [
+        50.02,
+        342.82,
+        517.77,
+        359.86
+      ],
+      "state": "full_power_only",
+      "description_sha256": "f4bf89f498a6e6584763492bccd9a06181acad71da35a1335f27ae138f8bd13b"
+    },
+    {
+      "page": 56,
+      "code": "2325",
+      "row": 18,
+      "rect": [
+        50.02,
+        359.86,
+        517.77,
+        376.66
+      ],
+      "state": "full_power_only",
+      "description_sha256": "a30a73f1d84e3d4b58f11ffecae56a7b7ea023ef222d61dcc81e1ff95c92bc44"
+    },
+    {
+      "page": 56,
+      "code": "2326",
+      "row": 19,
+      "rect": [
+        50.02,
+        376.66,
+        517.77,
+        393.7
+      ],
+      "state": "full_power_only",
+      "description_sha256": "16ec9a99d4dd4e03e4d93c2b813dd799379afc38bf7d6ebef647e497a83a339f"
+    },
+    {
+      "page": 56,
+      "code": "2328",
+      "row": 20,
+      "rect": [
+        50.02,
+        393.7,
+        517.77,
+        410.74
+      ],
+      "state": "full_power_only",
+      "description_sha256": "4cb15510b210ffe3c88334d8e0287d4151f25135d54cd3358db1fb27b901e0af"
+    },
+    {
+      "page": 56,
+      "code": "2334",
+      "row": 24,
+      "rect": [
+        50.02,
+        461.86,
+        517.77,
+        478.66
+      ],
+      "state": "full_power_only",
+      "description_sha256": "97bcf4ea604901ace2cf9b8c78037a5112029e1e25db91a8783942bd760e5ace"
+    },
+    {
+      "page": 56,
+      "code": "2335",
+      "row": 25,
+      "rect": [
+        50.02,
+        478.66,
+        517.77,
+        495.7
+      ],
+      "state": "full_power_only",
+      "description_sha256": "31a801fcc3d5a284902c93b1cc11d2ea33924849a45be6b305d72cb60df286b9"
+    },
+    {
+      "page": 56,
+      "code": "2347",
+      "row": 35,
+      "rect": [
+        50.02,
+        648.58,
+        517.77,
+        665.62
+      ],
+      "state": "full_power_only",
+      "description_sha256": "e4b59ce81265d51c0d167c564dab9decae03c9683b013326502d66b19cc9906f"
+    },
+    {
+      "page": 56,
+      "code": "2348",
+      "row": 37,
+      "rect": [
+        50.02,
+        682.66,
+        517.77,
+        699.7
+      ],
+      "state": "full_power_only",
+      "description_sha256": "6bd921faaa567c0a7f299aa0ac362eb08675dbd87db471b36f6467790c960201"
+    },
+    {
+      "page": 56,
+      "code": "2349",
+      "row": 39,
+      "rect": [
+        50.02,
+        716.74,
+        517.77,
+        733.78
+      ],
+      "state": "full_power_only",
+      "description_sha256": "5b24edf54e4bdfcddf88314944cf26c748a13849f51beb7f78c343f348787e08"
+    },
+    {
+      "page": 56,
+      "code": "2350",
+      "row": 41,
+      "rect": [
+        50.02,
+        750.58,
+        517.77,
+        767.62
+      ],
+      "state": "full_power_only",
+      "description_sha256": "a05f72ffb3d46805417a83dd75806a43f8616d38cf87a4e3894150febe88834f"
+    },
+    {
+      "page": 57,
+      "code": "2357",
+      "row": 8,
+      "rect": [
+        55.07,
+        189.7,
+        517.77,
+        206.74
+      ],
+      "state": "full_power_only",
+      "description_sha256": "3d8778a3450f47b0c79bcedf3596d595b47e0f1fdab26eca23c9b77cd9ca1fe9"
+    },
+    {
+      "page": 57,
+      "code": "2358",
+      "row": 9,
+      "rect": [
+        55.07,
+        206.74,
+        517.77,
+        223.78
+      ],
+      "state": "full_power_only",
+      "description_sha256": "3f2d1932289f16e2cbb70e1bebe2c5f7a64e30529e280a24b40d924f99473003"
+    },
+    {
+      "page": 57,
+      "code": "2359",
+      "row": 10,
+      "rect": [
+        55.07,
+        223.78,
+        517.77,
+        240.82
+      ],
+      "state": "full_power_only",
+      "description_sha256": "43febfad5c65c1dc013c35ad61d13f46b2d9f35f7e166cfcc1ec3a0a1b2cbdc4"
+    },
+    {
+      "page": 57,
+      "code": "2360",
+      "row": 11,
+      "rect": [
+        55.07,
+        240.82,
+        517.77,
+        257.86
+      ],
+      "state": "full_power_only",
+      "description_sha256": "7ddbbad6e4323b57d8d9596bf207eaff25e1a6d85b5f1a1e99a7449e5f7aeae7"
+    },
+    {
+      "page": 57,
+      "code": "2367",
+      "row": 18,
+      "rect": [
+        55.07,
+        359.86,
+        517.77,
+        376.66
+      ],
+      "state": "full_power_only",
+      "description_sha256": "a0485f33223e88df35b0dfbe86a27fef12807f0707f9c94b08d0093d0263e595"
+    },
+    {
+      "page": 57,
+      "code": "2368",
+      "row": 19,
+      "rect": [
+        55.07,
+        376.66,
+        517.77,
+        393.7
+      ],
+      "state": "full_power_only",
+      "description_sha256": "95d1fe3cc2369d89b3c5672897fba0dcda7a031e0408277c07365529a29d20e0"
+    },
+    {
+      "page": 57,
+      "code": "2369",
+      "row": 20,
+      "rect": [
+        55.07,
+        393.7,
+        517.77,
+        410.74
+      ],
+      "state": "full_power_only",
+      "description_sha256": "38fb52326835f94cb82c782a6cf452fe6dab488995045568dfb9a78030edfb50"
+    },
+    {
+      "page": 57,
+      "code": "2370",
+      "row": 21,
+      "rect": [
+        55.07,
+        410.74,
+        517.77,
+        427.78
+      ],
+      "state": "full_power_only",
+      "description_sha256": "5dd65643c77c3f2914ab28c7634f2ad6b63362ce4daac652a22ba368595c5af1"
+    },
+    {
+      "page": 57,
+      "code": "2414",
+      "row": 38,
+      "rect": [
+        55.07,
+        699.7,
+        517.77,
+        716.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "dac37cddaedf6bc520072c23c3257caf61926bbdf6554a17637ed467ff452003"
+    },
+    {
+      "page": 58,
+      "code": "2425",
+      "row": 6,
+      "rect": [
+        56.99,
+        155.86,
+        517.76,
+        172.66
+      ],
+      "state": "not_accepted",
+      "description_sha256": "5f0a86b1c5758a761e667c36a6382fcb174b7ada0cfd5c5b064ea52adb493bb2"
+    },
+    {
+      "page": 58,
+      "code": "3038",
+      "row": 25,
+      "rect": [
+        56.99,
+        640.66,
+        517.76,
+        657.7
+      ],
+      "state": "not_accepted",
+      "description_sha256": "f539bf542b1c172eea1e6aa5b2a1d456b901e24e4b7a87da3443b5ce323ccb1c"
+    },
+    {
+      "page": 59,
+      "code": "3141",
+      "row": 42,
+      "rect": [
+        55.07,
+        767.62,
+        517.77,
+        784.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "a9036d94435ead98b10b6b3d1e5c06f3d242146b21274f624f1d915c85421c5c"
+    },
+    {
+      "page": 60,
+      "code": "3142",
+      "row": 2,
+      "rect": [
+        56.99,
+        86.82,
+        517.77,
+        104.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "32decfb1af241fe838137d46e10750a8284c88ebd5462c6531292a848be85f04"
+    },
+    {
+      "page": 60,
+      "code": "3159",
+      "row": 10,
+      "rect": [
+        56.99,
+        223.78,
+        517.77,
+        240.82
+      ],
+      "state": "not_accepted",
+      "description_sha256": "189f143d83bd97f83a14c68f164f4fe3f2307f0d75748109a9788a54c436d12b"
+    },
+    {
+      "page": 60,
+      "code": "3188",
+      "row": 23,
+      "rect": [
+        56.99,
+        444.82,
+        517.77,
+        461.86
+      ],
+      "state": "not_accepted",
+      "description_sha256": "4d8fa9c2a46a7c4cd20a35eb2a79907176444fc4dd914681f8faffa66fbd3985"
+    },
+    {
+      "page": 60,
+      "code": "3192",
+      "row": 24,
+      "rect": [
+        56.99,
+        461.86,
+        517.77,
+        478.66
+      ],
+      "state": "not_accepted",
+      "description_sha256": "1dbfa6a67a445c749f66b8f9396268996d0c61189b1a74c0507df313db04c5b2"
+    },
+    {
+      "page": 60,
+      "code": "3196",
+      "row": 25,
+      "rect": [
+        56.99,
+        478.66,
+        517.77,
+        495.7
+      ],
+      "state": "not_accepted",
+      "description_sha256": "e35b34a41a9dc0940fd6a16e6a468e11c51811794a5f62d1765ce8517d2d766c"
+    },
+    {
+      "page": 60,
+      "code": "3200",
+      "row": 26,
+      "rect": [
+        56.99,
+        495.7,
+        517.77,
+        512.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "e2a62002455cc3be69ec68b9f625c08821ebc3dac699a443ec58afb166d862d3"
+    },
+    {
+      "page": 60,
+      "code": "3204",
+      "row": 27,
+      "rect": [
+        56.99,
+        512.74,
+        517.77,
+        529.78
+      ],
+      "state": "not_accepted",
+      "description_sha256": "d17001fa0308d12251a05d602c5d1f1451916bc611405ac93135caf1bb8f975e"
+    },
+    {
+      "page": 60,
+      "code": "3208",
+      "row": 28,
+      "rect": [
+        56.99,
+        529.78,
+        517.77,
+        546.82
+      ],
+      "state": "not_accepted",
+      "description_sha256": "e36c609aec5fda3d4b95a1c987dd68c3054866cc07bc80bfc9f4188ba17522da"
+    },
+    {
+      "page": 60,
+      "code": "3233",
+      "row": 41,
+      "rect": [
+        56.99,
+        750.58,
+        517.77,
+        767.62
+      ],
+      "state": "not_accepted",
+      "description_sha256": "974c628eca11edee6dd2ad05221dbc1b0cb19d0c36c8737f45f3c04421514e3d"
+    },
+    {
+      "page": 61,
+      "code": "3242",
+      "row": 6,
+      "rect": [
+        55.07,
+        155.86,
+        517.77,
+        172.66
+      ],
+      "state": "not_accepted",
+      "description_sha256": "f4e2028f4275db421c8fc064060a19dcf766c68d3f643c1bb174113d35492dd3"
+    },
+    {
+      "page": 61,
+      "code": "3243",
+      "row": 7,
+      "rect": [
+        55.07,
+        172.66,
+        517.77,
+        189.7
+      ],
+      "state": "not_accepted",
+      "description_sha256": "0b088ed1576c8626ebfb5b0108fc0fe9346b9013ab064445e0f657f4151c9156"
+    },
+    {
+      "page": 61,
+      "code": "3244",
+      "row": 8,
+      "rect": [
+        55.07,
+        189.7,
+        517.77,
+        206.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "9fdaea129736dd229d357733b870c03481c9b9ccbb78724355bc729f74c32265"
+    },
+    {
+      "page": 61,
+      "code": "3249",
+      "row": 13,
+      "rect": [
+        55.07,
+        274.66,
+        517.77,
+        291.7
+      ],
+      "state": "not_accepted",
+      "description_sha256": "b9d04caa1c7f2cabfb2c94652cb48c128a99fbee57ca6c63ef3c8b08219c5c44"
+    },
+    {
+      "page": 61,
+      "code": "3250",
+      "row": 14,
+      "rect": [
+        55.07,
+        291.7,
+        517.77,
+        308.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "134e7b3e9f9b5ddad27de4486738018130865b1a3ece51974a82076154cec284"
+    },
+    {
+      "page": 61,
+      "code": "3251",
+      "row": 15,
+      "rect": [
+        55.07,
+        308.74,
+        517.77,
+        325.78
+      ],
+      "state": "not_accepted",
+      "description_sha256": "4987d10d9f72794287308f8e4329ead8dacafc63fe9ae01d27b63dffa3d09000"
+    },
+    {
+      "page": 61,
+      "code": "3265",
+      "row": 22,
+      "rect": [
+        55.07,
+        427.78,
+        517.77,
+        444.82
+      ],
+      "state": "not_accepted",
+      "description_sha256": "de963d3f2b09c36230e35acc59eec311e059536fb07d4277d2701949545ce72a"
+    },
+    {
+      "page": 61,
+      "code": "3266",
+      "row": 23,
+      "rect": [
+        55.07,
+        444.82,
+        517.77,
+        461.86
+      ],
+      "state": "not_accepted",
+      "description_sha256": "c092193f1561f76a056e47a71ebd0b7439a3156e0092cb55bc54c1a84ca04d56"
+    },
+    {
+      "page": 61,
+      "code": "3280",
+      "row": 26,
+      "rect": [
+        55.07,
+        495.7,
+        517.77,
+        512.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "29013c73d57a2f76284ab1b887310ed23be133e3b7edafcc07011649bbba4484"
+    },
+    {
+      "page": 61,
+      "code": "3281",
+      "row": 27,
+      "rect": [
+        55.07,
+        512.74,
+        517.77,
+        529.78
+      ],
+      "state": "not_accepted",
+      "description_sha256": "29013c73d57a2f76284ab1b887310ed23be133e3b7edafcc07011649bbba4484"
+    },
+    {
+      "page": 61,
+      "code": "3283",
+      "row": 28,
+      "rect": [
+        55.07,
+        529.78,
+        517.77,
+        546.82
+      ],
+      "state": "not_accepted",
+      "description_sha256": "223101f09a96f7efd114628ac34637eec0f53a3a5dc278e305f74532b35b069a"
+    },
+    {
+      "page": 61,
+      "code": "3284",
+      "row": 29,
+      "rect": [
+        55.07,
+        546.82,
+        517.77,
+        563.86
+      ],
+      "state": "not_accepted",
+      "description_sha256": "223101f09a96f7efd114628ac34637eec0f53a3a5dc278e305f74532b35b069a"
+    },
+    {
+      "page": 61,
+      "code": "3285",
+      "row": 30,
+      "rect": [
+        55.07,
+        563.86,
+        517.77,
+        580.66
+      ],
+      "state": "not_accepted",
+      "description_sha256": "55966ecce10bcdbeb2d4a9ec5d7ee35df35fc1a626a61f6a2623d221646a0ba0"
+    },
+    {
+      "page": 61,
+      "code": "3286",
+      "row": 31,
+      "rect": [
+        55.07,
+        580.66,
+        517.77,
+        597.7
+      ],
+      "state": "not_accepted",
+      "description_sha256": "55966ecce10bcdbeb2d4a9ec5d7ee35df35fc1a626a61f6a2623d221646a0ba0"
+    },
+    {
+      "page": 62,
+      "code": "3368",
+      "row": 3,
+      "rect": [
+        56.99,
+        91.9,
+        517.76,
+        109.06
+      ],
+      "state": "not_accepted",
+      "description_sha256": "17cb43aaa0fcced643a8f7386e7689ad1c88b0f97f03369134b47c204ee135e4"
+    },
+    {
+      "page": 62,
+      "code": "3369",
+      "row": 4,
+      "rect": [
+        56.99,
+        109.06,
+        517.76,
+        125.86
+      ],
+      "state": "not_accepted",
+      "description_sha256": "7717c916f984ea9b61463159675bc1fb729ea1b33be5edd9feeb5616a6f95ede"
+    },
+    {
+      "page": 62,
+      "code": "3370",
+      "row": 5,
+      "rect": [
+        56.99,
+        125.86,
+        517.76,
+        142.9
+      ],
+      "state": "not_accepted",
+      "description_sha256": "babe5baf22d9fca5de5f8e8dd64adf36d6bc13deba8895fda49d6f38af931949"
+    },
+    {
+      "page": 62,
+      "code": "3371",
+      "row": 6,
+      "rect": [
+        56.99,
+        142.9,
+        517.76,
+        159.94
+      ],
+      "state": "not_accepted",
+      "description_sha256": "92e997e45aee49fbecd19a7e912357da2299d0efb6825db6d94a1a330e70a13b"
+    },
+    {
+      "page": 62,
+      "code": "3999",
+      "row": 10,
+      "rect": [
+        56.99,
+        211.06,
+        517.76,
+        228.18
+      ],
+      "state": "not_accepted",
+      "description_sha256": "e9f0912a5f5ce8f0db83d40b85fc718b3474c9bd843fee026dcc3bfca37072f7"
+    },
+    {
+      "page": 62,
+      "code": "4109",
+      "row": 11,
+      "rect": [
+        56.99,
+        423.94,
+        517.76,
+        440.98
+      ],
+      "state": "not_accepted",
+      "description_sha256": "6db727df45b23da203e311f4ce8d8bb69b53ff1c266f64c0160b16e621c1183d"
+    },
+    {
+      "page": 62,
+      "code": "4123",
+      "row": 25,
+      "rect": [
+        56.99,
+        661.78,
+        517.76,
+        678.82
+      ],
+      "state": "not_accepted",
+      "description_sha256": "3ca0c1c65f6644ab4f0e9f0fa20e581566b9c5210724d8cc78cf8c13db16a2b0"
+    },
+    {
+      "page": 63,
+      "code": "4137",
+      "row": 9,
+      "rect": [
+        55.07,
+        206.74,
+        517.77,
+        223.78
+      ],
+      "state": "not_accepted",
+      "description_sha256": "8057f912906732073979bd652c5406ed6baa4fd1aa0ed2273ded17ccef239edc"
+    },
+    {
+      "page": 63,
+      "code": "4151",
+      "row": 23,
+      "rect": [
+        55.07,
+        444.82,
+        517.77,
+        461.86
+      ],
+      "state": "not_accepted",
+      "description_sha256": "c4069b520e6acd3a59e45b5cc303afe4a7bcbf991f1ff67ca3fe84a5295b9abd"
+    },
+    {
+      "page": 64,
+      "code": "4509",
+      "row": 11,
+      "rect": [
+        56.99,
+        538.66,
+        517.76,
+        555.7
+      ],
+      "state": "not_accepted",
+      "description_sha256": "7c76db02e41bc69c395236df6f9de9be7bb4621ae8b9f4986f1e25da2b94f5e3"
+    },
+    {
+      "page": 65,
+      "code": "4523",
+      "row": 2,
+      "rect": [
+        55.07,
+        86.82,
+        517.77,
+        104.74
+      ],
+      "state": "not_accepted",
+      "description_sha256": "68e069a4e190c49e5ab7ccc168789524954df4195359b3d1d908bbdacd05444d"
+    },
+    {
+      "page": 65,
+      "code": "4537",
+      "row": 16,
+      "rect": [
+        55.07,
+        325.78,
+        517.77,
+        342.82
+      ],
+      "state": "not_accepted",
+      "description_sha256": "d23e482bebcdb0d06245686a0f10e0217996eaaf137a6bc700f2f0448eaa3c38"
+    },
+    {
+      "page": 65,
+      "code": "4551",
+      "row": 30,
+      "rect": [
+        55.07,
+        563.86,
+        517.77,
+        580.66
+      ],
+      "state": "not_accepted",
+      "description_sha256": "d0b5011ffea7d4a51c5489b68f3fbe6e32ba5c1e91fcb06b808a7292641a0b04"
+    },
+    {
+      "page": 66,
+      "code": "5099",
+      "row": 15,
+      "rect": [
+        57.0,
+        323.38,
+        517.74,
+        340.5
+      ],
+      "state": "not_accepted",
+      "description_sha256": "9c6dfb561c522d0e0fd4013a9dd0c723a40b86b0e5eb14dfa309cdf582bcf87a"
+    },
+    {
+      "page": 66,
+      "code": "7100",
+      "row": 8,
+      "rect": [
+        57.0,
+        596.26,
+        517.74,
+        613.06
+      ],
+      "state": "not_accepted",
+      "description_sha256": "b9f975c37d57080d2569fb7670bbdf7a3b3890f68e14ed09571ae9c01ea46471"
+    },
+    {
+      "page": 66,
+      "code": "7101",
+      "row": 9,
+      "rect": [
+        57.0,
+        613.06,
+        517.74,
+        630.1
+      ],
+      "state": "not_accepted",
+      "description_sha256": "125881e931c57fc23bbcb4d1d6cda6f58a87456aeb4768ce4b45f12468e0ed38"
+    },
+    {
+      "page": 66,
+      "code": "7102",
+      "row": 10,
+      "rect": [
+        57.0,
+        630.1,
+        517.74,
+        647.14
+      ],
+      "state": "not_accepted",
+      "description_sha256": "e3c49c92782dcf85d7da6bbfe0e3b0a41aee3b4d859e2a01397c60399e6e9e34"
+    },
+    {
+      "page": 66,
+      "code": "7103",
+      "row": 11,
+      "rect": [
+        57.0,
+        647.14,
+        517.74,
+        664.26
+      ],
+      "state": "not_accepted",
+      "description_sha256": "500c9ee1ae81265b4fea61456598311a96f9faba859bd8dc1a03f8f631b9e344"
+    },
+    {
+      "page": 67,
+      "code": "8099",
+      "row": 3,
+      "rect": [
+        55.32,
+        103.3,
+        517.74,
+        120.18
+      ],
+      "state": "not_accepted",
+      "description_sha256": "a09848e532e8599ad69ab246de2b76e02d40fd80bc5136c47898808b0ca4c0e6"
+    },
+    {
+      "page": 67,
+      "code": "14011",
+      "row": 2,
+      "rect": [
+        55.32,
+        520.18,
+        517.74,
+        537.94
+      ],
+      "state": "not_accepted",
+      "description_sha256": "945bcb99e534923a2cf872ec35e1704268f521de210a45d5c6c286401a0f495b"
+    },
+    {
+      "page": 67,
+      "code": "14012",
+      "row": 3,
+      "rect": [
+        55.32,
+        537.94,
+        517.74,
+        554.98
+      ],
+      "state": "not_accepted",
+      "description_sha256": "1d5f0a6be31a297f85c4311a53595d8d3c48205851604b754de3f910eab27aea"
+    },
+    {
+      "page": 67,
+      "code": "14041",
+      "row": 10,
+      "rect": [
+        55.32,
+        656.98,
+        517.74,
+        674.02
+      ],
+      "state": "not_accepted",
+      "description_sha256": "a53c02782a4b63bd042056600c3a21ce7a7b921718ef720199c7aabe150c9a4a"
+    },
+    {
+      "page": 67,
+      "code": "14042",
+      "row": 11,
+      "rect": [
+        55.32,
+        674.02,
+        517.74,
+        690.82
+      ],
+      "state": "not_accepted",
+      "description_sha256": "22a84c3d5d9e9feff700797de2b1781f70b32e724218476a43475785753d8ae8"
+    },
+    {
+      "page": 67,
+      "code": "14082",
+      "row": 15,
+      "rect": [
+        55.32,
+        741.94,
+        517.74,
+        758.98
+      ],
+      "state": "not_accepted",
+      "description_sha256": "fe76419a4db0e70ae09f41f22e8e53ae1bfb58bbb8e710266abf441c3d21acb4"
+    },
+    {
+      "page": 68,
+      "code": "14101",
+      "row": 2,
+      "rect": [
+        57.0,
+        85.3,
+        517.75,
+        103.3
+      ],
+      "state": "not_accepted",
+      "description_sha256": "de98620bdd67213edbd3c89138e584b0e94c432f95f5b0e7aac020f50bd42a31"
+    },
+    {
+      "page": 68,
+      "code": "14102",
+      "row": 3,
+      "rect": [
+        57.0,
+        103.3,
+        517.75,
+        120.1
+      ],
+      "state": "not_accepted",
+      "description_sha256": "3d053e5a149508a75a1f50216b168118a5b5ff922095b3ce295d081755c15a45"
+    },
+    {
+      "page": 68,
+      "code": "14200",
+      "row": 5,
+      "rect": [
+        57.0,
+        137.14,
+        517.75,
+        154.18
+      ],
+      "state": "not_accepted",
+      "description_sha256": "8db0cde4b5bd8bf41224ef1f404860e87285f672ba27618fd707f614bee6b24e"
+    },
+    {
+      "page": 68,
+      "code": "14911",
+      "row": 14,
+      "rect": [
+        57.0,
+        290.26,
+        517.75,
+        307.3
+      ],
+      "state": "not_accepted",
+      "description_sha256": "207c9722715382098da0687af796ba38187c8be2920f65f5f509d556c849ffa5"
+    },
+    {
+      "page": 68,
+      "code": "14912",
+      "row": 15,
+      "rect": [
+        57.0,
+        307.3,
+        517.75,
+        324.1
+      ],
+      "state": "not_accepted",
+      "description_sha256": "99f304a4fe4ad9d93a7c19b221eeb8e6ab01a770b3f8b16df7a913915ea54ff7"
+    },
+    {
+      "page": 68,
+      "code": "14920",
+      "row": 16,
+      "rect": [
+        57.0,
+        324.1,
+        517.75,
+        341.22
+      ],
+      "state": "not_accepted",
+      "description_sha256": "805fbeef6ddb671de037182a18cc5e6360bf3a56d652ae41deb1f8ce2682dcef"
+    },
+    {
+      "page": 68,
+      "code": "15011",
+      "row": 9,
+      "rect": [
+        57.0,
+        503.14,
+        517.75,
+        520.18
+      ],
+      "state": "not_accepted",
+      "description_sha256": "095a16f51a3ac53fffb47f9382df5af81736d864053124110d47551fcf68f052"
+    },
+    {
+      "page": 68,
+      "code": "15024",
+      "row": 13,
+      "rect": [
+        57.0,
+        571.06,
+        517.75,
+        588.18
+      ],
+      "state": "not_accepted",
+      "description_sha256": "69dc13d7ce4592d95387311f0eddb241708dca26a12c747c8632a6b46ec2e770"
+    }
+  ]
+}

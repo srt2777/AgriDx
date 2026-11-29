@@ -1,0 +1,319 @@
+[
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+    "expected": "KB-LOVOL-TE-SM034-MD-001",
+    "prefix": "KB-LOVOL-TE-SM034-MD-001",
+    "page": "69",
+    "answerTerms": [
+      "0.1 mm",
+      "1.5～2.5 N·m",
+      "主动锥齿轮",
+      "锁紧螺母"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+    "expected": "KB-LOVOL-TE-SM034-MD-002",
+    "prefix": "KB-LOVOL-TE-SM034-MD-002",
+    "page": "70",
+    "answerTerms": [
+      "相同数量",
+      "主动锥齿轮",
+      "增加 0.4～0.7 N·m"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+    "expected": "KB-LOVOL-TE-SM034-MD-003",
+    "prefix": "KB-LOVOL-TE-SM034-MD-003",
+    "page": "70",
+    "answerTerms": [
+      "接触印痕",
+      "0.1 mm",
+      "0.08 mm"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+    "expected": "KB-LOVOL-TE-SM034-MD-004",
+    "prefix": "KB-LOVOL-TE-SM034-MD-004",
+    "page": "70",
+    "answerTerms": [
+      "一副更换",
+      "安装方向",
+      "建议",
+      "接触印痕",
+      "齿侧间隙"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+    "expected": "KB-LOVOL-TE-SM034-MD-005",
+    "prefix": "KB-LOVOL-TE-SM034-MD-005",
+    "page": "71",
+    "answerTerms": [
+      "凹齿面",
+      "凸齿面",
+      "小端",
+      "50%"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+    "expected": "KB-LOVOL-TE-SM034-MD-006",
+    "prefix": "KB-LOVOL-TE-SM034-MD-006",
+    "page": "71",
+    "answerTerms": [
+      "二轴前轴承套",
+      "向前移",
+      "向后移",
+      "直箭头",
+      "移动方向"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+    "expected": "KB-LOVOL-TE-SM034-PM-003",
+    "prefix": "KB-LOVOL-TE-SM034-PM-003",
+    "page": "62",
+    "answerTerms": [
+      "必要时更换滤芯",
+      "400小时",
+      "800小时",
+      "吸油滤网",
+      "油液清洁度"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+    "expected": "KB-LOVOL-TE-SM034-PM-004",
+    "prefix": "KB-LOVOL-TE-SM034-PM-004",
+    "page": "62",
+    "answerTerms": [
+      "200小时",
+      "400小时",
+      "必要时补油",
+      "800小时",
+      "发动机尚热"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+    "expected": "KB-LOVOL-TE-SM034-PM-006",
+    "prefix": "KB-LOVOL-TE-SM034-PM-006",
+    "page": "61",
+    "answerTerms": [
+      "前后轮固定螺母",
+      "轮胎气压",
+      "前轮前束",
+      "前轮轴承松紧",
+      "方向盘转动角"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+    "expected": "KB-LOVOL-TE-SM034-PM-007",
+    "prefix": "KB-LOVOL-TE-SM034-PM-007",
+    "page": "61",
+    "answerTerms": [
+      "自由行程",
+      "400小时",
+      "离合踏板毂1处",
+      "制动踏板毂2处"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+    "expected": "KB-LOVOL-TE-SM034-PM-008",
+    "prefix": "KB-LOVOL-TE-SM034-PM-008",
+    "page": "61",
+    "answerTerms": [
+      "50小时",
+      "放油塞",
+      "1600小时",
+      "前轴承",
+      "分离轴承",
+      "耐热润滑脂"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+    "expected": "KB-LOVOL-TE-SM034-PM-009",
+    "prefix": "KB-LOVOL-TE-SM034-PM-009",
+    "page": "62",
+    "answerTerms": [
+      "每班",
+      "200小时",
+      "润滑油",
+      "800小时",
+      "喷油压力",
+      "作业点数"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+    "expected": "KB-LOVOL-TE-SM034-PM-013",
+    "prefix": "KB-LOVOL-TE-SM034-PM-013",
+    "page": "64",
+    "answerTerms": [
+      "水泵轴",
+      "后轮毂",
+      "转向油缸",
+      "50小时",
+      "400小时",
+      "两处"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+    "expected": "KB-LOVOL-TE-SM034-PM-014",
+    "prefix": "KB-LOVOL-TE-SM034-PM-014",
+    "page": "61",
+    "answerTerms": [
+      "可检查液位",
+      "50小时",
+      "接线端子",
+      "涂润滑脂",
+      "防腐蚀"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+    "expected": "KB-LOVOL-TE-SM034-PM-015",
+    "prefix": "KB-LOVOL-TE-SM034-PM-015",
+    "page": "62",
+    "answerTerms": [
+      "800小时",
+      "气门间隙",
+      "作业点数",
+      "实装发动机"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+    "expected": "KB-LOVOL-TE-SM034-PM-016",
+    "prefix": "KB-LOVOL-TE-SM034-PM-016",
+    "page": "63",
+    "answerTerms": [
+      "低于5℃",
+      "预热",
+      "少于1个月",
+      "不足100小时",
+      "超过1个月",
+      "第6章"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2换发动机机油，油底壳两边都有螺塞，只拧一边放油够吗？",
+    "expected": "KB-DF-G2-DEVONN-MT-001",
+    "prefix": "KB-DF-G2-DEVONN-MT-001",
+    "page": "52",
+    "answerTerms": [
+      "停机",
+      "左、右两只",
+      "旧机油排净",
+      "机油尺上刻线"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2柴油软管才用了一年就有老化裂口，得等满两年才换吗？卡箍要一起换吗？",
+    "expected": "KB-DF-G2-DEVONN-MT-002",
+    "prefix": "KB-DF-G2-DEVONN-MT-002",
+    "page": "50",
+    "answerTerms": [
+      "每两年",
+      "卡箍一起更换",
+      "提前更换",
+      "停机",
+      "燃油系统排气"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2半年只干了60小时，水箱软管卡箍现在就该查，还是等到150小时？",
+    "expected": "KB-DF-G2-DEVONN-MT-003",
+    "prefix": "KB-DF-G2-DEVONN-MT-003",
+    "page": "54",
+    "answerTerms": [
+      "约每150工作小时",
+      "不超过150小时",
+      "每6个月",
+      "重新紧固"
+    ],
+    "eligible": true
+  }
+]

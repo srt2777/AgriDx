@@ -1,0 +1,320 @@
+{
+  "packet": "026",
+  "checked_at": "2026-11-23T12:57:22.948688+00:00",
+  "review_json_sha256": "1beaf21bf33e147e8aac5816df7adce1a4b7f971a6d9cf8970f8e3102d666a9a",
+  "scope": "仅decision=new；分册补证由独立任务维护",
+  "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+  "manual_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+  "manual_bytes": 3349856,
+  "manual_pdf_pages": 104,
+  "visually_reviewed_pdf_pages": [
+    61,
+    62,
+    63,
+    64
+  ],
+  "printed_pages": [
+    50,
+    51,
+    52,
+    53
+  ],
+  "verified_entry_page_pairs": 20,
+  "verified_evidence_spans": 51,
+  "table_5_1_rows_checked": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    19,
+    20,
+    23,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32
+  ],
+  "active_new_entry_ids": [
+    "KB-LOVOL-TE-SM034-PM-003",
+    "KB-LOVOL-TE-SM034-PM-004",
+    "KB-LOVOL-TE-SM034-PM-006",
+    "KB-LOVOL-TE-SM034-PM-007",
+    "KB-LOVOL-TE-SM034-PM-008",
+    "KB-LOVOL-TE-SM034-PM-009",
+    "KB-LOVOL-TE-SM034-PM-013",
+    "KB-LOVOL-TE-SM034-PM-014",
+    "KB-LOVOL-TE-SM034-PM-015",
+    "KB-LOVOL-TE-SM034-PM-016"
+  ],
+  "omitted_enrichments": 6,
+  "assigned_front_axle_navigation": "PM-013 的表5-1第15、16项写销套、摆轴。底盘关联前桥总成，未将这两件解释成前桥摆座。",
+  "formal_applicability_checks": {
+    "TE254": {
+      "four": "matched",
+      "two": "excluded",
+      "unknown": "pending"
+    },
+    "TE304": {
+      "four": "matched",
+      "two": "excluded",
+      "unknown": "pending"
+    },
+    "TE354": {
+      "four": "matched",
+      "two": "excluded",
+      "unknown": "pending"
+    },
+    "TA704": {
+      "four": "excluded",
+      "two": "excluded",
+      "unknown": "excluded"
+    },
+    "TE354L": {
+      "four": "excluded",
+      "two": "excluded",
+      "unknown": "excluded"
+    }
+  },
+  "original_question_checks": [
+    {
+      "question": "雷沃 TE354 提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+      "target": "KB-LOVOL-TE-SM034-PM-003",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-003",
+        "PDF物理第62页，印刷第51页，5.1.3标题、5.1.3(4)提升器滤件、5.1.4标题、5.1.4(6)系统滤件、5.1.5(2)系统换油、5.1.5(5)吸油滤网和油液清洁度；PDF物理第64页，印刷第53页，表5-1第19项；PDF物理第61页，印刷第50页，5.1.1(3)每班油位"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE254 这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+      "target": "KB-LOVOL-TE-SM034-PM-004",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-004",
+        "PDF物理第62页，印刷第51页，5.1.4(2)油位与补充、5.1.5标题、5.1.5(4)热态清洗和换油；PDF物理第64页，印刷第53页，表5-1第23项、表5-1第32项"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE254 两轮驱动前桥，能用这条保养要求吗？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE254 还未核实驱动形式，能按这条维修吗？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354 出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+      "target": "KB-LOVOL-TE-SM034-PM-006",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-006",
+        "PDF物理第61页，印刷第50页，5.1.1(2)车轮紧固、5.1.1(6)胎压；PDF物理第62页，印刷第51页，5.1.4标题、5.1.4(4)～(5)前束、轴承、轮毂与方向盘"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE254 出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+      "target": "KB-LOVOL-TE-SM034-PM-007",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-007",
+        "PDF物理第61页，印刷第50页，5.1.1(7)踏板自由行程；PDF物理第64页，印刷第53页，表5-1第9项、表5-1第10项、表5-1第25项、表5-1第26项"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE304 离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+      "target": "KB-LOVOL-TE-SM034-PM-008",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-008",
+        "PDF物理第61页，印刷第50页，5.1.2标题、5.1.2(5)排积油；PDF物理第62页，印刷第51页，5.1.6标题、5.1.6(4)两只轴承"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354 喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+      "target": "KB-LOVOL-TE-SM034-PM-009",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-009",
+        "PDF物理第62页，印刷第51页，5.1.5标题、5.1.5(7)喷油压力；PDF物理第64页，印刷第53页，表5-1第7项、表5-1第20项、表5-1第31项"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE254 水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+      "target": "KB-LOVOL-TE-SM034-PM-013",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-013",
+        "PDF物理第64页，印刷第53页，表5-1第6项、表5-1第8项、表5-1第12项、表5-1第13项、表5-1第15项、表5-1第16项、表5-1第24项；PDF物理第61页，印刷第50页，5.1.1(4)指向润滑表"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE304 电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+      "target": "KB-LOVOL-TE-SM034-PM-014",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-014",
+        "PDF物理第61页，印刷第50页，5.1.1(3)包括蓄电池的液位检查、5.1.2标题、5.1.2(4)端子防腐；PDF物理第64页，印刷第53页，表5-1第4项"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354 发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+      "target": "KB-LOVOL-TE-SM034-PM-015",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-015",
+        "PDF物理第62页，印刷第51页，5.1.5标题、5.1.5(6)发动机气门间隙；PDF物理第64页，印刷第53页，表5-1作业点数列表头、表5-1第30项"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE254 天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+      "target": "KB-LOVOL-TE-SM034-PM-016",
+      "passed": true,
+      "target_citation": [
+        "KB-LOVOL-TE-SM034-PM-016",
+        "PDF物理第63页，印刷第52页，5.1.7温度条件、5.1.7(2)冷启动后、5.1.7(4)～(5)油料和停放场所、5.1.8封存的时长和用油工时"
+      ]
+    },
+    {
+      "question": "雷沃 TA704 天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    },
+    {
+      "question": "雷沃 TE354L 天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+      "target": null,
+      "passed": true,
+      "target_citation": null
+    }
+  ],
+  "local_knowledge_index_errors": 0,
+  "idempotent_replay": {
+    "packets": [
+      "024",
+      "029",
+      "026"
+    ],
+    "new_entries": 0,
+    "changed_files": 0
+  }
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "query": "SPN 9501 FMI 00 车型分类设定数据",
+    "search": [],
+    "reply": {
+      "topic": "SPN 9501 FMI 00 车型分类设定数据",
+      "understanding": "你咨询的是井关 TG6407。你描述的是“SPN 9501 FMI 00 车型分类设定数据”。目前还不能只凭这一现象确定具体故障。",
+      "supportLevel": "none",
+      "causes": [],
+      "suggestions": [
+        {
+          "text": "先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+          "kind": "record",
+          "evidenceIds": [],
+          "priority": 1
+        }
+      ],
+      "questions": [
+        {
+          "text": "异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+        }
+      ],
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。"
+    },
+    "route": "local"
+  },
+  {
+    "query": "SPN 9502 FMI 00 轮胎直径设定数据",
+    "search": [],
+    "reply": {
+      "topic": "SPN 9502 FMI 00 轮胎直径设定数据",
+      "understanding": "你咨询的是井关 TG6407。你描述的是“SPN 9502 FMI 00 轮胎直径设定数据”。目前还不能只凭这一现象确定具体故障。",
+      "supportLevel": "none",
+      "causes": [],
+      "suggestions": [
+        {
+          "text": "先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+          "kind": "record",
+          "evidenceIds": [],
+          "priority": 1
+        }
+      ],
+      "questions": [
+        {
+          "text": "异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+        }
+      ],
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。"
+    },
+    "route": "local"
+  },
+  {
+    "query": "SPN 3071 FMI 02",
+    "search": [],
+    "reply": {
+      "topic": "SPN 3071 FMI 02",
+      "understanding": "你咨询的是井关 TG6407。你描述的是“SPN 3071 FMI 02”。目前还不能只凭这一现象确定具体故障。",
+      "supportLevel": "none",
+      "causes": [],
+      "suggestions": [
+        {
+          "text": "先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+          "kind": "record",
+          "evidenceIds": [],
+          "priority": 1
+        }
+      ],
+      "questions": [
+        {
+          "text": "异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+        }
+      ],
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。"
+    },
+    "route": "local"
+  },
+  {
+    "query": "SPN 3071 油门手柄传感器告警",
+    "search": [
+      {
+        "entry": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023",
+        "applicability": "matched",
+        "locator": "PDF物理第150页；印刷第149页；故障排查·SPN/FMI表"
+      }
+    ],
+    "reply": {
+      "topic": "SPN 3071 油门手柄传感器告警",
+      "understanding": "你咨询的是井关 TG6407。你描述的是“SPN 3071 油门手柄传感器告警”。目前还不能只凭这一现象确定具体故障。",
+      "supportLevel": "manual",
+      "causes": [],
+      "suggestions": [
+        {
+          "text": "先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+          "kind": "record",
+          "evidenceIds": [],
+          "priority": 1
+        }
+      ],
+      "questions": [
+        {
+          "text": "异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+        }
+      ],
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-023、KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024、KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025。文献核对不代表本机已经确诊或实车验证。",
+      "background": [
+        {
+          "text": "电子油门踏板常用两路电位器输出，两路信号电压呈固定比例关系",
+          "evidenceIds": [
+            "TK-3013"
+          ]
+        }
+      ]
+    },
+    "route": "local"
+  }
+]

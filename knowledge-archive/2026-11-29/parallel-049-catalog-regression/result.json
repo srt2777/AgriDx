@@ -1,0 +1,112 @@
+{
+  "audit": "049",
+  "scope": "本地开发预览与本机 Express HTTP",
+  "productCommit": "9d6fb684b0a55901006d305db3152d47d55e4593",
+  "lastTestOnlyCommit": "f0e5751",
+  "snapshotSha256": "b5c4799a3b2bdd58e7706b36105b648b94466f2a2763a4e129f7e6aa30a9dcbd",
+  "tests": {
+    "previewFile": {
+      "tests": 2,
+      "passed": 2,
+      "failed": 0,
+      "wallClockSeconds": 522.23,
+      "peakRssBytes": 1283866624,
+      "childPeakRssKiB": 1253776,
+      "sampledPeakHeapUsedMiB": 696.9798431396484,
+      "sampleIntervalMs": 250,
+      "oldSpaceLimitMiB": 768,
+      "v8TotalHeapLimitMiB": 960,
+      "totals": {
+        "entries": 18480,
+        "archivedEntries": 11605,
+        "learningEntries": 6875,
+        "sources": 177,
+        "brands": 35,
+        "models": 555,
+        "faultEntries": 5264,
+        "mappedEntries": 11605
+      },
+      "hierarchy": {
+        "brands": 35,
+        "models": 555,
+        "components": 7698,
+        "parts": 12410
+      },
+      "hierarchySelections": 20698,
+      "additionalValidSelections": {
+        "unfiltered": 1,
+        "symptomAndConfiguration": 3,
+        "library": 7
+      },
+      "invalidQueriesCompared": 12,
+      "catalogHttpRequestsPerTransport": 20721,
+      "validCatalogBytesPerTransport": 137995445978,
+      "validCatalogBytesBothTransports": 275990891956,
+      "checks": [
+        "真实 Vite 浏览器入口与回环 Express HTTP 均逐字节比对独立服务口径完整响应，基于不可变快照只复用相同字段的期望字节。",
+        "全量关系响应 SHA 双端匹配，分页及错误、诊断来源、型号隔离、存储失败、外部服务故障模拟及中止测试均运行完成。"
+      ]
+    },
+    "chromiumFinalBuild": {
+      "browser": "151.0.7922.34",
+      "asset": "api-kw7NGwhg.js",
+      "commit": "9d6fb684b0a55901006d305db3152d47d55e4593",
+      "scope": "打开完整本地开发站，调用未筛选目录。",
+      "decodedBrowserEqualsServerObject": true,
+      "wireBytes": 6647701,
+      "wireSha256": "4c0fbe7f3225f71fb747a831e0d7ccea9a934bd74a2e0cd4cea08b05e352262d",
+      "expressChecks": {
+        "GET": 200,
+        "HEAD": 200,
+        "conditional": 304,
+        "customContentType": "application/vnd.agridx+json; charset=utf-8",
+        "customJsonFormattingBytes": 12457815
+      }
+    },
+    "pagingFixture": {
+      "passed": true,
+      "checked": "同品牌不同机型、跨品牌同名机型、同机型同名部件排除、所有偏移含末端空页与越界。"
+    },
+    "typecheck": {
+      "passed": true,
+      "configs": [
+        "app",
+        "node",
+        "server"
+      ],
+      "seconds": 11.16
+    }
+  },
+  "wave4ControlledComparison": {
+    "snapshotSha256": "200ef5b89332e63614f639db68f4f64cae6b0b817eac455a76d1d693b3cd73be",
+    "canonicalObjectMatchesOwnTransportedJson": true,
+    "catalogHeapUsedMiB": 76.42875671386719,
+    "materializedRelationHeapUsedMiB": 739.4191207885742,
+    "oldDirectProcessPeakRssBytes": 1109344256,
+    "correctedHttpProcessPeakRssBytes": 608468992,
+    "correctedHttpAfterGcHeapUsedMiB": 98.78568267822266,
+    "relationNodes": 20442,
+    "relationEdges": 3172149,
+    "wireBytes": 1084904449,
+    "wireSha256": "6d4713d42849a38ee617f7b818c71195e213ddc519a9a565ff4bf50ac6200040",
+    "matchesOriginal": true,
+    "legacyOomLog": "../review-run-20261122/82-full-verify-frozen.log",
+    "interpretation": "旧测试在同一进程同时持有两套归档及完整关系图。冻结日志未标出具体筛选偏移；受控复测测得仅一套完整关系图直接增加约 663 MiB JS 堆。"
+  },
+  "sampledCatalogTime": {
+    "selections": 96,
+    "originalMsPerSelection": 44.96103298958334,
+    "correctedMsPerSelection": 16.71365929166667,
+    "scope": "同样的 96 个正常双端 HTTP 响应，各自读取完整字节并做 SHA-256。"
+  },
+  "evidence": {
+    "fullTest": "wave5-test.log",
+    "memorySamples": "wave5-profile.jsonl",
+    "legacyRelation": "baseline-wave4.log",
+    "frozenRelationHttp": "wave4-http-equivalence.log",
+    "chromiumAndHttpHeaders": "final-browser-contract.log",
+    "smallPagingCase": "paging-regression.log",
+    "typecheck": "wave5-typecheck.log"
+  },
+  "verificationBoundary": "逐层全量在 Node 24.18.0 中执行 Vite 的浏览器构建。最终的 Chromium 成品单独验证未筛选对象以及真实启动。保留原对象深比较的三行测试后补并独立验证。总项目 npm run verify 由主任务单独统计。"
+}

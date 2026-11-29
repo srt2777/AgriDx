@@ -1,0 +1,3940 @@
+[
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-016",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-016",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "主回路、仪表、稳压器和照明回路分别查几号保险丝、多少安",
+    "summary": "第5.11节表列1号总电路40 A；2号机油压力、水温、转速及油量仪表共用10 A；3号电子稳压器10 A；4号前照灯25 A；5号示廓灯与后工作灯20 A。左右转向灯、制动指示灯和喇叭另列20 A，编号栏空白。第2.2节保险丝盒概述另列5、10、20、30 A，与此表有出入。先按实车保险丝盒标识和对应线路图核实回路，排除过流原因后用同额定值更换。",
+    "lookup_answer": "第5.11节表列1号总电路40 A；2号机油压力、水温、转速及油量仪表共用10 A；3号电子稳压器10 A；4号前照灯25 A；5号示廓灯与后工作灯20 A。左右转向灯、制动指示灯和喇叭另列20 A，编号栏空白。第2.2节保险丝盒概述另列5、10、20、30 A，与此表有出入。先按实车保险丝盒标识和对应线路图核实回路，排除过流原因后用同额定值更换。",
+    "lookup_terms": "保险丝、熔断器＋前照灯、后工作灯、仪表、稳压器、转向灯、喇叭、总电路＋几号、哪号、额定、多少安、安数、安培、共用",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限电路与第5.11节表相符的保险丝盒。两处资料有出入，未辨明实装回路前不要仅按书页更换。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "fuse"
+    ],
+    "pages": [
+      {
+        "page": 43,
+        "printed": "43",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=43",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=43",
+        "evidence_location": "第5.11节保险丝表，全部六行和表前同额定更换要求",
+        "anchors": [
+          "Current rating",
+          "Headlamp",
+          "40 A",
+          "Rear working light"
+        ],
+        "clip_pdf_points": [
+          105,
+          270,
+          510,
+          579
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "05de8f337a86425e0a8b1cf24f49c3bd6a6780bb4aca221324e6e3ae4b986726",
+        "official_clip_normalized_text_sha256": "05de8f337a86425e0a8b1cf24f49c3bd6a6780bb4aca221324e6e3ae4b986726",
+        "clip_grayscale_72dpi_sha256": "0f059a0fbd68f2b7cd9da96a8dd0a42ac7d1c544551b68769c0c9b16edfef105",
+        "page_text_sha256": "ed67e5a1fd571e5a2777ca7b74388ca8e22fdd238fa345095c4e9af77440e41a",
+        "official_page_text_sha256": "acca51ccd274799cd67dab81f20a1d5722a833bc77f8b74739de625a5d30c98c",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 0,
+            "expected_cells": {
+              "0": "Fuse No.",
+              "1": "Electric circuits to be protected",
+              "2": "Current rating"
+            }
+          },
+          {
+            "table": 0,
+            "row": 1,
+            "expected_cells": {
+              "0": "1",
+              "1": "General electric circuit",
+              "2": "40 A"
+            }
+          },
+          {
+            "table": 0,
+            "row": 2,
+            "expected_cells": {
+              "0": "2",
+              "1": "Oil pressure gauge, water thermometer, RPM meter, oil meter",
+              "2": "10 A"
+            }
+          },
+          {
+            "table": 0,
+            "row": 3,
+            "expected_cells": {
+              "0": "3",
+              "1": "Electronic voltage regulator",
+              "2": "10 A"
+            }
+          },
+          {
+            "table": 0,
+            "row": 4,
+            "expected_cells": {
+              "0": "4",
+              "1": "Headlamp",
+              "2": "25 A"
+            }
+          },
+          {
+            "table": 0,
+            "row": 5,
+            "expected_cells": {
+              "0": "",
+              "1": "left & right turning indicator lamp & Brake indicator lamp & horn",
+              "2": "20 A"
+            }
+          },
+          {
+            "table": 0,
+            "row": 6,
+            "expected_cells": {
+              "0": "5",
+              "1": "Marker lamp, Rear working light",
+              "2": "20 A"
+            }
+          }
+        ]
+      },
+      {
+        "page": 18,
+        "printed": "2-5",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=18",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=18",
+        "evidence_location": "第2.2节右栏，保险丝盒位置和概述所列四个安数",
+        "anchors": [
+          "Fuses",
+          "5-10-20-30",
+          "over-current"
+        ],
+        "clip_pdf_points": [
+          309,
+          404,
+          514,
+          741
+        ],
+        "footer_pdf_points": [
+          298.5400085449219,
+          731.9026489257812,
+          313.6044921875,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "86cd8de27a37e10738412a8696836eec2b5e3216c73f795a8a4810d013ba2d74",
+        "official_clip_normalized_text_sha256": "86cd8de27a37e10738412a8696836eec2b5e3216c73f795a8a4810d013ba2d74",
+        "clip_grayscale_72dpi_sha256": "a9e21b1ecb051e21da574aa27728fc3c971739917ac20e0bf03edc25524ad20e",
+        "page_text_sha256": "7241c2b7a35032e9b89615858def1025458eb4015615977232e343344877ff04",
+        "official_page_text_sha256": "cf08194786b0597f8c58198e2a3855731ab464a33cced9ae0618231a4af9e399",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=43",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=43",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF254G2 4号前照灯和2号仪表各查多大保险丝，转向灯这一行是几号？",
+    "expected_terms": [
+      "4号前照灯25 A",
+      "2号",
+      "编号栏空白",
+      "实车保险丝盒"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限电路与第5.11节表相符的保险丝盒。两处资料有出入，未辨明实装回路前不要仅按书页更换。"
+    },
+    "conditional_lookup": {
+      "question": "我的盒盖只有5、10、20、30 A，能按表给前灯直接换25 A吗？",
+      "answer": "先按实车盒盖、线路图和过流原因核实。两处资料有出入，回路未确认时不能据表选25 A。"
+    },
+    "packet_evidence": {
+      "source_title": "东风 DF254G2、DF304G2、DF354G2、DF404G2 英文车主手册",
+      "version": "DEVONN 英文经销分发本，出版日期和版次待核",
+      "pdf_pages": 76,
+      "pdf_bytes": 3502806,
+      "proposed_record_count": 27,
+      "proposed_new_count": 24,
+      "substantive_amendments": 3,
+      "pdf_text_page_parity": 76,
+      "checked_source_areas": 47,
+      "verified_table_cells": 215,
+      "dedup_base_commit": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+      "duplicate_screen": {
+        "all_catalog_ids": 11672,
+        "full_card_sections_loaded": 11672,
+        "exact_model_sections_read": 29,
+        "previous_same_source_reviewed_ids": 22
+      }
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-017",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-017",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "维护/故障知识",
+    "decision": "new",
+    "title": "选装气泵打压不足、储气筒集油时，怎样判别排气阀与活塞环",
+    "summary": "对选装挂车气制动系统，气泵运行而气刹系统气压过低，先检查其排气阀密封。若气泵工作24小时后，储气筒收集到的油量超过15 mL，原册要求检查气泵活塞环磨损，按检查结果决定是否更换。",
+    "lookup_answer": "对选装挂车气制动系统，气泵运行而气刹系统气压过低，先检查其排气阀密封。若气泵工作24小时后，储气筒收集到的油量超过15 mL，原册要求检查气泵活塞环磨损，按检查结果决定是否更换。",
+    "lookup_terms": "气泵、空压机、储气筒＋积油、集油、存油、压力低、打压不足、活塞环、排气阀＋多少、先查、要查、判断、检查、判定、排查",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限图文所述选装挂车气制动和对应气泵。15 mL 是24小时后的储气筒积油判据。",
+    "component_ids": [
+      "brakes"
+    ],
+    "part_ids": [
+      "air-brake-compressor",
+      "air-brake-exhaust-valve"
+    ],
+    "pages": [
+      {
+        "page": 42,
+        "printed": "42",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=42",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=42",
+        "evidence_location": "第5.10节a项，选装气泵排气阀与24小时油量判据",
+        "anchors": [
+          "Adjustment of air pump",
+          "exhaust valves",
+          "15 ml",
+          "24 hours",
+          "piston rings"
+        ],
+        "clip_pdf_points": [
+          310,
+          108,
+          509,
+          306
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "7c9ff593e9501a21d24fc8c615ec49dbb8df6e0596c7c84df8bf7aa25daad8a2",
+        "official_clip_normalized_text_sha256": "7c9ff593e9501a21d24fc8c615ec49dbb8df6e0596c7c84df8bf7aa25daad8a2",
+        "clip_grayscale_72dpi_sha256": "84795d7ef2665272d4d07b08a758a90d28860e17b32958f61308f8b5c32707b2",
+        "page_text_sha256": "b14d26411a5c6501453f50ed7987501183d409f81ed20977a56c0878d373ed79",
+        "official_page_text_sha256": "c5ee43019ec55c7f0df8a378c7ef506bf30a49b57154a9d661d23bff357ed6b1",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=42",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=42",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 装了挂车气制动，储气筒一天集油多少要查活塞环？",
+    "expected_terms": [
+      "排气阀密封",
+      "24小时",
+      "超过15 mL",
+      "气泵活塞环"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限图文所述选装挂车气制动和对应气泵。15 mL 是24小时后的储气筒积油判据。"
+    },
+    "conditional_lookup": {
+      "question": "储气筒内的是冷凝水，这15 mL也是它的排水上限吗？",
+      "answer": "15 mL指24小时收集的油，冷凝水量不能用此值判断气泵活塞环。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-018",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-018",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "挂车气制动何时达到可牵引气压，挂车制动落后时拉杆调节方向是什么",
+    "summary": "带本册选装挂车气制动时，仪表气压达到343 kPa才具备书中给出的牵引准备条件；运行中压力达不到要求，要检查并修复。挂车应略早于主车制动，第4.6.2节也允许同时开始。第5.10节给出的调节方向是缩短制动阀拉杆可使动作提前，反之推迟。",
+    "lookup_answer": "带本册选装挂车气制动时，仪表气压达到343 kPa才具备书中给出的牵引准备条件；运行中压力达不到要求，要检查并修复。挂车应略早于主车制动，第4.6.2节也允许同时开始。第5.10节给出的调节方向是缩短制动阀拉杆可使动作提前，反之推迟。",
+    "lookup_terms": "挂车气制动、挂车气刹、牵引气压、制动阀拉杆＋提前、晚、先后、落后、多少、起步、出车、气压表、缩短",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限气压表、挂车制动阀及拉杆都与本册相符的挂车气刹。343 kPa 是本册出车条件，没有给出排气卸载、限压或轮胎气压。制动维修后应按匹配规程验收。",
+    "component_ids": [
+      "brakes"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 33,
+        "printed": "33",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=33",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=33",
+        "evidence_location": "第4.6.2节续页，气压表起步要求和挂车与主车制动先后",
+        "anchors": [
+          "343 kPa",
+          "earlier",
+          "at the same time"
+        ],
+        "clip_pdf_points": [
+          48,
+          62,
+          533,
+          190
+        ],
+        "footer_pdf_points": [
+          255.6999969482422,
+          741.5947875976562,
+          267.69921875,
+          757.6017456054688
+        ],
+        "clip_normalized_text_sha256": "c366bf2f5ccf5ae7f9afdfbbfa887c52ad493b71713914c3f9da0eb6035cd471",
+        "official_clip_normalized_text_sha256": "c366bf2f5ccf5ae7f9afdfbbfa887c52ad493b71713914c3f9da0eb6035cd471",
+        "clip_grayscale_72dpi_sha256": "cc1a988e6e0cb3df648ddbc993f804f10746218f7b8d51b5b12aec6b2332951c",
+        "page_text_sha256": "0708b63a98f37e6b15929650c9f6df821da3129dd59c84d1c6f20b4580f8574b",
+        "official_page_text_sha256": "d0c6e5a3009dcff0286fa0896557d6d651f12bd522cbd6eb8ea3de5b345eb0f0",
+        "table_rows": []
+      },
+      {
+        "page": 42,
+        "printed": "42",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=42",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=42",
+        "evidence_location": "第5.10节b项，制动阀拉杆调节方向和挂车制动次序",
+        "anchors": [
+          "air braking timing",
+          "pull rod",
+          "shortened",
+          "shoe brakes"
+        ],
+        "clip_pdf_points": [
+          311,
+          304,
+          509,
+          450
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "7fcf703e9ff0f6cd31207a1ab4b687538ce18ebcdbd37390c806d9c64a9edc13",
+        "official_clip_normalized_text_sha256": "7fcf703e9ff0f6cd31207a1ab4b687538ce18ebcdbd37390c806d9c64a9edc13",
+        "clip_grayscale_72dpi_sha256": "24441a217f0570addf959e103e2cf18b476e72e1cc33c5905e592ef1d4398cca",
+        "page_text_sha256": "b14d26411a5c6501453f50ed7987501183d409f81ed20977a56c0878d373ed79",
+        "official_page_text_sha256": "c5ee43019ec55c7f0df8a378c7ef506bf30a49b57154a9d661d23bff357ed6b1",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=33",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=33",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF354G2 挂车气刹多高气压才能出车，挂车动作比主车晚时拉杆向哪个方向调？",
+    "expected_terms": [
+      "343 kPa",
+      "同时开始",
+      "缩短制动阀拉杆",
+      "提前"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限气压表、挂车制动阀及拉杆都与本册相符的挂车气刹。343 kPa 是本册出车条件，没有给出排气卸载、限压或轮胎气压。制动维修后应按匹配规程验收。"
+    },
+    "conditional_lookup": {
+      "question": "343 kPa可以拿去设气压调节器的卸载压力吗？",
+      "answer": "这是原册牵引准备条件；卸载压力需要查气压调节器的配套资料。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-019",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-019",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "后桥两处M12接口和差速器齿轮螺栓各用哪一档紧固力矩",
+    "summary": "附录5的三行均为8.8级。半轴壳与后桥壳连接螺栓为M12，70～80 N·m；主传动齿轮轴承座与后桥壳连接螺栓也是M12，60～70 N·m；差速器齿轮螺栓为M10，40～50 N·m。装配时按具体结合部和实装紧固件选行。",
+    "lookup_answer": "附录5的三行均为8.8级。半轴壳与后桥壳连接螺栓为M12，70～80 N·m；主传动齿轮轴承座与后桥壳连接螺栓也是M12，60～70 N·m；差速器齿轮螺栓为M10，40～50 N·m。装配时按具体结合部和实装紧固件选行。",
+    "lookup_terms": "半轴壳、后桥壳、差速器齿轮、主传动齿轮轴承座＋连接螺栓、螺栓、M12、M10＋扭矩、力矩、拧多紧、多少牛米",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限附录5所列8.8级且部位、螺纹匹配的紧固件。这里是螺栓紧固力矩，与轴承预紧时测量的转动力矩不同。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 75,
+        "printed": "74",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=75",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=75",
+        "evidence_location": "附录5表第5、7、8行，后桥三处紧固件的位置、螺纹及力矩",
+        "anchors": [
+          "Differential gear",
+          "Rear-axle shaft housing",
+          "Main drive gear bearing seat",
+          "70 - 80",
+          "60 - 70"
+        ],
+        "clip_pdf_points": [
+          47,
+          422,
+          489,
+          554
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "5cb1c3f3abb4dff8588f6b97ac3ac8ef5d9a2248a84fda70ff10939c85e18ba4",
+        "official_clip_normalized_text_sha256": "5cb1c3f3abb4dff8588f6b97ac3ac8ef5d9a2248a84fda70ff10939c85e18ba4",
+        "clip_grayscale_72dpi_sha256": "63f32bd6147d0d44317a7a8a24a6b8a9d52494a7eeb40c51e192e12e60f3bd65",
+        "page_text_sha256": "1dc531ffd38610c759cd17382f65e198b31744680ae84da17f54f7d20f593a27",
+        "official_page_text_sha256": "7d3b2d3e897c3e98ecd32ddbfefe0094b425ebb2779407d2017aa2151ac3da03",
+        "table_rows": [
+          {
+            "table": 1,
+            "row": 5,
+            "expected_cells": {
+              "0": "5",
+              "1": "Differential gear / bolts",
+              "2": "M 10",
+              "3": "40 - 50",
+              "4": "8.8"
+            }
+          },
+          {
+            "table": 1,
+            "row": 7,
+            "expected_cells": {
+              "0": "7",
+              "1": "Rear-axle shaft housing and rear axle case / connecting bolts",
+              "2": "M 12",
+              "3": "70 - 80",
+              "4": "8.8"
+            }
+          },
+          {
+            "table": 1,
+            "row": 8,
+            "expected_cells": {
+              "0": "8",
+              "1": "Main drive gear bearing seat and rear-axle case / connecting bolts",
+              "2": "M12",
+              "3": "60 - 70",
+              "4": "8.8"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=75",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=75",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF404G2 后桥半轴壳和主传动轴承座同为M12，分别拧多少牛米？",
+    "expected_terms": [
+      "70～80 N·m",
+      "60～70 N·m",
+      "40～50 N·m",
+      "8.8级"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DF-G2-DEVONN-SVC-008",
+        "KB-DF-G2-DEVONN-SVC-009"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限附录5所列8.8级且部位、螺纹匹配的紧固件。这里是螺栓紧固力矩，与轴承预紧时测量的转动力矩不同。"
+    },
+    "conditional_lookup": {
+      "question": "能把后桥壳轴承座的60到70牛米当成锥齿轮轴承预紧转动力矩吗？",
+      "answer": "该值只用于指定M12固定螺栓。轴承预紧需要另查第5.8节的测量位置及转动力矩。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-020",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-020",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "干式空滤的集尘杯何时清空、怎样装回，磨合后吹滤芯有何限制",
+    "summary": "本册第7.7节的干式滤芯不加油。积灰不要超过集尘杯的一半，平时每周清空一次，多尘工况每天清。装回时让杯背的箭头朝上，装反会使灰尘绕过集尘杯直接附着在滤芯。第3.4.3.2节专讲磨合后清理，从滤芯内侧向外吹，压缩空气必须低于588 kPa；日常清洁还应遵循滤芯附带说明。",
+    "lookup_answer": "本册第7.7节的干式滤芯不加油。积灰不要超过集尘杯的一半，平时每周清空一次，多尘工况每天清。装回时让杯背的箭头朝上，装反会使灰尘绕过集尘杯直接附着在滤芯。第3.4.3.2节专讲磨合后清理，从滤芯内侧向外吹，压缩空气必须低于588 kPa；日常清洁还应遵循滤芯附带说明。",
+    "lookup_terms": "空滤、空气滤清器、滤芯、集尘杯、尘杯＋杯、箭头、积灰、吹扫、气吹、吹滤芯、内侧、磨合后＋多久、朝哪、方向、压力、多少、怎么、怎样",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限实装第7.7节干式滤芯且第3.4节磨合作业与实车配套的清洁法。第6.2.3节另述换油的空气滤清器，油浴式及不可气吹品种须核对其自身规程。",
+    "component_ids": [
+      "engine"
+    ],
+    "part_ids": [
+      "air-filter"
+    ],
+    "pages": [
+      {
+        "page": 55,
+        "printed": "54",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+        "evidence_location": "第7.7节左栏，干式滤芯和集尘杯清灰条件，以及第7.7节右栏上部，尘杯背面箭头的复装方向",
+        "anchors": [
+          "dry element",
+          "a half",
+          "once a week",
+          "everyday"
+        ],
+        "clip_pdf_points": [
+          105,
+          325,
+          306,
+          721
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "03f861227cb98fd467bf102d16bce93cbb89d61b14b7f57e81bc48beda435b60",
+        "official_clip_normalized_text_sha256": "03f861227cb98fd467bf102d16bce93cbb89d61b14b7f57e81bc48beda435b60",
+        "clip_grayscale_72dpi_sha256": "75799af2ced24666d705d7ee6fb0c079e533b040c5f56c8945b7f4751cba7cb8",
+        "page_text_sha256": "a2ececc89cb4e69f8b3820a3fa039d72f5dd7bf94393d9043ade44a5786d66c2",
+        "official_page_text_sha256": "a0fcb76409b23cbd20f88f7ba376cf6dfaebac7d534ab13a8793c5ebe3d24125",
+        "table_rows": [],
+        "evidence_spans": [
+          {
+            "page": 55,
+            "printed": "54",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+            "evidence_location": "第7.7节左栏，干式滤芯和集尘杯清灰条件",
+            "anchors": [
+              "dry element",
+              "a half",
+              "once a week",
+              "everyday"
+            ],
+            "clip_pdf_points": [
+              105,
+              325,
+              306,
+              721
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "03f861227cb98fd467bf102d16bce93cbb89d61b14b7f57e81bc48beda435b60",
+            "official_clip_normalized_text_sha256": "03f861227cb98fd467bf102d16bce93cbb89d61b14b7f57e81bc48beda435b60",
+            "clip_grayscale_72dpi_sha256": "75799af2ced24666d705d7ee6fb0c079e533b040c5f56c8945b7f4751cba7cb8",
+            "page_text_sha256": "a2ececc89cb4e69f8b3820a3fa039d72f5dd7bf94393d9043ade44a5786d66c2",
+            "official_page_text_sha256": "a0fcb76409b23cbd20f88f7ba376cf6dfaebac7d534ab13a8793c5ebe3d24125",
+            "table_rows": []
+          },
+          {
+            "page": 55,
+            "printed": "54",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+            "evidence_location": "第7.7节右栏上部，尘杯背面箭头的复装方向",
+            "anchors": [
+              "arrow",
+              "upright",
+              "dust cup"
+            ],
+            "clip_pdf_points": [
+              311,
+              138,
+              511,
+              290
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "8ab94e2c9353302f720ff30a9c733dce17b1217b3223689c411d2622d017b2b4",
+            "official_clip_normalized_text_sha256": "8ab94e2c9353302f720ff30a9c733dce17b1217b3223689c411d2622d017b2b4",
+            "clip_grayscale_72dpi_sha256": "5daeb02ab46b972834c9dd7b00c67bc3fadc1118ffcd842ce54c6928a6b3db91",
+            "page_text_sha256": "a2ececc89cb4e69f8b3820a3fa039d72f5dd7bf94393d9043ade44a5786d66c2",
+            "official_page_text_sha256": "a0fcb76409b23cbd20f88f7ba376cf6dfaebac7d534ab13a8793c5ebe3d24125",
+            "table_rows": []
+          }
+        ]
+      },
+      {
+        "page": 25,
+        "printed": "28",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=25",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=25",
+        "evidence_location": "第3.4.3.2节，磨合后空气滤芯吹扫方向和上限",
+        "anchors": [
+          "compressed air from inside",
+          "under 588 kPa"
+        ],
+        "clip_pdf_points": [
+          311,
+          366,
+          511,
+          436
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "8cf6055cafe25ffafcfeb5ec67b4529eeec126fc3f25b84da8caf9cac9d15005",
+        "official_clip_normalized_text_sha256": "8cf6055cafe25ffafcfeb5ec67b4529eeec126fc3f25b84da8caf9cac9d15005",
+        "clip_grayscale_72dpi_sha256": "4a5d5c3f600eda889fa36ea0d7d38cee48f12fe9a0791c1871cfc4b95eda6fb0",
+        "page_text_sha256": "44e8b4633ae84d57621e09dfc0ece192165092dbc3e5fb64766724db1f91ac95",
+        "official_page_text_sha256": "b7b01254feaf6afa4d32a7cff5cb554c66ef84f885e8e2ddea3802e13cb1b6db",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF254G2 干式空滤尘杯灰积到多少要倒，装回箭头朝哪？",
+    "expected_terms": [
+      "一半",
+      "箭头朝上",
+      "低于588 kPa",
+      "每天"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-007"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限实装第7.7节干式滤芯且第3.4节磨合作业与实车配套的清洁法。第6.2.3节另述换油的空气滤清器，油浴式及不可气吹品种须核对其自身规程。"
+    },
+    "conditional_lookup": {
+      "question": "我的是油浴式空气滤清器，也按干式尘杯每周倒灰、气吹同一滤芯吗？",
+      "answer": "先确认结构和滤件清洁说明。尘杯、箭头和干滤芯清法只适用于本节所示干式总成。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-021",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-021",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "免维护蓄电池的观察孔显示黑、绿、白各意味着什么，充电何时停止",
+    "summary": "限带该三色观察孔的免维护蓄电池：绿色表示电量足，通常不用充；原册给出持续长时间起动刚结束的例外。黑色表示需充电，白色表示应更换，不应继续充。充至绿点出现即停止。检查通气孔是否堵塞，若电池发热、剧烈冒气或从通气孔喷出，应中止充电或降低充电率。该密封电池不加水。",
+    "lookup_answer": "限带该三色观察孔的免维护蓄电池：绿色表示电量足，通常不用充；原册给出持续长时间起动刚结束的例外。黑色表示需充电，白色表示应更换，不应继续充。充至绿点出现即停止。检查通气孔是否堵塞，若电池发热、剧烈冒气或从通气孔喷出，应中止充电或降低充电率。该密封电池不加水。",
+    "lookup_terms": "免维护电瓶、免维护蓄电池、观察孔、观察窗、电眼＋黑、白、绿、充电、冒气、通气孔＋表示、意思、要不要、该不该、何时、什么时候、停止、处理、怎么",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限观察孔颜色含义与原册一致的密封免维护蓄电池。其他蓄电池按各自标签与说明判读。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "battery"
+    ],
+    "pages": [
+      {
+        "page": 55,
+        "printed": "54",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+        "evidence_location": "第7.8节右栏，密封免维护结构和绿黑白指示",
+        "anchors": [
+          "green indicator",
+          "black",
+          "white",
+          "non removable"
+        ],
+        "clip_pdf_points": [
+          310,
+          271,
+          512,
+          720
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "c9b12cdd3caec18b5e425a509a2466e3f99d938596aa6f99ceba565ab7f6e3f8",
+        "official_clip_normalized_text_sha256": "c9b12cdd3caec18b5e425a509a2466e3f99d938596aa6f99ceba565ab7f6e3f8",
+        "clip_grayscale_72dpi_sha256": "0c0918ee5db916de3d470e823091c42ac322e6ed5e432be82e8706b2067e86f7",
+        "page_text_sha256": "a2ececc89cb4e69f8b3820a3fa039d72f5dd7bf94393d9043ade44a5786d66c2",
+        "official_page_text_sha256": "a0fcb76409b23cbd20f88f7ba376cf6dfaebac7d534ab13a8793c5ebe3d24125",
+        "table_rows": []
+      },
+      {
+        "page": 56,
+        "printed": "55",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=56",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=56",
+        "evidence_location": "第7.8节左栏第5至9项，通气孔、白/绿指示与中止充电条件",
+        "anchors": [
+          "vent holes",
+          "prolonged cranking",
+          "white",
+          "violent gassing",
+          "green dot"
+        ],
+        "clip_pdf_points": [
+          105,
+          415,
+          310,
+          686
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "e41703e4eff7cb3f722e8ce12bbcce161e9fdf4e0b395d6ca96f66457fa23af4",
+        "official_clip_normalized_text_sha256": "e41703e4eff7cb3f722e8ce12bbcce161e9fdf4e0b395d6ca96f66457fa23af4",
+        "clip_grayscale_72dpi_sha256": "ce61a812d2e9137bf4a22e2ab6922652dd23386e3176ba3366e621364a5f5059",
+        "page_text_sha256": "db369d26b4e3fc029d4c92deefedf2a1d01b49ad2e3f57e12fffc9d21d29e9af",
+        "official_page_text_sha256": "030ea4894efb8cc4bbd79ac8b1a830d32f41276df098b2aec1d86c76ed757de1",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 免维护电瓶电眼黑、绿、白分别要不要充，何时停止？",
+    "expected_terms": [
+      "黑色",
+      "白色表示应更换",
+      "充至绿点出现即停止",
+      "不加水"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DF-G2-DEVONN-FT-007"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限观察孔颜色含义与原册一致的密封免维护蓄电池。其他蓄电池按各自标签与说明判读。"
+    },
+    "conditional_lookup": {
+      "question": "换装电池的厂家标签写白色含义不同，也能按这份说明处理吗？",
+      "answer": "先核对实装电池的铭牌和厂家说明，本条颜色定义只适用于对应三色观察孔的密封电池。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-022",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-022",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "燃油用尽或换管后怎样从喷油泵排气，何时可以拧紧排气塞",
+    "summary": "滤器和燃油管路拆过、油箱用空或整机长期停用后，本册要求排气。加油并打开油路开关，按第7.1节图找到喷油泵上的排气塞，旋松两圈，操作图示泵的排气装置数次，待流出的燃油连续且没有气泡后，将排气塞拧紧。",
+    "lookup_answer": "滤器和燃油管路拆过、油箱用空或整机长期停用后，本册要求排气。加油并打开油路开关，按第7.1节图找到喷油泵上的排气塞，旋松两圈，操作图示泵的排气装置数次，待流出的燃油连续且没有气泡后，将排气塞拧紧。",
+    "lookup_terms": "喷油泵、燃油系统、供油系统、油箱用空、柴油烧光＋放气、排气、空气、气泡、排气塞＋几圈、何时、怎么、怎样、操作、如何、什么时候",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限配有图示手动排气塞的供油系统。不能把这一排气点换成高压油管接头，实装泵型不符时查对应规程。",
+    "component_ids": [
+      "fuel"
+    ],
+    "part_ids": [
+      "injection-pump"
+    ],
+    "pages": [
+      {
+        "page": 50,
+        "printed": "49",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=50",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=50",
+        "evidence_location": "第7.1节左栏末段，列出的三个排气场合，以及第7.1节右栏泵排气塞照片及步骤1至5",
+        "anchors": [
+          "Bleeding the fuel system",
+          "filter and piping",
+          "fuel is used up",
+          "long period"
+        ],
+        "clip_pdf_points": [
+          106,
+          537,
+          309,
+          730
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "0e6d24f544dab8083b1f6d1d65981f6bc8f919eb1387b3f2035e731d95c66ac9",
+        "official_clip_normalized_text_sha256": "0e6d24f544dab8083b1f6d1d65981f6bc8f919eb1387b3f2035e731d95c66ac9",
+        "clip_grayscale_72dpi_sha256": "d2364f4886be681294fb0f97f4a407ffb6ab58568991eeefb27cd1c684630920",
+        "page_text_sha256": "cc6b3630eec6be774aabeb1c2ea4935b37e5a291165031462635d78b45e7afc7",
+        "official_page_text_sha256": "46aa82975ee1d2b5b0d2e611c2da9d24b31e4119947e7a24ae89758699cdbc93",
+        "table_rows": [],
+        "evidence_spans": [
+          {
+            "page": 50,
+            "printed": "49",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=50",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=50",
+            "evidence_location": "第7.1节左栏末段，列出的三个排气场合",
+            "anchors": [
+              "Bleeding the fuel system",
+              "filter and piping",
+              "fuel is used up",
+              "long period"
+            ],
+            "clip_pdf_points": [
+              106,
+              537,
+              309,
+              730
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "0e6d24f544dab8083b1f6d1d65981f6bc8f919eb1387b3f2035e731d95c66ac9",
+            "official_clip_normalized_text_sha256": "0e6d24f544dab8083b1f6d1d65981f6bc8f919eb1387b3f2035e731d95c66ac9",
+            "clip_grayscale_72dpi_sha256": "d2364f4886be681294fb0f97f4a407ffb6ab58568991eeefb27cd1c684630920",
+            "page_text_sha256": "cc6b3630eec6be774aabeb1c2ea4935b37e5a291165031462635d78b45e7afc7",
+            "official_page_text_sha256": "46aa82975ee1d2b5b0d2e611c2da9d24b31e4119947e7a24ae89758699cdbc93",
+            "table_rows": []
+          },
+          {
+            "page": 50,
+            "printed": "49",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=50",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=50",
+            "evidence_location": "第7.1节右栏泵排气塞照片及步骤1至5",
+            "anchors": [
+              "air vent plug",
+              "two turns",
+              "bubbles",
+              "fuel tap"
+            ],
+            "clip_pdf_points": [
+              310,
+              62,
+              510,
+              428
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "b32c66f6a240a3469d6281c9cae34458789cf71920604394a487c6fafe3d853f",
+            "official_clip_normalized_text_sha256": "b32c66f6a240a3469d6281c9cae34458789cf71920604394a487c6fafe3d853f",
+            "clip_grayscale_72dpi_sha256": "cd1ff244d515b633a85145e27ed536e1dd592f267e894d6b4d983860116c2fa1",
+            "page_text_sha256": "cc6b3630eec6be774aabeb1c2ea4935b37e5a291165031462635d78b45e7afc7",
+            "official_page_text_sha256": "46aa82975ee1d2b5b0d2e611c2da9d24b31e4119947e7a24ae89758699cdbc93",
+            "table_rows": []
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=50",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=50",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF354G2 油箱用空后不着车，喷油泵排气塞松几圈，怎样判断可以关上？",
+    "expected_terms": [
+      "旋松两圈",
+      "打开油路开关",
+      "没有气泡",
+      "拧紧"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DF-G2-DEVONN-MT-002"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限配有图示手动排气塞的供油系统。不能把这一排气点换成高压油管接头，实装泵型不符时查对应规程。"
+    },
+    "conditional_lookup": {
+      "question": "找不到图示排气塞，能松高压油管接头代替吗？",
+      "answer": "先确认实际泵型，图中步骤只适用于其排气塞；不使用高压管接头替代。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-023",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-023",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "旋装式柴油滤清器何时更换，密封圈与换后供油怎样处理",
+    "summary": "本册给旋装式燃油滤清器的更换时点为约100工作小时。关闭滤清器油路开关，旋下旧滤器，在新滤器的橡胶密封圈上薄涂少量润滑脂，装牢在滤清器座上。打开油路开关，再到喷油泵排气。操作中保持燃油和管口清洁。",
+    "lookup_answer": "本册给旋装式燃油滤清器的更换时点为约100工作小时。关闭滤清器油路开关，旋下旧滤器，在新滤器的橡胶密封圈上薄涂少量润滑脂，装牢在滤清器座上。打开油路开关，再到喷油泵排气。操作中保持燃油和管口清洁。",
+    "lookup_terms": "旋装式燃油滤清器、旋装式柴油滤清器、柴滤、柴油滤芯＋橡胶圈、密封圈、多久、多少小时、润滑脂、油路开关、换后＋怎样、怎么、换、处理、排气",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限第7.1节的旋装式燃油滤清器。本册还提到可取出清洗的滤芯和旋装式液压滤清器，须分清总成。",
+    "component_ids": [
+      "fuel"
+    ],
+    "part_ids": [
+      "fuel-filter"
+    ],
+    "pages": [
+      {
+        "page": 51,
+        "printed": "50",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=51",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=51",
+        "evidence_location": "第7.1节左栏旋装式燃油滤清器更换步骤1至5",
+        "anchors": [
+          "100 hours",
+          "Close the fuel filter tap",
+          "rubber seal",
+          "injector pump"
+        ],
+        "clip_pdf_points": [
+          105,
+          404,
+          312,
+          606
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "62fcc2ca097f5884d14d013e2cb8e00cd0cbdffdf545758571c813a292dc65c8",
+        "official_clip_normalized_text_sha256": "62fcc2ca097f5884d14d013e2cb8e00cd0cbdffdf545758571c813a292dc65c8",
+        "clip_grayscale_72dpi_sha256": "aa2ea7b78a872c6c33d0a3f633269d5e573d1f7eec22440028c6c4a472b1446e",
+        "page_text_sha256": "1f7b2265fe50e1e409f6673d022eda2eacca935563cbd0f20bf42650d70850ae",
+        "official_page_text_sha256": "6120e2c2c60e76531701341a96bdd82aa4af3cbd8ff7e0afb5624a9b3f7406d6",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=51",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=51",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF404G2 旋装式柴油滤清器多久换，密封圈怎么处理，换完在哪排气？",
+    "expected_terms": [
+      "约100工作小时",
+      "润滑脂",
+      "打开油路开关",
+      "喷油泵排气"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-005",
+        "KB-DF-G2-DEVONN-SVC-013"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限第7.1节的旋装式燃油滤清器。本册还提到可取出清洗的滤芯和旋装式液压滤清器，须分清总成。"
+    },
+    "conditional_lookup": {
+      "question": "底盘共用油路的旋装式液压滤清器也在喷油泵排气吗？",
+      "answer": "喷油泵排气用于燃油回路。液压滤清器应依变速箱与液压共用油路的说明处理。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-024",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-024",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "新机或大修后怎样做提升器带载磨合，何时应分离动力输出轴",
+    "summary": "带载液压提升器的磨合排在传动系统磨合之前。按第3.3.2节挂好配套犁，在发动机额定转速下操作提升和放下，至少20次。进入传动系统磨合时，动力输出轴应在分离位置。",
+    "lookup_answer": "带载液压提升器的磨合排在传动系统磨合之前。按第3.3.2节挂好配套犁，在发动机额定转速下操作提升和放下，至少20次。进入传动系统磨合时，动力输出轴应在分离位置。",
+    "lookup_terms": "液压提升器、液压悬挂、挂犁、传动系统＋磨合、走合＋多少次、几次、先后、先做、额定转速、动力输出轴、怎么、怎样",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限本册规定的新机或大修后带配套犁的液压提升器磨合。册内没有在这项操作中规定固定试载重量。",
+    "component_ids": [
+      "hydraulics",
+      "pto"
+    ],
+    "part_ids": [
+      "pto-shaft"
+    ],
+    "pages": [
+      {
+        "page": 25,
+        "printed": "28",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=25",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=25",
+        "evidence_location": "第3.3.2节左栏，带犁的提升器负载磨合、次序及数量，以及第3.3节左栏注意事项，传动系磨合期间动力输出轴的状态",
+        "anchors": [
+          "plow mounted",
+          "before the running-in",
+          "at least",
+          "20 times",
+          "rated speed"
+        ],
+        "clip_pdf_points": [
+          105,
+          64,
+          309,
+          187
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "00c6c0c0f8333b31c3a8ff320f6f8f5ef973043921a08905306687922d063733",
+        "official_clip_normalized_text_sha256": "00c6c0c0f8333b31c3a8ff320f6f8f5ef973043921a08905306687922d063733",
+        "clip_grayscale_72dpi_sha256": "b018732fbcdd7347b96c65a3f8b4ef5f3ce163f0986fe325f1e318a1dac06e62",
+        "page_text_sha256": "44e8b4633ae84d57621e09dfc0ece192165092dbc3e5fb64766724db1f91ac95",
+        "official_page_text_sha256": "b7b01254feaf6afa4d32a7cff5cb554c66ef84f885e8e2ddea3802e13cb1b6db",
+        "table_rows": [],
+        "evidence_spans": [
+          {
+            "page": 25,
+            "printed": "28",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=25",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=25",
+            "evidence_location": "第3.3.2节左栏，带犁的提升器负载磨合、次序及数量",
+            "anchors": [
+              "plow mounted",
+              "before the running-in",
+              "at least",
+              "20 times",
+              "rated speed"
+            ],
+            "clip_pdf_points": [
+              105,
+              64,
+              309,
+              187
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "00c6c0c0f8333b31c3a8ff320f6f8f5ef973043921a08905306687922d063733",
+            "official_clip_normalized_text_sha256": "00c6c0c0f8333b31c3a8ff320f6f8f5ef973043921a08905306687922d063733",
+            "clip_grayscale_72dpi_sha256": "b018732fbcdd7347b96c65a3f8b4ef5f3ce163f0986fe325f1e318a1dac06e62",
+            "page_text_sha256": "44e8b4633ae84d57621e09dfc0ece192165092dbc3e5fb64766724db1f91ac95",
+            "official_page_text_sha256": "b7b01254feaf6afa4d32a7cff5cb554c66ef84f885e8e2ddea3802e13cb1b6db",
+            "table_rows": []
+          },
+          {
+            "page": 25,
+            "printed": "28",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=25",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=25",
+            "evidence_location": "第3.3节左栏注意事项，传动系磨合期间动力输出轴的状态",
+            "anchors": [
+              "transmission",
+              "PTO shaft",
+              "Disengaged"
+            ],
+            "clip_pdf_points": [
+              106,
+              323,
+              310,
+              455
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "fe07ffb705de358cb3b89ae7e07804ff6ed6f910c86fa58f027646218a1b3321",
+            "official_clip_normalized_text_sha256": "fe07ffb705de358cb3b89ae7e07804ff6ed6f910c86fa58f027646218a1b3321",
+            "clip_grayscale_72dpi_sha256": "a57c766e422a46e5156fe01e125e114849c87628c07bda634f82200e19b888af",
+            "page_text_sha256": "44e8b4633ae84d57621e09dfc0ece192165092dbc3e5fb64766724db1f91ac95",
+            "official_page_text_sha256": "b7b01254feaf6afa4d32a7cff5cb554c66ef84f885e8e2ddea3802e13cb1b6db",
+            "table_rows": []
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=25",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=25",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF254G2 大修后挂犁磨合提升器，先做它还是传动系统，升降几次？",
+    "expected_terms": [
+      "配套犁",
+      "额定转速",
+      "至少20次",
+      "分离位置"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-001"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限本册规定的新机或大修后带配套犁的液压提升器磨合。册内没有在这项操作中规定固定试载重量。"
+    },
+    "conditional_lookup": {
+      "question": "其他品牌手册写悬挂800 kg，这个东风带载磨合也规定800 kg吗？",
+      "answer": "本册给的是配套犁与升降次数，这一节没列固定试载重量。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-025",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-025",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "有载磨合的三档牵引力与各阶段总工时怎样对应",
+    "summary": "第3.3.1节按负荷由轻到重、逐步升挡。表中的牵引力栏原单位为kg，三阶段依次是130 kg对应20小时、250 kg对应14小时、400 kg对应16小时，共50小时。这个表的逐挡栏没有印出各挡名称，不能凭列序推定挡位。",
+    "lookup_answer": "第3.3.1节按负荷由轻到重、逐步升挡。表中的牵引力栏原单位为kg，三阶段依次是130 kg对应20小时、250 kg对应14小时、400 kg对应16小时，共50小时。这个表的逐挡栏没有印出各挡名称，不能凭列序推定挡位。",
+    "lookup_terms": "有载磨合、负载磨合、牵引磨合、带载磨合、走合＋牵引力、分几阶段、130、250、400、各阶段、总工时＋多久、多少、几小时、怎样分配、怎么分、哪一阶段",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限本册新机或大修后按表进行的有载磨合。原表的牵引力栏单位保留原样，不可当作挂车货重、提升器额定承载或扭矩。",
+    "component_ids": [
+      "machine",
+      "transmission"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 23,
+        "printed": "23",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=23",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=23",
+        "evidence_location": "第3.3.1节右栏及页底三行负荷磨合表",
+        "anchors": [
+          "50 hours",
+          "130",
+          "250",
+          "400"
+        ],
+        "clip_pdf_points": [
+          108,
+          423,
+          508,
+          722
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "54ac49145de76f8a3fa4e46b82f782bc2e54c48174aa3dc0e758bb01ce35cf87",
+        "official_clip_normalized_text_sha256": "54ac49145de76f8a3fa4e46b82f782bc2e54c48174aa3dc0e758bb01ce35cf87",
+        "clip_grayscale_72dpi_sha256": "f09da1566bdccb66778ddc007bd48cd4a2ab54ca82d1cecbce3fa3b13a3e62da",
+        "page_text_sha256": "64aecda903bc980233022518fdaa903ecdf1f28ad2312b0cade248cf38aaa303",
+        "official_page_text_sha256": "c7a84943e2e8dc22523ffeaa748c382d7c06952f74d0ac705a18c166dadba9cf",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 2,
+            "expected_cells": {
+              "0": "1",
+              "1": "130",
+              "8": "20"
+            }
+          },
+          {
+            "table": 0,
+            "row": 3,
+            "expected_cells": {
+              "0": "2",
+              "1": "250",
+              "8": "14"
+            }
+          },
+          {
+            "table": 0,
+            "row": 4,
+            "expected_cells": {
+              "0": "3",
+              "1": "400",
+              "8": "16"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=23",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=23",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 东风这本手册有载磨合表130、250、400三档牵引力各跑多久？",
+    "expected_terms": [
+      "130 kg对应20小时",
+      "250 kg对应14小时",
+      "400 kg对应16小时",
+      "共50小时"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限本册新机或大修后按表进行的有载磨合。原表的牵引力栏单位保留原样，不可当作挂车货重、提升器额定承载或扭矩。"
+    },
+    "conditional_lookup": {
+      "question": "表上400 kg是不是说挂车最大只能拉400公斤货？",
+      "answer": "400 kg写在该磨合表的牵引力栏，不能用来判定挂车容许载货量。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-026",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-026",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "三点悬挂架黄油嘴分别在提升杆、上拉杆和限位链的哪些位置",
+    "summary": "第6.1.2节列出左右提升杆调节套共2个黄油嘴，上拉杆1个，左右限位链调节套共2个。第6.1.1节将其余黄油嘴的润滑剂列为锂基润滑脂。先按实装杆件和调节套找到对应黄油嘴。",
+    "lookup_answer": "第6.1.2节列出左右提升杆调节套共2个黄油嘴，上拉杆1个，左右限位链调节套共2个。第6.1.1节将其余黄油嘴的润滑剂列为锂基润滑脂。先按实装杆件和调节套找到对应黄油嘴。",
+    "lookup_terms": "三点悬挂、悬挂杆件、提升杆、上拉杆、限位链、防摆链＋打黄油、黄油嘴、注脂、润滑点＋几个、多少、哪里、哪几处、哪种、什么脂",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限第6.1节所列有这些调节套和黄油嘴的悬挂杆件，仅解释润滑点位置与种类。",
+    "component_ids": [
+      "hydraulics",
+      "lubrication"
+    ],
+    "part_ids": [
+      "hitch-grease-fitting"
+    ],
+    "pages": [
+      {
+        "page": 46,
+        "printed": "46",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=46",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+        "evidence_location": "第6.1.2节左栏，提升杆、上拉杆和左右限位链的黄油嘴数",
+        "anchors": [
+          "lifting rod",
+          "upper link",
+          "check chains",
+          "turnbuckles"
+        ],
+        "clip_pdf_points": [
+          105,
+          303,
+          310,
+          418
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "fdf765d8218974aac7926d29d50d6eb615b1fb3dd2b54c02057abb2304b1a132",
+        "official_clip_normalized_text_sha256": "fdf765d8218974aac7926d29d50d6eb615b1fb3dd2b54c02057abb2304b1a132",
+        "clip_grayscale_72dpi_sha256": "453d67b314b923b7c5b3300c2f17c2c6fc45edf126a84a3a2300c08db5cefaee",
+        "page_text_sha256": "314301ced373e6afdd1ae91c8f5b0a7063ff514ab8b0dd74374dfab8d075ee11",
+        "official_page_text_sha256": "a15a382759ded44e6b9bd51e18fcde52452976caa04c6932bcf6d844ab761b20",
+        "table_rows": []
+      },
+      {
+        "page": 45,
+        "printed": "45",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=45",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=45",
+        "evidence_location": "第6.1.1节润滑表，分离轴承及其他黄油嘴行",
+        "anchors": [
+          "Clutch release bearing",
+          "Lithium-based grease"
+        ],
+        "clip_pdf_points": [
+          48,
+          225,
+          486,
+          267
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          741.5947875976562,
+          294.0392150878906,
+          757.6017456054688
+        ],
+        "clip_normalized_text_sha256": "33533ef756dea8aa20059f5d58c182f1b696156465e7f4fa6f82ec1298a47795",
+        "official_clip_normalized_text_sha256": "33533ef756dea8aa20059f5d58c182f1b696156465e7f4fa6f82ec1298a47795",
+        "clip_grayscale_72dpi_sha256": "7bd4b6fd9204008ffdc728e259519dc3292474f2b0f9861002c38f414642bd8b",
+        "page_text_sha256": "363e586b214e227f8ef540708f5c747ab7039646e2b1036320bca1fe285b1a9e",
+        "official_page_text_sha256": "c6d22aa2fcbdb7d1df4ecce3a2a2646954162231304519be46779f05291e7812",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=46",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF354G2 提升杆、上拉杆和限位链的黄油嘴分别有几个，要用哪种脂？",
+    "expected_terms": [
+      "提升杆调节套共2个",
+      "上拉杆1个",
+      "限位链调节套共2个",
+      "锂基润滑脂"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-002"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限第6.1节所列有这些调节套和黄油嘴的悬挂杆件，仅解释润滑点位置与种类。"
+    },
+    "conditional_lookup": {
+      "question": "五个黄油嘴是指转向横拉杆和前轮毂也算在里面吗？",
+      "answer": "这里的五处只涉及三点悬挂杆件的润滑点。前轮及转向润滑点在手册中另列。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-027",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-027",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "前驱桥需要哪些骨架油封，PD 50×72×12的总数量怎样分配",
+    "summary": "附录3列前轮驱动桥用W 50×72×7四只、PD 50×72×12四只、SD 35×56×12一只。PD 50×72×12全表合计六只，余下两只在最终传动；最终传动另列SD 60×90×12四只。核对油封唇形标记、尺寸和实际部位后配件。",
+    "lookup_answer": "附录3列前轮驱动桥用W 50×72×7四只、PD 50×72×12四只、SD 35×56×12一只。PD 50×72×12全表合计六只，余下两只在最终传动；最终传动另列SD 60×90×12四只。核对油封唇形标记、尺寸和实际部位后配件。",
+    "lookup_terms": "前驱桥、前驱动桥、轮边、最终传动＋骨架油封、PD50、W50、SD35、50×72＋几只、几个、分配、尺寸、型号、数量、都装",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限附录3第1、3、4、6行相符的前驱桥及最终传动。表中没有将每只油封细定位到左右轮边的某一侧。",
+    "component_ids": [
+      "chassis",
+      "transmission"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 73,
+        "printed": "72",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+        "evidence_location": "附录3第1、3、4、6行，前驱桥与最终传动的骨架油封型号、数量及分配",
+        "anchors": [
+          "W 50×72×7",
+          "PD 50×72×12",
+          "SD 35×56×12",
+          "Final drive"
+        ],
+        "clip_pdf_points": [
+          47,
+          93,
+          488,
+          219
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "60399b5f02a96f6681a064a5921fe15a53b6c37387a40b55c517bfbc899b1f2d",
+        "official_clip_normalized_text_sha256": "60399b5f02a96f6681a064a5921fe15a53b6c37387a40b55c517bfbc899b1f2d",
+        "clip_grayscale_72dpi_sha256": "3bc0040c51a188355c543da2354ea3bf94b60fd29416151d3accd502c7496cf9",
+        "page_text_sha256": "095c451135b1c027c0389c1d118e54044f642c5adb4a1f30cbcd750996b79489",
+        "official_page_text_sha256": "225a5080d2c1f1cbbf2f9b1a400efbca67dc7ca7a4156912985e84672c635fa3",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 1,
+            "expected_cells": {
+              "0": "1",
+              "2": "Cased rubber oil seal SD 60×90×12",
+              "3": "4",
+              "4": "Final Drive"
+            }
+          },
+          {
+            "table": 0,
+            "row": 2,
+            "expected_cells": {
+              "0": "3",
+              "2": "Cased rubber oil seal W 50×72×7",
+              "3": "4",
+              "4": "Front wheel drive axle"
+            }
+          },
+          {
+            "table": 0,
+            "row": 3,
+            "expected_cells": {
+              "0": "4",
+              "2": "Cased rubber oil seal PD 50×72×12",
+              "3": "6",
+              "4": "4 in Front wheel drive axle 2 in Final drive"
+            }
+          },
+          {
+            "table": 0,
+            "row": 5,
+            "expected_cells": {
+              "0": "6",
+              "2": "Cased rubber oil seal SD 35×56×12",
+              "3": "1",
+              "4": "Front wheel drive axle"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF404G2 配前驱桥骨架油封，PD50×72×12六只都装前桥吗，其余两种规格是什么？",
+    "expected_terms": [
+      "W 50×72×7四只",
+      "PD 50×72×12四只",
+      "SD 35×56×12一只",
+      "余下两只在最终传动"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限附录3第1、3、4、6行相符的前驱桥及最终传动。表中没有将每只油封细定位到左右轮边的某一侧。"
+    },
+    "conditional_lookup": {
+      "question": "PD油封六只是不是每边前桥各三只？",
+      "answer": "表中明确前桥合用四只、最终传动两只，未列前桥各侧的单独数量。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-028",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-028",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "提升器两种10.6规格O形圈怎样分辨，其余同表用量如何对应",
+    "summary": "附录3列液压提升器用10.6×1.8两只、10.6×2.65一只、11.8×2.65一只、15×2.65两只、38.7×5.3两只、73×3.55一只、92.5×5.30一只。10.6×2.65栏的全机总数为11只，其中后桥1只、提升器1只、动力输出轴1只、制动器8只。",
+    "lookup_answer": "附录3列液压提升器用10.6×1.8两只、10.6×2.65一只、11.8×2.65一只、15×2.65两只、38.7×5.3两只、73×3.55一只、92.5×5.30一只。10.6×2.65栏的全机总数为11只，其中后桥1只、提升器1只、动力输出轴1只、制动器8只。",
+    "lookup_terms": "提升器、液压提升器＋O形圈、O型圈、密封圈＋10.6、11.8、38.7、92.5、数量、规格、几只",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限附录3相同结构的液压提升器。表中尺寸为原标记，未列胶料、硬度和具体沟槽，订件前仍应核对实物与零件目录。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hydraulic-seal"
+    ],
+    "pages": [
+      {
+        "page": 73,
+        "printed": "72",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+        "evidence_location": "附录3第10、11、12、13、18、20、21行，提升器专用及分配的O形圈规格和数量",
+        "anchors": [
+          "10.6×1.8",
+          "10.6×2.65",
+          "11.8×2.65",
+          "38.7×5.3",
+          "92.5×5.30"
+        ],
+        "clip_pdf_points": [
+          47,
+          290,
+          488,
+          598
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "42a74685ef8d6ec37b31330c4e670b9258756d0f6abe160a3e344ce551d2410a",
+        "official_clip_normalized_text_sha256": "42a74685ef8d6ec37b31330c4e670b9258756d0f6abe160a3e344ce551d2410a",
+        "clip_grayscale_72dpi_sha256": "0c35dcc1c1893bea07dd48a81d3341d7b45f2be985489a04c90d3a50c9e46e83",
+        "page_text_sha256": "095c451135b1c027c0389c1d118e54044f642c5adb4a1f30cbcd750996b79489",
+        "official_page_text_sha256": "225a5080d2c1f1cbbf2f9b1a400efbca67dc7ca7a4156912985e84672c635fa3",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 9,
+            "expected_cells": {
+              "0": "10",
+              "2": "O-ring seal 10.6×1.8",
+              "3": "2",
+              "4": "Hydraulic lift"
+            }
+          },
+          {
+            "table": 0,
+            "row": 10,
+            "expected_cells": {
+              "0": "11",
+              "2": "O-ring seal 10.6×2.65",
+              "3": "11",
+              "4": "1 in rear axle, 1 in hydraulic lift 1 on PTO shaft, 8 in Brake"
+            }
+          },
+          {
+            "table": 0,
+            "row": 11,
+            "expected_cells": {
+              "0": "12",
+              "2": "O-ring seal 11.8×2.65",
+              "3": "1",
+              "4": "Hydraulic lift"
+            }
+          },
+          {
+            "table": 0,
+            "row": 12,
+            "expected_cells": {
+              "0": "13",
+              "2": "O-ring seal 15×2.65",
+              "3": "4",
+              "4": "2 in Rear axle 2 in Hydraulic lift"
+            }
+          },
+          {
+            "table": 0,
+            "row": 17,
+            "expected_cells": {
+              "0": "18",
+              "2": "O-ring seal 38.7×5.3",
+              "3": "2",
+              "4": "Hydraulic lift"
+            }
+          },
+          {
+            "table": 0,
+            "row": 19,
+            "expected_cells": {
+              "0": "20",
+              "2": "O-ring seal 73×3.55",
+              "3": "1",
+              "4": "Hydraulic lift"
+            }
+          },
+          {
+            "table": 0,
+            "row": 20,
+            "expected_cells": {
+              "0": "21",
+              "2": "O-ring seal 92.5×5.30",
+              "3": "1",
+              "4": "Hydraulic lift"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF254G2 提升器的10.6×1.8和10.6×2.65两种O形圈各几只，表写11只该怎么分？",
+    "expected_terms": [
+      "10.6×1.8两只",
+      "10.6×2.65一只",
+      "制动器8只",
+      "92.5×5.30一只"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限附录3相同结构的液压提升器。表中尺寸为原标记，未列胶料、硬度和具体沟槽，订件前仍应核对实物与零件目录。"
+    },
+    "conditional_lookup": {
+      "question": "表上10.6×2.65共11只，是这一个提升器用了11只吗？",
+      "answer": "提升器份额是1只。11只是该规格全机分配的总数。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-029",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-029",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "分动箱的PG型骨架油封和三种O形圈分别要多少",
+    "summary": "附录3第5行给分动箱PG 25×42×10油封两只；第37至39行给分动箱9×2.65、15×2.65和45×3.55三种O形圈，各一只。原表另列两款传动轴也用了PG 25×42×10，这一只不计入分动箱。",
+    "lookup_answer": "附录3第5行给分动箱PG 25×42×10油封两只；第37至39行给分动箱9×2.65、15×2.65和45×3.55三种O形圈，各一只。原表另列两款传动轴也用了PG 25×42×10，这一只不计入分动箱。",
+    "lookup_terms": "分动箱、分动器＋骨架油封、PG、O形圈、密封圈＋几种、几个、几只、规格、数量、尺寸",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限装有附录3对应分动箱的配置，配件时须按实装总成核对。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 73,
+        "printed": "72",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+        "evidence_location": "附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量",
+        "anchors": [
+          "PG 25×42×10",
+          "Transfer case",
+          "Drive shaft"
+        ],
+        "clip_pdf_points": [
+          47,
+          167,
+          488,
+          268
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "f3054ed9e5e430b68043399f3d7c2de3f6801786bf001701da3a5d0b6703b67c",
+        "official_clip_normalized_text_sha256": "f3054ed9e5e430b68043399f3d7c2de3f6801786bf001701da3a5d0b6703b67c",
+        "clip_grayscale_72dpi_sha256": "a7af29017e671e34e0fa0f963110356bdaa7f8a31d26944c080f70131ae9f4bd",
+        "page_text_sha256": "095c451135b1c027c0389c1d118e54044f642c5adb4a1f30cbcd750996b79489",
+        "official_page_text_sha256": "225a5080d2c1f1cbbf2f9b1a400efbca67dc7ca7a4156912985e84672c635fa3",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 4,
+            "expected_cells": {
+              "0": "5",
+              "2": "Cased rubber oil seal PG 25×42×10",
+              "3": "2",
+              "4": "Transfer case"
+            }
+          },
+          {
+            "table": 0,
+            "row": 7,
+            "expected_cells": {
+              "0": "8",
+              "2": "Cased rubber oil seal PG 25×42×10",
+              "3": "1",
+              "4": "Drive shaft (DF-304G2 & 354G2)"
+            }
+          }
+        ]
+      },
+      {
+        "page": 74,
+        "printed": "73",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+        "evidence_location": "附录3第37至39行，分动箱三种O形圈的尺寸与各自数量",
+        "anchors": [
+          "9×2.65",
+          "15×2.65",
+          "45×3.55",
+          "Transfer case"
+        ],
+        "clip_pdf_points": [
+          47,
+          269,
+          488,
+          345
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "876c1f2543bf7edeb1858321977abfd6e4ec5f34404465f0ea40a0e0b5260a8c",
+        "official_clip_normalized_text_sha256": "876c1f2543bf7edeb1858321977abfd6e4ec5f34404465f0ea40a0e0b5260a8c",
+        "clip_grayscale_72dpi_sha256": "ea1e4c1357525d6da27476ecb95b566c34b9e8dda60c43c6c6d7a4a75855d91c",
+        "page_text_sha256": "9bf00dd226c3951df411ca81297b570eed41590a3584e792e2c1b7bdfd6d71d1",
+        "official_page_text_sha256": "a8f7277282ba9e257aafc4ee58523649cb1c84669a53bcb1eb6901591a577e99",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 9,
+            "expected_cells": {
+              "0": "37",
+              "2": "O-ring seal 9×2.65",
+              "3": "1",
+              "4": "Transfer case"
+            }
+          },
+          {
+            "table": 0,
+            "row": 10,
+            "expected_cells": {
+              "0": "38",
+              "2": "O-ring seal 15×2.65",
+              "3": "1",
+              "4": "Transfer case"
+            }
+          },
+          {
+            "table": 0,
+            "row": 11,
+            "expected_cells": {
+              "0": "39",
+              "2": "O-ring seal 45×3.55",
+              "3": "1",
+              "4": "Transfer case"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 分动箱要几只PG25×42×10，另外三种O形圈各是什么规格？",
+    "expected_terms": [
+      "PG 25×42×10油封两只",
+      "9×2.65",
+      "15×2.65",
+      "45×3.55",
+      "各一只"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限装有附录3对应分动箱的配置，配件时须按实装总成核对。"
+    },
+    "conditional_lookup": {
+      "question": "传动轴和分动箱都写PG25×42×10，我单修分动箱要买三只吗？",
+      "answer": "分动箱栏是两只，另列传动轴的一只属于不同部位。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-030",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-030",
+    "models": [
+      "DF304G2",
+      "DF354G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "DF304G2与DF354G2传动轴专列哪些轴承、钢球、油封和O形圈",
+    "summary": "只看附录注明DF304G2与DF354G2传动轴的专列行：60205轴承一只，标记9的钢球十二个，PG 25×42×10油封一只，48.7×3.55 O形圈一只。附录3另有48.7×3.55通列行，分写传动轴两只、前驱桥一只；手册没交代专列与通列是否重叠，不能直接相加为该传动轴的更换总数。",
+    "lookup_answer": "只看附录注明DF304G2与DF354G2传动轴的专列行：60205轴承一只，标记9的钢球十二个，PG 25×42×10油封一只，48.7×3.55 O形圈一只。附录3另有48.7×3.55通列行，分写传动轴两只、前驱桥一只；手册没交代专列与通列是否重叠，不能直接相加为该传动轴的更换总数。",
+    "lookup_terms": "传动轴、传动轴专列＋60205、钢球、骨架油封、48.7、O形圈＋数量、几只、几个、哪些、相加、多少",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。仅适用附录3、4明确点名的DF304G2、DF354G2两款传动轴和相符实物，未覆盖另外两车型及其他传动轴总成。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 73,
+        "printed": "72",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+        "evidence_location": "附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量",
+        "anchors": [
+          "PG 25×42×10",
+          "Transfer case",
+          "Drive shaft"
+        ],
+        "clip_pdf_points": [
+          47,
+          167,
+          488,
+          268
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "f3054ed9e5e430b68043399f3d7c2de3f6801786bf001701da3a5d0b6703b67c",
+        "official_clip_normalized_text_sha256": "f3054ed9e5e430b68043399f3d7c2de3f6801786bf001701da3a5d0b6703b67c",
+        "clip_grayscale_72dpi_sha256": "a7af29017e671e34e0fa0f963110356bdaa7f8a31d26944c080f70131ae9f4bd",
+        "page_text_sha256": "095c451135b1c027c0389c1d118e54044f642c5adb4a1f30cbcd750996b79489",
+        "official_page_text_sha256": "225a5080d2c1f1cbbf2f9b1a400efbca67dc7ca7a4156912985e84672c635fa3",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 4,
+            "expected_cells": {
+              "0": "5",
+              "2": "Cased rubber oil seal PG 25×42×10",
+              "3": "2",
+              "4": "Transfer case"
+            }
+          },
+          {
+            "table": 0,
+            "row": 7,
+            "expected_cells": {
+              "0": "8",
+              "2": "Cased rubber oil seal PG 25×42×10",
+              "3": "1",
+              "4": "Drive shaft (DF-304G2 & 354G2)"
+            }
+          }
+        ]
+      },
+      {
+        "page": 74,
+        "printed": "73",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+        "evidence_location": "附录3第31、34行通列与两机型专列的48.7×3.55 O形圈，以及附录4第15行，限定两款传动轴的60205轴承和数量",
+        "anchors": [
+          "48.7×3.55",
+          "2 on Drive shaft",
+          "DF-304G2",
+          "354G2"
+        ],
+        "clip_pdf_points": [
+          47,
+          120,
+          488,
+          222
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "08b725f657c37344046d1a931c277d2b5e9414f364f6db72f7120248b7b62e71",
+        "official_clip_normalized_text_sha256": "08b725f657c37344046d1a931c277d2b5e9414f364f6db72f7120248b7b62e71",
+        "clip_grayscale_72dpi_sha256": "50b66c6a57828010acdb26071b21556bb2b0a15986f56b1c7e429a83ba1bf102",
+        "page_text_sha256": "9bf00dd226c3951df411ca81297b570eed41590a3584e792e2c1b7bdfd6d71d1",
+        "official_page_text_sha256": "a8f7277282ba9e257aafc4ee58523649cb1c84669a53bcb1eb6901591a577e99",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 3,
+            "expected_cells": {
+              "0": "31",
+              "2": "O-ring seal 48.7×3.55",
+              "3": "3",
+              "4": "2 on Drive shaft 1 in Front wheel drive axle"
+            }
+          },
+          {
+            "table": 0,
+            "row": 6,
+            "expected_cells": {
+              "0": "34",
+              "2": "O-ring seal 48.7×3.55",
+              "3": "1",
+              "4": "Drive shaft (DF-304G2 & 354G2)"
+            }
+          }
+        ],
+        "evidence_spans": [
+          {
+            "page": 74,
+            "printed": "73",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+            "evidence_location": "附录3第31、34行通列与两机型专列的48.7×3.55 O形圈",
+            "anchors": [
+              "48.7×3.55",
+              "2 on Drive shaft",
+              "DF-304G2",
+              "354G2"
+            ],
+            "clip_pdf_points": [
+              47,
+              120,
+              488,
+              222
+            ],
+            "footer_pdf_points": [
+              282.0400085449219,
+              764.0947875976562,
+              294.0392150878906,
+              780.1017456054688
+            ],
+            "clip_normalized_text_sha256": "08b725f657c37344046d1a931c277d2b5e9414f364f6db72f7120248b7b62e71",
+            "official_clip_normalized_text_sha256": "08b725f657c37344046d1a931c277d2b5e9414f364f6db72f7120248b7b62e71",
+            "clip_grayscale_72dpi_sha256": "50b66c6a57828010acdb26071b21556bb2b0a15986f56b1c7e429a83ba1bf102",
+            "page_text_sha256": "9bf00dd226c3951df411ca81297b570eed41590a3584e792e2c1b7bdfd6d71d1",
+            "official_page_text_sha256": "a8f7277282ba9e257aafc4ee58523649cb1c84669a53bcb1eb6901591a577e99",
+            "table_rows": [
+              {
+                "table": 0,
+                "row": 3,
+                "expected_cells": {
+                  "0": "31",
+                  "2": "O-ring seal 48.7×3.55",
+                  "3": "3",
+                  "4": "2 on Drive shaft 1 in Front wheel drive axle"
+                }
+              },
+              {
+                "table": 0,
+                "row": 6,
+                "expected_cells": {
+                  "0": "34",
+                  "2": "O-ring seal 48.7×3.55",
+                  "3": "1",
+                  "4": "Drive shaft (DF-304G2 & 354G2)"
+                }
+              }
+            ]
+          },
+          {
+            "page": 74,
+            "printed": "73",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+            "evidence_location": "附录4第15行，限定两款传动轴的60205轴承和数量",
+            "anchors": [
+              "60205",
+              "Drive shaft",
+              "DF-304G2"
+            ],
+            "clip_pdf_points": [
+              47,
+              712,
+              489,
+              741
+            ],
+            "footer_pdf_points": [
+              282.0400085449219,
+              764.0947875976562,
+              294.0392150878906,
+              780.1017456054688
+            ],
+            "clip_normalized_text_sha256": "ae1e6a96525187dcf4637175c198a2b9c99c57d48bedf2bd00b0911ba1705685",
+            "official_clip_normalized_text_sha256": "ae1e6a96525187dcf4637175c198a2b9c99c57d48bedf2bd00b0911ba1705685",
+            "clip_grayscale_72dpi_sha256": "fa3b74ee59190e07d07f61e99e490cf3c711504899cb7894c053c0ddb3d2aa48",
+            "page_text_sha256": "9bf00dd226c3951df411ca81297b570eed41590a3584e792e2c1b7bdfd6d71d1",
+            "official_page_text_sha256": "a8f7277282ba9e257aafc4ee58523649cb1c84669a53bcb1eb6901591a577e99",
+            "table_rows": [
+              {
+                "table": 1,
+                "row": 15,
+                "expected_cells": {
+                  "0": "15",
+                  "2": "Ball bearing 60205",
+                  "3": "1",
+                  "4": "Drive shaft (DF-304G2 & 354G2)"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "page": 75,
+        "printed": "74",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=75",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=75",
+        "evidence_location": "附录4第25行，限定两款传动轴的直径9钢球与数量",
+        "anchors": [
+          "Steel ball 9",
+          "12",
+          "DF-304G2"
+        ],
+        "clip_pdf_points": [
+          47,
+          190,
+          489,
+          221
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "8959a4f39ce10ef99ee4467354b7e795b49157bac8f5f18323a832938d8c9933",
+        "official_clip_normalized_text_sha256": "8959a4f39ce10ef99ee4467354b7e795b49157bac8f5f18323a832938d8c9933",
+        "clip_grayscale_72dpi_sha256": "ece1768078a57d721e96edc5db6ccab7fbc14fe66d9971d30a663578231fc03b",
+        "page_text_sha256": "1dc531ffd38610c759cd17382f65e198b31744680ae84da17f54f7d20f593a27",
+        "official_page_text_sha256": "7d3b2d3e897c3e98ecd32ddbfefe0094b425ebb2779407d2017aa2151ac3da03",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 8,
+            "expected_cells": {
+              "0": "25",
+              "2": "Steel ball 9",
+              "3": "12",
+              "4": "Drive shaft (DF-304G2 & 354G2)"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=73",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=73",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 DF304G2传动轴的60205轴承、9号钢球和PG油封各几个？",
+    "expected_terms": [
+      "60205轴承一只",
+      "钢球十二个",
+      "PG 25×42×10油封一只",
+      "不能直接相加"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "仅适用附录3、4明确点名的DF304G2、DF354G2两款传动轴和相符实物，未覆盖另外两车型及其他传动轴总成。"
+    },
+    "conditional_lookup": {
+      "question": "同一本G2手册的DF404G2传动轴也按60205和十二个9钢球订件吗？",
+      "answer": "这几行只注明DF304G2与DF354G2，其他机型须用对应传动轴零件目录。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-031",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-031",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "动力输出轴与变速箱的散滚针及9.5钢球如何分开清点",
+    "summary": "附录4按部位分列：动力输出轴用3×23.8滚针78根、标记9.5的钢球1个；变速箱用2.5×19.8滚针28根、标记9.5的钢球4个。滚针尺寸和钢球数量都应依部位分别核对。",
+    "lookup_answer": "附录4按部位分列：动力输出轴用3×23.8滚针78根、标记9.5的钢球1个；变速箱用2.5×19.8滚针28根、标记9.5的钢球4个。滚针尺寸和钢球数量都应依部位分别核对。",
+    "lookup_terms": "动力输出轴、变速箱＋散滚针、滚针、9.5钢球、钢球＋几根、几粒、几个、清点、数量、怎么分、规格、多少",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限附录4第21、22、26和27行的散件，装配位置、配对间隙及更换工艺另查匹配维修资料。",
+    "component_ids": [
+      "transmission",
+      "pto"
+    ],
+    "part_ids": [
+      "pto-shaft"
+    ],
+    "pages": [
+      {
+        "page": 75,
+        "printed": "74",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=75",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=75",
+        "evidence_location": "附录4第21、22、26、27行，动力输出轴、变速箱的散滚针与9.5钢球",
+        "anchors": [
+          "3×23.8",
+          "78",
+          "2.5×19.8",
+          "28",
+          "Steel ball 9.5",
+          "PTO shaft"
+        ],
+        "clip_pdf_points": [
+          47,
+          105,
+          489,
+          249
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "dd42f3d332457d5338aeaf059b515e0759d5be2a2031b0f02251a7e585cb5618",
+        "official_clip_normalized_text_sha256": "dd42f3d332457d5338aeaf059b515e0759d5be2a2031b0f02251a7e585cb5618",
+        "clip_grayscale_72dpi_sha256": "677aad683d0234208d104b9835e33b2a07ef430a7bc718c5233a5f5beb3a024b",
+        "page_text_sha256": "1dc531ffd38610c759cd17382f65e198b31744680ae84da17f54f7d20f593a27",
+        "official_page_text_sha256": "7d3b2d3e897c3e98ecd32ddbfefe0094b425ebb2779407d2017aa2151ac3da03",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 4,
+            "expected_cells": {
+              "0": "21",
+              "2": "Needle 3×23.8",
+              "3": "78",
+              "4": "PTO shaft"
+            }
+          },
+          {
+            "table": 0,
+            "row": 5,
+            "expected_cells": {
+              "0": "22",
+              "2": "Needle 2.5×19.8",
+              "3": "28",
+              "4": "Gearbox"
+            }
+          },
+          {
+            "table": 0,
+            "row": 9,
+            "expected_cells": {
+              "0": "26",
+              "2": "Steel ball 9.5",
+              "3": "4",
+              "4": "Gear box"
+            }
+          },
+          {
+            "table": 0,
+            "row": 10,
+            "expected_cells": {
+              "0": "27",
+              "2": "Steel ball 9.5",
+              "3": "1",
+              "4": "on PTO shaft"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=75",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=75",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF404G2 拆了动力输出轴和变速箱，3×23.8与2.5×19.8两组滚针各几根？",
+    "expected_terms": [
+      "3×23.8滚针78根",
+      "2.5×19.8滚针28根",
+      "钢球1个",
+      "钢球4个"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限附录4第21、22、26和27行的散件，装配位置、配对间隙及更换工艺另查匹配维修资料。"
+    },
+    "conditional_lookup": {
+      "question": "两组散滚针可按剩余根数互换补足吗？",
+      "answer": "两处规定的尺寸和数量不同。按各自规格和部位配齐。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-032",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-032",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "后桥和最终传动的轴承标记怎样区分，50307的三只如何分配",
+    "summary": "附录4将7507和27307E各一只列在后桥；2007114和7211各两只列在最终传动。另有50307共三只，按位置是变速箱一只、最终传动两只。后缀E应按原标记保留。",
+    "lookup_answer": "附录4将7507和27307E各一只列在后桥；2007114和7211各两只列在最终传动。另有50307共三只，按位置是变速箱一只、最终传动两只。后缀E应按原标记保留。",
+    "lookup_terms": "后桥、最终传动＋轴承、7507、27307E、50307＋型号、标记、几只、分配、各几个、分别、数量",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限附录4明确归属的总成与轴承标记。表中没有给同规格的现代替换型号或调预紧方法。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 74,
+        "printed": "73",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+        "evidence_location": "附录4第14、16行，50307跨部件用量和最终传动2007114轴承",
+        "anchors": [
+          "50307",
+          "1 in Gearbox",
+          "2 in Final drive",
+          "2007114"
+        ],
+        "clip_pdf_points": [
+          47,
+          683,
+          488,
+          755
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "444f8e17c8e7101acc612e44e62a54701c65b0d777e624e427e6f5cfd28db668",
+        "official_clip_normalized_text_sha256": "444f8e17c8e7101acc612e44e62a54701c65b0d777e624e427e6f5cfd28db668",
+        "clip_grayscale_72dpi_sha256": "2b2f221260d30faef8d0b1503540cc02930def3ae88c0c8dfa2b77f4760bd078",
+        "page_text_sha256": "9bf00dd226c3951df411ca81297b570eed41590a3584e792e2c1b7bdfd6d71d1",
+        "official_page_text_sha256": "a8f7277282ba9e257aafc4ee58523649cb1c84669a53bcb1eb6901591a577e99",
+        "table_rows": [
+          {
+            "table": 1,
+            "row": 14,
+            "expected_cells": {
+              "0": "14",
+              "2": "Ball bearing 50307",
+              "3": "3",
+              "4": "1 in Gearbox 2 in Final drive,"
+            }
+          },
+          {
+            "table": 1,
+            "row": 16,
+            "expected_cells": {
+              "0": "16",
+              "2": "Ball bearing 2007114",
+              "3": "2",
+              "4": "Final drive."
+            }
+          }
+        ]
+      },
+      {
+        "page": 75,
+        "printed": "74",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=75",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=75",
+        "evidence_location": "附录4第17至19行，最终传动7211与后桥7507、27307E",
+        "anchors": [
+          "7211",
+          "7507",
+          "27307E",
+          "Rear axle"
+        ],
+        "clip_pdf_points": [
+          47,
+          48,
+          488,
+          94
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "1386d06044b7b6bfad0ea4e5163bd3552d48cfc377718c96f6d8613629252c6f",
+        "official_clip_normalized_text_sha256": "1386d06044b7b6bfad0ea4e5163bd3552d48cfc377718c96f6d8613629252c6f",
+        "clip_grayscale_72dpi_sha256": "d54ccfaefe330a6beec64c90350d1492f34c80ff9f8b20cfccecd61c146b530b",
+        "page_text_sha256": "1dc531ffd38610c759cd17382f65e198b31744680ae84da17f54f7d20f593a27",
+        "official_page_text_sha256": "7d3b2d3e897c3e98ecd32ddbfefe0094b425ebb2779407d2017aa2151ac3da03",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 0,
+            "expected_cells": {
+              "0": "17",
+              "2": "Ball bearing 7211",
+              "3": "2",
+              "4": "Final drive."
+            }
+          },
+          {
+            "table": 0,
+            "row": 1,
+            "expected_cells": {
+              "0": "18",
+              "2": "Ball bearing 7507",
+              "3": "1",
+              "4": "Rear axle"
+            }
+          },
+          {
+            "table": 0,
+            "row": 2,
+            "expected_cells": {
+              "0": "19",
+              "2": "Ball bearing 27307E",
+              "3": "1",
+              "4": "Rear axle"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF254G2 检修后桥和最终传动，7507、27307E、2007114和7211各装哪里，数量多少？",
+    "expected_terms": [
+      "7507和27307E各一只",
+      "2007114和7211各两只",
+      "变速箱一只",
+      "最终传动两只"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DF-G2-DEVONN-SVC-009"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限附录4明确归属的总成与轴承标记。表中没有给同规格的现代替换型号或调预紧方法。"
+    },
+    "conditional_lookup": {
+      "question": "能把标记27307E的E后缀直接省去订件吗？",
+      "answer": "原表列27307E，未列替代号，应按完整标记和配套零件资料核对。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-033",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-033",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "分动箱的成套轴承、滚针件号和钢球分别怎样点数",
+    "summary": "附录4列分动箱用205轴承一只、304轴承一只、50205轴承两只；另列滚针件4524906两件、标记10的钢球一个。4524906是按件计数的原标记，表里没有列这两件内部有几根滚针。",
+    "lookup_answer": "附录4列分动箱用205轴承一只、304轴承一只、50205轴承两只；另列滚针件4524906两件、标记10的钢球一个。4524906是按件计数的原标记，表里没有列这两件内部有几根滚针。",
+    "lookup_terms": "分动箱、分动器＋轴承、滚针、钢球、4524906、50205＋数量、几件、几个、几只、点数、规格、哪些、多少",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限附录4的分动箱总成和所列件号。数量以Location栏标为Transfer case的行核对。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [],
+    "pages": [
+      {
+        "page": 74,
+        "printed": "73",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+        "evidence_location": "附录4第5、10、13行，分动箱205、304、50205轴承",
+        "anchors": [
+          "Ball bearing 205",
+          "Ball bearing 304",
+          "50205",
+          "Transfer case"
+        ],
+        "clip_pdf_points": [
+          47,
+          500,
+          488,
+          687
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "6cd9098dd55bc7b9e0ee5ff9b7a06fdaf5ccef837631226eae307fa274f470f3",
+        "official_clip_normalized_text_sha256": "6cd9098dd55bc7b9e0ee5ff9b7a06fdaf5ccef837631226eae307fa274f470f3",
+        "clip_grayscale_72dpi_sha256": "5d264182b6fec309453c86e8a09ba096591a14b73e7d0b71a4896c9aae18b9bd",
+        "page_text_sha256": "9bf00dd226c3951df411ca81297b570eed41590a3584e792e2c1b7bdfd6d71d1",
+        "official_page_text_sha256": "a8f7277282ba9e257aafc4ee58523649cb1c84669a53bcb1eb6901591a577e99",
+        "table_rows": [
+          {
+            "table": 1,
+            "row": 5,
+            "expected_cells": {
+              "0": "5",
+              "2": "Ball bearing 205",
+              "3": "1",
+              "4": "Transfer case"
+            }
+          },
+          {
+            "table": 1,
+            "row": 10,
+            "expected_cells": {
+              "0": "10",
+              "2": "Ball bearing 304",
+              "3": "1",
+              "4": "Transfer case"
+            }
+          },
+          {
+            "table": 1,
+            "row": 13,
+            "expected_cells": {
+              "0": "13",
+              "2": "Ball bearing 50205",
+              "3": "2",
+              "4": "Transfer case"
+            }
+          }
+        ]
+      },
+      {
+        "page": 75,
+        "printed": "74",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=75",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=75",
+        "evidence_location": "附录4第24、29行，分动箱滚针轴承和钢球",
+        "anchors": [
+          "4524906",
+          "Steel ball 10",
+          "Transfer case"
+        ],
+        "clip_pdf_points": [
+          47,
+          162,
+          488,
+          278
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "350a0daade75c4f19657f96e771423ead35da52e64a29c380cbbd4d3cdf154de",
+        "official_clip_normalized_text_sha256": "350a0daade75c4f19657f96e771423ead35da52e64a29c380cbbd4d3cdf154de",
+        "clip_grayscale_72dpi_sha256": "02e503ce0f4a7836a9ddbb8951105c3a70c8a75945628f07c396fa7edb55a087",
+        "page_text_sha256": "1dc531ffd38610c759cd17382f65e198b31744680ae84da17f54f7d20f593a27",
+        "official_page_text_sha256": "7d3b2d3e897c3e98ecd32ddbfefe0094b425ebb2779407d2017aa2151ac3da03",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 7,
+            "expected_cells": {
+              "0": "24",
+              "2": "Needle 4524906",
+              "3": "2",
+              "4": "Transfer case"
+            }
+          },
+          {
+            "table": 0,
+            "row": 12,
+            "expected_cells": {
+              "0": "29",
+              "2": "Steel ball 10",
+              "3": "1",
+              "4": "Transfer case"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=74",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=74",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 分动箱的205、304、50205轴承和4524906滚针件各几个？",
+    "expected_terms": [
+      "205轴承一只",
+      "304轴承一只",
+      "50205轴承两只",
+      "4524906两件",
+      "钢球一个"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限附录4的分动箱总成和所列件号。数量以Location栏标为Transfer case的行核对。"
+    },
+    "conditional_lookup": {
+      "question": "4524906两件是不是安装时只数两根散针就行？",
+      "answer": "原表按件号计两件，没有给出该件内部滚针根数。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-034",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-034",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "维护/故障知识",
+    "decision": "new",
+    "title": "冷却水超过100℃且溢流管持续喷水汽时，停机后要查哪些部位",
+    "summary": "第4.4节将水温超过100℃并且溢流管持续排出水和蒸汽列为立即停机检查的条件。待发动机冷却、系统可以安全开盖后，查冷却液不足或外漏、散热器防护网是否被草屑堵住、翅片与管间是否积尘，以及风扇传动带（风扇皮带）是否松弛。第7.5节说明可拆下防护网清洗并清理翅片间杂物。",
+    "lookup_answer": "第4.4节将水温超过100℃并且溢流管持续排出水和蒸汽列为立即停机检查的条件。待发动机冷却、系统可以安全开盖后，查冷却液不足或外漏、散热器防护网是否被草屑堵住、翅片与管间是否积尘，以及风扇传动带（风扇皮带）是否松弛。第7.5节说明可拆下防护网清洗并清理翅片间杂物。",
+    "lookup_terms": "水温、冷却水、散热器、溢流管＋喷水、蒸汽、冒汽、过热、100℃、100度＋先查、哪些、怎样、怎么办、怎么检查",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限本册压力盖式冷却系统。100℃与持续溢流是该处并列的故障条件，不能将此数当作散热器压力盖额定值或所有机型的报警阈值。",
+    "component_ids": [
+      "cooling"
+    ],
+    "part_ids": [
+      "radiator",
+      "fan-belt"
+    ],
+    "pages": [
+      {
+        "page": 29,
+        "printed": "29",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=29",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=29",
+        "evidence_location": "第4.4节Cooling water栏，溢流与水温并现时的检查项目",
+        "anchors": [
+          "100 ºC",
+          "overflow pipe",
+          "radiator net",
+          "fan drive belt"
+        ],
+        "clip_pdf_points": [
+          47,
+          306,
+          529,
+          514
+        ],
+        "footer_pdf_points": [
+          255.6999969482422,
+          741.5947875976562,
+          267.69921875,
+          757.6017456054688
+        ],
+        "clip_normalized_text_sha256": "2fc5596accc25c26f3998488f07c57216420fb915a08a7a48741a8128902ea73",
+        "official_clip_normalized_text_sha256": "2fc5596accc25c26f3998488f07c57216420fb915a08a7a48741a8128902ea73",
+        "clip_grayscale_72dpi_sha256": "ffd628b0ae18de26f52602c15066da503282e7833ed3d90dfbba32ccfeaab685",
+        "page_text_sha256": "4258ec89b6173795975a14e6138c8d0fc91c7e8f163872fc65984e2f58845a1b",
+        "official_page_text_sha256": "b3c688764a85449e9a36b34a02d9ac6db47fc5a02b31e21c8db857df4824afde",
+        "table_rows": []
+      },
+      {
+        "page": 54,
+        "printed": "53",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+        "evidence_location": "第7.5节左栏安全事项和清理散热网段",
+        "anchors": [
+          "engine cool",
+          "detach the net",
+          "between the fins"
+        ],
+        "clip_pdf_points": [
+          106,
+          170,
+          310,
+          490
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "58b11219a77230978b5fae0bfd5342b19fa3f7c4c4e89364e1a63a31eb432bc5",
+        "official_clip_normalized_text_sha256": "58b11219a77230978b5fae0bfd5342b19fa3f7c4c4e89364e1a63a31eb432bc5",
+        "clip_grayscale_72dpi_sha256": "8cd1164a8f99e50926369d542404034f47085599983b96ccc757489f88fbde6a",
+        "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+        "official_page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=29",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=29",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF354G2 水温超过100度、溢流管一直喷水冒汽，停机后手册让查什么？",
+    "expected_terms": [
+      "超过100℃",
+      "溢流管持续",
+      "防护网",
+      "风扇传动带",
+      "冷却"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-022"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限本册压力盖式冷却系统。100℃与持续溢流是该处并列的故障条件，不能将此数当作散热器压力盖额定值或所有机型的报警阈值。"
+    },
+    "conditional_lookup": {
+      "question": "水温超过100℃是不是可以马上打开散热器压力盖帮助降温？",
+      "answer": "先停机并等发动机冷却，压力盖有烫伤风险，不在高温或有压时打开。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-035",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-035",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "冷却系统放水为什么要同时打开压力盖，何时应清洗",
+    "summary": "按第7.5节，先停机等待发动机冷却。排放旧冷却液时，同时打开散热器放水阀和压力盖（水箱盖）；压力盖关闭会使排放不彻底。该节要求每500工作小时，以及添加防锈剂或防冻液时清洁冷却系统。补液后将压力盖扣紧。",
+    "lookup_answer": "按第7.5节，先停机等待发动机冷却。排放旧冷却液时，同时打开散热器放水阀和压力盖（水箱盖）；压力盖关闭会使排放不彻底。该节要求每500工作小时，以及添加防锈剂或防冻液时清洁冷却系统。补液后将压力盖扣紧。",
+    "lookup_terms": "冷却系统、散热器＋放水、排放、放水阀、清洗周期＋压力盖、排不净、为何、几小时、什么时候、多久、同时打开",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限本册配图的压力盖式冷却系统。热机或有压时不可开盖，配液种类和用量按实装系统及供应商资料核实。",
+    "component_ids": [
+      "cooling"
+    ],
+    "part_ids": [
+      "radiator",
+      "radiator-cap"
+    ],
+    "pages": [
+      {
+        "page": 53,
+        "printed": "52",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=53",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=53",
+        "evidence_location": "第7.5节右栏，液面、压力盖及排水阀开闭",
+        "anchors": [
+          "just below the port",
+          "drain cock",
+          "pressure cap"
+        ],
+        "clip_pdf_points": [
+          309,
+          262,
+          510,
+          486
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "edbaf38755476a2b270214b6c087d8e7aa7a067d2b5d60fc0dd3e9a357552d84",
+        "official_clip_normalized_text_sha256": "edbaf38755476a2b270214b6c087d8e7aa7a067d2b5d60fc0dd3e9a357552d84",
+        "clip_grayscale_72dpi_sha256": "b9a14feddd5792e55f54d6c130c334b814acf51bb19774ffd205fef5f80fbe95",
+        "page_text_sha256": "2a13265083a46aa04fdb497c746a53e297a5ff30b57a4ddd501262357273af29",
+        "official_page_text_sha256": "a40dd907fe8a408b52a38e63d5264af66d5a153b24e4c6f383dd3592287cce01",
+        "table_rows": []
+      },
+      {
+        "page": 54,
+        "printed": "53",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+        "evidence_location": "第7.5节右栏Cleaning cooling system两种清理时点，以及第7.5节左栏安全事项和清理散热网段",
+        "anchors": [
+          "500 service hours",
+          "Inhibitor"
+        ],
+        "clip_pdf_points": [
+          309,
+          65,
+          510,
+          173
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "30f0182fa60d2c436437313e9e28a51d11f85c1d30052b3ab3bf5f757dcff6ee",
+        "official_clip_normalized_text_sha256": "30f0182fa60d2c436437313e9e28a51d11f85c1d30052b3ab3bf5f757dcff6ee",
+        "clip_grayscale_72dpi_sha256": "e2257db78b890fb23eae90a473a654478a83d2e1825d4b37102b93a63a1dba06",
+        "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+        "official_page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+        "table_rows": [],
+        "evidence_spans": [
+          {
+            "page": 54,
+            "printed": "53",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+            "evidence_location": "第7.5节右栏Cleaning cooling system两种清理时点",
+            "anchors": [
+              "500 service hours",
+              "Inhibitor"
+            ],
+            "clip_pdf_points": [
+              309,
+              65,
+              510,
+              173
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "30f0182fa60d2c436437313e9e28a51d11f85c1d30052b3ab3bf5f757dcff6ee",
+            "official_clip_normalized_text_sha256": "30f0182fa60d2c436437313e9e28a51d11f85c1d30052b3ab3bf5f757dcff6ee",
+            "clip_grayscale_72dpi_sha256": "e2257db78b890fb23eae90a473a654478a83d2e1825d4b37102b93a63a1dba06",
+            "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+            "official_page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+            "table_rows": []
+          },
+          {
+            "page": 54,
+            "printed": "53",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+            "evidence_location": "第7.5节左栏安全事项和清理散热网段",
+            "anchors": [
+              "engine cool",
+              "detach the net",
+              "between the fins"
+            ],
+            "clip_pdf_points": [
+              106,
+              170,
+              310,
+              490
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "58b11219a77230978b5fae0bfd5342b19fa3f7c4c4e89364e1a63a31eb432bc5",
+            "official_clip_normalized_text_sha256": "58b11219a77230978b5fae0bfd5342b19fa3f7c4c4e89364e1a63a31eb432bc5",
+            "clip_grayscale_72dpi_sha256": "8cd1164a8f99e50926369d542404034f47085599983b96ccc757489f88fbde6a",
+            "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+            "official_page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+            "table_rows": []
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=53",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=53",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF404G2 散热器放水时压力盖关着为什么放不净，每隔多少小时清洗冷却系统？",
+    "expected_terms": [
+      "同时打开",
+      "放水阀",
+      "压力盖",
+      "500工作小时",
+      "添加防锈剂或防冻液时"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-010"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限本册配图的压力盖式冷却系统。热机或有压时不可开盖，配液种类和用量按实装系统及供应商资料核实。"
+    },
+    "conditional_lookup": {
+      "question": "车刚在大负荷下停住，能马上开压力盖放水吗？",
+      "answer": "先待发动机冷却，确认可以安全开盖，再按规程排放。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-036",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-036",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "起动机带转10秒仍不着车，多久再试，连续打起动有哪些限制",
+    "summary": "本册第4.2节要求，转到起动位约10秒仍不着车，松开钥匙，等约20秒再试。起动位持续超过30秒可能损坏起动机；发动机已经运转时不再操作起动挡。手册明确禁用起动液。起动后若机油压力指示异常，立即停机检查润滑系统。",
+    "lookup_answer": "本册第4.2节要求，转到起动位约10秒仍不着车，松开钥匙，等约20秒再试。起动位持续超过30秒可能损坏起动机；发动机已经运转时不再操作起动挡。手册明确禁用起动液。起动后若机油压力指示异常，立即停机检查润滑系统。",
+    "lookup_terms": "起动机、启动机、打火、起动挡＋一直、连续、多久、10秒、等多久、不着车、间隔、30秒＋再试、再打、起动液、限制、伤、可以、熄火",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限本册的钥匙开关、起动机和对应柴油机配置。这里的等待时间是两次电起动之间的间隔，不能当作进气预热时间。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "starter"
+    ],
+    "pages": [
+      {
+        "page": 27,
+        "printed": "27",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=27",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=27",
+        "evidence_location": "第4.2节起动前油压确认、选装预热器和停止连续起动条件",
+        "anchors": [
+          "engine oil pressure indicator",
+          "10 seconds",
+          "20 seconds",
+          "30 seconds",
+          "starting fluid"
+        ],
+        "clip_pdf_points": [
+          48,
+          365,
+          532,
+          633
+        ],
+        "footer_pdf_points": [
+          255.6999969482422,
+          741.5947875976562,
+          267.69921875,
+          757.6017456054688
+        ],
+        "clip_normalized_text_sha256": "0d3227e58225f6528ccafdfd22a119c68060b0211957994aeeaedfd4e3d6379b",
+        "official_clip_normalized_text_sha256": "0d3227e58225f6528ccafdfd22a119c68060b0211957994aeeaedfd4e3d6379b",
+        "clip_grayscale_72dpi_sha256": "37a3f3ca04d394eeac70867c56f7c1e861b54b888a2e13c840eae058aba7d88b",
+        "page_text_sha256": "21f8a4cf1fc2fb156def747e24c2b78b8b92a53dfa96ffe0e9812c20705c76ba",
+        "official_page_text_sha256": "486b97d17031f47ebeb900e2652a4bdbb03ac66c518d6ed4e6cafd02baef6df0",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=27",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=27",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF254G2 起动机打了10秒没着，等多久能再打，能一直扭着钥匙30秒以上吗？",
+    "expected_terms": [
+      "约10秒",
+      "约20秒",
+      "超过30秒",
+      "禁用起动液"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-001"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限本册的钥匙开关、起动机和对应柴油机配置。这里的等待时间是两次电起动之间的间隔，不能当作进气预热时间。"
+    },
+    "conditional_lookup": {
+      "question": "10秒与20秒分别是冬天进气预热时间吗？",
+      "answer": "第4.2节这两个数是无着车时的起动尝试及重试间隔，进气预热另有温度条件。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-037",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-037",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "长期停放前怎样保护液压活塞杆、蓄电池端子和裸露金属",
+    "summary": "第6.3节要求长期存放前清洁车体，在未涂漆金属表面做防护，停在有遮盖、干燥且通风的地方。将各液压缸活塞杆完全收回，取下蓄电池并清理电池顶部，在接线夹和线端涂凡士林后另行通风存放。",
+    "lookup_answer": "第6.3节要求长期存放前清洁车体，在未涂漆金属表面做防护，停在有遮盖、干燥且通风的地方。将各液压缸活塞杆完全收回，取下蓄电池并清理电池顶部，在接线夹和线端涂凡士林后另行通风存放。",
+    "lookup_terms": "长期停放、长期封存、存放过冬＋活塞杆、蓄电池端子、裸露金属、凡士林＋怎么、怎样、是否、保护、处理、收回",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限长期封存前的部件防护。原页储存温度后的单位印刷不清，本条不以该数作为温度门槛。",
+    "component_ids": [
+      "hydraulics",
+      "electrical"
+    ],
+    "part_ids": [
+      "battery"
+    ],
+    "pages": [
+      {
+        "page": 48,
+        "printed": "48",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=48",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=48",
+        "evidence_location": "第6.3节越栏续文，停放位置、油缸杆、蓄电池桩头和支承",
+        "anchors": [
+          "dry and well-ventilated",
+          "hydraulic piston rods",
+          "Vaseline",
+          "unpainted metal"
+        ],
+        "clip_pdf_points": [
+          105,
+          60,
+          510,
+          716
+        ],
+        "footer_pdf_points": [
+          299.79998779296875,
+          731.9026489257812,
+          311.07879638671875,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "d2d9ab0101713e87b1abdc36ff34b645b44958dcbb1462e094253f70767fd435",
+        "official_clip_normalized_text_sha256": "d2d9ab0101713e87b1abdc36ff34b645b44958dcbb1462e094253f70767fd435",
+        "clip_grayscale_72dpi_sha256": "de9a8a16fa6daf8e93d6c1d4a3af519bae640d1c981c2805aa291296cb726b67",
+        "page_text_sha256": "06448c0e04b73d455ebf7204faa8b159342d002488897f2862df317be6bb7849",
+        "official_page_text_sha256": "c0928dcf0cddaf502320242be3c97f7999feac75a471ba1b231f915bc215a80e",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=48",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=48",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 长期停放前液压缸活塞杆是伸着还是收回，电池端子和裸金属怎样保护？",
+    "expected_terms": [
+      "液压缸活塞杆完全收回",
+      "未涂漆金属",
+      "凡士林",
+      "干燥且通风"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限长期封存前的部件防护。原页储存温度后的单位印刷不清，本条不以该数作为温度门槛。"
+    },
+    "conditional_lookup": {
+      "question": "停到明天继续作业，也必须每次拆下电瓶并按长期封存全套处理吗？",
+      "answer": "第6.3节针对长期存放，日常停车应按正常停车要求处理。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-038",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-038",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "在电气图中怎样区别油压与油量传感器，水温与转速指示各看哪里",
+    "summary": "仪表面板第2.1节把水温、转速、油压分别标为 A2、A3、A4。维修时查附录2电气图，10是油压传感器，34是油量传感器；11是水温传感器，12是转速传感器，19是组合仪表。先明确要查的指示项目，再按图例找到对应部件。",
+    "lookup_answer": "仪表面板第2.1节把水温、转速、油压分别标为 A2、A3、A4。维修时查附录2电气图，10是油压传感器，34是油量传感器；11是水温传感器，12是转速传感器，19是组合仪表。先明确要查的指示项目，再按图例找到对应部件。",
+    "lookup_terms": "仪表面板、组合仪表＋油压传感器、油量传感器、水温传感器、转速传感器、A2、A3、A4＋标号、元件号、怎么区分、对应哪个",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限原册附录2这张图的元件编号。编号不代表插头针脚；图例也没有给出故障判定电压。",
+    "component_ids": [
+      "electrical",
+      "cooling"
+    ],
+    "part_ids": [
+      "instrument-panel",
+      "fuel-sensor",
+      "temperature-sensor"
+    ],
+    "pages": [
+      {
+        "page": 72,
+        "printed": "71",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=72",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=72",
+        "evidence_location": "附录2电路图，经原始图像正向旋转，件10、11、12、19、34的标号和中文图例",
+        "anchors": [],
+        "clip_pdf_points": [
+          447,
+          95,
+          520,
+          659
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "official_clip_normalized_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "clip_grayscale_72dpi_sha256": "dd86f0e2840138b03281bfd9f802f602fd2113ce0a3b4166b09123085ae47562",
+        "page_text_sha256": "3abf95902c6b3a392239d26e328e44f3b3f0601e51653baa6296fcaa68244f30",
+        "official_page_text_sha256": "7401b7f734920b526d3bc5fd3070737f763e27b55cad03615ccb61f77923fcd9",
+        "table_rows": [],
+        "visually_read_labels": {
+          "title": "附录2上方元件标号与下方图例的配对",
+          "crop_grayscale_72dpi_sha256": "dd86f0e2840138b03281bfd9f802f602fd2113ce0a3b4166b09123085ae47562",
+          "embedded_rgb_sha256": "1ff1a1fcf3bc0af60f8883cd2d19c2af3a5cf02a61a8c141144b3343c741f00f",
+          "labels": {
+            "10": "油压传感器",
+            "11": "水温传感器",
+            "12": "转速传感器",
+            "19": "组合仪表",
+            "34": "油量传感器"
+          },
+          "method": "经销原册附录2图像旋转90度后逐标号目读；比较转存本同一图像的原始RGB及图例裁区。"
+        }
+      },
+      {
+        "page": 18,
+        "printed": "2-5",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=18",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=18",
+        "evidence_location": "第2.1节A1至A5的仪表指示项目",
+        "anchors": [
+          "Coolant Temperature Meter",
+          "Rotation Speed Meter",
+          "Oil Pressure Meter"
+        ],
+        "clip_pdf_points": [
+          106,
+          80,
+          308,
+          158
+        ],
+        "footer_pdf_points": [
+          298.5400085449219,
+          731.9026489257812,
+          313.6044921875,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "64b0e70f6666b30851b460127d3e274efcb4bbdbf6e1a547f89bb9150d755bbc",
+        "official_clip_normalized_text_sha256": "64b0e70f6666b30851b460127d3e274efcb4bbdbf6e1a547f89bb9150d755bbc",
+        "clip_grayscale_72dpi_sha256": "37a5177c7d71775ba050fb3e317460824e3d8236bc3a3af90c9759289a43859b",
+        "page_text_sha256": "7241c2b7a35032e9b89615858def1025458eb4015615977232e343344877ff04",
+        "official_page_text_sha256": "cf08194786b0597f8c58198e2a3855731ab464a33cced9ae0618231a4af9e399",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=72",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=72",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF354G2 油量和油压表的传感器在这本电路图里各是几号？水温和转速呢？",
+    "expected_terms": [
+      "10是油压传感器",
+      "34是油量传感器",
+      "11是水温传感器",
+      "12是转速传感器",
+      "19是组合仪表"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限原册附录2这张图的元件编号。编号不代表插头针脚；图例也没有给出故障判定电压。"
+    },
+    "conditional_lookup": {
+      "question": "图上标的34可以直接当成仪表插头第34脚吗？",
+      "answer": "34是元件标号；查插头端子需要对应连接器的针脚资料。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-039",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-039",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "按原电气图查起动机、起动安全开关、预热与熄火元件时怎样认标号",
+    "summary": "起动前按第4.2节将主变速和动力输出换挡杆都置于空挡，分离离合器。查附录2电气图时，3是蓄电池电缆线，4是蓄电池，7是起动机，13是起动安全开关，21是电锁。图中9是电热塞，36是电熄火器。根据具体症状找起动、预热或停机元件，该图例未给各开关端子的电压判据。",
+    "lookup_answer": "起动前按第4.2节将主变速和动力输出换挡杆都置于空挡，分离离合器。查附录2电气图时，3是蓄电池电缆线，4是蓄电池，7是起动机，13是起动安全开关，21是电锁。图中9是电热塞，36是电熄火器。根据具体症状找起动、预热或停机元件，该图例未给各开关端子的电压判据。",
+    "lookup_terms": "起动、启动、预热、熄火＋安全开关、电锁、电热塞、起动机、熄火器＋元件号、几号、图例、标号、空挡",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。限这张原厂图的元件编号与第4.2节的正常起动条件。未从图中推断线路串接顺序。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "starter",
+      "battery",
+      "ignition-switch"
+    ],
+    "pages": [
+      {
+        "page": 72,
+        "printed": "71",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=72",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=72",
+        "evidence_location": "附录2电路图，件3、4、7、9、13、21、36的起动及预热部件图例",
+        "anchors": [],
+        "clip_pdf_points": [
+          447,
+          95,
+          520,
+          659
+        ],
+        "footer_pdf_points": [
+          282.0400085449219,
+          764.0947875976562,
+          294.0392150878906,
+          780.1017456054688
+        ],
+        "clip_normalized_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "official_clip_normalized_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "clip_grayscale_72dpi_sha256": "dd86f0e2840138b03281bfd9f802f602fd2113ce0a3b4166b09123085ae47562",
+        "page_text_sha256": "3abf95902c6b3a392239d26e328e44f3b3f0601e51653baa6296fcaa68244f30",
+        "official_page_text_sha256": "7401b7f734920b526d3bc5fd3070737f763e27b55cad03615ccb61f77923fcd9",
+        "table_rows": [],
+        "visually_read_labels": {
+          "title": "附录2起动、预热和钥匙的元件标号与图例",
+          "crop_grayscale_72dpi_sha256": "dd86f0e2840138b03281bfd9f802f602fd2113ce0a3b4166b09123085ae47562",
+          "embedded_rgb_sha256": "1ff1a1fcf3bc0af60f8883cd2d19c2af3a5cf02a61a8c141144b3343c741f00f",
+          "labels": {
+            "3": "蓄电池电缆线",
+            "4": "蓄电池",
+            "7": "起动电机",
+            "9": "电热塞",
+            "13": "起动安全开关",
+            "21": "电锁",
+            "36": "电熄火器"
+          },
+          "method": "经销原册附录2图像旋转90度后逐标号目读；比较两本PDF中的原始RGB及图例裁区。"
+        }
+      },
+      {
+        "page": 27,
+        "printed": "27",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=27",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=27",
+        "evidence_location": "第4.2节安全事项第2项，主变速与动力输出换挡置空挡后分离离合器",
+        "anchors": [
+          "neutral positions",
+          "disengaging the clutch"
+        ],
+        "clip_pdf_points": [
+          47,
+          632,
+          533,
+          722
+        ],
+        "footer_pdf_points": [
+          255.6999969482422,
+          741.5947875976562,
+          267.69921875,
+          757.6017456054688
+        ],
+        "clip_normalized_text_sha256": "9e461701cfdb67af70d524284f996f3a42ec220c7247569380605d8501a87a43",
+        "official_clip_normalized_text_sha256": "9e461701cfdb67af70d524284f996f3a42ec220c7247569380605d8501a87a43",
+        "clip_grayscale_72dpi_sha256": "d9807a63b5966a6fdcd991d3d07cb45509eb6feafba979c7d003c9dfb721e304",
+        "page_text_sha256": "21f8a4cf1fc2fb156def747e24c2b78b8b92a53dfa96ffe0e9812c20705c76ba",
+        "official_page_text_sha256": "486b97d17031f47ebeb900e2652a4bdbb03ac66c518d6ed4e6cafd02baef6df0",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=72",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=72",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF404G2 车钥匙转到起动，电路图里的起动安全开关、电锁、起动机各是几号？",
+    "expected_terms": [
+      "7是起动机",
+      "13是起动安全开关",
+      "21是电锁",
+      "9是电热塞",
+      "36是电熄火器"
+    ],
+    "dedup": {
+      "same_model_and_manual": "new",
+      "nearby_existing_ids": [],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "限这张原厂图的元件编号与第4.2节的正常起动条件。未从图中推断线路串接顺序。"
+    },
+    "conditional_lookup": {
+      "question": "能否通过原图的13号判断安全开关某个针脚一定有12伏？",
+      "answer": "13标识起动安全开关，原页未提供针脚和测量条件，不能据此判定端子电压。"
+    }
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-101",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-MT-001",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "amend",
+    "title": "换机油后在何时读机油尺，DF254G2与DF404G2的两张容量表不一致怎样处理",
+    "summary": "发动机起动前或停机至少5分钟后查机油尺。抽出油尺，擦净，重新插入，再抽出读取；正常油位在两道刻线之间。查油底壳容量时，本册第5页规格表对 DF254G2 的 Y385T-29 和390T 分列4 L、5 L，第51页维护表仅列5 L。DF404G2 的 ZN490T 在规格表为5.5 L，同册维护表为5 L。上述差异需按实装发动机铭牌和对应发动机手册确认，不能据单张表把固定升数作为油位判据。",
+    "lookup_answer": "发动机起动前或停机至少5分钟后查机油尺。抽出油尺，擦净，重新插入，再抽出读取；正常油位在两道刻线之间。查油底壳容量时，本册第5页规格表对 DF254G2 的 Y385T-29 和390T 分列4 L、5 L，第51页维护表仅列5 L。DF404G2 的 ZN490T 在规格表为5.5 L，同册维护表为5 L。上述差异需按实装发动机铭牌和对应发动机手册确认，不能据单张表把固定升数作为油位判据。",
+    "lookup_terms": "机油尺、油尺、油底壳容量、容量表＋停机、擦净、等几分钟、四升、五升、5.5升、5升、刻线",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。向现有左右螺塞放油条追加油尺检查步骤和两表差异，原有温机放油与上刻线加注说明保留。两道刻线是油位检查范围。",
+    "component_ids": [
+      "lubrication"
+    ],
+    "part_ids": [
+      "oil-dipstick",
+      "engine-oil-sump"
+    ],
+    "pages": [
+      {
+        "page": 51,
+        "printed": "50",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=51",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=51",
+        "evidence_location": "第7.2节右栏油位尺读取时机和复测方式、右栏底部容量表",
+        "anchors": [
+          "5 minutes or more",
+          "wipe it clean",
+          "two notches",
+          "DF 404G2"
+        ],
+        "clip_pdf_points": [
+          310,
+          65,
+          512,
+          710
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "6baff9a79489a06e64c8678d75bc7e81ed7225a3d03fe2c1495e4f9b12f28a4c",
+        "official_clip_normalized_text_sha256": "6baff9a79489a06e64c8678d75bc7e81ed7225a3d03fe2c1495e4f9b12f28a4c",
+        "clip_grayscale_72dpi_sha256": "fb9c8f8acaa6da7bc0ec05dd24c9124660f4521362a828a6781d46ed6cea377a",
+        "page_text_sha256": "1f7b2265fe50e1e409f6673d022eda2eacca935563cbd0f20bf42650d70850ae",
+        "official_page_text_sha256": "6120e2c2c60e76531701341a96bdd82aa4af3cbd8ff7e0afb5624a9b3f7406d6",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 0,
+            "expected_cells": {
+              "0": "DF 254G2",
+              "1": "5L"
+            }
+          },
+          {
+            "table": 0,
+            "row": 1,
+            "expected_cells": {
+              "0": "DF 304G2",
+              "1": "5L"
+            }
+          },
+          {
+            "table": 0,
+            "row": 2,
+            "expected_cells": {
+              "0": "DF 354G2",
+              "1": "4.5L"
+            }
+          },
+          {
+            "table": 0,
+            "row": 3,
+            "expected_cells": {
+              "0": "DF 404G2",
+              "1": "5L"
+            }
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "printed": "21",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=5",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=5",
+        "evidence_location": "总规格表Capacities的Engine sump行，按发动机列对照本册第7.2节",
+        "anchors": [
+          "Engine sump",
+          "DF404G2",
+          "5.5L"
+        ],
+        "clip_pdf_points": [
+          47,
+          75,
+          532,
+          630
+        ],
+        "footer_pdf_points": [
+          257.1999816894531,
+          741.5947875976562,
+          269.19921875,
+          757.6017456054688
+        ],
+        "clip_normalized_text_sha256": "6fea690c13258c8e0ba1ce5df321498956adb9673b6671725bc0a6f535736616",
+        "official_clip_normalized_text_sha256": "6fea690c13258c8e0ba1ce5df321498956adb9673b6671725bc0a6f535736616",
+        "clip_grayscale_72dpi_sha256": "a0bbabc7c9b1a19a2a5637f6bcc905b2f0c85b5319b6ed7e06e250766a1a9ffc",
+        "page_text_sha256": "1e83a52c869e774f0c1ba8ecb54b1e67da7127c3f16d7b6b448ad3083e0d8414",
+        "official_page_text_sha256": "c5f84455d51183316b078bdb69cb4a9725e8b8ce88bc29672017e958a3aee9b0",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 0,
+            "expected_cells": {
+              "3": "DF254G2",
+              "6": "DF304G2",
+              "7": "DF354G2",
+              "8": "DF404G2"
+            }
+          },
+          {
+            "table": 0,
+            "row": 9,
+            "expected_cells": {
+              "3": "Y385T-29",
+              "4": "390T",
+              "6": "390T",
+              "7": "TY395J",
+              "8": "ZN490T"
+            }
+          },
+          {
+            "table": 0,
+            "row": 27,
+            "expected_cells": {
+              "1": "Engine sump",
+              "3": "4L",
+              "4": "5L",
+              "5": "5L",
+              "7": "4.5L",
+              "8": "5.5L"
+            }
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=51",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=51",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF304G2 熄火后应等多久才能读机油尺？为什么404的两页容量不同？",
+    "expected_terms": [
+      "停机至少5分钟",
+      "重新插入",
+      "两道刻线之间",
+      "5.5 L",
+      "ZN490T"
+    ],
+    "dedup": {
+      "same_model_and_manual": "amend",
+      "nearby_existing_ids": [
+        "KB-DF-G2-DEVONN-MT-001"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "向现有左右螺塞放油条追加油尺检查步骤和两表差异，原有温机放油与上刻线加注说明保留。两道刻线是油位检查范围。"
+    },
+    "conditional_lookup": {
+      "question": "能否只看到DF404G2就把机油加到5.5升后结束检查？",
+      "answer": "本册两表数值不同，须对实装发动机确认对应手册，并按油尺复核实际油位。"
+    },
+    "amends_entry_id": "KB-DF-G2-DEVONN-MT-001",
+    "merge_instruction": "保留已发布条目的原有问答和证据，将本条作为该编号下新增的查值段与条件反例；不新建编号。",
+    "prior_title": "更换发动机机油时，油底壳左右两只放油螺塞怎样处理"
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-102",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-MT-003",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "amend",
+    "title": "散热器软管与卡箍何时一起更换，换后如何紧固",
+    "summary": "第7.5节规定橡胶散热器软管会老化，每两年更换软管，并同时更换卡箍，装好后将卡箍紧固。日常仍按约150工作小时检查软管紧固程度；半年内累计不超过150小时则每6个月检查一次。",
+    "lookup_answer": "第7.5节规定橡胶散热器软管会老化，每两年更换软管，并同时更换卡箍，装好后将卡箍紧固。日常仍按约150工作小时检查软管紧固程度；半年内累计不超过150小时则每6个月检查一次。",
+    "lookup_terms": "散热器软管、水箱软管＋更换、换卡箍、一起换、老化＋每几年、多长时间、检查周期",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。给原条的紧固检查周期补上同节第2项换件周期和成套更换要求。限相同橡胶软管及卡箍配置。",
+    "component_ids": [
+      "cooling"
+    ],
+    "part_ids": [
+      "radiator"
+    ],
+    "pages": [
+      {
+        "page": 54,
+        "printed": "53",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+        "evidence_location": "第7.5节散热器软管检查与两年换管和卡箍，以及第7.5节左栏Checking radiator hose第2项，软管与卡箍成套更换周期",
+        "anchors": [
+          "150 service hours",
+          "every 6 months",
+          "two years",
+          "band"
+        ],
+        "clip_pdf_points": [
+          106,
+          498,
+          309,
+          730
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "4aa605836908c9280857ebd27bb0546b50c8671bf3e11f0fa6046551b48e25e1",
+        "official_clip_normalized_text_sha256": "4aa605836908c9280857ebd27bb0546b50c8671bf3e11f0fa6046551b48e25e1",
+        "clip_grayscale_72dpi_sha256": "c76e27ef832eccc00bdcb9a2c7894a8b2e9493c298af3a07dc846742fc67934c",
+        "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+        "official_page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+        "table_rows": [],
+        "evidence_spans": [
+          {
+            "page": 54,
+            "printed": "53",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+            "evidence_location": "第7.5节散热器软管检查与两年换管和卡箍",
+            "anchors": [
+              "150 service hours",
+              "every 6 months",
+              "two years",
+              "band"
+            ],
+            "clip_pdf_points": [
+              106,
+              498,
+              309,
+              730
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "4aa605836908c9280857ebd27bb0546b50c8671bf3e11f0fa6046551b48e25e1",
+            "official_clip_normalized_text_sha256": "4aa605836908c9280857ebd27bb0546b50c8671bf3e11f0fa6046551b48e25e1",
+            "clip_grayscale_72dpi_sha256": "c76e27ef832eccc00bdcb9a2c7894a8b2e9493c298af3a07dc846742fc67934c",
+            "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+            "official_page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+            "table_rows": []
+          },
+          {
+            "page": 54,
+            "printed": "53",
+            "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+            "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+            "evidence_location": "第7.5节左栏Checking radiator hose第2项，软管与卡箍成套更换周期",
+            "anchors": [
+              "every two years",
+              "tightened band"
+            ],
+            "clip_pdf_points": [
+              106,
+              609,
+              309,
+              730
+            ],
+            "footer_pdf_points": [
+              300.4599914550781,
+              731.9026489257812,
+              311.7388000488281,
+              746.962158203125
+            ],
+            "clip_normalized_text_sha256": "56130538149ce020b6010da406163bf50346776a193c110b9749baff0c4adbc1",
+            "official_clip_normalized_text_sha256": "56130538149ce020b6010da406163bf50346776a193c110b9749baff0c4adbc1",
+            "clip_grayscale_72dpi_sha256": "90fffe335f680ad52df9f30fc859ba53cb00c29b78546a1899d1d8087e140831",
+            "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+            "official_page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+            "table_rows": []
+          }
+        ]
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=54",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF354G2 散热器橡胶水管多久换？卡箍是否一起换？",
+    "expected_terms": [
+      "每两年更换软管",
+      "同时更换卡箍",
+      "150工作小时",
+      "每6个月检查一次"
+    ],
+    "dedup": {
+      "same_model_and_manual": "amend",
+      "nearby_existing_ids": [
+        "KB-DF-G2-DEVONN-MT-003"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "给原条的紧固检查周期补上同节第2项换件周期和成套更换要求。限相同橡胶软管及卡箍配置。"
+    },
+    "conditional_lookup": {
+      "question": "每150小时检查就必须每150小时换软管吗？",
+      "answer": "150工作小时是紧固检查周期。该册对橡胶软管规定每两年与卡箍一同更换。"
+    },
+    "amends_entry_id": "KB-DF-G2-DEVONN-MT-003",
+    "merge_instruction": "保留已发布条目的原有问答和证据，将本条作为该编号下新增的查值段与条件反例；不新建编号。",
+    "prior_title": "散热器软管卡箍按多少小时检查，用车少时多久检查一次"
+  },
+  {
+    "packet": "059",
+    "procedure": "DFG2-059-103",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "entry_id": "KB-DF-G2-DEVONN-SVC-015",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "entry_type": "操作/维护知识",
+    "decision": "amend",
+    "title": "后轮胎压怎样按铭牌机型、胎侧尺寸和工业胎标记对应",
+    "summary": "第7.6节胎压表的后轮行列出：DF254G2 配 8.3-24 为100～150 kPa，配14-17.5 NHS工业后胎为310 kPa。DF304G2、DF354G2 配9.5-24 为100～150 kPa，配15-19.5工业后胎为280 kPa。DF404G2 配15-19.5后胎为220～250 kPa。给后轮补气前须核对机型、前后轮位置和完整胎侧规格；本册DF404G2的12.4-24格印作“150kp”，单位不完整，本条不据该格给出充气值。",
+    "lookup_answer": "第7.6节胎压表的后轮行列出：DF254G2 配 8.3-24 为100～150 kPa，配14-17.5 NHS工业后胎为310 kPa。DF304G2、DF354G2 配9.5-24 为100～150 kPa，配15-19.5工业后胎为280 kPa。DF404G2 配15-19.5后胎为220～250 kPa。给后轮补气前须核对机型、前后轮位置和完整胎侧规格；本册DF404G2的12.4-24格印作“150kp”，单位不完整，本条不据该格给出充气值。",
+    "lookup_terms": "后轮胎压、后胎、轮胎＋8.3-24、14-17.5、9.5-24、15-19.5、12.4-24、NHS、工业后胎＋胎压、千帕、充气、多少",
+    "scope": "限DEVONN英文车主手册适用机型及书中对应的实装部件。补入现有前轮胎压条的后轮独立查值段，保留原有前轮和28×9-15反例。胎压不可仅按近似尺寸跨机型或前后轮互换。",
+    "component_ids": [
+      "chassis"
+    ],
+    "part_ids": [
+      "tyre"
+    ],
+    "pages": [
+      {
+        "page": 55,
+        "printed": "54",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+        "evidence_location": "第7.6节胎压表Rear两行，按后胎型号、尺寸和工业配置对列",
+        "anchors": [
+          "100-150",
+          "14-17.5",
+          "15-19.5",
+          "280",
+          "310"
+        ],
+        "clip_pdf_points": [
+          107,
+          179,
+          307,
+          324
+        ],
+        "footer_pdf_points": [
+          300.4599914550781,
+          731.9026489257812,
+          311.7388000488281,
+          746.962158203125
+        ],
+        "clip_normalized_text_sha256": "720cc3578b0e0c82ec6d83c5eb1e67efaf5fdeb68cef793d213ce072b2c97211",
+        "official_clip_normalized_text_sha256": "720cc3578b0e0c82ec6d83c5eb1e67efaf5fdeb68cef793d213ce072b2c97211",
+        "clip_grayscale_72dpi_sha256": "a4f82c3ae09300adf24c26fb3dc8d915b49d92311673e2c2d7f7e467360580ce",
+        "page_text_sha256": "a2ececc89cb4e69f8b3820a3fa039d72f5dd7bf94393d9043ade44a5786d66c2",
+        "official_page_text_sha256": "a0fcb76409b23cbd20f88f7ba376cf6dfaebac7d534ab13a8793c5ebe3d24125",
+        "table_rows": [
+          {
+            "table": 0,
+            "row": 1,
+            "expected_cells": {
+              "0": "",
+              "1": "DF 254G2",
+              "2": "DF 304G2 & 354G2",
+              "3": "DF 404G2"
+            }
+          },
+          {
+            "table": 0,
+            "row": 4,
+            "expected_cells": {
+              "0": "Rear",
+              "1": "100-150kpa (8.3-24)",
+              "2": "100-150 kPa (9.5-24)",
+              "3": "220-250 kpa (15-19.5)"
+            }
+          },
+          {
+            "table": 0,
+            "row": 5,
+            "expected_cells": {
+              "1": "310 kPa (14-17.5 NHS industrial)",
+              "2": "280 kPa (15-19.5 industrial)",
+              "3": "150kp (12.4-24 industrial)"
+            }
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "printed": "21",
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=5",
+        "official_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=5",
+        "evidence_location": "规格表末段Wheel types，四个机型的后胎对应行",
+        "anchors": [
+          "14-17.5NHS",
+          "9.5-24",
+          "15-19.5",
+          "12.4-24"
+        ],
+        "clip_pdf_points": [
+          47,
+          646,
+          532,
+          722
+        ],
+        "footer_pdf_points": [
+          257.1999816894531,
+          741.5947875976562,
+          269.19921875,
+          757.6017456054688
+        ],
+        "clip_normalized_text_sha256": "95349142c51ebd562964f3d7c42f828589416c1c06c980358ea21302412888eb",
+        "official_clip_normalized_text_sha256": "95349142c51ebd562964f3d7c42f828589416c1c06c980358ea21302412888eb",
+        "clip_grayscale_72dpi_sha256": "58ab6fb54add5e721664aeb78985cb87c8fbdbcf349cbd93f977b7ef57a1c3e5",
+        "page_text_sha256": "1e83a52c869e774f0c1ba8ecb54b1e67da7127c3f16d7b6b448ad3083e0d8414",
+        "official_page_text_sha256": "c5f84455d51183316b078bdb69cb4a9725e8b8ce88bc29672017e958a3aee9b0",
+        "table_rows": []
+      }
+    ],
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "official_pdf_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
+    "official_pdf_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=55",
+    "official_chapter_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=55",
+    "edition": "DEVONN 英文经销分发本，出版日期和版次待核",
+    "market": "DEVONN经销分发的英文版，年款和中国排放阶段待核。",
+    "source_distribution": "常州东风农机集团署名前言。经销分发本与转存本76页正文逐页相同。",
+    "sample": "东风DF404G2 同为15-19.5后胎，304和404各查哪一格，能用同一压力吗？",
+    "expected_terms": [
+      "100～150 kPa",
+      "310 kPa",
+      "280 kPa",
+      "220～250 kPa",
+      "150kp"
+    ],
+    "dedup": {
+      "same_model_and_manual": "amend",
+      "nearby_existing_ids": [
+        "KB-DF-G2-DEVONN-SVC-015"
+      ],
+      "same_model_full_fact_hits": [],
+      "other_full_fact_hits": [],
+      "difference": "补入现有前轮胎压条的后轮独立查值段，保留原有前轮和28×9-15反例。胎压不可仅按近似尺寸跨机型或前后轮互换。"
+    },
+    "conditional_lookup": {
+      "question": "看到DF404G2 12.4-24后胎原表写150kp，可以把它换作150kPa直接充气吗？",
+      "answer": "该格单位不完整，应核对实装轮胎和对应有效技术资料后确定。"
+    },
+    "amends_entry_id": "KB-DF-G2-DEVONN-SVC-015",
+    "merge_instruction": "保留已发布条目的原有问答和证据，将本条作为该编号下新增的查值段与条件反例；不新建编号。",
+    "prior_title": "前轮胎压如何按机型和胎侧规格对应，6.00-12、28×9-15工业胎和7.5-16各查哪一格"
+  }
+]

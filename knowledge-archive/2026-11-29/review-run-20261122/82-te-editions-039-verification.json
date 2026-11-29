@@ -1,0 +1,194 @@
+{
+  "reviewer": "039",
+  "local_only": true,
+  "original_pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+  "manual_edition": "TE-SM-03.4 英文版，2015年11月第一版第一次印刷",
+  "increment": {
+    "new_facts": 0,
+    "new_manuals": 0,
+    "new_models": 0,
+    "enriched_existing_ids": 8,
+    "reviewed_procedures": 13,
+    "figure_lookups": 15
+  },
+  "transactions": {
+    "first_before": 11577,
+    "first_after": 11577,
+    "first_changed_files": [
+      "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md",
+      "知识库/原始农机说明书/雷沃/TE-SM-03.4-2015-EN/来源记录.md",
+      "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json",
+      "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+      "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl"
+    ],
+    "fuel_lookup_followup_before": 11581,
+    "fuel_lookup_followup_after": 11581,
+    "idempotence_changed_files": []
+  },
+  "source_verification": {
+    "reviewed_physical_pages": [
+      1,
+      3,
+      20,
+      61,
+      62,
+      64,
+      79,
+      80,
+      81,
+      87
+    ],
+    "external_pdf_verified": true,
+    "source_record_sha256_matches": true,
+    "source_record_bytes_match": true
+  },
+  "index": {
+    "sources": 174,
+    "entries": 11581,
+    "errors": 0,
+    "warnings": 54
+  },
+  "local_service": {
+    "scope": {
+      "total": 78,
+      "failed": 0
+    },
+    "catalog": {
+      "total": 45,
+      "failed": 0
+    },
+    "replies": {
+      "total": 16,
+      "failed": 0
+    },
+    "rejectedSource": {
+      "total": 39,
+      "failed": 0
+    }
+  },
+  "existing_regressions": {
+    "tests": 10,
+    "pass": 10,
+    "fail": 0,
+    "skipped": 0
+  },
+  "issues_resolved": [
+    "柴油滤芯和燃油箱滤器同时出现时，增设双部件查词。相同原问复核返回MT-019，单问纸滤芯仍返回MT-011。"
+  ],
+  "limits": [
+    "只复核选页，未实车试验。",
+    "TE图5-23以B处溢油作为加足判据。原页未给B通气或排油功能、等待分钟数。",
+    "全库11581是本地合并工作树当时的数量；039第一次写入时11577条，工作树并行新增的4条不属于039。"
+  ],
+  "entries": [
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "停机多久可以用油尺检查发动机油位",
+      "shared_title": "停机多久可以用油尺检查发动机油位",
+      "reviewed_procedures": [
+        "TE034-026-02",
+        "TE034-028-02",
+        "TE034-028-03"
+      ],
+      "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+      "figure_lookups": 3,
+      "requires_explicit_4wd": false
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "油浴式空气滤清器怎样检查油位和清理油盆",
+      "shared_title": "油浴式空气滤清器怎样检查油位和清理油盆",
+      "reviewed_procedures": [
+        "TE034-026-01"
+      ],
+      "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+      "figure_lookups": 1,
+      "requires_explicit_4wd": false
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "风扇皮带张力应怎样测量和调整",
+      "shared_title": "风扇皮带张力应怎样测量和调整",
+      "reviewed_procedures": [
+        "TE034-026-11",
+        "TE034-028-01"
+      ],
+      "locator": "PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页",
+      "figure_lookups": 3,
+      "requires_explicit_4wd": false
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "串联柴油滤清器的级次和纸滤芯保养周期",
+      "shared_title": "柴油滤清器的纸滤芯能否清洗，多久更换",
+      "reviewed_procedures": [
+        "TE034-028-04"
+      ],
+      "locator": "PDF物理第81页，印刷第69页",
+      "figure_lookups": 1,
+      "requires_explicit_4wd": false
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "旋装机油滤清器在什么位置，何时整体更换",
+      "shared_title": "发动机机油滤清器在什么位置，何时整体更换",
+      "reviewed_procedures": [
+        "TE034-028-05"
+      ],
+      "locator": "PDF物理第81页，印刷第69页",
+      "figure_lookups": 1,
+      "requires_explicit_4wd": false
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "四驱前桥轮端与中央壳体油位应从哪里查",
+      "shared_title": "四驱前桥如何检查油位和更换润滑油",
+      "reviewed_procedures": [
+        "TE034-026-05",
+        "TE034-028-06",
+        "TE034-028-07"
+      ],
+      "locator": "PDF物理第62、64、81、87页，印刷第51、53、69、82页",
+      "figure_lookups": 3,
+      "requires_explicit_4wd": true
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "清除柴油箱底部沉积物从哪里排放",
+      "shared_title": "燃油箱多久清洗",
+      "reviewed_procedures": [
+        "TE034-026-10"
+      ],
+      "locator": "PDF物理第62、64页，印刷第51、53页",
+      "figure_lookups": 2,
+      "requires_explicit_4wd": false
+    },
+    {
+      "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "archived_primary_title": "防冻液多久更换，入冬如何检查",
+      "shared_title": "发动机冷却系统怎样保养，防冻液多久更换",
+      "reviewed_procedures": [
+        "TE034-026-12"
+      ],
+      "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+      "figure_lookups": 1,
+      "requires_explicit_4wd": false
+    }
+  ],
+  "files": {
+    "installer": "install-te-editions.py",
+    "source_evidence": "82-te-editions-039-source-evidence.json",
+    "runtime": "verify-te-editions-039.mts",
+    "runtime_results": "82-te-editions-039-runtime.json",
+    "external_index": "82-te-editions-039-index.json",
+    "repeat": "82-te-editions-039-repeat.json"
+  }
+}

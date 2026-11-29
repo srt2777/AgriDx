@@ -1,0 +1,50 @@
+{
+  "packet": "008",
+  "write": true,
+  "proposals": [
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "title": "换胎或左右换轮后怎样复查车轮固定螺栓和螺母",
+      "decision": "existing_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-062",
+      "title": "燃油箱放空或换过燃油滤清器后如何用钥匙开关排气",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-072",
+      "title": "更换变速箱油滤清器、液压油滤清器前怎样停放机具和控制油温",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-049",
+      "title": "液压软管多久检查一次，发现哪些损伤应立即更换",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB2000-20261015-JD6M-184",
+      "title": "第一次起动或长时间停用后，燃油箱和车身哪些部位要先清理",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-B2-096",
+      "title": "换轮胎、改轮距或调整转向限位后怎样检查前轮干涉",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_JD6M_20261015.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013第二批.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json"
+  ]
+}
+

@@ -1,0 +1,355 @@
+[
+  {
+    "packet": "020",
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-01",
+    "entry_id": "KB-YTO-LG17-EL01",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "brand": "东方红",
+    "title": "上柴发动机电控失电时，两个保险盒的 F01 分别保护哪一路",
+    "summary": "先辨认盒体。组合开关下方的十六档片式保险丝盒中，F01 为 30 A，给 DC12/24 电压转换器的 12 V 输入侧供电。座椅左后方、挡泥板内侧还有上柴电控系统专用的四路 DC24 V 熔断器盒，其中 F01 为 15 A，供 ECU 继电器。两只 F01 所属电路和额定电流不同。十六档盒更换片式保险丝时应按原规格选用。",
+    "entry_type": "操作/维护知识",
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "fuse",
+      "relay",
+      "engine-controller"
+    ],
+    "part_names": [
+      "十六档保险丝盒",
+      "DC12/24电压转换器",
+      "四路熔断器盒",
+      "ECU继电器"
+    ],
+    "pages": [
+      {
+        "page": 28,
+        "printed": "22",
+        "anchors": [
+          "保险丝盒各档功能(上柴)",
+          "电压转换器12V电源"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=28",
+        "image": "evidence/lg-028.png",
+        "image_sha256": "c680c0450619a615a4d35fe0fb91a6ee088f336bf45fdc23296ecde0d0b39a63"
+      },
+      {
+        "page": 29,
+        "printed": "23",
+        "anchors": [
+          "图4-6",
+          "四路熔断器盒功能",
+          "ECU继电器"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=29",
+        "image": "evidence/lg-029.png",
+        "image_sha256": "c2b3df91ec5dcc32f8e82db8294539a6fa0b3950ad1f93cebcc540af82380524"
+      },
+      {
+        "page": 27,
+        "printed": "21",
+        "anchors": [
+          "图4-5",
+          "保险丝盒和工作灯插座"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=27",
+        "image": "evidence/lg-027.png",
+        "image_sha256": "b3c7b19882f3ffc0a252debad1e737ffb0e634d36865a45cae1074650d79179f"
+      }
+    ],
+    "pdf_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
+    "chapter_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=28",
+    "pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-YTO-EBUY-LGOM-004",
+      "KB-YTO-EBUY-LGOM-005"
+    ],
+    "dedup_note": "已读同机型正式知识卡正文；原网页卡未写出此图的针位或保险档位、额定值，本记录补入实装图对应关系。",
+    "part_mapping_note": "part_ids 只列现行部件表中有明确图文支持的标识，其余图中部件保留中文名。"
+  },
+  {
+    "packet": "020",
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-02",
+    "entry_id": "KB-YTO-LG17-EL02",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "brand": "东方红",
+    "title": "上柴专用 24 V 四路熔断器盒怎样按 ECU 回路查 F02、F03、F04",
+    "summary": "先确认座椅左后部的四路盒标有 DC24 V。F02 用 5 A，对应 ECU-V12、ECU-V13。F03 用 10 A，对应 ECU-V01、ECU-V18、ECU-V58。F04 用 5 A，对应 ECU-V11、ECU-V55、ECU-PCV。按盒上档位和回路代号核对，同为 5 A 的 F02 和 F04 分别保护不同回路。",
+    "entry_type": "操作/维护知识",
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "fuse",
+      "engine-controller"
+    ],
+    "part_names": [
+      "上柴电控四路熔断器盒",
+      "发动机ECU供电回路"
+    ],
+    "pages": [
+      {
+        "page": 29,
+        "printed": "23",
+        "anchors": [
+          "图4-6",
+          "四路熔断器盒功能",
+          "ECU-PCV"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=29",
+        "image": "evidence/lg-029.png",
+        "image_sha256": "c2b3df91ec5dcc32f8e82db8294539a6fa0b3950ad1f93cebcc540af82380524"
+      }
+    ],
+    "pdf_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
+    "chapter_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=29",
+    "pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-YTO-EBUY-LGOM-005"
+    ],
+    "dedup_note": "已读同机型正式知识卡正文；原网页卡未写出此图的针位或保险档位、额定值，本记录补入实装图对应关系。",
+    "part_mapping_note": "part_ids 只列现行部件表中有明确图文支持的标识，其余图中部件保留中文名。"
+  },
+  {
+    "packet": "020",
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-03",
+    "entry_id": "KB-YTO-LG17-EL03",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "brand": "东方红",
+    "title": "上柴九针诊断插座的供电、车辆 CAN 和发动机 CAN 分别在哪几针",
+    "summary": "图示诊断座的 A 为搭铁，B 为正 12 V。车辆 CAN1 用 C 和 D，依次为高线和低线。发动机 CAN2 用 F 和 G，依次为高线和低线。按图中的针位字母定位，诊断座供电与发动机 ECU 所用的 24 V 电源应分别辨认。",
+    "entry_type": "操作/维护知识",
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "wiring",
+      "can-bus",
+      "engine-controller"
+    ],
+    "part_names": [
+      "九针诊断插座",
+      "车辆总线",
+      "发动机总线"
+    ],
+    "pages": [
+      {
+        "page": 29,
+        "printed": "23",
+        "anchors": [
+          "图4-6",
+          "九针诊断插座",
+          "CAN2_H"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=29",
+        "image": "evidence/lg-029.png",
+        "image_sha256": "c2b3df91ec5dcc32f8e82db8294539a6fa0b3950ad1f93cebcc540af82380524"
+      }
+    ],
+    "pdf_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
+    "chapter_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=29",
+    "pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-YTO-EBUY-LGOM-005"
+    ],
+    "dedup_note": "已读同机型正式知识卡正文；原网页卡未写出此图的针位或保险档位、额定值，本记录补入实装图对应关系。",
+    "part_mapping_note": "part_ids 只列现行部件表中有明确图文支持的标识，其余图中部件保留中文名。"
+  },
+  {
+    "packet": "020",
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-04",
+    "entry_id": "KB-YTO-LG17-EL04",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "brand": "东方红",
+    "title": "东方红柴油机配置的 ECU15 与 ECU30 各用十六档保险盒哪一档",
+    "summary": "先在组合开关下方找到十六档片式保险丝盒，对照东方红柴油机专用图。标为 ECU15 的供电对应 F03、30 A，标为 ECU30 的供电对应 F02、20 A。识别图上的回路名称后再选同规格的片式保险丝。",
+    "entry_type": "操作/维护知识",
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为东方红柴油机并配图示电气系统。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "fuse",
+      "engine-controller"
+    ],
+    "part_names": [
+      "十六档保险丝盒",
+      "ECU15供电",
+      "ECU30供电"
+    ],
+    "pages": [
+      {
+        "page": 27,
+        "printed": "21",
+        "anchors": [
+          "图4-5",
+          "东方红柴油机用保险丝盒",
+          "ECU15",
+          "ECU30"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=27",
+        "image": "evidence/lg-027.png",
+        "image_sha256": "b3c7b19882f3ffc0a252debad1e737ffb0e634d36865a45cae1074650d79179f"
+      },
+      {
+        "page": 28,
+        "printed": "22",
+        "anchors": [
+          "保险丝盒各档功能(上柴)",
+          "启动开关电源"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=28",
+        "image": "evidence/lg-028.png",
+        "image_sha256": "c680c0450619a615a4d35fe0fb91a6ee088f336bf45fdc23296ecde0d0b39a63"
+      }
+    ],
+    "pdf_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
+    "chapter_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=27",
+    "pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-YTO-EBUY-LGOM-004",
+      "KB-YTO-EBUY-LGOM-005"
+    ],
+    "dedup_note": "已读同机型正式知识卡正文；原网页卡未写出此图的针位或保险档位、额定值，本记录补入实装图对应关系。",
+    "part_mapping_note": "part_ids 只列现行部件表中有明确图文支持的标识，其余图中部件保留中文名。"
+  },
+  {
+    "packet": "020",
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-05",
+    "entry_id": "KB-YTO-LG17-EL05",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "brand": "东方红",
+    "title": "上柴机型前刮水器、后刮水器和玻璃洗涤器分别查哪一路片式保险",
+    "summary": "组合开关下方的十六档盒内，前刮水器使用 F13、7.5 A。后刮水器由 F15、7.5 A 供电，与旋转警示灯同路。玻璃洗涤器使用 F12、7.5 A，与电喇叭同路。以上数值取自上柴配置表，可根据实际停用的是哪一项来定位保险。",
+    "entry_type": "操作/维护知识",
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "fuse"
+    ],
+    "part_names": [
+      "十六档保险丝盒",
+      "前刮水器",
+      "后刮水器",
+      "旋转警示灯",
+      "洗涤器",
+      "电喇叭"
+    ],
+    "pages": [
+      {
+        "page": 28,
+        "printed": "22",
+        "anchors": [
+          "保险丝盒各档功能(上柴)",
+          "前刮水器",
+          "后刮水器",
+          "洗涤器"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=28",
+        "image": "evidence/lg-028.png",
+        "image_sha256": "c680c0450619a615a4d35fe0fb91a6ee088f336bf45fdc23296ecde0d0b39a63"
+      }
+    ],
+    "pdf_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
+    "chapter_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=28",
+    "pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-YTO-EBUY-LGOM-004"
+    ],
+    "dedup_note": "已读同机型正式知识卡正文；原网页卡未写出此图的针位或保险档位、额定值，本记录补入实装图对应关系。",
+    "part_mapping_note": "part_ids 只列现行部件表中有明确图文支持的标识，其余图中部件保留中文名。"
+  },
+  {
+    "packet": "020",
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-06",
+    "entry_id": "KB-YTO-LG17-EL06",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "brand": "东方红",
+    "title": "上柴机型后动力输出和电控悬挂失电时分别核对哪只保险",
+    "summary": "先辨认受影响的是后动力输出还是电控悬挂。上柴十六档保险盒把后动力输出和差速锁列在 F09，额定 10 A。电控悬挂 EHR 有单独的 F16，额定 7.5 A。这个表用于定位电源回路，是否熔断仍要检查实车。",
+    "entry_type": "操作/维护知识",
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统且装相应功能。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "fuse"
+    ],
+    "part_names": [
+      "十六档保险丝盒",
+      "后动力输出供电",
+      "差速锁供电",
+      "电控悬挂供电"
+    ],
+    "pages": [
+      {
+        "page": 28,
+        "printed": "22",
+        "anchors": [
+          "保险丝盒各档功能(上柴)",
+          "差速锁、后动力输出",
+          "电控悬挂"
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=28",
+        "image": "evidence/lg-028.png",
+        "image_sha256": "c680c0450619a615a4d35fe0fb91a6ee088f336bf45fdc23296ecde0d0b39a63"
+      }
+    ],
+    "pdf_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
+    "chapter_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=28",
+    "pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-YTO-EBUY-LGOM-004"
+    ],
+    "dedup_note": "已读同机型正式知识卡正文；原网页卡未写出此图的针位或保险档位、额定值，本记录补入实装图对应关系。",
+    "part_mapping_note": "part_ids 只列现行部件表中有明确图文支持的标识，其余图中部件保留中文名。"
+  }
+]

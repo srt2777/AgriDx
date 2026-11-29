@@ -1,0 +1,25 @@
+{
+  "added_ids": [
+    "KB-KUBOTA-M7-134-174-JP-012",
+    "KB-KUBOTA-M7-134-174-JP-013"
+  ],
+  "before_entries": 11583,
+  "after_entries": 11585,
+  "sources": 177,
+  "files": [
+    "知识库/原始农机说明书/久保田/M7-131-171-JP/来源记录.md",
+    "知识库/原始农机说明书/久保田/M7-132-172-JP/来源记录.md",
+    "知识库/原始农机说明书/久保田/M7-134-174-JP/来源记录.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田-M7-134-174-报码.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl"
+  ],
+  "packet": "044",
+  "written": true,
+  "reviewed_ids": [
+    "KB-KUBOTA-M7-134-174-JP-012",
+    "KB-KUBOTA-M7-134-174-JP-013"
+  ],
+  "checked_manuals": 3
+}

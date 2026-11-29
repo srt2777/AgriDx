@@ -1,0 +1,187 @@
+{
+  "before": {
+    "entries": 11638,
+    "sources": 179,
+    "hierarchy": 11638
+  },
+  "after": {
+    "entries": 11650,
+    "sources": 187,
+    "hierarchy": 11650
+  },
+  "added_entries": [
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R2",
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S1R4",
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R5",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R1",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R5",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4",
+    "KB-TRIAL-WD-WG2604-202001032-S1R1",
+    "KB-TRIAL-WD-WG2604-202001032-S1R3",
+    "KB-TRIAL-WD-WG2604-202001032-S2R3",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R1",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R3",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S2R2"
+  ],
+  "added_sources": [
+    "SRC-TRIAL-YTO-LX1200-LT11GK0121",
+    "SRC-APPRAISAL-YTO-LX1200-B2013TJ02086",
+    "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+    "SRC-APPRAISAL-LV-M1404-X-GT202037225",
+    "SRC-TRIAL-WD-WG2604-202001032",
+    "SRC-APPRAISAL-WD-WG2604-JS2020TJ01046",
+    "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+    "SRC-APPRAISAL-DF-DF1404-X1-JS2022TJ01042"
+  ],
+  "new_hierarchy_rows": [
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R2",
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S1R4",
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R5",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R1",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R5",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4",
+    "KB-TRIAL-WD-WG2604-202001032-S1R1",
+    "KB-TRIAL-WD-WG2604-202001032-S1R3",
+    "KB-TRIAL-WD-WG2604-202001032-S2R3",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R1",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R3",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S2R2"
+  ],
+  "original_sha256": {
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "fbb9b362ac07238fb6db835f89990006b20ed10d0930026ebdba55ca425945ce",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "9ce6cff8000c308bd4dab0c86bb267c49b170a60d852231ad02e4c6a93b333ee",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json": "e7686b0350e4188e1df9d97eb1161296bb9295043a300133e2d6b1c22bee7ad4"
+  },
+  "dedup": {
+    "other_entries": 11638,
+    "other_sources": 179,
+    "other_cards": 233,
+    "report_serial_hash_or_attachment_hits": 0,
+    "model_hours_fault_cause_hits": 0
+  },
+  "changed_files": {
+    "知识库/原始农机说明书/东方红/LX1200-LT11GK0121/来源记录.md": {
+      "before": null,
+      "after": "7f84de3cd0e40d3f7265d0138173cfad7c2163075ff413c68ca0da7f5b5b818e"
+    },
+    "知识库/原始农机说明书/东方红/LX1200-B2013TJ02086/来源记录.md": {
+      "before": null,
+      "after": "450f9639ed62a2681f131e1ec4d829c4c3f49a4f41fcd2ee7b81a356d9b18fc5"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LX1200-LT11GK0121-可靠性试验.md": {
+      "before": null,
+      "after": "61a5598f0bb5f6d556983d17da8a5ddb2e8e252337be6579b8efe727154972b1"
+    },
+    "知识库/原始农机说明书/雷沃/M1404-X-NJJC20180802-BK/来源记录.md": {
+      "before": null,
+      "after": "d52ddd7b3d50bbc97bbb1a0b983be0aaad7d290fced88a7f7f3133283e24fc54"
+    },
+    "知识库/原始农机说明书/雷沃/M1404-5X-GT202037225/来源记录.md": {
+      "before": null,
+      "after": "d0baf89301ce2a5caf3d80d22a6c8c7177c3b9579b8bbb6d810eeed6be6ef898"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-M1404-X-NJJC20180802-BK-可靠性试验.md": {
+      "before": null,
+      "after": "cc99376b773b6e6499b784b301e4ad9f114de795c487c39e185cc49f9654207c"
+    },
+    "知识库/原始农机说明书/沃得/WG2604-202001032/来源记录.md": {
+      "before": null,
+      "after": "09c8bfba0d3b22e29244c4f1c1206e8930033808ed75dad086656f9b41719f54"
+    },
+    "知识库/原始农机说明书/沃得/WG2404-JS2020TJ01046/来源记录.md": {
+      "before": null,
+      "after": "e98d66c44a31eec7c110cb94eb2fc52415fa38504a3c309b376be2ac27c53e0a"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md": {
+      "before": null,
+      "after": "8922cc3f53d80780147568788a86bff6e607ce74e05156b99107b552cc865d59"
+    },
+    "知识库/原始农机说明书/东风/DF1404-X1-YH2021WJ01225/来源记录.md": {
+      "before": null,
+      "after": "a1863d5dfd2cee2d28e42ea05a5556216f5ab29e2c3da755e7600d85ca32873a"
+    },
+    "知识库/原始农机说明书/东风/DF1404-X1-JS2022TJ01042/来源记录.md": {
+      "before": null,
+      "after": "a7362fce494ed97acb9ac84b5be51977568b89433b604d0041bb872059f10745"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF1404-X1-YH2021WJ01225-可靠性试验.md": {
+      "before": null,
+      "after": "f91f421b74a1a1795b4f00da8ea13032818f7c3abe4dfbf424715f8d1759e0ab"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": {
+      "before": "fbb9b362ac07238fb6db835f89990006b20ed10d0930026ebdba55ca425945ce",
+      "after": "5fcc339e65220096748a5d3f081502bf0fbd6ff23297aea2194036fc2ae5e5b6"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": {
+      "before": "9ce6cff8000c308bd4dab0c86bb267c49b170a60d852231ad02e4c6a93b333ee",
+      "after": "20649fbc530b1f0154cb9e6dd3d2503b53a9e8275507a87befd59d9b82a1192f"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json": {
+      "before": "e7686b0350e4188e1df9d97eb1161296bb9295043a300133e2d6b1c22bee7ad4",
+      "after": "3ac30fc000feb35a618717f9a79cfc7ae7f7b12c6e796adba07652a913651e65"
+    }
+  },
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "write": false,
+  "packet_sha256": {
+    "audit.json": "795f9a14564e9e02499aeb218e2a9610cdd57959de18d15420eaa9772636e286",
+    "checks.json": "fc5e7d97593f76799b124a8bbc65d6428e4c56b89bd63dd5b80d69639ef18dd5",
+    "validation.json": "f05d683959d83aed84b10c1ba8b096aa545ae16b6c90555f4eae53a3a0a612f9",
+    "review.json": "bce6713f0c24c947cb6ba781fd049abead7f5ffca57e63a9c9c07b92092add28"
+  },
+  "verification": {
+    "status": "pass",
+    "verified_at": "2026-11-24T12:35:46+08:00",
+    "controls_matched": 12,
+    "tested_machines": 8,
+    "distinct_models": 4,
+    "matched_filing_link_pairs": 4,
+    "render_library": "PyMuPDF 1.28.2",
+    "verified_unique_document_pages": 36,
+    "local_original_and_render_hashes_matched": {
+      "LT11GK0121": {
+        "sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+        "pages": 7,
+        "raw_bytes": 1958516
+      },
+      "B2013TJ02086": {
+        "sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+        "pages": 4,
+        "raw_bytes": 5481958
+      },
+      "NJJC20180802-BK": {
+        "sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+        "pages": 5,
+        "raw_bytes": 2893511
+      },
+      "GT202037225": {
+        "sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+        "pages": 3,
+        "raw_bytes": 1342956
+      },
+      "202001032": {
+        "sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+        "pages": 6,
+        "raw_bytes": 864074
+      },
+      "JS2020TJ01046": {
+        "sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+        "pages": 3,
+        "raw_bytes": 1008080
+      },
+      "YH2021WJ01225": {
+        "sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+        "pages": 5,
+        "raw_bytes": 2609159
+      },
+      "JS2022TJ01042": {
+        "sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+        "pages": 3,
+        "raw_bytes": 520175
+      }
+    },
+    "post_test_rows_attached_to_cases": 5,
+    "documented_immediate_repair_retests": 0,
+    "live_product_retrieval_executed": false
+  }
+}

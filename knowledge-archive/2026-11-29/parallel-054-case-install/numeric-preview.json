@@ -1,0 +1,15 @@
+{
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "write": false,
+  "patch_sha256": "b5d94afcdcb18919729f6c7ffbd2dfbc496bfe8c3c411f840985206b233c8396",
+  "files": {
+    "server/knowledge/trial-reports.ts": {
+      "before": "0ec8219e3225c58b53548a7c6aa3492361f62a6382a96a30f836a2173ab03063",
+      "after": "c561b0a05f96f782877abda939dd710d0cdcb405e7da950eaf5412c7dc251f3b"
+    },
+    "tests/knowledge-trial-report-scope.test.ts": {
+      "before": "ea857ef551c07927a889cb9e7fdde40681b29b03c50d9b77ebab3a22738db699",
+      "after": "063be120d4afb1d1305b940552dab5be629ce46d377f31fb3f63fdcc028187ba"
+    }
+  }
+}

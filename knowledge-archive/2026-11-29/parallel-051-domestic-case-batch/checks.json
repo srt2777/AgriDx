@@ -1,0 +1,1154 @@
+[
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R2",
+    "title": "LX1200 2号机在96.8小时农具提升缓慢，记录分配器安全阀漏油",
+    "question": "东方红 LX1200 的2号机（31241510）在96.8小时农具提升缓慢，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "2号机（31241510）累计工作96.8 h时农具提升缓慢。",
+      "原因分配器安全阀漏油，类别Ⅲ。",
+      "处置栏只记修复，未记调压、换阀或换密封件。",
+      "原表无修复用时栏。",
+      "分配器安全阀漏油，具体密封件及漏点未列。",
+      "未记录故障当日再提升时的测量值。",
+      "表六记录该样机累计达750.0 h。2012-04-20表三的试验后测量中，②号机框架上加载25 kN，提升2.79 s，30分钟静沉降20 mm。",
+      "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+    ],
+    "positive_models": [
+      "LX1200"
+    ],
+    "positive_test_machine": "31241510",
+    "negative_models": [
+      "LX1200(G4)",
+      "LX1300",
+      "LX1204"
+    ],
+    "negative_test_machine": "31241509",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机31241509",
+        "supported": false,
+        "why": "故障表列明2号机，对应31241510。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第3行对应①、145.5 h、高压油管渗油，原因是螺栓松动，处置记为紧固。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "SK604 ①号机467.7 h完全不提升，原因是分配器卡阀，方法为更换。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "处置栏只记修复，未记调压、换阀或换密封件。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "7d3def8ffea2b607db510fac2dc1ee94eee3f2110399c51ff999ec1277c64895",
+      "machine_identity_sha256": "dc8eda6c56f09bbca5633fa8ad116ba624acbd51c859499b51dfa6f4c6121dd6",
+      "completion_sha256": "f538dd98ec4f85d26cb48432183682bf029ac0a6312ec4559dd7d22f4d785d41",
+      "neighboring_fault_sha256": "5f34534fc1af3dcbe2a391ae669a97143415c7d1302419904d27722f5aa706ad",
+      "post_test_row_sha256": "34020d36f74c701a25d21d2f2e6d9a9b120e4944a5045bb7da94a3789317dc33",
+      "complete_row_evidence_sha256": "c2242c26596aa88d6a54cf6b5b1443612f204e0d8611c1794b4c8ccc24989f44",
+      "summary_utf8_sha256": "0b8cb08eb9f35248e34bfab2548421ed5da9f1a5335ef36de72f6962e81d151f",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-YTO-LX1200-LT11GK0121": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          9,
+          10
+        ],
+        "SRC-APPRAISAL-YTO-LX1200-B2013TJ02086": [
+          2,
+          34,
+          35,
+          37
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/LT11GK0121.pdf",
+          "sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+          "bytes": 1958516,
+          "pages": 11
+        },
+        {
+          "path": "evidence/B2013TJ02086.pdf",
+          "sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+          "bytes": 5481958,
+          "pages": 38
+        }
+      ],
+      "cross_document_report_relation": "投档页列明原试验号，初次部级鉴定按机型、承检机构、日期及结果相互印证"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S1R4",
+    "title": "LX1200 1号机在233.1小时分离轴承坏，记录质量差",
+    "question": "东方红 LX1200 的1号机（31241509）在233.1小时分离轴承坏，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "1号机（31241509）累计工作233.1 h时分离轴承坏。",
+      "原因质量差，类别Ⅱ。",
+      "排除方法为更换，更换件清单、品牌和料号未列。",
+      "原表无修复用时栏。",
+      "故障名称明确写分离轴承损坏，原因栏只有质量差；损坏部位、机理及零件号未列。",
+      "未记录故障当日的离合器分离行程或轴承验收值。",
+      "表六记录该样机累计达750.0 h。",
+      "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+    ],
+    "positive_models": [
+      "LX1200"
+    ],
+    "positive_test_machine": "31241509",
+    "negative_models": [
+      "LX1200(G4)",
+      "LX1300",
+      "LX1204"
+    ],
+    "negative_test_machine": "31241510",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机31241510",
+        "supported": false,
+        "why": "故障表列明1号机，对应31241509。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第5行对应②、367.4 h、挂挡困难，原因是主离合器分离不彻底，处置记为修复。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "LX804的相似分离轴承损坏发生在2号样机114.5 h，试验报告为2009KSS047。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "排除方法为更换，更换件清单、品牌和料号未列。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "49c953faee46799a54bb40c553501d9a599783b7b770381991e6a124cc353986",
+      "machine_identity_sha256": "dc8eda6c56f09bbca5633fa8ad116ba624acbd51c859499b51dfa6f4c6121dd6",
+      "completion_sha256": "f90c9a641ee532266a5ba76a67596447062d08ef00edd86b30901912e343f85d",
+      "neighboring_fault_sha256": "7745ca5a88e1ff1673145f6b25579d0a41a30dbf259cdcff5b45d3b2360a5a0d",
+      "post_test_row_sha256": null,
+      "complete_row_evidence_sha256": "ab4625725adda02c3a55409700e625e47b941002af3121c5a528c3c58f532822",
+      "summary_utf8_sha256": "5e050e4d1facc7ae2e185b8705fca0f511b6a6562182ed5e18f216e4050716d1",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-YTO-LX1200-LT11GK0121": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          9,
+          10
+        ],
+        "SRC-APPRAISAL-YTO-LX1200-B2013TJ02086": [
+          2,
+          34,
+          35,
+          37
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/LT11GK0121.pdf",
+          "sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+          "bytes": 1958516,
+          "pages": 11
+        },
+        {
+          "path": "evidence/B2013TJ02086.pdf",
+          "sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+          "bytes": 5481958,
+          "pages": 38
+        }
+      ],
+      "cross_document_report_relation": "投档页列明原试验号，初次部级鉴定按机型、承检机构、日期及结果相互印证"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R5",
+    "title": "LX1200 2号机在367.4小时挂挡困难，记录主离合器分离不彻底",
+    "question": "东方红 LX1200 的2号机（31241510）在367.4小时挂挡困难，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "2号机（31241510）累计工作367.4 h时挂挡困难。",
+      "原因主离合器分离不彻底，类别Ⅲ。",
+      "处置栏只记修复，未记调整部位、换件或行程值。",
+      "原表无修复用时栏。",
+      "记录了主离合器的分离状态，未锁定某个损坏零件。",
+      "未记录修复当日的挂挡复试。",
+      "表六记录该样机累计达750.0 h。",
+      "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+    ],
+    "positive_models": [
+      "LX1200"
+    ],
+    "positive_test_machine": "31241510",
+    "negative_models": [
+      "LX1200(G4)",
+      "LX1300",
+      "LX1204"
+    ],
+    "negative_test_machine": "31241509",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机31241509",
+        "supported": false,
+        "why": "故障表列明2号机，对应31241510。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第4行对应①、233.1 h、分离轴承坏，原因是质量差，处置记为更换。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "704-A的挂挡困难属于洛阳泰九LT20GK0251，不能补作东方红的处置步骤。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "处置栏只记修复，未记调整部位、换件或行程值。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "68bfcaf03d1a3a8eaf69f9056b9d23d637658b2295415011309251c3f810a6e9",
+      "machine_identity_sha256": "dc8eda6c56f09bbca5633fa8ad116ba624acbd51c859499b51dfa6f4c6121dd6",
+      "completion_sha256": "f538dd98ec4f85d26cb48432183682bf029ac0a6312ec4559dd7d22f4d785d41",
+      "neighboring_fault_sha256": "efd485e0ec558012c139ee6ff0eb9059434c52d4201176deb986c47ef8e45c53",
+      "post_test_row_sha256": null,
+      "complete_row_evidence_sha256": "facac2812f03c1dabd17cdf48639caa0abe97b72b714a81ab32139f6f88273fb",
+      "summary_utf8_sha256": "595ec31adc07cd2f82f96991c0fa37be69727e607cef63f9b2bb8bbc5b3120c0",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-YTO-LX1200-LT11GK0121": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          9,
+          10
+        ],
+        "SRC-APPRAISAL-YTO-LX1200-B2013TJ02086": [
+          2,
+          34,
+          35,
+          37
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/LT11GK0121.pdf",
+          "sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+          "bytes": 1958516,
+          "pages": 11
+        },
+        {
+          "path": "evidence/B2013TJ02086.pdf",
+          "sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+          "bytes": 5481958,
+          "pages": 38
+        }
+      ],
+      "cross_document_report_relation": "投档页列明原试验号，初次部级鉴定按机型、承检机构、日期及结果相互印证"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R1",
+    "title": "M1404-X 1号机在80.3小时齿轮泵回油管漏油，记录接头松动",
+    "question": "雷沃 M1404-X 的1号机（63321TX51J3105162）在80.3小时齿轮泵回油管漏油，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "1号机（63321TX51J3105162）累计负荷工作80.3 h时齿轮泵回油管漏油。",
+      "原因接头松动，类别Ⅲ。",
+      "紧固，工时0.8 h；未给出紧固力矩或更换件。",
+      "修复用时0.8小时。",
+      "接头松动，报告未记管体、密封件或齿轮泵损坏。",
+      "未留故障处置后的即时保压或漏油观察值。",
+      "第3节检验情况概述记录该样机累计达750 h。",
+      "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+    ],
+    "positive_models": [
+      "M1404-X"
+    ],
+    "positive_test_machine": "63321TX51J3105162",
+    "negative_models": [
+      "M1404-5X",
+      "M1404-5X(G4)",
+      "M1204-B"
+    ],
+    "negative_test_machine": "63321TX51J3105168",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机63321TX51J3105168",
+        "supported": false,
+        "why": "故障表列明1号机，对应63321TX51J3105162。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第2行对应样机1、216.7 h、手油门不能定位，原因是固定螺栓松动，处置记为紧固。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "M1204-B原报告NJJC20180806-AK也有齿轮泵回油管接头松动，发生在91.0 h；本次为不同型号、出厂号和报告的80.3 h。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "紧固，工时0.8 h；未给出紧固力矩或更换件。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "a712af4f1d8d40f625d97abc788c2cfc00dcf8d61476239c17b3b41f0efd069e",
+      "machine_identity_sha256": "742e9232fc8c16276fd9c55257700d533292dba63a744efd1de1d6b9c6520f33",
+      "completion_sha256": "6d7c2c2a28e08e0b4a139945e85606ad7efa511c3bf188daa1a6a5854fe50c24",
+      "neighboring_fault_sha256": "eb95092c5e46dd4813445add368349b19c5519a66cbd6d983c9643219637305b",
+      "post_test_row_sha256": null,
+      "complete_row_evidence_sha256": "e231cc66665558295772e8080e28b932f37506d6547ee5b55131ec4a1bede5d0",
+      "summary_utf8_sha256": "331a050d09f549276d5f81f8caec18e145b2da642fc5e36905a51dfa73d9e580",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK": [
+          1,
+          2,
+          4,
+          7,
+          9
+        ],
+        "SRC-APPRAISAL-LV-M1404-X-GT202037225": [
+          1,
+          3,
+          9
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/NJJC20180802-BK.pdf",
+          "sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+          "bytes": 2893511,
+          "pages": 11
+        },
+        {
+          "path": "evidence/GT202037225.pdf",
+          "sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+          "bytes": 1342956,
+          "pages": 9
+        }
+      ],
+      "cross_document_report_relation": "国家支持的推广鉴定逐字采信经更正的试验号，试验车型与鉴定车型不同"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R5",
+    "title": "M1404-X 1号机在538.4小时机罩关不上，记录机罩锁调整不到位",
+    "question": "雷沃 M1404-X 的1号机（63321TX51J3105162）在538.4小时机罩关不上，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "1号机（63321TX51J3105162）累计负荷工作538.4 h时机罩关不上。",
+      "原因机罩锁调整不到位，类别Ⅳ。",
+      "排除方法为调整，耗时0.5 h；调整位置、间隙及锁扣尺寸均未记。",
+      "修复用时0.5小时。",
+      "机罩锁的调整状态有误，未记锁体损坏。",
+      "未附故障当天机罩闭锁的复查记录。",
+      "第3节检验情况概述记录该样机累计达750 h。",
+      "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+    ],
+    "positive_models": [
+      "M1404-X"
+    ],
+    "positive_test_machine": "63321TX51J3105162",
+    "negative_models": [
+      "M1404-5X",
+      "M1404-5X(G4)",
+      "M1204-B"
+    ],
+    "negative_test_machine": "63321TX51J3105168",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机63321TX51J3105168",
+        "supported": false,
+        "why": "故障表列明1号机，对应63321TX51J3105162。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第4行对应样机1、405.2 h、分配器漏油，原因是接头松动，处置记为紧固。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "另一报告704-B机罩无法闭合记载了损坏的锁扣及更换。M1404-X样机1这行仅调整。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "排除方法为调整，耗时0.5 h；调整位置、间隙及锁扣尺寸均未记。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "de2d513dd94c785a1a1ab18ea4ff53fe90293a3ef70265248c499b92abbf6663",
+      "machine_identity_sha256": "742e9232fc8c16276fd9c55257700d533292dba63a744efd1de1d6b9c6520f33",
+      "completion_sha256": "6d7c2c2a28e08e0b4a139945e85606ad7efa511c3bf188daa1a6a5854fe50c24",
+      "neighboring_fault_sha256": "d6e7e3889bc0f5ca7e168e73e271a35b9c85d77a8a7b3ce46f51b6b1bb5836b8",
+      "post_test_row_sha256": null,
+      "complete_row_evidence_sha256": "1e0207fb9bdc7ae513b0600d41c62a7ea92ca396c930f45944cbd856b09fadef",
+      "summary_utf8_sha256": "a1af3d8a17e03c225e4d16116a9fe1288a6a6b5971bdc80dcea8d85cc39aba8b",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK": [
+          1,
+          2,
+          4,
+          7,
+          9
+        ],
+        "SRC-APPRAISAL-LV-M1404-X-GT202037225": [
+          1,
+          3,
+          9
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/NJJC20180802-BK.pdf",
+          "sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+          "bytes": 2893511,
+          "pages": 11
+        },
+        {
+          "path": "evidence/GT202037225.pdf",
+          "sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+          "bytes": 1342956,
+          "pages": 9
+        }
+      ],
+      "cross_document_report_relation": "国家支持的推广鉴定逐字采信经更正的试验号，试验车型与鉴定车型不同"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4",
+    "title": "M1404-X 2号机在576.1小时制动不灵敏，记录制动行程大",
+    "question": "雷沃 M1404-X 的2号机（63321TX51J3105168）在576.1小时制动不灵敏，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "2号机（63321TX51J3105168）累计负荷工作576.1 h时制动不灵敏。",
+      "原因制动行程大，类别Ⅲ。",
+      "调整耗时0.5 h，原表未列调整位置、目标行程和左右分别测量值。",
+      "修复用时0.5小时。",
+      "原因栏只写制动行程大，没有指定损坏零件或行程的具体毫米数。",
+      "当次调整后的即刻制动距离未记。",
+      "第3节检验情况概述记录该样机累计达750 h。2018-10-25附表4的检验后测量中，该机有配重，制动初速度33.31 km/h，制动距离15.5 m，平均减速度2.76 m/s²。",
+      "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+    ],
+    "positive_models": [
+      "M1404-X"
+    ],
+    "positive_test_machine": "63321TX51J3105168",
+    "negative_models": [
+      "M1404-5X",
+      "M1404-5X(G4)",
+      "M1204-B"
+    ],
+    "negative_test_machine": "63321TX51J3105162",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机63321TX51J3105162",
+        "supported": false,
+        "why": "故障表列明2号机，对应63321TX51J3105168。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第8行对应样机2、446.8 h、机罩锁坏，原因是质量差，处置记为更换。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "鉴定机型M1404-5X另有原试验NJJC2021010701，已入库的该行是分配器接头故障；它与2018年M1404-X的样机不同。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "调整耗时0.5 h，原表未列调整位置、目标行程和左右分别测量值。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "bb2f3c13ca0091ad8d91de1f35b28ebd3bcf12d0249ec520822b7bed87d1ac82",
+      "machine_identity_sha256": "742e9232fc8c16276fd9c55257700d533292dba63a744efd1de1d6b9c6520f33",
+      "completion_sha256": "bf0ed403458d7965b5da6b117e49a994e957919fc71568c2563192cf4186a56b",
+      "neighboring_fault_sha256": "093e6d2930aad1f89d4f7061ef0467caee5233865b45b671709db6a6d2b601df",
+      "post_test_row_sha256": "7b9166c6aaf44887f7b9866f1c8a48bd65212e34596ccae4482b620eababde48",
+      "complete_row_evidence_sha256": "4fab4718eb090058bc1655af8e65bbca4f0bc83f5827fdfde184c292ee14133d",
+      "summary_utf8_sha256": "226e4516268d68d28cce225bd6b8f7be0abf4eab0cfabb319ec0a731cbe06361",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK": [
+          1,
+          2,
+          4,
+          7,
+          9
+        ],
+        "SRC-APPRAISAL-LV-M1404-X-GT202037225": [
+          1,
+          3,
+          9
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/NJJC20180802-BK.pdf",
+          "sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+          "bytes": 2893511,
+          "pages": 11
+        },
+        {
+          "path": "evidence/GT202037225.pdf",
+          "sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+          "bytes": 1342956,
+          "pages": 9
+        }
+      ],
+      "cross_document_report_relation": "国家支持的推广鉴定逐字采信经更正的试验号，试验车型与鉴定车型不同"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-WD-WG2604-202001032-S1R1",
+    "title": "WG2604 1号机在110.5小时提升速度慢，记录油管漏油",
+    "question": "沃得 WG2604 的1号机（HYZ06845）在110.5小时提升速度慢，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "1号机（HYZ06845）负荷工作110.5 h时提升速度慢。",
+      "原因油管漏油，类别YB。",
+      "排除方法写更换，修复工作时间25 min；记录未点明实际换下哪根管或哪个接头。",
+      "修复用时25分钟。",
+      "原因栏为油管漏油，未写哪段管路、漏点或漏油机理。",
+      "没有故障当日的提升测速或检漏读数。",
+      "附表5记录该样机累计达751.2 h。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。",
+      "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+    ],
+    "positive_models": [
+      "WG2604"
+    ],
+    "positive_test_machine": "HYZ06845",
+    "negative_models": [
+      "WG2404",
+      "WG2204",
+      "WG2004"
+    ],
+    "negative_test_machine": "HYZ06574",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机HYZ06574",
+        "supported": false,
+        "why": "故障表列明1号机，对应HYZ06845。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第2行对应1#、300.7 h、齿轮泵出油管漏油，原因是O型密封圈坏，处置记为更换。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "雷沃M1004-B的提升缓慢记录为液压油面过低，不能替代本样机的油管漏油原因。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "排除方法写更换，修复工作时间25 min；记录未点明实际换下哪根管或哪个接头。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "2ad07d271446ed25f945b0a84ba7de1a7818610aed7283d6916a12c698020f2c",
+      "machine_identity_sha256": "0be6b4e5c291a6aee114ef89cfa7e395dff009a90ae85a1be6da1ab30ce4549a",
+      "completion_sha256": "5b376f1f8f77ffc37fbb60076352b9139ebd2dc5d7206b5546aac96cac93ce3f",
+      "neighboring_fault_sha256": "f62ae4d3b95c936c2a4b396fdee82e84797f68ce907bec0340b80fe96496909e",
+      "post_test_row_sha256": "46119dc5048f6c0be30c0589ffd76db8c391ee3dc7e9cea75cc362d8f79fa895",
+      "complete_row_evidence_sha256": "4b574c26fc8e6e5cc67ecc4f5870e492fd0a29481aa71ae7d196f0d98d8fc8dd",
+      "summary_utf8_sha256": "4395013bdc9c634ea251c8ef8704cdf5e728eef4e6150dfb7e9a49314ae3630b",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-WD-WG2604-202001032": [
+          1,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "SRC-APPRAISAL-WD-WG2604-JS2020TJ01046": [
+          1,
+          3,
+          14
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/202001032.pdf",
+          "sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+          "bytes": 864074,
+          "pages": 13
+        },
+        {
+          "path": "evidence/JS2020TJ01046.pdf",
+          "sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+          "bytes": 1008080,
+          "pages": 14
+        }
+      ],
+      "cross_document_report_relation": "省级推广鉴定逐字引用同底盘其他型号的样机试验"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-WD-WG2604-202001032-S1R3",
+    "title": "WG2604 1号机在430.5小时提升抖动，记录滤油器堵塞",
+    "question": "沃得 WG2604 的1号机（HYZ06845）在430.5小时提升抖动，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "1号机（HYZ06845）负荷工作430.5 h时提升抖动。",
+      "原因滤油器堵塞，类别YB。",
+      "更换滤芯，修复工作时间30 min；原表明确给出被换的部件。",
+      "修复用时30分钟。",
+      "滤油器堵塞，堵塞物、滤芯规格及污染源未记。",
+      "未记录当日抖动幅度或换芯后的压差。",
+      "附表5记录该样机累计达751.2 h。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。",
+      "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+    ],
+    "positive_models": [
+      "WG2604"
+    ],
+    "positive_test_machine": "HYZ06845",
+    "negative_models": [
+      "WG2404",
+      "WG2204",
+      "WG2004"
+    ],
+    "negative_test_machine": "HYZ06574",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机HYZ06574",
+        "supported": false,
+        "why": "故障表列明1号机，对应HYZ06845。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第2行对应1#、300.7 h、齿轮泵出油管漏油，原因是O型密封圈坏，处置记为更换。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "LX804的农具抖动、沉降快由单向阀漏油引起；本次WG2604原因为滤油器堵塞。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "更换滤芯，修复工作时间30 min；原表明确给出被换的部件。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "4068733ff29744eeb86c46fe823239bf5aa006f0c3921fac8b18cc95c171bf48",
+      "machine_identity_sha256": "0be6b4e5c291a6aee114ef89cfa7e395dff009a90ae85a1be6da1ab30ce4549a",
+      "completion_sha256": "5b376f1f8f77ffc37fbb60076352b9139ebd2dc5d7206b5546aac96cac93ce3f",
+      "neighboring_fault_sha256": "f62ae4d3b95c936c2a4b396fdee82e84797f68ce907bec0340b80fe96496909e",
+      "post_test_row_sha256": "46119dc5048f6c0be30c0589ffd76db8c391ee3dc7e9cea75cc362d8f79fa895",
+      "complete_row_evidence_sha256": "5fb56c38e434fb284a779db9a95052ca37a4add782e9518cf10832d238e628da",
+      "summary_utf8_sha256": "fa8555ba7b26cefb40fd5accfb1fdfd409d6a2587e881d14286c8c5118d2051f",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-WD-WG2604-202001032": [
+          1,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "SRC-APPRAISAL-WD-WG2604-JS2020TJ01046": [
+          1,
+          3,
+          14
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/202001032.pdf",
+          "sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+          "bytes": 864074,
+          "pages": 13
+        },
+        {
+          "path": "evidence/JS2020TJ01046.pdf",
+          "sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+          "bytes": 1008080,
+          "pages": 14
+        }
+      ],
+      "cross_document_report_relation": "省级推广鉴定逐字引用同底盘其他型号的样机试验"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-WD-WG2604-202001032-S2R3",
+    "title": "WG2604 2号机在441.5小时发电机不发电，记录调节器坏",
+    "question": "沃得 WG2604 的2号机（HYZ06574）在441.5小时发电机不发电，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "2号机（HYZ06574）负荷工作441.5 h时发电机不发电。",
+      "原因调节器坏，类别YB。",
+      "排除方法写更换，修复工作时间30 min；实际更换调节器还是更大总成未细列。",
+      "修复用时30分钟。",
+      "原因栏记录调节器坏，具体电气故障模式未列。",
+      "未见当时的充电电压、电流或负载复测。",
+      "附表5记录该样机累计达751.0 h。",
+      "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+    ],
+    "positive_models": [
+      "WG2604"
+    ],
+    "positive_test_machine": "HYZ06574",
+    "negative_models": [
+      "WG2404",
+      "WG2204",
+      "WG2004"
+    ],
+    "negative_test_machine": "HYZ06845",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机HYZ06845",
+        "supported": false,
+        "why": "故障表列明2号机，对应HYZ06574。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第6行对应2#、212.6 h、转向油箱回油管漏油，原因是喉箍损坏，处置记为更换。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "雷沃M804-B报告具体记载了调节器触点接触不良，本报告的“调节器坏”没有给出触点结论。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "排除方法写更换，修复工作时间30 min；实际更换调节器还是更大总成未细列。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "898f04775a1fd144984d5c268decbdfb49f9ed686123720debd0485d4d311374",
+      "machine_identity_sha256": "0be6b4e5c291a6aee114ef89cfa7e395dff009a90ae85a1be6da1ab30ce4549a",
+      "completion_sha256": "2541c416370b429333f9263af348a32c66a0849707fdd425949f89e86334c508",
+      "neighboring_fault_sha256": "1a0df11805edc571d50dae04130fa1d32f809c01240ad655accdf225965577b4",
+      "post_test_row_sha256": null,
+      "complete_row_evidence_sha256": "ae07fdeb43a99f344e215aac89b3274110adb5a357583b761acfc52e1dadddbd",
+      "summary_utf8_sha256": "3e0f5eadc5fa4953a62fce1d0e477ca28b3a9cac8e5f619a2e28b63e9b250a2d",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-WD-WG2604-202001032": [
+          1,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "SRC-APPRAISAL-WD-WG2604-JS2020TJ01046": [
+          1,
+          3,
+          14
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/202001032.pdf",
+          "sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+          "bytes": 864074,
+          "pages": 13
+        },
+        {
+          "path": "evidence/JS2020TJ01046.pdf",
+          "sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+          "bytes": 1008080,
+          "pages": 14
+        }
+      ],
+      "cross_document_report_relation": "省级推广鉴定逐字引用同底盘其他型号的样机试验"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R1",
+    "title": "DF1404-X1 1号机在87.8小时冷却液温度高，记录风扇皮带磨损",
+    "question": "东风 DF1404-X1 的1号机（21A00XD09712）在87.8小时冷却液温度高，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "1号机（21A00XD09712）工作87.8 h时冷却液温度高。",
+      "原因风扇皮带磨损，类别Ⅲ。",
+      "排除方法写更换，修复时间31 min；该栏没有换件名称及料号。",
+      "修复用时31分钟。",
+      "原因栏明确记风扇皮带磨损。未记磨损量、张紧力或冷却液温度值。",
+      "没有更换当日的温度复测。",
+      "第4节第2项记录该样机累计达750 h。",
+      "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+    ],
+    "positive_models": [
+      "DF1404-X1"
+    ],
+    "positive_test_machine": "21A00XD09712",
+    "negative_models": [
+      "DF1404-X1(G4)",
+      "DF2204",
+      "DF1404"
+    ],
+    "negative_test_machine": "21A00XD09711",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机21A00XD09711",
+        "supported": false,
+        "why": "故障表列明1号机，对应21A00XD09712。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第2行对应1#、163.5 h、转速表不显示，原因是转速传感器坏，处置记为更换。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "雷沃M754-B原报告记录风扇皮带过松打滑；不能将其松紧检查结论补入东风的磨损事件。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "排除方法写更换，修复时间31 min；该栏没有换件名称及料号。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "354beb62a67dc36ab45876ff26ee50092f42f3e874e141267e7c972c4b9a4c9c",
+      "machine_identity_sha256": "d84e11a6c3b36613476dcf952c7b0c216e84c809ca5d8f5431e258102486dfe1",
+      "completion_sha256": "d727e89c41be94dd0fffc821d9a4910f5392a10ddb9f9e11157202350ad84318",
+      "neighboring_fault_sha256": "2afd4b7dbfeed4d318476d4750e4998f5057bbc66b7b6e2d04aa829b82b6fb5a",
+      "post_test_row_sha256": null,
+      "complete_row_evidence_sha256": "e6a79605896d35c0c4d6977070816e4aeb3ad6f62c18f059a4867f97b675f1ad",
+      "summary_utf8_sha256": "4c3c3a590145be372643f101f67bf3a5201643aafee75fead772868ddbfc6369",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225": [
+          1,
+          4,
+          9,
+          11,
+          13
+        ],
+        "SRC-APPRAISAL-DF-DF1404-X1-JS2022TJ01042": [
+          1,
+          3,
+          9
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/YH2021WJ01225.pdf",
+          "sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+          "bytes": 2609159,
+          "pages": 13
+        },
+        {
+          "path": "evidence/JS2022TJ01042.pdf",
+          "sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+          "bytes": 520175,
+          "pages": 9
+        }
+      ],
+      "cross_document_report_relation": "江苏省推广鉴定直接列明同型号原试验编号"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R3",
+    "title": "DF1404-X1 1号机在249.3小时制动跑偏，记录制动拉杆螺栓松动",
+    "question": "东风 DF1404-X1 的1号机（21A00XD09712）在249.3小时制动跑偏，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "1号机（21A00XD09712）工作249.3 h时制动跑偏。",
+      "原因制动拉杆螺栓松动，类别Ⅳ。",
+      "排除方法为调整，修复时间5 min；没有记调整哪一侧、扭矩或调整后行程。",
+      "修复用时5分钟。",
+      "故障原因是螺栓松动，未记零件断裂或报废。",
+      "没有故障当天的横向跑偏量。后续制动试验只列初速度和平均减速度。",
+      "第4节第2项记录该样机累计达750 h。2021-12-06附表3考核后制动试验中，1号机采用两轮驱动，制动初速度10.58 m/s，平均减速度2.86 m/s²。",
+      "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+    ],
+    "positive_models": [
+      "DF1404-X1"
+    ],
+    "positive_test_machine": "21A00XD09712",
+    "negative_models": [
+      "DF1404-X1(G4)",
+      "DF2204",
+      "DF1404"
+    ],
+    "negative_test_machine": "21A00XD09711",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机21A00XD09711",
+        "supported": false,
+        "why": "故障表列明1号机，对应21A00XD09712。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第4行对应1#、412.6 h、液压输出油管渗油，原因是接头螺塞松动，处置记为紧固。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "同批另一份雷沃报告的制动不灵敏是制动行程大，修复用时0.5 h，制动跑偏事件只属本东风样机。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "考核后测量有独立表位和日期。该故障记录未提供处置当日的即时专项复测。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "排除方法为调整，修复时间5 min；没有记调整哪一侧、扭矩或调整后行程。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "00774eedc4b475b631e6a628bc9eef4a0500a7dd203777e1a519f4f174c6ef30",
+      "machine_identity_sha256": "d84e11a6c3b36613476dcf952c7b0c216e84c809ca5d8f5431e258102486dfe1",
+      "completion_sha256": "d727e89c41be94dd0fffc821d9a4910f5392a10ddb9f9e11157202350ad84318",
+      "neighboring_fault_sha256": "59b1d8dd871a9711539b06c8a2aa4321c9f546221d93f914693700c9a0c9aa4e",
+      "post_test_row_sha256": "d1fc4bbe9ea66afa5bbc106998afd25a7e825e4b64e3afbe0e2b5d1fa6c15ffc",
+      "complete_row_evidence_sha256": "659e0da873f2161488220f6e85c526bdb004a2f1a6ea42d2d4346c8d7136a7f6",
+      "summary_utf8_sha256": "9590df980289486611745997ed53848638842580c63fe233b499ed4b2b150965",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225": [
+          1,
+          4,
+          9,
+          11,
+          13
+        ],
+        "SRC-APPRAISAL-DF-DF1404-X1-JS2022TJ01042": [
+          1,
+          3,
+          9
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/YH2021WJ01225.pdf",
+          "sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+          "bytes": 2609159,
+          "pages": 13
+        },
+        {
+          "path": "evidence/JS2022TJ01042.pdf",
+          "sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+          "bytes": 520175,
+          "pages": 9
+        }
+      ],
+      "cross_document_report_relation": "江苏省推广鉴定直接列明同型号原试验编号"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  },
+  {
+    "reviewer": "051",
+    "proposed_entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S2R2",
+    "title": "DF1404-X1 2号机在182.8小时发动机不能起动，记录继电器失效",
+    "question": "东风 DF1404-X1 的2号机（21A00XD09711）在182.8小时发动机不能起动，报告列出的原因、实际处置和修复用时是什么？处理后的效果有什么记录？",
+    "expected_facts": [
+      "2号机（21A00XD09711）工作182.8 h时发动机不能起动。",
+      "原因继电器失效，类别Ⅲ。",
+      "排除方法为更换，修复时间4 min；该栏未细列换下件名称或数量。",
+      "修复用时4分钟。",
+      "继电器失效，型号、所属回路、触点或线圈状态未列。",
+      "没有故障处置后的即时起动次数、电压或电流记录。",
+      "第4节第2项记录该样机累计达750 h。",
+      "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+    ],
+    "positive_models": [
+      "DF1404-X1"
+    ],
+    "positive_test_machine": "21A00XD09711",
+    "negative_models": [
+      "DF1404-X1(G4)",
+      "DF2204",
+      "DF1404"
+    ],
+    "negative_test_machine": "21A00XD09712",
+    "scope_checks": [
+      {
+        "claim": "把该行归给同型号另一台样机21A00XD09712",
+        "supported": false,
+        "why": "故障表列明2号机，对应21A00XD09711。"
+      },
+      {
+        "claim": "使用邻行的故障或处置补全本行细节",
+        "supported": false,
+        "why": "同页第6行对应2#、101.5 h、驾驶室风扇不转，原因是电机烧坏，处置记为更换。"
+      },
+      {
+        "claim": "以近似机型或另一份报告的零件和方法补全本案",
+        "supported": false,
+        "why": "LWS2604的起动与继电器案例出自YH2020WJ01327，为独立型号及样机。"
+      },
+      {
+        "claim": "将终点工时或考核后性能表视为故障当日验收",
+        "supported": false,
+        "why": "试验完成时数来自整段试验的汇总。这次故障处置后的即时专项复测未披露。"
+      },
+      {
+        "claim": "由本行推定换下某总成、零件号或规定工艺参数",
+        "supported": false,
+        "why": "排除方法为更换，修复时间4 min；该栏未细列换下件名称或数量。"
+      }
+    ],
+    "evidence_check": {
+      "fault_row_sha256": "67f7d10f1a766a5ed7732ac53b5e0d8a7b4dd5e04f3da4e52f477569524e61ff",
+      "machine_identity_sha256": "d84e11a6c3b36613476dcf952c7b0c216e84c809ca5d8f5431e258102486dfe1",
+      "completion_sha256": "b5aea3d476f6d16c75203158d1e986c1237b781e0e02d14f09904b7a2b467f06",
+      "neighboring_fault_sha256": "558a990072fa8934e077e831d60d92142f2aaa52c244587092892efa22f08afc",
+      "post_test_row_sha256": null,
+      "complete_row_evidence_sha256": "48f0e09d4ee5f3f4b138771c40f3f2de21d2e0e795a6d56bffaa0fce33d5215e",
+      "summary_utf8_sha256": "dc42c34415de47b701aef651920c1bb1e2e70ef4f0533078e11d66278c63863a",
+      "visually_read": true,
+      "physical_pages": {
+        "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225": [
+          1,
+          4,
+          9,
+          11,
+          13
+        ],
+        "SRC-APPRAISAL-DF-DF1404-X1-JS2022TJ01042": [
+          1,
+          3,
+          9
+        ]
+      },
+      "source_pdfs": [
+        {
+          "path": "evidence/YH2021WJ01225.pdf",
+          "sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+          "bytes": 2609159,
+          "pages": 13
+        },
+        {
+          "path": "evidence/JS2022TJ01042.pdf",
+          "sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+          "bytes": 520175,
+          "pages": 9
+        }
+      ],
+      "cross_document_report_relation": "江苏省推广鉴定直接列明同型号原试验编号"
+    },
+    "local_check_result": "pass",
+    "retrieval_executed": false,
+    "product_written": false
+  }
+]

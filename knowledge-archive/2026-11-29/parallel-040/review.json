@@ -1,0 +1,127 @@
+[
+  {
+    "book": "oml227172",
+    "procedure": "XL90995,1668997633720",
+    "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+    "title": "6R-2304 发动机搭铁线应检查哪些部位，固定螺钉仍很紧时怎样处理损坏的电缆",
+    "models": [
+      "6R-2304"
+    ],
+    "summary": "检查发动机搭铁线时，要逐根查看接地电缆有无磨损或破损，并确认各连接处的固定螺钉已经紧固。电缆一旦损坏，即使固定螺钉仍紧，也要更换该条电缆。图 LX364513 的箭头在照片右下方，图 LX364514 的箭头在照片左下方，分别指向示例中的电缆接头固定处。两图用于辨认六缸发动机的搭铁点，检查范围包括所有发动机接地电缆。该工序未给出固定螺钉的拧紧扭矩。",
+    "scope": "约翰迪尔（天津）6R-2304 拖拉机，随车操作手册为 OML227172 E6 中国版。LX364513 和 LX364514 均为六缸发动机接地连接器的示范图，实车逐根核对发动机搭铁电缆和固定点。",
+    "pages": [
+      {
+        "page": 320,
+        "printed": "220B-11",
+        "anchors": [
+          "保养— 电气系统",
+          "检查发动机搭铁连接",
+          "所有接地电缆",
+          "磨损或损坏",
+          "检查固定螺钉是否紧固",
+          "更换搭铁电缆",
+          "LX364513",
+          "LX364514",
+          "6 缸发动机上的接地连接器/示范性插图",
+          "xl90995,1668997633720-14-20NOV22"
+        ]
+      }
+    ],
+    "part_ids": [
+      "wiring"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-033",
+    "reason": "已比对全部条目及关联知识卡。既有 033 和本册的检查对象、螺钉检查、更换判据及两张六缸示例图相同。为 033 补充 6R-2304 的独立原页。6J 的 021 和另一版 6M 的 016 解释搭铁失效可能损伤轴承。6M 的 030 讲电瓶隔离，6R 的 012 讲起动机诊断。上述主题各有自己的适用范围。",
+    "physical_parts": [
+      "发动机搭铁电缆",
+      "接地电缆接头及固定螺钉"
+    ],
+    "chapter": "220B 保养 — 电气系统 / 检查发动机搭铁连接",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85a4fbfa",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa85a4fbfa.html",
+    "html_sha256": "9a5f9bcfffae77f41d287a54d1c7c8526575953302e16f4e0f20094315e37038",
+    "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+    "chapter_revision": "2022-11-20",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "发动机搭铁电缆磨损及紧固检查",
+    "existing_locator": "操作／保养对应主题：发动机搭铁电缆磨损及紧固检查；PDF第228页／印刷第220B-10页",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-030",
+      "KB-JD-6J-OMAL221437-B7-CN-021",
+      "KB-JD-6M-OMAL235255-H1-MT-016",
+      "KB-JD-6R2304-OML227172-E6-CN-012"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 228,
+            "printed": "220B-10",
+            "anchors": [
+              "检查发动机搭铁连接",
+              "如果损坏，则更换搭铁电缆。",
+              "LX364484",
+              "LX364513",
+              "LX364514",
+              "OULXA64,SP3,00056F6-14-28JUL22"
+            ]
+          }
+        ],
+        "finding": "既有条目所据 OMAL232272 的六缸部分共用两张原图，其文字包含同一检查范围、螺钉检查和坏线更换条件。该 6M 页另外列有四缸图 LX364484。"
+      },
+      {
+        "packet": "029",
+        "book": "omal249107",
+        "procedure": "OUYC278,1786070108300",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411156",
+        "html_sha256": "0a48998897a0bb2460a3ec2bbbc29e44247a07624b64e4b6af93aa205a2f4c19",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 389,
+            "printed": "220B-11",
+            "anchors": [
+              "检查发动机搭铁连接",
+              "检查固定螺钉是否紧固",
+              "更换搭铁电缆",
+              "LX364513",
+              "LX364514"
+            ]
+          }
+        ],
+        "finding": "7M 的对应原文和两幅六缸图均相同。"
+      },
+      {
+        "packet": "015",
+        "book": "omal249104",
+        "procedure": "CP00834,1787811459230",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426881",
+        "html_sha256": "60571bd4351437c26fd42983ba30305d2724f1f89d0ce81f68045d2ae8083e36",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 271,
+            "printed": "220B-10",
+            "anchors": [
+              "检查发动机搭铁连接",
+              "检查固定螺钉是否紧固",
+              "更换搭铁电缆",
+              "LX364513",
+              "LX364514"
+            ]
+          }
+        ],
+        "finding": "这版 6M 也给出相同文字和两幅六缸图，同时有一行四缸示范图说明。"
+      }
+    ],
+    "dedup_scope": {
+      "index": "development-knowledge-wave4-20261122",
+      "entries_checked": 11581,
+      "linked_documents_checked": 237
+    }
+  }
+]

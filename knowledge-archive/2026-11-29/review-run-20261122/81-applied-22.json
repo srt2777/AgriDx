@@ -1,0 +1,62 @@
+{
+  "packet": "022",
+  "write": true,
+  "proposals": [
+    {
+      "entry_id": "KB-JD-6M-OMAL249104-100001-CN-015",
+      "title": "6M 诊断屏如何从主菜单找到报码并查看故障系统和处理提示",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-CNOM-R022-002",
+      "title": "CommandCenter 报码后怎样先选控制单元再调取单项故障码",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+      "title": "翻新 7M 发动机用 Break-In Plus 时，第一次更换机油和滤清器怎么定",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-CNOM-R008-003",
+      "title": "保养已完成，7M 如何复位保养计数器并启用下次提醒",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-062",
+      "title": "7M 更换燃油滤清器后难起动，怎样在低压侧恢复供油",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-072",
+      "title": "7M 更换变速箱油滤清器、液压油滤清器前怎样放下机具并控制油温",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-7M-OMAL249107-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "title": "7M 换胎或左右对调车轮后，何时复查轮盘螺栓和车轮螺母",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-B2-096",
+      "title": "7M 改轮距或挡泥板后转弯蹭胎，怎样检查前轮与拖拉机之间的间隙",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-7M-OMAL249107-100001-CN"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL249104-100001-CN.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R022.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R008.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013第二批.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json"
+  ]
+}
+

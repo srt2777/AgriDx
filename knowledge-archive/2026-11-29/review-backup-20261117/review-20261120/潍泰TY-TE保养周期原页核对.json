@@ -1,0 +1,633 @@
+{
+  "manual_sha256": "198b4fade0ee2c6458dd23f09bf0f48a54af50d175705d13082697c79878300a",
+  "verified_fault_cells": 46,
+  "indexed_fault_entries": 31,
+  "held_fault_rows": 14,
+  "interval_review_only": {
+    "table": "4-1",
+    "rows": [
+      {
+        "ordinal": 1,
+        "page": 61,
+        "bbox": [
+          55.2,
+          113.2,
+          539.8,
+          145.5
+        ],
+        "component": "Engine oil pan",
+        "cell_sha256": [
+          "a75e42f5bcb2137c072af8bfd72b79f27a385418c7e86a0ba6a724cd264c6b5e",
+          "103ba7c6855b39d7fb0b9f5d5f53c5b2c291e433f6b655ee82eea6cb6a378c1e",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 2,
+        "page": 61,
+        "bbox": [
+          55.2,
+          145.5,
+          539.8,
+          177.7
+        ],
+        "component": "Oil tank air filter",
+        "cell_sha256": [
+          "6bdabde885cfb35fd89ce4b1b677bd0285bc0619d49c3b037e9704a8aefd5f48",
+          "103ba7c6855b39d7fb0b9f5d5f53c5b2c291e433f6b655ee82eea6cb6a378c1e",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 3,
+        "page": 61,
+        "bbox": [
+          55.2,
+          177.7,
+          539.8,
+          210.0
+        ],
+        "component": "Pneumatic pump",
+        "cell_sha256": [
+          "47bd9c89824266c60f0be6578c3a14bb88d4b055dee895bd536548a08ba4c92e",
+          "103ba7c6855b39d7fb0b9f5d5f53c5b2c291e433f6b655ee82eea6cb6a378c1e",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 4,
+        "page": 61,
+        "bbox": [
+          55.2,
+          210.0,
+          539.8,
+          242.2
+        ],
+        "component": "Battery",
+        "cell_sha256": [
+          "dfcb7c1619d5abd12f2df162337eaaba53ebe837d8de991db4d4d8a958867815",
+          "103ba7c6855b39d7fb0b9f5d5f53c5b2c291e433f6b655ee82eea6cb6a378c1e",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 5,
+        "page": 61,
+        "bbox": [
+          55.2,
+          242.2,
+          539.8,
+          274.5
+        ],
+        "component": "Water tank",
+        "cell_sha256": [
+          "c48971dc8312c33fe59fca9469eaa6f7f884b79a4ab7ad2af13577d0ea2113c7",
+          "103ba7c6855b39d7fb0b9f5d5f53c5b2c291e433f6b655ee82eea6cb6a378c1e",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 6,
+        "page": 61,
+        "bbox": [
+          55.2,
+          274.5,
+          539.8,
+          306.7
+        ],
+        "component": "Engine pump shaft",
+        "cell_sha256": [
+          "0caf32558936b4881c8beec947a3b8164af1de699e0d81d152f94b37d34136ee",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 7,
+        "page": 61,
+        "bbox": [
+          55.2,
+          306.7,
+          539.8,
+          339.0
+        ],
+        "component": "Jet pump",
+        "cell_sha256": [
+          "0b45e5d01c27500816c833131189db7d056aab1442c9f82536918635ff66fd31",
+          "103ba7c6855b39d7fb0b9f5d5f53c5b2c291e433f6b655ee82eea6cb6a378c1e",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 8,
+        "page": 61,
+        "bbox": [
+          55.2,
+          339.0,
+          539.8,
+          371.2
+        ],
+        "component": "Rear hub",
+        "cell_sha256": [
+          "b5ef55bcec009d28e8bb30298b66a86b64225208b516c5efbb5c0e700cacef03",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 9,
+        "page": 61,
+        "bbox": [
+          55.2,
+          371.2,
+          539.8,
+          403.5
+        ],
+        "component": "Clutch",
+        "cell_sha256": [
+          "324039e389f2caef3e642e281ce9aaf76873a4285aa6d6486b778eed65f6960c",
+          "4a488c9c0263b3b471821ad29249857417d7e6db9a591473da126f422a0e7fc0",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 10,
+        "page": 61,
+        "bbox": [
+          55.2,
+          403.5,
+          539.8,
+          435.7
+        ],
+        "component": "Brake",
+        "cell_sha256": [
+          "bd5de7f1b5a6ee832b3705b5467137ddc026c80d758519db44d3ba6b3833dc83",
+          "4a488c9c0263b3b471821ad29249857417d7e6db9a591473da126f422a0e7fc0",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "ca253a2287843f5f7b271049afb975aef0865c5258560f5cae038831373d71cf"
+        ]
+      },
+      {
+        "ordinal": 11,
+        "page": 61,
+        "bbox": [
+          55.2,
+          435.7,
+          539.8,
+          455.9
+        ],
+        "component": "Fan belt",
+        "cell_sha256": [
+          "423cedbb6ebe4edc0b236c3277288442c5b570505621dfdfd110b49b09e286c0",
+          "191affadcf4d4049a930466fb6ee4785cb90e9132022965785e5cc9d9453f195",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "a42a528c1ddeee905d537ab7ac3b7218d73e9a49759d57a1f6193b7175db6fd2"
+        ]
+      },
+      {
+        "ordinal": 12,
+        "page": 61,
+        "bbox": [
+          55.2,
+          455.9,
+          539.8,
+          476.1
+        ],
+        "component": "Steering column",
+        "cell_sha256": [
+          "2f58288f7817e58a30cf411db8a805bdf3645e69b66ded76a735ac875d8b89c9",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "a42a528c1ddeee905d537ab7ac3b7218d73e9a49759d57a1f6193b7175db6fd2"
+        ]
+      },
+      {
+        "ordinal": 13,
+        "page": 61,
+        "bbox": [
+          55.2,
+          476.1,
+          539.8,
+          496.2
+        ],
+        "component": "Front axle kingpin bushing",
+        "cell_sha256": [
+          "3bc48250f2eed44ac60e80757046c66053e30a6730803aa109fc6d11e8c26e9e",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "a42a528c1ddeee905d537ab7ac3b7218d73e9a49759d57a1f6193b7175db6fd2"
+        ]
+      },
+      {
+        "ordinal": 14,
+        "page": 61,
+        "bbox": [
+          55.2,
+          496.2,
+          539.8,
+          516.4
+        ],
+        "component": "Front axle 4wd shaft",
+        "cell_sha256": [
+          "7901f49f8fcec25d3fdd81eb214ece6b94ded900653f05870d56aaa2f24e8cab",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "a42a528c1ddeee905d537ab7ac3b7218d73e9a49759d57a1f6193b7175db6fd2"
+        ]
+      },
+      {
+        "ordinal": 15,
+        "page": 61,
+        "bbox": [
+          55.2,
+          516.4,
+          539.8,
+          536.6
+        ],
+        "component": "Front wheel central swing pin bushing",
+        "cell_sha256": [
+          "718c408a5c8c85b5b227aa6d506316323e165c5d94bc270e29af670d50b24665",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "a42a528c1ddeee905d537ab7ac3b7218d73e9a49759d57a1f6193b7175db6fd2"
+        ]
+      },
+      {
+        "ordinal": 16,
+        "page": 61,
+        "bbox": [
+          55.2,
+          536.6,
+          539.8,
+          556.8
+        ],
+        "component": "Front axle rolling axle",
+        "cell_sha256": [
+          "4fa30190167c3998870c40bd10262fe84f8e66e17d50d14445c955ef1bc17634",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "a42a528c1ddeee905d537ab7ac3b7218d73e9a49759d57a1f6193b7175db6fd2"
+        ]
+      },
+      {
+        "ordinal": 17,
+        "page": 61,
+        "bbox": [
+          55.2,
+          556.8,
+          539.8,
+          576.9
+        ],
+        "component": "Diesel filter",
+        "cell_sha256": [
+          "d36b1e1920cc4d98b085e33dabf41785930b1e81cb947f616a75763f7ce8730d",
+          "5cd890faef22bb9b93a1838d43fe6a3d0ddd2e618edd71c9b13160b9ceb935f3",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "f6a0c75276a8c46b47f499f74137b89d13501222b00378310419d53e2d519867"
+        ]
+      },
+      {
+        "ordinal": 18,
+        "page": 62,
+        "bbox": [
+          55.2,
+          140.4,
+          539.8,
+          160.6
+        ],
+        "component": "Oil filter",
+        "cell_sha256": [
+          "17dc6ce852ed9c3eea2771eb56a0dccf37f71e08867bcb4bc038db230d8c8257",
+          "81327b50be5cee34efb40e87061e6e012b45734fab9cbe2e0edf3541194a3703",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "f6a0c75276a8c46b47f499f74137b89d13501222b00378310419d53e2d519867"
+        ]
+      },
+      {
+        "ordinal": 19,
+        "page": 62,
+        "bbox": [
+          55.2,
+          160.6,
+          539.8,
+          192.8
+        ],
+        "component": "Hydraulic oil filter",
+        "cell_sha256": [
+          "6e333b3210bda54245405f9ab7a3380e6081de741828e0b963b03199151882f0",
+          "5d08a7aff35fc32f9b5e0762f5fb2d13a06d00266719aaa240e438f03c16868e",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "f6a0c75276a8c46b47f499f74137b89d13501222b00378310419d53e2d519867"
+        ]
+      },
+      {
+        "ordinal": 20,
+        "page": 62,
+        "bbox": [
+          55.2,
+          192.8,
+          539.8,
+          213.0
+        ],
+        "component": "Jet pump",
+        "cell_sha256": [
+          "0b45e5d01c27500816c833131189db7d056aab1442c9f82536918635ff66fd31",
+          "43c2115886c0a76616f52ebbe9a397149376715c1bede84cc6bab30168d54068",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "f6a0c75276a8c46b47f499f74137b89d13501222b00378310419d53e2d519867"
+        ]
+      },
+      {
+        "ordinal": 21,
+        "page": 62,
+        "bbox": [
+          55.2,
+          213.0,
+          539.8,
+          233.2
+        ],
+        "component": "Engine oil pan",
+        "cell_sha256": [
+          "a75e42f5bcb2137c072af8bfd72b79f27a385418c7e86a0ba6a724cd264c6b5e",
+          "43c2115886c0a76616f52ebbe9a397149376715c1bede84cc6bab30168d54068",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "f6a0c75276a8c46b47f499f74137b89d13501222b00378310419d53e2d519867"
+        ]
+      },
+      {
+        "ordinal": 22,
+        "page": 62,
+        "bbox": [
+          55.2,
+          233.2,
+          539.8,
+          265.4
+        ],
+        "component": "Air cleaner pan with sump",
+        "cell_sha256": [
+          "7b85783ad651d5c0f02e0a2ad8d9b749e1888db116cbec534e3cfa87068a1995",
+          "975357d4933b5a315e90e91a3fa29e90c83bab35c866d57f4a2d588a7fdb3cfc",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "f6a0c75276a8c46b47f499f74137b89d13501222b00378310419d53e2d519867"
+        ]
+      },
+      {
+        "ordinal": 23,
+        "page": 62,
+        "bbox": [
+          55.2,
+          265.4,
+          539.8,
+          285.6
+        ],
+        "component": "Gearbox and elevator",
+        "cell_sha256": [
+          "877e6fa4d250ab64193c522e8f71413eb2ea23b3eb1fdca093be78a9aa2e60c5",
+          "46b6a5c9b137e6e83887aa3913465c4df05998add7f1ce2761baf17f3faf84c8",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "f6a0c75276a8c46b47f499f74137b89d13501222b00378310419d53e2d519867"
+        ]
+      },
+      {
+        "ordinal": 24,
+        "page": 62,
+        "bbox": [
+          55.2,
+          285.6,
+          539.8,
+          305.8
+        ],
+        "component": "front wheel",
+        "cell_sha256": [
+          "1dc61661edda98f9ce7ade8257f03416e2234ab76c4450c0ff08dcb54cb4441c",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "cdf6610368ab9e8ae935d0e75419b336133ebc160e85ea3c20af6aef2d796358"
+        ]
+      },
+      {
+        "ordinal": 25,
+        "page": 62,
+        "bbox": [
+          55.2,
+          305.8,
+          539.8,
+          325.9
+        ],
+        "component": "Clutch pedal hub",
+        "cell_sha256": [
+          "500d511f8a6b3bd37f5123e620e4f85141609fb13134d6ed1f2bb4de68566fb5",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "cdf6610368ab9e8ae935d0e75419b336133ebc160e85ea3c20af6aef2d796358"
+        ]
+      },
+      {
+        "ordinal": 26,
+        "page": 62,
+        "bbox": [
+          55.2,
+          325.9,
+          539.8,
+          346.1
+        ],
+        "component": "Brake hub",
+        "cell_sha256": [
+          "84cab8b77c7a789889ac291a98e75f78d6b8a8c7b1891c5d62522fa1dde78660",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "cdf6610368ab9e8ae935d0e75419b336133ebc160e85ea3c20af6aef2d796358"
+        ]
+      },
+      {
+        "ordinal": 27,
+        "page": 62,
+        "bbox": [
+          55.2,
+          346.1,
+          539.8,
+          366.3
+        ],
+        "component": "Leading bridge",
+        "cell_sha256": [
+          "b5d7d85047ced8fea048016abb2a15bea64ab178e0c63801ff87fc02b7504bca",
+          "46b6a5c9b137e6e83887aa3913465c4df05998add7f1ce2761baf17f3faf84c8",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "cdf6610368ab9e8ae935d0e75419b336133ebc160e85ea3c20af6aef2d796358"
+        ]
+      },
+      {
+        "ordinal": 28,
+        "page": 62,
+        "bbox": [
+          55.2,
+          366.3,
+          539.8,
+          386.5
+        ],
+        "component": "Front drive axle main pin oil cup",
+        "cell_sha256": [
+          "fb8f9a8fe1e27f4761e94699a1af8bfc0aa8306367a910aee6eef0514ae89046",
+          "f78b39022a1dca9d7d65eed5e60bf863d6a23aed4ade64a3635d3de93f652462",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "cdf6610368ab9e8ae935d0e75419b336133ebc160e85ea3c20af6aef2d796358"
+        ]
+      },
+      {
+        "ordinal": 29,
+        "page": 62,
+        "bbox": [
+          55.2,
+          386.5,
+          539.8,
+          406.6
+        ],
+        "component": "Tank",
+        "cell_sha256": [
+          "c0b21fb164deefc90926e559b64753c1c9ed1d14b09f3b8f283e8fe5df4cf2c4",
+          "b2100f1258eaf3feca51ffb928482146f7e8f5dd13e0697448f995cd8d57bcd8",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "5e5fd2e965f8a393f3ce3d7ca43523982ee163fe026d1418b8ae98e2d4de3ca1"
+        ]
+      },
+      {
+        "ordinal": 30,
+        "page": 62,
+        "bbox": [
+          55.2,
+          406.6,
+          539.8,
+          426.8
+        ],
+        "component": "Engine intake and exhaust valve",
+        "cell_sha256": [
+          "24895cbbd002e58e4f5a86b076c13b074dc06acc6bbcd9d04e65efac5af73252",
+          "263703847f2b599dddb3d8c53afa2d34c41a2b8db235f75dce34aaf89a0f95d8",
+          "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+          "5e5fd2e965f8a393f3ce3d7ca43523982ee163fe026d1418b8ae98e2d4de3ca1"
+        ]
+      },
+      {
+        "ordinal": 31,
+        "page": 62,
+        "bbox": [
+          55.2,
+          426.8,
+          539.8,
+          447.0
+        ],
+        "component": "Jet pump",
+        "cell_sha256": [
+          "0b45e5d01c27500816c833131189db7d056aab1442c9f82536918635ff66fd31",
+          "e6761f97891bc89c30f09bef02f0c26779f08a37deaee6712b71ce46603ad2a4",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "5e5fd2e965f8a393f3ce3d7ca43523982ee163fe026d1418b8ae98e2d4de3ca1"
+        ]
+      },
+      {
+        "ordinal": 32,
+        "page": 62,
+        "bbox": [
+          55.2,
+          447.0,
+          539.8,
+          467.2
+        ],
+        "component": "Gearbox and elevator",
+        "cell_sha256": [
+          "877e6fa4d250ab64193c522e8f71413eb2ea23b3eb1fdca093be78a9aa2e60c5",
+          "43c2115886c0a76616f52ebbe9a397149376715c1bede84cc6bab30168d54068",
+          "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "5e5fd2e965f8a393f3ce3d7ca43523982ee163fe026d1418b8ae98e2d4de3ca1"
+        ]
+      },
+      {
+        "ordinal": 33,
+        "page": 62,
+        "bbox": [
+          55.2,
+          467.2,
+          539.8,
+          487.3
+        ],
+        "component": "Engine cooling system",
+        "cell_sha256": [
+          "c3412ac04fe50f3d21ec416d0ae089da78669b27d48f60e1b6bfab8adbd1a4ec",
+          "b2100f1258eaf3feca51ffb928482146f7e8f5dd13e0697448f995cd8d57bcd8",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "38344628c22108a3c34726d960fb28313c98c647fde9ace8cea012e0768c3ce5"
+        ]
+      },
+      {
+        "ordinal": 34,
+        "page": 62,
+        "bbox": [
+          55.2,
+          487.3,
+          539.8,
+          507.5
+        ],
+        "component": "Engine antifreeze cooling system",
+        "cell_sha256": [
+          "7d8330563f4b91a283b63e08429658fa8da5f6aefa05cd94acd55c264089d327",
+          "cf4f43486664be8aa38251e28838bcfa716d3f6d3ceef9ecd6435b2d144afcfb",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "38344628c22108a3c34726d960fb28313c98c647fde9ace8cea012e0768c3ce5"
+        ]
+      },
+      {
+        "ordinal": 35,
+        "page": 62,
+        "bbox": [
+          55.2,
+          507.5,
+          539.8,
+          527.7
+        ],
+        "component": "Front guide axle center drive",
+        "cell_sha256": [
+          "813a679bf5031d69f8b1b6e0a75c9fb6ee2000cf246d7c630355916bc93439be",
+          "43c2115886c0a76616f52ebbe9a397149376715c1bede84cc6bab30168d54068",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "38344628c22108a3c34726d960fb28313c98c647fde9ace8cea012e0768c3ce5"
+        ]
+      },
+      {
+        "ordinal": 36,
+        "page": 62,
+        "bbox": [
+          55.2,
+          527.7,
+          539.8,
+          547.9
+        ],
+        "component": "Front axle end drive",
+        "cell_sha256": [
+          "5031baf8c3b43e865ec87018904bf647f8d2571431398191823e09622204d281",
+          "43c2115886c0a76616f52ebbe9a397149376715c1bede84cc6bab30168d54068",
+          "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "38344628c22108a3c34726d960fb28313c98c647fde9ace8cea012e0768c3ce5"
+        ]
+      }
+    ],
+    "accepted_knowledge": 0,
+    "interval_discrepancy": {
+      "row": 23,
+      "table_physical_page": 62,
+      "table_hours": 200,
+      "text_section": "4.1.4(2)",
+      "text_physical_page": 59,
+      "text_hours": 400,
+      "decision": "保留表中合列变速箱/提升器及正文变速箱两处定位，需核对实车版次；不据此给出唯一周期。"
+    }
+  }
+}

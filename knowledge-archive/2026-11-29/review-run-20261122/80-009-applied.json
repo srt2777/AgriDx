@@ -1,0 +1,33 @@
+{
+  "packet": "009",
+  "write": true,
+  "proposals": [
+    {
+      "entry_id": "KB-CNOM-R009-001",
+      "title": "每天或每 10 小时查哪些部位，极湿泥地作业还要润滑哪里",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R009-002",
+      "title": "哪些保养等提示或作业事件触发，哪些要按一年、两年或三年安排",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R009-003",
+      "title": "工作满 4500、6000 或 9000 小时要合并做哪几档保养",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R009-004",
+      "title": "磨合后机油与滤芯何时按 750 小时或 375 小时更换，下一次到期怎样登记",
+      "decision": "new"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R009.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json"
+  ]
+}
+

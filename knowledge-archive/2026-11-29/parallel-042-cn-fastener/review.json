@@ -1,0 +1,276 @@
+[
+  {
+    "packet": "041",
+    "input_packet": "review-run-20261122/parallel-review/packet-041.json",
+    "reviewer": "042",
+    "input_baseline": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+    "book": "oml227172",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5235b",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa84e5235b.html",
+    "html_sha256": "b7d6c0b2be49d18239388aab30b5330ebabf8041f408bd03118410a3cfeede88",
+    "procedure": "OULXA64,00059F6",
+    "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+    "title": "6R-2304 的 III 类牵引杆，四组螺钉怎样认，100 工时保养怎样核对",
+    "models": [
+      "6R-2304"
+    ],
+    "summary": "先在图 LX364409 找到牵引杆 A。图左侧支架的 B 组 4 颗，每颗 490 牛米。图右侧固定板的 C 组 4 颗，每颗 610 牛米。该板中央小压板上竖排的 D 组 2 颗，每颗 70 牛米。再看图 LX364405，牵引杆下方由两支箭头指向的 E 组 2 颗，每颗 610 牛米。B、C、D、E 各对应一个紧固位置。第 210B-16 页的 100 工时保养表要求检查牵引板螺钉扭矩，按所在组核对相应数值。",
+    "scope": "约翰迪尔（天津）6R-2304，随车操作手册 OML227172 E6 中国版，且装有图 LX364409、LX364405 所示的 CAT III 类牵引杆。确认牵引杆本身的类别和螺钉位置。三点悬挂的类别不能代替牵引杆类别。",
+    "pages": [
+      {
+        "page": 326,
+        "printed": "220C-2",
+        "anchors": [
+          "拧紧CAT III 类牵引杆螺钉",
+          "LX364409",
+          "III 类牵引板",
+          "A—牵引杆",
+          "B—螺钉（4 个），490 N·m (360 lb·ft)",
+          "C—螺钉（4 个），610 N·m (450 lb·ft)",
+          "D—螺钉（2 个），70 牛米（52 磅英尺）",
+          "LX364405",
+          "E—螺钉（2 个），610 N·m (450 lb·ft)",
+          "OULXA64,00059F6-14-09JUN21"
+        ]
+      },
+      {
+        "page": 282,
+        "printed": "210B-16",
+        "anchors": [
+          "100 个工作小时后的保养",
+          "检查螺钉扭矩",
+          "牵引板",
+          "拖车悬挂架",
+          "CO00263,00022E7-14-26JAN22"
+        ]
+      }
+    ],
+    "part_ids": [
+      "drawbar-mount-fastener"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R017-002",
+    "reason": "现有 KB-CNOM-R017-002 收录同一 CAT III 类牵引杆四组固定螺钉。017 审核档曾列本 6R 分册，当前 wave4 索引、关联卡及本条 edition_evidence 尚未挂载它。此次以 6R 实际图号、螺钉数、位置、扭矩和本册 100 工时复查表补证原编号。旧版 II 类长度调整与 III 类牵引杆固定螺钉分属不同操作。",
+    "required_manual_number": "OML227172",
+    "required_attachment": "category_iii_drawbar",
+    "physical_parts": [
+      "CAT III 类牵引杆",
+      "牵引杆固定螺钉 B、C、D、E 组"
+    ],
+    "chapter": "220C 保养 — 检查硬件扭矩 / 拧紧 CAT III 类牵引杆螺钉",
+    "chapter_revision": "2021-06-09",
+    "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_title": "III 类牵引杆的 B、C、D、E 四组固定螺钉各有几颗，分别怎样紧固",
+    "existing_locator": "PDF物理第278页，印刷第220C-2页",
+    "compared_existing_ids": [
+      "KB2000-20261015-JD6M-087",
+      "KB-JD-8RG4-OMTA30801-G3-CN-211"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal249104",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa8627c78d",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_09001faa8627c78d.html",
+        "html_sha256": "94f34fa126921b285589be0fcb3b2181ce99fe9df409ec698736204dde2fb0c5",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 278,
+            "printed": "220C-2",
+            "anchors": [
+              "拧紧 CAT III 类牵引杆螺钉",
+              "LX514979",
+              "B—螺钉（4 个），490 N·m",
+              "C—螺钉（4 个），610 N·m",
+              "D—螺钉（2 个），70 牛米",
+              "LX515525",
+              "E—螺钉（2 个），610 N·m",
+              "220C,41,oulxa64,1708415916310-14-20FEB24"
+            ]
+          }
+        ],
+        "finding": "现有卡以这版 6M 原厂图为主来源。两册类别、四组位置、数量及各颗扭矩相符。6R 必须展示本册的 LX364409 和 LX364405。",
+        "packet": "017"
+      },
+      {
+        "book": "omal232272",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272/09001faa8562bd1b",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal232272/omal232272_09001faa8562bd1b.html",
+        "html_sha256": "16f4287afb0c36d8b14e1408824e63e23467d2a492843d0efc1ed2dc68bb3328",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 234,
+            "printed": "220C-1",
+            "anchors": [
+              "II 类牵引板— 重负荷型",
+              "LX364408",
+              "B—螺钉，M20（4 个），490 牛米"
+            ]
+          },
+          {
+            "page": 235,
+            "printed": "220C-2",
+            "anchors": [
+              "LX364405",
+              "牵引板— 重负荷型",
+              "E—螺钉（2 个），435 牛·米",
+              "CO00263,000239C-14-22APR22"
+            ]
+          }
+        ],
+        "finding": "旧 6M 版的 II 类重负荷型也用 LX364405，E 组同为两颗却为每颗 435 牛米。图号、字母和颗数皆相同仍须辨认牵引杆类别与册号。"
+      },
+      {
+        "book": "omal249107",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411180",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005411180.html",
+        "html_sha256": "18d5b4206a232e2c840ace3d9a56b976710510bc3a9dd65f4365b6ae8137f77f",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 396,
+            "printed": "220C-2",
+            "anchors": [
+              "拧紧 CAT III 类牵引杆螺钉",
+              "CPA0014293",
+              "螺栓（使用2 个）",
+              "490 牛米",
+              "610 牛·米",
+              "70 牛米"
+            ]
+          },
+          {
+            "page": 397,
+            "printed": "220C-3",
+            "anchors": [
+              "CPA0014294",
+              "E—有头螺钉",
+              "F—有头螺钉",
+              "610 牛·米",
+              "ouyc278,1786083603091-14-05SEP26"
+            ]
+          }
+        ],
+        "finding": "7M 的底部照片将紧固点分别标 E、F，两组各给 610 牛米。6R 的照片只列 E 组两颗。"
+      }
+    ],
+    "companion_evidence": [
+      {
+        "book": "oml227172",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa854a8a9a",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa854a8a9a.html",
+        "html_sha256": "972c059080615cd3dba925c47c449596e9994722f3cea73e8b2e7fe35d0f4530",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 282,
+            "printed": "210B-16",
+            "anchors": [
+              "100 个工作小时后的保养",
+              "检查螺钉扭矩",
+              "牵引板",
+              "拖车悬挂架",
+              "CO00263,00022E7-14-26JAN22"
+            ]
+          }
+        ],
+        "finding": "100 个工作小时后的保养表在“检查螺钉扭矩”项下分别列牵引板和拖车悬挂架。"
+      },
+      {
+        "book": "oml227172",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84f38611",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa84f38611.html",
+        "html_sha256": "8e09436b9d7dd7d5fc3c9f3cafa4c51b7762d82e9079efb45ea192254eed5c15",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 166,
+            "printed": "60F-1",
+            "anchors": [
+              "III 类牵引板",
+              "LX515351",
+              "B—螺栓（2 个），70 牛米",
+              "60F03,OULXA64,0005B60-14-20NOV24"
+            ]
+          }
+        ],
+        "finding": "机具章节列出 III 类牵引板及选装范围。调整长度的图 LX515351 单独定义 B 为两颗、70 牛米。"
+      },
+      {
+        "book": "oml227172",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf180",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa849cf180.html",
+        "html_sha256": "ef2c1516b5ba57b3a33d688bfc69e26e93d5421177a72ae81340e485dd15db03",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 326,
+            "printed": "220C-2",
+            "anchors": [
+              "拧紧拖车悬挂架导轨螺钉",
+              "LX234630",
+              "导轨至动力输出轴壳体",
+              "475 牛米",
+              "关于改装后的拖车悬挂架的紧固扭矩"
+            ]
+          }
+        ],
+        "finding": "右栏附图的 475 牛米针对原装拖车悬挂架导轨至动力输出轴壳体的灰色或灰蓝色紧固件。改装件按相应安装说明。"
+      }
+    ],
+    "dedup_scope": {
+      "index": "development-knowledge-wave4-20261122",
+      "entries_checked": 11581,
+      "linked_documents_checked": 237,
+      "entries_sha256": "775d25e380223ad63c5e8d94541747788f12a7a309c5aba3a8c731a11e767931",
+      "term_hits": {
+        "LX364409": {
+          "index_matches": [],
+          "linked_documents": 0
+        },
+        "LX364405": {
+          "index_matches": [],
+          "linked_documents": 0
+        },
+        "LX514979": {
+          "index_matches": [
+            "KB-CNOM-R017-002"
+          ],
+          "linked_documents": 1
+        },
+        "LX515525": {
+          "index_matches": [
+            "KB-CNOM-R017-002"
+          ],
+          "linked_documents": 1
+        },
+        "OULXA64,00059F6": {
+          "index_matches": [],
+          "linked_documents": 0
+        },
+        "牵引杆固定": {
+          "index_matches": [],
+          "linked_documents": 1
+        }
+      }
+    },
+    "manual_title_page": {
+      "page": 1,
+      "anchors": [
+        "6R-2304 型拖拉机",
+        "OML227172",
+        "版本E6",
+        "中国版本"
+      ]
+    },
+    "deferred_candidate": "rear-wheel-scope.json"
+  }
+]

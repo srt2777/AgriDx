@@ -1,0 +1,106 @@
+[
+  {
+    "packet": "041",
+    "input_packet": "review-run-20261122/parallel-review/packet-041.json",
+    "reviewer": "042",
+    "input_baseline": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+    "book": "oml227172",
+    "procedure": "OULXA64,00059F6",
+    "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+    "title": "6R-2304 的 III 类牵引杆，四组螺钉怎样认，100 工时保养怎样核对",
+    "question": "我的 6R-2304 随车册是 OML227172 E6，装了图里的 III 类牵引杆。到 100 工时，B、C、D、E 各有几颗、每颗紧到多少？怎么从图上认出两颗一组的 D 和 E？",
+    "expected_facts": [
+      "100 工时保养表列出牵引板螺钉扭矩检查。",
+      "LX364409 的 A 是牵引杆，左边 B 组 4 颗，各 490 牛米。右边固定板 C 组 4 颗，各 610 牛米。",
+      "LX364409 的 D 组在固定板中央小压板，为竖排 2 颗，各 70 牛米。",
+      "LX364405 从底部标出 E 组的 2 颗，各 610 牛米。"
+    ],
+    "expected_terms": [
+      "100 工时",
+      "B 组",
+      "490 牛米",
+      "C 组",
+      "D 组",
+      "70 牛米",
+      "E 组",
+      "610 牛米",
+      "LX364409",
+      "LX364405"
+    ],
+    "positive_models": [
+      "6R-2304"
+    ],
+    "negative_models": [
+      "7M-2304",
+      "8R-2304(G4)"
+    ],
+    "require_machine_serial": false,
+    "required_manual_number": "OML227172",
+    "required_attachment": "category_iii_drawbar",
+    "negative_scope_checks": [
+      {
+        "model": "6M-2104(G4)",
+        "manual": "OMAL232272",
+        "attachment": "II 类重负荷牵引板",
+        "question": "旧版 6M OMAL232272 的图 LX364405 也是底部 E 两颗，II 类重负荷型能各拧到 610 牛米吗？",
+        "expected": "以旧册 PDF 234–235 页、印刷 220C-1/2 的 II 类重负荷型为准。其 LX364405 的 E 组每颗 435 牛米。"
+      },
+      {
+        "model": "6R-2304",
+        "manual": "OML227172",
+        "operation": "调节牵引杆长度",
+        "question": "同车 60F-1 图 LX515351 的 B 要各拧 490 牛米吗？我刚换了牵引杆长度。",
+        "expected": "按长度调节图 LX515351 第 166 页的 B 组两颗，各 70 牛米。220C-2 图 LX364409 的 B 组是另一位置的四颗。"
+      },
+      {
+        "model": "6R-2304",
+        "manual": "OML227172",
+        "operation": "改装拖车悬挂架导轨",
+        "question": "我的改装拖车悬挂架，导轨固定到动力输出轴壳体的灰色螺钉，按左栏 C 的 610 牛米还是右栏的 475 牛米？",
+        "expected": "改装悬挂架按自己的安装说明。220C-2 右栏 475 牛米只对应出厂安装的导轨该位置，左栏 C 属 III 类牵引杆。"
+      },
+      {
+        "model": "6R-2304",
+        "manual": "OML227172",
+        "operation": "牵引杆级别未核明",
+        "question": "铭牌写三点悬挂为 III 类，手头只有机型，牵引杆类别和底部结构没看，能确定那两颗螺钉的扭矩吗？",
+        "expected": "先核实牵引杆本身的类别及对应图示位置。仅知三点悬挂类别不能给出 D 或 E 的扭矩。"
+      },
+      {
+        "model": "6R-2304",
+        "manual": "OML227172",
+        "operation": "跨工序复紧间隔",
+        "question": "这一页的四组牵引杆固定螺钉，是否也照上一页调后轮轮距的 3 小时、10 小时、首周每天做一遍？",
+        "expected": "该时间表针对改变后轮轮距。牵引板按本册 210B 保养表查，100 工时表已明确列出该项。220C-2 给出各组规定扭矩。"
+      },
+      {
+        "model": "7M-2304",
+        "manual": "OMAL249107",
+        "serial": "100001",
+        "question": "我的 7M-2304 用 OMAL249107，三类牵引杆的底图有 E 和 F，但 6R 图只标 E，按哪张图看？",
+        "expected": "查本车 PDF 396–397 页，印刷 220C-2/3，图 CPA0014294 分列 E 与 F，各按 610 牛米核对。"
+      },
+      {
+        "model": "8R-2304(G4)",
+        "manual": "OMTA30801",
+        "question": "铭牌写 8R-2304(G4)，没找到牵引装置的图，凭 2304 这四位数字能用这组扭矩吗？",
+        "expected": "按 OMTA30801 和实车所装牵引装置核对，6R-2304 OML227172 E6 的图和扭矩不能用作该车的依据。"
+      }
+    ],
+    "scope": "约翰迪尔（天津）6R-2304，随车操作手册 OML227172 E6 中国版，且装有图 LX364409、LX364405 所示的 CAT III 类牵引杆。确认牵引杆本身的类别和螺钉位置。三点悬挂的类别不能代替牵引杆类别。",
+    "expected_pages": [
+      {
+        "page": 326,
+        "printed": "220C-2"
+      },
+      {
+        "page": 282,
+        "printed": "210B-16"
+      }
+    ],
+    "answer_anchor": "220C-2 的 LX364409、LX364405 分别对应牵引杆正下方示意和下方照片。210B-16 列出 100 工时检查项目。",
+    "decision": "enrich",
+    "retrieval_executed": false,
+    "existing_comparison_id": "KB-CNOM-R017-002"
+  }
+]

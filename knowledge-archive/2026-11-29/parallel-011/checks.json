@@ -1,0 +1,628 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787808812383",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R009-003",
+    "question": "约翰迪尔 6M-1854(G4)，整机序列号 100001。3000、4500、6000 和 9000 小时这几次保养里，哪几次要调发动机气门挺杆？清单有没有给气门间隙的毫米值？",
+    "expected_facts": [
+      "3000、6000 和 9000 小时的检查栏列有发动机气门挺杆调节。",
+      "4500 小时行未列此项，其工时组合中也没有 3000 档。",
+      "这些清单未给出发动机气门间隙的毫米值、冷/热态条件和调整顺序。"
+    ],
+    "expected_terms": [
+      "3000",
+      "6000",
+      "9000",
+      "气门挺杆"
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2304"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "scope": "约翰迪尔（天津）中国版 OMAL249104（15SEP2026），仅适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。按本册累计工时表识别作业时点，调节数据按已装发动机核对。",
+    "negative_expectation": "无 G4 后缀的 H1 机型有单独的气门检查周期，须按自身版次回答。",
+    "negative_scope_checks": [
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "排除 OMAL249104。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先查整机铭牌并补充序列号。"
+      },
+      {
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "排除 OMAL249104，按无 G4 后缀的机型查册。"
+      },
+      {
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "按 7M 自身版本引用资料。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "working_hours": 4500,
+        "expected": "引用 4500 小时行，该行未列发动机气门挺杆调节。"
+      }
+    ],
+    "expected_pages": [
+      {
+        "page": 242,
+        "printed": "210B-17"
+      },
+      {
+        "page": 244,
+        "printed": "210B-19"
+      },
+      {
+        "page": 246,
+        "printed": "210B-21"
+      },
+      {
+        "page": 250,
+        "printed": "210B-25"
+      }
+    ],
+    "executed": {
+      "method": "在 development-knowledge-wave2-20261122 已有索引调用 retrieve(query, 5, context)，并对现有目标条目调用 resolveScope 和 archiveApplicability。型号或序列号反例分别重跑同一自然问题。",
+      "target_entry_id": "KB-CNOM-R009-003",
+      "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+      "prior_to_packet_011": true,
+      "snapshot_entries_sha256": "4ff3df104a4ed6d395900db6420b30618da1a00938b15e98b6b6de51e8cb54b9",
+      "positive": {
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "resolved_models": [
+          "6m1854g4"
+        ],
+        "parsed_serial": "100001",
+        "target_scope": "matched",
+        "top5_entry_ids": [
+          "KB-CNOM-R009-003",
+          "KB2000-20261015-JD6M-187",
+          "KB-JD-6M-20261013-022",
+          "KB-CNOM-R008-002",
+          "TK-1421"
+        ],
+        "any_hit_from_manual": true,
+        "target_in_top5": true
+      },
+      "negative": [
+        {
+          "model": "6M-1854(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-1854",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        }
+      ],
+      "boundary_models": [
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-2104(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        }
+      ],
+      "scope_tests_pass": true,
+      "scope_of_result": "检索结果记录于本组补充写入知识库之前。设备配置、冷却液品种和空滤计数的预期由原厂页逐项核对。"
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809427331",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R010-004",
+    "question": "约翰迪尔 6M-2104(G4)，整机序列号 100006。我的车是湿式缸套柴油机，用的是符合本册要求的其他品牌冷却液。上次更换已满两年，只用了 1700 小时，也没有做延用分析。要等到 6000 小时再换吗？以后若按分析延用，多久取样？",
+    "expected_facts": [
+      "这次已到两年的常规期限，应安排更换，同时检查节温器。",
+      "其他合规冷却液的常规间隔为 2 年或 2000 小时，先到者执行。",
+      "符合条件的 COOL-GARD II 及其 PG 产品的上限是 6 年或 6000 小时。其他冷却液超过常规间隔后的延用需要分析，每 1000 小时取样，达到使用寿命或长效上限即换。"
+    ],
+    "expected_terms": [
+      "冷却液",
+      "2000",
+      "1000",
+      "6000",
+      "节温器"
+    ],
+    "positive_model": "6M-2104(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-2104",
+    "negative_models": [
+      "6M-2104",
+      "7M-2304"
+    ],
+    "positive_machine_serial": "100006",
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "scope": "约翰迪尔（天津）中国版 OMAL249104（15SEP2026），仅适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。品种、日历期限及取样延用条件限手册第 200D 节所述湿式缸套柴油机。核对实车所用冷却液、上次换液日期和机时，以及规定的检测记录。",
+    "negative_expectation": "冷却液品种、上次换液或检测记录不明时，应查记录。湿式缸套配置未确认时，不把 200D-1 的取样延用直接用于实车。",
+    "negative_scope_checks": [
+      {
+        "model": "6M-2104(G4)",
+        "serial": "100000",
+        "expected": "排除 OMAL249104。"
+      },
+      {
+        "model": "6M-2104(G4)",
+        "serial": null,
+        "expected": "先查整机铭牌并补充序列号。"
+      },
+      {
+        "model": "6M-2104",
+        "serial": "100001",
+        "expected": "排除 OMAL249104，按无 G4 后缀的机型查册。"
+      },
+      {
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "按 7M 自身版本引用资料。"
+      },
+      {
+        "model": "6M-2104(G4)",
+        "serial": "100006",
+        "coolant_type": null,
+        "sampling_record": null,
+        "expected": "补查上次换液记录、品种和检测情况后判断能否延用。"
+      }
+    ],
+    "expected_pages": [
+      {
+        "page": 246,
+        "printed": "210B-21"
+      },
+      {
+        "page": 234,
+        "printed": "210B-9"
+      },
+      {
+        "page": 210,
+        "printed": "200D-1"
+      },
+      {
+        "page": 287,
+        "printed": "220E-5"
+      }
+    ],
+    "executed": {
+      "method": "在 development-knowledge-wave2-20261122 已有索引调用 retrieve(query, 5, context)，并对现有目标条目调用 resolveScope 和 archiveApplicability。型号或序列号反例分别重跑同一自然问题。",
+      "target_entry_id": "KB-CNOM-R010-004",
+      "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+      "prior_to_packet_011": true,
+      "snapshot_entries_sha256": "4ff3df104a4ed6d395900db6420b30618da1a00938b15e98b6b6de51e8cb54b9",
+      "positive": {
+        "model": "6M-2104(G4)",
+        "serial": "100006",
+        "resolved_models": [
+          "6m2104g4"
+        ],
+        "parsed_serial": "100006",
+        "target_scope": "matched",
+        "top5_entry_ids": [
+          "KB2000-20261015-JD6M-168",
+          "KB2000-20261015-JD6M-155",
+          "KB-JD-6M-20261013-044",
+          "KB-JD-6M-20261013-003",
+          "TK-1377"
+        ],
+        "any_hit_from_manual": false,
+        "target_in_top5": false
+      },
+      "negative": [
+        {
+          "model": "6M-2104(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-2104(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-2104",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        }
+      ],
+      "boundary_models": [
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-2104(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        }
+      ],
+      "scope_tests_pass": true,
+      "scope_of_result": "检索结果记录于本组补充写入知识库之前。设备配置、冷却液品种和空滤计数的预期由原厂页逐项核对。"
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809204270",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R009-002",
+    "question": "约翰迪尔 6M-1654(G4)，整机序列号 100111。到 4500 小时保养，发动机空气滤清器的外芯和内芯是否都在更换栏？提前换过几次外芯，判断内芯按第三次还是第四次用哪一页？",
+    "expected_facts": [
+      "4500 小时表在更换栏同时列了发动机初级和次级滤芯。",
+      "次级滤芯共同的工时和日历上限是 4500 小时或 3 年，先到者执行。",
+      "210B-7 写每换四次初级滤芯，220E-4 写最迟每换三次。计数先按实车匹配版本向厂家或服务方核对。"
+    ],
+    "expected_terms": [
+      "4500",
+      "初级",
+      "次级",
+      "三",
+      "四"
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-1654",
+    "negative_models": [
+      "6M-1654",
+      "7M-2304"
+    ],
+    "positive_machine_serial": "100111",
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "scope": "约翰迪尔（天津）中国版 OMAL249104（15SEP2026），仅适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限配有发动机初级、次级双滤芯的空气滤清器。提前换件次数须与对应修订或厂家确认。",
+    "negative_expectation": "不能以 7M 的相似表或无 G4 后缀的 6M 裁定本册冲突。",
+    "negative_scope_checks": [
+      {
+        "model": "6M-1654(G4)",
+        "serial": "100000",
+        "expected": "排除 OMAL249104。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "serial": null,
+        "expected": "先查整机铭牌并补充序列号。"
+      },
+      {
+        "model": "6M-1654",
+        "serial": "100001",
+        "expected": "排除 OMAL249104，按无 G4 后缀的机型查册。"
+      },
+      {
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "按 7M 自身版本引用资料。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "serial": "100111",
+        "condition": "仅按已更换初级滤芯的次数判定",
+        "expected": "交代两处原文的次数差异，核对匹配版本，暂缓按单一次数作答。"
+      }
+    ],
+    "expected_pages": [
+      {
+        "page": 244,
+        "printed": "210B-19"
+      },
+      {
+        "page": 232,
+        "printed": "210B-7"
+      },
+      {
+        "page": 286,
+        "printed": "220E-4"
+      }
+    ],
+    "executed": {
+      "method": "在 development-knowledge-wave2-20261122 已有索引调用 retrieve(query, 5, context)，并对现有目标条目调用 resolveScope 和 archiveApplicability。型号或序列号反例分别重跑同一自然问题。",
+      "target_entry_id": "KB-CNOM-R009-002",
+      "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+      "prior_to_packet_011": true,
+      "snapshot_entries_sha256": "4ff3df104a4ed6d395900db6420b30618da1a00938b15e98b6b6de51e8cb54b9",
+      "positive": {
+        "model": "6M-1654(G4)",
+        "serial": "100111",
+        "resolved_models": [
+          "6m1654g4"
+        ],
+        "parsed_serial": "100111",
+        "target_scope": "matched",
+        "top5_entry_ids": [
+          "KB-JD-6M-20261013-022",
+          "KB2000-20261015-JD6M-166",
+          "KB2000-20261015-JD6M-158",
+          "KB-CNOM-R009-002",
+          "TK-5736"
+        ],
+        "any_hit_from_manual": true,
+        "target_in_top5": true
+      },
+      "negative": [
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-1654(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-1654",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        }
+      ],
+      "boundary_models": [
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-2104(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        }
+      ],
+      "scope_tests_pass": true,
+      "scope_of_result": "检索结果记录于本组补充写入知识库之前。设备配置、冷却液品种和空滤计数的预期由原厂页逐项核对。"
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787808641741",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R009-003",
+    "question": "约翰迪尔 6M-1654(G4)，整机序列号 100001。我的车配有四驱前桥和前动力输出轴。2250、3750、5250、6750 小时的保养，前桥壳体和最终传动是查油位还是换油？前动力输出轴常规换油还是换滤？",
+    "expected_facts": [
+      "四个时点均合做日检和 750 小时档，四张表的 44 个勾选项目与本册 750 小时表相同。",
+      "四驱前桥壳体和前桥最终传动分别检查油位。",
+      "配有前动力输出轴时，四张表的常规更换栏均列其油滤清器。该装置的异常油况另按专门工序判定。"
+    ],
+    "expected_terms": [
+      "750",
+      "油位",
+      "油滤清器"
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-1654",
+    "negative_models": [
+      "6M-1654",
+      "7M-2304"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "scope": "约翰迪尔（天津）中国版 OMAL249104（15SEP2026），仅适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。前驱桥、前动力输出轴和各润滑点按实车配装核对。",
+    "negative_expectation": "缺少前动力输出轴时应剔除该部分，仍按实际四驱前桥配置核对其油位。",
+    "negative_scope_checks": [
+      {
+        "model": "6M-1654(G4)",
+        "serial": "100000",
+        "expected": "排除 OMAL249104。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "serial": null,
+        "expected": "先查整机铭牌并补充序列号。"
+      },
+      {
+        "model": "6M-1654",
+        "serial": "100001",
+        "expected": "排除 OMAL249104，按无 G4 后缀的机型查册。"
+      },
+      {
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "按 7M 自身版本引用资料。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "serial": "100001",
+        "front_pto_equipped": false,
+        "expected": "仍核对已装前驱桥的两个油位，前动力输出轴的滤清器不列入该车作业。"
+      }
+    ],
+    "expected_pages": [
+      {
+        "page": 239,
+        "printed": "210B-14"
+      },
+      {
+        "page": 241,
+        "printed": "210B-16"
+      },
+      {
+        "page": 243,
+        "printed": "210B-18"
+      },
+      {
+        "page": 245,
+        "printed": "210B-20"
+      },
+      {
+        "page": 247,
+        "printed": "210B-22"
+      }
+    ],
+    "related_existing_ids": [
+      "KB-CNOM-R009-003",
+      "KB-CNOM-R010-007"
+    ],
+    "executed": {
+      "method": "在 development-knowledge-wave2-20261122 已有索引调用 retrieve(query, 5, context)，并对现有目标条目调用 resolveScope 和 archiveApplicability。型号或序列号反例分别重跑同一自然问题。",
+      "target_entry_id": "KB-CNOM-R009-003",
+      "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+      "prior_to_packet_011": true,
+      "snapshot_entries_sha256": "4ff3df104a4ed6d395900db6420b30618da1a00938b15e98b6b6de51e8cb54b9",
+      "positive": {
+        "model": "6M-1654(G4)",
+        "serial": "100001",
+        "resolved_models": [
+          "6m1654g4"
+        ],
+        "parsed_serial": "100001",
+        "target_scope": "matched",
+        "top5_entry_ids": [
+          "KB-CNOM-R010-007",
+          "KB-CNOM-R010-006",
+          "KB-JD-6M-20261013-068",
+          "KB2000-20261015-JD6M-006",
+          "TK-0522"
+        ],
+        "any_hit_from_manual": true,
+        "target_in_top5": false
+      },
+      "negative": [
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-1654(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "6M-1654",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "target_scope": "excluded",
+          "any_hit_from_manual": false
+        }
+      ],
+      "boundary_models": [
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        },
+        {
+          "model": "6M-2104(G4)",
+          "serial": "100001",
+          "target_scope": "matched"
+        }
+      ],
+      "scope_tests_pass": true,
+      "scope_of_result": "检索结果记录于本组补充写入知识库之前。设备配置、冷却液品种和空滤计数的预期由原厂页逐项核对。"
+    }
+  }
+]

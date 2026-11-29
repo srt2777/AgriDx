@@ -1,0 +1,207 @@
+[
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1199",
+    "result": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=46,69",
+        "start": 46,
+        "end": 69,
+        "reason": "seeked",
+        "time": 46,
+        "duration": 145.05,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=70,124",
+        "start": 70,
+        "end": 124,
+        "reason": "seeked",
+        "time": 70,
+        "duration": 145.05,
+        "readyState": 4,
+        "error": null
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+    "result": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=144,188",
+        "start": 144,
+        "end": 188,
+        "reason": "seeked",
+        "time": 144,
+        "duration": 228.35,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=189,217",
+        "start": 189,
+        "end": 217,
+        "reason": "seeked",
+        "time": 189,
+        "duration": 228.35,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=102,143",
+        "start": 102,
+        "end": 143,
+        "reason": "seeked",
+        "time": 102,
+        "duration": 228.35,
+        "readyState": 4,
+        "error": null
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1201",
+    "result": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=147,199",
+        "start": 147,
+        "end": 199,
+        "reason": "seeked",
+        "time": 147,
+        "duration": 233.95,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=200,220",
+        "start": 200,
+        "end": 220,
+        "reason": "seeked",
+        "time": 200,
+        "duration": 233.95,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=118,132",
+        "start": 118,
+        "end": 132,
+        "reason": "seeked",
+        "time": 118,
+        "duration": 233.95,
+        "readyState": 4,
+        "error": null
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "result": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=41,67",
+        "start": 41,
+        "end": 67,
+        "reason": "seeked",
+        "time": 41,
+        "duration": 251.5,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120",
+        "start": 68,
+        "end": 120,
+        "reason": "seeked",
+        "time": 68,
+        "duration": 251.5,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146",
+        "start": 134,
+        "end": 146,
+        "reason": "seeked",
+        "time": 134,
+        "duration": 251.5,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145",
+        "start": 116,
+        "end": 145,
+        "reason": "seeked",
+        "time": 116,
+        "duration": 251.5,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195",
+        "start": 149,
+        "end": 195,
+        "reason": "seeked",
+        "time": 149,
+        "duration": 251.5,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238",
+        "start": 195,
+        "end": 238,
+        "reason": "seeked",
+        "time": 195,
+        "duration": 251.5,
+        "readyState": 4,
+        "error": null
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+    "result": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=41,74",
+        "start": 41,
+        "end": 74,
+        "reason": "seeked",
+        "time": 41,
+        "duration": 168.35,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=75,97",
+        "start": 75,
+        "end": 97,
+        "reason": "seeked",
+        "time": 75,
+        "duration": 168.35,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=17,27",
+        "start": 17,
+        "end": 27,
+        "reason": "seeked",
+        "time": 17,
+        "duration": 168.35,
+        "readyState": 4,
+        "error": null
+      },
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=97,120",
+        "start": 97,
+        "end": 120,
+        "reason": "seeked",
+        "time": 97,
+        "duration": 168.35,
+        "readyState": 4,
+        "error": null
+      }
+    ]
+  }
+]

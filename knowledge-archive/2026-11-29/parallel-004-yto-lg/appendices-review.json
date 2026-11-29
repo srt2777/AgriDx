@@ -1,0 +1,22 @@
+[
+  {
+    "pdf_page": 100,
+    "printed_page": 94,
+    "ref": "附录一第1～3款",
+    "entry": "KB-YTO-EBUY-LGMT-011",
+    "text": "proof/p100.txt",
+    "image": "proof/p100.png",
+    "raw_text_sha256": "d20725a66d9f85420e7909be29ec312bbbcc4c7f3736d2ec17c050d2898521a4",
+    "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=100"
+  },
+  {
+    "pdf_page": 101,
+    "printed_page": 95,
+    "ref": "附录二图Ⅰ、图Ⅱ及第1～4项",
+    "entry": "KB-YTO-LG17-M01",
+    "text": "proof/p101.txt",
+    "image": "proof/p101.png",
+    "raw_text_sha256": "a9266ba7f99b383a771e16e4cbc6a8b5ef6452c3beb72797f63d7b7da3ca422c",
+    "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=101"
+  }
+]

@@ -1,0 +1,744 @@
+{
+  "original": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+  "source": "SRC-LOVOL-TD-TL2-SM-02-EN",
+  "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+  "bytes": 5505038,
+  "physical_pages": 159,
+  "render_version": "1.28.2",
+  "identity": [
+    {
+      "physical": 1,
+      "printed": null,
+      "text_sha256": "27b0f6cb69b4d81792bc533c58b262cba438a56da289ae69f01a3d6ad47b3332",
+      "gray_72dpi_sha256": "b2dbbb042339533a63a7c75197fc0366485fbf41bf7f43cf2b7d3f5c70e727e2"
+    },
+    {
+      "physical": 2,
+      "printed": null,
+      "text_sha256": "7ad7e3c5736ed450072ec105ea704b35795f8e9f92e15be0fe38af94f740f6c6",
+      "gray_72dpi_sha256": "6a078b2d84df762507d0077326f1652f7eee825a62af80c6318712ba31eaebb5"
+    }
+  ],
+  "pages": [
+    {
+      "physical": 44,
+      "printed": "35",
+      "text_sha256": "7e4be6b31518d5058cd8fd2b6e9b1aabefd6db6b9df5779d2e8b13b6a94ec723",
+      "gray_72dpi_sha256": "16dfff716a3dabc43a850e35614862b034973cba6964a5fe1ea9df4e3f363533",
+      "footer_bbox": [
+        293.03936767578125,
+        790.7009887695312,
+        302.10235595703125,
+        799.7009887695312
+      ]
+    },
+    {
+      "physical": 45,
+      "printed": "36",
+      "text_sha256": "a3f8ae47a09c12db86f8117b502cb42c34c24631f983825d6a7f0ae0c445412b",
+      "gray_72dpi_sha256": "09432798492439992a65cf38bd089bcc46cc61747dcaec8b927798b659e18e73",
+      "footer_bbox": [
+        293.039794921875,
+        790.700927734375,
+        302.102783203125,
+        799.700927734375
+      ]
+    },
+    {
+      "physical": 46,
+      "printed": "37",
+      "text_sha256": "e735755c39fa4d4ac38a9c6a6d67d85108323734a478e909929fad20d17504fb",
+      "gray_72dpi_sha256": "b4d9b8fb96681ea1a4a17aad7ed831bc5c8fd09b59aa01d3d95ca9f9f885d1a2",
+      "footer_bbox": [
+        293.039794921875,
+        790.700927734375,
+        302.102783203125,
+        799.700927734375
+      ]
+    },
+    {
+      "physical": 47,
+      "printed": "38",
+      "text_sha256": "8c735d75e569db018bc6d138d697c6f8d0219cc70ef1de9e2a28c153bb8d667d",
+      "gray_72dpi_sha256": "990ac912a2159dd97f82f85481e03328b8c98402b1a732ca251d14a2cbd9cd05",
+      "footer_bbox": [
+        293.0395812988281,
+        790.7008666992188,
+        302.1025695800781,
+        799.7008666992188
+      ]
+    },
+    {
+      "physical": 49,
+      "printed": "40",
+      "text_sha256": "1a86b53f221b7168a21fb2d48e062a9d41b68c830a9c5dabf71426416e2f5f9e",
+      "gray_72dpi_sha256": "523f73699523404a55d8d5328a9565e62dd7829f7dab7acc0af75fc99d2fd9c9",
+      "footer_bbox": [
+        293.03997802734375,
+        790.7008056640625,
+        302.10296630859375,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 50,
+      "printed": "41",
+      "text_sha256": "ca0b4eaf6a22410155e3bd7231830b20dc23e0b91d6297f88780d006afbaada7",
+      "gray_72dpi_sha256": "e287850da11486936d7afb252fb32e0a357a52b0648cfc5f817ae7efb532860b",
+      "footer_bbox": [
+        293.03997802734375,
+        790.700927734375,
+        302.10296630859375,
+        799.700927734375
+      ]
+    },
+    {
+      "physical": 54,
+      "printed": "45",
+      "text_sha256": "41c5c38e40edd3765f7a6584bc28dd2653c850af8cb63811e8a4e56643c18161",
+      "gray_72dpi_sha256": "9cd866f75b0afeff61ab90c19717c4e26cd51f6c7cfe76fb631d9de3b2c11230",
+      "footer_bbox": [
+        293.03997802734375,
+        790.700927734375,
+        302.10296630859375,
+        799.700927734375
+      ]
+    },
+    {
+      "physical": 55,
+      "printed": "46",
+      "text_sha256": "cd2faf9bdf832f962351d882b9d324da608485cd8d55fde48d7eb1a08e9c35d4",
+      "gray_72dpi_sha256": "0f47f6372e28bac01da6266b0db1a193e77c822169e68db78c5d8eb9c12dfff3",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 56,
+      "printed": "47",
+      "text_sha256": "63815b48b20279a985de39f064ee441a5b072be17cd3deb52125f45589ce3919",
+      "gray_72dpi_sha256": "47984446e54094acd7995075ac5c192c3cd8942fb2c2c371d37a232842171125",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 57,
+      "printed": "48",
+      "text_sha256": "6c29f6a1fde8d990e2d7ce051b32b24ac29bf5d45ed01c087def9b89db9ed705",
+      "gray_72dpi_sha256": "6ff0b718c2d67fdbbada68ee127e722eed893d78f1d1e62cd77407a4930d9372",
+      "footer_bbox": [
+        293.0400390625,
+        790.700927734375,
+        302.10302734375,
+        799.700927734375
+      ]
+    },
+    {
+      "physical": 59,
+      "printed": "50",
+      "text_sha256": "5f70a551c38802ec9a65aec3a405b50530643444d36bff7baab80941744ca7b5",
+      "gray_72dpi_sha256": "a48f187d091d86357a2a51cca778b18a2d26a40f2cb50d1e89eb2d16189fdc24",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 60,
+      "printed": "51",
+      "text_sha256": "3fefbe194d83474b4be793840cd670b2fcff5501593137ee44cb7f8bf113ab67",
+      "gray_72dpi_sha256": "0afae153c057cdd68c234c2c01c6be4fa9a888caaa05b46d5dc20d7a858043b3",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 61,
+      "printed": "52",
+      "text_sha256": "eebaa1cc275819ca311d3a3943a7e45f50554b827e9c1cd3bee841e02c04d96d",
+      "gray_72dpi_sha256": "3916ae1b4ebbed929cc8c494bffa5f650983b515f3a20228266b9c9ac3f34a8e",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 62,
+      "printed": "53",
+      "text_sha256": "c251111cd45c740a732c993701176f8e734399725b52e6e33fb685e54a454dbd",
+      "gray_72dpi_sha256": "488045dcb7eed1ae076bf1007d1822c49bd468c9e27e236d3811f983aef1f46f",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 63,
+      "printed": "54",
+      "text_sha256": "4b8c0ccf7a6ff23d6d2ba9bb741539fe407bdd4f9beaf5cc37de28dd8c9a181b",
+      "gray_72dpi_sha256": "8132e9d0ac38b8d70888348f1cbf780221ee67f7cb00498a999d510952cb15d1",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 66,
+      "printed": "57",
+      "text_sha256": "6284c80ea7c773588abcc1e6c28c5dc1222177e79fd3c092216cb20c3b3b3cdd",
+      "gray_72dpi_sha256": "1636012fe9fb1d7b7915a493dbb2a5de1dcfdffb96dee922123e114386aedc1d",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 68,
+      "printed": "59",
+      "text_sha256": "c322089461e8642e91a1992da25eed45222aa9a8cf551f3f16fd8fc378993e06",
+      "gray_72dpi_sha256": "18dac6aabc908ebfefad61dd6ac68e520d544c8d34d28e716f7a7292ba8f56d0",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 75,
+      "printed": "66",
+      "text_sha256": "013e6414f00afe3ac7f4cd551738f08b96cbeaf55111544269197405b1fc0d99",
+      "gray_72dpi_sha256": "4cefdb77a2677422367ebde840acd1b286507d4aa0d9b41d298ff511f1c4585b",
+      "footer_bbox": [
+        293.039794921875,
+        790.70068359375,
+        302.102783203125,
+        799.70068359375
+      ]
+    },
+    {
+      "physical": 76,
+      "printed": "67",
+      "text_sha256": "b179dcd5b77c96e974f3bd6a91eec9655109a4d7888ca3a0858c8d041a672fcd",
+      "gray_72dpi_sha256": "e6743afe80dc74cd9129ea47ea43f771b66092051600a622beb6d8d8b4808ee0",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 77,
+      "printed": "68",
+      "text_sha256": "a7373a9f68e4e5009f973f1c65e82b91b4bf85973908478105fa2059ce632990",
+      "gray_72dpi_sha256": "6b5e225dd43fc8afe636e3a53916b7fe8cfb54ac20d1895e61974e8ceda92188",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 78,
+      "printed": "69",
+      "text_sha256": "3d1ab8fb7257eec88b60e8f68adca6cd6bd6cffa691b7edb47d05ea2856d01a1",
+      "gray_72dpi_sha256": "0ffc04bb6695da2a3250feca76d1b4f0c8e86be72fcd48057b1970de08168a32",
+      "footer_bbox": [
+        293.039794921875,
+        790.7008056640625,
+        302.102783203125,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 107,
+      "printed": "98",
+      "text_sha256": "d6a2ac90966f94e2d3ffc52e6ace14c7bd0aa8ab9c347b5941ba146af7856024",
+      "gray_72dpi_sha256": "5c55811ba4da41971e8f76c1bc841c718bcacd9f4c610c7fe5695fbea0bafddd",
+      "footer_bbox": [
+        293.0400085449219,
+        790.7008056640625,
+        302.1029968261719,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 108,
+      "printed": "99",
+      "text_sha256": "c2f23bcb02bdebdbf2f8aaceb088394f4e5805d42b395c94761e98066fe6c3f0",
+      "gray_72dpi_sha256": "e18ad532ac790602dc2f17d74661b491cfeafb9008fdc0589256365c07b68418",
+      "footer_bbox": [
+        293.0400390625,
+        790.7011108398438,
+        302.10302734375,
+        799.7011108398438
+      ]
+    },
+    {
+      "physical": 131,
+      "printed": "122",
+      "text_sha256": "c98e8f7d54ae81431c43d5608fd436abc9a13d4ae843026f4801f5e6c9381d0b",
+      "gray_72dpi_sha256": "38a4657bc3d504defb73857b64e17aeb255484e313365fc5d37c35e4a6033368",
+      "footer_bbox": [
+        290.760009765625,
+        804.5009155273438,
+        304.385986328125,
+        813.5009155273438
+      ]
+    },
+    {
+      "physical": 144,
+      "printed": "135",
+      "text_sha256": "8bc4916abd8765099336cabb8c818b49c6e71a9ed470f33dde3dbfdcd42e8cb7",
+      "gray_72dpi_sha256": "1b3bd947b71fed3cbeda84fad812f4bb087088bdb16b900d0f5bb4653b142764",
+      "footer_bbox": [
+        290.7597961425781,
+        790.7008056640625,
+        304.3857727050781,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 145,
+      "printed": "136",
+      "text_sha256": "41a29a77b153ab0ea1eb2c393b3817ca7b6675e3c85d04d7215d5373fa14c59b",
+      "gray_72dpi_sha256": "924ebc0e19684753e7b97bd55b60d8e69feb537c239f725271bafcedf800ec69",
+      "footer_bbox": [
+        290.760009765625,
+        790.7008056640625,
+        304.385986328125,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 146,
+      "printed": "137",
+      "text_sha256": "2ab4664918924ef3e87f26955b686a62bf3193402ef0305c042533206c2d8387",
+      "gray_72dpi_sha256": "dc5bcff0c35e0250942c22a5908c014675193d9aea40be27b391816d12bfb7b1",
+      "footer_bbox": [
+        290.760009765625,
+        790.7008056640625,
+        304.385986328125,
+        799.7008056640625
+      ]
+    },
+    {
+      "physical": 147,
+      "printed": "138",
+      "text_sha256": "b499cf1aebcaa19e589dcdd103e590d98121d453880ea767e1cdfe8628a4e371",
+      "gray_72dpi_sha256": "929a53682bb19daacde62438f4ece75fb90d01fe66d6303cdbbe073b6380fac9",
+      "footer_bbox": [
+        290.760009765625,
+        790.7008056640625,
+        304.385986328125,
+        799.7008056640625
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table": "3-4",
+      "physical": 76,
+      "printed": "67",
+      "position": "四个牵引负荷列",
+      "cells_read": [
+        "Traction Load (kN)",
+        "0",
+        "3~4",
+        "7~8",
+        "10.5~11.5"
+      ]
+    },
+    {
+      "table": "3-4",
+      "physical": 76,
+      "printed": "67",
+      "position": "油门开度",
+      "cells_read": [
+        "Throttle opening",
+        "3/4",
+        "3/4",
+        "Fully-open",
+        "Fully-open"
+      ]
+    },
+    {
+      "table": "3-4",
+      "physical": 77,
+      "printed": "68",
+      "position": "各负荷合计工时",
+      "cells_read": [
+        "Total hour numbers h",
+        "7",
+        "19",
+        "36",
+        "38"
+      ]
+    },
+    {
+      "table": "3-5",
+      "physical": 77,
+      "printed": "68",
+      "position": "四个牵引负荷列",
+      "cells_read": [
+        "Traction Load (kN)",
+        "0",
+        "3~4",
+        "7~8",
+        "10.5~11.5"
+      ]
+    },
+    {
+      "table": "3-5",
+      "physical": 77,
+      "printed": "68",
+      "position": "油门开度",
+      "cells_read": [
+        "Throttle opening",
+        "3/4",
+        "3/4",
+        "Fully-open",
+        "Fully-open"
+      ]
+    },
+    {
+      "table": "3-5",
+      "physical": 78,
+      "printed": "69",
+      "position": "各负荷合计工时",
+      "cells_read": [
+        "Total hour numbers h",
+        "7",
+        "19",
+        "36",
+        "38"
+      ]
+    },
+    {
+      "table": "11-2",
+      "physical": 144,
+      "printed": "135",
+      "position": "Stage M10-10.9",
+      "cells_read": [
+        "Bolt for connecting engine to gearbox housing",
+        "Stage M10-10.9",
+        "58~71"
+      ]
+    },
+    {
+      "table": "11-2",
+      "physical": 144,
+      "printed": "135",
+      "position": "Stage M12-10.9",
+      "cells_read": [
+        "Bolt for connecting engine to gearbox housing",
+        "Stage M12-10.9",
+        "105~128"
+      ]
+    },
+    {
+      "table": "11-2",
+      "physical": 144,
+      "printed": "135",
+      "position": "Stage M16-10.9",
+      "cells_read": [
+        "Bolt for connecting engine to gearbox housing",
+        "Stage M16-10.9",
+        "247~290"
+      ]
+    },
+    {
+      "table": "11-2",
+      "physical": 144,
+      "printed": "135",
+      "position": "Stage M12×1.5-10",
+      "cells_read": [
+        "Spiralock nut for connecting gearbox to rear axle casing",
+        "Stage M12×1.5-10",
+        "130~150"
+      ]
+    },
+    {
+      "table": "11-2",
+      "physical": 144,
+      "printed": "135",
+      "position": "Stage M16×1.5-10",
+      "cells_read": [
+        "Spiralock nut for connecting gearbox to rear axle casing",
+        "Stage M16×1.5-10",
+        "337~412"
+      ]
+    },
+    {
+      "table": "11-3",
+      "physical": 145,
+      "printed": "136",
+      "position": "PTO shaft",
+      "cells_read": [
+        "PTO shaft",
+        "SG60×90×12",
+        "JB2600",
+        "2"
+      ]
+    },
+    {
+      "table": "11-3",
+      "physical": 145,
+      "printed": "136",
+      "position": "Oil seal on the head of PTO shaft",
+      "cells_read": [
+        "Oil seal on the head of PTO shaft",
+        "FB70×90×10D",
+        "GB/T 9877.1",
+        "2"
+      ]
+    },
+    {
+      "table": "11-4",
+      "physical": 146,
+      "printed": "137",
+      "position": "Auxiliary clutch bearing carrier",
+      "cells_read": [
+        "Auxiliary clutch bearing carrier",
+        "Angle contact ball",
+        "7016AC",
+        "GB/T 292",
+        "1"
+      ]
+    },
+    {
+      "table": "11-4",
+      "physical": 146,
+      "printed": "137",
+      "position": "Main clutch release bearing block",
+      "cells_read": [
+        "Main clutch release bearing block",
+        "Angle contact ball",
+        "996712",
+        "Special",
+        "1"
+      ]
+    },
+    {
+      "table": "11-5",
+      "physical": 147,
+      "printed": "138",
+      "position": "Brake pump plug",
+      "cells_read": [
+        "Brake pump plug",
+        "20×2.65G",
+        "GB/T 3452.1",
+        "2"
+      ]
+    },
+    {
+      "table": "11-5",
+      "physical": 147,
+      "printed": "138",
+      "position": "Brake pump valve stem",
+      "cells_read": [
+        "Brake pump valve stem",
+        "25×3.55G",
+        "GB/T 3452.1",
+        "2"
+      ]
+    },
+    {
+      "table": "11-5",
+      "physical": 147,
+      "printed": "138",
+      "position": "Oil outlet pipe fitting of brake pump",
+      "cells_read": [
+        "Oil outlet pipe fitting of brake pump",
+        "30×3.55G",
+        "GB/T 3452.1",
+        "2"
+      ]
+    },
+    {
+      "table": "11-5",
+      "physical": 147,
+      "printed": "138",
+      "position": "Brake piston",
+      "cells_read": [
+        "Brake piston",
+        "260×3.55G",
+        "FT800.43.149",
+        "2"
+      ]
+    },
+    {
+      "table": "11-5",
+      "physical": 147,
+      "printed": "138",
+      "position": "Brake piston",
+      "cells_read": [
+        "Brake piston",
+        "300×3.55G",
+        "FT800.43.150",
+        "2"
+      ]
+    },
+    {
+      "table": "8-1",
+      "physical": 131,
+      "printed": "122",
+      "position": "TD750/TD800/TD820/TD850/TD900/TD950/TD1000/TD1100",
+      "cells_read": [
+        "TD750/TD800/TD820/TD850/ TD900/TD950/TD1000/TD1100",
+        "TD754/TD804/TD824/TD854/ TD904/TD954/TD1004/TD1104"
+      ]
+    },
+    {
+      "table": "8-1",
+      "physical": 131,
+      "printed": "122",
+      "position": "4×2 wheel type",
+      "cells_read": [
+        "4×2 wheel type",
+        "4×4 wheel type"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "physical": 46,
+      "printed": "37",
+      "figures": [
+        "3-39"
+      ],
+      "range_mm": [
+        2120,
+        2280
+      ],
+      "clip": [
+        107,
+        483,
+        199,
+        515
+      ],
+      "gray_72dpi_sha256": "547cd68845cca93601d2202de1a9aecaa649c603895ecf4ea935da518b189306"
+    },
+    {
+      "physical": 47,
+      "printed": "38",
+      "figures": [
+        "3-40"
+      ],
+      "range_mm": [
+        2084,
+        2244
+      ],
+      "clip": [
+        106,
+        446,
+        202,
+        478
+      ],
+      "gray_72dpi_sha256": "2d0ae810ec6204c54caf2d85cff5b6640489821d717774296abe4c8b201579f4"
+    }
+  ],
+  "packet_sha256": {
+    "review.json": "9ed3e8be3e8868404a02d1906406d22328156c32f9d78d750c2dee368d396ac8",
+    "checks.json": "8a898bd76a7f76e786b23b9d647ddfa7d6b179cd77abb1b2c77f521cbb2bd9bd"
+  },
+  "condition_comparison_cross_references": [
+    {
+      "entry_suffix": "005",
+      "physical": 57,
+      "printed": "48",
+      "anchors": [
+        "3.16.1.2 Use of the separated hydraulic lifter",
+        "Fig. 3-61",
+        "Floating"
+      ],
+      "page_text_sha256": "6c29f6a1fde8d990e2d7ce051b32b24ac29bf5d45ed01c087def9b89db9ed705",
+      "original_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=57"
+    },
+    {
+      "entry_suffix": "006",
+      "physical": 59,
+      "printed": "50",
+      "anchors": [
+        "Fig. 3-63 Simple hydraulic output",
+        "3.16.3 Operation and use",
+        "Fig. 3-64"
+      ],
+      "page_text_sha256": "5f70a551c38802ec9a65aec3a405b50530643444d36bff7baab80941744ca7b5",
+      "original_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=59"
+    },
+    {
+      "entry_suffix": "012",
+      "physical": 144,
+      "printed": "135",
+      "anchors": [
+        "Nuts for connecting steering wheel",
+        "Bolt for connecting engine to gearbox housing"
+      ],
+      "page_text_sha256": "8bc4916abd8765099336cabb8c818b49c6e71a9ed470f33dde3dbfdcd42e8cb7",
+      "original_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=144"
+    },
+    {
+      "entry_suffix": "017",
+      "physical": 43,
+      "printed": "34",
+      "anchors": [
+        "3.11.1",
+        "non-stepless adjustable wheel track type",
+        "Fig.3-35 Front wheel track adjustment"
+      ],
+      "page_text_sha256": "0afd21aa5a38d7375abaae7263195dc0488829e9f479f85543adc298cfea760a",
+      "original_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=43"
+    }
+  ],
+  "counts": {
+    "identity_pages": 2,
+    "evidence_pages": 28,
+    "verified_region_images": 103,
+    "entries": 18,
+    "row_page_locators": 33,
+    "verified_text_spans": 68,
+    "figure_ids": [
+      "3-36",
+      "3-37",
+      "3-38",
+      "3-39",
+      "3-40",
+      "3-44",
+      "3-56",
+      "3-57",
+      "3-60",
+      "3-64",
+      "3-65",
+      "3-66",
+      "3-68",
+      "3-69",
+      "3-74"
+    ],
+    "image_only_dimensions": 2,
+    "table_rows": 22,
+    "table_cells": 87
+  }
+}

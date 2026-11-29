@@ -1,0 +1,134 @@
+{
+  "version": "4.1.64",
+  "commit": "a9585e9dc81553e19e38e647dbb3290815e965a5",
+  "previous": "906cedfdb90d5234cea025462ee232d1c9ab993b",
+  "source_pdfs": [
+    {
+      "source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "manual_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+      "manual_bytes": 3547137,
+      "entries": 4,
+      "physical_pages": [
+        46,
+        47
+      ]
+    },
+    {
+      "source_id": "SRC-JINMA-HHJM-164Y-OM-EN",
+      "manual_sha256": "a0e4343a9d27df938f6cf51794f3997ea4bb5628b77873bb65ea1bff1bc064f7",
+      "manual_bytes": 1734534,
+      "entries": 2,
+      "physical_pages": [
+        52
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+      "manual_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+      "manual_bytes": 2068380,
+      "entries": 17,
+      "physical_pages": [
+        79,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    }
+  ],
+  "new_unique_entries": 23,
+  "agent": {
+    "baseCommit": "906cedfdb90d5234cea025462ee232d1c9ab993b",
+    "checkedEntries": 23,
+    "addedEntries": 23,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 69,
+    "rejectedModels": 23
+  },
+  "post_main": {
+    "baseCommit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "checkedEntries": 347,
+    "addedEntries": 343,
+    "modifiedEntries": 4,
+    "bodyOnlyEntries": 1,
+    "matchedModels": 2231,
+    "rejectedModels": 347
+  },
+  "catalog_checks": {
+    "entries": 23,
+    "checks": 233,
+    "exclusionChecks": 0,
+    "catalogQueries": 82
+  },
+  "browser_model_entry_pairs": 69,
+  "browser_part_paths": 158,
+  "browser_question_count": 11,
+  "positive_questions": 7,
+  "full_verification": {
+    "tests": 1219,
+    "pass": 1194,
+    "fail": 0,
+    "skipped": 25
+  },
+  "index_errors": [],
+  "technical_inventory": 8867,
+  "new_since_baseline": 3889,
+  "independent_human_review": "待办",
+  "additional_manual_acquired": {
+    "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024121220151774352/cms/file/%E6%9C%80%E6%96%B0ty%EF%BC%8Cte%EF%BC%8C%E5%A4%A7%E9%B9%8F%E7%8E%8B%E8%8B%B1%E6%96%87%E8%AF%B4%E6%98%8E%E4%B9%A6_20221024113205.pdf",
+    "landing": "https://www.weifangtaishan.com/download.html",
+    "sha256": "198b4fade0ee2c6458dd23f09bf0f48a54af50d175705d13082697c79878300a",
+    "pages": 127,
+    "bytes": 5107840,
+    "local_filename": "weitai-ty-te-operator-en-20221024.pdf",
+    "title": "20–70hp Tractor Operation Manual",
+    "official_listing_title": "TY/TE底盘拖拉机说明书",
+    "counted_as_knowledge": 0,
+    "source_match": "登记的原件与新原件SHA-256比对未重复",
+    "scope": "厂家目录列 TY/TE 底盘。第95、100页规格表列数字型号。静态配套页的型号不得无条件推广到全书，文件名中的日期不作出版年月。",
+    "pages_viewed": [
+      1,
+      24,
+      47,
+      95,
+      100
+    ],
+    "paired_headers_candidate_pages": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  "github_write_status": "HTTP 403 account suspended",
+  "public_deployed": false,
+  "domestic_screening": {
+    "registered_manuals": 20,
+    "matched_original_pages": 1843,
+    "unindexed_technical_pages_to_review": 643,
+    "paired_headers": {
+      "text_pages_checked": 1565,
+      "manuals_checked": 20,
+      "pages_with_paired_headings": 66,
+      "paired_headings": 146,
+      "pages_without_same_page_index_entries": 4,
+      "unindexed_pages_missed_by_topic_keywords": 0
+    },
+    "rerun": {
+      "full_seconds": 7.646,
+      "reuse_seconds": 0.266,
+      "identical_pages": 1843
+    },
+    "ocr_for_unindexed_weitai_tt_pages": 46,
+    "wode_fault_chapter_pages": 16,
+    "wode_distinct_text_bodies": 8,
+    "candidate_entries_added": 0
+  }
+}

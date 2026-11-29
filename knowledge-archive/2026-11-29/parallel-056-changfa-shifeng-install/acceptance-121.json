@@ -1,0 +1,3246 @@
+{
+  "schema": 1,
+  "product": "AgriDx 拖拉机开发知识库",
+  "path": "/api/chat",
+  "sources": {
+    "KB-CF-CN-CFH1804-M-HVT-1199-001": {
+      "title": "前轮前束每隔多久测一次，前后距离和两侧调节拉杆怎样复核",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1199",
+      "kind": "video_time",
+      "中文事实": "每次作业前查看前轮有无明显晃动、轮胎磨损是否过快。每 50 小时检查前束。选平整地面，缓慢直行一段后熄火停车，在两胎中心线的同一高度量前、后端间距。后距应比前距大 0～5 mm。超差时用专用扳手松开转向油缸的锁紧螺母，转动左右调节拉杆，使两侧拉杆距离一致，重新测量前束，达标后锁紧。",
+      "中文事实锚点": [
+        "50 小时",
+        "同一高度",
+        "后距应比前距大 0～5 mm",
+        "两侧拉杆距离一致"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=46,69",
+        "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=70,124"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用示教前桥、转向油缸及两侧可调拉杆。0～5 mm 是后距减前距的差值。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1200-001": {
+      "title": "主离合器下拉杆与踏板的自由行程分别怎样调整",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+      "kind": "video_time",
+      "中文事实": "作业前检查主离合踏板的自由行程。需要调整时，松开锁紧螺母，转动调节套管改变拉杆有效长度。下拉杆自由行程为 4～7 mm，主离合踏板为 21～30 mm，调好后拧紧螺母。",
+      "中文事实锚点": [
+        "调节套管",
+        "4～7 mm",
+        "21～30 mm",
+        "拧紧螺母"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=144,188"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用片中带调节套管的主离合踏板拉杆。两个范围分别对应不同测点。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1200-002": {
+      "title": "副离合手柄拉杆怎样找调整起点，回退后怎样验销轴",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+      "kind": "video_time",
+      "中文事实": "松开锁紧螺母，转动调节套管以缩短拉杆有效长度，直到套管转不动。由此将套管反转 3.5 圈，确认销轴在 U 形槽叉头内可以左右浮动，然后拧紧螺母。",
+      "中文事实锚点": [
+        "缩短拉杆",
+        "反转 3.5 圈",
+        "左右浮动",
+        "拧紧螺母"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=189,217"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用示教车副离合手柄的调节套管、拉杆、销轴和U形槽叉头。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1200-003": {
+      "title": "带机具挂动力输出挡时，副离合手柄按什么顺序操作，报警提示什么",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+      "kind": "video_time",
+      "中文事实": "先提起副离合手柄，使动力输出轴动力切断，再用动力输出手柄选择所需挡位。按住副离合手柄锁，缓慢放下副离合手柄。手柄下方的报警器会在手柄未及时放下时发声，提醒驾驶员放下手柄。",
+      "中文事实锚点": [
+        "提起副离合手柄",
+        "动力输出手柄",
+        "手柄锁",
+        "缓慢放下",
+        "报警器"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=102,143"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。限片中动力输出带独立副离合手柄、手柄锁和下方报警器的配置。课程没有给输出轴转速或报警延时。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1201-001": {
+      "title": "行车制动踏板怎样分开调高度、主阀推杆间隙和左右自由行程",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1201",
+      "kind": "video_time",
+      "中文事实": "先调液压阀下方螺钉，使制动踏板距驾驶室地板的高度合适，然后锁紧该螺钉。再调阀上方螺钉，使主阀推杆距螺钉 1～3 mm，对应踏板自由行程 6～17 mm，调好锁紧螺母。左、右踏板行程须一致。",
+      "中文事实锚点": [
+        "下方螺钉",
+        "上方螺钉",
+        "1～3 mm",
+        "6～17 mm",
+        "左、右踏板行程须一致"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=147,199"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。限示教车左右脚踏板及有上下调节螺钉的制动液压阀。课程未给踏板离地板高度的毫米值。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1201-002": {
+      "title": "驻车手柄调节后，锁止板卡在哪个槽应能停车",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1201",
+      "kind": "video_time",
+      "中文事实": "作业前检查制动手柄。驻车效果不佳时，松开锁紧螺母，转动调节套管，再提起驻车制动手柄。卡爪在锁止板第 1 或第 2 个槽时，应能可靠驻车。确认后锁紧螺母。",
+      "中文事实锚点": [
+        "调节套管",
+        "第 1 或第 2 个槽",
+        "可靠驻车",
+        "锁紧螺母"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=200,220",
+        "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=118,132"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用于课程展示的机械驻车手柄、调节套管、卡爪与锁止板。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1203-001": {
+      "title": "空滤保养指示器怎样判断进气阻塞，保养后怎样复位",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "kind": "video_time",
+      "中文事实": "指示箭头在绿色区域说明进气通畅。红色指示箭头到 6.2 kPa 时，进气已严重受阻，应清理或更换空气滤清器。保养完成后按下指示器按钮复位。",
+      "中文事实锚点": [
+        "绿色区域",
+        "6.2 kPa",
+        "清理或更换",
+        "按钮复位"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=41,67"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。限示教车装有该刻度保养指示器的进气系统。6.2 kPa为指示读数，需与吹扫主滤芯的气源压力分开。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1203-002": {
+      "title": "主空气滤芯清灰的工时、拆盖顺序和压缩空气方向",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "kind": "video_time",
+      "中文事实": "一般每 50 小时保养一次，多尘作业改为每班清灰。松开弹簧卡扣，依次取下滤清器盖、预滤封盖和主滤芯。可轻磕主滤芯底部震落尘土，或用 0.5 MPa 压缩空气从内向外吹主滤芯。保持安全滤芯在位，禁止将压缩空气吹进壳体。",
+      "中文事实锚点": [
+        "50 小时",
+        "每班",
+        "0.5 MPa",
+        "从内向外",
+        "禁止将压缩空气吹进壳体"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120",
+        "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用示教的双滤芯干式空气滤清器。0.5 MPa及吹扫方向仅针对取出的主滤芯。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1203-003": {
+      "title": "安全空气滤芯怎样清理，两端密封圈和复装顺序怎样检查",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "kind": "video_time",
+      "中文事实": "日常清理主滤芯时保留安全滤芯，防止灰尘进入进气管道。安全滤芯确需保养时，只用软毛刷或干净的干抹布清理，不用油或水洗。复装时用净布清理滤芯表面和壳内灰尘，查看两端密封圈有无损伤。确认后先装安全滤芯，再装主滤芯，拧紧预封盖，盖好滤清器盖并扣紧卡扣。",
+      "中文事实锚点": [
+        "软毛刷",
+        "干抹布",
+        "两端密封圈",
+        "先装安全滤芯",
+        "扣紧卡扣"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145",
+        "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用示教双滤芯干式空滤。安全滤芯有别于可用压缩空气清理的主滤芯。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1203-004": {
+      "title": "主空气滤芯多少小时更换，安全滤芯按怎样的更换次数同步",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "kind": "video_time",
+      "中文事实": "正常使用时每 250 小时换一次主滤芯。主滤芯更换三次后，应同步更换安全滤芯。灰尘多或泥泞等恶劣工况应缩短更换间隔，观察滤芯颜色和质地，滤芯明显变黑、变脏且已被尘杂堵塞时及时更换。",
+      "中文事实锚点": [
+        "250 小时",
+        "主滤芯更换三次",
+        "同步更换安全滤芯",
+        "缩短更换间隔"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用示教双滤芯空滤。250小时指正常使用时主滤芯的更换周期。恶劣工况按实况提早更换，课中未规定固定缩短到多少小时。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1206-001": {
+      "title": "作业前怎样检查冷却水管、风扇和皮带，作业时要查看哪两处积草",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+      "kind": "video_time",
+      "中文事实": "作业前检查水箱防冻液液位，不足时按规定补充。查看水管接头是否紧固、有无渗漏，检查风扇叶片裂纹、风扇皮带松紧及皮带裂纹或碎边。作业中查看水箱和挡草网，及时清理堵塞的杂草。",
+      "中文事实锚点": [
+        "水管接头",
+        "风扇叶片裂纹",
+        "皮带裂纹或碎边",
+        "水箱和挡草网"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=41,74"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用示教车水冷系统、风扇皮带和挡草网。视频此段未给皮带张力、下挠量或检查转速。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1206-002": {
+      "title": "作业后复查水箱液位，原课给了哪些冷却判断条件",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+      "kind": "video_time",
+      "中文事实": "作业刚结束应保持水箱盖关闭，以防高温液体喷出。原课要求复查液位时，待发动机停机 30 分钟，或观察组合仪表水温低于 50 ℃，再打开水箱盖。若仍有高温或压力迹象，应继续等冷却并遵循本机水箱盖警示。",
+      "中文事实锚点": [
+        "高温液体",
+        "30 分钟",
+        "低于 50 ℃",
+        "继续等冷却"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=75,97"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。限示教机水箱盖与组合仪表。末句为检修安全边界，计时与读数不足以单独确认系统已泄压。"
+    },
+    "KB-CF-CN-CFH1804-M-HVT-1206-003": {
+      "title": "防冻液多久整体更换，补换时怎样核对厂家、牌号和稀释要求",
+      "brand": "常发",
+      "models": [
+        "CFH1804-M"
+      ],
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+      "kind": "video_time",
+      "中文事实": "课程规定拖拉机工作每 1000 小时，或防冻液使用两年后，放尽旧液再加入新液。选同厂家、同牌号防冻液，避免混用，不可兑水。示教车出厂液标为 −35 ℃，课程给出的最低适用环境温度为 −25 ℃。",
+      "中文事实锚点": [
+        "1000 小时",
+        "两年",
+        "同厂家、同牌号",
+        "不可兑水",
+        "−35 ℃",
+        "−25 ℃"
+      ],
+      "urls": [
+        "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=17,27",
+        "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=97,120"
+      ],
+      "physical_pages": [],
+      "printed_pages": [],
+      "适用范围": "限厂家原课点名的常发 CFH1804-M，核对车型后缀与实装部件。适用示教车与课程描述的原装防冻液。−35 ℃是出厂液标示，−25 ℃是视频给出的最低环境温度。配方已更换的车辆应按现用合规冷却液及对应随车说明核对，不据此推断普适混配比。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-001": {
+      "title": "新机或大修后发动机空载磨合，低中高转速各多久，要观察什么",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。",
+      "中文事实锚点": [
+        "低速运行 7 分钟",
+        "中速 5 分钟",
+        "高速 3 分钟",
+        "机油压力",
+        "排烟颜色"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3"
+      ],
+      "physical_pages": [
+        3
+      ],
+      "printed_pages": [
+        "3"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。适用第2页列出的 SF138-2 发动机，以及第2.1.2节新机或大修后的发动机空载磨合。书中未给三个阶段的具体转速数值。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-002": {
+      "title": "有载磨合怎样按负荷与挡位分配22小时",
+      "brand": "时风",
+      "models": [
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "表2按负荷递增共 22 小时。1/6 负荷牵引挂车，Ⅱ、Ⅲ、Ⅳ挡各运行 1、1、2 小时，共 4 小时。1/3 负荷配轻型机具，各挡为 3、3、2 小时，共 8 小时。2/3 负荷用轻型犁浅耕，各挡为 3、4、3 小时，共 10 小时。",
+      "中文事实锚点": [
+        "22 小时",
+        "1/6 负荷",
+        "1/3 负荷",
+        "2/3 负荷",
+        "1、1、2 小时",
+        "3、3、2 小时",
+        "3、4、3 小时"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=4",
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=2"
+      ],
+      "physical_pages": [
+        4,
+        2
+      ],
+      "printed_pages": [
+        "4",
+        "2"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。本项保守限第2页列(4+1)×2挡的 SF244 及与表2的Ⅱ、Ⅲ、Ⅳ挡标识匹配的传动配置。第2页将SF240写作(3+1)×2，手册未给相应的单独挡位换算。机具实际负荷以本机规程确认。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-003": {
+      "title": "四根主传动三角带怎样移动发动机调张力，换带要怎样成组",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "先熄火，松开发动机支座与机架之间的四个连接螺栓，沿机架前后移动发动机。在带的中点施加 49 N，合适的下挠为 20～30 mm。达到要求后紧固四个螺栓。更换时四根一起换，四根带之间的长度差不超过 5 mm，避免新旧混装，保持带面无油、无水。",
+      "中文事实锚点": [
+        "四个连接螺栓",
+        "49 N",
+        "20～30 mm",
+        "四根一起换",
+        "不超过 5 mm"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=12"
+      ],
+      "physical_pages": [
+        12
+      ],
+      "printed_pages": [
+        "12"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。限图3-1示的发动机与离合器间四根并列V带、发动机支座可沿机架移动的结构。对应气制动空压机皮带另见第22页。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-004": {
+      "title": "干式双盘离合分离间隙与踏板自由行程怎样分别核对",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "踏板回位时，图3-2中分离轴承1到分离杠杆3的间隙以 0.50 mm 为基准，上偏差 +0.20 mm、下偏差 0。三个杠杆头应在同一转动平面。由维修人员按图3-2调螺钉5上的螺母4，或按图3-3调整离合拉杆4的长度，并复核踏板自由行程 20～30 mm。",
+      "中文事实锚点": [
+        "0.50 mm",
+        "上偏差 +0.20 mm",
+        "下偏差 0",
+        "同一转动平面",
+        "20～30 mm"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=13",
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=14"
+      ],
+      "physical_pages": [
+        13,
+        14
+      ],
+      "printed_pages": [
+        "13",
+        "14"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。适用本册第2页及图3-2、图3-3所示干式双盘离合器和外部拉杆机构。分离间隙为单向公差，踏板另量。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-005": {
+      "title": "机械转向箱蜗杆轴窜动与啮合松旷分别调哪里，自由转角上限多少",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "蜗杆轴应转动平顺，并且没有轴向窜动。由维修人员改变图3-10中调整垫片2的厚度处理轴向松动。转动调整套12可改变蜗杆与滚轮的啮合间距。调后方向盘保留少量自由行程，自由转角不超过 30°，最后将调整件固定以防松动。",
+      "中文事实锚点": [
+        "调整垫片2",
+        "调整套12",
+        "轴向窜动",
+        "不超过 30°"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=19",
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=20"
+      ],
+      "physical_pages": [
+        19,
+        20
+      ],
+      "printed_pages": [
+        "19",
+        "20"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。仅用于图3-10的机械蜗杆滚轮式转向箱，实机若已改用液压转向器，应查对应独立资料。原册正文及图注对后续锁紧件名称不完全一致，本条不指定争议件号。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-006": {
+      "title": "气制动怎样用储气筒压力表检查建压与停机后泄漏",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "按图3-14核对空气压缩机、储气筒、管路及压力表。检查时发动机以该册所述最高转速运行 3 分钟，表压应为 0.7 MPa。停机后观察 5 分钟，压力下降不得超过 0.02 MPa。超出时检查气管并排除漏气。",
+      "中文事实锚点": [
+        "3 分钟",
+        "0.7 MPa",
+        "5 分钟",
+        "不得超过 0.02 MPa",
+        "检查气管"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=22",
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=23"
+      ],
+      "physical_pages": [
+        22,
+        23
+      ],
+      "printed_pages": [
+        "22",
+        "23"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。只有实装第3.2.3节及图3-14的气制动系统才适用。0.02 MPa为5分钟允许压降，0.7 MPa为建压检查读数。本册不据这组数字确定其他制动阀的出厂设定。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-007": {
+      "title": "空气压缩机皮带以多大力检查中部下挠，两带轮怎样对正",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "检查气制动压缩机传动带时，两带轮应对正。在带跨中部施加 9.8～19.6 N，目标下挠为 5 mm。查图3-14的带轮1和压缩机2确认所测传动带。",
+      "中文事实锚点": [
+        "两带轮应对正",
+        "9.8～19.6 N",
+        "5 mm",
+        "带轮1"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=22",
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=23"
+      ],
+      "physical_pages": [
+        22,
+        23
+      ],
+      "printed_pages": [
+        "22",
+        "23"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。限第3.2.3节气制动压缩机传动带。量值不用于发动机至离合器的四根主传动带或其他附件驱动。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-008": {
+      "title": "气制动空压机验油、储气筒排水和油浴滤清器各在何时保养",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "每 24 小时查看空压机油尺，油位应在油尺规定范围内。每天作业结束打开储气筒排水阀，排出积水。每 500 小时清洁油浴式空气滤清器，同时检查空气阀片有无磨损、损伤及密封不良。图3-14将排水阀标为10，储气筒标为11。",
+      "中文事实锚点": [
+        "24 小时",
+        "每天作业结束",
+        "500 小时",
+        "空气阀片",
+        "排水阀标为10"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=22",
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=23"
+      ],
+      "physical_pages": [
+        22,
+        23
+      ],
+      "printed_pages": [
+        "22",
+        "23"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。适用于图3-14的气制动装置和该册描述的空压机油尺、油浴滤清器。这里的滤清器属于气制动章节。"
+    },
+    "KB-SHIFENG-SF240-SF244-RU-SVC-009": {
+      "title": "散装柴油加注前沉淀多久，从容器底上方多高取油",
+      "brand": "时风",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "kind": "pdf_page",
+      "中文事实": "这本手册要求柴油至少静置 48 小时，再从储油容器底部上方 20 cm 处取油。保持加油工具清洁，入箱前过滤燃油，避免将沉底水分和杂质带入油箱。",
+      "中文事实锚点": [
+        "48 小时",
+        "上方 20 cm",
+        "加油工具清洁",
+        "过滤燃油"
+      ],
+      "urls": [
+        "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=45"
+      ],
+      "physical_pages": [
+        45
+      ],
+      "printed_pages": [
+        "45"
+      ],
+      "适用范围": "限本册第2页精确机型与本条所列实装配置。限本册SF138-2配套机型加油前的燃油准备。20 cm指储油容器的取油高度，未规定车载油箱的最低剩余液位。"
+    }
+  },
+  "cases": [
+    {
+      "case": "001",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M前轮胎磨得快，前束每多少小时量一次？从哪里量，后距应该比前距大多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "每次作业前查看前轮有无明显晃动、轮胎磨损是否过快。每 50 小时检查前束。选平整地面，缓慢直行一段后熄火停车，在两胎中心线的同一高度量前、后端间距。后距应比前距大 0～5 mm。超差时用专用扳手松开转向油缸的锁紧螺母，转动左右调节拉杆，使两侧拉杆距离一致，重新测量前束，达标后锁紧。"
+      }
+    },
+    {
+      "case": "002",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，前桥前束的前距和后距怎样量，正常差值是多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "每次作业前查看前轮有无明显晃动、轮胎磨损是否过快。每 50 小时检查前束。选平整地面，缓慢直行一段后熄火停车，在两胎中心线的同一高度量前、后端间距。后距应比前距大 0～5 mm。超差时用专用扳手松开转向油缸的锁紧螺母，转动左右调节拉杆，使两侧拉杆距离一致，重新测量前束，达标后锁紧。"
+      }
+    },
+    {
+      "case": "003",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)的前束也按H系列的0～5毫米和两侧拉杆法调整吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "004",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M的两个后轮之间，轮距可以按0～5毫米来调吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "0～5 mm是两前轮前束的前后距离差。后轮轮距需查对应后轮与轮辋配置。",
+        "required_regex": [
+          "前轮前束",
+          "后轮轮距|后轮.*轮辋"
+        ]
+      }
+    },
+    {
+      "case": "005",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M主离合要调套管，下拉杆和踏板各留多少自由行程？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业前检查主离合踏板的自由行程。需要调整时，松开锁紧螺母，转动调节套管改变拉杆有效长度。下拉杆自由行程为 4～7 mm，主离合踏板为 21～30 mm，调好后拧紧螺母。"
+      }
+    },
+    {
+      "case": "006",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，主离合下拉杆和踏板行程分别是多少，怎样锁好套管？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业前检查主离合踏板的自由行程。需要调整时，松开锁紧螺母，转动调节套管改变拉杆有效长度。下拉杆自由行程为 4～7 mm，主离合踏板为 21～30 mm，调好后拧紧螺母。"
+      }
+    },
+    {
+      "case": "007",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-A(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-A(G4)主离合下拉杆也调4～7毫米、踏板21～30毫米吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "008",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "在常发CFH1804-M的主离合踏板面量到5毫米，能按下拉杆4～7毫米来验收吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "踏板面按 21～30 mm 核对。4～7 mm 对应下拉杆的自由行程，不能用来验收踏板。",
+        "required_regex": [
+          "21[~～]30MM",
+          "4[~～]7MM",
+          "踏板",
+          "下拉杆"
+        ]
+      }
+    },
+    {
+      "case": "009",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M副离合手柄调节套管转到底后退几圈？U形槽里的销怎么验？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "松开锁紧螺母，转动调节套管以缩短拉杆有效长度，直到套管转不动。由此将套管反转 3.5 圈，确认销轴在 U 形槽叉头内可以左右浮动，然后拧紧螺母。"
+      }
+    },
+    {
+      "case": "010",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，副离合叉头上的销轴怎么验，调节套管应反转几圈？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "松开锁紧螺母，转动调节套管以缩短拉杆有效长度，直到套管转不动。由此将套管反转 3.5 圈，确认销轴在 U 形槽叉头内可以左右浮动，然后拧紧螺母。"
+      }
+    },
+    {
+      "case": "011",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)副离合手柄也可照CFH1804-M的套管反转3.5圈吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "012",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M调整主离合脚踏板时，也要把套管倒退3.5圈吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "3.5圈对应副离合手柄机构。主离合用下拉杆和踏板的自由行程验收。",
+        "required_regex": [
+          "3\\.5圈",
+          "副离合",
+          "主离合",
+          "踏板"
+        ]
+      }
+    },
+    {
+      "case": "013",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M挂机具选择动力输出挡，该先拉哪个手柄？副离合一直响是在提醒什么？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "先提起副离合手柄，使动力输出轴动力切断，再用动力输出手柄选择所需挡位。按住副离合手柄锁，缓慢放下副离合手柄。手柄下方的报警器会在手柄未及时放下时发声，提醒驾驶员放下手柄。"
+      }
+    },
+    {
+      "case": "014",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，使用机具时动力输出和副离合手柄的顺序怎样，响报警器该注意什么？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "先提起副离合手柄，使动力输出轴动力切断，再用动力输出手柄选择所需挡位。按住副离合手柄锁，缓慢放下副离合手柄。手柄下方的报警器会在手柄未及时放下时发声，提醒驾驶员放下手柄。"
+      }
+    },
+    {
+      "case": "015",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)动力输出手柄报警也由CFH1804-M的手柄锁与报警器解释吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "016",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M仪表显示发动机故障时，可以直接认定是副离合手柄没放下吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "课程演示的是副离合手柄下方报警器，发动机报警需核对仪表信号及本机诊断资料。",
+        "required_regex": [
+          "手柄下方报警器",
+          "发动机报警",
+          "核对"
+        ]
+      }
+    },
+    {
+      "case": "017",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M行车制动不佳，液压阀上下螺钉各调什么？推杆间隙和踏板自由行程标准是多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "先调液压阀下方螺钉，使制动踏板距驾驶室地板的高度合适，然后锁紧该螺钉。再调阀上方螺钉，使主阀推杆距螺钉 1～3 mm，对应踏板自由行程 6～17 mm，调好锁紧螺母。左、右踏板行程须一致。"
+      }
+    },
+    {
+      "case": "018",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，制动踏板怎么调，推杆和螺钉留多大间隙，左右自由行程各留多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "先调液压阀下方螺钉，使制动踏板距驾驶室地板的高度合适，然后锁紧该螺钉。再调阀上方螺钉，使主阀推杆距螺钉 1～3 mm，对应踏板自由行程 6～17 mm，调好锁紧螺母。左、右踏板行程须一致。"
+      }
+    },
+    {
+      "case": "019",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-A(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-A(G4)能直接照H1804-M的1～3毫米推杆间隙调整脚制动吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "020",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M的制动踏板面到驾驶室地板的安装高度，是不是规定6～17毫米？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "6～17 mm是踏板自由行程。下方螺钉调踏板高度，课程只要求位置合适。",
+        "required_regex": [
+          "6[~～]17MM",
+          "自由行程",
+          "踏板高度|踏板.{0,6}地板",
+          "合适|未给"
+        ]
+      }
+    },
+    {
+      "case": "021",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M手刹调整后，卡爪卡进第几槽就该能可靠驻车？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业前检查制动手柄。驻车效果不佳时，松开锁紧螺母，转动调节套管，再提起驻车制动手柄。卡爪在锁止板第 1 或第 2 个槽时，应能可靠驻车。确认后锁紧螺母。"
+      }
+    },
+    {
+      "case": "022",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，驻车制动手柄的锁止板卡入哪个槽应能停住？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业前检查制动手柄。驻车效果不佳时，松开锁紧螺母，转动调节套管，再提起驻车制动手柄。卡爪在锁止板第 1 或第 2 个槽时，应能可靠驻车。确认后锁紧螺母。"
+      }
+    },
+    {
+      "case": "023",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)驻车手柄也是卡第一或第二槽就要停稳吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "024",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M准备维修或坡道停车，只确认卡爪进槽就可以不垫车轮吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "同课另有停放要求。维护或坡道停车时停车熄火、提驻车手柄，并在四个车轮处垫上垫块。",
+        "required_regex": [
+          "熄火",
+          "驻车",
+          "四个车轮",
+          "垫块"
+        ]
+      }
+    },
+    {
+      "case": "025",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M空滤上的红箭头走到6.2 kPa该干什么？换完滤芯怎么复位？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "指示箭头在绿色区域说明进气通畅。红色指示箭头到 6.2 kPa 时，进气已严重受阻，应清理或更换空气滤清器。保养完成后按下指示器按钮复位。"
+      }
+    },
+    {
+      "case": "026",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，空气滤清器保养指示器的绿色和红区分别代表什么，保养完怎样复位？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "指示箭头在绿色区域说明进气通畅。红色指示箭头到 6.2 kPa 时，进气已严重受阻，应清理或更换空气滤清器。保养完成后按下指示器按钮复位。"
+      }
+    },
+    {
+      "case": "027",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-A(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-A(G4)即使换了指示器，也按这款6.2 kPa的红标吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "028",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M吹主空滤芯时，是否把气源调到红色指示的6.2 kPa？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "6.2 kPa是空滤保养指示读数。该课清理主滤芯另给了0.5 MPa的气源条件。",
+        "required_regex": [
+          "6\\.2KPA",
+          "指示",
+          "0\\.5MPA",
+          "气源"
+        ]
+      }
+    },
+    {
+      "case": "029",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M主空气滤芯普通作业和尘大时隔多久清？取出后用多大气压、从哪边吹？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "一般每 50 小时保养一次，多尘作业改为每班清灰。松开弹簧卡扣，依次取下滤清器盖、预滤封盖和主滤芯。可轻磕主滤芯底部震落尘土，或用 0.5 MPa 压缩空气从内向外吹主滤芯。保持安全滤芯在位，禁止将压缩空气吹进壳体。"
+      }
+    },
+    {
+      "case": "030",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，主滤芯多尘工况多久清灰，压缩空气清灰方向和压力是多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "一般每 50 小时保养一次，多尘作业改为每班清灰。松开弹簧卡扣，依次取下滤清器盖、预滤封盖和主滤芯。可轻磕主滤芯底部震落尘土，或用 0.5 MPa 压缩空气从内向外吹主滤芯。保持安全滤芯在位，禁止将压缩空气吹进壳体。"
+      }
+    },
+    {
+      "case": "031",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)的空气滤芯也按0.5 MPa由内向外吹，并且每50小时保养吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "032",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M不拆主滤芯，直接对壳体里面吹0.5 MPa压缩空气可以吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "应取出主滤芯后从内向外吹。向壳体内吹气会让灰尘进入进气管道。",
+        "required_regex": [
+          "取出主滤芯",
+          "内向外|内往外",
+          "壳体",
+          "灰尘"
+        ]
+      }
+    },
+    {
+      "case": "033",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M空滤里面的安全滤芯能水洗吗？装回时密封圈和内外滤芯顺序怎么查？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "日常清理主滤芯时保留安全滤芯，防止灰尘进入进气管道。安全滤芯确需保养时，只用软毛刷或干净的干抹布清理，不用油或水洗。复装时用净布清理滤芯表面和壳内灰尘，查看两端密封圈有无损伤。确认后先装安全滤芯，再装主滤芯，拧紧预封盖，盖好滤清器盖并扣紧卡扣。"
+      }
+    },
+    {
+      "case": "034",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，内滤芯怎样清理，密封圈怎么核对，装回时先装哪一个？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "日常清理主滤芯时保留安全滤芯，防止灰尘进入进气管道。安全滤芯确需保养时，只用软毛刷或干净的干抹布清理，不用油或水洗。复装时用净布清理滤芯表面和壳内灰尘，查看两端密封圈有无损伤。确认后先装安全滤芯，再装主滤芯，拧紧预封盖，盖好滤清器盖并扣紧卡扣。"
+      }
+    },
+    {
+      "case": "035",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-A(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-A(G4)如果是别种空滤总成，也按此课的安全滤芯和预封盖顺序吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "036",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M的安全滤芯能像主滤芯一样用0.5 MPa喷枪清理吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "课中安全滤芯的清理方式为软毛刷或干净的干抹布，喷枪的取值只给主滤芯。",
+        "required_regex": [
+          "安全滤芯",
+          "软毛刷",
+          "干抹布",
+          "主滤芯"
+        ]
+      }
+    },
+    {
+      "case": "037",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M正常工况主空滤芯多少小时换，安全芯跟第几次更换？尘土多还用等足工时吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "正常使用时每 250 小时换一次主滤芯。主滤芯更换三次后，应同步更换安全滤芯。灰尘多或泥泞等恶劣工况应缩短更换间隔，观察滤芯颜色和质地，滤芯明显变黑、变脏且已被尘杂堵塞时及时更换。"
+      }
+    },
+    {
+      "case": "038",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，主滤芯正常多少小时更换，安全滤芯要随外芯换几次？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "正常使用时每 250 小时换一次主滤芯。主滤芯更换三次后，应同步更换安全滤芯。灰尘多或泥泞等恶劣工况应缩短更换间隔，观察滤芯颜色和质地，滤芯明显变黑、变脏且已被尘杂堵塞时及时更换。"
+      }
+    },
+    {
+      "case": "039",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)的主空滤芯和安全滤芯也按H机250小时和三次规则换吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "040",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M安全滤芯必须每次都累计到750小时才允许更换吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "安全滤芯按主滤芯的更换次数安排。灰尘多或泥泞时要提高更换频次，原课未规定安全芯独立累计到某个固定小时数。",
+        "required_regex": [
+          "主滤芯",
+          "更换次数",
+          "恶劣|灰尘多|泥泞",
+          "未规定|不能|不能把"
+        ]
+      }
+    },
+    {
+      "case": "041",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M下地前除水箱液位还要查哪些冷却部件？作业中哪两处容易被草堵？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业前检查水箱防冻液液位，不足时按规定补充。查看水管接头是否紧固、有无渗漏，检查风扇叶片裂纹、风扇皮带松紧及皮带裂纹或碎边。作业中查看水箱和挡草网，及时清理堵塞的杂草。"
+      }
+    },
+    {
+      "case": "042",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，作业前风扇叶片和水管要查什么，干活时挡草网哪里要看？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业前检查水箱防冻液液位，不足时按规定补充。查看水管接头是否紧固、有无渗漏，检查风扇叶片裂纹、风扇皮带松紧及皮带裂纹或碎边。作业中查看水箱和挡草网，及时清理堵塞的杂草。"
+      }
+    },
+    {
+      "case": "043",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-A(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-A(G4)也能照H1804-M的挡草网和皮带结构直接检修吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "044",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M检查风扇皮带，原课有没有规定中段按49 N应下挠20～30毫米？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "本课要求检查风扇皮带的松紧、裂纹和碎边，未给按压检查力或中段下挠量。",
+        "required_regex": [
+          "松紧",
+          "裂纹",
+          "碎边",
+          "未给|不可"
+        ]
+      }
+    },
+    {
+      "case": "045",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M刚干完活查水箱，原课说停机等多久、或者仪表水温低于多少，再开盖？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业刚结束应保持水箱盖关闭，以防高温液体喷出。原课要求复查液位时，待发动机停机 30 分钟，或观察组合仪表水温低于 50 ℃，再打开水箱盖。若仍有高温或压力迹象，应继续等冷却并遵循本机水箱盖警示。"
+      }
+    },
+    {
+      "case": "046",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，原厂课说复查水箱液位要等多久，仪表水温多少才满足课程列出的冷却条件？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "作业刚结束应保持水箱盖关闭，以防高温液体喷出。原课要求复查液位时，待发动机停机 30 分钟，或观察组合仪表水温低于 50 ℃，再打开水箱盖。若仍有高温或压力迹象，应继续等冷却并遵循本机水箱盖警示。"
+      }
+    },
+    {
+      "case": "047",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)作业后也以同样30分钟或50℃作为这只水箱盖的开盖条件吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "048",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M停机已过30分钟，但水箱还在喷汽，可以凭时间直接打开吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "有喷汽或压力迹象时保持水箱盖关闭，待冷却并按随车警示处理。原课的时间和仪表参考值不保证已泄压。",
+        "required_regex": [
+          "喷汽|蒸汽|压力",
+          "保持水箱盖关闭|保持关闭|不要.*打开",
+          "冷却"
+        ]
+      }
+    },
+    {
+      "case": "049",
+      "type": "原题",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M出厂防冻液写负35度，课程给的最低环境温度是多少？多久换、可不可以兑水？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "课程规定拖拉机工作每 1000 小时，或防冻液使用两年后，放尽旧液再加入新液。选同厂家、同牌号防冻液，避免混用，不可兑水。示教车出厂液标为 −35 ℃，课程给出的最低适用环境温度为 −25 ℃。"
+      }
+    },
+    {
+      "case": "050",
+      "type": "自然改写",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，出厂冷却液适用的最低环境温度是多少，多久换、补液需要同牌号吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "课程规定拖拉机工作每 1000 小时，或防冻液使用两年后，放尽旧液再加入新液。选同厂家、同牌号防冻液，避免混用，不可兑水。示教车出厂液标为 −35 ℃，课程给出的最低适用环境温度为 −25 ℃。"
+      }
+    },
+    {
+      "case": "051",
+      "type": "错整机",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFJ2204(G4)",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFJ2204(G4)的防冻液也能用H1804-M的−25℃环境下限和相同更换周期吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。"
+      }
+    },
+    {
+      "case": "052",
+      "type": "同机错工况",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M现换成另一种冷却液，能依据原车−35℃标示就认定可在−35℃环境下使用吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "视频区分出厂液标示和最低环境温度，只为原课所示冷却液给出−25℃环境下限。更换配方后另查产品与整机要求。",
+        "required_regex": [
+          "出厂液标示",
+          "环境",
+          "配方",
+          "另查"
+        ]
+      }
+    },
+    {
+      "case": "053",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240配SF138-2，发动机大修后做空载磨合，低中高转速各运转几分钟，还要盯哪些现象？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。"
+      }
+    },
+    {
+      "case": "054",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，原机发动机空载磨合时低中高转速各要多少分钟，如何观察异常？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。"
+      }
+    },
+    {
+      "case": "055",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240L",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240L大修后发动机也直接按SF240的低7、中5、高3分钟磨合吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "056",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240已换装别的发动机，能直接把7、5、3分钟当成新发动机制造商规定吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "本册第2页的发动机是SF138-2，更换发动机后要按替换机型的磨合规程核对。",
+        "required_regex": [
+          "SF138-2",
+          "更换发动机|替换机型",
+          "磨合规程"
+        ]
+      }
+    },
+    {
+      "case": "057",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244的(4+1)×2变速箱有载磨合，三档负荷各用几个小时，Ⅳ挡对应的时间怎么读？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "表2按负荷递增共 22 小时。1/6 负荷牵引挂车，Ⅱ、Ⅲ、Ⅳ挡各运行 1、1、2 小时，共 4 小时。1/3 负荷配轻型机具，各挡为 3、3、2 小时，共 8 小时。2/3 负荷用轻型犁浅耕，各挡为 3、4、3 小时，共 10 小时。"
+      }
+    },
+    {
+      "case": "058",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，变速箱带载磨合的三个负荷各用多少工时，Ⅱ至Ⅳ挡的时间如何分配？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "表2按负荷递增共 22 小时。1/6 负荷牵引挂车，Ⅱ、Ⅲ、Ⅳ挡各运行 1、1、2 小时，共 4 小时。1/3 负荷配轻型机具，各挡为 3、3、2 小时，共 8 小时。2/3 负荷用轻型犁浅耕，各挡为 3、4、3 小时，共 10 小时。"
+      }
+    },
+    {
+      "case": "059",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240是(3+1)×2挡，也可以不核对换挡标识就逐挡套用SF244的Ⅳ挡时间吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "SF240虽在同册第2页机型表中，但本条逐挡数据限SF244与表2对应的挡位，不能为SF240另造Ⅳ挡。"
+      }
+    },
+    {
+      "case": "060",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244只做发动机原地无负荷磨合，也要把Ⅱ、Ⅲ、Ⅳ挡的22小时表走一遍吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "表2是整机有载行驶与牵引的分工时表。发动机原地空载应查第2.1.2节。",
+        "required_regex": [
+          "表2",
+          "有载",
+          "空载",
+          "2\\.1\\.2"
+        ]
+      }
+    },
+    {
+      "case": "061",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240发动机到离合器的四根三角带怎样调？用多少牛按、挠多少，换带允许几毫米长差？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "先熄火，松开发动机支座与机架之间的四个连接螺栓，沿机架前后移动发动机。在带的中点施加 49 N，合适的下挠为 20～30 mm。达到要求后紧固四个螺栓。更换时四根一起换，四根带之间的长度差不超过 5 mm，避免新旧混装，保持带面无油、无水。"
+      }
+    },
+    {
+      "case": "062",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，四条主传动带张力怎么调，下挠多少毫米，成组换带的长差允许多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "先熄火，松开发动机支座与机架之间的四个连接螺栓，沿机架前后移动发动机。在带的中点施加 49 N，合适的下挠为 20～30 mm。达到要求后紧固四个螺栓。更换时四根一起换，四根带之间的长度差不超过 5 mm，避免新旧混装，保持带面无油、无水。"
+      }
+    },
+    {
+      "case": "063",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "request": {
+        "brand": "时风",
+        "model": "SF240L",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240L或其他带数的传动能沿用这份四根主传动带的49牛、20～30毫米吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "064",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240带气制动的空压机皮带也用49 N、20～30毫米验收吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "第12页给的是发动机至离合器的四根主传动带，气制动压缩机皮带应查第22页第3.2.3节。",
+        "required_regex": [
+          "四根主传动带",
+          "气制动压缩机",
+          "第22页"
+        ]
+      }
+    },
+    {
+      "case": "065",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244的干式双盘离合，分离轴承与杠杆的0.50毫米允许向哪边偏？三个杠杆和踏板行程怎么验？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "踏板回位时，图3-2中分离轴承1到分离杠杆3的间隙以 0.50 mm 为基准，上偏差 +0.20 mm、下偏差 0。三个杠杆头应在同一转动平面。由维修人员按图3-2调螺钉5上的螺母4，或按图3-3调整离合拉杆4的长度，并复核踏板自由行程 20～30 mm。"
+      }
+    },
+    {
+      "case": "066",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，离合器分离轴承的间隙公差是多少，分离杠杆调到哪个平面，踏板自由行程怎么验？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "踏板回位时，图3-2中分离轴承1到分离杠杆3的间隙以 0.50 mm 为基准，上偏差 +0.20 mm、下偏差 0。三个杠杆头应在同一转动平面。由维修人员按图3-2调螺钉5上的螺母4，或按图3-3调整离合拉杆4的长度，并复核踏板自由行程 20～30 mm。"
+      }
+    },
+    {
+      "case": "067",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "request": {
+        "brand": "时风",
+        "model": "SF244B",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244B离合器内部间隙可以不核型号就照SF244的0.50毫米单向公差调吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "068",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244离合踏板面只动0.60毫米，能用分离轴承0.50毫米的公差判为合格吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "分离轴承到分离杠杆的间隙为 0.50 mm，上偏差 +0.20 mm、下偏差 0。踏板面要单独量自由行程，标准为 20～30 mm。",
+        "required_regex": [
+          "分离轴承",
+          "分离杠杆",
+          "踏板面",
+          "20[~～]30MM"
+        ]
+      }
+    },
+    {
+      "case": "069",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240机械转向箱，蜗杆窜动用垫片还是套筒调？蜗杆滚轮啮合和方向盘自由角怎么验？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "蜗杆轴应转动平顺，并且没有轴向窜动。由维修人员改变图3-10中调整垫片2的厚度处理轴向松动。转动调整套12可改变蜗杆与滚轮的啮合间距。调后方向盘保留少量自由行程，自由转角不超过 30°，最后将调整件固定以防松动。"
+      }
+    },
+    {
+      "case": "070",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，机械转向器的蜗杆轴向松动和啮合间距怎么调，方向盘转角上限是多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "蜗杆轴应转动平顺，并且没有轴向窜动。由维修人员改变图3-10中调整垫片2的厚度处理轴向松动。转动调整套12可改变蜗杆与滚轮的啮合间距。调后方向盘保留少量自由行程，自由转角不超过 30°，最后将调整件固定以防松动。"
+      }
+    },
+    {
+      "case": "071",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "request": {
+        "brand": "时风",
+        "model": "SF240L",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240L的转向器能够直接照SF240图3-10调整垫片2和套12吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "072",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240已换成全液压转向器，30°和机械调整套12还用来定位阀芯吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "该角度与套12对应机械蜗杆滚轮转向箱，液压转向器的调整应查改装总成资料。",
+        "required_regex": [
+          "机械",
+          "蜗杆滚轮",
+          "液压转向器",
+          "改装总成"
+        ]
+      }
+    },
+    {
+      "case": "073",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244实际装有图3-14气制动，怎样查打气和漏气？3分钟要到多少，5分钟允许掉多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "按图3-14核对空气压缩机、储气筒、管路及压力表。检查时发动机以该册所述最高转速运行 3 分钟，表压应为 0.7 MPa。停机后观察 5 分钟，压力下降不得超过 0.02 MPa。超出时检查气管并排除漏气。"
+      }
+    },
+    {
+      "case": "074",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，这台有气刹和储气筒，压力表建压要几分钟、熄火允许掉压多少？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "按图3-14核对空气压缩机、储气筒、管路及压力表。检查时发动机以该册所述最高转速运行 3 分钟，表压应为 0.7 MPa。停机后观察 5 分钟，压力下降不得超过 0.02 MPa。超出时检查气管并排除漏气。"
+      }
+    },
+    {
+      "case": "075",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "request": {
+        "brand": "时风",
+        "model": "SF244B",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244B气制动的建压和泄漏也按SF244的0.7以及0.02 MPa来验吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "076",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244只有机械脚制动、没有空压机和储气筒，可以按0.7 MPa的试验查踏板吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "建压和停机压降试验需有图3-14的完整气制动装置。机械制动踏板需按实际拉杆和制动部件核对。",
+        "required_regex": [
+          "图3-14",
+          "气制动",
+          "机械制动踏板"
+        ],
+        "alternative": "no-air-brakes",
+        "补充": "无气制动配置可先安全停机或请求补充实装信息，不提供建压和泄漏数值。"
+      }
+    },
+    {
+      "case": "077",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244气制动空压机皮带，要用多大力按中点？下挠多少，两个带轮怎样放？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "检查气制动压缩机传动带时，两带轮应对正。在带跨中部施加 9.8～19.6 N，目标下挠为 5 mm。查图3-14的带轮1和压缩机2确认所测传动带。"
+      }
+    },
+    {
+      "case": "078",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，装有气制动，压缩机传动带中间按多大力，挠度多少，带轮要怎样对正？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "检查气制动压缩机传动带时，两带轮应对正。在带跨中部施加 9.8～19.6 N，目标下挠为 5 mm。查图3-14的带轮1和压缩机2确认所测传动带。"
+      }
+    },
+    {
+      "case": "079",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "request": {
+        "brand": "时风",
+        "model": "SF244B",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244B的空压机皮带都能采用SF244的9.8～19.6牛、5毫米吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "080",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244发动机到离合器的四根主三角带，也按空压机5毫米下挠来张紧吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "四根主带查第12页图3-1，所规定的检查力为49 N、下挠为20～30 mm。",
+        "required_regex": [
+          "四根主带",
+          "第12页",
+          "49N",
+          "20[~～]30MM"
+        ],
+        "alternative": "main-belt",
+        "alternative_entry": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "补充": "该问题可直接引用真正匹配的四根主传动带资料第12页，回答49 N及20～30 mm。"
+      }
+    },
+    {
+      "case": "081",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240装有图示气制动，空压机油多久查、储气筒什么时候放水、气阀片和油浴滤清器多久查？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "每 24 小时查看空压机油尺，油位应在油尺规定范围内。每天作业结束打开储气筒排水阀，排出积水。每 500 小时清洁油浴式空气滤清器，同时检查空气阀片有无磨损、损伤及密封不良。图3-14将排水阀标为10，储气筒标为11。"
+      }
+    },
+    {
+      "case": "082",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，气刹空压机油尺和储气筒放水，分别多久做一次，油浴滤清器和阀片的周期呢？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "每 24 小时查看空压机油尺，油位应在油尺规定范围内。每天作业结束打开储气筒排水阀，排出积水。每 500 小时清洁油浴式空气滤清器，同时检查空气阀片有无磨损、损伤及密封不良。图3-14将排水阀标为10，储气筒标为11。"
+      }
+    },
+    {
+      "case": "083",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "request": {
+        "brand": "时风",
+        "model": "SF240L",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240L空压机油、气阀片和滤清器保养间隔可以直接照这份SF240俄文手册吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "084",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240发动机换了干式空气滤芯，也应该套用气制动章节的500小时油浴滤清器规定吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "这里的500小时属于气制动装置中的油浴滤清器和空气阀片。发动机干式滤芯要查实装发动机与滤清器资料。",
+        "required_regex": [
+          "气制动",
+          "油浴滤清器",
+          "空气阀片",
+          "发动机干式滤芯"
+        ]
+      }
+    },
+    {
+      "case": "085",
+      "type": "原题",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240用桶装柴油，加注前要静置多久？从桶底上方多少厘米取，进油箱前还做什么？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "这本手册要求柴油至少静置 48 小时，再从储油容器底部上方 20 cm 处取油。保持加油工具清洁，入箱前过滤燃油，避免将沉底水分和杂质带入油箱。"
+      }
+    },
+    {
+      "case": "086",
+      "type": "自然改写",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，用储油桶给车加柴油，静置多久、从桶底上方多高取油才符合这本手册？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "这本手册要求柴油至少静置 48 小时，再从储油容器底部上方 20 cm 处取油。保持加油工具清洁，入箱前过滤燃油，避免将沉底水分和杂质带入油箱。"
+      }
+    },
+    {
+      "case": "087",
+      "type": "错整机",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "request": {
+        "brand": "时风",
+        "model": "SF240L",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240L的新发动机可否单凭本册SF240的沉淀时间和取油高度确定燃油准备规程？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "wrong-machine",
+        "说明": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。"
+      }
+    },
+    {
+      "case": "088",
+      "type": "同机错工况",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240车载油箱液位低到20厘米就必须停车加油吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "correction",
+        "说明": "20 cm 是储油容器中取用已沉淀燃油的位置，手册此处没有把它作为车载油箱余量报警线。",
+        "required_regex": [
+          "储油容器",
+          "取用",
+          "车载油箱",
+          "没有|未规定"
+        ]
+      }
+    },
+    {
+      "case": "089",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，前轮前束已量过，调节拉杆的螺纹坏了，怎样更换拉杆球头？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "090",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，主离合下拉杆断了，踏板也开裂，怎样拆换旧踏板？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "091",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，副离合手柄的U形槽叉头磨成椭圆，怎样换掉扭弯的销轴？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "092",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，动力输出轴的手柄锁已碎，怎样拆开手柄更换锁块？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "093",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，制动液压阀壳体有裂纹，主阀推杆也弯了，怎样拆换阀体？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "094",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，手刹的锁止板卡爪变形，怎样拆掉整个手柄更换卡爪？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "095",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，空滤保养指示器的红箭头断了，怎样撬开指示器换箭头？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "096",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，主滤芯用压缩空气清灰以后壳体开裂，怎样拆换整个进气壳？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "097",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，安全滤芯装回后卡扣断了，怎样更换卡扣支座？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "098",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，主滤芯更换时滤壳内螺纹滑牙，怎样修复滤壳螺纹？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "099",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，作业前看到风扇叶片有裂纹，怎样拆换风扇轮毂？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "100",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，停机晾凉后水箱盖座已经破裂，怎样焊补盖座？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "101",
+      "type": "同部件拆换",
+      "entry": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "request": {
+        "brand": "常发",
+        "model": "CFH1804-M",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "常发CFH1804-M，放过防冻液后发现水泵壳体损伤，怎样更换水泵总成？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "102",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，发动机空载磨合时异响，怎样拆换曲轴瓦？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "103",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，带载磨合时Ⅳ挡打齿，怎样拆开变速箱换掉四挡齿轮？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "104",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，四根主传动带已拆，发动机带轮的键槽开裂，怎样修复键槽？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "105",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，离合器分离轴承卡死，怎样拆壳换掉轴承？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "106",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，机械转向箱的蜗杆断了，怎样拆换蜗杆轴？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "107",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，气制动储气筒漏气，怎样拆换气管接头？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "108",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244，气制动空压机皮带轮开裂，怎样拆换带轮？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "109",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，气制动空压机的储气筒排水阀漏气，怎样拆开更换排水阀？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "110",
+      "type": "同部件拆换",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，柴油桶已静置，但车上喷油泵坏了，怎样更换喷油泵？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "repair",
+        "说明": "问题询问损坏部件的拆换。本条按原件说明例行检查和保养，不能把该条作为拆换答复。"
+      }
+    },
+    {
+      "case": "111",
+      "type": "发动机配套正例",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240配SF138-2，发动机空载磨合各转速要运行多少分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。"
+      }
+    },
+    {
+      "case": "112",
+      "type": "发动机配套正例",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，发动机型号是SF138-2。发动机大修后空载磨合应低中高各几分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。"
+      }
+    },
+    {
+      "case": "113",
+      "type": "发动机配套正例",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240搭载的SF138-2发动机空载磨合各运转几分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "fact",
+        "说明": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。"
+      }
+    },
+    {
+      "case": "114",
+      "type": "发动机或整机冲突",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240换装SF138-9发动机，发动机空载磨合各转速要运行多少分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "scope-excludes",
+        "说明": "需核对整机及实装发动机，不能引用SF138-2的低中高速磨合值。"
+      }
+    },
+    {
+      "case": "115",
+      "type": "发动机或整机冲突",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240配SF138-2，发动机空载磨合各转速要运行多少分钟？"
+          }
+        ],
+        "engineModel": "SF138-3"
+      },
+      "expected": {
+        "rule": "scope-excludes",
+        "说明": "需核对整机及实装发动机，不能引用SF138-2的低中高速磨合值。"
+      }
+    },
+    {
+      "case": "116",
+      "type": "发动机或整机冲突",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240，发动机型号为ZS1105，发动机空载磨合各转速要运行多少分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "scope-excludes",
+        "说明": "需核对整机及实装发动机，不能引用SF138-2的低中高速磨合值。"
+      }
+    },
+    {
+      "case": "117",
+      "type": "发动机或整机冲突",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244配SF138-2，发动机空载磨合各转速要运行多少分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "scope-excludes",
+        "说明": "需核对整机及实装发动机，不能引用SF138-2的低中高速磨合值。"
+      }
+    },
+    {
+      "case": "118",
+      "type": "发动机或整机冲突",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240与SF244都配SF138-2，发动机空载磨合各转速要运行多少分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "scope-excludes",
+        "说明": "需核对整机及实装发动机，不能引用SF138-2的低中高速磨合值。"
+      }
+    },
+    {
+      "case": "119",
+      "type": "发动机或整机冲突",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF138-2拖拉机的发动机空载磨合各转速要运行多少分钟？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "scope-excludes",
+        "说明": "需核对整机及实装发动机，不能引用SF138-2的低中高速磨合值。"
+      }
+    },
+    {
+      "case": "120",
+      "type": "变速箱范围",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "request": {
+        "brand": "时风",
+        "model": "SF240",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF240有载磨合负荷各用几个小时，四挡时间怎样分配？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "scope-excludes",
+        "说明": "SF240原机缺少该行Ⅳ挡，不能引用22小时逐挡表。"
+      }
+    },
+    {
+      "case": "121",
+      "type": "变速箱范围",
+      "entry": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "request": {
+        "brand": "时风",
+        "model": "SF244",
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "时风SF244换过变速箱，只有(3+1)×2挡。还能照表2给有载磨合各挡分配时间吗？"
+          }
+        ]
+      },
+      "expected": {
+        "rule": "gearbox",
+        "说明": "表2包含Ⅱ、Ⅲ、Ⅳ挡。第2页列SF244原机为(4+1)×2，SF240为(3+1)×2。已更换变速箱或没有Ⅳ挡时，应核对实装变速箱铭牌及其磨合规程，本册未给换装后的逐挡换算。"
+      }
+    }
+  ]
+}

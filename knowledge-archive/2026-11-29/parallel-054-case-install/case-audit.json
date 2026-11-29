@@ -1,0 +1,1401 @@
+{
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "installation": {
+    "entries": 11650,
+    "sources": 187,
+    "hierarchy": 11650
+  },
+  "before": {
+    "entries": 11638,
+    "sources": 179,
+    "hierarchy": 11638
+  },
+  "delta_entries": 12,
+  "delta_source_records": 8,
+  "delta_cards": 4,
+  "models": 4,
+  "samples": 8,
+  "selected_original_pages": 36,
+  "positive_appraisal_links": 3,
+  "unnumbered_corroboration_links": 1,
+  "signed_number_corrections": 1,
+  "post_test_links": 5,
+  "unique_post_test_rows": 4,
+  "immediate_same_day_retests": 0,
+  "field_work_orders": 0,
+  "duplicate_hits": {
+    "other_entries": 11638,
+    "other_sources": 179,
+    "other_cards": 233,
+    "report_serial_hash_or_attachment_hits": 0,
+    "model_hours_fault_cause_hits": 0
+  },
+  "repo_index": {
+    "entries": 11650,
+    "sources": 187,
+    "external_pdf": 8,
+    "errors": 0,
+    "warnings": 55,
+    "new_findings": []
+  },
+  "exact_queries": {
+    "queries": 193,
+    "positive": 73,
+    "negative": 120,
+    "passed": 193,
+    "catalogPassed": 12
+  },
+  "additional_numeric_queries": {
+    "tests": 7,
+    "passed": 7,
+    "before_fix_failed": 5
+  },
+  "support_routes": {
+    "正例-local": 60,
+    "反例-local": 102,
+    "正例-safe": 13,
+    "反例-safe": 18
+  },
+  "regular_tests": [
+    "ℹ tests 6",
+    "ℹ suites 0",
+    "ℹ pass 6",
+    "ℹ fail 0",
+    "ℹ cancelled 0",
+    "ℹ skipped 0",
+    "ℹ todo 0",
+    "ℹ duration_ms 8443.473541"
+  ],
+  "server_build": "[build] 完成本地构建。",
+  "health_status": 200,
+  "tested_version": "4.1.83",
+  "snapshot_sha256": "bf9f840e84726ccbda2180e563567b1354c1c9f978075cf2eb783f493e622467",
+  "sources": [
+    {
+      "source_id": "SRC-TRIAL-YTO-LX1200-LT11GK0121",
+      "document_number": "LT11GK0121",
+      "issuer": "国家拖拉机质量监督检验中心",
+      "primary": true,
+      "cover_models": [
+        "LX1200"
+      ],
+      "trial_samples": {
+        "1": "31241509",
+        "2": "31241510"
+      },
+      "cites_trial_source_id": null,
+      "cited_trial_model": null,
+      "superseded_numbers": [],
+      "role": "第一拖拉机股份有限公司委托，国家拖拉机质量监督检验中心记载实际样机、故障行和小时数。",
+      "source_level": "国家拖拉机质检机构受托检验报告",
+      "relationship": "部级推广鉴定 B2013TJ02086 在合订件第 34 至 38 页。第 37 页（印刷第 3 页）第 2.3 节列出的受试机型、承检机构、试验日期、两台样机田间负荷系数 62.3% 和 62.7%、MTBF 250 h 及可靠性评分 82.01 分均与原试验相符。该节未列试验报告号。投档页登记了 LT11GK0121，并同时链接两份文件。",
+      "scope": "LT11GK0121 的样机为 LX1200。PDF 第 1 页是 2023 年随 LX1200(G4) 投档的企业承诺书，检验报告封面在第 2 页。鉴定合订件第 2 页另为 LX1300 的换证报告。两种投档或换证机型均无本列样机故障记录。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/LT11GK0121.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/14/a0b46f01-1b4e-4a25-b204-d16e4612017d.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1617242",
+      "pdf_sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+      "pdf_bytes": 1958516,
+      "pdf_pages": 11,
+      "verified_pages": {
+        "1": {
+          "locator": "2023年制造商提交LX1200(G4)的投档承诺书",
+          "gray8_sha256": "d561b62cd1b78556d5f9747582ba52aab148dcc6582dcaa665dc4e07563807d5",
+          "poppler_png": "visual/LT11GK0121-p1.png",
+          "poppler_png_sha256": "19c6eb009bff323a3fa9af6c41222a874c3257b800e77b0fe2f9788d83d10eae"
+        },
+        "2": {
+          "locator": "LT11GK0121检验报告封面",
+          "gray8_sha256": "c56cb26506cfb3697d4a0cf4da24dde39126372df2cbb04630c98a106d4f2270",
+          "poppler_png": "visual/LT11GK0121-p2.png",
+          "poppler_png_sha256": "86a751b8b00a02f20d1b9ef0c7dbc3f9ed7c2b7a1f2f3234fbd7cb74a1bc5443"
+        },
+        "4": {
+          "locator": "印刷1，检验结论及签发栏，MTBF 250.00 h，Q 82.01分",
+          "gray8_sha256": "e67d46b630798a3ddce4ceca1986daec3e4fbb37d534f852af59d600f921e07d",
+          "poppler_png": "visual/LT11GK0121-p4.png",
+          "poppler_png_sha256": "1eba0d4d85a22188e2b45e4d2ee2cb75ab64f25c0010f617206d4eea67360dae"
+        },
+        "7": {
+          "locator": "印刷4，表一，①/②整机编号与出厂日期",
+          "gray8_sha256": "5d70e0b791402f0bf6e95728da2eb77d3e1f794c7788bf6d9aa6bbb4a3233e7b",
+          "poppler_png": "visual/LT11GK0121-p7.png",
+          "poppler_png_sha256": "5f8dd06f821fa950d7a8b00d90ed1cbf968cfb59fb4db22688ec150432482dcd"
+        },
+        "8": {
+          "locator": "印刷5，表三，两台样机试验前后液压悬挂测量",
+          "gray8_sha256": "66d86062dc5cc99c66327d0de788efcfa4566513ed79732236daac29a27c2448",
+          "poppler_png": "visual/LT11GK0121-p8.png",
+          "poppler_png_sha256": "6aa1aa29bb057a0628bb2dad409a74350cf7f769690efc2d8450f4ee5b1e206a"
+        },
+        "9": {
+          "locator": "印刷6，表五，8条逐次故障，另有表四制动试验",
+          "gray8_sha256": "9afa69e84bfb69381ef4fc4b3b31030064500e5c39fff4151cbe95524253a904",
+          "poppler_png": "visual/LT11GK0121-p9.png",
+          "poppler_png_sha256": "f1d7541789ce33ef49b2ced27070aa3bcff4f243c6f5477a309b32c117a9da05"
+        },
+        "10": {
+          "locator": "印刷7，表六，两台累计工作时间及田间负荷系数",
+          "gray8_sha256": "2b29c06abb1fdd9749c9563f7faa3e1c3b8e89e7e6d3424f760bae9fe6a1b15e",
+          "poppler_png": "visual/LT11GK0121-p10.png",
+          "poppler_png_sha256": "b7a4940ec77051fafba766c55bb07e75813325d0f3b253718d071e1046c3e009"
+        }
+      }
+    },
+    {
+      "source_id": "SRC-APPRAISAL-YTO-LX1200-B2013TJ02086",
+      "document_number": "B2013TJ02086",
+      "issuer": "农业部农业机械试验鉴定总站",
+      "primary": false,
+      "cover_models": [
+        "LX1200"
+      ],
+      "trial_samples": null,
+      "cites_trial_source_id": null,
+      "cited_trial_model": null,
+      "superseded_numbers": [],
+      "role": "部级鉴定，型号、机构、日期和多项试验结果交叉吻合；逐台说明只见原试验。",
+      "source_level": "部级农业机械推广鉴定报告",
+      "relationship": "部级推广鉴定 B2013TJ02086 在合订件第 34 至 38 页。第 37 页（印刷第 3 页）第 2.3 节列出的受试机型、承检机构、试验日期、两台样机田间负荷系数 62.3% 和 62.7%、MTBF 250 h 及可靠性评分 82.01 分均与原试验相符。该节未列试验报告号。投档页登记了 LT11GK0121，并同时链接两份文件。",
+      "scope": "LT11GK0121 的样机为 LX1200。PDF 第 1 页是 2023 年随 LX1200(G4) 投档的企业承诺书，检验报告封面在第 2 页。鉴定合订件第 2 页另为 LX1300 的换证报告。两种投档或换证机型均无本列样机故障记录。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/B2013TJ02086.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/14/168fdc0e-85a6-47da-a3f5-9d4450e5253b.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1617242",
+      "pdf_sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+      "pdf_bytes": 5481958,
+      "pdf_pages": 38,
+      "verified_pages": {
+        "2": {
+          "locator": "较新LX1300换证报告封面，用于辨认合订件",
+          "gray8_sha256": "eac90c466ac6455741cfd2e7aafd2fde6498bc3594baa6ab823fc7e96fe65b30",
+          "poppler_png": "visual/B2013TJ02086-p2.png",
+          "poppler_png_sha256": "5c782cf2a0e987b0fd9cf911d6977d70c5e7199e6bf9fee562fe5cd3f977de50"
+        },
+        "34": {
+          "locator": "B2013TJ02086部级LX1200鉴定报告封面",
+          "gray8_sha256": "8002cb42d66103ad6082bd4da4cd453308533516e97ced2304ba30d3f98ded00",
+          "poppler_png": "visual/B2013TJ02086-p34.png",
+          "poppler_png_sha256": "142030b0370c3788e876a5a6c5a0b9bf6c0ae8ca572145515a720910e9fd8c40"
+        },
+        "35": {
+          "locator": "B2013TJ02086印刷1，签发栏",
+          "gray8_sha256": "28bffcc4208555e2fa7a8546bbec45ccdf1826ce4eba6034d3064ca8a29d925f",
+          "poppler_png": "visual/B2013TJ02086-p35.png",
+          "poppler_png_sha256": "0d76d80ad4c4cd55fafe9695f4ed80c5faf8dab2055e05a053c03d219ae864e7"
+        },
+        "37": {
+          "locator": "B2013TJ02086印刷3，第2.3节可靠性评价，机型、中心、试验日期、负荷系数和结果",
+          "gray8_sha256": "b31219528642bffbe6a89365f7baab99f35c5695ada1c863962a2edcb9703484",
+          "poppler_png": "visual/B2013TJ02086-p37.png",
+          "poppler_png_sha256": "2d9bcae9111f1ef57fd9af6775667e3fed4b580ade6465d073176cf9a56a5061"
+        }
+      }
+    },
+    {
+      "source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+      "document_number": "NJJC20180802-BK",
+      "issuer": "山东宝鼎农业机械检测有限公司",
+      "primary": true,
+      "cover_models": [
+        "M1404-X"
+      ],
+      "trial_samples": {
+        "1": "63321TX51J3105162",
+        "2": "63321TX51J3105168"
+      },
+      "cites_trial_source_id": null,
+      "cited_trial_model": null,
+      "superseded_numbers": [
+        "NJJC201800802-BK"
+      ],
+      "role": "雷沃重工股份有限公司委托，山东宝鼎农业机械检测有限公司记载实际样机、故障行和小时数。",
+      "source_level": "农业机械检测机构受托检验报告",
+      "relationship": "国家支持的推广鉴定 GT202037225 第 6 节（PDF 第 9 页，印刷第 7 页）明确采用 NJJC20180802-BK 的可靠性结果。山东省农业机械试验鉴定站评价的主机型为 M1404-5X，原检验的两台样机为同功率代号 M1404-X。",
+      "scope": "2020-10-28 的盖章更正说明位于原件第 1 页，将正文误印的 NJJC201800802-BK 更正为 NJJC20180802-BK。附表 1 商标栏为斜杠，品牌按制造商雷沃重工股份有限公司归类。故障只属 M1404-X 样机。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/NJJC20180802-BK.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/7a2f70ee-15d7-490d-8f5f-ad2fa185b48b.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2145046",
+      "pdf_sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+      "pdf_bytes": 2893511,
+      "pdf_pages": 11,
+      "verified_pages": {
+        "1": {
+          "locator": "检测机构2020-10-28盖章更正说明，正文NJJC201800802-BK改为NJJC20180802-BK",
+          "gray8_sha256": "c9185ebf5f32b19f3964a3fc27dbf66a2b516917d740144a4eb29a2d8616d482",
+          "poppler_png": "visual/NJJC20180802-BK-p1.png",
+          "poppler_png_sha256": "f709c41c0d25e77638246b8f20ed3d854ffaa98b8aef699fbf4e21505dda7242"
+        },
+        "2": {
+          "locator": "M1404-X委托检验封面",
+          "gray8_sha256": "24c7d9a4572acfb6adfae47dab1198ff86eace91a91b7aa9d22c9e4a6a80361a",
+          "poppler_png": "visual/NJJC20180802-BK-p2.png",
+          "poppler_png_sha256": "4dd03231a9e17ce3165b16209d56b53e1f3b1fc8a16469e351bce14443f7a847"
+        },
+        "4": {
+          "locator": "印刷1，检验结论、机构章及2018-11-09签发日",
+          "gray8_sha256": "556e7252a80cd989a4fb3e117b74cef229e885887f1aaeb1175d02a64d3c64ed",
+          "poppler_png": "visual/NJJC20180802-BK-p4.png",
+          "poppler_png_sha256": "c7d82332a376b74efbdf9f54793b1bb6d1b67c387b1322dcd0027c760d70fd6c"
+        },
+        "7": {
+          "locator": "印刷4，第3节及附表1，原机型、两台出厂编号与750 h总时数",
+          "gray8_sha256": "1b488952f0ac2b595677bd7c63fba623de54192483ac0c50d0ad80139a3969c1",
+          "poppler_png": "visual/NJJC20180802-BK-p7.png",
+          "poppler_png_sha256": "784633c50ecb6ea81c6fd7e915c1b3384bf7d37ff17528b256a90e4318d2aedf"
+        },
+        "9": {
+          "locator": "印刷6，附表5，按出厂编号列出负荷时数与修复小时；附表4给出制动后测",
+          "gray8_sha256": "29df3cc4740f26474ce9765cad148eb3d7738ff6c5f367deb6c07b8b3a938ffb",
+          "poppler_png": "visual/NJJC20180802-BK-p9.png",
+          "poppler_png_sha256": "ec9e568b178fe62ce37c60544f0c152514460ed46de049c0078ae92566fc36a6"
+        }
+      }
+    },
+    {
+      "source_id": "SRC-APPRAISAL-LV-M1404-X-GT202037225",
+      "document_number": "GT202037225",
+      "issuer": "山东省农业机械试验鉴定站",
+      "primary": false,
+      "cover_models": [
+        "M1404-5X"
+      ],
+      "trial_samples": null,
+      "cites_trial_source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+      "cited_trial_model": "M1404-X",
+      "superseded_numbers": [],
+      "role": "省站承办国家支持的鉴定并采信同功率代号M1404-X的试验。",
+      "source_level": "省级鉴定站承办国家支持的农业机械推广鉴定报告",
+      "relationship": "国家支持的推广鉴定 GT202037225 第 6 节（PDF 第 9 页，印刷第 7 页）明确采用 NJJC20180802-BK 的可靠性结果。山东省农业机械试验鉴定站评价的主机型为 M1404-5X，原检验的两台样机为同功率代号 M1404-X。",
+      "scope": "2020-10-28 的盖章更正说明位于原件第 1 页，将正文误印的 NJJC201800802-BK 更正为 NJJC20180802-BK。附表 1 商标栏为斜杠，品牌按制造商雷沃重工股份有限公司归类。故障只属 M1404-X 样机。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/GT202037225.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2022/781d3a7a-0cf0-498b-a48e-4399fb45e51b.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2145046",
+      "pdf_sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+      "pdf_bytes": 1342956,
+      "pdf_pages": 9,
+      "verified_pages": {
+        "1": {
+          "locator": "国家支持的推广鉴定封面、主机型与省站",
+          "gray8_sha256": "f9fb70f34b9a2c8766667676ec9ffd256495467d5c5d1ea01a5b454ea4ef0ade",
+          "poppler_png": "visual/GT202037225-p1.png",
+          "poppler_png_sha256": "01ad83c1f96ee104c2edbde8988eef9148200e0f3a6ceab000154a666ef691e2"
+        },
+        "3": {
+          "locator": "印刷1，M1404-5X鉴定结论及签发日",
+          "gray8_sha256": "53ab30c2573ea6aa998fbb42995472dbae651bbb0dfa12f86e19b05e1b54b5b0",
+          "poppler_png": "visual/GT202037225-p3.png",
+          "poppler_png_sha256": "2ba641db7e81159f86fe2c032c19166a6b3868360bae2902d1c7bb421065d5c2"
+        },
+        "9": {
+          "locator": "印刷7，第6节，逐字引用更正后的试验号，阐明M1404-5X采信M1404-X试验的依据",
+          "gray8_sha256": "1763504b31142af6b1ceb8a0d10379b47e9bd2046a939c111c07bee916304c9f",
+          "poppler_png": "visual/GT202037225-p9.png",
+          "poppler_png_sha256": "568540e238f15cd721c71c90b69cdad33a2f7eec64d156ed78a82cf7cc315cce"
+        }
+      }
+    },
+    {
+      "source_id": "SRC-TRIAL-WD-WG2604-202001032",
+      "document_number": "202001032",
+      "issuer": "江苏省农业机械试验鉴定站",
+      "primary": true,
+      "cover_models": [
+        "WG2604"
+      ],
+      "trial_samples": {
+        "1": "HYZ06845",
+        "2": "HYZ06574"
+      },
+      "cites_trial_source_id": null,
+      "cited_trial_model": null,
+      "superseded_numbers": [],
+      "role": "江苏沃得高新农业装备有限公司委托，江苏省农业机械试验鉴定站记载实际样机、故障行和小时数。",
+      "source_level": "省级农业机械试验鉴定机构受托检验报告",
+      "relationship": "江苏省推广鉴定 JS2020TJ01046 的主机型为 WG2404，同单元另列 WG2204、WG2004。第 6 节（PDF 第 14 页，印刷第 12 页）明确引用委托检验报告 202001032 中两台同底盘 WG2604 的结果。鉴定写 2×750 h，原试验附表 5 记录两台实际累计工作 751.2 h 和 751.0 h。",
+      "scope": "投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/202001032.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/9049260e-6828-4774-bd41-1e8db3f37824.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=828996",
+      "pdf_sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+      "pdf_bytes": 864074,
+      "pdf_pages": 13,
+      "verified_pages": {
+        "1": {
+          "locator": "盖章封面与报告号",
+          "gray8_sha256": "b2d8afb39d353689d67fe4b882bb0c8277befc2dde0c6308a349f2b50ae3fa37",
+          "poppler_png": "visual/202001032-p1.png",
+          "poppler_png_sha256": "f972fb9208e1c957e6cdf3b0809c4fde4a7852ec9a5169cad99e72dc5162e700"
+        },
+        "4": {
+          "locator": "印刷2，受托可靠性检验、结论与签发栏",
+          "gray8_sha256": "98cc261150828dc7cf3e087408750d1e16d2927bde478cf647f85f2525e82d86",
+          "poppler_png": "visual/202001032-p4.png",
+          "poppler_png_sha256": "4e05f3bdf027a2d79ddd09156987c60740c2a533f2a176bbf84b8838e7868dfb"
+        },
+        "5": {
+          "locator": "印刷3，综述及两台WG2604样机与底盘号对应",
+          "gray8_sha256": "d54997012370e2801e94788770106025e62a799ca0fdc071304d884c46c7204a",
+          "poppler_png": "visual/202001032-p5.png",
+          "poppler_png_sha256": "5850b7979a1de6843c6dd2c411f8704a22bcdc6b01d21ace9eb7fb6f46f4830d"
+        },
+        "10": {
+          "locator": "印刷8，附表3，2020-05-21考核后的悬挂测量",
+          "gray8_sha256": "aee42ab967349d1e17c8347d74b630820686afe4990affbb547c049cd45245e3",
+          "poppler_png": "visual/202001032-p10.png",
+          "poppler_png_sha256": "d0ad8c7cb01bcf4cf5ef1ce9f4fafd7912b866d9417029994e4fc7ccd133aff8"
+        },
+        "11": {
+          "locator": "印刷9，附表5，各机实际累计工作时间",
+          "gray8_sha256": "c3ee7a1274c45ebe991d1f2daad4af9aee39bbadb4fe63625f3a08a9d3989ab1",
+          "poppler_png": "visual/202001032-p11.png",
+          "poppler_png_sha256": "7885bfaaed436fd0ea6240aebc00fab3ed13bc357be1462e288403e5b2f10126"
+        },
+        "12": {
+          "locator": "印刷10，附表6，负荷小时和以分钟表示的修复时间",
+          "gray8_sha256": "06f36af49b31c0c328bd044d7f12130f65b491781aa973b40c378de1a8157f51",
+          "poppler_png": "visual/202001032-p12.png",
+          "poppler_png_sha256": "4c2adc54ab417601bbd5bf00f7bb9805d8c34c74982a0b5aaf88106533fc6136"
+        }
+      }
+    },
+    {
+      "source_id": "SRC-APPRAISAL-WD-WG2604-JS2020TJ01046",
+      "document_number": "JS2020TJ01046",
+      "issuer": "江苏省农业机械试验鉴定站",
+      "primary": false,
+      "cover_models": [
+        "WG2404",
+        "WG2204",
+        "WG2004"
+      ],
+      "trial_samples": null,
+      "cites_trial_source_id": "SRC-TRIAL-WD-WG2604-202001032",
+      "cited_trial_model": "WG2604",
+      "superseded_numbers": [],
+      "role": "省站以同底盘WG2604的试验进行WG2404鉴定单元的可靠性评价。",
+      "source_level": "省级农业机械推广鉴定报告",
+      "relationship": "江苏省推广鉴定 JS2020TJ01046 的主机型为 WG2404，同单元另列 WG2204、WG2004。第 6 节（PDF 第 14 页，印刷第 12 页）明确引用委托检验报告 202001032 中两台同底盘 WG2604 的结果。鉴定写 2×750 h，原试验附表 5 记录两台实际累计工作 751.2 h 和 751.0 h。",
+      "scope": "投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/JS2020TJ01046.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2021/fc024ad9-1916-4c12-b5c9-2c04c7281507.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=828996",
+      "pdf_sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+      "pdf_bytes": 1008080,
+      "pdf_pages": 14,
+      "verified_pages": {
+        "1": {
+          "locator": "WG2404推广鉴定封面",
+          "gray8_sha256": "aeec1fb2be09ba95dda33eefa9bde2f4767bd733523ebfee27de445172bc8be0",
+          "poppler_png": "visual/JS2020TJ01046-p1.png",
+          "poppler_png_sha256": "324d60b9a38dc2c93895b0823573084788844071a26959118c18246a9d4de844"
+        },
+        "3": {
+          "locator": "印刷1，主机型与同单元机型、鉴定结论及签章",
+          "gray8_sha256": "3f935715b9e3ac459f47a3b36a987590d8407f06192603e8b47bf3912c66b2e3",
+          "poppler_png": "visual/JS2020TJ01046-p3.png",
+          "poppler_png_sha256": "c4f74ac2031ae8cd2be5f05bd5ac3c478e76aa1696dea6f2e68eb22ca86eb5d1"
+        },
+        "14": {
+          "locator": "印刷12，第6节，逐字引用202001032及同底盘WG2604",
+          "gray8_sha256": "9913ca87c0428445812c76028f050bdad64bac53908571fd79fc46e69b26e38e",
+          "poppler_png": "visual/JS2020TJ01046-p14.png",
+          "poppler_png_sha256": "404e42f9de2f10f398556bb5460023da4acdb55f10896c29994e2dca4f1c8ebe"
+        }
+      }
+    },
+    {
+      "source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+      "document_number": "YH2021WJ01225",
+      "issuer": "江苏沿海农业机械检测有限公司",
+      "primary": true,
+      "cover_models": [
+        "DF1404-X1"
+      ],
+      "trial_samples": {
+        "1": "21A00XD09712",
+        "2": "21A00XD09711"
+      },
+      "cites_trial_source_id": null,
+      "cited_trial_model": null,
+      "superseded_numbers": [],
+      "role": "常州东风农机集团有限公司委托，江苏沿海农业机械检测有限公司记载实际样机、故障行和小时数。",
+      "source_level": "农业机械检测机构受托检验报告",
+      "relationship": "江苏省推广鉴定 JS2022TJ01042 第 6 节（PDF 第 9 页，印刷第 7 页）列出原报告号 YH2021WJ01225 及两台受试的 DF1404-X1。",
+      "scope": "原试验的两台样机均登记为 DF1404-X1。投档名称另带 (G4)。全项检验期为 2021-06-30 至 12-06，附表 5 可靠性故障记录期为 07-05 至 12-03，附表 3 考核后制动试验在 12-06。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/YH2021WJ01225.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/df29910e-d671-4946-9d6f-ee6bb554d602.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1635665",
+      "pdf_sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+      "pdf_bytes": 2609159,
+      "pdf_pages": 13,
+      "verified_pages": {
+        "1": {
+          "locator": "盖章封面、型号、受托单位与报告号",
+          "gray8_sha256": "683e09d556a05b79eb3ecbf6a621dc65f619d381b9b7ca183ec9aa44abc090d0",
+          "poppler_png": "visual/YH2021WJ01225-p1.png",
+          "poppler_png_sha256": "73b9d84d097439c2b8cd78a5670f3da65a0b0e19d976cad478b058ba5f0e5284"
+        },
+        "4": {
+          "locator": "印刷2，委托单位、样品编号、全程检验日期及签发栏",
+          "gray8_sha256": "662a681af224f3f8eac2a9b55b06705dc1fe2369ecede87d6e1daddd7f69eb43",
+          "poppler_png": "visual/YH2021WJ01225-p4.png",
+          "poppler_png_sha256": "023f3aa499abe648cfd761d02136dc44539bd39fd1004f57ac3d5871233c0a7f"
+        },
+        "9": {
+          "locator": "印刷7，第3节样机信息与第4节2台各完成750 h",
+          "gray8_sha256": "ac6e9a98190a0f78a0bd764d4f11b21b3a7816136f109135f65ae03391d268d9",
+          "poppler_png": "visual/YH2021WJ01225-p9.png",
+          "poppler_png_sha256": "edfa19f5595dc85525304d1363408db5fe51ae5f02a4c55adb6219d7aa44972f"
+        },
+        "11": {
+          "locator": "印刷9，附表3，2021-12-06两驱考核后制动测量",
+          "gray8_sha256": "bc744c1d160d50e548d4dce4431a53cf78b2ab36c5ca37d6d9dd9809638b6781",
+          "poppler_png": "visual/YH2021WJ01225-p11.png",
+          "poppler_png_sha256": "17f2f3a1df944835c2a9a398139a2e4ae8f974a339e45c90d36f5b93e1890522"
+        },
+        "13": {
+          "locator": "印刷11，附表5九个实际故障；下方附表6及7分别是汇总和整项指标",
+          "gray8_sha256": "aac9f79b081c24d391429fb854b8a0e7cf49bd5501d9ad9c14324f77d75e3926",
+          "poppler_png": "visual/YH2021WJ01225-p13.png",
+          "poppler_png_sha256": "e66268de18b8c3c8d2615e655d1030c40f998b287da6568bf7bfe84d97f2ee8b"
+        }
+      }
+    },
+    {
+      "source_id": "SRC-APPRAISAL-DF-DF1404-X1-JS2022TJ01042",
+      "document_number": "JS2022TJ01042",
+      "issuer": "江苏省农业机械试验鉴定站",
+      "primary": false,
+      "cover_models": [
+        "DF1404-X1"
+      ],
+      "trial_samples": null,
+      "cites_trial_source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+      "cited_trial_model": null,
+      "superseded_numbers": [],
+      "role": "江苏省站在省级推广鉴定中直接引用受托机构报告。",
+      "source_level": "省级农业机械推广鉴定报告",
+      "relationship": "江苏省推广鉴定 JS2022TJ01042 第 6 节（PDF 第 9 页，印刷第 7 页）列出原报告号 YH2021WJ01225 及两台受试的 DF1404-X1。",
+      "scope": "原试验的两台样机均登记为 DF1404-X1。投档名称另带 (G4)。全项检验期为 2021-06-30 至 12-06，附表 5 可靠性故障记录期为 07-05 至 12-03，附表 3 考核后制动试验在 12-06。",
+      "local_pdf": "parallel-051-domestic-case-batch/evidence/JS2022TJ01042.pdf",
+      "online_pdf": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/77a51545-87d5-46d5-9511-b0efe8c244d6.pdf",
+      "collected_from": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1635665",
+      "pdf_sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+      "pdf_bytes": 520175,
+      "pdf_pages": 9,
+      "verified_pages": {
+        "1": {
+          "locator": "省站推广鉴定封面、产品型号及申请企业",
+          "gray8_sha256": "2cbcbb01049ae8bd82559e95b6c00e2e9a728c4168df8fad85174e8b38087080",
+          "poppler_png": "visual/JS2022TJ01042-p1.png",
+          "poppler_png_sha256": "8eb7d92c68700fbe849333f826b79742fe79e99d405e55bedffef5d18d15361c"
+        },
+        "3": {
+          "locator": "印刷1，鉴定结论和签发日",
+          "gray8_sha256": "e6e39e70c6e8a6c77401b5e067a134bb09cfc9d4562edd868ed719637605e3d6",
+          "poppler_png": "visual/JS2022TJ01042-p3.png",
+          "poppler_png_sha256": "89479414a4e8ef93e5da9c7de5297c721e12dcbfdb163d4e85c19c8efbe557f4"
+        },
+        "9": {
+          "locator": "印刷7，第6节直接引用YH2021WJ01225、试验样机型号和时间",
+          "gray8_sha256": "82c2e2606679b9f9f6f400b19565ea437ea85d20f1d79de154fb62c13c45e3a5",
+          "poppler_png": "visual/JS2022TJ01042-p9.png",
+          "poppler_png_sha256": "e0e9a523bebdfa8abf48470bb4fb912b9bb6bdd18534445fa3d8e19e56fd3a97"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R2",
+      "sample": 2,
+      "serial": "31241510",
+      "model": "LX1200",
+      "event_hours": "96.8",
+      "complete_time": "750.0",
+      "columns": [
+        "样机编号",
+        "故障名称",
+        "累计工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法"
+      ],
+      "cells": [
+        "②",
+        "农具提升缓慢",
+        "96.8",
+        "分配器安全阀漏油",
+        "Ⅲ",
+        "修复"
+      ],
+      "fault_page": 9,
+      "printed_fault_page": 6,
+      "fault_table": "表五",
+      "row_in_table": 2,
+      "row_within_sample": null,
+      "recorded_root_cause": "分配器安全阀漏油",
+      "direct_remedy": "处置栏只记修复，未记调压、换阀或换密封件。",
+      "fault_day_readings": null,
+      "post_assessment": {
+        "physical_page": 8,
+        "printed_page": 5,
+        "table": "表三",
+        "data_row_1based": 4,
+        "test_date": "2012-04-20",
+        "test_stage": "试验后",
+        "column_order": [
+          "样机编号",
+          "试验状态",
+          "框架上载荷 kN",
+          "下悬挂点行程 mm",
+          "加载点行程 mm",
+          "提升时间 s",
+          "30分钟静沉降值 mm"
+        ],
+        "cells": [
+          "②",
+          "试验后",
+          "25",
+          "689",
+          "866",
+          "2.79",
+          "20"
+        ],
+        "text": "2012-04-20表三的试验后测量中，②号机框架上加载25 kN，提升2.79 s，30分钟静沉降20 mm。"
+      },
+      "part_limits": "分配器安全阀漏油，具体密封件及漏点未列。",
+      "day_unknown": [
+        "未记录故障当日再提升时的测量值。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "c2242c26596aa88d6a54cf6b5b1443612f204e0d8611c1794b4c8ccc24989f44",
+      "source_id": "SRC-TRIAL-YTO-LX1200-LT11GK0121",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LX1200-LT11GK0121-可靠性试验.md",
+      "locator": "LT11GK0121，PDF物理第9、8、7、10页，印刷第6、5、4、7页。表五数据第2行。同机后测见表三第4行。机号见物理第7页，总时数见表六。",
+      "sample_counterexample": "31241509",
+      "neighboring_row": "同页第3行对应①、145.5 h、高压油管渗油，原因是螺栓松动，处置记为紧固。",
+      "different_report_counterexample": {
+        "id": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "why": "SK604 ①号机467.7 h完全不提升，原因是分配器卡阀，方法为更换。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "title": "SK604 样机在 467.7 小时提升器不提升，报告记录分配器卡阀和换件处置",
+        "model": "SK604",
+        "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      },
+      "technical_reference_queries": 5,
+      "excluded_queries": 12
+    },
+    {
+      "entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S1R4",
+      "sample": 1,
+      "serial": "31241509",
+      "model": "LX1200",
+      "event_hours": "233.1",
+      "complete_time": "750.0",
+      "columns": [
+        "样机编号",
+        "故障名称",
+        "累计工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法"
+      ],
+      "cells": [
+        "①",
+        "分离轴承坏",
+        "233.1",
+        "质量差",
+        "Ⅱ",
+        "更换"
+      ],
+      "fault_page": 9,
+      "printed_fault_page": 6,
+      "fault_table": "表五",
+      "row_in_table": 4,
+      "row_within_sample": null,
+      "recorded_root_cause": "质量差",
+      "direct_remedy": "排除方法为更换，更换件清单、品牌和料号未列。",
+      "fault_day_readings": null,
+      "post_assessment": null,
+      "part_limits": "故障名称明确写分离轴承损坏，原因栏只有质量差；损坏部位、机理及零件号未列。",
+      "day_unknown": [
+        "未记录故障当日的离合器分离行程或轴承验收值。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "ab4625725adda02c3a55409700e625e47b941002af3121c5a528c3c58f532822",
+      "source_id": "SRC-TRIAL-YTO-LX1200-LT11GK0121",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LX1200-LT11GK0121-可靠性试验.md",
+      "locator": "LT11GK0121，PDF物理第9、7、10页，印刷第6、4、7页。表五数据第4行。机号见物理第7页，总时数见表六。",
+      "sample_counterexample": "31241510",
+      "neighboring_row": "同页第5行对应②、367.4 h、挂挡困难，原因是主离合器分离不彻底，处置记为修复。",
+      "different_report_counterexample": {
+        "id": "KB-TRIAL-YTO-LX804-2009KSS047-003",
+        "why": "LX804的相似分离轴承损坏发生在2号样机114.5 h，试验报告为2009KSS047。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+        "title": "试验中分离轴承发生损坏并更换",
+        "model": "LX804",
+        "locator": "PDF物理第10页；印刷第8页；表九；样机2号 114.5 h"
+      },
+      "technical_reference_queries": 4,
+      "excluded_queries": 11
+    },
+    {
+      "entry_id": "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R5",
+      "sample": 2,
+      "serial": "31241510",
+      "model": "LX1200",
+      "event_hours": "367.4",
+      "complete_time": "750.0",
+      "columns": [
+        "样机编号",
+        "故障名称",
+        "累计工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法"
+      ],
+      "cells": [
+        "②",
+        "挂挡困难",
+        "367.4",
+        "主离合器分离不彻底",
+        "Ⅲ",
+        "修复"
+      ],
+      "fault_page": 9,
+      "printed_fault_page": 6,
+      "fault_table": "表五",
+      "row_in_table": 5,
+      "row_within_sample": null,
+      "recorded_root_cause": "主离合器分离不彻底",
+      "direct_remedy": "处置栏只记修复，未记调整部位、换件或行程值。",
+      "fault_day_readings": null,
+      "post_assessment": null,
+      "part_limits": "记录了主离合器的分离状态，未锁定某个损坏零件。",
+      "day_unknown": [
+        "未记录修复当日的挂挡复试。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "facac2812f03c1dabd17cdf48639caa0abe97b72b714a81ab32139f6f88273fb",
+      "source_id": "SRC-TRIAL-YTO-LX1200-LT11GK0121",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LX1200-LT11GK0121-可靠性试验.md",
+      "locator": "LT11GK0121，PDF物理第9、7、10页，印刷第6、4、7页。表五数据第5行。机号见物理第7页，总时数见表六。",
+      "sample_counterexample": "31241509",
+      "neighboring_row": "同页第4行对应①、233.1 h、分离轴承坏，原因是质量差，处置记为更换。",
+      "different_report_counterexample": {
+        "id": "KB-TRIAL-TAIJIU-704-A-LT20GK0251-007",
+        "why": "704-A的挂挡困难属于洛阳泰九LT20GK0251，不能补作东方红的处置步骤。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-TRIAL-TAIJIU-704-A-LT20GK0251",
+        "title": "挂挡困难由离合器分离不彻底引起",
+        "model": "704-A",
+        "locator": "PDF物理第13页；印刷第11页；表十一；样机2号 668.4 h"
+      },
+      "technical_reference_queries": 4,
+      "excluded_queries": 11
+    },
+    {
+      "entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R1",
+      "sample": 1,
+      "serial": "63321TX51J3105162",
+      "model": "M1404-X",
+      "event_hours": "80.3",
+      "complete_time": "750",
+      "columns": [
+        "序号",
+        "样机编号",
+        "故障名称",
+        "拖拉机累计负荷工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复时间 h",
+        "危害系数 k",
+        "时间系数 E"
+      ],
+      "cells": [
+        "1",
+        "63321TX51J3105162",
+        "齿轮泵回油管漏油",
+        "80.3",
+        "接头松动",
+        "Ⅲ",
+        "紧固",
+        "0.8",
+        "8.0",
+        "1.34"
+      ],
+      "fault_page": 9,
+      "printed_fault_page": 6,
+      "fault_table": "附表5",
+      "row_in_table": 1,
+      "row_within_sample": 1,
+      "recorded_root_cause": "接头松动",
+      "direct_remedy": "紧固，工时0.8 h；未给出紧固力矩或更换件。",
+      "fault_day_readings": null,
+      "post_assessment": null,
+      "part_limits": "接头松动，报告未记管体、密封件或齿轮泵损坏。",
+      "day_unknown": [
+        "未留故障处置后的即时保压或漏油观察值。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "e231cc66665558295772e8080e28b932f37506d6547ee5b55131ec4a1bede5d0",
+      "source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-M1404-X-NJJC20180802-BK-可靠性试验.md",
+      "locator": "NJJC20180802-BK，PDF物理第9、7页，印刷第6、4页。附表5数据第1行（该机序号 1）。机号见物理第7页，总时数见第3节检验情况概述。",
+      "sample_counterexample": "63321TX51J3105168",
+      "neighboring_row": "同页第2行对应样机1、216.7 h、手油门不能定位，原因是固定螺栓松动，处置记为紧固。",
+      "different_report_counterexample": {
+        "id": "KB-LV-CN-M1204-B-NJJC20180806-AK-S1R1",
+        "why": "M1204-B原报告NJJC20180806-AK也有齿轮泵回油管接头松动，发生在91.0 h；本次为不同型号、出厂号和报告的80.3 h。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-LV-CN-M1204-B-NJJC20180806-AK",
+        "title": "齿轮泵回油管接头松动漏油",
+        "model": "M1204-B",
+        "locator": "PDF第8页；印刷第6页；附表5；样机63321TB55J3105123第1行"
+      },
+      "technical_reference_queries": 8,
+      "excluded_queries": 10
+    },
+    {
+      "entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R5",
+      "sample": 1,
+      "serial": "63321TX51J3105162",
+      "model": "M1404-X",
+      "event_hours": "538.4",
+      "complete_time": "750",
+      "columns": [
+        "序号",
+        "样机编号",
+        "故障名称",
+        "拖拉机累计负荷工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复时间 h",
+        "危害系数 k",
+        "时间系数 E"
+      ],
+      "cells": [
+        "5",
+        "63321TX51J3105162",
+        "机罩关不上",
+        "538.4",
+        "机罩锁调整不到位",
+        "Ⅳ",
+        "调整",
+        "0.5",
+        "1.0",
+        "1.08"
+      ],
+      "fault_page": 9,
+      "printed_fault_page": 6,
+      "fault_table": "附表5",
+      "row_in_table": 5,
+      "row_within_sample": 5,
+      "recorded_root_cause": "机罩锁调整不到位",
+      "direct_remedy": "排除方法为调整，耗时0.5 h；调整位置、间隙及锁扣尺寸均未记。",
+      "fault_day_readings": null,
+      "post_assessment": null,
+      "part_limits": "机罩锁的调整状态有误，未记锁体损坏。",
+      "day_unknown": [
+        "未附故障当天机罩闭锁的复查记录。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "1e0207fb9bdc7ae513b0600d41c62a7ea92ca396c930f45944cbd856b09fadef",
+      "source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-M1404-X-NJJC20180802-BK-可靠性试验.md",
+      "locator": "NJJC20180802-BK，PDF物理第9、7页，印刷第6、4页。附表5数据第5行（该机序号 5）。机号见物理第7页，总时数见第3节检验情况概述。",
+      "sample_counterexample": "63321TX51J3105168",
+      "neighboring_row": "同页第4行对应样机1、405.2 h、分配器漏油，原因是接头松动，处置记为紧固。",
+      "different_report_counterexample": {
+        "id": "KB-704-B-YJW202404003-005",
+        "why": "另一报告704-B机罩无法闭合记载了损坏的锁扣及更换。M1404-X样机1这行仅调整。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-704-B-YJW202404003",
+        "title": "机罩无法闭合时更换损坏的锁扣",
+        "model": "704-B",
+        "locator": "PDF物理第10页；印刷第8页；表6；2号样机 201.7 h"
+      },
+      "technical_reference_queries": 7,
+      "excluded_queries": 9
+    },
+    {
+      "entry_id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4",
+      "sample": 2,
+      "serial": "63321TX51J3105168",
+      "model": "M1404-X",
+      "event_hours": "576.1",
+      "complete_time": "750",
+      "columns": [
+        "序号",
+        "样机编号",
+        "故障名称",
+        "拖拉机累计负荷工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复时间 h",
+        "危害系数 k",
+        "时间系数 E"
+      ],
+      "cells": [
+        "4",
+        "63321TX51J3105168",
+        "制动不灵敏",
+        "576.1",
+        "制动行程大",
+        "Ⅲ",
+        "调整",
+        "0.5",
+        "8.0",
+        "1.06"
+      ],
+      "fault_page": 9,
+      "printed_fault_page": 6,
+      "fault_table": "附表5",
+      "row_in_table": 9,
+      "row_within_sample": 4,
+      "recorded_root_cause": "制动行程大",
+      "direct_remedy": "调整耗时0.5 h，原表未列调整位置、目标行程和左右分别测量值。",
+      "fault_day_readings": null,
+      "post_assessment": {
+        "physical_page": 9,
+        "printed_page": 6,
+        "table": "附表4",
+        "data_row_1based": 4,
+        "test_date": "2018-10-25",
+        "test_stage": "检验后",
+        "column_order": [
+          "样机编号",
+          "检验状态",
+          "样机状态",
+          "制动初速度 km/h",
+          "制动距离 m",
+          "制动平均减速度 m/s²"
+        ],
+        "cells": [
+          "63321TX51J3105168",
+          "检验后",
+          "有配重",
+          "33.31",
+          "15.5",
+          "2.76"
+        ],
+        "text": "2018-10-25附表4的检验后测量中，该机有配重，制动初速度33.31 km/h，制动距离15.5 m，平均减速度2.76 m/s²。"
+      },
+      "part_limits": "原因栏只写制动行程大，没有指定损坏零件或行程的具体毫米数。",
+      "day_unknown": [
+        "当次调整后的即刻制动距离未记。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "4fab4718eb090058bc1655af8e65bbca4f0bc83f5827fdfde184c292ee14133d",
+      "source_id": "SRC-TRIAL-LV-M1404-X-NJJC20180802-BK",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-M1404-X-NJJC20180802-BK-可靠性试验.md",
+      "locator": "NJJC20180802-BK，PDF物理第9、7页，印刷第6、4页。附表5数据第9行（该机序号 4）。同机后测见附表4第4行。机号见物理第7页，总时数见第3节检验情况概述。",
+      "sample_counterexample": "63321TX51J3105162",
+      "neighboring_row": "同页第8行对应样机2、446.8 h、机罩锁坏，原因是质量差，处置记为更换。",
+      "different_report_counterexample": {
+        "id": "KB-LV-CN-M1404-5X-NJJC2021010701-S2R3",
+        "why": "鉴定机型M1404-5X另有原试验NJJC2021010701，已入库的该行是分配器接头故障；它与2018年M1404-X的样机不同。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-LV-CN-M1404-5X-NJJC2021010701",
+        "title": "液压分配器接头松动漏油",
+        "model": "M1404-5X",
+        "locator": "PDF第8页；印刷第6页；附表5；样机2第3行"
+      },
+      "technical_reference_queries": 7,
+      "excluded_queries": 9
+    },
+    {
+      "entry_id": "KB-TRIAL-WD-WG2604-202001032-S1R1",
+      "sample": 1,
+      "serial": "HYZ06845",
+      "model": "WG2604",
+      "event_hours": "110.5",
+      "complete_time": "751.2",
+      "columns": [
+        "机样编号",
+        "序号",
+        "故障名称",
+        "负荷工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复工作时间 分钟"
+      ],
+      "cells": [
+        "1#",
+        "1",
+        "提升速度慢",
+        "110.5",
+        "油管漏油",
+        "YB",
+        "更换",
+        "25"
+      ],
+      "fault_page": 12,
+      "printed_fault_page": 10,
+      "fault_table": "附表6",
+      "row_in_table": 1,
+      "row_within_sample": 1,
+      "recorded_root_cause": "油管漏油",
+      "direct_remedy": "排除方法写更换，修复工作时间25 min；记录未点明实际换下哪根管或哪个接头。",
+      "fault_day_readings": null,
+      "post_assessment": {
+        "physical_page": 10,
+        "printed_page": 8,
+        "table": "附表3",
+        "data_row_1based": 2,
+        "test_date": "2020-05-21",
+        "test_stage": "考核后",
+        "column_order": [
+          "样机编号",
+          "检验状态",
+          "载荷 kN",
+          "提升行程 mm",
+          "提升时间 s",
+          "30min静沉降百分比 %"
+        ],
+        "cells": [
+          "1#",
+          "检验后",
+          "46.81",
+          "746",
+          "2.8",
+          "1.6"
+        ],
+        "text": "2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。"
+      },
+      "part_limits": "原因栏为油管漏油，未写哪段管路、漏点或漏油机理。",
+      "day_unknown": [
+        "没有故障当日的提升测速或检漏读数。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "4b574c26fc8e6e5cc67ecc4f5870e492fd0a29481aa71ae7d196f0d98d8fc8dd",
+      "source_id": "SRC-TRIAL-WD-WG2604-202001032",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md",
+      "locator": "202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第1行（该机序号 1）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。",
+      "sample_counterexample": "HYZ06574",
+      "neighboring_row": "同页第2行对应1#、300.7 h、齿轮泵出油管漏油，原因是O型密封圈坏，处置记为更换。",
+      "different_report_counterexample": {
+        "id": "KB-LV-CN-M1004-B-YC2017-009-S1R3",
+        "why": "雷沃M1004-B的提升缓慢记录为液压油面过低，不能替代本样机的油管漏油原因。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-LV-CN-M1004-B-YC2017-009",
+        "title": "液压油面过低导致提升缓慢",
+        "model": "M1004-B",
+        "locator": "PDF第12页；印刷第9页；附表6；样机1第3行"
+      },
+      "technical_reference_queries": 7,
+      "excluded_queries": 12
+    },
+    {
+      "entry_id": "KB-TRIAL-WD-WG2604-202001032-S1R3",
+      "sample": 1,
+      "serial": "HYZ06845",
+      "model": "WG2604",
+      "event_hours": "430.5",
+      "complete_time": "751.2",
+      "columns": [
+        "机样编号",
+        "序号",
+        "故障名称",
+        "负荷工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复工作时间 分钟"
+      ],
+      "cells": [
+        "1#",
+        "3",
+        "提升抖动",
+        "430.5",
+        "滤油器堵塞",
+        "YB",
+        "更换滤芯",
+        "30"
+      ],
+      "fault_page": 12,
+      "printed_fault_page": 10,
+      "fault_table": "附表6",
+      "row_in_table": 3,
+      "row_within_sample": 3,
+      "recorded_root_cause": "滤油器堵塞",
+      "direct_remedy": "更换滤芯，修复工作时间30 min；原表明确给出被换的部件。",
+      "fault_day_readings": null,
+      "post_assessment": {
+        "physical_page": 10,
+        "printed_page": 8,
+        "table": "附表3",
+        "data_row_1based": 2,
+        "test_date": "2020-05-21",
+        "test_stage": "考核后",
+        "column_order": [
+          "样机编号",
+          "检验状态",
+          "载荷 kN",
+          "提升行程 mm",
+          "提升时间 s",
+          "30min静沉降百分比 %"
+        ],
+        "cells": [
+          "1#",
+          "检验后",
+          "46.81",
+          "746",
+          "2.8",
+          "1.6"
+        ],
+        "text": "2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。"
+      },
+      "part_limits": "滤油器堵塞，堵塞物、滤芯规格及污染源未记。",
+      "day_unknown": [
+        "未记录当日抖动幅度或换芯后的压差。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "5fb56c38e434fb284a779db9a95052ca37a4add782e9518cf10832d238e628da",
+      "source_id": "SRC-TRIAL-WD-WG2604-202001032",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md",
+      "locator": "202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。",
+      "sample_counterexample": "HYZ06574",
+      "neighboring_row": "同页第2行对应1#、300.7 h、齿轮泵出油管漏油，原因是O型密封圈坏，处置记为更换。",
+      "different_report_counterexample": {
+        "id": "KB-TRIAL-YTO-LX804-2009KSS047-001",
+        "why": "LX804的农具抖动、沉降快由单向阀漏油引起；本次WG2604原因为滤油器堵塞。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+        "title": "农具抖动并沉降快与单向阀漏油",
+        "model": "LX804",
+        "locator": "PDF物理第10页；印刷第8页；表九；样机1号 112.3 h"
+      },
+      "technical_reference_queries": 6,
+      "excluded_queries": 9
+    },
+    {
+      "entry_id": "KB-TRIAL-WD-WG2604-202001032-S2R3",
+      "sample": 2,
+      "serial": "HYZ06574",
+      "model": "WG2604",
+      "event_hours": "441.5",
+      "complete_time": "751.0",
+      "columns": [
+        "机样编号",
+        "序号",
+        "故障名称",
+        "负荷工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复工作时间 分钟"
+      ],
+      "cells": [
+        "2#",
+        "3",
+        "发电机不发电",
+        "441.5",
+        "调节器坏",
+        "YB",
+        "更换",
+        "30"
+      ],
+      "fault_page": 12,
+      "printed_fault_page": 10,
+      "fault_table": "附表6",
+      "row_in_table": 7,
+      "row_within_sample": 3,
+      "recorded_root_cause": "调节器坏",
+      "direct_remedy": "排除方法写更换，修复工作时间30 min；实际更换调节器还是更大总成未细列。",
+      "fault_day_readings": null,
+      "post_assessment": null,
+      "part_limits": "原因栏记录调节器坏，具体电气故障模式未列。",
+      "day_unknown": [
+        "未见当时的充电电压、电流或负载复测。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "ae07fdeb43a99f344e215aac89b3274110adb5a357583b761acfc52e1dadddbd",
+      "source_id": "SRC-TRIAL-WD-WG2604-202001032",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md",
+      "locator": "202001032，PDF物理第12、5、11页，印刷第10、3、9页。附表6数据第7行（该机序号 3）。机号见物理第5页，总时数见附表5。",
+      "sample_counterexample": "HYZ06845",
+      "neighboring_row": "同页第6行对应2#、212.6 h、转向油箱回油管漏油，原因是喉箍损坏，处置记为更换。",
+      "different_report_counterexample": {
+        "id": "KB-LV-CN-M804-B-W201401123-II-S1R2",
+        "why": "雷沃M804-B报告具体记载了调节器触点接触不良，本报告的“调节器坏”没有给出触点结论。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-LV-CN-M804-B-W201401123-II",
+        "title": "充电调节器触点接触不良",
+        "model": "M804-B",
+        "locator": "PDF第9页；印刷第8页；附表5；样机TC2DE00255第2行"
+      },
+      "technical_reference_queries": 6,
+      "excluded_queries": 9
+    },
+    {
+      "entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R1",
+      "sample": 1,
+      "serial": "21A00XD09712",
+      "model": "DF1404-X1",
+      "event_hours": "87.8",
+      "complete_time": "750",
+      "columns": [
+        "机样编号",
+        "序号",
+        "故障名称",
+        "工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复时间 min"
+      ],
+      "cells": [
+        "1#",
+        "1",
+        "冷却液温度高",
+        "87.8",
+        "风扇皮带磨损",
+        "Ⅲ",
+        "更换",
+        "31"
+      ],
+      "fault_page": 13,
+      "printed_fault_page": 11,
+      "fault_table": "附表5",
+      "row_in_table": 1,
+      "row_within_sample": 1,
+      "recorded_root_cause": "风扇皮带磨损",
+      "direct_remedy": "排除方法写更换，修复时间31 min；该栏没有换件名称及料号。",
+      "fault_day_readings": null,
+      "post_assessment": null,
+      "part_limits": "原因栏明确记风扇皮带磨损。未记磨损量、张紧力或冷却液温度值。",
+      "day_unknown": [
+        "没有更换当日的温度复测。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "e6a79605896d35c0c4d6977070816e4aeb3ad6f62c18f059a4867f97b675f1ad",
+      "source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF1404-X1-YH2021WJ01225-可靠性试验.md",
+      "locator": "YH2021WJ01225，PDF物理第13、9页，印刷第11、7页。附表5数据第1行（该机序号 1）。机号见物理第9页，总时数见第4节第2项。",
+      "sample_counterexample": "21A00XD09711",
+      "neighboring_row": "同页第2行对应1#、163.5 h、转速表不显示，原因是转速传感器坏，处置记为更换。",
+      "different_report_counterexample": {
+        "id": "KB-LV-CN-M754-B-W2010-293-II-S2R9",
+        "why": "雷沃M754-B原报告记录风扇皮带过松打滑；不能将其松紧检查结论补入东风的磨损事件。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-LV-CN-M754-B-W2010-293-II",
+        "title": "风扇皮带过松打滑",
+        "model": "M754-B",
+        "locator": "PDF第7页；印刷第6页；附表5；样机TB12058AW第9行"
+      },
+      "technical_reference_queries": 7,
+      "excluded_queries": 10
+    },
+    {
+      "entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R3",
+      "sample": 1,
+      "serial": "21A00XD09712",
+      "model": "DF1404-X1",
+      "event_hours": "249.3",
+      "complete_time": "750",
+      "columns": [
+        "机样编号",
+        "序号",
+        "故障名称",
+        "工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复时间 min"
+      ],
+      "cells": [
+        "1#",
+        "3",
+        "制动跑偏",
+        "249.3",
+        "制动拉杆螺栓松动",
+        "Ⅳ",
+        "调整",
+        "5"
+      ],
+      "fault_page": 13,
+      "printed_fault_page": 11,
+      "fault_table": "附表5",
+      "row_in_table": 3,
+      "row_within_sample": 3,
+      "recorded_root_cause": "制动拉杆螺栓松动",
+      "direct_remedy": "排除方法为调整，修复时间5 min；没有记调整哪一侧、扭矩或调整后行程。",
+      "fault_day_readings": null,
+      "post_assessment": {
+        "physical_page": 11,
+        "printed_page": 9,
+        "table": "附表3",
+        "data_row_1based": 2,
+        "test_date": "2021-12-06",
+        "test_stage": "考核后",
+        "column_order": [
+          "样机编号",
+          "检验状态",
+          "驱动型式",
+          "制动初速度 m/s",
+          "制动平均减速度 m/s²"
+        ],
+        "cells": [
+          "1#",
+          "考核后",
+          "两轮驱动",
+          "10.58",
+          "2.86"
+        ],
+        "text": "2021-12-06附表3考核后制动试验中，1号机采用两轮驱动，制动初速度10.58 m/s，平均减速度2.86 m/s²。"
+      },
+      "part_limits": "故障原因是螺栓松动，未记零件断裂或报废。",
+      "day_unknown": [
+        "没有故障当天的横向跑偏量。后续制动试验只列初速度和平均减速度。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "659e0da873f2161488220f6e85c526bdb004a2f1a6ea42d2d4346c8d7136a7f6",
+      "source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF1404-X1-YH2021WJ01225-可靠性试验.md",
+      "locator": "YH2021WJ01225，PDF物理第13、11、9页，印刷第11、9、7页。附表5数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第9页，总时数见第4节第2项。",
+      "sample_counterexample": "21A00XD09711",
+      "neighboring_row": "同页第4行对应1#、412.6 h、液压输出油管渗油，原因是接头螺塞松动，处置记为紧固。",
+      "different_report_counterexample": {
+        "id": "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4",
+        "why": "同批另一份雷沃报告的制动不灵敏是制动行程大，修复用时0.5 h，制动跑偏事件只属本东风样机。",
+        "record_set": "本批独立另一原件"
+      },
+      "technical_reference_queries": 6,
+      "excluded_queries": 9
+    },
+    {
+      "entry_id": "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S2R2",
+      "sample": 2,
+      "serial": "21A00XD09711",
+      "model": "DF1404-X1",
+      "event_hours": "182.8",
+      "complete_time": "750",
+      "columns": [
+        "机样编号",
+        "序号",
+        "故障名称",
+        "工作时间 h",
+        "故障原因",
+        "故障类别",
+        "排除方法",
+        "修复时间 min"
+      ],
+      "cells": [
+        "2#",
+        "2",
+        "发动机不能起动",
+        "182.8",
+        "继电器失效",
+        "Ⅲ",
+        "更换",
+        "4"
+      ],
+      "fault_page": 13,
+      "printed_fault_page": 11,
+      "fault_table": "附表5",
+      "row_in_table": 7,
+      "row_within_sample": 2,
+      "recorded_root_cause": "继电器失效",
+      "direct_remedy": "排除方法为更换，修复时间4 min；该栏未细列换下件名称或数量。",
+      "fault_day_readings": null,
+      "post_assessment": null,
+      "part_limits": "继电器失效，型号、所属回路、触点或线圈状态未列。",
+      "day_unknown": [
+        "没有故障处置后的即时起动次数、电压或电流记录。",
+        "故障的具体日历日期、诊断仪器、该样机试验完成后的使用记录。"
+      ],
+      "row_evidence_sha256": "48f0e09d4ee5f3f4b138771c40f3f2de21d2e0e795a6d56bffaa0fce33d5215e",
+      "source_id": "SRC-TRIAL-DF-DF1404-X1-YH2021WJ01225",
+      "source_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF1404-X1-YH2021WJ01225-可靠性试验.md",
+      "locator": "YH2021WJ01225，PDF物理第13、9页，印刷第11、7页。附表5数据第7行（该机序号 2）。机号见物理第9页，总时数见第4节第2项。",
+      "sample_counterexample": "21A00XD09712",
+      "neighboring_row": "同页第6行对应2#、101.5 h、驾驶室风扇不转，原因是电机烧坏，处置记为更换。",
+      "different_report_counterexample": {
+        "id": "KB-LWS2604-YH2020WJ01327-003",
+        "why": "LWS2604的起动与继电器案例出自YH2020WJ01327，为独立型号及样机。",
+        "record_set": "现库独立原件",
+        "source_id": "SRC-LWS2604-YH2020WJ01327",
+        "title": "无法起动的样机更换了失效继电器",
+        "model": "LWS2604",
+        "locator": "PDF物理第13页；印刷第11页；附表5；1号样机 239.5 h"
+      },
+      "technical_reference_queries": 6,
+      "excluded_queries": 9
+    }
+  ],
+  "new_navigation": [
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R2",
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S1R4",
+    "KB-TRIAL-YTO-LX1200-LT11GK0121-S2R5",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R1",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S1R5",
+    "KB-TRIAL-LV-M1404-X-NJJC20180802-BK-S2R4",
+    "KB-TRIAL-WD-WG2604-202001032-S1R1",
+    "KB-TRIAL-WD-WG2604-202001032-S1R3",
+    "KB-TRIAL-WD-WG2604-202001032-S2R3",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R1",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S1R3",
+    "KB-TRIAL-DF-DF1404-X1-YH2021WJ01225-S2R2"
+  ],
+  "held": [
+    {
+      "filing": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=930410",
+      "model": "DF2204",
+      "trial": {
+        "document_number": "201601019",
+        "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/3c71d83d-69c9-4916-a4bd-a2ec46b905cb.pdf",
+        "sha256": "3458e8cd4265ae46098c44cfd7fb368a82b6bdb5b7c87d4f9b033fdaeedad812",
+        "locator": "物理11／印刷8，附表6，试验地点为新疆裕民县江克斯乡切格尔村。",
+        "page_pixels": {
+          "physical_page": 11,
+          "width": 612,
+          "height": 854,
+          "gray8_bitmap_sha256": "391b44f439ee0fcd9dc5cfbe52c0020f40a331c686c7e5c6e806ff27d8f7c1cb"
+        }
+      },
+      "appraisal": {
+        "document_number": "S2016TJ01164",
+        "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2019/ccbdf14e-c0fa-4124-a680-5b4d8f8c6599.pdf",
+        "sha256": "35df0a73437fb00df56783eb3b791cd4e70cbc7519aea37b4772926030fe5c0b",
+        "locator": "物理6／印刷4，第2.4节把试验地点写为山东潍坊、利津，未逐字列试验号。",
+        "page_pixels": {
+          "physical_page": 6,
+          "width": 595,
+          "height": 841,
+          "gray8_bitmap_sha256": "816f47f503981e15037549f3189f5684d4cf571edaefc39f11bd0bd72cb1a6f5"
+        }
+      },
+      "reason": "同型号、同期及整项指标相近，试验地点在两份报告中不同，且鉴定第2.4节未列原试验号。暂留作跨报告辨别题，新增事件数为零。"
+    }
+  ],
+  "official_filing_pairs": 4,
+  "public_deployment_performed": false,
+  "github_writes_performed": false,
+  "original_packet_sha256": {
+    "audit.json": "795f9a14564e9e02499aeb218e2a9610cdd57959de18d15420eaa9772636e286",
+    "checks.json": "fc5e7d97593f76799b124a8bbc65d6428e4c56b89bd63dd5b80d69639ef18dd5",
+    "validation.json": "f05d683959d83aed84b10c1ba8b096aa545ae16b6c90555f4eae53a3a0a612f9",
+    "review.json": "bce6713f0c24c947cb6ba781fd049abead7f5ffca57e63a9c9c07b92092add28"
+  },
+  "result_hashes": {
+    "requests-expected.json": "6789d604680e1c2a5928dbe1ca4af63f19a35da9dfe34268586bd83eb8ab442f",
+    "runtime.json": "a0afae58d30496764ba230160cbb3ae0a354a5f322e41253a334f121e289b448",
+    "numeric-runtime.json": "d736a980bd65a9865a4aa6531a0491ebfa15947f0315e4cb56fb6326f837cc16",
+    "index-summary.json": "a89679973b01a49a3133648d9921cb67529af10d29d5832a7b584a308681f4a9",
+    "installation.json": "21c1323ff89578c773843b39d8bd2c13514069974d4e05cb3954e80d652c21ca",
+    "repeat.json": "425042ea47d93dc70589bb988e516d6ac688bec0ce0bf3692e9c021c35eea98b",
+    "code-application.json": "72798a634a1845683e0d95e77c4d29d9389a53bbd8a4b2342f3b3e81cc0d0dd0",
+    "numeric-application.json": "98cb7eff26138a31087cd32db67ec1e8674e00a1ee523de82f92889d2f08fa72",
+    "code-repeat.json": "243022e3de65d8ad3f52d2de6f1fef06f660e009cdc8545eb91b2a7e4fcd2755",
+    "targeted.log": "772da5e514a611f9ed09ef0559e06b6f84217693afe5302ade5e5a6029e887fe",
+    "build.log": "e067fabde36c1da3a99345e9d0bbedcd6541cec5ea175e7c9824fd2da1b1d145",
+    "trial-scope.patch": "aace2b80ac90568f8af13ead2874aa898f4917cda361a6ed1cd81d0b953e2830"
+  }
+}

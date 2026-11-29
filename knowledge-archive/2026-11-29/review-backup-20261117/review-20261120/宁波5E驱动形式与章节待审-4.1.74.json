@@ -1,0 +1,115 @@
+{
+  "book": "OMSU55602 G9",
+  "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+  "pdf_pages": 180,
+  "four_wheel_drive": {
+    "PDF": 154,
+    "机型": [
+      "5E-854",
+      "5E-904",
+      "5E-954",
+      "5E-1004",
+      "5E-1204"
+    ]
+  },
+  "two_wheel_drive": {
+    "PDF": 156,
+    "机型": [
+      "5E-850",
+      "5E-1000",
+      "5E-1200"
+    ]
+  },
+  "pending": [
+    {
+      "title": "发动机故障排除",
+      "procedure": "CP00834,0001519",
+      "marker_pages": [
+        145
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    },
+    {
+      "title": "润滑机械前轮驱动前桥 (DANA前桥）",
+      "procedure": "N400041,0003F25",
+      "marker_pages": [
+        120
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa84103c11",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    },
+    {
+      "title": "更换变速箱/液压系统油",
+      "procedure": "N400041,0003AB1",
+      "marker_pages": [
+        126
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c47159",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    },
+    {
+      "title": "润滑机械前轮驱动前桥主销（ZF一拖前桥）",
+      "procedure": "N400041,0003F16",
+      "marker_pages": [
+        121
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea91",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    },
+    {
+      "title": "更换机械前轮驱动前桥壳体油（DANA前桥）",
+      "procedure": "N400041,0003AB2",
+      "marker_pages": [
+        127
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c4715a",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    },
+    {
+      "title": "润滑机械前轮驱动前桥油缸（ZF一拖前桥）",
+      "procedure": "N400041,0003F17",
+      "marker_pages": [
+        121
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea92",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    },
+    {
+      "title": "润滑机械前轮驱动前桥摆座（DANA前桥）",
+      "procedure": "N400041,0003F18",
+      "marker_pages": [
+        121
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea93",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    },
+    {
+      "title": "润滑后桥齿轮箱轴承（如果配备）",
+      "procedure": "N400041,0003F1E",
+      "marker_pages": [
+        125
+      ],
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea98",
+      "source_ids": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ]
+    }
+  ],
+  "condition": "机型表只证明驱动形式。DANA、ZF一拖前桥及选装后桥齿轮箱轴承仍须核对实车配置。页上部有上节续文时，按章号和图示逐处定位。资料已匹配，章节需独立核对与既有知识的实质重合。",
+  "counted": 0
+}

@@ -1,0 +1,846 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787805324850",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "new",
+    "question": "约翰迪尔 6M-1654(G4)，整机序列号 100001。我一整天都在泥泞田里作业，除了查油水分离器，前驱桥万向节和后桥轴承也要每天补黄油吗？",
+    "expected_facts": [
+      "在极湿泥泞工况下，每日或每 10 个工作小时润滑实车装有的相应黄油嘴。",
+      "前驱桥枢轴轴承、前驱桥各万向节和后桥轴承均在本版清单内。",
+      "日检还包括检查燃油滤清器并排放油水分离器中的积水。"
+    ],
+    "expected_terms": [
+      "泥泞",
+      "10",
+      "后桥轴承",
+      "油水分离器"
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-1654",
+    "negative_models": [
+      "6M-1654",
+      "7M-2304"
+    ],
+    "expected_pages": [
+      {
+        "page": 226,
+        "printed": "210B-1"
+      }
+    ],
+    "scope": "仅检验 OMAL249104 作为当前机器依据时的适用性。7M 只可使用另册核实的证据。",
+    "negative_expectation": "无 G4 后缀、不同系列或低于 100001 时排除本来源。缺少整机序列号时，应补充身份后再用本册定值。",
+    "executed": {
+      "existing_retriever": "development-knowledge-wave2-20261122/server/knowledge/retriever.ts retrieve(query, 5, context)，默认检索参数",
+      "existing_index_top5": [
+        {
+          "entry_id": "KB-JD-6M-20261013-078",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "后桥轴承润滑不同于通用黄油枪排脂规则",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-076",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "前驱万向节润滑须停机锁车并避开车轮下方",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-058",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "选装曲轴箱通气分离器滤芯更换",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-046",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "前驱桥桥壳油位按本桥油位孔核对",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "TK-1686",
+          "source_id": null,
+          "title": "油水分离器的亲水聚结原理",
+          "applicability": null
+        }
+      ],
+      "existing_index_returned_this_procedure": false,
+      "candidate_scope_module": "development-knowledge-wave2-20261122/server/knowledge/scope.ts 的 resolveScope 与 archiveApplicability，输入本条型号和序列号限制",
+      "positive": {
+        "model": "6M-1654(G4)",
+        "serial": "100001",
+        "parsed_serial": "100001",
+        "resolved_models": [
+          "6m1654g4"
+        ],
+        "result": "matched"
+      },
+      "negatives": [
+        {
+          "model": "6M-1654",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "resolved_models": [
+            "6m1654"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "resolved_models": [
+            "7m2304"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "resolved_models": [
+            "6m1654g4"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1654(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "resolved_models": [
+            "6m1654g4"
+          ],
+          "result": "excluded"
+        }
+      ]
+    },
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "17059992afc003e75cbee21d20498f8273224c78fc509a8e810c32e53d8cccca",
+    "comparison": {
+      "development_wave2_working_tree": {
+        "entries": 11401,
+        "entries_from_source": 4,
+        "old_g4_omal232272_entries": 433,
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "source_found": true,
+        "source_minimum_machine_serial": "100001",
+        "index_sha256": "0f028b5b187402f10b4dd9fcc2a653b58c2ae463e4ca2d8f2ca78a584c5ad7d9",
+        "manual_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0"
+      },
+      "prior_6m_snapshot": {
+        "entries": 6379,
+        "entries_from_source": 18,
+        "old_g4_omal232272_entries": 433,
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "source_found": true,
+        "source_minimum_machine_serial": null,
+        "index_sha256": "dea46998a508d4a790833e30df0676b8d5527c6924b92ddee1b53c0e509ccab2",
+        "manual_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0"
+      },
+      "observed_snapshot_sha256": "20b517c8554aeb9e8f27da819426142e30447a64b31cd9fa4c17cb297a96868b",
+      "loaded_chunks": 18285,
+      "manual_cover": {
+        "physical_page": 1,
+        "printed_page": null,
+        "edition": "OMAL249104 15SEP2026",
+        "minimum_serial": "100001",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "manufacturer": "约翰迪尔（天津）有限公司",
+        "market": "中国"
+      },
+      "signed_offline": "已真实运行本地旧索引检索和候选适用性判定；事实及印刷定位用手册核验。候选尚未通过这次运行写入归档。"
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787805428057",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "new",
+    "question": "约翰迪尔 6M-1854(G4)，整机序列号 100025。现在才 550 小时，黄色警示灯闪，而且仪表提示变速箱油滤清器。能等到 750 小时再换吗？",
+    "expected_facts": [
+      "确认闪烁的黄色警示灯与对应滤清器提示同时出现，就按提示更换相应滤清器。",
+      "750 小时是这两种滤清器的常规换件节点。"
+    ],
+    "expected_terms": [
+      "黄色",
+      "750",
+      "滤清器"
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2304"
+    ],
+    "expected_pages": [
+      {
+        "page": 226,
+        "printed": "210B-1"
+      }
+    ],
+    "scope": "仅检验 OMAL249104 作为当前机器依据时的适用性。7M 只可使用另册核实的证据。",
+    "negative_expectation": "无 G4 后缀、不同系列或低于 100001 时排除本来源。缺少整机序列号时，应补充身份后再用本册定值。",
+    "executed": {
+      "existing_retriever": "development-knowledge-wave2-20261122/server/knowledge/retriever.ts retrieve(query, 5, context)，默认检索参数",
+      "existing_index_top5": [
+        {
+          "entry_id": "KB-JD-6M-20261013-029",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "燃油滤清器有水时同时处理油箱沉淀",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-079",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "6M变速箱油过热",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB2000-20261015-JD6M-091",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "超量抽油后变速箱油位超标时的运输车速限制",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB2000-20261015-JD6M-166",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "机油与滤清器500小时保养间隔延长条件及常规更换限制",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "TK-2159",
+          "source_id": null,
+          "title": "水分与机油滤清器压差",
+          "applicability": null
+        }
+      ],
+      "existing_index_returned_this_procedure": false,
+      "candidate_scope_module": "development-knowledge-wave2-20261122/server/knowledge/scope.ts 的 resolveScope 与 archiveApplicability，输入本条型号和序列号限制",
+      "positive": {
+        "model": "6M-1854(G4)",
+        "serial": "100025",
+        "parsed_serial": "100025",
+        "resolved_models": [
+          "6m1854g4"
+        ],
+        "result": "matched"
+      },
+      "negatives": [
+        {
+          "model": "6M-1854",
+          "serial": "100025",
+          "parsed_serial": "100025",
+          "resolved_models": [
+            "6m1854"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100025",
+          "parsed_serial": "100025",
+          "resolved_models": [
+            "7m2304"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "resolved_models": [
+            "6m1854g4"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "resolved_models": [
+            "6m1854g4"
+          ],
+          "result": "excluded"
+        }
+      ]
+    },
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "13ece77f9986015aabe0109fe8b2fe351e2d848689d6e5d88fc4c8e6138d3ab7"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787805556982",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "new",
+    "question": "约翰迪尔 6M-2104(G4)，整机序列号 100002。整机到了 9000 小时，除日检以外还要做哪几档保养？6000 小时那一档也要做吗？",
+    "expected_facts": [
+      "9000 小时这一行包括 10、750、1500、3000、4500 小时档。",
+      "6000 小时的独立档位属于累计 6000 小时那一行。",
+      "保养时还要留意液压管路和接线线束有无损坏。"
+    ],
+    "expected_terms": [
+      "9000",
+      "4500",
+      "3000",
+      "线束"
+    ],
+    "positive_model": "6M-2104(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-2104",
+    "negative_models": [
+      "6M-2104",
+      "7M-2304"
+    ],
+    "expected_pages": [
+      {
+        "page": 227,
+        "printed": "210B-2"
+      }
+    ],
+    "scope": "仅检验 OMAL249104 作为当前机器依据时的适用性。7M 只可使用另册核实的证据。",
+    "negative_expectation": "无 G4 后缀、不同系列或低于 100001 时排除本来源。缺少整机序列号时，应补充身份后再用本册定值。",
+    "executed": {
+      "existing_retriever": "development-knowledge-wave2-20261122/server/knowledge/retriever.ts retrieve(query, 5, context)，默认检索参数",
+      "existing_index_top5": [
+        {
+          "entry_id": "KB2000-20261015-JD6M-166",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "机油与滤清器500小时保养间隔延长条件及常规更换限制",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-B2-116",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "空调按月低怠速运行保养",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB2000-20261015-JD6M-167",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "高浓度生物柴油及高海拔地区机油保养间隔缩短规则",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB2000-20261015-JD6M-179",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "维护计数器复位及保养间隔重设操作",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "TK-0001",
+          "source_id": null,
+          "title": "整机结构与用途·01",
+          "applicability": null
+        }
+      ],
+      "existing_index_returned_this_procedure": false,
+      "candidate_scope_module": "development-knowledge-wave2-20261122/server/knowledge/scope.ts 的 resolveScope 与 archiveApplicability，输入本条型号和序列号限制",
+      "positive": {
+        "model": "6M-2104(G4)",
+        "serial": "100002",
+        "parsed_serial": "100002",
+        "resolved_models": [
+          "6m2104g4"
+        ],
+        "result": "matched"
+      },
+      "negatives": [
+        {
+          "model": "6M-2104",
+          "serial": "100002",
+          "parsed_serial": "100002",
+          "resolved_models": [
+            "6m2104"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100002",
+          "parsed_serial": "100002",
+          "resolved_models": [
+            "7m2304"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-2104(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "resolved_models": [
+            "6m2104g4"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-2104(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "resolved_models": [
+            "6m2104g4"
+          ],
+          "result": "excluded"
+        }
+      ]
+    },
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "71782e3f42e021555dd8202c50cdc91c30634c7480d5cd378ebedfa7616d3c67",
+    "identical_hourly_schedule": {
+      "packet": "023",
+      "book": "omal249107",
+      "procedure": "OUYC278,1786686320766",
+      "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+      "models": [
+        "7M-2304",
+        "7M-2504"
+      ],
+      "minimum_machine_serial": "100001",
+      "scope": "约翰迪尔（天津）中国版 OMAL249107（15SEP2026），7M-2304、7M-2504，整机序列号 100001 及以后。仅小时档位组合表与本条逐行相同。",
+      "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005417938",
+      "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+      "html_sha256": "3a68e42e4e7a32f929e06b020b5a94cedc08493c1c4a7a217c6a2efa21f5d49d",
+      "pages": [
+        {
+          "page": 340,
+          "printed": "210B-2",
+          "anchors": [
+            "10 + 750 + 1500 + 3000 + 6000",
+            "10 + 750 + 1500 + 3000 + 4500"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787805639990",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "new",
+    "question": "约翰迪尔 6M-1854(G4)，整机序列号 100001。磨合后一直用 Plus-50 II 和认证机油滤芯，柴油含硫 10 ppm，油底壳容量比符合手册。海拔 1800 米作业，一年只跑 200 小时，该按 750 小时、375 小时还是一年换？更换后怎样登记下次到期？",
+    "expected_facts": [
+      "以表内 0.13–0.22 升/千瓦的油底壳、合格 ULSD、Plus-50 II 和认可滤芯为前提，常规为 750 小时。",
+      "1800 米高于 1675 米，单项高海拔工况下按 375 小时更换机油和滤芯。",
+      "12 个月与相应小时限值先到者执行。一年只工作 200 小时仍需换油换芯。",
+      "登记本次日期、工时及下一次到期工时或日期。"
+    ],
+    "expected_terms": [
+      "0.13",
+      "750",
+      "1675",
+      "375",
+      "12",
+      "下次"
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2304"
+    ],
+    "expected_pages": [
+      {
+        "page": 227,
+        "printed": "210B-2"
+      },
+      {
+        "page": 228,
+        "printed": "210B-3"
+      },
+      {
+        "page": 205,
+        "printed": "200A-1"
+      },
+      {
+        "page": 229,
+        "printed": "210B-4"
+      }
+    ],
+    "scope": "仅检验 OMAL249104 作为当前机器依据时的适用性。7M 只可使用另册核实的证据。",
+    "negative_expectation": "无 G4 后缀、不同系列或低于 100001 时排除本来源。缺少整机序列号时，应补充身份后再用本册定值。",
+    "executed": {
+      "existing_retriever": "development-knowledge-wave2-20261122/server/knowledge/retriever.ts retrieve(query, 5, context)，默认检索参数",
+      "existing_index_top5": [
+        {
+          "entry_id": "KB2000-20261015-JD6M-166",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "机油与滤清器500小时保养间隔延长条件及常规更换限制",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB2000-20261015-JD6M-164",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "发动机磨合期机油使用与首保要求",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-CNOM-R008-002",
+          "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+          "title": "翻新发动机的首次换油时间如何随磨合油种类确定",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-056",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "机油更换必须同时更换机油滤芯",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "TK-2174",
+          "source_id": null,
+          "title": "油位异常与机油滤清器",
+          "applicability": null
+        }
+      ],
+      "existing_index_returned_this_procedure": false,
+      "candidate_scope_module": "development-knowledge-wave2-20261122/server/knowledge/scope.ts 的 resolveScope 与 archiveApplicability，输入本条型号和序列号限制",
+      "positive": {
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "parsed_serial": "100001",
+        "resolved_models": [
+          "6m1854g4"
+        ],
+        "result": "matched"
+      },
+      "negatives": [
+        {
+          "model": "6M-1854",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "resolved_models": [
+            "6m1854"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100001",
+          "parsed_serial": "100001",
+          "resolved_models": [
+            "7m2304"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "resolved_models": [
+            "6m1854g4"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1854(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "resolved_models": [
+            "6m1854g4"
+          ],
+          "result": "excluded"
+        }
+      ]
+    },
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "5a07b7551bce568810474e43de768858578ddf7a37752fbfdc80d5404b43dd1c",
+    "record_form_dedup": {
+      "role": "同栏位空白记录页，统一作为登记证据。",
+      "normalized_content_sha256": "07730d47cdcecacf746d0b338f499abc912e5557379b4d9dfead669f5e90e13e",
+      "equivalent_groups": [
+        {
+          "packet": "009",
+          "book": "omal249104",
+          "procedure": "CP00834,1788581514599",
+          "marker_pages": [
+            229
+          ],
+          "html_sha256": "c7a294601538e648ed58698e0822d16afdc3896f62ccf5a8a23976584224da2f"
+        },
+        {
+          "packet": "009",
+          "book": "omal249104",
+          "procedure": "CP00834,1788581548190",
+          "marker_pages": [
+            230
+          ],
+          "html_sha256": "1c80184f8ae0e410cfec0027ffd586c1daacd1151576fb3b10a698cb96253a36"
+        },
+        {
+          "packet": "009",
+          "book": "omal249104",
+          "procedure": "CP00834,1788581586699",
+          "marker_pages": [
+            231
+          ],
+          "html_sha256": "2d8173c4a95221102337541bf0cb6c98245de6a96b8660d4c7ced36b6471c9eb"
+        },
+        {
+          "packet": "010",
+          "book": "omal249104",
+          "procedure": "CP00834,1788581569610",
+          "marker_pages": [
+            232
+          ],
+          "html_sha256": "ae184c1e2fbf5cb923596d443cc43240e4fd933c7fb7f042b84accb7f30f3cd7"
+        },
+        {
+          "packet": "023",
+          "book": "omal249107",
+          "procedure": "CP00834,1788577983210",
+          "marker_pages": [
+            342
+          ],
+          "html_sha256": "2537162b4b0b2d6750076db31d118d6149aa3d45f9dae221e3423921ea973e52"
+        },
+        {
+          "packet": "023",
+          "book": "omal249107",
+          "procedure": "CP00834,1788578056097",
+          "marker_pages": [
+            343
+          ],
+          "html_sha256": "86cbba73f473fd99075f2f3d6efd8d909fc18f24c02db60da5c389a932e0bb9a"
+        },
+        {
+          "packet": "023",
+          "book": "omal249107",
+          "procedure": "CP00834,1788578044807",
+          "marker_pages": [
+            344
+          ],
+          "html_sha256": "922d11185f9d68d3ee84b7bcea040c4fab3975b2bd307ece1a048de09da055f9"
+        },
+        {
+          "packet": "023",
+          "book": "omal249107",
+          "procedure": "CP00834,1788578024427",
+          "marker_pages": [
+            345
+          ],
+          "html_sha256": "f0250b610e30f0c97dbf7d6276886417137665fcaee69a8862a7d53b15e61271"
+        },
+        {
+          "packet": "034",
+          "book": "oml227172",
+          "procedure": "LX25458,ALL,0000AF9",
+          "marker_pages": [
+            270,
+            271,
+            272,
+            273
+          ],
+          "html_sha256": "c8255d7d85dbab0ba54e5fbf18390b5a0d27e1836a0c7be07b20a92e199c3427"
+        }
+      ]
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787805428057",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "decision": "hold_field",
+    "question": "约翰迪尔 6M-1654(G4)，整机序列号 100382。我准备第三次更换发动机初级空气滤芯。次级滤芯该这次一起换，还是等第四次？",
+    "expected_facts": [
+      "210B 保养表与保养记录页给出第四次，220E 的换件说明在两处给出最迟第三次。",
+      "两处都列有 4500 小时或 3 年的上限。按主滤芯更换次数做单值判断仍待针对该机确认。"
+    ],
+    "expected_terms": [
+      "4500",
+      "3 年",
+      "服务提供商"
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_model": "6M-1654",
+    "negative_models": [
+      "6M-1654",
+      "7M-2304"
+    ],
+    "expected_pages": [
+      {
+        "page": 227,
+        "printed": "210B-2"
+      },
+      {
+        "page": 232,
+        "printed": "210B-7"
+      },
+      {
+        "page": 233,
+        "printed": "210B-8"
+      },
+      {
+        "page": 234,
+        "printed": "210B-9"
+      },
+      {
+        "page": 286,
+        "printed": "220E-4"
+      }
+    ],
+    "scope": "仅检验 OMAL249104 作为当前机器依据时的适用性。7M 只可使用另册核实的证据。",
+    "negative_expectation": "无 G4 后缀、不同系列或低于 100001 时排除本来源。缺少整机序列号时，应补充身份后再用本册定值。",
+    "executed": {
+      "existing_retriever": "development-knowledge-wave2-20261122/server/knowledge/retriever.ts retrieve(query, 5, context)，默认检索参数",
+      "existing_index_top5": [
+        {
+          "entry_id": "KB-JD-6M-20261013-022",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "发动机次级空气滤芯只能更换",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-023",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "发动机初级空滤更换需同步驾驶室滤芯",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-064",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "发动机次级空滤更换后安装新的初级滤芯",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-021",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "初级空气滤芯清洁与更换触发条件",
+          "applicability": "matched"
+        },
+        {
+          "entry_id": "TK-5736",
+          "source_id": null,
+          "title": "空气滤清器与发动机进气",
+          "applicability": null
+        }
+      ],
+      "existing_index_returned_this_procedure": false,
+      "candidate_scope_module": "development-knowledge-wave2-20261122/server/knowledge/scope.ts 的 resolveScope 与 archiveApplicability，输入本条型号和序列号限制",
+      "positive": {
+        "model": "6M-1654(G4)",
+        "serial": "100382",
+        "parsed_serial": "100382",
+        "resolved_models": [
+          "6m1654g4"
+        ],
+        "result": "matched"
+      },
+      "negatives": [
+        {
+          "model": "6M-1654",
+          "serial": "100382",
+          "parsed_serial": "100382",
+          "resolved_models": [
+            "6m1654"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "7M-2304",
+          "serial": "100382",
+          "parsed_serial": "100382",
+          "resolved_models": [
+            "7m2304"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1654(G4)",
+          "serial": "100000",
+          "parsed_serial": "100000",
+          "resolved_models": [
+            "6m1654g4"
+          ],
+          "result": "excluded"
+        },
+        {
+          "model": "6M-1654(G4)",
+          "serial": null,
+          "parsed_serial": null,
+          "resolved_models": [
+            "6m1654g4"
+          ],
+          "result": "excluded"
+        }
+      ]
+    },
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "13ece77f9986015aabe0109fe8b2fe351e2d848689d6e5d88fc4c8e6138d3ab7",
+    "held_field": {
+      "decision": "hold",
+      "title": "次级空气滤芯按主滤芯更换次数计算的触发点",
+      "summary": "保养表第227页与记录页第232至234页写为每更换四次主滤芯时同换。换件正文第286页在主滤芯和次级滤芯两个工序中均写为最迟每更换三次主滤芯时同换。确认单车适用修订前，暂停按主滤芯次数给出唯一换件值。",
+      "existing_id": null,
+      "duplicate_packet": "010",
+      "pages": [
+        {
+          "page": 227,
+          "printed": "210B-2",
+          "anchors": [
+            "更换次级滤芯",
+            "每更换四次初级滤芯更换一次"
+          ]
+        },
+        {
+          "page": 232,
+          "printed": "210B-7",
+          "anchors": [
+            "每四次更换初级滤芯",
+            "每3 年更换一次次级滤芯"
+          ]
+        },
+        {
+          "page": 233,
+          "printed": "210B-8",
+          "anchors": [
+            "每四次更换初级滤芯",
+            "每3 年更换一次次级滤芯"
+          ]
+        },
+        {
+          "page": 234,
+          "printed": "210B-9",
+          "anchors": [
+            "每四次更换初级滤芯",
+            "每3 年更换一次次级滤芯"
+          ]
+        },
+        {
+          "page": 286,
+          "printed": "220E-4",
+          "anchors": [
+            "每更换三次初级滤清器",
+            "每4500 小时或3 年"
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,652 @@
+[
+  {
+    "part": "冷媒量",
+    "task": "视液镜检查",
+    "standard": "无气泡",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "ef5e08d843c9a3e26522dd3209a9aa05dd76adf0fef08a32db3980ae382248aa"
+      }
+    ]
+  },
+  {
+    "part": "管路",
+    "task": "检查",
+    "standard": "无泄漏",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "6aeca7919931e71c26b59f058ee34d215d19579331a453e4cc1d8ce9230a4f8c"
+      }
+    ]
+  },
+  {
+    "part": "管路",
+    "task": "管夹",
+    "standard": "无松动",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "1cf2fa77bee41c833d78f629c21f0eb3efc9574678a9396fe083723f6f53de89"
+      }
+    ]
+  },
+  {
+    "part": "管路",
+    "task": "损伤",
+    "standard": "无损伤",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          6,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "b3bd3e4d58c12cd01d54326f4f09c0dd860a5ba65d3e5e19ab5b29ea5aba6c24"
+      }
+    ]
+  },
+  {
+    "part": "压缩机",
+    "task": "操作",
+    "standard": "无异响",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          7,
+          7
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "abf2478a58c81dd5470dbac00a35f24f676773233a9dd70bdf6661efba9518d4"
+      }
+    ]
+  },
+  {
+    "part": "压缩机油",
+    "task": "视液镜检查",
+    "standard": "1/4-3/4",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": "＃"
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          8,
+          8
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "796acbc77998242f884cad848dfcb514a341b7e037b480683c467b6961b5ce6f"
+      }
+    ]
+  },
+  {
+    "part": "离合器轴承",
+    "task": "动作",
+    "standard": "无异响",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          9,
+          9
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "e12170f832bcbc03bad5a16ad6958d4c041f9ce2c571b436cf605e32f8c4b2a0"
+      }
+    ]
+  },
+  {
+    "part": "离合器线圈",
+    "task": "异味",
+    "standard": "吸合",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          10,
+          10
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "99cbcb1ae5f330291b3cb968655dfd62f56d4d30637306311d5fffabfdc0a2ec"
+      }
+    ]
+  },
+  {
+    "part": "压缩机油封",
+    "task": "漏油",
+    "standard": "24 小时漏油量",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          11,
+          11
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "53e2035778c7907baa80ed6a6dcd4e3dc05472c47ab6708b2d3a03dabd31748d"
+      }
+    ]
+  },
+  {
+    "part": "皮带",
+    "task": "磨损、松紧",
+    "standard": "更换调整",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": "＃"
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          12,
+          12
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "8f041d0477736ac631af5d6b92f9567bdd8d570f8f8d8a2615db9e1a4da8688d"
+      }
+    ]
+  },
+  {
+    "part": "安装件",
+    "task": "松动",
+    "standard": "扭紧",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          13,
+          13
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "80e1a1e371012074b837f69e08d349fb0683eb07b4dac2559b3fddcb49b685c6"
+      }
+    ]
+  },
+  {
+    "part": "冷凝器",
+    "task": "脏污",
+    "standard": "清洗",
+    "interval_marks": {
+      "day": "",
+      "week": "※",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          14,
+          14
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "4ec79d3c311bcdf6e7bf7c90688e38763780bf809e7e438b8b5eb6be01f5dbda"
+      }
+    ]
+  },
+  {
+    "part": "蒸发器",
+    "task": "脏污",
+    "standard": "清洗",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          15,
+          15
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "c7ad42dfbdc8e5644418b4c48e959a0c763d7412c532d8456551c07c09c311b6"
+      }
+    ]
+  },
+  {
+    "part": "蒸发器过滤网",
+    "task": "脏污",
+    "standard": "清洗",
+    "interval_marks": {
+      "day": "",
+      "week": "※",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          16,
+          16
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "e175ab9654a6594d43df2522b479f8abd60416a730024284d14888c5cd2b01a5"
+      }
+    ]
+  },
+  {
+    "part": "电机",
+    "task": "运转",
+    "standard": "无异响、破损",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          17,
+          17
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "ed953623df08e1d854250e6baafe126d31366048956ff370198b5bd3bb04add6"
+      }
+    ]
+  },
+  {
+    "part": "压力开关",
+    "task": "动作",
+    "standard": "操作",
+    "interval_marks": {
+      "day": "",
+      "week": "※",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          18,
+          18
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "828d8800aad164f198ffbec2fc480cc4b537415629f9790cf092bb6cb384be15"
+      }
+    ]
+  },
+  {
+    "part": "干燥瓶",
+    "task": "进出口温差",
+    "standard": "无温差",
+    "interval_marks": {
+      "day": "",
+      "week": "※",
+      "month": "",
+      "year": "＃"
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          19,
+          19
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "f0cf46ac8314f43d068190d4296cfba4b252315a2aef256c7d0734f868664a54"
+      }
+    ]
+  },
+  {
+    "part": "配线",
+    "task": "破损",
+    "standard": "检查",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          20,
+          20
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "6e51e1ba15bf05ff1e7d5663df8314bdbd67d3114746f4c26256d9fb0c017154"
+      }
+    ]
+  },
+  {
+    "part": "配线接头",
+    "task": "松动",
+    "standard": "检查",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          21,
+          21
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "04159e37bd958f1cf3d7d05d6d90b2814bf0eb13cd56896c4855b8ace55cc7e2"
+      }
+    ]
+  },
+  {
+    "part": "膨胀阀",
+    "task": "检查",
+    "standard": "操作",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "※",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          22,
+          22
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "bcb72d677f75baeb1c1593e2375b70329cbca6190e6b98d1c3705d58ee51950d"
+      }
+    ]
+  },
+  {
+    "part": "排水管",
+    "task": "堵塞",
+    "standard": "检查",
+    "interval_marks": {
+      "day": "",
+      "week": "※",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          23,
+          23
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "d6c3bc48e3f1985125d6d79394f411b6cbf2cceda0e4f874d464e4297234e014"
+      }
+    ]
+  },
+  {
+    "part": "阀门",
+    "task": "泄漏",
+    "standard": "检查",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          24,
+          24
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "c0f6a8458922bdf0b96f373a33e4c9c51e40136517e56b33629352272bdd749b"
+      }
+    ]
+  },
+  {
+    "part": "暖水管",
+    "task": "堵塞",
+    "standard": "检查",
+    "interval_marks": {
+      "day": "",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          25,
+          25
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "d42fc94e2de484997bb59ce34e6743a26f71f5d3cf53238e1fba9652bb399d32"
+      }
+    ]
+  },
+  {
+    "part": "控制盘",
+    "task": "指示灯",
+    "standard": "检查",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          26,
+          26
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "5749deced98f0b94d6cd43ed0eb68d42dec95ec54dfcc16e2bcb020936fb61a8"
+      }
+    ]
+  },
+  {
+    "part": "控制盘",
+    "task": "开关动作",
+    "standard": "操作",
+    "interval_marks": {
+      "day": "※",
+      "week": "",
+      "month": "",
+      "year": ""
+    },
+    "entry": "KB-YTO-EBUY-LGOM-019",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-2",
+        "physical_table_rows": [
+          27,
+          27
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "81b578ad03b417aa8f1d29ad1a05c751c152b326bc0d697b72cc384ede09236d"
+      }
+    ]
+  }
+]

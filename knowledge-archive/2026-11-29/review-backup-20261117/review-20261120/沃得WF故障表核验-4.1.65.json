@@ -1,0 +1,163 @@
+{
+  "version": "4.1.65",
+  "commit": "764bd3a191463db903b1b0b2a3259ca77ecbd0da",
+  "base": "a9585e9dc81553e19e38e647dbb3290815e965a5",
+  "github_main": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+  "scope": "本地待审开发预览。国三；实装气刹另行限定。独立人工复核待办。",
+  "source_sha256": {
+    "SRC-WD-WF1404-1604-2021": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+    "SRC-WD-WF1404-1804-2022": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8"
+  },
+  "models": [
+    "WF1404-3",
+    "WF1504-1",
+    "WF1604-1",
+    "WF1404",
+    "WF1504",
+    "WF1604",
+    "WF1804"
+  ],
+  "physical_pages": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+  ],
+  "printed_pages": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "new_local_records": 29,
+  "same_model_edition_comparison": "每册各有54组现象、119个表格正文行，两版的原因与处理列逐格比对同文；旧版机型未自动扩展。",
+  "table_check": {
+    "three_complete_seconds": [
+      2.834,
+      1.883,
+      2.043
+    ],
+    "same_fingerprints_all_runs": true,
+    "swapped_originals_rejected": true,
+    "ocr_used": false,
+    "accepted_knowledge_from_timing": 0
+  },
+  "agent": {
+    "baseCommit": "a9585e9dc81553e19e38e647dbb3290815e965a5",
+    "checkedEntries": 29,
+    "addedEntries": 29,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 203,
+    "rejectedModels": 29
+  },
+  "post_main": {
+    "baseCommit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "checkedEntries": 376,
+    "addedEntries": 372,
+    "modifiedEntries": 4,
+    "bodyOnlyEntries": 1,
+    "matchedModels": 2434,
+    "rejectedModels": 376
+  },
+  "catalog_checks": {
+    "entries": 29,
+    "checks": 728,
+    "exclusionChecks": 0,
+    "catalogQueries": 371
+  },
+  "browser_model_entry_pairs": 203,
+  "browser_part_paths": 469,
+  "positive_questions": 8,
+  "negative_questions": 4,
+  "reference_boundary": "对版次和序列号覆盖待核实的车型，只有符合检索强匹配、机型及配置等条件时才展示原表可能原因作为手册参考。安全路线保留停机、专业人员提示，不将表行作为实车诊断。",
+  "physical_source_checked": true,
+  "index_errors": [],
+  "full_verification": {
+    "tests": 1221,
+    "pass": 1196,
+    "fail": 0,
+    "skipped": 25
+  },
+  "technical_inventory": 8896,
+  "new_since_baseline": 3918,
+  "independent_human_review": "待办",
+  "github_write_status": "HTTP 403 account suspended",
+  "public_development_version": "4.1.54",
+  "production_released": false,
+  "overview_input_hashes_verified": 5,
+  "archive_and_learning_entries": 17469,
+  "content_audit": {
+    "scanned": 17476,
+    "archive": 10594,
+    "learning": 6875,
+    "research": 7,
+    "types": {
+      "安全操作": 950,
+      "操作/维护知识": 4340,
+      "维护/故障知识": 4556,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52,
+      "通识学习": 6875
+    },
+    "issues": [],
+    "scope": "All local indexed bodies checked for missing content, duplicate IDs and notice titles. Not an expert review or live-link/full-text verification. Metadata/navigation entries remain provenance, not repair instructions."
+  },
+  "subsidy_registry": {
+    "sourceUrl": "https://nynct.jiangsu.gov.cn/art/2025/10/28/art_11977_11669509.html",
+    "sourceTitle": "江苏省2025年第三批农机补贴形式审核通过产品汇总表",
+    "rawRows": 3307,
+    "models": 3304,
+    "diagnosticEvidence": false
+  },
+  "public_development_questions": {
+    "url": "https://agridx-v4-development.orangeglade33.chatgpt.site/",
+    "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "cases": [
+      {
+        "query": "约翰迪尔 304 运行一会儿变速箱油温很高，要先检查哪里？",
+        "status": 200,
+        "matched_batch_references": [
+          [
+            "KB-JD-OMSU37872-A6-FT-001",
+            "PDF物理第127页；印刷第115-1页；故障排除表"
+          ],
+          [
+            "KB-JD-OMSU37872-A6-FT-005",
+            "PDF物理第127页；印刷第115-1页；故障排除表"
+          ],
+          [
+            "KB-JD-OMSU37872-A6-FT-016",
+            "PDF物理第130页；印刷第115-4页；故障排除表"
+          ],
+          [
+            "KB-JD-OMSU37872-A6-FT-021",
+            "PDF物理第132页；印刷第115-6页；故障排除表"
+          ]
+        ]
+      },
+      {
+        "query": "奔野 BY354 两驱离合踏板的自由行程和工作行程，手册怎么说？",
+        "status": 200,
+        "matched_batch_references": []
+      }
+    ]
+  },
+  "verification_run": {
+    "started_at": "f4899c80f6e69e98867f22de4f38e6c16f26a920",
+    "finished_at": "764bd3a191463db903b1b0b2a3259ca77ecbd0da",
+    "difference": "总览两个旧指纹修正。项目代码、测试与知识正文相同。五个总览输入哈希及最终预览另行验证。"
+  }
+}

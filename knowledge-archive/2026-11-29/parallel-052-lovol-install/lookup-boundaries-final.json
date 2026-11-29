@@ -1,0 +1,48 @@
+{
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "base_commit": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+  "write": true,
+  "before_entries": 11632,
+  "after_entries": 11632,
+  "new_entries": [],
+  "existing_amendments": 0,
+  "sources_added": 0,
+  "packet": {
+    "review.json": "9ed3e8be3e8868404a02d1906406d22328156c32f9d78d750c2dee368d396ac8",
+    "checks.json": "8a898bd76a7f76e786b23b9d647ddfa7d6b179cd77abb1b2c77f521cbb2bd9bd"
+  },
+  "requirements": {
+    "identity_pages": 2,
+    "evidence_pages": 28,
+    "verified_region_images": 103,
+    "entries": 18,
+    "row_page_locators": 33,
+    "verified_text_spans": 68,
+    "figure_ids": [
+      "3-36",
+      "3-37",
+      "3-38",
+      "3-39",
+      "3-40",
+      "3-44",
+      "3-56",
+      "3-57",
+      "3-60",
+      "3-64",
+      "3-65",
+      "3-66",
+      "3-68",
+      "3-69",
+      "3-74"
+    ],
+    "image_only_dimensions": 2,
+    "table_rows": 22,
+    "table_cells": 87
+  },
+  "changed_files": {
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md": {
+      "before_sha256": "ddf0079c24865181d1126ff67b0f0a945855d33b228d01cd080935bde6f39826",
+      "after_sha256": "9b9b103234ef445d49715c4948f9ef8e8731b48246355af87b4bd6092367bd94"
+    }
+  }
+}

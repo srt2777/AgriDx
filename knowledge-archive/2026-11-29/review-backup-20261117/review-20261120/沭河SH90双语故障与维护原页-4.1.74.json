@@ -1,0 +1,623 @@
+{
+  "source_id": "SRC-SHUHE-SH90-AGRISON-CDF-CN-EN",
+  "manual_sha256": "2eab2d91fb504bbeecc61710c4216f392ff33795b41b366d8e46568f4d0af9a4",
+  "pdf_pages": 204,
+  "records": [
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-001",
+      "title": "离合器受载打滑时核对摩擦副、踏板和弹簧",
+      "pages": [
+        119
+      ],
+      "table_rows": [
+        "119.2.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-002",
+      "title": "离合器分离不彻底且挂挡有响声",
+      "pages": [
+        120
+      ],
+      "table_rows": [
+        "120.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-003",
+      "title": "起步抖动与离合器固定件、盘片的关系",
+      "pages": [
+        120
+      ],
+      "table_rows": [
+        "120.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-004",
+      "title": "挂不上挡时区别联锁拉杆过长与离合器问题",
+      "pages": [
+        120
+      ],
+      "table_rows": [
+        "120.2.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-005",
+      "title": "已挂入的挡位自行退出",
+      "pages": [
+        121
+      ],
+      "table_rows": [
+        "121.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-006",
+      "title": "乱挡时核对导板、拨头和互锁件",
+      "pages": [
+        121
+      ],
+      "table_rows": [
+        "121.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-007",
+      "title": "变速箱底部检查窗盖渗油的三个来源",
+      "pages": [
+        121
+      ],
+      "table_rows": [
+        "121.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-008",
+      "title": "变速箱内部有杂音或敲击声",
+      "pages": [
+        122
+      ],
+      "table_rows": [
+        "122.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-009",
+      "title": "后桥中央传动比原来更响",
+      "pages": [
+        122
+      ],
+      "table_rows": [
+        "122.2.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-010",
+      "title": "后桥小锥齿轮轴承与差速器轴承过热",
+      "pages": [
+        122
+      ],
+      "table_rows": [
+        "122.2.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-011",
+      "title": "后桥最终传动出现异常响声",
+      "pages": [
+        123
+      ],
+      "table_rows": [
+        "123.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-012",
+      "title": "液压制动失灵的管路和机械原因",
+      "pages": [
+        123
+      ],
+      "table_rows": [
+        "123.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-013",
+      "title": "制动时跑偏为何要同时检查后轮与制动回路",
+      "pages": [
+        123
+      ],
+      "table_rows": [
+        "123.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-014",
+      "title": "前轮胎磨损严重要优先核对哪些明确表项",
+      "pages": [
+        124
+      ],
+      "table_rows": [
+        "124.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-015",
+      "title": "前轮摆动时检查转向连接件和轮辋",
+      "pages": [
+        124
+      ],
+      "table_rows": [
+        "124.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-016",
+      "title": "四驱前桥中央和最终传动噪声大",
+      "pages": [
+        125
+      ],
+      "table_rows": [
+        "125.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-017",
+      "title": "四驱传动轴和护套发热",
+      "pages": [
+        125
+      ],
+      "table_rows": [
+        "125.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-018",
+      "title": "四驱分动箱的噪声与挡位或磨损的关系",
+      "pages": [
+        125
+      ],
+      "table_rows": [
+        "125.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-019",
+      "title": "液压转向器漏油时如何区分结合面与接头",
+      "pages": [
+        126
+      ],
+      "table_rows": [
+        "126.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-020",
+      "title": "转向沉重时快转、慢转与负荷差异的线索",
+      "pages": [
+        127
+      ],
+      "table_rows": [
+        "127.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-021",
+      "title": "转向失灵时应区分联动件与油缸密封",
+      "pages": [
+        128
+      ],
+      "table_rows": [
+        "128.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-022",
+      "title": "失去人力转向时方向盘转而油缸不动",
+      "pages": [
+        128
+      ],
+      "table_rows": [
+        "128.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-023",
+      "title": "转向动作不灵敏与哪些间隙有关",
+      "pages": [
+        128
+      ],
+      "table_rows": [
+        "128.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-024",
+      "title": "轻载和重载都不能提升",
+      "pages": [
+        129
+      ],
+      "table_rows": [
+        "129.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-025",
+      "title": "空载能升而重载升得慢或升不动",
+      "pages": [
+        130
+      ],
+      "table_rows": [
+        "130.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-026",
+      "title": "农具升起过程中抖动且提升缓慢",
+      "pages": [
+        130
+      ],
+      "table_rows": [
+        "130.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-027",
+      "title": "提升后反复点头并在熄火后快速沉降",
+      "pages": [
+        130
+      ],
+      "table_rows": [
+        "130.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-028",
+      "title": "手柄在提升位时分配器发出尖锐响声",
+      "pages": [
+        131
+      ],
+      "table_rows": [
+        "131.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-029",
+      "title": "缸头液压输出无力时核对油路和下降阀",
+      "pages": [
+        131
+      ],
+      "table_rows": [
+        "131.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-030",
+      "title": "气刹系统气压不足时应区别真实泄漏与仪表失灵",
+      "pages": [
+        132
+      ],
+      "table_rows": [
+        "132.1.1"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-031",
+      "title": "断气刹车阀不回位",
+      "pages": [
+        132
+      ],
+      "table_rows": [
+        "132.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-032",
+      "title": "断气刹车阀不排气",
+      "pages": [
+        132
+      ],
+      "table_rows": [
+        "132.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-033",
+      "title": "起动电动机完全不转应从哪里区分供电和机内故障",
+      "pages": [
+        132,
+        133
+      ],
+      "table_rows": [
+        "132.2.2",
+        "133.1.1"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-034",
+      "title": "起动机转动无力而不能带起发动机",
+      "pages": [
+        133
+      ],
+      "table_rows": [
+        "133.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-035",
+      "title": "发动机已经起动而起动机仍尖叫旋转",
+      "pages": [
+        133
+      ],
+      "table_rows": [
+        "133.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-036",
+      "title": "发电机完全不发电的电气原因",
+      "pages": [
+        134
+      ],
+      "table_rows": [
+        "134.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-037",
+      "title": "发电机能充电但充电不足",
+      "pages": [
+        134
+      ],
+      "table_rows": [
+        "134.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-038",
+      "title": "充电电流偏大并经常烧灯泡",
+      "pages": [
+        134
+      ],
+      "table_rows": [
+        "134.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-039",
+      "title": "蓄电池电量不足并引起起动困难",
+      "pages": [
+        135
+      ],
+      "table_rows": [
+        "135.1.1"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-040",
+      "title": "蓄电池自放电过大有哪些内外部线索",
+      "pages": [
+        135
+      ],
+      "table_rows": [
+        "135.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-041",
+      "title": "水温表总指低温与总指高温如何区分",
+      "pages": [
+        136
+      ],
+      "table_rows": [
+        "136.1.2",
+        "136.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-042",
+      "title": "油压表或气压表指示异常",
+      "pages": [
+        136
+      ],
+      "table_rows": [
+        "136.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-043",
+      "title": "前照灯远光和近光均不亮",
+      "pages": [
+        136
+      ],
+      "table_rows": [
+        "136.2.2"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-044",
+      "title": "后灯不亮而前照灯仍可单独检查",
+      "pages": [
+        136
+      ],
+      "table_rows": [
+        "136.2.3"
+      ]
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-045",
+      "title": "行驶制动储液罐的液面从哪个基准量",
+      "pages": [
+        151
+      ],
+      "manual_section": "6.2.2.2 行驶制动器油箱"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-046",
+      "title": "转向油箱油位不足时同时核对哪里",
+      "pages": [
+        151,
+        152
+      ],
+      "manual_section": "6.2.2.3 转向油箱"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-047",
+      "title": "湿式空滤器清洁后油盆加到什么位置",
+      "pages": [
+        152
+      ],
+      "manual_section": "6.2.2.4 油浴式空气滤清器"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-048",
+      "title": "干式空气滤芯在扬尘工况何时维护或更换",
+      "pages": [
+        152,
+        153
+      ],
+      "manual_section": "6.2.2.5 干式空滤器"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-049",
+      "title": "风扇皮带张紧度按哪个载荷和挠度核对",
+      "pages": [
+        153
+      ],
+      "manual_section": "6.2.2.6 风扇胶带"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-050",
+      "title": "发动机油尺与补油口分别在哪里",
+      "pages": [
+        153
+      ],
+      "manual_section": "6.2.2.7 发动机油底壳"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-051",
+      "title": "两级串联燃油滤清器的滤芯如何区分",
+      "pages": [
+        154
+      ],
+      "manual_section": "图6-2 燃油滤清器"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-052",
+      "title": "旋装式机油滤清器的位置和更换间隔",
+      "pages": [
+        154
+      ],
+      "manual_section": "6.2.2.10 旋装式机油滤清器"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-053",
+      "title": "提升器吸油滤芯与回油滤芯分别在哪里",
+      "pages": [
+        154
+      ],
+      "manual_section": "6.2.2.11 液压滤油器"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-054",
+      "title": "四驱前轮轮端油位检查孔需处在什么位置",
+      "pages": [
+        154
+      ],
+      "manual_section": "6.2.2.12 前驱动桥末端"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-055",
+      "title": "四驱前桥壳体上A、B螺塞各有什么用途",
+      "pages": [
+        154,
+        155
+      ],
+      "manual_section": "6.2.2.13 图6-3、图6-4"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-056",
+      "title": "前驱动桥中间摆轴的两处油杯如何辨认",
+      "pages": [
+        155
+      ],
+      "manual_section": "6.2.2.15 前桥摆轴"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-057",
+      "title": "主变速杆右侧油尺何时读取传动油位",
+      "pages": [
+        155
+      ],
+      "manual_section": "6.2.2.16 传动系"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-058",
+      "title": "提升器油尺读数前提升臂放在什么位置",
+      "pages": [
+        155
+      ],
+      "manual_section": "6.2.2.17 提升器"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-059",
+      "title": "油箱沉积物从哪里排出",
+      "pages": [
+        156
+      ],
+      "manual_section": "6.2.2.18 燃油箱"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-060",
+      "title": "本版防冻液的期限按年份还是工作小时",
+      "pages": [
+        156
+      ],
+      "manual_section": "6.2.2.20 发动机冷却系统"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-061",
+      "title": "换柴油滤芯或油箱放空后起动困难要核对什么",
+      "pages": [
+        157
+      ],
+      "manual_section": "6.2.2.22 图6-5"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-062",
+      "title": "主离合器踏板自由行程为何在同一本手册里有三个范围",
+      "pages": [
+        120,
+        158,
+        160
+      ],
+      "manual_section": "表4-8、6.3.1.1、重要事项"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-063",
+      "title": "副离合操纵手柄自由行程与工作行程如何区分",
+      "pages": [
+        159
+      ],
+      "manual_section": "图6-7副离合操纵机构"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-064",
+      "title": "制动踏板自由行程与工作行程如何分别核对",
+      "pages": [
+        160
+      ],
+      "manual_section": "6.3.2 图6-8"
+    },
+    {
+      "entry_id": "KB-SHUHE-SH90-AGRISON-065",
+      "title": "变速箱和后桥相通时换油要核对几个放油口",
+      "pages": [
+        161
+      ],
+      "manual_section": "6.3.3 变速箱的调整"
+    }
+  ]
+}

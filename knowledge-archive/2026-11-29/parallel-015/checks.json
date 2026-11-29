@@ -1,0 +1,1038 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787810548496",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "驾驶室角柱显示器、USB 充电器和带加热器的座椅分别查哪只保险丝",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "约翰迪尔 6M-1854(G4)，整机序列号 100001。驾驶室 USB 充电器没电，角柱显示器和带压缩机、加热器的座椅各用哪只保险丝？",
+    "expected_facts": [
+      "按下锁闩取下驾驶室 PLB-C 盖。",
+      "角柱显示器 A043 的 IGN 供电是 F03/4_PLBC，10 A。",
+      "USB 充电器为 F03/7_PLBC，10 A。带压缩机和加热器的座椅为 F03/8_PLBC，15 A。两者都属于 ACC 1。"
+    ],
+    "expected_terms": [
+      "F03/4_PLBC",
+      "F03/7_PLBC",
+      "F03/8_PLBC",
+      "10 A",
+      "15 A"
+    ],
+    "expected_pages": [
+      {
+        "page": 264,
+        "printed": "220B-3"
+      },
+      {
+        "page": 266,
+        "printed": "220B-5"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "这台车没有带压缩机和加热器的座椅，交车时对应保险丝位就是空的。需要照表补入 15 A 吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "保留选装预留空位，只有确认已装相应选件时才按布置表检查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 264,
+            "printed": "220B-3"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 266,
+            "printed": "220B-5"
+          }
+        ],
+        "seat_compressor_heater": false
+      },
+      {
+        "question": "铭牌只写 6M-1854，驾驶室 USB 没电，能凭这个型号认定 F03/7_PLBC 吗？",
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "本册封面要求带 G4 的完整型号。须核对铭牌和对应手册，再判定槽号。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "6M-1854(G4) 的整机序列号还没查到，能先认定 USB 的 10 A 保险位置吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先确认整机序列号及其是否达到 100001，再用本册布置。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-001",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限使用该驾驶室 PLB-C-3 布置且装有相应设备的车辆。座椅一项要求实车配有带压缩机和加热器的座椅。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787810548496",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "前风挡雨刷和制动灯的继电器不工作，各查哪只供电保险丝",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "国行 6M-1854(G4)，序列号 100001。前雨刷没反应，该查哪只供电保险丝和继电器？踩制动踏板时，制动灯用的又是哪一对？",
+    "expected_facts": [
+      "前风挡雨刷器继电器的供电保险丝 F06/6_PLBC 为 15 A，继电器为 K06/4_PLBC。",
+      "制动灯继电器的供电保险丝 F06/5_PLBC 为 15 A，继电器为 K06/1_PLBC。"
+    ],
+    "expected_terms": [
+      "F06/6_PLBC",
+      "K06/4_PLBC",
+      "F06/5_PLBC",
+      "K06/1_PLBC",
+      "15 A"
+    ],
+    "expected_pages": [
+      {
+        "page": 266,
+        "printed": "220B-5"
+      },
+      {
+        "page": 267,
+        "printed": "220B-6"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "图上 K06/2_PLBC 和 K06/4_PLBC 都是 10 A/20 A。前风挡雨刷是不是查 K06/2_PLBC？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "K06/2_PLBC 是后窗雨刷继电器。前风挡雨刷继电器的位置是 K06/4_PLBC。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 267,
+            "printed": "220B-6"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-002",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。用于按实车 PLB-C-6 盒盖图定位灯光和雨刷电路。须区分风挡与后窗雨刷，并按实际装备核查。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787810548496",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "驾驶室空调控制单元和鼓风机电机驱动装置断电，各有哪些保险丝",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "约翰迪尔 6M-1854(G4)，序列号 100001。驾驶室空调控制单元的供电保险在哪？鼓风机电机驱动装置需要核对几只保险丝？",
+    "expected_facts": [
+      "A058 空调控制单元的 BAT 电源列在 F08/7_PLBC，10 A，该槽也列有防盗锁止控制单元 A133。",
+      "A026 鼓风机电机驱动装置有 F08/9_PLBC、F08/10_PLBC 两个 BAT 供电槽，各 20 A。"
+    ],
+    "expected_terms": [
+      "F08/7_PLBC",
+      "A058",
+      "A026",
+      "F08/9_PLBC",
+      "F08/10_PLBC",
+      "20 A"
+    ],
+    "expected_pages": [
+      {
+        "page": 267,
+        "printed": "220B-6"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "已经确认 F08/9_PLBC 完好，可以据此认定鼓风机所有供电保险丝都正常吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "还需要查 F08/10_PLBC。A026 的两只保险丝各为 20 A。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 267,
+            "printed": "220B-6"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-003",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限使用图示 PLB-C-8 并装有相应空调控制单元和鼓风机驱动装置的车辆。额定值按每个槽单独核对。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787810548496",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "驾驶室三孔电源插座的 ELX 保险丝为什么有 10 A 和 30 A 两种标注",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "国行 6M-1854(G4)，序列号 100001。驾驶室三孔插座的 ELX 保险丝有 10 A 和 30 A 两个标注，怎样按 ECE 或 SAE 判断？BAT 那路用哪一只？",
+    "expected_facts": [
+      "ELX 用 F09/2_PLBC，ECE 为 10 A，SAE 为 30 A。",
+      "BAT 另用 F09/4_PLBC，为 30 A。先核对本车配置。"
+    ],
+    "expected_terms": [
+      "F09/2_PLBC",
+      "ECE",
+      "10 A",
+      "SAE",
+      "30 A",
+      "F09/4_PLBC"
+    ],
+    "expected_pages": [
+      {
+        "page": 264,
+        "printed": "220B-3"
+      },
+      {
+        "page": 268,
+        "printed": "220B-7"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "原来这台 ECE 配置用 10 A，手册还写着 30 A。我可以给 F09/2_PLBC 换成 30 A 吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "ECE 的 F09/2_PLBC 应用 10 A。30 A 属于 SAE，不能用它提高 ECE 回路额定值。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 264,
+            "printed": "220B-3"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 268,
+            "printed": "220B-7"
+          }
+        ],
+        "electrical_configuration": "ECE"
+      },
+      {
+        "question": "只知道是中国版，没有查清 ECE 或 SAE。能直接按 30 A 给三孔插座 ELX 回路配保险丝吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "需先确认 ECE 或 SAE。两种配置在 F09/2_PLBC 的额定值分别为 10 A、30 A。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 264,
+            "printed": "220B-3"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 268,
+            "printed": "220B-7"
+          }
+        ],
+        "electrical_configuration": null
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-004",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限与本车 PLB-C-9 图一致的三孔电源插座。ELX 档额定值取决于 ECE/SAE 配置，车辆市场和机型名称不能代替实车确认。压力开关一项限表列的 4 类驾驶室。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787811147756",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "拖车制动系统插座和前悬挂三端电源插座断电，怎样在 PLB-M 内区分回路",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "我的 6M-1854(G4) 整机序列号 100001，有拖车制动系统插座和前悬挂三端电源插座。两个插座没电时，PLB-M 图里各该查哪些保险丝和继电器？",
+    "expected_facts": [
+      "拖车制动插座供电是 F05_PLBM 25 A，插座继电器的供电是 F09_PLBM 20 A，继电器为 K02_PLBM。",
+      "前悬挂三端插座的 ELX 供电是 F10_PLBM 10 A，BAT 供电是 F11_PLBM 30 A，继电器为 K04_PLBM。",
+      "两只继电器的表列额定值均为 10 A/20 A。"
+    ],
+    "expected_terms": [
+      "F05_PLBM",
+      "F09_PLBM",
+      "K02_PLBM",
+      "F10_PLBM",
+      "F11_PLBM",
+      "K04_PLBM"
+    ],
+    "expected_pages": [
+      {
+        "page": 268,
+        "printed": "220B-7"
+      },
+      {
+        "page": 269,
+        "printed": "220B-8"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "拖车制动系统插座的继电器和前悬挂插座的继电器标着同样的电流。是不是都查 K04_PLBM？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "K04_PLBM 对应前悬挂三端插座，拖车制动系统插座使用 K02_PLBM。须按回路区分。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 269,
+            "printed": "220B-8"
+          }
+        ]
+      },
+      {
+        "question": "这台车出厂没装前悬挂插座，我要按 F10、F11 的额定值给预留空位补两只保险丝吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "未安装相应选件时保留出厂空位，按实车配置使用对应布置。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 268,
+            "printed": "220B-7"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 269,
+            "printed": "220B-8"
+          }
+        ],
+        "front_hitch_outlet": false
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-005",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限实际安装相应插座且 PLB-M 布置与手册图一致的车辆。前悬挂三端插座与驾驶室 PLB-C 三孔插座分属不同位置。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787811459230",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "检查发动机搭铁时怎样判断电缆是否该换",
+    "decision": "hold",
+    "check_kind": "手册对照，重复工序未新增",
+    "question": "根据序列号 100001 的 6M-1854(G4) 手册，检查发动机搭铁线时，除了固定螺钉还要看什么？发现线缆损坏该怎么做？",
+    "expected_facts": [
+      "逐根检查搭铁电缆的磨损或损坏，并检查固定螺钉是否紧固。",
+      "损坏的搭铁电缆要更换。旧 G4 卡已有这项工序。"
+    ],
+    "expected_terms": [
+      "固定螺钉",
+      "磨损",
+      "更换"
+    ],
+    "expected_pages": [
+      {
+        "page": 271,
+        "printed": "220B-10"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "有四缸和六缸两张搭铁图，就可以仅凭示意图给这三款车逐一指定发动机缸数和螺钉扭矩吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "同页为接地连接器示范图，没有逐型号的缸数或紧固扭矩表。按实车和对应的技术规格确认。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 271,
+            "printed": "220B-10"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": null,
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。检查对象为本车发动机搭铁线和固定螺钉。四缸、六缸图片为示例，本页未逐型号指定缸数或列紧固扭矩。",
+    "retrieval_executed": false,
+    "existing_comparison_id": "KB-JD-6M-20261013-033",
+    "expected_catalog_change": "沿用已收同类工序，不为本候审页另建条目。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787811383537",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "起动机不转时，PLB-U 内的起动马达保险丝和两只起动机继电器在哪里",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "约翰迪尔 6M-1854(G4)，序列号 100001。起动机没反应，PLB-U 里的起动马达保险丝和两只起动机继电器各在哪个位置、多少安？",
+    "expected_facts": [
+      "F18_PLBU 是起动马达的 30 A 保险丝。",
+      "K02_PLBU、K08_PLBU 分别是起动机继电器 1 和 2，各 70 A。",
+      "F19_PLBU 虽同为 30 A，供给的是发动机控制单元。"
+    ],
+    "expected_terms": [
+      "F18_PLBU",
+      "30 A",
+      "K02_PLBU",
+      "K08_PLBU",
+      "70 A"
+    ],
+    "expected_pages": [
+      {
+        "page": 269,
+        "printed": "220B-8"
+      },
+      {
+        "page": 270,
+        "printed": "220B-9"
+      },
+      {
+        "page": 271,
+        "printed": "220B-10"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "换成序列号 100001 的 7M-2504，能用 6M 图上的 F18、K02、K08 去找起动回路吗？",
+        "model": "7M-2504",
+        "serial": "100001",
+        "expected": "换查 OMAL249107。7M 的起动马达保险丝是 F19_PLBU（30 A），两只起动机继电器是 K14_PLBU、K15_PLBU（各 70 A）。7M 的 F18_PLBU 供机具插座。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 389,
+            "printed": "220B-11"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-007",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限上述 6M G4 的 PLB-U 布置。可拆下上车踏板和盖接近该单元。须对照实车位号。回路定位本身不能确诊起动机或继电器已坏。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787811383537",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "PLB-U 的两只 125 A 大保险丝给哪里供电，检修时能同时松开吗",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4) 的整机序列号是 100001。PLB-U 那两只 125 A 大保险丝哪个管车顶、哪个管驾驶室？检修时可以把两只一起松开吗？",
+    "expected_facts": [
+      "F22_PLBU（125 A）给车顶控制单元 A049，即后载荷中心供电。",
+      "F23_PLBU（125 A）给驾驶室 PLB-C 供电。",
+      "两只不能同时松开，否则会导致盒内总线扭曲。"
+    ],
+    "expected_terms": [
+      "F22_PLBU",
+      "F23_PLBU",
+      "125 A",
+      "同时松开",
+      "总线"
+    ],
+    "expected_pages": [
+      {
+        "page": 269,
+        "printed": "220B-8"
+      },
+      {
+        "page": 271,
+        "printed": "220B-10"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "7M-2504 整机序列号 100001，也是两只 125 A。车顶和驾驶室电源是不是也叫 F22 和 F23？",
+        "model": "7M-2504",
+        "serial": "100001",
+        "expected": "7M 的车顶 A049 用 F26_PLBU，驾驶室 PLB-C 电源用 F27_PLBU，均为 125 A。它也禁止同时松开这两只保险丝。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 387,
+            "printed": "220B-9"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 389,
+            "printed": "220B-11"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-008",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限上述 6M G4 且 PLB-U 实车图中标有 F22_PLBU、F23_PLBU。两只保险丝的额定值相同，核对用途时仍需看槽号。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。"
+  },
+  {
+    "book": "omal249107",
+    "procedure": "220B,610,ALL,OULXA64,1712055613624",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "接通起动开关后马达不转，应查哪些显示提示和电缆问题",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2504，整机序列号 100001。拧到起动挡后马达完全不转，仪表要看什么？怎样检查蓄电池和电缆，什么情况下交维修人员？",
+    "expected_facts": [
+      "查看启动保护倒计时和起动机控制错误代码。",
+      "检查蓄电池充电状态，线体有无破裂或磨穿，接头是否松动或氧化。",
+      "纠正这些问题后仍然不转，交经销商或其他服务提供商检查维修。"
+    ],
+    "expected_terms": [
+      "启动保护倒计时",
+      "错误代码",
+      "磨穿",
+      "氧化",
+      "服务提供商"
+    ],
+    "expected_pages": [
+      {
+        "page": 390,
+        "printed": "220B-12"
+      }
+    ],
+    "positive_model": "7M-2504",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204",
+      "6M-1854"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "这台 7M 显示启动保护倒计时，本页是不是规定所有车一律等固定 30 秒就能再起动？",
+        "model": "7M-2504",
+        "serial": "100001",
+        "expected": "起动马达这页要求查看保护倒计时和起动机控制错误代码，没有给统一等待秒数。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 390,
+            "printed": "220B-12"
+          }
+        ]
+      },
+      {
+        "question": "6R-2304 这本手册的“起动马达”保养页，也把检查显示器保护倒计时列成步骤了吗？",
+        "model": "6R-2304",
+        "serial": null,
+        "expected": "OML227172 物理第 320 页列电瓶充电、线缆破损及接头状态。倒计时另见该册物理第 350 页的电气故障表，应引用对应原页。",
+        "expected_pages": [
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 320,
+            "printed": "220B-11"
+          },
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 350,
+            "printed": "300A-4"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 7M-2504，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "7M-2504",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249107 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-JD-7M-OMAL249107-100001-CN-026",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304、7M-2504，整机序列号从 100001 起。适用于接通起动开关后马达完全不转的情形。计时器和错误代码是排查线索，页内没有给出统一的等待秒数。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "向现有同册知识补原页及检查细节，独立条目数增加 0。",
+    "matched_edition_questions": [
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "question": "序列号 100001 的 6M-1854(G4) 起动机没有动作，仪表和电缆应怎样检查？",
+        "expected_facts": [
+          "本车 OMAL249104 也写明查保护倒计时、起动控制错误代码、电量、线体破损及接头松动氧化，排除后仍不转交服务人员。"
+        ],
+        "expected_pages": [
+          {
+            "page": 271,
+            "printed": "220B-10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1786069685813",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "检查止动装置时，发动机起动后何时该显示 N，松离合器后车辆应怎样",
+    "decision": "hold",
+    "check_kind": "手册对照，重复工序未新增",
+    "question": "6M-1854(G4)，整机序列号 100001。检查止动装置时，副变速杆和换向杆放在哪里？起动后等多久看 N，踩离合挂上区段再慢松踏板时车辆应怎样？",
+    "expected_facts": [
+      "副变速杆先置空挡，换向杆置前进或倒车。",
+      "起动后 6 至 7 秒必须显示 N。",
+      "踩离合、结合任一区段、慢松踏板，车辆应保持静止。若车辆开始移动，立即联系经销商或服务提供商。"
+    ],
+    "expected_terms": [
+      "副变速杆",
+      "6 至 7 秒",
+      "任一区段",
+      "静止"
+    ],
+    "expected_pages": [
+      {
+        "page": 272,
+        "printed": "220B-11"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "7M-2504 序列号 100001 做止动装置测试，也要把 6M 的“副变速杆置空挡”和“结合任一区段”加进去吗？",
+        "model": "7M-2504",
+        "serial": "100001",
+        "expected": "按 OMAL249107 本车工序。其检验写换向杆置前进或倒车，起动后等 6 至 7 秒看 N，然后踩下并慢松离合器，车辆不能开始移动。未列 6M 的两项区段操纵。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 390,
+            "printed": "220B-12"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": null,
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限本册配有图示副变速杆、换向杆及区段操纵的车辆，按实车变速箱和本册检查工序操作。",
+    "retrieval_executed": false,
+    "existing_comparison_id": "KB-JD-6M-20261013-036",
+    "expected_catalog_change": "沿用已收同类工序，不为本候审页另建条目。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,0005A0E",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "发动机罩近光前照灯怎样拆装灯泡，LED 型该换哪一件",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4)，整机序列号 100001。发动机罩上的近光前照灯坏了，旧灯泡朝哪边旋出，新灯泡朝哪边装？装的是 LED 近光灯时换什么？",
+    "expected_facts": [
+      "关闭照明开关、等灯冷却，开机罩并拔开连接器 A。",
+      "旧灯泡 B 逆时针拆下，干净布拿住新灯泡，对正后顺时针安装。插回 A，合上机罩。",
+      "LED 近光灯应更换整灯。"
+    ],
+    "expected_terms": [
+      "逆时针",
+      "顺时针",
+      "连接器 A",
+      "LED",
+      "整灯"
+    ],
+    "expected_pages": [
+      {
+        "page": 273,
+        "printed": "220B-12"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "我的 6M 这次坏的是 LED 近光灯，也照普通灯泡的步骤旋下 B 来换一只灯泡吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "该页对 LED 的处理是换整个 LED 灯。旋下 B 并装新灯泡是可单换灯泡的配置。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 273,
+            "printed": "220B-12"
+          }
+        ],
+        "lamp_type": "LED"
+      },
+      {
+        "question": "铭牌是 6R-2304，手里的操作手册封面写 OML227172 E6。应当用 6M 的第 273 页和序列号 100001 门槛来判近光灯吗？",
+        "model": "6R-2304",
+        "serial": null,
+        "expected": "按 6R 的 OML227172 E6 第 321 页查同文近光灯工序。该册封面独列 6R-2304，勿套 6M 手册的序列号门槛。",
+        "expected_pages": [
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 321,
+            "printed": "220B-12"
+          }
+        ]
+      },
+      {
+        "question": "整机铭牌上是 6M-1854(G4)，序列号 100000。我能直接按这本从 100001 起的手册处理同一问题吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "该序列号早于 OMAL249104 封面范围，应查与实车序列号匹配的手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R015-011",
+    "scope": "约翰迪尔天津中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限发动机罩前照灯中的近光灯。按实车灯具区分可更换灯泡和 LED 整灯。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "一条独立工序或检修定位。",
+    "matched_edition_questions": [
+      {
+        "model": "7M-2304",
+        "serial": "100001",
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "question": "序列号 100001 的 7M-2304 要换机罩近光灯。旋出和装入的方向是什么，LED 怎么换？",
+        "expected_facts": [
+          "普通灯泡逆时针拆、顺时针装，LED 换整个灯。"
+        ],
+        "expected_pages": [
+          {
+            "page": 391,
+            "printed": "220B-13"
+          }
+        ]
+      },
+      {
+        "model": "6R-2304",
+        "serial": null,
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "question": "中国版 6R-2304 的机罩近光灯是 LED，手册让换灯泡还是整灯？",
+        "expected_facts": [
+          "OML227172 E6 要求 LED 更换整灯。"
+        ],
+        "expected_pages": [
+          {
+            "page": 321,
+            "printed": "220B-12"
+          }
+        ]
+      }
+    ]
+  }
+]

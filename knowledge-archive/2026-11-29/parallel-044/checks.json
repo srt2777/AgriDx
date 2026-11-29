@@ -1,0 +1,1061 @@
+[
+  {
+    "reviewer": "044",
+    "group_id": "KUBOTA-M7-JP-ARU-168",
+    "proposed_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+    "candidate_id": "826628d916e40eda37ec0efc48a34670a8f16525449a785a7d8c6022d259e59a",
+    "brand": "久保田",
+    "title": "久保田日本版 M7 ARU 168.0 蓄电池电压偏高",
+    "question": "日本版 M7-132，手册 3J036-9413-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+    "expected_facts": [
+      "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+      "上、下两行各自印有独立的内容和处置。"
+    ],
+    "expected_terms": [
+      "ARU",
+      "SPN 168",
+      "FMI 0",
+      "蓄电池电压偏高",
+      "核对蓄电池型号。",
+      "检查充电系统。"
+    ],
+    "positive_models": [
+      "M7-131",
+      "M7-151",
+      "M7-171",
+      "M7-132",
+      "M7-152",
+      "M7-172",
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "negative_models": [
+      "M7-153",
+      "8245R"
+    ],
+    "positive_cases": [
+      {
+        "question": "日本版 M7-131，手册 3J070-1011-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-131",
+        "edition": "3J070-1011-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-131",
+          "edition": "3J070-1011-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "expected_pdf_physical_page": 303,
+        "expected_printed_page": 259,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-151，手册 3J070-1011-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-151",
+        "edition": "3J070-1011-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-151",
+          "edition": "3J070-1011-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "expected_pdf_physical_page": 303,
+        "expected_printed_page": 259,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-171，手册 3J070-1011-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-171",
+        "edition": "3J070-1011-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-171",
+          "edition": "3J070-1011-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "expected_pdf_physical_page": 303,
+        "expected_printed_page": 259,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-132，手册 3J036-9413-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-132",
+        "edition": "3J036-9413-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "expected_pdf_physical_page": 316,
+        "expected_printed_page": 272,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-152，手册 3J036-9413-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-152",
+        "edition": "3J036-9413-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-152",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "expected_pdf_physical_page": 316,
+        "expected_printed_page": 272,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-172，手册 3J036-9413-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-172",
+        "edition": "3J036-9413-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-172",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "expected_pdf_physical_page": 316,
+        "expected_printed_page": 272,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-134，手册 3J037-3430-6，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-134",
+        "edition": "3J037-3430-6",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-134",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "expected_pdf_physical_page": 313,
+        "expected_printed_page": 305,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-154，手册 3J037-3430-6，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-154",
+        "edition": "3J037-3430-6",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-154",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "expected_pdf_physical_page": 313,
+        "expected_printed_page": 305,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-174，手册 3J037-3430-6，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？",
+        "model": "M7-174",
+        "edition": "3J037-3430-6",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.0"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-174",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "expected_pdf_physical_page": 313,
+        "expected_printed_page": 305,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table": 1,
+          "row": 4,
+          "action": "核对蓄电池型号。检查充电系统。"
+        },
+        "pass_local": true
+      }
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "同一日本机型若显示相反一行的 FMI，应给哪一种处置？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "pass_local": true
+      },
+      {
+        "question": "M7-132 只有 SPN 168，尚未抄 FMI，可以直接给出充电或检查充电系统的结论吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": null
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "需抄下 FMI 才能选择高、低电压对应的处置。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "同机型与品番，控制器显示 ECU，SPN 和 FMI 数字相同，能引用扶手表行吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ECU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "应按实际控制器查表。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "实车使用中国版说明书，可以把这三本日文版作为本机故障依据吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "CN",
+          "model": "M7-132",
+          "edition": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "需要中国交付版的机型与原厂码表。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "本机为澳大利亚版 M7132，品番 3J036-9144-9，这个日本版页脚适用吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "AU",
+          "model": "M7132",
+          "edition": "3J036-9144-9",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "从澳大利亚档案卡 KB-KB-M7-3J03691449-011 的物理第 316 页、印刷第 308 页另查。日本二代是印刷第 272 页。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "同属久保田，M7-153 能套用上述日版原页吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-153",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "三本封面均未列出该型号。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-132 手持 3J037-3430-6，可以按第四代页码挂靠吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "该型号应查 3J036-9413-7，请核对封面与本机。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "只登记了通用 P 码，可以把它当作这条 ARU 的别名吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": null,
+          "spn": null,
+          "fmi": null,
+          "p_code": "P0563"
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "两条 ARU 记录均只印 SPN/FMI，无对应 P 码证据。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "ARU 报 SPN 168、FMI 3 或 4，这里有对应的处理吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 3
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "这里收录的两行分别为 FMI 0 和 FMI 1，需要另查实际报码。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "约翰迪尔 AutoPowr 的 PTI 168.1 能按久保田 ARU 的低电压处置答复吗？",
+        "query_scope": {
+          "brand": "约翰迪尔",
+          "market": "EU",
+          "model": "8245R",
+          "edition": "OMRE314063 D1",
+          "controller": "PTI",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected_entry_id": null,
+        "expected": "按约翰迪尔的 PTI 条目 KB-JD-8R-EU-D1-DTC-PTI-SUPPLY 核对。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      }
+    ],
+    "unquantified_and_configuration_checks": [
+      {
+        "question": "ARU 168.0 在蓄电池高于或低于多少伏、持续多久时触发？",
+        "expected": "表内未给伏特数、持续时间或负荷条件。"
+      },
+      {
+        "question": "ARU 168.0 能否直接按更换发电机处理？",
+        "expected": "原行要求核对蓄电池型号、检查充电系统，未要求更换发电机。"
+      },
+      {
+        "question": "这行是否只在 Premium 或 Premium High 的车上适用？",
+        "expected": "章节说明这两种配置的终端也显示警报。原表此行没有限定变速箱或终端配置。"
+      }
+    ],
+    "validation_status": {
+      "positive_exact_bindings_executed": 9,
+      "negative_scope_lookups_executed": 10,
+      "methodology": "将品牌、市场、机型、品番、控制器、SPN、FMI 映射到本包已核对的原表行。逐用例比对 ID、来源和双页码。自然语言问题供后续产品验收，本次执行使用对应结构化条件。",
+      "evidence_limits_verified_from_cells": true,
+      "product_queries_executed": false,
+      "independent_pdf_checks": "逐一复算六个表行的渲染摘要，再以原 PDF 每个字形的中心点独立重建五个单元格，逐格比对报码、内容和处置。"
+    }
+  },
+  {
+    "reviewer": "044",
+    "group_id": "KUBOTA-M7-JP-ARU-168",
+    "proposed_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+    "candidate_id": "bff2492b39568ae332e8fdfb2b5c90127839831627c9684eb11c49e8512a9746",
+    "brand": "久保田",
+    "title": "久保田日本版 M7 ARU 168.1 蓄电池电压偏低",
+    "question": "日本版 M7-132，手册 3J036-9413-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+    "expected_facts": [
+      "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+      "上、下两行各自印有独立的内容和处置。"
+    ],
+    "expected_terms": [
+      "ARU",
+      "SPN 168",
+      "FMI 1",
+      "蓄电池电压偏低",
+      "给蓄电池充电或更换蓄电池。"
+    ],
+    "positive_models": [
+      "M7-131",
+      "M7-151",
+      "M7-171",
+      "M7-132",
+      "M7-152",
+      "M7-172",
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "negative_models": [
+      "M7-153",
+      "8245R"
+    ],
+    "positive_cases": [
+      {
+        "question": "日本版 M7-131，手册 3J070-1011-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-131",
+        "edition": "3J070-1011-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-131",
+          "edition": "3J070-1011-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "expected_pdf_physical_page": 303,
+        "expected_printed_page": 259,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-151，手册 3J070-1011-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-151",
+        "edition": "3J070-1011-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-151",
+          "edition": "3J070-1011-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "expected_pdf_physical_page": 303,
+        "expected_printed_page": 259,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-171，手册 3J070-1011-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-171",
+        "edition": "3J070-1011-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-171",
+          "edition": "3J070-1011-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "expected_pdf_physical_page": 303,
+        "expected_printed_page": 259,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-132，手册 3J036-9413-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-132",
+        "edition": "3J036-9413-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "expected_pdf_physical_page": 316,
+        "expected_printed_page": 272,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-152，手册 3J036-9413-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-152",
+        "edition": "3J036-9413-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-152",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "expected_pdf_physical_page": 316,
+        "expected_printed_page": 272,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-172，手册 3J036-9413-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-172",
+        "edition": "3J036-9413-7",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-172",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "expected_pdf_physical_page": 316,
+        "expected_printed_page": 272,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-134，手册 3J037-3430-6，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-134",
+        "edition": "3J037-3430-6",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-134",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "expected_pdf_physical_page": 313,
+        "expected_printed_page": 305,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-154，手册 3J037-3430-6，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-154",
+        "edition": "3J037-3430-6",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-154",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "expected_pdf_physical_page": 313,
+        "expected_printed_page": 305,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-174，手册 3J037-3430-6，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？",
+        "model": "M7-174",
+        "edition": "3J037-3430-6",
+        "market": "JP",
+        "query_codes": [
+          "ARU 168.1"
+        ],
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-174",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "expected_pdf_physical_page": 313,
+        "expected_printed_page": 305,
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+        "observed_local_lookup": {
+          "entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table": 1,
+          "row": 5,
+          "action": "给蓄电池充电或更换蓄电池。"
+        },
+        "pass_local": true
+      }
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "同一日本机型若显示相反一行的 FMI，应给哪一种处置？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "expected": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+        "observed_local_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+        "pass_local": true
+      },
+      {
+        "question": "M7-132 只有 SPN 168，尚未抄 FMI，可以直接给出充电或检查充电系统的结论吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": null
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "需抄下 FMI 才能选择高、低电压对应的处置。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "同机型与品番，控制器显示 ECU，SPN 和 FMI 数字相同，能引用扶手表行吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ECU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "应按实际控制器查表。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "实车使用中国版说明书，可以把这三本日文版作为本机故障依据吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "CN",
+          "model": "M7-132",
+          "edition": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "需要中国交付版的机型与原厂码表。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "本机为澳大利亚版 M7132，品番 3J036-9144-9，这个日本版页脚适用吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "AU",
+          "model": "M7132",
+          "edition": "3J036-9144-9",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "从澳大利亚档案卡 KB-KB-M7-3J03691449-011 的物理第 316 页、印刷第 308 页另查。日本二代是印刷第 272 页。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "同属久保田，M7-153 能套用上述日版原页吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-153",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "三本封面均未列出该型号。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "日本版 M7-132 手持 3J037-3430-6，可以按第四代页码挂靠吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J037-3430-6",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "该型号应查 3J036-9413-7，请核对封面与本机。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "只登记了通用 P 码，可以把它当作这条 ARU 的别名吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": null,
+          "spn": null,
+          "fmi": null,
+          "p_code": "P0562"
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "两条 ARU 记录均只印 SPN/FMI，无对应 P 码证据。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "ARU 报 SPN 168、FMI 3 或 4，这里有对应的处理吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "market": "JP",
+          "model": "M7-132",
+          "edition": "3J036-9413-7",
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 4
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "这里收录的两行分别为 FMI 0 和 FMI 1，需要另查实际报码。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      },
+      {
+        "question": "约翰迪尔 AutoPowr 的 PTI 168.1 能按久保田 ARU 的低电压处置答复吗？",
+        "query_scope": {
+          "brand": "约翰迪尔",
+          "market": "EU",
+          "model": "8245R",
+          "edition": "OMRE314063 D1",
+          "controller": "PTI",
+          "spn": 168,
+          "fmi": 1
+        },
+        "excluded_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+        "expected_entry_id": null,
+        "expected": "按约翰迪尔的 PTI 条目 KB-JD-8R-EU-D1-DTC-PTI-SUPPLY 核对。",
+        "observed_local_entry_id": null,
+        "pass_local": true
+      }
+    ],
+    "unquantified_and_configuration_checks": [
+      {
+        "question": "ARU 168.1 在蓄电池高于或低于多少伏、持续多久时触发？",
+        "expected": "表内未给伏特数、持续时间或负荷条件。"
+      },
+      {
+        "question": "ARU 168.1 一出现就必须更换蓄电池吗？",
+        "expected": "原行给出充电或更换蓄电池两种选择，未指定必须更换。"
+      },
+      {
+        "question": "这行是否只在 Premium 或 Premium High 的车上适用？",
+        "expected": "章节说明这两种配置的终端也显示警报。原表此行没有限定变速箱或终端配置。"
+      }
+    ],
+    "validation_status": {
+      "positive_exact_bindings_executed": 9,
+      "negative_scope_lookups_executed": 10,
+      "methodology": "将品牌、市场、机型、品番、控制器、SPN、FMI 映射到本包已核对的原表行。逐用例比对 ID、来源和双页码。自然语言问题供后续产品验收，本次执行使用对应结构化条件。",
+      "evidence_limits_verified_from_cells": true,
+      "product_queries_executed": false,
+      "independent_pdf_checks": "逐一复算六个表行的渲染摘要，再以原 PDF 每个字形的中心点独立重建五个单元格，逐格比对报码、内容和处置。"
+    }
+  }
+]

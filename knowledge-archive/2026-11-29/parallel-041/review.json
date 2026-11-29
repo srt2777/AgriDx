@@ -1,0 +1,656 @@
+[
+  {
+    "reviewer": "041",
+    "reviewed_at": "2026-11-23",
+    "brand": "久保田",
+    "title": "久保田日本版 M7 发动机过热报警 P0217 对应的 SPN／FMI 和作业处置",
+    "entry_type": "维护/故障知识",
+    "component_id": "cooling",
+    "part_ids": [
+      "radiator",
+      "fan-belt"
+    ],
+    "physical_parts": [
+      "散热器翅片",
+      "风扇皮带"
+    ],
+    "decision": "new",
+    "decision_baseline": "development-knowledge-wave4-20261122 本地产品知识库",
+    "existing_id": null,
+    "proposed_entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+    "decision_detail": "相对 w4 新增候选一条。沿用现有本地暂存条目的稳定 ID，在一条知识点下按版绑定三组原页和机型。",
+    "source_ids": [
+      "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6"
+    ],
+    "models": [
+      "M7-131",
+      "M7-151",
+      "M7-171",
+      "M7-132",
+      "M7-152",
+      "M7-172",
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "market": "JP",
+    "language": "ja-JP",
+    "summary": "日本版对应机型的故障表将 P0217 和 ECU 的 SPN 110、FMI 0 同列为发动机过热。应中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。",
+    "scope": "日本市场整机说明书，按对应品番核对型号、仪表报码和控制器。该表行没有另列变速箱配置或序列号。",
+    "controller": "ECU",
+    "p_code": "P0217",
+    "spn": 110,
+    "fmi": 0,
+    "aliases": [
+      "P0217",
+      "ECU 110.0"
+    ],
+    "alias_note": "“ECU 110.0”是按控制器、SPN、FMI 拼成的检索写法。原表代码栏的上格跨 SPN 和 FMI 两列，下格分别印 110 和 0。没有证据要求仪表同时显示两种写法。",
+    "row_evidence": "三册每册第一个故障项目的 ECU、内容及对策各占一个跨上下两格的单元格。代码栏内部有短横线，下一项目以整行横线及 ACU／P204F 起始。",
+    "evidence_limit": "本行提供作业处置及三个检查项目。触发温度、皮带张力数值、更换部件和停机后等待时长需要各自的手册证据。",
+    "candidate": {
+      "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-m7-code-candidates.jsonl",
+      "line_1based": 1,
+      "id": "6e9e0b137d2e5759b539543f861b7fdcab87a38d8171458f32858b5e50e696e2",
+      "source_state": "source and translation review needed",
+      "file_sha256": "4e9283a476acd536fe755f6255c6d1e3b57ff9f507118bd986fd9b3f9779c33e"
+    },
+    "counting": {
+      "distinct_fault_facts_reviewed": 1,
+      "code_forms": 2,
+      "distinct_manuals": 3,
+      "covered_models": 9,
+      "actual_wave4_writes": 0
+    },
+    "sources": [
+      {
+        "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "publisher": "株式会社クボタ",
+        "brand": "久保田",
+        "document_type": "拖拉机整机操作说明书",
+        "title": "クボタトラクタ 取扱説明書",
+        "models": [
+          "M7-131",
+          "M7-151",
+          "M7-171"
+        ],
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J070-1011-7",
+        "edition_basis": "PDF 物理第 1 页封面所印「品番」。",
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "verified": "目视核对正封面的三种型号、书名及同一封面展开页左下角的品番。"
+        },
+        "market_evidence": {
+          "domestic_service_physical_page": 2,
+          "regulation_physical_page": 127,
+          "regulation_printed_page": 83,
+          "basis": "来源为久保田日本国内农机产品目录。书中列有国内农机客服，并在 SCR 章节明确提到日本国内排气法规。"
+        },
+        "catalog_url": "https://agriculture.kubota.co.jp/after-support/manual/list_category.html?p=555&q=&searchType=1&category=TR&subCategory=",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=193002e668758ea9762904da1a22337c",
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=193002e668758ea9762904da1a22337c",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa.pdf",
+        "manual_pdf_pages": 328,
+        "manual_bytes": 79064125,
+        "manual_sha256": "3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa",
+        "official_get": {
+          "http_status": 200,
+          "content_type": "application/pdf;",
+          "final_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=193002e668758ea9762904da1a22337c",
+          "download_finished_utc": "2026-11-23T13:13:32+00:00",
+          "bytes": 79064125,
+          "sha256": "3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa",
+          "matches_archived_pdf": true
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "intro_physical_page": 301,
+          "intro_printed_page": 257,
+          "physical_page": 302,
+          "printed_page": 258,
+          "table_on_page": 2,
+          "legend": "同页上表将 ECU 对应到发动机控制单元，下表列报码、说明和处置。",
+          "logical_entry": 1,
+          "subrows_with_headers_counted": [
+            3,
+            4
+          ],
+          "cells": [
+            [
+              "ECU",
+              "P0217",
+              null,
+              "エンジンオーバーヒート",
+              "作業を中断してください。冷却水量，ラジエータフィン，ファンベルトの張りを点検してください。"
+            ],
+            [
+              null,
+              "110",
+              "0",
+              null,
+              null
+            ]
+          ],
+          "cells_sha256": "23c88f8a72fdc4770978c03e1b4da5ffd74b42a505a2f9383f0c91a60ce127d9",
+          "label_zh": "发动机过热",
+          "action_zh": "中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。",
+          "cell_rects_pt": {
+            "controller": [
+              53.73,
+              341.8,
+              95.76,
+              386.8
+            ],
+            "upper_p_code": [
+              95.76,
+              341.8,
+              171.72,
+              360.82
+            ],
+            "lower_spn": [
+              95.76,
+              360.82,
+              138.84,
+              386.8
+            ],
+            "lower_fmi": [
+              138.84,
+              360.82,
+              171.72,
+              386.8
+            ],
+            "description": [
+              171.72,
+              341.8,
+              311.7,
+              386.8
+            ],
+            "action": [
+              311.7,
+              341.8,
+              559.2,
+              386.8
+            ]
+          },
+          "next_entry_from_subrow_5": {
+            "controller": "ACU",
+            "upper_p_code": "P204F"
+          },
+          "row_image": {
+            "clip_pt": [
+              52,
+              289,
+              561,
+              388
+            ],
+            "width_px": 1018,
+            "height_px": 198,
+            "rgb_samples_sha256": "19a47d082afa0442b50255722df95b7424408aae9ff4fcb065c7aa542ca863f9"
+          }
+        },
+        "next_batch": {
+          "pdf_physical_inclusive": [
+            302,
+            310
+          ],
+          "printed_inclusive": [
+            258,
+            266
+          ],
+          "all_pages_identified_by": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "next_chapter_physical_page": 311,
+          "next_chapter": "付表／主要諸元"
+        },
+        "source_record_sha256": "d09137b8e12c236694fb5f8ee90cf1c6f75afd7df4da4099688b30a60976369b"
+      },
+      {
+        "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "publisher": "株式会社クボタ",
+        "brand": "久保田",
+        "document_type": "拖拉机整机操作说明书",
+        "title": "クボタトラクタ 取扱説明書",
+        "models": [
+          "M7-132",
+          "M7-152",
+          "M7-172"
+        ],
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J036-9413-7",
+        "edition_basis": "PDF 物理第 1 页封面所印「品番」。",
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "verified": "目视核对正封面的三种型号、书名及同一封面展开页左下角的品番。"
+        },
+        "market_evidence": {
+          "domestic_service_physical_page": 2,
+          "regulation_physical_page": 135,
+          "regulation_printed_page": 91,
+          "basis": "来源为久保田日本国内农机产品目录。书中列有国内农机客服，并在 SCR 章节明确提到日本国内排气法规。"
+        },
+        "catalog_url": "https://agriculture.kubota.co.jp/after-support/manual/list_category.html?p=555&q=&searchType=1&category=TR&subCategory=",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067.pdf",
+        "manual_pdf_pages": 338,
+        "manual_bytes": 90885678,
+        "manual_sha256": "bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067",
+        "official_get": {
+          "http_status": 200,
+          "content_type": "application/pdf;",
+          "final_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+          "download_finished_utc": "2026-11-23T13:15:43+00:00",
+          "bytes": 90885678,
+          "sha256": "bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067",
+          "matches_archived_pdf": true
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "intro_physical_page": 314,
+          "intro_printed_page": 270,
+          "physical_page": 315,
+          "printed_page": 271,
+          "table_on_page": 2,
+          "legend": "同页上表将 ECU 对应到发动机控制单元，下表列报码、说明和处置。",
+          "logical_entry": 1,
+          "subrows_with_headers_counted": [
+            3,
+            4
+          ],
+          "cells": [
+            [
+              "ECU",
+              "P0217",
+              null,
+              "エンジンオーバーヒート",
+              "作業を中断してください。冷却水量，ラジエータフィン，ファンベルトの張りを点検してください。"
+            ],
+            [
+              null,
+              "110",
+              "0",
+              null,
+              null
+            ]
+          ],
+          "cells_sha256": "23c88f8a72fdc4770978c03e1b4da5ffd74b42a505a2f9383f0c91a60ce127d9",
+          "label_zh": "发动机过热",
+          "action_zh": "中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。",
+          "cell_rects_pt": {
+            "controller": [
+              53.73,
+              338.37,
+              95.76,
+              386.8
+            ],
+            "upper_p_code": [
+              95.76,
+              338.37,
+              171.72,
+              360.82
+            ],
+            "lower_spn": [
+              95.76,
+              360.82,
+              138.84,
+              386.8
+            ],
+            "lower_fmi": [
+              138.84,
+              360.82,
+              171.72,
+              386.8
+            ],
+            "description": [
+              171.72,
+              338.37,
+              311.7,
+              386.8
+            ],
+            "action": [
+              311.7,
+              338.37,
+              559.2,
+              386.8
+            ]
+          },
+          "next_entry_from_subrow_5": {
+            "controller": "ACU",
+            "upper_p_code": "P204F"
+          },
+          "row_image": {
+            "clip_pt": [
+              52,
+              292,
+              561,
+              388
+            ],
+            "width_px": 1018,
+            "height_px": 192,
+            "rgb_samples_sha256": "4571c499abd783a4f204f563de74f03e8ded2d2367c54c5c5ae0b010d7783118"
+          }
+        },
+        "next_batch": {
+          "pdf_physical_inclusive": [
+            315,
+            322
+          ],
+          "printed_inclusive": [
+            271,
+            278
+          ],
+          "all_pages_identified_by": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "next_chapter_physical_page": 323,
+          "next_chapter": "付表／主要諸元"
+        },
+        "source_record_sha256": "26dc0562baf3368ab983f3dcaf320cba0dc93ae8da2f1d5959c22bc41c867029"
+      },
+      {
+        "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "publisher": "株式会社クボタ",
+        "brand": "久保田",
+        "document_type": "拖拉机整机操作说明书",
+        "title": "クボタトラクタ 取扱説明書",
+        "models": [
+          "M7-134",
+          "M7-154",
+          "M7-174"
+        ],
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J037-3430-6",
+        "edition_basis": "PDF 物理第 1 页封面所印「品番」。",
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "verified": "目视核对正封面的三种型号、书名及同一封面展开页左下角的品番。"
+        },
+        "market_evidence": {
+          "domestic_service_physical_page": 2,
+          "regulation_physical_page": 66,
+          "regulation_printed_page": 58,
+          "basis": "来源为久保田日本国内农机产品目录。书中列有国内农机客服，并在 SCR 章节明确提到日本国内排气法规。"
+        },
+        "catalog_url": "https://agriculture.kubota.co.jp/after-support/manual/list_category.html?p=555&q=&searchType=1&category=TR&subCategory=",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5.pdf",
+        "manual_pdf_pages": 336,
+        "manual_bytes": 46876672,
+        "manual_sha256": "2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5",
+        "official_get": {
+          "http_status": 200,
+          "content_type": "application/pdf;",
+          "final_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+          "download_finished_utc": "2026-11-23T13:13:22+00:00",
+          "bytes": 46876672,
+          "sha256": "2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5",
+          "matches_archived_pdf": true
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "intro_physical_page": 311,
+          "intro_printed_page": 303,
+          "physical_page": 312,
+          "printed_page": 304,
+          "table_on_page": 2,
+          "legend": "同页上表将 ECU 对应到发动机控制单元，下表列报码、说明和处置。",
+          "logical_entry": 1,
+          "subrows_with_headers_counted": [
+            3,
+            4
+          ],
+          "cells": [
+            [
+              "ECU",
+              "P0217",
+              null,
+              "エンジンオーバーヒート",
+              "作業を中断してください。冷却水量、ラジエータフィン、ファンベルトの張りを点検してください。"
+            ],
+            [
+              null,
+              "110",
+              "0",
+              null,
+              null
+            ]
+          ],
+          "cells_sha256": "1dee2e19167819cd5e59c755072bd0856c64e14a5183fe8f2dd1da85a5647a06",
+          "label_zh": "发动机过热",
+          "action_zh": "中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。",
+          "cell_rects_pt": {
+            "controller": [
+              28.3,
+              383.57,
+              93.52,
+              417.87
+            ],
+            "upper_p_code": [
+              93.52,
+              383.57,
+              223.92,
+              398.67
+            ],
+            "lower_spn": [
+              93.52,
+              398.67,
+              158.72,
+              417.87
+            ],
+            "lower_fmi": [
+              158.72,
+              398.67,
+              223.92,
+              417.87
+            ],
+            "description": [
+              223.92,
+              383.57,
+              354.32,
+              417.87
+            ],
+            "action": [
+              354.32,
+              383.57,
+              549.94,
+              417.87
+            ]
+          },
+          "next_entry_from_subrow_5": {
+            "controller": "ACU",
+            "upper_p_code": "P204F"
+          },
+          "row_image": {
+            "clip_pt": [
+              27,
+              352,
+              551,
+              419
+            ],
+            "width_px": 1048,
+            "height_px": 134,
+            "rgb_samples_sha256": "54c146f5d2509da64db22954e80b6e239906b722850741eda780e2220b4a7ce1"
+          }
+        },
+        "next_batch": {
+          "pdf_physical_inclusive": [
+            312,
+            319
+          ],
+          "printed_inclusive": [
+            304,
+            311
+          ],
+          "all_pages_identified_by": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "next_chapter_physical_page": 320,
+          "next_chapter": "付表／主要諸元"
+        },
+        "source_record_sha256": "53657e0cd3f49369ee02a1fcc50abbffbc364cc8b479074464eccadfc555ea16"
+      }
+    ],
+    "dedup_scope": {
+      "path": "development-knowledge-wave4-20261122",
+      "git_head": "af96584dccd324bb5f09fef6730f03c286329c26",
+      "snapshot": "读取核验时工作树实际文件，包含现有未提交修改。",
+      "entries_checked": 11581,
+      "entries_sha256": "775d25e380223ad63c5e8d94541747788f12a7a309c5aba3a8c731a11e767931",
+      "linked_documents_checked": 237,
+      "linked_documents_missing": 0,
+      "linked_doc_manifest_sha256": "5e14869064e3512d7d27c088a2cacee8697e2c8ddb8d323418cf2b6afc4181f1",
+      "sources_checked": 174,
+      "sources_json_sha256": "568299c130812bf29a25572932623e0a9f762ede41251b8b7902ec32e62f98ca",
+      "kubota_entries_checked": 792,
+      "kubota_linked_documents_checked": 16,
+      "kubota_sources_checked": 8,
+      "search": "字段与整份关联正文分别用 NFKC、统一破折号及大小写检索 M7 系列与九型号、三个品番、P0217 和零填充 SPN/FMI 变体。逐一回读三个跨品牌数字命中，并回读久保田其他机型的过热处置。",
+      "search_patterns": {
+        "family_or_target_models": "(?<![a-z0-9])m\\s*[- ]?\\s*7(?:\\s*[- ]?\\s*1[357][124](?![a-z0-9])|(?![a-z0-9]))",
+        "edition": "3j(?:070[-\\s]*1011[-\\s]*7|036[-\\s]*9413[-\\s]*7|037[-\\s]*3430[-\\s]*6)",
+        "p_code": "(?<![a-z0-9])p[\\s-]*0\\s*2\\s*1\\s*7(?![a-z0-9])",
+        "numeric_alias": "(?<![a-z0-9])0*110\\s*(?:[.·:/-]|fmi\\s*[=:]?)\\s*0+(?![.\\d])|spn\\s*[:=#]?\\s*0*110\\b[^\\n.]{0,28}\\bfmi\\s*[:= #]*0+(?![.\\d])"
+      },
+      "hit_counts": {
+        "entries": {
+          "family_or_target_models": 0,
+          "edition": 0,
+          "p_code": 0,
+          "numeric_alias": 0
+        },
+        "sources": {
+          "family_or_target_models": 0,
+          "edition": 0,
+          "p_code": 0,
+          "numeric_alias": 0
+        },
+        "linked_cards": {
+          "family_or_target_models": 0,
+          "edition": 0,
+          "p_code": 0,
+          "numeric_alias": 3
+        }
+      },
+      "product_same_fact_ids": [],
+      "cross_brand_numeric_matches": [
+        {
+          "entry_id": "KB-ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN-001",
+          "source_id": "SRC-ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN",
+          "model": "TJA8080 / TJA8090 / TJA8100",
+          "title": "冷却温度传感器电压与实际高温报码",
+          "locator": "PDF物理第114页；印刷第113页；FAULT CODE LIST FOR ENGINE ECU",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN_2026-11-14.md",
+          "finding": "井关 TJA 三机型的发动机 ECU 码，ENGINE 000110.00 表示实际冷却液温度高到触发报警。"
+        },
+        {
+          "entry_id": "KB-JD-7M-K5-DTC-310-16",
+          "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+          "model": "7M-2204",
+          "title": "ECU 发动机冷却液温度与传感器输入",
+          "locator": "PDF物理第310页；印刷页脚 155-8；ECU 诊断故障码，310页数据行16、18、19、17、20",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+          "finding": "约翰迪尔中国版 7M-2204，报码写作 ECU 000110.00，表列核对液位和散热器清洁状况。"
+        },
+        {
+          "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT",
+          "source_id": "SRC-JD-8R-OMRE314063-D1-EU",
+          "model": "8245R / 8270R / 8295R / 8320R / 8345R",
+          "title": "ECU 冷却液温度过高、过低及温度传感器电压报警",
+          "locator": "PDF物理第395页；印刷页脚 130-12；395页1表28行、1表29行、1表27行、1表30行、1表32行、1表31行",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-8R-OMRE314063-D1-欧洲版诊断故障码.md",
+          "finding": "约翰迪尔欧洲版 8R，ECU 110.0 的处置包括降低发动机负荷、检查冷却系统有无杂物。"
+        }
+      ],
+      "same_brand_different_model_examples": [
+        {
+          "entry_id": "KB-LX2620-005",
+          "source_id": "SRC-KB-LX2620-6C82063118",
+          "model": "LX2620-LX2620SU",
+          "title": "发动机过热",
+          "locator": "- 证据：SRC-KB-LX2620-6C82063118，Overheating countermeasures／Engine troubleshooting；PDF 第 60、130 页；印刷第 58、128 页；开盖安全见 PDF 第 104 页／印刷第 102 页。多重危险限制为整理安全边界。",
+          "knowledge_path": "知识库/整理后的知识库/拖拉机/久保田/LX2620-LX2620SU.md",
+          "finding": "LX2620／LX2620SU 的过热程序与可能原因。"
+        },
+        {
+          "entry_id": "KB-KB-M60-20261013-074",
+          "source_id": "SRC-KB-M6060-3C13199724",
+          "model": "M6060 / M7060（美国版；ROPS）",
+          "title": "M系列发动机过热",
+          "locator": "故障诊断表：M系列发动机过热；PDF第125页／印刷第103页",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_M6060_M7060_20261013扩充.md",
+          "finding": "M6060／M7060 美国 ROPS 版的症状排查。"
+        },
+        {
+          "entry_id": "KB-KB-M5-20261016-106",
+          "source_id": "SRC-KB-M5-3B79199724",
+          "model": "M5-091/M5-111",
+          "title": "发动机过热的负载、冷却液、风带和散热分支",
+          "locator": "ENGINE TROUBLESHOOTING／Engine overheats；PDF第167页／印刷141",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_M5_20261016故障补充.md",
+          "finding": "M5-091／M5-111 美国版的发动机过热分支。"
+        }
+      ],
+      "discovery_only": {
+        "path": "知识库/整理后的知识库/农用拖拉机知识库/采集记录/20261004_扩大公开来源检索.md",
+        "line": 45,
+        "finding": "M7-134／154／174 的经销商英文手册名称只出现在采集线索。该行注明仅为目录候选。"
+      },
+      "outside_wave4": {
+        "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-m7-134-reviewed",
+        "entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+        "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "models": [
+          "M7-134",
+          "M7-154",
+          "M7-174"
+        ],
+        "provenance_file": "provenance.jsonl",
+        "line": 1,
+        "row_sha256": "a1c91f7827bd3af2a7e72750b4d9aa85d4878d46bbe57803db877c26ac6a3ceb",
+        "finding": "本地暂存包已经核对 3J037-3430-6 的同一组码。此次补证另外两册及其六种机型，累计一条事实。"
+      }
+    },
+    "batch": {
+      "source_ranges": "每册见 sources[].next_batch，含表头、SPN、FMI 与页脚的页段已逐页定位。后续条目的说明和处置需逐行复核。",
+      "workflow": [
+        "按官网封面品番与整本 PDF 指纹定位。逐页区分上方控制器释义表和下方故障码表。",
+        "读取本行的控制器、配置、说明、处置及其四条边。只有三列单元格均连续跨过上下报码格时，才将上下两种写法绑定到该项目。",
+        "机型和版次分别关联到物理页、印刷页和局部摘要。跨版比较控制器、配置、报码、含义和处置，跨品牌同数字单独保留。"
+      ],
+      "candidate_groups_total": 216,
+      "candidate_groups_reviewed_in_this_packet": 1,
+      "exception": "候选 120、121 共用 VDC 521280.31；第四版末页还有抽取未解析的行。这些记录仍需各自核对。"
+    },
+    "fingerprint_recipe": {
+      "file": "manual_sha256 为原厂整本下载字节。局部证据的上、下两行按原表列序保存，null 表示合并格的延续位置。",
+      "cells_sha256": "对 cells 每个文本删除全部空白，保留标点和 null。以 UTF-8 紧凑 JSON 导出（ensure_ascii=False，separators 为逗号和冒号），SHA-256，无尾换行。",
+      "source_record_sha256": "删除本字段后，将本条来源记录按键递归排序，以 UTF-8 紧凑 JSON 序列化，再计算 SHA-256。",
+      "rgb_samples_sha256": "PyMuPDF 1.28.2，PDF 左上原点，矩形单位 pt。取 row_image.clip_pt，用 2 倍缩放、csRGB、alpha=False、annots=False 渲染，SHA-256 对 pix.samples 原始 RGB 字节计算。",
+      "linked_doc_manifest_sha256": "按相对 w4 的路径排序，把 237 个 [路径, 文件原字节 SHA-256] 二元组序列化为 UTF-8 紧凑 JSON，再计算 SHA-256。",
+      "outside_package_row_sha256": "对暂存来源记录解析后的 JSON 按键递归排序，以 UTF-8 紧凑 JSON 序列化，再计算 SHA-256。"
+    }
+  }
+]

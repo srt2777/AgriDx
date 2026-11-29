@@ -1,0 +1,60 @@
+{
+  "original_total": 500007,
+  "discovery_metadata": {
+    "originalCommit": "7e92036696d89e08f2248f5ed715c8c9d370a59f",
+    "originalShards": 487,
+    "scanned": 486764,
+    "retained": 1995,
+    "excluded": 484769,
+    "reasons": {
+      "no-explicit-machinery-topic": 480537,
+      "notice-or-editorial": 4120,
+      "publication-update-needs-review": 105,
+      "insufficient-title-context": 7
+    },
+    "unmatched": 0,
+    "purpose": "书目逐行复算；保留项仅供资料发现，未作全文或维修结论。"
+  },
+  "original_indexed_content": {
+    "scanned": 13243,
+    "archive": 6361,
+    "learning": 6875,
+    "research": 7,
+    "types": {
+      "安全操作": 766,
+      "操作/维护知识": 2878,
+      "维护/故障知识": 2108,
+      "机型资料": 5,
+      "资料缺口": 8,
+      "资料索引": 513,
+      "系统适用边界": 20,
+      "资料核验": 11,
+      "系统安装/调试": 52,
+      "通识学习": 6875
+    },
+    "issues": [],
+    "scope": "All local indexed bodies checked for missing content, duplicate IDs and notice titles. Not an expert review or live-link/full-text verification. Metadata/navigation entries remain provenance, not repair instructions."
+  },
+  "latest_indexed_content": {
+    "scanned": 17956,
+    "archive": 11074,
+    "learning": 6875,
+    "research": 7,
+    "types": {
+      "安全操作": 950,
+      "操作/维护知识": 4484,
+      "维护/故障知识": 4892,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52,
+      "通识学习": 6875
+    },
+    "issues": [],
+    "scope": "All local indexed bodies checked for missing content, duplicate IDs and notice titles. Not an expert review or live-link/full-text verification. Metadata/navigation entries remain provenance, not repair instructions."
+  },
+  "new_technical_ids_in_bibliography": 0,
+  "scope": "逐行核对旧书目编号、DOI、原分片内容指纹和保留/排除原因，对旧正文索引扫描编号、空文和公告标题。该检查不代表已逐篇阅读文献全文或逐一复测外链。"
+}

@@ -1,0 +1,131 @@
+{
+  "status": "pass",
+  "verified_at": "2026-11-24T12:10:59+08:00",
+  "controls_matched": 12,
+  "tested_machines": 8,
+  "distinct_models": 4,
+  "matched_filing_link_pairs": 4,
+  "render_library": "PyMuPDF 1.28.2",
+  "verified_unique_document_pages": 36,
+  "local_original_and_render_hashes_matched": {
+    "LT11GK0121": {
+      "sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+      "pages": 7,
+      "raw_bytes": 1958516
+    },
+    "B2013TJ02086": {
+      "sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+      "pages": 4,
+      "raw_bytes": 5481958
+    },
+    "NJJC20180802-BK": {
+      "sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+      "pages": 5,
+      "raw_bytes": 2893511
+    },
+    "GT202037225": {
+      "sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+      "pages": 3,
+      "raw_bytes": 1342956
+    },
+    "202001032": {
+      "sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+      "pages": 6,
+      "raw_bytes": 864074
+    },
+    "JS2020TJ01046": {
+      "sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+      "pages": 3,
+      "raw_bytes": 1008080
+    },
+    "YH2021WJ01225": {
+      "sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+      "pages": 5,
+      "raw_bytes": 2609159
+    },
+    "JS2022TJ01042": {
+      "sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+      "pages": 3,
+      "raw_bytes": 520175
+    }
+  },
+  "post_test_rows_attached_to_cases": 5,
+  "documented_immediate_repair_retests": 0,
+  "live_product_retrieval_executed": false,
+  "fresh_original_downloads": {
+    "LT11GK0121": {
+      "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/14/a0b46f01-1b4e-4a25-b204-d16e4612017d.pdf",
+      "status": 200,
+      "bytes": 1958516,
+      "sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf"
+    },
+    "B2013TJ02086": {
+      "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/14/168fdc0e-85a6-47da-a3f5-9d4450e5253b.pdf",
+      "status": 200,
+      "bytes": 5481958,
+      "sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309"
+    },
+    "NJJC20180802-BK": {
+      "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/7a2f70ee-15d7-490d-8f5f-ad2fa185b48b.pdf",
+      "status": 200,
+      "bytes": 2893511,
+      "sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f"
+    },
+    "GT202037225": {
+      "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2022/781d3a7a-0cf0-498b-a48e-4399fb45e51b.pdf",
+      "status": 200,
+      "bytes": 1342956,
+      "sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0"
+    },
+    "202001032": {
+      "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/9049260e-6828-4774-bd41-1e8db3f37824.pdf",
+      "status": 200,
+      "bytes": 864074,
+      "sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51"
+    },
+    "JS2020TJ01046": {
+      "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2021/fc024ad9-1916-4c12-b5c9-2c04c7281507.pdf",
+      "status": 200,
+      "bytes": 1008080,
+      "sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d"
+    },
+    "YH2021WJ01225": {
+      "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/df29910e-d671-4946-9d6f-ee6bb554d602.pdf",
+      "status": 200,
+      "bytes": 2609159,
+      "sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8"
+    },
+    "JS2022TJ01042": {
+      "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/77a51545-87d5-46d5-9511-b0efe8c244d6.pdf",
+      "status": 200,
+      "bytes": 520175,
+      "sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460"
+    }
+  },
+  "independently_rechecked_baselines": {
+    "development-knowledge-wave5-20261123": {
+      "entries": 11605,
+      "sources": 179,
+      "model_cards": 233,
+      "strong_or_compound_event_hits": 0
+    },
+    "field-cases-20261120": {
+      "entries": 9832,
+      "sources": 146,
+      "model_cards": 180,
+      "strong_or_compound_event_hits": 0
+    },
+    "field-cases/pipeline/review/snapshot": {
+      "entries": 6362,
+      "sources": 60,
+      "model_cards": 94,
+      "strong_or_compound_event_hits": 0
+    },
+    "field-cases/pipeline/review-yto-1002-case/snapshot": {
+      "entries": 6362,
+      "sources": 60,
+      "model_cards": 94,
+      "strong_or_compound_event_hits": 0
+    }
+  }
+}

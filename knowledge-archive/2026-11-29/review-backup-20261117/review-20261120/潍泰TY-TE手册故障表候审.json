@@ -1,0 +1,129 @@
+{
+  "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2024121220151774352/cms/file/%E6%9C%80%E6%96%B0ty%EF%BC%8Cte%EF%BC%8C%E5%A4%A7%E9%B9%8F%E7%8E%8B%E8%8B%B1%E6%96%87%E8%AF%B4%E6%98%8E%E4%B9%A6_20221024113205.pdf",
+  "landing": "https://www.weifangtaishan.com/download.html",
+  "sha256": "198b4fade0ee2c6458dd23f09bf0f48a54af50d175705d13082697c79878300a",
+  "pages": 127,
+  "bytes": 5107840,
+  "local_filename": "weitai-ty-te-operator-en-20221024.pdf",
+  "accepted_entries": 0,
+  "scope": "文件目录标作TY/TE底盘。仅用于定位原表，逐一核对现象、逐行原因及处理方法、跨页行与适用配置后再收录。",
+  "pages_with_paired_headers": [
+    {
+      "physical_page": 47,
+      "headers": [
+        {
+          "y_pt": 498.7,
+          "cause_x_pt": 199.8,
+          "remedy_x_pt": 404.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 48,
+      "headers": [
+        {
+          "y_pt": 103.0,
+          "cause_x_pt": 203.6,
+          "remedy_x_pt": 406.2,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 510.9,
+          "cause_x_pt": 231.8,
+          "remedy_x_pt": 415.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 49,
+      "headers": [
+        {
+          "y_pt": 259.7,
+          "cause_x_pt": 251.8,
+          "remedy_x_pt": 426.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 50,
+      "headers": [
+        {
+          "y_pt": 109.0,
+          "cause_x_pt": 148.1,
+          "remedy_x_pt": 399.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 51,
+      "headers": [
+        {
+          "y_pt": 79.0,
+          "cause_x_pt": 238.7,
+          "remedy_x_pt": 417.5,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 52,
+      "headers": [
+        {
+          "y_pt": 347.8,
+          "cause_x_pt": 205.7,
+          "remedy_x_pt": 401.3,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 698.1,
+          "cause_x_pt": 227.9,
+          "remedy_x_pt": 412.8,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 53,
+      "headers": [
+        {
+          "y_pt": 637.0,
+          "cause_x_pt": 229.7,
+          "remedy_x_pt": 415.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 54,
+      "headers": [
+        {
+          "y_pt": 304.4,
+          "cause_x_pt": 216.8,
+          "remedy_x_pt": 405.4,
+          "near_page_bottom": false
+        },
+        {
+          "y_pt": 695.1,
+          "cause_x_pt": 238.1,
+          "remedy_x_pt": 418.7,
+          "near_page_bottom": false
+        }
+      ]
+    },
+    {
+      "physical_page": 55,
+      "headers": [
+        {
+          "y_pt": 292.0,
+          "cause_x_pt": 228.7,
+          "remedy_x_pt": 413.9,
+          "near_page_bottom": false
+        }
+      ]
+    }
+  ]
+}

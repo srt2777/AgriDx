@@ -1,0 +1,283 @@
+[
+  {
+    "packet": "029",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "procedure": "DFG2-029-01",
+    "entry_id": "KB-DF-G2-DEVONN-MT-001",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "title": "更换发动机机油时，油底壳左右两只放油螺塞怎样处理",
+    "summary": "停机后，趁发动机仍温热，拆下发动机底部左、右两只放油螺塞，把旧机油排净。加新机油时，以机油尺上刻线为准。",
+    "entry_type": "操作/维护知识",
+    "scope": "限 DEVONN 英文车主手册所列东风 DF254G2、DF304G2、DF354G2、DF404G2。须核对铭牌和随车版本。出版日期、版次号、年款及中国排放阶段待核。实车发动机底部须能识别手册所述左、右两只放油螺塞。",
+    "component_ids": [
+      "lubrication"
+    ],
+    "part_ids": [
+      "engine-oil-sump",
+      "oil-dipstick"
+    ],
+    "part_names": [
+      "发动机油底壳左、右放油螺塞",
+      "机油尺"
+    ],
+    "pages": [
+      {
+        "page": 52,
+        "printed": "51",
+        "anchors": [
+          "Engine Oil Change",
+          "(2 plugs)",
+          "bottom left and right",
+          "upper notch",
+          "stop the engine"
+        ],
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=52",
+        "evidence_location": "7.2 Engine Oil 续页，左栏 Engine Oil Change 第1、2项和 Safety precaution，左栏照片及图注。",
+        "clip_pdf_points": [
+          105,
+          280,
+          305,
+          675
+        ],
+        "page_text_sha256": "b1c03da532bd89865e4bb1c9875ed2f1ac09baa970a62a96471328a1389bb301",
+        "clip_normalized_text_sha256": "8703c66c22e4cb9201dedc99526f8ba4bea44753de9778542178a17c0581b7f2"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=52",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "manufacturer_url": null,
+    "source_distribution": "DEVONN 经销分发的英文版，前言署名常州东风农机集团，登记的 PDF 由 TruckManualsHub 托管。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-DONGFENG-DF254-DF404-G2-6-EN-005",
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-001"
+    ],
+    "dedup_note": "同册7条故障卡均未覆盖发动机双放油口。G2-6 的 EN-005 记录换油周期，ZB 的 SUP-001 记录测量油位与换油时机。两份手册的车型另列。",
+    "source_caveat": "第52页左栏规定两只螺塞，示意照片以单数标一处。右栏的放油图属于变速箱。本文没有从容量表推定统一加注升数。",
+    "packet_evidence": {
+      "source_title": "东风 DF254G2、DF304G2、DF354G2、DF404G2 英文车主手册",
+      "publisher": "DEVONN 经销分发，前言署名常州东风农机集团",
+      "version": "DEVONN 英文经销分发本，出版日期和版次待核",
+      "model_evidence_pdf_pages": [
+        1,
+        2,
+        5
+      ],
+      "model_evidence_note": "封面列254G2、304G2、404G2，前言及规格表均明列DF354G2在内四个型号。第5页DF254G2分列两种发动机，作业还需核对实物。",
+      "pdf_pages": 76,
+      "pdf_bytes": 3502806,
+      "working_tree": "development-knowledge-wave4-20261122",
+      "source_register": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+      "existing_card_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF254G2至DF404G2-英文车主手册故障表.md",
+      "registered_pdf_get": {
+        "http_status": 200,
+        "media_type": "application/pdf",
+        "bytes": 3502806,
+        "sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+        "checked_on": "2026-11-22"
+      },
+      "reviewed_section": "7.1 Fuel、7.2 Engine Oil、7.5 Radiator 中所列作业",
+      "evidence_physical_pages": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "verification": "逐页查看第50、51、52、54物理页双栏、图文对应与页底印刷页码，核对前言及封面、规格表。局部锚点与本地和公开下载的同一 PDF 相符。",
+      "text_evidence_method": "PyMuPDF 1.28.2；page_text_sha256 取 page.get_text(\"text\",sort=False) 的 UTF-8 SHA-256；clip_pdf_points 以页面左上为原点，顺序为 x0、y0、x1、y1，裁区同序提取后做 NFKC、casefold、删除全部空白，再计算 UTF-8 SHA-256。",
+      "physical_machine_inspected": false,
+      "baseline_entries_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+      "baseline_entries_sha256": "487bc9d68aaf078bb21b1fc8f0b66e3e38dee0b763594dab5d2b3f93eb07b4ec",
+      "baseline_all_entries_checked": 11557,
+      "baseline_dongfeng_count": 234,
+      "existing_same_source_count": 7,
+      "existing_same_exact_model_count_all_sources": 7,
+      "same_source_ids_and_titles": [
+        {
+          "entry_id": "KB-DF-G2-DEVONN-FT-001",
+          "title": "发动机发出有节奏的敲击声，怎样区分配气、喷油与活塞敲碰"
+        },
+        {
+          "entry_id": "KB-DF-G2-DEVONN-FT-002",
+          "title": "柴油发动机转速不受控制自行升高时，检查喷油泵调速机构和机油来源"
+        },
+        {
+          "entry_id": "KB-DF-G2-DEVONN-FT-003",
+          "title": "制动无力时检查制动蹄摩擦片、制动鼓、凸轮和踏板自由行程"
+        },
+        {
+          "entry_id": "KB-DF-G2-DEVONN-FT-004",
+          "title": "左右制动力不一致、刹车跑偏时区分踏板行程差与单侧摩擦片沾油"
+        },
+        {
+          "entry_id": "KB-DF-G2-DEVONN-FT-005",
+          "title": "松开制动踏板仍拖滞发热时核对制动蹄、踏板回位及自由行程"
+        },
+        {
+          "entry_id": "KB-DF-G2-DEVONN-FT-006",
+          "title": "全液压转向漏油时区分接头密封圈、连接紧固件与焊缝"
+        },
+        {
+          "entry_id": "KB-DF-G2-DEVONN-FT-007",
+          "title": "蓄电池容量明显下降时区分极板腐蚀、活性物质脱落与隔板损坏"
+        }
+      ],
+      "dedup_check": "核对全库精确型号、东风全部登记来源、同来源故障卡正文及另册东风机型知识卡的相关段落。带 -6 后缀的四个型号在来源登记中单列。",
+      "proposed_record_count": 3
+    }
+  },
+  {
+    "packet": "029",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "procedure": "DFG2-029-02",
+    "entry_id": "KB-DF-G2-DEVONN-MT-002",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "title": "橡胶燃油管和卡箍何时一起更换，发现损伤怎样处理",
+    "summary": "橡胶燃油管即使使用时间短也会老化。按本册每两年把燃油管与卡箍一起更换并紧固，如果提前发现损伤或老化，应按实际情况提前更换。更换前停机，换好后给燃油系统排气。",
+    "entry_type": "操作/维护知识",
+    "scope": "限 DEVONN 英文车主手册所列东风 DF254G2、DF304G2、DF354G2、DF404G2。须核对铭牌和随车版本。出版日期、版次号、年款及中国排放阶段待核。适用于带卡箍的橡胶燃油管。",
+    "component_ids": [
+      "fuel"
+    ],
+    "part_ids": [
+      "fuel-hose"
+    ],
+    "part_names": [
+      "橡胶燃油管",
+      "燃油管卡箍"
+    ],
+    "pages": [
+      {
+        "page": 50,
+        "printed": "49",
+        "anchors": [
+          "tightener band",
+          "every two years",
+          "damaged or degraded"
+        ],
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=50",
+        "evidence_location": "7.1 Fuel，右栏 Checking fuel pipe 第2、3项，第3项续至下一页。",
+        "clip_pdf_points": [
+          309,
+          580,
+          512,
+          724
+        ],
+        "page_text_sha256": "cc6b3630eec6be774aabeb1c2ea4935b37e5a291165031462635d78b45e7afc7",
+        "clip_normalized_text_sha256": "fac55f7d744f8b3acc832003ac97bf4d45f20a8cf66c7b6a8fa9714c595cb35f"
+      },
+      {
+        "page": 51,
+        "printed": "50",
+        "anchors": [
+          "change as necessary.",
+          "bleed",
+          "Stop the engine"
+        ],
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=51",
+        "evidence_location": "左栏页首接第3项，第4项及 Safety precautions 第1项。",
+        "clip_pdf_points": [
+          105,
+          63,
+          305,
+          199
+        ],
+        "page_text_sha256": "1f7b2265fe50e1e409f6673d022eda2eacca935563cbd0f20bf42650d70850ae",
+        "clip_normalized_text_sha256": "f913d3474c523eeef40e68c0fecd55087814aebc39379506fa8e138df2c663e6"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=50",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "manufacturer_url": null,
+    "source_distribution": "DEVONN 经销分发的英文版，前言署名常州东风农机集团，登记的 PDF 由 TruckManualsHub 托管。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-DONGFENG-ZB25-ZB35-ZB45-EN-SUP-008"
+    ],
+    "dedup_note": "同册7条故障卡没有橡胶燃油管和卡箍的成组更换要求。ZB 的 SUP-008 记录低压燃油系统何时排气，所列车型和维护问题均不同。",
+    "source_caveat": "第50页右栏上段的100小时或6个月是燃油管接头的检查间隔。此条的两年用于管身与卡箍更换。"
+  },
+  {
+    "packet": "029",
+    "book": "dongfeng-g2-devonn-owners-en",
+    "procedure": "DFG2-029-03",
+    "entry_id": "KB-DF-G2-DEVONN-MT-003",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "brand": "东风",
+    "title": "散热器软管卡箍按多少小时检查，用车少时多久检查一次",
+    "summary": "约每150工作小时检查散热器软管是否紧固。如果6个月内累计运行不超过150小时，则每6个月检查一次。发现卡箍松动时应重新紧固。",
+    "entry_type": "操作/维护知识",
+    "scope": "限 DEVONN 英文车主手册所列东风 DF254G2、DF304G2、DF354G2、DF404G2。须核对铭牌和随车版本。出版日期、版次号、年款及中国排放阶段待核。适用于本册所示用卡箍固定的橡胶散热器软管。",
+    "component_ids": [
+      "cooling"
+    ],
+    "part_ids": [
+      "radiator"
+    ],
+    "part_names": [
+      "散热器橡胶软管",
+      "散热器软管卡箍"
+    ],
+    "pages": [
+      {
+        "page": 54,
+        "printed": "53",
+        "anchors": [
+          "Checking radiator hose",
+          "about every 150",
+          "every 6 months",
+          "securely retighten"
+        ],
+        "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+        "evidence_location": "7.5 Radiator 续页，左栏下部 Checking radiator hose 开头及第1项。",
+        "clip_pdf_points": [
+          105,
+          497,
+          305,
+          646
+        ],
+        "page_text_sha256": "4b56dd3ff41e7e1c5c5920e78ce9aea7650522be172043820644c772edec3524",
+        "clip_normalized_text_sha256": "696a194414ee80079444a9e51c5755dd66fd62b988696f4925f38d30c0f2e000"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=54",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/dongfeng-g2.pdf",
+    "pdf_sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+    "manufacturer_url": null,
+    "source_distribution": "DEVONN 经销分发的英文版，前言署名常州东风农机集团，登记的 PDF 由 TruckManualsHub 托管。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-DONGFENG-DF804-DF904-RU-042"
+    ],
+    "dedup_note": "同册7条故障卡及其他东风机型卡均未覆盖此 G2 散热器软管紧固检查周期。DF804/DF904 俄文卡的冷却液更新期限针对另一个作业和车型。",
+    "source_caveat": "该小时数用于散热器软管紧固检查，手册将软管更换另列在第2项。"
+  }
+]

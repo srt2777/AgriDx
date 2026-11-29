@@ -1,0 +1,89 @@
+{
+  "packet": "006",
+  "write": false,
+  "proposals": [
+    {
+      "entry_id": "KB-CNOM-R006-001",
+      "title": "空调工作状态多久请经销商检查一次",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL235255-H1-MT-020",
+      "title": "换冷却液时是否同时更换节温器阀",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-CNOM-R006-003",
+      "title": "冷却液的种类和年检记录怎样决定换液周期",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R006-004",
+      "title": "排放旧冷却液前怎样卸压并找准放液位置",
+      "decision": "new"
+    },
+    {
+      "title": "首次放空后冲洗系统的起动顺序能否据此确定",
+      "decision": "held",
+      "reason": "原厂 PDF 和对应官网 HTML 的步骤顺序一致，均缺首次放液后再次起动所需的充液前提。不得补写中间工步或发布可直接执行的完整冲洗次序。"
+    },
+    {
+      "entry_id": "KB-CNOM-R006-006",
+      "title": "加注新冷却液后要在哪两次停机时复核液位",
+      "decision": "new"
+    },
+    {
+      "title": "冷却系统总容量及水、乙二醇的加注升数",
+      "decision": "held",
+      "reason": "已核对换液工序、容量表两张原页及各自的厂家 HTML。分量与说明总量不符，容量表又给出第三个结果，两处均未解释差异。各数值只作为核查证据。"
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL235255-H1-MT-027",
+      "title": "清理散热器护栅时如何处理油污和弯曲散热片",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL235255-H1-MT-003",
+      "title": "前装载机挂接框架何时复查扭矩",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-CNOM-R006-010",
+      "title": "发动机传动皮带何时查磨损，风扇皮带要连同什么部件检查",
+      "decision": "new"
+    },
+    {
+      "title": "工时较少时发动机机油是否仍需按年更换",
+      "decision": "held",
+      "reason": "MT-012 的正文已完整载明首次、后续换油和滤清器周期及油品条件。年度清单未增加另一项工序，已有条目可直接回答。"
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL235255-H1-MT-028",
+      "title": "驾驶室选装的活性炭滤清器何时必须更换",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-CNOM-R006-013",
+      "title": "制动无效或异常时怎样在驻车挡进行踏板排气",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R006-014",
+      "title": "驾驶员座椅的两条导轨用什么润滑脂",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R006-015",
+      "title": "用水枪洗车时应避开哪些部件，洗后哪些润滑点要补脂",
+      "decision": "new"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R006.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL235255-H1-故障排除.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json"
+  ]
+}
+

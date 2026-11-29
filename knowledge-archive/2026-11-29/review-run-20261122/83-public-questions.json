@@ -1,0 +1,4067 @@
+[
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "expected": "KB-CNOM-R005-001",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "插到底",
+      "下限"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "每日保养时，除了交流发电机皮带和轮胎，手册还让查看哪两项液位？",
+    "expected": "KB-CNOM-R005-002",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "冷却液",
+      "变速箱"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104",
+    "identity": "",
+    "query": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "expected": "KB-CNOM-R005-003",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "250小时",
+      "10小时"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "手册把动力输出轴润滑和空挡起动电路检查列在每多少小时的保养中？",
+    "expected": "KB-CNOM-R005-004",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "250小时",
+      "驻车制动器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104",
+    "identity": "",
+    "query": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "expected": "KB-CNOM-R005-005",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "500小时",
+      "10小时"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "每750小时要由经销商清洁哪些通气部件，车轮轴承要查什么？",
+    "expected": "KB-CNOM-R005-006",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "燃油箱通气滤清器",
+      "曲轴箱通气管路",
+      "游隙"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "",
+    "query": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "prefix": "KB-CNOM-R005-",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "JD1654",
+    "identity": "",
+    "query": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "prefix": "KB-CNOM-R005-",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4A)",
+    "identity": "",
+    "query": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "prefix": "KB-CNOM-R005-",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "空调还制冷，机器只用了两年、还没到一千五百小时，要送去查吗？",
+    "expected": "KB-CNOM-R006-001",
+    "prefix": "KB-CNOM-R006-001",
+    "page": "印刷",
+    "answerTerms": [
+      "1500",
+      "两年",
+      "经销商"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "车一年才干了两百来小时，发动机传动皮带还要看磨损吗？到了五百小时，风扇皮带旁边还查什么？",
+    "expected": "KB-CNOM-R006-010",
+    "prefix": "KB-CNOM-R006-010",
+    "page": "印刷",
+    "answerTerms": [
+      "500",
+      "自动张紧器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "座椅前后滑动的轨道要保养，用什么脂，图上说要润滑几处？",
+    "expected": "KB-CNOM-R006-014",
+    "prefix": "KB-CNOM-R006-014",
+    "page": "印刷",
+    "answerTerms": [
+      "两条",
+      "通用润滑脂"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-1654(G4)，整机序列号 100001。我一整天都在泥泞田里作业，除了查油水分离器，前驱桥万向节和后桥轴承也要每天补黄油吗？",
+    "expected": "KB-CNOM-R009-001",
+    "prefix": "KB-CNOM-R009-001",
+    "page": "210B-1",
+    "answerTerms": [
+      "泥泞",
+      "10",
+      "后桥轴承",
+      "油水分离器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-2104(G4)，整机序列号 100002。整机到了 9000 小时，除日检以外还要做哪几档保养？6000 小时那一档也要做吗？",
+    "expected": "KB-CNOM-R009-003",
+    "prefix": "KB-CNOM-R009-003",
+    "page": "210B-2",
+    "answerTerms": [
+      "10、750、1500、3000、4500",
+      "线束"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-1854(G4)，整机序列号 100001。磨合后一直用 Plus-50 II 和认证机油滤芯，柴油含硫 10 ppm，油底壳容量比符合手册。海拔 1800 米作业，一年只跑 200 小时，该按 750 小时、375 小时还是一年换？更换后怎样登记下次到期？",
+    "expected": "KB-CNOM-R009-004",
+    "prefix": "KB-CNOM-R009-004",
+    "page": "210B-2",
+    "answerTerms": [
+      "0.13",
+      "1675",
+      "375",
+      "12"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "我的约翰迪尔 6M-1854(G4) 整机序列号是 100001，装有前动力输出轴。750 小时时该换什么？油有焦味时怎么处理？到了 1500 小时还要换什么？",
+    "expected": "KB-CNOM-R010-007",
+    "prefix": "KB-CNOM-R010-007",
+    "page": "220E-11",
+    "answerTerms": [
+      "油滤清器",
+      "烧焦",
+      "发黑",
+      "1500"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-1854(G4)，整机序列号 100001。3000、4500、6000 和 9000 小时这几次保养里，哪几次要调发动机气门挺杆？清单有没有给气门间隙的毫米值？",
+    "expected": "KB-CNOM-R009-003",
+    "prefix": "KB-CNOM-R009-003",
+    "page": "210B-2",
+    "answerTerms": [
+      "气门挺杆",
+      "3000",
+      "6000",
+      "9000"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-2104(G4)，整机序列号 100006。我的车是湿式缸套柴油机，用的是符合本册要求的其他品牌冷却液。上次更换已满两年，只用了 1700 小时，也没有做延用分析。要等到 6000 小时再换吗？以后若按分析延用，多久取样？",
+    "expected": "KB-CNOM-R010-004",
+    "prefix": "KB-CNOM-R010-004",
+    "page": "200D-1",
+    "answerTerms": [
+      "2000",
+      "1000",
+      "6000",
+      "节温器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "我的 6M-1854(G4) 整机号 100001，带前桥悬架，已经工作 10000 小时。发动机扭转减振器该怎么处理？前桥悬架的蓄能器能修了接着用吗？",
+    "expected": "KB-CNOM-R012-005",
+    "prefix": "KB-CNOM-R012-005",
+    "page": "210B-",
+    "answerTerms": [
+      "10000",
+      "发动机扭转减振器",
+      "蓄能器",
+      "服务提供商"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "我的 6M-2104(G4) 整机号 100001，工时表刚到 18000。该做哪几档保养？登记的时候“执行的保养”和“显示的工作小时数”各填什么？",
+    "expected": "KB-CNOM-R009-003",
+    "prefix": "KB-CNOM-R009-003",
+    "page": "210B-28",
+    "answerTerms": [
+      "18000",
+      "4500",
+      "6000",
+      "登记"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "6M-2104(G4)，整机号 100001，随车手册 OMAL249104。想检查电热塞的保险丝和电辅助启动继电器，要打开哪里？我该找哪两个编号，各是多少安？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "220B-2",
+    "answerTerms": [
+      "F030",
+      "K046",
+      "70安",
+      "空位"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "",
+    "query": "我的 6M-1654(G4) 整机号 100001，使用 OMAL249104。在驾驶室座椅后面看见一个电源盒，想找 F001 主保险丝，还要去哪里找？那边有哪几个盒？",
+    "expected": "KB-CNOM-R014-006",
+    "prefix": "KB-CNOM-R014-006",
+    "page": "220B-1",
+    "answerTerms": [
+      "F001",
+      "250安",
+      "PLB-C",
+      "PLB-U"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "我的 6M-1854(G4) 整机号 100001，OMAL249104 上叫 PLB-B。无线电、角柱显示器和 JDLink、转向控制单元、处理器分别接哪一槽？四个保险丝各是多少安？",
+    "expected": "KB-CNOM-R014-007",
+    "prefix": "KB-CNOM-R014-007",
+    "page": "220B-2",
+    "answerTerms": [
+      "F031",
+      "F034",
+      "A155-1",
+      "F045",
+      "15安",
+      "F046",
+      "A156"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机序列号 102015，随车手册 OMAL249104",
+    "query": "转向控制单元的 PLB-B 槽位是哪个，保险丝几安？",
+    "expected": "KB-CNOM-R014-007",
+    "prefix": "KB-CNOM-R014-007",
+    "page": "220B-2",
+    "answerTerms": [
+      "F045",
+      "15安"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "整机号 120100",
+    "query": "我的拖拉机没装前动力输出轴，750小时也要换它的油滤清器吗？",
+    "expected": "KB-CNOM-R010-007",
+    "prefix": "KB-CNOM-R010-007",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "整机序列号 100003",
+    "query": "这台不带前桥悬架，1500小时还查前桥悬架蓄能器吗？",
+    "expected": "KB-CNOM-R010-008",
+    "prefix": "KB-CNOM-R010-008",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100000，随车手册 OMAL249104",
+    "query": "电热塞保险丝和继电器编号及额定值是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100001，随车手册 OMAL232272",
+    "query": "电热塞保险丝和继电器编号及额定值是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100002",
+    "query": "电辅助启动的继电器位号是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "整机号 100001，随车手册 OMAL249104",
+    "query": "电热塞保险丝和继电器编号及额定值是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机号 100001，随车手册 OMAL249104",
+    "query": "F001 主保险丝在哪里？",
+    "expected": "KB-CNOM-R014-006",
+    "prefix": "KB-CNOM-R014-006",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "没有安装空调系统，手册的两年保养到期要检查空调吗？",
+    "prefix": "KB-CNOM-R006-001",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "东方红LG1504配上柴发动机，电控没电，两只保险盒都有 F01。哪个在转换器前，哪个给 ECU 继电器？",
+    "expected": "KB-YTO-LG17-EL01",
+    "prefix": "KB-YTO-LG17-EL01",
+    "page": "28",
+    "answerTerms": [
+      "30 A",
+      "15 A"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1404",
+    "identity": "",
+    "query": "东方红LG1404配上柴，查发动机 ECU-PCV 或 ECU-V18 的保险，24 V 四路盒分别是哪一档、多少安？",
+    "expected": "KB-YTO-LG17-EL02",
+    "prefix": "KB-YTO-LG17-EL02",
+    "page": "29",
+    "answerTerms": [
+      "ECU-V18",
+      "10 A"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1604",
+    "identity": "",
+    "query": "东方红LG1604配上柴，诊断插座有九针。电源是哪两针，车辆CAN和发动机CAN各对哪两针？",
+    "expected": "KB-YTO-LG17-EL03",
+    "prefix": "KB-YTO-LG17-EL03",
+    "page": "29",
+    "answerTerms": [
+      "CAN1",
+      "CAN2"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "LG1504配东方红柴油机，十六档保险盒上 ECU15 和 ECU30 分别查哪个编号、多少安？",
+    "expected": "KB-YTO-LG17-EL04",
+    "prefix": "KB-YTO-LG17-EL04",
+    "page": "27",
+    "answerTerms": [
+      "ECU15",
+      "ECU30"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1604",
+    "identity": "",
+    "query": "LG1604配上柴，前雨刷正常但后雨刷和旋转警示灯同时没反应，洗玻璃喷液又是哪一路？",
+    "expected": "KB-YTO-LG17-EL05",
+    "prefix": "KB-YTO-LG17-EL05",
+    "page": "28",
+    "answerTerms": [
+      "刮水器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1404",
+    "identity": "",
+    "query": "LG1404配上柴，后动力输出和差速锁都没反应，电控悬挂正常，这几路保险怎样区分？",
+    "expected": "KB-YTO-LG17-EL06",
+    "prefix": "KB-YTO-LG17-EL06",
+    "page": "28",
+    "answerTerms": [
+      "差速锁"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "约翰迪尔 6M-1854(G4)，整机序列号 100001。驾驶室 USB 充电器没电，角柱显示器和带压缩机、加热器的座椅各用哪只保险丝？",
+    "expected": "KB-CNOM-R015-001",
+    "prefix": "KB-CNOM-R015-001",
+    "page": "264",
+    "answerTerms": [
+      "F03/7_PLBC",
+      "10 A"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "国行 6M-1854(G4)，序列号 100001。驾驶室三孔插座的 ELX 保险丝有 10 A 和 30 A 两个标注，怎样按 ECE 或 SAE 判断？BAT 那路用哪一只？",
+    "expected": "KB-CNOM-R015-004",
+    "prefix": "KB-CNOM-R015-004",
+    "page": "264",
+    "answerTerms": [
+      "ECE",
+      "SAE"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "约翰迪尔 6M-1854(G4)，序列号 100001。起动机没反应，PLB-U 里的起动马达保险丝和两只起动机继电器各在哪个位置、多少安？",
+    "expected": "KB-CNOM-R015-007",
+    "prefix": "KB-CNOM-R015-007",
+    "page": "269",
+    "answerTerms": [
+      "F18_PLBU",
+      "K02_PLBU"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "6M-1854(G4) 整机号 100001，随车册是 OMAL249104。后挡泥板转向灯和刹车灯都要换，我怕拧断灯座。这两个插头分别是哪一个，灯座各往哪边转？",
+    "expected": "KB-CNOM-R016-004",
+    "prefix": "KB-CNOM-R016-004",
+    "page": "274",
+    "answerTerms": [
+      "逆时针",
+      "灯座"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100001",
+    "query": "我的 6M-1854(G4) 整机序列号是 100001，随车手册为 OMAL249104。准备复查前悬挂与主车架的连接，左右两侧既有金色又有灰蓝色螺栓，各该用多大扭矩？",
+    "expected": "KB-CNOM-R017-001",
+    "prefix": "KB-CNOM-R017-001",
+    "page": "278",
+    "answerTerms": [
+      "550",
+      "500"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100001",
+    "query": "我的 6M-2104(G4) 整机序列号是 100001，随车手册为 OMAL249104。车上装的是图示 III 类牵引杆。我手边两组都是两颗螺钉，D、E 是否同样紧？另两组 B、C 各用多少？",
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "278",
+    "answerTerms": [
+      "490",
+      "610"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "1604",
+    "identity": "四轮驱动，图示后中央传动总成",
+    "query": "东方红1604后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+    "expected": "KB-YTO-1604-1804-TRANS2015-011",
+    "prefix": "KB-YTO-1604-1804-TRANS2015-011",
+    "page": "55",
+    "answerTerms": [
+      "98"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "1804",
+    "identity": "四轮驱动，图示后中央传动总成",
+    "query": "东方红1804后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+    "expected": "KB-YTO-1604-1804-TRANS2015-012",
+    "prefix": "KB-YTO-1604-1804-TRANS2015-012",
+    "page": "55",
+    "answerTerms": [
+      "润滑",
+      "交错"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "我的发动机是东方红柴油机，两只保险盒的 F01 各管什么？",
+    "prefix": "KB-YTO-LG17-EL01",
+    "eligible": false
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "九针诊断座 CAN1 CAN2 在哪几个针脚？柴油机牌子没确认。",
+    "prefix": "KB-YTO-LG17-EL03",
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100001",
+    "query": "后挡泥板转向灯座该往哪个方向转？",
+    "prefix": "KB-CNOM-R016-004",
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100000",
+    "query": "这本书驾驶室 USB 是哪一只保险丝？",
+    "prefix": "KB-CNOM-R015-001",
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100001",
+    "query": "我的是二类牵引杆，四组固定螺钉什么扭矩？",
+    "prefix": "KB-CNOM-R017-002",
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "图5-6的二轴圆锥轴承游隙到多少需要重调？转动力矩量在哪个齿轮上？",
+    "expected": "KB-LOVOL-TE-SM034-MD-001",
+    "prefix": "KB-LOVOL-TE-SM034-MD-001",
+    "page": "69",
+    "answerTerms": [
+      "0.1 mm",
+      "主动锥齿轮",
+      "1.5～2.5"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "差速器两侧垫片怎样配，差速器轴承预紧后的转动力矩要增加多少？",
+    "expected": "KB-LOVOL-TE-SM034-MD-002",
+    "prefix": "KB-LOVOL-TE-SM034-MD-002",
+    "page": "70",
+    "answerTerms": [
+      "相同数量",
+      "0.4～0.7"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "后桥锥齿轮的印痕已经合适，但侧隙是0.08 mm，表上最低要求是多少？",
+    "expected": "KB-LOVOL-TE-SM034-MD-003",
+    "prefix": "KB-LOVOL-TE-SM034-MD-003",
+    "page": "70",
+    "answerTerms": [
+      "0.1 mm",
+      "复调"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "主动锥齿轮损坏要更换哪些齿轮，修后要复查哪两项？",
+    "expected": "KB-LOVOL-TE-SM034-MD-004",
+    "prefix": "KB-LOVOL-TE-SM034-MD-004",
+    "page": "70",
+    "answerTerms": [
+      "按一副更换",
+      "接触印痕",
+      "齿侧间隙"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "后桥锥齿轮接触印痕，前进挡和倒挡各看哪一面？",
+    "expected": "KB-LOVOL-TE-SM034-MD-005",
+    "prefix": "KB-LOVOL-TE-SM034-MD-005",
+    "page": "71",
+    "answerTerms": [
+      "凹齿面",
+      "凸齿面",
+      "50%"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "表5-2图中，增加二轴前轴承套的垫片，主动锥齿轮往哪边移动？",
+    "expected": "KB-LOVOL-TE-SM034-MD-006",
+    "prefix": "KB-LOVOL-TE-SM034-MD-006",
+    "page": "71",
+    "answerTerms": [
+      "向前",
+      "向后"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "DEVONN 英文车主手册",
+    "query": "换发动机机油时，油底壳左右的放油螺塞要开哪一只？新油加到哪条刻线？",
+    "expected": "KB-DF-G2-DEVONN-MT-001",
+    "prefix": "KB-DF-G2-DEVONN-MT-001",
+    "page": "52",
+    "answerTerms": [
+      "左、右两只",
+      "上刻线"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "DEVONN 英文车主手册",
+    "query": "橡胶燃油管与卡箍多久一起更换？有老化能否等到下次？",
+    "expected": "KB-DF-G2-DEVONN-MT-002",
+    "prefix": "KB-DF-G2-DEVONN-MT-002",
+    "page": "50",
+    "answerTerms": [
+      "每两年",
+      "提前更换"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "DEVONN 英文车主手册",
+    "query": "散热器软管卡箍多少小时查一次？半年只用80小时怎么算？",
+    "expected": "KB-DF-G2-DEVONN-MT-003",
+    "prefix": "KB-DF-G2-DEVONN-MT-003",
+    "page": "54",
+    "answerTerms": [
+      "150",
+      "每6个月"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "四轮驱动 TE-SM-03.4 英文手册",
+    "query": "分动箱查油位的表格写200小时，正文400小时，这两处怎样对应？换油是哪一级？",
+    "expected": "KB-LOVOL-TE-SM034-PM-004",
+    "prefix": "KB-LOVOL-TE-SM034-PM-004",
+    "page": "62",
+    "answerTerms": [
+      "200小时",
+      "400小时",
+      "800小时"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "液压系统滤清器200小时要硬性换滤芯吗？400小时与800小时各查哪几项？",
+    "expected": "KB-LOVOL-TE-SM034-PM-003",
+    "prefix": "KB-LOVOL-TE-SM034-PM-003",
+    "page": "62",
+    "answerTerms": [
+      "必要时",
+      "400小时",
+      "800小时"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "离合与制动踏板毂每400小时加脂各有几处？自由行程每班怎么查？",
+    "expected": "KB-LOVOL-TE-SM034-PM-007",
+    "prefix": "KB-LOVOL-TE-SM034-PM-007",
+    "page": "64",
+    "answerTerms": [
+      "离合踏板毂1处",
+      "制动踏板毂2处"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "DEVONN 英文车主手册",
+    "query": "油底壳左右的放油螺塞要开哪一只？",
+    "expected": null,
+    "prefix": "KB-DF-G2-DEVONN-MT-001",
+    "page": "",
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "左、右两只"
+    ],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TD904",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "手册图5-6圆锥轴承的游隙到多少需要重调？转动力矩量在哪个齿轮上？",
+    "expected": null,
+    "prefix": "KB-LOVOL-TE-SM034-MD-",
+    "page": "",
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "1.5～2.5"
+    ],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "两轮驱动 TE-SM-03.4 英文手册",
+    "query": "分动箱油位是200小时还是400小时？热机换油是哪一级？",
+    "expected": null,
+    "prefix": "KB-LOVOL-TE-SM034-PM-004",
+    "page": "",
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "每800小时趁发动机尚热"
+    ],
+    "eligible": false
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "expected": "KB-DF-G2-DEVONN-HY-001",
+    "prefix": "KB-DF-G2-DEVONN-HY-001",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "件1",
+      "件3",
+      "中位",
+      "提升高度"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "prefix": "KB-DF-G2-DEVONN-HY-001",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "expected": "KB-DF-G2-DEVONN-HY-002",
+    "prefix": "KB-DF-G2-DEVONN-HY-002",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "地轮控制耕深",
+      "上拉杆",
+      "横向水平",
+      "右提升杆"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "prefix": "KB-DF-G2-DEVONN-HY-002",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "expected": "KB-DF-G2-DEVONN-HY-003",
+    "prefix": "KB-DF-G2-DEVONN-HY-003",
+    "page": "32",
+    "eligible": true,
+    "answerTerms": [
+      "约5 cm",
+      "螺母锁紧",
+      "止摆弹簧"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "prefix": "KB-DF-G2-DEVONN-HY-003",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "expected": "KB-DF-G2-DEVONN-HY-004",
+    "prefix": "KB-DF-G2-DEVONN-HY-004",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "件6",
+      "件7",
+      "最高位置",
+      "外部"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "prefix": "KB-DF-G2-DEVONN-HY-004",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TL2-SM-02",
+    "query": "手册图5-6的二轴圆锥轴承游隙到多少需重调？预紧转动力矩量在哪里？",
+    "expected": null,
+    "prefix": "KB-LOVOL-TE-SM034-MD-001",
+    "page": "",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "1.5～2.5"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+    "expected": "KB-LOVOL-TE-SM034-MD-001",
+    "prefix": "KB-LOVOL-TE-SM034-MD-001",
+    "page": "69",
+    "answerTerms": [
+      "0.1 mm",
+      "1.5～2.5 N·m",
+      "主动锥齿轮",
+      "锁紧螺母"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+    "expected": "KB-LOVOL-TE-SM034-MD-002",
+    "prefix": "KB-LOVOL-TE-SM034-MD-002",
+    "page": "70",
+    "answerTerms": [
+      "相同数量",
+      "主动锥齿轮",
+      "增加 0.4～0.7 N·m"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+    "expected": "KB-LOVOL-TE-SM034-MD-003",
+    "prefix": "KB-LOVOL-TE-SM034-MD-003",
+    "page": "70",
+    "answerTerms": [
+      "接触印痕",
+      "0.1 mm",
+      "0.08 mm"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+    "expected": "KB-LOVOL-TE-SM034-MD-004",
+    "prefix": "KB-LOVOL-TE-SM034-MD-004",
+    "page": "70",
+    "answerTerms": [
+      "一副更换",
+      "安装方向",
+      "建议",
+      "接触印痕",
+      "齿侧间隙"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+    "expected": "KB-LOVOL-TE-SM034-MD-005",
+    "prefix": "KB-LOVOL-TE-SM034-MD-005",
+    "page": "71",
+    "answerTerms": [
+      "凹齿面",
+      "凸齿面",
+      "小端",
+      "50%"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+    "expected": "KB-LOVOL-TE-SM034-MD-006",
+    "prefix": "KB-LOVOL-TE-SM034-MD-006",
+    "page": "71",
+    "answerTerms": [
+      "二轴前轴承套",
+      "向前移",
+      "向后移",
+      "直箭头",
+      "移动方向"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+    "expected": "KB-LOVOL-TE-SM034-PM-003",
+    "prefix": "KB-LOVOL-TE-SM034-PM-003",
+    "page": "62",
+    "answerTerms": [
+      "必要时更换滤芯",
+      "400小时",
+      "800小时",
+      "吸油滤网",
+      "油液清洁度"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+    "expected": "KB-LOVOL-TE-SM034-PM-004",
+    "prefix": "KB-LOVOL-TE-SM034-PM-004",
+    "page": "62",
+    "answerTerms": [
+      "200小时",
+      "400小时",
+      "必要时补油",
+      "800小时",
+      "发动机尚热"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+    "expected": "KB-LOVOL-TE-SM034-PM-006",
+    "prefix": "KB-LOVOL-TE-SM034-PM-006",
+    "page": "61",
+    "answerTerms": [
+      "前后轮固定螺母",
+      "轮胎气压",
+      "前轮前束",
+      "前轮轴承松紧",
+      "方向盘转动角"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+    "expected": "KB-LOVOL-TE-SM034-PM-007",
+    "prefix": "KB-LOVOL-TE-SM034-PM-007",
+    "page": "61",
+    "answerTerms": [
+      "自由行程",
+      "400小时",
+      "离合踏板毂1处",
+      "制动踏板毂2处"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+    "expected": "KB-LOVOL-TE-SM034-PM-008",
+    "prefix": "KB-LOVOL-TE-SM034-PM-008",
+    "page": "61",
+    "answerTerms": [
+      "50小时",
+      "放油塞",
+      "1600小时",
+      "前轴承",
+      "分离轴承",
+      "耐热润滑脂"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+    "expected": "KB-LOVOL-TE-SM034-PM-009",
+    "prefix": "KB-LOVOL-TE-SM034-PM-009",
+    "page": "62",
+    "answerTerms": [
+      "每班",
+      "200小时",
+      "润滑油",
+      "800小时",
+      "喷油压力",
+      "作业点数"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+    "expected": "KB-LOVOL-TE-SM034-PM-013",
+    "prefix": "KB-LOVOL-TE-SM034-PM-013",
+    "page": "64",
+    "answerTerms": [
+      "水泵轴",
+      "后轮毂",
+      "转向油缸",
+      "50小时",
+      "400小时",
+      "两处"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+    "expected": "KB-LOVOL-TE-SM034-PM-014",
+    "prefix": "KB-LOVOL-TE-SM034-PM-014",
+    "page": "61",
+    "answerTerms": [
+      "可检查液位",
+      "50小时",
+      "接线端子",
+      "涂润滑脂",
+      "防腐蚀"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+    "expected": "KB-LOVOL-TE-SM034-PM-015",
+    "prefix": "KB-LOVOL-TE-SM034-PM-015",
+    "page": "62",
+    "answerTerms": [
+      "800小时",
+      "气门间隙",
+      "作业点数",
+      "实装发动机"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+    "expected": "KB-LOVOL-TE-SM034-PM-016",
+    "prefix": "KB-LOVOL-TE-SM034-PM-016",
+    "page": "63",
+    "answerTerms": [
+      "低于5℃",
+      "预热",
+      "少于1个月",
+      "不足100小时",
+      "超过1个月",
+      "第6章"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2换发动机机油，油底壳两边都有螺塞，只拧一边放油够吗？",
+    "expected": "KB-DF-G2-DEVONN-MT-001",
+    "prefix": "KB-DF-G2-DEVONN-MT-001",
+    "page": "52",
+    "answerTerms": [
+      "停机",
+      "左、右两只",
+      "旧机油排净",
+      "机油尺上刻线"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2柴油软管才用了一年就有老化裂口，得等满两年才换吗？卡箍要一起换吗？",
+    "expected": "KB-DF-G2-DEVONN-MT-002",
+    "prefix": "KB-DF-G2-DEVONN-MT-002",
+    "page": "50",
+    "answerTerms": [
+      "每两年",
+      "卡箍一起更换",
+      "提前更换",
+      "停机",
+      "燃油系统排气"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2半年只干了60小时，水箱软管卡箍现在就该查，还是等到150小时？",
+    "expected": "KB-DF-G2-DEVONN-MT-003",
+    "prefix": "KB-DF-G2-DEVONN-MT-003",
+    "page": "54",
+    "answerTerms": [
+      "约每150工作小时",
+      "不超过150小时",
+      "每6个月",
+      "重新紧固"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2504",
+    "identity": "",
+    "query": "我的 7M-2504 整机号 100001，随车册是 OMAL249107。换 DEF 配量单元滤清器，工具哪一端插进去才算卡牢？螺纹和新 O 型圈分别用什么处理？装回滤清器盖和两组螺栓时，先后顺序和扭矩分别是多少？",
+    "eligible": true,
+    "expected": "KB-JD-8RG4-OMTA30801-G3-CN-366",
+    "prefix": "KB-JD-8RG4-OMTA30801-G3-CN-366",
+    "page": "408",
+    "answerTerms": [
+      "黑色端",
+      "25 牛米",
+      "23 牛米",
+      "O 型圈"
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6R-2304",
+    "identity": "",
+    "query": "我的 6R-2304 随车册是 OML227172 E6。发动机搭铁线的固定螺钉还挺紧，线本身已破损，这根线怎么处理？六缸照片上有两个箭头，是不是查完这两处就行？",
+    "eligible": true,
+    "expected": "KB-JD-6M-20261013-033",
+    "prefix": "KB-JD-6M-20261013-033",
+    "page": "320",
+    "answerTerms": [
+      "磨损",
+      "固定螺钉",
+      "更换",
+      "所有",
+      "LX364513",
+      "LX364514"
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2304",
+    "identity": "",
+    "query": "我的 7M-2504 整机号 100001，随车册是 OMAL249107。换 DEF 配量单元滤清器，工具哪一端插进去才算卡牢？螺纹和新 O 型圈分别用什么处理？装回滤清器盖和两组螺栓时，先后顺序和扭矩分别是多少？",
+    "eligible": false,
+    "expected": null,
+    "prefix": "KB-JD-8RG4-OMTA30801-G3-CN-366",
+    "page": "408",
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "25 牛米",
+      "23 牛米"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+    "page": "61",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "油位",
+      "多尘",
+      "油面",
+      "200小时",
+      "油盆"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "page": "61",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "30分钟",
+      "吸油盘",
+      "机油滤网",
+      "更换机油滤清器"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "page": "62",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "50小时",
+      "主销油杯",
+      "400小时",
+      "1600小时",
+      "主传动和最终传动"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+    "page": "62",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "200小时",
+      "更换柴油滤清器滤芯",
+      "800小时",
+      "清洗燃油箱及其滤器"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "page": "61",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "50小时",
+      "手指",
+      "15～20毫米"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+    "page": "62",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "800小时",
+      "清洗散热器",
+      "1600小时",
+      "采用防冻液",
+      "更换防冻液"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "page": "80",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "29.4～49.0 N",
+      "15±3 mm",
+      "跨中",
+      "固定螺母"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "page": "80",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "图5-19",
+      "左前方",
+      "上下刻线之间",
+      "机油尺"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "page": "80",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "50～60 ℃",
+      "图5-20",
+      "放油螺塞",
+      "不同等级"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "雷沃TE254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+    "page": "81",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "左前侧",
+      "纸质滤芯",
+      "禁止清洗",
+      "200 小时"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+    "page": "81",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "左下方",
+      "200 小时",
+      "整体更换",
+      "固定牢靠"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "雷沃TE354确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "page": "81",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "前驱动桥壳",
+      "油尺",
+      "刻度范围",
+      "A"
+    ]
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "",
+    "query": "雷沃TE304四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+    "eligible": true,
+    "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "prefix": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "page": "81",
+    "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "answerTerms": [
+      "主传动",
+      "最终传动",
+      "A",
+      "B",
+      "溢出"
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "约翰迪尔 8245R，欧洲版 OMRE314063 D1，整机号 016001。实车已装后窗玻璃清洗泵。仪表显示 VLC 522311.5。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "130-36",
+    "answerTerms": [
+      "后窗玻璃清洗泵电流偏低。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VCI 522311.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522310.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 1550.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "",
+    "query": "中国版，参考手册 OMRE578526，版次 K5，整机号 004001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.06，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "约翰迪尔 8270R，欧洲版 OMRE314063 D1，整机号 016001。实车已装后窗玻璃清洗泵。仪表显示 VLC 522311.6。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "130-36",
+    "answerTerms": [
+      "后窗玻璃清洗泵故障。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VCI 522311.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522310.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 1550.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "",
+    "query": "中国版，参考手册 OMRE578526，版次 K5，整机号 004001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522311.06，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "约翰迪尔 8295R，欧洲版 OMRE314063 D1，整机号 016001。实车已装前风窗玻璃清洗泵。仪表显示 VLC 522312.5。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "130-36",
+    "answerTerms": [
+      "前风窗玻璃清洗泵电路电流偏低。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VCI 522312.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522310.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 1550.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "",
+    "query": "中国版，参考手册 OMRE578526，版次 K5，整机号 004001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.06，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "约翰迪尔 8320R，欧洲版 OMRE314063 D1，整机号 016001。实车已装前风窗玻璃清洗泵。仪表显示 VLC 522312.6。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "130-36",
+    "answerTerms": [
+      "前风窗玻璃清洗泵故障。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后窗玻璃清洗泵。仪表报码 VLC 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VCI 522312.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522310.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 1550.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "",
+    "query": "中国版，参考手册 OMRE578526，版次 K5，整机号 004001，实机装有前风窗玻璃清洗泵。仪表报码 VLC 522312.06，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-WASHER-PUMP",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6R-2304",
+    "identity": "",
+    "query": "我的 6R-2304 随车册是 OML227172 E6，装了图里的 III 类牵引杆。到 100 工时，B、C、D、E 各有几颗、每颗紧到多少？怎么从图上认出两颗一组的 D 和 E？",
+    "eligible": true,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "220C-2",
+    "answerTerms": [
+      "100 工时",
+      "B 组",
+      "490 牛米",
+      "C 组",
+      "D 组",
+      "70 牛米",
+      "E 组",
+      "610 牛米",
+      "LX364409",
+      "LX364405"
+    ],
+    "source": "SRC-JD-6R2304-OML227172-E6-CN"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "旧版 6M OMAL232272 的图 LX364405 也是底部 E 两颗，II 类重负荷型能各拧到 610 牛米吗？",
+    "eligible": false,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6R-2304",
+    "identity": "",
+    "query": "同车 60F-1 图 LX515351 的 B 要各拧 490 牛米吗？我刚换了牵引杆长度。",
+    "eligible": false,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6R-2304",
+    "identity": "",
+    "query": "我的改装拖车悬挂架，导轨固定到动力输出轴壳体的灰色螺钉，按左栏 C 的 610 牛米还是右栏的 475 牛米？",
+    "eligible": false,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6R-2304",
+    "identity": "",
+    "query": "铭牌写三点悬挂为 III 类，手头只有机型，牵引杆类别和底部结构没看，能确定那两颗螺钉的扭矩吗？",
+    "eligible": false,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6R-2304",
+    "identity": "",
+    "query": "这一页的四组牵引杆固定螺钉，是否也照上一页调后轮轮距的 3 小时、10 小时、首周每天做一遍？",
+    "eligible": false,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2304",
+    "identity": "",
+    "query": "我的 7M-2304 用 OMAL249107，三类牵引杆的底图有 E 和 F，但 6R 图只标 E，按哪张图看？",
+    "eligible": false,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2304(G4)",
+    "identity": "",
+    "query": "铭牌写 8R-2304(G4)，没找到牵引装置的图，凭 2304 这四位数字能用这组扭矩吗？",
+    "eligible": false,
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "",
+    "answerTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2的前束怎么量？轮心处量出的前距和后距该差多少，横拉杆哪端要锁紧？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-001",
+    "prefix": "KB-DF-G2-DEVONN-SVC-001",
+    "page": "印刷第35",
+    "answerTerms": [
+      "轮心",
+      "后距比前距大 5～8 mm",
+      "两端螺母"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6的前轮前束也要把后距调到比前距大5～8毫米吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-001",
+    "prefix": "KB-DF-G2-DEVONN-SVC-001",
+    "page": "印刷第35",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2四驱前桥装中央主传动，应该选哪两组垫片？齿侧间隙和差速器轴承预紧力量到多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-002",
+    "prefix": "KB-DF-G2-DEVONN-SVC-002",
+    "page": "印刷第37",
+    "answerTerms": [
+      "垫片15",
+      "垫片11",
+      "0.16～0.32 mm",
+      "100～150 N"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6四驱前桥中央主传动也按0.16～0.32毫米、两端轴承100～150牛装吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-002",
+    "prefix": "KB-DF-G2-DEVONN-SVC-002",
+    "page": "印刷第37",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2四驱前桥中间齿轮和最终传动调整用的是同一组垫片吗？两处的齿侧间隙和印痕怎么验？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-003",
+    "prefix": "KB-DF-G2-DEVONN-SVC-003",
+    "page": "印刷第37",
+    "answerTerms": [
+      "垫片1调整",
+      "垫片13调整",
+      "0.16～0.30 mm",
+      "略偏小端"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6四驱前桥中间齿轮和最终传动都用0.16～0.30毫米、垫片1和13来调吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-003",
+    "prefix": "KB-DF-G2-DEVONN-SVC-003",
+    "page": "印刷第37",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2换装BZZ1-E80转向器后转向轴发卡，装配间隙和轴向窜动各该留多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-004",
+    "prefix": "KB-DF-G2-DEVONN-SVC-004",
+    "page": "印刷第38",
+    "answerTerms": [
+      "同轴",
+      "0.5～1.0 mm",
+      "少量轴向窜动"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6换转向器后发卡，也要按0.5～1.0毫米留转向轴装配间隙吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-004",
+    "prefix": "KB-DF-G2-DEVONN-SVC-004",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2的转向液压管路更换后怎么防污染？BZZ1-E80转向油路滤油器的过滤精度要求是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-005",
+    "prefix": "KB-DF-G2-DEVONN-SVC-005",
+    "page": "印刷第38",
+    "answerTerms": [
+      "清洗全部转向液压管路",
+      "优于 30 μm"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6的转向滤芯只要优于30微米就可从这本DEVONN说明书直接选型吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-005",
+    "prefix": "KB-DF-G2-DEVONN-SVC-005",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2全液压转向油温70度，落在正常工作区间里吗？手册列的整个油温范围是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-006",
+    "prefix": "KB-DF-G2-DEVONN-SVC-006",
+    "page": "印刷第38",
+    "answerTerms": [
+      "30～60 ℃",
+      "−20～80 ℃",
+      "70 ℃ 已高于正常工作区间"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6的转向油温70度，可以直接按DEVONN无后缀版的30～60度判定吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-006",
+    "prefix": "KB-DF-G2-DEVONN-SVC-006",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2着车有助力时方向盘明显发沉、偶尔发卡，正常转动力矩是多少，还能硬扳吗？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-007",
+    "prefix": "KB-DF-G2-DEVONN-SVC-007",
+    "page": "印刷第38",
+    "answerTerms": [
+      "4～5 N·m",
+      "停止强行转动",
+      "排除故障"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6着车时方向盘发卡，能用DEVONN旧款的4～5牛米做操纵力矩检验吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-007",
+    "prefix": "KB-DF-G2-DEVONN-SVC-007",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2后桥小齿轮轴承换好后，主动锥齿轮的转动力矩要量到多少？两只锁紧螺母最后怎么锁住？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-008",
+    "prefix": "KB-DF-G2-DEVONN-SVC-008",
+    "page": "印刷第41",
+    "answerTerms": [
+      "螺母2",
+      "1.176～1.764 N·m",
+      "止动垫圈3"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6换后桥小齿轮轴承，能照无后缀G2手册的1.176～1.764牛米验收吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-008",
+    "prefix": "KB-DF-G2-DEVONN-SVC-008",
+    "page": "印刷第41",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2后桥大锥齿轮需向右移又要保持轴承预紧，该怎样挪两侧垫片？本册的大锥齿轮轴承预紧力矩是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-009",
+    "prefix": "KB-DF-G2-DEVONN-SVC-009",
+    "page": "印刷第42",
+    "answerTerms": [
+      "垫片7",
+      "向加垫片的一侧移动",
+      "1.2～1.8 N·m"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6的后桥大锥齿轮也向加垫侧移动、轴承预紧也是1.2～1.8牛米吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-009",
+    "prefix": "KB-DF-G2-DEVONN-SVC-009",
+    "page": "印刷第42",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2后桥主传动涂色后，要检查哪只齿轮的接触印痕，是偏大端还是小端？合适的齿侧间隙是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-010",
+    "prefix": "KB-DF-G2-DEVONN-SVC-010",
+    "page": "印刷第42",
+    "answerTerms": [
+      "大锥齿轮凸面或凹面",
+      "略偏齿的小端",
+      "0.15～0.30 mm"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6后桥主传动也可沿用无后缀G2的接触印痕和0.15～0.30毫米侧隙吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-010",
+    "prefix": "KB-DF-G2-DEVONN-SVC-010",
+    "page": "印刷第42",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2的连杆式双作用离合器放在飞轮上调，三个分离杠杆端头到飞轮端面的高度多少，允许的共面误差多大？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-011",
+    "prefix": "KB-DF-G2-DEVONN-SVC-011",
+    "page": "印刷第34",
+    "answerTerms": [
+      "件3螺栓",
+      "100 mm",
+      "0～0.20 mm",
+      "件4螺母"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6离合器分离杠杆的飞轮端面高度也允许按100毫米、共面误差0.20毫米调吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-011",
+    "prefix": "KB-DF-G2-DEVONN-SVC-011",
+    "page": "印刷第34",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2双作用离合器踏板自由行程要调到多少？拉杆调好后还要查分离轴承的什么间隙？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-012",
+    "prefix": "KB-DF-G2-DEVONN-SVC-012",
+    "page": "印刷第35",
+    "answerTerms": [
+      "件11拉杆",
+      "36±2 mm",
+      "2±0.5 mm",
+      "先后分离"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6双作用离合器踏板也可用36±2毫米和分离轴承间隙2±0.5毫米直接验收吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-012",
+    "prefix": "KB-DF-G2-DEVONN-SVC-012",
+    "page": "印刷第35",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2的变速箱和液压系统共用油，油尺应该怎么读？整箱容量多少，换油时吸油管端的滤清器怎么办？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-013",
+    "prefix": "KB-DF-G2-DEVONN-SVC-013",
+    "page": "印刷第51",
+    "answerTerms": [
+      "油尺上刻线",
+      "25 L",
+      "箱体后部",
+      "旋装式液压滤清器"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6的变速箱也一定是25升，且只配同一款旋装式吸油滤清器吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-013",
+    "prefix": "KB-DF-G2-DEVONN-SVC-013",
+    "page": "印刷第51",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2四驱前桥换油，如果只打开桥壳底部够吗？左右轮边齿轮箱和加油螺塞要怎样处理？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-014",
+    "prefix": "KB-DF-G2-DEVONN-SVC-014",
+    "page": "印刷第52",
+    "answerTerms": [
+      "前桥壳底部",
+      "左轮边齿轮箱",
+      "右轮边齿轮箱",
+      "打开加油螺塞"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6四驱前桥能无需核对桥型，就按无后缀G2这三处放油螺塞换油吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-014",
+    "prefix": "KB-DF-G2-DEVONN-SVC-014",
+    "page": "印刷第52",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2前胎侧标28×9-15工业胎，每天检查时规定气压是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [
+      "28×9-15 工业前胎",
+      "400 kPa"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6配28×9-15工业前胎，能直接照无后缀G2本册充400千帕吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2装6.00-12前胎，第7.6节列多少千帕？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [
+      "6.00-12 前胎",
+      "220～250 kPa"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2前轮胎侧写7.5-16，按本册规定胎压在哪个区间？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [
+      "7.5-16 前胎",
+      "160～220 kPa"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "约翰迪尔 8245R，欧洲版 OMRE314063 D1，整机号 016001。实车已装辅助制动系统。仪表显示 BRC 522280.0。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "130-5",
+    "answerTerms": [
+      "辅助制动压力高于预期。发动机运转时把车辆置于驻车挡，往返操作辅助制动杆，再重新起动发动机，观察能否恢复。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有辅助制动系统。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有辅助制动系统。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有辅助制动系统。仪表报码 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 BRC 522280.0，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "约翰迪尔 8270R，欧洲版 OMRE314063 D1，整机号 016001。实车已装辅助制动系统。仪表显示 BRC 522280.1。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "130-5",
+    "answerTerms": [
+      "辅助制动压力低于预期。发动机运转时把车辆置于驻车挡，往返操作辅助制动杆，再重新起动发动机，观察能否恢复。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有辅助制动系统。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有辅助制动系统。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有辅助制动系统。仪表报码 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有辅助制动系统。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 BRC 522280.1，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "prefix": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "约翰迪尔 8295R，欧洲版 OMRE314063 D1，整机号 016001。实车已装后悬挂。仪表显示 HCC 2602.18。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "130-16",
+    "answerTerms": [
+      "液压油液位过低。原表要求检查液压油位。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有后悬挂。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有后悬挂。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有后悬挂。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后悬挂。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有后悬挂。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有后悬挂。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后悬挂。仪表报码 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有后悬挂。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 HCC 2602.18，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "prefix": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "约翰迪尔 8320R，欧洲版 OMRE314063 D1，整机号 016001。实车已装JDLink。仪表显示 JDL 237.2。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "130-17",
+    "answerTerms": [
+      "JDLink 注册异常，车辆识别信息无效。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有JDLink。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有JDLink。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有JDLink。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有JDLink。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有JDLink。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 JDL 237.2，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "约翰迪尔 8345R，欧洲版 OMRE314063 D1，整机号 016001。实车已装JDLink。仪表显示 JDL 237.13。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "130-17",
+    "answerTerms": [
+      "JDLink 尚未收到车辆识别信息。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有JDLink。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有JDLink。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有JDLink。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有JDLink。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有JDLink。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 JDL 237.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "约翰迪尔 8245R，欧洲版 OMRE314063 D1，整机号 016001。实车已装JDLink。仪表显示 JDL 237.19。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "130-17",
+    "answerTerms": [
+      "JDLink 的车辆识别信息与 JDLink 网站登记的信息不一致。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有JDLink。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有JDLink。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有JDLink。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有JDLink。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有JDLink。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8245R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 JDL 237.19，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "约翰迪尔 8270R，欧洲版 OMRE314063 D1，整机号 016001。实车已装JDLink。仪表显示 JDL 523821.13。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "130-17",
+    "answerTerms": [
+      "JDLink 注册异常，车辆识别信息不唯一。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有JDLink。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有JDLink。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8270R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 JDL 523821.13，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "约翰迪尔 8295R，欧洲版 OMRE314063 D1，整机号 016001。实车已装JDLink。仪表显示 JDL 523821.31。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "130-17",
+    "answerTerms": [
+      "JDLink 登记信息与本机不匹配。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000，实机装有JDLink。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，实机装有JDLink。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001，实机装有JDLink。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8295R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 JDL 523821.31，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "prefix": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "约翰迪尔 8320R，欧洲版 OMRE314063 D1，整机号 016001。实车确实报告该完整代码。仪表显示 VLC 522620.5。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "130-36",
+    "answerTerms": [
+      "喇叭电路电流偏低。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000。仪表报码 VLC 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1。仪表报码 VLC 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001。仪表报码 VLC 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001。仪表报码 VLC 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001。仪表报码 VLC 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8320R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522620.5，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "约翰迪尔 8345R，欧洲版 OMRE314063 D1，整机号 016001。实车确实报告该完整代码。仪表显示 VLC 522620.6。请说明故障对象和本行要求的处理。",
+    "eligible": true,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "130-36",
+    "answerTerms": [
+      "喇叭电路电流偏高。"
+    ],
+    "source": "SRC-JD-8R-OMRE314063-D1-EU"
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016000。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R-2704(G4)",
+    "identity": "",
+    "query": "中国版，参考手册 OMTA30801，版次 G3，整机号 016001。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE578526，版次 K5，整机号 016001。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，整机号 016001。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8345R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "8R",
+    "identity": "",
+    "query": "欧洲版，参考手册 OMRE314063，版次 D1，整机号 016001。仪表报码 VLC 522620.6，这是什么故障？",
+    "eligible": false,
+    "expected": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "prefix": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT",
+    "page": "",
+    "answerTerms": [],
+    "source": null
+  }
+]

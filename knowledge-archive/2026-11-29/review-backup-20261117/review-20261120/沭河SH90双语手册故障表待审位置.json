@@ -1,0 +1,1233 @@
+{
+  "sha256": "2eab2d91fb504bbeecc61710c4216f392ff33795b41b366d8e46568f4d0af9a4",
+  "pages": 204,
+  "bytes": 9226057,
+  "url": "https://www.agrison.com.au/wp-content/uploads/2018/06/Agrison-CDF-80HP-CDF-100HP-Operation-Manual.pdf",
+  "matching_sources": [],
+  "page_range": [
+    119,
+    136
+  ],
+  "table_inventory": [
+    {
+      "page": 119,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.6,
+            404.31,
+            529.31,
+            436.2
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.6,
+            436.2,
+            529.31,
+            639.61
+          ],
+          "cells_sha256": "c2c484993583a291ff93872cc1e0ee8c021adffa4d4708b59383b2f2e9ff886d",
+          "subject": "离合器打滑",
+          "compare_ids": [
+            "KB-WZ-TSME-0298",
+            "KB-JD-5E-D0-092",
+            "KB-NH-WM25-20261013-080"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 120,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.91,
+            93.75,
+            543.68,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.91,
+            125.64,
+            543.68,
+            282.3
+          ],
+          "cells_sha256": "64242e9efaa8a3826ca71036f7c128fb21a9d02cbb98015e798c201fb1d631e2",
+          "subject": "离合器分离不彻底挂档有响声",
+          "compare_ids": [
+            "KB-WZ-TSME-0299",
+            "KB-YTO-EBUY-LXFL-003",
+            "KB-YTO-EBUY-LGFL-002"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.91,
+            282.3,
+            543.68,
+            470.06
+          ],
+          "cells_sha256": "85e193f1e221eb8e45bec342324e8e88bd15d1e936c7344de81cbe36bdda9d03",
+          "subject": "拖拉机起步时抖动",
+          "compare_ids": [
+            "KB-WZ-TSME-0300",
+            "KB-YTO-EBUY-LXFL-002",
+            "KB-YTO-EBUY-LGFL-001"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 120,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.91,
+            531.81,
+            543.68,
+            563.7
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.91,
+            563.7,
+            543.68,
+            751.45
+          ],
+          "cells_sha256": "74dad8c31dd1920be6dd1867ee398fb86e41de36a11937a9ba6c29956b613343",
+          "subject": "挂档困难或挂不上档",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-004",
+            "KB-YTO-EBUY-LGFL-003",
+            "KB-YTO-EBUY-LDFL-007"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 121,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.59,
+            86.43,
+            529.37,
+            118.32
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.59,
+            118.32,
+            529.37,
+            368.4
+          ],
+          "cells_sha256": "17663cd8d031e1444ddfabb1c9c3c34ad818091c1a57abd802ee2ce1858a85c0",
+          "subject": "自动脱档",
+          "compare_ids": [
+            "KB-WZ-TSME-0302"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            50.59,
+            368.4,
+            529.37,
+            540.54
+          ],
+          "cells_sha256": "748237cb623ed7f7f78cf847a0ca79b5cedac33924a0f7c9743d87cc32b6f6f3",
+          "subject": "乱档",
+          "compare_ids": [
+            "KB-WZ-TSME-0303"
+          ]
+        },
+        {
+          "row": 4,
+          "header": false,
+          "rect": [
+            50.59,
+            540.54,
+            529.37,
+            666.07
+          ],
+          "cells_sha256": "49960ebdebc0b095204d1b2b5313c224995c2bae4fea896808aefa3ee4ce3999",
+          "subject": "变速箱底部检查窗盖处漏油",
+          "compare_ids": [
+            "KB-WZ-TSME-0304",
+            "KB-LOVOL-TD-TL2-SM-02-EN-007",
+            "KB-WD-WF22-FT-003"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 122,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.91,
+            93.75,
+            543.68,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.91,
+            125.64,
+            543.68,
+            282.37
+          ],
+          "cells_sha256": "7db0240c4db7d6bef163fbac5f77e01bc4a5b78f7300a82e70660c2d6fd41976",
+          "subject": "变速箱内有杂音或敲击声",
+          "compare_ids": [
+            "KB-WZ-TSME-0305",
+            "KB-WD-WF22-FT-004",
+            "KB-WT-TT-20261014-R100-019"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 122,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.91,
+            344.07,
+            543.68,
+            375.96
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.91,
+            375.96,
+            543.68,
+            594.84
+          ],
+          "cells_sha256": "3f4c9e7f7053e11da7cb0fb284adeafc44b01bfed2bb4d4d6ec024b5891f0055",
+          "subject": "中央传动噪音增大",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-007",
+            "KB-YTO-EBUY-LGFL-007",
+            "KB-YTO-EBUY-LDFL-011"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.91,
+            594.84,
+            543.68,
+            704.59
+          ],
+          "cells_sha256": "d55c46b137847d10b63c72b7e77e7e1110cb7ee6e6c0d651efe3da2b8f3759a8",
+          "subject": "小圆锥齿轮轴承和差速器轴承过热",
+          "compare_ids": [
+            "KB-WZ-TSME-0307",
+            "KB-WD-WF22-FT-006",
+            "KB-WT-TT-20261013-C3-009"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 123,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.62,
+            86.43,
+            529.33,
+            118.32
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.62,
+            118.32,
+            529.33,
+            212.4
+          ],
+          "cells_sha256": "be98382009a396be24c74bb27a74f385ffb390910a9edb9c5d37dab63eb3072b",
+          "subject": "最终传动声音异常",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-009",
+            "KB-YTO-EBUY-LGFL-008",
+            "KB-YTO-EBUY-LDFL-012"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            50.62,
+            212.4,
+            529.33,
+            400.08
+          ],
+          "cells_sha256": "6a8201f58d88e9666f644341ef0c169ddf57baa1337941979fa0c2f418ab3ea7",
+          "subject": "制动失灵",
+          "compare_ids": [
+            "KB-WZ-TSME-0309",
+            "KB2000-20261015-WDWF21-103"
+          ]
+        },
+        {
+          "row": 4,
+          "header": false,
+          "rect": [
+            50.62,
+            400.08,
+            529.33,
+            634.81
+          ],
+          "cells_sha256": "1d5ac076455ded39537a4e545099b35d47544277f955e8b7a96dd381afbfe5b8",
+          "subject": "制动时拖拉机跑偏",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-010",
+            "KB-YTO-EBUY-LGFL-009",
+            "KB-YTO-EBUY-LDFL-013"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 123,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.62,
+            697.65,
+            529.33,
+            729.61
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        }
+      ]
+    },
+    {
+      "page": 124,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.96,
+            93.75,
+            543.62,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.96,
+            125.64,
+            543.62,
+            391.5
+          ],
+          "cells_sha256": "4b7c03bca1f7dbadca4cbc7498db0f9a2ce93dd63d0a1d742ed52c9f8463db25",
+          "subject": "前轮胎磨损严重",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-011",
+            "KB-WZ-TSME-0311",
+            "LV-TG-001"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.96,
+            391.5,
+            543.62,
+            594.86
+          ],
+          "cells_sha256": "f9ec0159fbd67c2710fd8d84c04875ad065bef4e381eabc542b7c85a4648250e",
+          "subject": "前轮摆动",
+          "compare_ids": [
+            "LV-TG-002",
+            "KB-WZ-TSME-0312",
+            "KB-WD-WF-008"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 125,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.61,
+            86.43,
+            529.3,
+            118.32
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.61,
+            118.32,
+            529.3,
+            321.6
+          ],
+          "cells_sha256": "2a052cdf16d437f11bc8936c7f0a3d424380bb5547bc506193a9547cb7b1d0e4",
+          "subject": "噪声大四轮驱动型拖拉机",
+          "compare_ids": [
+            "KB-WZ-TSME-0313",
+            "KB-WZ-TSME-0315",
+            "KB-WZ-TSME-0314"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            50.61,
+            321.6,
+            529.3,
+            431.34
+          ],
+          "cells_sha256": "036dc4d737165eec588f5bbf3b97b947669711f4c015ed5c568db34b0a9a222f",
+          "subject": "传动轴及护套发热四轮驱动型拖拉机",
+          "compare_ids": [
+            "KB-WZ-TSME-0314",
+            "KB2000-20261015-WDWF21-105",
+            "KB-WZ-TSME-0313"
+          ]
+        },
+        {
+          "row": 4,
+          "header": false,
+          "rect": [
+            50.61,
+            431.34,
+            529.3,
+            525.68
+          ],
+          "cells_sha256": "d4e5eada9cd0dc8d58195ef28feed1d498f8ddb4a8b638aa456d1864bc62a36d",
+          "subject": "分动箱噪声大四轮驱动型拖拉机",
+          "compare_ids": [
+            "KB-WZ-TSME-0315",
+            "KB-WZ-TSME-0313",
+            "KB-WT-TT-20261014-R100-043"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 125,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.61,
+            588.51,
+            529.3,
+            620.42
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        }
+      ]
+    },
+    {
+      "page": 126,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.98,
+            93.9,
+            543.66,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.98,
+            125.64,
+            543.66,
+            329.04
+          ],
+          "cells_sha256": "5d82cdaa6c5f41e381eba3ede8275df83d8bf281cfa3840c666bfb932aa040b3",
+          "subject": "漏油",
+          "compare_ids": [
+            "KB-WZ-TSME-0316"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 127,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.63,
+            86.43,
+            529.33,
+            118.32
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.63,
+            118.32,
+            529.33,
+            633.68
+          ],
+          "cells_sha256": "ab8bbeae5a51d9c03297898a59ebec9f15392e02757645438f6d21eaa762cdeb",
+          "subject": "转向沉重",
+          "compare_ids": [
+            "KB-WZ-TSME-0317",
+            "KB2000-20261015-WDWF21-107",
+            "TF1000-YTOLX-104"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.96,
+            93.75,
+            543.67,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.96,
+            125.64,
+            543.67,
+            282.24
+          ],
+          "cells_sha256": "38ea5aac4f3610f25987d58b18bba8187ec6f0fd166876e7ed7d392a7ca98cea",
+          "subject": "转向失灵",
+          "compare_ids": [
+            "KB-WZ-TSME-0318",
+            "KB-JD-5E-D0-095",
+            "KB-JD-6B-L1-047"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.96,
+            282.24,
+            543.67,
+            485.52
+          ],
+          "cells_sha256": "290c29d7f7e811201a2f509db872a2f54de0ead28e472ac040458958be761d6c",
+          "subject": "无人力转向",
+          "compare_ids": [
+            "KB-WZ-TSME-0319",
+            "KB-YTO-EBUY-WFAQ-031",
+            "TF1000-YTOLF-117"
+          ]
+        },
+        {
+          "row": 4,
+          "header": false,
+          "rect": [
+            64.96,
+            485.52,
+            543.67,
+            657.74
+          ],
+          "cells_sha256": "492736c6fb5e8643d08b13082c503b9850e1016484ec59721507028c4a58a2d2",
+          "subject": "转向不灵敏",
+          "compare_ids": [
+            "KB-WZ-TSME-0320",
+            "KB-JD-5E-D0-094",
+            "KB-YTO-EBUY-WFAQ-032"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 128,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.96,
+            719.43,
+            543.67,
+            751.4
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        }
+      ]
+    },
+    {
+      "page": 129,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.63,
+            86.43,
+            529.27,
+            118.32
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.63,
+            118.32,
+            529.27,
+            602.47
+          ],
+          "cells_sha256": "c530f3247b88c3908b114b6721c100dede1bce0483bf5174f33693f7645d9a0f",
+          "subject": "不论轻重负荷均不能提升",
+          "compare_ids": [
+            "KB-WZ-TSME-0321",
+            "KB-WT-TT-20261013-C3-021",
+            "KB-WT-TT-20261014-R100-058"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 130,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.97,
+            93.75,
+            543.62,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.97,
+            125.64,
+            543.62,
+            344.7
+          ],
+          "cells_sha256": "90129bea4c19e0d4ed215a536b6885d9e6e4331df1fd060f9bec82f0858998c1",
+          "subject": "轻负荷提升重负荷下不能提升或提升缓慢",
+          "compare_ids": [
+            "KB-WZ-TSME-0322",
+            "KB-YTO-EBUY-WFAQ-012",
+            "TF1000-JD6B-024"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.97,
+            344.7,
+            543.62,
+            485.58
+          ],
+          "cells_sha256": "70e9f9f2b27661168afc3acf2c9a817425c70d99f1a58edcf75dbb72f6e559bc",
+          "subject": "农具提升过程抖动提升缓慢",
+          "compare_ids": [
+            "KB-WZ-TSME-0323",
+            "KB-YTO-EBUY-LXFL-014",
+            "KB-YTO-EBUY-LGFL-016"
+          ]
+        },
+        {
+          "row": 4,
+          "header": false,
+          "rect": [
+            64.97,
+            485.58,
+            543.62,
+            735.8
+          ],
+          "cells_sha256": "3e9382c296ee20c5e76c584f1fe4cf2130dfba6cb553aabc2dd65eb34989e7dd",
+          "subject": "农具提升后频繁点头发动机熄火后静沉降快",
+          "compare_ids": [
+            "KB-WZ-TSME-0324",
+            "KB-WT-TT-20261013-C3-024",
+            "KB-YTO-EBUY-WFAQ-011"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.61,
+            86.43,
+            529.29,
+            118.32
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.61,
+            118.32,
+            529.29,
+            254.7
+          ],
+          "cells_sha256": "ab9028981e706b1267204769a768a007b2737653180b60c301e59814829343d0",
+          "subject": "手柄在提升位置时分配器处发出尖锐响声",
+          "compare_ids": [
+            "KB-WT-TT-20261014-R100-066",
+            "KB-WT-TT-20261013-C3-025",
+            "KB-ISEKI-TJ75-0708-01-100-EN-021"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            50.61,
+            254.7,
+            529.29,
+            504.92
+          ],
+          "cells_sha256": "3d5d79ba6d7979a1caaed2fc03c79c47e4a05a87b0e3b1597b0675233f36802d",
+          "subject": "缸头无液压输出或输出无力",
+          "compare_ids": [
+            "KB-WZ-TSME-0325",
+            "KB-WT-TT-20261013-C3-026",
+            "KB-WT-TT-20261014-R100-067"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 131,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.61,
+            568.71,
+            529.29,
+            600.74
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": false,
+          "rect": [
+            50.98,
+            93.75,
+            529.64,
+            297.24
+          ],
+          "cells_sha256": "aaee5b23cbd2745c83041da879cd60c6b1bb81fc9a9b1f4c191c677c81fd13cd",
+          "subject": "气压不足",
+          "compare_ids": [
+            "KB-WZ-TSME-0326",
+            "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-016"
+          ]
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.98,
+            297.24,
+            529.64,
+            375.9
+          ],
+          "cells_sha256": "80e1abf0047bcba9f05de4d58d1fd214a10ec99fa76d0fe3006b0ddf308c1237",
+          "subject": "断气刹车阀不回",
+          "compare_ids": [
+            "KB2000-20261015-WDWF22-111",
+            "KB2000-20261015-WDWF21-110",
+            "KB2000-20261015-WDWF22-112"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            50.98,
+            375.9,
+            529.64,
+            454.45
+          ],
+          "cells_sha256": "17890eb798f373aa651ff54fa608ba3242c861f2aa22fe6400ec1e87419ea88c",
+          "subject": "断气刹车阀不排气",
+          "compare_ids": [
+            "KB2000-20261015-WDWF22-112",
+            "KB-WZ-TSME-0328",
+            "KB2000-20261015-WDWF22-111"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 132,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            50.98,
+            562.95,
+            529.64,
+            594.84
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.98,
+            594.84,
+            529.64,
+            782.59
+          ],
+          "cells_sha256": "7fb339982850a19861da9c993bb6db15e37f7324940408a2e30bdd68db3fc5cc",
+          "subject": "起动电动机不运转",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-019",
+            "KB-YTO-EBUY-LGFL-021",
+            "KB-YTO-EBUY-LDFL-025"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 133,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": false,
+          "rect": [
+            50.61,
+            97.95,
+            529.29,
+            194.76
+          ],
+          "cells_sha256": "765646955c2dae2149469c474be444766280315205f04b2e7b4b9db0776b04ea",
+          "subject": null,
+          "compare_ids": []
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.61,
+            194.76,
+            529.29,
+            491.7
+          ],
+          "cells_sha256": "28bfe77290427f6bf292d018f90d9e6aedde4c76ffae744ed0615126210dcc3d",
+          "subject": "起动电动机起动无力不能起动发动机",
+          "compare_ids": [
+            "KB-WZ-TSME-0330",
+            "KB-WT-TT-20261013-C3-031",
+            "KB-JD-JD5-OMSJ16405-E5-CN-200"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            50.61,
+            491.7,
+            529.29,
+            726.37
+          ],
+          "cells_sha256": "71afe8fa74a36fe1077dd9426fe903283d0a1ddd5cd416fce83e4b5ef69c9aab",
+          "subject": "发动机已起动但起动电动机继续旋转发出尖锐的噪音",
+          "compare_ids": [
+            "KB-WZ-TSME-0331",
+            "KB-WT-TT-20261013-C3-032",
+            "KB-WT-TT-20261014-R100-080"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.96,
+            93.75,
+            543.62,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.96,
+            125.64,
+            543.62,
+            282.3
+          ],
+          "cells_sha256": "51b959ab92e9e580dafb79ed31c8ab21797a0971f48b80ef6af2f0eb206d22f7",
+          "subject": "发电机不发电",
+          "compare_ids": [
+            "KB-YTO-LF-20261013-B2-078",
+            "KB-WZ-TSME-0332",
+            "TF1000-YTOLF-139"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.96,
+            282.3,
+            543.62,
+            485.58
+          ],
+          "cells_sha256": "c8e6941fd9d8da93050dd049eb3c25d8411ad6f38d213735818783cd02d04cff",
+          "subject": "发电机充电不足",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-024",
+            "KB-YTO-EBUY-LGFL-026",
+            "KB-YTO-EBUY-LDFL-030"
+          ]
+        },
+        {
+          "row": 4,
+          "header": false,
+          "rect": [
+            64.96,
+            485.58,
+            543.62,
+            595.33
+          ],
+          "cells_sha256": "a66fe2139fd7baecd9f28c8a0afc4f001b45988811e789656e05f014a3d391f3",
+          "subject": "发电机充电电流过大易烧灯泡",
+          "compare_ids": [
+            "KB-WZ-TSME-0334",
+            "KB-WD-WF22-FT-019",
+            "TF1000-YTOLF-033"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 134,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.96,
+            657.09,
+            543.62,
+            688.99
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        }
+      ]
+    },
+    {
+      "page": 135,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": false,
+          "rect": [
+            50.57,
+            86.43,
+            529.34,
+            321.18
+          ],
+          "cells_sha256": "6e52a90adb8a47ef4832aeee3906ef9c57c12d04fabfa14ac90a2cc4e2acce26",
+          "subject": "蓄电池电量不足起动发动机困难",
+          "compare_ids": [
+            "KB-WZ-TSME-0337",
+            "TF1000-NHWM25-002",
+            "TF1000-NHWM25-001"
+          ]
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            50.57,
+            321.18,
+            529.34,
+            727.4
+          ],
+          "cells_sha256": "1f2133e04842bee376e228ec2127477093aca98142f7edab17dc33ebe0b4ee58",
+          "subject": null,
+          "compare_ids": []
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "table": 1,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.95,
+            93.75,
+            543.63,
+            125.64
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.95,
+            125.64,
+            543.63,
+            219.84
+          ],
+          "cells_sha256": "b7e2041d80887392f163a3af6cfc6a6cf43539e2c708b28a147ec113cfb2c07e",
+          "subject": "水温表指针总指低温",
+          "compare_ids": [
+            "KB-WT-TT-20261014-R100-090",
+            "KB-YTO-EBUY-LGFL-032",
+            "KB-YTO-EBUY-LDFL-036"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.95,
+            219.84,
+            543.63,
+            313.98
+          ],
+          "cells_sha256": "946ddcc1cf9542b85aee9666af2e17a2addeefe2f029922089e35958123bceb8",
+          "subject": "水温表指针总指高温",
+          "compare_ids": [
+            "KB-WT-TT-20261014-R100-092",
+            "KB-WT-TT-20261014-R100-091",
+            "KB-YTO-EBUY-LGFL-033"
+          ]
+        },
+        {
+          "row": 4,
+          "header": false,
+          "rect": [
+            64.95,
+            313.98,
+            543.63,
+            392.6
+          ],
+          "cells_sha256": "9b7708fe804b447e4eb8ef0c7c25fe8effb66df7994c776e1024bfdcdd1a99a7",
+          "subject": "油压或气压表指示不正常",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-032",
+            "KB-YTO-EBUY-LXFL-031",
+            "KB-YTO-EBUY-LGFL-034"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 136,
+      "table": 2,
+      "columns": 3,
+      "rows": [
+        {
+          "row": 1,
+          "header": true,
+          "rect": [
+            64.95,
+            454.35,
+            543.63,
+            486.18
+          ],
+          "cells_sha256": "0f33eeea8b938f66889a10d882a2057216524fa82d25610ce4737e20b0cc482c"
+        },
+        {
+          "row": 2,
+          "header": false,
+          "rect": [
+            64.95,
+            486.18,
+            543.63,
+            611.52
+          ],
+          "cells_sha256": "af54dac5503927471aa69ae9f9a0482986dbe6a1759e44e48c8b5ce3a2e726b6",
+          "subject": "前照灯无远近光",
+          "compare_ids": [
+            "KB-YTO-EBUY-LXFL-034",
+            "KB-YTO-EBUY-LDFL-039",
+            "KB-WZ-TSME-0335"
+          ]
+        },
+        {
+          "row": 3,
+          "header": false,
+          "rect": [
+            64.95,
+            611.52,
+            543.63,
+            690.19
+          ],
+          "cells_sha256": "d409fbfddd0eda253f9332f4c4a6d5459b5ec84b0eb53db7d79481a83d861cad",
+          "subject": "后灯不亮",
+          "compare_ids": [
+            "KB-WZ-TSME-0336",
+            "KB-YTO-EBUY-LXFL-037",
+            "KB-YTO-EBUY-LDFL-042"
+          ]
+        }
+      ]
+    }
+  ],
+  "admitted": 0
+}

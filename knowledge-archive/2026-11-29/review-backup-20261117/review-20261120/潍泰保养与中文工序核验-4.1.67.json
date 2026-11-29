@@ -1,0 +1,509 @@
+{
+  "commit": "718fa11fdf204e5a2fe935d134d8e6a639ac4333",
+  "source": {
+    "manual_sha256": "198b4fade0ee2c6458dd23f09bf0f48a54af50d175705d13082697c79878300a",
+    "same_brand_rows_compared": 294,
+    "exact_model_overlap": [
+      "TT500-D"
+    ],
+    "decisions": [
+      {
+        "draft": "WT-TYTE-MAINT-01",
+        "title": "发动机机油油位应在何时读取、看哪个油尺位置",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 58,
+            "printed_page": 46,
+            "phrase": "30 minutes after"
+          },
+          {
+            "pdf_page": 79,
+            "printed_page": 67,
+            "phrase": "front and left of the oil pan"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-064",
+            "title": "发动机机油底壳油面检查条件",
+            "body_sha256": "d35d2289a2ddd8c613e9332a67be614adf89c6cba404b6438870967416a7b06f"
+          },
+          {
+            "entry_id": "KB2000-20261015-WTTT-087",
+            "title": "发动机机油油量检查要求",
+            "body_sha256": "31cd5f58bd8273c2747a99cb59d5c17a45140bb4a1c10d208ea41c85abe3e035"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-02",
+        "title": "风扇皮带每50小时检查哪里",
+        "kept_id": "KB-WT-TYTE-MT-001",
+        "anchors": [
+          {
+            "pdf_page": 58,
+            "printed_page": 46,
+            "phrase": "tension of the fan belt"
+          },
+          {
+            "pdf_page": 79,
+            "printed_page": 67,
+            "phrase": "middle section of the fan belt"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-100",
+            "title": "拖拉机启封准备工作",
+            "body_sha256": "b7f112d38224caf157a0b7d67c3409ea07b16839daa644e30f11b23da1fb8192"
+          },
+          {
+            "entry_id": "KB-WT-TT-20261013-C3-034",
+            "title": "发电机充电不足的皮带、碳刷和电池候选",
+            "body_sha256": "2e9c88ec91a7b9be87cd20e8d924bd0742c2c3a931fbcc5b3ff2668286536380"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-03",
+        "title": "纸质柴油滤芯应清洗还是更换",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 80,
+            "printed_page": 68,
+            "phrase": "paper filter element cannot be cleaned"
+          },
+          {
+            "pdf_page": 80,
+            "printed_page": 68,
+            "phrase": "every 200 hours"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-089",
+            "title": "燃油滤清器保养与滤芯更换",
+            "body_sha256": "ff31e32e67553074427897110db1f46ad6be5bb643af99d31d50d56359ee3f5f"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-04",
+        "title": "机油滤清器的保养位置和周期",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 59,
+            "printed_page": 47,
+            "phrase": "change the oil filter"
+          },
+          {
+            "pdf_page": 80,
+            "printed_page": 68,
+            "phrase": "lower left middle section"
+          },
+          {
+            "pdf_page": 80,
+            "printed_page": 68,
+            "phrase": "replaced every 200 hours"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-090",
+            "title": "机油滤清器更换要求",
+            "body_sha256": "74ac81a4af300e288d92bba27d24b9c08b318757398a0976e01318ede03dda35"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-05",
+        "title": "提升器滤油器的位置及何时清理、换芯",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 59,
+            "printed_page": 47,
+            "phrase": "remove the oil filter from the lift"
+          },
+          {
+            "pdf_page": 81,
+            "printed_page": 69,
+            "phrase": "under the driver's seat"
+          },
+          {
+            "pdf_page": 81,
+            "printed_page": 69,
+            "phrase": "difficult to clean or damaged"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-091",
+            "title": "提升器机油滤清器清洗与更换",
+            "body_sha256": "aac7956cbcc3b0df5f091c9363844340ab1b4dffb1d340d91d046b923a32b13a"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-06",
+        "title": "油浴式空气滤清器的油杯怎么保养",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 58,
+            "printed_page": 46,
+            "phrase": "air filter with oil bath"
+          },
+          {
+            "pdf_page": 59,
+            "printed_page": 47,
+            "phrase": "air cleaner oil pan with oil bath"
+          },
+          {
+            "pdf_page": 78,
+            "printed_page": 66,
+            "phrase": "remove the oil pan"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-086",
+            "title": "油浴式空气滤清器的清洗保养",
+            "body_sha256": "0f6774946753545efe026c9f4c8f8df9a34d259d152716eab367f334998cdb33"
+          },
+          {
+            "entry_id": "KB-WT-TT-20261013-C3-050",
+            "title": "油浴与干式空气滤清器方法必须分开匹配",
+            "body_sha256": "26514dc7f8e9ffee4b567e56bcb7cbe7f6f75d4cf820b28648cf792136292f97"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-07",
+        "title": "干式空气滤芯损坏或积灰清不掉怎么办",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 79,
+            "printed_page": 67,
+            "phrase": "main filter element is damaged"
+          },
+          {
+            "pdf_page": 79,
+            "printed_page": 67,
+            "phrase": "cannot be washed with oil water"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB-WT-TT-20261013-C3-050",
+            "title": "油浴与干式空气滤清器方法必须分开匹配",
+            "body_sha256": "26514dc7f8e9ffee4b567e56bcb7cbe7f6f75d4cf820b28648cf792136292f97"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-08",
+        "title": "停机测变速箱油位时如何放置车辆、识别油尺",
+        "kept_id": "KB-WT-TYTE-MT-002",
+        "anchors": [
+          {
+            "pdf_page": 81,
+            "printed_page": 69,
+            "phrase": "right side of the main"
+          },
+          {
+            "pdf_page": 81,
+            "printed_page": 69,
+            "phrase": "stop the tractor on flat ground"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-093",
+            "title": "传动系油面检查与更换润滑油",
+            "body_sha256": "a791ce99dc8e57c42c32d96f790cb38c426265f5aa25ae2ddf00a984ea8a945b"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-09",
+        "title": "测量提升器壳体油位的姿态和位置",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 82,
+            "printed_page": 70,
+            "phrase": "flat ground"
+          },
+          {
+            "pdf_page": 82,
+            "printed_page": 70,
+            "phrase": "minimum position"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-094",
+            "title": "提升器油位检查与换油规范",
+            "body_sha256": "bac9bfc3ef1a170d4824db61d53b06db2855bb6250a1d7f0676adba1e57efe32"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-10",
+        "title": "燃油箱沉淀杯保养时应排出什么",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 82,
+            "printed_page": 70,
+            "phrase": "technical maintenance of oil tank"
+          },
+          {
+            "pdf_page": 83,
+            "printed_page": 71,
+            "phrase": "water and impurities"
+          },
+          {
+            "pdf_page": 83,
+            "printed_page": 71,
+            "phrase": "settling cup"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-095",
+            "title": "燃油箱与沉淀杯排污维护",
+            "body_sha256": "173212f7c7acafa781f0b47a573775992778239e6289f8df9f268f607bbd47dc"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-11",
+        "title": "防冻液保养应核对哪些时间条件",
+        "kept_id": "KB-WT-TYTE-MT-003",
+        "anchors": [
+          {
+            "pdf_page": 83,
+            "printed_page": 71,
+            "phrase": "2 years or 1600 hours"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB2000-20261015-WTTT-096",
+            "title": "发动机冷却系统水垢清洗程序",
+            "body_sha256": "a775741cbf88b1d30e4d11096b9136a10024ac4a9b4dd23780cb494f997e9d00"
+          }
+        ]
+      },
+      {
+        "draft": "WT-TYTE-MAINT-12",
+        "title": "轮胎检查为何要按实装轮胎规格读取压力",
+        "kept_id": null,
+        "anchors": [
+          {
+            "pdf_page": 58,
+            "printed_page": 46,
+            "phrase": "pressure of the front and rear tires"
+          },
+          {
+            "pdf_page": 83,
+            "printed_page": 71,
+            "phrase": "tire pressure gauge"
+          },
+          {
+            "pdf_page": 83,
+            "printed_page": 71,
+            "phrase": "too high or low tire pressure"
+          }
+        ],
+        "related_existing_records": [
+          {
+            "entry_id": "KB-WT-TT-20261013-C3-044",
+            "title": "每班检查紧固、三漏与踏板状态",
+            "body_sha256": "11aaf5f8ac99ed9b84d295675be10f3591755e183ff3089e0359689efa886d63"
+          },
+          {
+            "entry_id": "KB-WT-TT-20261013-C3-053",
+            "title": "轮胎气压应测量并按本机技术规格核对",
+            "body_sha256": "5a105de564336e18e350a6b5988bb52e17a6926f08be216ae82d9b0869af6930"
+          }
+        ]
+      }
+    ]
+  },
+  "agent": {
+    "baseCommit": "58b536e72e2acc706522e721bf93b8a913a2e097",
+    "checkedEntries": 3,
+    "addedEntries": 3,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 69,
+    "rejectedModels": 3
+  },
+  "catalog": {
+    "entries": 3,
+    "checks": 115,
+    "exclusionChecks": 0,
+    "catalogQueries": 92
+  },
+  "browser": {
+    "questions": 7,
+    "positives": 5,
+    "wrong_models": 2,
+    "model_pairs": 69,
+    "part_paths": 46
+  },
+  "index": {
+    "sources": 162,
+    "entries": 10628,
+    "knowledge_documents": 206,
+    "retained_pdf_files": 15,
+    "link_only_pdf_sources": 109,
+    "entry_types": {
+      "安全操作": 950,
+      "操作/维护知识": 4343,
+      "维护/故障知识": 4587,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52
+    },
+    "errors": 0,
+    "warnings": 32,
+    "info": 3003,
+    "findings": 3035,
+    "affected_entries": 2914,
+    "by_rule": {
+      "status.unspecified": 2882,
+      "source.external": 108,
+      "source.level": 13,
+      "body.length": 32
+    },
+    "by_category": {
+      "verification": 2882,
+      "source": 121,
+      "body_format": 32
+    },
+    "role_schema": {
+      "entries_with_roles": 3611,
+      "entries_with_risk_level": 0,
+      "roles": {
+        "symptom": 2943,
+        "cause": 2946,
+        "check": 1240,
+        "action": 3580,
+        "retest": 0
+      },
+      "role_basis": {
+        "原文标记": 3611
+      },
+      "risk_levels": {},
+      "note": "未标注表示尚未整理，不表示无该角色或低风险"
+    }
+  },
+  "full_suite": {
+    "tests": 1224,
+    "pass": 1199,
+    "fail": 0,
+    "skipped": 25
+  },
+  "public_preview": {
+    "version": "4.1.54",
+    "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "branch": "main",
+    "repository": "srt2777/AgriDx",
+    "builtAt": "2026-11-20T04:40:28.143Z"
+  },
+  "independent_human_signoff": false,
+  "chapter_queue": {
+    "editions": 14,
+    "chapters": 1055,
+    "distinct_html": 851,
+    "states": {
+      "uncited_page": 375,
+      "page_overlap": 330,
+      "unregistered_edition": 346,
+      "reference_only": 4
+    },
+    "fresh_content_groups": 345,
+    "fresh_component_groups": 138,
+    "edition_comparison_groups": 0
+  },
+  "fault_queue": {
+    "tables": 18,
+    "rows": 311,
+    "distinct_three_cell_signatures": 281,
+    "rows_with_same_page_texts": 298,
+    "rows_with_column_alignment": 236,
+    "symptom_groups": 83
+  },
+  "visual_check": {
+    "book": "omsu64123",
+    "edition": "OMSU64123 C2",
+    "title": "前桥和后桥故障排除",
+    "physical_pages": [
+      164,
+      165
+    ],
+    "printed_pages": [
+      "300-8",
+      "300-9"
+    ],
+    "rows": [
+      {
+        "ordinal": 1,
+        "cell_sha256": [
+          "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+          "b447f83e44a1d0a2250b34d2522e57aa01e45d26ad80dbe73152db359a2f1c2b",
+          "8f3673b3c007ed9b945a1605b36e70bec49af31a3a44272e52d61aaa1f5b5c9e"
+        ],
+        "printed_physical_page": 164
+      },
+      {
+        "ordinal": 2,
+        "cell_sha256": [
+          "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+          "00d19ccce52432348844a645a67db09b987d215df21b740274c9df2fb52e1c07",
+          "f4db33121524650c5746b612d9f7f967b6722884a102532177d023370eb549cd"
+        ],
+        "printed_physical_page": 164
+      },
+      {
+        "ordinal": 3,
+        "cell_sha256": [
+          "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+          "02d0db6d45a9e1f81adc70903e1fbecac064474ff5562a106f4417dff1393e6e",
+          "57015060dfeaff245735ed6a79decc3eb8089f666e7a8a72e5d8cb264d8d06f1"
+        ],
+        "printed_physical_page": 165
+      },
+      {
+        "ordinal": 4,
+        "cell_sha256": [
+          "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+          "424b583e5b5574bf1717a5edf10761f9aa1254cd3ee27227c3de863ec1d88e97",
+          "d848cfb5c863a5e59e53e592f4663756b54abd1dcf1099e35452eb786fc2e61c"
+        ],
+        "printed_physical_page": 165
+      },
+      {
+        "ordinal": 5,
+        "cell_sha256": [
+          "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+          "29e05eac831555386547e24a7f92ca49316befae769f836abe85ea615c53bf22",
+          "edd441a61a70ff8306bc2353c7e19755d52cc044322cc43ca8e8b05167db8eab"
+        ],
+        "printed_physical_page": 165
+      }
+    ],
+    "finding": "同一症状的前两行在物理第164页，后三行在第165页续表内沿用上一页症状。此处仅记录目视核对结果，未生成知识条。"
+  }
+}

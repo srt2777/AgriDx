@@ -1,0 +1,1814 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "300B,MP,02,OULXA64,1725870386892",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa866a5678",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_09001faa866a5678.html",
+    "revision_date": "2025-07-22",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "ab9d16ac464fa5fcb1b70d5b57a11be5060a13a8841a8953fa259ff60cb05847",
+    "title": "6M 诊断屏如何从主菜单找到报码并查看故障系统和处理提示",
+    "summary": "从主菜单选择“诊断”并确认，再选择“故障代码”并确认。建议先刷新代码集，再选所需代码查看受影响系统和该码的处理提示。筛选图标带星号时只显示所选分组，选“全部”可同屏查看激活和非激活代码。按屏幕给出的说明处理，问题仍在时联系经销商或其他服务提供商。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249104，15SEP2026。限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号 100001 起。实车诊断屏应与图 LX647343 至 LX647349 的主菜单、刷新和过滤图标相符。代码详情显示的解决办法按实际报码读取。",
+    "pages": [
+      {
+        "page": 304,
+        "printed": "300B-1",
+        "anchors": [
+          "进入主菜单，选择诊断并确认",
+          "选择故障代码并确认",
+          "LX647343"
+        ]
+      },
+      {
+        "page": 305,
+        "printed": "300B-2",
+        "anchors": [
+          "建议选择刷新图标并确认",
+          "选择任一故障代码并确认",
+          "受影响的系统",
+          "提供消除问题原因的解决办法",
+          "如果问题依然存在"
+        ]
+      },
+      {
+        "page": 306,
+        "printed": "300B-3",
+        "anchors": [
+          "过滤器图标中的星号",
+          "同时显示激活和非激活",
+          "选择垃圾桶图标",
+          "无法删除单个代码",
+          "要恢复当前故障代码"
+        ]
+      }
+    ],
+    "part_ids": [
+      "instrument-panel"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-OMAL249104-100001-CN-015",
+    "reason": "现有 015 已收星号、刷新和代码详情，增加首次进入菜单的第 304 页和第 305 页的后续处置。整组清除已有同册 017。7M 角柱屏 006 已收相同筛选事实。",
+    "compared_existing_ids": [
+      "KB-JD-6M-OMAL249104-100001-CN-015",
+      "KB-JD-6M-OMAL249104-100001-CN-017",
+      "KB-JD-7M-OMAL249107-100001-CN-006",
+      "KB-JD-6M-20261013-120"
+    ],
+    "source_heading": "访问诊断故障代码",
+    "html_anchors": [
+      "进入主菜单，选择诊断并确认",
+      "选择故障代码并确认",
+      "选择任一故障代码并确认",
+      "过滤器图标中的星号",
+      "如果问题依然存在"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 426,
+            "printed": "300BA-1",
+            "anchors": [
+              "进入主菜单，选择诊断并确认",
+              "选择故障代码并确认"
+            ]
+          },
+          {
+            "page": 427,
+            "printed": "300BA-2",
+            "anchors": [
+              "建议选择刷新图标并确认",
+              "受影响的系统"
+            ]
+          },
+          {
+            "page": 428,
+            "printed": "300BA-3",
+            "anchors": [
+              "过滤器图标中的星号",
+              "激活和非激活",
+              "无法删除单个代码"
+            ]
+          }
+        ],
+        "finding": "7M 无 CommandCenter 的角柱屏同用主菜单、星号筛选和整组清除。该册已有 006。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005434057",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005434057.html",
+        "html_sha256": "a9c45ba5d19b47ce3dcbddd953c4f955bd08713abdf78bc86727fb3ba027550a",
+        "procedure": "cp00834,1788922327415",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-006"
+      },
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 258,
+            "printed": "300B-2",
+            "anchors": [
+              "A—激活码",
+              "B—所有的故障码",
+              "C—控制软件的缩写"
+            ]
+          }
+        ],
+        "finding": "旧 G4 手册按 A 激活码、B 全部码、C 控制软件分类。",
+        "existing_id": "KB-JD-6M-20261013-120"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 353,
+            "printed": "300B-1",
+            "anchors": [
+              "访问诊断故障代码",
+              "RXA0133359",
+              "菜单按钮→系统→诊断图标→诊断故障码"
+            ]
+          },
+          {
+            "page": 354,
+            "printed": "300B-2",
+            "anchors": [
+              "按“诊断中心”图标",
+              "选择所需的控制单元（A）",
+              "选择诊断故障码（B）",
+              "诊断故障码再次出现"
+            ]
+          }
+        ],
+        "finding": "6R E6 使用 CommandCenter 逐级选择控制单元和代码。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5239e",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa84e5239e.html",
+        "html_sha256": "8b5d105db4b338b82a25b2f0b56bec3124aef50a91b94d4fe21d7029bf4fd517",
+        "packet": "045",
+        "procedure": "OULXA64,BB,00059B3"
+      },
+      {
+        "book": "omta30801",
+        "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+        "pdf_sha256": "0532b6bd86ce0ba6f03b9e4c2a84d34703667ed6f99c148523e8a7a336acedd7",
+        "pages": [
+          {
+            "page": 368,
+            "printed": "300B-1",
+            "anchors": [
+              "从列表（A）中选择所需的诊断故障码",
+              "使用箭头键（B）",
+              "RXA0166979",
+              "清除未处于活动状态的诊断故障码"
+            ]
+          }
+        ],
+        "finding": "8R 的 A 是故障码列表，B 是箭头键。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta30801/09001faa834a4d90",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omta30801/omta30801_09001faa834a4d90.html",
+        "html_sha256": "b771d08c8689ee053bc6e065722c1f28a9121ca8f7e05d6f02ceb3eb90482439",
+        "packet": "092",
+        "procedure": "TS36762,0000283",
+        "existing_id": "KB-JD-8RG4-OMTA30801-G3-CN-536"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omal235255",
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_title": "诊断屏的故障码列表带星号，怎样读到完整清单并查看单个代码",
+    "existing_locator": "PDF物理第305、306页；印刷第300B-2、300B-3页",
+    "configuration": {
+      "display": "带刷新及星号过滤图标的本版诊断屏",
+      "figures": [
+        "LX647343",
+        "LX647348",
+        "LX647349"
+      ]
+    }
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,1757414581517",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005131570",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005131570.html",
+    "revision_date": "2025-09-09",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "ef2edfed9192d0a630101b29ffc62023e2c262083f1f3fd885af56438061aa73",
+    "title": "CommandCenter 报码后怎样先选控制单元再调取单项故障码",
+    "summary": "在 CommandCenter 显示器按“菜单”，选“系统”并确认。进入“诊断中心”，打开“故障码”选项条，选择目标控制单元 A，再选该单元的诊断故障码 B。按提示完成补救并恢复供电后，或在 CommandCenter 接受解决方案后，如果故障码再次出现，联系约翰迪尔经销商或其他服务提供商。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限安装本章 CommandCenter、与图 RXA0133359 和 RXA0133361 相符的显示器。A 指控制单元行，B 指该单元里的报码。",
+    "pages": [
+      {
+        "page": 431,
+        "printed": "30BB-1",
+        "anchors": [
+          "访问诊断故障代码(CommandCenter)",
+          "菜单按钮→系统→诊断图标→诊断故障码",
+          "RXA0133359"
+        ]
+      },
+      {
+        "page": 432,
+        "printed": "30BB-2",
+        "anchors": [
+          "已经恢复了供电",
+          "接受了解决方案",
+          "诊断故障码再次出现",
+          "选择所需的控制单元（A）",
+          "选择诊断故障码（B）"
+        ]
+      }
+    ],
+    "part_ids": [
+      "commandcenter-display"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "同书 006 指角柱屏。8R 的 536 是直接选择报码的另一个界面。另核 6R E6 第 353、354 页图示和六个操作步骤，同一 ID 挂两本手册。相同图中的示例报码没有作为故障原因采集。",
+    "compared_existing_ids": [
+      "KB-JD-7M-OMAL249107-100001-CN-006",
+      "KB-JD-8RG4-OMTA30801-G3-CN-536",
+      "KB-JD-6M-OMAL249104-100001-CN-015"
+    ],
+    "source_heading": "访问诊断故障代码 (CommandCenter)",
+    "html_anchors": [
+      "选择所需的控制单元（A）",
+      "选择诊断故障码（B）",
+      "诊断故障码再次出现"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 353,
+            "printed": "300B-1",
+            "anchors": [
+              "访问诊断故障代码",
+              "RXA0133359",
+              "菜单按钮→系统→诊断图标→诊断故障码"
+            ]
+          },
+          {
+            "page": 354,
+            "printed": "300B-2",
+            "anchors": [
+              "按“诊断中心”图标",
+              "选择所需的控制单元（A）",
+              "选择诊断故障码（B）",
+              "诊断故障码再次出现"
+            ]
+          }
+        ],
+        "finding": "控制单元 A、故障码 B、服务升级条件和三幅示例图均一致。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5239e",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa84e5239e.html",
+        "html_sha256": "8b5d105db4b338b82a25b2f0b56bec3124aef50a91b94d4fe21d7029bf4fd517",
+        "packet": "045",
+        "procedure": "OULXA64,BB,00059B3"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 426,
+            "printed": "300BA-1",
+            "anchors": [
+              "进入主菜单，选择诊断并确认",
+              "选择故障代码并确认"
+            ]
+          },
+          {
+            "page": 427,
+            "printed": "300BA-2",
+            "anchors": [
+              "建议选择刷新图标并确认",
+              "受影响的系统"
+            ]
+          },
+          {
+            "page": 428,
+            "printed": "300BA-3",
+            "anchors": [
+              "过滤器图标中的星号",
+              "激活和非激活",
+              "无法删除单个代码"
+            ]
+          }
+        ],
+        "finding": "同一台 7M 的角柱配置有另一条入口，先进入主菜单诊断，再读/筛选整组报码。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005434057",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005434057.html",
+        "html_sha256": "a9c45ba5d19b47ce3dcbddd953c4f955bd08713abdf78bc86727fb3ba027550a",
+        "procedure": "cp00834,1788922327415",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-006"
+      },
+      {
+        "book": "omta30801",
+        "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+        "pdf_sha256": "0532b6bd86ce0ba6f03b9e4c2a84d34703667ed6f99c148523e8a7a336acedd7",
+        "pages": [
+          {
+            "page": 368,
+            "printed": "300B-1",
+            "anchors": [
+              "从列表（A）中选择所需的诊断故障码",
+              "使用箭头键（B）",
+              "RXA0166979",
+              "清除未处于活动状态的诊断故障码"
+            ]
+          }
+        ],
+        "finding": "8R OMTA30801 虽同样从系统进入诊断中心，A/B 已改为列表与箭头。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta30801/09001faa834a4d90",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omta30801/omta30801_09001faa834a4d90.html",
+        "html_sha256": "b771d08c8689ee053bc6e065722c1f28a9121ca8f7e05d6f02ceb3eb90482439",
+        "packet": "092",
+        "procedure": "TS36762,0000283",
+        "existing_id": "KB-JD-8RG4-OMTA30801-G3-CN-536"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omre578526",
+        "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "part_definitions": [
+      {
+        "component": "electrical",
+        "id": "commandcenter-display",
+        "name": "CommandCenter 显示器",
+        "evidence_terms": [
+          "CommandCenter 显示器",
+          "CommandCenter"
+        ]
+      }
+    ],
+    "entry_type": "维护/故障知识",
+    "configuration": {
+      "display": "CommandCenter",
+      "positive_figure": "RXA0133359、RXA0133361",
+      "excludes": [
+        "同车角柱显示器",
+        "OMTA30801 图 RXA0166979 的列表式显示器"
+      ]
+    },
+    "required_manual_number": "OMAL249107",
+    "matched_editions": [
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 353,
+            "printed": "300B-1",
+            "anchors": [
+              "访问诊断故障代码",
+              "RXA0133359",
+              "菜单按钮→系统→诊断图标→诊断故障码"
+            ]
+          },
+          {
+            "page": 354,
+            "printed": "300B-2",
+            "anchors": [
+              "按“诊断中心”图标",
+              "选择所需的控制单元（A）",
+              "选择诊断故障码（B）",
+              "诊断故障码再次出现"
+            ]
+          }
+        ],
+        "finding": "与 7M 同一 A、B 调取顺序和报码重现后的服务条件。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5239e",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa84e5239e.html",
+        "html_sha256": "8b5d105db4b338b82a25b2f0b56bec3124aef50a91b94d4fe21d7029bf4fd517",
+        "packet": "045",
+        "procedure": "OULXA64,BB,00059B3",
+        "existing_id": "KB-CNOM-R022-002",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6 的 6R-2304，实车须配本章所示 CommandCenter 显示器。本册封面未印整机号下限。",
+        "minimum_machine_serial": null,
+        "required_manual_number": "OML227172",
+        "registry_status": "active",
+        "canonical_entry_id": "KB-CNOM-R022-002"
+      }
+    ]
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP04,1700486237479",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2289",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa860c2289.html",
+    "revision_date": "2023-11-20",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "d9df17f856c76280e1ed758a0e9f9c327ed470a74000d7c85e694a7b23b44f36",
+    "title": "翻新 7M 发动机用 Break-In Plus 时，第一次更换机油和滤清器怎么定",
+    "summary": "翻新发动机磨合时使用 John Deere Break-In Plus，通用保养章要求首个 100 工作小时后第一次更换机油和机油滤清器，随后按本机规格选油。本册 7M 的 NR4 发动机表列 6068HYH13、6068HYH14，表内磨合油首换为最初 100 小时后、最迟 500 小时。应同时说明翻新条件和机型表所列窗口。换油后记录日期、工时及下次保养工时，正常运行至少每 12 个月换一次。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。首个 100 小时节点限翻新发动机使用 Break-In Plus。100 至 500 小时取自第 210B 节的两种 NR4 发动机、油品和滤芯条件表，须匹配实机。定期更换列与首次更换列分开读取。",
+    "pages": [
+      {
+        "page": 329,
+        "printed": "210-1",
+        "anchors": [
+          "在发动机翻新后的磨合期内",
+          "第一个100 工作小时后",
+          "执行首次机油和滤清器更换",
+          "使用符合技术规格的机油"
+        ]
+      },
+      {
+        "page": 340,
+        "printed": "210B-2",
+        "anchors": [
+          "至少每12 个月更换一次机油和滤清器",
+          "必须记录日期"
+        ]
+      },
+      {
+        "page": 341,
+        "printed": "210B-3",
+        "anchors": [
+          "7M-2304",
+          "6068HYH13",
+          "6068HYH14",
+          "100 到500 小时之间",
+          "最迟在最初的500 小时后"
+        ]
+      }
+    ],
+    "part_ids": [
+      "oil-filter"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+    "reason": "同册 047 已载 100 至 500 小时和年度期限，加入第 329 页翻新用磨合油的 100 小时节点及第 340 页记录要求。008 已单独按 6M 原册用油窗口立项，7M 的油品章措辞不同。本组仅计对 047 的补证，一般工况提醒、转引记录簿及轮件复核均不随此项重复计数。",
+    "compared_existing_ids": [
+      "KB-JD-7M-OMAL249107-100001-CN-047",
+      "KB-JD-7M-OMAL249107-100001-CN-048",
+      "KB-JD-7M-OMAL249107-100001-CN-049",
+      "KB-JD-7M-OMAL249107-100001-CN-040",
+      "KB-CNOM-R008-002"
+    ],
+    "source_heading": "遵守保养间隔要求",
+    "html_anchors": [
+      "在发动机翻新后的磨合期内",
+      "第一个 100 工作小时后",
+      "执行首次机油和滤清器更换"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 321,
+            "printed": "200CA-1",
+            "anchors": [
+              "最长相当于约翰·迪尔Plus-50™II 机油的换油间隔",
+              "SAE 10W-30",
+              "最小100 小时和最大250 小时"
+            ]
+          }
+        ],
+        "finding": "第 200CA 节标题限定过渡阶段 4 级、最终阶段 4 级、欧 IIIB/IV/V。其原厂磨合油上限写成 Plus-50 II 换油间隔，替代油是 100 至 250 小时，不据此覆盖 NR4 机型表。"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 216,
+            "printed": "210-1",
+            "anchors": [
+              "在发动机翻新后的磨合期内",
+              "执行首次机油和滤清器更换"
+            ]
+          },
+          {
+            "page": 208,
+            "printed": "200C-1",
+            "anchors": [
+              "最少100 小时和最多500 小时",
+              "最小100 小时和最大250 小时"
+            ]
+          }
+        ],
+        "finding": "6M 通用章也给 100 小时。其 200C 油品章直接给原厂油 100 至 500 小时、替代油 100 至 250 小时。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409861",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005409861.html",
+        "html_sha256": "3ff7c63f4a2b30bdda886d89cc5c37a0c14a012ee80434205a734ad759b6eb15",
+        "packet": "008",
+        "procedure": "S4AXW1N,1785897023656",
+        "existing_id": "KB-CNOM-R008-002"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 256,
+            "printed": "210-1",
+            "anchors": [
+              "在发动机翻新后的磨合期内",
+              "执行首次机油和滤清器更换"
+            ]
+          },
+          {
+            "page": 248,
+            "printed": "200C-1",
+            "anchors": [
+              "新的或翻新后的发动机",
+              "在100 个工作小时后",
+              "100 个工作小时后更换机油和滤清器"
+            ]
+          }
+        ],
+        "finding": "E6 通用章相似，200C 油品章对其列举的替代油也明确 100 小时。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa8548dd29",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa8548dd29.html",
+        "html_sha256": "761d99f7ecd4e92d2edb1ce68b699efab19c7cbdd73bc13c67e91e6bae6fea0e",
+        "packet": "033",
+        "procedure": "CO00263,000229A"
+      },
+      {
+        "book": "omsj16422",
+        "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+        "pdf_sha256": "51734a26edc79ca39679cbaba09f298c06b81f577a972033bdc25e7f38435c8d",
+        "pages": [
+          {
+            "page": 107,
+            "printed": "85-3",
+            "anchors": [
+              "根据小时计",
+              "作保养记录",
+              "苛刻条件下工作",
+              "缩短保养间隔"
+            ]
+          }
+        ],
+        "finding": "L4 同名章是按小时计记录和在苛刻条件下缩短间隔的说明，不能支持本条翻新首换数字。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj16422/09001faa82ac5626",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj16422/omsj16422_09001faa82ac5626.html",
+        "html_sha256": "02ce47e3b4413500b57f44f60a00c479ddaa8127b0e75320248f2c7e998b449d",
+        "packet": "068",
+        "procedure": "CP00612,0002201"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omre578526",
+        "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "existing_source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "existing_title": "机油及机油滤清器的磨合与年度更换约束",
+    "existing_locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917",
+    "held_claims": [
+      "恶劣环境下全车统一缩短百分比，通用章没有给数值。",
+      "第 329 页轮件磨合期核查归现有 7M 040。",
+      "第 321 页的不同排放分类油品通用章与 NR4 表口径应分别保留，不据其推定全部 NR4 机型可延至 750 小时。"
+    ],
+    "supporting_procedures": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 340,
+            "printed": "210B-2",
+            "anchors": [
+              "至少每12 个月更换一次机油和滤清器",
+              "必须记录日期"
+            ]
+          },
+          {
+            "page": 341,
+            "printed": "210B-3",
+            "anchors": [
+              "7M-2304",
+              "6068HYH13",
+              "6068HYH14",
+              "100 到500 小时之间",
+              "最迟在最初的500 小时后"
+            ]
+          }
+        ],
+        "finding": "同册 047 所用机型表的跨页部分。在本次核验中用于核对磨合和定期更换的列。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005417917",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005417917.html",
+        "html_sha256": "00619c5b34edf68eb0e3341ab9bd98fd6760fbe0a785994f42dbdd1a0a3dc2af",
+        "procedure": "ouyc278,1786686359170",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-047"
+      }
+    ]
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP06B,1701951047164",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa8610a104",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa8610a104.html",
+    "revision_date": "2025-09-18",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "d336864085009e517655628e6a8741f74c57c6767bcb977d73d128cc639c4c2f",
+    "title": "保养已完成，7M 如何复位保养计数器并启用下次提醒",
+    "summary": "实车用编码器旋钮时，在机器设置的“维护”内选“复位保养计数器”，确认“复位”后返回。旧值无法恢复。再进入“维护”的“保养间隔”，重复确认以选中输入框，用编码器旋钮输入下次间隔并确认、返回。只有输入间隔才能启用提醒，到期前 20 工作小时内每次启动都会提示。只读的服务计数器显示已用工时。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限配图 LX601377 至 LX601379 所示编码器旋钮、间隔输入栏和独立复位命令的显示器。时间数值由对应的机型保养表确定。",
+    "pages": [
+      {
+        "page": 330,
+        "printed": "210-2",
+        "anchors": [
+          "到期前20 小时",
+          "每次启动时提醒",
+          "选择并确认“维护”",
+          "使用编码器旋钮设置下一次保养间隔"
+        ]
+      },
+      {
+        "page": 331,
+        "printed": "210-3",
+        "anchors": [
+          "复位保养计数器",
+          "选择“复位”并确认",
+          "无法恢复旧值",
+          "服务计数器为只读"
+        ]
+      }
+    ],
+    "part_ids": [
+      "service-hour-meter"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R008-003",
+    "reason": "008 的 6M 计数器条目已把本 7M 章节列为同操作候选，现用本册两页和电子原章确认。归回 R008-003 的 7M 分册。未另计提醒或复位按钮。",
+    "compared_existing_ids": [
+      "KB-CNOM-R008-003"
+    ],
+    "source_heading": "维护 — 保养间隔和保养计数器设置",
+    "html_anchors": [
+      "到期前 20 小时内",
+      "使用编码器旋钮设置下一次保养间隔",
+      "选择“复位”并确认",
+      "服务计数器为只读"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 217,
+            "printed": "210-2",
+            "anchors": [
+              "到期日期前20 小时",
+              "使用编码器旋钮设置下一次保养间隔"
+            ]
+          },
+          {
+            "page": 218,
+            "printed": "210-3",
+            "anchors": [
+              "选择“复位”并确认",
+              "无法恢复旧值"
+            ]
+          }
+        ],
+        "finding": "同款编码器与独立复位项，008 已登记 6M 的原 ID。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409863",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005409863.html",
+        "html_sha256": "5891ffc80e97a5f61b1568a5948610376ce771bc075f4b8e2421ffadb1966499",
+        "packet": "008",
+        "procedure": "S4AXW1N,1785898302161",
+        "existing_id": "KB-CNOM-R008-003"
+      },
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 180,
+            "printed": "210-2",
+            "anchors": [
+              "访问“保养”计数器",
+              "按住按钮三秒钟确认",
+              "复位到零"
+            ]
+          }
+        ],
+        "finding": "旧 G4 手册要长按确认键三秒，须走自身菜单。"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omre578526",
+        "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_title": "保养后怎样通过“复位保养计数器”清零并重新设置提醒",
+    "existing_locator": "PDF物理第217页，印刷第210-2页；PDF物理第218页，印刷第210-3页",
+    "configuration": {
+      "encoder": "编码器旋钮",
+      "reset": "独立的复位保养计数器命令"
+    }
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OUYC278,1786607203961",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005416808",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005416808.html",
+    "revision_date": "2026-08-13",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "2880957c8bff5ab29696d04d516572c3ae7baaff4e76da42bded5867770f9dc4",
+    "title": "7M 更换燃油滤清器后难起动，怎样在低压侧恢复供油",
+    "summary": "发动机难起动而怀疑燃油系统进气时，手册要求排气。燃油箱跑空或更换主、次级燃油滤清器后需要排气。对于换芯后恢复供油，同册换芯章要求禁止预灌新滤芯。在完成换装后把钥匙向右转至第一档，使输油泵运转约 120 秒，必要时重复，然后起动发动机并以高怠速运转至少 2 分钟。禁止拆开或修理喷油泵与喷嘴之间的高压燃油管、传感器及其他部件。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限本册 C 初级、D 次级的排气图和同册换芯后恢复运行步骤。仅油箱放空的情形在第 332 页只给出排气要求。第 405 页的计时限换芯后投用。附加滤芯 E 在第 332 页 PDF 与同章 HTML 的触发句中有差异。换芯章另有自己的一组图字母。",
+    "pages": [
+      {
+        "page": 331,
+        "printed": "210-3",
+        "anchors": [
+          "排空燃油系统中的空气",
+          "不要断开或修理燃油管、传感器",
+          "喷油泵与喷嘴之间"
+        ]
+      },
+      {
+        "page": 332,
+        "printed": "210-4",
+        "anchors": [
+          "C—初级燃油滤清器",
+          "D—次级燃油滤清器",
+          "E—附加燃油过滤器",
+          "燃油过滤器（C、D 和E）",
+          "必须对燃油系统进行通气"
+        ]
+      },
+      {
+        "page": 404,
+        "printed": "220E-2",
+        "anchors": [
+          "关掉发动机并拔下钥匙",
+          "务必将两个滤清器都更换"
+        ]
+      },
+      {
+        "page": 405,
+        "printed": "220E-3",
+        "anchors": [
+          "禁止用燃油给燃油过滤器注油",
+          "将燃油系统投入使用",
+          "运转大约120 秒钟",
+          "必要时重复上述步骤",
+          "以高怠速运转至少2 分钟"
+        ]
+      },
+      {
+        "page": 422,
+        "printed": "300A-2",
+        "anchors": [
+          "发动机起动困难或无法起动",
+          "燃油箱中无油"
+        ]
+      },
+      {
+        "page": 423,
+        "printed": "300A-3",
+        "anchors": [
+          "燃油系统中有空气",
+          "排出燃油系统中的空气",
+          "听听泵是否有运转声"
+        ]
+      }
+    ],
+    "part_ids": [
+      "fuel-filter",
+      "fuel-lift-pump",
+      "fuel-tank",
+      "fuel-hose",
+      "ignition-switch"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-062",
+    "reason": "原 062 已有换双滤后钥匙第一档、输油泵约 120 秒及高怠速至少 2 分钟。本版虽未在第 332 页印出定时步骤，但第 405 页同册同类实际换芯工序明确给出，且有第二份电子原章相互印证。附加 E 的触发口径和仅油箱跑空时的具体计时保留，不独立计数。",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-062",
+      "KB-JD-7M-OMAL249107-100001-CN-020",
+      "KB-JD-7M-OMAL249107-100001-CN-055",
+      "KB-CNOM-R019-005"
+    ],
+    "source_heading": "排空燃油系统中的空气",
+    "html_anchors": [
+      "如果燃油箱已排空或更换了燃油过滤器（C 和 D）",
+      "附加燃油过滤器",
+      "不要断开或修理燃油管、传感器"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 404,
+            "printed": "220E-2",
+            "anchors": [
+              "关掉发动机并拔下钥匙",
+              "务必将两个滤清器都更换"
+            ]
+          },
+          {
+            "page": 405,
+            "printed": "220E-3",
+            "anchors": [
+              "禁止用燃油给燃油过滤器注油",
+              "将燃油系统投入使用",
+              "运转大约120 秒钟",
+              "必要时重复上述步骤",
+              "以高怠速运转至少2 分钟"
+            ]
+          }
+        ],
+        "finding": "同册换芯章图字母重新编号。这里只使用其独立的步骤 4 恢复供油。图 CPA0014297 的 C/D 图例与换件正文相反，不把该图字母带入第 332 页。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411691",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005411691.html",
+        "html_sha256": "7b10802d1a2f879dec057ffb84c834997e08614b0d187afaadb21508cf6e1502",
+        "packet": "031",
+        "procedure": "OUYC278,1786351271541"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 422,
+            "printed": "300A-2",
+            "anchors": [
+              "发动机起动困难或无法起动",
+              "燃油箱中无油"
+            ]
+          },
+          {
+            "page": 423,
+            "printed": "300A-3",
+            "anchors": [
+              "燃油系统中有空气",
+              "排出燃油系统中的空气",
+              "听听泵是否有运转声"
+            ]
+          }
+        ],
+        "finding": "故障表自第 422 页的难起动跨至第 423 页，第 423 页把管路有空气、泵不运转分成不同原因。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa849cf1bc",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa849cf1bc.html",
+        "html_sha256": "809b02a95a035c6b3978ed150db56b00d5e343c0b3024eea7f6de27d22f9a339",
+        "procedure": "LX25458,ALL,0000BA4",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-020"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 376,
+            "printed": "220A-3",
+            "anchors": [
+              "滤清器中有水或沉淀物",
+              "排放螺钉（A）拧开3/4 圈",
+              "运转大约120 秒钟"
+            ]
+          }
+        ],
+        "finding": "另一个实际保养是排放滤中水和沉淀后泵约 120 秒，排水操作已有 055。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005430385",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005430385.html",
+        "html_sha256": "3f733d20b52dce6ddcd308f451986f82f934cc833bbf8323a4b6bbbad3520916",
+        "packet": "027",
+        "procedure": "CP00834,1788312481960",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-055"
+      },
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 242,
+            "printed": "220E-3",
+            "anchors": [
+              "运转大约120 秒钟",
+              "高怠速运转至少2 分钟"
+            ]
+          }
+        ],
+        "finding": "原卡引用的 6M 旧版换芯后投用定时相同。",
+        "existing_id": "KB-JD-6M-20261013-062"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 219,
+            "printed": "210-4",
+            "anchors": [
+              "如果已排空燃油箱",
+              "向右转动到第一个开关位置",
+              "高怠速运转2 分钟"
+            ]
+          }
+        ],
+        "finding": "6M 新版把流程直接写在通用排气章，且高怠速写 2 分钟。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409886",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005409886.html",
+        "html_sha256": "24db78a59ec40d4073858435e262924f7d92ad30796e1833c2b2a3185ae27e53",
+        "packet": "008",
+        "procedure": "S4AXW1N,1785906845258"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 258,
+            "printed": "210-3",
+            "anchors": [
+              "配有所示阀门",
+              "设置阀位置（A）",
+              "设置阀位置（B）"
+            ]
+          }
+        ],
+        "finding": "6R 带指定阀的配置单独规定 A/B 阀位。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/0000000005039986",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_0000000005039986.html",
+        "html_sha256": "6f804e950d53e891f05256ffd21302b794fed9dd3cc824e34b3813646c36b181",
+        "packet": "033",
+        "procedure": "CO00263,1746767129943"
+      },
+      {
+        "book": "omta30801",
+        "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+        "pdf_sha256": "0532b6bd86ce0ba6f03b9e4c2a84d34703667ed6f99c148523e8a7a336acedd7",
+        "pages": [
+          {
+            "page": 292,
+            "printed": "210-1",
+            "anchors": [
+              "电动燃油泵启动",
+              "30 秒钟至1 分钟时间"
+            ]
+          }
+        ],
+        "finding": "8R G3 给出其自身诊断条件和 30 秒到 1 分钟，不能移用。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta30801/09001faa825eae93",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omta30801/omta30801_09001faa825eae93.html",
+        "html_sha256": "687d7b74edaa1ee03794593cf785e5c65d3bf8adb0098ef4a1407806a7d355df",
+        "packet": "092",
+        "procedure": "SV81855,00001F2"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omre578526",
+        "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "换燃油滤芯后恢复燃油系统运行",
+    "existing_locator": "操作／保养对应主题：换燃油滤芯后恢复燃油系统运行；PDF第241-242页／印刷第220E-2／220E-3页",
+    "edition_conflicts": [
+      {
+        "claim": "排气通用章中哪些滤清器被列为触发条件",
+        "pdf_page": 332,
+        "pdf_printed": "210-4",
+        "pdf_text_anchor": "燃油过滤器（C、D 和E）",
+        "html_text_anchor": "燃油过滤器（C 和 D）",
+        "resolution": "油箱放空与 C/D 换芯为共同证据。E 同现于两处图例，但不能声称两介质的触发句相同。"
+      }
+    ],
+    "held_claims": [
+      "仅油箱放空时的泵运行时长、怠速时长。本组不得从同书换芯步骤或外册照搬。",
+      "单换 E 的无条件通用推断。"
+    ],
+    "supporting_procedures": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 404,
+            "printed": "220E-2",
+            "anchors": [
+              "关掉发动机并拔下钥匙",
+              "务必将两个滤清器都更换"
+            ]
+          },
+          {
+            "page": 405,
+            "printed": "220E-3",
+            "anchors": [
+              "禁止用燃油给燃油过滤器注油",
+              "将燃油系统投入使用",
+              "运转大约120 秒钟",
+              "必要时重复上述步骤",
+              "以高怠速运转至少2 分钟"
+            ]
+          }
+        ],
+        "finding": "同册换芯章图字母重新编号。这里只使用其独立的步骤 4 恢复供油。图 CPA0014297 的 C/D 图例与换件正文相反，不把该图字母带入第 332 页。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411691",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005411691.html",
+        "html_sha256": "7b10802d1a2f879dec057ffb84c834997e08614b0d187afaadb21508cf6e1502",
+        "packet": "031",
+        "procedure": "OUYC278,1786351271541"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 422,
+            "printed": "300A-2",
+            "anchors": [
+              "发动机起动困难或无法起动",
+              "燃油箱中无油"
+            ]
+          },
+          {
+            "page": 423,
+            "printed": "300A-3",
+            "anchors": [
+              "燃油系统中有空气",
+              "排出燃油系统中的空气",
+              "听听泵是否有运转声"
+            ]
+          }
+        ],
+        "finding": "故障表自第 422 页的难起动跨至第 423 页，第 423 页把管路有空气、泵不运转分成不同原因。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa849cf1bc",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa849cf1bc.html",
+        "html_sha256": "809b02a95a035c6b3978ed150db56b00d5e343c0b3024eea7f6de27d22f9a339",
+        "procedure": "LX25458,ALL,0000BA4",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-020"
+      }
+    ]
+  },
+  {
+    "book": "omal249107",
+    "procedure": "CP00834,1788683835930",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432663",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005432663.html",
+    "revision_date": "2026-09-06",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "18817fb70c70399dc6825fbfe9f19be3c65b1946e0193d24bba6565a737f36ce",
+    "title": "7M 更换变速箱油滤清器、液压油滤清器前怎样放下机具并控制油温",
+    "summary": "安全停车并挂驻车锁，完全降下三点悬挂和实车配备的前悬挂，再降下或断开其他已挂接机具。关闭发动机，关闭点火开关并拔钥匙。等变速箱与液压系统的油冷却，避开热表面和热油。该节规定油温约 40 °C 时换滤清器，在滤清器壳体下方放置合适的接油容器。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限本册变速箱与液压油滤清器的拆前准备。前悬挂一项以实车配装为条件。接油容器的位置及此页约 40 °C 的数值取自换滤段。",
+    "pages": [
+      {
+        "page": 334,
+        "printed": "210-6",
+        "anchors": [
+          "在油温大约为40 °C",
+          "安全停放拖拉机，并用驻车锁",
+          "三点悬挂架以及前悬挂（如果配备）完全降下",
+          "降下或断开所有挂接的机具",
+          "关闭点火开关，拔下钥匙",
+          "让变速箱/液压油冷却",
+          "在滤清器壳体下方放置"
+        ]
+      }
+    ],
+    "part_ids": [
+      "gearbox-oil-filter",
+      "hydraulic-filter"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-072",
+    "reason": "008 已把同操作归入旧版 072，并指向本 7M 分册。第 334 页直接证实驻车锁、前后悬挂、机具、钥匙、冷却与壳体下接油的完整顺序。7M 的 003 和 038 分别处理装后液位复查及换件触发条件。",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-072",
+      "KB-JD-7M-OMAL249107-100001-CN-003",
+      "KB-JD-7M-OMAL249107-100001-CN-038"
+    ],
+    "source_heading": "更换变速箱和液压油滤清器或更换液压油前的注意事项",
+    "html_anchors": [
+      "在油温大约为 40 °C",
+      "安全停放拖拉机",
+      "将三点悬挂架以及前悬挂（如果配备）完全降下",
+      "在滤清器壳体下方放置一个合适的油容器"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 222,
+            "printed": "210-7",
+            "anchors": [
+              "在油温大约为40 °C",
+              "三点悬挂以及前悬挂装置（如果配备）完全降下",
+              "在滤清器壳体下方放置"
+            ]
+          }
+        ],
+        "finding": "相同的七项拆前准备，008 已指向原 072。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005410078",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005410078.html",
+        "html_sha256": "77b52d9859447c346341df3a8a4e1a8f442e52253effbae004529e7020bb9587",
+        "packet": "008",
+        "procedure": "S4AXW1N,1785913099508",
+        "existing_id": "KB-JD-6M-20261013-072"
+      },
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 247,
+            "printed": "220E-8",
+            "anchors": [
+              "降低下拉杆、前装载机",
+              "拔下点火钥匙",
+              "结合驻车锁",
+              "将油排空到适当容器中"
+            ]
+          }
+        ],
+        "finding": "072 的原手册在相应放油步骤列下拉杆、前装载机和其他抽油农具。仅按各册位置和工序引证。",
+        "existing_id": "KB-JD-6M-20261013-072"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 261,
+            "printed": "210-6",
+            "anchors": [
+              "完全降下后悬挂架",
+              "降下或断开所有挂接的机具",
+              "让变速箱/液压油冷却"
+            ]
+          }
+        ],
+        "finding": "对应章节的第 2 步只点名后悬挂。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/0000000005350297",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_0000000005350297.html",
+        "html_sha256": "8c81698447daf44cffe6d18e724d82725e54c2d1864c3ebe5f82971ce14841ca",
+        "packet": "033",
+        "procedure": "S4AXW1N,1779088042231"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 415,
+            "printed": "220E-13",
+            "anchors": [
+              "给新滤清器的密封环上涂上润滑脂",
+              "操纵几个液压功能",
+              "等待10 至15 分钟",
+              "油位应在观察窗的两个标记之间"
+            ]
+          }
+        ],
+        "finding": "10 至 15 分钟是装复后停机的复查等待。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005414141",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005414141.html",
+        "html_sha256": "0d5cb214d7ef612c6a83df5a467ddfe657674730e2a66b95a95f786703139e14",
+        "procedure": "ouyc278,1786407458700",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-003"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omre578526",
+        "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "变速箱液压换油前将抽油机具全部降下",
+    "existing_locator": "操作／保养对应主题：变速箱液压换油前将抽油机具全部降下；PDF第247页／印刷第220E-8页",
+    "configuration": {
+      "front_hitch": "实车配备时完全降下"
+    }
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP22,1700486234896",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2294",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa860c2294.html",
+    "revision_date": "2023-11-27",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "e745088273b90f24a54ef151fb88590e78c49ebd1d7c1e47d39a7da16d8804db",
+    "title": "7M 换胎或左右对调车轮后，何时复查轮盘螺栓和车轮螺母",
+    "summary": "换过轮胎或把车轮从一侧调到另一侧后，先按本车轮系规格紧固车轮螺栓、螺母，分别在工作 4 小时和 8 小时后复查，随后 100 个工作小时内经常检查。每次换轮及调轮距后，保养表列出轮盘与车桥、轮盘与轮辋以及车轮配重块的紧固件。新机磨合章另有最初 4、8、100 工作小时反复查轮件的要求。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限 7M 本册车轮、轮胎、轮盘连接及配重块。扭矩值取决于本车轮系，须另查相应图和规格。换轮后的反复复查与新机磨合节点分别保留。",
+    "pages": [
+      {
+        "page": 335,
+        "printed": "210-7",
+        "anchors": [
+          "将车轮从一侧换到另一侧",
+          "4 个和8 个工作小时后",
+          "后面的100 个工作小时期间还要经常检查",
+          "参见第220C 节"
+        ]
+      },
+      {
+        "page": 340,
+        "printed": "210B-2",
+        "anchors": [
+          "在每次更换车轮后和调整完轮距后",
+          "车桥上的轮盘",
+          "轮辋上的轮盘",
+          "车轮配重块"
+        ]
+      },
+      {
+        "page": 329,
+        "printed": "210-1",
+        "anchors": [
+          "第一个4、8 和100 个工作小时内",
+          "车轮螺栓和车轮螺母的扭矩",
+          "紧固车轮配重块"
+        ]
+      }
+    ],
+    "part_ids": [
+      "wheel-fastener",
+      "wheel-rim",
+      "tyre"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-7M-OMAL249107-100001-CN-040",
+    "reason": "7M 原 040 已有表中时点与三个连接部位。本次补入 335 页明确的换胎、左右换轮触发条件和 329 页的磨合原段。008 也将其他册相同复查挂到 040。挡泥板转向干涉另归旧 B2-096，无需为三个时间点分配三个 ID。",
+    "compared_existing_ids": [
+      "KB-JD-7M-OMAL249107-100001-CN-040",
+      "KB-JD-6M-20261013-B2-096",
+      "KB-CNOM-R016-007",
+      "KB-JD-7M-OMAL249107-100001-CN-034"
+    ],
+    "source_heading": "车轮和轮胎注意事项",
+    "html_anchors": [
+      "将车轮从一侧换到另一侧后",
+      "4 个和 8 个工作小时后",
+      "100 个工作小时期间还要经常检查"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 329,
+            "printed": "210-1",
+            "anchors": [
+              "第一个4、8 和100 个工作小时内",
+              "车轮螺栓和车轮螺母的扭矩",
+              "紧固车轮配重块"
+            ]
+          }
+        ],
+        "finding": "同册另列磨合时点。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2289",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa860c2289.html",
+        "html_sha256": "d9df17f856c76280e1ed758a0e9f9c327ed470a74000d7c85e694a7b23b44f36",
+        "packet": "022",
+        "procedure": "OULXA64,MP04,1700486237479",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-040"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 340,
+            "printed": "210B-2",
+            "anchors": [
+              "在每次更换车轮后和调整完轮距后",
+              "车桥上的轮盘",
+              "轮辋上的轮盘",
+              "车轮配重块"
+            ]
+          }
+        ],
+        "finding": "原 040 的保养表给三类连接和换轮、调轮距的复查。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005417937",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005417937.html",
+        "html_sha256": "2419a636071fecc5e9869f869807a37422e1bfc9adf5131f1b4a272d460cbafa",
+        "procedure": "ouyc278,1786686285509",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-040"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 223,
+            "printed": "210-8",
+            "anchors": [
+              "将车轮从一侧换到另一侧",
+              "4 个和8 个工作小时后",
+              "后面的100 个工作小时期间还要经常检查"
+            ]
+          }
+        ],
+        "finding": "新版 6M 同为 4、8 及随后 100 小时，008 归入 040。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005410081",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005410081.html",
+        "html_sha256": "91f2075e895a8444e1e222d0617f990b483c00d09a1a68f0ed0a2f11a653f13f",
+        "packet": "008",
+        "procedure": "S4AXW1N,1785915105612",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-040"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 262,
+            "printed": "210-7",
+            "anchors": [
+              "将车轮从一侧换到另一侧",
+              "4 个和8 个工作小时后",
+              "后面的100 个工作小时期间还要经常检查"
+            ]
+          }
+        ],
+        "finding": "6R 在换胎和左右换轮后的时间点一致。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf102",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa849cf102.html",
+        "html_sha256": "92f6c727cc0cd2283500df7ce4253ae727b67efdbac30b69213488776ae27326",
+        "packet": "033",
+        "procedure": "LX25458,ALL,0000AEE"
+      },
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 185,
+            "printed": "210-7",
+            "anchors": [
+              "将车轮从一侧换到另一侧",
+              "3 个和10 个工作小时后",
+              "后面的100 个工作小时期间还要经常检查"
+            ]
+          }
+        ],
+        "finding": "旧版 G4 同一动作给 3、10 小时，不能改写为 4、8。"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omre578526",
+        "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "existing_source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "existing_title": "换轮或调轮距后的紧固复查时点",
+    "existing_locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937",
+    "supporting_procedures": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 329,
+            "printed": "210-1",
+            "anchors": [
+              "第一个4、8 和100 个工作小时内",
+              "车轮螺栓和车轮螺母的扭矩",
+              "紧固车轮配重块"
+            ]
+          }
+        ],
+        "finding": "同册另列磨合时点。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2289",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa860c2289.html",
+        "html_sha256": "d9df17f856c76280e1ed758a0e9f9c327ed470a74000d7c85e694a7b23b44f36",
+        "packet": "022",
+        "procedure": "OULXA64,MP04,1700486237479",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-040"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 340,
+            "printed": "210B-2",
+            "anchors": [
+              "在每次更换车轮后和调整完轮距后",
+              "车桥上的轮盘",
+              "轮辋上的轮盘",
+              "车轮配重块"
+            ]
+          }
+        ],
+        "finding": "原 040 的保养表给三类连接和换轮、调轮距的复查。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005417937",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_0000000005417937.html",
+        "html_sha256": "2419a636071fecc5e9869f869807a37422e1bfc9adf5131f1b4a272d460cbafa",
+        "procedure": "ouyc278,1786686285509",
+        "existing_id": "KB-JD-7M-OMAL249107-100001-CN-040"
+      }
+    ]
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP22,1700486234896",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2294",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249107/omal249107_09001faa860c2294.html",
+    "revision_date": "2023-11-27",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "e745088273b90f24a54ef151fb88590e78c49ebd1d7c1e47d39a7da16d8804db",
+    "title": "7M 改轮距或挡泥板后转弯蹭胎，怎样检查前轮与拖拉机之间的间隙",
+    "summary": "改变车轮、轮胎、轮距、挡泥板或转向限位器后，检查转向时车轮和挡泥板是否接触拖拉机。前部加装设备后也要查。若改轮距或轮胎规格后轮胎蹭车体，核对并调整转向限位器和翼子板。仅对本册 8 或 16 个轮辋位置的前轮，按新轮距检查左右打满、车桥摆到限位时的间隙。胎侧距机体至少 50 mm，胎面边缘距机体至少 60 mm。装防滑链时，胎侧至挡泥板以及行驶面至机体至少 100 mm。达不到要求时加大轮距或改为合适的车轮配置。",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。普通干涉检查限相应前轮和实车挡泥板。第 257 页的动作与间隙数值仅适用于所示 8 或 16 个轮辋位置的前轮轮距调整。是否配防滑链须分别核实。",
+    "pages": [
+      {
+        "page": 335,
+        "printed": "210-7",
+        "anchors": [
+          "车轮/轮胎",
+          "挡泥板",
+          "转向限位器",
+          "必须确保车轮和挡泥板在转向时"
+        ]
+      },
+      {
+        "page": 243,
+        "printed": "80-2",
+        "anchors": [
+          "防止前轮或翼子板接触到拖拉机部件",
+          "在拖拉机前部加装附加设备后",
+          "检查转向限位器和挡泥板调整"
+        ]
+      },
+      {
+        "page": 244,
+        "printed": "80-3",
+        "anchors": [
+          "轮胎会接触到拖拉机部件",
+          "改变了轮距或轮胎规格后",
+          "调整转向限位器和翼子板"
+        ]
+      },
+      {
+        "page": 257,
+        "printed": "80A-2",
+        "anchors": [
+          "适用于8 个和16 个轮辋位置",
+          "将方向盘向左和向右打满",
+          "使车桥摆动到限位器位置",
+          "轮胎侧壁和拖拉机部件之间的距离不能小于50 毫米",
+          "不得小于60 毫米",
+          "如果防滑链安装在轮胎上",
+          "须为100 毫米"
+        ]
+      }
+    ],
+    "part_ids": [
+      "tyre",
+      "wheel-rim"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-B2-096",
+    "reason": "B2-096 已有改轮距或前置附件后的干涉检查。008 已将本 7M 通用段落列为该 ID 的分册候选。本次按通用段落的第 80 节引用复核实际症状的处置，并从 80A 核实特定轮辋配置的左右转向与三个实测距离。所有 7M 数值仅在 7M 的分册答案呈现。",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-B2-096",
+      "KB-JD-7M-OMAL249107-100001-CN-040",
+      "KB-CNOM-R016-007"
+    ],
+    "source_heading": "车轮和轮胎注意事项",
+    "html_anchors": [
+      "车轮/轮胎",
+      "挡泥板",
+      "转向限位器",
+      "必须确保车轮和挡泥板在转向时不会接触到拖拉机部件"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 121,
+            "printed": "80-2",
+            "anchors": [
+              "在测试期间，不要起动发动机",
+              "用千斤支架支起拖拉机前部",
+              "向右摆动车桥"
+            ]
+          }
+        ],
+        "finding": "旧 G4 原 096 有专属的停机、支架和摆桥步骤。",
+        "existing_id": "KB-JD-6M-20261013-B2-096"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 223,
+            "printed": "210-8",
+            "anchors": [
+              "转向限位器",
+              "必须确保车轮在转向时不会接触到拖拉机部件"
+            ]
+          }
+        ],
+        "finding": "6M 新版 210 通用段列轮胎、轮距和转向限位器，未在本段列挡泥板。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005410081",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal249104/omal249104_0000000005410081.html",
+        "html_sha256": "91f2075e895a8444e1e222d0617f990b483c00d09a1a68f0ed0a2f11a653f13f",
+        "packet": "008",
+        "procedure": "S4AXW1N,1785915105612",
+        "existing_id": "KB-JD-6M-20261013-B2-096"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 262,
+            "printed": "210-7",
+            "anchors": [
+              "翼子板",
+              "必须确保车轮和挡泥板在转向时"
+            ]
+          }
+        ],
+        "finding": "6R 也列挡泥板和转向干涉。本条的量值仅从 7M 的 80A 章取得。",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf102",
+        "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa849cf102.html",
+        "html_sha256": "92f6c727cc0cd2283500df7ce4253ae727b67efdbac30b69213488776ae27326",
+        "packet": "033",
+        "procedure": "LX25458,ALL,0000AEE"
+      }
+    ],
+    "applicability_evidence": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      },
+      {
+        "book": "omre578526",
+        "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "page": 1,
+        "printed": null,
+        "section": "封面，未印页码"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "改轮距或前部附件后停机检验干涉",
+    "existing_locator": "车轮和轮胎：改轮距或前部附件后停机检验干涉；PDF第121页／印刷第80-2页",
+    "configuration": {
+      "wheel_rim_positions_for_measurements": [
+        8,
+        16
+      ],
+      "chains": "有链时按该前轮配置的 100 mm 最小间隙",
+      "without_snow_chains": "未装防滑链"
+    },
+    "supporting_procedures": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 243,
+            "printed": "80-2",
+            "anchors": [
+              "防止前轮或翼子板接触到拖拉机部件",
+              "在拖拉机前部加装附加设备后",
+              "检查转向限位器和挡泥板调整"
+            ]
+          }
+        ],
+        "finding": "第 80 节回指转向限位器和挡泥板设置。",
+        "procedure": "OUYC278,1784615304874"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 244,
+            "printed": "80-3",
+            "anchors": [
+              "轮胎会接触到拖拉机部件",
+              "改变了轮距或轮胎规格后",
+              "调整转向限位器和翼子板"
+            ]
+          }
+        ],
+        "finding": "改用不同规格的轮胎一节，逐列核对症状、故障和排除方法。",
+        "procedure": "LX25458,ALL,0000A49"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 257,
+            "printed": "80A-2",
+            "anchors": [
+              "适用于8 个和16 个轮辋位置",
+              "将方向盘向左和向右打满",
+              "使车桥摆动到限位器位置",
+              "轮胎侧壁和拖拉机部件之间的距离不能小于50 毫米",
+              "不得小于60 毫米",
+              "如果防滑链安装在轮胎上",
+              "须为100 毫米"
+            ]
+          }
+        ],
+        "finding": "实际章节限 8 和 16 个轮辋位置，含有链和无链要求。",
+        "procedure": "OUYC278,1784790149846"
+      }
+    ]
+  }
+]

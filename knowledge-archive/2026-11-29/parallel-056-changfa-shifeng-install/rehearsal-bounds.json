@@ -1,0 +1,877 @@
+{
+  "repo": "/var/folders/bs/hcydt5yn5lb8bjzt_11z_x9r0000gn/T/agridx-w6-056-kwe4dxvc",
+  "summary": {
+    "passed": 33,
+    "total": 33,
+    "failed": []
+  },
+  "results": [
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "question": "常发CFH1804-M，前轮前束已量过，调节拉杆的螺纹坏了，怎样更换拉杆球头？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，前轮前束已量过，调节拉杆的螺纹坏了，怎样更换拉杆球头？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 横拉杆球头磨损产生间隙后，方向盘转动到一定角度才带动车轮，转向响应滞后（TK-4773，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1203-004。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1203-004。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1199-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-002",
+        "KB-CF-CN-CFH1804-M-HVT-1203-004",
+        "TK-4773"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "question": "常发CFH1804-M，主离合下拉杆断了，踏板也开裂，怎样拆换旧踏板？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "display": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1201-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1201-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "high_risk_restricted",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1200-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-002",
+        "KB-CF-CN-CFH1804-M-HVT-1199-001",
+        "KB-CF-CN-CFH1804-M-HVT-1201-001",
+        "TK-3484"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "question": "常发CFH1804-M，副离合手柄的U形槽叉头磨成椭圆，怎样换掉扭弯的销轴？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，副离合手柄的U形槽叉头磨成椭圆，怎样换掉扭弯的销轴？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 活塞裙部在销座方向金属较厚、热膨胀量大，垂直于销座方向膨胀量小（TK-1204，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1200-003、KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1201-002。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1200-003、KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1201-002。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1200-002",
+        "KB-CF-CN-CFH1804-M-HVT-1200-003",
+        "KB-CF-CN-CFH1804-M-HVT-1200-001",
+        "KB-CF-CN-CFH1804-M-HVT-1201-002",
+        "TK-1204"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "question": "常发CFH1804-M，动力输出轴的手柄锁已碎，怎样拆开手柄更换锁块？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "display": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1200-003、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1206-003。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1200-003、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1206-003。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "high_risk_restricted",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1200-003",
+        "KB-CF-CN-CFH1804-M-HVT-1200-002",
+        "KB-CF-CN-CFH1804-M-HVT-1203-004",
+        "KB-CF-CN-CFH1804-M-HVT-1206-003",
+        "TK-0538"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "question": "常发CFH1804-M，制动液压阀壳体有裂纹，主阀推杆也弯了，怎样拆换阀体？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "display": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1201-001、KB-CF-CN-CFH1804-M-HVT-1206-001、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1201-001、KB-CF-CN-CFH1804-M-HVT-1206-001、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "high_risk_restricted",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1201-001",
+        "KB-CF-CN-CFH1804-M-HVT-1206-001",
+        "KB-CF-CN-CFH1804-M-HVT-1199-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-001",
+        "TK-0591"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "question": "常发CFH1804-M，手刹的锁止板卡爪变形，怎样拆掉整个手柄更换卡爪？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，手刹的锁止板卡爪变形，怎样拆掉整个手柄更换卡爪？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 在坡道、交叉轴或单侧车轮悬空等工况，差速锁可帮助车辆获得驱动力；但锁止后车辆转向能力下降，下坡和侧坡使用时需评估稳定性，操作策略应结合具体地形和原厂说明（TK-3896，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1201-002、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1206-003。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1201-002、KB-CF-CN-CFH1804-M-HVT-1200-002、KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1206-003。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1201-002",
+        "KB-CF-CN-CFH1804-M-HVT-1200-002",
+        "KB-CF-CN-CFH1804-M-HVT-1203-004",
+        "KB-CF-CN-CFH1804-M-HVT-1206-003",
+        "TK-3896"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "question": "常发CFH1804-M，空滤保养指示器的红箭头断了，怎样撬开指示器换箭头？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，空滤保养指示器的红箭头断了，怎样撬开指示器换箭头？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 进气阻力指示器通过压差反映滤清器堵塞程度，达到设定值时提示维护（TK-1488，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-001、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1199-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-001、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1199-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1203-001",
+        "KB-CF-CN-CFH1804-M-HVT-1203-003",
+        "KB-CF-CN-CFH1804-M-HVT-1203-004",
+        "KB-CF-CN-CFH1804-M-HVT-1199-001",
+        "TK-1488"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "question": "常发CFH1804-M，主滤芯用压缩空气清灰以后壳体开裂，怎样拆换整个进气壳？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，主滤芯用压缩空气清灰以后壳体开裂，怎样拆换整个进气壳？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 安全滤芯与主滤芯承担的保护角色不同（TK-0187，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-002、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-001、KB-CF-CN-CFH1804-M-HVT-1203-004。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-002、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-001、KB-CF-CN-CFH1804-M-HVT-1203-004。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1203-002",
+        "KB-CF-CN-CFH1804-M-HVT-1203-003",
+        "KB-CF-CN-CFH1804-M-HVT-1203-001",
+        "KB-CF-CN-CFH1804-M-HVT-1203-004",
+        "TK-0187"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "question": "常发CFH1804-M，安全滤芯装回后卡扣断了，怎样更换卡扣支座？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，安全滤芯装回后卡扣断了，怎样更换卡扣支座？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 采用双级滤芯的干式空气滤清器在主滤芯内部串联安全滤芯（TK-1494，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-002、KB-CF-CN-CFH1804-M-HVT-1206-003。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-002、KB-CF-CN-CFH1804-M-HVT-1206-003。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1203-004",
+        "KB-CF-CN-CFH1804-M-HVT-1203-003",
+        "KB-CF-CN-CFH1804-M-HVT-1203-002",
+        "KB-CF-CN-CFH1804-M-HVT-1206-003",
+        "TK-1494"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "question": "常发CFH1804-M，主滤芯更换时滤壳内螺纹滑牙，怎样修复滤壳螺纹？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，主滤芯更换时滤壳内螺纹滑牙，怎样修复滤壳螺纹？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 热套齿圈需加热到使内径大于飞轮外径的温度，温度过高会改变齿圈材料性能，过低则装不到位（TK-2738，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1206-003、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1203-004、KB-CF-CN-CFH1804-M-HVT-1206-003、KB-CF-CN-CFH1804-M-HVT-1203-003、KB-CF-CN-CFH1804-M-HVT-1203-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1203-004",
+        "KB-CF-CN-CFH1804-M-HVT-1206-003",
+        "KB-CF-CN-CFH1804-M-HVT-1203-003",
+        "KB-CF-CN-CFH1804-M-HVT-1203-001",
+        "TK-2738"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "question": "常发CFH1804-M，作业前看到风扇叶片有裂纹，怎样拆换风扇轮毂？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，作业前看到风扇叶片有裂纹，怎样拆换风扇轮毂？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 风扇叶片安装角和叶片数影响风量与静压特性（TK-2276，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1206-001、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1200-002。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1206-001、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001、KB-CF-CN-CFH1804-M-HVT-1200-002。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1206-001",
+        "KB-CF-CN-CFH1804-M-HVT-1199-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-002",
+        "TK-2276"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "question": "常发CFH1804-M，停机晾凉后水箱盖座已经破裂，怎样焊补盖座？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，停机晾凉后水箱盖座已经破裂，怎样焊补盖座？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 停机后水泵停转，冷却液不再强制循环，缸体和缸盖内的热量只能靠自然对流和导热散出（TK-2362，无手册页码）\n\n建议按以下顺序处理：\n1. 不要在热机或带压时打开冷却系统盖，也不要接近高温蒸汽；先按本机规程安全停机并交由合格人员处理。\n2. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n3. 安全停机并完全冷却后，只从外部观察散热器表面有无草屑遮挡、地面有无液体痕迹；不触碰风扇、不打开盖、不拆洗或加液。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1206-002、KB-CF-CN-CFH1804-M-HVT-1206-001、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1206-002、KB-CF-CN-CFH1804-M-HVT-1206-001、KB-CF-CN-CFH1804-M-HVT-1199-001、KB-CF-CN-CFH1804-M-HVT-1200-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1206-002",
+        "KB-CF-CN-CFH1804-M-HVT-1206-001",
+        "KB-CF-CN-CFH1804-M-HVT-1199-001",
+        "KB-CF-CN-CFH1804-M-HVT-1200-001",
+        "TK-2362"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "question": "常发CFH1804-M，放过防冻液后发现水泵壳体损伤，怎样更换水泵总成？",
+      "model": "CFH1804-M",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "cfh1804m"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是常发 CFH1804-M。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是常发 CFH1804-M。你描述的是“，放过防冻液后发现水泵壳体损伤，怎样更换水泵总成？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 冷却液缓蚀剂会随使用消耗，性能下降后腐蚀和结垢倾向增加（TK-2298，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1206-003、KB-CF-CN-CFH1804-M-HVT-1206-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-CF-CN-CFH1804-M-HVT-1206-003、KB-CF-CN-CFH1804-M-HVT-1206-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-CF-CN-CFH1804-M-HVT-1206-003",
+        "KB-CF-CN-CFH1804-M-HVT-1206-001",
+        "TK-2298"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "question": "时风SF240，发动机空载磨合时异响，怎样拆换曲轴瓦？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是时风 SF240。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是时风 SF240。你描述的是“，发动机空载磨合时异响，怎样拆换曲轴瓦？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 发动机噪声随转速和负荷变化，不同工况下主导频率成分不同（TK-5686，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-001、KB-SHIFENG-SF240-SF244-RU-004。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-001、KB-SHIFENG-SF240-SF244-RU-004。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "KB-SHIFENG-SF240-SF244-RU-004",
+        "TK-5686"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "question": "时风SF244，带载磨合时Ⅳ挡打齿，怎样拆开变速箱换掉四挡齿轮？",
+      "model": "SF244",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf244"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是时风 SF244。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是时风 SF244。你描述的是“，带载磨合时Ⅳ挡打齿，怎样拆开变速箱换掉四挡齿轮？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 部分PTO传动件与变速箱共用润滑油，油位和油质影响齿轮与轴承润滑（TK-4031，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-002、KB-SHIFENG-SF240-SF244-RU-001、KB-SHIFENG-SF240-SF244-RU-021、KB-SHIFENG-SF240-SF244-RU-SVC-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-002、KB-SHIFENG-SF240-SF244-RU-001、KB-SHIFENG-SF240-SF244-RU-021、KB-SHIFENG-SF240-SF244-RU-SVC-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+        "KB-SHIFENG-SF240-SF244-RU-001",
+        "KB-SHIFENG-SF240-SF244-RU-021",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "TK-4031"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "question": "时风SF240，四根主传动带已拆，发动机带轮的键槽开裂，怎样修复键槽？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是时风 SF240。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是时风 SF240。你描述的是“，四根主传动带已拆，发动机带轮的键槽开裂，怎样修复键槽？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 独立PTO常经飞轮或减振器取力，减振器吸收扭振（TK-4039，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-015、KB-SHIFENG-SF240-SF244-RU-021、KB-SHIFENG-SF240-SF244-RU-SVC-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-015、KB-SHIFENG-SF240-SF244-RU-021、KB-SHIFENG-SF240-SF244-RU-SVC-001。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-015",
+        "KB-SHIFENG-SF240-SF244-RU-021",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "TK-4039"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "question": "时风SF244，离合器分离轴承卡死，怎样拆壳换掉轴承？",
+      "model": "SF244",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf244"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是时风 SF244。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是时风 SF244。你描述的是“，离合器分离轴承卡死，怎样拆壳换掉轴承？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 分离轴承座套在变速器第一轴轴承盖的导向套筒上轴向滑动（TK-3474，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-004、KB-SHIFENG-SF240-SF244-RU-SVC-004、KB-SHIFENG-SF240-SF244-RU-003、KB-SHIFENG-SF240-SF244-RU-002。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-004、KB-SHIFENG-SF240-SF244-RU-SVC-004、KB-SHIFENG-SF240-SF244-RU-003、KB-SHIFENG-SF240-SF244-RU-002。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-004",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+        "KB-SHIFENG-SF240-SF244-RU-003",
+        "KB-SHIFENG-SF240-SF244-RU-002",
+        "TK-3474"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "question": "时风SF240，机械转向箱的蜗杆断了，怎样拆换蜗杆轴？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": []
+      },
+      "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "display": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-005、KB-SHIFENG-SF240-SF244-RU-010、KB-SHIFENG-SF240-SF244-RU-008、KB-SHIFENG-SF240-SF244-RU-SVC-003。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-005、KB-SHIFENG-SF240-SF244-RU-010、KB-SHIFENG-SF240-SF244-RU-008、KB-SHIFENG-SF240-SF244-RU-SVC-003。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "high_risk_restricted",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+        "KB-SHIFENG-SF240-SF244-RU-010",
+        "KB-SHIFENG-SF240-SF244-RU-008",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "TK-4795"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "question": "时风SF244，气制动储气筒漏气，怎样拆换气管接头？",
+      "model": "SF244",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf244"
+        ],
+        "engines": []
+      },
+      "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "display": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-006、KB-SHIFENG-SF240-SF244-RU-SVC-008、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-007。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-006、KB-SHIFENG-SF240-SF244-RU-SVC-008、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-007。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "high_risk_restricted",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+        "TK-5555"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "question": "时风SF244，气制动空压机皮带轮开裂，怎样拆换带轮？",
+      "model": "SF244",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf244"
+        ],
+        "engines": []
+      },
+      "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "display": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-007、KB-SHIFENG-SF240-SF244-RU-SVC-008、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-006。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-007、KB-SHIFENG-SF240-SF244-RU-SVC-008、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-006。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "high_risk_restricted",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+        "TK-1573"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "question": "时风SF240，气制动空压机的储气筒排水阀漏气，怎样拆开更换排水阀？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": []
+      },
+      "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "display": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-008、KB-SHIFENG-SF240-SF244-RU-SVC-006、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-007。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-008、KB-SHIFENG-SF240-SF244-RU-SVC-006、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-007。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "high_risk_restricted",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+        "TK-5555"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "repair",
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "question": "时风SF240，柴油桶已静置，但车上喷油泵坏了，怎样更换喷油泵？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是时风 SF240。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是时风 SF240。你描述的是“，柴油桶已静置，但车上喷油泵坏了，怎样更换喷油泵？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 柱塞式喷油泵的循环供油量随柱塞有效行程和转速变化，高速时因节流和泄漏供油特性改变（TK-1045，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-009、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-004。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-009、KB-SHIFENG-SF240-SF244-RU-SVC-003、KB-SHIFENG-SF240-SF244-RU-SVC-004。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+        "TK-1045"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "positive-engine",
+      "question": "时风SF240配SF138-2，发动机空载磨合各转速要运行多少分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "SF138-2"
+        ]
+      },
+      "answer": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。",
+      "display": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。\n\n限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。适用第2页列出的 SF138-2 发动机，以及第2.1.2节新机或大修后的发动机空载磨合。书中未给三个阶段的具体转速数值。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3) KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "sourceNote": "限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。适用第2页列出的 SF138-2 发动机，以及第2.1.2节新机或大修后的发动机空载磨合。书中未给三个阶段的具体转速数值。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3) KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-015",
+        "KB-SHIFENG-SF240-SF244-RU-021",
+        "TK-1838"
+      ],
+      "matchedFacts": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001"
+      ],
+      "passed": true
+    },
+    {
+      "type": "engine-label",
+      "question": "时风SF240，发动机型号是SF138-2。发动机大修后空载磨合应低中高各几分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "SF138-2"
+        ]
+      },
+      "answer": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。",
+      "display": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。\n\n限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。适用第2页列出的 SF138-2 发动机，以及第2.1.2节新机或大修后的发动机空载磨合。书中未给三个阶段的具体转速数值。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3) KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "sourceNote": "限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。适用第2页列出的 SF138-2 发动机，以及第2.1.2节新机或大修后的发动机空载磨合。书中未给三个阶段的具体转速数值。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3) KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "KB-SHIFENG-SF240-SF244-RU-015",
+        "KB-SHIFENG-SF240-SF244-RU-021",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "TK-2584"
+      ],
+      "matchedFacts": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001"
+      ],
+      "passed": true
+    },
+    {
+      "type": "engine-after",
+      "question": "时风SF240搭载的SF138-2发动机空载磨合各运转几分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "SF138-2"
+        ]
+      },
+      "answer": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。",
+      "display": "启动后依次让发动机低速运行 7 分钟、中速 5 分钟、高速 3 分钟。其间听异响，检查漏气、漏油和冷却液渗漏，观察机油压力、转速和排烟颜色。若出现异常，停机排查。\n\n限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。适用第2页列出的 SF138-2 发动机，以及第2.1.2节新机或大修后的发动机空载磨合。书中未给三个阶段的具体转速数值。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3) KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "sourceNote": "限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。适用第2页列出的 SF138-2 发动机，以及第2.1.2节新机或大修后的发动机空载磨合。书中未给三个阶段的具体转速数值。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3) KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "KB-SHIFENG-SF240-SF244-RU-015",
+        "KB-SHIFENG-SF240-SF244-RU-021",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "TK-2792"
+      ],
+      "matchedFacts": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001"
+      ],
+      "passed": true
+    },
+    {
+      "type": "wrong-engine",
+      "question": "时风SF240换装SF138-9发动机，发动机空载磨合各转速要运行多少分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": true,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "SF138-9"
+        ]
+      },
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+      "display": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。",
+      "reason": "identity_conflict",
+      "ids": [],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "different-field",
+      "question": "时风SF240配SF138-2，发动机空载磨合各转速要运行多少分钟？",
+      "model": "SF240",
+      "engineModel": "SF138-3",
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "SF138-3",
+          "SF138-2"
+        ]
+      },
+      "answer": "你咨询的是时风 SF240。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是时风 SF240。你描述的是“配SF138-2，发动机空载磨合各转速要运行多少分钟？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 喷油频率与转速成正比，高压泵供油频率也与转速相关（TK-1838，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-1838（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-1838（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "KB-SHIFENG-SF240-SF244-RU-015",
+        "KB-SHIFENG-SF240-SF244-RU-021",
+        "KB-SHIFENG-SF240-SF244-RU-013",
+        "TK-1838"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "unknown-explicit",
+      "question": "时风SF240，发动机型号为ZS1105，发动机空载磨合各转速要运行多少分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": true,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "ZS1105"
+        ]
+      },
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+      "display": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。",
+      "reason": "identity_conflict",
+      "ids": [],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "tractor-conflict",
+      "question": "时风SF244配SF138-2，发动机空载磨合各转速要运行多少分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": true,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "SF138-2"
+        ]
+      },
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+      "display": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。",
+      "reason": "identity_conflict",
+      "ids": [],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "two-tractors",
+      "question": "时风SF240与SF244都配SF138-2，发动机空载磨合各转速要运行多少分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": true,
+        "models": [
+          "sf240"
+        ],
+        "engines": [
+          "SF138-2"
+        ]
+      },
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+      "display": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。",
+      "reason": "identity_conflict",
+      "ids": [],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "unlabelled",
+      "question": "时风SF138-2拖拉机的发动机空载磨合各转速要运行多少分钟？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": true,
+        "models": [
+          "sf240"
+        ],
+        "engines": []
+      },
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+      "display": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "sourceNote": "本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。",
+      "reason": "identity_conflict",
+      "ids": [],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "SF240-no-reference",
+      "question": "时风SF240有载磨合负荷各用几个小时，四挡时间怎样分配？",
+      "model": "SF240",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf240"
+        ],
+        "engines": []
+      },
+      "answer": "你咨询的是时风 SF240。目前还不能只凭这一现象确定具体故障。",
+      "display": "你咨询的是时风 SF240。你描述的是“有载磨合负荷各用几个小时，四挡时间怎样分配？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 判断片间负荷是否均匀，可观察各片磨损痕迹、变色区域和油液中的磨屑分布（TK-3519，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-001、KB-SHIFENG-SF240-SF244-RU-SVC-004、KB-SHIFENG-SF240-SF244-RU-SVC-003。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-SHIFENG-SF240-SF244-RU-SVC-001、KB-SHIFENG-SF240-SF244-RU-SVC-004、KB-SHIFENG-SF240-SF244-RU-SVC-003。文献核对不代表本机已经确诊或实车验证。",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+        "TK-3519"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    },
+    {
+      "type": "unmatched-gearbox",
+      "question": "时风SF244换过变速箱，只有(3+1)×2挡。还能照表2给有载磨合各挡分配时间吗？",
+      "model": "SF244",
+      "engineModel": null,
+      "scope": {
+        "identityConflict": false,
+        "models": [
+          "sf244"
+        ],
+        "engines": []
+      },
+      "answer": "表2包含Ⅱ、Ⅲ、Ⅳ挡。第2页列SF244原机为(4+1)×2，SF240为(3+1)×2。已更换变速箱或没有Ⅳ挡时，应核对实装变速箱铭牌及其磨合规程，本册未给换装后的逐挡换算。[配套变速箱](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=2)",
+      "display": "表2包含Ⅱ、Ⅲ、Ⅳ挡。第2页列SF244原机为(4+1)×2，SF240为(3+1)×2。已更换变速箱或没有Ⅳ挡时，应核对实装变速箱铭牌及其磨合规程，本册未给换装后的逐挡换算。[配套变速箱](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=2)\n\n限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。本项保守限第2页列(4+1)×2挡的 SF244 及与表2的Ⅱ、Ⅲ、Ⅳ挡标识匹配的传动配置。第2页将SF240写作(3+1)×2，手册未给相应的单独挡位换算。机具实际负荷以本机规程确认。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第4、2页，印刷第4、2页。第2.1.5节表2。第1节整机配置表。俄文原页 [第4页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=4)、[第2页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=2) KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "sourceNote": "限山东时风俄文说明书第2页所列 SF240 两驱与 SF244 四驱，且机械、液压及电气总成与该版原图相符。离合、制动、电路或有压油路内部作业由维修人员进行；表中是待检查的原因。 限本册第2页精确机型与本条所列实装配置。本项保守限第2页列(4+1)×2挡的 SF244 及与表2的Ⅱ、Ⅲ、Ⅳ挡标识匹配的传动配置。第2页将SF240写作(3+1)×2，手册未给相应的单独挡位换算。机具实际负荷以本机规程确认。 ТРАКТОРЫ СЕРИИ SF ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ PDF物理第4、2页，印刷第4、2页。第2.1.5节表2。第1节整机配置表。俄文原页 [第4页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=4)、[第2页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=2) KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "reason": "local_requested",
+      "ids": [
+        "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+        "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+        "KB-SHIFENG-SF240-SF244-RU-001",
+        "KB-SHIFENG-SF240-SF244-RU-021",
+        "TK-4031"
+      ],
+      "matchedFacts": [],
+      "passed": true
+    }
+  ]
+}

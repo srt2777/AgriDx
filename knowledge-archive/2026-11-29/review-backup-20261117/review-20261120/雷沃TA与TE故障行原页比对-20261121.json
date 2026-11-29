@@ -1,0 +1,4304 @@
+{
+  "editions": [
+    {
+      "file": "lovol-ta-550-854.pdf",
+      "sha256": "a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb",
+      "url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf",
+      "models": [
+        "TA550",
+        "TA554",
+        "TA600",
+        "TA604",
+        "TA650",
+        "TA654",
+        "TA700",
+        "TA704",
+        "TA750",
+        "TA754",
+        "TA800",
+        "TA804",
+        "TA820",
+        "TA824",
+        "TA850",
+        "TA854"
+      ],
+      "pages": [
+        62,
+        71
+      ],
+      "source_rows": [
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table 3-8 Clutch failures and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "1. Clutch is slippy",
+          "cell_rectangles": [
+            [
+              51.16,
+              135.84,
+              169.03,
+              227.4
+            ],
+            [
+              169.03,
+              135.84,
+              388.06,
+              227.4
+            ],
+            [
+              388.06,
+              135.84,
+              544.04,
+              227.4
+            ]
+          ],
+          "cell_sha256": [
+            "70c37b6a7223bf5334d27357a11e24c39ac083b7fc786a50f913c736e55af626",
+            "6247604e8b1119cbbb7fdef1c104edcb971fee86c3c54c81d9f5651e814db341",
+            "67d80357124a23f0e4b8158bb45761db172f1b636331c80b69ea51c5d8ae2785"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table 3-8 Clutch failures and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "2. Clutch could not completely be released. Engaging gives noise.",
+          "cell_rectangles": [
+            [
+              51.16,
+              227.4,
+              169.03,
+              303.72
+            ],
+            [
+              169.03,
+              227.4,
+              388.06,
+              303.72
+            ],
+            [
+              388.06,
+              227.4,
+              544.04,
+              303.72
+            ]
+          ],
+          "cell_sha256": [
+            "30c95da4f55e87eefbf0b87b1dca9bd5495db4ab6f0091c36299e64f8ecdd3ef",
+            "dbe6f6941729821d62885dc3572163d2b70cd486d58300ff53d38de26da62db3",
+            "2b08e4b40f2cace71d16e8e48577d2652f10efeb368de6d6feb8e9871fd48325"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table 3-8 Clutch failures and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "3. Clutch is joggling",
+          "cell_rectangles": [
+            [
+              51.16,
+              303.72,
+              169.03,
+              364.92
+            ],
+            [
+              169.03,
+              303.72,
+              388.06,
+              364.92
+            ],
+            [
+              388.06,
+              303.72,
+              544.04,
+              364.92
+            ]
+          ],
+          "cell_sha256": [
+            "e387371695a283f5d74f61d96daa8e2d696500e70d33818e3846f7d275b5fc2a",
+            "d6f785e69c67d9e58772e69483d6317637180761b71a5f0554111de769815d91",
+            "a6eb0054e8b06cb2a17ea0397630786599e496fd86dd939284e3e43c00e8e56a"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table 3-8 Clutch failures and troubleshooting",
+          "table": 1,
+          "row": 5,
+          "symptom": "4. When releasing main clutch, PTO shaft stops rotating.",
+          "cell_rectangles": [
+            [
+              51.16,
+              364.92,
+              169.03,
+              407.88
+            ],
+            [
+              169.03,
+              364.92,
+              388.06,
+              407.88
+            ],
+            [
+              388.06,
+              364.92,
+              544.04,
+              407.88
+            ]
+          ],
+          "cell_sha256": [
+            "87d839516cf324c65baef9864782cefe734488a9d63606efd3a6cf3677eb5451",
+            "d1d57880fef9abd3295790b65d3a7f76bf176ae85a7cabfc230be6bea8b33752",
+            "69720e1110a6fd9968b89cbfafa921d7c96370d0649b665533c0aea056c03cd8"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 0,
+          "numbered_actions": 0,
+          "review_flags": []
+        },
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table 3-8 Clutch failures and troubleshooting",
+          "table": 1,
+          "row": 6,
+          "symptom": "5. When flooring clutch pedal, PTO shaft could not stop rotating.",
+          "cell_rectangles": [
+            [
+              51.16,
+              407.88,
+              169.03,
+              478.44
+            ],
+            [
+              169.03,
+              407.88,
+              388.06,
+              478.44
+            ],
+            [
+              388.06,
+              407.88,
+              544.04,
+              478.44
+            ]
+          ],
+          "cell_sha256": [
+            "ad1df40024b9b43f85c903da53bd0f644feb62927f05da1a1ed263c8afe0ff61",
+            "d6f7e4cd11ea9e1e78fafcf535ad15928904bb9bd827a95e0ec949b396d9a204",
+            "91d8243cae14d3fffbb994a0cca890ecf95c93a1651bb3522bcd01276fae373d"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table3-9 Gearbox fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. Auto disengaging",
+          "cell_rectangles": [
+            [
+              51.16,
+              545.88,
+              169.03,
+              658.44
+            ],
+            [
+              169.03,
+              545.88,
+              388.06,
+              658.44
+            ],
+            [
+              388.06,
+              545.88,
+              544.04,
+              658.44
+            ]
+          ],
+          "cell_sha256": [
+            "4d46d07c21ed45c83fa0786cfd62dfbbe082d3f93e029647ce13612dde9ea011",
+            "db17e25b3650911baae9e4828a666ed8d8f038077155955b22c44c9d2879ef1a",
+            "e7714889543981365fd9cfa9c06843d498de781755298c5cf492f85984439754"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table3-9 Gearbox fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. Disorderly engagement",
+          "cell_rectangles": [
+            [
+              51.16,
+              658.44,
+              169.03,
+              689.28
+            ],
+            [
+              169.03,
+              658.44,
+              388.06,
+              689.28
+            ],
+            [
+              388.06,
+              658.44,
+              544.04,
+              689.28
+            ]
+          ],
+          "cell_sha256": [
+            "c26dff1c5822ed8e79d8267affa3fe395d9a0b422001a052b0ca181af483362c",
+            "98e1af7ce3c42ee55d7d5f743ab88ec967a238a67fb838e07f93dbfa65f52e66",
+            "b4ac4bd9c94b8bad9d0f5c808747b8c1e201c5c432b18588ce8015838067a37c"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 0,
+          "numbered_actions": 0,
+          "review_flags": []
+        },
+        {
+          "physical": 62,
+          "printed": "53",
+          "caption": "Table3-9 Gearbox fault and troubleshooting",
+          "table": 2,
+          "row": 4,
+          "symptom": "3. Engaging is difficult, or gear engagement failure",
+          "cell_rectangles": [
+            [
+              51.16,
+              689.28,
+              169.03,
+              750.84
+            ],
+            [
+              169.03,
+              689.28,
+              388.06,
+              750.84
+            ],
+            [
+              388.06,
+              689.28,
+              544.04,
+              750.84
+            ]
+          ],
+          "cell_sha256": [
+            "b3e344e08cafed903190f33dfc56f544381e877a9e895600704a2c8e71f78031",
+            "40ee7251a675acd2d7b0cf5a2de984cf5b09097252d38310b2b2f5b25fc93400",
+            "12dffbb7ecf4ac26609d680d4d5a8153150f749175263e3bc5caa5e3c57a017e"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-9 Gearbox fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "4. Gearbox gives abnormal sound",
+          "cell_rectangles": [
+            [
+              51.14,
+              76.2,
+              168.78,
+              125.28
+            ],
+            [
+              168.78,
+              76.2,
+              390.52,
+              125.28
+            ],
+            [
+              390.52,
+              76.2,
+              544.06,
+              125.28
+            ]
+          ],
+          "cell_sha256": [
+            "7525003cc80a8808b5fc91fe02c5cd6f4764fe37f78b874553b40d8db116d254",
+            "028adc6a980ad67c457fec1cd7d7f27e8b736cf3f4420bd08b46d8bca4a1c54e",
+            "1942e27487fd7bce28d4cbddc17f997efc3680a4119dd2474aac91a4616dba15"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-9 Gearbox fault and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "5. The oil enters gearbox block and clutch chamber.",
+          "cell_rectangles": [
+            [
+              51.14,
+              125.28,
+              168.78,
+              171.36
+            ],
+            [
+              168.78,
+              125.28,
+              390.52,
+              171.36
+            ],
+            [
+              390.52,
+              125.28,
+              544.06,
+              171.36
+            ]
+          ],
+          "cell_sha256": [
+            "758899188f76455a27a78aa7e0d373c59df757b9313f2c0b199e2732fe9adf2d",
+            "d7bde6c50e85cd1d7a57a7316ae7dfafe621be2d04de309836bedfea1dde1152",
+            "04eb8763f6cf5b7f990f79c6a7392955cd873b32e4da4f2640696ad1c6021903"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-9 Gearbox fault and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "6. The oil emerges from the gear lever.",
+          "cell_rectangles": [
+            [
+              51.14,
+              171.36,
+              168.78,
+              202.56
+            ],
+            [
+              168.78,
+              171.36,
+              390.52,
+              202.56
+            ],
+            [
+              390.52,
+              171.36,
+              544.06,
+              202.56
+            ]
+          ],
+          "cell_sha256": [
+            "7d919024309e1d1a6f404ebdf270a40a0b6558ef59e1ae1095a1daca3be6083a",
+            "e3668e33a743a020cd304c4da77c477442b2f06bc27af1d3d80e0db2a06005cc",
+            "4184d95c0f8e076981b9af1e21e1828b54ff701bd4aaba48f1290fe92173c59e"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 0,
+          "numbered_actions": 0,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-10 Rear axle fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. Main drive gives abnormal sound",
+          "cell_rectangles": [
+            [
+              51.14,
+              270.0,
+              168.78,
+              340.2
+            ],
+            [
+              168.78,
+              270.0,
+              390.52,
+              340.2
+            ],
+            [
+              390.52,
+              270.0,
+              544.06,
+              340.2
+            ]
+          ],
+          "cell_sha256": [
+            "825c51346c90c2b370565bddfc84fd87b26d369f6d1617a2f4c8f1fad06fd14d",
+            "086866d85ae9e06775cd4580bd9db09a2c6240ceccbc6d144bd755d773d0e9f0",
+            "6725f6fe111457726a2f043eff55196ce6929f7be0cb7df2b4a05d8d825120ed"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-10 Rear axle fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. Rear axle housing is over hot.",
+          "cell_rectangles": [
+            [
+              51.14,
+              340.2,
+              168.78,
+              374.16
+            ],
+            [
+              168.78,
+              340.2,
+              390.52,
+              374.16
+            ],
+            [
+              390.52,
+              340.2,
+              544.06,
+              374.16
+            ]
+          ],
+          "cell_sha256": [
+            "0d310e0248e094cc558b2a0a3730672c21bdc9bbbbd725d2629e8158e549c536",
+            "6f14611dbabcc6af4539c64ad1a4bab198b4530112bcd45be193bc527a3099ee",
+            "b32051831ae992b0f4fddf7dafa54106fca1df30416b3ddc1307b02c88b04ac5"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-10 Rear axle fault and troubleshooting",
+          "table": 2,
+          "row": 4,
+          "symptom": "3 Differential lock handle could not return.",
+          "cell_rectangles": [
+            [
+              51.14,
+              374.16,
+              168.78,
+              420.6
+            ],
+            [
+              168.78,
+              374.16,
+              390.52,
+              420.6
+            ],
+            [
+              390.52,
+              374.16,
+              544.06,
+              420.6
+            ]
+          ],
+          "cell_sha256": [
+            "5bc8ab79174550fd665a15a8837a8d0300c3c7725f1f4e5954bd3b99b6e05270",
+            "14ea620c8c057f7fc6d50d51952457ef06f614566f98be1cc3d29b6e75bffcd1",
+            "ec7f7f7c1779e784ef4023a6ffc967dd654d69dc76e7278c0b6aa2b03f57faa9"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-11 Brake fault and troubleshooting",
+          "table": 3,
+          "row": 2,
+          "symptom": "1. Loss of braking",
+          "cell_rectangles": [
+            [
+              51.14,
+              488.04,
+              184.44,
+              549.24
+            ],
+            [
+              184.44,
+              488.04,
+              390.52,
+              549.24
+            ],
+            [
+              390.52,
+              488.04,
+              544.06,
+              549.24
+            ]
+          ],
+          "cell_sha256": [
+            "7e589d0907f4afb4ccbfea85ec5ecace19e633fb0ccf1136d7895b13c92e0ab6",
+            "3530e5b70ffd3299e6aba02278d95ee7baa55176df8c86d3c32a463e7f747c23",
+            "7b86f8473ce8199bbdf5cdb825e256b78a8717d4d408b441ccb9dd22937aa868"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-11 Brake fault and troubleshooting",
+          "table": 3,
+          "row": 3,
+          "symptom": "2. When braking, the tractor defects to one side.",
+          "cell_rectangles": [
+            [
+              51.14,
+              549.24,
+              184.44,
+              595.2
+            ],
+            [
+              184.44,
+              549.24,
+              390.52,
+              595.2
+            ],
+            [
+              390.52,
+              549.24,
+              544.06,
+              595.2
+            ]
+          ],
+          "cell_sha256": [
+            "0665627a020adef5e70ae84e7bb7a03d57cef818de2660b13ed5daeec822d7a6",
+            "72b37fcc5f19cc7826de330b0380f45f0f3168f8b86b73deee3295c36e53c133",
+            "33f0429f116bd6e2f832393e7552fe6d0088b7d4b9072b285634b192141a5b84"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 63,
+          "printed": "54",
+          "caption": "Table3-11 Brake fault and troubleshooting",
+          "table": 3,
+          "row": 4,
+          "symptom": "3. Clutch could not completely be released. Brake is hot.",
+          "cell_rectangles": [
+            [
+              51.14,
+              595.2,
+              184.44,
+              696.12
+            ],
+            [
+              184.44,
+              595.2,
+              390.52,
+              696.12
+            ],
+            [
+              390.52,
+              595.2,
+              544.06,
+              696.12
+            ]
+          ],
+          "cell_sha256": [
+            "7399767d0aa84844fe6a6a1bf4331a3a2515c7495a0e5432f542a3e268fabced",
+            "95e06261fa492bf5e5ce814f7f8d4c5b1e24736fd0e42fefd6e40941641a7355",
+            "218f62dc7563f842488140ae606f5c3d20889618091b8ea2a160e4b82b438e8b"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 64,
+          "printed": "55",
+          "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "1. Front wheel sways",
+          "cell_rectangles": [
+            [
+              51.16,
+              115.92,
+              181.68,
+              246.84
+            ],
+            [
+              181.68,
+              115.92,
+              382.68,
+              246.84
+            ],
+            [
+              382.68,
+              115.92,
+              544.04,
+              246.84
+            ]
+          ],
+          "cell_sha256": [
+            "5e8d241a95a147f916cc4968e3735cc91696d659fa59ed4be48f7eb0784affe8",
+            "11756210d758bd8036815b331db5e00e3b9ce673f1dcd20db77b86cd5b68f79b",
+            "27391545b70d2c104d7d668e7b5094370b1e5bfa632f88638b29af577091b38b"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": []
+        },
+        {
+          "physical": 64,
+          "printed": "55",
+          "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "2. Front wheel is early wear",
+          "cell_rectangles": [
+            [
+              51.16,
+              246.84,
+              181.68,
+              292.8
+            ],
+            [
+              181.68,
+              246.84,
+              382.68,
+              292.8
+            ],
+            [
+              382.68,
+              246.84,
+              544.04,
+              292.8
+            ]
+          ],
+          "cell_sha256": [
+            "42ba2b1748e99c229da15c6e60fb899b50d519cebc5ccef910d760e0c428ef56",
+            "7d889c8ddbc548cc57a6c9b6456f59aa7cba605cc03e6ec19cd649ac1e6e07ba",
+            "7d28e701a6ecfdf23476712f1431054f0ea5f02638e0f0672b09b4f0fc11ae6e"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 64,
+          "printed": "55",
+          "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "3. Hydraulic steering leaks oil.",
+          "cell_rectangles": [
+            [
+              51.16,
+              292.8,
+              181.68,
+              417.48
+            ],
+            [
+              181.68,
+              292.8,
+              382.68,
+              417.48
+            ],
+            [
+              382.68,
+              292.8,
+              544.04,
+              417.48
+            ]
+          ],
+          "cell_sha256": [
+            "e8a3b4f2e12bda6c63b100fe65748ba8da7ad4aedfcef9464fd35fbd6cb1fff5",
+            "5f6f7e54979dd06a965bd64639f7e078abbfbd34c6b8250c5d90f0802277bb87",
+            "6a54d7221e41f211d4bc4bce08f6f0e4a10c05c9a22520b3470cb8f21bd91c86"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 64,
+          "printed": "55",
+          "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+          "table": 1,
+          "row": 5,
+          "symptom": "4. Hydraulic steering is heavy.",
+          "cell_rectangles": [
+            [
+              51.16,
+              417.48,
+              181.68,
+              684.72
+            ],
+            [
+              181.68,
+              417.48,
+              382.68,
+              684.72
+            ],
+            [
+              382.68,
+              417.48,
+              544.04,
+              684.72
+            ]
+          ],
+          "cell_sha256": [
+            "67acee3f1b94bb46123624307ea6e36a5366182b28e562a1026304d1118765c5",
+            "b3f719b0cc52187e60273f6512316806ec4f835d23f5cac482916d8fd627873b",
+            "af5cc7fae78751ca28e2dfc6bc124df1c7ad4788262586185514a316e68b15dc"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 7,
+          "numbered_actions": 7,
+          "review_flags": []
+        },
+        {
+          "physical": 65,
+          "printed": "56",
+          "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "5. Hydraulic steering is failure",
+          "cell_rectangles": [
+            [
+              51.14,
+              76.2,
+              181.68,
+              176.76
+            ],
+            [
+              181.68,
+              76.2,
+              382.68,
+              176.76
+            ],
+            [
+              382.68,
+              76.2,
+              544.06,
+              176.76
+            ]
+          ],
+          "cell_sha256": [
+            "1e8591ecfe7e755e558f954351280e2c9ff6a1070ef3e6ad5636a1cc19486400",
+            "5045527732956efcede3a9d8cea820edd30af69fd253389104a194acc82233bf",
+            "8a1081b72a6cbfb5ca978ffff94b6f60ab10082797a8de548c599b8708eba348"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 65,
+          "printed": "56",
+          "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "6. If hydraulic steering, steering wheel could not return to neutral position",
+          "cell_rectangles": [
+            [
+              51.14,
+              176.76,
+              181.68,
+              352.8
+            ],
+            [
+              181.68,
+              176.76,
+              382.68,
+              352.8
+            ],
+            [
+              382.68,
+              176.76,
+              544.06,
+              352.8
+            ]
+          ],
+          "cell_sha256": [
+            "48a0f01e0f140f55de1cfa1f3b4665bf1a41518352db1dbba5ec9f2abc721490",
+            "922c2b4f5d460fc41bb0e6106933a8548de046fca49f06551c11ea0366a98caf",
+            "f25cb1797c8bb2217c971612ef8106d749b7f84ae99f0596a03c5a77de63144b"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 65,
+          "printed": "56",
+          "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "7. Hydraulic steering is powerless.",
+          "cell_rectangles": [
+            [
+              51.14,
+              352.8,
+              181.68,
+              459.6
+            ],
+            [
+              181.68,
+              352.8,
+              382.68,
+              459.6
+            ],
+            [
+              382.68,
+              352.8,
+              544.06,
+              459.6
+            ]
+          ],
+          "cell_sha256": [
+            "aca4accb9a0259860b3709715b49e7359e8b10633378a8d7165e9df2127c1b2b",
+            "5a92c6d6dfd42de902ccb3c812e1434cc27fb12da2824e432a418ee8755acc36",
+            "a087371babd8110c20b5722ae896a94c557d1b447f357e3da0c4b27763df93a8"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 65,
+          "printed": "56",
+          "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. It could rise with no load. While it could not rise or rise slowly in load state.",
+          "cell_rectangles": [
+            [
+              51.14,
+              527.04,
+              181.68,
+              582.0
+            ],
+            [
+              181.68,
+              527.04,
+              382.68,
+              582.0
+            ],
+            [
+              382.68,
+              527.04,
+              544.06,
+              582.0
+            ]
+          ],
+          "cell_sha256": [
+            "4cfacb6f70d20aec1f4a3341980c11a6887900d6c33743d934a171cc6d658430",
+            "d089fcd1f3ed50deb885254124ba978c004cb0bdea6ef997f658206bc4baaa4b",
+            "6b329a6a7e6e899d3716ede2983a295a1f7a2b39c467fcad201953f74ee54178"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 65,
+          "printed": "56",
+          "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. Agricultural implement rises without limit.",
+          "cell_rectangles": [
+            [
+              51.14,
+              582.0,
+              181.68,
+              628.08
+            ],
+            [
+              181.68,
+              582.0,
+              382.68,
+              628.08
+            ],
+            [
+              382.68,
+              582.0,
+              544.06,
+              628.08
+            ]
+          ],
+          "cell_sha256": [
+            "26dfa51f2e52f6a26880e078a92a0f35f55f2a4fa166811b974bec6491e637ef",
+            "ed6c4e7d7f13a1653609936bc8d88210cf36ab9e24e6ef7cfc7cfefbee98e334",
+            "fc3d74045530a186b279e8ccc725a0780f6a87568e90420c9566d61ad6d8f574"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 65,
+          "printed": "56",
+          "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+          "table": 2,
+          "row": 4,
+          "symptom": "3. Agricultural implement could not rise.",
+          "cell_rectangles": [
+            [
+              51.14,
+              628.08,
+              181.68,
+              747.24
+            ],
+            [
+              181.68,
+              628.08,
+              382.68,
+              747.24
+            ],
+            [
+              382.68,
+              628.08,
+              544.06,
+              747.24
+            ]
+          ],
+          "cell_sha256": [
+            "267f1904ee91592b065a3b30abd5492b2510f5cfbb25c688711a55f65b82e4e4",
+            "09c3cc8c61c156d7279737e234be9a5e6084195136d8e69687d3a5cc6711bfa1",
+            "43c2533943f94a78064821669cc2320aa9de9f8d4b62f17ffd58b9cf20ec6a1a"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": []
+        },
+        {
+          "physical": 66,
+          "printed": "57",
+          "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "4. Raising agricultural implement is jogging.",
+          "cell_rectangles": [
+            [
+              51.12,
+              76.2,
+              181.68,
+              149.52
+            ],
+            [
+              181.68,
+              76.2,
+              382.68,
+              149.52
+            ],
+            [
+              382.68,
+              76.2,
+              544.08,
+              149.52
+            ]
+          ],
+          "cell_sha256": [
+            "1264307d91a74915769c79802b51803e48c1c44752cd1bb68915170ede532269",
+            "a413621e85f8f101b0a2ebc48198b94a9ece75cfa8ec91fbb1f748115226fa9b",
+            "9efd0128a60232f4959a7ca30d92647aa61019b9bebeae7b095c903b8bbca076"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 66,
+          "printed": "57",
+          "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "5. There is no hydraulic output or powerless output from the cylinder head.",
+          "cell_rectangles": [
+            [
+              51.12,
+              149.52,
+              181.68,
+              331.8
+            ],
+            [
+              181.68,
+              149.52,
+              382.68,
+              331.8
+            ],
+            [
+              382.68,
+              149.52,
+              544.08,
+              331.8
+            ]
+          ],
+          "cell_sha256": [
+            "6218024382673c0d5264fd88792cbe4cabde9bcc0390b39abe2501712e19a2d7",
+            "f7978f94e4d79c65f3cfe244c2339d93a7e40ec20a152402b92f4dced0b05ee2",
+            "5fc93a2b70941f3f9dee6d8785c4050876c434a90a6fbcdf1dba6f990c0dadf1"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 66,
+          "printed": "57",
+          "caption": "Table3-14 Starter fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. Starter does not rotate.",
+          "cell_rectangles": [
+            [
+              51.12,
+              419.16,
+              161.16,
+              613.44
+            ],
+            [
+              161.16,
+              419.16,
+              382.68,
+              613.44
+            ],
+            [
+              382.68,
+              419.16,
+              544.08,
+              613.44
+            ]
+          ],
+          "cell_sha256": [
+            "f840f87acfc1ba18068e0a87d15f2b435c1a39a2cfb05c6e69bcebef16d5cfc7",
+            "410d9b950a93d4e3036dfa24a3eef7cadd99067c35969cbd831c3e162d405ea4",
+            "b34054a2d7d17a308d7ef19d70cdb083e16cdc3239f2a1bb669631d1719716db"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 7,
+          "numbered_actions": 7,
+          "review_flags": []
+        },
+        {
+          "physical": 66,
+          "printed": "57",
+          "caption": "Table3-14 Starter fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. Starter starting is powerless or could not start the engine.",
+          "cell_rectangles": [
+            [
+              51.12,
+              613.44,
+              161.16,
+              756.84
+            ],
+            [
+              161.16,
+              613.44,
+              382.68,
+              756.84
+            ],
+            [
+              382.68,
+              613.44,
+              544.08,
+              756.84
+            ]
+          ],
+          "cell_sha256": [
+            "9d17ab125f3d8a2e3c9a929351ec6c964697db4310b9963adbc33c967d29d2b8",
+            "9c4d3025b4ec1b0c9741f03e7693136aa6024a2d8d6427e14ee5062e53344405",
+            "b373c0eb9866502dd07664000a78faa1810f3a6d0adcafab1a507d3573bb5184"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": []
+        },
+        {
+          "physical": 67,
+          "printed": "58",
+          "caption": "Table3-14 Starter fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "3. If loosing the starting switch, the starter continuously rotates.",
+          "cell_rectangles": [
+            [
+              51.17,
+              76.2,
+              161.96,
+              149.76
+            ],
+            [
+              161.96,
+              76.2,
+              382.68,
+              149.76
+            ],
+            [
+              382.68,
+              76.2,
+              544.03,
+              149.76
+            ]
+          ],
+          "cell_sha256": [
+            "7dc4d6f9bc93a2cf4b7ec2f82a15a9dfe13fee3c6d4e517be4f2a7af7f5721ff",
+            "ef1b2d97dc3e2be241714bbdf0421ea8be0480ee76c104f120ba3e5a6f4f58ca",
+            "d7f48b8cf3feb893971f2e901d4000b5d5f0fb2e8a7b586df54ad5030f7538de"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 67,
+          "printed": "58",
+          "caption": "Table3-15 Generator Fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1 Generator could not generate the power",
+          "cell_rectangles": [
+            [
+              51.17,
+              217.32,
+              161.96,
+              333.0
+            ],
+            [
+              161.96,
+              217.32,
+              382.68,
+              333.0
+            ],
+            [
+              382.68,
+              217.32,
+              544.03,
+              333.0
+            ]
+          ],
+          "cell_sha256": [
+            "405625a36531ce5177df8e6c939627d3c1e75667fd0f2f60b43c173733c817a7",
+            "f8312bbe6bd9d0824f76bcc20e108693df80264410f42a12a776f5714c42fef4",
+            "3fad8bd2d0bc2d39bbea57810b98906c6bcb2b8c04da80e341a1827e614f2f43"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 67,
+          "printed": "58",
+          "caption": "Table3-15 Generator Fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2 Generator charge is insufficient.",
+          "cell_rectangles": [
+            [
+              51.17,
+              333.0,
+              161.96,
+              457.68
+            ],
+            [
+              161.96,
+              333.0,
+              382.68,
+              457.68
+            ],
+            [
+              382.68,
+              333.0,
+              544.03,
+              457.68
+            ]
+          ],
+          "cell_sha256": [
+            "ef830100aac8554f3008db74af65ef04624e21e1ac31106115ed98061ca1bb92",
+            "678b756fa931dfb66aea1cf6cb563c38df475b0862fc093dc5c42eb22ca8feb8",
+            "fc3ffb6632e2ba5d473e340e3df4c09fbc457c3fd3904880b4d47325b0f1b78a"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 67,
+          "printed": "58",
+          "caption": "Table3-15 Generator Fault and troubleshooting",
+          "table": 2,
+          "row": 4,
+          "symptom": "3. Generator charging current is too high, opting to burn the bulb.",
+          "cell_rectangles": [
+            [
+              51.17,
+              457.68,
+              161.96,
+              516.12
+            ],
+            [
+              161.96,
+              457.68,
+              382.68,
+              516.12
+            ],
+            [
+              382.68,
+              457.68,
+              544.03,
+              516.12
+            ]
+          ],
+          "cell_sha256": [
+            "9e544b7bd5f3b2aef3f6b2325081cbb28b98c8e441844e7fc4685f5dd43dc284",
+            "7d2f3baacc1f334143fb3d5dc44e8e5c19fb8651f1fb91f7803351909306a047",
+            "51a7cbb8d5acf60961636b3943251416a4c79feae12f867d5cb056deb1b98afb"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 68,
+          "printed": "59",
+          "caption": "Table3-16 Battery fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "1. Discharging current is too high.",
+          "cell_rectangles": [
+            [
+              51.13,
+              115.92,
+              160.03,
+              340.32
+            ],
+            [
+              160.03,
+              115.92,
+              382.68,
+              340.32
+            ],
+            [
+              382.68,
+              115.92,
+              544.07,
+              340.32
+            ]
+          ],
+          "cell_sha256": [
+            "abb794d1713d0fc890c3e80c7787fd8007368d868f613f0627b4513d7e1201a2",
+            "def8fff1b6f985672a7895b8c211537c4c6505c1c0818d65b6acc7973df74cac",
+            "c2ac13ebd3e560ba231305e03f677a78d4ed20d5ed40cc074b960ffe5eb3e3d9"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 68,
+          "printed": "59",
+          "caption": "Table3-16 Battery fault and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "2) Battery power is insufficient.",
+          "cell_rectangles": [
+            [
+              51.13,
+              340.32,
+              160.03,
+              434.64
+            ],
+            [
+              160.03,
+              340.32,
+              382.68,
+              434.64
+            ],
+            [
+              382.68,
+              340.32,
+              544.07,
+              434.64
+            ]
+          ],
+          "cell_sha256": [
+            "e1e9da85894e48251c6db9fe86de0da355f1aba7b6a43915b7bb3ecf49e3d4a7",
+            "70907f2ad252ee701a6add6de124d335259684b53152c7addb69c86fb2741cb7",
+            "5ce7af0b7cf9dc0f662b36e569d4348cb07ed1ebddf2396b84b21d9b7a26f545"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 68,
+          "printed": "59",
+          "caption": "Table3-16 Battery fault and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "3. The casing is damaged.",
+          "cell_rectangles": [
+            [
+              51.13,
+              434.64,
+              160.03,
+              544.56
+            ],
+            [
+              160.03,
+              434.64,
+              382.68,
+              544.56
+            ],
+            [
+              382.68,
+              434.64,
+              544.07,
+              544.56
+            ]
+          ],
+          "cell_sha256": [
+            "77067af46a477fd38603c3be69fede2ca49ea08ca6ec64dd690b44a6b4493896",
+            "edf11fc0e6433c7a0d26991d86e309fbb072c4aa0b85a56ac14bb15c4881a7f5",
+            "3bb47d135610c993d6ad41602ddafffa1de6e3918891172cf85d63cc6ccb6502"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 68,
+          "printed": "59",
+          "caption": "Table3-17 Instrument fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. Water temperature gauge pointer always points to low temperature.",
+          "cell_rectangles": [
+            [
+              51.13,
+              612.0,
+              160.03,
+              697.32
+            ],
+            [
+              160.03,
+              612.0,
+              382.68,
+              697.32
+            ],
+            [
+              382.68,
+              612.0,
+              544.07,
+              697.32
+            ]
+          ],
+          "cell_sha256": [
+            "55c5fd7a291421b40016a43f481e659817c1f935513b517884439c8a99e65ae2",
+            "7166b96c1e45ddafb61520f18aa7795997dc02bae06448aeb310377b09d0686f",
+            "ade051e044b2a353a2d33ae6c82e28ee127003fe067745d41e61673e61638df6"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 68,
+          "printed": "59",
+          "caption": "Table3-17 Instrument fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. Water temperature gauge pointer always points to high temperature.",
+          "cell_rectangles": [
+            [
+              51.13,
+              697.32,
+              160.03,
+              771.0
+            ],
+            [
+              160.03,
+              697.32,
+              382.68,
+              771.0
+            ],
+            [
+              382.68,
+              697.32,
+              544.07,
+              771.0
+            ]
+          ],
+          "cell_sha256": [
+            "4cf61adb5b86b10fd0df5919e7f42797c878f30578bbfba1485eb7b5b6b604ca",
+            "2e0da192f00ba85980c5d5e6e242be0ee5ca5f3be042a5b5ab2768a98db95910",
+            "aa3ac94a7c9ef164c34e4d77958fe21ef508227354318197735784aca075d65a"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 69,
+          "printed": "60",
+          "caption": "Table3-17 Instrument fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "3. Fuel gauge could not indicate normally.",
+          "cell_rectangles": [
+            [
+              51.13,
+              76.2,
+              159.96,
+              137.4
+            ],
+            [
+              159.96,
+              76.2,
+              384.41,
+              137.4
+            ],
+            [
+              384.41,
+              76.2,
+              544.07,
+              137.4
+            ]
+          ],
+          "cell_sha256": [
+            "e08b1704580f934c1382b23d78cbb0bd50090c209472b34e0fa24b5f25ac566a",
+            "24d9f94be2df9f5fbb3e86f8022d71ac30e0efad07819e16d87bfd2f752bfef7",
+            "3c6f398b4dd83052540e23af657a5f17461b52e0640b122aee8d5790b49f0df9"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 69,
+          "printed": "60",
+          "caption": "Table3-17 Instrument fault and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "4. Hour counting of tachometer is abnormal.",
+          "cell_rectangles": [
+            [
+              51.13,
+              137.4,
+              159.96,
+              180.36
+            ],
+            [
+              159.96,
+              137.4,
+              384.41,
+              180.36
+            ],
+            [
+              384.41,
+              137.4,
+              544.07,
+              180.36
+            ]
+          ],
+          "cell_sha256": [
+            "867ce0aedd60f80a6adb6f6558c345885ebed2e51460c784d366ec49da82d2ef",
+            "4b5cc5398d120aaa0ae7d92566ed23f7567e418a11ccad9c7507fd14f4f79c63",
+            "7395c8efa27869f5548b8b50a0b6373c37aed93354eb536ae909a8d95f686ed0"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 1,
+          "numbered_actions": 1,
+          "review_flags": []
+        },
+        {
+          "physical": 69,
+          "printed": "60",
+          "caption": "Table3-17 Instrument fault and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "5. Oil pressure gauge indicating is not normal.",
+          "cell_rectangles": [
+            [
+              51.13,
+              180.36,
+              159.96,
+              238.8
+            ],
+            [
+              159.96,
+              180.36,
+              384.41,
+              238.8
+            ],
+            [
+              384.41,
+              180.36,
+              544.07,
+              238.8
+            ]
+          ],
+          "cell_sha256": [
+            "2dc2675eb61e23dc8fb29b5e5de0ae0bb8751abd3a2b0d261858192777455224",
+            "5c15df3fa2e3f1ee1fc83249a604883763cf756861db9ca2aceb482ab8caacae",
+            "16d8ebd16e8684bcc790b9e711e89ffa6f4eb7c9ba331204d3ddb341212c0fb0"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 69,
+          "printed": "60",
+          "caption": "Table3-18 Lighting fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. There is only high beam in headlamp",
+          "cell_rectangles": [
+            [
+              51.13,
+              306.24,
+              159.96,
+              391.56
+            ],
+            [
+              159.96,
+              306.24,
+              384.41,
+              391.56
+            ],
+            [
+              384.41,
+              306.24,
+              544.07,
+              391.56
+            ]
+          ],
+          "cell_sha256": [
+            "a9d9d81c55b3d3e7ba02599373be6aec83485e7aaab067dc0d269056e59388a4",
+            "7d775e893c4bea2eb3f033358b82b3f80a1baa8cec4f43fb43c00e7223cc967b",
+            "11b0f3092b23dd6eafb7961ed293d050cc691c19bc24b5588b6bcd5ccdd5b13c"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 69,
+          "printed": "60",
+          "caption": "Table3-18 Lighting fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. Rear lamp could not be lighted.",
+          "cell_rectangles": [
+            [
+              51.13,
+              391.56,
+              159.96,
+              450.12
+            ],
+            [
+              159.96,
+              391.56,
+              384.41,
+              450.12
+            ],
+            [
+              384.41,
+              391.56,
+              544.07,
+              450.12
+            ]
+          ],
+          "cell_sha256": [
+            "1d991e6e45e25190b3c50f220d0d143fdee9a88c2a04aa7c35bc32e80bb6407b",
+            "e717a9c099e9d19bb06492dd28a090e965c63e536066b4d0c52b4824bbc43a24",
+            "486afa690e8cb2dd369e11af95bd92af6a4ee61a1f005ca586d0e0631a55689f"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 69,
+          "printed": "60",
+          "caption": "Table3-19 Front drive axle fault and troubleshooting",
+          "table": 3,
+          "row": 2,
+          "symptom": "1. The noise is large.",
+          "cell_rectangles": [
+            [
+              51.13,
+              517.56,
+              159.96,
+              633.24
+            ],
+            [
+              159.96,
+              517.56,
+              384.41,
+              633.24
+            ],
+            [
+              384.41,
+              517.56,
+              544.07,
+              633.24
+            ]
+          ],
+          "cell_sha256": [
+            "03af415d987b9fa41160ac13426151319f8b076e9163a12470f49dcbd0f4ce0f",
+            "23bc89c933b81e2c0b9fbe14bc55b05036f76db59162100c25880b754fa2910f",
+            "74072a36898cb28da2aee4dbe9d5fef8d864dc9184f34d68ed19a4be153612ca"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 69,
+          "printed": "60",
+          "caption": "Table3-19 Front drive axle fault and troubleshooting",
+          "table": 3,
+          "row": 3,
+          "symptom": "2. Drive shaft is hot.",
+          "cell_rectangles": [
+            [
+              51.13,
+              633.24,
+              159.96,
+              667.56
+            ],
+            [
+              159.96,
+              633.24,
+              384.41,
+              667.56
+            ],
+            [
+              384.41,
+              633.24,
+              544.07,
+              667.56
+            ]
+          ],
+          "cell_sha256": [
+            "b33b15c224a6aabcb4f6e056015a0c49d8f5dcaef31c17519588d9c0b9d87cd8",
+            "4793ef7ff2a4284b57ebf22a573f537219199b9f1121bec9915cf51003683651",
+            "c12181da9947526cf5cd58c95c69830adfc8a0394a1b7275505c7371e4a32974"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 70,
+          "printed": "61",
+          "caption": "Table3-19 Front drive axle fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "3. Front wheel severe wears out.",
+          "cell_rectangles": [
+            [
+              51.13,
+              76.2,
+              159.96,
+              216.48
+            ],
+            [
+              159.96,
+              76.2,
+              383.37,
+              216.48
+            ],
+            [
+              383.37,
+              76.2,
+              544.07,
+              216.48
+            ]
+          ],
+          "cell_sha256": [
+            "a1469ae231ae7af37731de889ffc9daa55deda78ade6ec6bd28f0d503a318875",
+            "d0c464f093101f5095965649deb5c25f452f155b281dff690b78e4e45c1b9b9f",
+            "db683d277e2170f8f07d2e75e16e0717a7166f37dbb0d355545ff3455e3a7599"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 70,
+          "printed": "61",
+          "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. Cylinder lifting speed is slow or no action in load state.",
+          "cell_rectangles": [
+            [
+              51.13,
+              283.92,
+              181.08,
+              342.0
+            ],
+            [
+              181.08,
+              283.92,
+              383.37,
+              342.0
+            ],
+            [
+              383.37,
+              283.92,
+              544.07,
+              342.0
+            ]
+          ],
+          "cell_sha256": [
+            "cb9ef28fc9279228ce3682b4f03d57cb4c60845850fb9d448004e3a549d903e7",
+            "3489219d6e6a9af97a09299f05a3e3954b8cb4c3ec1777a9364b358ecebc0ac4",
+            "1961ea1115f953655dea4b27f3dbfeba25f187b977edee5d5f3381a6e0bfb8f5"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 70,
+          "printed": "61",
+          "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. The cylinder is suddenly powerless in load state.",
+          "cell_rectangles": [
+            [
+              51.13,
+              342.0,
+              181.08,
+              403.2
+            ],
+            [
+              181.08,
+              342.0,
+              383.37,
+              403.2
+            ],
+            [
+              383.37,
+              342.0,
+              544.07,
+              403.2
+            ]
+          ],
+          "cell_sha256": [
+            "f06cdea7d9b614214cdef9c904e1dc9a3c9429e0d1faa24eefff2f86ded9ae3b",
+            "9760279dedd74712296661419dbe39dea9ba58028b651f69d6615415ea4744f7",
+            "85f42fc439b1a1fa07fa2e6020bd2cf6f6ddbb84fcf0f7cae8da47d691916df0"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 70,
+          "printed": "61",
+          "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+          "table": 2,
+          "row": 4,
+          "symptom": "3. There is no pressure during cylinder lifting in load state.",
+          "cell_rectangles": [
+            [
+              51.13,
+              403.2,
+              181.08,
+              452.28
+            ],
+            [
+              181.08,
+              403.2,
+              383.37,
+              452.28
+            ],
+            [
+              383.37,
+              403.2,
+              544.07,
+              452.28
+            ]
+          ],
+          "cell_sha256": [
+            "37b5a30d14e43c2bf7573eba6f909a0122a8bb80bba26b338a337bb9e34b7334",
+            "044ac3b4fe4a26d08b690ece0750703b52f29fe13730289c02790052f8de5d5d",
+            "5dd3cfd59e9dd97622f850a7111e5d4ee6b507c1c532dcdf79174fcdc22d3a12"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 70,
+          "printed": "61",
+          "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+          "table": 2,
+          "row": 5,
+          "symptom": "4. There is leak between the valve plates, or connection between the front and rear cover.",
+          "cell_rectangles": [
+            [
+              51.13,
+              452.28,
+              181.08,
+              519.72
+            ],
+            [
+              181.08,
+              452.28,
+              383.37,
+              519.72
+            ],
+            [
+              383.37,
+              452.28,
+              544.07,
+              519.72
+            ]
+          ],
+          "cell_sha256": [
+            "f34335dddf0b21b5b62a864bc68eea1e548494e335556fb2e25ba0fd5d970c9f",
+            "1295b34779b9a48bbafde50522351e8fd906a5c2e71117f97807658516877d6e",
+            "d373ce3a05127557131e0eed0c8f1a23f5916924cb5d6d7b272a414910b6e2aa"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 0,
+          "numbered_actions": 0,
+          "review_flags": []
+        },
+        {
+          "physical": 70,
+          "printed": "61",
+          "caption": "Table3-21 Air brake system fault and troubleshooting",
+          "table": 3,
+          "row": 2,
+          "symptom": "1) Air pressure is insufficient.",
+          "cell_rectangles": [
+            [
+              51.13,
+              587.16,
+              177.72,
+              687.72
+            ],
+            [
+              177.72,
+              587.16,
+              376.44,
+              687.72
+            ],
+            [
+              376.44,
+              587.16,
+              544.07,
+              687.72
+            ]
+          ],
+          "cell_sha256": [
+            "f3bfb028d5af1acc5277957ef67ab1647803de1d87e0949d252c1ce9004ce4fd",
+            "d16c45b9e258f4af6ac44ffcbaf1d5c92110afb131c43645c6cdbd3a6a8f4e52",
+            "a4321d92ec8775501cadec6defb1d29b13ad8bc0b634b47d3dd4ad2834289a0e"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 70,
+          "printed": "61",
+          "caption": "Table3-21 Air brake system fault and troubleshooting",
+          "table": 3,
+          "row": 3,
+          "symptom": "2. Air cut-off brake valve does not reset.",
+          "cell_rectangles": [
+            [
+              51.13,
+              687.72,
+              177.72,
+              746.16
+            ],
+            [
+              177.72,
+              687.72,
+              376.44,
+              746.16
+            ],
+            [
+              376.44,
+              687.72,
+              544.07,
+              746.16
+            ]
+          ],
+          "cell_sha256": [
+            "52d8d2f768b7abdff90d990941f1dc13b4fb11a751c69030b4e994d4f5d24de8",
+            "06eda5e6165cddb91f926ffab339fd8f3dd73e899acbbf258c756f9558970173",
+            "9f4a6e3191e8605485e2589c2564fdf313f95abcbfd66655cc131150ae2871a8"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 71,
+          "printed": "62",
+          "caption": "Table3-21 Air brake system fault and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "3. Air cut-off brake valve does not exhaust.",
+          "cell_rectangles": [
+            [
+              51.24,
+              76.2,
+              177.72,
+              134.64
+            ],
+            [
+              177.72,
+              76.2,
+              376.44,
+              134.64
+            ],
+            [
+              376.44,
+              76.2,
+              543.96,
+              134.64
+            ]
+          ],
+          "cell_sha256": [
+            "6ea8f1d2935835727b745fd97933e3984f5d035f68432ebee234905f6c064a6f",
+            "63123b582090f31a6b65d6b1205af6525eb459193d5dd636125a273f09729717",
+            "507c14a91f6cb5fb9530bc9b917f22c7f67c21ce87df5ee57c409c3f96f84b01"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        }
+      ],
+      "layout_exclusions": []
+    },
+    {
+      "file": "lovol-te254-354.pdf",
+      "sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+      "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+      "models": [
+        "TE254",
+        "TE304",
+        "TE354"
+      ],
+      "pages": [
+        47,
+        57
+      ],
+      "source_rows": [
+        {
+          "physical": 47,
+          "printed": "7",
+          "caption": "Table 3-3 Clutch failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "1. Clutch slips.",
+          "cell_rectangles": [
+            [
+              51.21,
+              166.56,
+              122.4,
+              320.76
+            ],
+            [
+              122.4,
+              166.56,
+              333.12,
+              320.76
+            ],
+            [
+              333.12,
+              166.56,
+              543.99,
+              320.76
+            ]
+          ],
+          "cell_sha256": [
+            "f77e4a5f78626e61e32a01f35336f7cd754e6af49cc1c942ebf79bc4143d15ff",
+            "87291a51d12c502ae05c49f5a1a4959e5635ed428dcab268511d83c5734f0c82",
+            "abb2e2e34ea89649e94ef9f881672becc13d600b64ce85469b5a95ed3a833228"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": [
+            "verify_numbered_pairs"
+          ]
+        },
+        {
+          "physical": 47,
+          "printed": "7",
+          "caption": "Table 3-3 Clutch failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "2. The clutch could not be thoroughly released and engaging gives sound.",
+          "cell_rectangles": [
+            [
+              51.21,
+              320.76,
+              122.4,
+              443.16
+            ],
+            [
+              122.4,
+              320.76,
+              333.12,
+              443.16
+            ],
+            [
+              333.12,
+              320.76,
+              543.99,
+              443.16
+            ]
+          ],
+          "cell_sha256": [
+            "a16ecf9099a037dabde33963257cf54b9079f6e3c33f93c1f6729fd82cc06408",
+            "ee0af82561ad0eed3a5c34a5de5075c57c65fb16bf0756168f7a46d6e573e370",
+            "9cae73fc48dab3b24154242fe082a333f9f83d0ad2c2238fbd6a02f655bd24fa"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 47,
+          "printed": "7",
+          "caption": "Table 3-3 Clutch failure and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "3. Tractor is jouncing when pulling out.",
+          "cell_rectangles": [
+            [
+              51.21,
+              443.16,
+              122.4,
+              555.06
+            ],
+            [
+              122.4,
+              443.16,
+              333.12,
+              555.06
+            ],
+            [
+              333.12,
+              443.16,
+              543.99,
+              555.06
+            ]
+          ],
+          "cell_sha256": [
+            "31d0fccf75fd3fb46d2633e52939768f68eb68848e29733cfdbaf44922828dc3",
+            "d00640467f22180be7da738ed87f8dca7883f2a0bd1c3c99969cc5cf8e49f539",
+            "4f159812ac935f1361e5d21d068ac0875456ec91ca15d1554e22f0facbececab"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 48,
+          "printed": null,
+          "caption": "Table 3-4 Gearbox failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "1. Gear engagement is difficult, or failure",
+          "cell_rectangles": [
+            [
+              51.19,
+              115.44,
+              131.15,
+              228.0
+            ],
+            [
+              131.15,
+              115.44,
+              344.04,
+              228.0
+            ],
+            [
+              344.04,
+              115.44,
+              544.01,
+              228.0
+            ]
+          ],
+          "cell_sha256": [
+            "431f5bb5f4290042918c2d028a3d9378063c28a5d716eece71fb6b5fdc8cf40d",
+            "aaf7718d77d1764ed61b81b389c6d0a11398de000438292adfa061628ea8d243",
+            "bcaa5c7e71534369b2e6883b81c037142900df2ba9afb872d81c6ec9c9f18aac"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 48,
+          "printed": null,
+          "caption": "Table 3-4 Gearbox failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "2.Auto gear disengaging",
+          "cell_rectangles": [
+            [
+              51.19,
+              228.0,
+              131.15,
+              343.8
+            ],
+            [
+              131.15,
+              228.0,
+              344.04,
+              343.8
+            ],
+            [
+              344.04,
+              228.0,
+              544.01,
+              343.8
+            ]
+          ],
+          "cell_sha256": [
+            "e854a48fe1b771497381fcdce43f6443d88a421399afbdde821d20cf063aced9",
+            "76de00268b7e381d4a68397ed33fb07636963d9e8e93a588f8677c5d46254355",
+            "101626ac07a3b06cafb9f186ed01392164ee3922289b61d0e0d7ba03f9b8b518"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 48,
+          "printed": null,
+          "caption": "Table 3-4 Gearbox failure and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "3. Disorder gear engagement",
+          "cell_rectangles": [
+            [
+              51.19,
+              343.8,
+              131.15,
+              432.24
+            ],
+            [
+              131.15,
+              343.8,
+              344.04,
+              432.24
+            ],
+            [
+              344.04,
+              343.8,
+              544.01,
+              432.24
+            ]
+          ],
+          "cell_sha256": [
+            "f26ee8468a11a4bb684396ce83912164be09c571434e2730415b9f4f99abbdf4",
+            "e0673280746b73977811495bdcf58c9dc1b527ac437f89b7c0978e15fe4df34a",
+            "716567d1bf68414ec710f8c941e4f3a77584d4a51bcdf5a26cd951dc35319abc"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 48,
+          "printed": null,
+          "caption": "Table 3-4 Gearbox failure and troubleshooting",
+          "table": 1,
+          "row": 5,
+          "symptom": "4. There is noise or knock in gearbox.",
+          "cell_rectangles": [
+            [
+              51.19,
+              432.24,
+              131.15,
+              523.86
+            ],
+            [
+              131.15,
+              432.24,
+              344.04,
+              523.86
+            ],
+            [
+              344.04,
+              432.24,
+              544.01,
+              523.86
+            ]
+          ],
+          "cell_sha256": [
+            "29f0405b6607cb5d3933decd9a06d295eaaab6a41c1beac42c6507ea87ad2bc5",
+            "d524b12b1843d065beea3c8f8b79a8ba6fc8dddb53e29ee0e5b903821100c6df",
+            "bf88cae24eca8355c2f08f8660e32a66d2e5e6460749fa0ec87d02a20260501c"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 48,
+          "printed": null,
+          "caption": "Table 3-5 Rear axle or brake failure and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "1. Main drive gives loud noise.",
+          "cell_rectangles": [
+            [
+              51.19,
+              590.52,
+              131.15,
+              709.32
+            ],
+            [
+              131.15,
+              590.52,
+              336.24,
+              709.32
+            ],
+            [
+              336.24,
+              590.52,
+              544.01,
+              709.32
+            ]
+          ],
+          "cell_sha256": [
+            "d3bd2bd1da02cd3c8c0d12de9ad5812d5c5d8ceea02d5a7e2520272d6552f071",
+            "913ac63d353dce334d5b4573df6ad8459d2acb324ea9bea60f228cd6e2db5b33",
+            "f57d11916f6af8f89b7d03cae091de7303149b0823484fd291ee432b871dcfa5"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": []
+        },
+        {
+          "physical": 48,
+          "printed": null,
+          "caption": "Table 3-5 Rear axle or brake failure and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "2. Bevel pinion bearing and differential bearing are too hot.",
+          "cell_rectangles": [
+            [
+              51.19,
+              709.32,
+              131.15,
+              776.46
+            ],
+            [
+              131.15,
+              709.32,
+              336.24,
+              776.46
+            ],
+            [
+              336.24,
+              709.32,
+              544.01,
+              776.46
+            ]
+          ],
+          "cell_sha256": [
+            "5304f8982ea9a125a62aed1b03955c247e378651166c03a03c2ffc5f5c1f5727",
+            "c2f7bb39156022300a257f090b589912ef58ed8af522d4295396b547c8f4da84",
+            "ef02a24a2fd131e655368b8256db8b434653aa9fbc1531c6534028dbec745d3f"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 49,
+          "printed": "9",
+          "caption": "Table 3-5 Rear axle or brake failure and troubleshooting",
+          "table": 1,
+          "row": 1,
+          "symptom": "3. Final drive gives abnormal noise.",
+          "cell_rectangles": [
+            [
+              51.19,
+              56.82,
+              132.72,
+              99.84
+            ],
+            [
+              132.72,
+              56.82,
+              336.24,
+              99.84
+            ],
+            [
+              336.24,
+              56.82,
+              544.01,
+              99.84
+            ]
+          ],
+          "cell_sha256": [
+            "5bd9bfe36bdc947e1578144e4c8af8767a057fc6c22f8896ff0a6f36edccf357",
+            "7d174f43595045413100985ecef6eda3faebd4a9781942d06b0a7b1b2549d2df",
+            "6dc46d23e65f61ab841c0d20f4f0538e58fc6ca6548fce8a7098069745787533"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 1,
+          "numbered_actions": 1,
+          "review_flags": []
+        },
+        {
+          "physical": 49,
+          "printed": "9",
+          "caption": "Table 3-5 Rear axle or brake failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "4.Braking fade",
+          "cell_rectangles": [
+            [
+              51.19,
+              99.84,
+              132.72,
+              192.96
+            ],
+            [
+              132.72,
+              99.84,
+              336.24,
+              192.96
+            ],
+            [
+              336.24,
+              99.84,
+              544.01,
+              192.96
+            ]
+          ],
+          "cell_sha256": [
+            "a7f04441b7b22f222efe32822fa364b8136e8315017c5bfa4c23952861b0fae7",
+            "5d7b400a4d46b4c74d4dfe2b81b6ea45e359f28d4c5b11e57efcda4e9016d431",
+            "55dc775dc6fcbaa2104597f2cd2b49e53f60e301d8d9bd639954bdb1d2253fce"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 49,
+          "printed": "9",
+          "caption": "Table 3-5 Rear axle or brake failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "5. Brake is hot",
+          "cell_rectangles": [
+            [
+              51.19,
+              192.96,
+              132.72,
+              247.2
+            ],
+            [
+              132.72,
+              192.96,
+              336.24,
+              247.2
+            ],
+            [
+              336.24,
+              192.96,
+              544.01,
+              247.2
+            ]
+          ],
+          "cell_sha256": [
+            "ee843b79b2c8df85e28c5ffcc19a43601c98d156fd1cf2795b4e96670ed3d2cc",
+            "de86202566bf9ce974ed2c6aeef89041e08ac1e1acb73b9d8b10b22a7d39debf",
+            "6b83317b9a9dcbb0d8bb403399f349fab2bd44baeadb0d32fda4246768b47244"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 3,
+          "review_flags": [
+            "verify_numbered_pairs"
+          ]
+        },
+        {
+          "physical": 49,
+          "printed": "9",
+          "caption": "Table 3-5 Rear axle or brake failure and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "6. When braking, the tractor offset occurs.",
+          "cell_rectangles": [
+            [
+              51.19,
+              247.2,
+              132.72,
+              332.58
+            ],
+            [
+              132.72,
+              247.2,
+              336.24,
+              332.58
+            ],
+            [
+              336.24,
+              247.2,
+              544.01,
+              332.58
+            ]
+          ],
+          "cell_sha256": [
+            "07269487e6619a789943f4d737f77fba0f8ba448eb4e48c541b6cc5a9706a069",
+            "8b495f158f2450bcae7f9f521776a5503e94aa45f176ed850395390d2b535ec2",
+            "e47bde3c899c88983065d3c6e10aff4335f68750021a5a8188a66fadb205c078"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 49,
+          "printed": "9",
+          "caption": "Table 3-6 Traveling system failure and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "Front tires are seriously worn out.",
+          "cell_rectangles": [
+            [
+              90.12,
+              399.36,
+              182.64,
+              566.4
+            ],
+            [
+              182.64,
+              399.36,
+              377.16,
+              566.4
+            ],
+            [
+              377.16,
+              399.36,
+              544.01,
+              566.4
+            ]
+          ],
+          "cell_sha256": [
+            "2f57d4fea7056f1122704d8ae48fb5532a7a4cbdc98f12e8fe02269aabee963d",
+            "ed0ce0cc76535530e281991089652befd824f83a7c375b4f1d371f03065d453c",
+            "684fe90de5c3e97af1a221a34bbaad203c72965ae61f0effa95e5777397a9736"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": []
+        },
+        {
+          "physical": 49,
+          "printed": "9",
+          "caption": "Table 3-6 Traveling system failure and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "Front shaft is swing.",
+          "cell_rectangles": [
+            [
+              90.12,
+              566.4,
+              182.64,
+              667.01
+            ],
+            [
+              182.64,
+              566.4,
+              377.16,
+              667.01
+            ],
+            [
+              377.16,
+              566.4,
+              544.01,
+              667.01
+            ]
+          ],
+          "cell_sha256": [
+            "1d5a803e3252c12ed676bc0511ab67e9edc5f3a5fffe32961cdadb44622ad2c8",
+            "f01463fdda134dd7eeac9182bcaac828a9b17f292622d2f0d31957986ad2d826",
+            "90d810e18ba661ce18a58cc702d13b99c3f9e2964c5d6942b3a29cd099ddd079"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 50,
+          "printed": null,
+          "caption": "Table 3-6 Traveling system failure and troubleshooting",
+          "table": 1,
+          "row": 1,
+          "symptom": "The noise is large. (Four-wheel drive tractor)",
+          "cell_rectangles": [
+            [
+              90.19,
+              56.83,
+              182.64,
+              184.68
+            ],
+            [
+              182.64,
+              56.83,
+              377.16,
+              184.68
+            ],
+            [
+              377.16,
+              56.83,
+              544.01,
+              184.68
+            ]
+          ],
+          "cell_sha256": [
+            "c5da1c188aa9c6773e1f96b162f3025cc63062654e21d0549937cb0b710dd167",
+            "2619b1db6b32824cfb623138f0b25a3409f08894fc7e87ceeb85999c09f81fb3",
+            "e2d041f39852d95c8c3cf4a494ebe00cdea3cb9b1a0a45126fae24cf06f714ac"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 50,
+          "printed": null,
+          "caption": "Table 3-6 Traveling system failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "Drive shaft protective bushing is hot. (Four-wheel drive tractor)",
+          "cell_rectangles": [
+            [
+              90.19,
+              184.68,
+              182.64,
+              239.76
+            ],
+            [
+              182.64,
+              184.68,
+              377.16,
+              239.76
+            ],
+            [
+              377.16,
+              184.68,
+              544.01,
+              239.76
+            ]
+          ],
+          "cell_sha256": [
+            "fb21ad5f72b6763d485d704a5b66ec2ca02d73f57a45c500ed5c977e4f5ef475",
+            "19948fbd52152adcf864c0e6bd294c58becb8b55da378ea8ff4f47389aad2dfd",
+            "e3d5bfe4d4408d667e363f87f1045695f7acef7debbe16c797e2f92bbee1961f"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 1,
+          "numbered_actions": 1,
+          "review_flags": []
+        },
+        {
+          "physical": 50,
+          "printed": null,
+          "caption": "Table 3-6 Traveling system failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "1. The noise in the transfer case is loud. (Four-wheel drive tractor)",
+          "cell_rectangles": [
+            [
+              90.19,
+              239.76,
+              182.64,
+              294.77
+            ],
+            [
+              182.64,
+              239.76,
+              377.16,
+              294.77
+            ],
+            [
+              377.16,
+              239.76,
+              544.01,
+              294.77
+            ]
+          ],
+          "cell_sha256": [
+            "7cb5940ce1e5f93d26fb03a2532d10a577d925bfc401341e6475c2c9c40888a4",
+            "60174f0b65bbc9f34b65bb3e0835a7c7e246732e32e60bab0fde738b9a7a3e0d",
+            "987d7cdcc56e00b30802348df03d764172dd6c33370418820573d1652c8c5650"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 50,
+          "printed": null,
+          "caption": "Table 3-7 Hydraulic steering system failure and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "Oil leakage",
+          "cell_rectangles": [
+            [
+              90.19,
+              361.56,
+              148.32,
+              450.0
+            ],
+            [
+              148.32,
+              361.56,
+              396.6,
+              450.0
+            ],
+            [
+              396.6,
+              361.56,
+              544.01,
+              450.0
+            ]
+          ],
+          "cell_sha256": [
+            "8f1c705f54a94e62573e13bea6c1c1ab0700872108b69b4df1ca78878bae6f11",
+            "89db0ecaf6e3de0b8dde31eb238087a73afcae6c77f83bdda642332659726f3c",
+            "bba74ced11b214d69470e51e1e7aa626c4db9f203c4cce1fca9dc28f006db258"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 50,
+          "printed": null,
+          "caption": "Table 3-7 Hydraulic steering system failure and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "Steering is heavy.",
+          "cell_rectangles": [
+            [
+              90.19,
+              450.0,
+              148.32,
+              704.64
+            ],
+            [
+              148.32,
+              450.0,
+              396.6,
+              704.64
+            ],
+            [
+              396.6,
+              450.0,
+              544.01,
+              704.64
+            ]
+          ],
+          "cell_sha256": [
+            "0f503c6827a658b99f3bb7d43c07f765331fde186bd8bfd2d321b6e15bf67a5d",
+            "35f413a2ed3030f98a03351d0840d4e0d7dd490ed6e14a3720d33e6641f741b5",
+            "2f41d35379c8e3cab06317574e408f0ba6d7cdd39c93fda08533660d0c460b77"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": [
+            "verify_numbered_pairs"
+          ]
+        },
+        {
+          "physical": 50,
+          "printed": null,
+          "caption": "Table 3-7 Hydraulic steering system failure and troubleshooting",
+          "table": 2,
+          "row": 4,
+          "symptom": "Steering failure.",
+          "cell_rectangles": [
+            [
+              90.19,
+              704.64,
+              148.32,
+              778.01
+            ],
+            [
+              148.32,
+              704.64,
+              396.6,
+              778.01
+            ],
+            [
+              396.6,
+              704.64,
+              544.01,
+              778.01
+            ]
+          ],
+          "cell_sha256": [
+            "f4f0255e5fdfa1679b128bc941de87a0d5a9e176a0e7b5f0d0f6d6b4ee6a2f3a",
+            "2a0cfef5c4417dad1c3b19548b6d2033584e5b097a0cd90d574f11928ad13e9c",
+            "47eb867d83cfd1ab79c3d18be7b7b0077d16d4c85239511ab77166f40e2e63f1"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 51,
+          "printed": "11",
+          "caption": "Table 3-7 Hydraulic steering system failure and troubleshooting",
+          "table": 1,
+          "row": 1,
+          "symptom": "",
+          "cell_rectangles": [
+            [
+              90.72,
+              56.83,
+              148.32,
+              84.72
+            ],
+            [
+              148.32,
+              56.83,
+              396.6,
+              84.72
+            ],
+            [
+              396.6,
+              56.83,
+              544.02,
+              84.72
+            ]
+          ],
+          "cell_sha256": [
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "7e381dabee6b24f29135833ff9c9512bc20c4d7a249c3649033f8f9c11ce367e",
+            "3e407c6479df00c05a22b173040657d5ac024449b855efc6428249e3881b61c7"
+          ],
+          "matches_clip": [
+            false,
+            true,
+            true
+          ],
+          "numbered_causes": 1,
+          "numbered_actions": 1,
+          "review_flags": [
+            "empty_or_continued_cell",
+            "verify_numbered_pairs"
+          ]
+        },
+        {
+          "physical": 51,
+          "printed": "11",
+          "caption": "Table 3-7 Hydraulic steering system failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "There is no manual steering",
+          "cell_rectangles": [
+            [
+              90.72,
+              84.72,
+              148.32,
+              166.92
+            ],
+            [
+              148.32,
+              84.72,
+              396.6,
+              166.92
+            ],
+            [
+              396.6,
+              84.72,
+              544.02,
+              166.92
+            ]
+          ],
+          "cell_sha256": [
+            "3c76aaaea41d922c906bead193a645fab6963bb6dc31ff192875a8fe67fabf44",
+            "72ac13dfebc3666c043c627d05517803a19906e52695aa78dcc42cb0d4619bd0",
+            "a54d70ec24850f4dd4f02e923f86ea93fdf72cbe18b9f112d47e2dc1751b548c"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 51,
+          "printed": "11",
+          "caption": "Table 3-7 Hydraulic steering system failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "Insensitive steering",
+          "cell_rectangles": [
+            [
+              90.72,
+              166.92,
+              148.32,
+              267.53
+            ],
+            [
+              148.32,
+              166.92,
+              396.6,
+              267.53
+            ],
+            [
+              396.6,
+              166.92,
+              544.02,
+              267.53
+            ]
+          ],
+          "cell_sha256": [
+            "4121d9d6a0df25670035b6a602e7afbc42c7cce00a69e10deace531c918645f8",
+            "0acdab75e5257c9c9b3e532c823f06a84a20e0612dca3e5602625fdf9b6c7b10",
+            "21fd93e9879d7b14f337712c4a93bc90bd3f294df2fcd81f9c3d4b8f31123092"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 51,
+          "printed": "11",
+          "caption": "Table 3-8 Hydraulic hitch system failure and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "Hydraulic hitch system could not lift neither at light duty nor at heavy duty.",
+          "cell_rectangles": [
+            [
+              90.72,
+              334.32,
+              156.84,
+              673.56
+            ],
+            [
+              156.84,
+              334.32,
+              340.92,
+              673.56
+            ],
+            [
+              340.92,
+              334.32,
+              544.02,
+              673.56
+            ]
+          ],
+          "cell_sha256": [
+            "b446673ba750a81d68f68cc168ba829e5630298caa7fa01e8c8b0a7476a0868a",
+            "4f8d499e3ed931e5663673122a6932fe75ba403de03c9aadec490c4535864e5e",
+            "6ede9f3391f1ca7f890b8a549fa1e2fe026e92a6d3fe00db4e1d6bf35a4d3785"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 11,
+          "numbered_actions": 11,
+          "review_flags": []
+        },
+        {
+          "physical": 51,
+          "printed": "11",
+          "caption": "Table 3-8 Hydraulic hitch system failure and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "It could rise at light-duty. While it could not rise or rise slowly at heavy-duty.",
+          "cell_rectangles": [
+            [
+              90.72,
+              673.56,
+              156.84,
+              770.93
+            ],
+            [
+              156.84,
+              673.56,
+              340.92,
+              770.93
+            ],
+            [
+              340.92,
+              673.56,
+              544.02,
+              770.93
+            ]
+          ],
+          "cell_sha256": [
+            "bf48c48edf542fefa98a87f79e05638896ec9a92a0e2e82214629b0afef149b7",
+            "d4ea30eea66ecd7e755d57b1140f531e8608c870e1d22281b58c536c8c35f4e5",
+            "bae62aa2f0aed23b2ea34deba04364af94a87cad2dcdd991df95df79d7fddd03"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 52,
+          "printed": null,
+          "caption": "Table 3-8 Hydraulic hitch system failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "",
+          "cell_rectangles": [
+            [
+              91.1,
+              75.72,
+              156.46,
+              118.68
+            ],
+            [
+              156.46,
+              75.72,
+              340.92,
+              118.68
+            ],
+            [
+              340.92,
+              75.72,
+              544.01,
+              118.68
+            ]
+          ],
+          "cell_sha256": [
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "266429516f788ba9d982eda20dc98ac74170732e76fb2bbc0b51e2e02fe9bbc2",
+            "65cf6735ab0d34dc912e8b70e8a81870e1c989f235a19929255daca40d8e077d"
+          ],
+          "matches_clip": [
+            false,
+            true,
+            true
+          ],
+          "numbered_causes": 1,
+          "numbered_actions": 1,
+          "review_flags": [
+            "empty_or_continued_cell",
+            "verify_numbered_pairs"
+          ]
+        },
+        {
+          "physical": 52,
+          "printed": null,
+          "caption": "Table 3-8 Hydraulic hitch system failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "The agricultural implement is joggling during lifting at slow speed.",
+          "cell_rectangles": [
+            [
+              91.1,
+              118.68,
+              156.46,
+              209.88
+            ],
+            [
+              156.46,
+              118.68,
+              340.92,
+              209.88
+            ],
+            [
+              340.92,
+              118.68,
+              544.01,
+              209.88
+            ]
+          ],
+          "cell_sha256": [
+            "ffdc98450b3f3a7e909e94d64bee3acd4b9155d4520250865c2f8d0746790072",
+            "42f390d3ef79f8f551aad69205bfb0d250ff9228dbf65b55bcada0324777d2e1",
+            "f1d4647d0b6d11c30b102c36f05fa4da777d60861dbffe7fe3fc4b3cfd2c0a81"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 52,
+          "printed": null,
+          "caption": "Table 3-8 Hydraulic hitch system failure and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "After lifting the agricultural implement, it frequently “Nods”. Descent speed only under self-weight condition is fast after the engine flameout.",
+          "cell_rectangles": [
+            [
+              91.1,
+              209.88,
+              156.46,
+              385.56
+            ],
+            [
+              156.46,
+              209.88,
+              340.92,
+              385.56
+            ],
+            [
+              340.92,
+              209.88,
+              544.01,
+              385.56
+            ]
+          ],
+          "cell_sha256": [
+            "a6ff19a12fe251314d007613b24cfa2857221377a05e3218fcb5242d80765c1a",
+            "1ced7184310601bef26fe9c1d9b2f8546aa6fc3786c4afcadbf09b8ecbfd1312",
+            "0fa0750186ad95071564a2655fd1ef9d7a79f95384008dd26af5ece45985aec6"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 52,
+          "printed": null,
+          "caption": "Table 3-8 Hydraulic hitch system failure and troubleshooting",
+          "table": 1,
+          "row": 5,
+          "symptom": "With the handle at the lifting position, the distributor gives sharp sound.",
+          "cell_rectangles": [
+            [
+              91.1,
+              385.56,
+              156.46,
+              476.76
+            ],
+            [
+              156.46,
+              385.56,
+              340.92,
+              476.76
+            ],
+            [
+              340.92,
+              385.56,
+              544.01,
+              476.76
+            ]
+          ],
+          "cell_sha256": [
+            "0c280e129689978c353beacee53c8e0bd034c81e17943a6ce251e17f561e4be8",
+            "4f71fd7e7ce0821957e515f89c84e03620861980dd0eb25b1d2e61429e16a077",
+            "cea0b3dcdbf31fd30bd27807e8e0887cb8a8669e113d6f3fc1a46dc24425f134"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 1,
+          "numbered_actions": 1,
+          "review_flags": []
+        },
+        {
+          "physical": 52,
+          "printed": null,
+          "caption": "Table 3-8 Hydraulic hitch system failure and troubleshooting",
+          "table": 1,
+          "row": 6,
+          "symptom": "There is no hydraulic output at the cylinder head or the hydraulic output is powerless.",
+          "cell_rectangles": [
+            [
+              91.1,
+              476.76,
+              156.46,
+              622.61
+            ],
+            [
+              156.46,
+              476.76,
+              340.92,
+              622.61
+            ],
+            [
+              340.92,
+              476.76,
+              544.01,
+              622.61
+            ]
+          ],
+          "cell_sha256": [
+            "f2858cfd8edde56965691df8bfc48ac67822e9a35f50ed300a78d9e2ff2cc398",
+            "5c1919c20aa92a742574337fbc370af5f92a77a80b9db9dc878b3ff3ac5cefef",
+            "ec9d1e2817676c7de7a81d25d1b5f49e23a613e2bf2e0ac53d40835d1dde539e"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 53,
+          "printed": "13",
+          "caption": "Table 3-9 Air brake system failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "Air pressure is insufficient.",
+          "cell_rectangles": [
+            [
+              90.48,
+              75.72,
+              153.89,
+              203.52
+            ],
+            [
+              153.89,
+              75.72,
+              349.68,
+              203.52
+            ],
+            [
+              349.68,
+              75.72,
+              544.01,
+              203.52
+            ]
+          ],
+          "cell_sha256": [
+            "d55199fb68fdc73ac59fb2b40b62d30806963dd173e347f3ff70c886e0b38d8e",
+            "ffb99e34a3c1e9efade859a60510763a95515138eaf1df85131352a114bc46c3",
+            "632f67c8663efd7f2d4d562a9e1caa1c0a802d2f73b858b27edd7592adb6c141"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 53,
+          "printed": "13",
+          "caption": "Table 3-9 Air brake system failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "The air cut-off brake valve does not reset",
+          "cell_rectangles": [
+            [
+              90.48,
+              203.52,
+              153.89,
+              270.6
+            ],
+            [
+              153.89,
+              203.52,
+              349.68,
+              270.6
+            ],
+            [
+              349.68,
+              203.52,
+              544.01,
+              270.6
+            ]
+          ],
+          "cell_sha256": [
+            "8f935be523661403af3a80e8c1db47c4d9a4741e0d7f7bcd6ff09b3c1aee1c0f",
+            "273f1703e178888e8178b37ee79ee9cd114f02940606d231d80d888fa7a365a7",
+            "33fab14f5ae689ab4eb84bf04903850e1177dc7a3ad09535405dbd7c72538dd8"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 53,
+          "printed": "13",
+          "caption": "Table 3-9 Air brake system failure and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "The air cut-off brake valve does not exhaust",
+          "cell_rectangles": [
+            [
+              90.48,
+              270.6,
+              153.89,
+              337.73
+            ],
+            [
+              153.89,
+              270.6,
+              349.68,
+              337.73
+            ],
+            [
+              349.68,
+              270.6,
+              544.01,
+              337.73
+            ]
+          ],
+          "cell_sha256": [
+            "7de20ae26c47e8de618f7f01f41ca03023dff8e5c9bb20db6cafe5c634e9a5e0",
+            "63123b582090f31a6b65d6b1205af6525eb459193d5dd636125a273f09729717",
+            "68fb54acc472e3797c6c56366ffa27a54ff739ed0b972d457340baa07b4934a9"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 53,
+          "printed": "13",
+          "caption": "Table 3-10 Generator failure and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "Generator does not rotate.",
+          "cell_rectangles": [
+            [
+              93.84,
+              424.32,
+              153.89,
+              574.68
+            ],
+            [
+              153.89,
+              424.32,
+              349.68,
+              574.68
+            ],
+            [
+              349.68,
+              424.32,
+              544.01,
+              574.68
+            ]
+          ],
+          "cell_sha256": [
+            "52ca496e8063230cd5f3b5f36f7573be0cb1b93a3abfa1b606fa8b3094c79574",
+            "d50666fd146daced2714f5ee806b5c04b71baf93be80e0f19e1b9da4ba4fe46a",
+            "a2174979ecbfb7ef429129641d06c7d4866eaf411282ddecc6e53bee5d2241e9"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": [
+            "chapter_title_and_table_caption_disagree"
+          ]
+        },
+        {
+          "physical": 53,
+          "printed": "13",
+          "caption": "Table 3-10 Generator failure and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "Starter motor starting is powerless or can not start the engine.",
+          "cell_rectangles": [
+            [
+              93.84,
+              574.68,
+              153.89,
+              741.89
+            ],
+            [
+              153.89,
+              574.68,
+              349.68,
+              741.89
+            ],
+            [
+              349.68,
+              574.68,
+              544.01,
+              741.89
+            ]
+          ],
+          "cell_sha256": [
+            "9836c333e61b87f0ef291b755416dc2882c5af9852bf5120e971fd60c81cca88",
+            "bfa034f1ff0bcafb7160e44fa8ac2540b4fe71495615b711da29c1de2cc135f3",
+            "647edc10a4a76feb73fa10cc54e94c81412304ba8dc800bab39a24883dedc4d2"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 6,
+          "numbered_actions": 6,
+          "review_flags": [
+            "chapter_title_and_table_caption_disagree"
+          ]
+        },
+        {
+          "physical": 54,
+          "printed": null,
+          "caption": "Table 3-10 Generator failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "The engine is already started, but starter motor is till running, giving sharp noise.",
+          "cell_rectangles": [
+            [
+              93.84,
+              75.72,
+              153.48,
+              270.12
+            ],
+            [
+              153.48,
+              75.72,
+              350.64,
+              270.12
+            ],
+            [
+              350.64,
+              75.72,
+              543.96,
+              270.12
+            ]
+          ],
+          "cell_sha256": [
+            "9791feb041e55e91b339a4d9bca0035e51f943c240d40cf14ba9877db3979fe8",
+            "695bd763cc53a265855f775c4be1cff3d1e923102921bc42261129c589b7f71b",
+            "8ce618df03d80a2ef4018404278082f5941c906f5d590a833f9cb49216a2c41f"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 7,
+          "numbered_actions": 7,
+          "review_flags": [
+            "chapter_title_and_table_caption_disagree"
+          ]
+        },
+        {
+          "physical": 55,
+          "printed": "15",
+          "caption": "Table 3-11 Generator failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "Generator can not generate electrical energy.",
+          "cell_rectangles": [
+            [
+              93.84,
+              115.44,
+              164.52,
+              231.12
+            ],
+            [
+              164.52,
+              115.44,
+              367.32,
+              231.12
+            ],
+            [
+              367.32,
+              115.44,
+              543.96,
+              231.12
+            ]
+          ],
+          "cell_sha256": [
+            "a64e1cb8eef51155ead58bd4b7077c1c68ba9045bcf3794f645838bb40cc1f42",
+            "d44f1e7a8059b6c71cebab87aa12c9be363fa040567fd4f440fabbfa2f4c52d6",
+            "92ea559dbae8dc7d4975a42bbe4dc4d43b444cfb6f32f0f6d9a56bbf6d21fc1e"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 5,
+          "review_flags": []
+        },
+        {
+          "physical": 55,
+          "printed": "15",
+          "caption": "Table 3-11 Generator failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "Generator can not charge the battery sufficiently.",
+          "cell_rectangles": [
+            [
+              93.84,
+              231.12,
+              164.52,
+              343.8
+            ],
+            [
+              164.52,
+              231.12,
+              367.32,
+              343.8
+            ],
+            [
+              367.32,
+              231.12,
+              543.96,
+              343.8
+            ]
+          ],
+          "cell_sha256": [
+            "3b03080fdab5e3ab7333b2d108cedf2b38f0f46c4e7309792fd64537b5eb33c7",
+            "a5ef0798eab86951dbea8f5ee5071cbd47f58e9fec0dfe750d3e56c6e37a7659",
+            "3b47d4146ffc1544bb999bc43abdd3f65605ecc3a63658b4919e79541048bb57"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 55,
+          "printed": "15",
+          "caption": "Table 3-11 Generator failure and troubleshooting",
+          "table": 1,
+          "row": 4,
+          "symptom": "Generator charging current is too high, opting to burn the bulb.",
+          "cell_rectangles": [
+            [
+              93.84,
+              343.8,
+              164.52,
+              422.88
+            ],
+            [
+              164.52,
+              343.8,
+              367.32,
+              422.88
+            ],
+            [
+              367.32,
+              343.8,
+              543.96,
+              422.88
+            ]
+          ],
+          "cell_sha256": [
+            "9c95378451ef19232ad1d32653805b69cd17fd487339adf720fab4f80af799ba",
+            "044082298e627a6c97e806773549e358809b4acb0fca6b3da3bd6fd54556b1ab",
+            "4696ea9eb978953c5aeb41a34d42d7f07d59470f7e6fd94ae07db880baf4f033"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 0,
+          "numbered_actions": 0,
+          "review_flags": []
+        },
+        {
+          "physical": 56,
+          "printed": null,
+          "caption": "Table 3-12 Battery failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "The battery power is insufficient and difficult to start engine.",
+          "cell_rectangles": [
+            [
+              51.17,
+              115.92,
+              136.08,
+              228.6
+            ],
+            [
+              136.08,
+              115.92,
+              338.16,
+              228.6
+            ],
+            [
+              338.16,
+              115.92,
+              544.03,
+              228.6
+            ]
+          ],
+          "cell_sha256": [
+            "7b393e62c460cde011356859842a5b096c7b1902777b105d0bcdf3ebf914f7d4",
+            "d56baa1adfc969f524dab35dbfe96957140c5ca39df26f907ebaff3d7e29f53d",
+            "ec457fe041113ae2b1e5ff989a30447a69dee239a18edf285e16a983b16b1c62"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 4,
+          "numbered_actions": 4,
+          "review_flags": []
+        },
+        {
+          "physical": 56,
+          "printed": null,
+          "caption": "Table 3-12 Battery failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "2. Discharging current is too high.",
+          "cell_rectangles": [
+            [
+              51.17,
+              228.6,
+              136.08,
+              429.12
+            ],
+            [
+              136.08,
+              228.6,
+              338.16,
+              429.12
+            ],
+            [
+              338.16,
+              228.6,
+              544.03,
+              429.12
+            ]
+          ],
+          "cell_sha256": [
+            "1344505544161f5483c9d3b500bfced49b5c6432db376ba255ff394162f90d62",
+            "08362bbf911ed9d3035c12a6a3c693203909c09daf774d321df293ebf815c51d",
+            "b1195dd32149d4bb886072fc406dbf18ceab5bbfb3b0c2340e549eb979ccfc52"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 5,
+          "numbered_actions": 4,
+          "review_flags": [
+            "verify_numbered_pairs"
+          ]
+        },
+        {
+          "physical": 56,
+          "printed": null,
+          "caption": "Table 3-13 Instrument failure and troubleshooting",
+          "table": 2,
+          "row": 2,
+          "symptom": "Water temperature gauge pointer always points to low temperature zone.",
+          "cell_rectangles": [
+            [
+              90.24,
+              496.08,
+              173.64,
+              575.28
+            ],
+            [
+              173.64,
+              496.08,
+              358.8,
+              575.28
+            ],
+            [
+              358.8,
+              496.08,
+              544.03,
+              575.28
+            ]
+          ],
+          "cell_sha256": [
+            "cd6cac65c85a48da958ebfca2e8d26f0aa3ac30f89df25cfd33f5a48a1b5814d",
+            "c3abf82e49a7a482d35c0f0c6c9ac1bc1e589eef6d3ce5ecec30a45d6cc2166d",
+            "a5b9d31a11f69423f8e2e18bafcbf2b1b48e1c27c4f1567627138b10d628f1d0"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 56,
+          "printed": null,
+          "caption": "Table 3-13 Instrument failure and troubleshooting",
+          "table": 2,
+          "row": 3,
+          "symptom": "Water temperature gauge pointer always points to high temperature zone.",
+          "cell_rectangles": [
+            [
+              90.24,
+              575.28,
+              173.64,
+              654.36
+            ],
+            [
+              173.64,
+              575.28,
+              358.8,
+              654.36
+            ],
+            [
+              358.8,
+              575.28,
+              544.03,
+              654.36
+            ]
+          ],
+          "cell_sha256": [
+            "df234333bf4513a6fa24c39408e5759a5c6e86b4c52981184c29e167969025e9",
+            "c4a00db49678612ee8dcb257c183aec3bd2effcfefc56aeb6e2b2fca368062f7",
+            "f4a647b902eac64cca285f1fbb4ca8dc91a6f87ad32cce645fc8ec3202e3ca54"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 56,
+          "printed": null,
+          "caption": "Table 3-13 Instrument failure and troubleshooting",
+          "table": 2,
+          "row": 4,
+          "symptom": "Oil pressure gauge could not indicate normally.",
+          "cell_rectangles": [
+            [
+              90.24,
+              654.36,
+              173.64,
+              715.56
+            ],
+            [
+              173.64,
+              654.36,
+              358.8,
+              715.56
+            ],
+            [
+              358.8,
+              654.36,
+              544.03,
+              715.56
+            ]
+          ],
+          "cell_sha256": [
+            "133b19387a2dd7b826b25ba7e187d9c81257b4c80adfa09bd36a0ba83f807515",
+            "a854dd84d0e059870e9a3729754dcfeab252c0d07621abfaa87a776eb3e1e978",
+            "10dd82e02b04a888d336c05609bf3a509289610928ca6d7abc98a4773fe87105"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 56,
+          "printed": null,
+          "caption": "Table 3-13 Instrument failure and troubleshooting",
+          "table": 2,
+          "row": 5,
+          "symptom": "Barometer could not indicate normally.",
+          "cell_rectangles": [
+            [
+              90.24,
+              715.56,
+              173.64,
+              770.69
+            ],
+            [
+              173.64,
+              715.56,
+              358.8,
+              770.69
+            ],
+            [
+              358.8,
+              715.56,
+              544.03,
+              770.69
+            ]
+          ],
+          "cell_sha256": [
+            "306a701ea9597ba3657f84abc27302fa4b24b401618b5769626b878e0c3800b3",
+            "4f36dc0e08a75d1bf28543f4ecd784abcba5bd57e73ab566fac1c1a008be25d7",
+            "0ea300ecc4b0bf2e35a925dddd935deb1483f52e36bdef9ae7006e3d9a1732bb"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        },
+        {
+          "physical": 57,
+          "printed": "17",
+          "caption": "Table 3-14 Lamp failure and troubleshooting",
+          "table": 1,
+          "row": 2,
+          "symptom": "There is no high and low beam in headlamp",
+          "cell_rectangles": [
+            [
+              92.76,
+              123.12,
+              163.8,
+              196.44
+            ],
+            [
+              163.8,
+              123.12,
+              351.12,
+              196.44
+            ],
+            [
+              351.12,
+              123.12,
+              543.96,
+              196.44
+            ]
+          ],
+          "cell_sha256": [
+            "8b98bfe2b9b09afaf9df8800ce866beb03b936e8b6439f63cd4ed3fd122c7cbf",
+            "353f9faf8d07271ac53bc8b2fbffe214dd9f467397c420c20e36fb4d6ce39af2",
+            "243df0745a1ea09d3eac5a1a09f54713d3cc9f89c19a86adb2def081f1f38c5a"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 3,
+          "numbered_actions": 3,
+          "review_flags": []
+        },
+        {
+          "physical": 57,
+          "printed": "17",
+          "caption": "Table 3-14 Lamp failure and troubleshooting",
+          "table": 1,
+          "row": 3,
+          "symptom": "Backup lamp can not go on.",
+          "cell_rectangles": [
+            [
+              92.76,
+              196.44,
+              163.8,
+              242.52
+            ],
+            [
+              163.8,
+              196.44,
+              351.12,
+              242.52
+            ],
+            [
+              351.12,
+              196.44,
+              543.96,
+              242.52
+            ]
+          ],
+          "cell_sha256": [
+            "ce0d89ba48304c9e6aba07da586b9b531275da84d65bccad5d8b2c8b51cde4c8",
+            "38e73f563e88f2367c73c63ff468b769893c94f47773a22029c5bb27472415eb",
+            "ad4faf312e9b94b59107e9dc8d6cf090325e72f139564382f3baf064297dad3a"
+          ],
+          "matches_clip": [
+            true,
+            true,
+            true
+          ],
+          "numbered_causes": 2,
+          "numbered_actions": 2,
+          "review_flags": []
+        }
+      ],
+      "layout_exclusions": []
+    }
+  ],
+  "candidate_physical_rows": 103,
+  "rows_without_alignment_flags": 94,
+  "different_caption_count": 26,
+  "flags": {
+    "verify_numbered_pairs": 6,
+    "empty_or_continued_cell": 2,
+    "chapter_title_and_table_caption_disagree": 3
+  },
+  "admitted_knowledge": 0,
+  "scope": "表行与几何坐标是复核依据。跨页续行、行号、车型和正文语义还须归并与实查。"
+}

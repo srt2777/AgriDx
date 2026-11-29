@@ -1,0 +1,1 @@
+{"responseHeader":{"status":0,"QTime":46,"params":{"query":"(text:C1302 OR text:C1302 OR text__reviews:C1302) AND ((text:C1002 OR text:C1002 OR text__reviews:C1002) OR (text:C1202 OR text:C1202 OR text__reviews:C1202))","qin":"C1302 AND (C1002 OR C1202)","fields":"identifier,title","wt":"json","rows":50,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}

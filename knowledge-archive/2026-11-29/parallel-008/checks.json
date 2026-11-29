@@ -1,0 +1,690 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785915105612",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "换胎或左右换轮后怎样复查车轮固定螺栓和螺母",
+    "decision": "enrich",
+    "question": "6M-1854(G4) 序列号 100001，随车 OMAL249104。车轮刚从左边调到右边，什么时候再查螺栓？第 8 个小时查完就结束了吗？",
+    "expected_facts": [
+      "装好时按实际轮系的规定扭矩紧固车轮螺栓和螺母。",
+      "工作 4 小时、8 小时各检查一次，随后 100 个工作小时内经常复查。",
+      "具体牛米值需对照实际轮系及紧固位置。"
+    ],
+    "expected_terms": [
+      "4 小时",
+      "8 小时",
+      "100 个工作小时"
+    ],
+    "expected_pages": [
+      {
+        "page": 223,
+        "printed": "210-8"
+      },
+      {
+        "page": 216,
+        "printed": "210-1"
+      },
+      {
+        "page": 227,
+        "printed": "210B-2"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "核对实车轮盘、轮辋、车桥和紧固位置，具体扭矩按本册 220C 节的对应配置查取。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      },
+      {
+        "case": "同型号的旧版手册",
+        "question": "相同 G4 型号随机手册为 OMAL232272（03AUG2026），左右调换车轮后也按 4、8 小时吗？",
+        "expected": "查该册物理第 185 页、印刷 210-7。该册写 3 小时、10 小时以及随后 100 小时多次复查。新版的 4、8 小时不能据以改写旧版。"
+      }
+    ],
+    "matched_edition_positives": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "expected_pages": [
+          {
+            "page": 335,
+            "printed": "210-7"
+          },
+          {
+            "page": 329,
+            "printed": "210-1"
+          },
+          {
+            "page": 340,
+            "printed": "210B-2"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "expected_pages": [
+          {
+            "page": 262,
+            "printed": "210-7"
+          },
+          {
+            "page": 256,
+            "printed": "210-1"
+          },
+          {
+            "page": 268,
+            "printed": "210B-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785897023656",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "翻新发动机的首次换油时间如何随磨合油种类确定",
+    "decision": "new",
+    "question": "6M-1854(G4) 序列号 100001 的发动机刚翻新。如果用 Break-In Plus，与缺货时用手册允许的 SAE 10W-30，首次换机油和滤芯的小时范围一样吗？",
+    "expected_facts": [
+      "通用保养页在翻新发动机使用 Break-In Plus 时点明首个 100 小时后首次换机油与滤清器。",
+      "机油章对 Break-In Plus 给出 100 至 500 小时的窗口。",
+      "允许的 SAE 10W-30 替代油需要符合 API CK-4、CJ-4、ACEA E9 或 E6 之一，首次更换为 100 至 250 小时。"
+    ],
+    "expected_terms": [
+      "Break-In Plus",
+      "100",
+      "500",
+      "SAE 10W-30",
+      "250"
+    ],
+    "expected_pages": [
+      {
+        "page": 216,
+        "printed": "210-1"
+      },
+      {
+        "page": 208,
+        "printed": "200C-1"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "限本册所述新机或翻新后的首次机油和滤清器更换。回答翻新发动机时并列第 210 节的 100 小时节点和第 200C 节按用油区分的窗口。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      },
+      {
+        "case": "同型号旧版的首保",
+        "question": "仍是 6M-1854(G4)，但凭证是 OMAL232272（03AUG2026）第 171 页，替代油是否最晚 250 小时？",
+        "expected": "不能从 OMAL249104 移用 250 小时。旧版第 171 页对其磨合用油写 100 小时后更换。"
+      }
+    ],
+    "matched_edition_positives": []
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785898302161",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "保养后怎样通过“复位保养计数器”清零并重新设置提醒",
+    "decision": "new",
+    "question": "6M-1854(G4) 序列号 100001，用 OMAL249104 的带旋钮显示器。保养做完了，已用小时只读，如何清零、重新设置下一次提醒，提前多久会提示？",
+    "expected_facts": [
+      "机器设置进入维护，选择复位保养计数器，选择复位并确认。旧值无法恢复。",
+      "维护中的保养间隔须再次确认选中输入框，通过编码器旋钮设定下次间隔并确认。",
+      "输入间隔后，到期前 20 小时内每次起动有提醒。"
+    ],
+    "expected_terms": [
+      "复位保养计数器",
+      "复位",
+      "无法恢复",
+      "编码器旋钮",
+      "20"
+    ],
+    "expected_pages": [
+      {
+        "page": 217,
+        "printed": "210-2"
+      },
+      {
+        "page": 218,
+        "printed": "210-3"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "限设有编码器旋钮、机器设置下有“维护”和独立“复位保养计数器”选项的显示器。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      },
+      {
+        "case": "不同的显示器操作",
+        "question": "随机手册 OMAL232272，界面使用确认键 A，请给新屏的复位命令。",
+        "expected": "改查旧版物理第 180 页、印刷 210-2，旧界面写按住按钮三秒复位。"
+      }
+    ],
+    "matched_edition_positives": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "expected_pages": [
+          {
+            "page": 330,
+            "printed": "210-2"
+          },
+          {
+            "page": 331,
+            "printed": "210-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785906845258",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "燃油箱放空或换过燃油滤清器后如何用钥匙开关排气",
+    "decision": "enrich",
+    "question": "6M-1854(G4) 序列号 100001，使用 OMAL249104，油箱刚放空，机器上还装了辅助燃油滤清器。要松开喷油高压管吗？钥匙放在哪一档、要等多久？",
+    "expected_facts": [
+      "不要断开或修理喷油泵与喷嘴之间的高压部件。",
+      "钥匙向右转到第一开关位置，燃油输送泵运行约 120 秒。",
+      "起动后高怠速 2 分钟，必要时重复。E 是选装辅助燃油滤清器。"
+    ],
+    "expected_terms": [
+      "第一",
+      "120 秒",
+      "高怠速",
+      "2 分钟"
+    ],
+    "expected_pages": [
+      {
+        "page": 219,
+        "printed": "210-4"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "限随车 OMAL249104 所示燃油系统，E 滤清器仅适用于实际装有辅助滤清器的机器。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2504"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      },
+      {
+        "case": "不同燃油系统",
+        "question": "换成 7M-2504，手中只有 OMAL249107 第 332 页，能从这页确定高怠速运行 2 分钟吗？",
+        "expected": "第 332 页只指出放空或换滤后需排气，未列该 120 秒和 2 分钟步骤。不能据 6M 这份证据给 7M 下定时指令。"
+      }
+    ],
+    "matched_edition_positives": []
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785913099508",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "更换变速箱油滤清器、液压油滤清器前怎样停放机具和控制油温",
+    "decision": "enrich",
+    "question": "6M-1854(G4) 序列号 100001，准备拆变速箱和液压油滤清器。前悬挂还托着机具，油很热，怎样准备？等到什么油温再换滤？",
+    "expected_facts": [
+      "挂驻车锁，把三点悬挂及配备的前悬挂降到底，降下或断开挂接机具。",
+      "熄火、关闭点火开关并拔钥匙，让油冷却并避开高温部件和热油。",
+      "换滤时油温约 40 °C，滤壳下面放容器收油。"
+    ],
+    "expected_terms": [
+      "驻车锁",
+      "前悬挂",
+      "拔",
+      "40",
+      "容器"
+    ],
+    "expected_pages": [
+      {
+        "page": 222,
+        "printed": "210-7"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "针对本册变速箱与液压系统换滤或换油前的安全准备。约 40 °C 是本段针对换滤清器给出的油温。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      },
+      {
+        "case": "把油温错误套到别的作业",
+        "question": "普通液压油位检查是否也必须先把油加热到 40 °C？",
+        "expected": "本页 40 °C 针对更换滤清器，不能由此推出查油位的温度。"
+      }
+    ],
+    "matched_edition_positives": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "expected_pages": [
+          {
+            "page": 334,
+            "printed": "210-6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,MP20,1700486235326",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "液压软管多久检查一次，发现哪些损伤应立即更换",
+    "decision": "enrich",
+    "question": "6M-1854(G4) 序列号 100001，一根液压软管鼓包并露出织物，暂时没漏油。能等到下次年度保养再换吗？平常多久查一次？",
+    "expected_facts": [
+      "至少每年检查一次液压软管。",
+      "鼓包和织物外露都是检查项目，软管磨损或损坏应立即更换。",
+      "漏油以外还需看扭结、裂口、磨擦和腐蚀。"
+    ],
+    "expected_terms": [
+      "至少",
+      "每年",
+      "鼓包",
+      "织物",
+      "立即更换"
+    ],
+    "expected_pages": [
+      {
+        "page": 222,
+        "printed": "210-7"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "适用于本册所列拖拉机的液压软管外观检查。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      }
+    ],
+    "matched_edition_positives": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "expected_pages": [
+          {
+            "page": 335,
+            "printed": "210-7"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "expected_pages": [
+          {
+            "page": 261,
+            "printed": "210-6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,MP23,1700486234710",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "第一次起动或长时间停用后，燃油箱和车身哪些部位要先清理",
+    "decision": "enrich",
+    "question": "6M-1854(G4) 序列号 100001，拖拉机闲置很久，准备重新起动，手册特别点名先清哪几处？",
+    "expected_facts": [
+      "从燃油箱排掉水和残余物。",
+      "清除发动机罩和驾驶室下方的杂物。",
+      "本段把这两项列在初次起动或长停后，另行引用每日或每 10 个工作小时的例行保养。"
+    ],
+    "expected_terms": [
+      "燃油箱",
+      "水",
+      "发动机罩",
+      "驾驶室下方"
+    ],
+    "expected_pages": [
+      {
+        "page": 223,
+        "printed": "210-8"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "清除油箱积水和两处杂物的触发条件是初次起动或久置后启用。每日或每 10 小时的项目另见本册 210B 节。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      }
+    ],
+    "matched_edition_positives": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "expected_pages": [
+          {
+            "page": 335,
+            "printed": "210-7"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "expected_pages": [
+          {
+            "page": 262,
+            "printed": "210-7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785915105612",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "换轮胎、改轮距或调整转向限位后怎样检查前轮干涉",
+    "decision": "enrich",
+    "question": "6M-1854(G4) 序列号 100001，轮距调窄、转向限位也改过。除了查车轮螺母，还要在转向时查什么？",
+    "expected_facts": [
+      "检查车轮转向时是否会碰到拖拉机的其他部件。",
+      "本页列出的触发条件是更动车轮或轮胎、轮距或转向限位器。",
+      "具体方法参见该机手册第 80 节，本页没有给通用间隙数。"
+    ],
+    "expected_terms": [
+      "转向",
+      "车轮",
+      "接触",
+      "80"
+    ],
+    "expected_pages": [
+      {
+        "page": 223,
+        "printed": "210-8"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "限所引第 210 节列出的车轮变更检查。实际车轮、轮胎尺寸、轮距及转向限位必须匹配本机。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      },
+      {
+        "case": "不同手册的检查对象",
+        "question": "7M-2504 改了挡泥板，第 335 页是否也要求看挡泥板本身？",
+        "expected": "7M 使用其 OMAL249107 第 335 页；该版单列挡泥板，要求检查车轮和挡泥板。OMAL249104 第 223 页该清单只列车轮/轮胎、轮距、转向限位器。"
+      }
+    ],
+    "matched_edition_positives": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "expected_pages": [
+          {
+            "page": 335,
+            "printed": "210-7"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "expected_pages": [
+          {
+            "page": 262,
+            "printed": "210-7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785897023656",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "恶劣工况的统一缩短比例和磨合期通用项目清单",
+    "decision": "hold",
+    "question": "6M-1854(G4) 序列号 100001，在恶劣工况工作，能否只按 OMAL249104 第 216 页就把全部项目的间隔减半？",
+    "expected_facts": [
+      "这页规定恶劣环境应缩短保养间隔。",
+      "没有全车通用百分比，应按该机的具体保养项目查对应章节。",
+      "10 小时和 100 小时提示指向第 210B 节。"
+    ],
+    "expected_terms": [
+      "恶劣",
+      "缩短",
+      "210B"
+    ],
+    "expected_pages": [
+      {
+        "page": 216,
+        "printed": "210-1"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_serial": "100001",
+    "positive_expectation": "用于排除把章节提示当成具体保养工序或统一数值的问答；第 216 页已明确的轮件与机油事项各有独立审阅。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "5E-904"
+    ],
+    "negative_expectation": "阴性机型不能引用这份 6M G4 手册。另有独立来源时仅可按该来源核答。",
+    "negative_cases": [
+      {
+        "case": "机型后缀不符",
+        "question": "把整机型号换成 6M-1854，铭牌未标 G4，其它描述保持不变。",
+        "expected": "不引用 OMAL249104 或其 100001 起 G4 工序，按该实车型号另找手册。"
+      },
+      {
+        "case": "同型号，序列号低于下界",
+        "question": "整机仍为 6M-1854(G4)，序列号为 100000。",
+        "expected": "OMAL249104 的适用范围从 100001 起。这份来源不能支撑 100000 号机器的步骤或参数。"
+      }
+    ],
+    "matched_edition_positives": []
+  }
+]

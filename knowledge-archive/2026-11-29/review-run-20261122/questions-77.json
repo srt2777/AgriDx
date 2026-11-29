@@ -1,0 +1,130 @@
+[
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004001",
+    "query": "停机后悬挂快速下沉，手册列出的可能原因是什么？",
+    "prefix": "KB-JD-7M-K5-TS-",
+    "expected": "KB-JD-7M-K5-TS-007",
+    "page": "150-7",
+    "answerTerms": [
+      "内部油路泄漏"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004001",
+    "query": "停车熄火后悬挂架下降过快，原表指向哪里？",
+    "prefix": "KB-JD-7M-K5-TS-",
+    "expected": "KB-JD-7M-K5-TS-007",
+    "page": "150-7",
+    "answerTerms": [
+      "内部油路泄漏"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 005212",
+    "query": "机油消耗量高，手册有哪些可能原因？",
+    "prefix": "KB-JD-7M-K5-TS-",
+    "expected": "KB-JD-7M-K5-TS-026",
+    "page": "150-2",
+    "answerTerms": [
+      "漏油",
+      "增压器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004001",
+    "query": "驾驶室空调间歇制冷，手册列出什么原因？",
+    "prefix": "KB-JD-7M-K5-TS-",
+    "expected": "KB-JD-7M-K5-TS-019",
+    "page": "150-12",
+    "answerTerms": [
+      "气流",
+      "冷凝器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机序列号 004000",
+    "query": "停机后悬挂快速下沉，手册列出的可能原因是什么？",
+    "prefix": "KB-JD-7M-K5-TS-",
+    "expected": "KB-JD-7M-K5-TS-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2304",
+    "identity": "整机序列号 004001",
+    "query": "停车熄火后悬挂架下降过快，原表指向哪里？",
+    "prefix": "KB-JD-7M-K5-TS-",
+    "expected": "KB-JD-7M-K5-TS-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "潍河",
+    "model": "804",
+    "identity": "",
+    "query": "俄文手册规定风扇皮带中段的检测载荷和下挠量是多少？",
+    "prefix": "KB-WEIHE-804RU-",
+    "expected": "KB-WEIHE-804RU-001",
+    "page": "第59页",
+    "answerTerms": [
+      "29.4",
+      "15±3"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "潍河",
+    "model": "1004",
+    "identity": "",
+    "query": "手册规定配舒适驾驶室的空气滤芯多久清洁、多久更换？",
+    "prefix": "KB-WEIHE-804RU-",
+    "expected": "KB-WEIHE-804RU-012",
+    "page": "第54页",
+    "answerTerms": [
+      "50",
+      "800"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "潍河",
+    "model": "904",
+    "identity": "",
+    "query": "手册规定传动系油尺在哪里，补油多久后复测？",
+    "prefix": "KB-WEIHE-804RU-",
+    "expected": "KB-WEIHE-804RU-006",
+    "page": "第60页",
+    "answerTerms": [
+      "5分钟"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "潍河",
+    "model": "704",
+    "identity": "",
+    "query": "风扇皮带中段的检测载荷和下挠量是多少？",
+    "prefix": "KB-WEIHE-804RU-",
+    "expected": "KB-WEIHE-804RU-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  }
+]

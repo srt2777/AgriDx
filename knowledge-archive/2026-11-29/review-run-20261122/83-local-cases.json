@@ -1,0 +1,10 @@
+{
+  "commit": "f0e5751f2690d865c4639dbe70aa2007f0b90df9",
+  "cases": 103,
+  "counts": {
+    "久保田positive": 61,
+    "久保田negative": 15,
+    "SK604试验报告": 27
+  },
+  "failed": []
+}

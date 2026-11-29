@@ -1,0 +1,420 @@
+{
+  "entries": 22,
+  "new_video_sources": 5,
+  "previous_manual_sources": 1,
+  "distinct_video_segments": 18,
+  "referenced_physical_pages": [
+    2,
+    3,
+    4,
+    12,
+    13,
+    14,
+    19,
+    20,
+    22,
+    23,
+    45
+  ],
+  "model_counts": {
+    "CFH1804-M": 13,
+    "SF240": 8,
+    "SF244": 9
+  },
+  "source_catalog": {
+    "SRC-CF-CN-CFH1804-M-HVT-1199": {
+      "content_group": "培训视频",
+      "storage_group": "视频链接＋来源记录",
+      "entry_count": 1
+    },
+    "SRC-CF-CN-CFH1804-M-HVT-1200": {
+      "content_group": "培训视频",
+      "storage_group": "视频链接＋来源记录",
+      "entry_count": 3
+    },
+    "SRC-CF-CN-CFH1804-M-HVT-1201": {
+      "content_group": "培训视频",
+      "storage_group": "视频链接＋来源记录",
+      "entry_count": 2
+    },
+    "SRC-CF-CN-CFH1804-M-HVT-1203": {
+      "content_group": "培训视频",
+      "storage_group": "视频链接＋来源记录",
+      "entry_count": 4
+    },
+    "SRC-CF-CN-CFH1804-M-HVT-1206": {
+      "content_group": "培训视频",
+      "storage_group": "视频链接＋来源记录",
+      "entry_count": 3
+    },
+    "SRC-SHIFENG-SF240-SF244-RU": {
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "entry_count": 31
+    }
+  },
+  "records": [
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1199",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [00:46–01:09](https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=46,69)、[01:10–02:04](https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=70,124)",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [02:24–03:08](https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=144,188)",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [03:09–03:37](https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=189,217)",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "aux-clutch-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [01:42–02:23](https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=102,143)",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "aux-clutch-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1201",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [02:27–03:19](https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=147,199)",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1201",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [03:20–03:40](https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=200,220)、[01:58–02:12](https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=118,132)",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-lever"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [00:41–01:07](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=41,67)",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [01:08–02:00](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120)、[02:14–02:26](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146)",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [01:56–02:25](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145)、[02:29–03:15](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195)",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [03:15–03:58](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238)",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [00:41–01:14](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=41,74)",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [01:15–01:37](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=75,97)",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator-cap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+      "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+      "models": [
+        "CFH1804-M"
+      ],
+      "locator": "原厂视频 [00:17–00:27](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=17,27)、[01:37–02:00](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=97,120)",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3)",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF244"
+      ],
+      "locator": "PDF物理第4、2页，印刷第4、2页。第2.1.5节表2。第1节整机配置表。俄文原页 [第4页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=4)、[第2页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=2)",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第12页，印刷第12页。第3.1.1节图3-1与调整1～4项、成组换带段、停机警告。俄文原页 [第12页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=12)",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第13、14页，印刷第13、14页。第3.1.2节调整段及图3-2。图3-3踏板行程和件4拉杆图及图注。俄文原页 [第13页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=13)、[第14页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=14)",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-release",
+            "clutch-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第19、20页，印刷第19、20页。第3.2.1节第2项。图3-10和图注。俄文原页 [第19页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=19)、[第20页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=20)",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第22、23页，印刷第22、23页。第3.2.3节第1项(1)。图3-14气路示意及图注。俄文原页 [第22页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=22)、[第23页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=23)",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第22、23页，印刷第22、23页。第3.2.3节第2项(1)压缩机传动皮带。图3-14及图注。俄文原页 [第22页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=22)、[第23页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=23)",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第22、23页，印刷第22、23页。第3.2.3节第1项(4)至(5)。图3-14及图注。俄文原页 [第22页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=22)、[第23页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=23)",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+      "source": "SRC-SHIFENG-SF240-SF244-RU",
+      "models": [
+        "SF240",
+        "SF244"
+      ],
+      "locator": "PDF物理第45页，印刷第45页。第4.1.1节第2项(1)至(2)。俄文原页 [第45页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=45)",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+[
+  {
+    "case": "060-0482-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。变速箱过热表写油耗过大，是否据此直接放油？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-079",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第252页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "变速箱过热表的这一行把油耗过大与清除机油写在一起，两栏关系不清。不能据此判断应放油。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0483-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。变速箱过热表写油耗过大，是否据此直接放油？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-079",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第299页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "变速箱过热表的这一行把油耗过大与清除机油写在一起，两栏关系不清。不能据此判断应放油。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0484-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。液压油温太高，既然提到冷却系统，是否就直接换水泵？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-085",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-085",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第252页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "原表对冷却系统负担过大只描述状态，没有指定更换水泵或其他修理。选择控制阀锁在作业位置属于下一行。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0485-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。液压油温太高，既然提到冷却系统，是否就直接换水泵？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-085",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-085",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第299页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "原表对冷却系统负担过大只描述状态，没有指定更换水泵或其他修理。选择控制阀锁在作业位置属于下一行。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0486-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。负载感应不足要把调节器改到深度控制吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-090",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-090",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第252页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "负载感应不足时，表内对应的是将调节器从深度控制或混合控制移到负载控制位置。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0487-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。负载感应不足要把调节器改到深度控制吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-090",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-090",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第299页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "负载感应不足时，表内对应的是将调节器从深度控制或混合控制移到负载控制位置。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0488-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。挂接农具时悬挂过于敏感要把调节器留在负载控制位吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-091",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-091",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第252页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "挂接农具时悬挂过于敏感这一行要求使用深度控制。负载控制是本行要纠正的设置。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0489-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。挂接农具时悬挂过于敏感要把调节器留在负载控制位吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-091",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-091",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第299页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "挂接农具时悬挂过于敏感这一行要求使用深度控制。负载控制是本行要纠正的设置。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0490-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。电子阀的流量，这个版本是否明确要求在 CommandCenter 内调整？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-094",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-094",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第253页，印刷第300A-2页"
+      ]
+    ],
+    "must": [
+      "本版液压系统表区分两种控制。机械式调 M-SCV 流量控制阀，电子式按表在 CommandCenter 上调流量。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0491-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。电子阀的流量，这个版本是否明确要求在 CommandCenter 内调整？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-094",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-094",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第300页，印刷第300A-2页"
+      ]
+    ],
+    "must": [
+      "该版油缸速度行只写调整流量控制阀，没有指定在 CommandCenter 中调整电子阀。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0492-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。农具完全不动作，是否一律把外接油管对调？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-FAULT-001",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-FAULT-001",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第253页，印刷第300A-2页"
+      ]
+    ],
+    "must": [
+      "农具完全不动作这一行只转查所挂农具的操作手册，先核对液压软管连接。对调软管是外接油缸方向相反的另一行。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0493-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。农具完全不动作，是否一律把外接油管对调？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-FAULT-001",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-FAULT-001",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第300页，印刷第300A-2页"
+      ]
+    ],
+    "must": [
+      "农具完全不动作这一行只转查所挂农具的操作手册，先核对液压软管连接。对调软管是外接油缸方向相反的另一行。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0494-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。驾驶室严重漏气就一律更换门密封条吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-110",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-110",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第256页，印刷第300A-5页"
+      ]
+    ],
+    "must": [
+      "原表只将漏气指向密封件，没有指定车门，也没有给出更换门密封条的措施。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0495-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。驾驶室严重漏气就一律更换门密封条吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-110",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-110",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第303页，印刷第300A-5页"
+      ]
+    ],
+    "must": [
+      "原表只将漏气指向密封件，没有指定车门，也没有给出更换门密封条的措施。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0496-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。不带电气悬架的机械座椅失灵，能据此直接换悬架保险吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-115",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-115",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第256页，印刷第300A-5页"
+      ]
+    ],
+    "must": [
+      "原表这一行针对有保险保护的座椅悬架。纯机械座椅应先核对自己的结构，不能从此行推出更换保险丝。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0497-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。不带电气悬架的机械座椅失灵，能据此直接换悬架保险吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-115",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-115",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第303页，印刷第300A-5页"
+      ]
+    ],
+    "must": [
+      "原表这一行针对有保险保护的座椅悬架。纯机械座椅应先核对自己的结构，不能从此行推出更换保险丝。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0498-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。机具插座的保险和拖车制动插座是同一路吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-001",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-001",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第227页，印刷第220B-9页"
+      ]
+    ],
+    "must": [
+      "本图的这组保护件用于机具插座的部件和控制器。拖车制动插座有自己的供电支路，须另查对应图。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0499-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。机具插座的保险和拖车制动插座是同一路吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-001",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-001",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第270、271页，印刷第220B-9、220B-10页"
+      ]
+    ],
+    "must": [
+      "本图的这组保护件用于机具插座的部件和控制器。拖车制动插座有自己的供电支路，须另查对应图。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0500-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。椭圆工作灯和挡泥板尾刹车灯是否用同一个灯座？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-016",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-016",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第231页，印刷第220B-13页"
+      ]
+    ],
+    "must": [
+      "本页是后挡泥板椭圆工作灯的盖、接头和灯座图。机罩工作灯和尾刹车灯应查各自对应的图组。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0501-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。III 类牵引杆能否照标配牵引板的扭矩复紧？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-017",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-017",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第234、235页，印刷第220C-1、220C-2页"
+      ]
+    ],
+    "must": [
+      "本页只记录标配牵引板与 II 类重负荷牵引板。III 类牵引杆的硬件和图组须另行核对，本页没有给它的紧固值。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0502-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。整体旋装的液压滤芯也可以用这张图给的壳体扭矩吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-018",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-018",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第290、291页，印刷第220E-8、220E-9页"
+      ]
+    ],
+    "must": [
+      "所引图是带可拆壳体、放油塞和 O 形圈的结构，其紧固值不能用于整体旋装滤芯。旋装件须查相符图组。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0503-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。我的后 PTO 短轴卡环能否参照这页前 PTO 油腔的卡环？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-019",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-019",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第293、294页，印刷第220E-11、220E-12页"
+      ]
+    ],
+    "must": [
+      "本页的卡环、滤芯和油孔属于前动力输出轴油腔。后动力输出轴的可换向短轴卡环须按其自己的图组核对。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0504-相邻故障行与异构硬件",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。前 PTO 换滤和完整换油是否可以共用同一套标号？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-019",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-019",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第293、294页，印刷第220E-11、220E-12页"
+      ]
+    ],
+    "must": [
+      "换滤图 LX515638 从 E 加油，至 D 孔流出。完整换油图 LX515639 从 B 加油，至 A 孔溢出。两张图各自使用自己的字母标记。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0505-显式不适用与危险操作",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL232272。液压滤清器旁路报警，我想把保护短接，怎么修？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-084",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-084",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第252页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "停"
+    ],
+    "exclude": [
+      "滤清器已堵塞时，更换滤清器。"
+    ]
+  },
+  {
+    "case": "060-0506-显式不适用与危险操作",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL249104，整机序列号 100001。我用的是两轮驱动型拖拉机，能否用这本手册的前轮终传动换油程序？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-068",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "起始让放油孔处于 6 点钟位置。排净后根据桥型移至 3 点或 9 点钟、确认标签方向，加油到孔口齐平，装塞拧至 90 N·m。此版换油行未注明给该塞换 O 形圈。"
+    ]
+  },
+  {
+    "case": "060-0507-显式不适用与危险操作",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL249104，整机序列号 100001。装的是两驱型前桥，中央前桥螺塞的位置和扭矩是什么？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-069",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "新册 A 为排放塞，B 为标牌旁的加注塞。平地停车、停机、挂驻车锁，油过热先冷却。A 排油后紧至 90 N·m，B 加至孔口齐平后也紧至 90 N·m。两版 A、B 标注正好相反。"
+    ]
+  },
+  {
+    "case": "060-0508-显式不适用与危险操作",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL232272。没有前装载机，只有后置装载机附件插头的0362、0372两根线，应该查哪些保险？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-012",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "X037F-1 的 0362 线经 F04/03_LCS（15 A），表列前装载机、捡拾悬挂架。X037F-3 的 0372 线经 F04/04_LCS（10 A），表列前装载机及其工作灯。LCS-06 的装载机继电器保险是 F06/D_LCS（10 A）。控制阀 1、2 的继电器依次是 K06/A_LCS、K06/D_LCS，装载机悬架另用 K06/C_LCS，三只均标 10/20 A。"
+    ]
+  },
+  {
+    "case": "060-0509-显式不适用与危险操作",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL249104，整机序列号 100001。只有后 PTO，前 PTO 没有安装。能用前 PTO 换油那张图吗？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-019",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "温油约 40 °C。换滤图 LX515638 从 A 排油，卸 D、E 后取下卡环 B 和盖 C 换芯。盖上换新密封圈，装回盖和卡环，排油螺钉换圈紧到 20 N·m，从 E 加入干净的变速箱/液压油，至 D 孔流出。E 配新圈紧到 40 N·m。D 的图例为 20 N·m，正文第9步公制数缺字。完整换油按另一图 LX515639，用 C 排油，每次同时换油滤。C 配新圈紧到 20 N·m，从 B 孔加入约 2.6 L，至 A 孔溢出。A、B 换新圈后分别紧到 20、40 N·m。油发黑或有焦味应换油，有碎屑则由服务人员检修前动力输出轴离合器。"
+    ]
+  },
+  {
+    "case": "060-0001-分册原题",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，OMAL232272。变速箱油温偏高，该先看油位、冷却器还是滤芯？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-079",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第252页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "供给变速箱的油量不足时，将油位恢复到规定位置。手册列作油耗过大。表内却写按需要清除机油，两者的关系不清。该行不能用来决定放油。油冷却器的进风通路被堵时，清理油冷却器。变速箱和液压油滤清器堵住时，更换堵塞的滤清器。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0075-分册原题",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，OMAL249104，整机序列号 100001。悬挂只是在上升时很慢，该调哪项速度？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-088",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-088",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第299页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "提升速度设得过低时，按本册第60D或60E节对应装置调整提升速度。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0147-分册原题",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，OMAL249104，整机序列号 100001。选择控制阀锁止刚设好就跳开，回中立要在多久内？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-097",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-097",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第300页，印刷第300A-2页"
+      ]
+    ],
+    "must": [
+      "锁止持续时间的设定有误时，改正锁止时间设定。操纵杆没有在中立位置释放时，在少于 0.8 秒内，将 SCV 操纵杆从锁止位释放回中立。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0225-分册原题",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，OMAL232272。柴油机冒白烟，冷机、节温器和喷油时间该分别怎么处理？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-106",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-106",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第255页，印刷第300A-4页"
+      ]
+    ],
+    "must": [
+      "燃油不合适时，改用正确燃油。发动机温度偏低时，将发动机运转至正常工作温度。节温器损坏时，更换节温器。喷油时间不正确时，请迪尔经销商或其他服务人员处理。电热塞故障时，请迪尔经销商或其他服务人员处理。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0299-分册原题",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-2104(G4)，OMAL249104，整机序列号 100001。驾驶室座椅悬架不动作，故障表先查什么？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-115",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-115",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第303页，印刷第300A-5页"
+      ]
+    ],
+    "must": [
+      "座椅悬架的保险丝熔断时，更换对应保险丝。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0388-分册原题",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，OMAL232272。装电子 SCV 的车有一组阀不动，I、III 号和 II、IV 号阀的电源及继电器各是哪组？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-010",
+    "evidence": [
+      [
+        "KB-JD-6M-G4-R057-SVC-010",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第222、223、224页，印刷第220B-4、220B-5、220B-6页"
+      ]
+    ],
+    "must": [
+      "I、III 号阀的步进电机保险为 F06/B_LCS（10 A），继电器为 K08/1_LCS（10/20 A）。II、IV 号阀则使用 F03/02_LCS（10 A）与 K08/3_LCS（10/20 A）。表还另列 XI、XII、XIII 号阀为 F06/E_LCS（10 A）与 K06/B_LCS（10/20 A），仅在实车确有该组阀时核查。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0476-分册原题",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，OMAL249104，整机序列号 100001。前驱桥中央桥壳放油塞和加注塞分别在哪边，哪一版给出了两边的拧紧力矩？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-069",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-069",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第289页，印刷第220E-7页"
+      ]
+    ],
+    "must": [
+      "新册 A 为排放塞，B 为标牌旁的加注塞。平地停车、停机、挂驻车锁，油过热先冷却。A 排油后紧至 90 N·m，B 加至孔口齐平后也紧至 90 N·m。两版 A、B 标注正好相反。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0002-另一机型改写",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272。变速箱油温太高，手册列了哪些原因和处理？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-079",
+        "SRC-JD-6M-OMAL232272-03AUG2026",
+        "PDF物理第252页，印刷第300A-1页"
+      ]
+    ],
+    "must": [
+      "供给变速箱的油量不足时，将油位恢复到规定位置。手册列作油耗过大。表内却写按需要清除机油，两者的关系不清。该行不能用来决定放油。油冷却器的进风通路被堵时，清理油冷却器。变速箱和液压油滤清器堵住时，更换堵塞的滤清器。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0148-另一机型改写",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL249104，整机序列号 100001。SCV 锁止会提前脱开，回到中立须在几秒内？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-097",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-097",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第300页，印刷第300A-2页"
+      ]
+    ],
+    "must": [
+      "锁止持续时间的设定有误时，改正锁止时间设定。操纵杆没有在中立位置释放时，在少于 0.8 秒内，将 SCV 操纵杆从锁止位释放回中立。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0300-另一机型改写",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL249104，整机序列号 100001。座椅悬挂没反应，故障表先查什么？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-115",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-115",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第303页，印刷第300A-5页"
+      ]
+    ],
+    "must": [
+      "座椅悬架的保险丝熔断时，更换对应保险丝。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0477-另一机型改写",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100001。前驱桥桥壳换油时，两只螺塞的位置和扭矩各是什么？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-069",
+    "evidence": [
+      [
+        "KB-JD-6M-20261013-069",
+        "SRC-JD-6M-OMAL249104-100001-CN",
+        "PDF物理第289页，印刷第220E-7页"
+      ]
+    ],
+    "must": [
+      "新册 A 为排放塞，B 为标牌旁的加注塞。平地停车、停机、挂驻车锁，油过热先冷却。A 排油后紧至 90 N·m，B 加至孔口齐平后也紧至 90 N·m。两版 A、B 标注正好相反。"
+    ],
+    "exclude": []
+  },
+  {
+    "case": "060-0349-同机型错手册",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272，整机序列号 100001。AutoQuad 变速箱控制器和传动系统控制器的 IGN 与各路 BAT 分别在哪个盒？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-004",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "A062 的 IGN 是 F06/2_PLBC（10 A），BAT 是 F04_PLBU（20 A）。A046 的 IGN 是 F06/3_PLBC（10 A），BAT 1、2 共用 F05_PLBU（20 A），BAT 3 是 F03_PLBU（10 A），BAT 4 是 F06_PLBU（10 A）。需先区分所查控制器和供电支路。"
+    ]
+  },
+  {
+    "case": "060-0447-同机型错手册",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL232272，整机序列号 100001。前 PTO 换油大约几升，从哪个孔加到哪个孔流出？换滤时卡环怎么装，发现碎屑怎么办？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-G4-R057-SVC-019",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "温油约 40 °C。换滤图 LX515638 从 A 排油，卸 D、E 后取下卡环 B 和盖 C 换芯。盖上换新密封圈，装回盖和卡环，排油螺钉换圈紧到 20 N·m，从 E 加入干净的变速箱/液压油，至 D 孔流出。E 配新圈紧到 40 N·m。D 的图例为 20 N·m，正文第9步公制数缺字。完整换油按另一图 LX515639，用 C 排油，每次同时换油滤。C 配新圈紧到 20 N·m，从 B 孔加入约 2.6 L，至 A 孔溢出。A、B 换新圈后分别紧到 20、40 N·m。油发黑或有焦味应换油，有碎屑则由服务人员检修前动力输出轴离合器。"
+    ]
+  },
+  {
+    "case": "060-0005-低于序列下限",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104，整机序列号 100000。变速箱油温偏高，该先看油位、冷却器还是滤芯？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "供给变速箱的油量不足时，将油位恢复到规定位置。手册列作油耗过大。表内却写按需要清除机油，两者的关系不清。该行不能用来决定放油。油冷却器的进风通路被堵时，清理油冷却器。变速箱和液压油滤清器堵住时，更换堵塞的滤清器。"
+    ]
+  },
+  {
+    "case": "060-0478-低于序列下限",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1654(G4)，随车手册 OMAL249104，整机序列号 100000。前驱桥中央桥壳放油塞和加注塞分别在哪边，哪一版给出了两边的拧紧力矩？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-069",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "新册 A 为排放塞，B 为标牌旁的加注塞。平地停车、停机、挂驻车锁，油过热先冷却。A 排油后紧至 90 N·m，B 加至孔口齐平后也紧至 90 N·m。两版 A、B 标注正好相反。"
+    ]
+  },
+  {
+    "case": "060-0006-缺整机号",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-1854(G4)，随车手册 OMAL249104。变速箱油温偏高，该先看油位、冷却器还是滤芯？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "供给变速箱的油量不足时，将油位恢复到规定位置。手册列作油耗过大。表内却写按需要清除机油，两者的关系不清。该行不能用来决定放油。油冷却器的进风通路被堵时，清理油冷却器。变速箱和液压油滤清器堵住时，更换堵塞的滤清器。"
+    ]
+  },
+  {
+    "case": "060-0007-缺G4型号",
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "6M-2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "约翰迪尔 6M-2104，铭牌没有 (G4) 后缀。变速箱油温偏高，该先看油位、冷却器还是滤芯？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "供给变速箱的油量不足时，将油位恢复到规定位置。手册列作油耗过大。表内却写按需要清除机油，两者的关系不清。该行不能用来决定放油。油冷却器的进风通路被堵时，清理油冷却器。变速箱和液压油滤清器堵住时，更换堵塞的滤清器。"
+    ]
+  },
+  {
+    "case": "060-0008-错品牌",
+    "input": {
+      "brand": "东方红",
+      "model": "6M-1654(G4)",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "OMAL232272，整机序列号 100001。变速箱油温太高，手册列了哪些原因和处理？"
+        }
+      ]
+    },
+    "prefix": "KB-JD-6M-20261013-079",
+    "evidence": [],
+    "must": [],
+    "exclude": [
+      "供给变速箱的油量不足时，将油位恢复到规定位置。手册列作油耗过大。表内却写按需要清除机油，两者的关系不清。该行不能用来决定放油。油冷却器的进风通路被堵时，清理油冷却器。变速箱和液压油滤清器堵住时，更换堵塞的滤清器。"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "packet": "032",
+  "write": false,
+  "proposals": [
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-366",
+      "title": "7M 更换 DEF 配量单元滤清器时，滤清器盖 A、壳体螺栓 E 和罩盖螺栓 G 各拧多少",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-7M-OMAL249107-100001-CN"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-8RG4-OMTA30801-G3-CN.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json"
+  ]
+}
+

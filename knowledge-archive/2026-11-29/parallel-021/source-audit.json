@@ -1,0 +1,265 @@
+{
+  "source_id": "SRC-JD-8R-OMRE314063-D1-EU",
+  "pdf_sha256": "8fc6eafd10f84448a0cd62ad34d817fff98d80e85bda102bfcb560b9a3131d3c",
+  "pdf_bytes": 29876496,
+  "market": "European Edition",
+  "edition": "OMRE314063 ISSUE D1 (ENGLISH)",
+  "publisher": "John Deere Waterloo Works",
+  "domestic_fleet_evidence": null,
+  "unique_code_rows_checked": 1137,
+  "unique_controller_codes_in_source": 1129,
+  "pdf_pages": 450,
+  "pdf_url": "https://aa-p.ru/content/files/pricepdf/JOHN%20DEERE%20OPERATORS%20MANUAL%208245R%208270R%208295R%208320R%20and%208345R%20Tractors.pdf",
+  "official_viewer": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063",
+  "official_toc": "https://common-content-api.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/omtoc?manualno=omre314063",
+  "toc_sha256": "4e8e6f549dda7e54caa71ebe5f1a2535b85b8e778ad5bc79b07ce27eea405ca9",
+  "models": [
+    "8245R",
+    "8270R",
+    "8295R",
+    "8320R",
+    "8345R"
+  ],
+  "scope_cover_page": 2,
+  "scope": "约翰迪尔欧洲版 OMRE314063 ISSUE D1（英文），限 8245R、8270R、8295R、8320R、8345R，整机序列号自 016001 起（含）。",
+  "chapter_physical": [
+    384,
+    419
+  ],
+  "chapter_printed": [
+    "130-1",
+    "130-36"
+  ],
+  "registered_entries_before": [],
+  "registered_sources_before": [],
+  "proposed_knowledge_cards": 115,
+  "qualified_unique_codes": 531,
+  "draft_groups": 375,
+  "draft_source_codes": 457,
+  "draft_dispositions": {
+    "accepted": 327,
+    "held": 47,
+    "partial": 1
+  },
+  "draft_code_rows_verified": 457,
+  "exact_code_part_link_counts": {
+    "原表指向的部件或检查对象": 389,
+    "报码控制器": 142
+  },
+  "scope_fixture_negatives": 4530,
+  "extra_rows_beyond_draft": 133,
+  "unique_pdf_pages": 32,
+  "official_chapters_used": 18,
+  "agreed_pdf_cells": 1593,
+  "agreed_online_cells": 1593,
+  "k5_crossmodel_codes": 231,
+  "k5_code_table": 555,
+  "archive": {
+    "ref": "b5d413302496e35679dab5f8e91e42c2463d33d9",
+    "registered_sources": 173,
+    "index_records": 11416,
+    "matching_sources": [],
+    "matching_entries": [],
+    "k5_codes": 555
+  },
+  "existing_hierarchy_parts": 67,
+  "proposed_hierarchy_parts": [
+    {
+      "component_id": "brakes",
+      "id": "auxiliary-brake-control-valve",
+      "name": "辅助制动控制阀"
+    },
+    {
+      "component_id": "brakes",
+      "id": "brake-cooling-valve",
+      "name": "制动冷却控制阀"
+    },
+    {
+      "component_id": "brakes",
+      "id": "brake-pressure-sensor",
+      "name": "前后制动压力传感器"
+    },
+    {
+      "component_id": "brakes",
+      "id": "front-brake-control-valve",
+      "name": "前制动控制阀"
+    },
+    {
+      "component_id": "brakes",
+      "id": "parking-brake-pressure-sensor",
+      "name": "驻车制动压力传感器"
+    },
+    {
+      "component_id": "cab",
+      "id": "active-seat",
+      "name": "主动座椅"
+    },
+    {
+      "component_id": "cab",
+      "id": "cab-switch-module",
+      "name": "驾驶室开关模块"
+    },
+    {
+      "component_id": "cab",
+      "id": "single-lever-control",
+      "name": "驾驶室单杆操纵装置"
+    },
+    {
+      "component_id": "chassis",
+      "id": "front-suspension-controller",
+      "name": "前桥悬架控制单元"
+    },
+    {
+      "component_id": "chassis",
+      "id": "front-suspension-pressure-sensor",
+      "name": "前桥悬架压力传感器"
+    },
+    {
+      "component_id": "cooling",
+      "id": "charge-air-cooler",
+      "name": "增压空气冷却器"
+    },
+    {
+      "component_id": "cooling",
+      "id": "cooling-fan-drive",
+      "name": "发动机冷却风扇驱动机构"
+    },
+    {
+      "component_id": "electrical",
+      "id": "engine-starting-aid",
+      "name": "发动机起动辅助装置"
+    },
+    {
+      "component_id": "electrical",
+      "id": "primary-display-unit",
+      "name": "主显示单元"
+    },
+    {
+      "component_id": "engine",
+      "id": "egr-temperature-sensor",
+      "name": "废气再循环温度传感器"
+    },
+    {
+      "component_id": "engine",
+      "id": "egr-valve",
+      "name": "废气再循环阀"
+    },
+    {
+      "component_id": "engine",
+      "id": "intake-manifold-pressure-sensor",
+      "name": "进气歧管压力传感器"
+    },
+    {
+      "component_id": "engine",
+      "id": "turbocharger-speed-sensor",
+      "name": "涡轮增压器转速传感器"
+    },
+    {
+      "component_id": "fuel",
+      "id": "fuel-lift-pump",
+      "name": "燃油输油泵"
+    },
+    {
+      "component_id": "fuel",
+      "id": "fuel-pressure-sensor",
+      "name": "燃油压力传感器"
+    },
+    {
+      "component_id": "fuel",
+      "id": "high-pressure-fuel-pump",
+      "name": "高压燃油泵"
+    },
+    {
+      "component_id": "hydraulics",
+      "id": "hydraulic-oil-reservoir",
+      "name": "液压储油箱"
+    },
+    {
+      "component_id": "hydraulics",
+      "id": "hydraulic-oil-temperature-sensor",
+      "name": "液压油温度传感器"
+    },
+    {
+      "component_id": "hydraulics",
+      "id": "scv-remote-position-sensor",
+      "name": "选择控制阀远程位置传感器"
+    },
+    {
+      "component_id": "lubrication",
+      "id": "engine-oil-pressure-sensor",
+      "name": "发动机机油压力传感器"
+    },
+    {
+      "component_id": "steering",
+      "id": "steering-flow-meter",
+      "name": "转向流量计传感器"
+    },
+    {
+      "component_id": "steering",
+      "id": "steering-wheel-position-sensor",
+      "name": "方向盘位置传感器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "autopowr-controller",
+      "name": "AutoPowr 变速箱控制器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "autopowr-speed-lever",
+      "name": "AutoPowr 调速操纵杆"
+    },
+    {
+      "component_id": "transmission",
+      "id": "clutch-pressure-sensor",
+      "name": "离合器压力传感器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "countershaft-speed-sensor",
+      "name": "中间轴转速传感器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "gear-selector",
+      "name": "换挡选择器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "park-sump-block",
+      "name": "驻车油路阀块"
+    },
+    {
+      "component_id": "transmission",
+      "id": "powershift-clutch",
+      "name": "PowerShift 变速箱离合器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "powershift-controller",
+      "name": "PowerShift 变速箱控制器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "reverse-brake-solenoid",
+      "name": "倒挡制动电磁阀"
+    },
+    {
+      "component_id": "transmission",
+      "id": "reverser-lever",
+      "name": "换向操纵杆"
+    },
+    {
+      "component_id": "transmission",
+      "id": "transmission-clutch",
+      "name": "变速箱离合器"
+    },
+    {
+      "component_id": "transmission",
+      "id": "transmission-speed-sensor",
+      "name": "变速箱转速传感器"
+    }
+  ],
+  "counts_after_integration": null,
+  "product_retrieval_executed": false
+}

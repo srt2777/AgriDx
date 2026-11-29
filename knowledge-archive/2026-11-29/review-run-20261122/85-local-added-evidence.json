@@ -1,0 +1,488 @@
+{
+  "base_commit": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+  "previous_archive": 11672,
+  "local_archive": 11740,
+  "removed": [],
+  "types": {
+    "操作/维护知识": 65,
+    "维护/故障知识": 3
+  },
+  "new_entries": [
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-016",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第43、18页，印刷第43、2-5页；PDF物理第43页，印刷第43页，第5.11节保险丝表，全部六行和表前同额定更换要求；PDF物理第18页，印刷第2-5页，第2.2节右栏，保险丝盒位置和概述所列四个安数",
+      "body_sha256": "f501604e36673d6b263afbf1df1067da3a67efd1fe9345ae6670efa0c17dc84c",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-017",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第42页，印刷第42页，第5.10节a项，选装气泵排气阀与24小时油量判据",
+      "body_sha256": "e8bdf88924ab030671be15e496df5c57b2fa3b4339a92b40564fa28cbd393279",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-018",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第33、42页，印刷第33、42页；PDF物理第33页，印刷第33页，第4.6.2节续页，气压表起步要求和挂车与主车制动先后；PDF物理第42页，印刷第42页，第5.10节b项，制动阀拉杆调节方向和挂车制动次序",
+      "body_sha256": "88f0c0505aa9149c151fca40341b4415620537795e3c82151e1acab2992b689f",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-019",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第75页，印刷第74页，附录5表第5、7、8行，后桥三处紧固件的位置、螺纹及力矩",
+      "body_sha256": "8d75e3eb76347ba42f54a7cfe7e0a1bc0870fd14be452fb74987d29fc90d7983",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-020",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第55、25页，印刷第54、28页；PDF物理第55页，印刷第54页，第7.7节左栏，干式滤芯和集尘杯清灰条件，以及第7.7节右栏上部，尘杯背面箭头的复装方向；PDF物理第25页，印刷第28页，第3.4.3.2节，磨合后空气滤芯吹扫方向和上限",
+      "body_sha256": "a6d7861fa4e170c7916c6351d656c9c925a8a71edb4c3e71cd85e948a87bab6e",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-021",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第55、56页，印刷第54、55页；PDF物理第55页，印刷第54页，第7.8节右栏，密封免维护结构和绿黑白指示；PDF物理第56页，印刷第55页，第7.8节左栏第5至9项，通气孔、白/绿指示与中止充电条件",
+      "body_sha256": "e90270476e985a75b69cb2b53f61f18366ffda2bd55b38154479fa367c687d7b",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-022",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第50页，印刷第49页，第7.1节左栏末段，列出的三个排气场合，以及第7.1节右栏泵排气塞照片及步骤1至5",
+      "body_sha256": "1ece813b57c1b288f12df0fe73f385e0c619f70a0437df648ebad123b9f096c7",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-023",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第51页，印刷第50页，第7.1节左栏旋装式燃油滤清器更换步骤1至5",
+      "body_sha256": "2efc9de2c49e2a2441426dc716f32bcd93118f4bda522a9ef9a467ed8145ad88",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-024",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第25页，印刷第28页，第3.3.2节左栏，带犁的提升器负载磨合、次序及数量，以及第3.3节左栏注意事项，传动系磨合期间动力输出轴的状态",
+      "body_sha256": "22032502213c03197cbb862ca8251d3dc6b278064d45cfdafc8e418045b48910",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-025",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第23页，印刷第23页，第3.3.1节右栏及页底三行负荷磨合表",
+      "body_sha256": "0ed2d2f1b07a37195d702a3418d8b05dadf69c18e74a10f0d40e7aff3ea298b9",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-026",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第46、45页，印刷第46、45页；PDF物理第46页，印刷第46页，第6.1.2节左栏，提升杆、上拉杆和左右限位链的黄油嘴数；PDF物理第45页，印刷第45页，第6.1.1节润滑表，分离轴承及其他黄油嘴行",
+      "body_sha256": "f4de0935874aba652f1576b3f648684dc04ebf195bf02414d955849099a8726e",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-027",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73页，印刷第72页，附录3第1、3、4、6行，前驱桥与最终传动的骨架油封型号、数量及分配",
+      "body_sha256": "5f62d32d3d6c05fd19195f67f450434ff458b0eb634b468227899e24a10e333d",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-028",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73页，印刷第72页，附录3第10、11、12、13、18、20、21行，提升器专用及分配的O形圈规格和数量",
+      "body_sha256": "3f0a32baf0cc6eb567c02ba5495847f5b61c93124f1efe74a90b9b979295b426",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-029",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73、74页，印刷第72、73页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第37至39行，分动箱三种O形圈的尺寸与各自数量",
+      "body_sha256": "6a04629c47322dc1cb5cd3c7c63f9cb7ecce0a87044d2c4de01c57169472fedb",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-030",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73、74、75页，印刷第72、73、74页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第31、34行通列与两机型专列的48.7×3.55 O形圈，以及附录4第15行，限定两款传动轴的60205轴承和数量；PDF物理第75页，印刷第74页，附录4第25行，限定两款传动轴的直径9钢球与数量",
+      "body_sha256": "9e8841b701afa79854c939ed15730d04afdb8f0d178f9ce040ffe4ff469168d6",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-031",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第75页，印刷第74页，附录4第21、22、26、27行，动力输出轴、变速箱的散滚针与9.5钢球",
+      "body_sha256": "5870a5fc6405e29f8d36e33bc97ac038b0ce0d03b0f761290a3fe312254d2406",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-032",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第14、16行，50307跨部件用量和最终传动2007114轴承；PDF物理第75页，印刷第74页，附录4第17至19行，最终传动7211与后桥7507、27307E",
+      "body_sha256": "34b0c5ff2b895de4b422760d181e2923f910c6c0df6d19a12215a21f60f64036",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-033",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第5、10、13行，分动箱205、304、50205轴承；PDF物理第75页，印刷第74页，附录4第24、29行，分动箱滚针轴承和钢球",
+      "body_sha256": "766e704f4696b30cdf2f01ba835dcf8f42340a57bcc038a0352b894b69870285",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-034",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第29、54页，印刷第29、53页；PDF物理第29页，印刷第29页，第4.4节Cooling water栏，溢流与水温并现时的检查项目；PDF物理第54页，印刷第53页，第7.5节左栏安全事项和清理散热网段",
+      "body_sha256": "fb2e0f0caada28343a785c9e1d3d99eb44f90e92e264d7e4d29d477e9216a77d",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-035",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第53、54页，印刷第52、53页；PDF物理第53页，印刷第52页，第7.5节右栏，液面、压力盖及排水阀开闭；PDF物理第54页，印刷第53页，第7.5节右栏Cleaning cooling system两种清理时点，以及第7.5节左栏安全事项和清理散热网段",
+      "body_sha256": "a8688466b567cddf2fedc7443155a67697b43387ed4c0d9cefe35bb8250a4cfe",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-036",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第27页，印刷第27页，第4.2节起动前油压确认、选装预热器和停止连续起动条件",
+      "body_sha256": "65a02de53a08480b3fa2f466f8a6065c90b68b21199942eab04184460aeb5087",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-037",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第48页，印刷第48页，第6.3节越栏续文，停放位置、油缸杆、蓄电池桩头和支承",
+      "body_sha256": "0f647ec7c514c29957108c18d1d5d758ba9ae47741507817641daa35e8a393d5",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-038",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第72、18页，印刷第71、2-5页；PDF物理第72页，印刷第71页，附录2电路图，经原始图像正向旋转，件10、11、12、19、34的标号和中文图例；PDF物理第18页，印刷第2-5页，第2.1节A1至A5的仪表指示项目",
+      "body_sha256": "dbe94e481951e24aad4184fd2d418704afae14a30e82cb87c6333a54189b977a",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-DF-G2-DEVONN-SVC-039",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第72、27页，印刷第71、27页；PDF物理第72页，印刷第71页，附录2电路图，件3、4、7、9、13、21、36的起动及预热部件图例；PDF物理第27页，印刷第27页，第4.2节安全事项第2项，主变速与动力输出换挡置空挡后分离离合器",
+      "body_sha256": "4a962b2adcbf0782b81d93f5633df868b2d1f6b613d8f437bb734848f9ccf47b",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-3B604-I8-FUSE-055060",
+      "source": "SRC-JD-3B604-OMSU37974-I8-CN",
+      "locator": "PDF物理第138、139页，印刷第110-6、110-7页，保险丝位置与55至60马力分表",
+      "body_sha256": "4906f4e54fa2eaca501e0f9b7aa84a95aeea7ba8bfdfc132679c7f52828e66ff",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-FAULT-001",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第253页，印刷第300A-2页",
+      "body_sha256": "8fd5f73971a68fd8a10b642443ab2e68619c1ba3a972a12198f5c7a249c874c9",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-001",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第227页，印刷第220B-9页",
+      "body_sha256": "c30d4adf41e653992681891b20ac6186bf25f4818ae65ee356ddc1c8352487e5",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-002",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第221、222、224、225页，印刷第220B-3、220B-4、220B-6、220B-7页",
+      "body_sha256": "60c302c25ce072fda7b52bb1c26a219a157a87e4fc65511d66da2df29174071f",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-003",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第220、226页，印刷第220B-2、220B-8页",
+      "body_sha256": "a16447f80463f650b786f8d1f5b8963db37e76e4e04beb625d918cd321e2ab9c",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-004",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第266、270页，印刷第220B-5、220B-9页",
+      "body_sha256": "5bae3abb5fee04be8462bcf71ad36ad025b5536319d1777daa8967bee76bbf09",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-005",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第266、267页，印刷第220B-5、220B-6页",
+      "body_sha256": "4442210f8963fddf268befab157c59e25feacf3cb34e89c9d1a33b6ce8ecc794",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-006",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第265页，印刷第220B-4页",
+      "body_sha256": "5ea8eeb43a859c27024865bea5ce4f43829d03411dd4d1996e1af9eea08f5849",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-007",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第267页，印刷第220B-6页",
+      "body_sha256": "a83bbac38f4c0f410928d664b4b5c865b5196b461d906b29ba05507d43a8b1e6",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-008",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第267、268页，印刷第220B-6、220B-7页",
+      "body_sha256": "0f3ecbadd8dac7b82532e734aca50d5bc8c5ffa67821653372d4bfc2349d98ef",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-009",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222页，印刷第220B-4页",
+      "body_sha256": "ef69df0428dcaf165c90f5498256acf49fafe94c24b29ef57ebcad26a8aee769",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-010",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222、223、224页，印刷第220B-4、220B-5、220B-6页",
+      "body_sha256": "6ef14546fba39a740f4e551b5318a76ed82072eb9f1096c580fe4c599270e361",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-011",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222、224、226页，印刷第220B-4、220B-6、220B-8页",
+      "body_sha256": "5153d838b6668bb996a5183e5f377bc80506540e5fbc2a1263068326e50e8598",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-012",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第223页，印刷第220B-5页",
+      "body_sha256": "bca7521c96949ab02460071f446fdf58e987d383d072cc792310ebf9ba433f75",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-013",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第220、226页，印刷第220B-2、220B-8页",
+      "body_sha256": "e9c52b115b171c26638c51a89976a36d7d526d9723d1a67570bfe03f2ab2dc79",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-014",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222页，印刷第220B-4页",
+      "body_sha256": "3fda05e823cfb2266d47f7a29ca8c896b72df756a7ed317d983c4dfccfe4e6e0",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-015",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第266页，印刷第220B-5页",
+      "body_sha256": "48d52c7c437addc897f04bd29c38d60149a90a9b68772e6fa1fac1eb1830b717",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-016",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第231页，印刷第220B-13页",
+      "body_sha256": "81ac9b6381217b065906cc1a933e49252895e2b99a239ac9b44e07391980144a",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-017",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第234、235页，印刷第220C-1、220C-2页",
+      "body_sha256": "bf85cd6da3ec450deed18e106c13efec6a98f369152a7b72fea985e985ae34bb",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-018",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第290、291页，印刷第220E-8、220E-9页",
+      "body_sha256": "23bf3d5928f94612041262a8bfe69e0936a38d20e669d106bb940b91fab14ecc",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-JD-6M-G4-R057-SVC-019",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第293、294页，印刷第220E-11、220E-12页",
+      "body_sha256": "b2994a54951eb5c5dce1bd93f4c38df6f17ede550b2d14298c190d7e75fb987d",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-001",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第16页，印刷第10页",
+      "body_sha256": "ec1c11d415ca49e36bd57ec95b979721dea2a19563650882582980ea9fe52791",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-002",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第16、17页，印刷第10、11页",
+      "body_sha256": "574f7e4e8a1b3e0af9bba034ed8bce1d2f719cd7daf714ab02d8ea74ea949a9a",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-003",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第17、18页，印刷第11、12页",
+      "body_sha256": "ebc909ff840928e8635a122e9fa03feb952a62c4c2c830646e7d538d865ed187",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-004",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第18页，印刷第12页",
+      "body_sha256": "34711ee4f46053291228bcbcab5bfef34cec8c5116163c24e42b7fceaf536c09",
+      "component_links": 4
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-005",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第7、14页，印刷第1、8页",
+      "body_sha256": "af12d8ad212ce48bd1865654b036301a33fef7361be7a35745c302bfbd69cff9",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-006",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第14、67页，印刷第8、61页",
+      "body_sha256": "84718ce2a3374c17c2e8ba8f2c8ce24837076afa58de5622a8fa5c3c9a49dcfe",
+      "component_links": 5
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-007",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第12页，印刷第6页",
+      "body_sha256": "74851f086f342390f44f6dba564fda10e15414e35c2b17b2881139fb81216411",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-008",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第13、29页，印刷第7、23页",
+      "body_sha256": "b2f4d26fce7e87fa30e079bb6c9bb0a0ddabe6c1a81d391e4abb677912ef5a39",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-009",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第8、48页，印刷第2、42页",
+      "body_sha256": "9a439cd6cb0995d6f45106f1e6e40701e962aa5f4ee8c08a4ef1e44e4afdec36",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-010",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第11、37页，印刷第5、31页",
+      "body_sha256": "9fe40962607204b8a7cb869b50d93cbd1a58b4b8882b51270690d740493377a8",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-011",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第36、33页，印刷第30、27页",
+      "body_sha256": "0ce45279976c332ef903938270010e2c699d77d18f3dda7e09dea436b58ca6b3",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-012",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第23、26页，印刷第17、20页",
+      "body_sha256": "aaf9b6e8a250e10e0990a18eee655a72c8ab945636ec38cb1a2e3fc58290c84f",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-013",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第27、28页，印刷第21、22页",
+      "body_sha256": "c17f54808a60a5660484dcb95bef3c6eeb4a7a6a9d1cfa707b89480fed5d0278",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-014",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第30页，印刷第24页",
+      "body_sha256": "8178e618e5aa360bcad2702cb3a2bc9bda574b32def2a689cbf2894baecd6ac6",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-015",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第12、43页，印刷第6、37页",
+      "body_sha256": "44cd4790c705106892c03bc4f9d885722dfa0805026308ff872f05cf480f394d",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-016",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第43页，印刷第37页",
+      "body_sha256": "14b8a269cf426cd758f53ede0254fbd37d1f0e387e6db84750c66a6fe53b7439",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-017",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第45、46页，印刷第39、40页",
+      "body_sha256": "b1d308fafe06f9b0779ed3b521f5df26cd6ed1676535c717c6f6c7b60b29498f",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-018",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第46、48、85、86页，印刷第40、42、79、80页",
+      "body_sha256": "656f904c9cfe9cd9c0349bff1a6b3ebdbe3e02049039d07485972275f5e3a5ba",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-019",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第7、80、81页，印刷第1、74、75页",
+      "body_sha256": "2eb350ff546f21d2c9e31908e41b27ab725958c7ac7d3c5f0c914f30a06f8110",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-020",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第77、78页，印刷第71、72页",
+      "body_sha256": "d5b310a30c868ca38d2f0f420b3a0b6ebda800ffa1b3bf2553209964ec017847",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-021",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第89、90页，印刷第83、84页",
+      "body_sha256": "702561cd85ad6a0e288cb2151d658a1a2ec92231ce2a736e238a6c260d649e1f",
+      "component_links": 2
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-022",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第87、88页，印刷第81、82页",
+      "body_sha256": "356d6c65a31ef7245e755ab6f91efcab50d2b70dd9c919ee2254196b36891d7e",
+      "component_links": 1
+    },
+    {
+      "entry": "KB-YTO-LG17-SVC-023",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第9、38页，印刷第3、32页",
+      "body_sha256": "cc09415a2d5639bd12e755ff9405078e13c4ee2c8a7cf48399f27aa95581f9fa",
+      "component_links": 1
+    }
+  ]
+}

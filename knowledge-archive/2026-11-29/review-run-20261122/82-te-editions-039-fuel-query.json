@@ -1,0 +1,204 @@
+{
+  "reviewer": "039",
+  "new_entries": 0,
+  "reviewed_procedures": 13,
+  "total_enriched_ids": 8,
+  "changed_entries": [
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-019"
+  ],
+  "entries_before": 11581,
+  "entries_after": 11581,
+  "editions": {
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-001": {
+      "procedures": [
+        "TE034-026-02",
+        "TE034-028-02",
+        "TE034-028-03"
+      ],
+      "pages": [
+        20,
+        61,
+        62,
+        64,
+        80
+      ],
+      "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+      "figure_lookups": 3,
+      "edition_components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick",
+            "engine-oil-sump",
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-002": {
+      "procedures": [
+        "TE034-026-01"
+      ],
+      "pages": [
+        61,
+        62,
+        64
+      ],
+      "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+      "figure_lookups": 1,
+      "edition_components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-005": {
+      "procedures": [
+        "TE034-026-11",
+        "TE034-028-01"
+      ],
+      "pages": [
+        20,
+        61,
+        64,
+        79,
+        80
+      ],
+      "locator": "PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页",
+      "figure_lookups": 3,
+      "edition_components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-011": {
+      "procedures": [
+        "TE034-028-04"
+      ],
+      "pages": [
+        81
+      ],
+      "locator": "PDF物理第81页，印刷第69页",
+      "figure_lookups": 1,
+      "edition_components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-012": {
+      "procedures": [
+        "TE034-028-05"
+      ],
+      "pages": [
+        81
+      ],
+      "locator": "PDF物理第81页，印刷第69页",
+      "figure_lookups": 1,
+      "edition_components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-filter"
+          ]
+        }
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-014": {
+      "procedures": [
+        "TE034-026-05",
+        "TE034-028-06",
+        "TE034-028-07"
+      ],
+      "pages": [
+        62,
+        64,
+        81,
+        87
+      ],
+      "locator": "PDF物理第62、64、81、87页，印刷第51、53、69、82页",
+      "figure_lookups": 3,
+      "edition_components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-019": {
+      "procedures": [
+        "TE034-026-10"
+      ],
+      "pages": [
+        62,
+        64
+      ],
+      "locator": "PDF物理第62、64页，印刷第51、53页",
+      "figure_lookups": 2,
+      "edition_components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-020": {
+      "procedures": [
+        "TE034-026-12"
+      ],
+      "pages": [
+        61,
+        62,
+        64
+      ],
+      "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+      "figure_lookups": 1,
+      "edition_components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "engine-coolant"
+          ]
+        }
+      ]
+    }
+  },
+  "changed_files": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md"
+  ],
+  "written": true
+}

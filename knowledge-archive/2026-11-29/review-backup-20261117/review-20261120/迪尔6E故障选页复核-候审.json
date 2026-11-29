@@ -1,0 +1,509 @@
+{
+  "source_edition": "OMSU64123 C2",
+  "sections_checked": [
+    {
+      "symptom": "整个液压系统不工作",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6df",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        161
+      ],
+      "printed_pages": [
+        "300-5"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 1,
+          "cell_sha256": [
+            "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+            "305f56724164d818950619b9a872c931e77ba0457be12391c5f882a94e852fe2",
+            "3214fd7a2a52f83227233fc5cd8d4ae22092e59491f5ed320fbb09d2fe17178f"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "cell_sha256": [
+            "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+            "0c1be7511a1ce7130f909f6b084fd70491b7cd3e44ec74a1d1dfae79d0582689",
+            "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+          ]
+        },
+        {
+          "ordinal": 3,
+          "cell_sha256": [
+            "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+            "728c482fb7b7f55ef5c9b1f8f19cfa690442b8afaeac588c3e6b2a015eb2caf8",
+            "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "cell_sha256": [
+            "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+            "5aa0183de38d02e63d661454627e418065ec97eed1d569afda5724a7e2bb4d47",
+            "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+          ]
+        }
+      ],
+      "review_note": "原表列供油量、滤清器、高压系统内部以及管道连接四种方向。涉及内部和管道时按本册转交服务。"
+    },
+    {
+      "symptom": "液压油过热",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6df",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        161
+      ],
+      "printed_pages": [
+        "300-5"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 5,
+          "cell_sha256": [
+            "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+            "305f56724164d818950619b9a872c931e77ba0457be12391c5f882a94e852fe2",
+            "3214fd7a2a52f83227233fc5cd8d4ae22092e59491f5ed320fbb09d2fe17178f"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "cell_sha256": [
+            "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+            "f5788d4a962355d5c7874f8020bf5e7367e618a56572805068f058ffae3720e3",
+            "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "cell_sha256": [
+            "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+            "22c9bea24c9a70e7bba9d140329dd1dfa4d81c61f28be4bccde2086b6bfddb26",
+            "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+          ]
+        },
+        {
+          "ordinal": 8,
+          "cell_sha256": [
+            "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+            "d3392c01c7509489e2575af6b6db3d23704e1ccf941f6587bd083e9ec1166cb8",
+            "42178651d1894b34f1eb7ae7214d94408507e77d10a5d653ca1e30f22d4f8fa1"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "cell_sha256": [
+            "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+            "ea98cecba1e3daa46b43ca0526156705a70a4b4f8588511369b76c1a61793031",
+            "a90678182b537ab7e658917ee14b6b8cc4582b4b0a13cb545eff8284b5e7a8e2"
+          ]
+        }
+      ],
+      "review_note": "表内同时有供油、滤清器、内部泄漏以及悬挂反馈联动与油冷却器两项。不能把过热直接判成滤芯堵塞。"
+    },
+    {
+      "symptom": "踏板下沉",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e0",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        161
+      ],
+      "printed_pages": [
+        "300-5"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 2,
+          "cell_sha256": [
+            "52c8dc4cbec9f26644a5e8e974dd036fd1731ca52c7fc68bbc077015892b31bf",
+            "36bfc3256bf191638cab3c23c24b80e462c736c556040de01a96f6344b8d2e27",
+            "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+          ]
+        }
+      ],
+      "review_note": "制动表把踏板下沉对应到后制动活塞密封圈泄漏；该表要求联系服务。"
+    },
+    {
+      "symptom": "运输间隙不足",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e1",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        161
+      ],
+      "printed_pages": [
+        "300-5"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 1,
+          "cell_sha256": [
+            "1dfb5f2d900c9ce62236080c06f560b17b11a59dfd268ef7a885620692827ffc",
+            "fcbc38c65104b53d4cff10e6f14a74ff1262c2a58137ef938e0da39ba8f64612",
+            "c29b4dd07e189064444bd86fa14aaec97bfe81af518d85ace8f6e5df112e9a43"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "cell_sha256": [
+            "1dfb5f2d900c9ce62236080c06f560b17b11a59dfd268ef7a885620692827ffc",
+            "2ed5c88ef688356cc696266fb1e242368832a2d4bbffc2105b920dc4568d698a",
+            "45c6082d5038c5f43d254ab66ffba1197a535f540534d48c6018b6e942fbc0f6"
+          ]
+        },
+        {
+          "ordinal": 3,
+          "cell_sha256": [
+            "1dfb5f2d900c9ce62236080c06f560b17b11a59dfd268ef7a885620692827ffc",
+            "6e1c8814347e41cedf9bc4214eb0ed9231a9fb7d9849e2feb353261f76604254",
+            "bc48046eccbcf2b817c2df9e00c7d4e1d3651cc1e7f4b23431f9c550bc5c0a58"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "cell_sha256": [
+            "1dfb5f2d900c9ce62236080c06f560b17b11a59dfd268ef7a885620692827ffc",
+            "5cf56c6394515a00a479f3d094eab9c6fa97abead7efb03eba9fcae27b5b9231",
+            "f9a11c4f0c8d476e26234bc6963f67781f949798e16a79e3bbf24bc61f2642f3"
+          ]
+        },
+        {
+          "ordinal": 5,
+          "cell_sha256": [
+            "1dfb5f2d900c9ce62236080c06f560b17b11a59dfd268ef7a885620692827ffc",
+            "9f6f401734a004719dcda6f9c9083f88633ef4f091548dab05e9b9010cb8b5c5",
+            "6b86938826341f2233c17383cfef7e4b5079e9fc0758008b25a2843b5ac077c6"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "cell_sha256": [
+            "1dfb5f2d900c9ce62236080c06f560b17b11a59dfd268ef7a885620692827ffc",
+            "eea5dcadda562c3d690baf7313047ade57c421771735ab61307770bf8842fb1d",
+            "dcf5f63079ad8087a8a35ca665cfc4a80f1e595d429119b97d9c1bcef4924ade"
+          ]
+        }
+      ],
+      "review_note": "手册把中央拉杆、提升拉杆、农具水平与调节、连接孔及防摆链纳入同一症状。适用三点悬挂。"
+    },
+    {
+      "symptom": "悬挂架无法提升或提升缓慢",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e1",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        162
+      ],
+      "printed_pages": [
+        "300-6"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 8,
+          "cell_sha256": [
+            "0551f94fc883d3abf9e33b590a5daf2d5d93ae0ac8cbd37fdca532057a40559e",
+            "4e6c7fb8a2f8e530ac0b9c056d32121f492504041b2bc1c1fee13bf5e19f6887",
+            "8cc0a85c837299892d7f4f96d335397dde783e27ca30a041488d4b08fbecfb76"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "cell_sha256": [
+            "0551f94fc883d3abf9e33b590a5daf2d5d93ae0ac8cbd37fdca532057a40559e",
+            "7b7aa48ca7b5100832fa9709bcdd71ce24b35e8757b137f232a68764ddcf1fe5",
+            "812b3ba76be9bc25c557abb0950fdbe035a6bcc42568b8014c28f63ceddd4c00"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "cell_sha256": [
+            "0551f94fc883d3abf9e33b590a5daf2d5d93ae0ac8cbd37fdca532057a40559e",
+            "574ed18c137c2725851deec853dc26c6e17f5a10fbf6919e1f1ed274fb7a9b6c",
+            "c0f79567ea995d6ca2a13eb71600e5085e948afd2a29f0193c27f90e1ca0a395"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "cell_sha256": [
+            "0551f94fc883d3abf9e33b590a5daf2d5d93ae0ac8cbd37fdca532057a40559e",
+            "0c1be7511a1ce7130f909f6b084fd70491b7cd3e44ec74a1d1dfae79d0582689",
+            "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+          ]
+        }
+      ],
+      "review_note": "候选包括负荷、油位、油温和变速箱/液压油滤清器状态，单凭缓慢不能判定内部件损坏。"
+    },
+    {
+      "symptom": "悬挂架下降过快",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e1",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        162
+      ],
+      "printed_pages": [
+        "300-6"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 23,
+          "cell_sha256": [
+            "bdb3cab60c038cfff863a22e1efab9f60f175bd526c724816d7bb4a0f2e8ebdb",
+            "e4800dce338b2d404676e5d7909ef1a134ffdaff1f5cb746a44fc6f0b75b7a44",
+            "50624b717fd1eb4450d530f5373d14e9f01466c2a5757e7b9251509e740998cc"
+          ]
+        }
+      ],
+      "review_note": "就此症状，表列下降速度设置和相应控制钮；要与不能提升区分。"
+    },
+    {
+      "symptom": "油缸不能提升负荷",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e2",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        162
+      ],
+      "printed_pages": [
+        "300-6"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 3,
+          "cell_sha256": [
+            "3160dcd1836955bb7ff2c4f89501697c94d50ec3fc3fc526a9009d316ae421e5",
+            "a91616c85fcfd507660ff24feb65efe3933b27da7b94557726d9886ee8341a50",
+            "8cc0a85c837299892d7f4f96d335397dde783e27ca30a041488d4b08fbecfb76"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "cell_sha256": [
+            "3160dcd1836955bb7ff2c4f89501697c94d50ec3fc3fc526a9009d316ae421e5",
+            "84e65f1c91381a616da301d60b3f6e02e93476f02ca762887006e34c15aed2a8",
+            "2efcc3e03a0bf4a062ca9fe9471544bd15739d0d34ca0796eb10813bb4d1033a"
+          ]
+        },
+        {
+          "ordinal": 5,
+          "cell_sha256": [
+            "3160dcd1836955bb7ff2c4f89501697c94d50ec3fc3fc526a9009d316ae421e5",
+            "d70dde464f8859221d6bc74b7b5b50111664eb3d4bb8b65bcf63e1b25272a8a7",
+            "a1ce7e48dae30fb59244a76d25610915a410264602868ce1ca2758759d0dfe31"
+          ]
+        }
+      ],
+      "review_note": "分置油缸的负荷、软管接合和缸尺寸均影响举升。不得将尺寸条件当成主提升器故障。"
+    },
+    {
+      "symptom": "电瓶不充电",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e3",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        163
+      ],
+      "printed_pages": [
+        "300-7"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 1,
+          "cell_sha256": [
+            "b6dfcb25d79c368a8c38e8d43df3e8745806b6a6b28ab8d9c1588e2dbc1c3421",
+            "0a305dc6b7b8ce944c29131ff88499cdde47820ed40a70d9db407605bec6ecdf",
+            "517f5099b10373c18ecbd16dd52aa0540252e6e4a240f5d4adfce6d676f0af45"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "cell_sha256": [
+            "b6dfcb25d79c368a8c38e8d43df3e8745806b6a6b28ab8d9c1588e2dbc1c3421",
+            "bdd88d43a986493dd5c3e42e468dc7d1cb6532fa6ea2fe2c6f940bd64dac3c7f",
+            "2d2c7b60e5c0f01eceb2d6c8c3b544fc82e3d047b7e7276eb0659e83d6f1737a"
+          ]
+        },
+        {
+          "ordinal": 3,
+          "cell_sha256": [
+            "b6dfcb25d79c368a8c38e8d43df3e8745806b6a6b28ab8d9c1588e2dbc1c3421",
+            "9ba528dfc44cc6c6d4ce0ef126704314ae41fadfe0d0b35f32cc5cb36ed636e3",
+            "9291849e8d779bb371deb9dcd29a99bf0aa14e08d187251d3283356a8a43c735"
+          ]
+        }
+      ],
+      "review_note": "手册分别列接头、电瓶及发电机风扇皮带。涉及电解液的操作必须先确认电池类型。"
+    },
+    {
+      "symptom": "起动机不能工作",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e3",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        163
+      ],
+      "printed_pages": [
+        "300-7"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 8,
+          "cell_sha256": [
+            "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+            "79bba60bcb926435e76a4ec1ff3d6c78824331de8d7907271cbf3f44f77bda47",
+            "009058fdd412dbf8befe2b507c8c11d219965f86e933b4e5d7b9057f423b3581"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "cell_sha256": [
+            "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+            "2b10e2b3feed95f166549b2d5bdcd7f37cf45a87770fcad96edf4d5b635ca5e8",
+            "2acd79a3e5712090d44d2ad00229bc06d754b88dbc4d30d44c0ab88f8d4bb02f"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "cell_sha256": [
+            "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+            "8f96467d7ecbbe2ab405c58d5e56818782b37007d4fe2a081501d4f793e78674",
+            "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "cell_sha256": [
+            "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+            "d9d456fa0b0aada7f93d55b3567e5d06133b26c2a2aae2799dccff8ffa48b45a",
+            "67ed5a23e131d9a423b694314ce5dee14c9f077680d84d75ecccce935117f8e7"
+          ]
+        }
+      ],
+      "review_note": "排查表包括挡位、动力输出接合状态、电瓶输出及保险丝，条目不可推断人员已经试车。"
+    },
+    {
+      "symptom": "前桥中间传动有异响",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e6",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        164,
+        165
+      ],
+      "printed_pages": [
+        "300-8",
+        "300-9"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 1,
+          "cell_sha256": [
+            "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+            "b447f83e44a1d0a2250b34d2522e57aa01e45d26ad80dbe73152db359a2f1c2b",
+            "8f3673b3c007ed9b945a1605b36e70bec49af31a3a44272e52d61aaa1f5b5c9e"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "cell_sha256": [
+            "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+            "00d19ccce52432348844a645a67db09b987d215df21b740274c9df2fb52e1c07",
+            "f4db33121524650c5746b612d9f7f967b6722884a102532177d023370eb549cd"
+          ]
+        },
+        {
+          "ordinal": 3,
+          "cell_sha256": [
+            "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+            "02d0db6d45a9e1f81adc70903e1fbecac064474ff5562a106f4417dff1393e6e",
+            "57015060dfeaff245735ed6a79decc3eb8089f666e7a8a72e5d8cb264d8d06f1"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "cell_sha256": [
+            "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+            "424b583e5b5574bf1717a5edf10761f9aa1254cd3ee27227c3de863ec1d88e97",
+            "d848cfb5c863a5e59e53e592f4663756b54abd1dcf1099e35452eb786fc2e61c"
+          ]
+        },
+        {
+          "ordinal": 5,
+          "cell_sha256": [
+            "8dd468f054bda337992af54acc9a495f4d0197173ffbbc26a68bacdf575b64fe",
+            "29e05eac831555386547e24a7f92ca49316befae769f836abe85ea615c53bf22",
+            "edd441a61a70ff8306bc2353c7e19755d52cc044322cc43ca8e8b05167db8eab"
+          ]
+        }
+      ],
+      "review_note": "传动伞齿轮轴承和啮合在第一页，差速器轴、行星齿轮或垫圈及差速器轴承在下一页续同一症状。"
+    },
+    {
+      "symptom": "前桥最终传动有异响",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e6",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        165
+      ],
+      "printed_pages": [
+        "300-9"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 6,
+          "cell_sha256": [
+            "f599b03456f6a5ae1b8c52d0f12b27c3aa50f2183a1e054d573a300309660b67",
+            "9cbf622bd9c2d5999e31d790c87f9caae8e3f60321f4afd0f0076b3672b86f55",
+            "f4db33121524650c5746b612d9f7f967b6722884a102532177d023370eb549cd"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "cell_sha256": [
+            "f599b03456f6a5ae1b8c52d0f12b27c3aa50f2183a1e054d573a300309660b67",
+            "1d2d51839de685da9e52c0255123e02ef6ede641e621f4810626cdd5ffe1fa38",
+            "49f4e710f786adc1b8a804e93b5653c7cb19a630c7f67048072920ae7745f009"
+          ]
+        }
+      ],
+      "review_note": "表列最终传动齿轮啮合与轴承磨损，与前桥中间传动的原因分别列示。"
+    },
+    {
+      "symptom": "后桥最终传动有异响",
+      "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+      "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6e6",
+      "manual_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+      "physical_pages": [
+        165
+      ],
+      "printed_pages": [
+        "300-9"
+      ],
+      "cell_hashes": [
+        {
+          "ordinal": 9,
+          "cell_sha256": [
+            "499ff82fed8a715ac635e8ff6ecfd1c24a46efeaf3623f0cf3192d0c35a27cf1",
+            "27cfd9fdbf3dacefd74b8b266335d540e5aa10b18aa5e64cf99e26efe02110e9",
+            "0afd573a8a2e2927185bfad5ae033605b74c6abf98dd8481f4642ddbab5bfbf4"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "cell_sha256": [
+            "499ff82fed8a715ac635e8ff6ecfd1c24a46efeaf3623f0cf3192d0c35a27cf1",
+            "1d2d51839de685da9e52c0255123e02ef6ede641e621f4810626cdd5ffe1fa38",
+            "49f4e710f786adc1b8a804e93b5653c7cb19a630c7f67048072920ae7745f009"
+          ]
+        }
+      ],
+      "review_note": "表列齿轮表面和轴承磨损，以后桥最终传动为范围。"
+    }
+  ],
+  "accepted_entries": 0,
+  "pending": "与同机型旧知识逐条比对、审核入库及Agent问答验证。"
+}

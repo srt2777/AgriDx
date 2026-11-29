@@ -1,0 +1,5488 @@
+[
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-01",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-001",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "液压系统磨合时，悬挂用多重的试载、全行程升降几次，原地转向怎样检查",
+    "summary": "先操纵分配器让悬挂无载升降数次，观察有无异常，再挂约 800 kg 的重物或等重配套机具。发动机置大油门，全行程升降至少 20 次，检查悬挂能否停在最高位置及所需位置，并观察提升时间和泄漏。转向磨合时让车停在原地，发动机分别在低、中、高速运转，平稳地向左、向右各转 10 次，观察前轮跟随、声音及转动是否轻便平顺。发现故障先排除。",
+    "lookup_answer": "先操纵分配器让悬挂无载升降数次，观察有无异常，再挂约 800 kg 的重物或等重配套机具。发动机置大油门，全行程升降至少 20 次，检查悬挂能否停在最高位置及所需位置，并观察提升时间和泄漏。转向磨合时让车停在原地，发动机分别在低、中、高速运转，平稳地向左、向右各转 10 次，观察前轮跟随、声音及转动是否轻便平顺。发现故障先排除。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。适用于第3.17.4节的新机或大修后液压系统磨合。800 kg 是该项磨合的试载，手册此处未给额定提升能力或标准提升秒数。",
+    "component_ids": [
+      "hydraulics",
+      "steering"
+    ],
+    "part_ids": [],
+    "lookup_terms": "液压磨合、悬挂磨合、转向磨合＋试载、重物、重量、升降次数、提升时间、原地、跟随",
+    "sample": "雷沃TD854大修后做液压磨合，悬挂要带多重升降几次？原地转向另查什么？",
+    "expected_terms": [
+      "约 800 kg",
+      "至少 20 次",
+      "前轮跟随",
+      "各转 10 次"
+    ],
+    "pages": [
+      {
+        "page": 75,
+        "printed": "66",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=75",
+        "evidence_location": "第3.17.4节，悬挂试载和静止转向两段",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "several times",
+          "about 800kg",
+          "whole stroke not less than 20 times",
+          "lifting time",
+          "leakage",
+          "stand still",
+          "low, medium and high-speed",
+          "left and right for 10 times",
+          "light and smooth"
+        ],
+        "clip_pdf_points": [
+          52,
+          61,
+          545,
+          305
+        ],
+        "page_text_sha256": "013e6414f00afe3ac7f4cd551738f08b96cbeaf55111544269197405b1fc0d99",
+        "page_grayscale_72dpi_sha256": "4cefdb77a2677422367ebde840acd1b286507d4aa0d9b41d298ff511f1c4585b",
+        "clip_normalized_text_sha256": "f5b575d2b5c0ec26bc02c89f5bd36ada7a4a81e791c2bf4aa89fda6bb286aa13",
+        "clip_grayscale_72dpi_sha256": "6c428f6707fdbf9412d71d6fab60975868fc1825273ce56784c06fd77a024105",
+        "evidence_spans": [
+          {
+            "evidence_location": "悬挂空载检查、试载及验收项",
+            "anchors": [
+              "several times",
+              "about 800kg",
+              "whole stroke not less than 20 times",
+              "lifting time",
+              "leakage"
+            ],
+            "clip_pdf_points": [
+              52,
+              61,
+              545,
+              222
+            ],
+            "clip_normalized_text_sha256": "b8cf0cd00403f3f99d82f961f4dc535a114f44d36298745d78da157e04df1a97",
+            "clip_grayscale_72dpi_sha256": "6141414e8b634ab8e7e66ce118d9433c0f58e21bfa69092f9427fadb3ec368e1"
+          },
+          {
+            "evidence_location": "转向磨合条件、次数及异常",
+            "anchors": [
+              "stand still",
+              "low, medium and high-speed",
+              "left and right for 10 times",
+              "light and smooth"
+            ],
+            "clip_pdf_points": [
+              52,
+              225,
+              545,
+              305
+            ],
+            "clip_normalized_text_sha256": "a2ab91f0ee6f170ff2ceafc2ea60d7aa7e6b23d8b3d5d2d513c850018848ce24",
+            "clip_grayscale_72dpi_sha256": "af41e11a242bfd0b2d88aab9d88be708017bace66e8bfe2c96a426aaa10dc335"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=75",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-036",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-039",
+        "KB2000-20261015-WTTT-049",
+        "KB2000-20261015-LVTD-026",
+        "KB2000-20261015-LVTD-037",
+        "KB2000-20261015-LVTB-038"
+      ],
+      "difference": "潍泰TT原条试载约300 kg，本雷沃原册明确约800 kg；雷沃平台工时、油位条目未给悬挂试载。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "磨合",
+        "800",
+        "20",
+        "转向"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 2,
+      "other_scope_full_fact_example_ids": [
+        "KB2000-20261015-LVTD-037",
+        "KB2000-20261015-LVTB-038"
+      ],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-006",
+          "title": "液压转向油箱油尺无油迹时怎样检查",
+          "character_bigram_jaccard": 0.128
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-021",
+          "title": "液压转向失效的内部检查",
+          "character_bigram_jaccard": 0.083
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-043",
+          "title": "传动/液压系统油过滤器保养",
+          "character_bigram_jaccard": 0.081
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-023",
+          "title": "液压转向响应迟钝的磨损检查",
+          "character_bigram_jaccard": 0.079
+        }
+      ]
+    },
+    "candidate_ordinal": 2,
+    "packet_evidence": {
+      "source_title": "雷沃 TD 系列原厂操作手册 TL2-SM-02 2015 年 1 月第 10 版",
+      "publisher": "LOVOL HEAVY INDUSTRY CO., LTD.",
+      "version": "TL2-SM-02 2015-01 第10版",
+      "reviewer": "050",
+      "reviewed_on": "2026-11-24",
+      "pdf_pages": 159,
+      "pdf_bytes": 5505038,
+      "model_evidence_note": "原件物理1页封面及2页版权页同时列16个完整TD型号，版权页列 TL2-SM-02、2015年1月第10版首次印刷。需按实装提升器、车轮、挂接孔位、气制动以及换挡机构选择。表8-1型式行核验两驱与四驱的逐列型号；英文版和境外公开分发不证明国内排放后缀适用。",
+      "model_evidence_pdf_pages": [
+        1,
+        2,
+        131
+      ],
+      "unpaginated_identity_pages": [
+        {
+          "physical_page": 1,
+          "printed_page": null,
+          "unpaginated": true,
+          "page_text_sha256": "27b0f6cb69b4d81792bc533c58b262cba438a56da289ae69f01a3d6ad47b3332",
+          "page_grayscale_72dpi_sha256": "b2dbbb042339533a63a7c75197fc0366485fbf41bf7f43cf2b7d3f5c70e727e2",
+          "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=1"
+        },
+        {
+          "physical_page": 2,
+          "printed_page": null,
+          "unpaginated": true,
+          "page_text_sha256": "7ad7e3c5736ed450072ec105ea704b35795f8e9f92e15be0fe38af94f740f6c6",
+          "page_grayscale_72dpi_sha256": "6a078b2d84df762507d0077326f1652f7eee825a62af80c6318712ba31eaebb5",
+          "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=2"
+        }
+      ],
+      "manufacturer_manual": {
+        "manufacturer": "LOVOL HEAVY INDUSTRY CO., LTD.",
+        "public_distributor": "AgKing Australia",
+        "download_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+        "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+        "bytes": 5505038,
+        "physical_pages": 159,
+        "anonymous_https_get_http_status": 200,
+        "downloaded_bytes": 5505038,
+        "downloaded_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+        "verified_on": "2026-11-24",
+        "role": "经销网站公开分发的厂家署名整机原册，网上直接下载的文件哈希与本地已登记原件一致。"
+      },
+      "reviewed_section": "前后轮距与配重、选装冷暖空调、悬挂及农具调节、拖车断气制动、液压与负载磨合、散热器外洗，以及附录11-2至11-5中的紧固件、油封、离合器轴承和制动密封件。",
+      "proposed_record_count": 18,
+      "proposed_new_count": 18,
+      "reviewed_candidate_count": 24,
+      "held_as_same_method_count": 6,
+      "held_as_same_method": [
+        {
+          "candidate_ordinal": 1,
+          "title": "新机或大修后先磨合发动机和空载动力输出轴，转速、时间与停机条件怎样区分",
+          "matched_entries": [
+            "KB2000-20261015-WTTT-047",
+            "KB2000-20261015-WTTT-048"
+          ],
+          "reason": "潍泰两条已分别完整覆盖发动机三段各5分钟与中油门高低档PTO各5分钟。雷沃原册属独立出处，本轮不把同一训法再计新增。",
+          "pages": [
+            {
+              "physical": 74,
+              "printed": "65",
+              "page_text_sha256": "eb30c212806a419f28650525224f4bc2060c846d0f6c3f15d9620318e8a7d822",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=74"
+            },
+            {
+              "physical": 76,
+              "printed": "67",
+              "page_text_sha256": "b179dcd5b77c96e974f3bd6a91eec9655109a4d7888ca3a0858c8d041a672fcd",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=76"
+            }
+          ],
+          "expected_catalog_change": 0
+        },
+        {
+          "candidate_ordinal": 4,
+          "title": "磨合结束首次保养，独立供油液压系统是否也必须换油",
+          "matched_entries": [
+            "KB2000-20261015-LVTD-036"
+          ],
+          "reason": "雷沃欧豹TD平台旧卡已经写明独立用油系统100小时首保只清洗或更换滤芯，本册给出的维护要点相同。",
+          "pages": [
+            {
+              "physical": 76,
+              "printed": "67",
+              "page_text_sha256": "b179dcd5b77c96e974f3bd6a91eec9655109a4d7888ca3a0858c8d041a672fcd",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=76"
+            }
+          ],
+          "expected_catalog_change": 0
+        },
+        {
+          "candidate_ordinal": 5,
+          "title": "全液压转向器重新装好后怎样检查同轴、轴向间隙和回转灵活性",
+          "matched_entries": [
+            "KB2000-20261015-WTTT-078",
+            "KB-WZ-TSME-0492",
+            "KB-DF-G2-DEVONN-SVC-004"
+          ],
+          "reason": "潍泰已完整覆盖同轴、轴向留隙、回位及两人不可硬扳；雷沃原册未另给安装毫米值。东风的具体间隙仅限其机型。",
+          "pages": [
+            {
+              "physical": 124,
+              "printed": "115",
+              "page_text_sha256": "b28f702c4efba935db3d3b9381c32920012b9a45eb6dcf8897a313ca6348079f",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=124"
+            }
+          ],
+          "expected_catalog_change": 0
+        },
+        {
+          "candidate_ordinal": 6,
+          "title": "更换全液压转向油后如何判断油缸气体排尽，接头在什么状态下复紧",
+          "matched_entries": [
+            "KB2000-20261015-WDWF21-092",
+            "KB2000-20261015-WDWF22-100"
+          ],
+          "reason": "沃得原有条目已覆盖无气泡、极限位置不得停留、无压紧固等同一方法。",
+          "pages": [
+            {
+              "physical": 124,
+              "printed": "115",
+              "page_text_sha256": "b28f702c4efba935db3d3b9381c32920012b9a45eb6dcf8897a313ca6348079f",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=124"
+            }
+          ],
+          "expected_catalog_change": 0
+        },
+        {
+          "candidate_ordinal": 10,
+          "title": "分置式提升器手柄前推，怎样靠手感区分受控下降和浮动",
+          "matched_entries": [
+            "KB2000-20261015-LVTB-017"
+          ],
+          "reason": "雷沃欧豹TB平台已覆盖后拉到位自动回中、前推下降松手回中及最前定位浮动的整套操作。",
+          "pages": [
+            {
+              "physical": 57,
+              "printed": "48",
+              "page_text_sha256": "6c29f6a1fde8d990e2d7ce051b32b24ac29bf5d45ed01c087def9b89db9ed705",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=57"
+            },
+            {
+              "physical": 58,
+              "printed": "49",
+              "page_text_sha256": "d3ea9224a93341a9f1faae1bd9df47192861e638e19e0fec9a63a877aaeb5e9c",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=58"
+            }
+          ],
+          "expected_catalog_change": 0
+        },
+        {
+          "candidate_ordinal": 21,
+          "title": "两驱和四驱前轮端检修时，调节螺母各应回松几分之一圈，怎样确认复装位置",
+          "matched_entries": [
+            "KB-LOVOL-TD-TL2-SM-02-EN-MT-034",
+            "KB-LOVOL-TD-TL2-SM-02-EN-MT-035",
+            "KB2000-20261015-WDWF21-082",
+            "KB2000-20261015-WDWF21-085"
+          ],
+          "reason": "本册图5-14、5-16可区分两驱与四驱。原库已有TD两驱检查及四驱中央传动资料；其他手册已分别给相同的两种轮端回松量与复装法，本轮作为独立雷沃页证线索，不另计。",
+          "pages": [
+            {
+              "physical": 118,
+              "printed": "109",
+              "page_text_sha256": "44ecb3fd600f06b0a61ca877ca5c0ced6c0d4b3b9669bdaed1de4290688424dd",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=118"
+            },
+            {
+              "physical": 119,
+              "printed": "110",
+              "page_text_sha256": "66efad0ec3f8a3ac0c25fcbe016124a5e58bf9bc7daf04d0bd21140bb1706fd9",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=119"
+            },
+            {
+              "physical": 131,
+              "printed": "122",
+              "page_text_sha256": "c98e8f7d54ae81431c43d5608fd436abc9a13d4ae843026f4801f5e6c9381d0b",
+              "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=131"
+            }
+          ],
+          "expected_catalog_change": 0
+        }
+      ],
+      "counting": "相同修理方法且无新的技术差异不另计。一个问题合并两张同框架磨合表、同一表的不同规格或同一零件的两种位置。其余六项已有相同方法，列入去重记录。",
+      "evidence_physical_pages": [
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        54,
+        55,
+        56,
+        57,
+        59,
+        60,
+        61,
+        62,
+        63,
+        66,
+        68,
+        75,
+        76,
+        77,
+        78,
+        107,
+        108,
+        131,
+        144,
+        145,
+        146,
+        147
+      ],
+      "page_hash_ledger": [
+        {
+          "page": 44,
+          "printed": "35",
+          "page_text_sha256": "7e4be6b31518d5058cd8fd2b6e9b1aabefd6db6b9df5779d2e8b13b6a94ec723",
+          "page_grayscale_72dpi_sha256": "16dfff716a3dabc43a850e35614862b034973cba6964a5fe1ea9df4e3f363533"
+        },
+        {
+          "page": 45,
+          "printed": "36",
+          "page_text_sha256": "a3f8ae47a09c12db86f8117b502cb42c34c24631f983825d6a7f0ae0c445412b",
+          "page_grayscale_72dpi_sha256": "09432798492439992a65cf38bd089bcc46cc61747dcaec8b927798b659e18e73"
+        },
+        {
+          "page": 46,
+          "printed": "37",
+          "page_text_sha256": "e735755c39fa4d4ac38a9c6a6d67d85108323734a478e909929fad20d17504fb",
+          "page_grayscale_72dpi_sha256": "b4d9b8fb96681ea1a4a17aad7ed831bc5c8fd09b59aa01d3d95ca9f9f885d1a2"
+        },
+        {
+          "page": 47,
+          "printed": "38",
+          "page_text_sha256": "8c735d75e569db018bc6d138d697c6f8d0219cc70ef1de9e2a28c153bb8d667d",
+          "page_grayscale_72dpi_sha256": "990ac912a2159dd97f82f85481e03328b8c98402b1a732ca251d14a2cbd9cd05"
+        },
+        {
+          "page": 49,
+          "printed": "40",
+          "page_text_sha256": "1a86b53f221b7168a21fb2d48e062a9d41b68c830a9c5dabf71426416e2f5f9e",
+          "page_grayscale_72dpi_sha256": "523f73699523404a55d8d5328a9565e62dd7829f7dab7acc0af75fc99d2fd9c9"
+        },
+        {
+          "page": 50,
+          "printed": "41",
+          "page_text_sha256": "ca0b4eaf6a22410155e3bd7231830b20dc23e0b91d6297f88780d006afbaada7",
+          "page_grayscale_72dpi_sha256": "e287850da11486936d7afb252fb32e0a357a52b0648cfc5f817ae7efb532860b"
+        },
+        {
+          "page": 54,
+          "printed": "45",
+          "page_text_sha256": "41c5c38e40edd3765f7a6584bc28dd2653c850af8cb63811e8a4e56643c18161",
+          "page_grayscale_72dpi_sha256": "9cd866f75b0afeff61ab90c19717c4e26cd51f6c7cfe76fb631d9de3b2c11230"
+        },
+        {
+          "page": 55,
+          "printed": "46",
+          "page_text_sha256": "cd2faf9bdf832f962351d882b9d324da608485cd8d55fde48d7eb1a08e9c35d4",
+          "page_grayscale_72dpi_sha256": "0f47f6372e28bac01da6266b0db1a193e77c822169e68db78c5d8eb9c12dfff3"
+        },
+        {
+          "page": 56,
+          "printed": "47",
+          "page_text_sha256": "63815b48b20279a985de39f064ee441a5b072be17cd3deb52125f45589ce3919",
+          "page_grayscale_72dpi_sha256": "47984446e54094acd7995075ac5c192c3cd8942fb2c2c371d37a232842171125"
+        },
+        {
+          "page": 57,
+          "printed": "48",
+          "page_text_sha256": "6c29f6a1fde8d990e2d7ce051b32b24ac29bf5d45ed01c087def9b89db9ed705",
+          "page_grayscale_72dpi_sha256": "6ff0b718c2d67fdbbada68ee127e722eed893d78f1d1e62cd77407a4930d9372"
+        },
+        {
+          "page": 59,
+          "printed": "50",
+          "page_text_sha256": "5f70a551c38802ec9a65aec3a405b50530643444d36bff7baab80941744ca7b5",
+          "page_grayscale_72dpi_sha256": "a48f187d091d86357a2a51cca778b18a2d26a40f2cb50d1e89eb2d16189fdc24"
+        },
+        {
+          "page": 60,
+          "printed": "51",
+          "page_text_sha256": "3fefbe194d83474b4be793840cd670b2fcff5501593137ee44cb7f8bf113ab67",
+          "page_grayscale_72dpi_sha256": "0afae153c057cdd68c234c2c01c6be4fa9a888caaa05b46d5dc20d7a858043b3"
+        },
+        {
+          "page": 61,
+          "printed": "52",
+          "page_text_sha256": "eebaa1cc275819ca311d3a3943a7e45f50554b827e9c1cd3bee841e02c04d96d",
+          "page_grayscale_72dpi_sha256": "3916ae1b4ebbed929cc8c494bffa5f650983b515f3a20228266b9c9ac3f34a8e"
+        },
+        {
+          "page": 62,
+          "printed": "53",
+          "page_text_sha256": "c251111cd45c740a732c993701176f8e734399725b52e6e33fb685e54a454dbd",
+          "page_grayscale_72dpi_sha256": "488045dcb7eed1ae076bf1007d1822c49bd468c9e27e236d3811f983aef1f46f"
+        },
+        {
+          "page": 63,
+          "printed": "54",
+          "page_text_sha256": "4b8c0ccf7a6ff23d6d2ba9bb741539fe407bdd4f9beaf5cc37de28dd8c9a181b",
+          "page_grayscale_72dpi_sha256": "8132e9d0ac38b8d70888348f1cbf780221ee67f7cb00498a999d510952cb15d1"
+        },
+        {
+          "page": 66,
+          "printed": "57",
+          "page_text_sha256": "6284c80ea7c773588abcc1e6c28c5dc1222177e79fd3c092216cb20c3b3b3cdd",
+          "page_grayscale_72dpi_sha256": "1636012fe9fb1d7b7915a493dbb2a5de1dcfdffb96dee922123e114386aedc1d"
+        },
+        {
+          "page": 68,
+          "printed": "59",
+          "page_text_sha256": "c322089461e8642e91a1992da25eed45222aa9a8cf551f3f16fd8fc378993e06",
+          "page_grayscale_72dpi_sha256": "18dac6aabc908ebfefad61dd6ac68e520d544c8d34d28e716f7a7292ba8f56d0"
+        },
+        {
+          "page": 75,
+          "printed": "66",
+          "page_text_sha256": "013e6414f00afe3ac7f4cd551738f08b96cbeaf55111544269197405b1fc0d99",
+          "page_grayscale_72dpi_sha256": "4cefdb77a2677422367ebde840acd1b286507d4aa0d9b41d298ff511f1c4585b"
+        },
+        {
+          "page": 76,
+          "printed": "67",
+          "page_text_sha256": "b179dcd5b77c96e974f3bd6a91eec9655109a4d7888ca3a0858c8d041a672fcd",
+          "page_grayscale_72dpi_sha256": "e6743afe80dc74cd9129ea47ea43f771b66092051600a622beb6d8d8b4808ee0"
+        },
+        {
+          "page": 77,
+          "printed": "68",
+          "page_text_sha256": "a7373a9f68e4e5009f973f1c65e82b91b4bf85973908478105fa2059ce632990",
+          "page_grayscale_72dpi_sha256": "6b5e225dd43fc8afe636e3a53916b7fe8cfb54ac20d1895e61974e8ceda92188"
+        },
+        {
+          "page": 78,
+          "printed": "69",
+          "page_text_sha256": "3d1ab8fb7257eec88b60e8f68adca6cd6bd6cffa691b7edb47d05ea2856d01a1",
+          "page_grayscale_72dpi_sha256": "0ffc04bb6695da2a3250feca76d1b4f0c8e86be72fcd48057b1970de08168a32"
+        },
+        {
+          "page": 107,
+          "printed": "98",
+          "page_text_sha256": "d6a2ac90966f94e2d3ffc52e6ace14c7bd0aa8ab9c347b5941ba146af7856024",
+          "page_grayscale_72dpi_sha256": "5c55811ba4da41971e8f76c1bc841c718bcacd9f4c610c7fe5695fbea0bafddd"
+        },
+        {
+          "page": 108,
+          "printed": "99",
+          "page_text_sha256": "c2f23bcb02bdebdbf2f8aaceb088394f4e5805d42b395c94761e98066fe6c3f0",
+          "page_grayscale_72dpi_sha256": "e18ad532ac790602dc2f17d74661b491cfeafb9008fdc0589256365c07b68418"
+        },
+        {
+          "page": 131,
+          "printed": "122",
+          "page_text_sha256": "c98e8f7d54ae81431c43d5608fd436abc9a13d4ae843026f4801f5e6c9381d0b",
+          "page_grayscale_72dpi_sha256": "38a4657bc3d504defb73857b64e17aeb255484e313365fc5d37c35e4a6033368"
+        },
+        {
+          "page": 144,
+          "printed": "135",
+          "page_text_sha256": "8bc4916abd8765099336cabb8c818b49c6e71a9ed470f33dde3dbfdcd42e8cb7",
+          "page_grayscale_72dpi_sha256": "1b3bd947b71fed3cbeda84fad812f4bb087088bdb16b900d0f5bb4653b142764"
+        },
+        {
+          "page": 145,
+          "printed": "136",
+          "page_text_sha256": "41a29a77b153ab0ea1eb2c393b3817ca7b6675e3c85d04d7215d5373fa14c59b",
+          "page_grayscale_72dpi_sha256": "924ebc0e19684753e7b97bd55b60d8e69feb537c239f725271bafcedf800ec69"
+        },
+        {
+          "page": 146,
+          "printed": "137",
+          "page_text_sha256": "2ab4664918924ef3e87f26955b686a62bf3193402ef0305c042533206c2d8387",
+          "page_grayscale_72dpi_sha256": "dc5bcff0c35e0250942c22a5908c014675193d9aea40be27b391816d12bfb7b1"
+        },
+        {
+          "page": 147,
+          "printed": "138",
+          "page_text_sha256": "b499cf1aebcaa19e589dcdd103e590d98121d453880ea767e1cdfe8628a4e371",
+          "page_grayscale_72dpi_sha256": "929a53682bb19daacde62438f4ece75fb90d01fe66d6303cdbbe073b6380fac9"
+        }
+      ],
+      "table_cell_ledger": [
+        {
+          "physical_page": 76,
+          "printed_page": "67",
+          "table": "3-4",
+          "position": "四个牵引负荷列",
+          "cells": [
+            {
+              "text": "Traction Load (kN)",
+              "clip_pdf_points": [
+                52,
+                635,
+                230,
+                654
+              ],
+              "normalized_text_sha256": "425a16585e6c27dd1c67991524b33e6c6e70e8ec63137c19b25d0e3b7f0f148b"
+            },
+            {
+              "text": "0",
+              "clip_pdf_points": [
+                230,
+                635,
+                265,
+                654
+              ],
+              "normalized_text_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "text": "3~4",
+              "clip_pdf_points": [
+                265,
+                635,
+                319,
+                654
+              ],
+              "normalized_text_sha256": "3b74d21742b1fbc9d1d56356d87e493d4800c4f09eb4b9d89ea64ea59a1a11c6"
+            },
+            {
+              "text": "7~8",
+              "clip_pdf_points": [
+                319,
+                635,
+                430,
+                654
+              ],
+              "normalized_text_sha256": "9e399e5b72de458a6ae36fa39bc29561a557cc06edcc040dce08b540c082c756"
+            },
+            {
+              "text": "10.5~11.5",
+              "clip_pdf_points": [
+                430,
+                635,
+                545,
+                654
+              ],
+              "normalized_text_sha256": "ab267062bf574227cf14d94161d671053245624d61ee2531e9d5b911d0071a4b"
+            }
+          ]
+        },
+        {
+          "physical_page": 76,
+          "printed_page": "67",
+          "table": "3-4",
+          "position": "油门开度",
+          "cells": [
+            {
+              "text": "Throttle opening",
+              "clip_pdf_points": [
+                52,
+                731,
+                230,
+                751
+              ],
+              "normalized_text_sha256": "fffffa699ef96430ca70fa59e7f3974a0abd489cb6bd5b76b90b0fe143de94ec"
+            },
+            {
+              "text": "3/4",
+              "clip_pdf_points": [
+                230,
+                731,
+                265,
+                751
+              ],
+              "normalized_text_sha256": "5132a20379415fe98f3a0700afc2a901e9b01af839b5454a8659152f0782c223"
+            },
+            {
+              "text": "3/4",
+              "clip_pdf_points": [
+                265,
+                731,
+                319,
+                751
+              ],
+              "normalized_text_sha256": "5132a20379415fe98f3a0700afc2a901e9b01af839b5454a8659152f0782c223"
+            },
+            {
+              "text": "Fully-open",
+              "clip_pdf_points": [
+                319,
+                731,
+                430,
+                751
+              ],
+              "normalized_text_sha256": "bc067e7e7ee41dee66a6f6a9eb6cff790117c64c52e9acf9736821884523e27b"
+            },
+            {
+              "text": "Fully-open",
+              "clip_pdf_points": [
+                430,
+                731,
+                545,
+                751
+              ],
+              "normalized_text_sha256": "bc067e7e7ee41dee66a6f6a9eb6cff790117c64c52e9acf9736821884523e27b"
+            }
+          ]
+        },
+        {
+          "physical_page": 77,
+          "printed_page": "68",
+          "table": "3-4",
+          "position": "各负荷合计工时",
+          "cells": [
+            {
+              "text": "Total hour numbers h",
+              "clip_pdf_points": [
+                52,
+                560,
+                230,
+                580
+              ],
+              "normalized_text_sha256": "93a19269b57582080a45ab2a152cc6642827fa397c0642679869c27dc7a6cc51"
+            },
+            {
+              "text": "7",
+              "clip_pdf_points": [
+                230,
+                560,
+                265,
+                580
+              ],
+              "normalized_text_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+            },
+            {
+              "text": "19",
+              "clip_pdf_points": [
+                265,
+                560,
+                319,
+                580
+              ],
+              "normalized_text_sha256": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767"
+            },
+            {
+              "text": "36",
+              "clip_pdf_points": [
+                319,
+                560,
+                430,
+                580
+              ],
+              "normalized_text_sha256": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269"
+            },
+            {
+              "text": "38",
+              "clip_pdf_points": [
+                430,
+                560,
+                545,
+                580
+              ],
+              "normalized_text_sha256": "aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470"
+            }
+          ]
+        },
+        {
+          "physical_page": 77,
+          "printed_page": "68",
+          "table": "3-5",
+          "position": "四个牵引负荷列",
+          "cells": [
+            {
+              "text": "Traction Load (kN)",
+              "clip_pdf_points": [
+                52,
+                605,
+                230,
+                626
+              ],
+              "normalized_text_sha256": "425a16585e6c27dd1c67991524b33e6c6e70e8ec63137c19b25d0e3b7f0f148b"
+            },
+            {
+              "text": "0",
+              "clip_pdf_points": [
+                230,
+                605,
+                265,
+                626
+              ],
+              "normalized_text_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "text": "3~4",
+              "clip_pdf_points": [
+                265,
+                605,
+                319,
+                626
+              ],
+              "normalized_text_sha256": "3b74d21742b1fbc9d1d56356d87e493d4800c4f09eb4b9d89ea64ea59a1a11c6"
+            },
+            {
+              "text": "7~8",
+              "clip_pdf_points": [
+                319,
+                605,
+                430,
+                626
+              ],
+              "normalized_text_sha256": "9e399e5b72de458a6ae36fa39bc29561a557cc06edcc040dce08b540c082c756"
+            },
+            {
+              "text": "10.5~11.5",
+              "clip_pdf_points": [
+                430,
+                605,
+                545,
+                626
+              ],
+              "normalized_text_sha256": "ab267062bf574227cf14d94161d671053245624d61ee2531e9d5b911d0071a4b"
+            }
+          ]
+        },
+        {
+          "physical_page": 77,
+          "printed_page": "68",
+          "table": "3-5",
+          "position": "油门开度",
+          "cells": [
+            {
+              "text": "Throttle opening",
+              "clip_pdf_points": [
+                52,
+                701,
+                230,
+                723
+              ],
+              "normalized_text_sha256": "fffffa699ef96430ca70fa59e7f3974a0abd489cb6bd5b76b90b0fe143de94ec"
+            },
+            {
+              "text": "3/4",
+              "clip_pdf_points": [
+                230,
+                701,
+                265,
+                723
+              ],
+              "normalized_text_sha256": "5132a20379415fe98f3a0700afc2a901e9b01af839b5454a8659152f0782c223"
+            },
+            {
+              "text": "3/4",
+              "clip_pdf_points": [
+                265,
+                701,
+                319,
+                723
+              ],
+              "normalized_text_sha256": "5132a20379415fe98f3a0700afc2a901e9b01af839b5454a8659152f0782c223"
+            },
+            {
+              "text": "Fully-open",
+              "clip_pdf_points": [
+                319,
+                701,
+                430,
+                723
+              ],
+              "normalized_text_sha256": "bc067e7e7ee41dee66a6f6a9eb6cff790117c64c52e9acf9736821884523e27b"
+            },
+            {
+              "text": "Fully-open",
+              "clip_pdf_points": [
+                430,
+                701,
+                545,
+                723
+              ],
+              "normalized_text_sha256": "bc067e7e7ee41dee66a6f6a9eb6cff790117c64c52e9acf9736821884523e27b"
+            }
+          ]
+        },
+        {
+          "physical_page": 78,
+          "printed_page": "69",
+          "table": "3-5",
+          "position": "各负荷合计工时",
+          "cells": [
+            {
+              "text": "Total hour numbers h",
+              "clip_pdf_points": [
+                52,
+                677,
+                230,
+                698
+              ],
+              "normalized_text_sha256": "93a19269b57582080a45ab2a152cc6642827fa397c0642679869c27dc7a6cc51"
+            },
+            {
+              "text": "7",
+              "clip_pdf_points": [
+                230,
+                677,
+                265,
+                698
+              ],
+              "normalized_text_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+            },
+            {
+              "text": "19",
+              "clip_pdf_points": [
+                265,
+                677,
+                319,
+                698
+              ],
+              "normalized_text_sha256": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767"
+            },
+            {
+              "text": "36",
+              "clip_pdf_points": [
+                319,
+                677,
+                430,
+                698
+              ],
+              "normalized_text_sha256": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269"
+            },
+            {
+              "text": "38",
+              "clip_pdf_points": [
+                430,
+                677,
+                545,
+                698
+              ],
+              "normalized_text_sha256": "aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470"
+            }
+          ]
+        },
+        {
+          "physical_page": 144,
+          "printed_page": "135",
+          "table": "11-2",
+          "position": "Stage M10-10.9",
+          "cells": [
+            {
+              "text": "Bolt for connecting engine to gearbox housing",
+              "clip_pdf_points": [
+                52,
+                144,
+                250,
+                185
+              ],
+              "normalized_text_sha256": "2d6915db4ded4a0fc7549c82c32fb4c0179e2bba94e42012e0ba8c5043051126"
+            },
+            {
+              "text": "Stage M10-10.9",
+              "clip_pdf_points": [
+                250,
+                144,
+                390,
+                185
+              ],
+              "normalized_text_sha256": "393926077e314f8045234ecc9fdee74a2e564a298c2ba7ac05f459054686c146"
+            },
+            {
+              "text": "58~71",
+              "clip_pdf_points": [
+                390,
+                144,
+                545,
+                185
+              ],
+              "normalized_text_sha256": "3b26f046294232f00ec7bc0e88d5560ace26f0456936784f6a4e7016d54e45a5"
+            }
+          ]
+        },
+        {
+          "physical_page": 144,
+          "printed_page": "135",
+          "table": "11-2",
+          "position": "Stage M12-10.9",
+          "cells": [
+            {
+              "text": "Bolt for connecting engine to gearbox housing",
+              "clip_pdf_points": [
+                52,
+                185,
+                250,
+                223
+              ],
+              "normalized_text_sha256": "2d6915db4ded4a0fc7549c82c32fb4c0179e2bba94e42012e0ba8c5043051126"
+            },
+            {
+              "text": "Stage M12-10.9",
+              "clip_pdf_points": [
+                250,
+                185,
+                390,
+                223
+              ],
+              "normalized_text_sha256": "e32b462853c5b1641695d78994af12a4ca6b0f0e524887ff43b79e32fcd0f0b4"
+            },
+            {
+              "text": "105~128",
+              "clip_pdf_points": [
+                390,
+                185,
+                545,
+                223
+              ],
+              "normalized_text_sha256": "4c6295a2a77a4c0e484a632af419a225507552f0054dd58b947ebbd41e51e058"
+            }
+          ]
+        },
+        {
+          "physical_page": 144,
+          "printed_page": "135",
+          "table": "11-2",
+          "position": "Stage M16-10.9",
+          "cells": [
+            {
+              "text": "Bolt for connecting engine to gearbox housing",
+              "clip_pdf_points": [
+                52,
+                224,
+                250,
+                265
+              ],
+              "normalized_text_sha256": "2d6915db4ded4a0fc7549c82c32fb4c0179e2bba94e42012e0ba8c5043051126"
+            },
+            {
+              "text": "Stage M16-10.9",
+              "clip_pdf_points": [
+                250,
+                224,
+                390,
+                265
+              ],
+              "normalized_text_sha256": "7e6dc8f7f824240292e40632341e1cf1606e11b3952705d8df93dd863886780e"
+            },
+            {
+              "text": "247~290",
+              "clip_pdf_points": [
+                390,
+                224,
+                545,
+                265
+              ],
+              "normalized_text_sha256": "b5e9987acdad1178f8fcb8f2378a3fa98c3af25c80fa02a33b83ce5624ad090d"
+            }
+          ]
+        },
+        {
+          "physical_page": 144,
+          "printed_page": "135",
+          "table": "11-2",
+          "position": "Stage M12×1.5-10",
+          "cells": [
+            {
+              "text": "Spiralock nut for connecting gearbox to rear axle casing",
+              "clip_pdf_points": [
+                52,
+                266,
+                250,
+                305
+              ],
+              "normalized_text_sha256": "87db56597e20343cd01d7e3cf6df5495248b5013cfaf06f54eba8984d7e7f4f5"
+            },
+            {
+              "text": "Stage M12×1.5-10",
+              "clip_pdf_points": [
+                250,
+                266,
+                390,
+                305
+              ],
+              "normalized_text_sha256": "490c459d3b08c0009e192f7813346f6ecc88a084def38d18c45d47990af6e67c"
+            },
+            {
+              "text": "130~150",
+              "clip_pdf_points": [
+                390,
+                266,
+                545,
+                305
+              ],
+              "normalized_text_sha256": "fc901068ad023a53f108df1a6a9b814d8a20944131f031ea8180bd29adfd630c"
+            }
+          ]
+        },
+        {
+          "physical_page": 144,
+          "printed_page": "135",
+          "table": "11-2",
+          "position": "Stage M16×1.5-10",
+          "cells": [
+            {
+              "text": "Spiralock nut for connecting gearbox to rear axle casing",
+              "clip_pdf_points": [
+                52,
+                306,
+                250,
+                345
+              ],
+              "normalized_text_sha256": "87db56597e20343cd01d7e3cf6df5495248b5013cfaf06f54eba8984d7e7f4f5"
+            },
+            {
+              "text": "Stage M16×1.5-10",
+              "clip_pdf_points": [
+                250,
+                306,
+                390,
+                345
+              ],
+              "normalized_text_sha256": "929a473014d1748edfae43b9fd32b0a1e516c5e2974559ccc3322e9e3cce5683"
+            },
+            {
+              "text": "337~412",
+              "clip_pdf_points": [
+                390,
+                306,
+                545,
+                345
+              ],
+              "normalized_text_sha256": "12bb180727a7bfcdf55fc65f8993746d8657598b81119af73844215c1e0071fe"
+            }
+          ]
+        },
+        {
+          "physical_page": 145,
+          "printed_page": "136",
+          "table": "11-3",
+          "position": "PTO shaft",
+          "cells": [
+            {
+              "text": "PTO shaft",
+              "clip_pdf_points": [
+                52,
+                251,
+                220,
+                272
+              ],
+              "normalized_text_sha256": "0621fc08e35a27248eef93a391a525ceee353e9aa8a10c905e7082db21ab88bc"
+            },
+            {
+              "text": "SG60×90×12",
+              "clip_pdf_points": [
+                220,
+                251,
+                354,
+                272
+              ],
+              "normalized_text_sha256": "467d42913fa374e690868d976b379d910d2c037c4f91adc19a8a9421ebdfe7ef"
+            },
+            {
+              "text": "JB2600",
+              "clip_pdf_points": [
+                354,
+                251,
+                466,
+                272
+              ],
+              "normalized_text_sha256": "7da4a8cf55d8b956b7584f833c4fb4b7ff93b9b53ad7e8b11642f60e2230d416"
+            },
+            {
+              "text": "2",
+              "clip_pdf_points": [
+                466,
+                251,
+                545,
+                272
+              ],
+              "normalized_text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          ]
+        },
+        {
+          "physical_page": 145,
+          "printed_page": "136",
+          "table": "11-3",
+          "position": "Oil seal on the head of PTO shaft",
+          "cells": [
+            {
+              "text": "Oil seal on the head of PTO shaft",
+              "clip_pdf_points": [
+                52,
+                476,
+                220,
+                496
+              ],
+              "normalized_text_sha256": "666e69dd261ecad98fbd1d0472ab52e07d69707f87bb19b5fdfa8aa800f02470"
+            },
+            {
+              "text": "FB70×90×10D",
+              "clip_pdf_points": [
+                220,
+                476,
+                354,
+                496
+              ],
+              "normalized_text_sha256": "7767347e414dec8c807bb8f1e35dbe29b0afd3e7ce31da911406e09e0fa17903"
+            },
+            {
+              "text": "GB/T 9877.1",
+              "clip_pdf_points": [
+                354,
+                476,
+                466,
+                496
+              ],
+              "normalized_text_sha256": "dc11f1265030083601a46d41c279389c0c9444d366359469a312b222e4a8c302"
+            },
+            {
+              "text": "2",
+              "clip_pdf_points": [
+                466,
+                476,
+                545,
+                496
+              ],
+              "normalized_text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          ]
+        },
+        {
+          "physical_page": 146,
+          "printed_page": "137",
+          "table": "11-4",
+          "position": "Auxiliary clutch bearing carrier",
+          "cells": [
+            {
+              "text": "Auxiliary clutch bearing carrier",
+              "clip_pdf_points": [
+                52,
+                605,
+                210,
+                629
+              ],
+              "normalized_text_sha256": "2bfd86dff819fe0f58acfa25326c2fda4ccbd90c3da51f7c900ce68e497ba20e"
+            },
+            {
+              "text": "Angle contact ball",
+              "clip_pdf_points": [
+                210,
+                605,
+                321,
+                629
+              ],
+              "normalized_text_sha256": "c4abade4de6a955704cb389093bc1a2fafde2feeb111c29a50e20d07b0034493"
+            },
+            {
+              "text": "7016AC",
+              "clip_pdf_points": [
+                321,
+                605,
+                407,
+                629
+              ],
+              "normalized_text_sha256": "1db0e07ded1a18ea75bc09d3d771910d538f0b267b70cf7168184758a94fc8c6"
+            },
+            {
+              "text": "GB/T 292",
+              "clip_pdf_points": [
+                407,
+                605,
+                493,
+                629
+              ],
+              "normalized_text_sha256": "18ed11d3dfbb31a84586ddc1fbd2589abb6886dcad3eb27e11ce91d6b1d6277b"
+            },
+            {
+              "text": "1",
+              "clip_pdf_points": [
+                493,
+                605,
+                545,
+                629
+              ],
+              "normalized_text_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ]
+        },
+        {
+          "physical_page": 146,
+          "printed_page": "137",
+          "table": "11-4",
+          "position": "Main clutch release bearing block",
+          "cells": [
+            {
+              "text": "Main clutch release bearing block",
+              "clip_pdf_points": [
+                52,
+                629,
+                210,
+                650
+              ],
+              "normalized_text_sha256": "8b05baec0cd49fe71787b28d5520652334bbe6c0dd7158ac9a39de88fef8075c"
+            },
+            {
+              "text": "Angle contact ball",
+              "clip_pdf_points": [
+                210,
+                629,
+                321,
+                650
+              ],
+              "normalized_text_sha256": "c4abade4de6a955704cb389093bc1a2fafde2feeb111c29a50e20d07b0034493"
+            },
+            {
+              "text": "996712",
+              "clip_pdf_points": [
+                321,
+                629,
+                407,
+                650
+              ],
+              "normalized_text_sha256": "55371593c7c5a67491f8ba0b1a0b7bbe9089751e6fb2139771148e27043d79fd"
+            },
+            {
+              "text": "Special",
+              "clip_pdf_points": [
+                407,
+                629,
+                493,
+                650
+              ],
+              "normalized_text_sha256": "7d4c5c8894e016e772e9b7acab04d2b775ad4e7861d162ca5a48de7a7151a6a2"
+            },
+            {
+              "text": "1",
+              "clip_pdf_points": [
+                493,
+                629,
+                545,
+                650
+              ],
+              "normalized_text_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ]
+        },
+        {
+          "physical_page": 147,
+          "printed_page": "138",
+          "table": "11-5",
+          "position": "Brake pump plug",
+          "cells": [
+            {
+              "text": "Brake pump plug",
+              "clip_pdf_points": [
+                52,
+                468,
+                223,
+                487
+              ],
+              "normalized_text_sha256": "667c0a3013abf4c8ffabf94b27533f29e59caa004c38b48f288f411a07466392"
+            },
+            {
+              "text": "20×2.65G",
+              "clip_pdf_points": [
+                223,
+                468,
+                351,
+                487
+              ],
+              "normalized_text_sha256": "c2043d60353e15289713673c570c9320e5495a1134c6535e4037a32adb7afadd"
+            },
+            {
+              "text": "GB/T 3452.1",
+              "clip_pdf_points": [
+                351,
+                468,
+                469,
+                487
+              ],
+              "normalized_text_sha256": "6e7a9051b49606df553b904d2362352042928f7cd5107ee1255db3166de8315c"
+            },
+            {
+              "text": "2",
+              "clip_pdf_points": [
+                469,
+                468,
+                545,
+                487
+              ],
+              "normalized_text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          ]
+        },
+        {
+          "physical_page": 147,
+          "printed_page": "138",
+          "table": "11-5",
+          "position": "Brake pump valve stem",
+          "cells": [
+            {
+              "text": "Brake pump valve stem",
+              "clip_pdf_points": [
+                52,
+                557,
+                223,
+                578
+              ],
+              "normalized_text_sha256": "2c5cd467d1fd823ed21c3565c434ab7a1b4bcc9796262ae468545f616a8e1f99"
+            },
+            {
+              "text": "25×3.55G",
+              "clip_pdf_points": [
+                223,
+                557,
+                351,
+                578
+              ],
+              "normalized_text_sha256": "010f094e0c6924260642f8829f3b87fc8fd1363d0fd728436360ea8961481262"
+            },
+            {
+              "text": "GB/T 3452.1",
+              "clip_pdf_points": [
+                351,
+                557,
+                469,
+                578
+              ],
+              "normalized_text_sha256": "6e7a9051b49606df553b904d2362352042928f7cd5107ee1255db3166de8315c"
+            },
+            {
+              "text": "2",
+              "clip_pdf_points": [
+                469,
+                557,
+                545,
+                578
+              ],
+              "normalized_text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          ]
+        },
+        {
+          "physical_page": 147,
+          "printed_page": "138",
+          "table": "11-5",
+          "position": "Oil outlet pipe fitting of brake pump",
+          "cells": [
+            {
+              "text": "Oil outlet pipe fitting of brake pump",
+              "clip_pdf_points": [
+                52,
+                580,
+                223,
+                601
+              ],
+              "normalized_text_sha256": "2bb2766aabbb1ddcc57af022a85db1291cdaea2290101bd7d084005afee93923"
+            },
+            {
+              "text": "30×3.55G",
+              "clip_pdf_points": [
+                223,
+                580,
+                351,
+                601
+              ],
+              "normalized_text_sha256": "8145ecd14f16b66fda61485d837baf5c87472e99308cfa5b1f65107505837679"
+            },
+            {
+              "text": "GB/T 3452.1",
+              "clip_pdf_points": [
+                351,
+                580,
+                469,
+                601
+              ],
+              "normalized_text_sha256": "6e7a9051b49606df553b904d2362352042928f7cd5107ee1255db3166de8315c"
+            },
+            {
+              "text": "2",
+              "clip_pdf_points": [
+                469,
+                580,
+                545,
+                601
+              ],
+              "normalized_text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          ]
+        },
+        {
+          "physical_page": 147,
+          "printed_page": "138",
+          "table": "11-5",
+          "position": "Brake piston",
+          "cells": [
+            {
+              "text": "Brake piston",
+              "clip_pdf_points": [
+                52,
+                716,
+                223,
+                737
+              ],
+              "normalized_text_sha256": "fd903901279e5c508c6afe3f497f54e3ee0b0f9b9bbe848d41e110e6b1c61798"
+            },
+            {
+              "text": "260×3.55G",
+              "clip_pdf_points": [
+                223,
+                716,
+                351,
+                737
+              ],
+              "normalized_text_sha256": "14f59b90113d05fd93f0792dff251e5ee06c74a8e53261eb742f35ce64051bc2"
+            },
+            {
+              "text": "FT800.43.149",
+              "clip_pdf_points": [
+                351,
+                716,
+                469,
+                737
+              ],
+              "normalized_text_sha256": "fdd068ca83821a666ae2de0dc2cb60350586b39d87a2f297765a3ecea1746af9"
+            },
+            {
+              "text": "2",
+              "clip_pdf_points": [
+                469,
+                716,
+                545,
+                737
+              ],
+              "normalized_text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          ]
+        },
+        {
+          "physical_page": 147,
+          "printed_page": "138",
+          "table": "11-5",
+          "position": "Brake piston",
+          "cells": [
+            {
+              "text": "Brake piston",
+              "clip_pdf_points": [
+                52,
+                738,
+                223,
+                759
+              ],
+              "normalized_text_sha256": "fd903901279e5c508c6afe3f497f54e3ee0b0f9b9bbe848d41e110e6b1c61798"
+            },
+            {
+              "text": "300×3.55G",
+              "clip_pdf_points": [
+                223,
+                738,
+                351,
+                759
+              ],
+              "normalized_text_sha256": "b89335d501b530dcaf0709b5264d402cbd03dd4d4c5a0bd5af38340ec1cb9470"
+            },
+            {
+              "text": "FT800.43.150",
+              "clip_pdf_points": [
+                351,
+                738,
+                469,
+                759
+              ],
+              "normalized_text_sha256": "ab2743e6971d942e20a68ee16795a1a317fc854c6f439b3cfdaf9a86f8698153"
+            },
+            {
+              "text": "2",
+              "clip_pdf_points": [
+                469,
+                738,
+                545,
+                759
+              ],
+              "normalized_text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          ]
+        },
+        {
+          "physical_page": 131,
+          "printed_page": "122",
+          "table": "8-1",
+          "position": "TD750/TD800/TD820/TD850/TD900/TD950/TD1000/TD1100",
+          "cells": [
+            {
+              "text": "TD750/TD800/TD820/TD850/TD900/TD950/TD1000/TD1100",
+              "clip_pdf_points": [
+                229,
+                475,
+                378,
+                506
+              ],
+              "normalized_text_sha256": "b155534fe27684acd14063b833e681c6d299aed5f7a5e020c8db95c8c0a0488f"
+            },
+            {
+              "text": "TD754/TD804/TD824/TD854/TD904/TD954/TD1004/TD1104",
+              "clip_pdf_points": [
+                378,
+                475,
+                544,
+                506
+              ],
+              "normalized_text_sha256": "a352efadd5926580218655fd3eb59fbaa4f8d599534839012d8249496f94cf94"
+            }
+          ]
+        },
+        {
+          "physical_page": 131,
+          "printed_page": "122",
+          "table": "8-1",
+          "position": "4×2 wheel type",
+          "cells": [
+            {
+              "text": "4×2 wheel type",
+              "clip_pdf_points": [
+                229,
+                506,
+                378,
+                524
+              ],
+              "normalized_text_sha256": "11e0adc99637c42ae9b5bd75858a0fcefefc92d2b6e4232419fe50baafadbdb5"
+            },
+            {
+              "text": "4×4 wheel type",
+              "clip_pdf_points": [
+                378,
+                506,
+                544,
+                524
+              ],
+              "normalized_text_sha256": "c2e54e26d0a4e48a774d66d136e5a4c319890af54e6dbeb10b81e5329c8c0f8e"
+            }
+          ]
+        }
+      ],
+      "technical_limits": [
+        "物理117页5.3.4首段与图5-13件号存在错配，部分措辞重复图5-16的前桥段。未凭该页给轴位或标注垫片公式。",
+        "分置式油缸图5-20的定位阀正文和图注件号相异，未将该件号登记。",
+        "第3.16.3节内部交叉引用与实印图题不同，按实印图3-64、3-65定位；未裁定其他表中同名接口的螺纹规格。",
+        "第3.16.4.6节机具立柱选孔允许按实际情况调整，中孔区间的两个端点另有原文明写的不等式。",
+        "图3-39、图3-40的最宽组尺寸在图像中，保留其区域坐标、像素哈希及人工读值。未把图内全部区间外推为任意位置的调节能力。"
+      ],
+      "dedup_baseline": {
+        "working_tree": "development-knowledge-wave5-20261123",
+        "head_sha": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+        "entries_sha256": "53d8a4c61552fa6e0b97d97dbe1b466bde10d271d36cd2e079fb63b6a8061866",
+        "entries": 11605,
+        "indexed_blocks_examined": 11605,
+        "cards_examined": 239,
+        "registered_sources": 179,
+        "source_ids_represented_in_entries": 175,
+        "same_source_entries": 97,
+        "brand_aliases_examined": [
+          "雷沃",
+          "雷沃欧豹",
+          "雷沃阿波斯"
+        ],
+        "brand_and_alias_entries": 475,
+        "same_model_or_manual_entries": 97,
+        "other_lovol_packet_rows": 29,
+        "prior_lovol_packet_directories": [
+          "parallel-024",
+          "parallel-026",
+          "parallel-028"
+        ],
+        "algorithm": "读取每条索引对应的实际知识卡段落；全库检查规范化标题、完整答复和每条特征组合；比对雷沃、雷沃欧豹、雷沃阿波斯本族标题的字符二元组，按主题、数字、零部件别名检出并核读近例，另外检查先前独立审核包。数值与前后缀在相邻机型相同时不能互证。"
+      },
+      "verification": "原册整本、封面与版权页、逐页印刷页脚、全文及坐标段文本SHA-256已核验，并对证据页渲染图、关键图注和数字目视复核。数表单元格按独立列坐标重读；每个页号用新开启的原始PDF整页渲染一次，PyMuPDF单位矩阵72 dpi、灰度、关闭批注、无alpha；整页取原始samples，局部取同一整页灰度像素的[left,top,right,bottom)整点切片再求SHA-256，避免局部直接渲染受图像缓存影响。原文文本取PyMuPDF get_text(sort=False)，坐标块文本统一NFKC、casefold并删除所有空白后哈希。",
+      "pymupdf_version": "1.28.2",
+      "checks_status": "逐条独立编写正例、错系列反例和同型异工况反例，验证机型成员、期望关键词和页码；本包本身未启动产品问答。",
+      "physical_machine_inspected": false,
+      "installer_preflight": {
+        "script": "review-run-20261122/install-domestic-new.py",
+        "mode": "仅内存 prepare，注册050与标题，不调用写入",
+        "existing_entries": 11605,
+        "would_add": 18,
+        "would_total": 11623,
+        "would_change_files": [
+          "知识库/原始农机说明书/雷沃/TD-TL2-SM-02-EN/来源记录.md",
+          "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+          "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json",
+          "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+          "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md"
+        ],
+        "source_write_performed": false,
+        "all_expected_ids_verified": true
+      }
+    }
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-02",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-002",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "两种变速箱磨合表的四档牵引负荷各分配多少工时和油门",
+    "summary": "表3-4用于 8前4倒或带爬行档的16前8倒，表3-5用于梭式换挡的16前8倒。两表按牵引负荷依次给出 0 kN 用 7 小时、3～4 kN 用 19 小时、7～8 kN 用 36 小时、10.5～11.5 kN 用 38 小时，四栏合计 100 小时。前两栏均为四分之三油门，后两栏为全油门。各具体挡位的用时按实装变速箱对应表查。",
+    "lookup_answer": "表3-4用于 8前4倒或带爬行档的16前8倒，表3-5用于梭式换挡的16前8倒。两表按牵引负荷依次给出 0 kN 用 7 小时、3～4 kN 用 19 小时、7～8 kN 用 36 小时、10.5～11.5 kN 用 38 小时，四栏合计 100 小时。前两栏均为四分之三油门，后两栏为全油门。各具体挡位的用时按实装变速箱对应表查。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限第3.17节的整机行驶磨合表。表内合计仅指四个牵引负荷栏，不含此前另外列出的发动机及动力输出轴空载磨合。",
+    "component_ids": [
+      "transmission",
+      "machine"
+    ],
+    "part_ids": [],
+    "lookup_terms": "变速箱磨合、整机走合、牵引负荷、梭式、爬行档＋工时、油门、100小时、牵引力",
+    "sample": "雷沃TD1004的16前8倒梭式变速箱用哪张磨合表？四个牵引负荷各运行多久，和爬行档车型能混用挡位明细吗？",
+    "expected_terms": [
+      "表3-5",
+      "7 小时",
+      "19 小时",
+      "36 小时",
+      "38 小时",
+      "100 小时",
+      "四分之三油门"
+    ],
+    "pages": [
+      {
+        "page": 76,
+        "printed": "67",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=76",
+        "evidence_location": "表3-4表头、牵引负荷及油门开度",
+        "figure_ids": [],
+        "table_ids": [
+          "3-4"
+        ],
+        "anchors": [
+          "Table 3-4",
+          "8F+4R",
+          "creeper gear optional",
+          "10.5~11.5",
+          "Throttle opening",
+          "Fully-open"
+        ],
+        "clip_pdf_points": [
+          52,
+          615,
+          545,
+          752
+        ],
+        "page_text_sha256": "b179dcd5b77c96e974f3bd6a91eec9655109a4d7888ca3a0858c8d041a672fcd",
+        "page_grayscale_72dpi_sha256": "e6743afe80dc74cd9129ea47ea43f771b66092051600a622beb6d8d8b4808ee0",
+        "clip_normalized_text_sha256": "a42e4b937beae4bd2dc447bc557b647da7486b878efaa4bf69de41a312c3d797",
+        "clip_grayscale_72dpi_sha256": "5dc65b6095275f8a23af956b3403bb64692d461b2e6a1e821a3386fe1909ec9a",
+        "evidence_spans": [
+          {
+            "evidence_location": "表3-4的变速箱配置与四个负荷列",
+            "anchors": [
+              "Table 3-4",
+              "8F+4R",
+              "creeper gear optional",
+              "10.5~11.5"
+            ],
+            "clip_pdf_points": [
+              52,
+              615,
+              545,
+              655
+            ],
+            "clip_normalized_text_sha256": "83c97eaf37581c71e7d40d2c4fdc9bc6edb1893c677de8fea3d9599147c7d6be",
+            "clip_grayscale_72dpi_sha256": "a29cf410388765fffb8da759baf6718d4df5e6183f6a83cc08acbeacce6a8495"
+          },
+          {
+            "evidence_location": "表3-4油门行",
+            "anchors": [
+              "Throttle opening",
+              "Fully-open"
+            ],
+            "clip_pdf_points": [
+              52,
+              731,
+              545,
+              752
+            ],
+            "clip_normalized_text_sha256": "4f93f2677fad9b7c5655e35be0372da9353145ec0e2780e95c5f8f3c8e6ad2de",
+            "clip_grayscale_72dpi_sha256": "152f5f78c5aa607b751483db39121c7dade63ac7da5dacb4ac85bd3777cb22e5"
+          }
+        ]
+      },
+      {
+        "page": 77,
+        "printed": "68",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=77",
+        "evidence_location": "表3-4末行与表3-5标题、负荷及油门行",
+        "figure_ids": [],
+        "table_ids": [
+          "3-4",
+          "3-5"
+        ],
+        "anchors": [
+          "Total hour numbers h",
+          "7 19 36 38",
+          "Table3-5",
+          "16F+8R shuttle type gear shift",
+          "10.5~11.5",
+          "Throttle opening",
+          "Fully-open"
+        ],
+        "clip_pdf_points": [
+          52,
+          560,
+          545,
+          723
+        ],
+        "page_text_sha256": "a7373a9f68e4e5009f973f1c65e82b91b4bf85973908478105fa2059ce632990",
+        "page_grayscale_72dpi_sha256": "6b5e225dd43fc8afe636e3a53916b7fe8cfb54ac20d1895e61974e8ceda92188",
+        "clip_normalized_text_sha256": "ce4278ed865b7e09bac6a7ce2c15c3cb4276eb16fab1909d5d855b93ea8b4fe8",
+        "clip_grayscale_72dpi_sha256": "4bd2ab590a5ccc714629f10db4a75d36454ab3917c113148689a545e3cd77edd",
+        "evidence_spans": [
+          {
+            "evidence_location": "表3-4四列工时合计行",
+            "anchors": [
+              "Total hour numbers h",
+              "7 19 36 38"
+            ],
+            "clip_pdf_points": [
+              52,
+              560,
+              545,
+              583
+            ],
+            "clip_normalized_text_sha256": "a9e4fef7cb8e4768b64be8e9df2488369fe7883430d74216fedb2eb5a5c478db",
+            "clip_grayscale_72dpi_sha256": "53f804afe88fe8258f18e7be148c57eaff1b9ed48fc7d5b1dd9e7f6c3ca2de7b"
+          },
+          {
+            "evidence_location": "表3-5梭式挡与负荷列",
+            "anchors": [
+              "Table3-5",
+              "16F+8R shuttle type gear shift",
+              "10.5~11.5"
+            ],
+            "clip_pdf_points": [
+              52,
+              584,
+              545,
+              624
+            ],
+            "clip_normalized_text_sha256": "f055596fb41b8b440709554cd650f350045f904d927b6c65eb0aa26e7e634084",
+            "clip_grayscale_72dpi_sha256": "06edfe9574bbaef79070073e93dd191d6d3d750382d34c43ece3670c8035428c"
+          },
+          {
+            "evidence_location": "表3-5油门开度",
+            "anchors": [
+              "Throttle opening",
+              "Fully-open"
+            ],
+            "clip_pdf_points": [
+              52,
+              701,
+              545,
+              723
+            ],
+            "clip_normalized_text_sha256": "4f93f2677fad9b7c5655e35be0372da9353145ec0e2780e95c5f8f3c8e6ad2de",
+            "clip_grayscale_72dpi_sha256": "fc949d70954a5f59d4164f02c67018f09261672457d7aa3d567efedf39a4e00a"
+          }
+        ]
+      },
+      {
+        "page": 78,
+        "printed": "69",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=78",
+        "evidence_location": "表3-5续表，负荷表头和末行工时",
+        "figure_ids": [],
+        "table_ids": [
+          "3-5"
+        ],
+        "anchors": [
+          "Traction Load (kN)",
+          "10.5~11.5",
+          "Total hour numbers h",
+          "7 19 36 38"
+        ],
+        "clip_pdf_points": [
+          52,
+          58,
+          545,
+          702
+        ],
+        "page_text_sha256": "3d1ab8fb7257eec88b60e8f68adca6cd6bd6cffa691b7edb47d05ea2856d01a1",
+        "page_grayscale_72dpi_sha256": "0ffc04bb6695da2a3250feca76d1b4f0c8e86be72fcd48057b1970de08168a32",
+        "clip_normalized_text_sha256": "ddd6cf26ab3610a0684953e9548882d7dc6599bf79db2006e5e4ae238a0ee069",
+        "clip_grayscale_72dpi_sha256": "31ec7e46efc28e6872f1cdb3d12998f3e9f0772e803e862fecb4cb3b6b16b927",
+        "evidence_spans": [
+          {
+            "evidence_location": "表3-5列头",
+            "anchors": [
+              "Traction Load (kN)",
+              "10.5~11.5"
+            ],
+            "clip_pdf_points": [
+              52,
+              58,
+              545,
+              82
+            ],
+            "clip_normalized_text_sha256": "01b029ea47dc016b9f1f807bafb8a0b15787d84859abc499035ef1a7d2f37f7b",
+            "clip_grayscale_72dpi_sha256": "1c812bdea20a7c8359652ee7714b9ac0fbdbb6a5a8e98986ed299d6a4d340d8f"
+          },
+          {
+            "evidence_location": "表3-5四列工时合计行",
+            "anchors": [
+              "Total hour numbers h",
+              "7 19 36 38"
+            ],
+            "clip_pdf_points": [
+              52,
+              676,
+              545,
+              702
+            ],
+            "clip_normalized_text_sha256": "a9e4fef7cb8e4768b64be8e9df2488369fe7883430d74216fedb2eb5a5c478db",
+            "clip_grayscale_72dpi_sha256": "57bcea1cbf5650d8a0c01052ec2729ef962ab9ca7e002e4234cde0aec6bb4f1d"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=76",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB2000-20261015-LVTD-026",
+        "KB2000-20261015-WTTT-050"
+      ],
+      "difference": "TD平台培训仅有100小时总期，潍泰TT整机50小时。此次两张雷沃变速箱表分别分配四档牵引工时并对应油门。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "磨合",
+        "牵引负荷",
+        "19",
+        "38"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-009",
+          "title": "变速箱运转有异响",
+          "character_bigram_jaccard": 0.069
+        },
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-007",
+          "title": "变速箱操作换挡时乱挡",
+          "character_bigram_jaccard": 0.065
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTD-031",
+          "title": "变速箱与后桥油位检查",
+          "character_bigram_jaccard": 0.065
+        },
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-008",
+          "title": "变速箱难挂挡或无法啮合",
+          "character_bigram_jaccard": 0.062
+        }
+      ]
+    },
+    "candidate_ordinal": 3
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-03",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-003",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "草屑和油污堵在散热器芯体外表时，外洗和拆下浸洗各怎样处理",
+    "summary": "先清除散热器芯体外面的草屑和异物，再用热水或水蒸气润湿芯体，用压缩空气吹干。拆下浸洗时，手册给出的清洗剂水溶液浓度为 1%～2%，温度为 80～100 ℃，在溶液中晃动散热器清除污物，再用清水冲净。安装和清洗时保护散热带和散热管，并避免散热器接触酸、碱等腐蚀性物质。",
+    "lookup_answer": "先清除散热器芯体外面的草屑和异物，再用热水或水蒸气润湿芯体，用压缩空气吹干。拆下浸洗时，手册给出的清洗剂水溶液浓度为 1%～2%，温度为 80～100 ℃，在溶液中晃动散热器清除污物，再用清水冲净。安装和清洗时保护散热带和散热管，并避免散热器接触酸、碱等腐蚀性物质。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限本册发动机散热器的外表清理或拆下后的浸洗工序。所列浓度及温度用于清洗溶液，不是发动机运行温度或冷却液浓度。",
+    "component_ids": [
+      "cooling"
+    ],
+    "part_ids": [
+      "radiator"
+    ],
+    "lookup_terms": "散热器芯、散热带、散热管、草屑、冷却器外洗＋浸洗、清洗剂、浓度、溶液温度、压缩空气",
+    "sample": "雷沃TD804散热器芯外表有草屑和油污，怎样先外洗？拆下浸洗时清洗剂的浓度和温度是多少？",
+    "expected_terms": [
+      "压缩空气吹干",
+      "1%～2%",
+      "80～100 ℃",
+      "清水冲净"
+    ],
+    "pages": [
+      {
+        "page": 107,
+        "printed": "98",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=107",
+        "evidence_location": "第5.2.2.20节，散热器芯体污物检查、外洗和拆洗",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "weed, dust or oil contamination",
+          "external cleaning",
+          "water vapor",
+          "compressed air",
+          "1～2% detergent",
+          "80～100℃",
+          "clear water"
+        ],
+        "clip_pdf_points": [
+          52,
+          370,
+          545,
+          609
+        ],
+        "page_text_sha256": "d6a2ac90966f94e2d3ffc52e6ace14c7bd0aa8ab9c347b5941ba146af7856024",
+        "page_grayscale_72dpi_sha256": "5c55811ba4da41971e8f76c1bc841c718bcacd9f4c610c7fe5695fbea0bafddd",
+        "clip_normalized_text_sha256": "fc76125986a59daf07e2dc54ff4c06124573113de84a5727ef25971be320e0b2",
+        "clip_grayscale_72dpi_sha256": "098dc190c973abc6aedaabcd63fcb04e02ae78be1d10f7815a7af79d72c2b0c2",
+        "evidence_spans": [
+          {
+            "evidence_location": "散热芯表面检查",
+            "anchors": [
+              "weed, dust or oil contamination"
+            ],
+            "clip_pdf_points": [
+              52,
+              370,
+              545,
+              410
+            ],
+            "clip_normalized_text_sha256": "0e51283476ea0461c302b02651d565af9061aa9cff0733c2f614de5054fa842e",
+            "clip_grayscale_72dpi_sha256": "e44c8fd0dc782d5d9262dcb7f81682eaae5b0cf68599e7f70731d1173a295673"
+          },
+          {
+            "evidence_location": "外洗后吹干与拆下浸洗",
+            "anchors": [
+              "external cleaning",
+              "water vapor",
+              "compressed air",
+              "1～2% detergent",
+              "80～100℃",
+              "clear water"
+            ],
+            "clip_pdf_points": [
+              52,
+              492,
+              545,
+              609
+            ],
+            "clip_normalized_text_sha256": "34a14fc5b19b3b1981ed10d36b52945e25b6581dfd5e68bff87b485019c53da5",
+            "clip_grayscale_72dpi_sha256": "30d4060cdeceb61f04d487581718fd7ba461a56b3e6c877b22ce090d3b285428"
+          }
+        ]
+      },
+      {
+        "page": 108,
+        "printed": "99",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=108",
+        "evidence_location": "第5.2.2.20节注意事项第3、4项，腐蚀及机械损伤",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "acid, alkali",
+          "radiator strap",
+          "radiating pipe"
+        ],
+        "clip_pdf_points": [
+          52,
+          245,
+          545,
+          324
+        ],
+        "page_text_sha256": "c2f23bcb02bdebdbf2f8aaceb088394f4e5805d42b395c94761e98066fe6c3f0",
+        "page_grayscale_72dpi_sha256": "e18ad532ac790602dc2f17d74661b491cfeafb9008fdc0589256365c07b68418",
+        "clip_normalized_text_sha256": "47ba7d992f54e94377538f595f262a3822fa94c07b5640e5b1655b977759755d",
+        "clip_grayscale_72dpi_sha256": "64fd53555d1ae26b5ea576f48e665d6e59be875241a712902f74d67514f4440c",
+        "evidence_spans": [
+          {
+            "evidence_location": "保护散热器和散热管",
+            "anchors": [
+              "acid, alkali",
+              "radiator strap",
+              "radiating pipe"
+            ],
+            "clip_pdf_points": [
+              52,
+              245,
+              545,
+              324
+            ],
+            "clip_normalized_text_sha256": "47ba7d992f54e94377538f595f262a3822fa94c07b5640e5b1655b977759755d",
+            "clip_grayscale_72dpi_sha256": "64fd53555d1ae26b5ea576f48e665d6e59be875241a712902f74d67514f4440c"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=107",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+        "KB-LV-P5000-TRAINING-007"
+      ],
+      "difference": "P5000平台旧卡有散热器表面堵塞检查；本册另给拆下清洗剂浓度及浸洗水温。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "散热器",
+        "浸洗",
+        "清洗剂",
+        "压缩空气"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-003",
+          "title": "干式空气滤清器报警或进气接头开裂怎样处理",
+          "character_bigram_jaccard": 0.071
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTD-004",
+          "title": "散热器盖开启防烫伤要求",
+          "character_bigram_jaccard": 0.059
+        },
+        {
+          "entry_id": "KB-LV-TB-TRAINING-003",
+          "title": "开启散热器盖前须停机、冷却并缓慢泄压",
+          "character_bigram_jaccard": 0.05
+        },
+        {
+          "entry_id": "KB-LV-P5000-TRAINING-007",
+          "title": "膨胀箱冷却液位检查及散热器堵塞物清理",
+          "character_bigram_jaccard": 0.049
+        }
+      ]
+    },
+    "candidate_ordinal": 7
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-04",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-004",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "拖车断气制动的储气筒何时允许起步，稳定压力和熄火后快速掉压怎样判读",
+    "summary": "图3-74的件7为断气制动阀，配套拖车须采用完整的断气式控制装置。牵引拖车出车时观察气压指示灯，储气筒压力须达到 0.45 MPa 才可行驶。手册另列一般平衡压力不低于 0.70 MPa。熄火后气压表读数迅速下降提示系统漏气，应查明并排除。",
+    "lookup_answer": "图3-74的件7为断气制动阀，配套拖车须采用完整的断气式控制装置。牵引拖车出车时观察气压指示灯，储气筒压力须达到 0.45 MPa 才可行驶。手册另列一般平衡压力不低于 0.70 MPa。熄火后气压表读数迅速下降提示系统漏气，应查明并排除。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限图3-74的选装拖车断气式气制动系统，数值取自储气筒，不用于拖拉机本体液压脚制动、轮胎或接头试压。该段未给单位时间允许压降。",
+    "component_ids": [
+      "brakes"
+    ],
+    "part_ids": [
+      "air-cutoff-brake-valve"
+    ],
+    "lookup_terms": "断气制动阀、断气制动、拖车气刹、储气筒、储气罐＋起步、平衡压力、掉压、熄火、气压表",
+    "sample": "雷沃TD904带断气制动拖车，储气筒多少压力才能走？0.70 MPa在手册里指什么，熄火就掉压怎么判断？",
+    "expected_terms": [
+      "0.45 MPa",
+      "0.70 MPa",
+      "迅速下降",
+      "系统漏气"
+    ],
+    "pages": [
+      {
+        "page": 68,
+        "printed": "59",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=68",
+        "evidence_location": "第3.16.7节图3-74，下方断气系统说明及两项压力判据",
+        "figure_ids": [
+          "3-74"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "Fig 3-74",
+          "Shut-off brake valve",
+          "complete \"shut-off\"",
+          "0.45MPa",
+          "balance pressure",
+          "0.70MPa",
+          "drops rapidly"
+        ],
+        "clip_pdf_points": [
+          52,
+          477,
+          545,
+          778
+        ],
+        "page_text_sha256": "c322089461e8642e91a1992da25eed45222aa9a8cf551f3f16fd8fc378993e06",
+        "page_grayscale_72dpi_sha256": "18dac6aabc908ebfefad61dd6ac68e520d544c8d34d28e716f7a7292ba8f56d0",
+        "clip_normalized_text_sha256": "bfc6b11946bc59f0aef010eae40ce162fee3c0a3120e21f5a093cd55f43de80b",
+        "clip_grayscale_72dpi_sha256": "6a7eebe872b6e201cb30d6eb4bcc8fd0f5b5053e1320daed9f004879a9dbac36",
+        "evidence_spans": [
+          {
+            "evidence_location": "图题、断气制动阀及配套控制装置",
+            "anchors": [
+              "Fig 3-74",
+              "Shut-off brake valve",
+              "complete \"shut-off\""
+            ],
+            "clip_pdf_points": [
+              52,
+              477,
+              545,
+              642
+            ],
+            "clip_normalized_text_sha256": "4b5e77788a9db4e0eee15d48f0cbc963e16627745dbdd61213c993f6ddc8bda7",
+            "clip_grayscale_72dpi_sha256": "d051597e41eb0b529a0c407f372417add4222a991b00b5ef92f49ad8ec62d6bb"
+          },
+          {
+            "evidence_location": "拖车运行下限、一般平衡压与熄火后的压力表",
+            "anchors": [
+              "0.45MPa",
+              "balance pressure",
+              "0.70MPa",
+              "drops rapidly"
+            ],
+            "clip_pdf_points": [
+              52,
+              644,
+              545,
+              778
+            ],
+            "clip_normalized_text_sha256": "cc0ff87780ec66ca1d07f5e5e67f4e41fbcc7ecb828d9b2e03c0bd5043f3e44b",
+            "clip_grayscale_72dpi_sha256": "64194beb120a4fbcd53c4d335f414781a9584799f2cda5b962668b2699d0ee72"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=68",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-030",
+        "KB-LOVOL-TD-TL2-SM-02-EN-031",
+        "KB-LOVOL-TD-TL2-SM-02-EN-032"
+      ],
+      "difference": "已有故障表列供气不足的机械原因和气阀故障，此处登记储气筒两种读数的用途和停机后泄漏征象。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "储气",
+        "0.45",
+        "0.70",
+        "漏气"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-053",
+          "title": "气制动储气压力不足",
+          "character_bigram_jaccard": 0.114
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-030",
+          "title": "选装气制动供气压力不足",
+          "character_bigram_jaccard": 0.079
+        },
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-054",
+          "title": "断气制动阀不能复位或不能排气",
+          "character_bigram_jaccard": 0.075
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-003",
+          "title": "起步时车辆抖动的离合器检查",
+          "character_bigram_jaccard": 0.049
+        }
+      ]
+    },
+    "candidate_ordinal": 8
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-05",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-005",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "半分置提升器重复犁耕时怎样设耕深挡块，换带限深轮机具后谁控制耕深",
+    "summary": "本册半分置提升器在比阻较大的土壤犁耕时可用力位综合调节。手柄在该范围内向前移，耕深增加。达到所需耕深后，松开蝶形螺母，把挡块移到手柄处，再锁紧螺母。以后落具时，手柄停在挡块处可大致保持该耕深。改用带限深轮的机具时置浮动位，让提升臂自由摆动，由限深轮随地形控制耕深。",
+    "lookup_answer": "本册半分置提升器在比阻较大的土壤犁耕时可用力位综合调节。手柄在该范围内向前移，耕深增加。达到所需耕深后，松开蝶形螺母，把挡块移到手柄处，再锁紧螺母。以后落具时，手柄停在挡块处可大致保持该耕深。改用带限深轮的机具时置浮动位，让提升臂自由摆动，由限深轮随地形控制耕深。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限第3.16.1.1节带操纵板、挡块和蝶形螺母的半分置提升器。力位综合调节和带限深轮浮动作业各有前提。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [],
+    "lookup_terms": "半分置、力位综合、力位组合、耕深挡块、蝶形螺母、限深轮＋重复耕深、下一趟、浮动、仿形",
+    "sample": "雷沃TD800的半分置提升器犁耕，怎么把每一趟的耕深定住？换成带限深轮的机具又由谁控深？",
+    "expected_terms": [
+      "力位综合调节",
+      "挡块移到手柄处",
+      "浮动位",
+      "限深轮"
+    ],
+    "pages": [
+      {
+        "page": 56,
+        "printed": "47",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=56",
+        "evidence_location": "第3.16.1.1节标题和适用装置",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "Semi-separated hydraulic lifter control type"
+        ],
+        "clip_pdf_points": [
+          52,
+          701,
+          545,
+          780
+        ],
+        "page_text_sha256": "63815b48b20279a985de39f064ee441a5b072be17cd3deb52125f45589ce3919",
+        "page_grayscale_72dpi_sha256": "47984446e54094acd7995075ac5c192c3cd8942fb2c2c371d37a232842171125",
+        "clip_normalized_text_sha256": "aba5986266299b9bbd53af95169f1be0af54464c57df9faf5ad865d1058db649",
+        "clip_grayscale_72dpi_sha256": "54c2b14b208e0914e9edd2b31224cc22dc6dcf47fbbf2cefcb0784f1c02bf08a",
+        "evidence_spans": [
+          {
+            "evidence_location": "半分置提升器的控制类型",
+            "anchors": [
+              "Semi-separated hydraulic lifter control type"
+            ],
+            "clip_pdf_points": [
+              52,
+              701,
+              545,
+              780
+            ],
+            "clip_normalized_text_sha256": "aba5986266299b9bbd53af95169f1be0af54464c57df9faf5ad865d1058db649",
+            "clip_grayscale_72dpi_sha256": "54c2b14b208e0914e9edd2b31224cc22dc6dcf47fbbf2cefcb0784f1c02bf08a"
+          }
+        ]
+      },
+      {
+        "page": 57,
+        "printed": "48",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=57",
+        "evidence_location": "第3.16.1.1节，图3-60旁力位综合调节和浮动两段",
+        "figure_ids": [
+          "3-60"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "Fig. 3-60",
+          "large soil specific resistance",
+          "wing nut",
+          "stop block",
+          "depth unchanged basically",
+          "depth roller",
+          "floating position",
+          "ground profiling"
+        ],
+        "clip_pdf_points": [
+          52,
+          135,
+          545,
+          492
+        ],
+        "page_text_sha256": "6c29f6a1fde8d990e2d7ce051b32b24ac29bf5d45ed01c087def9b89db9ed705",
+        "page_grayscale_72dpi_sha256": "6ff0b718c2d67fdbbada68ee127e722eed893d78f1d1e62cd77407a4930d9372",
+        "clip_normalized_text_sha256": "73ba1cf4f39a26d3bcd8ca460df6b9ae29c672b5d4ab3d272ce547d4b6a2daef",
+        "clip_grayscale_72dpi_sha256": "deaa91eee3e93b966035464066b74eaecc568550289de930864371bee91004e4",
+        "evidence_spans": [
+          {
+            "evidence_location": "图题",
+            "anchors": [
+              "Fig. 3-60"
+            ],
+            "clip_pdf_points": [
+              52,
+              135,
+              545,
+              151
+            ],
+            "clip_normalized_text_sha256": "180ea6d7946176b42ec2ffbe13e88557ae459e18488796685056fceead59778c",
+            "clip_grayscale_72dpi_sha256": "a90b0e38d4f07331b5d07b277169bf76ad00e0960243bf7cbd8bd0ee6751ae32"
+          },
+          {
+            "evidence_location": "比阻较大的土壤、挡块和螺母",
+            "anchors": [
+              "large soil specific resistance",
+              "wing nut",
+              "stop block",
+              "depth unchanged basically"
+            ],
+            "clip_pdf_points": [
+              52,
+              237,
+              545,
+              417
+            ],
+            "clip_normalized_text_sha256": "7181198790f17dc5d03d48523ff89c2e11a52249994da0c1c8d5868335b15050",
+            "clip_grayscale_72dpi_sha256": "891f69476e9569ac7c9622c97744430ac8ac402a39ee0ec543a3bf973477bb7a"
+          },
+          {
+            "evidence_location": "带限深轮作业",
+            "anchors": [
+              "depth roller",
+              "floating position",
+              "ground profiling"
+            ],
+            "clip_pdf_points": [
+              52,
+              417,
+              545,
+              492
+            ],
+            "clip_normalized_text_sha256": "c67fc18a5ab197af7f868f5cfb3dd5839957f5528b4481ffea45cceb3985e2d4",
+            "clip_grayscale_72dpi_sha256": "d04b551aff398778623e14a78033da0f654a3e246bdf0dcdac6dd68dd059c21b"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=56",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-036",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-007",
+        "KB-DF-G2-DEVONN-HY-001",
+        "KB2000-20261015-LVTB-018"
+      ],
+      "difference": "TB培训采用独立力调和位调手柄。本图为力位综合控制、蝶形螺母定位挡块及配限深轮的浮动。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "半分置",
+        "力位",
+        "挡块",
+        "限深轮"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTB-018",
+          "title": "半分置式提升器力调节与位调节手柄操作",
+          "character_bigram_jaccard": 0.098
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTB-019",
+          "title": "半分置式提升器下降速度调节手轮操作",
+          "character_bigram_jaccard": 0.098
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTB-020",
+          "title": "分置式提升器下降速度调节阀调整",
+          "character_bigram_jaccard": 0.075
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-029",
+          "title": "提升器缸盖液压输出不足时检查下降速度控制阀",
+          "character_bigram_jaccard": 0.065
+        }
+      ]
+    },
+    "candidate_ordinal": 9
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-06",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-006",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "选装多路阀怎样给单作用油缸选接口和切换螺钉，换快接前怎样卸压",
+    "summary": "图3-64的 C 手柄控制 A1、B1，D 手柄控制 A2、B2。单作用油缸的油管接 A1 或 A2，并将对应多路阀的 E 螺钉逆时针旋出。改为双作用输出时将 E 螺钉旋入。连接快换接头前停机、放下机具，前后移动输出手柄卸去接头内的压力，取下防尘盖并清洁接头。用完将操作手柄回中，未用的接头加防尘盖。",
+    "lookup_answer": "图3-64的 C 手柄控制 A1、B1，D 手柄控制 A2、B2。单作用油缸的油管接 A1 或 A2，并将对应多路阀的 E 螺钉逆时针旋出。改为双作用输出时将 E 螺钉旋入。连接快换接头前停机、放下机具，前后移动输出手柄卸去接头内的压力，取下防尘盖并清洁接头。用完将操作手柄回中，未用的接头加防尘盖。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限配图3-64、图3-65所示滑阀式多路阀及单、双作用切换螺钉。双路阀才有第二路及 D 手柄。仅按标记识别，接口螺纹尺寸须另外核对。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hydraulic-valve",
+      "hydraulic-hose"
+    ],
+    "lookup_terms": "多路阀、单作用油缸、双作用、快换接头、E螺钉、A1、A2＋手柄、切换、快接、卸压",
+    "sample": "雷沃TD1104有两路液压多路阀，单作用油缸接A口还是B口？C、D手柄和E螺钉各怎样用，接快换前怎么卸压？",
+    "expected_terms": [
+      "A1、B1",
+      "A2、B2",
+      "单作用油缸的油管接 A1 或 A2",
+      "E 螺钉逆时针旋出",
+      "前后移动输出手柄"
+    ],
+    "pages": [
+      {
+        "page": 59,
+        "printed": "50",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=59",
+        "evidence_location": "第3.16.3节图3-64，选装阀数、C/D手柄和A/B端口对应",
+        "figure_ids": [
+          "3-64"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "1 or 2 optional",
+          "C and D operating handle",
+          "Fig. 3-64",
+          "first hydraulic output A1 and B1",
+          "second hydraulic output A2 and B2",
+          "first output A1 or second output A2"
+        ],
+        "clip_pdf_points": [
+          52,
+          404,
+          545,
+          785
+        ],
+        "page_text_sha256": "5f70a551c38802ec9a65aec3a405b50530643444d36bff7baab80941744ca7b5",
+        "page_grayscale_72dpi_sha256": "a48f187d091d86357a2a51cca778b18a2d26a40f2cb50d1e89eb2d16189fdc24",
+        "clip_normalized_text_sha256": "68e991814b4af53438bdf24da7e43f74d9133d2825c903122a86d667fab0b37e",
+        "clip_grayscale_72dpi_sha256": "955640bb0f0b08344251038bc9c688798d80afe209d8ac92e012c7179c8b31d9",
+        "evidence_spans": [
+          {
+            "evidence_location": "选装一路或两路",
+            "anchors": [
+              "1 or 2 optional",
+              "C and D operating handle"
+            ],
+            "clip_pdf_points": [
+              52,
+              404,
+              545,
+              506
+            ],
+            "clip_normalized_text_sha256": "bc00744e954d33ddda538b887c2a4ddb7e327ed858c28a65d57b2eb2df1b57df",
+            "clip_grayscale_72dpi_sha256": "2875b19dc290d84d0e57072bd7b5f1534d7a91766437d3dd3e58a1a65126dbe7"
+          },
+          {
+            "evidence_location": "实际图号、手柄和单作用端口",
+            "anchors": [
+              "Fig. 3-64",
+              "first hydraulic output A1 and B1",
+              "second hydraulic output A2 and B2",
+              "first output A1 or second output A2"
+            ],
+            "clip_pdf_points": [
+              52,
+              576,
+              545,
+              785
+            ],
+            "clip_normalized_text_sha256": "2c42e1b5198274f03935a6d7aa2017ef8bfbb9be45d5eed2fac82ac6c22357e6",
+            "clip_grayscale_72dpi_sha256": "3d1f175c32e4684b92f53fad82cb4d503a4e04aa55c5c7eb66d1b118be5ace9e"
+          }
+        ]
+      },
+      {
+        "page": 60,
+        "printed": "51",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=60",
+        "evidence_location": "第3.16.3节图3-65，E螺钉、接头卸压和使用后的中位",
+        "figure_ids": [
+          "3-65"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "counterclockwise",
+          "single-action",
+          "screwing in",
+          "double-action",
+          "Fig. 3-65",
+          "Stop the engine",
+          "Lower the hitched",
+          "eliminate the pressure",
+          "clean the quick-change",
+          "dust cover",
+          "neutral position"
+        ],
+        "clip_pdf_points": [
+          52,
+          61,
+          545,
+          499
+        ],
+        "page_text_sha256": "3fefbe194d83474b4be793840cd670b2fcff5501593137ee44cb7f8bf113ab67",
+        "page_grayscale_72dpi_sha256": "0afae153c057cdd68c234c2c01c6be4fa9a888caaa05b46d5dc20d7a858043b3",
+        "clip_normalized_text_sha256": "7c1b60b096d553da84025e6ed3df2b46e6abaf5437f86901a547a9fdd27ed1f9",
+        "clip_grayscale_72dpi_sha256": "180f3905351a7dc33d9062ef8d3125c08330e1b1378586e1c1ce86220ba01a21",
+        "evidence_spans": [
+          {
+            "evidence_location": "E螺钉单、双作用转换及实际图号",
+            "anchors": [
+              "counterclockwise",
+              "single-action",
+              "screwing in",
+              "double-action",
+              "Fig. 3-65"
+            ],
+            "clip_pdf_points": [
+              52,
+              61,
+              545,
+              242
+            ],
+            "clip_normalized_text_sha256": "5e26278b3af9aa380ed2b50003aaed5be374005d14572c6dff335c140e745485",
+            "clip_grayscale_72dpi_sha256": "4b57b803611abff4cc311bb0b08a220ea5e110c06fac8fc619355dfb843541d7"
+          },
+          {
+            "evidence_location": "更换接头前的卸压清洁",
+            "anchors": [
+              "Stop the engine",
+              "Lower the hitched",
+              "eliminate the pressure",
+              "clean the quick-change"
+            ],
+            "clip_pdf_points": [
+              52,
+              259,
+              545,
+              396
+            ],
+            "clip_normalized_text_sha256": "9544dff6433e467ad65d9a0364ed498da3b09744bd5ce263bdb5e87818f8897e",
+            "clip_grayscale_72dpi_sha256": "b5091a4518805d8569aad271514af6b10e7c48be8594998e18b9fb8a47a747ad"
+          },
+          {
+            "evidence_location": "防尘盖和使用后回中",
+            "anchors": [
+              "dust cover",
+              "neutral position"
+            ],
+            "clip_pdf_points": [
+              52,
+              443,
+              545,
+              499
+            ],
+            "clip_normalized_text_sha256": "8360dd8f20950277ac13690adaf902f53cfd490b329158dd3001ee3f4c912063",
+            "clip_grayscale_72dpi_sha256": "9c928818a810a8d89ff321269e4e13f0a71acfc608cf77a85b33a4f124975271"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=59",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-007",
+        "KB-LOVOL-TD-TL2-SM-02-EN-029",
+        "KB-LV-TD-TRAINING-005",
+        "KB2000-20261015-LVTB-021",
+        "KB2000-20261015-LVP5000-028",
+        "KB2000-20261015-LVP5000-029"
+      ],
+      "difference": "TD培训只给单作用用A端和随阀片数配手柄；P5000手柄和端口标法不同。图3-64、3-65明确C/D分别对A1B1/A2B2，另有E切换螺钉及快接释压。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "多路阀",
+        "A1",
+        "A2",
+        "螺钉"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LV-TD-TRAINING-005",
+          "title": "多路阀单作用与双作用输出必须匹配农具油缸",
+          "character_bigram_jaccard": 0.125
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-028",
+          "title": "多路阀单双作用转换调节",
+          "character_bigram_jaccard": 0.088
+        },
+        {
+          "entry_id": "KB-LV-CN-M1504-5XSP-NJJC2021040901-S2R3",
+          "title": "多路阀快换接头漏油",
+          "character_bigram_jaccard": 0.061
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-029",
+          "title": "多路阀操纵手柄工作方向",
+          "character_bigram_jaccard": 0.057
+        }
+      ]
+    },
+    "source_caveat": "正文内交叉引用的图号与配图图题不同，以本节实印图3-64、3-65及图注明确的部件为准。表8-1及本节接口尺寸表述未在本条裁定。",
+    "candidate_ordinal": 11
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-07",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-007",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "后悬挂下拉杆有前中后三孔，普通作业和长途运输时提升杆各接哪个孔",
+    "summary": "图3-66中，提升杆日常作业通常接下拉杆的中孔 B，长距离运输悬挂机具时改接前孔 C。后孔 A 用来连接限位杆。连接前先检查摆式牵引杆等部件会不会干涉，必要时将其向前移或拆下。",
+    "lookup_answer": "图3-66中，提升杆日常作业通常接下拉杆的中孔 B，长距离运输悬挂机具时改接前孔 C。后孔 A 用来连接限位杆。连接前先检查摆式牵引杆等部件会不会干涉，必要时将其向前移或拆下。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限图3-66所示带A、B、C三孔的后置三点悬挂下拉杆。长途运输要求针对悬挂式机具，不据此给出牵引式拖车的挂接点。",
+    "component_ids": [
+      "hydraulics",
+      "chassis"
+    ],
+    "part_ids": [
+      "hitch-linkage",
+      "drawbar"
+    ],
+    "lookup_terms": "下拉杆、提升杆、下悬挂杆、限位杆＋孔位、中孔、前孔、后孔、A孔、B孔、C孔、长途运输",
+    "sample": "雷沃TD754下拉杆有三个孔，平常作业和长途转移悬挂机具时，提升杆各用哪个孔，后孔留给谁？",
+    "expected_terms": [
+      "中孔 B",
+      "前孔 C",
+      "后孔 A",
+      "连接限位杆"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "52",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=61",
+        "evidence_location": "第3.16.4.1、3.16.4.4节，图3-66的A/B/C孔与干涉检查",
+        "figure_ids": [
+          "3-66"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "swing type towing rod",
+          "interference",
+          "Fig. 3-66",
+          "front hole \"C\"",
+          "middle hole \"B\"",
+          "long-distance transportation",
+          "limit rod is the rear hole \"A\""
+        ],
+        "clip_pdf_points": [
+          52,
+          174,
+          545,
+          462
+        ],
+        "page_text_sha256": "eebaa1cc275819ca311d3a3943a7e45f50554b827e9c1cd3bee841e02c04d96d",
+        "page_grayscale_72dpi_sha256": "3916ae1b4ebbed929cc8c494bffa5f650983b515f3a20228266b9c9ac3f34a8e",
+        "clip_normalized_text_sha256": "2eeb5094e5559c9b8e105ad653b8ff4c6586fe1f0939904025fa277bbd941fcf",
+        "clip_grayscale_72dpi_sha256": "f01f4093369c5abda28b975887149914cec626be71285d7ecd3d8e453e282755",
+        "evidence_spans": [
+          {
+            "evidence_location": "摆式牵引杆干涉检查、实物图题及字母",
+            "anchors": [
+              "swing type towing rod",
+              "interference",
+              "Fig. 3-66"
+            ],
+            "clip_pdf_points": [
+              52,
+              174,
+              545,
+              309
+            ],
+            "clip_normalized_text_sha256": "efc976caa4d0580420f84930976cfbd8a572b4727e73ffe87ba5f6af049264e1",
+            "clip_grayscale_72dpi_sha256": "540370c02c9feed1452c22e6a5881c44e80d8681e1417d5fdd35c6e627914167"
+          },
+          {
+            "evidence_location": "下拉杆前中后孔和工况",
+            "anchors": [
+              "front hole \"C\"",
+              "middle hole \"B\"",
+              "long-distance transportation",
+              "limit rod is the rear hole \"A\""
+            ],
+            "clip_pdf_points": [
+              52,
+              365,
+              545,
+              462
+            ],
+            "clip_normalized_text_sha256": "36446183515db0842414a83cf1c3cd222ef109af1cd40d14a9f3e2cb7413a8df",
+            "clip_grayscale_72dpi_sha256": "a65fcdc8973da4a87e81ac98ff010c85680f37370b6bdfd92e59f37a7fa734a2"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=61",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-006",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-039",
+        "KB2000-20261015-WDWF22-048",
+        "KB-YTO-EBUY-LFCOM-019"
+      ],
+      "difference": "沃得近例将远距离运输列为前孔A、限位杆后孔C，和本册前C、后A的实印字母恰好相反。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "下拉杆",
+        "提升杆",
+        "中孔",
+        "前孔"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTD-022",
+          "title": "悬挂架上拉杆与提升杆调平调整",
+          "character_bigram_jaccard": 0.105
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-031",
+          "title": "提升杆横向调节与下拉杆矩形垫块状态设置",
+          "character_bigram_jaccard": 0.093
+        },
+        {
+          "entry_id": "KB-LV-CN-M804-B-W201401123-II-S2R8",
+          "title": "悬挂右下拉杆球头垫圈松脱",
+          "character_bigram_jaccard": 0.081
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-025",
+          "title": "悬挂轻载和重载都不能提升",
+          "character_bigram_jaccard": 0.053
+        }
+      ]
+    },
+    "candidate_ordinal": 12
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-08",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-008",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "犁、耙与旋耕或割草时，怎样用限位杆套上的销孔控制机具横摆",
+    "summary": "图3-69的限位杆控制下拉杆及农具的横向摆动。销插套筒长孔时保留摆动余量，插前孔时固定。调长度时用后孔暂放销，转动螺纹套筒。犁或耙作业允许一定横摆，旋耕或割草时固定。未挂机具和拖车时，用链条锁住两根下拉杆，并将限位杆锁销插入圆孔，防止相互碰撞。",
+    "lookup_answer": "图3-69的限位杆控制下拉杆及农具的横向摆动。销插套筒长孔时保留摆动余量，插前孔时固定。调长度时用后孔暂放销，转动螺纹套筒。犁或耙作业允许一定横摆，旋耕或割草时固定。未挂机具和拖车时，用链条锁住两根下拉杆，并将限位杆锁销插入圆孔，防止相互碰撞。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限图3-69所示带长孔、前孔和调节用后孔的伸缩限位杆。此段未给横摆量的毫米值。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hitch-linkage"
+    ],
+    "lookup_terms": "限位杆、限位套筒、限位销、下拉杆＋横摆、长孔、前孔、后孔、圆孔、旋耕、割草",
+    "sample": "雷沃TD820的悬挂限位套有长孔、前孔和后孔，犁耕、旋耕以及卸下机具时怎么插销？",
+    "expected_terms": [
+      "长孔时保留摆动余量",
+      "插前孔时固定",
+      "后孔暂放销",
+      "插入圆孔"
+    ],
+    "pages": [
+      {
+        "page": 63,
+        "printed": "54",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=63",
+        "evidence_location": "第3.16.4.7节图3-69，限位套、销及按机具选择活动或固定",
+        "figure_ids": [
+          "3-69"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "long hole",
+          "front hole",
+          "threaded limit sleeve",
+          "rear hole",
+          "plough or harrow",
+          "rotary plough or mower",
+          "Fig. 3-69"
+        ],
+        "clip_pdf_points": [
+          52,
+          132,
+          545,
+          440
+        ],
+        "page_text_sha256": "4b8c0ccf7a6ff23d6d2ba9bb741539fe407bdd4f9beaf5cc37de28dd8c9a181b",
+        "page_grayscale_72dpi_sha256": "8132e9d0ac38b8d70888348f1cbf780221ee67f7cb00498a999d510952cb15d1",
+        "clip_normalized_text_sha256": "d042340f36e7ef4ceacbf3c5db3774bbb9b5843ad53d91aa02fd6bcad3a9e207",
+        "clip_grayscale_72dpi_sha256": "3f5382dae0090e37e8f7d573d2adee1fa2bc573cc2fddb8efaa066bb3fe3faae",
+        "evidence_spans": [
+          {
+            "evidence_location": "长孔活动、前孔固定、后孔调长时用",
+            "anchors": [
+              "long hole",
+              "front hole",
+              "threaded limit sleeve",
+              "rear hole"
+            ],
+            "clip_pdf_points": [
+              52,
+              132,
+              545,
+              311
+            ],
+            "clip_normalized_text_sha256": "6461a6dcbf58ca80b9fea7bbf6db031605cb22e2095884d0eb204e87d3bc088c",
+            "clip_grayscale_72dpi_sha256": "c4ab678261a83a1c9dc58262b50935968cac5068e6c218a38ed7f0701200e1a4"
+          },
+          {
+            "evidence_location": "犁耙和旋耕／割草配置及实际图题",
+            "anchors": [
+              "plough or harrow",
+              "rotary plough or mower",
+              "Fig. 3-69"
+            ],
+            "clip_pdf_points": [
+              52,
+              318,
+              545,
+              440
+            ],
+            "clip_normalized_text_sha256": "908cf895b9ab11ae533615a33e3ad3d4b0be6d0b22fccbf7cc25e9738f0a767c",
+            "clip_grayscale_72dpi_sha256": "b3503ab9195c34f9dfd99e44ec6e04b8f7c84fcf56e9e5ec83cc8fde2fdaf766"
+          }
+        ]
+      },
+      {
+        "page": 66,
+        "printed": "57",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=66",
+        "evidence_location": "第3.16.4节末注意事项第2项，未挂机具或拖车时的限位",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "link chain",
+          "round hole"
+        ],
+        "clip_pdf_points": [
+          52,
+          130,
+          545,
+          190
+        ],
+        "page_text_sha256": "6284c80ea7c773588abcc1e6c28c5dc1222177e79fd3c092216cb20c3b3b3cdd",
+        "page_grayscale_72dpi_sha256": "1636012fe9fb1d7b7915a493dbb2a5de1dcfdffb96dee922123e114386aedc1d",
+        "clip_normalized_text_sha256": "d3145a11e6bb352248e95223b221266c52c55b7973eab47e67bba27dfea8c472",
+        "clip_grayscale_72dpi_sha256": "2e3d4c465dc59bc17c446a73edc3153c5e6679ec2517ab9ea78e37c5688a1fa4",
+        "evidence_spans": [
+          {
+            "evidence_location": "链条及圆孔",
+            "anchors": [
+              "link chain",
+              "round hole"
+            ],
+            "clip_pdf_points": [
+              52,
+              130,
+              545,
+              190
+            ],
+            "clip_normalized_text_sha256": "d3145a11e6bb352248e95223b221266c52c55b7973eab47e67bba27dfea8c472",
+            "clip_grayscale_72dpi_sha256": "2e3d4c465dc59bc17c446a73edc3153c5e6679ec2517ab9ea78e37c5688a1fa4"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=63",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-006",
+        "KB-DF-G2-DEVONN-HY-003",
+        "KB2000-20261015-LVTD-021",
+        "KB2000-20261015-LVTB-025",
+        "KB2000-20261015-WDWF22-049",
+        "KB-YTO-LN2104-OM2018-053"
+      ],
+      "difference": "TD平台培训只列允许摆动或固定；本册区分长孔、前孔和调长时收销的后孔，并补充空挂时链条和圆孔。东方红近例的后孔用法及量值属于另一装置。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "限位杆",
+        "套筒",
+        "长孔",
+        "旋耕"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTX-025",
+          "title": "机具横向水平调整方法",
+          "character_bigram_jaccard": 0.062
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-024",
+          "title": "位控制的使用与限位块设定",
+          "character_bigram_jaccard": 0.059
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTB-025",
+          "title": "下拉杆限位杆摆动模式调整",
+          "character_bigram_jaccard": 0.059
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTD-001",
+          "title": "提升杆控制机构工作时人员避让",
+          "character_bigram_jaccard": 0.056
+        }
+      ]
+    },
+    "candidate_ordinal": 13
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-09",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-009",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "悬挂机具立柱多高时上拉杆接上、中、下哪个支座孔",
+    "summary": "图示上拉杆支座有三个孔，按机具立柱高度选。正文明确把不高于 510 mm 的情况列为下孔，不低于 610 mm 的情况列为上孔，两者之间通常选中孔。例如立柱高 560 mm 可先选中孔，再依机具实际情况调整。",
+    "lookup_answer": "图示上拉杆支座有三个孔，按机具立柱高度选。正文明确把不高于 510 mm 的情况列为下孔，不低于 610 mm 的情况列为上孔，两者之间通常选中孔。例如立柱高 560 mm 可先选中孔，再依机具实际情况调整。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限第3.16.4.6节三孔支架。这里量的是机具立柱高度。原册给出一般取法，并允许根据实际情况调整。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hitch-linkage"
+    ],
+    "lookup_terms": "上拉杆、上连杆、机具立柱、悬挂支座＋高度、选孔、上孔、中孔、下孔、510、610",
+    "sample": "雷沃TD954的悬挂犁立柱高560毫米，上拉杆应先接哪个支座孔？上下两个孔各按什么高度选？",
+    "expected_terms": [
+      "不高于 510 mm",
+      "不低于 610 mm",
+      "560 mm 可先选中孔"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "53",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=62",
+        "evidence_location": "第3.16.4.6节，上拉杆三孔支座和机具立柱高度",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "3 holes",
+          "post height",
+          "equal to or less than 510mm",
+          "middle hole",
+          "more than 610mm",
+          "upper hole",
+          "actual conditions"
+        ],
+        "clip_pdf_points": [
+          52,
+          526,
+          545,
+          617
+        ],
+        "page_text_sha256": "c251111cd45c740a732c993701176f8e734399725b52e6e33fb685e54a454dbd",
+        "page_grayscale_72dpi_sha256": "488045dcb7eed1ae076bf1007d1822c49bd468c9e27e236d3811f983aef1f46f",
+        "clip_normalized_text_sha256": "d4db0e57b7dc0cc2994393c560c01226337f09102495e741049583a2f88037fe",
+        "clip_grayscale_72dpi_sha256": "c520e429edf94812253ad3e4e568e195b2828391b3380e2a58e2b26414e0b899",
+        "evidence_spans": [
+          {
+            "evidence_location": "三孔及高度分段",
+            "anchors": [
+              "3 holes",
+              "post height",
+              "equal to or less than 510mm",
+              "middle hole",
+              "more than 610mm",
+              "upper hole",
+              "actual conditions"
+            ],
+            "clip_pdf_points": [
+              52,
+              526,
+              545,
+              617
+            ],
+            "clip_normalized_text_sha256": "d4db0e57b7dc0cc2994393c560c01226337f09102495e741049583a2f88037fe",
+            "clip_grayscale_72dpi_sha256": "c520e429edf94812253ad3e4e568e195b2828391b3380e2a58e2b26414e0b899"
+          }
+        ]
+      },
+      {
+        "page": 63,
+        "printed": "54",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=63",
+        "evidence_location": "承接第3.16.4.6节的图3-68上拉杆支座示意，图题截断，以前页正文定值",
+        "figure_ids": [
+          "3-68"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "Fig. 3-68"
+        ],
+        "clip_pdf_points": [
+          52,
+          98,
+          545,
+          127
+        ],
+        "page_text_sha256": "4b8c0ccf7a6ff23d6d2ba9bb741539fe407bdd4f9beaf5cc37de28dd8c9a181b",
+        "page_grayscale_72dpi_sha256": "8132e9d0ac38b8d70888348f1cbf780221ee67f7cb00498a999d510952cb15d1",
+        "clip_normalized_text_sha256": "63cbabeb083b088e62df55c2158713442badf1567947148043a337c4aa67e51a",
+        "clip_grayscale_72dpi_sha256": "b599f1ef7a38b888b51e73ba80038b23778257e910740c0dfa8b3a8cb30df19d",
+        "evidence_spans": [
+          {
+            "evidence_location": "原页实印图题",
+            "anchors": [
+              "Fig. 3-68"
+            ],
+            "clip_pdf_points": [
+              52,
+              98,
+              545,
+              127
+            ],
+            "clip_normalized_text_sha256": "63cbabeb083b088e62df55c2158713442badf1567947148043a337c4aa67e51a",
+            "clip_grayscale_72dpi_sha256": "b599f1ef7a38b888b51e73ba80038b23778257e910740c0dfa8b3a8cb30df19d"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=62",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-006",
+        "KB2000-20261015-LVTB-024",
+        "KB2000-20261015-LVP5000-030"
+      ],
+      "difference": "TB、P5000培训按工作模式或土壤阻力选孔，本册按机具立柱510、610 mm两条高度界线选孔。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "上拉杆",
+        "510",
+        "610",
+        "立柱"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTD-022",
+          "title": "悬挂架上拉杆与提升杆调平调整",
+          "character_bigram_jaccard": 0.1
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-030",
+          "title": "悬挂架限位杆与上拉杆的调整及孔位选择",
+          "character_bigram_jaccard": 0.088
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTX-003",
+          "title": "悬挂机构工作安全距离",
+          "character_bigram_jaccard": 0.074
+        },
+        {
+          "entry_id": "KB-LV-CN-M804-B-W201401123-II-S2R8",
+          "title": "悬挂右下拉杆球头垫圈松脱",
+          "character_bigram_jaccard": 0.069
+        }
+      ]
+    },
+    "source_caveat": "原文先把两个端点分别明确写为小于等于510和大于等于610，中孔另写between 510~610。本条按明确不等式解释端点；孔位仍以实装是否适配为条件。",
+    "candidate_ordinal": 14
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-10",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-010",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "悬挂犁调平后仍重耕或漏耕，耕幅调节器应怎样改变左右下悬挂点的相对位置",
+    "summary": "耕幅主要由犁本身的耕幅调节器调整。它改变左、右下悬挂点前后方向的相对位置。右下悬挂点前移时耕幅增加，反向调整则减小。调回合适的犁架位置，以免重耕或漏耕。",
+    "lookup_answer": "耕幅主要由犁本身的耕幅调节器调整。它改变左、右下悬挂点前后方向的相对位置。右下悬挂点前移时耕幅增加，反向调整则减小。调回合适的犁架位置，以免重耕或漏耕。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限第3.16.4.5节举例的带耕幅调节器的悬挂犁。调的是犁上左右下悬挂点相对的前后位置。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [],
+    "lookup_terms": "耕幅、犁幅、重耕、漏耕、犁耕宽度＋右下悬挂点、左下悬挂点、前移、犁架",
+    "sample": "雷沃TD900悬挂犁左右已调平，但要调大耕幅，右下悬挂点应前移还是后移？调的是哪一处？",
+    "expected_terms": [
+      "犁本身的耕幅调节器",
+      "右下悬挂点前移",
+      "耕幅增加"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "53",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=62",
+        "evidence_location": "第3.16.4.5节悬挂犁调整示例之耕幅段",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "tilling width adjuster",
+          "right lower suspension point is moved forward",
+          "width will be increased",
+          "repeated plough or missed plough"
+        ],
+        "clip_pdf_points": [
+          52,
+          129,
+          545,
+          265
+        ],
+        "page_text_sha256": "c251111cd45c740a732c993701176f8e734399725b52e6e33fb685e54a454dbd",
+        "page_grayscale_72dpi_sha256": "488045dcb7eed1ae076bf1007d1822c49bd468c9e27e236d3811f983aef1f46f",
+        "clip_normalized_text_sha256": "f31e1fe61664573a33a6390a2bc523080c66e09174f57a98e19b1a3e768dce80",
+        "clip_grayscale_72dpi_sha256": "8760c4ef831dacdd1a440acf276de7e36b1c1171975ff5b307ac0ae7d062f70b",
+        "evidence_spans": [
+          {
+            "evidence_location": "耕幅调节器、右下悬挂点的方向及重耕和漏耕",
+            "anchors": [
+              "tilling width adjuster",
+              "right lower suspension point is moved forward",
+              "width will be increased",
+              "repeated plough or missed plough"
+            ],
+            "clip_pdf_points": [
+              52,
+              129,
+              545,
+              265
+            ],
+            "clip_normalized_text_sha256": "f31e1fe61664573a33a6390a2bc523080c66e09174f57a98e19b1a3e768dce80",
+            "clip_grayscale_72dpi_sha256": "8760c4ef831dacdd1a440acf276de7e36b1c1171975ff5b307ac0ae7d062f70b"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=62",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-006",
+        "KB-DF-G2-DEVONN-HY-002",
+        "KB2000-20261015-LVTD-022"
+      ],
+      "difference": "TD平台培训涉及纵横调平。本册此段专讲犁的耕幅调节器以及右下悬挂点前移的效果。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "耕幅",
+        "右下悬挂点",
+        "前移"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LV-CN-M804-B-W201401123-II-S1R2",
+          "title": "充电调节器触点接触不良",
+          "character_bigram_jaccard": 0.051
+        },
+        {
+          "entry_id": "KB-LV-CN-M804-B-W201401123-II-S2R8",
+          "title": "悬挂右下拉杆球头垫圈松脱",
+          "character_bigram_jaccard": 0.05
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+          "title": "风扇皮带张力应怎样测量和调整",
+          "character_bigram_jaccard": 0.048
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTD-022",
+          "title": "悬挂架上拉杆与提升杆调平调整",
+          "character_bigram_jaccard": 0.048
+        }
+      ]
+    },
+    "candidate_ordinal": 15
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-11",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-011",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "选装驾驶室空调的制冷、暖风和单独通风怎样核对水阀与面板开关",
+    "summary": "单独通风时关闭发动机侧暖风器的进、出水开关，用面板中间的风速开关调自然风。制冷也要关闭这两个水开关，打开面板左端空调压缩机开关，用右侧温度开关调温、中间开关调风速。取暖时关闭压缩机，打开暖风器进、出水开关，让热水循环，再用中间开关调风速。",
+    "lookup_answer": "单独通风时关闭发动机侧暖风器的进、出水开关，用面板中间的风速开关调自然风。制冷也要关闭这两个水开关，打开面板左端空调压缩机开关，用右侧温度开关调温、中间开关调风速。取暖时关闭压缩机，打开暖风器进、出水开关，让热水循环，再用中间开关调风速。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限第3.15.10节选装双用途冷暖空调，须能对应图3-56、图3-57的驾驶室、左端压缩机开关、中部风速开关、右端温控开关及暖风器水路开关。只是核对运行设置。",
+    "component_ids": [
+      "cab"
+    ],
+    "part_ids": [
+      "cab-ac-compressor"
+    ],
+    "lookup_terms": "驾驶室空调、暖风器、压缩机开关、只通风＋进水、出水、自然风、制冷、取暖、面板",
+    "sample": "雷沃TD1000装着图3-57的空调面板，夏天制冷和冬天取暖时，暖风器水阀、压缩机和风速开关各放哪？",
+    "expected_terms": [
+      "关闭这两个水开关",
+      "左端空调压缩机开关",
+      "关闭压缩机",
+      "让热水循环"
+    ],
+    "pages": [
+      {
+        "page": 54,
+        "printed": "45",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=54",
+        "evidence_location": "第3.15.10.1至3.15.10.2节及图3-56、3-57，通风与制冷",
+        "figure_ids": [
+          "3-56",
+          "3-57"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "optional",
+          "Separate ventilation control",
+          "water inlet and outlet switch",
+          "natural wind",
+          "Fig. 3-56",
+          "compressor switch",
+          "leftmost",
+          "right side",
+          "middle",
+          "Fig. 3-57"
+        ],
+        "clip_pdf_points": [
+          52,
+          275,
+          545,
+          690
+        ],
+        "page_text_sha256": "41c5c38e40edd3765f7a6584bc28dd2653c850af8cb63811e8a4e56643c18161",
+        "page_grayscale_72dpi_sha256": "9cd866f75b0afeff61ab90c19717c4e26cd51f6c7cfe76fb631d9de3b2c11230",
+        "clip_normalized_text_sha256": "859a408b7e537c7c105cd5a2caa82b2cfebe699573e7ed4faf2a99c1a2b82570",
+        "clip_grayscale_72dpi_sha256": "ade021d2518272747acc5cc619f886694faca1cb9bdc62b54bfaa3c34e3249d7",
+        "evidence_spans": [
+          {
+            "evidence_location": "选装冷暖空调及通风设置",
+            "anchors": [
+              "optional",
+              "Separate ventilation control",
+              "water inlet and outlet switch",
+              "natural wind",
+              "Fig. 3-56"
+            ],
+            "clip_pdf_points": [
+              52,
+              275,
+              545,
+              479
+            ],
+            "clip_normalized_text_sha256": "b542049c69298559ac6720d952d1f7389dc846142712251c1c881da77623cf60",
+            "clip_grayscale_72dpi_sha256": "892de1754015060cecdbdf5538e2216fb21df7c039287e874bb6dc85c4eb4e82"
+          },
+          {
+            "evidence_location": "制冷、水开关和面板三个位置",
+            "anchors": [
+              "compressor switch",
+              "leftmost",
+              "right side",
+              "middle",
+              "Fig. 3-57"
+            ],
+            "clip_pdf_points": [
+              52,
+              508,
+              545,
+              690
+            ],
+            "clip_normalized_text_sha256": "501d57d70e41c83557b56a4cc732561e3ff6bf077af9cadcd307562587f9e545",
+            "clip_grayscale_72dpi_sha256": "3388f35b21315dd577a5d8fae96b21c50ab4fb0f718d51532e2737b0ea7e9a23"
+          }
+        ]
+      },
+      {
+        "page": 55,
+        "printed": "46",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=55",
+        "evidence_location": "第3.15.10.3节，暖风器水路及压缩机开关",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "Air heater control",
+          "Turn off compressor switch",
+          "Turn on water inlet and outlet switch",
+          "middle"
+        ],
+        "clip_pdf_points": [
+          52,
+          61,
+          545,
+          197
+        ],
+        "page_text_sha256": "cd2faf9bdf832f962351d882b9d324da608485cd8d55fde48d7eb1a08e9c35d4",
+        "page_grayscale_72dpi_sha256": "0f47f6372e28bac01da6266b0db1a193e77c822169e68db78c5d8eb9c12dfff3",
+        "clip_normalized_text_sha256": "49ffa325f2cb91d52080728b14e06725c8991655065ebeee5f81589176d58700",
+        "clip_grayscale_72dpi_sha256": "f6ac27717bb60bfb16c5e8b3e8416b8195919da7568ad8ba65f77817cdf72a29",
+        "evidence_spans": [
+          {
+            "evidence_location": "暖风及风速",
+            "anchors": [
+              "Air heater control",
+              "Turn off compressor switch",
+              "Turn on water inlet and outlet switch",
+              "middle"
+            ],
+            "clip_pdf_points": [
+              52,
+              61,
+              545,
+              197
+            ],
+            "clip_normalized_text_sha256": "49ffa325f2cb91d52080728b14e06725c8991655065ebeee5f81589176d58700",
+            "clip_grayscale_72dpi_sha256": "f6ac27717bb60bfb16c5e8b3e8416b8195919da7568ad8ba65f77817cdf72a29"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=54",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB2000-20261015-LVTD-014",
+        "KB2000-20261015-LVTD-015",
+        "KB2000-20261015-LVP5000-015",
+        "KB2000-20261015-LVP5000-016"
+      ],
+      "difference": "TD培训面板以温控旋钮转到蓝区启动压缩机；本册图3-57左端有独立的压缩机开关、右端另有温控开关。P5000的通风取暖控制说明也不同，不能仅按系列名套用。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "暖风器",
+        "自然风",
+        "压缩机",
+        "进水"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTD-014",
+          "title": "驾驶室空调制冷操作方法",
+          "character_bigram_jaccard": 0.156
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTB-039",
+          "title": "驾驶室空调滤芯拆卸与清洁",
+          "character_bigram_jaccard": 0.118
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-016",
+          "title": "选装空调暖风与独立通风操作",
+          "character_bigram_jaccard": 0.114
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTX-016",
+          "title": "驾驶室右侧操纵台翘板开关功能与操作",
+          "character_bigram_jaccard": 0.103
+        }
+      ]
+    },
+    "candidate_ordinal": 16
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-12",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "分箱复装时，发动机接变速箱与变速箱接后桥两组紧固件的规定力矩各是多少",
+    "summary": "用扭矩扳手，按连接位置和螺纹规格读表11-2。发动机与变速箱壳的 10.9 级螺栓，M10 为 58～71 N·m，M12 为 105～128 N·m，M16 为 247～290 N·m。变速箱与后桥壳的 10 级 Spiralock 锁紧螺母，M12×1.5 为 130～150 N·m，M16×1.5 为 337～412 N·m。",
+    "lookup_answer": "用扭矩扳手，按连接位置和螺纹规格读表11-2。发动机与变速箱壳的 10.9 级螺栓，M10 为 58～71 N·m，M12 为 105～128 N·m，M16 为 247～290 N·m。变速箱与后桥壳的 10 级 Spiralock 锁紧螺母，M12×1.5 为 130～150 N·m，M16×1.5 为 337～412 N·m。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限表11-2所列五种机体连接紧固件，须同时核对安装界面、螺纹直径、螺距及强度等级。未列紧固件要查对应位置的资料。",
+    "component_ids": [
+      "engine",
+      "transmission"
+    ],
+    "part_ids": [],
+    "lookup_terms": "分箱、发动机与变速箱、变速箱壳、后桥壳、Spiralock＋紧固力矩、扭矩、M12、M16、螺母",
+    "sample": "雷沃TD904分箱复装，发动机接变速箱的M12螺栓和变速箱接后桥的M12×1.5锁紧螺母各用多少扭矩？同表其他规格是多少？",
+    "expected_terms": [
+      "扭矩扳手",
+      "105～128 N·m",
+      "130～150 N·m",
+      "337～412 N·m"
+    ],
+    "pages": [
+      {
+        "page": 144,
+        "printed": "135",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=144",
+        "evidence_location": "表11-2表头和前五行，发动机至变速箱壳、变速箱至后桥壳",
+        "figure_ids": [],
+        "table_ids": [
+          "11-2"
+        ],
+        "anchors": [
+          "Table 11-2",
+          "Thread specification",
+          "N·m",
+          "connecting engine to gearbox",
+          "M10-10.9",
+          "58~71",
+          "M12-10.9",
+          "105~128",
+          "M16-10.9",
+          "247~290",
+          "Spiralock nut",
+          "rear axle casing",
+          "M12×1.5-10",
+          "130~150",
+          "M16×1.5-10",
+          "337~412"
+        ],
+        "clip_pdf_points": [
+          52,
+          83,
+          545,
+          345
+        ],
+        "page_text_sha256": "8bc4916abd8765099336cabb8c818b49c6e71a9ed470f33dde3dbfdcd42e8cb7",
+        "page_grayscale_72dpi_sha256": "1b3bd947b71fed3cbeda84fad812f4bb087088bdb16b900d0f5bb4653b142764",
+        "clip_normalized_text_sha256": "1a27755a6545063c2b3f675fbeba635d576468aa92835045e93f0d76c4d0d65e",
+        "clip_grayscale_72dpi_sha256": "eca3187c234ecfc31dbe53efa9275ca94d375138af0b021fd61d066b17031ace",
+        "evidence_spans": [
+          {
+            "evidence_location": "表号、连接位置及紧固力矩单位",
+            "anchors": [
+              "Table 11-2",
+              "Thread specification",
+              "N·m"
+            ],
+            "clip_pdf_points": [
+              52,
+              83,
+              545,
+              143
+            ],
+            "clip_normalized_text_sha256": "b4a8d0e26536dc14a0288d8d8b2fd440f9109b6b481c3320f0d779c7de0c1c9d",
+            "clip_grayscale_72dpi_sha256": "372f9e1aa33013220a902a7f3a84e7bdba06573b76cb4427f6409c407cf1399a"
+          },
+          {
+            "evidence_location": "发动机与变速箱壳，M10",
+            "anchors": [
+              "connecting engine to gearbox",
+              "M10-10.9",
+              "58~71"
+            ],
+            "clip_pdf_points": [
+              52,
+              144,
+              545,
+              185
+            ],
+            "clip_normalized_text_sha256": "cdb596b8f7d779f51aff2621ba1bb37557fa552a73288cd399656ec80885487d",
+            "clip_grayscale_72dpi_sha256": "4ecba7bbd5d736ccb936e955307b0048135bf1f06b4e1e5cdf9a89780b2cf05a"
+          },
+          {
+            "evidence_location": "同一界面M12",
+            "anchors": [
+              "M12-10.9",
+              "105~128"
+            ],
+            "clip_pdf_points": [
+              52,
+              185,
+              545,
+              223
+            ],
+            "clip_normalized_text_sha256": "492018f649079ab4ec44b0a3c2af5ef83f5a64268a8c9fbd366af458dac94d8a",
+            "clip_grayscale_72dpi_sha256": "b46ad503b05c894910e4943061e7383e2439457fa556e586ab48db0329bec181"
+          },
+          {
+            "evidence_location": "同一界面M16",
+            "anchors": [
+              "M16-10.9",
+              "247~290"
+            ],
+            "clip_pdf_points": [
+              52,
+              224,
+              545,
+              265
+            ],
+            "clip_normalized_text_sha256": "a25587a127c14b4ae2949c43d2e9a59460b81aada910b12528fdf79224f8bd16",
+            "clip_grayscale_72dpi_sha256": "8969a38909494d1aacaf7890becbb771b3430a67b1117a2ec7dfa0b6f79f943b"
+          },
+          {
+            "evidence_location": "变速箱与后桥M12细牙锁紧螺母",
+            "anchors": [
+              "Spiralock nut",
+              "rear axle casing",
+              "M12×1.5-10",
+              "130~150"
+            ],
+            "clip_pdf_points": [
+              52,
+              266,
+              545,
+              305
+            ],
+            "clip_normalized_text_sha256": "607891211d5d9638052f47e447d53a91cba8f5cb54edeec8f46f5fd6db4a7cf4",
+            "clip_grayscale_72dpi_sha256": "ac4dad862a30d7b741a55a2bb254214688c87ae915ee2d9c3ebd0ed24b4bb741"
+          },
+          {
+            "evidence_location": "同一界面M16细牙锁紧螺母",
+            "anchors": [
+              "Spiralock nut",
+              "M16×1.5-10",
+              "337~412"
+            ],
+            "clip_pdf_points": [
+              52,
+              306,
+              545,
+              345
+            ],
+            "clip_normalized_text_sha256": "1ac91117400d13732c9f9781d194b9cd584e9268b0804c4c496b0038694fea2c",
+            "clip_grayscale_72dpi_sha256": "537dc956b74b2c3d8f69dd32bbdc0f09d803385be92e7adea503b8e998286388"
+          }
+        ]
+      },
+      {
+        "page": 145,
+        "printed": "136",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=145",
+        "evidence_location": "表11-2后注，主紧固件必须用扭矩扳手",
+        "figure_ids": [],
+        "table_ids": [
+          "11-2"
+        ],
+        "anchors": [
+          "use torque wrench"
+        ],
+        "clip_pdf_points": [
+          52,
+          66,
+          545,
+          87
+        ],
+        "page_text_sha256": "41a29a77b153ab0ea1eb2c393b3817ca7b6675e3c85d04d7215d5373fa14c59b",
+        "page_grayscale_72dpi_sha256": "924ebc0e19684753e7b97bd55b60d8e69feb537c239f725271bafcedf800ec69",
+        "clip_normalized_text_sha256": "44e56b6bf5fb5e138d2ba99f12f6662e9321dab7e76214b7542cf7adb0c3a5fa",
+        "clip_grayscale_72dpi_sha256": "dba74e38d7a498fb869d95e2cf1c0584f91285360ca1a6a2cf6eea527bccf27d",
+        "evidence_spans": [
+          {
+            "evidence_location": "表后注",
+            "anchors": [
+              "use torque wrench"
+            ],
+            "clip_pdf_points": [
+              52,
+              66,
+              545,
+              87
+            ],
+            "clip_normalized_text_sha256": "44e56b6bf5fb5e138d2ba99f12f6662e9321dab7e76214b7542cf7adb0c3a5fa",
+            "clip_grayscale_72dpi_sha256": "dba74e38d7a498fb869d95e2cf1c0584f91285360ca1a6a2cf6eea527bccf27d"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=144",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-030"
+      ],
+      "difference": "现有扭矩条目为后桥主动锥齿轮轴承或锁紧螺母；本条用同一张表的五行合答分箱复装的两个机体结合面。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "变速箱",
+        "后桥",
+        "105",
+        "337"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTD-031",
+          "title": "变速箱与后桥油位检查",
+          "character_bigram_jaccard": 0.114
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTD-032",
+          "title": "变速箱与后桥齿轮油更换步骤",
+          "character_bigram_jaccard": 0.105
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTB-033",
+          "title": "变速箱与后桥油位检查方法及周期",
+          "character_bigram_jaccard": 0.1
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTB-034",
+          "title": "变速箱与后桥传动油液更换步骤及周期",
+          "character_bigram_jaccard": 0.095
+        }
+      ]
+    },
+    "candidate_ordinal": 17
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-13",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-013",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "动力输出轴和轴头的两种骨架油封怎样按安装位置、规格和数量配件",
+    "summary": "表11-3分别列出两个位置。动力输出轴一行的油封为 SG60×90×12，标准栏为 JB2600，每台套 2 件。动力输出轴轴头一行的油封为 FB70×90×10D，标准栏为 GB/T 9877.1，每台套也是 2 件。两种油封的外径标记同为 90，订件时还要核对安装位置、型号前后缀和其余尺寸。",
+    "lookup_answer": "表11-3分别列出两个位置。动力输出轴一行的油封为 SG60×90×12，标准栏为 JB2600，每台套 2 件。动力输出轴轴头一行的油封为 FB70×90×10D，标准栏为 GB/T 9877.1，每台套也是 2 件。两种油封的外径标记同为 90，订件时还要核对安装位置、型号前后缀和其余尺寸。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限本册表11-3中这两个安装位置及相符的动力输出轴总成。每台套为表列件数，不能据此推断一个安装点叠装两只。",
+    "component_ids": [
+      "pto"
+    ],
+    "part_ids": [
+      "pto-shaft"
+    ],
+    "lookup_terms": "动力输出轴、PTO、轴头＋油封、骨架油封、SG60、FB70、规格、订件、替换",
+    "sample": "雷沃TD854的动力输出轴和轴头是不是同一只油封？SG60×90×12和FB70×90×10D分别对应哪里，每台套几件？",
+    "expected_terms": [
+      "SG60×90×12",
+      "FB70×90×10D",
+      "GB/T 9877.1",
+      "每台套也是 2 件"
+    ],
+    "pages": [
+      {
+        "page": 145,
+        "printed": "136",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=145",
+        "evidence_location": "表11-3，动力输出轴及动力输出轴头两行",
+        "figure_ids": [],
+        "table_ids": [
+          "11-3"
+        ],
+        "anchors": [
+          "Table 11-3",
+          "Mounting position",
+          "Piece/set",
+          "PTO shaft",
+          "SG60×90×12",
+          "JB2600",
+          "head of PTO shaft",
+          "FB70×90×10D",
+          "GB/T 9877.1"
+        ],
+        "clip_pdf_points": [
+          52,
+          173,
+          545,
+          496
+        ],
+        "page_text_sha256": "41a29a77b153ab0ea1eb2c393b3817ca7b6675e3c85d04d7215d5373fa14c59b",
+        "page_grayscale_72dpi_sha256": "924ebc0e19684753e7b97bd55b60d8e69feb537c239f725271bafcedf800ec69",
+        "clip_normalized_text_sha256": "0e9a9ddd02398574a5c3dd977981ce3b56d9e013c9d57b8f2288ff318a3b0799",
+        "clip_grayscale_72dpi_sha256": "5880cfec059e220eed64645c4a04b64aad1ec922f1c1b56a4f40f7738b7d1e2f",
+        "evidence_spans": [
+          {
+            "evidence_location": "表题、部位、规格、标准及台套数量列",
+            "anchors": [
+              "Table 11-3",
+              "Mounting position",
+              "Piece/set"
+            ],
+            "clip_pdf_points": [
+              52,
+              173,
+              545,
+              210
+            ],
+            "clip_normalized_text_sha256": "7e88fd0ae72d8f21d018bb6dcd267b3c4d17350195436c51e1cfe2b9e4ae0f86",
+            "clip_grayscale_72dpi_sha256": "5ff5f9d0ebb0e5d0a8a68adfcb7f6c1171df13dbc696e5e6cd8640e3e3fdd9e5"
+          },
+          {
+            "evidence_location": "动力输出轴油封行",
+            "anchors": [
+              "PTO shaft",
+              "SG60×90×12",
+              "JB2600"
+            ],
+            "clip_pdf_points": [
+              52,
+              251,
+              545,
+              272
+            ],
+            "clip_normalized_text_sha256": "73a8d767fd45ac21c773817b47457278c339559ebcff555d616b58535c523710",
+            "clip_grayscale_72dpi_sha256": "194d85015ec61bdf56e5b644068455753f424116153a45670cad0d0f171963e8"
+          },
+          {
+            "evidence_location": "动力输出轴头油封行",
+            "anchors": [
+              "head of PTO shaft",
+              "FB70×90×10D",
+              "GB/T 9877.1"
+            ],
+            "clip_pdf_points": [
+              52,
+              476,
+              545,
+              496
+            ],
+            "clip_normalized_text_sha256": "062770305a12bac59c855ad22707aba058d7b98fe3d5d152043dbbbe14df6413",
+            "clip_grayscale_72dpi_sha256": "a7fec48f7612a8c41adf762511e814f41103f79fb9fab37d18ef9ec032c952eb"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=145",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-008"
+      ],
+      "difference": "近例给动力输出轴花键与转速，本表分别定位轴与轴头的油封，两个位置合在一个备件问题中。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "SG60×90×12",
+        "FB70×90×10D"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTX-020",
+          "title": "机具配套与动力输出轴选择要求",
+          "character_bigram_jaccard": 0.108
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-023",
+          "title": "PTO动力输出轴启动与换挡联锁要求",
+          "character_bigram_jaccard": 0.1
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTX-022",
+          "title": "动力输出轴与万向节传动轴工作夹角限制",
+          "character_bigram_jaccard": 0.098
+        },
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-004",
+          "title": "分离主离合时动力输出轴也停，或踩到底仍不停",
+          "character_bigram_jaccard": 0.093
+        }
+      ]
+    },
+    "candidate_ordinal": 18
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-14",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-014",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "更换双作用离合器轴承时，主分离轴承座和副离合器轴承座分别配哪只轴承",
+    "summary": "表11-4的两行均列角接触球轴承。主离合器分离轴承座配 996712，标准栏写 Special（专用），每台套 1 件。副离合器轴承座配 7016AC，标准栏写 GB/T 292，每台套 1 件。订件时应先分清主、副轴承座。",
+    "lookup_answer": "表11-4的两行均列角接触球轴承。主离合器分离轴承座配 996712，标准栏写 Special（专用），每台套 1 件。副离合器轴承座配 7016AC，标准栏写 GB/T 292，每台套 1 件。订件时应先分清主、副轴承座。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限本版双作用离合器及附表所指的主分离轴承座、副离合器轴承座。Special 是原册标准栏内容，本表没有给代用轴承编号。",
+    "component_ids": [
+      "transmission",
+      "pto"
+    ],
+    "part_ids": [
+      "clutch-release",
+      "pto-clutch"
+    ],
+    "lookup_terms": "主离合器、副离合器、分离轴承、轴承座＋型号、角接触、7016AC、996712、订件",
+    "sample": "雷沃TD1004要备主分离轴承和副离合器轴承，7016AC是给哪个座的？另一只是什么型号，表里各列几个？",
+    "expected_terms": [
+      "996712",
+      "Special",
+      "7016AC",
+      "GB/T 292",
+      "每台套 1 件"
+    ],
+    "pages": [
+      {
+        "page": 145,
+        "printed": "136",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=145",
+        "evidence_location": "表11-4标题及滚动轴承字段",
+        "figure_ids": [],
+        "table_ids": [
+          "11-4"
+        ],
+        "anchors": [
+          "Table 11-4",
+          "Mounting position",
+          "Bearing name",
+          "Model"
+        ],
+        "clip_pdf_points": [
+          52,
+          500,
+          545,
+          565
+        ],
+        "page_text_sha256": "41a29a77b153ab0ea1eb2c393b3817ca7b6675e3c85d04d7215d5373fa14c59b",
+        "page_grayscale_72dpi_sha256": "924ebc0e19684753e7b97bd55b60d8e69feb537c239f725271bafcedf800ec69",
+        "clip_normalized_text_sha256": "076c46078e8993915c40725c9b95f3eb25dd04a42619b25d20a701025c9a7573",
+        "clip_grayscale_72dpi_sha256": "fa8befadecf0d923657bb52eb58cb01c7109043380e9a20520147c081a879ab6",
+        "evidence_spans": [
+          {
+            "evidence_location": "表题、安装位置、轴承型式和型号",
+            "anchors": [
+              "Table 11-4",
+              "Mounting position",
+              "Bearing name",
+              "Model"
+            ],
+            "clip_pdf_points": [
+              52,
+              500,
+              545,
+              565
+            ],
+            "clip_normalized_text_sha256": "076c46078e8993915c40725c9b95f3eb25dd04a42619b25d20a701025c9a7573",
+            "clip_grayscale_72dpi_sha256": "fa8befadecf0d923657bb52eb58cb01c7109043380e9a20520147c081a879ab6"
+          }
+        ]
+      },
+      {
+        "page": 146,
+        "printed": "137",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=146",
+        "evidence_location": "表11-4续表，副离合器轴承座、主分离轴承座相邻两行",
+        "figure_ids": [],
+        "table_ids": [
+          "11-4"
+        ],
+        "anchors": [
+          "Auxiliary clutch bearing carrier",
+          "Angle contact ball",
+          "7016AC",
+          "GB/T 292",
+          "Main clutch release bearing block",
+          "996712",
+          "Special"
+        ],
+        "clip_pdf_points": [
+          52,
+          605,
+          545,
+          650
+        ],
+        "page_text_sha256": "2ab4664918924ef3e87f26955b686a62bf3193402ef0305c042533206c2d8387",
+        "page_grayscale_72dpi_sha256": "dc5bcff0c35e0250942c22a5908c014675193d9aea40be27b391816d12bfb7b1",
+        "clip_normalized_text_sha256": "4f4e4231d454f263306a71db95922cae9344e44b63c6ad6cfa98cc805199896b",
+        "clip_grayscale_72dpi_sha256": "6d064a74fda265ac63f4b7adb5cbdb38a949b08b9e0a7b2ae345ae8df4e5b0bf",
+        "evidence_spans": [
+          {
+            "evidence_location": "副离合器轴承座",
+            "anchors": [
+              "Auxiliary clutch bearing carrier",
+              "Angle contact ball",
+              "7016AC",
+              "GB/T 292"
+            ],
+            "clip_pdf_points": [
+              52,
+              605,
+              545,
+              629
+            ],
+            "clip_normalized_text_sha256": "6b1e2c982e86c5b98bb1f9e678fe1dfa31841cb9eedb7cbed3ccd42e28b17f33",
+            "clip_grayscale_72dpi_sha256": "b038b65328dabcc2af3353bcdb37bad6c4919e9b57a4c0b728106878f383865b"
+          },
+          {
+            "evidence_location": "主离合器分离轴承座",
+            "anchors": [
+              "Main clutch release bearing block",
+              "996712",
+              "Special"
+            ],
+            "clip_pdf_points": [
+              52,
+              629,
+              545,
+              650
+            ],
+            "clip_normalized_text_sha256": "509e536bfefcb2105ea70771d9eb0e01d8252b09915334936cc086bdd1b715b7",
+            "clip_grayscale_72dpi_sha256": "555ebb7826af61b9de2306e8fcf0474198c785a54458cbb272248247bb3b9237"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=145",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-024",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-025",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-026"
+      ],
+      "difference": "既有主副离合器条目核对自由行程、杠杆齐平等调整值；本表辨识主、副位置的备件型号与专用标记。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "996712",
+        "7016AC"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-PM-008",
+          "title": "离合器积油怎样定期排出，保养离合器轴承时润滑脂用在哪里",
+          "character_bigram_jaccard": 0.119
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-027",
+          "title": "主副离合器摇臂轴怎样润滑",
+          "character_bigram_jaccard": 0.094
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-002",
+          "title": "离合器分离不彻底、挂挡响的检查",
+          "character_bigram_jaccard": 0.088
+        },
+        {
+          "entry_id": "LV-TG-005",
+          "title": "离合器打滑、分离不彻底与起步抖动",
+          "character_bigram_jaccard": 0.086
+        }
+      ]
+    },
+    "candidate_ordinal": 19
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-15",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-015",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "制动泵三个位置和制动活塞的O形圈怎样按规格、件号配备",
+    "summary": "表11-5把制动泵的堵头、阀杆和出油管接头分别列为 20×2.65G、25×3.55G、30×3.55G，三行标准均为 GB/T 3452.1，各列每台套 2 件。制动活塞密封圈另列两行，260×3.55G 对应 FT800.43.149，300×3.55G 对应 FT800.43.150，也各列每台套 2 件。该表没有把两条活塞件号分配到左右侧或内外槽。",
+    "lookup_answer": "表11-5把制动泵的堵头、阀杆和出油管接头分别列为 20×2.65G、25×3.55G、30×3.55G，三行标准均为 GB/T 3452.1，各列每台套 2 件。制动活塞密封圈另列两行，260×3.55G 对应 FT800.43.149，300×3.55G 对应 FT800.43.150，也各列每台套 2 件。该表没有把两条活塞件号分配到左右侧或内外槽。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限本册液压制动泵和制动活塞表列安装位置。保留原表的G后缀，活塞圈按件号及实装槽位核对。",
+    "component_ids": [
+      "brakes"
+    ],
+    "part_ids": [
+      "brake-valve",
+      "brake-piston-seal"
+    ],
+    "lookup_terms": "制动泵、制动活塞密封圈、脚制动、制动活塞＋O形圈、堵头、阀杆、出油管接头、规格、FT800",
+    "sample": "雷沃TD950要订制动泵和制动活塞密封圈。堵头、阀杆和出油管接头各是什么规格？活塞上两行FT800件号怎样区分？",
+    "expected_terms": [
+      "20×2.65G",
+      "25×3.55G",
+      "30×3.55G",
+      "FT800.43.149",
+      "FT800.43.150"
+    ],
+    "pages": [
+      {
+        "page": 147,
+        "printed": "138",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=147",
+        "evidence_location": "表11-5，制动泵堵头、阀杆、出油管接头及两个制动活塞圈位置",
+        "figure_ids": [],
+        "table_ids": [
+          "11-5"
+        ],
+        "anchors": [
+          "Table 11-5",
+          "Specification",
+          "Piece/set",
+          "Brake pump plug",
+          "20×2.65G",
+          "GB/T 3452.1",
+          "Brake pump valve stem",
+          "25×3.55G",
+          "Oil outlet pipe fitting of brake pump",
+          "30×3.55G",
+          "Brake piston",
+          "260×3.55G",
+          "FT800.43.149",
+          "300×3.55G",
+          "FT800.43.150"
+        ],
+        "clip_pdf_points": [
+          52,
+          199,
+          545,
+          759
+        ],
+        "page_text_sha256": "b499cf1aebcaa19e589dcdd103e590d98121d453880ea767e1cdfe8628a4e371",
+        "page_grayscale_72dpi_sha256": "929a53682bb19daacde62438f4ece75fb90d01fe66d6303cdbbe073b6380fac9",
+        "clip_normalized_text_sha256": "3f85afea0eda2a6f8a4f420f328698375be85d056568b7b8ea6e20cc51ea93f7",
+        "clip_grayscale_72dpi_sha256": "e4c3d21555f655837a0f197a081e2297fe64c34a92046dd8a7878e0fa26308cd",
+        "evidence_spans": [
+          {
+            "evidence_location": "表题与尺寸、编号及台套数量列",
+            "anchors": [
+              "Table 11-5",
+              "Specification",
+              "Piece/set"
+            ],
+            "clip_pdf_points": [
+              52,
+              199,
+              545,
+              238
+            ],
+            "clip_normalized_text_sha256": "fe92579e4a7d79ecbde583899debabcdcaad57bc5666d3def1cb22c79898a603",
+            "clip_grayscale_72dpi_sha256": "86f7dd151fcba58d69fac45edde29342393791ffdb3da6212e00a0a642df475f"
+          },
+          {
+            "evidence_location": "制动泵堵头",
+            "anchors": [
+              "Brake pump plug",
+              "20×2.65G",
+              "GB/T 3452.1"
+            ],
+            "clip_pdf_points": [
+              52,
+              468,
+              545,
+              487
+            ],
+            "clip_normalized_text_sha256": "a101b6b0ee3844ff43dfbe8fad5dbc58688793d438442a01082d626dbba0ecb3",
+            "clip_grayscale_72dpi_sha256": "e2979dccefcd6f6eacddaf1e7d8137c411153aff8d6aefa3b3be45f1ecad188e"
+          },
+          {
+            "evidence_location": "制动泵阀杆",
+            "anchors": [
+              "Brake pump valve stem",
+              "25×3.55G"
+            ],
+            "clip_pdf_points": [
+              52,
+              557,
+              545,
+              578
+            ],
+            "clip_normalized_text_sha256": "378ba325655ce2afbd13deebf5f233b554906046821eb746766e411755219937",
+            "clip_grayscale_72dpi_sha256": "afdc8b872c89ce82b22bd682a8d5028f42aefa87aa7bbb3ac493397cbdaade13"
+          },
+          {
+            "evidence_location": "制动泵出油管接头",
+            "anchors": [
+              "Oil outlet pipe fitting of brake pump",
+              "30×3.55G"
+            ],
+            "clip_pdf_points": [
+              52,
+              580,
+              545,
+              601
+            ],
+            "clip_normalized_text_sha256": "fd58b189a54755a43abf26877aaf5fd055ff2113a9856f0a53a23e8a607130bc",
+            "clip_grayscale_72dpi_sha256": "5b4c942d4475820ce0a7853774e06916b23e098e9177eec49c4a7afa68be0bbd"
+          },
+          {
+            "evidence_location": "制动活塞第一件号",
+            "anchors": [
+              "Brake piston",
+              "260×3.55G",
+              "FT800.43.149"
+            ],
+            "clip_pdf_points": [
+              52,
+              716,
+              545,
+              737
+            ],
+            "clip_normalized_text_sha256": "9d9ed58e71e1f39096257777e0945c4ad720413a79e8ac8cdca7b7de7d4d47e8",
+            "clip_grayscale_72dpi_sha256": "52f48cf6e19b4f6564515d8beac6062ea8a38b1407e4a1404217cb9848ecd275"
+          },
+          {
+            "evidence_location": "制动活塞第二件号",
+            "anchors": [
+              "Brake piston",
+              "300×3.55G",
+              "FT800.43.150"
+            ],
+            "clip_pdf_points": [
+              52,
+              738,
+              545,
+              759
+            ],
+            "clip_normalized_text_sha256": "1fe524f8fc7ff38a6e485b9792918a177406fc1e8c47824a66bc51f4da870784",
+            "clip_grayscale_72dpi_sha256": "4c0b920b5f218a1fea5f30e18a87e3d742d8182da72826fc083874e67170e619"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=147",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-012",
+        "KB-LOVOL-TD-TL2-SM-02-EN-MT-023"
+      ],
+      "difference": "已有记录为制动不灵和制动管路排气后的检查。一个备件问题合并同表全部与制动泵、制动活塞相关的五行。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "FT800.43.149",
+        "FT800.43.150"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LV-CN-M754-B-W2010-293-II-S2R10",
+          "title": "分配器 O 形圈损坏漏油",
+          "character_bigram_jaccard": 0.067
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-MD-005",
+          "title": "后桥主动锥齿轮的前进、倒挡接触印痕各看哪一面，位置和高度怎样判",
+          "character_bigram_jaccard": 0.062
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-023",
+          "title": "拆过制动管或调整左右制动同步后怎样验收",
+          "character_bigram_jaccard": 0.053
+        },
+        {
+          "entry_id": "KB2000-20261015-LVP5000-001",
+          "title": "乘坐位置限制",
+          "character_bigram_jaccard": 0.037
+        }
+      ]
+    },
+    "candidate_ordinal": 20
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-16",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "后轮距从1608毫米改到别的档位，还能装后配重吗，拆带配重的后轮先拆什么",
+    "summary": "图3-36所示有级后轮距通过轮辐、轮毂和轮辋的不同连接位置调整。该图注明，后轮距从 1608 mm 改为其他值后不能使用后配重。第3.13.1节还要求，拆整只带配重的后轮前先从后轮上卸下配重，以免失稳。",
+    "lookup_answer": "图3-36所示有级后轮距通过轮辐、轮毂和轮辋的不同连接位置调整。该图注明，后轮距从 1608 mm 改为其他值后不能使用后配重。第3.13.1节还要求，拆整只带配重的后轮前先从后轮上卸下配重，以免失稳。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。1608 mm 的限制仅对应第3.11.2节有级调节后轮距，不扩展到第3.11.3节无级调节车轮。后轮配重与前配重用途不同。",
+    "component_ids": [
+      "chassis"
+    ],
+    "part_ids": [
+      "tyre",
+      "wheel-rim"
+    ],
+    "lookup_terms": "后轮距、后轮轮距、后配重、后轮配重＋1608、调宽、拆后轮、有级、无级、轮辋",
+    "sample": "雷沃TD804后轮是图3-36的有级轮距，从1608毫米改宽还能装后配重吗？拆带配重的后轮先卸什么？",
+    "expected_terms": [
+      "1608 mm",
+      "不能使用后配重",
+      "先从后轮上卸下配重"
+    ],
+    "pages": [
+      {
+        "page": 44,
+        "printed": "35",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=44",
+        "evidence_location": "第3.11.2节图3-36，非无级后轮距的调节方式和1608 mm配重限制",
+        "figure_ids": [
+          "3-36"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "non-stepless adjustable wheel track type",
+          "spoke, hub and rim",
+          "Fig.3-36",
+          "1608 mm",
+          "rear counterweight cannot be used"
+        ],
+        "clip_pdf_points": [
+          52,
+          126,
+          545,
+          478
+        ],
+        "page_text_sha256": "7e4be6b31518d5058cd8fd2b6e9b1aabefd6db6b9df5779d2e8b13b6a94ec723",
+        "page_grayscale_72dpi_sha256": "16dfff716a3dabc43a850e35614862b034973cba6964a5fe1ea9df4e3f363533",
+        "clip_normalized_text_sha256": "340e23250060d9992965b4bae737b31937bc9e7eb557ce79c03acf43260d3322",
+        "clip_grayscale_72dpi_sha256": "b6a110d395de3f4e0d5c3b1ff3e62c8b6879d3cbb7a2891ee011c4a27e108eb3",
+        "evidence_spans": [
+          {
+            "evidence_location": "有级后轮距和三种连接部件",
+            "anchors": [
+              "non-stepless adjustable wheel track type",
+              "spoke, hub and rim"
+            ],
+            "clip_pdf_points": [
+              52,
+              126,
+              545,
+              173
+            ],
+            "clip_normalized_text_sha256": "9add32ccb244492839d1bfa426475a64a0e10d56b6840238d0fb2d8e3a6336af",
+            "clip_grayscale_72dpi_sha256": "44e8c4210e7e40b7ffb25a2b7de25341fe83e6874b0c02ab6c1fa0d2d6ad907a"
+          },
+          {
+            "evidence_location": "原图题和后配重限制",
+            "anchors": [
+              "Fig.3-36",
+              "1608 mm",
+              "rear counterweight cannot be used"
+            ],
+            "clip_pdf_points": [
+              52,
+              373,
+              545,
+              478
+            ],
+            "clip_normalized_text_sha256": "e8eb56f31c43e8e7b6fc22159cf22f5e95279e853b748c258013db5195d07fa7",
+            "clip_grayscale_72dpi_sha256": "6a8bb45935d694a82714b3978fa492ea2ecd3391dbfe1f1786f8ab134779c06a"
+          }
+        ]
+      },
+      {
+        "page": 49,
+        "printed": "40",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=49",
+        "evidence_location": "第3.13.1节图3-44，后轮配重装置",
+        "figure_ids": [
+          "3-44"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "Rear counterweight",
+          "Fig. 3-44 Rear counterweight"
+        ],
+        "clip_pdf_points": [
+          52,
+          570,
+          545,
+          759
+        ],
+        "page_text_sha256": "1a86b53f221b7168a21fb2d48e062a9d41b68c830a9c5dabf71426416e2f5f9e",
+        "page_grayscale_72dpi_sha256": "523f73699523404a55d8d5328a9565e62dd7829f7dab7acc0af75fc99d2fd9c9",
+        "clip_normalized_text_sha256": "19cfd16052c789abb788a6e794584925c2d1e952d3495e874b4caa48935bd4f3",
+        "clip_grayscale_72dpi_sha256": "b0bea6cdf3a5d1381542b4ce648ead9ffa38bc619b5ac7ac7805eae5e25ffc6f",
+        "evidence_spans": [
+          {
+            "evidence_location": "小节适用部位",
+            "anchors": [
+              "Rear counterweight"
+            ],
+            "clip_pdf_points": [
+              52,
+              570,
+              545,
+              612
+            ],
+            "clip_normalized_text_sha256": "d4486b3982ae83d1d581af45d81abe0fd42d47b7812d230ba468bc57dd4f989b",
+            "clip_grayscale_72dpi_sha256": "f204358382884be853a542da72f3ef64bf78a04d0df5625fbd79c5c4e826c163"
+          },
+          {
+            "evidence_location": "后配重图题",
+            "anchors": [
+              "Fig. 3-44 Rear counterweight"
+            ],
+            "clip_pdf_points": [
+              52,
+              742,
+              545,
+              759
+            ],
+            "clip_normalized_text_sha256": "62fa8c5965cab3cef3e318227aaf7fa7d800cb7742c9e09f14f375e9c7934121",
+            "clip_grayscale_72dpi_sha256": "3375b1e0cd0dcb16971a7339a20cedd9f6d4afff1c32dca1dedc1bed98dc6abf"
+          }
+        ]
+      },
+      {
+        "page": 50,
+        "printed": "41",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=50",
+        "evidence_location": "第3.13.1节续，拆带配重后轮的注意事项",
+        "figure_ids": [],
+        "table_ids": [],
+        "anchors": [
+          "Before removing the rear wheels",
+          "rear counterweights from tires first",
+          "unstability"
+        ],
+        "clip_pdf_points": [
+          52,
+          124,
+          545,
+          165
+        ],
+        "page_text_sha256": "ca0b4eaf6a22410155e3bd7231830b20dc23e0b91d6297f88780d006afbaada7",
+        "page_grayscale_72dpi_sha256": "e287850da11486936d7afb252fb32e0a357a52b0648cfc5f817ae7efb532860b",
+        "clip_normalized_text_sha256": "5245e51adbcd0cb2f80e13c27034471a366efe725c1f8142dbabd5ed3dbc2612",
+        "clip_grayscale_72dpi_sha256": "f34576f365c9c92c483937cbe6b671b4ea6e601d927cab5596f650ead6261959",
+        "evidence_spans": [
+          {
+            "evidence_location": "先卸配重以防失稳",
+            "anchors": [
+              "Before removing the rear wheels",
+              "rear counterweights from tires first",
+              "unstability"
+            ],
+            "clip_pdf_points": [
+              52,
+              124,
+              545,
+              165
+            ],
+            "clip_normalized_text_sha256": "5245e51adbcd0cb2f80e13c27034471a366efe725c1f8142dbabd5ed3dbc2612",
+            "clip_grayscale_72dpi_sha256": "f34576f365c9c92c483937cbe6b671b4ea6e601d927cab5596f650ead6261959"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=44",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-001",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-002",
+        "KB2000-20261015-LVTD-046"
+      ],
+      "difference": "培训册列犁耕旋耕的后配重片数，但未写图3-36由1608 mm改档后的禁用条件、拆后轮前卸配重的顺序。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "后配重",
+        "1608",
+        "轮距"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVP5000-054",
+          "title": "前后配重选择依据与调整条件",
+          "character_bigram_jaccard": 0.049
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTB-046",
+          "title": "不同作业工况前后配重选择原则",
+          "character_bigram_jaccard": 0.048
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTD-046",
+          "title": "不同作业工况前后配重选择原则",
+          "character_bigram_jaccard": 0.048
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTX-017",
+          "title": "点火开关各档位功能",
+          "character_bigram_jaccard": 0.026
+        }
+      ]
+    },
+    "candidate_ordinal": 22
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-17",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "无级轮距车型调前轮，两驱翻转轮辐与四驱加连接套各能得到哪些轮距",
+    "summary": "先按表8-1核对驱动型式，并确认车轮是第3.11.3节配置。两驱图3-37中不翻轮辐、改变螺栓位置，前轮距从 1595 到 2095 mm，每 100 mm 一档。翻转轮辐并改变螺栓位置时从 1651 到 2151 mm，同样每 100 mm 一档。四驱图3-38的轮辋与轮辐有六种连接位置，前轮距依次为 1610、1710、1750、1810、1850、1970 mm。在轮辋和前桥间装图示前桥连接套，整车前轮距各增加 270 mm，对应 1880、1980、2020、2080、2120、2240 mm。",
+    "lookup_answer": "先按表8-1核对驱动型式，并确认车轮是第3.11.3节配置。两驱图3-37中不翻轮辐、改变螺栓位置，前轮距从 1595 到 2095 mm，每 100 mm 一档。翻转轮辐并改变螺栓位置时从 1651 到 2151 mm，同样每 100 mm 一档。四驱图3-38的轮辋与轮辐有六种连接位置，前轮距依次为 1610、1710、1750、1810、1850、1970 mm。在轮辋和前桥间装图示前桥连接套，整车前轮距各增加 270 mm，对应 1880、1980、2020、2080、2120、2240 mm。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限本册第3.11.3节所列无级轮距车型，实际前轮仍按图3-37、3-38的离散装配位置调整。两驱、四驱两组型号及相应前桥必须与表8-1相符。",
+    "component_ids": [
+      "chassis"
+    ],
+    "part_ids": [
+      "front-axle",
+      "wheel-rim"
+    ],
+    "lookup_terms": "前轮距、前轮轮距、无级轮距、前桥连接套、翻转轮辐＋两驱、四驱、螺栓位置、270、2151、2240",
+    "sample": "雷沃TD904是图3-38的四驱轮距配置，加前桥连接套后轮距增加多少？和两驱翻转轮辐的那组尺寸怎样区分？",
+    "expected_terms": [
+      "1595 到 2095 mm",
+      "1651 到 2151 mm",
+      "各增加 270 mm",
+      "2240 mm"
+    ],
+    "pages": [
+      {
+        "page": 44,
+        "printed": "35",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=44",
+        "evidence_location": "第3.11.3.1节图3-37，两驱前桥翻转和未翻转轮辐的两组位置",
+        "figure_ids": [
+          "3-37"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "stepless wheel track adjustment",
+          "2DW tractor",
+          "Fig.3-37",
+          "1595mm",
+          "2095 mm",
+          "1651mm",
+          "2151mm",
+          "turning the spoke over"
+        ],
+        "clip_pdf_points": [
+          52,
+          485,
+          545,
+          761
+        ],
+        "page_text_sha256": "7e4be6b31518d5058cd8fd2b6e9b1aabefd6db6b9df5779d2e8b13b6a94ec723",
+        "page_grayscale_72dpi_sha256": "16dfff716a3dabc43a850e35614862b034973cba6964a5fe1ea9df4e3f363533",
+        "clip_normalized_text_sha256": "aa2a80b7dfac3a8a0dedddb1fdc94327a3ac8baaf084c531d33cc92ff8e02dc0",
+        "clip_grayscale_72dpi_sha256": "8ba0eef5bc43f3d9bcd7049ee4a977c3b512cf495a1f60af9ad8452f394914da",
+        "evidence_spans": [
+          {
+            "evidence_location": "无级轮距车型及两驱前桥",
+            "anchors": [
+              "stepless wheel track adjustment",
+              "2DW tractor"
+            ],
+            "clip_pdf_points": [
+              52,
+              485,
+              545,
+              552
+            ],
+            "clip_normalized_text_sha256": "81afac0be49a1aa96531f75fa582b1e14b7c76c6b516757079049ef488cd9d76",
+            "clip_grayscale_72dpi_sha256": "8d9ff48e2887f29db5fd7efba0c17c391b3dcff90ef1ea76b5632031f6d31b50"
+          },
+          {
+            "evidence_location": "两种轮辐方向、螺栓位置及各六个读数",
+            "anchors": [
+              "Fig.3-37",
+              "1595mm",
+              "2095 mm",
+              "1651mm",
+              "2151mm",
+              "turning the spoke over"
+            ],
+            "clip_pdf_points": [
+              52,
+              627,
+              545,
+              761
+            ],
+            "clip_normalized_text_sha256": "695b84b57623af8c2f909bdad7a832fbb851c253a3bcc75a11abff880da46fdb",
+            "clip_grayscale_72dpi_sha256": "1159857707b3cebea7e4b8d6692552089e73af6df8a2274dbc2c1d292c365144"
+          }
+        ]
+      },
+      {
+        "page": 45,
+        "printed": "36",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=45",
+        "evidence_location": "第3.11.3.1节图3-38，四驱原轮辐组合及加装连接套的六对轮距",
+        "figure_ids": [
+          "3-38"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "4DW type",
+          "1610mm, 1710mm, 1750mm, 1810mm, 1850mm, 1970mm",
+          "1880mm,1980mm,2020mm,2080mm,2120mm,2240mm",
+          "270mm",
+          "Fig.3-38"
+        ],
+        "clip_pdf_points": [
+          52,
+          60,
+          545,
+          382
+        ],
+        "page_text_sha256": "a3f8ae47a09c12db86f8117b502cb42c34c24631f983825d6a7f0ae0c445412b",
+        "page_grayscale_72dpi_sha256": "09432798492439992a65cf38bd089bcc46cc61747dcaec8b927798b659e18e73",
+        "clip_normalized_text_sha256": "22ee56ec52551d586d0af2dce4b89abfc6c2e28c7f00097b16b47ef76950f605",
+        "clip_grayscale_72dpi_sha256": "310b723cda1e42afcecea286a306a1cf86533f811e39dbc3bd2483e8cfba2ce5",
+        "evidence_spans": [
+          {
+            "evidence_location": "原组及加连接套后的六个位置",
+            "anchors": [
+              "4DW type",
+              "1610mm, 1710mm, 1750mm, 1810mm, 1850mm, 1970mm",
+              "1880mm,1980mm,2020mm,2080mm,2120mm,2240mm",
+              "270mm"
+            ],
+            "clip_pdf_points": [
+              52,
+              60,
+              545,
+              140
+            ],
+            "clip_normalized_text_sha256": "10dc59ddae2e2da1e5509fbe22ef0586081e8f465335e17299848e26392208ba",
+            "clip_grayscale_72dpi_sha256": "a1cf776178b9df412c94bfb1c912c81ec4c30bcb568e3dc5db860fbd8e63fc1a"
+          },
+          {
+            "evidence_location": "图3-38图题",
+            "anchors": [
+              "Fig.3-38"
+            ],
+            "clip_pdf_points": [
+              52,
+              363,
+              545,
+              382
+            ],
+            "clip_normalized_text_sha256": "94d8db80e35204324bd94d7d702396f16f02b8b242ef68968540d4e03239a9e2",
+            "clip_grayscale_72dpi_sha256": "b48b5410f7834cb1d42aec68b915df40bf445d2e261143ba858126cb08be4615"
+          }
+        ]
+      },
+      {
+        "page": 131,
+        "printed": "122",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=131",
+        "evidence_location": "表8-1，封面16个型号的两驱、四驱分栏",
+        "figure_ids": [],
+        "table_ids": [
+          "8-1"
+        ],
+        "anchors": [
+          "Table 8-1",
+          "TD750/TD800/TD820/TD850",
+          "TD904/TD954/TD1004/TD1104",
+          "4×2 wheel type",
+          "4×4 wheel type"
+        ],
+        "clip_pdf_points": [
+          52,
+          433,
+          545,
+          524
+        ],
+        "page_text_sha256": "c98e8f7d54ae81431c43d5608fd436abc9a13d4ae843026f4801f5e6c9381d0b",
+        "page_grayscale_72dpi_sha256": "38a4657bc3d504defb73857b64e17aeb255484e313365fc5d37c35e4a6033368",
+        "clip_normalized_text_sha256": "8daee58c63026f6d41d6b3eddfbc1b559044e730bbda33b9106c1119675d1a9a",
+        "clip_grayscale_72dpi_sha256": "0aca4a94d51e4290a2066aa7b3a32d82726df4ca1f0fced0e5a15f67ecb9c8b2",
+        "evidence_spans": [
+          {
+            "evidence_location": "型号栏及车轮驱动型式",
+            "anchors": [
+              "Table 8-1",
+              "TD750/TD800/TD820/TD850",
+              "TD904/TD954/TD1004/TD1104",
+              "4×2 wheel type",
+              "4×4 wheel type"
+            ],
+            "clip_pdf_points": [
+              52,
+              433,
+              545,
+              524
+            ],
+            "clip_normalized_text_sha256": "8daee58c63026f6d41d6b3eddfbc1b559044e730bbda33b9106c1119675d1a9a",
+            "clip_grayscale_72dpi_sha256": "0aca4a94d51e4290a2066aa7b3a32d82726df4ca1f0fced0e5a15f67ecb9c8b2"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=44",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-001",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-002",
+        "KB2000-20261015-LVTD-044"
+      ],
+      "difference": "同平台培训记录讲非无级前轮距和挡泥板，本条给另一种装配下两驱翻转轮辐的两组各六档及四驱加连接套前后的六对读数。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "轮距",
+        "2151",
+        "2240",
+        "270"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB2000-20261015-LVTB-043",
+          "title": "两驱机型前轮轮距调整操作",
+          "character_bigram_jaccard": 0.083
+        },
+        {
+          "entry_id": "KB2000-20261015-LVTD-044",
+          "title": "两驱机型前轮距调整与拆挡泥板要求",
+          "character_bigram_jaccard": 0.075
+        },
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-048",
+          "title": "四驱机型运输时前轮磨损严重",
+          "character_bigram_jaccard": 0.053
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-015",
+          "title": "前轮行驶摆动时检查连接与前束",
+          "character_bigram_jaccard": 0.051
+        }
+      ]
+    },
+    "configuration_cases": [
+      {
+        "drive_configuration": "2WD",
+        "models": [
+          "TD750",
+          "TD800",
+          "TD820",
+          "TD850",
+          "TD900",
+          "TD950",
+          "TD1000",
+          "TD1100"
+        ],
+        "figure": "3-37",
+        "front_track_mm_without_flipping": [
+          1595,
+          1695,
+          1795,
+          1895,
+          1995,
+          2095
+        ],
+        "front_track_mm_after_flipping": [
+          1651,
+          1751,
+          1851,
+          1951,
+          2051,
+          2151
+        ]
+      },
+      {
+        "drive_configuration": "4WD",
+        "models": [
+          "TD754",
+          "TD804",
+          "TD824",
+          "TD854",
+          "TD904",
+          "TD954",
+          "TD1004",
+          "TD1104"
+        ],
+        "figure": "3-38",
+        "front_track_mm_without_sleeve": [
+          1610,
+          1710,
+          1750,
+          1810,
+          1850,
+          1970
+        ],
+        "front_track_mm_with_sleeve": [
+          1880,
+          1980,
+          2020,
+          2080,
+          2120,
+          2240
+        ]
+      }
+    ],
+    "candidate_ordinal": 23
+  },
+  {
+    "packet": "050",
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "procedure": "TL202-050-18",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "models": [
+      "TD750",
+      "TD754",
+      "TD800",
+      "TD804",
+      "TD820",
+      "TD824",
+      "TD850",
+      "TD854",
+      "TD900",
+      "TD904",
+      "TD950",
+      "TD954",
+      "TD1000",
+      "TD1004",
+      "TD1100",
+      "TD1104"
+    ],
+    "brand": "雷沃",
+    "entry_type": "操作/维护知识",
+    "decision": "new",
+    "title": "无级后轮距的13.6-38和16.9-34后胎各查哪张图，常用轮距和最宽一组范围分别是多少",
+    "summary": "13.6-38 后胎按图3-39，正文的常用后轮距为 1620 mm，图中最宽一组标为 2120～2280 mm。16.9-34 后胎按图3-40，常用后轮距为 1600 mm，最宽一组标为 2084～2244 mm。两图各有七种轮辐、轮毂、轮辋连接位置，再由轮毂与轮毂座调节各组范围。先定后轮距，再定前轮距。调整后左右轮对称于整车中心线，胎侧箭头或人字花纹尖朝前进方向。",
+    "lookup_answer": "13.6-38 后胎按图3-39，正文的常用后轮距为 1620 mm，图中最宽一组标为 2120～2280 mm。16.9-34 后胎按图3-40，常用后轮距为 1600 mm，最宽一组标为 2084～2244 mm。两图各有七种轮辐、轮毂、轮辋连接位置，再由轮毂与轮毂座调节各组范围。先定后轮距，再定前轮距。调整后左右轮对称于整车中心线，胎侧箭头或人字花纹尖朝前进方向。",
+    "scope": "限 TL2-SM-02（2015年1月第10版）封面所列16个雷沃 TD 型号，先核对整机铭牌、随机手册和实装结构。限第3.11.3.2、3.11.3.3节无级后轮距、实装胎侧规格与图3-39或3-40相符。最宽一组是图中最下方装配状态，不是每个装配位置都能调遍全图。",
+    "component_ids": [
+      "chassis"
+    ],
+    "part_ids": [
+      "tyre",
+      "wheel-rim"
+    ],
+    "lookup_terms": "无级后轮距、后轮轮距、13.6-38、16.9-34＋轮辋、最宽、常用、装配位置、调节范围、后轮胎",
+    "sample": "雷沃TD804装无级后轮，13.6-38后胎若改为16.9-34，两张图的常用轮距及最宽那组的范围有何不同？",
+    "expected_terms": [
+      "图3-39",
+      "1620 mm",
+      "2120～2280 mm",
+      "图3-40",
+      "1600 mm",
+      "2084～2244 mm"
+    ],
+    "pages": [
+      {
+        "page": 46,
+        "printed": "37",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=46",
+        "evidence_location": "第3.11.3.2节及图3-39，13.6-38后胎的常用轮距及图内七组范围",
+        "figure_ids": [
+          "3-39"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "13.6-38 tire",
+          "usually 1620mm",
+          "7 kinds",
+          "spoke, hub and rim",
+          "3-39",
+          "13.6-38 tires",
+          "unit: mm"
+        ],
+        "clip_pdf_points": [
+          52,
+          61,
+          545,
+          562
+        ],
+        "page_text_sha256": "e735755c39fa4d4ac38a9c6a6d67d85108323734a478e909929fad20d17504fb",
+        "page_grayscale_72dpi_sha256": "b4d9b8fb96681ea1a4a17aad7ed831bc5c8fd09b59aa01d3d95ca9f9f885d1a2",
+        "clip_normalized_text_sha256": "3ae43d804cc9ce01d85ec34144e4fe0e8ecb641761bd831e03e1279dd3fa4c1c",
+        "clip_grayscale_72dpi_sha256": "54d13a531d6b604c7e8b609b0280d15427ddc52a4e9b213e58a564d0639f5dff",
+        "evidence_spans": [
+          {
+            "evidence_location": "轮胎规格、通常轮距及轮毂座调节",
+            "anchors": [
+              "13.6-38 tire",
+              "usually 1620mm",
+              "7 kinds",
+              "spoke, hub and rim"
+            ],
+            "clip_pdf_points": [
+              52,
+              61,
+              545,
+              149
+            ],
+            "clip_normalized_text_sha256": "f8a1d3c77f90996410f0322f3243db7bb9c77bb35c90f2742b485537f482bd1f",
+            "clip_grayscale_72dpi_sha256": "aeaa0a87edd4ec520ff4723eba399914a384395ca04f618da2c18420aad164e5"
+          },
+          {
+            "evidence_location": "轮距尺寸图实印图号和单位",
+            "anchors": [
+              "3-39",
+              "13.6-38 tires",
+              "unit: mm"
+            ],
+            "clip_pdf_points": [
+              52,
+              539,
+              545,
+              562
+            ],
+            "clip_normalized_text_sha256": "c9a6e1405423d20a4524a4016df9a81099707f2187abcd6240c8286dc8c6919a",
+            "clip_grayscale_72dpi_sha256": "e153c7d691ccd7d6b15f88794bddf0662d985df55003dbe3818898870a44685c"
+          }
+        ],
+        "figure_readings": [
+          {
+            "label": "最下行左图的双箭头标注",
+            "unit": "mm",
+            "lower": 2120,
+            "upper": 2280,
+            "clip_pdf_points": [
+              107,
+              483,
+              199,
+              515
+            ],
+            "clip_grayscale_72dpi_sha256": "547cd68845cca93601d2202de1a9aecaa649c603895ecf4ea935da518b189306",
+            "method": "原PDF高分辨率渲染目视读取图内尺寸，此处尺寸属于图像内容。"
+          }
+        ]
+      },
+      {
+        "page": 47,
+        "printed": "38",
+        "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=47",
+        "evidence_location": "第3.11.3.3节及图3-40，16.9-34后胎、调节次序与胎纹方向",
+        "figure_ids": [
+          "3-40"
+        ],
+        "table_ids": [],
+        "anchors": [
+          "16.9-34 tire",
+          "usually 1600mm",
+          "7 kinds",
+          "hub and its pedestal",
+          "3-40",
+          "16.9-34 tires",
+          "unit: mm",
+          "tip of herringbone",
+          "tractor center line",
+          "rear wheel track, and then the front wheel track"
+        ],
+        "clip_pdf_points": [
+          52,
+          61,
+          545,
+          671
+        ],
+        "page_text_sha256": "8c735d75e569db018bc6d138d697c6f8d0219cc70ef1de9e2a28c153bb8d667d",
+        "page_grayscale_72dpi_sha256": "990ac912a2159dd97f82f85481e03328b8c98402b1a732ca251d14a2cbd9cd05",
+        "clip_normalized_text_sha256": "caf718d8d5661a07627a06e37713cf5959ad6d03141ef04659c19adc44b4913d",
+        "clip_grayscale_72dpi_sha256": "e8d3b300c25e7989e08e2f6196a6f33d185b519ae8977b1aa146ecda2317b4d3",
+        "evidence_spans": [
+          {
+            "evidence_location": "轮胎规格、通常轮距及轮毂座调节",
+            "anchors": [
+              "16.9-34 tire",
+              "usually 1600mm",
+              "7 kinds",
+              "hub and its pedestal"
+            ],
+            "clip_pdf_points": [
+              52,
+              61,
+              545,
+              144
+            ],
+            "clip_normalized_text_sha256": "3ca64bd51353f42428af54c185b2d44128133dfd00665c19aba448dc7420029a",
+            "clip_grayscale_72dpi_sha256": "9704bd2286dc9411902d2a60347878f338d399dd0157428b8703be901d0d4eb9"
+          },
+          {
+            "evidence_location": "轮距尺寸图实印图号和单位",
+            "anchors": [
+              "3-40",
+              "16.9-34 tires",
+              "unit: mm"
+            ],
+            "clip_pdf_points": [
+              52,
+              517,
+              545,
+              538
+            ],
+            "clip_normalized_text_sha256": "abf1b796e4a0a43d8f394f640654b3bd395e6a126a6cba5d2a20f93194c71120",
+            "clip_grayscale_72dpi_sha256": "12f85bb5422c7f9b332c898344107f073c5a190cc20210775875f5f35223b333"
+          },
+          {
+            "evidence_location": "胎纹方向、左右对称及先后顺序",
+            "anchors": [
+              "tip of herringbone",
+              "tractor center line",
+              "rear wheel track, and then the front wheel track"
+            ],
+            "clip_pdf_points": [
+              52,
+              559,
+              545,
+              671
+            ],
+            "clip_normalized_text_sha256": "cebd0a8d0b9cd3b072cda30cb0c98fa39eb0134593f9ade5f3338d9bfca6918a",
+            "clip_grayscale_72dpi_sha256": "697546ac3ee516147623b8494ddfcf18a6969534266af4a204e55a641d769308"
+          }
+        ],
+        "figure_readings": [
+          {
+            "label": "最下行左图的双箭头标注",
+            "unit": "mm",
+            "lower": 2084,
+            "upper": 2244,
+            "clip_pdf_points": [
+              106,
+              446,
+              202,
+              478
+            ],
+            "clip_grayscale_72dpi_sha256": "2d0ae810ec6204c54caf2d85cff5b6640489821d717774296abe4c8b201579f4",
+            "method": "原PDF高分辨率渲染目视读取图内尺寸，此处尺寸属于图像内容。"
+          }
+        ]
+      }
+    ],
+    "chapter_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf#page=46",
+    "pdf_url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-yto-originals/lovol-td904-agking.pdf",
+    "pdf_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册封面、版权页署名 LOVOL HEAVY INDUSTRY CO., LTD.；AgKing 公开分发这一本英文 PDF。",
+    "edition": "TL2-SM-02 2015-01 第10版",
+    "market": "英文分发本，未由此确认任何国内排放版、后缀型或现行年款。",
+    "dedup": {
+      "same_model_and_manual": "new",
+      "amends_entry_id": null,
+      "nearby_existing_ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-001",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SUP-002",
+        "KB2000-20261015-LVTD-044"
+      ],
+      "difference": "同源胎压与前束、同平台前轮距培训均没有按两种后胎列出常用轮距和各图最宽一组的区间，两种后胎合为一个选图问题。",
+      "exact_title_in_catalog": false,
+      "exact_answer_in_any_card": false,
+      "full_fact_search_terms": [
+        "13.6-38",
+        "16.9-34",
+        "2280",
+        "2244"
+      ],
+      "same_model_or_manual_full_fact_hits": [],
+      "other_scope_full_fact_hit_count": 0,
+      "other_scope_full_fact_example_ids": [],
+      "prior_lovol_packet_full_fact_or_title_hits": [],
+      "closest_brand_titles": [
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SUP-003",
+          "title": "水田后轮胎压须识别 11-32 规格",
+          "character_bigram_jaccard": 0.04
+        },
+        {
+          "entry_id": "KB-LOVOL-TA-EN-TS-044",
+          "title": "前照灯只有远光与后灯不亮分别查哪里",
+          "character_bigram_jaccard": 0.038
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-024",
+          "title": "主离合器踏板的自由行程和全行程是多少",
+          "character_bigram_jaccard": 0.038
+        },
+        {
+          "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-025",
+          "title": "副离合器手柄的自由行程和全行程是多少",
+          "character_bigram_jaccard": 0.038
+        }
+      ]
+    },
+    "candidate_ordinal": 24
+  }
+]

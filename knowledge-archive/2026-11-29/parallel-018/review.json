@@ -1,0 +1,1000 @@
+[
+  {
+    "packet": "018",
+    "book": "omal249104",
+    "procedure": "CP00834,1788408988309",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005431382",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "2d58309277fc711737c46e65c311f1084fee8984014119d22464d1ceecd65cb3",
+    "pages": [
+      {
+        "page": 281,
+        "printed": "220D-3",
+        "anchors": [
+          "LX515567",
+          "检查漏泄油容器",
+          "按废油处置"
+        ]
+      },
+      {
+        "page": 226,
+        "printed": "210B-1",
+        "anchors": [
+          "每天或每10 个工作小时保养",
+          "传动和液压系统—油位",
+          "检查漏油容器",
+          "检查制动器"
+        ]
+      }
+    ],
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。按实车图示漏油容器检查。",
+    "title": "日检发现漏油容器里有油，何时清空、收集的油怎样处理",
+    "summary": "检查图 LX515567 箭头所示的漏油容器。容器需要清空时将其清空，收集的油按废油处理。日检表将这项检查列在每天或每 10 个工作小时的项目中。",
+    "part_ids": [],
+    "part_names": [
+      "漏油容器（图 LX515567）"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R009-001",
+    "existing_title": "每天或每 10 小时查哪些部位，极湿泥地作业还要润滑哪里",
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_locator": "PDF物理第226页，印刷第210B-1页",
+    "reason": "009 包同册日检卡已列出检查漏油容器，第 281 页补明何时清空及废油处理。030 包 7M、6R 章节的处理文字及图号相同，两册标题另注明配备条件，合计一项。",
+    "edition_comparisons": [
+      {
+        "packet": "030",
+        "book": "omal249107",
+        "procedure": "OULXA64,00059DE",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa84e5236c",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "2b554baf4a9bac0ff3f98522b449471edce8ff56847dbe2ad6f01a238f0acd3b",
+        "pages": [
+          {
+            "page": 400,
+            "printed": "220D-3",
+            "anchors": [
+              "LX515567",
+              "检查漏泄油容器",
+              "按废油处置"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304 和 7M-2504，整机序列号从 100001 起。装有图示漏油容器时适用。",
+        "finding": "图 LX515567 和清空、按废油处置的要求相同。标题明确限装有该容器的实车。"
+      },
+      {
+        "packet": "030",
+        "book": "oml227172",
+        "procedure": "OULXA64,00059DE",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5236c",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "2b554baf4a9bac0ff3f98522b449471edce8ff56847dbe2ad6f01a238f0acd3b",
+        "pages": [
+          {
+            "page": 329,
+            "printed": "220D-3",
+            "anchors": [
+              "LX515567",
+              "检查漏泄油容器",
+              "按废油处置"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6，适用于 6R-2304，须与实车配置相符。装有图示漏油容器时适用。",
+        "finding": "图 LX515567 和清空、按废油处置的要求相同。标题明确限装有该容器的实车。"
+      }
+    ],
+    "part_registry_note": {
+      "name": "漏油容器",
+      "evidence_terms": [
+        "漏油容器",
+        "漏泄油容器"
+      ],
+      "figure": "LX515567",
+      "finding": "现行部件表缺漏油容器。图 LX515567 的箭头指向容器本体，图 LX515566 中的 C 指向相邻的加油口。清空及废油处理可补入原日检卡，部件登记沿用原图名称。"
+    }
+  },
+  {
+    "packet": "018",
+    "book": "omal249104",
+    "procedure": "CP00834,1788684917418",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005432679",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "bb8c6d40d75541dd0cc419a2663cdfe61d01f9f0efbff85f2940d03ff7f26dec",
+    "pages": [
+      {
+        "page": 281,
+        "printed": "220D-3",
+        "anchors": [
+          "检查油冷态时的油位",
+          "结合驻车锁",
+          "油位应在观察窗的标记线（A）与（B）之间",
+          "A—最高标记",
+          "B—最低标记",
+          "通过加注口颈（C）加注正确粘度的油",
+          "参见第200E 节"
+        ]
+      }
+    ],
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限本册图 LX515564 的观察窗和图 LX515566 的加油口。",
+    "title": "变速箱液压油怎么冷态看观察窗，低于最低线从哪里加油",
+    "summary": "在平地停好拖拉机并结合驻车锁，降下下拉杆、前悬挂机具及其他从变速箱取油的机具。油冷后读变速箱液压油位观察窗，条件允许时停放过夜，次日早晨检查。油面应在 A 最高标记和 B 最低标记之间。需补油时从加油口颈 C 加入第 200E 节指定黏度的油。",
+    "part_ids": [
+      "transmission-oil-level-window"
+    ],
+    "part_names": [
+      "变速箱液压油位观察窗（A 为上限，B 为下限）",
+      "变速箱液压油加油口颈 C"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R009-001",
+    "existing_title": "每天或每 10 小时查哪些部位，极湿泥地作业还要润滑哪里",
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_locator": "PDF物理第226页，印刷第210B-1页",
+    "reason": "同册 009 日检卡已有传动与液压系统的液位项目。第 281 页补充了冷态准备、观察窗两线及加油口 C。旧册卡 048 已有过夜、平地、降下机具和观察窗要求，保留其原册范围。",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-048",
+      "KB-JD-6M-OMAL235255-H1-MT-006"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔（天津）中国版 OMAL232272（03AUG2026），封面列 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，按本机所配机构及随车手册核对。",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 238,
+            "printed": "220D-3",
+            "anchors": [
+              "检查油冷态时的油位",
+              "结合驻车锁",
+              "油位应在观察窗的标记线（A）与（B）之间",
+              "A—最高标记",
+              "B—最低标记",
+              "通过加注口颈（C）加注正确粘度的油",
+              "参见第200E 节"
+            ]
+          }
+        ],
+        "finding": "同一组完整 G4 型号的旧册另外点名放下前装载机。其观察窗和加油口图号及 A、B、C 相同。"
+      },
+      {
+        "packet": "030",
+        "book": "omal249107",
+        "procedure": "CP00834,1788684184467",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432664",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "1f5a1a6f0a3ca0362143b719cf7b02420b363569e50bb59c85a823aa417ea1d0",
+        "pages": [
+          {
+            "page": 400,
+            "printed": "220D-3",
+            "anchors": [
+              "检查油冷态时的油位",
+              "结合驻车锁",
+              "前悬挂农具",
+              "A—变速箱油位",
+              "B—最高标记",
+              "C—加油口颈部"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304 和 7M-2504，整机序列号从 100001 起。",
+        "finding": "7M 电子章列 A 为最高、B 为最低，PDF 图例却印为“A—变速箱油位、B—最高标记”，“最低标记”接入第 5 步，两种载体的标注有出入。6M 的 A、B 另由本册图 LX515564 和电子章同时确认。7M 应按自身版本核实标线。"
+      },
+      {
+        "packet": "041",
+        "book": "oml227172",
+        "procedure": "OULXA64,6R,MW67,0005FE3",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa853467b2",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "01dfef9af842fa2456dd256c7c6a74337796f012d5e7d943e83ffc3b76b54a88",
+        "pages": [
+          {
+            "page": 328,
+            "printed": "220D-2",
+            "anchors": [
+              "检查变速箱和液压系统油位",
+              "前装载机、前悬挂农具",
+              "油位应在观察窗的标记线（A）与（B）之间"
+            ]
+          },
+          {
+            "page": 329,
+            "printed": "220D-3",
+            "anchors": [
+              "A—最高标记",
+              "B—最低标记",
+              "加注口颈（C）"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6，适用于 6R-2304，须与实车配置相符。",
+        "finding": "6R 本册将“前装载机”列入放下的设备。第 328 页列停放和读数步骤，第 329 页列标线及加油口。采用本机的图 LX515565。"
+      }
+    ]
+  },
+  {
+    "packet": "018",
+    "book": "omal249104",
+    "procedure": "LX25458,0000B7A",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa849cf191",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "c0d9d3dee3731f462e544a4c4f15a887aeaa65268b367d5233d302972c725336",
+    "pages": [
+      {
+        "page": 281,
+        "printed": "220D-3",
+        "anchors": [
+          "检查液压软管",
+          "至少一年一次",
+          "泄漏、扭结、破口、撕裂、摩擦、鼓包、腐蚀",
+          "织物裸露",
+          "软管如有磨损或损坏，应立即更换",
+          "LX25458,0000B7A-14-10JUL25"
+        ]
+      }
+    ],
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限液压软管外观和换件判据。",
+    "title": "液压软管表皮磨破露出编织层，还能等到下次年检再换吗",
+    "summary": "液压软管至少每年检查一次。沿管身查看渗漏、扭结、破口、撕裂、摩擦、鼓包、腐蚀或织物露出等损伤。只要已磨损或损坏，就立即更换。",
+    "part_ids": [
+      "hydraulic-hose"
+    ],
+    "part_names": [
+      "液压软管"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-JD-6M-20261013-049",
+    "existing_title": "液压软管年度外观检查与立即更换条件",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：液压软管年度外观检查与立即更换条件；PDF第238页／印刷第220D-3页",
+    "reason": "既有卡 049 已给出检查频次、损伤征兆及立即更换条件。008 包还复核了本册第 222 页和 7M 第 335 页的同一判据。018 包的三本手册共用相同工序号和电子章字节，保留各册页码供检索。",
+    "matched_editions": [
+      {
+        "packet": "018",
+        "book": "omal249107",
+        "procedure": "LX25458,0000B7A",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa849cf191",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "c0d9d3dee3731f462e544a4c4f15a887aeaa65268b367d5233d302972c725336",
+        "pages": [
+          {
+            "page": 400,
+            "printed": "220D-3",
+            "anchors": [
+              "检查液压软管",
+              "至少一年一次",
+              "泄漏、扭结、破口、撕裂、摩擦、鼓包、腐蚀",
+              "织物裸露",
+              "软管如有磨损或损坏，应立即更换",
+              "LX25458,0000B7A-14-10JUL25"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304 和 7M-2504，整机序列号从 100001 起。限液压软管的外观检查及损伤更换。"
+      },
+      {
+        "packet": "018",
+        "book": "oml227172",
+        "procedure": "LX25458,0000B7A",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf191",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "c0d9d3dee3731f462e544a4c4f15a887aeaa65268b367d5233d302972c725336",
+        "pages": [
+          {
+            "page": 329,
+            "printed": "220D-3",
+            "anchors": [
+              "检查液压软管",
+              "至少一年一次",
+              "泄漏、扭结、破口、撕裂、摩擦、鼓包、腐蚀",
+              "织物裸露",
+              "软管如有磨损或损坏，应立即更换",
+              "LX25458,0000B7A-14-10JUL25"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6，适用于 6R-2304，须与实车配置相符。限液压软管的外观检查及损伤更换。"
+      }
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔（天津）中国版 OMAL232272（03AUG2026），封面列 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，按本机所配机构及随车手册核对。",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 238,
+            "printed": "220D-3",
+            "anchors": [
+              "检查液压软管",
+              "至少一年一次",
+              "泄漏、扭结、破口、撕裂、摩擦、鼓包、腐蚀",
+              "织物裸露",
+              "软管如有磨损或损坏，应立即更换",
+              "LX25458,0000B7A-14-10JUL25"
+            ]
+          }
+        ],
+        "finding": "旧册所列检查项目及换件判据相同。"
+      },
+      {
+        "packet": "008",
+        "book": "omal249104",
+        "procedure": "OULXA64,MP20,1700486235326",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa860c2292",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "html_sha256": "30b9cef09bc38f263a90f7f286b774885046374995f0ebe188dd69a84f1f993a",
+        "pages": [
+          {
+            "page": 222,
+            "printed": "210-7",
+            "anchors": [
+              "至少一年一次",
+              "软管如有磨损或损坏，应立即更换"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。",
+        "finding": "008 包已把相同判据归到 049。"
+      }
+    ]
+  },
+  {
+    "packet": "018",
+    "book": "omal249104",
+    "procedure": "OULXA64,ALL,000570C",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa84bf181d",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "25532711cc05877c484e446dc356fe5a3cc562f43077bccd0b747fc0a40f2887",
+    "pages": [
+      {
+        "page": 281,
+        "printed": "220D-3",
+        "anchors": [
+          "关闭机构和橡胶密封条",
+          "橡胶密封条和电缆、拉线贯穿件",
+          "正确在位，有无磨损和脆化",
+          "更换有损坏的橡胶密封条",
+          "检查车门、车窗和车顶天窗的所有关闭机构"
+        ]
+      }
+    ],
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。适用于本册所示驾驶室及实车装有的车门、车窗和车顶天窗。",
+    "title": "驾驶室关门关窗时，要查哪些密封条、穿线处和关闭机构",
+    "summary": "检查车门、车窗及车顶天窗的橡胶密封条和电缆、拉线贯穿件，确认它们装在正确位置，查看有无磨损或脆化。损坏的橡胶密封条要更换，并逐一检查门、窗和天窗的关闭机构。",
+    "part_ids": [
+      "cab-weatherstrip"
+    ],
+    "part_names": [
+      "驾驶室门窗和车顶天窗的橡胶密封条",
+      "电缆和拉线贯穿件",
+      "门窗及天窗关闭机构"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-JD-6M-20261013-050",
+    "existing_title": "驾驶室门窗关闭机构和橡胶密封条检查",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：驾驶室门窗关闭机构和橡胶密封条检查；PDF第238页／印刷第220D-3页",
+    "reason": "旧册卡 050 已收门、窗、天窗、密封条及贯穿件的在位、老化与更换要求。6M 与 7M 原文和工序号相同。6R 另一工序仅列车门和车窗，天窗范围应按对应手册判断。",
+    "matched_editions": [
+      {
+        "packet": "018",
+        "book": "omal249107",
+        "procedure": "OULXA64,ALL,000570C",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa84bf181d",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "25532711cc05877c484e446dc356fe5a3cc562f43077bccd0b747fc0a40f2887",
+        "pages": [
+          {
+            "page": 401,
+            "printed": "220D-4",
+            "anchors": [
+              "关闭机构和橡胶密封条",
+              "橡胶密封条和电缆、拉线贯穿件",
+              "正确在位，有无磨损和脆化",
+              "更换有损坏的橡胶密封条",
+              "检查车门、车窗和车顶天窗的所有关闭机构"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304 和 7M-2504，整机序列号从 100001 起。按实车驾驶室的门、窗和车顶天窗检查。"
+      }
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔（天津）中国版 OMAL232272（03AUG2026），封面列 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，按本机所配机构及随车手册核对。",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 238,
+            "printed": "220D-3",
+            "anchors": [
+              "关闭机构和橡胶密封条",
+              "橡胶密封条和电缆、拉线贯穿件",
+              "正确在位，有无磨损和脆化",
+              "更换有损坏的橡胶密封条",
+              "检查车门、车窗和车顶天窗的所有关闭机构"
+            ]
+          }
+        ],
+        "finding": "与既有 050 对应，同一工序号及部位。"
+      },
+      {
+        "packet": "042",
+        "book": "oml227172",
+        "procedure": "CO00263,000229E",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa8548de60",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "ce9e4d8e904d1431772f362d49b551dd5a242a76504596378753b9c7c0d071fd",
+        "pages": [
+          {
+            "page": 329,
+            "printed": "220D-3",
+            "anchors": [
+              "检查驾驶室车门和车窗的关闭机构和橡胶密封条",
+              "检查车门和车窗的所有关闭机构",
+              "CO00263,000229E-14-18JAN22"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6，适用于 6R-2304，须与实车配置相符。",
+        "finding": "6R 的原题、正文和关闭机构清单只列车门及车窗，不能用这段文字证实天窗。"
+      }
+    ]
+  },
+  {
+    "packet": "018",
+    "book": "omal249104",
+    "procedure": "CP00834,1788438963565",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005431854",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "1e4bdb78660853228b21763a1b6cf2a116798a8f9539f853a9bf542ecaca2acc",
+    "pages": [
+      {
+        "page": 282,
+        "printed": "220D-4",
+        "anchors": [
+          "检查牵引杆的磨损情况",
+          "已达到或超过磨损极限的零件需要更换成新零件",
+          "检查销的直径（a）",
+          "40.0 毫米",
+          "37.5 毫米",
+          "检查销插孔的直径（b）",
+          "41.0 毫米",
+          "顶部和底部接收器孔（在行驶的方向上测量）",
+          "43.0 毫米"
+        ]
+      }
+    ],
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限所示三类牵引杆，须确认连接销标称 40.0 毫米且销孔标称 41.0 毫米。",
+    "title": "三类牵引杆的连接销磨到多细、上下销孔磨到多大要换",
+    "summary": "对三类牵引杆分别测量连接销直径 a 和上下两个接收器销孔的直径 b。销的标称直径为 40.0 毫米，磨到 37.5 毫米或更细时更换销。销孔标称直径为 41.0 毫米，沿车辆行驶方向量上、下两个孔的磨损直径。椭圆孔沿该方向达到 43.0 毫米或更大时，更换达到限值的零件。",
+    "part_ids": [
+      "drawbar"
+    ],
+    "part_names": [
+      "三类牵引杆",
+      "牵引杆连接销",
+      "牵引杆上、下接收器销孔"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-054",
+    "existing_title": "牵引销和销孔磨损应按类别检查",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：牵引销和销孔磨损应按类别检查；PDF第239页／印刷第220D-4页",
+    "reason": "旧卡 054 已收销与销孔的分级测量，卡中明示省略数值。原版物理第 239 页的三类行与本版第 282 页一致，可按旧卡自己的原件补入最小销径、最大孔径和测量方向。新版 OMAL249104 仅给三类。017 包的三类牵引杆螺钉工序是紧固螺钉，两处检查对象不同。",
+    "existing_source_evidence": {
+      "book": "omal232272",
+      "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "models": [
+        "6M-1654(G4)",
+        "6M-1854(G4)",
+        "6M-2104(G4)"
+      ],
+      "scope": "约翰迪尔（天津）中国版 OMAL232272（03AUG2026），封面列 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，按本机所配机构及随车手册核对。",
+      "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+      "pages": [
+        {
+          "page": 239,
+          "printed": "220D-4",
+          "anchors": [
+            "检查牵引杆的磨损情况",
+            "标称直径为40.0 毫米",
+            "3 类悬挂装置连结销",
+            "37.5 毫米",
+            "标称直径为41.0 毫米",
+            "顶部和底部接收器孔（在行驶的方向上测量）",
+            "43.0 毫米",
+            "cp00834,1745803648341-14-28APR25"
+          ]
+        }
+      ],
+      "finding": "既有卡所用 OMAL232272 自身的三类行可以补齐 054 的数值。旧册另外列有二类行，应分别引用对应类别。"
+    },
+    "edition_comparisons": [
+      {
+        "packet": "030",
+        "book": "omal249107",
+        "procedure": "OUYC278,1786089833207",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411194",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "90b65367c4bc7a9e73c75372c0ebbca79dcaa454621c360bc5bdb328ced926e4",
+        "pages": [
+          {
+            "page": 402,
+            "printed": "220D-5",
+            "anchors": [
+              "CPA0014295",
+              "40.0 毫米",
+              "37.5 毫米",
+              "CPA0014296",
+              "41.0 毫米",
+              "行驶的方向上测量",
+              "43.0 毫米（椭圆）"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304 和 7M-2504，整机序列号从 100001 起。限三类牵引杆。",
+        "finding": "7M 三类销、孔的四个数值和测量方向相同。其图片为 CPA0014295、CPA0014296，使用大写标号 A、B。共同部分为三类磨损判据。"
+      },
+      {
+        "packet": "042",
+        "book": "oml227172",
+        "procedure": "LX25458,ALL,EU,0000B84",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf19b",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "8b6c3e1eaa0cc346fbd06bfcc3f8f0daba25680edd89ab3c0543df787f208cbe",
+        "pages": [
+          {
+            "page": 330,
+            "printed": "220D-4",
+            "anchors": [
+              "检查牵引杆的磨损情况",
+              "31.5 毫米",
+              "29.5 毫米",
+              "标称直径为33.0 毫米",
+              "35.0毫米",
+              "40.0 毫米",
+              "37.5 毫米",
+              "41.0 毫米",
+              "43.0毫米",
+              "行驶的方向上测量"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6，适用于 6R-2304，须与实车配置相符。",
+        "finding": "6R 三类判据相同。二类销标称 31.5 毫米、磨损极限 29.5 毫米，孔标称 33.0 毫米、磨损极限 35.0 毫米。二类只按适用手册和实车类别采用。"
+      }
+    ]
+  },
+  {
+    "packet": "018",
+    "book": "omal249104",
+    "procedure": "LX25458,ALL,0000B7C",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa849cf193",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "1dcfcf8c2c2c19d52947b539865631671e8054ff7acea8a83d254b68255e4731",
+    "pages": [
+      {
+        "page": 281,
+        "printed": "220D-3",
+        "anchors": [
+          "检查制动器",
+          "小心：结合驻车锁"
+        ]
+      },
+      {
+        "page": 282,
+        "printed": "220D-4",
+        "anchors": [
+          "起动发动机之前踩下制动踏板",
+          "至少等待30 秒",
+          "踏板能踩到限位位置",
+          "应立即联系John Deere 经销商或其他服务提供商",
+          "LX25458,ALL,0000B7C-14-10JUL25"
+        ]
+      }
+    ],
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。用于本册的起动前静态制动踏板检查。",
+    "title": "开机前踩制动踏板能踩到底吗，复查要等多久",
+    "summary": "结合驻车锁，在起动发动机之前踩制动踏板，即使用力也不应踩到底。两次检查至少间隔 30 秒。若踏板能踩到行程限位，应立即联系约翰迪尔经销商或其他服务提供商。",
+    "part_ids": [
+      "brake-pedal"
+    ],
+    "part_names": [
+      "制动踏板"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R009-001",
+    "existing_title": "每天或每 10 小时查哪些部位，极湿泥地作业还要润滑哪里",
+    "existing_source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "existing_locator": "PDF物理第226页，印刷第210B-1页",
+    "reason": "009 包同册日检卡只有“检查制动器”。第 281 页右栏底部规定结合驻车锁，第 282 页左栏顶部规定试踩、复查间隔和故障转交。旧册 052 和 6R 卡 004 已有此操作，补入本册日检项目并归并两份同文来源。",
+    "matched_editions": [
+      {
+        "packet": "018",
+        "book": "omal249107",
+        "procedure": "LX25458,ALL,0000B7C",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa849cf193",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "1dcfcf8c2c2c19d52947b539865631671e8054ff7acea8a83d254b68255e4731",
+        "pages": [
+          {
+            "page": 401,
+            "printed": "220D-4",
+            "anchors": [
+              "检查制动器",
+              "结合驻车锁",
+              "起动发动机之前踩下制动踏板",
+              "至少等待30 秒",
+              "如果在制动时踏板能踩到限位位置",
+              "应立即联系John Deere 经销商或其他服务提供商"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304 和 7M-2504，整机序列号从 100001 起。用于起动前静态制动踏板检查。"
+      }
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔（天津）中国版 OMAL232272（03AUG2026），封面列 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，按本机所配机构及随车手册核对。",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 238,
+            "printed": "220D-3",
+            "anchors": [
+              "检查制动器",
+              "结合驻车锁"
+            ]
+          },
+          {
+            "page": 239,
+            "printed": "220D-4",
+            "anchors": [
+              "至少等待30 秒",
+              "踏板能踩到限位位置"
+            ]
+          }
+        ],
+        "finding": "旧册 052 已给相同阈值及处理。"
+      },
+      {
+        "book": "oml227172",
+        "procedure": "LX25458,ALL,0000B7C",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6，适用于 6R-2304，须与实车配置相符。",
+        "existing_id": "KB-JD-6R2304-OML227172-E6-CN-004",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "1dcfcf8c2c2c19d52947b539865631671e8054ff7acea8a83d254b68255e4731",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf193",
+        "pages": [
+          {
+            "page": 329,
+            "printed": "220D-3",
+            "anchors": [
+              "检查制动器",
+              "结合驻车锁",
+              "起动发动机之前踩下制动踏板",
+              "至少等待30 秒",
+              "如果在制动时踏板能踩到限位位置",
+              "应立即联系John Deere 经销商或其他服务提供商"
+            ]
+          }
+        ],
+        "finding": "已有本机型 004 卡。同名电子章字节与本包 6M、7M 相同，驻车及试踩要求都在本册第 329 页。"
+      },
+      {
+        "packet": "050",
+        "book": "omre589196",
+        "procedure": "OUMX005,000169D",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa82af0f6d",
+        "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+        "html_sha256": "43ab22b58341b698e4474eb25652e1c126dd39b02169c69793d77b5447890f3a",
+        "pages": [
+          {
+            "page": 264,
+            "printed": "110-8",
+            "anchors": [
+              "在发动机关闭状态下",
+              "10 秒钟内",
+              "高度相差超过51 毫米"
+            ]
+          }
+        ],
+        "finding": "7M-2204 的另一套每 250 小时踏板检查包含 10 秒下沉和左右踏板 51 毫米高度差判据。本条 6M 的复检间隔来自自己的原页。"
+      },
+      {
+        "packet": "050",
+        "book": "omre594847",
+        "procedure": "OUMX005,000169D",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa82af0f6d",
+        "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+        "html_sha256": "43ab22b58341b698e4474eb25652e1c126dd39b02169c69793d77b5447890f3a",
+        "pages": [
+          {
+            "page": 266,
+            "printed": "110-8",
+            "anchors": [
+              "在发动机关闭状态下",
+              "10 秒钟内",
+              "高度相差超过51 毫米"
+            ]
+          }
+        ],
+        "finding": "7M-2204 的另一套每 250 小时踏板检查包含 10 秒下沉和左右踏板 51 毫米高度差判据。本条 6M 的复检间隔来自自己的原页。"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-052",
+      "KB-JD-6R2304-OML227172-E6-CN-004",
+      "KB-JD-6M-OMAL235255-H1-MT-009"
+    ]
+  },
+  {
+    "packet": "018",
+    "book": "omal249104",
+    "procedure": "LX25458,ALL,0000B7D",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa849cf194",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "c3b5c8d9e0d6ae48d5336f3b80fb0b3fc76d1f8dde258823789a39b5c4232dc3",
+    "pages": [
+      {
+        "page": 282,
+        "printed": "220D-4",
+        "anchors": [
+          "放气和检查制动系统",
+          "请联系John Deere 经销商或其他服务提供商",
+          "排空制动系统中的空气，并进行检查",
+          "LX25458,ALL,0000B7D-14-10JUL25"
+        ]
+      }
+    ],
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限本册对行车制动系统排气及检查的服务交接。",
+    "title": "要排出制动系统里的空气，按本车手册应由谁排气并检查",
+    "summary": "需要给制动系统放气时，联系约翰迪尔经销商或其他服务提供商，由其排出系统中的空气并检查制动系统。",
+    "part_ids": [],
+    "part_names": [
+      "行车制动系统（原页未指定具体排气阀或放气螺钉）"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-JD-6M-20261013-053",
+    "existing_title": "制动系统放气及检查交服务人员",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：制动系统放气及检查交服务人员；PDF第239页／印刷第220D-4页",
+    "reason": "既有 053 已完整说明由服务人员排气与检查。6M、7M、6R 三册相同电子章均只给出服务交接。006 包里钥匙开关接通、驻车挡踩踏板的方法出自裸型号 OMAL235255 H1 第 113 页，不能移用到本包。",
+    "matched_editions": [
+      {
+        "packet": "018",
+        "book": "omal249107",
+        "procedure": "LX25458,ALL,0000B7D",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa849cf194",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "c3b5c8d9e0d6ae48d5336f3b80fb0b3fc76d1f8dde258823789a39b5c4232dc3",
+        "pages": [
+          {
+            "page": 402,
+            "printed": "220D-5",
+            "anchors": [
+              "放气和检查制动系统",
+              "请联系John Deere 经销商或其他服务提供商",
+              "排空制动系统中的空气，并进行检查",
+              "LX25458,ALL,0000B7D-14-10JUL25"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），适用于 7M-2304 和 7M-2504，整机序列号从 100001 起。限本册对制动系统排气和检查的服务交接。"
+      },
+      {
+        "packet": "018",
+        "book": "oml227172",
+        "procedure": "LX25458,ALL,0000B7D",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf194",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "c3b5c8d9e0d6ae48d5336f3b80fb0b3fc76d1f8dde258823789a39b5c4232dc3",
+        "pages": [
+          {
+            "page": 329,
+            "printed": "220D-3",
+            "anchors": [
+              "放气和检查制动系统",
+              "请联系John Deere 经销商或其他服务提供商",
+              "排空制动系统中的空气，并进行检查",
+              "LX25458,ALL,0000B7D-14-10JUL25"
+            ]
+          }
+        ],
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "minimum_machine_serial": null,
+        "scope": "约翰迪尔（天津）中国版 OML227172 E6，适用于 6R-2304，须与实车配置相符。限本册对制动系统排气和检查的服务交接。"
+      }
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔（天津）中国版 OMAL232272（03AUG2026），封面列 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，按本机所配机构及随车手册核对。",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 239,
+            "printed": "220D-4",
+            "anchors": [
+              "放气和检查制动系统",
+              "请联系John Deere 经销商或其他服务提供商",
+              "排空制动系统中的空气，并进行检查",
+              "LX25458,ALL,0000B7D-14-10JUL25"
+            ]
+          }
+        ],
+        "finding": "同工序已收旧版 053，均仅要求服务提供商排气并检查。"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6R2304-OML227172-E6-CN-004",
+      "KB-CNOM-R006-013"
+    ]
+  }
+]

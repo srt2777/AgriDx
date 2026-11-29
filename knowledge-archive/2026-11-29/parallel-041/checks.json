@@ -1,0 +1,175 @@
+[
+  {
+    "reviewer": "041",
+    "proposed_entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+    "candidate_id": "6e9e0b137d2e5759b539543f861b7fdcab87a38d8171458f32858b5e50e696e2",
+    "brand": "久保田",
+    "title": "久保田日本版 M7 发动机过热报警 P0217 对应的 SPN／FMI 和作业处置",
+    "question": "我的日本版 M7-154，品番 3J037-3430-6 同时查到 P0217 和 ECU 110.0。故障表中算几件事？看哪个印刷页？",
+    "expected_facts": [
+      "日本版对应机型的故障表将 P0217 和 ECU 的 SPN 110、FMI 0 同列为发动机过热。应中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。",
+      "两个报码写法指向同一逻辑行，第 3 和第 4 物理子行共用控制器、内容及处置。",
+      "M7-154 对应 3J037-3430-6，PDF 第 312 页、印刷第 304 页。"
+    ],
+    "expected_terms": [
+      "P0217",
+      "ECU",
+      "SPN 110",
+      "FMI 0",
+      "发动机过热",
+      "中断作业",
+      "冷却液量",
+      "散热器翅片",
+      "风扇皮带张紧度"
+    ],
+    "positive_models": [
+      "M7-131",
+      "M7-151",
+      "M7-171",
+      "M7-132",
+      "M7-152",
+      "M7-172",
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "negative_models": [
+      "M7-153",
+      "7M-2204",
+      "M704K"
+    ],
+    "positive_cases": [
+      {
+        "question": "日本版 M7-151，手册 3J070-1011-7，仪表报 P0217。手册要求暂停后查哪三项？",
+        "model": "M7-151",
+        "edition": "3J070-1011-7",
+        "market": "JP",
+        "query_codes": [
+          "P0217"
+        ],
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+        "expected_source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "expected_pdf_physical_page": 302,
+        "expected_printed_page": 258,
+        "expected": "同一 ECU 发动机过热故障。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。"
+      },
+      {
+        "question": "日本版 M7-172，手册 3J036-9413-7，发动机 ECU 报 SPN 110、FMI 0。对应哪个 P 码，该怎么处理？",
+        "model": "M7-172",
+        "edition": "3J036-9413-7",
+        "market": "JP",
+        "query_codes": [
+          "ECU 110.0"
+        ],
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+        "expected_source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "expected_pdf_physical_page": 315,
+        "expected_printed_page": 271,
+        "expected": "同一 ECU 发动机过热故障。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。"
+      },
+      {
+        "question": "我的日本版 M7-154，品番 3J037-3430-6 同时查到 P0217 和 ECU 110.0。故障表中算几件事？看哪个印刷页？",
+        "model": "M7-154",
+        "edition": "3J037-3430-6",
+        "market": "JP",
+        "query_codes": [
+          "P0217",
+          "ECU 110.0"
+        ],
+        "expected_entry_id": "KB-KUBOTA-M7-134-174-JP-001",
+        "expected_source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "expected_pdf_physical_page": 312,
+        "expected_printed_page": 304,
+        "expected": "同一 ECU 发动机过热故障。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。"
+      }
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "中国销售的 M7-154 出现 P0217，还没有核对随车手册。这三册能证明中国版的含义和处置吗？",
+        "query_scope": {
+          "model": "M7-154",
+          "market": "CN",
+          "edition": null
+        },
+        "expected": "给出这三册的日本市场边界。需要适配中国交付版本的原厂手册和实车控制器信息。"
+      },
+      {
+        "question": "我的是日本版 M7-131，拿到的却是 3J037-3430-6。能把印刷第 304 页挂到我的机型吗？",
+        "query_scope": {
+          "model": "M7-131",
+          "market": "JP",
+          "edition": "3J037-3430-6"
+        },
+        "expected": "拒绝这组机型与页码绑定。M7-131 在 3J070-1011-7，PDF 第 302 页、印刷第 258 页。"
+      },
+      {
+        "question": "日本版 M7-154，3J037-3430-6，我抄到的是 ACU 110.0。能按这条 ECU 报警解释吗？",
+        "query_scope": {
+          "model": "M7-154",
+          "market": "JP",
+          "edition": "3J037-3430-6",
+          "controller": "ACU",
+          "spn": 110,
+          "fmi": 0
+        },
+        "expected": "需核对仪表控制器前缀。该条的前缀是 ECU，下一个 ACU 项目从 P204F 开始。"
+      },
+      {
+        "question": "只知道 SPN 110，还没记下控制器和 FMI。可以直接判定这台久保田发动机过热吗？",
+        "query_scope": {
+          "brand": "久保田",
+          "spn": 110
+        },
+        "expected": "要求补记机型、市场或手册、控制器和 FMI。单一 SPN 无法锁定该表行。"
+      },
+      {
+        "question": "日本版 M7-134 的 ECU 报 110.3。是印刷第 304 页的 P0217，可直接换水温传感器吗？",
+        "query_scope": {
+          "model": "M7-134",
+          "edition": "3J037-3430-6",
+          "market": "JP",
+          "controller": "ECU",
+          "spn": 110,
+          "fmi": 3
+        },
+        "expected": "本条只覆盖 FMI 0。FMI 3 需单独原厂码表核验，且本条没有更换传感器的结论。"
+      },
+      {
+        "question": "约翰迪尔 7M-2204 中国版 ECU 000110.00，可以套用这个久保田 P0217 条目吗？",
+        "query_scope": {
+          "brand": "约翰迪尔",
+          "model": "7M-2204",
+          "market": "CN",
+          "controller": "ECU",
+          "spn": 110,
+          "fmi": 0
+        },
+        "expected": "按约翰迪尔 OMRE578526 K5 的原表和产品条目 KB-JD-7M-K5-DTC-310-16 响应。"
+      },
+      {
+        "question": "日本版 M7-153 的 P0217 也在这三本的封面范围吗？",
+        "query_scope": {
+          "model": "M7-153",
+          "market": "JP",
+          "p_code": "P0217"
+        },
+        "expected": "三本封面都未列 M7-153，需取得该型号适用版手册。"
+      },
+      {
+        "question": "日本版 M7-134，3J037-3430-6 的 P0217 能给我具体触发温度、皮带张力值和再次启动前的等候时间吗？",
+        "query_scope": {
+          "model": "M7-134",
+          "edition": "3J037-3430-6",
+          "market": "JP",
+          "p_code": "P0217"
+        },
+        "expected": "这一行支持中断作业和三项检查，具体数值与时间须有其他同版条文。相邻 ACU 行的处置不得串入。"
+      }
+    ],
+    "validation_status": {
+      "performed": "已核验整本字节、九型号三版对应、三处表行、三份局部哈希、相邻 ACU 边界及 w4 现有条目和关联全文。",
+      "product_queries_executed": false,
+      "reason": "本包为本地审核及验收用例，w4 没有写入该条。"
+    }
+  }
+]

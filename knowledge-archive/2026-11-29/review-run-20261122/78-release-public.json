@@ -1,0 +1,71 @@
+{
+  "url": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site",
+  "effective_url": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site/",
+  "release": {
+    "version": "4.1.78",
+    "commit": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+    "branch": "codex/lovol-ta-reviewed-20261121",
+    "repository": "srt2777/AgriDx",
+    "builtAt": "2026-11-22T09:12:38.814Z"
+  },
+  "endpoints": {
+    "dev-preview.json": {
+      "version": "4.1.78",
+      "commit": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+      "branch": "codex/lovol-ta-reviewed-20261121"
+    },
+    "api/health": {
+      "version": "4.1.78",
+      "commit": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+      "branch": "codex/lovol-ta-reviewed-20261121"
+    }
+  },
+  "html_entrypoints": [
+    "/assets/index-vBp-fnO6.js",
+    "/assets/three-pMn_nKf8.js",
+    "/assets/r3f-DjLV461-.js",
+    "/assets/index-AyCrOS0Q.css"
+  ],
+  "live_hashed_assets": [
+    {
+      "path": "assets/ChatPage-BOVDAEh1.js",
+      "bytes": 118620,
+      "sha256": "03d3af6a10912d42f6276b8e2e804c7f3710c7ee1d3f7c62137fabe87e86ca05"
+    },
+    {
+      "path": "assets/KnowledgePage-CsXBdgR1.js",
+      "bytes": 107737,
+      "sha256": "024c08587698f3d0f86892f7d5040535114f41537870a9ee7e5928540923618a"
+    },
+    {
+      "path": "assets/api-Dtv4BLk0.js",
+      "bytes": 16164,
+      "sha256": "4603c30f0ef34188cbc62dd41447723fa4abcb345f1419e718cafad90d4208d1"
+    },
+    {
+      "path": "assets/api-st2AXAhW.js",
+      "bytes": 27212246,
+      "sha256": "2fb4acc31ed75a28e0fcc4fb7ce5a646575cecaade6faa28fc25d9674b73084b"
+    },
+    {
+      "path": "assets/index-AyCrOS0Q.css",
+      "bytes": 305709,
+      "sha256": "86cfeed941b89f47f7f5cc621186e8b931f9e4224b97797f4d59eacec0eccdb1"
+    },
+    {
+      "path": "assets/index-vBp-fnO6.js",
+      "bytes": 309857,
+      "sha256": "d0dfb1fe25aaa1c42ae1b38dd4e955d9f1f39c1b94e682b7d8132602a7a77f0e"
+    },
+    {
+      "path": "assets/r3f-DjLV461-.js",
+      "bytes": 414002,
+      "sha256": "c69b6995e42fe7e7bbbfdfea565fad78854164e135b201351baac2197b56913f"
+    },
+    {
+      "path": "assets/three-pMn_nKf8.js",
+      "bytes": 1538593,
+      "sha256": "b1b155f243ef7f948ecc8a788de7b7eb5a1248b0b96e61f59cc21d064ae7bcb6"
+    }
+  ]
+}

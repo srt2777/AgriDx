@@ -1,0 +1,393 @@
+[
+  {
+    "reviewer": "046",
+    "reviewed_at": "2026-11-24T11:07:40+08:00",
+    "brand": "东方红",
+    "title": "SK604 样机在 467.7 小时提升器不提升，报告记录分配器卡阀和换件处置",
+    "entry_type": "维护/故障知识",
+    "evidence_type": "可靠性使用试验样机故障实录",
+    "decision": "new",
+    "existing_id": null,
+    "proposed_entry_id": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+    "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+    "source_ids": [
+      "SRC-TRIAL-YTO-SK604-LT19GK0071",
+      "SRC-APPRAISAL-YTO-SK604-GT201941086"
+    ],
+    "models": [
+      "SK604"
+    ],
+    "model": "SK604",
+    "component_id": "hydraulics",
+    "part_ids": [
+      "hydraulic-valve"
+    ],
+    "physical_parts": [
+      "液压提升器分配器"
+    ],
+    "summary": "东方红 SK604 的①号样机（整机编号 41909393）在累计工作 467.7 小时时提升器无法提升。试验故障表将原因记为分配器卡阀，列为Ⅱ类，处置栏记为更换。该样机完成 750.0 小时使用试验。2019 年 7 月 27 日的试验后测量中，框架上加载 9.93 kN，提升用时 2.05 秒，30 分钟静沉降为 16 毫米。",
+    "locator": "LT19GK0071 PDF物理第9页（印刷第7页）第十表数据第2行，及物理第8页（印刷第6页）第八表①号试验后行。",
+    "scope": "第一拖拉机股份有限公司生产的东方红 SK604。本事件、故障原因和处置只对 LT19GK0071 ①号样机 41909393 成立，同型号其他车辆只能参考这次已发生的情况。",
+    "source_roles": {
+      "SRC-TRIAL-YTO-SK604-LT19GK0071": "第一拖拉机股份有限公司委托并送检，国家拖拉机质量监督检验中心出具样机编号、实际故障行和使用试验结束后的液压悬挂实测值。",
+      "SRC-APPRAISAL-YTO-SK604-GT201941086": "河南省农业机械试验鉴定站在推广鉴定报告第6节采信前一报告，仅以 SK604 作为可靠性评价主机型。该文件没有重新记录单台换件过程。"
+    },
+    "case_chain": {
+      "symptom": "467.7 h，①号样机提升器无法提升。",
+      "investigation_as_recorded": "故障原因栏将位置指向分配器。原表的列项只保留故障、原因、类别和处置，现场用过哪些仪器、是否拆开阀体均未披露。",
+      "recorded_root_cause": "分配器卡阀。卡阀形成的进一步原因未记载。",
+      "component_to_symptom": [
+        "液压提升器分配器",
+        "报告记录卡阀",
+        "①号机出现提升器不提升"
+      ],
+      "actual_remedy": "原表“排除方法”栏为“更换”，未列换下件的名称、料号或数量。",
+      "observed_outcome": "表十一记录①号机完成750.0 h，表八记录同机试验后在9.93 kN框架载荷下提升时间2.05 s，30分钟静沉降16 mm。",
+      "outcome_timing": "使用试验结束后的整机悬挂测量，有独立日期；没有随附故障当天的复测表。"
+    },
+    "facts_and_inference": {
+      "reported_fact": "这台样机、发生小时、分配器卡阀、Ⅱ类、换件处置和后测值均有表格定位。",
+      "supported_inference": "同一编号的样机在整个使用试验结束后可以在记录载荷下举升。",
+      "unknown": [
+        "即时修复效果和排查步骤",
+        "具体阀位、零件号、更换的是阀芯还是总成",
+        "卡阀是否由污染或其他原因引起",
+        "在用车的故障率及750 h以后的表现"
+      ]
+    },
+    "not_applicable": [
+      {
+        "model": "SK504-2",
+        "reason": "虽列为同一推广鉴定单元，河南省报告第6节只评价 SK604 的可靠性。"
+      },
+      {
+        "model": "SK604",
+        "serial": "41909392",
+        "reason": "相同型号的②号样机，表十第2行只记①号。"
+      },
+      {
+        "model": "LX804",
+        "reason": "河南省另一份试验报告记录的是单向阀漏油、农具抖动及沉降快。"
+      }
+    ],
+    "row_evidence": {
+      "fault_row": {
+        "physical_page": 9,
+        "printed_page": 7,
+        "table": "十",
+        "data_row_1based": 2,
+        "column_order": [
+          "样机编号",
+          "故障名称",
+          "累计工作时间 h",
+          "故障原因",
+          "故障类别",
+          "排除方法"
+        ],
+        "cells": [
+          "①",
+          "提升器不提升",
+          "467.7",
+          "分配器卡阀",
+          "Ⅱ",
+          "更换"
+        ]
+      },
+      "post_test_row": {
+        "physical_page": 8,
+        "printed_page": 6,
+        "table": "八",
+        "data_row_1based": 2,
+        "test_date": "2019-07-27",
+        "hitch_category": "1类",
+        "load_position": "框架上",
+        "column_order": [
+          "试验样机编号",
+          "状态",
+          "载荷 kN",
+          "下悬点行程 mm",
+          "加载点行程 mm",
+          "提升时间 s",
+          "30分钟静沉降值 mm"
+        ],
+        "cells": [
+          "①",
+          "试验后",
+          "9.93",
+          "619",
+          "771",
+          "2.05",
+          "16"
+        ]
+      },
+      "machine_identity": {
+        "physical_page": 3,
+        "printed_page": 1,
+        "report": "LT19GK0071",
+        "brand": "东方红",
+        "model": "SK604",
+        "tested_machines": {
+          "①": "41909393",
+          "②": "41909392"
+        }
+      }
+    },
+    "row_evidence_sha256": "3cdfbb152623bc502579ef71e4276d93fff136130d4dbc62bb9fa097b1039376",
+    "sources": [
+      {
+        "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "document_number": "LT19GK0071",
+        "title": "检验报告（SK604 型轮式拖拉机，委托检验〔可靠性〕）",
+        "document_type": "原厂委托的样机可靠性使用试验报告",
+        "publisher": "国家拖拉机质量监督检验中心",
+        "date_issued": "2019-07-31",
+        "date_basis": "签章页手写签发日期，由原页图像核对",
+        "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2020/21b7c09e-882a-4988-b646-3b5f8a898834.pdf",
+        "local_pdf_path": "evidence/LT19GK0071.pdf",
+        "manual_pdf_pages": 11,
+        "manual_bytes": 2415506,
+        "manual_sha256": "5a88a43e4ceac35bd0dd934981ebbc58a141b9244b8b7db41a43b527c4f62ec2",
+        "http_get": {
+          "status": 200,
+          "magic": "%PDF-"
+        },
+        "verified_pages": {
+          "1": {
+            "locator": "封面，受检型号、生产和委托单位、出具单位及检验专用章",
+            "width": 596,
+            "height": 842,
+            "gray8_bitmap_sha256": "65650383066a52743c77dce1a14913add2fa1d16d2d57084af1d4e39ce7a496f"
+          },
+          "3": {
+            "locator": "印刷第1页，检验结论表，整机编号①/②对应关系和签发日期",
+            "width": 596,
+            "height": 842,
+            "gray8_bitmap_sha256": "60b89fb8751869a640ce6e8107c564635653a68535b73603cd9aed29522ae37f"
+          },
+          "8": {
+            "locator": "印刷第6页，下半页第八表“液压悬挂试验结果汇总表”，①号“试验后”行",
+            "width": 596,
+            "height": 842,
+            "gray8_bitmap_sha256": "382c12746506d3720b81d4453761f6ccddee7c2ea9c865cff2aa1935aecda85c"
+          },
+          "9": {
+            "locator": "印刷第7页，下半页第十表“拖拉机可靠性试验故障汇总表”，数据第2行，①号467.7 h",
+            "width": 596,
+            "height": 842,
+            "gray8_bitmap_sha256": "a07a30e17cc806738ef2f4d00074acbe7e88f60747466c93d49f7afc1bb15ce6"
+          },
+          "10": {
+            "locator": "印刷第8页，第十一表“拖拉机可靠性使用试验综合汇总表”，①号累计工作时间",
+            "width": 596,
+            "height": 842,
+            "gray8_bitmap_sha256": "548ae97494132157a5789873b327e51d18bb691b5038f8ababbb7e50775900d5"
+          }
+        }
+      },
+      {
+        "source_id": "SRC-APPRAISAL-YTO-SK604-GT201941086",
+        "document_number": "GT201941086",
+        "title": "推广鉴定报告（SK604 型轮式拖拉机，国家支持的农业机械推广鉴定）",
+        "document_type": "省级农机推广鉴定原报告",
+        "publisher": "河南省农业机械试验鉴定站",
+        "date_issued": "2020-06-15",
+        "date_basis": "签章页手写签发日期，由原页图像核对",
+        "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf",
+        "local_pdf_path": "evidence/GT201941086.pdf",
+        "manual_pdf_pages": 12,
+        "manual_bytes": 4041451,
+        "manual_sha256": "46aa44886184ce508256e1f2e0224df6e063ff70232b00238253ca57e9cd2283",
+        "http_get": {
+          "status": 200,
+          "magic": "%PDF-"
+        },
+        "verified_pages": {
+          "1": {
+            "locator": "封面，报告号、主机型、生产者、鉴定类别和鉴定站",
+            "width": 1248,
+            "height": 1760,
+            "gray8_bitmap_sha256": "4f7f18d209061ba84e0af5bc83afd92f4af84d3598d12b44864ced23d7563b92"
+          },
+          "2": {
+            "locator": "印刷第1页，主机型SK604、同单元SK504-2、机构章及签发日期",
+            "width": 1248,
+            "height": 1760,
+            "gray8_bitmap_sha256": "55b4205e113557d9fe7bf2a52ea85f5247111fe76fd607507005fa871bef1205"
+          },
+          "12": {
+            "locator": "印刷第11页，第6节“可靠性评价”，第一段明确仅评价主机型SK604并采信 LT19GK0071；页末为编写日期2020-06-04",
+            "width": 1248,
+            "height": 1760,
+            "gray8_bitmap_sha256": "6d7f55e33cc6c8081b8c32273a01ca7f0d94624a1e753821fcb29ebfd87aa33b"
+          }
+        }
+      }
+    ],
+    "dedup_scope": {
+      "markers": [
+        "SK604",
+        "LT19GK0071",
+        "GT201941086",
+        "41909393",
+        "21b7c09e",
+        "46683be7"
+      ],
+      "normalization": "文本经 Unicode NFKC、casefold 后去空白/多种连接号/下划线，再匹配；逐份扫描两版索引、来源和机型知识卡正文。",
+      "baselines": [
+        {
+          "worktree": "field-cases-20261120",
+          "head": "59da7cc51ad639523c8d3978ddfd32c55b012e5b",
+          "entries_sha256": "fcda169eb34811421bdf9f5a1ec6438b2d5a71afcf0d72c107016976eb11e89a",
+          "sources_sha256": "69fcb35c5571837af36d306639fcf00c16bfa6f0fe0f053e11f13c1fd3df8002",
+          "entries_count": 9832,
+          "sources_count": 146,
+          "cards_count": 180,
+          "normalized_marker_hits": {
+            "entries": {},
+            "sources": {},
+            "knowledge_cards": {}
+          },
+          "comparable_entries": [
+            {
+              "entry_id": "KB-TRIAL-YTO-LX804-2009KSS047-001",
+              "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+              "title": "农具抖动并沉降快与单向阀漏油",
+              "model": "LX804",
+              "locator": "PDF物理第10页；印刷第8页；表九；样机1号 112.3 h"
+            },
+            {
+              "entry_id": "KB-LV-CN-M754-B-W2010-293-II-S1R2",
+              "source_id": "SRC-LV-CN-M754-B-W2010-293-II",
+              "title": "分动箱脱挡与齿轮长度设计",
+              "model": "M754-B",
+              "locator": "PDF第7页；印刷第6页；附表5；样机TB12015AW第2行"
+            },
+            {
+              "entry_id": "KB-LV-CN-M1004-B-YC2017-009-S1R3",
+              "source_id": "SRC-LV-CN-M1004-B-YC2017-009",
+              "title": "液压油面过低导致提升缓慢",
+              "model": "M1004-B",
+              "locator": "PDF第12页；印刷第9页；附表6；样机1第3行"
+            },
+            {
+              "entry_id": "KB-YTO-1002-CASE202103050-001",
+              "source_id": "SRC-YTO-1002-CASE202103050",
+              "title": "履带直行左偏且拉右转向杆时停住的排查案例",
+              "model": "1002",
+              "locator": "PDF物理第2页；印刷第113页；第2节，转向离合器转向杆行程调整不当，跨物理第1–2页"
+            },
+            {
+              "entry_id": "KB-YTO-LX-MANUAL-006",
+              "source_id": "SRC-YTO-LX-MANUAL",
+              "title": "农具不提升与提升缓慢抖动分开排查",
+              "model": "LX1004 / LX1104 / LX1204 / LX1254 / LX1304",
+              "locator": "第六章拖拉机底盘常见故障和排除方法，六、液压悬挂系，第1、2项；PDF第68页／印刷第62页"
+            },
+            {
+              "entry_id": "KB-YTO-EBUY-WFAQ-005",
+              "source_id": "SRC-YTO-EBUY-WFAQ",
+              "title": "东方红大轮拖农具不提升造成",
+              "model": "大中轮拖",
+              "locator": "网页第6问；型号范围大中轮拖"
+            }
+          ]
+        },
+        {
+          "worktree": "development-knowledge-wave5-20261123",
+          "head": "af96584dccd324bb5f09fef6730f03c286329c26",
+          "entries_sha256": "8de9d3e277730718fee6c3ad285c4083a87fc1daca74eadb4b02d91a9c5f8d91",
+          "sources_sha256": "4fea901db40a183dad651d75e0e26d403a25baf5b3c77b49a70f5cbdf8139db3",
+          "entries_count": 11585,
+          "sources_count": 177,
+          "cards_count": 232,
+          "normalized_marker_hits": {
+            "entries": {},
+            "sources": {},
+            "knowledge_cards": {}
+          },
+          "comparable_entries": [
+            {
+              "entry_id": "KB-TRIAL-YTO-LX804-2009KSS047-001",
+              "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+              "title": "农具抖动并沉降快与单向阀漏油",
+              "model": "LX804",
+              "locator": "PDF物理第10页；印刷第8页；表九；样机1号 112.3 h"
+            },
+            {
+              "entry_id": "KB-LV-CN-M754-B-W2010-293-II-S1R2",
+              "source_id": "SRC-LV-CN-M754-B-W2010-293-II",
+              "title": "分动箱脱挡与齿轮长度设计",
+              "model": "M754-B",
+              "locator": "PDF第7页；印刷第6页；附表5；样机TB12015AW第2行"
+            },
+            {
+              "entry_id": "KB-LV-CN-M1004-B-YC2017-009-S1R3",
+              "source_id": "SRC-LV-CN-M1004-B-YC2017-009",
+              "title": "液压油面过低导致提升缓慢",
+              "model": "M1004-B",
+              "locator": "PDF第12页；印刷第9页；附表6；样机1第3行"
+            },
+            {
+              "entry_id": "KB-YTO-1002-CASE202103050-001",
+              "source_id": "SRC-YTO-1002-CASE202103050",
+              "title": "履带直行左偏且拉右转向杆时停住的排查案例",
+              "model": "1002",
+              "locator": "PDF物理第2页；印刷第113页；第2节，转向离合器转向杆行程调整不当，跨物理第1–2页"
+            },
+            {
+              "entry_id": "KB-YTO-LX-MANUAL-006",
+              "source_id": "SRC-YTO-LX-MANUAL",
+              "title": "农具不提升与提升缓慢抖动分开排查",
+              "model": "LX1004 / LX1104 / LX1204 / LX1254 / LX1304",
+              "locator": "第六章拖拉机底盘常见故障和排除方法，六、液压悬挂系，第1、2项；PDF第68页／印刷第62页"
+            },
+            {
+              "entry_id": "KB-YTO-EBUY-WFAQ-005",
+              "source_id": "SRC-YTO-EBUY-WFAQ",
+              "title": "东方红大轮拖农具不提升造成",
+              "model": "大中轮拖",
+              "locator": "网页第6问；型号范围大中轮拖"
+            }
+          ]
+        }
+      ],
+      "prior_case_proof_directories": [
+        {
+          "directory": "domestic-priority/manual-batch-audit/bulk-sources/domestic-case-next-proof",
+          "ocr_text_files": 64,
+          "supporting_pngs_present": 74,
+          "exact_marker_hits": []
+        },
+        {
+          "directory": "domestic-priority/manual-batch-audit/bulk-sources/domestic-cases-proof",
+          "ocr_text_files": 70,
+          "supporting_pngs_present": 70,
+          "exact_marker_hits": []
+        }
+      ],
+      "semantic_review": "同品牌 KB-YTO-LX-MANUAL-006、KB-YTO-EBUY-WFAQ-005 列有农具不提升的多项候选。KB-TRIAL-YTO-LX804-2009KSS047-001 的现象、原因和样机均不同。雷沃 M1004-B S1R3 和 M754-B S1R2 及东方红 1002 也各有既有编号。受检机、故障行和后测记录构成这一次独立事件。",
+      "field_candidate_held": {
+        "title": "“东方红”把承诺写进每一次的奔赴里",
+        "available_copy": "https://finance.sina.com.cn/wm/2026-07-07/doc-inihapna7997462.shtml",
+        "model": "ME704",
+        "reason": "可访问页署名农机通网站，链接的微信稿只返回验证页；本次未核实可检查的原厂署名正文，未计入。"
+      },
+      "exclusion_from_counts": "推广鉴定对可靠性报告的采信、试验后测量和上列既有编号均作证据或对照，未拆分为新增案例。"
+    },
+    "fingerprint_recipe": {
+      "documents": "SHA-256 of raw bytes of downloaded PDF",
+      "page_pixels": "PyMuPDF 1.28.2; page.get_pixmap(matrix=Matrix(1,1),colorspace=csGRAY,alpha=False); SHA-256 of pixmap.samples",
+      "row_evidence": "SHA-256 of UTF-8 json.dumps(row_evidence,ensure_ascii=False,sort_keys=True,separators=(comma,colon)); no trailing newline"
+    },
+    "counting": {
+      "distinct_trial_faults": 1,
+      "distinct_models": 1,
+      "primary_test_reports": 1,
+      "provincial_corroborating_reports": 1,
+      "field_service_work_orders": 0,
+      "manual_troubleshooting_rows": 0,
+      "product_writes": 0
+    },
+    "summary_utf8_sha256": "8def4c9de2da812747b7ccf52d1ad02bcab6b74ea8b7e3229166988af8eb0cc2"
+  }
+]

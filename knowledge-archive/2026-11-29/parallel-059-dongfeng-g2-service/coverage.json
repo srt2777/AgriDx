@@ -1,0 +1,858 @@
+{
+  "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+  "pdf_pages_covered": 76,
+  "counts": {
+    "proposed_new_count": 24,
+    "substantive_amendments": 3,
+    "checked_source_areas": 47,
+    "verified_table_cells": 215
+  },
+  "same_fact_edition_attachments_no_new_count": 28,
+  "closed_evaluations": [
+    "旧MT-002原页说明已含100小时及6个月燃油软管检查，不重复补写。",
+    "第8章旧式电池内部极板处理不可覆盖密封免维护电池。",
+    "第5.7节盘式与整机表蹄式冲突，不对四种机型统一给制动行程。",
+    "机油容量争议由原编号MT-001说明；12.4-24后胎不完整单位不得折算。"
+  ],
+  "pages": [
+    {
+      "physical_pdf_page": 1,
+      "page_text_sha256": "0edfe208846cd92f3e830aeea7b304172dc776fdd9d5cb72360b0f0a6c45665a",
+      "image_count": 1,
+      "decision": "封面、制造商前言及目录；前言将DF354G2列入英文使用范围。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 2,
+      "page_text_sha256": "a611592c1bf85b6f926f689a4f09965483dce0114ac1bebf0c27ee51e140edf2",
+      "image_count": 0,
+      "decision": "封面、制造商前言及目录；前言将DF354G2列入英文使用范围。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 3,
+      "page_text_sha256": "2fe7a3ec638fa5869498245df5f9d5d033a16c94960e98856c7fc74a4dbbece2",
+      "image_count": 0,
+      "decision": "封面、制造商前言及目录；前言将DF354G2列入英文使用范围。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 4,
+      "page_text_sha256": "6cb000aff78186b024f9c6b9e2f0aa283b0a7e4e53b8d0fd74e6fc92f6410e6f",
+      "image_count": 0,
+      "decision": "封面、制造商前言及目录；前言将DF354G2列入英文使用范围。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 5,
+      "page_text_sha256": "c5f84455d51183316b078bdb69cb4a9725e8b8ce88bc29672017e958a3aee9b0",
+      "image_count": 0,
+      "decision": "实装发动机、轮胎和容量规格；与第七章交叉核对。机油容量冲突随旧ID说明。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-MT-001",
+          "decision": "amend"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-015",
+          "decision": "amend"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 6,
+      "page_text_sha256": "4d72089264ff1e705e1d50e2f9b8733e77d44524e235c9828954ab1f2498defb",
+      "image_count": 1,
+      "decision": "行驶速度表与安全提示；不拆成维修案例。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 7,
+      "page_text_sha256": "e1a94219a2f2447694dccc9ee37d999112b62bd97643f40b9c23d081d23fc6e8",
+      "image_count": 2,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 8,
+      "page_text_sha256": "e28b49a07e8cc8f39e87d594976137769383dce05e753d93abb95421db141c2c",
+      "image_count": 1,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 9,
+      "page_text_sha256": "2565c3e79ae1cb0818e4e137298267ab213f8726141281f24147250b1b50748d",
+      "image_count": 0,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 10,
+      "page_text_sha256": "c4c2e543afde8eb8ae6533e450dd957e6d06dba7f479ee412229517cb87f64c2",
+      "image_count": 3,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 11,
+      "page_text_sha256": "e77bd54c2c347f8544e804c36ed5646e178e8fdc5c593054e8f59b1ddc7cbec5",
+      "image_count": 3,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 12,
+      "page_text_sha256": "1ac0356ac91fbfff7a477771c85b3f45e48ae4408f11e40726cf2a7d4b0ecafc",
+      "image_count": 3,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 13,
+      "page_text_sha256": "58c0dfe93a1f9cfd42c6b06958755b2cb329b7bd18f22f4c80fbf758fa28e8ef",
+      "image_count": 0,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 14,
+      "page_text_sha256": "8c6c70fd45f96b30b01853364b1115dffe6c50a5f42edade1725e975b2e1daa7",
+      "image_count": 0,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 15,
+      "page_text_sha256": "b4bb059066909e64f2addf4d38621c7d4faee3d377a4e28d74f81318807151e9",
+      "image_count": 1,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 16,
+      "page_text_sha256": "16a79dec2188dc9a70c2e600d5614fa224837f278b4cb78fadf44a18d595d33f",
+      "image_count": 1,
+      "decision": "检查安全操作、牵引、维护与用车信息；未把警示、铭牌登记页或普通操作计成修理。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 17,
+      "page_text_sha256": "8cad80fb6e11cedcdbd9c2db603ad20f5513c6092a0b3579728acb6700787346",
+      "image_count": 2,
+      "decision": "仪表、开关、PTO、离合与差速等操作；有对应维修用途的图例与动作结合第4、5章核对。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 18,
+      "page_text_sha256": "cf08194786b0597f8c58198e2a3855731ab464a33cced9ae0618231a4af9e399",
+      "image_count": 3,
+      "decision": "仪表、开关、PTO、离合与差速等操作；有对应维修用途的图例与动作结合第4、5章核对。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-016",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-038",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 19,
+      "page_text_sha256": "eda6a610261bcfc77cc9a60cac02542ebc95bbfe7de56df9c51c568e7cec0247",
+      "image_count": 3,
+      "decision": "仪表、开关、PTO、离合与差速等操作；有对应维修用途的图例与动作结合第4、5章核对。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 20,
+      "page_text_sha256": "a44b38afb26dacb630cf4bd163811e8ac6ddf5bf041e3f841ab82a6a7115773c",
+      "image_count": 4,
+      "decision": "仪表、开关、PTO、离合与差速等操作；有对应维修用途的图例与动作结合第4、5章核对。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 21,
+      "page_text_sha256": "dddb2ec5949c246b64814294015df73ddbfeb84433ebb0740141e4fd2ba0a9b7",
+      "image_count": 3,
+      "decision": "仪表、开关、PTO、离合与差速等操作；有对应维修用途的图例与动作结合第4、5章核对。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 22,
+      "page_text_sha256": "c4f31ea92657d8c742aacdde59e6e70f7f6975cd70dd81158b4023dbffa048de",
+      "image_count": 2,
+      "decision": "仪表、开关、PTO、离合与差速等操作；有对应维修用途的图例与动作结合第4、5章核对。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 23,
+      "page_text_sha256": "c7a84943e2e8dc22523ffeaa748c382d7c06952f74d0ac705a18c166dadba9cf",
+      "image_count": 0,
+      "decision": "核对磨合挡位、负荷、各阶段时间与液压操作；保持无负荷和带负荷工况边界。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-025",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 24,
+      "page_text_sha256": "f8bae2009288f82c8b17ca2546a90c01c261f5e0304b050ad89d437a623d82bf",
+      "image_count": 0,
+      "decision": "核对磨合挡位、负荷、各阶段时间与液压操作；保持无负荷和带负荷工况边界。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 25,
+      "page_text_sha256": "b7b01254feaf6afa4d32a7cff5cb554c66ef84f885e8e2ddea3802e13cb1b6db",
+      "image_count": 0,
+      "decision": "核对磨合挡位、负荷、各阶段时间与液压操作；保持无负荷和带负荷工况边界。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-020",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-024",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 26,
+      "page_text_sha256": "98e458e02fc776f63609e2282b76ba623a831d33f677f5c16980f019ad0249eb",
+      "image_count": 0,
+      "decision": "操作章节过渡页。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 27,
+      "page_text_sha256": "486b97d17031f47ebeb900e2652a4bdbb03ac66c518d6ed4e6cafd02baef6df0",
+      "image_count": 0,
+      "decision": "起动联锁、两次起动间隔；不同段预热秒数及温度条件不一致，未新立统一秒数。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-036",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-039",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 28,
+      "page_text_sha256": "bf217541df85ffdb18b1de95a3024b2f8f6965183caf446e9166255c00ecefb5",
+      "image_count": 0,
+      "decision": "电量不足、温度异常与行驶注意事项；仅收能定位原页并可用于维护的处置。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 29,
+      "page_text_sha256": "b3c688764a85449e9a36b34a02d9ac6db47fc5a02b31e21c8db857df4824afde",
+      "image_count": 0,
+      "decision": "电量不足、温度异常与行驶注意事项；仅收能定位原页并可用于维护的处置。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-034",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 30,
+      "page_text_sha256": "6d5d79fc67efa2dc129d07ae8a9083c49f4e1bcd8548516c68fd00d03f47eafd",
+      "image_count": 0,
+      "decision": "电量不足、温度异常与行驶注意事项；仅收能定位原页并可用于维护的处置。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 31,
+      "page_text_sha256": "f166477d2ac73b7f231c1339009a5e448853c20af07fac1e4c61d6fd94bd8fb0",
+      "image_count": 1,
+      "decision": "原卡已覆盖液压升降、外接油路及止降锁；另以原页核对选装气刹牵引条件。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 32,
+      "page_text_sha256": "deb32798a407563e082dce7bc635e3cbb5284e834a2cba7fa84f0ae639faa91b",
+      "image_count": 0,
+      "decision": "原卡已覆盖液压升降、外接油路及止降锁；另以原页核对选装气刹牵引条件。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 33,
+      "page_text_sha256": "d0c6e5a3009dcff0286fa0896557d6d651f12bd522cbd6eb8ea3de5b345eb0f0",
+      "image_count": 0,
+      "decision": "选装挂车气刹压力与处置；PTO配套和固定作业另有既有内容。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-018",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 34,
+      "page_text_sha256": "c7f9866bc9e70d7b7908097d2326e27789212ee584acce05da58c3f508269ce6",
+      "image_count": 1,
+      "decision": "检查离合器、前束、前桥和液压转向既有卡。前桥取值按实装部件。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 35,
+      "page_text_sha256": "7b14bfa99601f7b04ee360e41be249dbd71e9211a799d980a8e4fea4abe5df04",
+      "image_count": 2,
+      "decision": "检查离合器、前束、前桥和液压转向既有卡。前桥取值按实装部件。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 36,
+      "page_text_sha256": "9e514e9288d8610a60ef5eafd6553999de61dfbbd6540c8aea817d184bee8182",
+      "image_count": 2,
+      "decision": "检查离合器、前束、前桥和液压转向既有卡。前桥取值按实装部件。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 37,
+      "page_text_sha256": "3b1f8539839e9ddb8a013bcae73a412faf70dc6ee5776765ff502c3b13eebe44",
+      "image_count": 1,
+      "decision": "检查离合器、前束、前桥和液压转向既有卡。前桥取值按实装部件。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 38,
+      "page_text_sha256": "e7e8b3e0653170e4c25eeef2dc0855dba427939e94058aa619acd00e32c42dd3",
+      "image_count": 0,
+      "decision": "检查离合器、前束、前桥和液压转向既有卡。前桥取值按实装部件。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 39,
+      "page_text_sha256": "fa8ca7d7e5c5259db1d7b7d1498e8d04b6965fe44e436366a60b7ce942804ebf",
+      "image_count": 1,
+      "decision": "图5-9标盘式制动器，整机规格却将制动器列作密封蹄式；未给全系套用行程。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 40,
+      "page_text_sha256": "8e5ae4a167bca031bb064dc10c6d3b6fcf81c33e13d9671f682517127a2efc33",
+      "image_count": 1,
+      "decision": "图5-9标盘式制动器，整机规格却将制动器列作密封蹄式；未给全系套用行程。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 41,
+      "page_text_sha256": "f457db0d4a342f12451d35bfee08b588b715e3f3959f137fe11663c6290bd3f7",
+      "image_count": 1,
+      "decision": "后桥轴承与齿侧隙、选装气泵、蓄电池及保险丝。另核对第2章相冲突的保险片列值。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 42,
+      "page_text_sha256": "c5ee43019ec55c7f0df8a378c7ef506bf30a49b57154a9d661d23bff357ed6b1",
+      "image_count": 1,
+      "decision": "后桥轴承与齿侧隙、选装气泵、蓄电池及保险丝。另核对第2章相冲突的保险片列值。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-017",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-018",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 43,
+      "page_text_sha256": "acca51ccd274799cd67dab81f20a1d5722a833bc77f8b74739de625a5d30c98c",
+      "image_count": 0,
+      "decision": "后桥轴承与齿侧隙、选装气泵、蓄电池及保险丝。另核对第2章相冲突的保险片列值。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-016",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 44,
+      "page_text_sha256": "152ac577eb8c3ad6ec5f688cb79a898168136cf084e3245a2c9aa78033fe66af",
+      "image_count": 0,
+      "decision": "润滑保养章节过渡页。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 45,
+      "page_text_sha256": "c6d22aa2fcbdb7d1df4ecce3a2a2646954162231304519be46779f05291e7812",
+      "image_count": 0,
+      "decision": "油品、油脂加注点、各周期维护与长期封存；跨版重合操作另引证据。油品未根据季节名称推断温度范围。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-026",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 46,
+      "page_text_sha256": "a15a382759ded44e6b9bd51e18fcde52452976caa04c6932bcf6d844ab761b20",
+      "image_count": 0,
+      "decision": "油品、油脂加注点、各周期维护与长期封存；跨版重合操作另引证据。油品未根据季节名称推断温度范围。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-026",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-001",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-002"
+      ]
+    },
+    {
+      "physical_pdf_page": 47,
+      "page_text_sha256": "22fe46350d67cc8df7714222014bb062766bb22e1f664ec2aa4a66a77ca14214",
+      "image_count": 0,
+      "decision": "油品、油脂加注点、各周期维护与长期封存；跨版重合操作另引证据。油品未根据季节名称推断温度范围。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-003",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-004",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-005",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-006",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-008",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-009",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-010",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-011"
+      ]
+    },
+    {
+      "physical_pdf_page": 48,
+      "page_text_sha256": "c0928dcf0cddaf502320242be3c97f7999feac75a471ba1b231f915bc215a80e",
+      "image_count": 0,
+      "decision": "油品、油脂加注点、各周期维护与长期封存；跨版重合操作另引证据。油品未根据季节名称推断温度范围。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-037",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 49,
+      "page_text_sha256": "745aeee852672f1ece117e0bc0ec5eec7beee85df97905b424ed74f9972b15d6",
+      "image_count": 0,
+      "decision": "定期保养记录表，已有周期章节；记录格不单算知识。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 50,
+      "page_text_sha256": "46aa82975ee1d2b5b0d2e611c2da9d24b31e4119947e7a24ae89758699cdbc93",
+      "image_count": 2,
+      "decision": "第七章按系统检查，可复现的操作、部件周期和规格表按正文与邻表对照。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-022",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 51,
+      "page_text_sha256": "6120e2c2c60e76531701341a96bdd82aa4af3cbd8ff7e0afb5624a9b3f7406d6",
+      "image_count": 2,
+      "decision": "第七章按系统检查，可复现的操作、部件周期和规格表按正文与邻表对照。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-023",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-MT-001",
+          "decision": "amend"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 52,
+      "page_text_sha256": "77336b3a9e6fc6f5dc01db08c7d4f8a7cc959f78bcf55ffac9803cbbbb80e282",
+      "image_count": 3,
+      "decision": "第七章按系统检查，可复现的操作、部件周期和规格表按正文与邻表对照。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 53,
+      "page_text_sha256": "a40dd907fe8a408b52a38e63d5264af66d5a153b24e4c6f383dd3592287cce01",
+      "image_count": 3,
+      "decision": "第七章按系统检查，可复现的操作、部件周期和规格表按正文与邻表对照。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-035",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 54,
+      "page_text_sha256": "0b9de7ab071fe6f771524c4cd76d0f7be42d419ef01b5598f756a796f794d6c9",
+      "image_count": 0,
+      "decision": "第七章按系统检查，可复现的操作、部件周期和规格表按正文与邻表对照。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-034",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-035",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-MT-003",
+          "decision": "amend"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 55,
+      "page_text_sha256": "a0fcb76409b23cbd20f88f7ba376cf6dfaebac7d534ab13a8793c5ebe3d24125",
+      "image_count": 1,
+      "decision": "第七章按系统检查，可复现的操作、部件周期和规格表按正文与邻表对照。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-020",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-021",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-015",
+          "decision": "amend"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 56,
+      "page_text_sha256": "030ea4894efb8cc4bbd79ac8b1a830d32f41276df098b2aec1d86c76ed757de1",
+      "image_count": 0,
+      "decision": "第七章按系统检查，可复现的操作、部件周期和规格表按正文与邻表对照。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-021",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 57,
+      "page_text_sha256": "b4750b4f00a4fdf6a9dc689c913fee935fae4bf835606639d5a8c170c59b157a",
+      "image_count": 1,
+      "decision": "无文字层的三点悬挂后视实物图，有提升杆和防摆拉条示意；与前页调节段配套，未按图内每个标签计条。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 58,
+      "page_text_sha256": "bb30a73aa7201bcee74d46e61ba96dea181b8d755841952053b06ad6ec803bfc",
+      "image_count": 0,
+      "decision": "目视渲染为空白过渡页，仅版线和印刷页脚。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 59,
+      "page_text_sha256": "8d31f1113cbc924615d03bfba1505cd99f30e1417d9539a1383c65007e64e66b",
+      "image_count": 0,
+      "decision": "逐页检查发动机和离合/制动故障，有大量既有同版或G2-6近似项；未按原因表的一行一条累计。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 60,
+      "page_text_sha256": "4628a47db8e9f4aa00f0021fe71c2281386536811994755df8c0bb919bdd6166",
+      "image_count": 0,
+      "decision": "逐页检查发动机和离合/制动故障，有大量既有同版或G2-6近似项；未按原因表的一行一条累计。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 61,
+      "page_text_sha256": "69d4591baf95161d7ed0e5ca5f4e79881937f416416ce76e72b50e3ef9b8955b",
+      "image_count": 0,
+      "decision": "逐页检查发动机和离合/制动故障，有大量既有同版或G2-6近似项；未按原因表的一行一条累计。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 62,
+      "page_text_sha256": "bf7f4f44a303d7c238b71582de650b5dba13aa478ac222abf78a639b6552a21f",
+      "image_count": 0,
+      "decision": "逐页检查发动机和离合/制动故障，有大量既有同版或G2-6近似项；未按原因表的一行一条累计。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 63,
+      "page_text_sha256": "b1c0664e74b0cd85ef247227680b852dae6ee5d40839fb938d0fd40ee9080113",
+      "image_count": 0,
+      "decision": "逐页检查发动机和离合/制动故障，有大量既有同版或G2-6近似项；未按原因表的一行一条累计。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 64,
+      "page_text_sha256": "4443582b15c4c091d74a088d56137c5ea348a7b49adb0819b7ec128e5cb6b133",
+      "image_count": 0,
+      "decision": "逐页检查发动机和离合/制动故障，有大量既有同版或G2-6近似项；未按原因表的一行一条累计。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 65,
+      "page_text_sha256": "36a5f601f6d76c391478edeef22918bd3f9e19f611ed8df61e80bd43051929f8",
+      "image_count": 0,
+      "decision": "逐页检查发动机和离合/制动故障，有大量既有同版或G2-6近似项；未按原因表的一行一条累计。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 66,
+      "page_text_sha256": "03eb72540e1bd3802a37e97c0071b4599822ade250ce02b1890888e5f5d18060",
+      "image_count": 0,
+      "decision": "故障表逐条件、原因与处置核对：变速箱、转向、提升、充电和起动；同一事实付给旧编号。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-027",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-028",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-029",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-030",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-031"
+      ]
+    },
+    {
+      "physical_pdf_page": 67,
+      "page_text_sha256": "bb36bdd924b406e5cb7d5745770f5a4a30e141efc839c79e658f8f2046e4d5cc",
+      "image_count": 0,
+      "decision": "故障表逐条件、原因与处置核对：变速箱、转向、提升、充电和起动；同一事实付给旧编号。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-032",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-033",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-034"
+      ]
+    },
+    {
+      "physical_pdf_page": 68,
+      "page_text_sha256": "beefccb221358b9269cd921d67f680a96df2aaa25506f213a10a84ea5bba1f98",
+      "image_count": 0,
+      "decision": "故障表逐条件、原因与处置核对：变速箱、转向、提升、充电和起动；同一事实付给旧编号。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-034",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-035",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-036"
+      ]
+    },
+    {
+      "physical_pdf_page": 69,
+      "page_text_sha256": "a358467c704a004d058c25dcca1c86b166847e5880574b97f5c86139c65da192",
+      "image_count": 0,
+      "decision": "故障表逐条件、原因与处置核对：变速箱、转向、提升、充电和起动；同一事实付给旧编号。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-037",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-038",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-039",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-040",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-041"
+      ]
+    },
+    {
+      "physical_pdf_page": 70,
+      "page_text_sha256": "0cded24ed478694f67e9a0d0ffee08016987323185366652798d48c3fbf4c2fd",
+      "image_count": 0,
+      "decision": "故障表逐条件、原因与处置核对：变速箱、转向、提升、充电和起动；同一事实付给旧编号。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": [
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-041",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-042",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-043",
+        "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-044"
+      ]
+    },
+    {
+      "physical_pdf_page": 71,
+      "page_text_sha256": "9cbd908e4ab81e70961cf180e50e805559f042a416dd1a3e0d3e854767e70eb8",
+      "image_count": 1,
+      "decision": "三点悬挂运动参数，注明9.5-24后胎；G2-6分功率两图，未给全系套用。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 72,
+      "page_text_sha256": "7401b7f734920b526d3bc5fd3070737f763e27b55cad03615ccb61f77923fcd9",
+      "image_count": 1,
+      "decision": "附录2旋转电气原理图实际按图例目读，正文无可检索文字；对两份文件内嵌图像与裁区做哈希比对。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-038",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-039",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 73,
+      "page_text_sha256": "225a5080d2c1f1cbbf2f9b1a400efbca67dc7ca7a4156912985e84672c635fa3",
+      "image_count": 0,
+      "decision": "附录3、4、5按总成归并零件目录与标记扭矩。发动机装配扭矩缺少具体发动机对应关系的行保留待核。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-027",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-028",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-029",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-030",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 74,
+      "page_text_sha256": "a8f7277282ba9e257aafc4ee58523649cb1c84669a53bcb1eb6901591a577e99",
+      "image_count": 0,
+      "decision": "附录3、4、5按总成归并零件目录与标记扭矩。发动机装配扭矩缺少具体发动机对应关系的行保留待核。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-029",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-030",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-032",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-033",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 75,
+      "page_text_sha256": "7d3b2d3e897c3e98ecd32ddbfefe0094b425ebb2779407d2017aa2151ac3da03",
+      "image_count": 0,
+      "decision": "附录3、4、5按总成归并零件目录与标记扭矩。发动机装配扭矩缺少具体发动机对应关系的行保留待核。",
+      "candidate_sections": [
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-019",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-030",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-031",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-032",
+          "decision": "new"
+        },
+        {
+          "id": "KB-DF-G2-DEVONN-SVC-033",
+          "decision": "new"
+        }
+      ],
+      "cross_edition_existing_ids": []
+    },
+    {
+      "physical_pdf_page": 76,
+      "page_text_sha256": "6ed8c79d4bb28e3a73127713edcd32d3cb3317c811f4d77138dc3aa48786972d",
+      "image_count": 0,
+      "decision": "随车工具和交付资料、订件信息；不作实质维修知识。",
+      "candidate_sections": [],
+      "cross_edition_existing_ids": []
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "开发站": "https://agridx-v4-development.camelliaaaaa29.chatgpt.site",
+  "核对UTC": "2026-11-24T03:57:31.800Z",
+  "产品版本": "4.1.83",
+  "产品提交": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+  "知识库版本": "2026.11.66",
+  "Sites源提交": "da11f130fe4f94cf5bfef9f9a4d7925509697753",
+  "Sites保存版本": "appgprj_6adf3b38eac48191a7139d92f2e1a357~appgver_c6695684f5808191a240230601102ea0",
+  "开发站发布编号": "appgdep_6b0509b61d648191abcbf7799cb66250",
+  "归档和学习目录总数": 18480,
+  "正文研究知识": 7,
+  "开发站知识页面合计": 18487,
+  "另列的文献元数据": 1995,
+  "在线维修知识": 9906,
+  "故障与维护": 5264,
+  "保养与操作": 4642,
+  "基线技术编号": 4986,
+  "剔除基线无效编号数": 8,
+  "累计新增维修知识": 4928,
+  "较上版新增": 24,
+  "距新增三十万尚缺": 295072,
+  "距新增五十万尚缺": 495072,
+  "在线逐条正文比对": {
+    "commit": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+    "counts": {
+      "archive": {
+        "pages": 581,
+        "expected": 11605,
+        "checked": 11605
+      },
+      "learning": {
+        "pages": 344,
+        "expected": 6875,
+        "checked": 6875
+      }
+    },
+    "types": {
+      "安全操作": 951,
+      "操作/维护知识": 4642,
+      "维护/故障知识": 5264,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52,
+      "通识学习": 6875
+    },
+    "total": 18480,
+    "failures": [],
+    "missing": [],
+    "technical": 9906
+  },
+  "在线按机型和零部件": {
+    "commit": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+    "version": "4.1.83",
+    "removedVisible": [],
+    "entries": 25,
+    "sourceViews": 32,
+    "matchedPairs": 117,
+    "matchedPartPaths": 150,
+    "excludedPartPaths": 0,
+    "failedPairs": 0,
+    "failures": []
+  },
+  "在线久保田报码与东方红试验问答": {
+    "commit": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+    "cases": 103,
+    "counts": {
+      "久保田positive": 61,
+      "久保田negative": 15,
+      "SK604试验报告": 27
+    },
+    "failed": []
+  },
+  "在线自然提问校验数": 312,
+  "在线中文7M控制器报码": {
+    "sha": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+    "codes": 555,
+    "cited": 555,
+    "fullyAnswered": 555,
+    "failures": []
+  },
+  "在线欧洲D1控制器报码": {
+    "commit": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+    "codes": 545,
+    "cited": 545,
+    "answered": 545,
+    "negatives": 4678,
+    "excluded": 4678,
+    "failures": []
+  },
+  "项目完整回归日志": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-full-verify-frozen.log",
+  "可重查证据": {
+    "83-all-catalog-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-all-catalog-public.json",
+      "sha256": "d0e6d9c09c73bf0e7666f6a3e2064024d660617c67f63207beaaa8ae364434d5"
+    },
+    "83-site-total-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-site-total-public.json",
+      "sha256": "8c65dc1d77b3cf90a241c692a2c86cebcab4e5d9aeba23690664d270835c1fad"
+    },
+    "83-questions-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-questions-public.json",
+      "sha256": "5adb16eff89e7d466947a19fe85e5f051103b1eda4880efce13c4e44a42ab9e6"
+    },
+    "83-manual-cases-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-manual-cases-public.json",
+      "sha256": "a351ddfdc88a0f5563d38dc0a1e3fd9c539f2f6ca0584b8377ffcfdfb3f28c34"
+    },
+    "83-model-editions-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-model-editions-public.json",
+      "sha256": "820c099431d4de3554d0506b5a4a729ea78b1b48c94e11858ec4da5e44ade8e3"
+    },
+    "83-555-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-555-public.json",
+      "sha256": "dc05c98ffbe58406931ee718548f4bf4e652574faaef67bbe589d342bade365e"
+    },
+    "83-eu-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-eu-public.json",
+      "sha256": "fe11574277fa9c4b696264516ef9ef0ed76406d29ab19394d32435b16ec2c6a6"
+    },
+    "83-agent-d.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-agent-d.json",
+      "sha256": "50633f5b6f817b007673acf7d76b40d802b37aeb3a50d0a3f0446b12f30578d7"
+    },
+    "83-counts.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-counts.json",
+      "sha256": "1abd74638ad6c6be78826c00c79ccc5fbb21725f7aadb41bd38721ca5b8b1ff7"
+    },
+    "83-health-public.json": {
+      "file": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-health-public.json",
+      "sha256": "7493533cfa621efda445e625b5faeacbb437a1e659256d0328db2484571a4436"
+    }
+  },
+  "项目完整回归": {
+    "总测试": 1257,
+    "通过": 1231,
+    "失败": 1,
+    "跳过": 25,
+    "失败项": "全归档标题检索：井关 TG6407 系列 SPN 9501 FMI 00，原条目已入目录，旧版报码标题未能由 Agent 召回。"
+  }
+}

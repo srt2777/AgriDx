@@ -1,0 +1,21 @@
+{
+  "processed": 11632,
+  "total": 11632,
+  "elapsedMs": 235968,
+  "misses": [
+    {
+      "id": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-024",
+      "query": "SPN 9501 FMI 00 车型分类设定数据",
+      "model": "TG6407",
+      "count": 0,
+      "top": []
+    },
+    {
+      "id": "KB-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN-025",
+      "query": "SPN 9502 FMI 00 轮胎直径设定数据",
+      "model": "TG6407",
+      "count": 0,
+      "top": []
+    }
+  ]
+}

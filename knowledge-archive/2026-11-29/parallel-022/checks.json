@@ -1,0 +1,1320 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "300B,MP,02,OULXA64,1725870386892",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "6M 诊断屏如何从主菜单找到报码并查看故障系统和处理提示",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4)，整机号 100001，OMAL249104 的诊断屏过滤图标带星号。我从主菜单怎样查完整故障码、看受影响的系统，再按屏幕提示处理？",
+    "expected_facts": [
+      "主菜单选诊断并确认，再选故障代码并确认。先刷新取得最新代码集。",
+      "星号表示已筛选，设为“全部”可同时查看激活及非激活代码。",
+      "选中一个代码以查看受影响系统和处理提示。按提示处理仍有问题时联系经销商或其他服务提供商。"
+    ],
+    "expected_terms": [
+      "诊断",
+      "故障代码",
+      "刷新",
+      "星号",
+      "全部",
+      "受影响的系统"
+    ],
+    "expected_pages": [
+      {
+        "page": 304,
+        "printed": "300B-1"
+      },
+      {
+        "page": 305,
+        "printed": "300B-2"
+      },
+      {
+        "page": 306,
+        "printed": "300B-3"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "同一台车只想删除列表里的一条历史报码，按垃圾桶会发生什么？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "作用于当前整组代码，无法单独删除。需要恢复当前仍有的报码时刷新。整组清除沿用原条 017。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 306,
+            "printed": "300B-3"
+          }
+        ],
+        "expected_entry_id": "KB-JD-6M-OMAL249104-100001-CN-017"
+      },
+      {
+        "question": "旧版 OMAL232272 的 6M-1854(G4) 屏上标 A、B、C，应如何只看当前活动码？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "旧版菜单的 A 为激活码、B 为所有故障码、C 为控制软件缩写。按本版 A 查看当前活动代码。",
+        "expected_pages": [
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 258,
+            "printed": "300B-2"
+          }
+        ],
+        "manual": "OMAL232272",
+        "expected_entry_id": "KB-JD-6M-20261013-120"
+      },
+      {
+        "question": "铭牌写的是 6M-1854，可以直接使用 OMAL249104 本条吗？",
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249104 的封面不含该完整型号，OMAL235255 的封面列有 6M-1854。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "6M-1854(G4) 整机序列号 100000，可以套用 OMAL249104 这项操作吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "OMAL249104 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 6M-1854(G4)，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-JD-6M-OMAL249104-100001-CN-015",
+    "scope": "约翰迪尔（天津）中国版 OMAL249104，15SEP2026。限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号 100001 起。实车诊断屏应与图 LX647343 至 LX647349 的主菜单、刷新和过滤图标相符。代码详情显示的解决办法按实际报码读取。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "在同册 015 上补主菜单入口和未解决时的处理途径。清除当前代码集仍使用 017。"
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,1757414581517",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "CommandCenter 报码后怎样先选控制单元再调取单项故障码",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2304，整机号 100001，随车手册 OMAL249107，配 CommandCenter。如何在屏上先找到报错的控制单元，再看它的单项报码？按提示处理恢复供电后又报码，该怎么做？",
+    "expected_facts": [
+      "按菜单，在系统内打开诊断中心并进入故障码选项条。",
+      "先选控制单元 A，再选该单元的故障码 B。",
+      "完成补救并恢复供电后，或接受屏幕解决方案后重新报码，联系经销商或其他服务提供商。"
+    ],
+    "expected_terms": [
+      "系统",
+      "诊断中心",
+      "故障码",
+      "控制单元",
+      "再次出现",
+      "经销商"
+    ],
+    "expected_pages": [
+      {
+        "page": 431,
+        "printed": "30BB-1"
+      },
+      {
+        "page": 432,
+        "printed": "30BB-2"
+      }
+    ],
+    "positive_model": "7M-2304",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "7M-2304 整机号 100001 只有角柱显示器，按“系统→诊断中心”能找到同一页吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "按不带 CommandCenter 的角柱章节，从主菜单进诊断，选故障代码并确认，再刷新。过滤器星号表示已筛选，可改为全部。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 426,
+            "printed": "300BA-1"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 427,
+            "printed": "300BA-2"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 428,
+            "printed": "300BA-3"
+          }
+        ],
+        "display": "角柱显示器",
+        "expected_entry_id": "KB-JD-7M-OMAL249107-100001-CN-006"
+      },
+      {
+        "question": "8R-2704(G4) 的 OMTA30801 G3 也叫 CommandCenter。图中的 A、B 是控制单元和它的报码吗？",
+        "model": "8R-2704(G4)",
+        "serial": "074001",
+        "expected": "该版故障码页由列表 A 直接选报码，B 是访问其他行的箭头键。",
+        "expected_pages": [
+          {
+            "book": "omta30801",
+            "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+            "page": 368,
+            "printed": "300B-1"
+          }
+        ],
+        "manual": "OMTA30801 G3",
+        "expected_entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-536"
+      },
+      {
+        "question": "同一 7M CommandCenter 画面提示“选择地址”，这里在查看单项报码吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "这是另一个“访问读数”工序。调取报码应回到故障码选项条，选择控制单元 A、代码 B，读码过程没有改地址值这一步。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 432,
+            "printed": "30BB-2"
+          }
+        ],
+        "screen_state": "读数/地址"
+      },
+      {
+        "question": "铭牌写的是 7M-2204，可以直接使用 OMAL249107 本条吗？",
+        "model": "7M-2204",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249107 的封面不含该完整型号，OMRE578526 的封面列有 7M-2204。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omre578526",
+            "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "7M-2304 整机序列号 100000，可以套用 OMAL249107 这项操作吗？",
+        "model": "7M-2304",
+        "serial": "100000",
+        "expected": "OMAL249107 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 7M-2304，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "7M-2304",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R022-002",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限安装本章 CommandCenter、与图 RXA0133359 和 RXA0133361 相符的显示器。A 指控制单元行，B 指该单元里的报码。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "新建一项控制单元 A 到报码 B 的实际调取工序。045 包的 6R E6 同文证据复用此 ID。",
+    "matched_edition_questions": [
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "model": "6R-2304",
+        "serial": null,
+        "manual": "OML227172 E6",
+        "question": "6R-2304 使用 OML227172 E6，CommandCenter 怎样按控制单元调报码，处理后同码又出现应该找谁？",
+        "expected_facts": [
+          "菜单、系统、诊断中心、故障码，先选控制单元 A、再选报码 B。",
+          "恢复供电后或接受解决方案后重现，联系经销商或其他服务提供商。"
+        ],
+        "expected_pages": [
+          {
+            "page": 353,
+            "printed": "300B-1"
+          },
+          {
+            "page": 354,
+            "printed": "300B-2"
+          }
+        ],
+        "expected_entry_id": "KB-CNOM-R022-002"
+      }
+    ]
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP04,1700486237479",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "翻新 7M 发动机用 Break-In Plus 时，第一次更换机油和滤清器怎么定",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2304 整机号 100001，发动机翻新后用了 Break-In Plus。保养章的 100 小时和 NR4 机型表的 100 至 500 小时各指什么？",
+    "expected_facts": [
+      "翻新且使用 Break-In Plus 时，通用保养章要求在首个 100 工作小时后首次更换机油和滤清器。",
+      "匹配本机 NR4 型号的表把磨合油首换列为最初 100 小时后、最迟 500 小时，两种表述须并列。",
+      "换后记录日期、工时及下次保养工时。常规运行至少每 12 个月更换。"
+    ],
+    "expected_terms": [
+      "Break-In Plus",
+      "100",
+      "500",
+      "机油滤清器",
+      "12 个月"
+    ],
+    "expected_pages": [
+      {
+        "page": 329,
+        "printed": "210-1"
+      },
+      {
+        "page": 340,
+        "printed": "210B-2"
+      },
+      {
+        "page": 341,
+        "printed": "210B-3"
+      }
+    ],
+    "positive_model": "7M-2304",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "表里有 750 小时，翻新后首换能直接等到 750 小时吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "该表的 750 是使用超低硫柴油并符合表列 Plus-50 II、JD 认证滤清器等条件时的定期间隔。首换另列，从最初 100 小时后至最迟 500 小时。翻新用磨合油另有首个 100 小时提示。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 329,
+            "printed": "210-1"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 341,
+            "printed": "210B-3"
+          }
+        ],
+        "expected_related_id": "KB-JD-7M-OMAL249107-100001-CN-048"
+      },
+      {
+        "question": "同车使用条件恶劣，所有保养项目都应统一减半吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "通用章要求缩短间隔，但未给全车统一折减比例。第 341 页的减半条件专指发动机机油、滤清器的正常保养间隔。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 329,
+            "printed": "210-1"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 341,
+            "printed": "210B-3"
+          }
+        ],
+        "expected_related_id": "KB-JD-7M-OMAL249107-100001-CN-049"
+      },
+      {
+        "question": "6R-2304 按 OML227172 E6，大修后用了该册准许的一种替代磨合油，可直接照 7M 的 500 小时上限吗？",
+        "model": "6R-2304",
+        "serial": null,
+        "expected": "6R E6 机油章明确列新机或翻新发动机的 100 小时首换，其列举的替代油也在 100 个工作小时后更换。",
+        "expected_pages": [
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 248,
+            "printed": "200C-1"
+          }
+        ],
+        "manual": "OML227172 E6"
+      },
+      {
+        "question": "铭牌写的是 7M-2204，可以直接使用 OMAL249107 本条吗？",
+        "model": "7M-2204",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249107 的封面不含该完整型号，OMRE578526 的封面列有 7M-2204。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omre578526",
+            "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "7M-2304 整机序列号 100000，可以套用 OMAL249107 这项操作吗？",
+        "model": "7M-2304",
+        "serial": "100000",
+        "expected": "OMAL249107 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 7M-2304，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "7M-2304",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。首个 100 小时节点限翻新发动机使用 Break-In Plus。100 至 500 小时取自第 210B 节的两种 NR4 发动机、油品和滤芯条件表，须匹配实机。定期更换列与首次更换列分开读取。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "把翻新磨合的 100 小时节点归入原 7M 首换卡 047。表内定期周期和轮件扭矩不另计。"
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP06B,1701951047164",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "保养已完成，7M 如何复位保养计数器并启用下次提醒",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2304 整机号 100001，保养做完，显示的工时只读。怎样清零并设置下次保养提醒？",
+    "expected_facts": [
+      "在机器设置的维护菜单选择复位保养计数器，再选择复位并确认，确认后不能恢复旧值。",
+      "返回，进入保养间隔，再次确认选中输入框，旋钮设下次间隔，确认并返回。",
+      "服务计数器的已用时间只读。录入间隔后，在到期前 20 小时每次启动均提示。"
+    ],
+    "expected_terms": [
+      "维护",
+      "复位保养计数器",
+      "无法恢复旧值",
+      "编码器旋钮",
+      "20",
+      "只读"
+    ],
+    "expected_pages": [
+      {
+        "page": 330,
+        "printed": "210-2"
+      },
+      {
+        "page": 331,
+        "printed": "210-3"
+      }
+    ],
+    "positive_model": "7M-2304",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "同一机器点进“保养计数器”，能直接把显示的已用工时改成零吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "显示已用工时的计数器为只读。保养结束要返回维护菜单，进入单独的“复位保养计数器”。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 330,
+            "printed": "210-2"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 331,
+            "printed": "210-3"
+          }
+        ],
+        "screen_state": "只读计数器"
+      },
+      {
+        "question": "6M-1854(G4) 随车旧手册 OMAL232272，只有 A 确认键和 B 倒退键，也去找独立复位按钮吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "该版访问保养计数器后按 A 确认，再按住确认键三秒使计数归零。随后设置保养间隔。",
+        "expected_pages": [
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 180,
+            "printed": "210-2"
+          },
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 181,
+            "printed": "210-3"
+          }
+        ],
+        "manual": "OMAL232272"
+      },
+      {
+        "question": "铭牌写的是 7M-2204，可以直接使用 OMAL249107 本条吗？",
+        "model": "7M-2204",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249107 的封面不含该完整型号，OMRE578526 的封面列有 7M-2204。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omre578526",
+            "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "7M-2304 整机序列号 100000，可以套用 OMAL249107 这项操作吗？",
+        "model": "7M-2304",
+        "serial": "100000",
+        "expected": "OMAL249107 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 7M-2304，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "7M-2304",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R008-003",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限配图 LX601377 至 LX601379 所示编码器旋钮、间隔输入栏和独立复位命令的显示器。时间数值由对应的机型保养表确定。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "将第 330、331 页作为 R008-003 的 7M 证据，库内只使用已有 ID。"
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OUYC278,1786607203961",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "7M 更换燃油滤清器后难起动，怎样在低压侧恢复供油",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2304 整机号 100001，换了初、次级柴油滤清器后难起动，怀疑进了空气。怎样恢复供油，需松开喷油器高压管吗？",
+    "expected_facts": [
+      "换芯后应给低压供油系统排气，新的燃油滤清器禁止预灌柴油。",
+      "本册换芯后投用步骤为钥匙向右至第一档，输油泵运行约 120 秒，必要时重复，随后起动并高怠速运转至少 2 分钟。",
+      "禁止拆开或修理喷油泵至喷嘴的高压管、传感器及其他部件。"
+    ],
+    "expected_terms": [
+      "第一档",
+      "120 秒",
+      "高怠速",
+      "至少 2 分钟",
+      "高压"
+    ],
+    "expected_pages": [
+      {
+        "page": 331,
+        "printed": "210-3"
+      },
+      {
+        "page": 332,
+        "printed": "210-4"
+      },
+      {
+        "page": 404,
+        "printed": "220E-2"
+      },
+      {
+        "page": 405,
+        "printed": "220E-3"
+      },
+      {
+        "page": 422,
+        "printed": "300A-2"
+      },
+      {
+        "page": 423,
+        "printed": "300A-3"
+      }
+    ],
+    "positive_model": "7M-2304",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "同一台 7M 只是把油箱跑空，没有换滤芯。第 332 页对泵运行多久有明确数字吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "该页要求排气，正文在此结束。120 秒及高怠速至少 2 分钟是第 405 页的换芯后投用步骤。仅油箱跑空应核对匹配的专门操作说明。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 332,
+            "printed": "210-4"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 405,
+            "printed": "220E-3"
+          }
+        ],
+        "condition": "仅油箱跑空，未换芯"
+      },
+      {
+        "question": "只想核实换附加滤清器 E 是否在 7M 通用排气段的触发清单中，PDF 和电子章怎么写？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "第 332 页印刷正文列 C、D、E。电子章图例也有 E，但正文触发句只列 C 和 D。应引明介质差异，避免把单独换 E 的条件作为两处一致的结论。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 332,
+            "printed": "210-4"
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005416808",
+        "html_sha256": "2880957c8bff5ab29696d04d516572c3ae7baaff4e76da42bded5867770f9dc4",
+        "condition": "仅附加 E"
+      },
+      {
+        "question": "同型号钥匙接通听不到供油泵转动，还能把难起动直接判为系统进气吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "第 423 页的故障表把泵不工作与燃油系统进空气分列。接通钥匙听泵的运转声，核实泵确实工作后再依相应原因处理。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 422,
+            "printed": "300A-2"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 423,
+            "printed": "300A-3"
+          }
+        ],
+        "expected_entry_id": "KB-JD-7M-OMAL249107-100001-CN-020"
+      },
+      {
+        "question": "6R-2304 E6 实车有图示 A/B 阀，照 7M 的换芯复供步骤能略过阀位吗？",
+        "model": "6R-2304",
+        "serial": null,
+        "expected": "6R 的有阀配置先用维护位 A，再用工作位 B，两者各有泵运行约 120 秒的步骤，作业前阀要留在 B。",
+        "expected_pages": [
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 258,
+            "printed": "210-3"
+          }
+        ],
+        "manual": "OML227172 E6"
+      },
+      {
+        "question": "8R-2704(G4)、074001，按 OMTA30801 排气，重新起动前也一律等 120 秒吗？",
+        "model": "8R-2704(G4)",
+        "serial": "074001",
+        "expected": "该版第 292 页对其所列异常要求钥匙置运转、电动泵排气，再起动前待泵运行 30 秒至 1 分钟。问题持续联系经销商。",
+        "expected_pages": [
+          {
+            "book": "omta30801",
+            "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+            "page": 292,
+            "printed": "210-1"
+          }
+        ],
+        "manual": "OMTA30801 G3"
+      },
+      {
+        "question": "铭牌写的是 7M-2204，可以直接使用 OMAL249107 本条吗？",
+        "model": "7M-2204",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249107 的封面不含该完整型号，OMRE578526 的封面列有 7M-2204。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omre578526",
+            "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "7M-2304 整机序列号 100000，可以套用 OMAL249107 这项操作吗？",
+        "model": "7M-2304",
+        "serial": "100000",
+        "expected": "OMAL249107 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 7M-2304，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "7M-2304",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-JD-6M-20261013-062",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限本册 C 初级、D 次级的排气图和同册换芯后恢复运行步骤。仅油箱放空的情形在第 332 页只给出排气要求。第 405 页的计时限换芯后投用。附加滤芯 E 在第 332 页 PDF 与同章 HTML 的触发句中有差异。换芯章另有自己的一组图字母。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "给现有 062 增 7M 换双滤芯后投用的同册步骤。仅油箱放空及单换 E 的定时结论留置。"
+  },
+  {
+    "book": "omal249107",
+    "procedure": "CP00834,1788683835930",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "7M 更换变速箱油滤清器、液压油滤清器前怎样放下机具并控制油温",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2304 整机号 100001，配有前悬挂。准备拆变速箱、液压油滤清器时，机具怎么放，油温到多少，接油盆放哪里？",
+    "expected_facts": [
+      "挂驻车锁，完全降下三点悬挂和已配备的前悬挂，降下或断开其他机具。",
+      "停发动机、关点火、拔钥匙，待变速箱和液压油冷却。",
+      "避开热表面及热油，约 40 °C 时换滤清器，接油容器置于滤清器壳体下面。"
+    ],
+    "expected_terms": [
+      "驻车锁",
+      "前悬挂",
+      "拔钥匙",
+      "40 °C",
+      "滤清器壳体"
+    ],
+    "expected_pages": [
+      {
+        "page": 334,
+        "printed": "210-6"
+      }
+    ],
+    "positive_model": "7M-2304",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "同一辆车两个滤芯已经装好，要等 10 至 15 分钟是拆前冷却步骤吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "10 至 15 分钟用于装复后短时运转发动机、操纵几个液压功能、停机拔钥匙，再查看油位是否在观察窗两标记之间。拆前看换滤油温和本车停放状态。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 334,
+            "printed": "210-6"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 415,
+            "printed": "220E-13"
+          }
+        ],
+        "expected_entry_id": "KB-JD-7M-OMAL249107-100001-CN-003"
+      },
+      {
+        "question": "6R-2304 E6 第 261 页有没有明确要求同时降下前悬挂和后悬挂？",
+        "model": "6R-2304",
+        "serial": null,
+        "expected": "6R 此页写完全降下后悬挂，降下或断开所有挂接机具。该页没有独立的前悬挂步骤。",
+        "expected_pages": [
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 261,
+            "printed": "210-6"
+          }
+        ],
+        "manual": "OML227172 E6"
+      },
+      {
+        "question": "7M-2304 没有装前悬挂，也要为前悬挂完成额外动作才可以换滤吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "前悬挂只在配备时完全降下。驻车锁、三点悬挂、其他挂接机具、停机拔钥匙、冷却与接油的要求仍适用。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 334,
+            "printed": "210-6"
+          }
+        ],
+        "front_hitch": false
+      },
+      {
+        "question": "铭牌写的是 7M-2204，可以直接使用 OMAL249107 本条吗？",
+        "model": "7M-2204",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249107 的封面不含该完整型号，OMRE578526 的封面列有 7M-2204。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omre578526",
+            "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "7M-2304 整机序列号 100000，可以套用 OMAL249107 这项操作吗？",
+        "model": "7M-2304",
+        "serial": "100000",
+        "expected": "OMAL249107 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 7M-2304，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "7M-2304",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-JD-6M-20261013-072",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限本册变速箱与液压油滤清器的拆前准备。前悬挂一项以实车配装为条件。接油容器的位置及此页约 40 °C 的数值取自换滤段。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "在 072 上登记 7M 第 334 页的适用范围。拆前和装后各阶段使用其所在工序的证据。"
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP22,1700486234896",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "7M 换胎或左右对调车轮后，何时复查轮盘螺栓和车轮螺母",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2304，整机号 100001，左右轮对调后已经按本机规定扭矩紧固。要在几点复查，随后还查哪些连接？",
+    "expected_facts": [
+      "4 小时、8 小时分别复查，接下来的 100 个工作小时内继续多次检查。",
+      "换轮或调轮距的保养表列轮盘与车桥、轮盘与轮辋及车轮配重块的紧固件。",
+      "扭矩数值须按实际轮系查手册。"
+    ],
+    "expected_terms": [
+      "4 小时",
+      "8 小时",
+      "100",
+      "轮盘",
+      "轮辋",
+      "配重块"
+    ],
+    "expected_pages": [
+      {
+        "page": 335,
+        "printed": "210-7"
+      },
+      {
+        "page": 340,
+        "printed": "210B-2"
+      },
+      {
+        "page": 329,
+        "printed": "210-1"
+      }
+    ],
+    "positive_model": "7M-2304",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "6M-1854(G4) 使用旧版 OMAL232272，左右换轮后也在 4 和 8 小时复查吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "这本旧册列 3 和 10 工作小时，随后 100 工作小时内经常检查。相同名称操作所用时点须匹配手册。",
+        "expected_pages": [
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 185,
+            "printed": "210-7"
+          }
+        ],
+        "manual": "OMAL232272"
+      },
+      {
+        "question": "这台 7M 仅调整挡泥板，没有换车轮、轮胎或调轮距，转弯时会蹭轮胎，要等工作满 4 小时才看吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "改动挡泥板后即检查转向时车轮、挡泥板与拖拉机部件的干涉，按相应章节调整。4 和 8 小时是规定换轮等条件下的紧固复查时点。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 335,
+            "printed": "210-7"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 243,
+            "printed": "80-2"
+          }
+        ],
+        "expected_entry_id": "KB-JD-6M-20261013-B2-096"
+      },
+      {
+        "question": "铭牌写的是 7M-2204，可以直接使用 OMAL249107 本条吗？",
+        "model": "7M-2204",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249107 的封面不含该完整型号，OMRE578526 的封面列有 7M-2204。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omre578526",
+            "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "7M-2304 整机序列号 100000，可以套用 OMAL249107 这项操作吗？",
+        "model": "7M-2304",
+        "serial": "100000",
+        "expected": "OMAL249107 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 7M-2304，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "7M-2304",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-JD-7M-OMAL249107-100001-CN-040",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。限 7M 本册车轮、轮胎、轮盘连接及配重块。扭矩值取决于本车轮系，须另查相应图和规格。换轮后的反复复查与新机磨合节点分别保留。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "在同册 040 上补换胎、左右对调和磨合的分段原页，不增加轮件数量。"
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,MP22,1700486234896",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "7M 改轮距或挡泥板后转弯蹭胎，怎样检查前轮与拖拉机之间的间隙",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "7M-2304，整机号 100001，手册 OMAL249107，前轮是 8 或 16 个轮辋位置。改轮距后转弯蹭胎，未装防滑链，怎么查，胎侧和胎面边缘分别留多少？",
+    "expected_facts": [
+      "检查转向时的轮胎和挡泥板，核对并调整转向限位器、翼子板。左右打满并使车桥摆至限位，检查车轮自由运动。",
+      "该轮系未装防滑链时，胎侧距拖拉机部件至少 50 mm，胎面边缘距部件至少 60 mm。",
+      "达不到要求时，采用较大的轮距或合适的车轮配置。"
+    ],
+    "expected_terms": [
+      "转向限位器",
+      "翼子板",
+      "左右",
+      "50 mm",
+      "60 mm"
+    ],
+    "expected_pages": [
+      {
+        "page": 335,
+        "printed": "210-7"
+      },
+      {
+        "page": 243,
+        "printed": "80-2"
+      },
+      {
+        "page": 244,
+        "printed": "80-3"
+      },
+      {
+        "page": 257,
+        "printed": "80A-2"
+      }
+    ],
+    "positive_model": "7M-2304",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "7M-2204"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "同样的 8 或 16 轮辋位置前轮已装防滑链，还可以按胎侧 50 mm、胎面 60 mm 收工吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "该配置装防滑链时，胎侧至挡泥板、行驶面至拖拉机部件的最小间隙均为 100 mm。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 257,
+            "printed": "80A-2"
+          }
+        ],
+        "snow_chains": true
+      },
+      {
+        "question": "7M-2304 改轮胎组合后传动系有应变，但左右转向时轮胎没有接触，先调挡泥板吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "更换轮胎规格的故障表另列传动系应变，原因是前后桥传动比不合适，先检查轮胎组合，必要时按匹配传动比处理。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 244,
+            "printed": "80-3"
+          }
+        ],
+        "symptom": "传动系应变"
+      },
+      {
+        "question": "6M-1854(G4) 确认是 OMAL232272，用 7M 指定的 8/16 轮辋间隙值判定可以吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "旧册第 121 页规定停机、用千斤支架支起前部，使车桥摆至限位，分别打满方向检查间隙。7M 第 257 页量值不能据此转给该旧册。",
+        "expected_pages": [
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 121,
+            "printed": "80-2"
+          }
+        ],
+        "manual": "OMAL232272"
+      },
+      {
+        "question": "7M-2304 还没确认前轮轮辋位置和防滑链，只因转弯有刮擦就能保证 50 mm 和 60 mm 合格吗？",
+        "model": "7M-2304",
+        "serial": "100001",
+        "expected": "先确定轮辋型式、链条配装和随车操作章。全车通用段要求查干涉，50/60 mm 来自 8 或 16 个轮辋位置且未装链的分支。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 335,
+            "printed": "210-7"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 257,
+            "printed": "80A-2"
+          }
+        ],
+        "wheel_rim_positions": null,
+        "snow_chains": null
+      },
+      {
+        "question": "铭牌写的是 7M-2204，可以直接使用 OMAL249107 本条吗？",
+        "model": "7M-2204",
+        "serial": "100001",
+        "expected": "先核对本车铭牌和随机手册。OMAL249107 的封面不含该完整型号，OMRE578526 的封面列有 7M-2204。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omre578526",
+            "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "真实其他机型"
+      },
+      {
+        "question": "7M-2304 整机序列号 100000，可以套用 OMAL249107 这项操作吗？",
+        "model": "7M-2304",
+        "serial": "100000",
+        "expected": "OMAL249107 封面从整机序列号 100001 起，100000 需按匹配的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "低于本册起始整机号"
+      },
+      {
+        "question": "只读到完整型号 7M-2304，整机序列号还未确认，应采用这份手册的结论吗？",
+        "model": "7M-2304",
+        "serial": null,
+        "expected": "先查整机铭牌的序列号并与本册封面核对，再核实实车配置。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ],
+        "negative_kind": "整机号缺失"
+      }
+    ],
+    "expected_entry_id": "KB-JD-6M-20261013-B2-096",
+    "scope": "约翰迪尔（天津）中国版 OMAL249107，15SEP2026。限 7M-2304、7M-2504，整机序列号 100001 起。普通干涉检查限相应前轮和实车挡泥板。第 257 页的动作与间隙数值仅适用于所示 8 或 16 个轮辋位置的前轮轮距调整。是否配防滑链须分别核实。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "同一干涉事实使用 B2-096。本版数值和防滑链分支限定为 7M 分册。"
+  }
+]

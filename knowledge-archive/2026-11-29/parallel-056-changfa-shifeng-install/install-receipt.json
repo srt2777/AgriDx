@@ -1,0 +1,158 @@
+{
+  "before": {
+    "entries": 11650,
+    "sources": 187
+  },
+  "after": {
+    "entries": 11672,
+    "sources": 192
+  },
+  "new_entries": [
+    "KB-CF-CN-CFH1804-M-HVT-1199-001",
+    "KB-CF-CN-CFH1804-M-HVT-1200-001",
+    "KB-CF-CN-CFH1804-M-HVT-1200-002",
+    "KB-CF-CN-CFH1804-M-HVT-1200-003",
+    "KB-CF-CN-CFH1804-M-HVT-1201-001",
+    "KB-CF-CN-CFH1804-M-HVT-1201-002",
+    "KB-CF-CN-CFH1804-M-HVT-1203-001",
+    "KB-CF-CN-CFH1804-M-HVT-1203-002",
+    "KB-CF-CN-CFH1804-M-HVT-1203-003",
+    "KB-CF-CN-CFH1804-M-HVT-1203-004",
+    "KB-CF-CN-CFH1804-M-HVT-1206-001",
+    "KB-CF-CN-CFH1804-M-HVT-1206-002",
+    "KB-CF-CN-CFH1804-M-HVT-1206-003",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+    "KB-SHIFENG-SF240-SF244-RU-SVC-009"
+  ],
+  "new_video_sources": [
+    "SRC-CF-CN-CFH1804-M-HVT-1199",
+    "SRC-CF-CN-CFH1804-M-HVT-1200",
+    "SRC-CF-CN-CFH1804-M-HVT-1201",
+    "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "SRC-CF-CN-CFH1804-M-HVT-1206"
+  ],
+  "new_manuals": 0,
+  "existing_manuals": 1,
+  "model_counts": {
+    "CFH1804-M": 13,
+    "SF240": 8,
+    "SF244": 9
+  },
+  "component_only_instead_of_part": [
+    [
+      "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "brake-valve"
+    ],
+    [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "air-brake-compressor"
+    ],
+    [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "air-brake-compressor"
+    ]
+  ],
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "write": true,
+  "packet_sha256": {
+    "review.json": "48669cb6cb480a3dc81743e81e23096b5e37f0c82c20d342203abe54629807de",
+    "checks.json": "8b1f45e7125965b39f9ae2386f4eb35bdbeb205575dabf58984dbec4ff850773",
+    "evidence/source-audit.json": "6e5f51b1ea5754afaf6c4a233a4f54b5bdd80e9d2d7d6bdd4f4ad4cb33736dfc",
+    "evidence/verification.json": "092de7e85ccf75328648ac2caa3e51587145439096140da86b5fe18cc2f96528",
+    "evidence/verify.py": "ab0ca15ea7cf90caf4d74b76cd0807c18eb9acec342728516724d34f536e6a10"
+  },
+  "evidence": {
+    "ok": true,
+    "packet": "053",
+    "records": 22,
+    "by_brand": {
+      "常发": 13,
+      "时风": 9
+    },
+    "original_video_files": 5,
+    "same_manual_pdf_distributions": 2,
+    "verified_matching_pdf_text_pages": 58,
+    "verified_pdf_locations": 13,
+    "verified_unique_video_frames": 116,
+    "verified_positive_questions": 22,
+    "verified_wrong_model_questions": 22,
+    "verified_other_scope_questions": 22,
+    "product_retrieval_executed": false,
+    "review_sha256": "48669cb6cb480a3dc81743e81e23096b5e37f0c82c20d342203abe54629807de",
+    "checks_sha256": "8b1f45e7125965b39f9ae2386f4eb35bdbeb205575dabf58984dbec4ff850773"
+  },
+  "lookup_sha256": "18559652809b99a7ccac0dc6e611137b27a36626a23eed6ebe680d9447e99b13",
+  "changed": {
+    "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1199/来源记录.md": {
+      "before": null,
+      "after": "9e403629e47eb748089ac9c0d2cc039b950b383cfa45adf9ee3546c809b32366"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1199.md": {
+      "before": null,
+      "after": "150e9725b2f7d817a3fd6e135400218df4580f4215a4a4b6b70b95f9d77401e4"
+    },
+    "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1200/来源记录.md": {
+      "before": null,
+      "after": "b78bcf6d73555a0e6355110b4dc72c45c1353f607cad3db2c7fbc9794a8be9ce"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1200.md": {
+      "before": null,
+      "after": "a920f22b2deeb9a2135533c08aa89b7dd3a08c0843cd961cfec3c5c7f59ad59d"
+    },
+    "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1201/来源记录.md": {
+      "before": null,
+      "after": "1c900ba35d5d59920705113a44122108e43d598c202c1d7f7524da786ad4eb15"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1201.md": {
+      "before": null,
+      "after": "e84ba9f1b3c0550e54fac826b7cef37e126bd81a3041498f788841bf6965fbf5"
+    },
+    "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1203/来源记录.md": {
+      "before": null,
+      "after": "be27e227193ae4b89f8968ad827ca0c36432df2c34882517dcf8ecbc3f1fdb5e"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1203.md": {
+      "before": null,
+      "after": "976dc7988504a5cecdcf4dbb52c10fc02b8665c708932f4fef99a2c4cbf6e8c7"
+    },
+    "知识库/原始农机说明书/常发/CF-CN-CFH1804-M-HVT-1206/来源记录.md": {
+      "before": null,
+      "after": "1df7881ad5cd02630bfb3eaf51e169cab880df636e64f934608f93b1de562f54"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/CF-CN-CFH1804-M-HVT-1206.md": {
+      "before": null,
+      "after": "394cc0cbaf7fc529e51a80db62c605af82e515a7daa280051a2ca60b7aca575a"
+    },
+    "知识库/原始农机说明书/时风/SF240-SF244-RU/来源记录.md": {
+      "before": "0cc27783f36306999659eb1dd2e148b45f6d97efcb5b3be9604c4b0272f90ee1",
+      "after": "710e80e47e1a6a122eab313fe687473569ba9e2b31579026dac77fd1828b860a"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/时风-SF240-SF244-俄文手册.md": {
+      "before": "760a5b466e5366a8651939dc03f7566c72256beedaad2e5586d4cc4c23a59e15",
+      "after": "9b29542c6386a448d7b2bd95e52170e5f61986b9243117bc9ea2f9cbe1d317bc"
+    },
+    "知识库/改动记录/2026-11-24-常发CFH1804-M与时风SF240-SF244.md": {
+      "before": null,
+      "after": "e1d70448b150c8fd61384b24b545833d21119950fc212dfcb432de5b8f1af1fb"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": {
+      "before": "5fcc339e65220096748a5d3f081502bf0fbd6ff23297aea2194036fc2ae5e5b6",
+      "after": "a7a1782a7538d9264e901e2d045d716b88d0ed56f402e7ad35045f5afb4b8258"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": {
+      "before": "20649fbc530b1f0154cb9e6dd3d2503b53a9e8275507a87befd59d9b82a1192f",
+      "after": "07ba2fec86053979e99926ec85fae87f9f9c70fb15f35ed86ce18b5ec43ac30e"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json": {
+      "before": "3ac30fc000feb35a618717f9a79cfc7ae7f7b12c6e796adba07652a913651e65",
+      "after": "e9392552d5001242e51e68e6f200403b6be267f0e528da23553dc4d2223e53d8"
+    }
+  }
+}

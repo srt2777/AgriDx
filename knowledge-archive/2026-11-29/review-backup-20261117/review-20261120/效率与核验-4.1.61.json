@@ -1,0 +1,111 @@
+{
+  "previous": "1e6eddeda4f65996528c2291cdd66570912dc6ef",
+  "current": "589104ad5327921b3418a8aaf25c6e798d5a81b9",
+  "agent_delta": {
+    "baseCommit": "1e6eddeda4f65996528c2291cdd66570912dc6ef",
+    "checkedEntries": 29,
+    "addedEntries": 27,
+    "modifiedEntries": 2,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 29,
+    "rejectedModels": 29
+  },
+  "catalog": {
+    "commit": "589104ad5327921b3418a8aaf25c6e798d5a81b9",
+    "version": "4.1.61",
+    "removedVisible": [],
+    "entries": 27,
+    "matchedPairs": 27,
+    "failedPairs": 0,
+    "failures": []
+  },
+  "browser_questions": 17,
+  "technical_body_screen": {
+    "technical": 8796,
+    "archive": 10494,
+    "indexed": 17369,
+    "research": 7,
+    "duplicateCount": 0,
+    "technicalEmpty": [],
+    "technicalNoticeTitle": [],
+    "technicalNoticeSources": [],
+    "technicalNoticeTextToInspect": []
+  },
+  "triage": {
+    "seconds": {
+      "full": 43.268,
+      "incremental": 0.64
+    },
+    "mixed_appendix_page": 74,
+    "same_pages_and_order": true,
+    "reused_pages": 1186,
+    "pending_pages": 474,
+    "reference_headings": {
+      "null": 448,
+      "parts_list": 2,
+      "foreword": 6,
+      "general_safety": 18
+    }
+  },
+  "pdf_extraction": {
+    "original_pages": 80,
+    "selected_same_text": 7,
+    "median_seconds": {
+      "all": 0.2689,
+      "selected": 0.0387,
+      "selected_columns": 0.0752
+    },
+    "real_page_columns_checked": 50,
+    "blank_and_rotated_checks": "pass",
+    "invalid_ranges_rejected": 5
+  },
+  "public": {
+    "public_preview": {
+      "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+      "version": "4.1.54"
+    },
+    "github_main": {
+      "sha": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+      "html_url": "https://github.com/srt2777/AgriDx/commit/c70ab3e382794259d511be3b20ebcfa6e4b1893a"
+    }
+  },
+  "index_errors": 0,
+  "manual_sha256": "3345a270e36ff204ad9df4da575a064b5edcd7a5e80d99c79c44459d8d9bf6d3",
+  "human_review": "独立审阅待办",
+  "new_ids_in_main": 3546,
+  "agent_since_main": {
+    "baseCommit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "checkedEntries": 275,
+    "addedEntries": 272,
+    "modifiedEntries": 3,
+    "bodyOnlyEntries": 1,
+    "matchedModels": 2043,
+    "rejectedModels": 275
+  },
+  "suite": {
+    "tests": 1216,
+    "pass": 1191,
+    "fail": 0,
+    "skipped": 25
+  },
+  "original_url_check": {
+    "request": "https://0.att.s105.cn/f/202108/18141658_7762.pdf",
+    "http_status_type": "000 ",
+    "curl_code": 28,
+    "landing": "https://www.nongjitong.com/product/ytdongfanghong_ln2104_tractor.html",
+    "viewer": "https://f.danongchang.cn/fileview.aspx?id=16edd8e7-9035-4e4c-b502-e7b9792900f9",
+    "registered_pdf_bytes": 7262910,
+    "verified_from_local_bytes": true
+  },
+  "engine_nameplate_negative": "LR6M3LR22/1900",
+  "upgraded_fuel_tank_checked": true,
+  "local_first_seen_technical_ids": 3818,
+  "local_net_technical_inventory_growth": 3810,
+  "hybrid_regression": {
+    "comparison_queries": 16,
+    "lexical_hits_lost": 0,
+    "additional_vector_hits": 1,
+    "dual_support_hits": 23
+  },
+  "remaining_caption_candidates": 74
+}

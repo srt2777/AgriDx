@@ -1,0 +1,832 @@
+[
+  {
+    "packet": "028",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-01",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "brand": "雷沃",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "title": "风扇皮带跨中怎么按、量多少，松弛时从哪里张紧",
+    "summary": "停机并拔下启动钥匙，待皮带停止。在两带轮之间的皮带跨中附近，用手指施加 29.4～49.0 N 的力，图5-18给出的挠度为 15±3 mm。需要张紧时，先松开发电机调整架固定螺母，再向外推发电机使皮带张紧，最后紧固支架固定螺母。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限装有图5-18所示风扇皮带和可外移发电机调整架的机组。手指接触皮带前须停机。",
+    "component_ids": [
+      "cooling",
+      "electrical"
+    ],
+    "part_ids": [
+      "fan-belt",
+      "alternator"
+    ],
+    "part_names": [
+      "风扇皮带",
+      "发电机",
+      "发电机调整架及其固定螺母"
+    ],
+    "pages": [
+      {
+        "page": 80,
+        "printed": "68",
+        "anchors": [
+          "center of belt span",
+          "(29.4~49.0)N",
+          "(15±3)mm",
+          "generator adjusting frame",
+          "outward",
+          "Fig.5-18"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+        "evidence_location": "第5.10节跨页正文上、下两段和图5-18。图示手指按皮带位置。",
+        "clip_pdf_points": [
+          51,
+          57,
+          548,
+          253
+        ],
+        "page_text_sha256": "212d49a18a67389ea296d2efa2d19b3f839f425a3e4e73948911a8377d1b74c5",
+        "clip_normalized_text_sha256": "2bce6bb47c7164f7f8ba5c4885099fb8dddeee8225bc0618ff2a620055bb9eb6"
+      },
+      {
+        "page": 79,
+        "printed": "67",
+        "anchors": [
+          "5.10",
+          "Fan belt tension adjustment"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=79",
+        "evidence_location": "页底仅有第5.10节标题。操作正文接物理第80页。",
+        "clip_pdf_points": [
+          51,
+          764,
+          285,
+          789
+        ],
+        "page_text_sha256": "cadec50ad38ae17d0e8edb9a78f9f993920581d71257acca94988d148f970e12",
+        "clip_normalized_text_sha256": "1ecd0306c8fcdeaccad555f4a1e7dc4cc1ec91bae1135e44996328636a483f2f"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "enrich",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "existing_title": "风扇皮带张力应怎样测量和调整",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第99、104页；印刷第90、95页；表5-1第13项、5.2.2.6",
+    "related_existing_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-005"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "原TD条已给同一测力、挠度和发电机调节法。TE图5-18及相邻正文独立证实这组数据，并明确先松螺母、向外推、再紧固。026的50小时排程与此分属于同一TE分册证据，汇总时归并一次。",
+    "source_caveat": "第5.10节标题在物理79页页底，数值在80页。另见物理61页第5.1.2(3)的每50小时手按检查，写作15～20 mm，未给按压力。两处检法的条件和范围分别保留。",
+    "suggested_shared_title": "风扇皮带张力应怎样测量和调整",
+    "edition_scope_note": "同一编号可由另一分册合法命中。对TE的正反查验同时核对entry_id、source_id、机型和图号。",
+    "context_source_pages": [
+      {
+        "page": 20,
+        "printed": "11",
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=20",
+        "evidence_location": "图1-21所示保养、调整前的通用安全要求。仅作为所审工序的停机前置条件引用。"
+      },
+      {
+        "page": 61,
+        "printed": "50",
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "第5.1.2(3)第50小时的手按检查没有给出施力值，供和第5.10节区分。第5.1节由026记录。"
+      }
+    ],
+    "packet_evidence": {
+      "source_title": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+      "publisher": "LOVOL Heavy Industry Co., Ltd.",
+      "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+      "model_evidence_pdf_pages": [
+        1,
+        3
+      ],
+      "pdf_pages": 104,
+      "pdf_bytes": 3349856,
+      "working_tree": "development-knowledge-wave4-20261122",
+      "source_register": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+      "existing_card_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+      "current_manufacturer_url": "https://www.lovol.com/",
+      "manufacturer_hosted_url_for_this_edition": null,
+      "manual_urls_note": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+      "reviewed_section": "5.10 至 5.14",
+      "contiguous_physical_pages": [
+        79,
+        80,
+        81
+      ],
+      "section_map": [
+        {
+          "page": 79,
+          "printed": "67",
+          "role": "第5.10节标题在页底。之前的电池和空气滤清器提示属于其他部分。"
+        },
+        {
+          "page": 80,
+          "printed": "68",
+          "role": "承接第5.10节正文和图5-18，随后是第5.11(1)、(2)、图5-19、5-20与禁混用提示。"
+        },
+        {
+          "page": 81,
+          "printed": "69",
+          "role": "第5.12、5.13、5.14节和图5-21、5-22、5-23，分别为燃油滤芯、机油滤清器、前驱动桥。"
+        }
+      ],
+      "verification": "逐页渲染检查正文、照片、引线和页脚。以第1页封面及第3页出版记录核对车型、厂商、手册编号及版次。",
+      "text_evidence_method": "PyMuPDF 1.28.2。page_text_sha256取page.get_text(\"text\", sort=False)的UTF-8 SHA-256。以PDF左上角为原点，以pt为单位的x0,y0,x1,y1裁区调用同一提取方式，作Unicode NFKC、casefold并删除所有空白，计算clip_normalized_text_sha256。照片的A、B及引线另外目视核验。",
+      "physical_machine_inspected": false,
+      "applicability_basis": "核对封面型号和图示配置。没有实车铭牌或测量记录。前驱动桥要求已明确四轮驱动并匹配图5-23，年款与中国排放阶段待核。",
+      "baseline_entries_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+      "baseline_entries_sha256": "487bc9d68aaf078bb21b1fc8f0b66e3e38dee0b763594dab5d2b3f93eb07b4ec",
+      "baseline_all_entries_checked": 11557,
+      "existing_same_source_count": 18,
+      "existing_same_exact_model_count_all_sources": 18,
+      "same_source_ids_and_titles": [
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-002",
+          "title": "离合器踏板踩下后仍未完全分离，挂挡有响声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-003",
+          "title": "拖拉机起步、离合器接合时整车抖动"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-004",
+          "title": "挂挡困难与挂上后自动跳挡，互锁连杆的影响有何不同"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-006",
+          "title": "变速箱乱挡时应查哪些导向、啮合部位"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-007",
+          "title": "变速箱发出异响或敲击声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-009",
+          "title": "后桥主动锥齿轮轴承或差速器轴承过热"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-013",
+          "title": "制动时车辆跑偏，除了左右踏板还需查什么"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-014",
+          "title": "前轮轮胎严重磨损，驱动轮胎面装反是否有关"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-015",
+          "title": "前轴摆动时，哪些紧固和几何问题值得核查"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-017",
+          "title": "四驱传动轴护套工作时发热"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-023",
+          "title": "动力转向与手动转向的手感和油缸反应不一致"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-024",
+          "title": "转向响应迟钝，阀芯和联接间隙分别有何影响"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-025",
+          "title": "悬挂轻载和重载都不能提升"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-026",
+          "title": "农具轻载能升，重载时升得慢或不升"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-028",
+          "title": "农具在缓慢提升过程中抖动"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-029",
+          "title": "提升后农具频繁点头，熄火后仅靠自重也下降很快"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-030",
+          "title": "提升手柄处于提升位时分配器发出尖锐响声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-047",
+          "title": "前照灯远近光均不亮与倒车灯不亮各查什么"
+        }
+      ],
+      "existing_primary_card_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TD-TL2-SM-02-故障排除.md",
+      "baseline_body_review": "逐条比对同源机型故障卡和TD-MT-001/005/011/012/014原卡。在全库索引中检索机油更换主题，并核对不同品牌同事实和不同配置的原有条目。024只涵盖后桥主传动，026负责周期表。",
+      "proposed_record_count": 7,
+      "independent_procedures": 7,
+      "unique_existing_targets": 5,
+      "proposed_net_new_entries": 0,
+      "edition_merge_policy": "同一旧编号、同一TE来源仅形成一份分册。028-02与03归MT-001，028-06与07归MT-014，026已有周期的同一目标也统一收录。每个实际工序的正文、检索问题和定位独立保留。保持TD主册和TE分册的证据、型号和具体工艺各自匹配。",
+      "comparison_evidence": [
+        {
+          "page": 20,
+          "printed": "11",
+          "anchors": [
+            "shut off the engine",
+            "pull out startup key",
+            "Fig. 1-21"
+          ],
+          "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=20",
+          "evidence_location": "图1-21所示保养、调整前的通用安全要求。仅作为所审工序的停机前置条件引用。",
+          "clip_pdf_points": [
+            51,
+            60,
+            550,
+            184
+          ],
+          "page_text_sha256": "e8e8f1375a00dca32004fe44a963e3a3f719f3ee391e2fd5fa48cd9550b0286e",
+          "clip_normalized_text_sha256": "0ffcb379241c36ae953c8db7218a207feed709da429fdba1b9dc44286742cbee"
+        },
+        {
+          "page": 61,
+          "printed": "50",
+          "anchors": [
+            "5.1.2",
+            "50h",
+            "15~20"
+          ],
+          "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+          "evidence_location": "第5.1.2(3)第50小时的手按检查没有给出施力值，供和第5.10节区分。第5.1节由026记录。",
+          "clip_pdf_points": [
+            51,
+            645,
+            559,
+            715
+          ],
+          "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+          "clip_normalized_text_sha256": "09897041550d11197d324bd07209b26fe250f3efc7527192c646e83aa035b13f"
+        },
+        {
+          "page": 61,
+          "printed": "50",
+          "anchors": [
+            "oil sump",
+            "stopping and waiting for 30min"
+          ],
+          "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+          "evidence_location": "第5.1.1(3)每班油底壳油位读数须停机等30分钟。第5.1节由026记录。",
+          "clip_pdf_points": [
+            65,
+            473,
+            559,
+            534
+          ],
+          "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+          "clip_normalized_text_sha256": "8535439c49aa3bf8610d7222d8b68b5bd05d70d555b5affac722d7c05268592e"
+        },
+        {
+          "page": 87,
+          "printed": "82",
+          "anchors": [
+            "Two-wheel driven",
+            "4×4 Wheel-Type"
+          ],
+          "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=87",
+          "evidence_location": "表8-1的表题与Type行驱动型式不一致。仅用作限制条件的交叉核查，未取为新技术事实。",
+          "clip_pdf_points": [
+            35,
+            432,
+            554,
+            520
+          ],
+          "page_text_sha256": "f10aaed11d4ff54eca7a95bdfc4d1aa12348f126d8538dcedadba044a7fb8821",
+          "clip_normalized_text_sha256": "f2f9880b56e46f72b3a1b0c471e97909292c923a88cadaa9d7e6cf7ec322dfa6"
+        }
+      ],
+      "excluded_conflicting_claims": [
+        "第5.1.2(3)手按15～20 mm且未列按压力，第5.10节为29.4～49.0 N下15±3 mm。不取两范围交集，不给无测力读数套用给定按力的容许挠度。",
+        "5.11(1)的英文补油触发条件和上一句的正常范围难以相容，保留明确的上下刻线正常范围及原句定位。",
+        "TE第5.12节没有说明串联分级，第5.13节没有注明磨合后才起算，也未给安装扭矩。",
+        "TE图5-23的B观察溢油，TD图5-4的B用于排油。姿态、等待分钟数、油品型号、容量及扭矩均未由TE第5.14节给出。"
+      ],
+      "batch_boundaries": "第79页中第5.10节之前的提示和物理82页以后各节不建立记录。用第20、61、87页对照通用停机要求、同册差异、四驱配置冲突。上述背景点不作为此包新增工序。",
+      "retrieval_endpoint_executed": false
+    }
+  },
+  {
+    "packet": "028",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-02",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "brand": "雷沃",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "title": "发动机油底壳油位从哪里读，油尺上哪一段是规定范围",
+    "summary": "对照图5-19，在发动机油底壳左前方拔出标为 A 的机油尺，读取油面是否在上下刻线之间。同页图5-20的 A 是换油用的放油螺塞。第5.11(1)对补油条件的英文表述含混，油面已在规定范围时，无依据继续加油。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-19所示发动机油底壳、左前方机油尺及其上下刻线。",
+    "component_ids": [
+      "lubrication"
+    ],
+    "part_ids": [
+      "oil-dipstick",
+      "engine-oil-sump"
+    ],
+    "part_names": [
+      "发动机油底壳",
+      "机油尺（图5-19 A）",
+      "底部放油螺塞（图5-20 A，仅用于和油尺区分）"
+    ],
+    "pages": [
+      {
+        "page": 80,
+        "printed": "68",
+        "anchors": [
+          "dipstick A",
+          "left-front zone",
+          "upper and lower scales",
+          "not at lower scale",
+          "Fig.5-19",
+          "drain plug A",
+          "Fig.5-20"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+        "evidence_location": "第5.11(1)、图5-19和第5.11(2)、图5-20。两张照片都标A，分别是机油尺和放油螺塞。",
+        "clip_pdf_points": [
+          51,
+          260,
+          547,
+          651
+        ],
+        "page_text_sha256": "212d49a18a67389ea296d2efa2d19b3f839f425a3e4e73948911a8377d1b74c5",
+        "clip_normalized_text_sha256": "8ca9400940bc09230f9e12798e9e55e45b6feaf5719e05378393d7fd56ba4190"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "enrich",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "existing_title": "停机多久可以用油尺检查发动机油位",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第96、97、104页；印刷第87、88、95页；5.1.1、5.1.3、5.2.2.7",
+    "related_existing_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "原TD-MT-001已有油尺位于油底壳左前方、油面在上下刻线间。TE补图5-19的A和有歧义的英文。TD主册停机15分钟，TE第5.1.1写30分钟，各按本车分册。与028-03、026的机油保养合并为一个TE分册。",
+    "source_caveat": "第5.11(1)先写油位应在上下刻线之间，随后写成油位“not at lower scale”即补加。只采用第一句明确的量取位置和正常范围。每班读尺前停机等30分钟载于物理61页第5.1.1(3)，已交026归并。",
+    "suggested_shared_title": "发动机油底壳如何检查油位和换油",
+    "edition_scope_note": "同一编号可由另一分册合法命中。对TE的正反查验同时核对entry_id、source_id、机型和图号。",
+    "evidence_subregions": [
+      {
+        "page": 80,
+        "printed": "68",
+        "anchors": [
+          "5.11",
+          "dipstick A",
+          "left-front zone",
+          "upper and lower scales",
+          "not at lower scale",
+          "Fig.5-19"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+        "evidence_location": "第5.11(1)及图5-19。核对左前方、A机油尺、上下刻线及补油语句。",
+        "clip_pdf_points": [
+          51,
+          260,
+          547,
+          486
+        ],
+        "page_text_sha256": "212d49a18a67389ea296d2efa2d19b3f839f425a3e4e73948911a8377d1b74c5",
+        "clip_normalized_text_sha256": "72d7fa8159cd0cdc12b3d83700f731458a988ed355112078453cd10219c12a2a"
+      },
+      {
+        "page": 80,
+        "printed": "68",
+        "anchors": [
+          "drain plug A",
+          "Fig.5-20"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+        "evidence_location": "第5.11(2)及图5-20，核对同页另一张图的 A 实指油底壳放油螺塞。",
+        "clip_pdf_points": [
+          51,
+          504,
+          547,
+          650
+        ],
+        "page_text_sha256": "212d49a18a67389ea296d2efa2d19b3f839f425a3e4e73948911a8377d1b74c5",
+        "clip_normalized_text_sha256": "c13d9b4ab4d6e9cac86c3d022abbb7e277bffe10593cf33d4cb57d529619d52a"
+      }
+    ],
+    "context_source_pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "第5.1.1(3)每班油底壳油位读数须停机等30分钟。第5.1节由026记录。"
+      }
+    ]
+  },
+  {
+    "packet": "028",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-03",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "brand": "雷沃",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "title": "发动机油底壳换油要预热到什么油温，两个 A 中哪个用来放油",
+    "summary": "按第5.11(2)预热发动机，待机油温度达到 50～60 ℃。停机并拔下启动钥匙，旋出图5-20标为 A 的油底壳底部放油螺塞，放出旧油，清洁油底壳后加注新油。手册禁止新旧机油混用，也禁止不同等级的机油混用。具体换油须遵从配套柴油机说明书。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-20所示的发动机油底壳和底部放油螺塞。温度指机油温度。油品选择及完整换油要求以实装柴油机配套说明书为准。",
+    "component_ids": [
+      "lubrication"
+    ],
+    "part_ids": [
+      "engine-oil-sump"
+    ],
+    "part_names": [
+      "发动机油底壳",
+      "底部放油螺塞（图5-20 A）"
+    ],
+    "pages": [
+      {
+        "page": 80,
+        "printed": "68",
+        "anchors": [
+          "oil temperature",
+          "50℃～60℃",
+          "drain plug A",
+          "clean the sump",
+          "Fig.5-20",
+          "never mix the new and used oil",
+          "different grade oil",
+          "Diesel Engine Instruction"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+        "evidence_location": "第5.11(2)、图5-20及紧接的Important框。图5-20箭线指向油底壳底部放油螺塞。",
+        "clip_pdf_points": [
+          51,
+          492,
+          547,
+          703
+        ],
+        "page_text_sha256": "212d49a18a67389ea296d2efa2d19b3f839f425a3e4e73948911a8377d1b74c5",
+        "clip_normalized_text_sha256": "ce845cf620d2db1b15f8936b4ac5ebde938284fb83a8dc703a48c83d4b31b685"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=80",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "enrich",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "existing_title": "停机多久可以用油尺检查发动机油位",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第96、97、104页；印刷第87、88、95页；5.1.1、5.1.3、5.2.2.7",
+    "related_existing_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001"
+    ],
+    "other_model_similar_ids": [
+      "KB2000-20261015-WTTT-088",
+      "KB2000-20261015-LVTX-032"
+    ],
+    "dedup_note": "同品牌TD-MT-001已将油底壳换油纳入发动机油保养。把TE的预热油温、图5-20放油螺塞和混用限制并入其TE分册，和028-02及026共用一个目标。另一品牌潍泰TT原条亦有该温度、放油和禁混要求，其手册不作为TE证据。",
+    "source_caveat": "本段给出机油温度和放油位置，没有给加注量、放油螺塞扭矩或中国排放阶段。题图5-20的A与图5-19的机油尺A各属不同照片。",
+    "suggested_shared_title": "发动机油底壳如何检查油位和换油",
+    "edition_scope_note": "同一编号可由另一分册合法命中。对TE的正反查验同时核对entry_id、source_id、机型和图号。",
+    "context_source_pages": [
+      {
+        "page": 20,
+        "printed": "11",
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=20",
+        "evidence_location": "图1-21所示保养、调整前的通用安全要求。仅作为所审工序的停机前置条件引用。"
+      }
+    ]
+  },
+  {
+    "packet": "028",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-04",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "brand": "雷沃",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "title": "发动机燃油纸滤芯装在哪里，能否清洗后继续使用",
+    "summary": "图5-21所示燃油滤清器在发动机左前侧。其纸质滤芯禁止清洗，每 200 小时更换滤芯。更换细节按滤清器制造商说明。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-21所示发动机燃油滤清器及其纸质滤芯。第5.12节没有给出级次或滤芯零件号。",
+    "component_ids": [
+      "fuel"
+    ],
+    "part_ids": [
+      "fuel-filter"
+    ],
+    "part_names": [
+      "发动机燃油滤清器（图5-21）",
+      "纸质燃油滤芯"
+    ],
+    "pages": [
+      {
+        "page": 81,
+        "printed": "69",
+        "anchors": [
+          "5.12",
+          "left front side",
+          "Paper filter element",
+          "not allowed to clean",
+          "every 200h",
+          "Fig.5-21"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+        "evidence_location": "第5.12节全部正文和图5-21。照片显示本节讨论的燃油滤清器。",
+        "clip_pdf_points": [
+          51,
+          56,
+          547,
+          235
+        ],
+        "page_text_sha256": "1e0f48bfa210d45afd614284fdbebe6fa11ed99724fd80b7eda04b721f063ec6",
+        "clip_normalized_text_sha256": "ed1089aa319210b407925894315b0d6b6604a9a9dfbb1583f2c66cbff1e2a56e"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "enrich",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+    "existing_title": "串联柴油滤清器的级次和纸滤芯保养周期",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第99、105页；印刷第90、96页；表5-1、5.2.2.9、图5-3",
+    "related_existing_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-011"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "原TD-MT-011已有禁洗纸芯及200小时换芯。TE只交代发动机左前侧、纸芯及换芯周期。用机型隔离的分册补证，公共标题取不暗示级次的表述。026油箱排程涉及柴油滤芯时只作交叉定位。",
+    "source_caveat": "TE第5.12节没有列串联布置、左右级次、只换第一级或磨合期起算条件。须用TE分册自己的图和文字。",
+    "suggested_shared_title": "柴油滤清器的纸滤芯可以清洗吗，多久更换",
+    "edition_scope_note": "同一编号可由另一分册合法命中。对TE的正反查验同时核对entry_id、source_id、机型和图号。"
+  },
+  {
+    "packet": "028",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-05",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "brand": "雷沃",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "title": "发动机左下方的机油滤清器是换芯还是整件换，装回后有什么要求",
+    "summary": "图5-22中 A 指发动机左下方的机油滤清器。每 200 小时整体更换机油滤清器，安装时固定牢靠。详细操作按滤清器制造商说明。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-22所示发动机左下方机油滤清器总成。",
+    "component_ids": [
+      "lubrication"
+    ],
+    "part_ids": [
+      "oil-filter"
+    ],
+    "part_names": [
+      "发动机机油滤清器总成（图5-22 A）"
+    ],
+    "pages": [
+      {
+        "page": 81,
+        "printed": "69",
+        "anchors": [
+          "5.13",
+          "Oil filter A",
+          "left-lower side",
+          "every 200h",
+          "entirely replace",
+          "Secure it",
+          "Fig.5-22"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+        "evidence_location": "第5.13节全部正文和图5-22。照片用A和引线指向机油滤清器。",
+        "clip_pdf_points": [
+          51,
+          250,
+          547,
+          426
+        ],
+        "page_text_sha256": "1e0f48bfa210d45afd614284fdbebe6fa11ed99724fd80b7eda04b721f063ec6",
+        "clip_normalized_text_sha256": "eec6e3dfdfcfae44066bb7b944f607a259e36aa1487f9106a0aceac87ada6e11"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "enrich",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+    "existing_title": "旋装机油滤清器在什么位置，何时整体更换",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第99、105页；印刷第90、96页；表5-1、5.2.2.10",
+    "related_existing_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-012"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "原TD-MT-012已收左下方、200小时整件换及固定可靠。TE图5-22的A号件作独立型号证据。本文没有明确写出旋装或磨合后起算，公共标题采用各版本均具备的词。",
+    "source_caveat": "本段给出整体更换和固定要求，未规定安装扭矩、旋转圈数、零件号或磨合期起算条件。机油滤清器总成与油底壳吸油盘、机油滤网分别处理。",
+    "suggested_shared_title": "发动机机油滤清器在什么位置，多久整体更换",
+    "edition_scope_note": "同一编号可由另一分册合法命中。对TE的正反查验同时核对entry_id、source_id、机型和图号。"
+  },
+  {
+    "packet": "028",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-06",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "brand": "雷沃",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "title": "四驱前桥日常查油位时从哪里拔油尺，按哪一项判断",
+    "summary": "图5-23中 A 为前驱动桥壳油尺。日常检查抽出 A，确认油位在油尺刻度范围内。若油量不足，补加润滑油。该图的 B 用于更换润滑油后观察是否加足。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。须明确整机装有四轮驱动和图5-23所示前驱动桥壳，能辨认 A 位油尺及 B 位。",
+    "component_ids": [
+      "chassis"
+    ],
+    "part_ids": [
+      "front-axle"
+    ],
+    "part_names": [
+      "前驱动桥壳",
+      "前驱动桥油尺（图5-23 A）"
+    ],
+    "pages": [
+      {
+        "page": 81,
+        "printed": "69",
+        "anchors": [
+          "5.14",
+          "front drive housing",
+          "dipstick “A”",
+          "within scale range",
+          "overflowing from B",
+          "Fig.5-23"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+        "evidence_location": "第5.14节前两句及图5-23。照片A引线连上方油尺处，B引线连侧面。",
+        "clip_pdf_points": [
+          51,
+          445,
+          547,
+          656
+        ],
+        "page_text_sha256": "1e0f48bfa210d45afd614284fdbebe6fa11ed99724fd80b7eda04b721f063ec6",
+        "clip_normalized_text_sha256": "a922f7c9af5a6b91fb7c882dc661a500ca71f170bbbdd23ca28743a89c5a2e12"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "enrich",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "existing_title": "四驱前桥轮端与中央壳体油位应从哪里查",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第97、100、105、106页；印刷第88、91、96、97页；5.1.4、5.1.6、5.2.2.12～5.2.2.13、图5-4",
+    "related_existing_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "KB-LOVOL-TE-SM034-TS-014",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "同品牌四驱前桥查油已归TD-MT-014。把TE图5-23的油尺位置和读数方法补入其独立TE分册。TD轮端查油及图5-4字母含义保留在TD主册。和028-07、026周期采用一个TE分册。",
+    "source_caveat": "图5-23的A、B只在这一本TE手册的该图内适用。第87页表8-1表题写两轮驱动、驱动型式行却印4×4，前驱动桥操作须以实车四驱配置为前提。",
+    "suggested_shared_title": "四驱前桥如何检查油位和更换润滑油",
+    "edition_scope_note": "同一编号可由另一分册合法命中。对TE的正反查验同时核对entry_id、source_id、机型和图号。",
+    "context_source_pages": [
+      {
+        "page": 87,
+        "printed": "82",
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=87",
+        "evidence_location": "表8-1的表题与Type行驱动型式不一致。仅用作限制条件的交叉核查，未取为新技术事实。"
+      }
+    ],
+    "drive_configuration": "4WD",
+    "require_explicit_drive_configuration": true
+  },
+  {
+    "packet": "028",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-07",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "brand": "雷沃",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "title": "四驱前桥换油时放哪几处，从哪加，怎样看出加足",
+    "summary": "更换图5-23所示前驱动桥润滑油时，旋出主传动处及左、右两侧最终传动处的放油螺塞，排出旧油，重新拧紧放油螺塞。再从 A 处加油，稍候，见 B 处有油溢出表示已加足。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。须明确整机装有四轮驱动，并能在图5-23所示前驱动桥上辨认主传动、左右最终传动放油处以及 A 加注位置、B 溢油位置。",
+    "component_ids": [
+      "chassis"
+    ],
+    "part_ids": [
+      "front-axle"
+    ],
+    "part_names": [
+      "前驱动桥主传动放油螺塞",
+      "左、右最终传动放油螺塞",
+      "A 加油处",
+      "B 溢油处（图5-23）"
+    ],
+    "pages": [
+      {
+        "page": 81,
+        "printed": "69",
+        "anchors": [
+          "drain plugs at main drive",
+          "final drives at the left and right",
+          "Tighten the plug again",
+          "filled from “A”",
+          "After a while",
+          "oil overflowing from B",
+          "Fig.5-23"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+        "evidence_location": "第5.14节When changing oil起的各句和图5-23。三处放油位置在正文，A和B的引线在照片。",
+        "clip_pdf_points": [
+          51,
+          486,
+          547,
+          656
+        ],
+        "page_text_sha256": "1e0f48bfa210d45afd614284fdbebe6fa11ed99724fd80b7eda04b721f063ec6",
+        "clip_normalized_text_sha256": "bf55b525911ff7bf4a8b56e16a3e6823fc39bbb93e7c787b9b1eef5d5f2ac7e1"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=81",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "enrich",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "existing_title": "四驱前桥轮端与中央壳体油位应从哪里查",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第97、100、105、106页；印刷第88、91、96、97页；5.1.4、5.1.6、5.2.2.12～5.2.2.13、图5-4",
+    "related_existing_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-014"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "026只补四驱前桥周期。将TE图5-23实际放油位置、加注位置和溢油判据补在同一TD-MT-014的TE分册，与028-06合并一次。TD图5-4把B作排油，两册要各自限定图号和车型。",
+    "source_caveat": "“After a while”只表示稍候，未给具体分钟数。第5.14节没有标明B为放油螺塞，也未在图中逐一标注三个放油部位。不得由B处溢油推断其承担主传动或左右最终传动的排油功能。",
+    "suggested_shared_title": "四驱前桥如何检查油位和更换润滑油",
+    "edition_scope_note": "同一编号可由另一分册合法命中。对TE的正反查验同时核对entry_id、source_id、机型和图号。",
+    "context_source_pages": [
+      {
+        "page": 87,
+        "printed": "82",
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=87",
+        "evidence_location": "表8-1的表题与Type行驱动型式不一致。仅用作限制条件的交叉核查，未取为新技术事实。"
+      }
+    ],
+    "drive_configuration": "4WD",
+    "require_explicit_drive_configuration": true
+  }
+]

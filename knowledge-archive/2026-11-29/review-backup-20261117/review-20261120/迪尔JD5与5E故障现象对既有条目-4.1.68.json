@@ -1,0 +1,1716 @@
+{
+  "accepted_entries": 0,
+  "groups": 55,
+  "groups_with_existing_entries": 16,
+  "groups_linked_in_both_editions": 7,
+  "groups_with_ambiguous_label": [
+    "车窗雨刷和喷洗器与运转"
+  ],
+  "groups_and_originals": [
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "发动机起动困难或不能起动",
+      "ordinal_range": [
+        1,
+        10
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            143
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            196
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "发动机敲缸",
+      "ordinal_range": [
+        11,
+        14
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            143
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            196
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "发动机运转不稳或经常憋灭",
+      "ordinal_range": [
+        15,
+        19
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            143
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            196
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "低于发动机正常工作温度",
+      "ordinal_range": [
+        20,
+        20
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            143
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            196
+          ],
+          "printed_pages": [
+            "115-1"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "功率不足",
+      "ordinal_range": [
+        21,
+        34
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            143,
+            144
+          ],
+          "printed_pages": [
+            "115-1",
+            "115-2"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            196,
+            197
+          ],
+          "printed_pages": [
+            "115-1",
+            "115-2"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "机油压力低",
+      "ordinal_range": [
+        35,
+        36
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            144
+          ],
+          "printed_pages": [
+            "115-2"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            197
+          ],
+          "printed_pages": [
+            "115-2"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "机油消耗量高",
+      "ordinal_range": [
+        37,
+        39
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            144
+          ],
+          "printed_pages": [
+            "115-2"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            197
+          ],
+          "printed_pages": [
+            "115-2"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "发动机冒黑烟或灰烟",
+      "ordinal_range": [
+        40,
+        45
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            144
+          ],
+          "printed_pages": [
+            "115-2"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            197
+          ],
+          "printed_pages": [
+            "115-2"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "发动机冒白烟",
+      "ordinal_range": [
+        46,
+        52
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            144,
+            145
+          ],
+          "printed_pages": [
+            "115-2",
+            "115-3"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            197,
+            198
+          ],
+          "printed_pages": [
+            "115-2",
+            "115-3"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "发动机过热",
+      "ordinal_range": [
+        53,
+        61
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            145
+          ],
+          "printed_pages": [
+            "115-3"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            198
+          ],
+          "printed_pages": [
+            "115-3"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d2",
+      "symptom": "油耗过高",
+      "ordinal_range": [
+        62,
+        74
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            145
+          ],
+          "printed_pages": [
+            "115-3"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            198,
+            199
+          ],
+          "printed_pages": [
+            "115-3",
+            "115-4"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d3",
+      "symptom": "变速箱油过热",
+      "ordinal_range": [
+        1,
+        6
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            146
+          ],
+          "printed_pages": [
+            "115-4"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-015",
+          "existing_title": "变速箱油过热需查冷却器和悬挂反馈连杆",
+          "existing_locator": "PDF物理第146页；印刷第115-4页；变速箱故障排除",
+          "existing_section_sha256": "914524bd1a7c3a0a98aa4876ea6dec93aa1ed240a6a9e92418dcc3842bb89277"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            199
+          ],
+          "printed_pages": [
+            "115-4"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-001",
+          "existing_title": "变速箱油过热时查悬挂反馈和液压泵连接",
+          "existing_locator": "PDF物理第199页；印刷页脚 115-4；变速箱油过热时查悬挂反馈和液压泵连接",
+          "existing_section_sha256": "94642fadbed892f3a60b5677170a209b948d44dbb8302bc52767b506dad47e8f"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5d3",
+      "symptom": "变速箱油压力低",
+      "ordinal_range": [
+        7,
+        9
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            146
+          ],
+          "printed_pages": [
+            "115-4"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-014",
+          "existing_title": "变速箱油压偏低按油量滤清器和泄压阀检查",
+          "existing_locator": "PDF物理第146页；印刷第115-4页；变速箱故障排除",
+          "existing_section_sha256": "4562f8ff90b7bc3b6a48d24da42516e8b0fc055e9022cb8bdf0b788ced3d1b85"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            199
+          ],
+          "printed_pages": [
+            "115-4"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-002",
+          "existing_title": "变速箱油压力低时检查滤清器和泄压阀",
+          "existing_locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀",
+          "existing_section_sha256": "0d24073aa0ef6b7d0b0de46a8a64506a3cca0b223e440e7f55b42c3b981762b7"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5d3",
+      "symptom": "变速箱卡在空挡位置或很难换到其他挡",
+      "ordinal_range": [
+        10,
+        11
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            146
+          ],
+          "printed_pages": [
+            "115-4"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-023",
+          "existing_title": "变速箱卡在空挡时区分变速连杆卡滞与互锁拉线失调",
+          "existing_locator": "PDF物理第146页；印刷第115-4页；变速箱故障排除",
+          "existing_section_sha256": "ab5775303986f2aba0c2ff0c39ab1bacc3b781592491dc31313986a19736ad2f"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            199
+          ],
+          "printed_pages": [
+            "115-4"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-003",
+          "existing_title": "变速箱卡空挡检查变速杆与互锁拉线",
+          "existing_locator": "PDF物理第199页；印刷页脚 115-4；变速箱卡空挡检查变速杆与互锁拉线",
+          "existing_section_sha256": "8c825b58d83d64745921830d6bcae7466711a072c3f1eedc90f330c260fc7a6c"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5d4",
+      "symptom": "整个液压系统不工作",
+      "ordinal_range": [
+        1,
+        5
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            146
+          ],
+          "printed_pages": [
+            "115-4"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-019",
+          "existing_title": "整套液压系统失效需区分主滤清器和吸油滤网",
+          "existing_locator": "PDF物理第146页；印刷第115-4页；液压系统故障排除",
+          "existing_section_sha256": "fa61071af488fd6caa3a22b265723e5e33d00a36885d6d1e8f0f96af1108b391"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            200
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5d4",
+      "symptom": "液压油过热",
+      "ordinal_range": [
+        6,
+        10
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            146
+          ],
+          "printed_pages": [
+            "115-4"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            200
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d5",
+      "symptom": "踏板无坚实感",
+      "ordinal_range": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            200
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d5",
+      "symptom": "踏板下沉",
+      "ordinal_range": [
+        2,
+        2
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            200
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d5",
+      "symptom": "踏板行程过大",
+      "ordinal_range": [
+        3,
+        3
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            200
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5d5",
+      "symptom": "在运输过程中制动器粘滞",
+      "ordinal_range": [
+        4,
+        4
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            200
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "运输离地高度不足",
+      "ordinal_range": [
+        1,
+        6
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-021",
+          "existing_title": "运输离地高度不够核对三点悬挂几何和防摆链",
+          "existing_locator": "PDF物理第147页；印刷第115-5页；提升器和三点悬挂故障排除",
+          "existing_section_sha256": "f1feee7edef9a9d3e5581ee7357b9a9d3fa46ca01bc312bf76239c75d60e6ce2"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-004",
+          "existing_title": "三点悬挂运输离地高度不足的拉杆与防摆链检查",
+          "existing_locator": "PDF物理第201页；印刷页脚 115-6；三点悬挂运输离地高度不足的拉杆与防摆链检查",
+          "existing_section_sha256": "232518461b9af42779923ee1a128e5f2d4ccae447b87e1af6e99be97f4361c7d"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "悬挂架下降缓慢",
+      "ordinal_range": [
+        7,
+        7
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-016",
+          "existing_title": "三点悬挂下降过快或过慢核对下降速度旋钮",
+          "existing_locator": "PDF物理第147至148页；印刷第115-5至115-6页；提升器和三点悬挂故障排除",
+          "existing_section_sha256": "fe6dc2f0298886d3ac609700eb9e5c0c5caf4411b5a868d4333ac3eadae47075"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "悬挂架不能提升或提升速度慢",
+      "ordinal_range": [
+        8,
+        11
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "农具不按要求的深度作业",
+      "ordinal_range": [
+        12,
+        15
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147
+          ],
+          "printed_pages": [
+            "115-5"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-011",
+          "existing_title": "农具达不到设定耕深需核对提升拉杆和限位挡块",
+          "existing_locator": "PDF物理第147页；印刷第115-5页；提升器和三点悬挂故障排除",
+          "existing_section_sha256": "76430629c69dca3c1f850e1102db5c17bfc18d0e46817913ea2277d5590f7db3"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "不足以牵引负荷或无悬挂架响应",
+      "ordinal_range": [
+        16,
+        19
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            147,
+            148
+          ],
+          "printed_pages": [
+            "115-5",
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-010",
+          "existing_title": "三点悬挂牵引力响应不足先核对中央拉杆托架孔",
+          "existing_locator": "PDF物理第147至148页；印刷第115-5至115-6页；提升器和三点悬挂故障排除",
+          "existing_section_sha256": "6ec483f57a68c985aabeb20a485c4af83d32357ddd18473411f683adb1302b94"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-005",
+          "existing_title": "田间力调节不响应或过灵敏时检查中央拉杆孔位",
+          "existing_locator": "PDF物理第201页；印刷页脚 115-6；田间力调节不响应或过灵敏时检查中央拉杆孔位",
+          "existing_section_sha256": "9b0eb4290d192e4ebf0f6449fc625adffafd04b25fe44e12f1ee2ca0ff6be2d9"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "悬挂架太灵敏",
+      "ordinal_range": [
+        20,
+        21
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-017",
+          "existing_title": "悬挂架对牵引力过敏核对中央拉杆下托架孔",
+          "existing_locator": "PDF物理第148页；印刷第115-6页；提升器和三点悬挂故障排除",
+          "existing_section_sha256": "c0eba3bd2198fd53697784596c0f25bb492a03f5ec3e07d601b0b62bb0cea617"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-005",
+          "existing_title": "田间力调节不响应或过灵敏时检查中央拉杆孔位",
+          "existing_locator": "PDF物理第201页；印刷页脚 115-6；田间力调节不响应或过灵敏时检查中央拉杆孔位",
+          "existing_section_sha256": "9b0eb4290d192e4ebf0f6449fc625adffafd04b25fe44e12f1ee2ca0ff6be2d9"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "悬挂架下降过快",
+      "ordinal_range": [
+        22,
+        22
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-016",
+          "existing_title": "三点悬挂下降过快或过慢核对下降速度旋钮",
+          "existing_locator": "PDF物理第147至148页；印刷第115-5至115-6页；提升器和三点悬挂故障排除",
+          "existing_section_sha256": "fe6dc2f0298886d3ac609700eb9e5c0c5caf4411b5a868d4333ac3eadae47075"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa83062e88",
+      "symptom": "提升器控制杆“飘移”使得控制杆过松。",
+      "ordinal_range": [
+        23,
+        23
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-018",
+          "existing_title": "提升器控制杆自行漂移核对摩擦装置",
+          "existing_locator": "PDF物理第148页；印刷第115-6页；提升器和三点悬挂故障排除",
+          "existing_section_sha256": "3229993baa3c5b3b2bae8427b85e89746598fe091980ed6a3377ade40833286a"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            201
+          ],
+          "printed_pages": [
+            "115-6"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-006",
+          "existing_title": "提升器控制杆漂移与摩擦机构检查",
+          "existing_locator": "PDF物理第201页；印刷页脚 115-6；提升器控制杆漂移与摩擦机构检查",
+          "existing_section_sha256": "2e63e2a888e954b3516f6e168e0972b04e9e6f0bf740ce0a1a63fa162fc9ab2d"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5f3",
+      "symptom": "油缸行程方向相反",
+      "ordinal_range": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            202
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f3",
+      "symptom": "软管接不上",
+      "ordinal_range": [
+        2,
+        2
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            202
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f3",
+      "symptom": "油缸不能提升负荷",
+      "ordinal_range": [
+        3,
+        5
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            202
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f3",
+      "symptom": "2 号选择控制阀上行程方向相反",
+      "ordinal_range": [
+        6,
+        6
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            202
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82b28189",
+      "symptom": "电瓶不充电",
+      "ordinal_range": [
+        1,
+        3
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            203
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82b28189",
+      "symptom": "发动机运行时充电系统指示灯亮起",
+      "ordinal_range": [
+        4,
+        7
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148
+          ],
+          "printed_pages": [
+            "115-6"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            203
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82b28189",
+      "symptom": "起动机不能工作",
+      "ordinal_range": [
+        8,
+        11
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            148,
+            149
+          ],
+          "printed_pages": [
+            "115-6",
+            "115-7"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            203
+          ],
+          "printed_pages": [
+            "115-8"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-007",
+          "existing_title": "起动机全无动作时区分主变速与 PTO 联锁",
+          "existing_locator": "PDF物理第203页；印刷页脚 115-8；起动机全无动作时区分主变速与 PTO 联锁",
+          "existing_section_sha256": "a7632752d1f8428fa3e0250e1fab0ea6c1578cf4c0792734570e99396b136414"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa82b28189",
+      "symptom": "起动机起动过慢",
+      "ordinal_range": [
+        12,
+        14
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            203
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82b28189",
+      "symptom": "照明系统不工作；其它电气系统功能正常",
+      "ordinal_range": [
+        15,
+        15
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            203
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82b28189",
+      "symptom": "整个电气系统不工作",
+      "ordinal_range": [
+        16,
+        19
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            203
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82b28189",
+      "symptom": "继电器卡住或不起作用；故障反复出现",
+      "ordinal_range": [
+        20,
+        20
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149
+          ],
+          "printed_pages": [
+            "115-7"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-025",
+          "existing_title": "继电器反复卡住或失效时查二极管",
+          "existing_locator": "PDF物理第149页；印刷第115-7页；电气系统故障排除",
+          "existing_section_sha256": "20bd28df1307261082f31dcc1430d96a80e1e7c6eb6039590b10c458357fcfc8"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            203
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa82aed580",
+      "symptom": "驾驶室的所有电气开关均不工作",
+      "ordinal_range": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            204
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82aed580",
+      "symptom": "车窗雨刷和喷洗器与运转",
+      "ordinal_range": [
+        2,
+        5
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            204
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        }
+      ],
+      "review_status": "疑似原书字误，需避免据此推断失效方向"
+    },
+    {
+      "chapter": "09001faa82aed580",
+      "symptom": "工作灯不工作",
+      "ordinal_range": [
+        6,
+        8
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149
+          ],
+          "printed_pages": [
+            "115-7"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            204
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa82aed580",
+      "symptom": "驾驶室灯不工作",
+      "ordinal_range": [
+        9,
+        12
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            149,
+            150
+          ],
+          "printed_pages": [
+            "115-7",
+            "115-8"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            204
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f5",
+      "symptom": "离合器打滑",
+      "ordinal_range": [
+        1,
+        4
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            150
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            204
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f5",
+      "symptom": "离合器分离不彻底挂档有响声",
+      "ordinal_range": [
+        5,
+        7
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            150
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            204
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f6",
+      "symptom": "前轮轮胎早期磨损",
+      "ordinal_range": [
+        1,
+        2
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            150
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            205
+          ],
+          "printed_pages": [
+            "115-10"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-011",
+          "existing_title": "前轮胎早期磨损检查前束和胎压",
+          "existing_locator": "PDF物理第205页；印刷页脚 115-10；前轮胎早期磨损检查前束和胎压",
+          "existing_section_sha256": "6493bfe66d6cbdb4be1948fd5f17fc584e63ad5f5d295f9a07df3a9d3446dc06"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5f6",
+      "symptom": "前轮摆动",
+      "ordinal_range": [
+        3,
+        6
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            150
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            205
+          ],
+          "printed_pages": [
+            "115-10"
+          ],
+          "existing_entry": "KB-JD-OMSJ18392-D7-CN-010",
+          "existing_title": "前轮摆动的轮毂轴承与转向连接检查",
+          "existing_locator": "PDF物理第205页；印刷页脚 115-10；前轮摆动的轮毂轴承与转向连接检查",
+          "existing_section_sha256": "3887240663249e290de50221d80974c5f2a5bf92d05b05f833765f1740392709"
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5f7",
+      "symptom": "漏油",
+      "ordinal_range": [
+        1,
+        3
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            150
+          ],
+          "printed_pages": [
+            "115-8"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            205
+          ],
+          "printed_pages": [
+            "115-10"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f7",
+      "symptom": "转向沉重",
+      "ordinal_range": [
+        4,
+        6
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            150,
+            151
+          ],
+          "printed_pages": [
+            "115-8",
+            "115-9"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            205
+          ],
+          "printed_pages": [
+            "115-10"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f7",
+      "symptom": "转向失灵",
+      "ordinal_range": [
+        7,
+        9
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            151
+          ],
+          "printed_pages": [
+            "115-9"
+          ],
+          "existing_entry": "KB-JD-5E-OMSU55602-G9-CN-020",
+          "existing_title": "转向失灵检查弹簧片、拨销与联动轴对位",
+          "existing_locator": "PDF物理第151页；印刷第115-9页；转向系故障排除",
+          "existing_section_sha256": "b2991b348cb142cd23f3404dd46b3aaacd77e284cacaff7ffc7f11c2abe63807"
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            205
+          ],
+          "printed_pages": [
+            "115-10"
+          ]
+        }
+      ],
+      "review_status": "已有相同症状条目，逐条核验已有正文是否包含全部细分原因"
+    },
+    {
+      "chapter": "09001faa829de5f7",
+      "symptom": "无人力转向",
+      "ordinal_range": [
+        10,
+        10
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            151
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            205
+          ],
+          "printed_pages": [
+            "115-10"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f8",
+      "symptom": "前驱动桥中央传动噪声增大",
+      "ordinal_range": [
+        1,
+        5
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            151
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            206
+          ],
+          "printed_pages": [
+            "115-11"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f8",
+      "symptom": "前驱动桥最终传动声音异常",
+      "ordinal_range": [
+        6,
+        7
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            151
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            206
+          ],
+          "printed_pages": [
+            "115-11"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f8",
+      "symptom": "前驱动桥中央传动及最终传动漏油",
+      "ordinal_range": [
+        8,
+        10
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            151
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            206
+          ],
+          "printed_pages": [
+            "115-11"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    },
+    {
+      "chapter": "09001faa829de5f8",
+      "symptom": "后桥最终传动有敲击声",
+      "ordinal_range": [
+        11,
+        12
+      ],
+      "sources": [
+        {
+          "book": "OMSU55602",
+          "physical_pages": [
+            151
+          ],
+          "printed_pages": [
+            "115-9"
+          ]
+        },
+        {
+          "book": "OMSJ18392",
+          "physical_pages": [
+            206
+          ],
+          "printed_pages": [
+            "115-11"
+          ]
+        }
+      ],
+      "review_status": "须比对其他资料及跨机型适用条件"
+    }
+  ]
+}

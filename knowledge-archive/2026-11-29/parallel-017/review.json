@@ -1,0 +1,902 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "220C,30,MCTOMR,OULXA64,1708350054149",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "前悬挂装置固定到主车架时，金色和灰蓝色螺栓各用多大扭矩",
+    "summary": "先对照图 LX515521 找到前悬挂装置与主车架相连的固定螺栓。左右两侧都要检查。金色螺栓按 550 牛米（405 磅英尺）核对，灰蓝色螺栓按 500 牛米（370 磅英尺）核对。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。只适用于装有图 LX515521 所示前悬挂装置的车辆。按实车连接位置及螺栓颜色选择扭矩。",
+    "pages": [
+      {
+        "page": 278,
+        "printed": "220C-2",
+        "anchors": [
+          "LX515521",
+          "检查两侧固定螺钉",
+          "前悬挂装置至主车架",
+          "金色螺栓—550 牛米（405 磅英尺）",
+          "灰蓝色螺栓—500 牛米（370 磅英尺）"
+        ]
+      }
+    ],
+    "part_ids": [],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "现库三个 G4 机型的知识卡没有按颜色复核前悬挂架安装螺栓的工序。014 的固定件用于电瓶踏板，015 的前悬挂条目是电源插座，016 第 277 页的 550 牛米用于后轮。7M 第 396 页的另一种前悬挂图只列 550 牛米。现行部件表缺少图中连接主车架的固定件，拟登记其专用部件后挂接。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "前悬挂装置至主车架的固定螺栓"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa862783f2",
+    "html_sha256": "124f95bc2bec2565f6e0c2b7c90c86ed011f0fea8cbbbbfeced80ce65c519a2a",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2024-04-09",
+    "edition_comparisons": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 396,
+            "printed": "220C-2",
+            "anchors": [
+              "检查前悬挂硬件扭矩",
+              "LX514978",
+              "前悬挂至主机架",
+              "550 牛米"
+            ]
+          }
+        ],
+        "finding": "7M 图 LX514978 只列 550 牛米。6M 的灰蓝色螺栓没有这个扭矩。"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 277,
+            "printed": "220C-1",
+            "anchors": [
+              "紧固后车轮螺栓",
+              "CPA0014362",
+              "B—550 牛米"
+            ]
+          }
+        ],
+        "finding": "016 的同值出现在后车轮连接处。"
+      }
+    ],
+    "proposed_part": {
+      "component_id": "chassis",
+      "id": "front-hitch-mount-fastener",
+      "name": "前悬挂装置至主车架的固定螺栓",
+      "evidence_terms": [
+        "前悬挂装置至主车架",
+        "金色螺栓",
+        "灰蓝色螺栓"
+      ]
+    }
+  },
+  {
+    "book": "omal249104",
+    "procedure": "220C,41,OULXA64,1708415916310",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "III 类牵引杆的 B、C、D、E 四组固定螺钉各有几颗，分别怎样紧固",
+    "summary": "先在图 LX514979 中认准牵引杆 A。B 组 4 颗，每颗拧至 490 牛米。C 组 4 颗，每颗 610 牛米。D 组 2 颗，每颗 70 牛米。图 LX515525 的 E 组还有 2 颗，每颗 610 牛米。两颗一组的 D 与 E 要按各自图中的位置辨认。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。限装有图 LX514979 和 LX515525 所示 CAT III 类牵引杆的车辆。按牵引板类别、螺钉组别和安装位置核对。",
+    "pages": [
+      {
+        "page": 278,
+        "printed": "220C-2",
+        "anchors": [
+          "拧紧CAT III 类牵引杆螺钉",
+          "LX514979",
+          "A—牵引杆",
+          "B—螺钉（4 个），490 N·m",
+          "C—螺钉（4 个），610 N·m",
+          "D—螺钉（2 个），70 牛米",
+          "LX515525",
+          "E—螺钉（2 个），610 N·m"
+        ]
+      }
+    ],
+    "part_ids": [
+      "drawbar"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "现库 KB2000-20261015-JD6M-087 讲 II 类牵引板长度调整与塞头。旧 G4 册标准型和重负荷型固定件在第 234–235 页另列，E 组规格也不同。014–016 均未收 III 类牵引杆这四组螺钉。041 的 6R 第 326 页有相同数量和扭矩，以该版图号、页码补证同一工序。7M 版另图分列 E 和 F，须分册识图。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "CAT III 类牵引杆",
+      "牵引杆 B、C、D、E 组固定螺钉"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa8627c78d",
+    "html_sha256": "94f34fa126921b285589be0fcb3b2181ce99fe9df409ec698736204dde2fb0c5",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2024-02-20",
+    "compared_existing_ids": [
+      "KB2000-20261015-JD6M-087"
+    ],
+    "matched_editions": [
+      {
+        "book": "oml227172",
+        "procedure": "OULXA64,00059F6",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔（天津）中国版操作手册 OML227172 E6，适用 6R-2304。厂家设备目录起始整机号为 000001，封面列明机型和 E6 版次。实车须为图 LX364409、LX364405 所示的 III 类牵引杆。两图的固定件分组和扭矩与 6M 此工序相同。",
+        "minimum_machine_serial": null,
+        "packet": "041",
+        "pages": [
+          {
+            "page": 326,
+            "printed": "220C-2",
+            "anchors": [
+              "拧紧CAT III 类牵引杆螺钉",
+              "LX364409",
+              "B—螺钉（4 个），490 N·m",
+              "C—螺钉（4 个），610 N·m",
+              "D—螺钉（2 个），70 牛米",
+              "LX364405",
+              "E—螺钉（2 个），610 N·m"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5235b",
+        "html_sha256": "b7d6c0b2be49d18239388aab30b5330ebabf8041f408bd03118410a3cfeede88",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "chapter_revision": "2021-06-09",
+        "equipment_catalog_serial_from": "000001",
+        "serial_range_evidence": {
+          "url": "https://techpubs.deere.com/zh-CHS/Search/Equipment?st=model&kw=2304",
+          "catalog_record": "6R 2304 / China / 000001 - Current / PubNumber OML227172 / FileMetaId 587143 / SerialRangeId 24292",
+          "local_copy_sha256": "a9bb6dcfc12f6ba55bb93aab1bcfc52d6170177408ca97baa45fe668387dd09a"
+        }
+      }
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 234,
+            "printed": "220C-1",
+            "anchors": [
+              "牵引板— 标配版本",
+              "II 类牵引板— 重负荷型"
+            ]
+          },
+          {
+            "page": 235,
+            "printed": "220C-2",
+            "anchors": [
+              "牵引板— 重负荷型",
+              "E—螺钉（2 个），435 牛·米"
+            ]
+          }
+        ],
+        "finding": "旧册标准型和重负荷型使用各自的字母图例，重负荷型 E 标为 435 牛米。"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 396,
+            "printed": "220C-2",
+            "anchors": [
+              "拧紧CAT III 类牵引杆螺钉",
+              "CPA0014293",
+              "螺栓（使用2 个）"
+            ]
+          },
+          {
+            "page": 397,
+            "printed": "220C-3",
+            "anchors": [
+              "CPA0014294",
+              "E—有头螺钉",
+              "F—有头螺钉",
+              "610 牛·米"
+            ]
+          }
+        ],
+        "finding": "7M 的另一幅图单列 E、F。6M 图 LX515525 两颗均标 E。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787812972606",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "冷却液膨胀水箱的 A、B 液位标记怎样读，补液前怎样卸压",
+    "summary": "看图 LX515539，液面应接近最高标记 A，下限是最低标记 B。液面不足时按第 220E 节补充。需要开膨胀水箱盖时，先等冷却液温度降至沸点以下，再慢慢松盖释放压力，压力卸掉后才把盖完全打开。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。读液位用图 LX515539 的 A、B 标记。补液开盖按同册第 220E 节的安全说明。该节图 LX515611 中的 A 是水箱盖，标号随图而变。",
+    "pages": [
+      {
+        "page": 279,
+        "printed": "220D-1",
+        "anchors": [
+          "LX515539",
+          "冷却液液位必须接近最高标记（A）",
+          "最低”标记（B）",
+          "第220E 节"
+        ]
+      },
+      {
+        "page": 287,
+        "printed": "220E-5",
+        "anchors": [
+          "小心高温高压冷却液伤人",
+          "冷却液温度低于沸点前",
+          "慢慢松开盖释放压力",
+          "A—膨胀水箱盖"
+        ]
+      }
+    ],
+    "part_ids": [
+      "expansion-tank"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-044",
+    "reason": "旧 G4 册第 236 页及 044 已收最高、最低标记，004 已收安全开盖，009 的日检表只列检查项目。新版补入 A、B 实车图和正文所指的开盖页，以同版页码回答读数与补液疑问。030 中 6R、7M 正文的判据相同，所用膨胀水箱插图不同。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "冷却液膨胀水箱",
+      "最高及最低液位标记",
+      "膨胀水箱盖"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426886",
+    "html_sha256": "a809c6f5540a29fa71b04ab34f7e54f612cf5b8ecff1f0d5736e74081f252998",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2026-08-27",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "六缸冷却液液位上下限检查",
+    "existing_locator": "操作／保养对应主题：六缸冷却液液位上下限检查；PDF第236页／印刷第220D-1页",
+    "compared_existing_ids": [
+      "KB-JD-6M-OMAL232272-004",
+      "KB-CNOM-R009-001"
+    ],
+    "supporting_procedures": [
+      {
+        "book": "omal249104",
+        "procedure": "220E,MP12,6CYL,MW,MR,U3XIU22,1702382104183",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。用于核对第 220D 节指向的开盖条件。",
+        "minimum_machine_serial": "100001",
+        "packet": "020",
+        "pages": [
+          {
+            "page": 287,
+            "printed": "220E-5",
+            "anchors": [
+              "冷却液温度低于沸点前",
+              "慢慢松开盖释放压力",
+              "膨胀水箱盖"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa86117f0a",
+        "html_sha256": "d1577a6ba74f17104a8a2e1136c9cf9ee8de17ed7dee8722b6cbc7e4dfb3b473",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "chapter_revision": "2024-02-21"
+      }
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 236,
+            "printed": "220D-1",
+            "anchors": [
+              "检查冷却液液位（6 缸发动机）",
+              "LX515539",
+              "冷却液液位必须接近最高标记（A）"
+            ]
+          }
+        ],
+        "finding": "旧版 044 同一膨胀箱图与上下限。"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 327,
+            "printed": "220D-1",
+            "anchors": [
+              "LX665235",
+              "冷却液液位必须接近最高标记（A）"
+            ]
+          }
+        ],
+        "finding": "030 的 6R 用 LX665235 标同样的上下限。"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 398,
+            "printed": "220D-1",
+            "anchors": [
+              "检查冷却液液位",
+              "冷却液液位必须接近最高标记（A）"
+            ]
+          }
+        ],
+        "finding": "030 的 7M 也要求接近 A、守住 B。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787812928807",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "冷机和热机分别何时能读机油尺，读数越过网纹怎么办",
+    "summary": "把拖拉机停在水平地面，接合驻车锁并关闭发动机。冷车可在停机较长时间后读数，例如早晨首次起动前。已预热的发动机停机后等约 40 分钟，待油温约 40°C 再查。拔出油尺 A，擦净后插到底，再拔出读交叉网纹。高过网纹上沿或低于下沿都要纠正，低于下标记时禁止起动。需要补油时按第 200C 节选择粘度。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。适用于图 LX515532 所示发动机油尺 A 和加油口 B。约 40 分钟是热机停机后的等待时间，约 40°C 是读数时的机油温度。",
+    "pages": [
+      {
+        "page": 279,
+        "printed": "220D-1",
+        "anchors": [
+          "LX515532",
+          "A—油尺",
+          "B—加油口颈",
+          "拖拉机停放在水平地面上",
+          "驻车锁“打开”",
+          "发动机“关闭”",
+          "早上起动发动机之前",
+          "待大约40 分钟（油温大约为40 °C",
+          "尽可能深处",
+          "交叉网纹区",
+          "禁止起动发动机",
+          "第200C 节"
+        ]
+      }
+    ],
+    "part_ids": [
+      "oil-dipstick"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-040",
+    "reason": "同机型旧 G4 册第 236 页的 040 已收冷热机等待，041 已收油尺网纹和禁起动下限。新版补入水平停放、驻车锁、油温约 40°C 等条件，连同两张旧卡指向一套检查。029 的 7M、6R 正文用同一等待时间，实车油尺插图另列。005 的无 G4 机型 OMAL235255 H1 第 95 页只给上下限与补油。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "发动机机油尺",
+      "发动机加油口颈"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426897",
+    "html_sha256": "c9bbab162183539c47748d510cd60a15f36b81c7233e0f6e4ba774815bde2268",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2026-08-27",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "六缸发动机冷热油位检查等待不同",
+    "existing_locator": "操作／保养对应主题：六缸发动机冷热油位检查等待不同；PDF第236页／印刷第220D-1页",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-041",
+      "KB-CNOM-R009-001",
+      "KB-CNOM-R005-001"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 236,
+            "printed": "220D-1",
+            "anchors": [
+              "检查发动机油位（6 缸发动机）",
+              "待大约40 分钟",
+              "交叉网纹区"
+            ]
+          }
+        ],
+        "finding": "旧 G4 册 040、041 的原页保留六缸发动机限定。"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 327,
+            "printed": "220D-1",
+            "anchors": [
+              "LX515533",
+              "待大约40 分钟",
+              "交叉网纹区"
+            ]
+          }
+        ],
+        "finding": "029 的 6R 冷热读数相同，油尺和加油口图换为 LX515533。"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 398,
+            "printed": "220D-1",
+            "anchors": [
+              "LX515533",
+              "待大约40 分钟",
+              "交叉网纹区"
+            ]
+          }
+        ],
+        "finding": "029 的 7M 用本车型图核对。"
+      },
+      {
+        "book": "omal235255",
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+        "pages": [
+          {
+            "page": 95,
+            "printed": "90-1",
+            "anchors": [
+              "检查机油油位",
+              "YHA0000132",
+              "最低标记之下"
+            ]
+          }
+        ],
+        "finding": "005 的 H1 册第 95 页未给热机 40 分钟条件。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,SP3,0005703",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "发动机传动皮带已经能看出磨损，应交给谁处理",
+    "summary": "对照图 LX515535 检查发动机传动皮带。看到磨损迹象时，联系约翰迪尔经销商或其他服务提供商。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。图 LX515535 指明交流发电机一侧的发动机传动皮带。本条用于目视发现磨损后联系服务人员。张力数值、拆带和换带另查相应维修资料。",
+    "pages": [
+      {
+        "page": 279,
+        "printed": "220D-1",
+        "anchors": [
+          "检查发动机传动皮带是否磨损",
+          "LX515535",
+          "如果传动皮带出现磨损迹象",
+          "其他服务提供商"
+        ]
+      }
+    ],
+    "part_ids": [
+      "fan-belt"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-042",
+    "reason": "旧 G4 册 042 已收磨损后的处置。017 的 6M 和 6R 正文、工序号、图 LX515535 及 HTML 哈希均相同。补入 6R-2304 的独立适用范围与第 327 页出处，同时记录 100001 起 6M 的第 279 页。工序计一次。7M 的 046 和无 G4 机型的 R006-010 说明检查周期，R007-004 属于另外一本手册的换带步骤。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "发动机传动皮带"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa84bf077a",
+    "html_sha256": "24bd4013b212b26b7610bb58e74bc89b7d4452069f10ceb940d9731fc3a04b76",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2025-08-05",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "发动机传动皮带磨损应转服务检查",
+    "existing_locator": "操作／保养对应主题：发动机传动皮带磨损应转服务检查；PDF第236页／印刷第220D-1页",
+    "compared_existing_ids": [
+      "KB-JD-7M-OMAL249107-100001-CN-046",
+      "KB-CNOM-R006-010",
+      "KB-CNOM-R007-004"
+    ],
+    "matched_editions": [
+      {
+        "book": "oml227172",
+        "procedure": "OULXA64,SP3,0005703",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔（天津）中国版操作手册 OML227172 E6，适用 6R-2304。厂家设备目录起始整机号为 000001，封面列明机型和 E6 版次。适用于图 LX515535 的发动机传动皮带及磨损后的服务转介。",
+        "minimum_machine_serial": null,
+        "packet": "017",
+        "pages": [
+          {
+            "page": 327,
+            "printed": "220D-1",
+            "anchors": [
+              "检查发动机传动皮带是否磨损",
+              "LX515535",
+              "如果传动皮带出现磨损迹象",
+              "其他服务提供商"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84bf077a",
+        "html_sha256": "24bd4013b212b26b7610bb58e74bc89b7d4452069f10ceb940d9731fc3a04b76",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "chapter_revision": "2025-08-05",
+        "equipment_catalog_serial_from": "000001",
+        "serial_range_evidence": {
+          "url": "https://techpubs.deere.com/zh-CHS/Search/Equipment?st=model&kw=2304",
+          "catalog_record": "6R 2304 / China / 000001 - Current / PubNumber OML227172 / FileMetaId 587143 / SerialRangeId 24292",
+          "local_copy_sha256": "a9bb6dcfc12f6ba55bb93aab1bcfc52d6170177408ca97baa45fe668387dd09a"
+        }
+      }
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 236,
+            "printed": "220D-1",
+            "anchors": [
+              "检查发动机传动皮带是否磨损",
+              "LX515535",
+              "其他服务提供商"
+            ]
+          }
+        ],
+        "finding": "旧 G4 的 042 已收相同处置。"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "pages": [
+          {
+            "page": 309,
+            "printed": "400-1",
+            "anchors": [
+              "交流发电机/风扇皮带"
+            ]
+          }
+        ],
+        "finding": "本册存储章节将该处皮带称为交流发电机/风扇皮带。部件分类用于定位皮带，检查张紧器并非此处工序。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787812970715",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "发动机进气软管和卡箍怎样检查，软管破裂有什么后果",
+    "summary": "先认清本车发动机的进气软管，按图 LX515545 检查软管状况，并按需紧固软管卡箍。若软管破裂或损坏，污物会从进气管道进入发动机。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。适用于发动机进气软管及其卡箍。各发动机型号的软管布置有别，检查时按实车定位。卡箍紧固值须另查装车部件规格。",
+    "pages": [
+      {
+        "page": 280,
+        "printed": "220D-2",
+        "anchors": [
+          "检查进气管",
+          "LX515545",
+          "各发动机型号的软管各有不同",
+          "根据需要紧固软管卡箍",
+          "软管破裂或损坏将导致污物进入发动机"
+        ]
+      }
+    ],
+    "part_ids": [],
+    "decision": "hold",
+    "existing_id": "KB-JD-6M-20261013-045",
+    "reason": "旧 G4 册第 237 页、旧卡 045 已完整记录按发动机认管、紧卡箍及损坏进灰，使用的 LX515545 图片也相同。041 的 6R 与 030 的 7M 各用其他插图表达同一检查。没有新增处置或卡箍扭矩。部件表尚无进气软管或卡箍专项，既有 045 已挂在发动机系统。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "发动机进气软管",
+      "进气软管卡箍"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426885",
+    "html_sha256": "36a6f474e43cf52e086224cad19dc1f5af4bd90355a1858e49cb724d8fbac50b",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2026-08-27",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "六缸进气软管破损会使污物进入发动机",
+    "existing_locator": "操作／保养对应主题：六缸进气软管破损会使污物进入发动机；PDF第237页／印刷第220D-2页",
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 237,
+            "printed": "220D-2",
+            "anchors": [
+              "检查进气软管（6 缸发动机）",
+              "LX515545",
+              "根据需要紧固软管卡箍",
+              "污物进入发动机"
+            ]
+          }
+        ],
+        "finding": "旧版 045 与本页步骤、处理及图片相同。"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "pages": [
+          {
+            "page": 328,
+            "printed": "220D-2",
+            "anchors": [
+              "检查进气管",
+              "LX515546",
+              "根据需要紧固软管卡箍"
+            ]
+          }
+        ],
+        "finding": "041 的 6R 同类步骤使用 LX515546。"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 399,
+            "printed": "220D-2",
+            "anchors": [
+              "检查进气管",
+              "LX665845",
+              "LX665846",
+              "根据需要紧固软管卡箍"
+            ]
+          }
+        ],
+        "finding": "030 的 7M 另用两幅图示意其软管。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787905611336",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "前驱桥壳体加注塞在哪一侧，查完油位后拧到多少",
+    "summary": "从车桥后方对照图 CPA0014382，找到车桥型式标牌旁的加注塞。不同车桥可能装在左桥臂，也可能装在右桥臂。避开高温件和热油，慢慢松开螺塞，从该处检查油位，必要时从同一口补足。装回壳体加注塞，拧至 90 牛米（66 磅英尺）。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。适用于图 CPA0014382 表示的前轮驱动车桥壳体和型式标牌旁的加注塞。先确认本车桥型。轮端油位标记和油位塞另见同页图 CPA0014359。",
+    "pages": [
+      {
+        "page": 280,
+        "printed": "220D-2",
+        "anchors": [
+          "慢慢拧下放油和/或油位螺塞",
+          "CPA0014382",
+          "检查车桥壳体加油塞处的油位（从后部看）",
+          "位于形式标牌旁边的加注塞",
+          "左侧或右侧车桥臂",
+          "安装加注塞并紧固至90 牛米（66 磅英尺）"
+        ]
+      }
+    ],
+    "part_ids": [
+      "front-axle"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-046",
+    "reason": "旧卡 046 已收桥型决定螺塞位置。新版补明从后方找型式标牌、左右桥臂均有装配可能及桥壳塞 90 牛米。同章的轮端油位另对旧卡 047。旧版第 237 页的桥壳步骤要求新 O 形圈，新版第 280 页把新 O 形圈明确列在最终传动油位塞步骤，两个版本各照各页。030 的 7M 第 399 页是同类桥壳操作。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "前轮驱动车桥壳体",
+      "车桥型式标牌旁的加注塞"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005427882",
+    "html_sha256": "5078da020985fd4e75f755c60e20d409e831bca050cecde390caeb743970f5c4",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2026-09-08",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "前驱桥桥壳油位按本桥油位孔核对",
+    "existing_locator": "操作／保养对应主题：前驱桥桥壳油位按本桥油位孔核对；PDF第237页／印刷第220D-2页",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-047"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 237,
+            "printed": "220D-2",
+            "anchors": [
+              "检查前轮驱动桥上的车桥壳体油位",
+              "车桥型式不同",
+              "然后放上一个新O 形圈",
+              "油位螺塞紧固至90 N m"
+            ]
+          }
+        ],
+        "finding": "旧卡 046 所据的桥壳段按旧图并要求新 O 形圈。"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 399,
+            "printed": "220D-2",
+            "anchors": [
+              "LX609773",
+              "型式标牌旁边的加注塞",
+              "左侧或右侧车桥臂",
+              "安装加注塞并紧固至90 牛米"
+            ]
+          }
+        ],
+        "finding": "030 的 7M 在物理第 399 页给出桥壳步骤，工序尾签在第 400 页。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787905611336",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "前桥最终传动没有油位标记时，轮端油孔转到几点钟，装回油位塞有哪些要求",
+    "summary": "转动车轮，使油位标记水平，并核对标签方向。没有标签或油位标记时，可按图 CPA0014359 把轮端油孔放到 3 点钟或 9 点钟。避开热油，慢慢松下油位塞。油面应与螺塞孔口齐平，不足时从该孔补充手册列出的 Hy-Gard 变速箱和液压油。给油位塞装一个新 O 形圈，再拧至 90 牛米（66 磅英尺）。",
+    "scope": "约翰迪尔（天津）中国版操作手册 OMAL249104（15SEP2026），适用 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号自 100001 起。适用于图 CPA0014359 所示轮端最终传动。核对桥型、标记和孔位后读数。旧册 OMAL232272 的对应步骤另有限定，须按本车随车版次选图。",
+    "pages": [
+      {
+        "page": 280,
+        "printed": "220D-2",
+        "anchors": [
+          "CPA0014359",
+          "在3 点钟或9 点钟位置的油孔处检查油位",
+          "油位标记处于水平位置",
+          "当没有标签或液位标记时",
+          "油位应与放油螺钉孔齐平",
+          "Hy-Gard™变速箱和液压油",
+          "新O 形圈放在油位塞上",
+          "90 牛·米（66 磅英尺）"
+        ]
+      }
+    ],
+    "part_ids": [
+      "axle-final-drive",
+      "front-wheel-hub"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-047",
+    "reason": "旧 G4 册第 237–238 页的 047 已收无制动器终传动的水平标记和孔口读数。新版补明图示油孔在无标记时可处于 3 点钟或 9 点钟，并给出油品、新 O 形圈和 90 牛米。旧卡的无制动器限制随旧版保留。030 的 7M 需合读第 399–400 页。R010-006 和旧卡 068 讲换油，和本项的油位检查各有适用条件。",
+    "minimum_machine_serial": "100001",
+    "required_manual_number": "OMAL249104",
+    "physical_parts": [
+      "前桥车轮最终传动",
+      "轮端油位塞及 O 形圈"
+    ],
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005427882",
+    "html_sha256": "5078da020985fd4e75f755c60e20d409e831bca050cecde390caeb743970f5c4",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "chapter_revision": "2026-09-08",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "不带制动器的前驱终传动油位姿态",
+    "existing_locator": "操作／保养对应主题：不带制动器的前驱终传动油位姿态；PDF第237-238页／印刷第220D-2／220D-3页",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-046",
+      "KB-JD-6M-20261013-068",
+      "KB-CNOM-R010-006"
+    ],
+    "edition_comparisons": [
+      {
+        "book": "omal232272",
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pdf_sha256": "ce79c6663f1d625ec090f8760d213ec4c573a1c7ce587dae875d0ea0e49ba6e0",
+        "pages": [
+          {
+            "page": 237,
+            "printed": "220D-2",
+            "anchors": [
+              "不带制动器的最终传动油位"
+            ]
+          },
+          {
+            "page": 238,
+            "printed": "220D-3",
+            "anchors": [
+              "油位标记（B）处于水平位置",
+              "与排放螺钉孔齐平",
+              "新O 形圈放在油位塞上",
+              "90 牛·米"
+            ]
+          }
+        ],
+        "finding": "旧版 047 所据的最终传动工序限不带制动器的配置，油位塞也要求更换 O 形圈。"
+      },
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "pages": [
+          {
+            "page": 399,
+            "printed": "220D-2",
+            "anchors": [
+              "LX609775",
+              "在3 点钟或9 点钟位置的油孔处检查油位",
+              "油位应与放油螺钉孔齐平"
+            ]
+          },
+          {
+            "page": 400,
+            "printed": "220D-3",
+            "anchors": [
+              "新O 形圈放在油位塞上",
+              "90 牛·米"
+            ]
+          }
+        ],
+        "finding": "030 的 7M 同类操作，须连读工序首尾两页。"
+      }
+    ]
+  }
+]

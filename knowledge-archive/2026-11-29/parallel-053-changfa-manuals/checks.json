@@ -1,0 +1,1189 @@
+[
+  {
+    "book": "changfa-cfh1804-m-hvt-1199",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1199",
+    "procedure": "CFH-1199-053-01",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1199-001",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M前轮胎磨得快，前束每多少小时量一次？从哪里量，后距应该比前距大多少？",
+    "expected_terms": [
+      "50 小时",
+      "同一高度",
+      "后距应比前距大 0～5 mm",
+      "两侧拉杆距离一致"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)的前束也按H系列的0～5毫米和两侧拉杆法调整吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1199-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)的前束也按H系列的0～5毫米和两侧拉杆法调整吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1199-001"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M的两个后轮之间，轮距可以按0～5毫米来调吗？",
+        "expected": "0～5 mm是两前轮前束的前后距离差。后轮轮距需查对应后轮与轮辋配置。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1199.html",
+    "expected_time_ranges": [
+      [
+        46,
+        69
+      ],
+      [
+        70,
+        124
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=46,69",
+      "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4#t=70,124"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1200",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1200",
+    "procedure": "CFH-1200-053-01",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1200-001",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M主离合要调套管，下拉杆和踏板各留多少自由行程？",
+    "expected_terms": [
+      "调节套管",
+      "4～7 mm",
+      "21～30 mm",
+      "拧紧螺母"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFH1804-A(G4)",
+    "negative_question": "常发CFH1804-A(G4)主离合下拉杆也调4～7毫米、踏板21～30毫米吗？",
+    "negative_expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1200-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFH1804-A(G4)",
+        "question": "常发CFH1804-A(G4)主离合下拉杆也调4～7毫米、踏板21～30毫米吗？",
+        "expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1200-001"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "在常发CFH1804-M的主离合踏板面量到5毫米，能按下拉杆4～7毫米来验收吗？",
+        "expected": "踏板面应核对21～30 mm，4～7 mm只用于下拉杆自由行程。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1200.html",
+    "expected_time_ranges": [
+      [
+        144,
+        188
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=144,188"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1200",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1200",
+    "procedure": "CFH-1200-053-02",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1200-002",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M副离合手柄调节套管转到底后退几圈？U形槽里的销怎么验？",
+    "expected_terms": [
+      "缩短拉杆",
+      "反转 3.5 圈",
+      "左右浮动",
+      "拧紧螺母"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)副离合手柄也可照CFH1804-M的套管反转3.5圈吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1200-002"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)副离合手柄也可照CFH1804-M的套管反转3.5圈吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1200-002"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M调整主离合脚踏板时，也要把套管倒退3.5圈吗？",
+        "expected": "3.5圈对应副离合手柄机构。主离合用下拉杆和踏板的自由行程验收。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1200.html",
+    "expected_time_ranges": [
+      [
+        189,
+        217
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=189,217"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1200",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1200",
+    "procedure": "CFH-1200-053-03",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1200-003",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M挂机具选择动力输出挡，该先拉哪个手柄？副离合一直响是在提醒什么？",
+    "expected_terms": [
+      "提起副离合手柄",
+      "动力输出手柄",
+      "手柄锁",
+      "缓慢放下",
+      "报警器"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)动力输出手柄报警也由CFH1804-M的手柄锁与报警器解释吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1200-003"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)动力输出手柄报警也由CFH1804-M的手柄锁与报警器解释吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1200-003"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M仪表显示发动机故障时，可以直接认定是副离合手柄没放下吗？",
+        "expected": "课程演示的是副离合手柄下方报警器，发动机报警需核对仪表信号及本机诊断资料。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1200.html",
+    "expected_time_ranges": [
+      [
+        102,
+        143
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=102,143"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1201",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1201",
+    "procedure": "CFH-1201-053-01",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1201-001",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M行车制动不佳，液压阀上下螺钉各调什么？推杆间隙和踏板自由行程标准是多少？",
+    "expected_terms": [
+      "下方螺钉",
+      "上方螺钉",
+      "1～3 mm",
+      "6～17 mm",
+      "左、右踏板行程须一致"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFH1804-A(G4)",
+    "negative_question": "常发CFH1804-A(G4)能直接照H1804-M的1～3毫米推杆间隙调整脚制动吗？",
+    "negative_expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1201-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFH1804-A(G4)",
+        "question": "常发CFH1804-A(G4)能直接照H1804-M的1～3毫米推杆间隙调整脚制动吗？",
+        "expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1201-001"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M的制动踏板面到驾驶室地板的安装高度，是不是规定6～17毫米？",
+        "expected": "6～17 mm是踏板自由行程。下方螺钉调踏板高度，课程只要求位置合适。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1201.html",
+    "expected_time_ranges": [
+      [
+        147,
+        199
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=147,199"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1201",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1201",
+    "procedure": "CFH-1201-053-02",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1201-002",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M手刹调整后，卡爪卡进第几槽就该能可靠驻车？",
+    "expected_terms": [
+      "调节套管",
+      "第 1 或第 2 个槽",
+      "可靠驻车",
+      "锁紧螺母"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)驻车手柄也是卡第一或第二槽就要停稳吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1201-002"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)驻车手柄也是卡第一或第二槽就要停稳吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1201-002"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M准备维修或坡道停车，只确认卡爪进槽就可以不垫车轮吗？",
+        "expected": "同课另有停放要求。维护或坡道停车时停车熄火、提驻车手柄，并在四个车轮处垫上垫块。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1201.html",
+    "expected_time_ranges": [
+      [
+        200,
+        220
+      ],
+      [
+        118,
+        132
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=200,220",
+      "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4#t=118,132"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1203",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "procedure": "CFH-1203-053-01",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-001",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M空滤上的红箭头走到6.2 kPa该干什么？换完滤芯怎么复位？",
+    "expected_terms": [
+      "绿色区域",
+      "6.2 kPa",
+      "清理或更换",
+      "按钮复位"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFH1804-A(G4)",
+    "negative_question": "常发CFH1804-A(G4)即使换了指示器，也按这款6.2 kPa的红标吗？",
+    "negative_expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1203-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFH1804-A(G4)",
+        "question": "常发CFH1804-A(G4)即使换了指示器，也按这款6.2 kPa的红标吗？",
+        "expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1203-001"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M吹主空滤芯时，是否把气源调到红色指示的6.2 kPa？",
+        "expected": "6.2 kPa是空滤保养指示读数。该课清理主滤芯另给了0.5 MPa的气源条件。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1203.html",
+    "expected_time_ranges": [
+      [
+        41,
+        67
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=41,67"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1203",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "procedure": "CFH-1203-053-02",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-002",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M主空气滤芯普通作业和尘大时隔多久清？取出后用多大气压、从哪边吹？",
+    "expected_terms": [
+      "50 小时",
+      "每班",
+      "0.5 MPa",
+      "从内向外",
+      "禁止将压缩空气吹进壳体"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)的空气滤芯也按0.5 MPa由内向外吹，并且每50小时保养吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1203-002"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)的空气滤芯也按0.5 MPa由内向外吹，并且每50小时保养吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1203-002"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M不拆主滤芯，直接对壳体里面吹0.5 MPa压缩空气可以吗？",
+        "expected": "应取出主滤芯后从内向外吹。向壳体内吹气会让灰尘进入进气管道。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1203.html",
+    "expected_time_ranges": [
+      [
+        68,
+        120
+      ],
+      [
+        134,
+        146
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120",
+      "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1203",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "procedure": "CFH-1203-053-03",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-003",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M空滤里面的安全滤芯能水洗吗？装回时密封圈和内外滤芯顺序怎么查？",
+    "expected_terms": [
+      "软毛刷",
+      "干抹布",
+      "两端密封圈",
+      "先装安全滤芯",
+      "扣紧卡扣"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFH1804-A(G4)",
+    "negative_question": "常发CFH1804-A(G4)如果是别种空滤总成，也按此课的安全滤芯和预封盖顺序吗？",
+    "negative_expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1203-003"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFH1804-A(G4)",
+        "question": "常发CFH1804-A(G4)如果是别种空滤总成，也按此课的安全滤芯和预封盖顺序吗？",
+        "expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1203-003"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M的安全滤芯能像主滤芯一样用0.5 MPa喷枪清理吗？",
+        "expected": "课中安全滤芯的清理方式为软毛刷或干净的干抹布，喷枪的取值只给主滤芯。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1203.html",
+    "expected_time_ranges": [
+      [
+        116,
+        145
+      ],
+      [
+        149,
+        195
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145",
+      "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1203",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "procedure": "CFH-1203-053-04",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1203-004",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M正常工况主空滤芯多少小时换，安全芯跟第几次更换？尘土多还用等足工时吗？",
+    "expected_terms": [
+      "250 小时",
+      "主滤芯更换三次",
+      "同步更换安全滤芯",
+      "缩短更换间隔"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)的主空滤芯和安全滤芯也按H机250小时和三次规则换吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1203-004"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)的主空滤芯和安全滤芯也按H机250小时和三次规则换吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1203-004"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M安全滤芯必须每次都累计到750小时才允许更换吗？",
+        "expected": "课程按主滤芯更换次数关联安全滤芯，并要求恶劣环境提高更换频次，不能把750小时当作独立固定门槛。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1203.html",
+    "expected_time_ranges": [
+      [
+        195,
+        238
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1206",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1206",
+    "procedure": "CFH-1206-053-01",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1206-001",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M下地前除水箱液位还要查哪些冷却部件？作业中哪两处容易被草堵？",
+    "expected_terms": [
+      "水管接头",
+      "风扇叶片裂纹",
+      "皮带裂纹或碎边",
+      "水箱和挡草网"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFH1804-A(G4)",
+    "negative_question": "常发CFH1804-A(G4)也能照H1804-M的挡草网和皮带结构直接检修吗？",
+    "negative_expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1206-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFH1804-A(G4)",
+        "question": "常发CFH1804-A(G4)也能照H1804-M的挡草网和皮带结构直接检修吗？",
+        "expected": "题中整机为CFH1804-A(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1206-001"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M检查风扇皮带，原课有没有规定中段按49 N应下挠20～30毫米？",
+        "expected": "本课只要求检查松紧、裂纹和碎边。49 N与20～30 mm不可据此用于该风扇皮带。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1206.html",
+    "expected_time_ranges": [
+      [
+        41,
+        74
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=41,74"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1206",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1206",
+    "procedure": "CFH-1206-053-02",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1206-002",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M刚干完活查水箱，原课说停机等多久、或者仪表水温低于多少，再开盖？",
+    "expected_terms": [
+      "高温液体",
+      "30 分钟",
+      "低于 50 ℃",
+      "继续等冷却"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)作业后也以同样30分钟或50℃作为这只水箱盖的开盖条件吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1206-002"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)作业后也以同样30分钟或50℃作为这只水箱盖的开盖条件吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1206-002"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M停机已过30分钟，但水箱还在喷汽，可以凭时间直接打开吗？",
+        "expected": "有喷汽或压力迹象时保持水箱盖关闭，待冷却并按随车警示处理。原课的时间和仪表参考值不保证已泄压。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1206.html",
+    "expected_time_ranges": [
+      [
+        75,
+        97
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=75,97"
+    ]
+  },
+  {
+    "book": "changfa-cfh1804-m-hvt-1206",
+    "source_id": "SRC-CF-CN-CFH1804-M-HVT-1206",
+    "procedure": "CFH-1206-053-03",
+    "decision": "new",
+    "brand": "常发",
+    "expected_entry_id": "KB-CF-CN-CFH1804-M-HVT-1206-003",
+    "positive_model": "CFH1804-M",
+    "question": "常发CFH1804-M出厂防冻液写负35度，课程给的最低环境温度是多少？多久换、可不可以兑水？",
+    "expected_terms": [
+      "1000 小时",
+      "两年",
+      "同厂家、同牌号",
+      "不可兑水",
+      "−35 ℃",
+      "−25 ℃"
+    ],
+    "expected_pages": [],
+    "expected_printed_pages": [],
+    "expected_official_pages": [],
+    "negative_model": "CFJ2204(G4)",
+    "negative_question": "常发CFJ2204(G4)的防冻液也能用H1804-M的−25℃环境下限和相同更换周期吗？",
+    "negative_expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-CF-CN-CFH1804-M-HVT-1206-003"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "CFJ2204(G4)",
+        "question": "常发CFJ2204(G4)的防冻液也能用H1804-M的−25℃环境下限和相同更换周期吗？",
+        "expected": "题中整机为CFJ2204(G4)。本条仅用于CFH1804-M示教机及所列配置，其他后缀或J系列请查该车型原厂资料。",
+        "must_exclude_entry_ids": [
+          "KB-CF-CN-CFH1804-M-HVT-1206-003"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "CFH1804-M",
+        "question": "常发CFH1804-M现换成另一种冷却液，能依据原车−35℃标示就认定可在−35℃环境下使用吗？",
+        "expected": "视频区分出厂液标示和最低环境温度，只为原课所示冷却液给出−25℃环境下限。更换配方后另查产品与整机要求。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。",
+    "expected_video_page": "https://www.changfanz.com/archives/vtlj/1206.html",
+    "expected_time_ranges": [
+      [
+        17,
+        27
+      ],
+      [
+        97,
+        120
+      ]
+    ],
+    "expected_video_urls": [
+      "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=17,27",
+      "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=97,120"
+    ]
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-01",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+    "positive_model": "SF240",
+    "question": "时风SF240配SF138-2，发动机大修后做空载磨合，低中高转速各运转几分钟，还要盯哪些现象？",
+    "expected_terms": [
+      "低速运行 7 分钟",
+      "中速 5 分钟",
+      "高速 3 分钟",
+      "机油压力",
+      "排烟颜色"
+    ],
+    "expected_pages": [
+      3
+    ],
+    "expected_printed_pages": [
+      "3"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=3"
+    ],
+    "negative_model": "SF240L",
+    "negative_question": "时风SF240L大修后发动机也直接按SF240的低7、中5、高3分钟磨合吗？",
+    "negative_expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF240L",
+        "question": "时风SF240L大修后发动机也直接按SF240的低7、中5、高3分钟磨合吗？",
+        "expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-001"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF240",
+        "question": "时风SF240已换装别的发动机，能直接把7、5、3分钟当成新发动机制造商规定吗？",
+        "expected": "本册第2页的发动机是SF138-2，更换发动机后要按替换机型的磨合规程核对。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-02",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+    "positive_model": "SF244",
+    "question": "时风SF244的(4+1)×2变速箱有载磨合，三档负荷各用几个小时，Ⅳ挡对应的时间怎么读？",
+    "expected_terms": [
+      "22 小时",
+      "1/6 负荷",
+      "1/3 负荷",
+      "2/3 负荷",
+      "1、1、2 小时",
+      "3、3、2 小时",
+      "3、4、3 小时"
+    ],
+    "expected_pages": [
+      4,
+      2
+    ],
+    "expected_printed_pages": [
+      "4",
+      "2"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=4",
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=2"
+    ],
+    "negative_model": "SF240",
+    "negative_question": "时风SF240是(3+1)×2挡，也可以不核对换挡标识就逐挡套用SF244的Ⅳ挡时间吗？",
+    "negative_expected": "SF240虽在同册第2页机型表中，但本条逐挡数据限SF244与表2对应的挡位，不能为SF240另造Ⅳ挡。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-002"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF240",
+        "question": "时风SF240是(3+1)×2挡，也可以不核对换挡标识就逐挡套用SF244的Ⅳ挡时间吗？",
+        "expected": "SF240虽在同册第2页机型表中，但本条逐挡数据限SF244与表2对应的挡位，不能为SF240另造Ⅳ挡。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-002"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF244",
+        "question": "时风SF244只做发动机原地无负荷磨合，也要把Ⅱ、Ⅲ、Ⅳ挡的22小时表走一遍吗？",
+        "expected": "表2是整机有载行驶与牵引的分工时表。发动机原地空载应查第2.1.2节。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-03",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+    "positive_model": "SF240",
+    "question": "时风SF240发动机到离合器的四根三角带怎样调？用多少牛按、挠多少，换带允许几毫米长差？",
+    "expected_terms": [
+      "四个连接螺栓",
+      "49 N",
+      "20～30 mm",
+      "四根一起换",
+      "不超过 5 mm"
+    ],
+    "expected_pages": [
+      12
+    ],
+    "expected_printed_pages": [
+      "12"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=12"
+    ],
+    "negative_model": "SF240L",
+    "negative_question": "时风SF240L或其他带数的传动能沿用这份四根主传动带的49牛、20～30毫米吗？",
+    "negative_expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-003"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF240L",
+        "question": "时风SF240L或其他带数的传动能沿用这份四根主传动带的49牛、20～30毫米吗？",
+        "expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-003"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF240",
+        "question": "时风SF240带气制动的空压机皮带也用49 N、20～30毫米验收吗？",
+        "expected": "第12页给的是发动机至离合器的四根主传动带，气制动压缩机皮带应查第22页第3.2.3节。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-04",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+    "positive_model": "SF244",
+    "question": "时风SF244的干式双盘离合，分离轴承与杠杆的0.50毫米允许向哪边偏？三个杠杆和踏板行程怎么验？",
+    "expected_terms": [
+      "0.50 mm",
+      "上偏差 +0.20 mm",
+      "下偏差 0",
+      "同一转动平面",
+      "20～30 mm"
+    ],
+    "expected_pages": [
+      13,
+      14
+    ],
+    "expected_printed_pages": [
+      "13",
+      "14"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=13",
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=14"
+    ],
+    "negative_model": "SF244B",
+    "negative_question": "时风SF244B离合器内部间隙可以不核型号就照SF244的0.50毫米单向公差调吗？",
+    "negative_expected": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-004"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF244B",
+        "question": "时风SF244B离合器内部间隙可以不核型号就照SF244的0.50毫米单向公差调吗？",
+        "expected": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-004"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF244",
+        "question": "时风SF244离合踏板面只动0.60毫米，能用分离轴承0.50毫米的公差判为合格吗？",
+        "expected": "0.60 mm可落在分离轴承到分离杠杆的间隙范围内。踏板面应单独按20～30 mm核对。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-05",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-005",
+    "positive_model": "SF240",
+    "question": "时风SF240机械转向箱，蜗杆窜动用垫片还是套筒调？蜗杆滚轮啮合和方向盘自由角怎么验？",
+    "expected_terms": [
+      "调整垫片2",
+      "调整套12",
+      "轴向窜动",
+      "不超过 30°"
+    ],
+    "expected_pages": [
+      19,
+      20
+    ],
+    "expected_printed_pages": [
+      "19",
+      "20"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=19",
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=20"
+    ],
+    "negative_model": "SF240L",
+    "negative_question": "时风SF240L的转向器能够直接照SF240图3-10调整垫片2和套12吗？",
+    "negative_expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-005"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF240L",
+        "question": "时风SF240L的转向器能够直接照SF240图3-10调整垫片2和套12吗？",
+        "expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-005"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF240",
+        "question": "时风SF240已换成全液压转向器，30°和机械调整套12还用来定位阀芯吗？",
+        "expected": "该角度与套12对应机械蜗杆滚轮转向箱，液压转向器的调整应查改装总成资料。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-06",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-006",
+    "positive_model": "SF244",
+    "question": "时风SF244实际装有图3-14气制动，怎样查打气和漏气？3分钟要到多少，5分钟允许掉多少？",
+    "expected_terms": [
+      "3 分钟",
+      "0.7 MPa",
+      "5 分钟",
+      "不得超过 0.02 MPa",
+      "检查气管"
+    ],
+    "expected_pages": [
+      22,
+      23
+    ],
+    "expected_printed_pages": [
+      "22",
+      "23"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=22",
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=23"
+    ],
+    "negative_model": "SF244B",
+    "negative_question": "时风SF244B气制动的建压和泄漏也按SF244的0.7以及0.02 MPa来验吗？",
+    "negative_expected": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-006"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF244B",
+        "question": "时风SF244B气制动的建压和泄漏也按SF244的0.7以及0.02 MPa来验吗？",
+        "expected": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-006"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF244",
+        "question": "时风SF244只有机械脚制动、没有空压机和储气筒，可以按0.7 MPa的试验查踏板吗？",
+        "expected": "建压和停机压降试验需有图3-14的完整气制动装置。机械制动踏板需按实际拉杆和制动部件核对。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-07",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+    "positive_model": "SF244",
+    "question": "时风SF244气制动空压机皮带，要用多大力按中点？下挠多少，两个带轮怎样放？",
+    "expected_terms": [
+      "两带轮应对正",
+      "9.8～19.6 N",
+      "5 mm",
+      "带轮1"
+    ],
+    "expected_pages": [
+      22,
+      23
+    ],
+    "expected_printed_pages": [
+      "22",
+      "23"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=22",
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=23"
+    ],
+    "negative_model": "SF244B",
+    "negative_question": "时风SF244B的空压机皮带都能采用SF244的9.8～19.6牛、5毫米吗？",
+    "negative_expected": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-007"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF244B",
+        "question": "时风SF244B的空压机皮带都能采用SF244的9.8～19.6牛、5毫米吗？",
+        "expected": "题中整机为SF244B。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-007"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF244",
+        "question": "时风SF244发动机到离合器的四根主三角带，也按空压机5毫米下挠来张紧吗？",
+        "expected": "四根主带查第12页图3-1，所规定的检查力为49 N、下挠为20～30 mm。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-08",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+    "positive_model": "SF240",
+    "question": "时风SF240装有图示气制动，空压机油多久查、储气筒什么时候放水、气阀片和油浴滤清器多久查？",
+    "expected_terms": [
+      "24 小时",
+      "每天作业结束",
+      "500 小时",
+      "空气阀片",
+      "排水阀标为10"
+    ],
+    "expected_pages": [
+      22,
+      23
+    ],
+    "expected_printed_pages": [
+      "22",
+      "23"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=22",
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=23"
+    ],
+    "negative_model": "SF240L",
+    "negative_question": "时风SF240L空压机油、气阀片和滤清器保养间隔可以直接照这份SF240俄文手册吗？",
+    "negative_expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-008"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF240L",
+        "question": "时风SF240L空压机油、气阀片和滤清器保养间隔可以直接照这份SF240俄文手册吗？",
+        "expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-008"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF240",
+        "question": "时风SF240发动机换了干式空气滤芯，也应该套用气制动章节的500小时油浴滤清器规定吗？",
+        "expected": "这里的500小时属于气制动装置中的油浴滤清器和空气阀片。发动机干式滤芯要查实装发动机与滤清器资料。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  },
+  {
+    "book": "shifeng-sf240-sf244-ru",
+    "source_id": "SRC-SHIFENG-SF240-SF244-RU",
+    "procedure": "SF-RU-053-09",
+    "decision": "new",
+    "brand": "时风",
+    "expected_entry_id": "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+    "positive_model": "SF240",
+    "question": "时风SF240用桶装柴油，加注前要静置多久？从桶底上方多少厘米取，进油箱前还做什么？",
+    "expected_terms": [
+      "48 小时",
+      "上方 20 cm",
+      "加油工具清洁",
+      "过滤燃油"
+    ],
+    "expected_pages": [
+      45
+    ],
+    "expected_printed_pages": [
+      "45"
+    ],
+    "expected_official_pages": [
+      "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf#page=45"
+    ],
+    "negative_model": "SF240L",
+    "negative_question": "时风SF240L的新发动机可否单凭本册SF240的沉淀时间和取油高度确定燃油准备规程？",
+    "negative_expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-009"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "不同机型或该表未证实的变型",
+        "model": "SF240L",
+        "question": "时风SF240L的新发动机可否单凭本册SF240的沉淀时间和取油高度确定燃油准备规程？",
+        "expected": "题中整机为SF240L。本条仅用于时风俄文原册所列无后缀机型和实装机构，后缀型请查匹配的说明书。",
+        "must_exclude_entry_ids": [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-009"
+        ]
+      },
+      {
+        "kind": "同型号不同部件、配置、测点或工况",
+        "model": "SF240",
+        "question": "时风SF240车载油箱液位低到20厘米就必须停车加油吗？",
+        "expected": "20 cm 是储油容器中取用已沉淀燃油的位置，手册此处没有把它作为车载油箱余量报警线。"
+      }
+    ],
+    "validation_status": "已对照原件、适用机型及配置做离线审阅，产品检索和问答尚待接入后实测。"
+  }
+]

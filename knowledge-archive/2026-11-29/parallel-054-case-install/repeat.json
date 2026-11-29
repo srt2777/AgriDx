@@ -1,0 +1,91 @@
+{
+  "before": {
+    "entries": 11650,
+    "sources": 187,
+    "hierarchy": 11650
+  },
+  "after": {
+    "entries": 11650,
+    "sources": 187,
+    "hierarchy": 11650
+  },
+  "added_entries": [],
+  "added_sources": [],
+  "new_hierarchy_rows": [],
+  "original_sha256": {
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "5fcc339e65220096748a5d3f081502bf0fbd6ff23297aea2194036fc2ae5e5b6",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "20649fbc530b1f0154cb9e6dd3d2503b53a9e8275507a87befd59d9b82a1192f",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json": "3ac30fc000feb35a618717f9a79cfc7ae7f7b12c6e796adba07652a913651e65"
+  },
+  "dedup": {
+    "other_entries": 11638,
+    "other_sources": 179,
+    "other_cards": 233,
+    "report_serial_hash_or_attachment_hits": 0,
+    "model_hours_fault_cause_hits": 0
+  },
+  "changed_files": {},
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "write": false,
+  "packet_sha256": {
+    "audit.json": "795f9a14564e9e02499aeb218e2a9610cdd57959de18d15420eaa9772636e286",
+    "checks.json": "fc5e7d97593f76799b124a8bbc65d6428e4c56b89bd63dd5b80d69639ef18dd5",
+    "validation.json": "f05d683959d83aed84b10c1ba8b096aa545ae16b6c90555f4eae53a3a0a612f9",
+    "review.json": "bce6713f0c24c947cb6ba781fd049abead7f5ffca57e63a9c9c07b92092add28"
+  },
+  "verification": {
+    "status": "pass",
+    "verified_at": "2026-11-24T12:38:22+08:00",
+    "controls_matched": 12,
+    "tested_machines": 8,
+    "distinct_models": 4,
+    "matched_filing_link_pairs": 4,
+    "render_library": "PyMuPDF 1.28.2",
+    "verified_unique_document_pages": 36,
+    "local_original_and_render_hashes_matched": {
+      "LT11GK0121": {
+        "sha256": "e4bb459fc548be782ccf2f315422863b79f654129241d5064c617abfe7d3aadf",
+        "pages": 7,
+        "raw_bytes": 1958516
+      },
+      "B2013TJ02086": {
+        "sha256": "efa5aedd0840a865e4c9ab5f2330db3f27da926c45698201f9686cbeb5056309",
+        "pages": 4,
+        "raw_bytes": 5481958
+      },
+      "NJJC20180802-BK": {
+        "sha256": "f404debb048b89ed25f5928768e11b43703668bf8df104007436684fa5957d2f",
+        "pages": 5,
+        "raw_bytes": 2893511
+      },
+      "GT202037225": {
+        "sha256": "47770ff2dc7b17976c02e407ba286b8ffda110d992a6c1f739a8262fdebc3bb0",
+        "pages": 3,
+        "raw_bytes": 1342956
+      },
+      "202001032": {
+        "sha256": "279fc51dadfc964bc22ff04ef2d8c17fefee6a2f17fec39480f5c8bd78ae4c51",
+        "pages": 6,
+        "raw_bytes": 864074
+      },
+      "JS2020TJ01046": {
+        "sha256": "09931ebe8c3bce15275cb9144f1b86e7f4006960c66ed4b0c88f0e83c164933d",
+        "pages": 3,
+        "raw_bytes": 1008080
+      },
+      "YH2021WJ01225": {
+        "sha256": "cd5872e2001653250bbf7066175c004d559ad3b4115b22ae869833a0e2fd71d8",
+        "pages": 5,
+        "raw_bytes": 2609159
+      },
+      "JS2022TJ01042": {
+        "sha256": "b0b6f51520ed6f09b5bb8d6b36caf789940544dda6af32c54cec3c1ba91b1460",
+        "pages": 3,
+        "raw_bytes": 520175
+      }
+    },
+    "post_test_rows_attached_to_cases": 5,
+    "documented_immediate_repair_retests": 0,
+    "live_product_retrieval_executed": false
+  }
+}

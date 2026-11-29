@@ -1,0 +1,90 @@
+{
+  "checked_utc": "2026-11-22T09:49:34.409547+00:00",
+  "chapter_assets_and_toc": [
+    {
+      "url": "https://common-content-api.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/omtoc?manualno=omal235255",
+      "http_status": 200,
+      "bytes": 48336,
+      "sha256": "8ee6b19744df59053b2c451b771647bc3a281ab574849ec89c41d0a2db44496a",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2e7.html",
+      "http_status": 200,
+      "bytes": 1074,
+      "sha256": "81048db8360254ce3d0be02f6957debd094ec1b2b5ab19399f3a05c5dcfdd37e",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2eb.html",
+      "http_status": 200,
+      "bytes": 2166,
+      "sha256": "977538f2812f6b49f80ea89b8c640d0127454d68dca400279cecb626fba8dc1d",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2f0.html",
+      "http_status": 200,
+      "bytes": 628,
+      "sha256": "ca3d51c94a5fb093eb4acc64f86ed38b1d844b253126c3e8512a06955f65baaa",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2f8.html",
+      "http_status": 200,
+      "bytes": 831,
+      "sha256": "3dfc87bc37ef41d37e886f1a492b299634a6de9076752c8fdcd95bd5263ce112",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2fb.html",
+      "http_status": 200,
+      "bytes": 789,
+      "sha256": "664b74cde3607cfdd5ece5dbdc2b185c20376fbadce19311f733531ee971e928",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa82cc5e95.html",
+      "http_status": 200,
+      "bytes": 1200,
+      "sha256": "9571571b9c3e35b2eddde92deed81fa844e960f5c93fcd2b872d7744d8ddf940",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2ff.html",
+      "http_status": 200,
+      "bytes": 920,
+      "sha256": "e9bc7bf9d7f766602388c719a66677618be01f76e0f71d80a540f17dfcdb9a03",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2e3.html",
+      "http_status": 200,
+      "bytes": 1516,
+      "sha256": "b6c75878b6cec703b9d0c191a18080e71c8572cd619e8cf8ded113dcc4a9e67a",
+      "matches_local": true
+    },
+    {
+      "url": "https://om-content.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/manuals/manualbooks/omal235255/omal235255_09001faa83dec2ef.html",
+      "http_status": 200,
+      "bytes": 1164,
+      "sha256": "6fe6495b32b30d83b658e9739b9c1aebb16d2f61493f42ee0d2d9f49f22152fe",
+      "matches_local": true
+    }
+  ],
+  "official_pdf_request": {
+    "url": "https://techpubs.deere.com/api/download/free",
+    "method": "POST",
+    "input": {
+      "downloadId": 560751,
+      "publicationType": "Operator's Manual",
+      "productName": "OMAL235255",
+      "marketingCode": ""
+    },
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 8507301,
+    "sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "matches_local": true
+  }
+}

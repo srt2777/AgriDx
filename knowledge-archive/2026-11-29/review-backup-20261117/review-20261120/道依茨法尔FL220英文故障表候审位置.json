@@ -1,0 +1,2599 @@
+{
+  "source_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+  "pages": [
+    {
+      "pdf_page": 231,
+      "printed_page": 217,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                71.17,
+                245.0,
+                549.83,
+                262.46
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                71.17,
+                262.46,
+                549.83,
+                638.59
+              ],
+              "cells_sha256": "434062b3f1ce1707af839d762253653889d39892e274f69ea04bfb6ca3668b8c",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                230.57,
+                279.89,
+                549.83,
+                297.29
+              ],
+              "cells_sha256": "6de2080f2021f38da432313efef2aa059fe1cb5c5d34e4d582210a6385854ed8",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                230.57,
+                297.29,
+                549.83,
+                326.69
+              ],
+              "cells_sha256": "33e940c78304c04daeba069ff847c2bc62d39839d9ecbe96e1ee609074061bf0",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                230.57,
+                326.69,
+                549.83,
+                344.09
+              ],
+              "cells_sha256": "1f2e32b6ea667a7dd9cd1a57cf644f2b14ee7bd4a09724e0828677a7c2f24abc",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                230.57,
+                344.09,
+                549.83,
+                361.49
+              ],
+              "cells_sha256": "f1fe56eaba4a624fd3edbee084cf0785f90ace0f0e69da1a753dd3196a857c39",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                230.57,
+                361.49,
+                549.83,
+                390.89
+              ],
+              "cells_sha256": "e385e4e61c3935a81233e592b00846e1cdadbcf6f46d1c78eec813b2a0495a42",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                230.57,
+                390.89,
+                549.83,
+                408.29
+              ],
+              "cells_sha256": "abb18fbce72526d690097fb2638f3f9f34a585d9d87a5b665133eae644d73a09",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                230.57,
+                408.29,
+                549.83,
+                437.69
+              ],
+              "cells_sha256": "f0f15a361fc91c61c5a7a431859b765969616c6c3d0b4eb16e75aa8ff380284d",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                230.57,
+                437.69,
+                549.83,
+                467.23
+              ],
+              "cells_sha256": "5778ee21100945c476f9317cd5b58aa2a5782a8ec0988316754d47118275f66e",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                230.57,
+                467.23,
+                549.83,
+                508.75
+              ],
+              "cells_sha256": "185245e99781afa74ef37f27208f40e94a1d723c96140b11bb7c660b36f95d86",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 12,
+              "rect": [
+                230.57,
+                508.75,
+                549.83,
+                538.15
+              ],
+              "cells_sha256": "356f9588363fd7cb9e2bd164a3e23a853e1157bcdb23c3804be39902505f9145",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 13,
+              "rect": [
+                230.57,
+                538.15,
+                549.83,
+                567.55
+              ],
+              "cells_sha256": "0c5b9f680ec1c6b2b21a54ea00ae2c3d2351914a7307eccb4259236c32790f3f",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 14,
+              "rect": [
+                230.57,
+                567.55,
+                549.83,
+                609.07
+              ],
+              "cells_sha256": "b12fd42dcdb7d4e901dd1d903fdc217600b65754e0ba7f47846afa6d1e32ffce",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 15,
+              "rect": [
+                230.57,
+                609.07,
+                549.83,
+                638.59
+              ],
+              "cells_sha256": "7b53befe386d936fbc3bf38f1a953acec1a612ac6ff7b4a230a051bc3bcb03d0",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 16,
+              "rect": [
+                71.17,
+                638.59,
+                549.83,
+                732.22
+              ],
+              "cells_sha256": "7f2283ee87c61e6974395c3c199e2ef39f2d82bfb44f95c7056cfb6a2b7ec600",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 17,
+              "rect": [
+                230.57,
+                656.02,
+                549.83,
+                685.42
+              ],
+              "cells_sha256": "3400000252a30e6584b0307710d0a25d4b081ee3db7571671cb881910ffb79dc",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 18,
+              "rect": [
+                230.57,
+                685.42,
+                549.83,
+                702.82
+              ],
+              "cells_sha256": "b28f64abed203c3a038a0c8aa9e9110d2167e8299c5d27aed9ade3b08416ba25",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 19,
+              "rect": [
+                230.57,
+                702.82,
+                549.83,
+                732.22
+              ],
+              "cells_sha256": "fede5dba4d64c33bf93b48a14dc22f69379333d091530fd4f5945f267544ef9b",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 20,
+              "rect": [
+                71.17,
+                732.22,
+                549.83,
+                779.08
+              ],
+              "cells_sha256": "880fd73960484bf86a1e3aa6a85009cb76a1449284712c18262394667a960cc4",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 21,
+              "rect": [
+                230.57,
+                761.74,
+                549.83,
+                779.08
+              ],
+              "cells_sha256": "0084e630342ca069b0576c9fbb91e8f94493284c8144a502b30fc0dffe660d89",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 232,
+      "printed_page": 218,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                56.83,
+                55.75,
+                535.55,
+                71.88
+              ],
+              "cells_sha256": "0ba0e034af21d3379441bd52ca1a603c43926595cf6afa3f39f090e91fe2faf3",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 2,
+              "rect": [
+                56.83,
+                71.88,
+                535.55,
+                387.89
+              ],
+              "cells_sha256": "7d2db4fc6ab1097246e1e99dc0cd9b553b6e2cc1ed43eeed611e7cf70f9f32b0",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                216.29,
+                101.42,
+                535.55,
+                118.7
+              ],
+              "cells_sha256": "132cb80159689b2ef5440db5c3874f63e50f8d50593ccc0cdc3633932a0104e4",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                216.29,
+                118.7,
+                535.55,
+                148.22
+              ],
+              "cells_sha256": "48b1cfa6bfa87bf591da52b298c19b7ce33a66d80914414f798d2145c9ea8c9f",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                216.29,
+                148.22,
+                535.55,
+                165.62
+              ],
+              "cells_sha256": "28fb8b19f69760a730a860ef4bd864ed2633da380f0bb7cd8e3315a2cd14cb47",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                216.29,
+                165.62,
+                535.55,
+                182.9
+              ],
+              "cells_sha256": "0b1ba0dde24b7313f90b44d6108acc80a471ba238eb45d7d2a02ed93f6bf0310",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                216.29,
+                182.9,
+                535.55,
+                212.42
+              ],
+              "cells_sha256": "f0f15a361fc91c61c5a7a431859b765969616c6c3d0b4eb16e75aa8ff380284d",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                216.29,
+                212.42,
+                535.55,
+                229.82
+              ],
+              "cells_sha256": "77b8db3e59beb347a711c323f4d4d0a9aa98b1338e9fee16d72929a1020f8d5a",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                216.29,
+                229.82,
+                535.55,
+                247.1
+              ],
+              "cells_sha256": "d61d8795205477e71110decf240e05bbfd0b3caaf9eafe08c390bcc4bf705c30",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                216.29,
+                247.1,
+                535.55,
+                276.62
+              ],
+              "cells_sha256": "0d9a34186a540c41d54dbc874f050e2324229e79d083fbc94f520954824476f1",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                216.29,
+                276.62,
+                535.55,
+                294.05
+              ],
+              "cells_sha256": "12f30aeda540e75cc200d827b81cd768eba85f915a2b1f4dd8f9fe4279fa09cb",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 12,
+              "rect": [
+                216.29,
+                294.05,
+                535.55,
+                323.45
+              ],
+              "cells_sha256": "8f68af3ff42ffdd11f4b862f419ed10a02207e769a0896871fa6bfe5f54ce286",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 13,
+              "rect": [
+                216.29,
+                323.45,
+                535.55,
+                340.85
+              ],
+              "cells_sha256": "032a245f1053d8d2c2abfd2bd9516d61f058df84525da46fdb83c3cfe498a9f2",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 14,
+              "rect": [
+                216.29,
+                340.85,
+                535.55,
+                370.25
+              ],
+              "cells_sha256": "761f76f07ceb8cfc75b269f78c5c706e7edfcef04c10a436a38835efc0335da4",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 15,
+              "rect": [
+                216.29,
+                370.25,
+                535.55,
+                387.89
+              ],
+              "cells_sha256": "94b94ff5217c57e3aaa0fa176f6edaec1c427d966aae2566a1c9e3acdf0f1df7",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 16,
+              "rect": [
+                56.83,
+                387.89,
+                535.55,
+                561.43
+              ],
+              "cells_sha256": "0e564f93c93026edc1d0ca585dd7567fd90424387b01562c8f92ec8616b98a9d",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 17,
+              "rect": [
+                216.29,
+                412.49,
+                535.55,
+                425.09
+              ],
+              "cells_sha256": "1ff3f0727243b6d69823c3a7422a824ce93ad285738fb851349e51b73e05769e",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 18,
+              "rect": [
+                216.29,
+                425.09,
+                535.55,
+                437.69
+              ],
+              "cells_sha256": "3e9a0a01ee6afa6c9822363efd42109d8ecd60415202fec1a392094c864321a4",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 19,
+              "rect": [
+                216.29,
+                437.69,
+                535.55,
+                462.29
+              ],
+              "cells_sha256": "22b4b4eab7d17052b03ec5445e9b0a6ef96f44c7ee16eaaade4ef065c71122d2",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 20,
+              "rect": [
+                216.29,
+                462.29,
+                535.55,
+                486.91
+              ],
+              "cells_sha256": "2d5a3b31d68a7f6858a013284cd84b0ff449a7a5caa0a16affeacd13c34a6fad",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 21,
+              "rect": [
+                216.29,
+                486.91,
+                535.55,
+                499.51
+              ],
+              "cells_sha256": "3473a32a500971e9336e362ad90c3ffa6aa7b7ff1546db993d978c2e61e3b02d",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 22,
+              "rect": [
+                216.29,
+                499.51,
+                535.55,
+                524.23
+              ],
+              "cells_sha256": "108a8f756578c95edb52a592b2500f5b2275db1d5164f3aa777a72f28bb6eb27",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 23,
+              "rect": [
+                216.29,
+                524.23,
+                535.55,
+                548.83
+              ],
+              "cells_sha256": "89e18b7110216d2697a73870700c03c778b2b0e9a07dd9fecda5c48614817383",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 24,
+              "rect": [
+                216.29,
+                548.83,
+                535.55,
+                561.43
+              ],
+              "cells_sha256": "e58a81394e6cee9c5900a8bb505c16951bbb8fe560e8dd839b936764cd05f221",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 25,
+              "rect": [
+                56.83,
+                561.43,
+                535.55,
+                603.67
+              ],
+              "cells_sha256": "477c7ba46c9b475ed924d9a4af66adaf38b99b3fdae1c23c9b0b9ac586eb90ee",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 26,
+              "rect": [
+                216.29,
+                574.03,
+                535.55,
+                603.67
+              ],
+              "cells_sha256": "2140f1beeeb87733d6b441c6a21f2c51df6ed41b12db9fe4717ef1ef3d84ba1c",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 27,
+              "rect": [
+                56.83,
+                603.67,
+                535.55,
+                709.42
+              ],
+              "cells_sha256": "1384125523679ad0c3d636e5589096642b55c38f349d6c835684d73831ec2302",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 28,
+              "rect": [
+                216.29,
+                633.07,
+                535.55,
+                662.5
+              ],
+              "cells_sha256": "956a335d8a86814f8acfb0c99fe7757da3c751a2442579ac5d5131b5538b288d",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 29,
+              "rect": [
+                216.29,
+                662.5,
+                535.55,
+                679.9
+              ],
+              "cells_sha256": "03ce7f98bc761b5fc57cb33f2cc69516cb1216287a8d9f9f0311331c3a24c4fc",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 30,
+              "rect": [
+                216.29,
+                679.9,
+                535.55,
+                709.42
+              ],
+              "cells_sha256": "29bb081d06b4c7602c06ee192230ef43a3bbadefca80262d1f81160d7517e7c3",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 31,
+              "rect": [
+                56.83,
+                709.42,
+                535.55,
+                773.68
+              ],
+              "cells_sha256": "96fd94ea29252b1b09d6bbf2161386d3b128ff41bab7ca3e04a341f1859862de",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 32,
+              "rect": [
+                216.29,
+                738.82,
+                535.55,
+                756.22
+              ],
+              "cells_sha256": "37a36367d16359b8b0671d05bcb6182e02c2fbc06f085f0301a837ee72edb78f",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 33,
+              "rect": [
+                216.29,
+                756.22,
+                535.55,
+                773.68
+              ],
+              "cells_sha256": "acd1b1fd983c8bd2267553ab697f13b0121942c105307b74ec497668fe7c0e24",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 233,
+      "printed_page": 219,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                71.12,
+                62.57,
+                549.84,
+                151.34
+              ],
+              "cells_sha256": "9a8cd0b3c948e3bb4eb1f4a1881c3380cd8b79cd000c228c7bb2867353ebb311",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 2,
+              "rect": [
+                230.57,
+                92.42,
+                549.84,
+                121.82
+              ],
+              "cells_sha256": "a720970c418824116f1377f0de6dece4c8f5a583d619d23ee920268e492db143",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                230.57,
+                121.82,
+                549.84,
+                151.34
+              ],
+              "cells_sha256": "da57b8ef6787e705b3a117aa0ecd68ef3410735442021a7d8246a7903b7166a4",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                71.12,
+                151.34,
+                549.84,
+                325.37
+              ],
+              "cells_sha256": "870ca6a0aa2b7916f0ff1fc2399778a900b916d15a6e9500081a35ee4f967060",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                230.57,
+                163.82,
+                549.84,
+                188.54
+              ],
+              "cells_sha256": "22b4b4eab7d17052b03ec5445e9b0a6ef96f44c7ee16eaaade4ef065c71122d2",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                230.57,
+                188.54,
+                549.84,
+                201.14
+              ],
+              "cells_sha256": "132cb80159689b2ef5440db5c3874f63e50f8d50593ccc0cdc3633932a0104e4",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                230.57,
+                201.14,
+                549.84,
+                213.62
+              ],
+              "cells_sha256": "28fb8b19f69760a730a860ef4bd864ed2633da380f0bb7cd8e3315a2cd14cb47",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                230.57,
+                213.62,
+                549.84,
+                226.22
+              ],
+              "cells_sha256": "0b1ba0dde24b7313f90b44d6108acc80a471ba238eb45d7d2a02ed93f6bf0310",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                230.57,
+                226.22,
+                549.84,
+                250.94
+              ],
+              "cells_sha256": "49f652fc82f80310c2072da9bee65a1f0a8115a76555aaf91d254ea38cdeb407",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                230.57,
+                250.94,
+                549.84,
+                275.54
+              ],
+              "cells_sha256": "91139b4e0957de0b3aa66ff837e89510a209293f8876a3f9543bcb6d000c6846",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                230.57,
+                275.54,
+                549.84,
+                288.17
+              ],
+              "cells_sha256": "0174456a04f2849bbf204108f878c7d5d5fec346b7bc6bea4fbab88901ad9fb1",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 12,
+              "rect": [
+                230.57,
+                288.17,
+                549.84,
+                312.77
+              ],
+              "cells_sha256": "497b442ed07edf81cd8965e745864724ee1a578a8e6118dcabe21f1ddf6e8d6b",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 13,
+              "rect": [
+                230.57,
+                312.77,
+                549.84,
+                325.37
+              ],
+              "cells_sha256": "792d4d2cccb6ffe35f61ad95dbbe21f62cad72502a456e145e4c0d7b1c09916f",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 14,
+              "rect": [
+                71.12,
+                325.37,
+                549.84,
+                377.45
+              ],
+              "cells_sha256": "0fa62a5624e23e23b3a5cad9a88d223ceb9a2b444f30a75bc2231a26ab6bc260",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 15,
+              "rect": [
+                230.57,
+                342.77,
+                549.84,
+                360.17
+              ],
+              "cells_sha256": "6963a7489adda345be42e97b4013b90b3bbce4750b37601a32a4c648cfb95b0c",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 16,
+              "rect": [
+                230.57,
+                360.17,
+                549.84,
+                377.45
+              ],
+              "cells_sha256": "37a36367d16359b8b0671d05bcb6182e02c2fbc06f085f0301a837ee72edb78f",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 17,
+              "rect": [
+                71.12,
+                377.45,
+                549.84,
+                402.23
+              ],
+              "cells_sha256": "e0d71f9840bd8414c8818cce818e288c9c44334e5c4869d0777fbb1e82d0a056",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                71.12,
+                483.49,
+                549.84,
+                500.95
+              ],
+              "cells_sha256": "2876955d7d90e28cfc9dc1a7ae1c714aa178d671b9b79d04fd2f3a72cc49deb8",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                71.12,
+                500.95,
+                549.84,
+                572.83
+              ],
+              "cells_sha256": "1e7ccd6dae312445ccf9e092c0f67c848eb95f52d98135e1643487c7124d9675",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                230.57,
+                513.43,
+                549.84,
+                543.07
+              ],
+              "cells_sha256": "0570293483cc1ece4a61250a40bd6df199ad6a3e204c8931c4e5b11e1a1a4d41",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                230.57,
+                543.07,
+                549.84,
+                572.83
+              ],
+              "cells_sha256": "956a335d8a86814f8acfb0c99fe7757da3c751a2442579ac5d5131b5538b288d",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                71.12,
+                572.83,
+                549.84,
+                656.74
+              ],
+              "cells_sha256": "1edfadbfe3f00714b1f67f91bbfec909fd93b53eed56ad377c648f4cd7fcfe69",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                230.57,
+                597.43,
+                549.84,
+                627.07
+              ],
+              "cells_sha256": "956a335d8a86814f8acfb0c99fe7757da3c751a2442579ac5d5131b5538b288d",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                230.57,
+                627.07,
+                549.84,
+                656.74
+              ],
+              "cells_sha256": "1541b1997dee8a854f6bdf91c2e7248ac524add14946881ddbdac6ad700c3c3c",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                71.12,
+                656.74,
+                549.84,
+                767.38
+              ],
+              "cells_sha256": "42bc5079dd12c093b672c8e39c8b34a131a077c3c07c3a8b3121f1507a84a6c3",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                230.57,
+                681.34,
+                549.84,
+                718.06
+              ],
+              "cells_sha256": "2e86c05be944a6e0ff8ce173e8f5d4c6ab199f68aaff6de5d25ccede63e371f4",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                230.57,
+                718.06,
+                549.84,
+                742.78
+              ],
+              "cells_sha256": "58602b2c8bdb9461010da758c534f58180d1882fe2af8518f7ac2b1b245a35a5",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                230.57,
+                742.78,
+                549.84,
+                767.38
+              ],
+              "cells_sha256": "cad152b17f02d0b76bb623acc76eb6a188c5eeae3e6f79983f80fd923bcbfddd",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 12,
+              "rect": [
+                71.12,
+                767.38,
+                549.84,
+                780.04
+              ],
+              "cells_sha256": "716762c0de8d91e5a30a671f24ce88b595fa71f7e9883cfd4a49d298ba0e4daa",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 234,
+      "printed_page": 220,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                56.79,
+                55.75,
+                535.56,
+                111.26
+              ],
+              "cells_sha256": "68a08e58892e5c9bf097dcdd411dd561df6eab932f46ea4aa44a24248f42f576",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 2,
+              "rect": [
+                216.2,
+                69.48,
+                535.56,
+                111.26
+              ],
+              "cells_sha256": "7cf6c694763329c82b9bb8bd2f64184907a31952b54ae4d40ed9b09a2085cab2",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                56.79,
+                111.26,
+                535.56,
+                177.62
+              ],
+              "cells_sha256": "6e3c4e546d89222757c6cfbeea0794aeb7f172901b196e8506ed9431291fe4f8",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                216.2,
+                160.1,
+                535.56,
+                177.62
+              ],
+              "cells_sha256": "ae3d1fe074b0be8349390a73512123ea2e55c9b2bc205f314f0dea49c44279eb",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                56.79,
+                177.62,
+                535.56,
+                303.29
+              ],
+              "cells_sha256": "c2ae56207d9f7f8d6df1b232311224dcea9a9eb1875e5dd8fe915dd9ff3113b6",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                216.2,
+                214.34,
+                535.56,
+                256.1
+              ],
+              "cells_sha256": "3c4c514f1c41ad1353fb48ecb61d64b51fb252562eeca3de60cb0b83dbe9f508",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                216.2,
+                256.1,
+                535.56,
+                285.77
+              ],
+              "cells_sha256": "58602b2c8bdb9461010da758c534f58180d1882fe2af8518f7ac2b1b245a35a5",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                216.2,
+                285.77,
+                535.56,
+                303.29
+              ],
+              "cells_sha256": "a1587ef09a9979fb351868293b19aee934d01e0ab81ab8b120c1c1daed87b2e4",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                56.79,
+                303.29,
+                535.56,
+                375.17
+              ],
+              "cells_sha256": "d84713f9ef8cf64b98d73359079d87bbb05b0fd6fb8bc7e9fbce4e02def118cb",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                216.2,
+                315.89,
+                535.56,
+                345.53
+              ],
+              "cells_sha256": "646f9c69bf8c2305db65c8e849be6560cbe7c8ba891bd29c7a4db271938d8f00",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                216.2,
+                345.53,
+                535.56,
+                375.17
+              ],
+              "cells_sha256": "dfae23364f40bdc939eddbefea5533421543c75d30326ba589ff64244dc5b0ea",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 12,
+              "rect": [
+                56.79,
+                375.17,
+                535.56,
+                411.89
+              ],
+              "cells_sha256": "acd59d4a8525d415099b5c81a9a2f237d4130afb8d9e5bec4cac6da0667b91c5",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 13,
+              "rect": [
+                56.79,
+                411.89,
+                535.56,
+                454.19
+              ],
+              "cells_sha256": "8d7ade8de9d5850dcfeb5dd81a083a59cf4180baa8f09694511b4b2a8e2f0d2f",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 14,
+              "rect": [
+                216.2,
+                436.61,
+                535.56,
+                454.19
+              ],
+              "cells_sha256": "7ce197e028468d32d510c1476d3b166c47ad2967e59dfb95f562f8f82a352dfd",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                56.79,
+                535.45,
+                535.56,
+                548.11
+              ],
+              "cells_sha256": "2876955d7d90e28cfc9dc1a7ae1c714aa178d671b9b79d04fd2f3a72cc49deb8",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                56.79,
+                548.11,
+                535.56,
+                595.15
+              ],
+              "cells_sha256": "013b62b1ef4563aa7a9bd558cb3998884f9d5dad1f2618b367b0177c9caf9987",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                216.2,
+                577.51,
+                535.56,
+                595.15
+              ],
+              "cells_sha256": "8816a3b35312fc05a8402160960a7465358bae297905446a1bc32977e7878da5",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                56.79,
+                595.15,
+                535.56,
+                674.2
+              ],
+              "cells_sha256": "3ee4f7996ebd01756cd979bb3bc2adb6c079c83431880eaca983e0e911f13d9b",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                375.91,
+                619.75,
+                535.56,
+                649.39
+              ],
+              "cells_sha256": "c505d5b0d71193bd4406f6a76ccfea130912d3ef2c8f8e5e8c032ee268b65bcc",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                216.2,
+                649.39,
+                535.56,
+                674.2
+              ],
+              "cells_sha256": "98a280af52e63b6927132e1bdf08f8288fc49221e8c263ea5ddb6f5a572c4e07",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                62.16,
+                755.44,
+                524.26,
+                772.96
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 235,
+      "printed_page": 221,
+      "tables": [
+        {
+          "columns": 4,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                70.97,
+                62.57,
+                538.54,
+                239.72
+              ],
+              "cells_sha256": "f0a4d2a871d1b58bca5ff7eb4300101d24796d23f817849e220849f35932c57c",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 2,
+              "rect": [
+                76.57,
+                92.42,
+                538.54,
+                239.72
+              ],
+              "cells_sha256": "ffc690d7a3b1c40109f0ee09a92f0c0dd4cb2a79e06d41cf80e2ba269c675454",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                229.16,
+                109.82,
+                538.54,
+                127.1
+              ],
+              "cells_sha256": "fcf758b1749879cde13743008b402c4aff4b6c75049301f7a0e7978fd7793cca",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                229.16,
+                127.1,
+                538.54,
+                144.5
+              ],
+              "cells_sha256": "62655ea30ae26bd67167f5157df284f90ab0c82bcd5826ba7c591127d7858bbe",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                229.16,
+                144.5,
+                538.54,
+                198.14
+              ],
+              "cells_sha256": "4d6417cf8cadfe4a8362e203f1d8db8f408e64b236bcfcdfe2834ac108262da6",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                229.16,
+                198.14,
+                538.54,
+                239.72
+              ],
+              "cells_sha256": "a6d37bcb9b2b6c80222b25430edf252249e5e21faaaec5ece83b1c04b0477d67",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                76.57,
+                306.47,
+                538.54,
+                323.81
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                76.57,
+                323.81,
+                538.54,
+                498.55
+              ],
+              "cells_sha256": "31b18942deef5ab9076e3fc3f4c1dfd98cbf5eca5dab6c6b9430dd7bbea801ce",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                229.16,
+                353.33,
+                538.54,
+                370.61
+              ],
+              "cells_sha256": "a5c29d2e4b5a6981d9d7bde894f70843858424d19a131941fde57f9a904b9287",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                229.16,
+                370.61,
+                538.54,
+                388.01
+              ],
+              "cells_sha256": "42f533c474af72504bec43a59d7e5e080ea74bd6ed25d76b2cf8d96e420d4a27",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                229.16,
+                388.01,
+                538.54,
+                419.93
+              ],
+              "cells_sha256": "712e64167d2e445ed70ef01233531b400b360feaaffe1f992cc50e801c1e1fc1",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                229.16,
+                419.93,
+                538.54,
+                449.33
+              ],
+              "cells_sha256": "cd6939ec42fa887db2299e1d0cfe6cedd82d5ec111e8defcd89aef30cac98669",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                229.16,
+                449.33,
+                538.54,
+                481.15
+              ],
+              "cells_sha256": "710b82a343ab392248cd282b3bed921ee86bf33309c1162d2af4f37fe8d8c245",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                229.16,
+                481.15,
+                538.54,
+                498.55
+              ],
+              "cells_sha256": "6e115a09f34fc54e8424da2889cbad6bcb469ec9f49142cb72dbc6cf03a9c5af",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                76.57,
+                498.55,
+                538.54,
+                516.01
+              ],
+              "cells_sha256": "9d8826ef7c3d039e947b45084e8480d57b3c5531897975f7bd29592625387d90",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                70.97,
+                570.61,
+                549.85,
+                588.55
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                70.97,
+                588.55,
+                549.85,
+                723.82
+              ],
+              "cells_sha256": "d344837c8ee1b06e963f6d80c400697067c3592c065265a498af7d3e2a85127d",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                229.16,
+                613.15,
+                549.85,
+                637.87
+              ],
+              "cells_sha256": "a0c19d6739e1027a190ac8ab875a2b9a8e279a9b00cf4a86839ac67e9480b82e",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                229.16,
+                637.87,
+                549.85,
+                674.62
+              ],
+              "cells_sha256": "deb0f64024b45913d5a2d5e5097bfab415be4bb81c77a92db8e774ab3a2836d0",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                229.16,
+                674.62,
+                549.85,
+                699.22
+              ],
+              "cells_sha256": "f18d854cf9305f5160f3f1c86b56123f0b69b47a1a2a8faaca71ef2098fd67ff",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                229.16,
+                699.22,
+                549.85,
+                723.82
+              ],
+              "cells_sha256": "006c29d3f57ce0c570495b9e514e55c11fd6caeacd627f9d41db9c240f038ea7",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                70.97,
+                723.82,
+                549.85,
+                760.72
+              ],
+              "cells_sha256": "c4d832a43a91fc98c75ffb7c83bed11d62dfd204cd7f6a7961fa3314d249f379",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 236,
+      "printed_page": 222,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                56.8,
+                55.75,
+                535.56,
+                105.74
+              ],
+              "cells_sha256": "eb83fe65887b4f2c55a00403b0de426f73667babdebccbf03b3c476caab92648",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 2,
+              "rect": [
+                56.8,
+                105.74,
+                535.56,
+                154.94
+              ],
+              "cells_sha256": "e98f4daa01cb91bfc43549e4a151e46056a97939a85a93664f3d11b7dbb78a48",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                216.65,
+                130.34,
+                535.56,
+                154.94
+              ],
+              "cells_sha256": "07826323cf6a24e9cd6fac834d349cda33eecfdac4e0e45737ddbb8fabf79218",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                56.8,
+                154.94,
+                535.56,
+                179.54
+              ],
+              "cells_sha256": "a6b55e47530898209882abe0a43a2fd252cd2b47ac506c5b044be1c3a1cbf384",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                56.8,
+                179.54,
+                535.56,
+                265.46
+              ],
+              "cells_sha256": "b4394da5056b4c8e653b00840727c60f3e1079f37c9b3f9b01ffaa4fe6d81514",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                216.65,
+                204.14,
+                535.56,
+                228.74
+              ],
+              "cells_sha256": "1bb9ecf6542e189144cc4b8d06a470cfea95abcd9b74afd968ea5a7173222f53",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                216.65,
+                228.74,
+                535.56,
+                265.46
+              ],
+              "cells_sha256": "58a87a7de277fc828913d5cc4e142a3705933e0e275a41869ed1025fecebe782",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                56.8,
+                265.46,
+                535.56,
+                290.09
+              ],
+              "cells_sha256": "bead4dfee7fed2389d6131144baeecc5edf1354e2daa41048d7112b1b1f92812",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                56.8,
+                290.09,
+                535.56,
+                340.61
+              ],
+              "cells_sha256": "7889500e7de26e47796d0e6b8462231140cf7afb22c5748d4ba9c3ade3c3756a",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                216.65,
+                303.89,
+                535.56,
+                340.61
+              ],
+              "cells_sha256": "fb9135b7419ddfb03cf3d083b80d1afe4fa1b463f86636f54acd05c23aeee743",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                56.8,
+                340.61,
+                535.56,
+                382.19
+              ],
+              "cells_sha256": "e765fa4b87dd671704a9417dd31a7bf645a841e5b408e6ef0403988fa91f73cb",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                56.8,
+                448.91,
+                535.56,
+                466.63
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                56.8,
+                466.63,
+                535.56,
+                590.59
+              ],
+              "cells_sha256": "a41dab5650cbf69a6813da14126d48742ce0c4750d8822b151e64558731fc798",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                216.65,
+                492.67,
+                535.56,
+                529.39
+              ],
+              "cells_sha256": "f8b0a274e60858a103501844af91d5a3ec0469e11be156e3ce6328853b24bfc8",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                216.65,
+                529.39,
+                535.56,
+                565.99
+              ],
+              "cells_sha256": "f3b7299922bfea84cc29ae3bd162433e0eb1538bf2f906d10f0e9a9a66064189",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                216.65,
+                565.99,
+                535.56,
+                590.59
+              ],
+              "cells_sha256": "6f2d5ba301a8089bf6aacbd2dfc3d6f85c4019eac63637fbfebcfd634e596dfa",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                56.8,
+                590.59,
+                535.56,
+                761.92
+              ],
+              "cells_sha256": "2a0e23299db24097cc361aae47452930dc32c6d64c48900028c9f3fdf67f2764",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                216.65,
+                615.19,
+                535.56,
+                651.91
+              ],
+              "cells_sha256": "69d6f39d08dc0dd00ef39f38553257443cd5f600353d25068ae08335ebe2d446",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                216.65,
+                651.91,
+                535.56,
+                700.66
+              ],
+              "cells_sha256": "e0fcedd6a6cf0f0b7c955a9ff5a6a33f7a8374f02c665feed12da3712bb45309",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                216.65,
+                700.66,
+                535.56,
+                737.26
+              ],
+              "cells_sha256": "7afaaceb2cd6ef2ffc4424ed5b6691627e0e0ea7191ed0d458d6ed5a41d47172",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                216.65,
+                737.26,
+                535.56,
+                761.92
+              ],
+              "cells_sha256": "ea312987c2a3dc34dae561effc29f22a6684bcc235003df809fa6bd29958a181",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 237,
+      "printed_page": 223,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                76.56,
+                123.2,
+                538.44,
+                140.66
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                76.56,
+                140.66,
+                538.44,
+                216.86
+              ],
+              "cells_sha256": "e58b2b81cc3cd65c60396f8476c75dc67bca95fb7153deb013d3e756e148136b",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                229.01,
+                170.06,
+                538.44,
+                187.46
+              ],
+              "cells_sha256": "0356051fea6575b51f70c4e0eca03cf9b2ac284f9940beaebfcbd56d424a841c",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                229.01,
+                187.46,
+                538.44,
+                216.86
+              ],
+              "cells_sha256": "cc1aa77be3599b6224b86d593c33177c680c4723d5cfba22cb4541af0e7ecad3",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                76.56,
+                216.86,
+                538.44,
+                358.85
+              ],
+              "cells_sha256": "e104188707f7d490f44aca1b1d26b700d7c3589c3f657626b094618627ded06b",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                229.01,
+                246.38,
+                538.44,
+                275.78
+              ],
+              "cells_sha256": "6846638bf957168b75afdbc40f595ebb381946e677d30020d5696916e22e1061",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                229.01,
+                275.78,
+                538.44,
+                329.45
+              ],
+              "cells_sha256": "1da172253236e49af0bf34b2e6150b8d51d5cddd31fd504136d879f9bb9caf87",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                229.01,
+                329.45,
+                538.44,
+                358.85
+              ],
+              "cells_sha256": "aba9edf915e634de6ddab0c2fe69e22ff3115273e4625bef6233fa51dea69296",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                76.56,
+                358.85,
+                538.44,
+                388.37
+              ],
+              "cells_sha256": "726359ce34d554a545d4f6fd6564d202e3c1e10097fede8a7b10fe29b2b593b5",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                76.56,
+                388.37,
+                538.44,
+                417.77
+              ],
+              "cells_sha256": "c8088b9c6ffe9ccbd4b8c3cc9ba8a829e471c9f2c6095280976d2201d74b61cf",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                76.56,
+                417.77,
+                538.44,
+                447.17
+              ],
+              "cells_sha256": "41327834b15945588cba5c8db8989b31b1daf23528ca9e3d5b1ed95da62a3874",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 12,
+              "rect": [
+                76.56,
+                447.17,
+                538.44,
+                476.77
+              ],
+              "cells_sha256": "e22a59e17c27d7f1ed0775617dbb709fe89ae466c9b830be9a2f54fb7afa10b3",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                76.56,
+                531.37,
+                538.44,
+                548.83
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                76.56,
+                548.83,
+                538.44,
+                701.38
+              ],
+              "cells_sha256": "e3bfa456cf1935caa6cf8508d3153a0054bc63c128d8d3c3f9ecf32f56b4c337",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                229.01,
+                590.35,
+                538.44,
+                607.63
+              ],
+              "cells_sha256": "3f010281e7075eaad4261913789bbeb46cb57d543e70d02ffc9aef82d5c65a82",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                229.01,
+                607.63,
+                538.44,
+                625.03
+              ],
+              "cells_sha256": "620c7d37445f704f0c700e24dc21ae864cfb8f5ded3c6718abf4eb035a5db2bd",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                229.01,
+                625.03,
+                538.44,
+                666.58
+              ],
+              "cells_sha256": "cd95b9283f687d86bc1d50526e9d816893af792fcbcba89be659544cdcc95cdd",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                229.01,
+                666.58,
+                538.44,
+                683.98
+              ],
+              "cells_sha256": "fcb8f29dc8d0140405bb34b2a8afe3e4a6e1e0400c90d9cacce521ca28b5ecf3",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                229.01,
+                683.98,
+                538.44,
+                701.38
+              ],
+              "cells_sha256": "83e55647aa22c298ff227638cf03163b920f2ad5872d4d0a2859d881caef4e53",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                76.56,
+                701.38,
+                538.44,
+                748.18
+              ],
+              "cells_sha256": "398535cf7404401fc39dfd4868c75b9fecb3dce015d7af2d1a7fbcf428debf64",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                229.01,
+                718.66,
+                538.44,
+                748.18
+              ],
+              "cells_sha256": "1296243fddce031b43b9b6a8ef90a1f9f09483ffbb31f9654e12b6cb492c81b8",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                76.56,
+                748.18,
+                538.44,
+                765.64
+              ],
+              "cells_sha256": "e9cee90a62e61014758634043ceb15bef20237ab682e3afee47f79b2b3a0c787",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 238,
+      "printed_page": 224,
+      "tables": [
+        {
+          "columns": 4,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                56.77,
+                55.75,
+                524.33,
+                222.56
+              ],
+              "cells_sha256": "20710c8d09179a02dc3cfbd40e13d72e00246bdd78f2b5c4eb857f7f91c57f95",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                62.28,
+                74.28,
+                524.33,
+                170.42
+              ],
+              "cells_sha256": "0e3bef31385b90a4d93c385243befccbd890d697ca329dddbb4f34d80ad17ba7",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                215.98,
+                106.22,
+                524.33,
+                135.62
+              ],
+              "cells_sha256": "fd4dd5ff33bc0ed8f9ccc7a28f7fca4acd50f6c14c613406d7a8e7b8956e8316",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                215.98,
+                135.62,
+                524.33,
+                153.02
+              ],
+              "cells_sha256": "9522964d52c8a4b925d21e5e88072da5f565a2317cc807b7f35bf67332843922",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                215.98,
+                153.02,
+                524.33,
+                170.42
+              ],
+              "cells_sha256": "5c40c0b6a469b76d4366767c38dd1e356f465c8d1c6da307a855afc791de37a6",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                62.28,
+                170.42,
+                524.33,
+                187.7
+              ],
+              "cells_sha256": "1427909d0491e1433a2b7774c805b6bd3baa2199fd9dbd4aeefeedd4b35f2b43",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                62.28,
+                187.7,
+                524.33,
+                205.1
+              ],
+              "cells_sha256": "42354f052197de87a7e07ec108f4b3d072ebec32fb7d18eb5b558cf43c444805",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                62.28,
+                205.1,
+                524.33,
+                222.56
+              ],
+              "cells_sha256": "9c334abd0dc8cbce4cf2f3786a1cb8846a75bc2d359e68aff11b0d38880fd96c",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                56.77,
+                302.03,
+                535.55,
+                319.85
+              ],
+              "cells_sha256": "2876955d7d90e28cfc9dc1a7ae1c714aa178d671b9b79d04fd2f3a72cc49deb8",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                56.77,
+                319.85,
+                535.55,
+                422.69
+              ],
+              "cells_sha256": "8a177a13af186b70c135aacc8227feb85aa387a64c39c04bf10d41d6d3e7a045",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                215.98,
+                349.37,
+                535.55,
+                373.97
+              ],
+              "cells_sha256": "075d3c89fa063322d3e75599fb5eb2f9e0edacefb52b09a38a34f58f28e3b320",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                215.98,
+                373.97,
+                535.55,
+                422.69
+              ],
+              "cells_sha256": "f1b539edea3223eb3b2f511e5ae09a022a2c28f410c432a1534a2f5308d8c7ca",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                56.77,
+                422.69,
+                535.55,
+                591.43
+              ],
+              "cells_sha256": "13b7a54cc6376253412d8951166dee6bf8d6f17dcfbc768af04313a5913d2aca",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                215.98,
+                452.09,
+                535.55,
+                488.71
+              ],
+              "cells_sha256": "78e99d4525a8b8457ef2c72dcd62b6dcf7317e478532bcf4648e5c6b33be94da",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                215.98,
+                488.71,
+                535.55,
+                527.83
+              ],
+              "cells_sha256": "f33686cdf72459b92b9da8efd118e99f597707bcb791925c64daae324f035cc0",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                215.98,
+                527.83,
+                535.55,
+                552.43
+              ],
+              "cells_sha256": "e4d5a6443d8e7d7350560f8569ee069a052c024c50a7ab69721ed297e8a5888c",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 9,
+              "rect": [
+                215.98,
+                552.43,
+                535.55,
+                591.43
+              ],
+              "cells_sha256": "a2325ca1d8c52adea9ef8c9986c4b0d820311c28ef0cc137631ce665d782ddae",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 10,
+              "rect": [
+                56.77,
+                591.43,
+                535.55,
+                682.18
+              ],
+              "cells_sha256": "42f4923d3cdffd6e62160210abf71011df50f78b4e684813635b2b9ad678c78d",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 11,
+              "rect": [
+                215.98,
+                620.83,
+                535.55,
+                645.43
+              ],
+              "cells_sha256": "b8688543b4c434565a06ae7bba3a7afe46af8e5a91800463912181fcf3d1d5fa",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 12,
+              "rect": [
+                215.98,
+                645.43,
+                535.55,
+                682.18
+              ],
+              "cells_sha256": "a6ccfc88f840a4e6104bc8fa8c9bfd7d183f46f4e2b2b0c6efc9f0f650d825d3",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 13,
+              "rect": [
+                56.77,
+                682.18,
+                535.55,
+                772.84
+              ],
+              "cells_sha256": "78e8c05f3b8451fb9f70ce9c6379f8ecbc210c09a8bf7e99ddb71a5ebd33207e",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 14,
+              "rect": [
+                215.98,
+                711.58,
+                535.55,
+                748.18
+              ],
+              "cells_sha256": "e7074b167221e6851d458db5497b1652e967e898cdface598289e5d424235f7a",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 15,
+              "rect": [
+                215.98,
+                748.18,
+                535.55,
+                772.84
+              ],
+              "cells_sha256": "d0965086544d4728af86e8421d9ee082264d074f5d0f6eaf2624a47f525c7f16",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdf_page": 239,
+      "printed_page": 225,
+      "tables": [
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                71.18,
+                62.73,
+                549.82,
+                121.82
+              ],
+              "cells_sha256": "18c6c0d6c59e5d25b318933469b58268ba970dc42b05c47e117a6273d30874fa",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 2,
+              "rect": [
+                230.01,
+                85.08,
+                549.82,
+                121.82
+              ],
+              "cells_sha256": "f50a3c98fa2a914255d5ef83038b39bd3e650d4ef88047302ecf2ea6b54c28a6",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                71.18,
+                121.82,
+                549.82,
+                163.34
+              ],
+              "cells_sha256": "3ff80f9f80e67e9c6340cc788ffd59215a76047e4bc7bd450fb8d4f79c9b1b79",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                71.18,
+                163.34,
+                549.82,
+                290.69
+              ],
+              "cells_sha256": "6eb99df7e9c0152418906b8d3c85b79c60bf65b5fa668465be01da196467de3f",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 5,
+              "rect": [
+                230.01,
+                192.74,
+                549.82,
+                229.34
+              ],
+              "cells_sha256": "67a4712091707c0358da866bc2e6efdf31f8540df97983d9acc56675a636533e",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 6,
+              "rect": [
+                230.01,
+                229.34,
+                549.82,
+                266.06
+              ],
+              "cells_sha256": "fb7572070fd031cce5f285003c578d15c0d95f9ca2a3da49922e3402452b21ff",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 7,
+              "rect": [
+                230.01,
+                266.06,
+                549.82,
+                290.69
+              ],
+              "cells_sha256": "e4d5a6443d8e7d7350560f8569ee069a052c024c50a7ab69721ed297e8a5888c",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 8,
+              "rect": [
+                71.18,
+                290.69,
+                549.82,
+                320.09
+              ],
+              "cells_sha256": "df15b15987c699c15cbc0caff180da87303a965d7d36f80f5e4307629264ca58",
+              "has_symptom_text": true,
+              "header": false
+            }
+          ]
+        },
+        {
+          "columns": 3,
+          "rows": [
+            {
+              "row": 1,
+              "rect": [
+                76.54,
+                386.87,
+                538.47,
+                404.21
+              ],
+              "cells_sha256": "07870207f7d4592d99b746d9a5db8aea1d10e06bd3d9dbc4dfb1e8adfe54c59a",
+              "has_symptom_text": false,
+              "header": true
+            },
+            {
+              "row": 2,
+              "rect": [
+                76.54,
+                404.21,
+                538.47,
+                511.93
+              ],
+              "cells_sha256": "239f749b6aaef8d5b3b49350209df329c544f8d2d2238a013ceafc4be32110c9",
+              "has_symptom_text": true,
+              "header": false
+            },
+            {
+              "row": 3,
+              "rect": [
+                230.01,
+                436.13,
+                538.47,
+                467.95
+              ],
+              "cells_sha256": "608da037972ebb65864ffda27349113ad73d1126797ad884ae75df716f3ea6e8",
+              "has_symptom_text": false,
+              "header": false
+            },
+            {
+              "row": 4,
+              "rect": [
+                230.01,
+                467.95,
+                538.47,
+                511.93
+              ],
+              "cells_sha256": "1af89d13fc39df030b79898a97053fdef5b4182d6d921f222d53089a0f64c7bc",
+              "has_symptom_text": false,
+              "header": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "accepted": 0,
+  "notes": "页首残行与合并单元格需目视跨页对照。原表某些故障仅要求联系经销商，未核实具体技术内容前不予收录。已有 7 条故障卡先按标题、原页和现象对照。"
+}

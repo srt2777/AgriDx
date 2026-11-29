@@ -1,0 +1,2106 @@
+[
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-001",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "主离合器起步抖动时检查从动盘，并区分双作用分离杠杆",
+    "locator": "PDF物理第92页，印刷第86页，表7-1第3组；PDF物理第93页，印刷第87页，表7-2第3组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "20942dec3a4d374f3a95bbf18a71ca6452a22e83417555899995996c49f883ae",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "clutch-friction"
+      },
+      {
+        "component": "transmission",
+        "part": "clutch-release"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-002",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "湿式动力输出离合器分离不彻底，检查回油背压和摩擦片烧结",
+    "locator": "PDF物理第93页，印刷第87页，表7-3第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "dbb46b368da575d58b56ad0c7c3e5fd2be78df6961dc73ff5ae85a885c1b79bc",
+    "partPaths": [
+      {
+        "component": "pto",
+        "part": "pto-clutch"
+      },
+      {
+        "component": "transmission",
+        "part": "clutch-friction"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-003",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "变速箱挂挡困难或挂不上挡时检查离合器与同步器接合面",
+    "locator": "PDF物理第93页，印刷第87页，表7-4第1组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "458bfb00430cfd7c532444e43ef82431564f654f8fae93370228e2561d288d11",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "gears"
+      },
+      {
+        "component": "transmission",
+        "part": "gear-synchronizer"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-004",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "变速箱离合器处进油时定位三处油封",
+    "locator": "PDF物理第93页，印刷第87页，表7-4第4组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "c6dac32b45b7d79dbb8c0ade1c11cd2091858da9ef9c022e1ea5cb2158e8cfb6",
+    "partPaths": [
+      {
+        "component": "pto",
+        "part": "pto-clutch"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-005",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "变速箱异响时检查轮齿、轴承和润滑油",
+    "locator": "PDF物理第94页，印刷第88页，表7-4第5组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "2b32c3bd4b59bebc97f4ff41a78d95ec7d0409efcb42228ed38adcfbe83f231f",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "gears"
+      },
+      {
+        "component": "transmission",
+        "part": "gearbox-bearing"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-006",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "后桥壳体过热时按间隙、油量和油质排查",
+    "locator": "PDF物理第94页，印刷第88页，表7-5第1组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "12b7cd3b9dcf5c38f0f71e2b40e1bf4762f1f512058b2fd3d683c2450c1c8401",
+    "partPaths": []
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-007",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "后桥中央传动噪声增大时检查齿轮副与差速器",
+    "locator": "PDF物理第94页，印刷第88页，表7-5第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "3d9bdeeb1a92f13f473a13dc7e6419e65badf8093bcca6a66ddfc50d9bc86d46",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "differential-bearing"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-008",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "后桥最终传动异响时检查驱动轴锁紧件和轴承",
+    "locator": "PDF物理第94页，印刷第88页，表7-5第3组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "a470d7e70c7b9bfc37558f7b0deba241c1d9aae1c05e996049f3999d99535956",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "axle-final-drive"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-009",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "制动跑偏时比较左右踏板、制动杆件、后轮胎压和摩擦片",
+    "locator": "PDF物理第94页，印刷第88页，表7-6第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "9055412d4db12a279f74f958a18484c0875e46601003e0d0048d525fdd899423",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "brake-friction"
+      },
+      {
+        "component": "brakes",
+        "part": "brake-pedal"
+      },
+      {
+        "component": "chassis",
+        "part": "tyre"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-010",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "起步抖动时检查制动踏板行程和回位弹簧",
+    "locator": "PDF物理第94页，印刷第88页，表7-6第3组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "1c2a84bf20fa07a60f67c82500b626e2e44af3d3ebf13a78a7b0c25227a437a6",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "brake-pedal"
+      },
+      {
+        "component": "brakes",
+        "part": "brake-return-spring"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-011",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "制动器分离不彻底并发热时检查驻车制动和踏板回位",
+    "locator": "PDF物理第94页，印刷第88页，表7-6第4组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "5ab07b482127a9483464514e7c3cff4840a30de4a97838e3727f34be5c644196",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "brake-pedal"
+      },
+      {
+        "component": "brakes",
+        "part": "brake-return-spring"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-012",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "轮胎早期磨损时核对前束和充气压力",
+    "locator": "PDF物理第95页，印刷第89页，表7-7第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "f23f5749ee735286e5d22d1898df0b630003b9a9fdf68830cb79a0f69c6d8675",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "tyre"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-013",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "前驱动桥噪声大时按前中央传动、差速器与最终传动定位",
+    "locator": "PDF物理第95页，印刷第89页，表7-7第3组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "f3a1e11cf074bd1d56896c2ab809437b0cbc0bcc6186d5e8162a3aa07a37ad2c",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      },
+      {
+        "component": "transmission",
+        "part": "axle-final-drive"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-014",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "分动箱传动轴发热时检查轴的直线度和中间支撑轴承座",
+    "locator": "PDF物理第95页，印刷第89页，表7-7第4组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "796f85e3321db978a3e74e8587f3c9c59a330bbedb76989e9938b020414c2062",
+    "partPaths": []
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-015",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "农具不能提升时检查分配器回油阀、吸油管路和升降软轴",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第1组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "f4b1d2239c15e8e0f99a0cdf3401ed83064b65ac37b72ac40f36c85310e3d3a7",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-hose"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-pump"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-valve"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-016",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "农具提升过程抖动、提升缓慢时检查滤油器和吸油管路",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "9944d227a435bd61bfcd52faa501106999419925feb79d1b5f39d926d65b0348",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-hose"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-pump"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-017",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "悬挂提升后反复抖动、熄火静沉降快时检查五处内漏",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第3组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "68f87eff54dbe13c4cf2dea51cd2c6756173ad7f6c1de909bd43d3f8a6c0be2e",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-valve"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-seal"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-cylinder"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-018",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "轻负荷能提升、重负荷不能提升时区分两只安全阀和进油路",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第4组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "e8681bb93d4de0d854a1d787a60469b5b52f5067c4b2b817349f40ab634f8453",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-cylinder"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-019",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "提升到最高位置安全阀开启时检查提升行程",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第5组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "9916e17ed5206d6b3f70bd8d692f5baa2e56b5bb34c15011f0812df1f389c338",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-020",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "农具不能下降时检查主控制阀、下降速度旋钮和升降拉线",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第6组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "6b5375fb0e0d3fa03d398ab8131c43b2c16edaf9889953fa25e8684d3d4ab1f6",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-valve"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-021",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "起动机不运转时检查蓄电池、搭铁和启动控制电路",
+    "locator": "PDF物理第96页，印刷第90页，表7-10第1组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "aa87a039183201d972c27570d2978cc5bd6b023677798ce67715890bca5293f7",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "starter"
+      },
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-022",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "起动机转速低、启动无力时检查供电、换向器和碳刷",
+    "locator": "PDF物理第97页，印刷第91页，表7-10第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "7469c8d685f96b472ffc23bb64974f273e86c63c432c2914988abe248f8a5204",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "starter"
+      },
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "brush"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-023",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "松开启动开关后起动机仍运转，检查电磁开关主触点粘连",
+    "locator": "PDF物理第97页，印刷第91页，表7-10第3组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "51985b2ff4152d2e92c2a59604a34ada1d7317c5dae96fe0a16e121577d88e1e",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "starter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-024",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "打开点火起动开关后充电报警灯不亮，检查励磁线路和灯丝",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第1组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "005a7fdcdacf0f7b25ef8bab88c899721467e6ece56d9ffc3a0b34356ee7abf9",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "fuse"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      },
+      {
+        "component": "electrical",
+        "part": "alternator"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-025",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "发动机启动后充电报警灯常亮、发电机不发电时的检查",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "7d1b18e303ffee09e297ae9dc6c7f2fa3f2e2ce281a6447c88a254b065f82e72",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "alternator"
+      },
+      {
+        "component": "electrical",
+        "part": "diode"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-026",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "发电机充电不足时检查皮带、励磁碳刷、调节器及实装电池",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第3组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "eb91e727579efebbd4eeafee1fb6ec6094648b9965d4a7c6d93a2791af9b2602",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "alternator"
+      },
+      {
+        "component": "electrical",
+        "part": "battery"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-027",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "拖拉机频繁烧灯泡时检查电子电压调节器和灯泡质量",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第4组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "5d3d9893e0e2325cda51294fbee9dccb59444861e74cf7f06617cb8bc59ee970",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "charge-regulator"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-028",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "发电机有异常响声时检查安装和轴承",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第5组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "05b7a3cc1eda72a3e382c85a6ba0c1a1bfa690a3d07719b95bec7955d7d45a95",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "alternator"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-029",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "蓄电池容量不足、发动机启动无力时区分外部放电与内部短路",
+    "locator": "PDF物理第97–98页，印刷第91–92页，表7-12第1组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "fb1af92fad092a9febc64b9dc87dfac7861d3d5bd77d02def9680b4259a49820",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-030",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "可观察电解液的蓄电池充电时出现褐色物质并容量不足",
+    "locator": "PDF物理第98页，印刷第92页，表7-12第2组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "a48df0a4faf7dd85fd07617288cf8af86f6d4f17976f0d97faaeab9813678f63",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "starter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-031",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "蓄电池外壳破裂时检查通气、急剧放电和固定减振",
+    "locator": "PDF物理第98页，印刷第92页，表7-12第3组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "89cab4178093a4ab8a5343f540c0b179d879bd05ceabd3cb6606e1c77f3662f4",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-032",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "水温表始终指示低温时检查总线、传感器断路和仪表",
+    "locator": "PDF物理第98页，印刷第92页，表7-13第1组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "53b54a1461f1f6201ad767e17df8b112fb8c08e04ae8706395b1ea6b56ff45ee",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "instrument-panel"
+      },
+      {
+        "component": "cooling",
+        "part": "temperature-sensor"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-033",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "水温表始终指示高温时检查线路、传感器短路和仪表",
+    "locator": "PDF物理第98页，印刷第92页，表7-13第2组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "17fc4923a78be0dbd07c142391b7ef6afe9a7ba8b6677431514cac40bdc16659",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "instrument-panel"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      },
+      {
+        "component": "cooling",
+        "part": "temperature-sensor"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGFL-034",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "燃油表指示不正常时检查插接件、油量传感器和燃油表",
+    "locator": "PDF物理第98页，印刷第92页，表7-13第3组",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "a1719ccbdbc9d93c4277f237f893b6db7fa21e987111f4d447ca900d982ea80c",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "fuel-sensor"
+      },
+      {
+        "component": "electrical",
+        "part": "instrument-panel"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGOM-019",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "驾驶室空调保养表如何区分冷媒视液镜、压缩机油、干燥瓶及换件周期",
+    "locator": "PDF物理第64页，印刷第58页，表5-2，冷媒量至控制盘各行及表下注释；PDF物理第40页，印刷第34页，第四章第三节，驾驶室空调及采暖系统的日常及定期保养",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "80897cd330d275f5565c4c73fbc25191b5a22e2a6eb6ed4257512c51d567c845",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "condenser"
+      },
+      {
+        "component": "cab",
+        "part": "ac-pressure-switch"
+      },
+      {
+        "component": "cab",
+        "part": "cab-drain-hose"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "每班检查操纵踏板、液面、储气筒和动力输出离合器结合油压",
+    "locator": "PDF物理第56页，印刷第50页，第五章第一节，每班技术保养第3～10项；PDF物理第61页，印刷第55页表5-1a第3～10行 / PDF物理第63页，印刷第57页表5-1b第3～10行",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "044772f0c2f02e121b2fecb3e26d65f33baa66f528b371c8b43344b69674ccc8",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "brake-pedal"
+      },
+      {
+        "component": "transmission",
+        "part": "clutch-pedal"
+      },
+      {
+        "component": "steering",
+        "part": "steering-reservoir"
+      },
+      {
+        "component": "pto",
+        "part": "pto-clutch"
+      },
+      {
+        "component": "cooling",
+        "part": "radiator"
+      },
+      {
+        "component": "fuel",
+        "part": "fuel-tank"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-004",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "200小时发动机油底壳换油与提升器滤芯周期的区别",
+    "locator": "PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项；PDF物理第61页，印刷第55页表5-1a第19～20行 / PDF物理第63页，印刷第57页表5-1b第19～20行",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "3128bdf9eaeeec5c731f0b5a5525098d101ceae1633bc158d38ce67137197f2e",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-005",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "400小时检查传动和前桥油位、调整手脚制动器并清洗转向油箱滤清器",
+    "locator": "PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项；PDF物理第61页，印刷第55页表5-1a第22～26行 / PDF物理第63页，印刷第57页表5-1b第22～26行",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "9b26df765599461fad8e46f0f6ccdf3f8f2bd1f8b1ceac22f453ad5b8c4810fb",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "parking-brake-lever"
+      },
+      {
+        "component": "steering",
+        "part": "steering-reservoir"
+      },
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      },
+      {
+        "component": "transmission",
+        "part": "axle-final-drive"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-006",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "发动机润滑油按东方红6A3L或上柴7H配套说明核对",
+    "locator": "PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "96832df1397d16746afca35df05e9676a53d44e467d7634fd135e25f3d896f6b",
+    "partPaths": [
+      {
+        "component": "steering",
+        "part": "steering-reservoir"
+      },
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-007",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "800小时保养中的驾驶室滤芯、燃油箱和两套润滑油说明",
+    "locator": "PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第61页，印刷第55页表5-1a第27行 / PDF物理第63页，印刷第57页表5-1b第27行；PDF物理第61页，印刷第55页表5-1a第30～32行 / PDF物理第63页，印刷第57页表5-1b第30～32行；PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "7498443d284da80faeec6a503bc410e606a237846b4eeb561660fbe2379856e9",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-filter"
+      },
+      {
+        "component": "fuel",
+        "part": "fuel-tank"
+      },
+      {
+        "component": "engine",
+        "part": "engine-valve"
+      },
+      {
+        "component": "electrical",
+        "part": "alternator"
+      },
+      {
+        "component": "electrical",
+        "part": "starter"
+      },
+      {
+        "component": "steering",
+        "part": "steering-reservoir"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-008",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "1600小时保养中的冷却系统、前驱动桥及起动机项目",
+    "locator": "PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项；PDF物理第61页，印刷第55页表5-1a第34～38行 / PDF物理第63–64页，印刷第57–58页表5-1b第34～38行",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "1d2adc228295f1a12f8a5fe3151b67d7e435560ec3b83b8d018367a1dd136177",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "starter"
+      },
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      },
+      {
+        "component": "transmission",
+        "part": "axle-final-drive"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-011",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "YTDH传动液压油在60、240、500小时和以后的处理顺序",
+    "locator": "PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱；PDF物理第59页，印刷第53页，第五章第二节第一项，按发动机配置选图、表5-1a或5-1b",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "d011fa1c390baed0442e08530ccfbccec208a42dcc4db819cf3899825cf7edc5",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "发动机油底壳、空气滤清器、燃油滤清器及风扇皮带的保养点",
+    "locator": "PDF物理第61页，印刷第55页表5-1a第1～2行 / PDF物理第63页，印刷第57页表5-1b第1～2行；PDF物理第61页，印刷第55页表5-1a第13行 / PDF物理第63页，印刷第57页表5-1b第13行；PDF物理第61页，印刷第55页表5-1a第18行 / PDF物理第63页，印刷第57页表5-1b第18行；PDF物理第61页，印刷第55页表5-1a第20～21行 / PDF物理第63页，印刷第57页表5-1b第20～21行；PDF物理第10页，印刷第4页，第二章表2-2，整机与两种配套柴油机型号行",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "83acf2faa96135a6b62e3112581e0b8426a873f40ac3c26727f840c0de58654e",
+    "partPaths": [
+      {
+        "component": "engine",
+        "part": "air-filter"
+      },
+      {
+        "component": "fuel",
+        "part": "fuel-filter"
+      },
+      {
+        "component": "cooling",
+        "part": "fan-belt"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-013",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "1600小时冷却系统维护按发动机、驾驶室取暖和防冻液配置区分",
+    "locator": "PDF物理第61页，印刷第55页表5-1a第34～35行 / PDF物理第63页，印刷第57页表5-1b第34～35行；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项；PDF物理第10页，印刷第4页，第二章表2-2，整机与两种配套柴油机型号行",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "a6d894e394a5e1a1f89b3e97ea658514178dd97e3799e013dd44e2dcc3a7eba8",
+    "partPaths": []
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-014",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "驾驶室空气滤清器的50小时保养、800小时换芯和纸芯清洗次数",
+    "locator": "PDF物理第61页，印刷第55页表5-1a第12行 / PDF物理第63页，印刷第57页表5-1b第12行；PDF物理第61页，印刷第55页表5-1a第27行 / PDF物理第63页，印刷第57页表5-1b第27行；PDF物理第65页，印刷第59页，第五章第二节第3项，驾驶室空气滤清器及空调器",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "d192f2ce041c73ea4b39cd5626a2c054604c295454c147e96304b0879ce81d34",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-filter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-021",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "提升器机油滤清器的60、200、240和300小时分别来自哪一处",
+    "locator": "PDF物理第61页，印刷第55页表5-1a第19行 / PDF物理第63页，印刷第57页表5-1b第19行；PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第67页，印刷第61页，第五章第二节第12项、图5-9，提升器机油滤清器；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "713963ff2d18852b10809a46be3457d6b1c9f0592bb4c356338c7ceb3edf23b6",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-022",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "液压转向油箱液位、滤清器清洗与500或800小时换油记载",
+    "locator": "PDF物理第61页，印刷第55页表5-1a第4行 / PDF物理第63页，印刷第57页表5-1b第4行；PDF物理第61页，印刷第55页表5-1a第26行 / PDF物理第63页，印刷第57页表5-1b第26行；PDF物理第61页，印刷第55页表5-1a第31行 / PDF物理第63页，印刷第57页表5-1b第31行；PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第64页，印刷第58页，第五章第二节第2项，转向油箱油面和油管的检查；PDF物理第68页，印刷第62页，第五章第二节第14～16项、图5-12a、5-12b及图5-13",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "1b32e0e7a576873c30455755344e191221635d21fce678d5ba38860406de6f6f",
+    "partPaths": [
+      {
+        "component": "steering",
+        "part": "steering-reservoir"
+      },
+      {
+        "component": "steering",
+        "part": "steering-cylinder"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-EBUY-LGMT-023",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "传动系、提升器及后桥最终传动油位与两套换油说明",
+    "locator": "PDF物理第61页，印刷第55页表5-1a第22行 / PDF物理第63页，印刷第57页表5-1b第22行；PDF物理第61页，印刷第55页表5-1a第30行 / PDF物理第63页，印刷第57页表5-1b第30行；PDF物理第61页，印刷第55页表5-1a第38行 / PDF物理第64页，印刷第58页表5-1b第38行；PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第68页，印刷第62页，第五章第二节第14～16项、图5-12a、5-12b及图5-13；PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "f723abe6936b8cc261a2785aae9baa0df1d55d9490dfea8e89cd72686cfdab5d",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "axle-final-drive"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-6M-OMAL235255-H1-CN-018",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "起动机完全不工作时先查蓄电池和接线",
+    "locator": "PDF物理第121页；印刷第135-3页；电气系统故障排除；补充原页：PDF物理第115页，印刷第130-5页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "13be30137e89d855d42ea0c8ab1cd77cceed01d102508a314deee67fd200d747",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "starter"
+      },
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-6M-OMAL235255-H1-MT-003",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "首个100小时的装载机、悬挂架和前桥检修",
+    "locator": "PDF物理第97页；印刷第95-1页；满 100 个小时后的维护；补充原页：PDF物理第110页，印刷第126-1页；PDF物理第149页，印刷第160-1页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "93369a80b73b461702278830adf317790a5f7cac8bbeb5b391b989cfa49892ed",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      },
+      {
+        "component": "chassis",
+        "part": "loader-mount"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-6M-OMAL235255-H1-MT-020",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "节温器更换周期和盖螺栓紧固力矩",
+    "locator": "PDF物理第106、108页；印刷第115-1、120-1页；更换节温器、润滑点，维护和检查；补充原页：PDF物理第107页，印刷第115-2页；PDF物理第108页，印刷第120-1页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "e2d9bfb78b98e38e838a3996a2814b2f2581d82bccd2fe1481c44e16f6d4bcbd",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "thermostat"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-6M-OMAL235255-H1-MT-027",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "清完散热器后空调冷凝器怎样对中复位",
+    "locator": "PDF物理第112、113页；印刷第130-2、130-3页；清洁散热器和冷凝器；补充原页：PDF物理第109页，印刷第125-1页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "9635b5fafba1163101f95c99394a089483e80a0566a99ef57e3eecf0a0732c89",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "radiator"
+      },
+      {
+        "component": "cab",
+        "part": "condenser"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-6M-OMAL235255-H1-MT-028",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "驾驶室空气滤芯怎样随发动机主滤芯保养",
+    "locator": "PDF物理第113页；印刷第130-3页；清洁驾驶室空气滤清器；补充原页：PDF物理第110页，印刷第126-1页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "7d4d310f3151c44016561fffadbdff23950073fb066d1e1943d7e5089d42762e",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-filter"
+      },
+      {
+        "component": "engine",
+        "part": "air-filter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-LG17-M01",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "右侧车梯后高压滤油器的滤芯更换位置、首保和后续工时",
+    "locator": "PDF物理第101页，印刷第95页，附录二图Ⅰ、图Ⅱ及更换步骤第1～4项",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "134f0371bb6c9a26ec3ac87f750dc2c2e14c15c28505df3f9949536b53cbdbf9",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      }
+    ]
+  },
+  {
+    "brand": "东方红",
+    "entry_id": "KB-YTO-LG17-M02",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "前驱动桥中央及末端传动的油位检查与首次换油",
+    "locator": "PDF物理第61页，印刷第55页表5-1a第16～17行 / PDF物理第63页，印刷第57页表5-1b第16～17行；PDF物理第61页，印刷第55页表5-1a第24～25行 / PDF物理第63页，印刷第57页表5-1b第24～25行；PDF物理第61页，印刷第55页表5-1a第28～29行 / PDF物理第63页，印刷第57页表5-1b第28～29行；PDF物理第61页，印刷第55页表5-1a第36～37行 / PDF物理第63–64页，印刷第57–58页表5-1b第36～37行；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查；PDF物理第68页，印刷第62页，第五章第二节图5-11，前驱动桥放油位置；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项",
+    "models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "bodyHash": "f6e3ad5bee8b3c5b41d3a956296e175d1e22238650a67c2aea79782b180d9f79",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      },
+      {
+        "component": "transmission",
+        "part": "axle-final-drive"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R005-003",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "三点悬挂架黄油嘴多久润滑，泥泞工况怎样调整",
+    "locator": "润滑三点悬挂架（PDF物理第100页，印刷第100-3页）；特殊润滑点（PDF物理第96页，印刷第90-2页）；润滑，定期保养（PDF物理第93页，印刷第85-1页）",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "50ce709e23f049c686f3a5661f0c1526ef2456caf593dd88d7c3f5b669cc776d",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-grease-fitting"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R005-004",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "每250小时怎样检查空挡起动电路、保养动力输出轴和驻车制动器",
+    "locator": "润滑点，保养和检查（PDF物理第100、101页，印刷第100-3、100-4页）；特殊润滑点（PDF物理第96页，印刷第90-2页）；润滑，定期保养（PDF物理第93页，印刷第85-1页）",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "069681435adb19c30b60fae8f6ff435bb7e850659fd1915aaa88e4f30214ade8",
+    "partPaths": [
+      {
+        "component": "pto",
+        "part": "pto-shaft"
+      },
+      {
+        "component": "electrical",
+        "part": "battery"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R005-006",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "每750小时应交经销商检查哪些项目，哪些通气部件要清洁",
+    "locator": "润滑点，保养和检查（PDF物理第105页，印刷第110-1页）",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "c5788560524a0136164c51932de20c2240528cd3c2adf896a0943efeb09e9682",
+    "partPaths": [
+      {
+        "component": "fuel",
+        "part": "fuel-tank"
+      },
+      {
+        "component": "chassis",
+        "part": "wheel-bearing"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-001",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "空调工作状态多久请经销商检查一次",
+    "locator": "PDF物理第107页，印刷第115-2页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "4366f9fd410fd9a1a64bd8be23acb46820fe57604fad724606a1a10d07e8f98f",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "air-conditioning-system"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-003",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "冷却液的种类和年检记录怎样决定换液周期",
+    "locator": "PDF物理第109页，印刷第125-1页；PDF物理第90页，印刷第80-9页；PDF物理第88页，印刷第80-7页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "e45449d007b76c44f0799ebceb28c7a762bc4ebcf1b5c82c3816c9e0f64d2888",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "engine-coolant"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-004",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "排放旧冷却液前怎样卸压并找准放液位置",
+    "locator": "PDF物理第109页，印刷第125-1页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "1fd46d6f96a736127ae5a5f8b487a36f05c4d7101e0cc155d80aaff9d609fd51",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "radiator-cap"
+      },
+      {
+        "component": "cooling",
+        "part": "radiator"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-006",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "加注新冷却液后要在哪两次停机时复核液位",
+    "locator": "PDF物理第109页，印刷第125-1页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "0c10841f82371047797c52ab9e53f406d7a4d93438fff5b5a570669fbbe0ba3a",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "radiator-cap"
+      },
+      {
+        "component": "cooling",
+        "part": "radiator"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-010",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "发动机传动皮带何时查磨损，风扇皮带要连同什么部件检查",
+    "locator": "PDF物理第110页，印刷第126-1页；PDF物理第149页，印刷第160-1页；PDF物理第104页，印刷第105-3页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "77d7c1c72934bd0d956581fcf7aa2568e4bba47538aacfef60c08b6d9424d276",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "fan-belt"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-013",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "制动无效或异常时怎样在驻车挡进行踏板排气",
+    "locator": "PDF物理第113页，印刷第130-3页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "a9cb37e0c784db70da13106d4cf28d0f1c9c8cc13aefa429667bddbbe90a057b",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "brake-pedal"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-014",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "驾驶员座椅的两条导轨用什么润滑脂",
+    "locator": "PDF物理第113页，印刷第130-3页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "70fd8df56adaf1d28b64f087fdb32f719ba2980e5d4a847c7f18af0f19ace38c",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "seat-rail"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R006-015",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "用水枪洗车时应避开哪些部件，洗后哪些润滑点要补脂",
+    "locator": "PDF物理第114页，印刷第130-4页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "c5f7e91618f917ced85d5c9c8c2bcaa9e5afedab19ffac73d5ec5aca3bf36c3c",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "wiring"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-seal"
+      },
+      {
+        "component": "fuel",
+        "part": "injection-pump"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R007-001",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "蓄电池冻住后要回温到多少，怎样安全测电量",
+    "locator": "PDF物理第114页，印刷第130-4页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "404f59263e1746692cc448cacbb34a4e33292a5d93d8dfe2bd80140baa0cab36",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R007-003",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "上路前和按需保养时要试哪些车灯，烧坏的灯泡如何处理",
+    "locator": "PDF物理第96页，印刷第90-2页；PDF物理第115页，印刷第130-5页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "e0c4b925bc9e6ea25e311e9ac1642c9b72c8abf363a560fa58159eb48121501c",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "headlamp"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R007-004",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "更换发动机风扇皮带时如何锁住张紧器、穿入新带和拔销",
+    "locator": "PDF物理第96页，印刷第90-2页；PDF物理第116页，印刷第130-6页；PDF物理第117页，印刷第130-7页；PDF物理第118页，印刷第130-8页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "c0a7c8a45d78e68d74d2fada5db9b2baabd68f286f561094f40e2238912179e3",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "fan-belt"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R007-005",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "title": "按需核对胎压时怎样用前后轮规格和实际负荷查表",
+    "locator": "PDF物理第67页，印刷第60-3页；PDF物理第77页，印刷第65-6页；PDF物理第118页，印刷第130-8页",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "bodyHash": "8e26f4a7be079cd843db07d9d0e2440622ea1ca63d95213302d82f4a154196c4",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "tyre"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R007-007",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "指定钼润滑脂时如何按气温选稠度，替代脂需要含多少二硫化钼",
+    "locator": "PDF物理第327页，印刷第200E-3页",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "bodyHash": "8b56935aee1231489413e2bd27406f004f9faf584e9c3ff91abb04f21d0c6de1",
+    "partPaths": [
+      {
+        "component": "lubrication",
+        "part": "moly-grease"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R007-008",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "多用途润滑脂如何按气温选用，替代锂基脂须满足什么条件",
+    "locator": "PDF物理第327页，印刷第200E-3页",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "bodyHash": "015003b73f094a8ef634abdb09bca1bbc404ae506141d165d86a4267f929ba09",
+    "partPaths": [
+      {
+        "component": "lubrication",
+        "part": "multipurpose-grease"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-6M-OMAL249104-100001-CN-015",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "诊断屏的故障码列表带星号，怎样读到完整清单并查看单个代码",
+    "locator": "PDF物理第305、306页；印刷第300B-2、300B-3页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "e0a1115f1c82444413b98018092744742c0ca577695f6cc6b760c019fd984d9e",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "instrument-panel"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-6M-OMAL249104-100001-CN-017",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "清除诊断屏上的一条故障码会影响哪些记录",
+    "locator": "PDF物理第306页；印刷第300B-3页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "db019332ec185f75521e57e867ff1152b252b9a540d763808f5d8d3534c69de6",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "instrument-panel"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R008-002",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "翻新发动机的首次换油时间如何随磨合油种类确定",
+    "locator": "PDF物理第216页，印刷第210-1页；PDF物理第208页，印刷第200C-1页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "2677ce139bc58449925db5872729b22d6751b422af2ebd17eb0287f85c301156",
+    "partPaths": [
+      {
+        "component": "lubrication",
+        "part": "oil-filter"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R008-003",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "保养后怎样通过“复位保养计数器”清零并重新设置提醒",
+    "locator": "PDF物理第217页，印刷第210-2页；PDF物理第218页，印刷第210-3页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "0ae1712617fe8184818d88c22305a1b21396a7bcf52009076081ecca8a3710eb",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "service-hour-meter"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R009-001",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "每天或每 10 小时查哪些部位，极湿泥地作业还要润滑哪里",
+    "locator": "PDF物理第226页，印刷第210B-1页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "5c42a57a8bfe808a976c1e721a76959796c5ad4f582eee15f8fc4e243c768b1b",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "radiator"
+      },
+      {
+        "component": "cab",
+        "part": "condenser"
+      },
+      {
+        "component": "fuel",
+        "part": "fuel-filter"
+      },
+      {
+        "component": "fuel",
+        "part": "water-separator"
+      },
+      {
+        "component": "chassis",
+        "part": "front-axle-u-joint"
+      },
+      {
+        "component": "transmission",
+        "part": "engine-transmission-u-joint"
+      },
+      {
+        "component": "transmission",
+        "part": "rear-axle-bearing"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R009-002",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "哪些保养等提示或作业事件触发，哪些要按一年、两年或三年安排",
+    "locator": "PDF物理第226页，印刷第210B-1页；PDF物理第227页，印刷第210B-2页；PDF物理第232页，印刷第210B-7页；PDF物理第286页，印刷第220E-4页；PDF物理第288页，印刷第220E-6页；PDF物理第169页，印刷第80C-3页；PDF物理第196页，印刷第100-2页；补充原页：PDF物理第260页，印刷第220A-2页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "1dc2e5f9dfb3dc168e1666fcb945979a6ff298947bb9ce58498fa1e89eed1977",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "gearbox-oil-filter"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-hose"
+      },
+      {
+        "component": "chassis",
+        "part": "wheel-fastener"
+      },
+      {
+        "component": "cab",
+        "part": "rops"
+      },
+      {
+        "component": "cab",
+        "part": "cab-filter"
+      },
+      {
+        "component": "engine",
+        "part": "air-filter"
+      },
+      {
+        "component": "engine",
+        "part": "exhaust-aftertreatment"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R009-003",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "工作满 4500、6000 或 9000 小时要合并做哪几档保养",
+    "locator": "PDF物理第227页，印刷第210B-2页；补充原页：PDF物理第242页，印刷第210B-17页；PDF物理第246页，印刷第210B-21页；PDF物理第250页，印刷第210B-25页；PDF物理第244页，印刷第210B-19页；PDF物理第227页，印刷第210B-2页；补充原页：PDF物理第252页，印刷第210B-27页；PDF物理第253页，印刷第210B-28页；PDF物理第59页，印刷第30A-2页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "d5063d548b776e4e882ce815fbd58ebe17bd03612b35276cd4596d5352ee42c3",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-hose"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      },
+      {
+        "component": "electrical",
+        "part": "instrument-panel"
+      },
+      {
+        "component": "engine",
+        "part": "engine-valve"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R009-004",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "磨合后机油与滤芯何时按 750 小时或 375 小时更换，下一次到期怎样登记",
+    "locator": "PDF物理第227页，印刷第210B-2页；PDF物理第228页，印刷第210B-3页；PDF物理第229页，印刷第210B-4页；PDF物理第230页，印刷第210B-5页；PDF物理第231页，印刷第210B-6页；PDF物理第205页，印刷第200A-1页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "347154469a249105bb37e6cbc0d7298c7285d6fc0afb64c1e002adb9ff81ece2",
+    "partPaths": [
+      {
+        "component": "lubrication",
+        "part": "oil-filter"
+      },
+      {
+        "component": "lubrication",
+        "part": "engine-oil-sump"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R010-004",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "换发动机冷却液时，是否也要检查节温器",
+    "locator": "PDF物理第234页，印刷第210B-9页；PDF物理第235页，印刷第210B-10页；补充原页：PDF物理第246页，印刷第210B-21页；PDF物理第234页，印刷第210B-9页；PDF物理第210页，印刷第200D-1页；PDF物理第287页，印刷第220E-5页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "e26ca44278abd3f5e42aa6b4568231490371c525d17bb80bd09593188ae9a74d",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "thermostat"
+      },
+      {
+        "component": "cooling",
+        "part": "engine-coolant"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R010-006",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "首个 100 小时，四驱前桥和传动液压系统分别要换什么",
+    "locator": "PDF物理第238页，印刷第210B-13页；PDF物理第239页，印刷第210B-14页；PDF物理第288页，印刷第220E-6页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "efabfc1e07168aad25d9b3bc5b6b368c0a55c43c67c44087c0906e6e2e20a190",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      },
+      {
+        "component": "chassis",
+        "part": "front-axle-u-joint"
+      },
+      {
+        "component": "transmission",
+        "part": "axle-final-drive"
+      },
+      {
+        "component": "transmission",
+        "part": "gearbox-oil-filter"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R010-007",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "前动力输出轴在 750 和 1500 小时分别换油还是换滤清器",
+    "locator": "PDF物理第239页，印刷第210B-14页；PDF物理第240页，印刷第210B-15页；PDF物理第293页，印刷第220E-11页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "138a5e2ee044c0cd83b5e867303f0205a09783e2bb318ee90e3ecc3d0d876074",
+    "partPaths": [
+      {
+        "component": "pto",
+        "part": "pto-shaft"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R010-008",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "1500 小时保养时，前桥悬架蓄能器由谁检查",
+    "locator": "PDF物理第240页，印刷第210B-15页；PDF物理第281页，印刷第220D-3页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "843e6ba2de6bc2f40116b4491986a929c164cda071149a75e4a215b59eef0a4d",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R012-005",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "10000 小时保养时，发动机扭转减振器和前桥悬架蓄能器要怎样处理",
+    "locator": "PDF物理第252页，印刷第210B-27页；PDF物理第284页，印刷第220E-2页；PDF物理第29页，印刷第05-15页；PDF物理第33页，印刷第05A-2页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "52b54926206d2c121cbd9ba19ebc9e7dbdf981b7ad9ec793b385db6f2eca55c0",
+    "partPaths": [
+      {
+        "component": "engine",
+        "part": "crankshaft-damper"
+      },
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R013-005",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "清理散热器积灰时，组合冷却器怎样复位，硅油风扇的弹簧怎么查",
+    "locator": "PDF物理第259页，印刷第220A-1页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "3a348ea6ec00b93e8af663c9a8e64072604bef84791645435bd2699424aab8aa",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "radiator"
+      },
+      {
+        "component": "cab",
+        "part": "condenser"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R013-006",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "发动机主空滤怎么用压缩空气吹，清洁到第六次该怎么处理",
+    "locator": "PDF物理第259页，印刷第220A-1页；PDF物理第260页，印刷第220A-2页；PDF物理第285页，印刷第220E-3页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "4d8a2b3066f41904818565721000739b61ba835f7489ec0282e49a60c42b2f95",
+    "partPaths": [
+      {
+        "component": "engine",
+        "part": "air-filter"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R014-003",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "检修电瓶时右侧上车踏板怎么拆，装回时支架螺钉和螺母要拧多紧",
+    "locator": "PDF物理第262页，印刷第220B-1页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "c06de2ffcbc9bbec14e2b7a3558c0b081211dea49905b2761f4fa6b100b2bcc6",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R014-005",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "电辅助启动的电热塞保险丝和继电器在哪里，编号和额定电流是多少",
+    "locator": "PDF物理第263页，印刷第220B-2页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "c904899afb945d4004e5a1f31df3ff9b227f2b47bb6e12a19d93346ae06bbb4c",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "fuse"
+      },
+      {
+        "component": "electrical",
+        "part": "relay"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R014-006",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "主保险丝 F001 在哪里，座椅后与右侧上车踏板后各有哪些保险丝盒",
+    "locator": "PDF物理第262页，印刷第220B-1页；PDF物理第263页，印刷第220B-2页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "83af857cf88253de9947df99590fc08d2fbf9995a300e22128203ebeb73a0897",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "fuse"
+      },
+      {
+        "component": "electrical",
+        "part": "relay"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-CNOM-R014-007",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "旁路电源盒 PLB-B 的四个保险丝位分别供什么，转向控制单元用几安",
+    "locator": "PDF物理第263页，印刷第220B-2页；PDF物理第264页，印刷第220B-3页",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "bodyHash": "381928a0fcbe199fefd27c2b567a29a40532d3bf3b6e1c1199cb541f6f19745c",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "fuse"
+      }
+    ]
+  }
+]

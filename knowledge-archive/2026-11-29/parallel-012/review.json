@@ -1,0 +1,535 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809423488",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426860",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "26f8930912ffefd495bee664f3eb344230124aa86d9403fefda4ef5557bad6b7",
+    "title": "7500 小时保养按哪一档检查前桥和前动力输出轴",
+    "summary": "累计 7500 小时采用 1500 小时保养清单。表中要求检查前桥悬架蓄能器，给前驱桥壳和前驱桥最终传动换油，给前动力输出轴换油并更换油滤清器。各项按车辆实际配装执行。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。前桥悬架、四驱前桥和前动力输出轴分别核对实车配置。",
+    "pages": [
+      {
+        "page": 248,
+        "printed": "210B-23",
+        "anchors": [
+          "7500 个工作小时后的保养",
+          "前桥悬架—蓄能器检查",
+          "前动力输出轴—机油"
+        ]
+      },
+      {
+        "page": 249,
+        "printed": "210B-24",
+        "anchors": [
+          "cp00834,1787809423488"
+        ]
+      },
+      {
+        "page": 253,
+        "printed": "210B-28",
+        "anchors": [
+          "7500 1500"
+        ]
+      }
+    ],
+    "part_ids": [
+      "front-axle",
+      "axle-final-drive",
+      "pto-shaft"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R009-003",
+    "reason": "本册 7500 和 1500 小时清单各有 49 个勾选项目。逐栏对照，技术要求相同，漏油容器后的孤立括号及驾驶室循环／再循环滤清器的称呼不构成新工序。009 已收档位，010 已收前动力输出轴保养与蓄能器检查。早版 G4 册 OMAL232272 第 213 页对 7500 小时另列 500 和 750 两档。025 的 7M 表还列紧急制动器检查和备用液压泵换油。",
+    "compared_existing_ids": [
+      "KB-CNOM-R009-003",
+      "KB-CNOM-R010-007",
+      "KB-CNOM-R010-008"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809712997",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426865",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "27e55e813ec3a5421a12c5a09c7ca85eaddc31a054d030db40a8f21008f192ce",
+    "title": "8250 小时保养的前驱桥和前动力输出轴项目",
+    "summary": "8250 小时沿用 750 小时清单。检查四驱前桥壳和最终传动油位，检查传动与液压系统油位。配有前动力输出轴时，清单还列出更换其油滤清器。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。核对实车前驱桥和前动力输出轴配置，机油与机油滤芯仍另查本册相应脚注。",
+    "pages": [
+      {
+        "page": 249,
+        "printed": "210B-24",
+        "anchors": [
+          "8250 个工作小时后的保养",
+          "前轮驱动车桥—最终传动，油位",
+          "前动力输出轴—油滤清器"
+        ]
+      },
+      {
+        "page": 250,
+        "printed": "210B-25",
+        "anchors": [
+          "cp00834,1787809712997"
+        ]
+      }
+    ],
+    "part_ids": [
+      "front-axle",
+      "axle-final-drive",
+      "pto-shaft"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R009-003",
+    "reason": "所列 44 个项目与同册 750 小时表逐项一致。009 的累计工时表已经覆盖 8250 小时，010 已收前动力输出轴换滤及油况例外。026 的 7M 同名表还列备用泵换油和紧急制动器检查，不能整表合并。",
+    "compared_existing_ids": [
+      "KB-CNOM-R009-003",
+      "KB-CNOM-R010-007"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809711252",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426864",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "df4efe2e50f74188b1514c0b75a226fe632680baaca47d85cc5d69f555afc148",
+    "title": "9000 小时表为何同时列出气门挺杆和发动机次级空滤",
+    "summary": "9000 小时合并执行 3000 和 4500 小时两档保养。清单同时列出调整发动机气门挺杆、更换发动机初级和次级空气滤芯。滤芯另应结合本册保养说明及其小时和年限条件。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。仅适用于本版保养清单。实际滤芯型式及保养条件以配装和随车资料为准。",
+    "pages": [
+      {
+        "page": 250,
+        "printed": "210B-25",
+        "anchors": [
+          "9000 个工作小时后的保养",
+          "发动机—调节气门挺杆",
+          "发动机空气滤清器—次级滤清器"
+        ]
+      },
+      {
+        "page": 251,
+        "printed": "210B-26",
+        "anchors": [
+          "cp00834,1787809711252"
+        ]
+      },
+      {
+        "page": 253,
+        "printed": "210B-28",
+        "anchors": [
+          "9000 3000 + 4500"
+        ]
+      }
+    ],
+    "part_ids": [
+      "engine-valve",
+      "air-filter"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R009-003",
+    "reason": "与本册 3000 和 4500 小时两张表逐项比对，9000 表将两档合并。气门挺杆已见第 242、246 页，4500 小时表已列次级空滤。009 已收组合，011 补挺杆时点。009/010 记录的初级滤芯更换计数冲突仍保留。7M 第 365 页另列 DEF 系统项目，不能借入这张 6M 表。",
+    "compared_existing_ids": [
+      "KB-CNOM-R009-003",
+      "KB-CNOM-R009-002",
+      "KB2000-20261015-JD6M-187"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809709102",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426863",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "63ff33042da397e9169b1f5d1dc9c6156b4768b6ac4f39e3025e2c155a95b10e",
+    "title": "9750 小时时四驱前桥要查油位还是换油",
+    "summary": "9750 小时采用 750 小时保养清单。四驱前桥壳和最终传动列在油位检查栏，传动与液压系统也要查油位。配有前动力输出轴的拖拉机按清单换该装置的油滤清器。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限随车手册及相应总成匹配的拖拉机。",
+    "pages": [
+      {
+        "page": 251,
+        "printed": "210B-26",
+        "anchors": [
+          "9750 个工作小时后的保养",
+          "前轮驱动车桥—车桥壳体，油位",
+          "前轮驱动车桥—最终传动，油位"
+        ]
+      },
+      {
+        "page": 252,
+        "printed": "210B-27",
+        "anchors": [
+          "cp00834,1787809709102"
+        ]
+      }
+    ],
+    "part_ids": [
+      "front-axle",
+      "axle-final-drive",
+      "pto-shaft"
+    ],
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R009-003",
+    "reason": "与本包 8250 表及 010 的 750 表逐项比对，44 个勾选项目相同。009 已列 9750 的档位，010 已收前动力输出轴专题。第 252 页上方是本表记录栏末尾，其下另起 10000 小时表。",
+    "compared_existing_ids": [
+      "KB-CNOM-R009-003",
+      "KB-CNOM-R010-007"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788411444126",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005431392",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "730aea62692264611cd433b1489ffdb41ba2f70757c50c60240c4d514dfaa575",
+    "title": "10000 小时保养时，发动机扭转减振器和前桥悬架蓄能器要怎样处理",
+    "summary": "工作满 10000 小时要更换发动机扭转减振器。装有前桥悬架的拖拉机还要更换该悬架的蓄能器。更换减振器应联系约翰迪尔经销商或其他服务提供商。蓄能器属于不可维修件，拆前须释放液压系统压力，禁止松开接头卸压。前桥悬架的卸压方法应向经销商或其他服务提供商确认。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。发动机按随车手册核对。前桥项目限配有前桥悬架及其蓄能器的车辆。本页讨论工作满 10000 小时的更换栏。",
+    "pages": [
+      {
+        "page": 252,
+        "printed": "210B-27",
+        "anchors": [
+          "10000 个工作小时后的保养",
+          "发动机扭转减振器",
+          "前桥悬架—蓄能器"
+        ]
+      },
+      {
+        "page": 284,
+        "printed": "220E-2",
+        "anchors": [
+          "更换发动机扭转减振器",
+          "其他服务提供商联系"
+        ]
+      },
+      {
+        "page": 29,
+        "printed": "05-15",
+        "anchors": [
+          "蓄能器不能维修",
+          "用松开接头的方法释放液压系统或蓄能器的压力"
+        ]
+      },
+      {
+        "page": 33,
+        "printed": "05A-2",
+        "anchors": [
+          "前桥悬架蓄能器",
+          "联系John Deere经销商或其他服务提供商"
+        ]
+      }
+    ],
+    "part_ids": [
+      "crankshaft-damper",
+      "front-axle"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "009 只列 10000 小时所属档位。010 说明 1500 小时由服务人员检查前桥悬架蓄能器。本页首次给出本版 10000 小时“更换”栏两项，合为一个工单问题。旧 G4 条目 KB-JD-6M-20261013-063 记载另一册六缸发动机的服务方，未说明本册更换清单。无 G4 后缀的 H1 车型依 OMAL235255 第 114 页采用 4500 小时或 5 年先到者。7M 第 367 页也列这两件，但还有备用液压泵油，整张更换表有别。",
+    "compared_existing_ids": [
+      "KB-CNOM-R009-003",
+      "KB-CNOM-R010-008",
+      "KB-JD-6M-20261013-063",
+      "KB-JD-6M-OMAL235255-H1-MT-029",
+      "KB-JD-7M-OMAL249107-100001-CN-002"
+    ],
+    "supporting_procedures": [
+      {
+        "packet": "019",
+        "book": "omal249104",
+        "procedure": "CP00834,1787905403821",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "minimum_machine_serial": "100001",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005427906",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "html_sha256": "7bfa70e107f01f65f8e41baedeb88bdb1024c49bdb2ded35337457730ba8c433",
+        "pages": [
+          {
+            "page": 284,
+            "printed": "220E-2",
+            "anchors": [
+              "更换发动机扭转减振器",
+              "其他服务提供商联系"
+            ]
+          }
+        ],
+        "finding": "同册给出减振器更换的联系对象。"
+      }
+    ],
+    "compared_editions": [
+      {
+        "packet": "026",
+        "book": "omal249107",
+        "procedure": "OUYC278,1786686802088",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005417947",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "c27c0a27c1d43e6299e91e34324754e875ffe88789ab49e36b82760e5a6a1582",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。备用液压泵换油限装有相应泵的车辆。",
+        "pages": [
+          {
+            "page": 367,
+            "printed": "210B-29",
+            "anchors": [
+              "10000 个工作小时后的保养",
+              "发动机扭转减振器",
+              "前桥悬架—蓄能器",
+              "备用液压泵—油"
+            ]
+          }
+        ],
+        "common": "发动机扭转减振器与前桥悬架蓄能器均在 10000 小时更换栏。",
+        "difference": "7M 同栏额外列备用液压泵换油。6M 整张清单不能作为 7M 的完整答案。"
+      }
+    ],
+    "edition_differences": [
+      {
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "compared_entry": "KB-JD-6M-20261013-063",
+        "pages": [
+          {
+            "page": 212,
+            "printed": "210A-25",
+            "anchors": [
+              "每10000 个工作小时保养",
+              "发动机扭转减振器"
+            ]
+          },
+          {
+            "page": 242,
+            "printed": "220E-3",
+            "anchors": [
+              "仅适用于6 缸发动机"
+            ]
+          }
+        ],
+        "finding": "该册 10000 小时表也列发动机扭转减振器，专门工序明确仅限六缸发动机。本册第 284 页的标题无此限定。"
+      },
+      {
+        "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+        "compared_entry": "KB-JD-6M-OMAL235255-H1-MT-029",
+        "pages": [
+          {
+            "page": 114,
+            "printed": "130-4",
+            "anchors": [
+              "每4500 个工作小时或者每5 年",
+              "二者以先到者为准"
+            ]
+          }
+        ],
+        "finding": "H1 的 6M-1654、6M-1854、6M-2104 无 G4 后缀，采用 4500 小时或 5 年先到者更换。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,750STD,0005422",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa84aff516",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "f5e4265d43bbcafc42cf6716f093b41703cce326287f831a8336309f6ec1c156",
+    "title": "工作超过 10000 小时后怎样查下一档保养，18000 小时怎样登记",
+    "summary": "角柱显示器的发动机工作小时数指示灯亮起时，读取累计工时查表。10500、16500、19500 小时按 1500 小时档保养。11250、12750、14250、15750、17250、18750、20250 小时按 750 小时档保养。12000 小时按 6000 小时档，13500 小时按 4500 小时档，15000 小时按 3000 小时档。18000 小时应同时完成 4500 和 6000 小时两档。登记时把 18000 填入显示的工作小时数，把 4500 + 6000 填入执行的保养栏，再填写日期和签章。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。这里的小时档指相应工作清单，表内列出的后续累计工时到 20250 小时为止。每档的具体作业依实车配置和本册对应页。",
+    "pages": [
+      {
+        "page": 252,
+        "printed": "210B-27",
+        "anchors": [
+          "关于进一步保养的信息",
+          "10500 1500",
+          "12000 6000",
+          "13500 4500",
+          "15000 3000"
+        ]
+      },
+      {
+        "page": 253,
+        "printed": "210B-28",
+        "anchors": [
+          "18000 4500 + 6000",
+          "19500 1500",
+          "20250 750",
+          "本例所示是进一步保养记录的填写方法"
+        ]
+      },
+      {
+        "page": 59,
+        "printed": "30A-2",
+        "anchors": [
+          "发动机工作小时数指示器",
+          "同时显示发动机小时数"
+        ]
+      }
+    ],
+    "part_ids": [
+      "instrument-panel"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-CNOM-R009-003",
+    "reason": "009 已核验同册到 10000 小时的定期档位。这里向同一问题补入 10500 至 20250 的 14 个累计工时，以及 18000 小时的实际填写例。同包 7M 同一工序的官方 HTML 字节相同，两册 PDF 的两列配对和示例也已独立核对。旧 G4 册 OMAL232272 第 213 页在 10500 小时另列 500 + 1500，6R 的 OML227172 第 299 页另有多个 500 小时档。",
+    "compared_existing_ids": [
+      "KB-CNOM-R009-003"
+    ],
+    "matched_editions": [
+      {
+        "packet": "012",
+        "book": "omal249107",
+        "procedure": "OULXA64,750STD,0005422",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "minimum_machine_serial": "100001",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa84aff516",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "html_sha256": "f5e4265d43bbcafc42cf6716f093b41703cce326287f831a8336309f6ec1c156",
+        "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。相同的是进一步保养的工时对照表及填写示例，两册每档的具体工作须分别查原册。",
+        "pages": [
+          {
+            "page": 368,
+            "printed": "210B-30",
+            "anchors": [
+              "关于进一步保养的信息",
+              "10500 1500",
+              "18000 4500 + 6000",
+              "20250 750"
+            ]
+          },
+          {
+            "page": 71,
+            "printed": "30A-2",
+            "anchors": [
+              "发动机工作小时数指示灯",
+              "同时显示发动机小时数"
+            ]
+          }
+        ]
+      }
+    ],
+    "edition_differences": [
+      {
+        "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+        "pages": [
+          {
+            "page": 213,
+            "printed": "210A-26",
+            "anchors": [
+              "10500 500 + 1500"
+            ]
+          }
+        ],
+        "finding": "早版 OMAL232272 的 10500 小时对应 500 + 1500，不能用 OMAL249104 的单一 1500 档覆盖。"
+      },
+      {
+        "packet": "037",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "book": "oml227172",
+        "procedure": "XL90995,1668759921212",
+        "pages": [
+          {
+            "page": 299,
+            "printed": "210B-33",
+            "anchors": [
+              "11000 500",
+              "20000 500"
+            ]
+          }
+        ],
+        "finding": "6R-2304 的表含 11000、20000 等额外工时，均有其自己的 500 小时档。"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788351256831",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "minimum_machine_serial": "100001",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005430918",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "6f432667494ed4e32b0cdce8cc3be26938ac03923b2fefe93d0596751bf06c40",
+    "title": "进一步保养记录 1/5 的空表",
+    "summary": "纸面留出本次执行的保养档位、仪表显示工时、备注、日期和签章栏，可记录四次保养。具体执行哪档由前一页的对照表决定。",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。用于随车工作记录。表内各空格不规定换件、检查步骤或保养周期。",
+    "pages": [
+      {
+        "page": 253,
+        "printed": "210B-28",
+        "anchors": [
+          "进一步保养记录1/5",
+          "执行的保养对应的是",
+          "显示的工作小时数"
+        ]
+      },
+      {
+        "page": 254,
+        "printed": "210B-29",
+        "anchors": [
+          "cp00834,1788351256831",
+          "进一步保养记录2/5"
+        ]
+      }
+    ],
+    "part_ids": [],
+    "decision": "hold",
+    "existing_id": "KB-CNOM-R009-003",
+    "reason": "本表从第 253 页中部开始，到第 254 页 2/5 标题上方结束。第 253 页另有上一工序给出的 18000 小时填写示例，已作为同源补充归入 009。013 的 2/5 至 5/5 以及 026、027 的 7M 五份空表逐字段相同，均不新增技术结论。"
+  }
+]

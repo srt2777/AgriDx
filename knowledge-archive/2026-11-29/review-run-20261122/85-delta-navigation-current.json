@@ -1,0 +1,1154 @@
+{
+  "base": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+  "previous": 9973,
+  "current": 10044,
+  "added": 71,
+  "removed": [],
+  "with_parts": 70,
+  "errors": [],
+  "brand": {
+    "东风": 24,
+    "约翰迪尔": 24,
+    "东方红": 23
+  },
+  "items": [
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-016",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第43、18页，印刷第43、2-5页；PDF物理第43页，印刷第43页，第5.11节保险丝表，全部六行和表前同额定更换要求；PDF物理第18页，印刷第2-5页，第2.2节右栏，保险丝盒位置和概述所列四个安数",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-017",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第42页，印刷第42页，第5.10节a项，选装气泵排气阀与24小时油量判据",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor",
+            "air-brake-exhaust-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-018",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第33、42页，印刷第33、42页；PDF物理第33页，印刷第33页，第4.6.2节续页，气压表起步要求和挂车与主车制动先后；PDF物理第42页，印刷第42页，第5.10节b项，制动阀拉杆调节方向和挂车制动次序",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "trailer-air-brake-valve-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-019",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第75页，印刷第74页，附录5表第5、7、8行，后桥三处紧固件的位置、螺纹及力矩",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-housing-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-020",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第55、25页，印刷第54、28页；PDF物理第55页，印刷第54页，第7.7节左栏，干式滤芯和集尘杯清灰条件，以及第7.7节右栏上部，尘杯背面箭头的复装方向；PDF物理第25页，印刷第28页，第3.4.3.2节，磨合后空气滤芯吹扫方向和上限",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-021",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第55、56页，印刷第54、55页；PDF物理第55页，印刷第54页，第7.8节右栏，密封免维护结构和绿黑白指示；PDF物理第56页，印刷第55页，第7.8节左栏第5至9项，通气孔、白/绿指示与中止充电条件",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-022",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第50页，印刷第49页，第7.1节左栏末段，列出的三个排气场合，以及第7.1节右栏泵排气塞照片及步骤1至5",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-023",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第51页，印刷第50页，第7.1节左栏旋装式燃油滤清器更换步骤1至5",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-024",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第25页，印刷第28页，第3.3.2节左栏，带犁的提升器负载磨合、次序及数量，以及第3.3节左栏注意事项，传动系磨合期间动力输出轴的状态",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-025",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第23页，印刷第23页，第3.3.1节右栏及页底三行负荷磨合表",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-026",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第46、45页，印刷第46、45页；PDF物理第46页，印刷第46页，第6.1.2节左栏，提升杆、上拉杆和左右限位链的黄油嘴数；PDF物理第45页，印刷第45页，第6.1.1节润滑表，分离轴承及其他黄油嘴行",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-grease-fitting"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-027",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73页，印刷第72页，附录3第1、3、4、6行，前驱桥与最终传动的骨架油封型号、数量及分配",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "final-drive-oil-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-028",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73页，印刷第72页，附录3第10、11、12、13、18、20、21行，提升器专用及分配的O形圈规格和数量",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-029",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73、74页，印刷第72、73页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第37至39行，分动箱三种O形圈的尺寸与各自数量",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-030",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第73、74、75页，印刷第72、73、74页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第31、34行通列与两机型专列的48.7×3.55 O形圈，以及附录4第15行，限定两款传动轴的60205轴承和数量；PDF物理第75页，印刷第74页，附录4第25行，限定两款传动轴的直径9钢球与数量",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "drive-shaft-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-031",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第75页，印刷第74页，附录4第21、22、26、27行，动力输出轴、变速箱的散滚针与9.5钢球",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-032",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第14、16行，50307跨部件用量和最终传动2007114轴承；PDF物理第75页，印刷第74页，附录4第17至19行，最终传动7211与后桥7507、27307E",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-bearing",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-033",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第5、10、13行，分动箱205、304、50205轴承；PDF物理第75页，印刷第74页，附录4第24、29行，分动箱滚针轴承和钢球",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-034",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第29、54页，印刷第29、53页；PDF物理第29页，印刷第29页，第4.4节Cooling water栏，溢流与水温并现时的检查项目；PDF物理第54页，印刷第53页，第7.5节左栏安全事项和清理散热网段",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-035",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第53、54页，印刷第52、53页；PDF物理第53页，印刷第52页，第7.5节右栏，液面、压力盖及排水阀开闭；PDF物理第54页，印刷第53页，第7.5节右栏Cleaning cooling system两种清理时点，以及第7.5节左栏安全事项和清理散热网段",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "radiator-cap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-036",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第27页，印刷第27页，第4.2节起动前油压确认、选装预热器和停止连续起动条件",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-037",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第48页，印刷第48页，第6.3节越栏续文，停放位置、油缸杆、蓄电池桩头和支承",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-038",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第72、18页，印刷第71、2-5页；PDF物理第72页，印刷第71页，附录2电路图，经原始图像正向旋转，件10、11、12、19、34的标号和中文图例；PDF物理第18页，印刷第2-5页，第2.1节A1至A5的仪表指示项目",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "fuel-sensor"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-039",
+      "brand": "东风",
+      "source": "SRC-DF-G2-DEVONN-OM-EN",
+      "locator": "PDF物理第72、27页，印刷第71、27页；PDF物理第72页，印刷第71页，附录2电路图，件3、4、7、9、13、21、36的起动及预热部件图例；PDF物理第27页，印刷第27页，第4.2节安全事项第2项，主变速与动力输出换挡置空挡后分离离合器",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-3B604-I8-ENGINE-IDLE",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-3B604-OMSU37974-I8-CN",
+      "locator": "PDF物理第111页，印刷第90-6页，Checking Engine Idle Speed 表",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "hand-throttle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-3B604-I8-FUSE-055060",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-3B604-OMSU37974-I8-CN",
+      "locator": "PDF物理第138、139页，印刷第110-6、110-7页，保险丝位置与55至60马力分表",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-3B604-I8-HEADLAMP-AIM",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-3B604-OMSU37974-I8-CN",
+      "locator": "PDF物理第136页，印刷第110-4页，图N4A0003740与N4A0004741",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-3B604-I8-WHEEL-TORQUE",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-3B604-OMSU37974-I8-CN",
+      "locator": "PDF物理第111、112页，印刷第90-6、90-7页，Checking for Loose Hardware 紧固件表及续行",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-FAULT-001",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第253页，印刷第300A-2页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "selective-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-001",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第227页，印刷第220B-9页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-002",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第221、222、224、225页，印刷第220B-3、220B-4、220B-6、220B-7页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-003",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第220、226页，印刷第220B-2、220B-8页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-004",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第266、270页，印刷第220B-5、220B-9页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-005",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第266、267页，印刷第220B-5、220B-6页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-006",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第265页，印刷第220B-4页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "ignition-switch",
+            "implement-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-007",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第267页，印刷第220B-6页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-008",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第267、268页，印刷第220B-6、220B-7页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller",
+            "cab-switch-module"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-009",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222页，印刷第220B-4页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-010",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222、223、224页，印刷第220B-4、220B-5、220B-6页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "selective-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-011",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222、224、226页，印刷第220B-4、220B-6、220B-8页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-012",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第223页，印刷第220B-5页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-013",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第220、226页，印刷第220B-2、220B-8页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-014",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第222页，印刷第220B-4页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-015",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第266页，印刷第220B-5页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay",
+            "diode"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-016",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第231页，印刷第220B-13页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "lamp-bulb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-017",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL232272-03AUG2026",
+      "locator": "PDF物理第234、235页，印刷第220C-1、220C-2页",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "drawbar-mount-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-018",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第290、291页，印刷第220E-8、220E-9页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transmission-oil-level-window"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-6M-G4-R057-SVC-019",
+      "brand": "约翰迪尔",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN",
+      "locator": "PDF物理第293、294页，印刷第220E-11、220E-12页",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft",
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-001",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第16页，印刷第10页",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-002",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第16、17页，印刷第10、11页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-003",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第17、18页，印刷第11、12页",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-004",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第18页，印刷第12页",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-005",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第7、14页，印刷第1、8页",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-006",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第14、67页，印刷第8、61页",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-007",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第12页，印刷第6页",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-008",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第13、29页，印刷第7、23页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "starter",
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-009",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第8、48页，印刷第2、42页",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-010",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第11、37页，印刷第5、31页",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-011",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第36、33页，印刷第30、27页",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-lock"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-012",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第23、26页，印刷第17、20页",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-013",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第27、28页，印刷第21、22页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-014",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第30页，印刷第24页",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-015",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第12、43页，印刷第6、37页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-pump",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-016",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第43页，印刷第37页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-017",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第45、46页，印刷第39、40页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-018",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第46、48、85、86页，印刷第40、42、79、80页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-019",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第7、80、81页，印刷第1、74、75页",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-020",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第77、78页，印刷第71、72页",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-021",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第89、90页，印刷第83、84页",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-022",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第87、88页，印刷第81、82页",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KB-YTO-LG17-SVC-023",
+      "brand": "东方红",
+      "source": "SRC-YTO-LG-201701-OM-CN",
+      "locator": "PDF物理第9、38页，印刷第3、32页",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-ballast-weight",
+            "rear-ballast-weight",
+            "front-weight-bracket"
+          ]
+        }
+      ]
+    }
+  ]
+}

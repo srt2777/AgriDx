@@ -1,0 +1,1386 @@
+{
+  "mode": "tools",
+  "date": "2026-11-24T05:47:34.024Z",
+  "passed": {
+    "原题": [
+      25,
+      27
+    ],
+    "改写": [
+      25,
+      27
+    ],
+    "错型": [
+      27,
+      27
+    ]
+  },
+  "results": [
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-016",
+      "kind": "原题",
+      "model": "DF254G2",
+      "q": "4号前照灯和2号仪表各查多大保险丝，转向灯这一行是几号？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-016",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第43、18页，印刷第43、2-5页；PDF物理第43页，印刷第43页，第5.11节保险丝表，全部六行和表前同额定更换要求；PDF物理第18页，印刷第2-5页，第2.2节右栏，保险丝盒位置和概述所列四个安数",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-016",
+      "kind": "改写",
+      "model": "DF304G2",
+      "q": "仪表、喇叭和后工作灯要找保险丝，原灯路表怎么对？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-016",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第43、18页，印刷第43、2-5页；PDF物理第43页，印刷第43页，第5.11节保险丝表，全部六行和表前同额定更换要求；PDF物理第18页，印刷第2-5页，第2.2节右栏，保险丝盒位置和概述所列四个安数",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-016",
+      "kind": "错型",
+      "model": "DF254G2-6",
+      "q": "4号前照灯和2号仪表各查多大保险丝，转向灯这一行是几号？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-002",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-030",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-017",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "装了挂车气制动，储气筒一天集油多少要查活塞环？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-017",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第42页，印刷第42页，第5.10节a项，选装气泵排气阀与24小时油量判据",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-017",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "带空压机的挂车气刹，打压不足和24小时积油超过标准分别检查哪里？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-017",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第42页，印刷第42页，第5.10节a项，选装气泵排气阀与24小时油量判据",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-017",
+      "kind": "错型",
+      "model": "DF304G2-6",
+      "q": "装了挂车气制动，储气筒一天集油多少要查活塞环？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-014",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-015",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-018",
+      "kind": "原题",
+      "model": "DF354G2",
+      "q": "挂车气刹多高气压才能出车，挂车动作比主车晚时拉杆向哪个方向调？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-018",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第33、42页，印刷第33、42页；PDF物理第33页，印刷第33页，第4.6.2节续页，气压表起步要求和挂车与主车制动先后；PDF物理第42页，印刷第42页，第5.10节b项，制动阀拉杆调节方向和挂车制动次序",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-018",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "带气刹挂车要主车先刹还是挂车先刹，343千帕代表什么？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-018",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第33、42页，印刷第33、42页；PDF物理第33页，印刷第33页，第4.6.2节续页，气压表起步要求和挂车与主车制动先后；PDF物理第42页，印刷第42页，第5.10节b项，制动阀拉杆调节方向和挂车制动次序",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-018",
+      "kind": "错型",
+      "model": "DF354G2-6",
+      "q": "挂车气刹多高气压才能出车，挂车动作比主车晚时拉杆向哪个方向调？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-014",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-031",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-019",
+      "kind": "原题",
+      "model": "DF404G2",
+      "q": "后桥半轴壳和主传动轴承座同为M12，分别拧多少牛米？",
+      "pass": false,
+      "errors": [
+        "未进入五项列表"
+      ],
+      "chunks": [],
+      "detailLocator": "PDF物理第75页，印刷第74页，附录5表第5、7、8行，后桥三处紧固件的位置、螺纹及力矩",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-019",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "差速器齿轮M10和后桥壳的两个M12接口紧固力矩各是多少？",
+      "pass": false,
+      "errors": [
+        "未进入五项列表"
+      ],
+      "chunks": [],
+      "detailLocator": "PDF物理第75页，印刷第74页，附录5表第5、7、8行，后桥三处紧固件的位置、螺纹及力矩",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-019",
+      "kind": "错型",
+      "model": "DF404G2-6",
+      "q": "后桥半轴壳和主传动轴承座同为M12，分别拧多少牛米？",
+      "pass": true,
+      "errors": [],
+      "chunks": [],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-020",
+      "kind": "原题",
+      "model": "DF254G2",
+      "q": "干式空滤尘杯灰积到多少要倒，装回箭头朝哪？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-020",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第55、25页，印刷第54、28页；PDF物理第55页，印刷第54页，第7.7节左栏，干式滤芯和集尘杯清灰条件，以及第7.7节右栏上部，尘杯背面箭头的复装方向；PDF物理第25页，印刷第28页，第3.4.3.2节，磨合后空气滤芯吹扫方向和上限",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-020",
+      "kind": "改写",
+      "model": "DF304G2",
+      "q": "磨合后吹干式空气滤芯从哪边吹、气压要低于多少，尘杯平时多久清？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-020",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第55、25页，印刷第54、28页；PDF物理第55页，印刷第54页，第7.7节左栏，干式滤芯和集尘杯清灰条件，以及第7.7节右栏上部，尘杯背面箭头的复装方向；PDF物理第25页，印刷第28页，第3.4.3.2节，磨合后空气滤芯吹扫方向和上限",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-020",
+      "kind": "错型",
+      "model": "DF254G2-6",
+      "q": "干式空滤尘杯灰积到多少要倒，装回箭头朝哪？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-007",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "TK-1255"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-021",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "免维护电瓶电眼黑、绿、白分别要不要充，何时停止？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-021",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第55、56页，印刷第54、55页；PDF物理第55页，印刷第54页，第7.8节右栏，密封免维护结构和绿黑白指示；PDF物理第56页，印刷第55页，第7.8节左栏第5至9项，通气孔、白/绿指示与中止充电条件",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-021",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "带三色观察孔的蓄电池变白，还能补水或继续充吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-021",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第55、56页，印刷第54、55页；PDF物理第55页，印刷第54页，第7.8节右栏，密封免维护结构和绿黑白指示；PDF物理第56页，印刷第55页，第7.8节左栏第5至9项，通气孔、白/绿指示与中止充电条件",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-021",
+      "kind": "错型",
+      "model": "DF304G2-6",
+      "q": "免维护电瓶电眼黑、绿、白分别要不要充，何时停止？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "DF-WINTER-002",
+          "sourceId": "SRC-DF-WINTER-20201225"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-013",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-022",
+      "kind": "原题",
+      "model": "DF354G2",
+      "q": "油箱用空后不着车，喷油泵排气塞松几圈，怎样判断可以关上？",
+      "pass": false,
+      "errors": [
+        "未进入五项列表"
+      ],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-036",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        },
+        {
+          "entryId": "TK-2788"
+        }
+      ],
+      "detailLocator": "PDF物理第50页，印刷第49页，第7.1节左栏末段，列出的三个排气场合，以及第7.1节右栏泵排气塞照片及步骤1至5",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-022",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "换过柴油滤器和管路，图里的排气塞要怎么操作？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-022",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第50页，印刷第49页，第7.1节左栏末段，列出的三个排气场合，以及第7.1节右栏泵排气塞照片及步骤1至5",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-022",
+      "kind": "错型",
+      "model": "DF354G2-6",
+      "q": "油箱用空后不着车，喷油泵排气塞松几圈，怎样判断可以关上？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-001",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "TK-2788"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-023",
+      "kind": "原题",
+      "model": "DF404G2",
+      "q": "旋装式柴油滤清器多久换，密封圈怎么处理，换完在哪排气？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-023",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第51页，印刷第50页，第7.1节左栏旋装式燃油滤清器更换步骤1至5",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-023",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "换这个柴滤前要关什么，橡胶密封圈装前涂什么？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-023",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第51页，印刷第50页，第7.1节左栏旋装式燃油滤清器更换步骤1至5",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-023",
+      "kind": "错型",
+      "model": "DF404G2-6",
+      "q": "旋装式柴油滤清器多久换，密封圈怎么处理，换完在哪排气？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-002",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-005",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-024",
+      "kind": "原题",
+      "model": "DF254G2",
+      "q": "大修后挂犁磨合提升器，先做它还是传动系统，升降几次？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-024",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第25页，印刷第28页，第3.3.2节左栏，带犁的提升器负载磨合、次序及数量，以及第3.3节左栏注意事项，传动系磨合期间动力输出轴的状态",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-024",
+      "kind": "改写",
+      "model": "DF304G2",
+      "q": "东风新机做液压悬挂带载磨合，要不要用额定转速，传动磨合时动力输出轴放哪？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-024",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第25页，印刷第28页，第3.3.2节左栏，带犁的提升器负载磨合、次序及数量，以及第3.3节左栏注意事项，传动系磨合期间动力输出轴的状态",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-024",
+      "kind": "错型",
+      "model": "DF254G2-6",
+      "q": "大修后挂犁磨合提升器，先做它还是传动系统，升降几次？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-004",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-003",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-025",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "东风这本手册有载磨合表130、250、400三档牵引力各跑多久？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-025",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        },
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-024",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第23页，印刷第23页，第3.3.1节右栏及页底三行负荷磨合表",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-025",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "有载走合的牵引力三阶段怎样分配50小时，能看出各小列的挡号吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-025",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第23页，印刷第23页，第3.3.1节右栏及页底三行负荷磨合表",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-025",
+      "kind": "错型",
+      "model": "DF304G2-6",
+      "q": "东风这本手册有载磨合表130、250、400三档牵引力各跑多久？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-003",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-004",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-026",
+      "kind": "原题",
+      "model": "DF354G2",
+      "q": "提升杆、上拉杆和限位链的黄油嘴分别有几个，要用哪种脂？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-026",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第46、45页，印刷第46、45页；PDF物理第46页，印刷第46页，第6.1.2节左栏，提升杆、上拉杆和左右限位链的黄油嘴数；PDF物理第45页，印刷第45页，第6.1.1节润滑表，分离轴承及其他黄油嘴行",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-026",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "三点悬挂左右调节套去哪里找润滑点，一边各几个？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-026",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        },
+        {
+          "entryId": "KB-DF-G2-DEVONN-FT-004",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第46、45页，印刷第46、45页；PDF物理第46页，印刷第46页，第6.1.2节左栏，提升杆、上拉杆和左右限位链的黄油嘴数；PDF物理第45页，印刷第45页，第6.1.1节润滑表，分离轴承及其他黄油嘴行",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-026",
+      "kind": "错型",
+      "model": "DF354G2-6",
+      "q": "提升杆、上拉杆和限位链的黄油嘴分别有几个，要用哪种脂？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-046",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-034",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-027",
+      "kind": "原题",
+      "model": "DF404G2",
+      "q": "配前驱桥骨架油封，PD50×72×12六只都装前桥吗，其余两种规格是什么？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-027",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73页，印刷第72页，附录3第1、3、4、6行，前驱桥与最终传动的骨架油封型号、数量及分配",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-027",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "东风最终传动和前驱桥共用哪种油封，各用几只？",
+      "pass": false,
+      "errors": [
+        "未进入五项列表"
+      ],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-003",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73页，印刷第72页，附录3第1、3、4、6行，前驱桥与最终传动的骨架油封型号、数量及分配",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-027",
+      "kind": "错型",
+      "model": "DF404G2-6",
+      "q": "配前驱桥骨架油封，PD50×72×12六只都装前桥吗，其余两种规格是什么？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-002",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-015",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-028",
+      "kind": "原题",
+      "model": "DF254G2",
+      "q": "提升器的10.6×1.8和10.6×2.65两种O形圈各几只，表写11只该怎么分？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-028",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73页，印刷第72页，附录3第10、11、12、13、18、20、21行，提升器专用及分配的O形圈规格和数量",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-028",
+      "kind": "改写",
+      "model": "DF304G2",
+      "q": "检修提升器，38.7×5.3、73×3.55和92.5×5.30分别要几只？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-028",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73页，印刷第72页，附录3第10、11、12、13、18、20、21行，提升器专用及分配的O形圈规格和数量",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-028",
+      "kind": "错型",
+      "model": "DF254G2-6",
+      "q": "提升器的10.6×1.8和10.6×2.65两种O形圈各几只，表写11只该怎么分？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-045",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-004",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-029",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "分动箱要几只PG25×42×10，另外三种O形圈各是什么规格？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-029",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73、74页，印刷第72、73页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第37至39行，分动箱三种O形圈的尺寸与各自数量",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-029",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "附录里还有传动轴同号油封，应把它加到分动箱的备件数里吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-029",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73、74页，印刷第72、73页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第37至39行，分动箱三种O形圈的尺寸与各自数量",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-029",
+      "kind": "错型",
+      "model": "DF304G2-6",
+      "q": "分动箱要几只PG25×42×10，另外三种O形圈各是什么规格？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-004",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-005",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-030",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "DF304G2传动轴的60205轴承、9号钢球和PG油封各几个？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-030",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73、74、75页，印刷第72、73、74页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第31、34行通列与两机型专列的48.7×3.55 O形圈，以及附录4第15行，限定两款传动轴的60205轴承和数量；PDF物理第75页，印刷第74页，附录4第25行，限定两款传动轴的直径9钢球与数量",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-030",
+      "kind": "改写",
+      "model": "DF354G2",
+      "q": "DF354G2传动轴O形圈48.7×3.55有专列和通列两行，能把数相加吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-030",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第73、74、75页，印刷第72、73、74页；PDF物理第73页，印刷第72页，附录3第5、8行，分动箱和两款传动轴对PG型油封的独立用量；PDF物理第74页，印刷第73页，附录3第31、34行通列与两机型专列的48.7×3.55 O形圈，以及附录4第15行，限定两款传动轴的60205轴承和数量；PDF物理第75页，印刷第74页，附录4第25行，限定两款传动轴的直径9钢球与数量",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-030",
+      "kind": "错型",
+      "model": "DF404G2",
+      "q": "DF304G2传动轴的60205轴承、9号钢球和PG油封各几个？",
+      "pass": true,
+      "errors": [],
+      "chunks": [],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-031",
+      "kind": "原题",
+      "model": "DF404G2",
+      "q": "拆了动力输出轴和变速箱，3×23.8与2.5×19.8两组滚针各几根？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-031",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第75页，印刷第74页，附录4第21、22、26、27行，动力输出轴、变速箱的散滚针与9.5钢球",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-031",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "两处都能找到9.5钢球，是动力输出轴4个还是变速箱4个？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-031",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第75页，印刷第74页，附录4第21、22、26、27行，动力输出轴、变速箱的散滚针与9.5钢球",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-031",
+      "kind": "错型",
+      "model": "DF404G2-6",
+      "q": "拆了动力输出轴和变速箱，3×23.8与2.5×19.8两组滚针各几根？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-027",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-012",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-032",
+      "kind": "原题",
+      "model": "DF254G2",
+      "q": "检修后桥和最终传动，7507、27307E、2007114和7211各装哪里，数量多少？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-032",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第14、16行，50307跨部件用量和最终传动2007114轴承；PDF物理第75页，印刷第74页，附录4第17至19行，最终传动7211与后桥7507、27307E",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-032",
+      "kind": "改写",
+      "model": "DF304G2",
+      "q": "50307轴承全表3只，变速箱和最终传动各几只？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-032",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第14、16行，50307跨部件用量和最终传动2007114轴承；PDF物理第75页，印刷第74页，附录4第17至19行，最终传动7211与后桥7507、27307E",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-032",
+      "kind": "错型",
+      "model": "DF254G2-6",
+      "q": "检修后桥和最终传动，7507、27307E、2007114和7211各装哪里，数量多少？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-008",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-012",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-033",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "分动箱的205、304、50205轴承和4524906滚针件各几个？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-033",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第5、10、13行，分动箱205、304、50205轴承；PDF物理第75页，印刷第74页，附录4第24、29行，分动箱滚针轴承和钢球",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-033",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "分动箱表写4524906两件，是两根散滚针吗，钢球又用哪个规格？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-033",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第74、75页，印刷第73、74页；PDF物理第74页，印刷第73页，附录4第5、10、13行，分动箱205、304、50205轴承；PDF物理第75页，印刷第74页，附录4第24、29行，分动箱滚针轴承和钢球",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-033",
+      "kind": "错型",
+      "model": "DF304G2-6",
+      "q": "分动箱的205、304、50205轴承和4524906滚针件各几个？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-026",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-040",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-034",
+      "kind": "原题",
+      "model": "DF354G2",
+      "q": "水温超过100度、溢流管一直喷水冒汽，停机后手册让查什么？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-034",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第29、54页，印刷第29、53页；PDF物理第29页，印刷第29页，第4.4节Cooling water栏，溢流与水温并现时的检查项目；PDF物理第54页，印刷第53页，第7.5节左栏安全事项和清理散热网段",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-034",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "东风散热器冒蒸汽，冷却后该查防护网、翅片和哪条传动带？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-034",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第29、54页，印刷第29、53页；PDF物理第29页，印刷第29页，第4.4节Cooling water栏，溢流与水温并现时的检查项目；PDF物理第54页，印刷第53页，第7.5节左栏安全事项和清理散热网段",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-034",
+      "kind": "错型",
+      "model": "DF354G2-6",
+      "q": "水温超过100度、溢流管一直喷水冒汽，停机后手册让查什么？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-004",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-005",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-035",
+      "kind": "原题",
+      "model": "DF404G2",
+      "q": "散热器放水时压力盖关着为什么放不净，每隔多少小时清洗冷却系统？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-035",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第53、54页，印刷第52、53页；PDF物理第53页，印刷第52页，第7.5节右栏，液面、压力盖及排水阀开闭；PDF物理第54页，印刷第53页，第7.5节右栏Cleaning cooling system两种清理时点，以及第7.5节左栏安全事项和清理散热网段",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-035",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "要加防冻液，除了500小时这个间隔，手册还要求什么时候清洁？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-035",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第53、54页，印刷第52、53页；PDF物理第53页，印刷第52页，第7.5节右栏，液面、压力盖及排水阀开闭；PDF物理第54页，印刷第53页，第7.5节右栏Cleaning cooling system两种清理时点，以及第7.5节左栏安全事项和清理散热网段",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-035",
+      "kind": "错型",
+      "model": "DF404G2-6",
+      "q": "散热器放水时压力盖关着为什么放不净，每隔多少小时清洗冷却系统？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-010",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-007",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-036",
+      "kind": "原题",
+      "model": "DF254G2",
+      "q": "起动机打了10秒没着，等多久能再打，能一直扭着钥匙30秒以上吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-036",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第27页，印刷第27页，第4.2节起动前油压确认、选装预热器和停止连续起动条件",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-036",
+      "kind": "改写",
+      "model": "DF304G2",
+      "q": "打火失败后再试的间隔是多少，能不能喷起动液？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-036",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第27页，印刷第27页，第4.2节起动前油压确认、选装预热器和停止连续起动条件",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-036",
+      "kind": "错型",
+      "model": "DF254G2-6",
+      "q": "起动机打了10秒没着，等多久能再打，能一直扭着钥匙30秒以上吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-041",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-042",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-037",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "长期停放前液压缸活塞杆是伸着还是收回，电池端子和裸金属怎样保护？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-037",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第48页，印刷第48页，第6.3节越栏续文，停放位置、油缸杆、蓄电池桩头和支承",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-037",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "封存期间想保护镀面和接头，手册对油缸杆及电池线夹有什么要求？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-037",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第48页，印刷第48页，第6.3节越栏续文，停放位置、油缸杆、蓄电池桩头和支承",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-037",
+      "kind": "错型",
+      "model": "DF304G2-6",
+      "q": "长期停放前液压缸活塞杆是伸着还是收回，电池端子和裸金属怎样保护？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-039",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "DF-WINTER-001",
+          "sourceId": "SRC-DF-WINTER-20201225"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-038",
+      "kind": "原题",
+      "model": "DF354G2",
+      "q": "油量和油压表的传感器在这本电路图里各是几号？水温和转速呢？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-038",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第72、18页，印刷第71、2-5页；PDF物理第72页，印刷第71页，附录2电路图，经原始图像正向旋转，件10、11、12、19、34的标号和中文图例；PDF物理第18页，印刷第2-5页，第2.1节A1至A5的仪表指示项目",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-038",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "A4指什么，图例上10和34哪只是油压传感器？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-038",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第72、18页，印刷第71、2-5页；PDF物理第72页，印刷第71页，附录2电路图，经原始图像正向旋转，件10、11、12、19、34的标号和中文图例；PDF物理第18页，印刷第2-5页，第2.1节A1至A5的仪表指示项目",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-038",
+      "kind": "错型",
+      "model": "DF354G2-6",
+      "q": "油量和油压表的传感器在这本电路图里各是几号？水温和转速呢？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-029",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-032",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-039",
+      "kind": "原题",
+      "model": "DF404G2",
+      "q": "车钥匙转到起动，电路图里的起动安全开关、电锁、起动机各是几号？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-039",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第72、27页，印刷第71、27页；PDF物理第72页，印刷第71页，附录2电路图，件3、4、7、9、13、21、36的起动及预热部件图例；PDF物理第27页，印刷第27页，第4.2节安全事项第2项，主变速与动力输出换挡置空挡后分离离合器",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-039",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "预热和电熄火各查哪个标号，安全起动先把哪些手柄放空挡？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-039",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第72、27页，印刷第71、27页；PDF物理第72页，印刷第71页，附录2电路图，件3、4、7、9、13、21、36的起动及预热部件图例；PDF物理第27页，印刷第27页，第4.2节安全事项第2项，主变速与动力输出换挡置空挡后分离离合器",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-039",
+      "kind": "错型",
+      "model": "DF404G2-6",
+      "q": "车钥匙转到起动，电路图里的起动安全开关、电锁、起动机各是几号？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-043",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-041",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-MT-001",
+      "kind": "原题",
+      "model": "DF304G2",
+      "q": "熄火后应等多久才能读机油尺？为什么404的两页容量不同？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-MT-001",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第52页，印刷第51页，7.2 Engine Oil 续页，左栏 Engine Oil Change 第1、2项和 Safety precaution，左栏照片及图注；PDF物理第51、5页，印刷第50、21页；PDF物理第51页，印刷第50页，第7.2节右栏油位尺读取时机和复测方式、右栏底部容量表；PDF物理第5页，印刷第21页，总规格表Capacities的Engine sump行，按发动机列对照本册第7.2节",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-MT-001",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "254的4升与5升如何核实，读油尺前要不要擦净重插？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-MT-001",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第52页，印刷第51页，7.2 Engine Oil 续页，左栏 Engine Oil Change 第1、2项和 Safety precaution，左栏照片及图注；PDF物理第51、5页，印刷第50、21页；PDF物理第51页，印刷第50页，第7.2节右栏油位尺读取时机和复测方式、右栏底部容量表；PDF物理第5页，印刷第21页，总规格表Capacities的Engine sump行，按发动机列对照本册第7.2节",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-MT-001",
+      "kind": "错型",
+      "model": "DF304G2-6",
+      "q": "熄火后应等多久才能读机油尺？为什么404的两页容量不同？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-001",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-002",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-MT-003",
+      "kind": "原题",
+      "model": "DF354G2",
+      "q": "散热器橡胶水管多久换？卡箍是否一起换？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-MT-003",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第54页，印刷第53页，7.5 Radiator 续页，左栏下部 Checking radiator hose 开头及第1项；PDF物理第54页，印刷第53页，第7.5节散热器软管检查与两年换管和卡箍，以及第7.5节左栏Checking radiator hose第2项，软管与卡箍成套更换周期",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-MT-003",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "每半年检查的软管，原厂手册还规定多少年整管和管箍一起换？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-MT-003",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第54页，印刷第53页，7.5 Radiator 续页，左栏下部 Checking radiator hose 开头及第1项；PDF物理第54页，印刷第53页，第7.5节散热器软管检查与两年换管和卡箍，以及第7.5节左栏Checking radiator hose第2项，软管与卡箍成套更换周期",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-MT-003",
+      "kind": "错型",
+      "model": "DF354G2-6",
+      "q": "散热器橡胶水管多久换？卡箍是否一起换？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "DF-WINTER-002",
+          "sourceId": "SRC-DF-WINTER-20201225"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-019",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-015",
+      "kind": "原题",
+      "model": "DF404G2",
+      "q": "同为15-19.5后胎，304和404各查哪一格，能用同一压力吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-015",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第55页，印刷第54页，第7.6节每日检查段及 Tire Pressures 表 Front 两行，按列核对型号、胎规和气压；PDF物理第5页，印刷第21页，整机规格表 Wheel types of the tractors 的前轮行，按同列机型核实收录的三种尺寸（实印页脚21）；PDF物理第54页，印刷第53页，第7.6节右栏页末胎压标题及转页首句；PDF物理第55、5页，印刷第54、21页；PDF物理第55页，印刷第54页，第7.6节胎压表Rear两行，按后胎型号、尺寸和工业配置对列；PDF物理第5页，印刷第21页，规格表末段Wheel types，四个机型的后胎对应行",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-015",
+      "kind": "改写",
+      "model": "DF254G2",
+      "q": "254的8.3-24后胎与14-17.5 NHS工业后胎分别充多少？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DF-G2-DEVONN-SVC-015",
+          "sourceId": "SRC-DF-G2-DEVONN-OM-EN"
+        }
+      ],
+      "detailLocator": "PDF物理第55页，印刷第54页，第7.6节每日检查段及 Tire Pressures 表 Front 两行，按列核对型号、胎规和气压；PDF物理第5页，印刷第21页，整机规格表 Wheel types of the tractors 的前轮行，按同列机型核实收录的三种尺寸（实印页脚21）；PDF物理第54页，印刷第53页，第7.6节右栏页末胎压标题及转页首句；PDF物理第55、5页，印刷第54、21页；PDF物理第55页，印刷第54页，第7.6节胎压表Rear两行，按后胎型号、尺寸和工业配置对列；PDF物理第5页，印刷第21页，规格表末段Wheel types，四个机型的后胎对应行",
+      "foundText": true
+    },
+    {
+      "id": "KB-DF-G2-DEVONN-SVC-015",
+      "kind": "错型",
+      "model": "DF404G2-6",
+      "q": "同为15-19.5后胎，304和404各查哪一格，能用同一压力吗？",
+      "pass": true,
+      "errors": [],
+      "chunks": [
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-002",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        },
+        {
+          "entryId": "KB-DONGFENG-DF254-DF404-G2-6-EN-FT-003",
+          "sourceId": "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        }
+      ],
+      "foundText": false
+    }
+  ]
+}

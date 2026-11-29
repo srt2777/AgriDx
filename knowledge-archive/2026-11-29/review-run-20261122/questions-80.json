@@ -1,0 +1,434 @@
+[
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "expected": "KB-CNOM-R005-001",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "插到底",
+      "下限"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "每日保养时，除了交流发电机皮带和轮胎，手册还让查看哪两项液位？",
+    "expected": "KB-CNOM-R005-002",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "冷却液",
+      "变速箱"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104",
+    "identity": "",
+    "query": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "expected": "KB-CNOM-R005-003",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "250小时",
+      "10小时"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "手册把动力输出轴润滑和空挡起动电路检查列在每多少小时的保养中？",
+    "expected": "KB-CNOM-R005-004",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "250小时",
+      "驻车制动器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104",
+    "identity": "",
+    "query": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "expected": "KB-CNOM-R005-005",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "500小时",
+      "10小时"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "每750小时要由经销商清洁哪些通气部件，车轮轴承要查什么？",
+    "expected": "KB-CNOM-R005-006",
+    "prefix": "KB-CNOM-R005-",
+    "page": "印刷",
+    "answerTerms": [
+      "燃油箱通气滤清器",
+      "曲轴箱通气管路",
+      "游隙"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "",
+    "query": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "prefix": "KB-CNOM-R005-",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "JD1654",
+    "identity": "",
+    "query": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "prefix": "KB-CNOM-R005-",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4A)",
+    "identity": "",
+    "query": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "prefix": "KB-CNOM-R005-",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "空调还制冷，机器只用了两年、还没到一千五百小时，要送去查吗？",
+    "expected": "KB-CNOM-R006-001",
+    "prefix": "KB-CNOM-R006-001",
+    "page": "印刷",
+    "answerTerms": [
+      "1500",
+      "两年",
+      "经销商"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "车一年才干了两百来小时，发动机传动皮带还要看磨损吗？到了五百小时，风扇皮带旁边还查什么？",
+    "expected": "KB-CNOM-R006-010",
+    "prefix": "KB-CNOM-R006-010",
+    "page": "印刷",
+    "answerTerms": [
+      "500",
+      "自动张紧器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854",
+    "identity": "",
+    "query": "座椅前后滑动的轨道要保养，用什么脂，图上说要润滑几处？",
+    "expected": "KB-CNOM-R006-014",
+    "prefix": "KB-CNOM-R006-014",
+    "page": "印刷",
+    "answerTerms": [
+      "两条",
+      "通用润滑脂"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-1654(G4)，整机序列号 100001。我一整天都在泥泞田里作业，除了查油水分离器，前驱桥万向节和后桥轴承也要每天补黄油吗？",
+    "expected": "KB-CNOM-R009-001",
+    "prefix": "KB-CNOM-R009-001",
+    "page": "210B-1",
+    "answerTerms": [
+      "泥泞",
+      "10",
+      "后桥轴承",
+      "油水分离器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-2104(G4)，整机序列号 100002。整机到了 9000 小时，除日检以外还要做哪几档保养？6000 小时那一档也要做吗？",
+    "expected": "KB-CNOM-R009-003",
+    "prefix": "KB-CNOM-R009-003",
+    "page": "210B-2",
+    "answerTerms": [
+      "10、750、1500、3000、4500",
+      "线束"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-1854(G4)，整机序列号 100001。磨合后一直用 Plus-50 II 和认证机油滤芯，柴油含硫 10 ppm，油底壳容量比符合手册。海拔 1800 米作业，一年只跑 200 小时，该按 750 小时、375 小时还是一年换？更换后怎样登记下次到期？",
+    "expected": "KB-CNOM-R009-004",
+    "prefix": "KB-CNOM-R009-004",
+    "page": "210B-2",
+    "answerTerms": [
+      "0.13",
+      "1675",
+      "375",
+      "12"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "我的约翰迪尔 6M-1854(G4) 整机序列号是 100001，装有前动力输出轴。750 小时时该换什么？油有焦味时怎么处理？到了 1500 小时还要换什么？",
+    "expected": "KB-CNOM-R010-007",
+    "prefix": "KB-CNOM-R010-007",
+    "page": "220E-11",
+    "answerTerms": [
+      "油滤清器",
+      "烧焦",
+      "发黑",
+      "1500"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-1854(G4)，整机序列号 100001。3000、4500、6000 和 9000 小时这几次保养里，哪几次要调发动机气门挺杆？清单有没有给气门间隙的毫米值？",
+    "expected": "KB-CNOM-R009-003",
+    "prefix": "KB-CNOM-R009-003",
+    "page": "210B-2",
+    "answerTerms": [
+      "气门挺杆",
+      "3000",
+      "6000",
+      "9000"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "约翰迪尔 6M-2104(G4)，整机序列号 100006。我的车是湿式缸套柴油机，用的是符合本册要求的其他品牌冷却液。上次更换已满两年，只用了 1700 小时，也没有做延用分析。要等到 6000 小时再换吗？以后若按分析延用，多久取样？",
+    "expected": "KB-CNOM-R010-004",
+    "prefix": "KB-CNOM-R010-004",
+    "page": "200D-1",
+    "answerTerms": [
+      "2000",
+      "1000",
+      "6000",
+      "节温器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "我的 6M-1854(G4) 整机号 100001，带前桥悬架，已经工作 10000 小时。发动机扭转减振器该怎么处理？前桥悬架的蓄能器能修了接着用吗？",
+    "expected": "KB-CNOM-R012-005",
+    "prefix": "KB-CNOM-R012-005",
+    "page": "210B-",
+    "answerTerms": [
+      "10000",
+      "发动机扭转减振器",
+      "蓄能器",
+      "服务提供商"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "我的 6M-2104(G4) 整机号 100001，工时表刚到 18000。该做哪几档保养？登记的时候“执行的保养”和“显示的工作小时数”各填什么？",
+    "expected": "KB-CNOM-R009-003",
+    "prefix": "KB-CNOM-R009-003",
+    "page": "210B-28",
+    "answerTerms": [
+      "18000",
+      "4500",
+      "6000",
+      "登记"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "",
+    "query": "6M-2104(G4)，整机号 100001，随车手册 OMAL249104。想检查电热塞的保险丝和电辅助启动继电器，要打开哪里？我该找哪两个编号，各是多少安？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "220B-2",
+    "answerTerms": [
+      "F030",
+      "K046",
+      "70安",
+      "空位"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "",
+    "query": "我的 6M-1654(G4) 整机号 100001，使用 OMAL249104。在驾驶室座椅后面看见一个电源盒，想找 F001 主保险丝，还要去哪里找？那边有哪几个盒？",
+    "expected": "KB-CNOM-R014-006",
+    "prefix": "KB-CNOM-R014-006",
+    "page": "220B-1",
+    "answerTerms": [
+      "F001",
+      "250安",
+      "PLB-C",
+      "PLB-U"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "",
+    "query": "我的 6M-1854(G4) 整机号 100001，OMAL249104 上叫 PLB-B。无线电、角柱显示器和 JDLink、转向控制单元、处理器分别接哪一槽？四个保险丝各是多少安？",
+    "expected": "KB-CNOM-R014-007",
+    "prefix": "KB-CNOM-R014-007",
+    "page": "220B-2",
+    "answerTerms": [
+      "F031",
+      "F034",
+      "A155-1",
+      "F045",
+      "15安",
+      "F046",
+      "A156"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机序列号 102015，随车手册 OMAL249104",
+    "query": "转向控制单元的 PLB-B 槽位是哪个，保险丝几安？",
+    "expected": "KB-CNOM-R014-007",
+    "prefix": "KB-CNOM-R014-007",
+    "page": "220B-2",
+    "answerTerms": [
+      "F045",
+      "15安"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "整机号 120100",
+    "query": "我的拖拉机没装前动力输出轴，750小时也要换它的油滤清器吗？",
+    "expected": "KB-CNOM-R010-007",
+    "prefix": "KB-CNOM-R010-007",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "整机序列号 100003",
+    "query": "这台不带前桥悬架，1500小时还查前桥悬架蓄能器吗？",
+    "expected": "KB-CNOM-R010-008",
+    "prefix": "KB-CNOM-R010-008",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100000，随车手册 OMAL249104",
+    "query": "电热塞保险丝和继电器编号及额定值是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100001，随车手册 OMAL232272",
+    "query": "电热塞保险丝和继电器编号及额定值是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100002",
+    "query": "电辅助启动的继电器位号是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "整机号 100001，随车手册 OMAL249104",
+    "query": "电热塞保险丝和继电器编号及额定值是多少？",
+    "expected": "KB-CNOM-R014-005",
+    "prefix": "KB-CNOM-R014-005",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "7M-2204",
+    "identity": "整机号 100001，随车手册 OMAL249104",
+    "query": "F001 主保险丝在哪里？",
+    "expected": "KB-CNOM-R014-006",
+    "prefix": "KB-CNOM-R014-006",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654",
+    "identity": "",
+    "query": "没有安装空调系统，手册的两年保养到期要检查空调吗？",
+    "prefix": "KB-CNOM-R006-001",
+    "answerTerms": [],
+    "eligible": false
+  }
+]

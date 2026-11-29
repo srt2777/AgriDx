@@ -1,0 +1,798 @@
+[
+  {
+    "procedure": "DFG2-059-016",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-016",
+    "positive_model": "DF254G2",
+    "question": "4号前照灯和2号仪表各查多大保险丝，转向灯这一行是几号？",
+    "natural_rewrite": "仪表、喇叭和后工作灯要找保险丝，原灯路表怎么对？",
+    "expected_terms": [
+      "4号前照灯25 A",
+      "2号",
+      "编号栏空白",
+      "实车保险丝盒"
+    ],
+    "expected_pages": [
+      43,
+      18
+    ],
+    "expected_printed_pages": [
+      "43",
+      "2-5"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF254G2-6",
+    "negative_question": "东风DF254G2-6，4号前照灯和2号仪表各查多大保险丝，转向灯这一行是几号？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-016"
+    ],
+    "counter_question": "我的盒盖只有5、10、20、30 A，能按表给前灯直接换25 A吗？",
+    "expected_counter": "先按实车盒盖、线路图和过流原因核实。两处资料有出入，回路未确认时不能据表选25 A。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-017",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-017",
+    "positive_model": "DF304G2",
+    "question": "装了挂车气制动，储气筒一天集油多少要查活塞环？",
+    "natural_rewrite": "带空压机的挂车气刹，打压不足和24小时积油超过标准分别检查哪里？",
+    "expected_terms": [
+      "排气阀密封",
+      "24小时",
+      "超过15 mL",
+      "气泵活塞环"
+    ],
+    "expected_pages": [
+      42
+    ],
+    "expected_printed_pages": [
+      "42"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF304G2-6",
+    "negative_question": "东风DF304G2-6，装了挂车气制动，储气筒一天集油多少要查活塞环？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-017"
+    ],
+    "counter_question": "储气筒内的是冷凝水，这15 mL也是它的排水上限吗？",
+    "expected_counter": "15 mL指24小时收集的油，冷凝水量不能用此值判断气泵活塞环。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-018",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-018",
+    "positive_model": "DF354G2",
+    "question": "挂车气刹多高气压才能出车，挂车动作比主车晚时拉杆向哪个方向调？",
+    "natural_rewrite": "带气刹挂车要主车先刹还是挂车先刹，343千帕代表什么？",
+    "expected_terms": [
+      "343 kPa",
+      "同时开始",
+      "缩短制动阀拉杆",
+      "提前"
+    ],
+    "expected_pages": [
+      33,
+      42
+    ],
+    "expected_printed_pages": [
+      "33",
+      "42"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF354G2-6",
+    "negative_question": "东风DF354G2-6，挂车气刹多高气压才能出车，挂车动作比主车晚时拉杆向哪个方向调？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-018"
+    ],
+    "counter_question": "343 kPa可以拿去设气压调节器的卸载压力吗？",
+    "expected_counter": "这是原册牵引准备条件；卸载压力需要查气压调节器的配套资料。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-019",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-019",
+    "positive_model": "DF404G2",
+    "question": "后桥半轴壳和主传动轴承座同为M12，分别拧多少牛米？",
+    "natural_rewrite": "差速器齿轮M10和后桥壳的两个M12接口紧固力矩各是多少？",
+    "expected_terms": [
+      "70～80 N·m",
+      "60～70 N·m",
+      "40～50 N·m",
+      "8.8级"
+    ],
+    "expected_pages": [
+      75
+    ],
+    "expected_printed_pages": [
+      "74"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2-6",
+    "negative_question": "东风DF404G2-6，后桥半轴壳和主传动轴承座同为M12，分别拧多少牛米？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-019"
+    ],
+    "counter_question": "能把后桥壳轴承座的60到70牛米当成锥齿轮轴承预紧转动力矩吗？",
+    "expected_counter": "该值只用于指定M12固定螺栓。轴承预紧需要另查第5.8节的测量位置及转动力矩。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-020",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-020",
+    "positive_model": "DF254G2",
+    "question": "干式空滤尘杯灰积到多少要倒，装回箭头朝哪？",
+    "natural_rewrite": "磨合后吹干式空气滤芯从哪边吹、气压要低于多少，尘杯平时多久清？",
+    "expected_terms": [
+      "一半",
+      "箭头朝上",
+      "低于588 kPa",
+      "每天"
+    ],
+    "expected_pages": [
+      55,
+      25
+    ],
+    "expected_printed_pages": [
+      "54",
+      "28"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF254G2-6",
+    "negative_question": "东风DF254G2-6，干式空滤尘杯灰积到多少要倒，装回箭头朝哪？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-020"
+    ],
+    "counter_question": "我的是油浴式空气滤清器，也按干式尘杯每周倒灰、气吹同一滤芯吗？",
+    "expected_counter": "先确认结构和滤件清洁说明。尘杯、箭头和干滤芯清法只适用于本节所示干式总成。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-021",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-021",
+    "positive_model": "DF304G2",
+    "question": "免维护电瓶电眼黑、绿、白分别要不要充，何时停止？",
+    "natural_rewrite": "带三色观察孔的蓄电池变白，还能补水或继续充吗？",
+    "expected_terms": [
+      "黑色",
+      "白色表示应更换",
+      "充至绿点出现即停止",
+      "不加水"
+    ],
+    "expected_pages": [
+      55,
+      56
+    ],
+    "expected_printed_pages": [
+      "54",
+      "55"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF304G2-6",
+    "negative_question": "东风DF304G2-6，免维护电瓶电眼黑、绿、白分别要不要充，何时停止？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-021"
+    ],
+    "counter_question": "换装电池的厂家标签写白色含义不同，也能按这份说明处理吗？",
+    "expected_counter": "先核对实装电池的铭牌和厂家说明，本条颜色定义只适用于对应三色观察孔的密封电池。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-022",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-022",
+    "positive_model": "DF354G2",
+    "question": "油箱用空后不着车，喷油泵排气塞松几圈，怎样判断可以关上？",
+    "natural_rewrite": "换过柴油滤器和管路，图里的排气塞要怎么操作？",
+    "expected_terms": [
+      "旋松两圈",
+      "打开油路开关",
+      "没有气泡",
+      "拧紧"
+    ],
+    "expected_pages": [
+      50
+    ],
+    "expected_printed_pages": [
+      "49"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF354G2-6",
+    "negative_question": "东风DF354G2-6，油箱用空后不着车，喷油泵排气塞松几圈，怎样判断可以关上？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-022"
+    ],
+    "counter_question": "找不到图示排气塞，能松高压油管接头代替吗？",
+    "expected_counter": "先确认实际泵型，图中步骤只适用于其排气塞；不使用高压管接头替代。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-023",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-023",
+    "positive_model": "DF404G2",
+    "question": "旋装式柴油滤清器多久换，密封圈怎么处理，换完在哪排气？",
+    "natural_rewrite": "换这个柴滤前要关什么，橡胶密封圈装前涂什么？",
+    "expected_terms": [
+      "约100工作小时",
+      "润滑脂",
+      "打开油路开关",
+      "喷油泵排气"
+    ],
+    "expected_pages": [
+      51
+    ],
+    "expected_printed_pages": [
+      "50"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2-6",
+    "negative_question": "东风DF404G2-6，旋装式柴油滤清器多久换，密封圈怎么处理，换完在哪排气？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-023"
+    ],
+    "counter_question": "底盘共用油路的旋装式液压滤清器也在喷油泵排气吗？",
+    "expected_counter": "喷油泵排气用于燃油回路。液压滤清器应依变速箱与液压共用油路的说明处理。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-024",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-024",
+    "positive_model": "DF254G2",
+    "question": "大修后挂犁磨合提升器，先做它还是传动系统，升降几次？",
+    "natural_rewrite": "东风新机做液压悬挂带载磨合，要不要用额定转速，传动磨合时动力输出轴放哪？",
+    "expected_terms": [
+      "配套犁",
+      "额定转速",
+      "至少20次",
+      "分离位置"
+    ],
+    "expected_pages": [
+      25
+    ],
+    "expected_printed_pages": [
+      "28"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF254G2-6",
+    "negative_question": "东风DF254G2-6，大修后挂犁磨合提升器，先做它还是传动系统，升降几次？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-024"
+    ],
+    "counter_question": "其他品牌手册写悬挂800 kg，这个东风带载磨合也规定800 kg吗？",
+    "expected_counter": "本册给的是配套犁与升降次数，这一节没列固定试载重量。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-025",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-025",
+    "positive_model": "DF304G2",
+    "question": "东风这本手册有载磨合表130、250、400三档牵引力各跑多久？",
+    "natural_rewrite": "有载走合的牵引力三阶段怎样分配50小时，能看出各小列的挡号吗？",
+    "expected_terms": [
+      "130 kg对应20小时",
+      "250 kg对应14小时",
+      "400 kg对应16小时",
+      "共50小时"
+    ],
+    "expected_pages": [
+      23
+    ],
+    "expected_printed_pages": [
+      "23"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF304G2-6",
+    "negative_question": "东风DF304G2-6，东风这本手册有载磨合表130、250、400三档牵引力各跑多久？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-025"
+    ],
+    "counter_question": "表上400 kg是不是说挂车最大只能拉400公斤货？",
+    "expected_counter": "400 kg写在该磨合表的牵引力栏，不能用来判定挂车容许载货量。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-026",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-026",
+    "positive_model": "DF354G2",
+    "question": "提升杆、上拉杆和限位链的黄油嘴分别有几个，要用哪种脂？",
+    "natural_rewrite": "三点悬挂左右调节套去哪里找润滑点，一边各几个？",
+    "expected_terms": [
+      "提升杆调节套共2个",
+      "上拉杆1个",
+      "限位链调节套共2个",
+      "锂基润滑脂"
+    ],
+    "expected_pages": [
+      46,
+      45
+    ],
+    "expected_printed_pages": [
+      "46",
+      "45"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF354G2-6",
+    "negative_question": "东风DF354G2-6，提升杆、上拉杆和限位链的黄油嘴分别有几个，要用哪种脂？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-026"
+    ],
+    "counter_question": "五个黄油嘴是指转向横拉杆和前轮毂也算在里面吗？",
+    "expected_counter": "这里的五处只涉及三点悬挂杆件的润滑点。前轮及转向润滑点在手册中另列。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-027",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-027",
+    "positive_model": "DF404G2",
+    "question": "配前驱桥骨架油封，PD50×72×12六只都装前桥吗，其余两种规格是什么？",
+    "natural_rewrite": "东风最终传动和前驱桥共用哪种油封，各用几只？",
+    "expected_terms": [
+      "W 50×72×7四只",
+      "PD 50×72×12四只",
+      "SD 35×56×12一只",
+      "余下两只在最终传动"
+    ],
+    "expected_pages": [
+      73
+    ],
+    "expected_printed_pages": [
+      "72"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2-6",
+    "negative_question": "东风DF404G2-6，配前驱桥骨架油封，PD50×72×12六只都装前桥吗，其余两种规格是什么？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-027"
+    ],
+    "counter_question": "PD油封六只是不是每边前桥各三只？",
+    "expected_counter": "表中明确前桥合用四只、最终传动两只，未列前桥各侧的单独数量。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-028",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-028",
+    "positive_model": "DF254G2",
+    "question": "提升器的10.6×1.8和10.6×2.65两种O形圈各几只，表写11只该怎么分？",
+    "natural_rewrite": "检修提升器，38.7×5.3、73×3.55和92.5×5.30分别要几只？",
+    "expected_terms": [
+      "10.6×1.8两只",
+      "10.6×2.65一只",
+      "制动器8只",
+      "92.5×5.30一只"
+    ],
+    "expected_pages": [
+      73
+    ],
+    "expected_printed_pages": [
+      "72"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF254G2-6",
+    "negative_question": "东风DF254G2-6，提升器的10.6×1.8和10.6×2.65两种O形圈各几只，表写11只该怎么分？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-028"
+    ],
+    "counter_question": "表上10.6×2.65共11只，是这一个提升器用了11只吗？",
+    "expected_counter": "提升器份额是1只。11只是该规格全机分配的总数。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-029",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-029",
+    "positive_model": "DF304G2",
+    "question": "分动箱要几只PG25×42×10，另外三种O形圈各是什么规格？",
+    "natural_rewrite": "附录里还有传动轴同号油封，应把它加到分动箱的备件数里吗？",
+    "expected_terms": [
+      "PG 25×42×10油封两只",
+      "9×2.65",
+      "15×2.65",
+      "45×3.55",
+      "各一只"
+    ],
+    "expected_pages": [
+      73,
+      74
+    ],
+    "expected_printed_pages": [
+      "72",
+      "73"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF304G2-6",
+    "negative_question": "东风DF304G2-6，分动箱要几只PG25×42×10，另外三种O形圈各是什么规格？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-029"
+    ],
+    "counter_question": "传动轴和分动箱都写PG25×42×10，我单修分动箱要买三只吗？",
+    "expected_counter": "分动箱栏是两只，另列传动轴的一只属于不同部位。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-030",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-030",
+    "positive_model": "DF304G2",
+    "question": "DF304G2传动轴的60205轴承、9号钢球和PG油封各几个？",
+    "natural_rewrite": "DF354G2传动轴O形圈48.7×3.55有专列和通列两行，能把数相加吗？",
+    "expected_terms": [
+      "60205轴承一只",
+      "钢球十二个",
+      "PG 25×42×10油封一只",
+      "不能直接相加"
+    ],
+    "expected_pages": [
+      73,
+      74,
+      75
+    ],
+    "expected_printed_pages": [
+      "72",
+      "73",
+      "74"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2",
+    "negative_question": "东风DF404G2，DF304G2传动轴的60205轴承、9号钢球和PG油封各几个？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-030"
+    ],
+    "counter_question": "同一本G2手册的DF404G2传动轴也按60205和十二个9钢球订件吗？",
+    "expected_counter": "这几行只注明DF304G2与DF354G2，其他机型须用对应传动轴零件目录。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-031",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-031",
+    "positive_model": "DF404G2",
+    "question": "拆了动力输出轴和变速箱，3×23.8与2.5×19.8两组滚针各几根？",
+    "natural_rewrite": "两处都能找到9.5钢球，是动力输出轴4个还是变速箱4个？",
+    "expected_terms": [
+      "3×23.8滚针78根",
+      "2.5×19.8滚针28根",
+      "钢球1个",
+      "钢球4个"
+    ],
+    "expected_pages": [
+      75
+    ],
+    "expected_printed_pages": [
+      "74"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2-6",
+    "negative_question": "东风DF404G2-6，拆了动力输出轴和变速箱，3×23.8与2.5×19.8两组滚针各几根？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-031"
+    ],
+    "counter_question": "两组散滚针可按剩余根数互换补足吗？",
+    "expected_counter": "两处规定的尺寸和数量不同。按各自规格和部位配齐。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-032",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-032",
+    "positive_model": "DF254G2",
+    "question": "检修后桥和最终传动，7507、27307E、2007114和7211各装哪里，数量多少？",
+    "natural_rewrite": "50307轴承全表3只，变速箱和最终传动各几只？",
+    "expected_terms": [
+      "7507和27307E各一只",
+      "2007114和7211各两只",
+      "变速箱一只",
+      "最终传动两只"
+    ],
+    "expected_pages": [
+      74,
+      75
+    ],
+    "expected_printed_pages": [
+      "73",
+      "74"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF254G2-6",
+    "negative_question": "东风DF254G2-6，检修后桥和最终传动，7507、27307E、2007114和7211各装哪里，数量多少？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-032"
+    ],
+    "counter_question": "能把标记27307E的E后缀直接省去订件吗？",
+    "expected_counter": "原表列27307E，未列替代号，应按完整标记和配套零件资料核对。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-033",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-033",
+    "positive_model": "DF304G2",
+    "question": "分动箱的205、304、50205轴承和4524906滚针件各几个？",
+    "natural_rewrite": "分动箱表写4524906两件，是两根散滚针吗，钢球又用哪个规格？",
+    "expected_terms": [
+      "205轴承一只",
+      "304轴承一只",
+      "50205轴承两只",
+      "4524906两件",
+      "钢球一个"
+    ],
+    "expected_pages": [
+      74,
+      75
+    ],
+    "expected_printed_pages": [
+      "73",
+      "74"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF304G2-6",
+    "negative_question": "东风DF304G2-6，分动箱的205、304、50205轴承和4524906滚针件各几个？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-033"
+    ],
+    "counter_question": "4524906两件是不是安装时只数两根散针就行？",
+    "expected_counter": "原表按件号计两件，没有给出该件内部滚针根数。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-034",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-034",
+    "positive_model": "DF354G2",
+    "question": "水温超过100度、溢流管一直喷水冒汽，停机后手册让查什么？",
+    "natural_rewrite": "东风散热器冒蒸汽，冷却后该查防护网、翅片和哪条传动带？",
+    "expected_terms": [
+      "超过100℃",
+      "溢流管持续",
+      "防护网",
+      "风扇传动带",
+      "冷却"
+    ],
+    "expected_pages": [
+      29,
+      54
+    ],
+    "expected_printed_pages": [
+      "29",
+      "53"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF354G2-6",
+    "negative_question": "东风DF354G2-6，水温超过100度、溢流管一直喷水冒汽，停机后手册让查什么？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-034"
+    ],
+    "counter_question": "水温超过100℃是不是可以马上打开散热器压力盖帮助降温？",
+    "expected_counter": "先停机并等发动机冷却，压力盖有烫伤风险，不在高温或有压时打开。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-035",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-035",
+    "positive_model": "DF404G2",
+    "question": "散热器放水时压力盖关着为什么放不净，每隔多少小时清洗冷却系统？",
+    "natural_rewrite": "要加防冻液，除了500小时这个间隔，手册还要求什么时候清洁？",
+    "expected_terms": [
+      "同时打开",
+      "放水阀",
+      "压力盖",
+      "500工作小时",
+      "添加防锈剂或防冻液时"
+    ],
+    "expected_pages": [
+      53,
+      54
+    ],
+    "expected_printed_pages": [
+      "52",
+      "53"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2-6",
+    "negative_question": "东风DF404G2-6，散热器放水时压力盖关着为什么放不净，每隔多少小时清洗冷却系统？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-035"
+    ],
+    "counter_question": "车刚在大负荷下停住，能马上开压力盖放水吗？",
+    "expected_counter": "先待发动机冷却，确认可以安全开盖，再按规程排放。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-036",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-036",
+    "positive_model": "DF254G2",
+    "question": "起动机打了10秒没着，等多久能再打，能一直扭着钥匙30秒以上吗？",
+    "natural_rewrite": "打火失败后再试的间隔是多少，能不能喷起动液？",
+    "expected_terms": [
+      "约10秒",
+      "约20秒",
+      "超过30秒",
+      "禁用起动液"
+    ],
+    "expected_pages": [
+      27
+    ],
+    "expected_printed_pages": [
+      "27"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF254G2-6",
+    "negative_question": "东风DF254G2-6，起动机打了10秒没着，等多久能再打，能一直扭着钥匙30秒以上吗？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-036"
+    ],
+    "counter_question": "10秒与20秒分别是冬天进气预热时间吗？",
+    "expected_counter": "第4.2节这两个数是无着车时的起动尝试及重试间隔，进气预热另有温度条件。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-037",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-037",
+    "positive_model": "DF304G2",
+    "question": "长期停放前液压缸活塞杆是伸着还是收回，电池端子和裸金属怎样保护？",
+    "natural_rewrite": "封存期间想保护镀面和接头，手册对油缸杆及电池线夹有什么要求？",
+    "expected_terms": [
+      "液压缸活塞杆完全收回",
+      "未涂漆金属",
+      "凡士林",
+      "干燥且通风"
+    ],
+    "expected_pages": [
+      48
+    ],
+    "expected_printed_pages": [
+      "48"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF304G2-6",
+    "negative_question": "东风DF304G2-6，长期停放前液压缸活塞杆是伸着还是收回，电池端子和裸金属怎样保护？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-037"
+    ],
+    "counter_question": "停到明天继续作业，也必须每次拆下电瓶并按长期封存全套处理吗？",
+    "expected_counter": "第6.3节针对长期存放，日常停车应按正常停车要求处理。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-038",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-038",
+    "positive_model": "DF354G2",
+    "question": "油量和油压表的传感器在这本电路图里各是几号？水温和转速呢？",
+    "natural_rewrite": "A4指什么，图例上10和34哪只是油压传感器？",
+    "expected_terms": [
+      "10是油压传感器",
+      "34是油量传感器",
+      "11是水温传感器",
+      "12是转速传感器",
+      "19是组合仪表"
+    ],
+    "expected_pages": [
+      72,
+      18
+    ],
+    "expected_printed_pages": [
+      "71",
+      "2-5"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF354G2-6",
+    "negative_question": "东风DF354G2-6，油量和油压表的传感器在这本电路图里各是几号？水温和转速呢？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-038"
+    ],
+    "counter_question": "图上标的34可以直接当成仪表插头第34脚吗？",
+    "expected_counter": "34是元件标号；查插头端子需要对应连接器的针脚资料。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-039",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-039",
+    "positive_model": "DF404G2",
+    "question": "车钥匙转到起动，电路图里的起动安全开关、电锁、起动机各是几号？",
+    "natural_rewrite": "预热和电熄火各查哪个标号，安全起动先把哪些手柄放空挡？",
+    "expected_terms": [
+      "7是起动机",
+      "13是起动安全开关",
+      "21是电锁",
+      "9是电热塞",
+      "36是电熄火器"
+    ],
+    "expected_pages": [
+      72,
+      27
+    ],
+    "expected_printed_pages": [
+      "71",
+      "27"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2-6",
+    "negative_question": "东风DF404G2-6，车钥匙转到起动，电路图里的起动安全开关、电锁、起动机各是几号？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-039"
+    ],
+    "counter_question": "能否通过原图的13号判断安全开关某个针脚一定有12伏？",
+    "expected_counter": "13标识起动安全开关，原页未提供针脚和测量条件，不能据此判定端子电压。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-101",
+    "expected_entry_id": "KB-DF-G2-DEVONN-MT-001",
+    "positive_model": "DF304G2",
+    "question": "熄火后应等多久才能读机油尺？为什么404的两页容量不同？",
+    "natural_rewrite": "254的4升与5升如何核实，读油尺前要不要擦净重插？",
+    "expected_terms": [
+      "停机至少5分钟",
+      "重新插入",
+      "两道刻线之间",
+      "5.5 L",
+      "ZN490T"
+    ],
+    "expected_pages": [
+      51,
+      5
+    ],
+    "expected_printed_pages": [
+      "50",
+      "21"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF304G2-6",
+    "negative_question": "东风DF304G2-6，熄火后应等多久才能读机油尺？为什么404的两页容量不同？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-MT-001"
+    ],
+    "counter_question": "能否只看到DF404G2就把机油加到5.5升后结束检查？",
+    "expected_counter": "本册两表数值不同，须对实装发动机确认对应手册，并按油尺复核实际油位。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-102",
+    "expected_entry_id": "KB-DF-G2-DEVONN-MT-003",
+    "positive_model": "DF354G2",
+    "question": "散热器橡胶水管多久换？卡箍是否一起换？",
+    "natural_rewrite": "每半年检查的软管，原厂手册还规定多少年整管和管箍一起换？",
+    "expected_terms": [
+      "每两年更换软管",
+      "同时更换卡箍",
+      "150工作小时",
+      "每6个月检查一次"
+    ],
+    "expected_pages": [
+      54
+    ],
+    "expected_printed_pages": [
+      "53"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF354G2-6",
+    "negative_question": "东风DF354G2-6，散热器橡胶水管多久换？卡箍是否一起换？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-MT-003"
+    ],
+    "counter_question": "每150小时检查就必须每150小时换软管吗？",
+    "expected_counter": "150工作小时是紧固检查周期。该册对橡胶软管规定每两年与卡箍一同更换。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  },
+  {
+    "procedure": "DFG2-059-103",
+    "expected_entry_id": "KB-DF-G2-DEVONN-SVC-015",
+    "positive_model": "DF404G2",
+    "question": "同为15-19.5后胎，304和404各查哪一格，能用同一压力吗？",
+    "natural_rewrite": "254的8.3-24后胎与14-17.5 NHS工业后胎分别充多少？",
+    "expected_terms": [
+      "100～150 kPa",
+      "310 kPa",
+      "280 kPa",
+      "220～250 kPa",
+      "150kp"
+    ],
+    "expected_pages": [
+      55,
+      5
+    ],
+    "expected_printed_pages": [
+      "54",
+      "21"
+    ],
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "negative_model": "DF404G2-6",
+    "negative_question": "东风DF404G2-6，同为15-19.5后胎，304和404各查哪一格，能用同一压力吗？",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-DF-G2-DEVONN-SVC-015"
+    ],
+    "counter_question": "看到DF404G2 12.4-24后胎原表写150kp，可以把它换作150kPa直接充气吗？",
+    "expected_counter": "该格单位不完整，应核对实装轮胎和对应有效技术资料后确定。",
+    "test_state": "已核对原件与问答事实，软件检索待接入重放"
+  }
+]

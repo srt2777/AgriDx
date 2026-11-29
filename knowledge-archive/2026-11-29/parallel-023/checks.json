@@ -1,0 +1,584 @@
+[
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-023-01",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "小锥齿轮安装距与差速器两侧垫片都标 S，怎样辨认测量基准",
+    "decision": "enrich",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-007",
+    "question": "东方红1604换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？",
+    "expected_facts": [
+      "H1按图从壳体所示台阶量到大圆锥齿轮中心线。",
+      "第53页的S用于小锥齿轮轴安装距，第56页的S为左右差速器轴承座垫片总厚度。"
+    ],
+    "expected_terms": [
+      "台阶",
+      "大圆锥齿轮中心线",
+      "H3",
+      "D3"
+    ],
+    "reference_answer": "看第53页H1绿色尺寸线，从壳体图示台阶到大圆锥齿轮中心线量取。算小锥齿轮的安装距垫片用H1−H3。左右差速器轴承座取D3、D1计算的另一个S是两座垫片总厚度，两者各用各的测量值。",
+    "expected_pages": [
+      {
+        "page": 53,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 56,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1604",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。本条区分物理第53页和第56页重复使用的尺寸代号S。",
+    "negative_models": [
+      "LG1604",
+      "LN2104"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1604",
+        "question": "东方红1604的前桥也是锥齿轮，可以照这个H1台阶和212.5 mm来装吗？",
+        "expected": "第53页是后中央传动。前桥的基准和名义安装距须查对应前桥资料。"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604能沿用这份1604、1804培训教程的后桥装配数据吗？",
+        "expected": "LG1604有独立型号。须核对LG1604具体后桥总成的维修依据。"
+      }
+    ],
+    "retrieval_executed": true,
+    "runtime_scope": "完整本地归档复制品通过apply_review.py导入候选，调用项目知识问答服务。公开站、在线大模型及实车没有参与。",
+    "runtime_result": {
+      "snapshot_sha256": "0006097fbeaa55932bd966c7a83776c4c4114d3e07dec26ee987018b260f38e3",
+      "natural_question_runs": 6,
+      "expected_entry_cited_models": [
+        "1604",
+        "1804"
+      ],
+      "expected_edition_absent_negative_models": [
+        "LG1604",
+        "LN2104"
+      ],
+      "positive_answers": [
+        {
+          "model": "1604",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-011",
+          "missing_expected_terms": [
+            "台阶",
+            "大圆锥齿轮中心线",
+            "H3",
+            "D3"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-011",
+          "missing_expected_terms": [
+            "台阶",
+            "大圆锥齿轮中心线",
+            "H3",
+            "D3"
+          ]
+        },
+        {
+          "model": "1604",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-007",
+          "missing_expected_terms": [
+            "台阶",
+            "大圆锥齿轮中心线",
+            "H3",
+            "D3"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-007",
+          "missing_expected_terms": [
+            "台阶",
+            "大圆锥齿轮中心线",
+            "H3",
+            "D3"
+          ]
+        }
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "catalog_exact_body_matches": 4,
+      "same_model_boundary_check": "negative_scope_checks[0]的适配边界经原页核对，未作为线上问答结论。"
+    }
+  },
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-023-02",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "用塞尺量小锥齿轮轴的 P 前要装齐哪些件",
+    "decision": "enrich",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-008",
+    "question": "东方红1804修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？",
+    "expected_facts": [
+      "分动箱主动齿轮两侧各有一只隔套，垫圈、前后锥轴承及锁紧螺母也在量P前装好。",
+      "先拧紧试装螺母再量P；490 N·m是选定垫片装好后的终装值。"
+    ],
+    "expected_terms": [
+      "两只隔套",
+      "分动箱主动齿轮",
+      "塞尺",
+      "490"
+    ],
+    "reference_answer": "要先装齐。轴和安装距垫片S就位后，装后锥轴承、隔套、分动箱主动齿轮、第二只隔套、垫圈、前锥轴承和螺母，拧紧后到图示P处量。490 N·m出现在选定调整垫片后的终装工序，试装测P的步骤没有单列数值。",
+    "expected_pages": [
+      {
+        "page": 54,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 55,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1804",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。限图示带两只隔套和分动箱主动齿轮的轴系。量P步骤及修正量按对应图纸核实，原页未为0.1另列单位。",
+    "negative_models": [
+      "LG1604",
+      "LN2104"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1804",
+        "question": "换成东方红1804的变速箱三四挡同步器，能用这支塞尺按P+0.1选垫片吗？",
+        "expected": "P和Sp属于后中央传动小锥齿轮轴；三四挡同步器须查其总成图及限值。"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604能沿用这份1604、1804培训教程的后桥装配数据吗？",
+        "expected": "LG1604有独立型号。须核对LG1604具体后桥总成的维修依据。"
+      }
+    ],
+    "retrieval_executed": true,
+    "runtime_scope": "完整本地归档复制品通过apply_review.py导入候选，调用项目知识问答服务。公开站、在线大模型及实车没有参与。",
+    "runtime_result": {
+      "snapshot_sha256": "0006097fbeaa55932bd966c7a83776c4c4114d3e07dec26ee987018b260f38e3",
+      "natural_question_runs": 6,
+      "expected_entry_cited_models": [
+        "1604",
+        "1804"
+      ],
+      "expected_edition_absent_negative_models": [
+        "LG1604",
+        "LN2104"
+      ],
+      "positive_answers": [
+        {
+          "model": "1604",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-008",
+          "missing_expected_terms": [
+            "两只隔套",
+            "分动箱主动齿轮",
+            "塞尺",
+            "490"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-008",
+          "missing_expected_terms": [
+            "两只隔套",
+            "分动箱主动齿轮",
+            "塞尺",
+            "490"
+          ]
+        },
+        {
+          "model": "1604",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-008",
+          "missing_expected_terms": [
+            "两只隔套",
+            "分动箱主动齿轮",
+            "塞尺",
+            "490"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-008",
+          "missing_expected_terms": [
+            "两只隔套",
+            "分动箱主动齿轮",
+            "塞尺",
+            "490"
+          ]
+        }
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "catalog_exact_body_matches": 2,
+      "same_model_boundary_check": "negative_scope_checks[0]的适配边界经原页核对，未作为线上问答结论。"
+    }
+  },
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-023-03",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "试装差速器左轴承座要不要垫片，四颗螺钉拧多少",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-011",
+    "question": "东方红1604后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+    "expected_facts": [
+      "小锥齿轮轴已装好，差速器和大圆锥齿轮一起装壳。",
+      "试装左轴承座时不装调整垫片，四个螺钉按98 N·m拧紧。"
+    ],
+    "expected_terms": [
+      "左轴承座",
+      "不装调整垫片",
+      "四个螺钉",
+      "98"
+    ],
+    "reference_answer": "小锥齿轮轴先装好。把差速器连同大圆锥齿轮一起装进壳体，左轴承座先不装调整垫片，以四颗螺钉按98 N·m拧紧。接着再做右座，右座的预紧有另一套要求。",
+    "expected_pages": [
+      {
+        "page": 55,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 42,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1604",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。限无垫片试装左轴承座的四颗螺钉。右座试装和小锥齿轮轴锁紧螺母各有单独工序。",
+    "negative_models": [
+      "LG1604",
+      "LN2104"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1604",
+        "question": "同一后桥的右轴承座也用四颗螺钉直接拧到98 N·m吗？",
+        "expected": "右座按第55页另用三颗已润滑螺钉，边转大锥齿轮边逐步交错收紧；98 N·m是左座试装工况。"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604能沿用这份1604、1804培训教程的后桥装配数据吗？",
+        "expected": "LG1604有独立型号。须核对LG1604具体后桥总成的维修依据。"
+      }
+    ],
+    "retrieval_executed": true,
+    "runtime_scope": "完整本地归档复制品通过apply_review.py导入候选，调用项目知识问答服务。公开站、在线大模型及实车没有参与。",
+    "runtime_result": {
+      "snapshot_sha256": "0006097fbeaa55932bd966c7a83776c4c4114d3e07dec26ee987018b260f38e3",
+      "natural_question_runs": 6,
+      "expected_entry_cited_models": [
+        "1604",
+        "1804"
+      ],
+      "expected_edition_absent_negative_models": [
+        "LG1604",
+        "LN2104"
+      ],
+      "positive_answers": [
+        {
+          "model": "1604",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-011",
+          "missing_expected_terms": [
+            "左轴承座",
+            "不装调整垫片",
+            "四个螺钉",
+            "98"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-011",
+          "missing_expected_terms": [
+            "左轴承座",
+            "不装调整垫片",
+            "四个螺钉",
+            "98"
+          ]
+        },
+        {
+          "model": "1604",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-011",
+          "missing_expected_terms": []
+        },
+        {
+          "model": "1804",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-011",
+          "missing_expected_terms": []
+        }
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "catalog_exact_body_matches": 4,
+      "same_model_boundary_check": "negative_scope_checks[0]的适配边界经原页核对，未作为线上问答结论。"
+    }
+  },
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-023-04",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "试装差速器右轴承座时，三颗螺钉怎样收紧",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-012",
+    "question": "东方红1804后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+    "expected_facts": [
+      "先量法兰厚度D1，右座无垫片，用三颗润滑过的螺钉。",
+      "转动大锥齿轮，逐步交错拧紧。",
+      "原式含Rp，此册未定义，不直接按1.0–1.5 N·m作绝对终点。"
+    ],
+    "expected_terms": [
+      "三颗",
+      "润滑",
+      "交错",
+      "Rp"
+    ],
+    "reference_answer": "要润滑。先量右座法兰厚D1，再用三颗润滑螺钉将右座无垫片装上。边转大锥齿轮边逐步交错拧紧。原式为［（1.0～1.5）＋Rp］N·m，课件没有定义Rp，不能直接把1.0～1.5 N·m当成总成的绝对扭矩。",
+    "expected_pages": [
+      {
+        "page": 55,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 56,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1804",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。限无垫片试装右轴承座。三颗润滑螺钉的孔位文字含混，按本总成适用图纸核实；本条给出试装状态，Rp取值须另核。",
+    "negative_models": [
+      "LG1604",
+      "LN2104"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1804",
+        "question": "同页小锥齿轮轴单轴的1.5～2.5 N·m，能直接当右轴承座装好后的齿轮副目标值吗？",
+        "expected": "两个回转检验的总成状态不同。右座工况用含Rp的相对表达式，须另行核实Rp。"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604能沿用这份1604、1804培训教程的后桥装配数据吗？",
+        "expected": "LG1604有独立型号。须核对LG1604具体后桥总成的维修依据。"
+      }
+    ],
+    "retrieval_executed": true,
+    "runtime_scope": "完整本地归档复制品通过apply_review.py导入候选，调用项目知识问答服务。公开站、在线大模型及实车没有参与。",
+    "runtime_result": {
+      "snapshot_sha256": "0006097fbeaa55932bd966c7a83776c4c4114d3e07dec26ee987018b260f38e3",
+      "natural_question_runs": 6,
+      "expected_entry_cited_models": [
+        "1604",
+        "1804"
+      ],
+      "expected_edition_absent_negative_models": [
+        "LG1604",
+        "LN2104"
+      ],
+      "positive_answers": [
+        {
+          "model": "1604",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-012",
+          "missing_expected_terms": [
+            "三颗",
+            "润滑",
+            "交错",
+            "Rp"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-012",
+          "missing_expected_terms": [
+            "三颗",
+            "润滑",
+            "交错",
+            "Rp"
+          ]
+        },
+        {
+          "model": "1604",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-012",
+          "missing_expected_terms": []
+        },
+        {
+          "model": "1804",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-012",
+          "missing_expected_terms": []
+        }
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "catalog_exact_body_matches": 4,
+      "same_model_boundary_check": "negative_scope_checks[0]的适配边界经原页核对，未作为线上问答结论。"
+    }
+  },
+  {
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-023-05",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "title": "三点平均齿侧隙低于0.29 mm，怎样判断是否合格",
+    "decision": "enrich",
+    "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-009",
+    "question": "东方红1604后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？",
+    "expected_facts": [
+      "0.25–0.33 mm为法向侧隙范围；0.29 mm是计算参照。",
+      "0.27 mm在范围内，单凭该数无需判定侧隙超限；还要复核齿轮副回转力矩。",
+      "G低于0.29 mm时不按课件字面生成负厚度左垫片。"
+    ],
+    "expected_terms": [
+      "0.25",
+      "0.33",
+      "0.29",
+      "0.27",
+      "转动力矩"
+    ],
+    "reference_answer": "该机册列出的法向侧隙范围为0.25～0.33 mm。三点平均0.27 mm落在范围内，0.29 mm是计算参照。单凭这项读数不能决定换垫片或整套总成合格；按经确认的配片方案复装后，还要复核齿轮副转动力矩和法向侧隙。",
+    "expected_pages": [
+      {
+        "page": 56,
+        "printed": "无印刷页码"
+      },
+      {
+        "page": 57,
+        "printed": "无印刷页码"
+      }
+    ],
+    "positive_model": "1604",
+    "positive_models": [
+      "1604",
+      "1804"
+    ],
+    "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。仅限测本册圆锥齿轮副的法向侧隙。0.27 mm是本条用于解释范围的算例，第56页同时给出允许范围和0.29 mm参考值。",
+    "negative_models": [
+      "LG1604",
+      "LN2104"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "1604",
+        "question": "如果三点平均G＝0.27 mm，按公式算到左侧垫片是负数，能按绝对值开片吗？",
+        "expected": "课件未说明该情形如何移片。不能取绝对值开片，先核对相应后传动箱的维修规程和基准。"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604能沿用这份1604、1804培训教程的后桥装配数据吗？",
+        "expected": "LG1604有独立型号。须核对LG1604具体后桥总成的维修依据。"
+      }
+    ],
+    "retrieval_executed": true,
+    "runtime_scope": "完整本地归档复制品通过apply_review.py导入候选，调用项目知识问答服务。公开站、在线大模型及实车没有参与。",
+    "runtime_result": {
+      "snapshot_sha256": "0006097fbeaa55932bd966c7a83776c4c4114d3e07dec26ee987018b260f38e3",
+      "natural_question_runs": 6,
+      "expected_entry_cited_models": [
+        "1604",
+        "1804"
+      ],
+      "expected_edition_absent_negative_models": [
+        "LG1604",
+        "LN2104"
+      ],
+      "positive_answers": [
+        {
+          "model": "1604",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-009",
+          "missing_expected_terms": [
+            "0.25",
+            "0.33",
+            "0.29",
+            "0.27",
+            "转动力矩"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "exact_model",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-009",
+          "missing_expected_terms": [
+            "0.25",
+            "0.33",
+            "0.29",
+            "0.27",
+            "转动力矩"
+          ]
+        },
+        {
+          "model": "1604",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-007",
+          "missing_expected_terms": [
+            "0.25",
+            "0.33",
+            "0.29",
+            "0.27",
+            "转动力矩"
+          ]
+        },
+        {
+          "model": "1804",
+          "condition": "explicit_rear_drive",
+          "expected_id_cited": true,
+          "first_cited_id": "KB-YTO-1604-1804-TRANS2015-007",
+          "missing_expected_terms": [
+            "0.25",
+            "0.33",
+            "0.29",
+            "0.27",
+            "转动力矩"
+          ]
+        }
+      ],
+      "full_question_answer_and_citations": "local-qa.json",
+      "catalog_exact_body_matches": 4,
+      "same_model_boundary_check": "negative_scope_checks[0]的适配边界经原页核对，未作为线上问答结论。"
+    }
+  }
+]

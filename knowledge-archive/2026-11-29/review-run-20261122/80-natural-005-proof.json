@@ -1,0 +1,456 @@
+[
+  {
+    "model": "6M-1654",
+    "question": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "expected": "KB-CNOM-R005-001",
+    "route": "local",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [
+      "插到底",
+      "下限"
+    ],
+    "sources": [
+      {
+        "id": "KB-CNOM-R005-001",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "95",
+          "printed": "90-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-CN-012",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "120",
+          "printed": "135-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-CN-009",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "119",
+          "printed": "135-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-MT-012",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "102",
+          "printed": "105-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-0243",
+        "usage": "reference-only",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "每天或每10小时检查发动机机油。停机后擦净机油尺 A，插到底，再抽出来读数。油面应在上下两条刻线之间。低于下限时禁止运转发动机，从图中 B 所示的加注口补机油，再用油尺核对。\n\n限 OMAL235255 H1 中国版所列 6M-1654、6M-1854、6M-2104。核对铭牌、随机手册和所装发动机、液压控制器或农具。 适用约翰迪尔 OMAL235255 H1 中国版封面所列的 6M-1654、6M-1854 和 6M-2104，按铭牌、随机手册及实装部件核对。 约翰迪尔 6M-1654、6M-1854 和 6M-2104 型拖拉机操作手册 检查机油油位（PDF物理第95页，印刷第90-1页）；润滑，定期保养（PDF物理第93页，印刷第85-1页） KB-CNOM-R005-001"
+  },
+  {
+    "model": "6M-1854",
+    "question": "每日保养时，除了交流发电机皮带和轮胎，手册还让查看哪两项液位？",
+    "expected": "KB-CNOM-R005-002",
+    "route": "local",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [
+      "冷却液",
+      "变速箱"
+    ],
+    "sources": [
+      {
+        "id": "KB-CNOM-R005-002",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "96",
+          "printed": "90-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-CN-017",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "120",
+          "printed": "135-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R007-004",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "96",
+          "printed": "90-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R006-006",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "109",
+          "printed": "125-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-2818",
+        "usage": "reference-only",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "每天或每10小时查看交流发电机皮带有无磨损，并检查轮胎状态。还需分别查看冷却液和变速箱／液压系统的液位。皮带磨损到需要更换时，联系约翰迪尔经销商。\n\n限 OMAL235255 H1 中国版所列 6M-1654、6M-1854、6M-2104。核对铭牌、随机手册和所装发动机、液压控制器或农具。 适用约翰迪尔 OMAL235255 H1 中国版封面所列的 6M-1654、6M-1854 和 6M-2104，按铭牌、随机手册及实装部件核对。 约翰迪尔 6M-1654、6M-1854 和 6M-2104 型拖拉机操作手册 润滑点，保养和检查（PDF物理第96页，印刷第90-2页） KB-CNOM-R005-002"
+  },
+  {
+    "model": "6M-2104",
+    "question": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "expected": "KB-CNOM-R005-003",
+    "route": "local",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [
+      "250小时",
+      "10小时"
+    ],
+    "sources": [
+      {
+        "id": "KB-CNOM-R005-003",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "100",
+          "printed": "100-3"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R005-005",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "103",
+          "printed": "105-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-CN-003",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "119",
+          "printed": "135-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-MT-003",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "97",
+          "printed": "95-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-0627",
+        "usage": "reference-only",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "三点悬挂架黄油嘴在正常工况的润滑周期为每250小时。在极湿或泥泞工况下，手册将其列入每天或每10小时的润滑清单。\n\n限 OMAL235255 H1 中国版所列 6M-1654、6M-1854、6M-2104。核对铭牌、随机手册和所装发动机、液压控制器或农具。 适用约翰迪尔 OMAL235255 H1 中国版封面所列的 6M-1654、6M-1854 和 6M-2104，按铭牌、随机手册及实装部件核对。 约翰迪尔 6M-1654、6M-1854 和 6M-2104 型拖拉机操作手册 润滑三点悬挂架（PDF物理第100页，印刷第100-3页）；特殊润滑点（PDF物理第96页，印刷第90-2页）；润滑，定期保养（PDF物理第93页，印刷第85-1页） KB-CNOM-R005-003"
+  },
+  {
+    "model": "6M-1854",
+    "question": "手册把动力输出轴润滑和空挡起动电路检查列在每多少小时的保养中？",
+    "expected": "KB-CNOM-R005-004",
+    "route": "safe",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [
+      "250小时",
+      "驻车制动器"
+    ],
+    "sources": [
+      {
+        "id": "KB-CNOM-R005-004",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "100、101",
+          "printed": "100-3、100-4"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-CN-018",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "121",
+          "printed": "135-3"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-CN-008",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "119",
+          "printed": "135-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-CN-019",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "121",
+          "printed": "135-3"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-1895",
+        "usage": "reference-only",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "空挡起动电路的功能检查和动力输出轴的润滑都列在每250小时的保养清单中。驻车制动器的检查和调整由经销商负责。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限 OMAL235255 H1 中国版所列 6M-1654、6M-1854、6M-2104。核对铭牌、随机手册和所装发动机、液压控制器或农具。 适用约翰迪尔 OMAL235255 H1 中国版封面所列的 6M-1654、6M-1854 和 6M-2104，按铭牌、随机手册及实装部件核对。 约翰迪尔 6M-1654、6M-1854 和 6M-2104 型拖拉机操作手册 润滑点，保养和检查（PDF物理第100、101页，印刷第100-3、100-4页）；特殊润滑点（PDF物理第96页，印刷第90-2页）；润滑，定期保养（PDF物理第93页，印刷第85-1页） KB-CNOM-R005-004\n\n为了缩小范围，先确认：\n1. 当时是起动机不转、转得慢，还是转得正常但发动机不着？不用重复试启动。"
+  },
+  {
+    "model": "6M-2104",
+    "question": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "expected": "KB-CNOM-R005-005",
+    "route": "local",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [
+      "500小时",
+      "10小时"
+    ],
+    "sources": [
+      {
+        "id": "KB-CNOM-R005-005",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "103",
+          "printed": "105-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R005-003",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "100",
+          "printed": "100-3"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-OMAL235255-H1-MT-011",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "96、100",
+          "printed": "90-2、100-3"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R006-015",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "114",
+          "printed": "130-4"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-4088",
+        "usage": "reference-only",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "正常工况下，每500小时停机，按图给两组后桥轴承加约翰迪尔通用润滑脂。在极其潮湿或泥泞的环境中作业时，每工作10小时就要润滑一次。\n\n限 OMAL235255 H1 中国版所列 6M-1654、6M-1854、6M-2104。核对铭牌、随机手册和所装发动机、液压控制器或农具。 适用约翰迪尔 OMAL235255 H1 中国版封面所列的 6M-1654、6M-1854 和 6M-2104，按铭牌、随机手册及实装部件核对。 约翰迪尔 6M-1654、6M-1854 和 6M-2104 型拖拉机操作手册 润滑后桥轴承（PDF物理第103页，印刷第105-2页）；润滑，定期保养（PDF物理第93页，印刷第85-1页） KB-CNOM-R005-005"
+  },
+  {
+    "model": "6M-1654",
+    "question": "每750小时要由经销商清洁哪些通气部件，车轮轴承要查什么？",
+    "expected": "KB-CNOM-R005-006",
+    "route": "safe",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [
+      "燃油箱通气滤清器",
+      "曲轴箱通气管路",
+      "游隙"
+    ],
+    "sources": [
+      {
+        "id": "KB-CNOM-R005-006",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "105",
+          "printed": "110-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R006-010",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "110",
+          "printed": "126-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R007-003",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "96",
+          "printed": "90-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-CNOM-R005-004",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "100、101",
+          "printed": "100-3、100-4"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-3907",
+        "usage": "reference-only",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "每750小时由经销商清洁燃油箱通气滤清器和曲轴箱通气管路，同时检查车轮轴承游隙。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限 OMAL235255 H1 中国版所列 6M-1654、6M-1854、6M-2104。核对铭牌、随机手册和所装发动机、液压控制器或农具。 适用约翰迪尔 OMAL235255 H1 中国版封面所列的 6M-1654、6M-1854 和 6M-2104，按铭牌、随机手册及实装部件核对。 约翰迪尔 6M-1654、6M-1854 和 6M-2104 型拖拉机操作手册 润滑点，保养和检查（PDF物理第105页，印刷第110-1页） KB-CNOM-R005-006\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+  },
+  {
+    "model": "6M-1654(G4)",
+    "question": "后桥轴承平常多久润滑，遇到特别泥泞的田块又隔多久？",
+    "expected": null,
+    "route": "safe",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [],
+    "sources": [
+      {
+        "id": "KB-JD-6M-20261013-078",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "250-251",
+          "printed": "220"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-20261013-075",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "249",
+          "printed": "220"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-20261013-074",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "249",
+          "printed": "220"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6M-20261013-076",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "249",
+          "printed": "220"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-4088",
+        "usage": "reference-only",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-JD-6M-20261013-078、KB-JD-6M-20261013-075、KB-JD-6M-20261013-074。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+  },
+  {
+    "model": "JD1654",
+    "question": "三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？",
+    "expected": null,
+    "route": "local",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [],
+    "sources": [
+      {
+        "id": "KB-JD-6J-OMAL221437-B7-CN-036",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "133、135",
+          "printed": "100-4、105-2"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6J-OMAL221437-B7-CN-011",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "155",
+          "printed": "135-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6J-OMAL221437-B7-CN-012",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "155",
+          "printed": "135-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "KB-JD-6J-OMAL221437-B7-CN-001",
+        "usage": "reference-only",
+        "pages": {
+          "pdf": "155",
+          "printed": "135-1"
+        },
+        "verification": "verified"
+      },
+      {
+        "id": "TK-0627",
+        "usage": "answer-evidence",
+        "verification": "unverified"
+      }
+    ],
+    "answer": "你咨询的是约翰迪尔 JD1654。你描述的是“三点悬挂架黄油嘴多久加润滑脂，泥泞作业时怎样调整周期？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 力控制可根据感知的作业阻力调整悬挂动作（TK-0627，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-JD-6J-OMAL221437-B7-CN-036、KB-JD-6J-OMAL221437-B7-CN-011、KB-JD-6J-OMAL221437-B7-CN-012、KB-JD-6J-OMAL221437-B7-CN-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+  },
+  {
+    "model": "6M-2104(G4A)",
+    "question": "每天检查发动机机油怎样读油尺，低于下限时手册怎么处理？",
+    "expected": null,
+    "route": "clarify",
+    "source_matched": true,
+    "expected_content_returned": true,
+    "expected_terms": [],
+    "sources": [],
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？"
+  }
+]

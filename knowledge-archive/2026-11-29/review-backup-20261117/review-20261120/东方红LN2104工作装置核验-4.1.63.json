@@ -1,0 +1,106 @@
+{
+  "version": "4.1.63",
+  "commit": "906cedfdb90d5234cea025462ee232d1c9ab993b",
+  "baseline_previous_batch": "4fb1c72dda7b66d9d0c2661f448a168b62d6d077",
+  "model": "东方红 LN2104",
+  "edition": "第一拖拉机股份有限公司，2018 年 2 月",
+  "source_id": "SRC-YTO-LN2104-OM2018",
+  "original_sha256": "3345a270e36ff204ad9df4da575a064b5edcd7a5e80d99c79c44459d8d9bf6d3",
+  "original_pages": 80,
+  "original_bytes": 7262910,
+  "cited_physical_pages": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    48,
+    74,
+    75
+  ],
+  "prior_entries_in_this_manual": 90,
+  "new_unique_ids": 13,
+  "previous_entry_corrected": "KB-YTO-LN2104-OM2018-005",
+  "index_errors": [],
+  "agent_batch": {
+    "baseCommit": "4fb1c72dda7b66d9d0c2661f448a168b62d6d077",
+    "checkedEntries": 14,
+    "addedEntries": 13,
+    "modifiedEntries": 1,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 14,
+    "rejectedModels": 14
+  },
+  "catalog_batch": {
+    "entries": 13,
+    "checks": 31,
+    "exclusionChecks": 0,
+    "catalogQueries": 11
+  },
+  "browser_pages_and_model_pairs": 13,
+  "browser_part_paths": 17,
+  "browser_qa_cases": 8,
+  "targeted_lookup_cases": 9,
+  "preflight_seconds": [
+    {
+      "commit": "4fb1c72dda7b66d9d0c2661f448a168b62d6d077",
+      "observed_exit": 1,
+      "seconds": [
+        0.442,
+        0.848,
+        1.095
+      ]
+    },
+    {
+      "commit": "906cedfdb90d5234cea025462ee232d1c9ab993b",
+      "observed_exit": 0,
+      "seconds": [
+        1.195,
+        0.458,
+        0.221
+      ]
+    }
+  ],
+  "human_review": "原页自审已完成，独立人工复核待办",
+  "github_write": "HTTP 403 account suspended",
+  "formal_release": "未发布",
+  "local_base_commit_verified": "c86b8b6b3eca848141bcc258cb74f345e471a10b",
+  "browser_qa_paraphrases": 3,
+  "fault_tables_priority": {
+    "text_pages_checked": 1036,
+    "manuals_checked": 13,
+    "pages_with_paired_headings": 27,
+    "paired_headings": 73,
+    "pages_without_same_page_index_entries": 5,
+    "unindexed_pages_missed_by_topic_keywords": 0
+  },
+  "full_verification": [
+    {
+      "version": "4.1.63",
+      "commit": "c86b8b6b3eca848141bcc258cb74f345e471a10b",
+      "command": "npm run verify",
+      "status": "passed",
+      "results": {
+        "tests": 1217,
+        "pass": 1192,
+        "fail": 0,
+        "skipped": 25
+      }
+    },
+    {
+      "version": "4.1.63",
+      "commit": "906cedfdb90d5234cea025462ee232d1c9ab993b",
+      "command": "npm run verify",
+      "status": "passed",
+      "results": {
+        "tests": 1218,
+        "pass": 1193,
+        "fail": 0,
+        "skipped": 25
+      }
+    }
+  ]
+}

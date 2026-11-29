@@ -1,0 +1,61 @@
+{
+  "baseline": "a127ae5c9bcdd00b6ae45c508d48010d60fc41e7",
+  "baseline_archived_ids": 6361,
+  "baseline_technical_ids": 4986,
+  "technical_entry_types": [
+    "操作/维护知识",
+    "维护/故障知识"
+  ],
+  "heads": [
+    {
+      "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+      "version": "4.1.82",
+      "overview_version": "4.1.82",
+      "overview_index_hash_matches": true,
+      "overview_total_matches": true,
+      "archive_ids": 11581,
+      "technical_ids": 9882,
+      "new_technical_ids": 4904,
+      "baseline_ids_reclassified_technical": 0,
+      "removed_baseline_technical_ids": [
+        "KB-WZ-TSME-0003",
+        "KB-WZ-TSME-0005",
+        "KB-WZ-TSME-0006",
+        "KB-WZ-TSME-0010",
+        "KB-WZ-TSME-0011",
+        "KB-WZ-TSME-0012",
+        "KB-WZ-TSME-0015",
+        "KB-WZ-TSME-0016"
+      ],
+      "baseline_ids_reclassified_non_technical": 0,
+      "net_technical_inventory_growth": 4896,
+      "learning_entries": 6875,
+      "all_library_entries": 18456
+    },
+    {
+      "commit": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+      "version": "4.1.83",
+      "overview_version": "4.1.83",
+      "overview_index_hash_matches": true,
+      "overview_total_matches": true,
+      "archive_ids": 11605,
+      "technical_ids": 9906,
+      "new_technical_ids": 4928,
+      "baseline_ids_reclassified_technical": 0,
+      "removed_baseline_technical_ids": [
+        "KB-WZ-TSME-0003",
+        "KB-WZ-TSME-0005",
+        "KB-WZ-TSME-0006",
+        "KB-WZ-TSME-0010",
+        "KB-WZ-TSME-0011",
+        "KB-WZ-TSME-0012",
+        "KB-WZ-TSME-0015",
+        "KB-WZ-TSME-0016"
+      ],
+      "baseline_ids_reclassified_non_technical": 0,
+      "net_technical_inventory_growth": 4920,
+      "learning_entries": 6875,
+      "all_library_entries": 18480
+    }
+  ]
+}

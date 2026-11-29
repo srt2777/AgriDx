@@ -1,0 +1,479 @@
+{
+  "commit": "2dfc5184d6627b96e47585bcc5cd01b94602103d",
+  "entry_ids": {
+    "commit": "2dfc5184d6627b96e47585bcc5cd01b94602103d",
+    "version": "4.1.69",
+    "overview_version": "4.1.69",
+    "overview_index_hash_matches": true,
+    "overview_total_matches": true,
+    "archive_ids": 10678,
+    "technical_ids": 8980,
+    "new_technical_ids": 4002,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3994,
+    "learning_entries": 6875,
+    "all_library_entries": 17553
+  },
+  "chapters": [
+    {
+      "id": "KB-JD-D7-REF-CLUTCH",
+      "updated": false,
+      "models": [
+        "JD5-850H-1",
+        "JD5-850-1",
+        "JD5-854-1",
+        "JD5-904-1",
+        "JD5-950-2",
+        "JD5-954-1",
+        "JD5-1000-2"
+      ],
+      "pages": [
+        [
+          156,
+          "90-7"
+        ],
+        [
+          204,
+          "115-9"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "调整离合器踏板的自由行程",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa830a2a5d",
+          "sha256": "26a750222c714b66b1543fe3bb7e1704328200be6543edfdcff3f0dd66405f71"
+        },
+        {
+          "heading": "离合器故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f5",
+          "sha256": "f726662991a2226df2c53ab1478c17842ed72208faa2a0cbb89aa62a377a6145"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-5E-OMSU55602-G9-CN-CK-83C46F66",
+      "updated": true,
+      "models": [
+        "5E-850",
+        "5E-854",
+        "5E-904",
+        "5E-954",
+        "5E-1000",
+        "5E-1004",
+        "5E-1200",
+        "5E-1204"
+      ],
+      "pages": [
+        [
+          111,
+          "90-4"
+        ],
+        [
+          150,
+          "115-8"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "调整离合器踏板的自由行程",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c46f66",
+          "sha256": "98ea7ebc04a4e587a18f8d36d43525af24419a7c117cdbe961a78144935d8f2f"
+        },
+        {
+          "heading": "离合器故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f5",
+          "sha256": "f726662991a2226df2c53ab1478c17842ed72208faa2a0cbb89aa62a377a6145"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-D7-REF-FUEL",
+      "updated": false,
+      "models": [
+        "JD5-850H-1",
+        "JD5-850-1",
+        "JD5-854-1",
+        "JD5-904-1",
+        "JD5-950-2",
+        "JD5-954-1",
+        "JD5-1000-2"
+      ],
+      "pages": [
+        [
+          139,
+          "80-3"
+        ],
+        [
+          214,
+          "125-6"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "加注燃油箱",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa836caeb5",
+          "sha256": "5ef29d5fee6461ef4dd72acca7e363c585cb2e07688cb08ec028a314ed632ef8"
+        },
+        {
+          "heading": "灌注容量",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa836ca65a",
+          "sha256": "8ed431f286a56341a22d05549636f6c168a21dff2acf2e505ce3a88e6adbfd81"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-G9-REF-FUEL",
+      "updated": false,
+      "models": [
+        "5E-850",
+        "5E-854",
+        "5E-904",
+        "5E-954",
+        "5E-1000",
+        "5E-1004",
+        "5E-1200",
+        "5E-1204"
+      ],
+      "pages": [
+        [
+          102,
+          "80-3"
+        ],
+        [
+          160,
+          "125-7"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "加注燃油箱",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c46e48",
+          "sha256": "c097255ccd7ac07c13533de293494a35ae45c361b21d2fc594d50bce89ba5788"
+        },
+        {
+          "heading": "灌注容量",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83cac6b8",
+          "sha256": "93f73eb8055a552523fbf87e296e54c8e1975f148d2ca3931c1a8d7454344fc4"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-D7-REF-GEAR-OIL",
+      "updated": false,
+      "models": [
+        "JD5-850H-1"
+      ],
+      "pages": [
+        [
+          172,
+          "95-8"
+        ],
+        [
+          177,
+          "95-13"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "检查后桥齿轮箱油位（JD5-850H-1）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b22ba7",
+          "sha256": "22ebd45706ace1fe887d7775387dd28d08dd48ebfd50a00770f410d92011c65a"
+        },
+        {
+          "heading": "更换后桥齿轮箱油（JD5-850H-1）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206f3",
+          "sha256": "d0cb13dd9537b09a374d2ee7951f1f013a8fdf9935b13179b080c8b7714a0f9d"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-D7-REF-GEAR-BEARING",
+      "updated": false,
+      "models": [
+        "JD5-850H-1"
+      ],
+      "pages": [
+        [
+          173,
+          "95-9"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "润滑后桥齿轮箱轴承（JD5-850H-1）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b8e82e",
+          "sha256": "5dd4b59257181ababfecde07b9d0a7cc4a93ddd2ed5cb9acdc27ad2b5de66c15"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-G9-REF-PTO-LEVER",
+      "updated": false,
+      "models": [
+        "5E-850",
+        "5E-854",
+        "5E-904",
+        "5E-954",
+        "5E-1000",
+        "5E-1004",
+        "5E-1200",
+        "5E-1204"
+      ],
+      "pages": [
+        [
+          111,
+          "90-4"
+        ],
+        [
+          112,
+          "90-5"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "调整动力输出轴操纵杆",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840947b8",
+          "sha256": "5001bb27ce4865406e768f24527d353b5c13737e4ad6fee38ad367a12a049b40"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-D7-REF-PTO-POWER",
+      "updated": false,
+      "models": [
+        "JD5-850H-1",
+        "JD5-850-1",
+        "JD5-854-1",
+        "JD5-904-1",
+        "JD5-950-2",
+        "JD5-954-1",
+        "JD5-1000-2"
+      ],
+      "pages": [
+        [
+          213,
+          "125-5"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "动力输出轴性能",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa836ed21e",
+          "sha256": "9932c446f038a619c1adfe9d19e0051a4ca704d0cbacd6d802e37a007e695c9b"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-G9-REF-PTO-POWER",
+      "updated": false,
+      "models": [
+        "5E-850",
+        "5E-854",
+        "5E-904",
+        "5E-954",
+        "5E-1000",
+        "5E-1004",
+        "5E-1200",
+        "5E-1204"
+      ],
+      "pages": [
+        [
+          159,
+          "125-6"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "动力输出轴性能",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83f9b214",
+          "sha256": "c550aa54b4477d9b629f4d351ce4588aeeaf9bce93565d6bcebd7b24ac6e724c"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-D7-REF-HITCH",
+      "updated": false,
+      "models": [
+        "JD5-850-1",
+        "JD5-854-1",
+        "JD5-904-1",
+        "JD5-950-2",
+        "JD5-954-1",
+        "JD5-1000-2"
+      ],
+      "pages": [
+        [
+          214,
+          "125-6"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "液压悬挂系统性能",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa836ed21d",
+          "sha256": "03abd9380aad244b8b3fb505251448a4c3fd8ca6ad02fa05c77ef6044f4e6771"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-G9-REF-HITCH",
+      "updated": false,
+      "models": [
+        "5E-850",
+        "5E-854",
+        "5E-904",
+        "5E-954",
+        "5E-1000",
+        "5E-1004",
+        "5E-1200",
+        "5E-1204"
+      ],
+      "pages": [
+        [
+          159,
+          "125-6"
+        ],
+        [
+          160,
+          "125-7"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "液压悬挂系统性能",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83f9b280",
+          "sha256": "992f1854c45644f7b33fe8896ec802b8735337c5d47a28054c0a11f47f785b94"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-D7-REF-TRACTION",
+      "updated": false,
+      "models": [
+        "JD5-850-1",
+        "JD5-854-1",
+        "JD5-904-1",
+        "JD5-950-2",
+        "JD5-954-1",
+        "JD5-1000-2"
+      ],
+      "pages": [
+        [
+          214,
+          "125-6"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "牵引性能",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa836ca658",
+          "sha256": "29c4c1be7cd0c3a8c1661043494f4d0b0614b7d161747dd7c02ebe1f7845adb6"
+        }
+      ]
+    },
+    {
+      "id": "KB-JD-G9-REF-TRACTION",
+      "updated": false,
+      "models": [
+        "5E-850",
+        "5E-854",
+        "5E-904",
+        "5E-954",
+        "5E-1000",
+        "5E-1004",
+        "5E-1200",
+        "5E-1204"
+      ],
+      "pages": [
+        [
+          159,
+          "125-6"
+        ]
+      ],
+      "chapters": [
+        {
+          "heading": "牵引性能",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83f9b27f",
+          "sha256": "0e5953d6cd1f0822de1f5f806356e29f66272b843b72587633f42b19974a671d"
+        }
+      ]
+    }
+  ],
+  "agent": {
+    "baseCommit": "bfd292d570aa6a20b5b686d034ea3d20468571e0",
+    "checkedEntries": 13,
+    "addedEntries": 12,
+    "modifiedEntries": 1,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 83,
+    "rejectedModels": 13
+  },
+  "index": {
+    "sources": 162,
+    "entries": 10678,
+    "knowledge_documents": 206,
+    "retained_pdf_files": 15,
+    "link_only_pdf_sources": 109,
+    "entry_types": {
+      "安全操作": 950,
+      "操作/维护知识": 4355,
+      "维护/故障知识": 4625,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52
+    },
+    "errors": 0,
+    "warnings": 32,
+    "info": 3001,
+    "findings": 3033,
+    "affected_entries": 2913,
+    "by_rule": {
+      "status.unspecified": 2881,
+      "source.external": 107,
+      "source.level": 13,
+      "body.length": 32
+    },
+    "by_category": {
+      "verification": 2881,
+      "source": 120,
+      "body_format": 32
+    },
+    "role_schema": {
+      "entries_with_roles": 3611,
+      "entries_with_risk_level": 0,
+      "roles": {
+        "symptom": 2943,
+        "cause": 2946,
+        "check": 1240,
+        "action": 3580,
+        "retest": 0
+      },
+      "role_basis": {
+        "原文标记": 3611
+      },
+      "risk_levels": {},
+      "note": "未标注表示尚未整理，不表示无该角色或低风险"
+    }
+  },
+  "full_test": {
+    "tests": 1227,
+    "passing": 1202,
+    "failed": 0,
+    "skipped": 25
+  },
+  "independent_human_review": false
+}

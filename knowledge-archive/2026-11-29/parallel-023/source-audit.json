@@ -1,0 +1,328 @@
+{
+  "packet": "023",
+  "date": "2026-11-22",
+  "source_id": "SRC-YTO-1604-1804-TRANS2015",
+  "manual_title": "东方红-1604/1804拖拉机培训教程（传动系）",
+  "source_type": "中国一拖第三装配厂署名的传动系培训课件，第四部分含装配和使用调整工序。公开镜像提供PDF。",
+  "source_url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf",
+  "local_pdf": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/yanmar-expansion/yto-domestic/originals/yto-1604-1804-transmission.pdf",
+  "pdf_sha256": "280ae49626908a8c596119ea38ee6bbafb63aafbec956146a2b06215880df575",
+  "pdf_bytes": 2735686,
+  "physical_page_count": 59,
+  "source_record": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave3-20261122/知识库/原始农机说明书/东方红/YTO-1604-1804-TRANS2015/来源记录.md",
+  "source_record_sha256": "f9e26fd12a19a62aca76c7f62f2070768c215aaf6070972daafbf7521a694964",
+  "version_basis": "PDF创建与修改元数据均为2015-04-14；原件未列发行版号，附件URL路径日期为2015-04-15。",
+  "remote_check": {
+    "http": 200,
+    "content_type": "application/pdf",
+    "bytes": 2735686,
+    "sha256": "280ae49626908a8c596119ea38ee6bbafb63aafbec956146a2b06215880df575",
+    "matches_local": true
+  },
+  "model_scope": [
+    "1604",
+    "1804"
+  ],
+  "scope": "中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。",
+  "primary_section": "第四部分 使用调整，三、中央传动和差速器的安装调整",
+  "primary_physical_pages": [
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "print_pagination": "上述幻灯片未印纸本页码。使用从封面起计的1基PDF物理页。",
+  "provenance_pages": [
+    {
+      "page": 1,
+      "printed": "无印刷页码",
+      "printed_page": null,
+      "anchors": [
+        "东方红-1604/1804拖拉机",
+        "培训教程(传动系）"
+      ],
+      "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=1",
+      "image": "evidence/yto-001.png",
+      "image_sha256": "6a3e4d9e31eccda5ddbbc2c203182da4d4db1d14e28147c81f99b4cc275ad12f"
+    },
+    {
+      "page": 2,
+      "printed": "无印刷页码",
+      "printed_page": null,
+      "anchors": [
+        "第三部分",
+        "使用调整"
+      ],
+      "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=2",
+      "image": "evidence/yto-002.png",
+      "image_sha256": "9f1c9de81061c1a2c3492e1a67849feb045a5192042434639abd4c7d9111457b"
+    },
+    {
+      "page": 3,
+      "printed": "无印刷页码",
+      "printed_page": null,
+      "anchors": [
+        "中国一拖第三装配厂"
+      ],
+      "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=3",
+      "image": "evidence/yto-003.png",
+      "image_sha256": "f6389d8923936ec49d3e05cb2d4599646a5d32a41ff8eb23db40189167f985df"
+    },
+    {
+      "page": 16,
+      "printed": "无印刷页码",
+      "printed_page": null,
+      "anchors": [
+        "东方红-1604",
+        "东方红-1804",
+        "4×4"
+      ],
+      "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=16",
+      "image": "evidence/yto-016.png",
+      "image_sha256": "c0e916dfb886c7374882abe5054b0722e6f957ef382f2bbe36ef549f09514e8e"
+    },
+    {
+      "page": 20,
+      "printed": "无印刷页码",
+      "printed_page": null,
+      "anchors": [
+        "螺旋锥齿轮副",
+        "四个行星直齿锥齿轮"
+      ],
+      "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=20",
+      "image": "evidence/yto-020.png",
+      "image_sha256": "8f74906f54cf731dc119665f7afdd260206cb52de6c7cef0eb3788daeba20d4e"
+    },
+    {
+      "page": 21,
+      "printed": "无印刷页码",
+      "printed_page": null,
+      "anchors": [
+        "前差速器",
+        "闭式",
+        "两个行星直齿锥齿轮"
+      ],
+      "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=21",
+      "image": "evidence/yto-021.png",
+      "image_sha256": "34ad8a5037ba7a4a3ce7e7ad91ecb02e8fff2f2050088cbb76850976872525d4"
+    },
+    {
+      "page": 42,
+      "printed": "无印刷页码",
+      "printed_page": null,
+      "anchors": [
+        "15-差速器左轴承座",
+        "26-差速器右轴承座"
+      ],
+      "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=42",
+      "image": "evidence/yto-042.png",
+      "image_sha256": "c9fb48c3a664e291aec8e8576231b5c143a4afe9697060b84b9227633ef7d7a7"
+    }
+  ],
+  "source_identity_notes": "第1页可见封面题名，第2页为目录，第3页面眉与正文可直接目视核对厂名。第16页列两种完整型号及4×4，第20、21页分别列后、前差速器规格。第42页图上14、15、22、26对应调整垫片、左座、大锥齿轮、右座。",
+  "decision_totals": {
+    "new": 2,
+    "enrich": 3,
+    "net_proposed_additions": 2,
+    "already_covered_points_recounted": 0
+  },
+  "comparison": {
+    "worktree": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave3-20261122",
+    "head": "b5d413302496e35679dab5f8e91e42c2463d33d9",
+    "entries_sha256": "cb36dfbb1d70ba2c5795fa15c866c5909158b507e1f514aa9a738984250ee8c3",
+    "hierarchy_sha256": "41236d554b8aa45a5105888c272b3bea119a67c86da31a5201c99bc1c0b76257",
+    "sources_sha256": "2d9183b67675dd1ecde67a5993f04aee283247a8f363f276518a61a4dcc7a814",
+    "source_ids_exact_model": [
+      "SRC-YTO-1604-1804-HYD2015",
+      "SRC-YTO-1604-1804-TRANS2015",
+      "SRC-YTO-1804-IMPLEMENT2015"
+    ],
+    "exact_model_card_sections": 21,
+    "same_source_card_sections": 10,
+    "existing_source_ids": [
+      "KB-YTO-1604-1804-TRANS2015-001",
+      "KB-YTO-1604-1804-TRANS2015-002",
+      "KB-YTO-1604-1804-TRANS2015-003",
+      "KB-YTO-1604-1804-TRANS2015-004",
+      "KB-YTO-1604-1804-TRANS2015-005",
+      "KB-YTO-1604-1804-TRANS2015-006",
+      "KB-YTO-1604-1804-TRANS2015-007",
+      "KB-YTO-1604-1804-TRANS2015-008",
+      "KB-YTO-1604-1804-TRANS2015-009",
+      "KB-YTO-1604-1804-TRANS2015-010"
+    ],
+    "exact_model_section_hashes": {
+      "KB-YTO-1604-1804-HYD2015-001": "ee17815bbfef2f508720b49bf75eb4b36223d218396373238a4b42bf5cc0beb7",
+      "KB-YTO-1604-1804-HYD2015-002": "60bcc8efb118a1d2910390ac0606c7570288bfe1e0083f38a32959646e5db473",
+      "KB-YTO-1604-1804-HYD2015-003": "e53e2915713f531a72a652a874187ef1716feae389aa6608548c8cb64e6e74f2",
+      "KB-YTO-1604-1804-HYD2015-004": "7cdff44756d4b952364a48ffb0fe77da4605c4cf46cde0e7ad1eee5b773769f5",
+      "KB-YTO-1604-1804-HYD2015-005": "e06a8bc1c22540eab86532f9a118f195342c765004f2e89876e28280bb27e84c",
+      "KB-YTO-1604-1804-HYD2015-006": "eda7edddd298ced02c7ee50c14aa5a3fbac0f87a0017a8510eda8c7220fdd919",
+      "KB-YTO-1604-1804-HYD2015-007": "b859996b73d75963b69e34296f5b6030a0ee19ef183fc7c431248b1f51e08639",
+      "KB-YTO-1604-1804-HYD2015-008": "b349b6072afd0c4c08ec16939ce0abbfcf0786f8a8a27521cda6a3d7f3aca291",
+      "KB-YTO-1604-1804-TRANS2015-001": "a4102aa0ec854cfe193f3a6dd6ad2cccafcd2906537703b132cb0b2a2f338989",
+      "KB-YTO-1604-1804-TRANS2015-002": "40a17de669722e75c369e9be14babe49b24296a305b906c26b037b6d3219d595",
+      "KB-YTO-1604-1804-TRANS2015-003": "a0f1d8fd805c9ede849097b5ed684e5a7a8303b507ede481332f3120b472958d",
+      "KB-YTO-1604-1804-TRANS2015-004": "fc47b1d65c1d0042354557824ce52afdd545fb395e4f1f4baf3a5194bde699d0",
+      "KB-YTO-1604-1804-TRANS2015-005": "aa6f14997853f5e4b2d4594a37c5348c00b9cab982de5936f01e03f8fbf501b2",
+      "KB-YTO-1604-1804-TRANS2015-006": "af88cb235bf90886bac9397130f94466c47c2fb211b59f47f6869a323af4d25a",
+      "KB-YTO-1604-1804-TRANS2015-007": "4da7841941ba633c5ccdfddfc7ccada2cb93ac944d46940f505ac9a53d048a91",
+      "KB-YTO-1604-1804-TRANS2015-008": "c329a4df235f9fd591035778459a835022e6a2faeaac5065dfeacd4a774fec6c",
+      "KB-YTO-1604-1804-TRANS2015-009": "603430146bf405de7ea00da51337b48586461d33ccf57956cdbf54b088674137",
+      "KB-YTO-1604-1804-TRANS2015-010": "0fb3bd98c8d6e2c404591936c75cdd2c447f8fb9e5178d60cca714b72b049f3c",
+      "KB-YTO-1804-IMPLEMENT2015-001": "260b5c5b12a763148a180a00b654f170a269826e9c987e62e7e8c28b14d3b3c8",
+      "KB-YTO-1804-IMPLEMENT2015-002": "505fa6056bf6aa6608c7369bc80a83299eb0bcabec462cf1ac21c4cbf8636c11",
+      "KB-YTO-1604-1804-HYD2015-009": "4fd3be6c1b77dab241f1c57eec446254066480bab9c31242466495acbb66194f"
+    }
+  },
+  "verified_section_coverage": [
+    {
+      "physical_page": 53,
+      "point": "按壳体H1及齿上C修正H2求H3和安装距垫片S。",
+      "ids": [
+        "KB-YTO-1604-1804-TRANS2015-007"
+      ]
+    },
+    {
+      "physical_page": 54,
+      "point": "量P前装入图示轴、垫片S、前后锥轴承、两隔套、齿轮、垫圈、螺母；拧紧后测P，并按Sp=P+0.1初选。",
+      "ids": [
+        "KB-YTO-1604-1804-TRANS2015-008"
+      ]
+    },
+    {
+      "physical_page": 55,
+      "point": "小锥轴终装按490 N·m拧紧螺母，再验回转力矩1.5～2.5 N·m或隔套拉力41～69 N；超界返拆重选，合格后薄边锁入轴槽。沿用已有008，不单列新增。",
+      "ids": [
+        "KB-YTO-1604-1804-TRANS2015-008"
+      ]
+    },
+    {
+      "physical_page": 55,
+      "point": "左座试装四颗螺钉98 N·m，无垫片；右座另有三颗已润滑螺钉、无垫片、交错收紧时转动大齿轮的工况。",
+      "ids": [
+        "KB-YTO-1604-1804-TRANS2015-011",
+        "KB-YTO-1604-1804-TRANS2015-012"
+      ]
+    },
+    {
+      "physical_page": 56,
+      "point": "右座两凹口以深度规测法兰端面至壳体孔座表面的D3，取平均，以D3−D1+0.05算左右总垫片S；原页将0.05解释为对螺钉预紧影响的修正，未单列单位。",
+      "ids": [
+        "KB-YTO-1604-1804-TRANS2015-007",
+        "KB-YTO-1604-1804-TRANS2015-009"
+      ]
+    },
+    {
+      "physical_page": 56,
+      "point": "三点千分表测齿侧隙G，0.25～0.33 mm为法向侧隙区间，0.29 mm是公式参照。直接配片的未决条件见下。",
+      "ids": [
+        "KB-YTO-1604-1804-TRANS2015-009"
+      ]
+    },
+    {
+      "physical_page": 57,
+      "point": "将已确认的左、右调整垫片装回对应轴承座，回检锥齿轮副转动力矩与法向侧隙；第57页没有另列最终回转力矩数值。",
+      "ids": [
+        "KB-YTO-1604-1804-TRANS2015-009",
+        "KB-YTO-1604-1804-TRANS2015-012"
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "pages": [
+        55
+      ],
+      "fact": "右座试装以[(1.0～1.5)+Rp] N·m衡量锥齿轮副回转；全书可检索正文中Rp仅见此处。",
+      "limit": "未见Rp定义、取值或实测方法，不能把1.0～1.5 N·m或单轴1.5～2.5 N·m作为总成固定目标。"
+    },
+    {
+      "pages": [
+        55
+      ],
+      "fact": "右座三颗螺钉的布置描述使用90°。",
+      "limit": "原文未指明全部孔位，亦未给螺钉追加转角或固定紧固扭矩。"
+    },
+    {
+      "pages": [
+        56,
+        57
+      ],
+      "fact": "课件按Z=(G−0.29)×1.4换算，右座Sd=S−Z、左座Ss=Z。",
+      "limit": "G低于0.29 mm时，左侧字面结果为负。原文没有交代此时基准或移片方向；不提供可执行配片数值，不按绝对值替换。"
+    },
+    {
+      "pages": [
+        54,
+        56
+      ],
+      "fact": "Sp中的0.1和两座垫片总厚度式中的0.05分别是不同修正量。",
+      "limit": "两页均未给这些常数另列单位，不能把它们当成其他总成公差。"
+    }
+  ],
+  "followup_sections": [
+    {
+      "physical_pages": "58–59",
+      "topic": "动力输出切换与电液差速锁的操纵条件。优先核第59页单侧后轮严重滑转时的结合、驶离后的分离。第58页动力输出压力与HYD2015-002已有交叉。",
+      "compare": [
+        "KB-YTO-1604-1804-TRANS2015-010",
+        "KB-YTO-1604-1804-HYD2015-002",
+        "KB-YTO-1604-1804-HYD2015-003"
+      ]
+    },
+    {
+      "physical_pages": "47–52",
+      "topic": "前后轮距与离合器使用调整。重点核第52页总泵推杆接触活塞后的退回牙数与锁紧次序；再核第49、50页轮辋实装位置、图表尺寸及单位。",
+      "compare": [
+        "KB-YTO-1604-1804-TRANS2015-003",
+        "KB-YTO-1604-1804-TRANS2015-004",
+        "KB-YTO-1604-1804-TRANS2015-005",
+        "KB-YTO-1604-1804-TRANS2015-006"
+      ]
+    },
+    {
+      "physical_pages": "41–46",
+      "topic": "中央传动/差速器、制动器、分动箱及驱动轴。第42页本轮只做零件旁证；优先核第43–44页两种制动操纵及图注“与1204不同”，第45–46页区分机械/选装电液总成。",
+      "compare": [
+        "KB-YTO-1604-1804-TRANS2015-001"
+      ]
+    },
+    {
+      "physical_pages": "28–34",
+      "topic": "离合器及其助力操纵、末端传动与动力输出剖视图。先核第29–31页助力器排气点和操纵原理；完整排气工序已有液压分册，勿凭图另造步骤。",
+      "compare": [
+        "KB-YTO-1604-1804-TRANS2015-005",
+        "KB-YTO-1604-1804-TRANS2015-006",
+        "KB-YTO-1604-1804-HYD2015-006"
+      ]
+    },
+    {
+      "physical_pages": "35–40",
+      "topic": "前传动箱剖视、选换挡实物照和三四挡同步器。定位阶段目视浏览，无明确同步器磨损限值；需逐图核图号、零件对照，条件齐备才提取。",
+      "compare": [
+        "KB-YTO-1604-1804-TRANS2015-002"
+      ]
+    },
+    {
+      "physical_pages": "16–23",
+      "topic": "留意第18–19页理论速度表的1604/1804及正常12F+4R/选装16F+16R列别、挡段与方向，第20–23页按部位复核配置与配套规格。16、20、21仅用于本次型号和总成旁证。",
+      "compare": [
+        "KB-YTO-1604-1804-TRANS2015-001",
+        "KB-YTO-1604-1804-TRANS2015-002",
+        "KB-YTO-1604-1804-TRANS2015-003",
+        "KB-YTO-1604-1804-TRANS2015-010"
+      ]
+    },
+    {
+      "physical_pages": "1–15、24–27",
+      "topic": "封面、目录、产品介绍与通用传动原理。第1–3页身份已核；第8–14页可佐证配置，按实机核对选装，产品叙述不单独算维修步骤。",
+      "compare": [
+        "KB-YTO-1604-1804-TRANS2015-001",
+        "KB-YTO-1604-1804-TRANS2015-002"
+      ]
+    }
+  ],
+  "review_limit": "连续逐页技术复核范围是53–57。其余列出的页段是后续选题，既有引证与本次旁证单列。实际问答的运行范围见checks.json。"
+}

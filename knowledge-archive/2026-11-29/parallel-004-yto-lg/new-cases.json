@@ -1,0 +1,165 @@
+[
+  {
+    "id": "KB-YTO-LG17-F01",
+    "question": "主离合器打滑，压盘和碟形弹簧从哪里查？",
+    "refs": [
+      "7-1.1",
+      "7-2.1"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F02",
+    "question": "主离合器分离不彻底，气助力挂挡有响声时气压至少多少？",
+    "refs": [
+      "7-1.2",
+      "7-2.2"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F03",
+    "question": "主副离合器都分不开，分离爪和碟形弹簧怎么看？",
+    "refs": [
+      "7-1.4"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F04",
+    "question": "副离合器分离不开，操纵软轴、外操纵杆该怎么查？",
+    "refs": [
+      "7-1.5"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F05",
+    "question": "湿式动力输出离合器打滑，油压、活塞或密封圈怎么区分？",
+    "refs": [
+      "7-3.1"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F06",
+    "question": "变速箱自动脱挡，锁定销弹簧和拨叉轴定位槽怎么查？",
+    "refs": [
+      "7-4.2"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F07",
+    "question": "换挡乱挡，拨头、拨槽和互锁销哪里会磨损？",
+    "refs": [
+      "7-4.3"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F08",
+    "question": "刹车不灵，除了制动摩擦片还要查踏板和摇臂哪里？",
+    "refs": [
+      "7-6.1"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F09",
+    "question": "前轮摆动，前桥摆轴衬套、轮圈和前束怎么排查？",
+    "refs": [
+      "7-7.1"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F10",
+    "question": "液压转向漏油，转向器后盖、轴径和接头胶圈如何区别？",
+    "refs": [
+      "7-8.1"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F11",
+    "question": "方向盘转向沉重，恒流齿轮泵、钢球单向阀和安全阀如何检查？",
+    "refs": [
+      "7-8.2"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F12",
+    "question": "前照灯远近光都不亮，先看什么开关和保险丝？",
+    "refs": [
+      "7-14.1"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F13",
+    "question": "踩刹车后制动灯不亮，灯泡还是制动灯开关坏了？",
+    "refs": [
+      "7-14.2"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F14",
+    "question": "转向灯不亮或不闪烁，怎么判断闪光器和转向灯开关？",
+    "refs": [
+      "7-14.3"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F15",
+    "question": "电喇叭不响或声音变差，调音螺钉和开关触点怎么查？",
+    "refs": [
+      "7-14.4"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-F16",
+    "question": "后工作灯不亮，工作灯开关和线路怎么排查？",
+    "refs": [
+      "7-14.5"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-M01",
+    "question": "右侧车梯后高压滤油器首次多久保养，之后每隔几个小时换滤芯？",
+    "refs": [
+      "A2"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-M02",
+    "question": "前驱动桥中央和末端传动首次100小时、500小时换油与油位检查怎么对应？",
+    "refs": [
+      "T16-17",
+      "T24-25",
+      "T28-29",
+      "T36-37",
+      "P67-13",
+      "P68-FR",
+      "P58-6"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  },
+  {
+    "id": "KB-YTO-LG17-M03",
+    "question": "水泵轴每班打黄油吗，分动箱中间轴和驱动轮轴承多少小时加脂？",
+    "refs": [
+      "T6",
+      "T11",
+      "T15",
+      "T39"
+    ],
+    "source": "SRC-YTO-LG-201701-OM-CN"
+  }
+]

@@ -1,0 +1,2532 @@
+[
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table 3-8 Clutch failures and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "1. Clutch is slippy",
+    "cell_rectangles": [
+      [
+        51.16,
+        135.84,
+        169.03,
+        227.4
+      ],
+      [
+        169.03,
+        135.84,
+        388.06,
+        227.4
+      ],
+      [
+        388.06,
+        135.84,
+        544.04,
+        227.4
+      ]
+    ],
+    "cell_sha256": [
+      "70c37b6a7223bf5334d27357a11e24c39ac083b7fc786a50f913c736e55af626",
+      "6247604e8b1119cbbb7fdef1c104edcb971fee86c3c54c81d9f5651e814db341",
+      "67d80357124a23f0e4b8158bb45761db172f1b636331c80b69ea51c5d8ae2785"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 5,
+    "numbered_actions": 5,
+    "review_flags": [],
+    "cells": [
+      "1. Clutch is slippy",
+      "1) Friction lining is contaminated with oil 2) Friction lining wear is excessive, causing the appearance of rivet head. 3) Diaphragm spring pressure is dropped. 4) Driven disc is warping. 5) Pedal free travel is disappearing.",
+      "1) Clean it with gasoline. 2) Replace it 3) Replace it 4) Repair of replace it 5) Adjust to specification"
+    ]
+  },
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table 3-8 Clutch failures and troubleshooting",
+    "table": 1,
+    "row": 3,
+    "symptom": "2. Clutch could not completely be released. Engaging gives noise.",
+    "cell_rectangles": [
+      [
+        51.16,
+        227.4,
+        169.03,
+        303.72
+      ],
+      [
+        169.03,
+        227.4,
+        388.06,
+        303.72
+      ],
+      [
+        388.06,
+        227.4,
+        544.04,
+        303.72
+      ]
+    ],
+    "cell_sha256": [
+      "30c95da4f55e87eefbf0b87b1dca9bd5495db4ab6f0091c36299e64f8ecdd3ef",
+      "dbe6f6941729821d62885dc3572163d2b70cd486d58300ff53d38de26da62db3",
+      "2b08e4b40f2cace71d16e8e48577d2652f10efeb368de6d6feb8e9871fd48325"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 4,
+    "numbered_actions": 4,
+    "review_flags": [],
+    "cells": [
+      "2. Clutch could not completely be released. Engaging gives noise.",
+      "1) Pedal free travel is excessive large. 2) Driven disc is excessive warping. 3) Driven disc spline is too tight. 4) The three release lever heads are not at the same level.",
+      "1) Adjust to specification 2) Replace it 3) Smooth spline. 4) Adjust to specification"
+    ]
+  },
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table 3-8 Clutch failures and troubleshooting",
+    "table": 1,
+    "row": 4,
+    "symptom": "3. Clutch is joggling",
+    "cell_rectangles": [
+      [
+        51.16,
+        303.72,
+        169.03,
+        364.92
+      ],
+      [
+        169.03,
+        303.72,
+        388.06,
+        364.92
+      ],
+      [
+        388.06,
+        303.72,
+        544.04,
+        364.92
+      ]
+    ],
+    "cell_sha256": [
+      "e387371695a283f5d74f61d96daa8e2d696500e70d33818e3846f7d275b5fc2a",
+      "d6f785e69c67d9e58772e69483d6317637180761b71a5f0554111de769815d91",
+      "a6eb0054e8b06cb2a17ea0397630786599e496fd86dd939284e3e43c00e8e56a"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "3. Clutch is joggling",
+      "1) Friction lining is broken. 2) Driven disc is warping. 3) The three release lever heads are not at the same level.",
+      "1) Replace it 2) Replace it 3) Adjust to specification"
+    ]
+  },
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table 3-8 Clutch failures and troubleshooting",
+    "table": 1,
+    "row": 5,
+    "symptom": "4. When releasing main clutch, PTO shaft stops rotating.",
+    "cell_rectangles": [
+      [
+        51.16,
+        364.92,
+        169.03,
+        407.88
+      ],
+      [
+        169.03,
+        364.92,
+        388.06,
+        407.88
+      ],
+      [
+        388.06,
+        364.92,
+        544.04,
+        407.88
+      ]
+    ],
+    "cell_sha256": [
+      "87d839516cf324c65baef9864782cefe734488a9d63606efd3a6cf3677eb5451",
+      "d1d57880fef9abd3295790b65d3a7f76bf176ae85a7cabfc230be6bea8b33752",
+      "69720e1110a6fd9968b89cbfafa921d7c96370d0649b665533c0aea056c03cd8"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 0,
+    "numbered_actions": 0,
+    "review_flags": [],
+    "cells": [
+      "4. When releasing main clutch, PTO shaft stops rotating.",
+      "The clearance between the release screw head of main pressure plate and lug of auxiliary pressure plate is too narrow.",
+      "Adjust to specification"
+    ]
+  },
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table 3-8 Clutch failures and troubleshooting",
+    "table": 1,
+    "row": 6,
+    "symptom": "5. When flooring clutch pedal, PTO shaft could not stop rotating.",
+    "cell_rectangles": [
+      [
+        51.16,
+        407.88,
+        169.03,
+        478.44
+      ],
+      [
+        169.03,
+        407.88,
+        388.06,
+        478.44
+      ],
+      [
+        388.06,
+        407.88,
+        544.04,
+        478.44
+      ]
+    ],
+    "cell_sha256": [
+      "ad1df40024b9b43f85c903da53bd0f644feb62927f05da1a1ed263c8afe0ff61",
+      "d6f7e4cd11ea9e1e78fafcf535ad15928904bb9bd827a95e0ec949b396d9a204",
+      "91d8243cae14d3fffbb994a0cca890ecf95c93a1651bb3522bcd01276fae373d"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "5. When flooring clutch pedal, PTO shaft could not stop rotating.",
+      "1) The clearance between the release screw head of main pressure plate and lug of auxiliary pressure plate is too wide. 2) The three lug grooves used for installing auxiliary pressure plate is too shallow.",
+      "1) Adjust to specification 2) Properly increase number of adjusting shim."
+    ]
+  },
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table3-9 Gearbox fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1. Auto disengaging",
+    "cell_rectangles": [
+      [
+        51.16,
+        545.88,
+        169.03,
+        658.44
+      ],
+      [
+        169.03,
+        545.88,
+        388.06,
+        658.44
+      ],
+      [
+        388.06,
+        545.88,
+        544.04,
+        658.44
+      ]
+    ],
+    "cell_sha256": [
+      "4d46d07c21ed45c83fa0786cfd62dfbbe082d3f93e029647ce13612dde9ea011",
+      "db17e25b3650911baae9e4828a666ed8d8f038077155955b22c44c9d2879ef1a",
+      "e7714889543981365fd9cfa9c06843d498de781755298c5cf492f85984439754"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 4,
+    "numbered_actions": 4,
+    "review_flags": [],
+    "cells": [
+      "1. Auto disengaging",
+      "1) Pressure of shift shaft self-locking spring is not sufficient. 2) Spline hole is of conical degree, developing axial force and excessive clearance. 3) After engaging, the driving and driven gears could not completely engage. 4) Tooth direction is not correct or gear surface wear is not evenly",
+      "1) Replace spring 2) Replace gear 3) Check the gear travel and gear position 4) Replace gear"
+    ]
+  },
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table3-9 Gearbox fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2. Disorderly engagement",
+    "cell_rectangles": [
+      [
+        51.16,
+        658.44,
+        169.03,
+        689.28
+      ],
+      [
+        169.03,
+        658.44,
+        388.06,
+        689.28
+      ],
+      [
+        388.06,
+        658.44,
+        544.04,
+        689.28
+      ]
+    ],
+    "cell_sha256": [
+      "c26dff1c5822ed8e79d8267affa3fe395d9a0b422001a052b0ca181af483362c",
+      "98e1af7ce3c42ee55d7d5f743ab88ec967a238a67fb838e07f93dbfa65f52e66",
+      "b4ac4bd9c94b8bad9d0f5c808747b8c1e201c5c432b18588ce8015838067a37c"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 0,
+    "numbered_actions": 0,
+    "review_flags": [],
+    "cells": [
+      "2. Disorderly engagement",
+      "Limit plate of shift shaft travel is broken.",
+      "Exchange them"
+    ]
+  },
+  {
+    "physical": 62,
+    "printed": "53",
+    "caption": "Table3-9 Gearbox fault and troubleshooting",
+    "table": 2,
+    "row": 4,
+    "symptom": "3. Engaging is difficult, or gear engagement failure",
+    "cell_rectangles": [
+      [
+        51.16,
+        689.28,
+        169.03,
+        750.84
+      ],
+      [
+        169.03,
+        689.28,
+        388.06,
+        750.84
+      ],
+      [
+        388.06,
+        689.28,
+        544.04,
+        750.84
+      ]
+    ],
+    "cell_sha256": [
+      "b3e344e08cafed903190f33dfc56f544381e877a9e895600704a2c8e71f78031",
+      "40ee7251a675acd2d7b0cf5a2de984cf5b09097252d38310b2b2f5b25fc93400",
+      "12dffbb7ecf4ac26609d680d4d5a8153150f749175263e3bc5caa5e3c57a017e"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "3. Engaging is difficult, or gear engagement failure",
+      "1) Main clutch releasing is not thorough. 2) Fillet of gear end is wear or damaged 3) Engaging between the slipper gear and spline shaft is too tight.",
+      "1) Adjust it 2) Replace gear 3) Use oilstone to make the engaging is mild."
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-9 Gearbox fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "4. Gearbox gives abnormal sound",
+    "cell_rectangles": [
+      [
+        51.14,
+        76.2,
+        168.78,
+        125.28
+      ],
+      [
+        168.78,
+        76.2,
+        390.52,
+        125.28
+      ],
+      [
+        390.52,
+        76.2,
+        544.06,
+        125.28
+      ]
+    ],
+    "cell_sha256": [
+      "7525003cc80a8808b5fc91fe02c5cd6f4764fe37f78b874553b40d8db116d254",
+      "028adc6a980ad67c457fec1cd7d7f27e8b736cf3f4420bd08b46d8bca4a1c54e",
+      "1942e27487fd7bce28d4cbddc17f997efc3680a4119dd2474aac91a4616dba15"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "4. Gearbox gives abnormal sound",
+      "1) Lubricant is insufficient. 2) Bearing and gear wear is severe. 3) There is rug or hard point on gear surface.",
+      "1) Fill to specified oil level. 2) Replace gear and bearing 3) Clean it with oilstone."
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-9 Gearbox fault and troubleshooting",
+    "table": 1,
+    "row": 3,
+    "symptom": "5. The oil enters gearbox block and clutch chamber.",
+    "cell_rectangles": [
+      [
+        51.14,
+        125.28,
+        168.78,
+        171.36
+      ],
+      [
+        168.78,
+        125.28,
+        390.52,
+        171.36
+      ],
+      [
+        390.52,
+        125.28,
+        544.06,
+        171.36
+      ]
+    ],
+    "cell_sha256": [
+      "758899188f76455a27a78aa7e0d373c59df757b9313f2c0b199e2732fe9adf2d",
+      "d7bde6c50e85cd1d7a57a7316ae7dfafe621be2d04de309836bedfea1dde1152",
+      "04eb8763f6cf5b7f990f79c6a7392955cd873b32e4da4f2640696ad1c6021903"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "5. The oil enters gearbox block and clutch chamber.",
+      "1) Oil seal of engine crankshaft is failure. 2) The oil seals of 1st bearing block and 1st shaft in gearbox are failure.",
+      "1) Replace it 2) Replace it"
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-9 Gearbox fault and troubleshooting",
+    "table": 1,
+    "row": 4,
+    "symptom": "6. The oil emerges from the gear lever.",
+    "cell_rectangles": [
+      [
+        51.14,
+        171.36,
+        168.78,
+        202.56
+      ],
+      [
+        168.78,
+        171.36,
+        390.52,
+        202.56
+      ],
+      [
+        390.52,
+        171.36,
+        544.06,
+        202.56
+      ]
+    ],
+    "cell_sha256": [
+      "7d919024309e1d1a6f404ebdf270a40a0b6558ef59e1ae1095a1daca3be6083a",
+      "e3668e33a743a020cd304c4da77c477442b2f06bc27af1d3d80e0db2a06005cc",
+      "4184d95c0f8e076981b9af1e21e1828b54ff701bd4aaba48f1290fe92173c59e"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 0,
+    "numbered_actions": 0,
+    "review_flags": [],
+    "cells": [
+      "6. The oil emerges from the gear lever.",
+      "The vent of rear axle or gearbox cover is clogged by dust.",
+      "Clean filter element"
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-10 Rear axle fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1. Main drive gives abnormal sound",
+    "cell_rectangles": [
+      [
+        51.14,
+        270.0,
+        168.78,
+        340.2
+      ],
+      [
+        168.78,
+        270.0,
+        390.52,
+        340.2
+      ],
+      [
+        390.52,
+        270.0,
+        544.06,
+        340.2
+      ]
+    ],
+    "cell_sha256": [
+      "825c51346c90c2b370565bddfc84fd87b26d369f6d1617a2f4c8f1fad06fd14d",
+      "086866d85ae9e06775cd4580bd9db09a2c6240ceccbc6d144bd755d773d0e9f0",
+      "6725f6fe111457726a2f043eff55196ce6929f7be0cb7df2b4a05d8d825120ed"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "1. Main drive gives abnormal sound",
+      "1) Main drive gear engagement is abnormal. 2) Clearance between the driving spiral bevel gear and differential is too narrow.",
+      "1) Adjust the gear pair engagement mark and backlash. 2) Adjust clearance"
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-10 Rear axle fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2. Rear axle housing is over hot.",
+    "cell_rectangles": [
+      [
+        51.14,
+        340.2,
+        168.78,
+        374.16
+      ],
+      [
+        168.78,
+        340.2,
+        390.52,
+        374.16
+      ],
+      [
+        390.52,
+        340.2,
+        544.06,
+        374.16
+      ]
+    ],
+    "cell_sha256": [
+      "0d310e0248e094cc558b2a0a3730672c21bdc9bbbbd725d2629e8158e549c536",
+      "6f14611dbabcc6af4539c64ad1a4bab198b4530112bcd45be193bc527a3099ee",
+      "b32051831ae992b0f4fddf7dafa54106fca1df30416b3ddc1307b02c88b04ac5"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2. Rear axle housing is over hot.",
+      "1) Oil level is too low. 2) Clearance of bearing or gear is too narrow.",
+      "1) Fill to specified oil level. 2) Adjust to specification"
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-10 Rear axle fault and troubleshooting",
+    "table": 2,
+    "row": 4,
+    "symptom": "3 Differential lock handle could not return.",
+    "cell_rectangles": [
+      [
+        51.14,
+        374.16,
+        168.78,
+        420.6
+      ],
+      [
+        168.78,
+        374.16,
+        390.52,
+        420.6
+      ],
+      [
+        390.52,
+        374.16,
+        544.06,
+        420.6
+      ]
+    ],
+    "cell_sha256": [
+      "5bc8ab79174550fd665a15a8837a8d0300c3c7725f1f4e5954bd3b99b6e05270",
+      "14ea620c8c057f7fc6d50d51952457ef06f614566f98be1cc3d29b6e75bffcd1",
+      "ec7f7f7c1779e784ef4023a6ffc967dd654d69dc76e7278c0b6aa2b03f57faa9"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "3 Differential lock handle could not return.",
+      "1) Differential lock return spring is failure. 2) Differential lock push rod is locked.",
+      "1) Replace it 2) Dismantle and clean it, and get rid of rug."
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-11 Brake fault and troubleshooting",
+    "table": 3,
+    "row": 2,
+    "symptom": "1. Loss of braking",
+    "cell_rectangles": [
+      [
+        51.14,
+        488.04,
+        184.44,
+        549.24
+      ],
+      [
+        184.44,
+        488.04,
+        390.52,
+        549.24
+      ],
+      [
+        390.52,
+        488.04,
+        544.06,
+        549.24
+      ]
+    ],
+    "cell_sha256": [
+      "7e589d0907f4afb4ccbfea85ec5ecace19e633fb0ccf1136d7895b13c92e0ab6",
+      "3530e5b70ffd3299e6aba02278d95ee7baa55176df8c86d3c32a463e7f747c23",
+      "7b86f8473ce8199bbdf5cdb825e256b78a8717d4d408b441ccb9dd22937aa868"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "1. Loss of braking",
+      "1) Friction lining is stuck with oil 2) Brake friction lining wear is too large. 3) Brake pedal free travel is excessive large.",
+      "1) Check and replace the brake oil seal. 2) Replace it 3) Adjust to specification"
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-11 Brake fault and troubleshooting",
+    "table": 3,
+    "row": 3,
+    "symptom": "2. When braking, the tractor defects to one side.",
+    "cell_rectangles": [
+      [
+        51.14,
+        549.24,
+        184.44,
+        595.2
+      ],
+      [
+        184.44,
+        549.24,
+        390.52,
+        595.2
+      ],
+      [
+        390.52,
+        549.24,
+        544.06,
+        595.2
+      ]
+    ],
+    "cell_sha256": [
+      "0665627a020adef5e70ae84e7bb7a03d57cef818de2660b13ed5daeec822d7a6",
+      "72b37fcc5f19cc7826de330b0380f45f0f3168f8b86b73deee3295c36e53c133",
+      "33f0429f116bd6e2f832393e7552fe6d0088b7d4b9072b285634b192141a5b84"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2. When braking, the tractor defects to one side.",
+      "1) Left brake pedal is not same with and right one. 2) The oil enters into one side of brake.",
+      "1) Adjust to specification 2) Dismantle and clean it."
+    ]
+  },
+  {
+    "physical": 63,
+    "printed": "54",
+    "caption": "Table3-11 Brake fault and troubleshooting",
+    "table": 3,
+    "row": 4,
+    "symptom": "3. Clutch could not completely be released. Brake is hot.",
+    "cell_rectangles": [
+      [
+        51.14,
+        595.2,
+        184.44,
+        696.12
+      ],
+      [
+        184.44,
+        595.2,
+        390.52,
+        696.12
+      ],
+      [
+        390.52,
+        595.2,
+        544.06,
+        696.12
+      ]
+    ],
+    "cell_sha256": [
+      "7399767d0aa84844fe6a6a1bf4331a3a2515c7495a0e5432f542a3e268fabced",
+      "95e06261fa492bf5e5ce814f7f8d4c5b1e24736fd0e42fefd6e40941641a7355",
+      "218f62dc7563f842488140ae606f5c3d20889618091b8ea2a160e4b82b438e8b"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 4,
+    "numbered_actions": 4,
+    "review_flags": [],
+    "cells": [
+      "3. Clutch could not completely be released. Brake is hot.",
+      "1) Brake pedal free travel is too short. 2) Brake pressure plate return spring is failure. 3) Brake friction lining clearance is too narrow. 4) Brake pedal could not return.",
+      "1) Adjust to specification 2) Replace it 3) Adjust to specification 4) Check return spring for failure."
+    ]
+  },
+  {
+    "physical": 64,
+    "printed": "55",
+    "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "1. Front wheel sways",
+    "cell_rectangles": [
+      [
+        51.16,
+        115.92,
+        181.68,
+        246.84
+      ],
+      [
+        181.68,
+        115.92,
+        382.68,
+        246.84
+      ],
+      [
+        382.68,
+        115.92,
+        544.04,
+        246.84
+      ]
+    ],
+    "cell_sha256": [
+      "5e8d241a95a147f916cc4968e3735cc91696d659fa59ed4be48f7eb0784affe8",
+      "11756210d758bd8036815b331db5e00e3b9ce673f1dcd20db77b86cd5b68f79b",
+      "27391545b70d2c104d7d668e7b5094370b1e5bfa632f88638b29af577091b38b"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 6,
+    "numbered_actions": 6,
+    "review_flags": [],
+    "cells": [
+      "1. Front wheel sways",
+      "1) Guide wheel stand bushing is wear. 2) Steering tie rod ball pin or ball head seat is wear. 3) Front axle bracket gasket is wear. 4) Toe-in adjustment could not follow the specification. 5) Front wheel rim is not aligned. 6) Air enters steering cylinder.",
+      "1) Replace it 2) Replace it 3) Adjust of replace it 4) Adjust to specification 5) Correct of replace it 6) Check the oil level of steering cylinder and exhaust."
+    ]
+  },
+  {
+    "physical": 64,
+    "printed": "55",
+    "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+    "table": 1,
+    "row": 3,
+    "symptom": "2. Front wheel is early wear",
+    "cell_rectangles": [
+      [
+        51.16,
+        246.84,
+        181.68,
+        292.8
+      ],
+      [
+        181.68,
+        246.84,
+        382.68,
+        292.8
+      ],
+      [
+        382.68,
+        246.84,
+        544.04,
+        292.8
+      ]
+    ],
+    "cell_sha256": [
+      "42ba2b1748e99c229da15c6e60fb899b50d519cebc5ccef910d760e0c428ef56",
+      "7d889c8ddbc548cc57a6c9b6456f59aa7cba605cc03e6ec19cd649ac1e6e07ba",
+      "7d28e701a6ecfdf23476712f1431054f0ea5f02638e0f0672b09b4f0fc11ae6e"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2. Front wheel is early wear",
+      "1) Toe-in adjustment could not follow the specification. 2) Front wheel pressure is insufficient.",
+      "1) Adjust to specification 2) Inflate to specification"
+    ]
+  },
+  {
+    "physical": 64,
+    "printed": "55",
+    "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+    "table": 1,
+    "row": 4,
+    "symptom": "3. Hydraulic steering leaks oil.",
+    "cell_rectangles": [
+      [
+        51.16,
+        292.8,
+        181.68,
+        417.48
+      ],
+      [
+        181.68,
+        292.8,
+        382.68,
+        417.48
+      ],
+      [
+        382.68,
+        292.8,
+        544.04,
+        417.48
+      ]
+    ],
+    "cell_sha256": [
+      "e8a3b4f2e12bda6c63b100fe65748ba8da7ad4aedfcef9464fd35fbd6cb1fff5",
+      "5f6f7e54979dd06a965bd64639f7e078abbfbd34c6b8250c5d90f0802277bb87",
+      "6a54d7221e41f211d4bc4bce08f6f0e4a10c05c9a22520b3470cb8f21bd91c86"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 4,
+    "numbered_actions": 4,
+    "review_flags": [],
+    "cells": [
+      "3. Hydraulic steering leaks oil.",
+      "1) The rubber washer of oil pipe connection or bolt is loose. 2) There may be damage from hydraulic steering gear valve body, spacer plate, stator and rubber washer of rear cover interface. 3) The rubber washer of shaft journal is damaged. 4) Bolt attaching steering gear is loose.",
+      "1) Replace rubber washer or tighten the bolts 2) Clean and replace rubber washer. 3) Replace rubber washer. 4) Tighten bolts"
+    ]
+  },
+  {
+    "physical": 64,
+    "printed": "55",
+    "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+    "table": 1,
+    "row": 5,
+    "symptom": "4. Hydraulic steering is heavy.",
+    "cell_rectangles": [
+      [
+        51.16,
+        417.48,
+        181.68,
+        684.72
+      ],
+      [
+        181.68,
+        417.48,
+        382.68,
+        684.72
+      ],
+      [
+        382.68,
+        417.48,
+        544.04,
+        684.72
+      ]
+    ],
+    "cell_sha256": [
+      "67acee3f1b94bb46123624307ea6e36a5366182b28e562a1026304d1118765c5",
+      "b3f719b0cc52187e60273f6512316806ec4f835d23f5cac482916d8fd627873b",
+      "af5cc7fae78751ca28e2dfc6bc124df1c7ad4788262586185514a316e68b15dc"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 7,
+    "numbered_actions": 7,
+    "review_flags": [],
+    "cells": [
+      "4. Hydraulic steering is heavy.",
+      "1) Gear pump oil supply is insufficient. There is leak inside of gear pump. The filter screen in steering oil reservoir is clogged. Slowly steering is light and quick steering is fast. 2) There is air in steering system. When rotating the steering wheel, the cylinder moves sometimes. 3) The oil level in steering oil reservoir is insufficient. 4) Relief valve spring elastic force weakens. The steel ball sealing is failure. Light-duty steering is light and heavy-duty steering is heavy. 5) Oil viscosity is too thick. 6) The ball check valve in valve body is failure. The steering wheel is heavy and powerless. 7) Steering system leaks oil, including inside and outside of cylinder.",
+      "1) Check gear pump for normal and clean filter screen. 2) Empty air in system and then check whether there is air in the oil suction pipe. 3) Add oil to specified level. 4) Clean relief valve and adjust spring pressure of relief valve 5) Use specified oil level. 6) Maintain, clean or replace it 7) Check and troubleshoot the oil leaking points."
+    ]
+  },
+  {
+    "physical": 65,
+    "printed": "56",
+    "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "5. Hydraulic steering is failure",
+    "cell_rectangles": [
+      [
+        51.14,
+        76.2,
+        181.68,
+        176.76
+      ],
+      [
+        181.68,
+        76.2,
+        382.68,
+        176.76
+      ],
+      [
+        382.68,
+        76.2,
+        544.06,
+        176.76
+      ]
+    ],
+    "cell_sha256": [
+      "1e8591ecfe7e755e558f954351280e2c9ff6a1070ef3e6ad5636a1cc19486400",
+      "5045527732956efcede3a9d8cea820edd30af69fd253389104a194acc82233bf",
+      "8a1081b72a6cbfb5ca978ffff94b6f60ab10082797a8de548c599b8708eba348"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 4,
+    "numbered_actions": 4,
+    "review_flags": [],
+    "cells": [
+      "5. Hydraulic steering is failure",
+      "1) The taper pin is broken or failure. 2) Opening of linkage shaft is broken or distortion. 3) Rotor and linkage shaft are reversely installed. 4) Steering cylinder piston or piston seal ring is damaged.",
+      "1) Replace the taper pin. 2) Replace the linkage shaft. 3) Reinstall it. 4) Replace piston or piston seal ring."
+    ]
+  },
+  {
+    "physical": 65,
+    "printed": "56",
+    "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+    "table": 1,
+    "row": 3,
+    "symptom": "6. If hydraulic steering, steering wheel could not return to neutral position",
+    "cell_rectangles": [
+      [
+        51.14,
+        176.76,
+        181.68,
+        352.8
+      ],
+      [
+        181.68,
+        176.76,
+        382.68,
+        352.8
+      ],
+      [
+        382.68,
+        176.76,
+        544.06,
+        352.8
+      ]
+    ],
+    "cell_sha256": [
+      "48a0f01e0f140f55de1cfa1f3b4665bf1a41518352db1dbba5ec9f2abc721490",
+      "922c2b4f5d460fc41bb0e6106933a8548de046fca49f06551c11ea0366a98caf",
+      "f25cb1797c8bb2217c971612ef8106d749b7f84ae99f0596a03c5a77de63144b"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 5,
+    "numbered_actions": 5,
+    "review_flags": [],
+    "cells": [
+      "6. If hydraulic steering, steering wheel could not return to neutral position",
+      "1) Spring leaf is broken. 2) Steering shaft and steering column sleeve are not concentric, with large rotating resistance. 3) Steering shaft peaks against the valve core. 4) The pressure reduction is large at neutral position or the steering gear does not unload (opt to deflection to one side) when the steering wheel stops rotating. 5) Steering shaft and valve core are not concentric.",
+      "1) Replace spring leaf. 2) Repair of replace it 3) Repair it 4) Repair of replace it 5) Adjust to specification"
+    ]
+  },
+  {
+    "physical": 65,
+    "printed": "56",
+    "caption": "Table3-12 Traveling and steering system Fault and troubleshooting",
+    "table": 1,
+    "row": 4,
+    "symptom": "7. Hydraulic steering is powerless.",
+    "cell_rectangles": [
+      [
+        51.14,
+        352.8,
+        181.68,
+        459.6
+      ],
+      [
+        181.68,
+        352.8,
+        382.68,
+        459.6
+      ],
+      [
+        382.68,
+        352.8,
+        544.06,
+        459.6
+      ]
+    ],
+    "cell_sha256": [
+      "aca4accb9a0259860b3709715b49e7359e8b10633378a8d7165e9df2127c1b2b",
+      "5a92c6d6dfd42de902ccb3c812e1434cc27fb12da2824e432a418ee8755acc36",
+      "a087371babd8110c20b5722ae896a94c557d1b447f357e3da0c4b27763df93a8"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "7. Hydraulic steering is powerless.",
+      "1) The clearance between rotor and stator is excessive wide. 2) The sealing of cylinder piston is poor. If power steering, the driver could not obviously feel that the piston is already at extreme position. When power- steering, steering wheel rotates but the cylinder does not.",
+      "1) Replace rotor and stator 2) Replace piston seal ring."
+    ]
+  },
+  {
+    "physical": 65,
+    "printed": "56",
+    "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1. It could rise with no load. While it could not rise or rise slowly in load state.",
+    "cell_rectangles": [
+      [
+        51.14,
+        527.04,
+        181.68,
+        582.0
+      ],
+      [
+        181.68,
+        527.04,
+        382.68,
+        582.0
+      ],
+      [
+        382.68,
+        527.04,
+        544.06,
+        582.0
+      ]
+    ],
+    "cell_sha256": [
+      "4cfacb6f70d20aec1f4a3341980c11a6887900d6c33743d934a171cc6d658430",
+      "d089fcd1f3ed50deb885254124ba978c004cb0bdea6ef997f658206bc4baaa4b",
+      "6b329a6a7e6e899d3716ede2983a295a1f7a2b39c467fcad201953f74ee54178"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "1. It could rise with no load. While it could not rise or rise slowly in load state.",
+      "1) Oil filter screen is clogged. 2) Cylinder leaking is severe. 3) Relief valve is leaking.",
+      "1) Clean the filter screen. 2) Replace piston seal ring. 3) Correct the pressure."
+    ]
+  },
+  {
+    "physical": 65,
+    "printed": "56",
+    "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2. Agricultural implement rises without limit.",
+    "cell_rectangles": [
+      [
+        51.14,
+        582.0,
+        181.68,
+        628.08
+      ],
+      [
+        181.68,
+        582.0,
+        382.68,
+        628.08
+      ],
+      [
+        382.68,
+        582.0,
+        544.06,
+        628.08
+      ]
+    ],
+    "cell_sha256": [
+      "26dfa51f2e52f6a26880e078a92a0f35f55f2a4fa166811b974bec6491e637ef",
+      "ed6c4e7d7f13a1653609936bc8d88210cf36ab9e24e6ef7cfc7cfefbee98e334",
+      "fc3d74045530a186b279e8ccc725a0780f6a87568e90420c9566d61ad6d8f574"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2. Agricultural implement rises without limit.",
+      "1) Lift valve is stuck at lifting position. 2) Sensing lever is loose.",
+      "1) Replace control valve oil seal couple. 2) Adjust to specification"
+    ]
+  },
+  {
+    "physical": 65,
+    "printed": "56",
+    "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+    "table": 2,
+    "row": 4,
+    "symptom": "3. Agricultural implement could not rise.",
+    "cell_rectangles": [
+      [
+        51.14,
+        628.08,
+        181.68,
+        747.24
+      ],
+      [
+        181.68,
+        628.08,
+        382.68,
+        747.24
+      ],
+      [
+        382.68,
+        628.08,
+        544.06,
+        747.24
+      ]
+    ],
+    "cell_sha256": [
+      "267f1904ee91592b065a3b30abd5492b2510f5cfbb25c688711a55f65b82e4e4",
+      "09c3cc8c61c156d7279737e234be9a5e6084195136d8e69687d3a5cc6711bfa1",
+      "43c2533943f94a78064821669cc2320aa9de9f8d4b62f17ffd58b9cf20ec6a1a"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 6,
+    "numbered_actions": 6,
+    "review_flags": [],
+    "cells": [
+      "3. Agricultural implement could not rise.",
+      "1) The cylinder is damaged. 2) Distributor sensing lever is loose. 3) Relief valve is leaking. 4) Cylinder leaking is severe. 5) Oil filter screen is clogged. 6) Agricultural implement is too heavy or tilling depth is too deep.",
+      "1) Replace cylinder. 2) Adjust to specification 3) Correct the pressure or change it. 4) Replace piston seal ring. 5) Clean the filter screen. 6) Use proper agricultural implement and tilling depth"
+    ]
+  },
+  {
+    "physical": 66,
+    "printed": "57",
+    "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "4. Raising agricultural implement is jogging.",
+    "cell_rectangles": [
+      [
+        51.12,
+        76.2,
+        181.68,
+        149.52
+      ],
+      [
+        181.68,
+        76.2,
+        382.68,
+        149.52
+      ],
+      [
+        382.68,
+        76.2,
+        544.08,
+        149.52
+      ]
+    ],
+    "cell_sha256": [
+      "1264307d91a74915769c79802b51803e48c1c44752cd1bb68915170ede532269",
+      "a413621e85f8f101b0a2ebc48198b94a9ece75cfa8ec91fbb1f748115226fa9b",
+      "9efd0128a60232f4959a7ca30d92647aa61019b9bebeae7b095c903b8bbca076"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "4. Raising agricultural implement is jogging.",
+      "1) The oil pipe is loose. 2) There is air in oil pipe. 3) Oil inlet one-way valve of distributor is of poor seal.",
+      "1) Tighten the joint. 2) Empty the air. 3) Repair of replace one-way valve."
+    ]
+  },
+  {
+    "physical": 66,
+    "printed": "57",
+    "caption": "Table3-13 Hydraulic suspension system fault and troubleshooting",
+    "table": 1,
+    "row": 3,
+    "symptom": "5. There is no hydraulic output or powerless output from the cylinder head.",
+    "cell_rectangles": [
+      [
+        51.12,
+        149.52,
+        181.68,
+        331.8
+      ],
+      [
+        181.68,
+        149.52,
+        382.68,
+        331.8
+      ],
+      [
+        382.68,
+        149.52,
+        544.08,
+        331.8
+      ]
+    ],
+    "cell_sha256": [
+      "6218024382673c0d5264fd88792cbe4cabde9bcc0390b39abe2501712e19a2d7",
+      "f7978f94e4d79c65f3cfe244c2339d93a7e40ec20a152402b92f4dced0b05ee2",
+      "5fc93a2b70941f3f9dee6d8785c4050876c434a90a6fbcdf1dba6f990c0dadf1"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "5. There is no hydraulic output or powerless output from the cylinder head.",
+      "1) The inlet pipe to cylinder is not cut off. 2) Seals of between descending speed control valve front taper and taper hole are poor. 3) Lifter is at the lifting neutral position.",
+      "1) Tighten the descending speed control hand wheel clockwise. 2) Repair the sealing between the descending speed control valve front taper and taper hole. Or replace the descending speed control valve. 3) Push the lifter control handle to the lowering position to let the outer lifting arm at lowest position, cutting the inlet pipe to cylinder. Lift the control handle to lifting position."
+    ]
+  },
+  {
+    "physical": 66,
+    "printed": "57",
+    "caption": "Table3-14 Starter fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1. Starter does not rotate.",
+    "cell_rectangles": [
+      [
+        51.12,
+        419.16,
+        161.16,
+        613.44
+      ],
+      [
+        161.16,
+        419.16,
+        382.68,
+        613.44
+      ],
+      [
+        382.68,
+        419.16,
+        544.08,
+        613.44
+      ]
+    ],
+    "cell_sha256": [
+      "f840f87acfc1ba18068e0a87d15f2b435c1a39a2cfb05c6e69bcebef16d5cfc7",
+      "410d9b950a93d4e3036dfa24a3eef7cadd99067c35969cbd831c3e162d405ea4",
+      "b34054a2d7d17a308d7ef19d70cdb083e16cdc3239f2a1bb669631d1719716db"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 7,
+    "numbered_actions": 7,
+    "review_flags": [],
+    "cells": [
+      "1. Starter does not rotate.",
+      "1) Battery power is insufficient. 2) Battery terminal is dirty or the cable is loose. 3) Cable joint is loose or ground wire is rusted. 4) The control circuit such as ignition switch is open. 5) Carbon brush and communtator are not will connected. 6) Interior starter circuit is open, short circuit or grounded. 7) Improper operate or connect the safe starting switch.",
+      "1) Charge the battery to specification 2) Remove the foreign material, tighten the connection. 3) Tighten the connection to keep it reliable. 4) Check the circuit for reliability. 5) Maintain, readjust and clean it. 6) Repair the starter. 7) Check the starting switch for reliability."
+    ]
+  },
+  {
+    "physical": 66,
+    "printed": "57",
+    "caption": "Table3-14 Starter fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2. Starter starting is powerless or could not start the engine.",
+    "cell_rectangles": [
+      [
+        51.12,
+        613.44,
+        161.16,
+        756.84
+      ],
+      [
+        161.16,
+        613.44,
+        382.68,
+        756.84
+      ],
+      [
+        382.68,
+        613.44,
+        544.08,
+        756.84
+      ]
+    ],
+    "cell_sha256": [
+      "9d17ab125f3d8a2e3c9a929351ec6c964697db4310b9963adbc33c967d29d2b8",
+      "9c4d3025b4ec1b0c9741f03e7693136aa6024a2d8d6427e14ee5062e53344405",
+      "b373c0eb9866502dd07664000a78faa1810f3a6d0adcafab1a507d3573bb5184"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 6,
+    "numbered_actions": 6,
+    "review_flags": [],
+    "cells": [
+      "2. Starter starting is powerless or could not start the engine.",
+      "1) Battery power is insufficient. 2) Cable is not well connected. 3) Communtator surface is burned or contaminated with oil. 4) Carbon brush wear is excessive, or carbon brush pressure is insufficient, causing poor connection of communtator. 5) Main contact of solenoid switch is burned. 6) Bearing is severe burned.",
+      "1) Charge the battery. 2) Adjust it 3) Smooth the communtator surface to clean oil contamination. 4) Replace or adjust it 5) Service and smooth it. 6) Replace bearing."
+    ]
+  },
+  {
+    "physical": 67,
+    "printed": "58",
+    "caption": "Table3-14 Starter fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "3. If loosing the starting switch, the starter continuously rotates.",
+    "cell_rectangles": [
+      [
+        51.17,
+        76.2,
+        161.96,
+        149.76
+      ],
+      [
+        161.96,
+        76.2,
+        382.68,
+        149.76
+      ],
+      [
+        382.68,
+        76.2,
+        544.03,
+        149.76
+      ]
+    ],
+    "cell_sha256": [
+      "7dc4d6f9bc93a2cf4b7ec2f82a15a9dfe13fee3c6d4e517be4f2a7af7f5721ff",
+      "ef1b2d97dc3e2be241714bbdf0421ea8be0480ee76c104f120ba3e5a6f4f58ca",
+      "d7f48b8cf3feb893971f2e901d4000b5d5f0fb2e8a7b586df54ad5030f7538de"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "3. If loosing the starting switch, the starter continuously rotates.",
+      "1) Main contact of switch is stuck. 2) Starting gear contact of ignition lock is stuck. 3) Starting relay contacts is stuck.",
+      "1) Check the main contact in the switch and smooth the rug. 2) Replace ignition lock. 3) Replace starting relay."
+    ]
+  },
+  {
+    "physical": 67,
+    "printed": "58",
+    "caption": "Table3-15 Generator Fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1 Generator could not generate the power",
+    "cell_rectangles": [
+      [
+        51.17,
+        217.32,
+        161.96,
+        333.0
+      ],
+      [
+        161.96,
+        217.32,
+        382.68,
+        333.0
+      ],
+      [
+        382.68,
+        217.32,
+        544.03,
+        333.0
+      ]
+    ],
+    "cell_sha256": [
+      "405625a36531ce5177df8e6c939627d3c1e75667fd0f2f60b43c173733c817a7",
+      "f8312bbe6bd9d0824f76bcc20e108693df80264410f42a12a776f5714c42fef4",
+      "3fad8bd2d0bc2d39bbea57810b98906c6bcb2b8c04da80e341a1827e614f2f43"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 5,
+    "numbered_actions": 5,
+    "review_flags": [],
+    "cells": [
+      "1 Generator could not generate the power",
+      "1) Cable is not well connected or reversely connected or disconnected. 2) Rotor circuit is open. 3) Commutation diode is damaged. 4) Carbon brush is not well connected. 5) Regulator is damaged.",
+      "1) Check and repair the circuit. 2) Repair of replace generator assembly. 3) Replace diode. 4) Clean the dirty and replace carbon brush. 5) Replace regulator."
+    ]
+  },
+  {
+    "physical": 67,
+    "printed": "58",
+    "caption": "Table3-15 Generator Fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2 Generator charge is insufficient.",
+    "cell_rectangles": [
+      [
+        51.17,
+        333.0,
+        161.96,
+        457.68
+      ],
+      [
+        161.96,
+        333.0,
+        382.68,
+        457.68
+      ],
+      [
+        382.68,
+        333.0,
+        544.03,
+        457.68
+      ]
+    ],
+    "cell_sha256": [
+      "ef830100aac8554f3008db74af65ef04624e21e1ac31106115ed98061ca1bb92",
+      "678b756fa931dfb66aea1cf6cb563c38df475b0862fc093dc5c42eb22ca8feb8",
+      "fc3ffb6632e2ba5d473e340e3df4c09fbc457c3fd3904880b4d47325b0f1b78a"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 4,
+    "numbered_actions": 4,
+    "review_flags": [],
+    "cells": [
+      "2 Generator charge is insufficient.",
+      "1) V-belt is slack. 2) Carbon brush is not well connected. There is oil contamination on slip ring. 3) Regulator is damaged. 4) Battery electrolyte is excessive low or sulfuration is severe or the battery is too old.",
+      "1) Adjust rubber belt tension to specification. 2) Adjust and clean it. 3) Replace regulator. 4) Refill the electrolyte to specified height. If the sulfuration is severe and can out be replaced, replace it."
+    ]
+  },
+  {
+    "physical": 67,
+    "printed": "58",
+    "caption": "Table3-15 Generator Fault and troubleshooting",
+    "table": 2,
+    "row": 4,
+    "symptom": "3. Generator charging current is too high, opting to burn the bulb.",
+    "cell_rectangles": [
+      [
+        51.17,
+        457.68,
+        161.96,
+        516.12
+      ],
+      [
+        161.96,
+        457.68,
+        382.68,
+        516.12
+      ],
+      [
+        382.68,
+        457.68,
+        544.03,
+        516.12
+      ]
+    ],
+    "cell_sha256": [
+      "9e544b7bd5f3b2aef3f6b2325081cbb28b98c8e441844e7fc4685f5dd43dc284",
+      "7d2f3baacc1f334143fb3d5dc44e8e5c19fb8651f1fb91f7803351909306a047",
+      "51a7cbb8d5acf60961636b3943251416a4c79feae12f867d5cb056deb1b98afb"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "3. Generator charging current is too high, opting to burn the bulb.",
+      "1) Regulator regulating voltage is too high. 2) Regulator magnet coils are not welded, losing its function.",
+      "1) Adjust voltage to specification. 2) Repair the magnet coils and weld the needed points."
+    ]
+  },
+  {
+    "physical": 68,
+    "printed": "59",
+    "caption": "Table3-16 Battery fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "1. Discharging current is too high.",
+    "cell_rectangles": [
+      [
+        51.13,
+        115.92,
+        160.03,
+        340.32
+      ],
+      [
+        160.03,
+        115.92,
+        382.68,
+        340.32
+      ],
+      [
+        382.68,
+        115.92,
+        544.07,
+        340.32
+      ]
+    ],
+    "cell_sha256": [
+      "abb794d1713d0fc890c3e80c7787fd8007368d868f613f0627b4513d7e1201a2",
+      "def8fff1b6f985672a7895b8c211537c4c6505c1c0818d65b6acc7973df74cac",
+      "c2ac13ebd3e560ba231305e03f677a78d4ed20d5ed40cc074b960ffe5eb3e3d9"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 5,
+    "numbered_actions": 5,
+    "review_flags": [],
+    "cells": [
+      "1. Discharging current is too high.",
+      "1) There is foreign material in electrolyte 2) There is short circuit outside of battery. 3) Electrolyte is spilled out of battery, causing shortcut of positive and negative poles. 4) Place the metal tool or lever between the positive pole and negative pole, causing severe shortcut. 5) The active material is off of pole plate or the active material deposits too much, causing the shortcut of pole plate. The insulator is damaged, causing shortcut of pole plate. The pole plate is warped, causing battery shortcut.",
+      "1) Replace battery. 2) Find out short circuit and solve it. 3) Use alkaline water or warm water to clean battery table and terminal. (Attention: alkaline water or water cannot enter inside of battery.). 4) Never lay metal rod or tool in front of battery table. 5) Replace battery or repair it by professional"
+    ]
+  },
+  {
+    "physical": 68,
+    "printed": "59",
+    "caption": "Table3-16 Battery fault and troubleshooting",
+    "table": 1,
+    "row": 3,
+    "symptom": "2) Battery power is insufficient.",
+    "cell_rectangles": [
+      [
+        51.13,
+        340.32,
+        160.03,
+        434.64
+      ],
+      [
+        160.03,
+        340.32,
+        382.68,
+        434.64
+      ],
+      [
+        382.68,
+        340.32,
+        544.07,
+        434.64
+      ]
+    ],
+    "cell_sha256": [
+      "e1e9da85894e48251c6db9fe86de0da355f1aba7b6a43915b7bb3ecf49e3d4a7",
+      "70907f2ad252ee701a6add6de124d335259684b53152c7addb69c86fb2741cb7",
+      "5ce7af0b7cf9dc0f662b36e569d4348cb07ed1ebddf2396b84b21d9b7a26f545"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2) Battery power is insufficient.",
+      "1) There is sulfuration on the pole plate (Insufficient charging lasts for long periods. The battery electrolyte is too low. Electrolyte specific gravity is too high or not pure.) 2) The terminal is not well connected. There is too much oxidate on the pole. Charging power is insufficient.",
+      "1) Replace battery 2) Tighten the connection. Clean the oxidate. Coat a thin layer of Vaseline on the pole."
+    ]
+  },
+  {
+    "physical": 68,
+    "printed": "59",
+    "caption": "Table3-16 Battery fault and troubleshooting",
+    "table": 1,
+    "row": 4,
+    "symptom": "3. The casing is damaged.",
+    "cell_rectangles": [
+      [
+        51.13,
+        434.64,
+        160.03,
+        544.56
+      ],
+      [
+        160.03,
+        434.64,
+        382.68,
+        544.56
+      ],
+      [
+        382.68,
+        434.64,
+        544.07,
+        544.56
+      ]
+    ],
+    "cell_sha256": [
+      "77067af46a477fd38603c3be69fede2ca49ea08ca6ec64dd690b44a6b4493896",
+      "edf11fc0e6433c7a0d26991d86e309fbb072c4aa0b85a56ac14bb15c4881a7f5",
+      "3bb47d135610c993d6ad41602ddafffa1de6e3918891172cf85d63cc6ccb6502"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "3. The casing is damaged.",
+      "1) The vent is clogged, causing the gas generated by charging could not be drained. The pressure in the battery is too high. 2) Battery discharges sharply, quick raising electrolyte temperature and the electrolyte and gas fast inflate. 3) Battery is not well fixed, causing vibration during traveling.",
+      "1) Replace battery. Check vent for smooth. 2) Replace battery, check and troubleshoot shortcut outside of battery. 3) Replace battery, fix the battery."
+    ]
+  },
+  {
+    "physical": 68,
+    "printed": "59",
+    "caption": "Table3-17 Instrument fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1. Water temperature gauge pointer always points to low temperature.",
+    "cell_rectangles": [
+      [
+        51.13,
+        612.0,
+        160.03,
+        697.32
+      ],
+      [
+        160.03,
+        612.0,
+        382.68,
+        697.32
+      ],
+      [
+        382.68,
+        612.0,
+        544.07,
+        697.32
+      ]
+    ],
+    "cell_sha256": [
+      "55c5fd7a291421b40016a43f481e659817c1f935513b517884439c8a99e65ae2",
+      "7166b96c1e45ddafb61520f18aa7795997dc02bae06448aeb310377b09d0686f",
+      "ade051e044b2a353a2d33ae6c82e28ee127003fe067745d41e61673e61638df6"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "1. Water temperature gauge pointer always points to low temperature.",
+      "1) Circuit is open. Connector is not well connected. 2) Water temperature sensor is damaged. 3) Water temperature gauge is failure.",
+      "1) Check the circuit and clean the sand in the connector. 2) Replace water temperature sensor. 3) Replace water temperature gauge."
+    ]
+  },
+  {
+    "physical": 68,
+    "printed": "59",
+    "caption": "Table3-17 Instrument fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2. Water temperature gauge pointer always points to high temperature.",
+    "cell_rectangles": [
+      [
+        51.13,
+        697.32,
+        160.03,
+        771.0
+      ],
+      [
+        160.03,
+        697.32,
+        382.68,
+        771.0
+      ],
+      [
+        382.68,
+        697.32,
+        544.07,
+        771.0
+      ]
+    ],
+    "cell_sha256": [
+      "4cf61adb5b86b10fd0df5919e7f42797c878f30578bbfba1485eb7b5b6b604ca",
+      "2e0da192f00ba85980c5d5e6e242be0ee5ca5f3be042a5b5ab2768a98db95910",
+      "aa3ac94a7c9ef164c34e4d77958fe21ef508227354318197735784aca075d65a"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "2. Water temperature gauge pointer always points to high temperature.",
+      "1) Water temperature sensor is open or damaged. 2) There is shortcut. 3) Water temperature gauge is failure.",
+      "1) Replace water temperature sensor. 2) Check and solve shortcut. 3) Replace water temperature gauge."
+    ]
+  },
+  {
+    "physical": 69,
+    "printed": "60",
+    "caption": "Table3-17 Instrument fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "3. Fuel gauge could not indicate normally.",
+    "cell_rectangles": [
+      [
+        51.13,
+        76.2,
+        159.96,
+        137.4
+      ],
+      [
+        159.96,
+        76.2,
+        384.41,
+        137.4
+      ],
+      [
+        384.41,
+        76.2,
+        544.07,
+        137.4
+      ]
+    ],
+    "cell_sha256": [
+      "e08b1704580f934c1382b23d78cbb0bd50090c209472b34e0fa24b5f25ac566a",
+      "24d9f94be2df9f5fbb3e86f8022d71ac30e0efad07819e16d87bfd2f752bfef7",
+      "3c6f398b4dd83052540e23af657a5f17461b52e0640b122aee8d5790b49f0df9"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "3. Fuel gauge could not indicate normally.",
+      "1) There is shortcut or open. 2) Fuel level sensor circuit is open, shortcut or not well connected. 3) Fuel gauge is failure.",
+      "1) Troubleshoot it. 2) Repair of replace sensor. 3) Replace fuel gauge."
+    ]
+  },
+  {
+    "physical": 69,
+    "printed": "60",
+    "caption": "Table3-17 Instrument fault and troubleshooting",
+    "table": 1,
+    "row": 3,
+    "symptom": "4. Hour counting of tachometer is abnormal.",
+    "cell_rectangles": [
+      [
+        51.13,
+        137.4,
+        159.96,
+        180.36
+      ],
+      [
+        159.96,
+        137.4,
+        384.41,
+        180.36
+      ],
+      [
+        384.41,
+        137.4,
+        544.07,
+        180.36
+      ]
+    ],
+    "cell_sha256": [
+      "867ce0aedd60f80a6adb6f6558c345885ebed2e51460c784d366ec49da82d2ef",
+      "4b5cc5398d120aaa0ae7d92566ed23f7567e418a11ccad9c7507fd14f4f79c63",
+      "7395c8efa27869f5548b8b50a0b6373c37aed93354eb536ae909a8d95f686ed0"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 1,
+    "numbered_actions": 1,
+    "review_flags": [],
+    "cells": [
+      "4. Hour counting of tachometer is abnormal.",
+      "1) Instrument is damaged.",
+      "1) Replace it"
+    ]
+  },
+  {
+    "physical": 69,
+    "printed": "60",
+    "caption": "Table3-17 Instrument fault and troubleshooting",
+    "table": 1,
+    "row": 4,
+    "symptom": "5. Oil pressure gauge indicating is not normal.",
+    "cell_rectangles": [
+      [
+        51.13,
+        180.36,
+        159.96,
+        238.8
+      ],
+      [
+        159.96,
+        180.36,
+        384.41,
+        238.8
+      ],
+      [
+        384.41,
+        180.36,
+        544.07,
+        238.8
+      ]
+    ],
+    "cell_sha256": [
+      "2dc2675eb61e23dc8fb29b5e5de0ae0bb8751abd3a2b0d261858192777455224",
+      "5c15df3fa2e3f1ee1fc83249a604883763cf756861db9ca2aceb482ab8caacae",
+      "16d8ebd16e8684bcc790b9e711e89ffa6f4eb7c9ba331204d3ddb341212c0fb0"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "5. Oil pressure gauge indicating is not normal.",
+      "1) The circuit is open, causing the pointer pointing the full level. 2) Sensor circuit is open, shortcut or not well connected.",
+      "1) Troubleshoot it. 2) Repair of replace sensor."
+    ]
+  },
+  {
+    "physical": 69,
+    "printed": "60",
+    "caption": "Table3-18 Lighting fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1. There is only high beam in headlamp",
+    "cell_rectangles": [
+      [
+        51.13,
+        306.24,
+        159.96,
+        391.56
+      ],
+      [
+        159.96,
+        306.24,
+        384.41,
+        391.56
+      ],
+      [
+        384.41,
+        306.24,
+        544.07,
+        391.56
+      ]
+    ],
+    "cell_sha256": [
+      "a9d9d81c55b3d3e7ba02599373be6aec83485e7aaab067dc0d269056e59388a4",
+      "7d775e893c4bea2eb3f033358b82b3f80a1baa8cec4f43fb43c00e7223cc967b",
+      "11b0f3092b23dd6eafb7961ed293d050cc691c19bc24b5588b6bcd5ccdd5b13c"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "1. There is only high beam in headlamp",
+      "1) There is shortcut or open or the fuse is burnout. 2) Lighting switch and dimmer switch are not well connected or damaged. 3) Bulb is burnout. Its quality is poor.",
+      "1) Check and connect the circuit. 2) Repair or replace it 3) Replace with high quality bulb."
+    ]
+  },
+  {
+    "physical": 69,
+    "printed": "60",
+    "caption": "Table3-18 Lighting fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2. Rear lamp could not be lighted.",
+    "cell_rectangles": [
+      [
+        51.13,
+        391.56,
+        159.96,
+        450.12
+      ],
+      [
+        159.96,
+        391.56,
+        384.41,
+        450.12
+      ],
+      [
+        384.41,
+        391.56,
+        544.07,
+        450.12
+      ]
+    ],
+    "cell_sha256": [
+      "1d991e6e45e25190b3c50f220d0d143fdee9a88c2a04aa7c35bc32e80bb6407b",
+      "e717a9c099e9d19bb06492dd28a090e965c63e536066b4d0c52b4824bbc43a24",
+      "486afa690e8cb2dd369e11af95bd92af6a4ee61a1f005ca586d0e0631a55689f"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2. Rear lamp could not be lighted.",
+      "1) There is shortcut or open or the fuse is burnout. 2) Rear lamp switch is not well connected or damaged.",
+      "1) Check and solve shortcut or open problem. 2) Repair or replace it"
+    ]
+  },
+  {
+    "physical": 69,
+    "printed": "60",
+    "caption": "Table3-19 Front drive axle fault and troubleshooting",
+    "table": 3,
+    "row": 2,
+    "symptom": "1. The noise is large.",
+    "cell_rectangles": [
+      [
+        51.13,
+        517.56,
+        159.96,
+        633.24
+      ],
+      [
+        159.96,
+        517.56,
+        384.41,
+        633.24
+      ],
+      [
+        384.41,
+        517.56,
+        544.07,
+        633.24
+      ]
+    ],
+    "cell_sha256": [
+      "03af415d987b9fa41160ac13426151319f8b076e9163a12470f49dcbd0f4ce0f",
+      "23bc89c933b81e2c0b9fbe14bc55b05036f76db59162100c25880b754fa2910f",
+      "74072a36898cb28da2aee4dbe9d5fef8d864dc9184f34d68ed19a4be153612ca"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 5,
+    "numbered_actions": 5,
+    "review_flags": [],
+    "cells": [
+      "1. The noise is large.",
+      "1) Main drive gear is not well engaged. 2) Main drive bearing clearance is too large or damaged. 3) Differential bearing is damaged or seized. 4) Planetary gear or shim is wear. 5) Final drive gear pair is not well engaged.",
+      "1) Adjust the meshing mark of new gear. 2) Repair of replace it 3) Replace differential shaft. 4) Replace planetary gear or shim 5) Readjust final drive gear."
+    ]
+  },
+  {
+    "physical": 69,
+    "printed": "60",
+    "caption": "Table3-19 Front drive axle fault and troubleshooting",
+    "table": 3,
+    "row": 3,
+    "symptom": "2. Drive shaft is hot.",
+    "cell_rectangles": [
+      [
+        51.13,
+        633.24,
+        159.96,
+        667.56
+      ],
+      [
+        159.96,
+        633.24,
+        384.41,
+        667.56
+      ],
+      [
+        384.41,
+        633.24,
+        544.07,
+        667.56
+      ]
+    ],
+    "cell_sha256": [
+      "b33b15c224a6aabcb4f6e056015a0c49d8f5dcaef31c17519588d9c0b9d87cd8",
+      "4793ef7ff2a4284b57ebf22a573f537219199b9f1121bec9915cf51003683651",
+      "c12181da9947526cf5cd58c95c69830adfc8a0394a1b7275505c7371e4a32974"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2. Drive shaft is hot.",
+      "1) Drive shaft is severely distorted. 2) Intermediate bearing block is loose.",
+      "1) Correct of replace drive shaft. 2) Tighten bearing block."
+    ]
+  },
+  {
+    "physical": 70,
+    "printed": "61",
+    "caption": "Table3-19 Front drive axle fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "3. Front wheel severe wears out.",
+    "cell_rectangles": [
+      [
+        51.13,
+        76.2,
+        159.96,
+        216.48
+      ],
+      [
+        159.96,
+        76.2,
+        383.37,
+        216.48
+      ],
+      [
+        383.37,
+        76.2,
+        544.07,
+        216.48
+      ]
+    ],
+    "cell_sha256": [
+      "a1469ae231ae7af37731de889ffc9daa55deda78ade6ec6bd28f0d503a318875",
+      "d0c464f093101f5095965649deb5c25f452f155b281dff690b78e4e45c1b9b9f",
+      "db683d277e2170f8f07d2e75e16e0717a7166f37dbb0d355545ff3455e3a7599"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 5,
+    "numbered_actions": 5,
+    "review_flags": [],
+    "cells": [
+      "3. Front wheel severe wears out.",
+      "1) Rim and spoke is severely distortion. 2) Toe-in is not proper. 3) Steering knuckle and two pivots of cylinder is severely worn. 4) Tire inflation is insufficient during transportation. 5) Front drive axle is not disengaged during transportation.",
+      "1) Replace front wheel rim and spoke 2) Adjust toe-in. 3) Replace pivot. 4) inflate to specification 5) Front drive axle should be disengaged during transportation."
+    ]
+  },
+  {
+    "physical": 70,
+    "printed": "61",
+    "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+    "table": 2,
+    "row": 2,
+    "symptom": "1. Cylinder lifting speed is slow or no action in load state.",
+    "cell_rectangles": [
+      [
+        51.13,
+        283.92,
+        181.08,
+        342.0
+      ],
+      [
+        181.08,
+        283.92,
+        383.37,
+        342.0
+      ],
+      [
+        383.37,
+        283.92,
+        544.07,
+        342.0
+      ]
+    ],
+    "cell_sha256": [
+      "cb9ef28fc9279228ce3682b4f03d57cb4c60845850fb9d448004e3a549d903e7",
+      "3489219d6e6a9af97a09299f05a3e3954b8cb4c3ec1777a9364b358ecebc0ac4",
+      "1961ea1115f953655dea4b27f3dbfeba25f187b977edee5d5f3381a6e0bfb8f5"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "1. Cylinder lifting speed is slow or no action in load state.",
+      "1) Relief valve is leaking. 2) The cylinder is of low efficiency.",
+      "1) Clean the relief valve. Remove the foreign material, readjust pressure or replace it. 2) Replace cylinder."
+    ]
+  },
+  {
+    "physical": 70,
+    "printed": "61",
+    "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+    "table": 2,
+    "row": 3,
+    "symptom": "2. The cylinder is suddenly powerless in load state.",
+    "cell_rectangles": [
+      [
+        51.13,
+        342.0,
+        181.08,
+        403.2
+      ],
+      [
+        181.08,
+        342.0,
+        383.37,
+        403.2
+      ],
+      [
+        383.37,
+        342.0,
+        544.07,
+        403.2
+      ]
+    ],
+    "cell_sha256": [
+      "f06cdea7d9b614214cdef9c904e1dc9a3c9429e0d1faa24eefff2f86ded9ae3b",
+      "9760279dedd74712296661419dbe39dea9ba58028b651f69d6615415ea4744f7",
+      "85f42fc439b1a1fa07fa2e6020bd2cf6f6ddbb84fcf0f7cae8da47d691916df0"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "2. The cylinder is suddenly powerless in load state.",
+      "1) The hydraulic oil is contaminated, causing the relief valve is stuck at open. 2) There is oil leaks in system 3) The cylinder is damaged.",
+      "1) Replace the hydraulic oil or replace relief valve assembly. 2) Check it 3) Readjust of replace cylinder"
+    ]
+  },
+  {
+    "physical": 70,
+    "printed": "61",
+    "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+    "table": 2,
+    "row": 4,
+    "symptom": "3. There is no pressure during cylinder lifting in load state.",
+    "cell_rectangles": [
+      [
+        51.13,
+        403.2,
+        181.08,
+        452.28
+      ],
+      [
+        181.08,
+        403.2,
+        383.37,
+        452.28
+      ],
+      [
+        383.37,
+        403.2,
+        544.07,
+        452.28
+      ]
+    ],
+    "cell_sha256": [
+      "37b5a30d14e43c2bf7573eba6f909a0122a8bb80bba26b338a337bb9e34b7334",
+      "044ac3b4fe4a26d08b690ece0750703b52f29fe13730289c02790052f8de5d5d",
+      "5dd3cfd59e9dd97622f850a7111e5d4ee6b507c1c532dcdf79174fcdc22d3a12"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 3,
+    "numbered_actions": 3,
+    "review_flags": [],
+    "cells": [
+      "3. There is no pressure during cylinder lifting in load state.",
+      "1) Relief valve pressure is low. 2) Oil pump is of low efficiency. 3) System pressure is low.",
+      "1) Replace relief valve. 2) Replace oil pump. 3) Check system."
+    ]
+  },
+  {
+    "physical": 70,
+    "printed": "61",
+    "caption": "Table3-20 Hydraulic output device fault and troubleshooting",
+    "table": 2,
+    "row": 5,
+    "symptom": "4. There is leak between the valve plates, or connection between the front and rear cover.",
+    "cell_rectangles": [
+      [
+        51.13,
+        452.28,
+        181.08,
+        519.72
+      ],
+      [
+        181.08,
+        452.28,
+        383.37,
+        519.72
+      ],
+      [
+        383.37,
+        452.28,
+        544.07,
+        519.72
+      ]
+    ],
+    "cell_sha256": [
+      "f34335dddf0b21b5b62a864bc68eea1e548494e335556fb2e25ba0fd5d970c9f",
+      "1295b34779b9a48bbafde50522351e8fd906a5c2e71117f97807658516877d6e",
+      "d373ce3a05127557131e0eed0c8f1a23f5916924cb5d6d7b272a414910b6e2aa"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 0,
+    "numbered_actions": 0,
+    "review_flags": [],
+    "cells": [
+      "4. There is leak between the valve plates, or connection between the front and rear cover.",
+      "Seal ring is damaged.",
+      "Replace seal ring."
+    ]
+  },
+  {
+    "physical": 70,
+    "printed": "61",
+    "caption": "Table3-21 Air brake system fault and troubleshooting",
+    "table": 3,
+    "row": 2,
+    "symptom": "1) Air pressure is insufficient.",
+    "cell_rectangles": [
+      [
+        51.13,
+        587.16,
+        177.72,
+        687.72
+      ],
+      [
+        177.72,
+        587.16,
+        376.44,
+        687.72
+      ],
+      [
+        376.44,
+        587.16,
+        544.07,
+        687.72
+      ]
+    ],
+    "cell_sha256": [
+      "f3bfb028d5af1acc5277957ef67ab1647803de1d87e0949d252c1ce9004ce4fd",
+      "d16c45b9e258f4af6ac44ffcbaf1d5c92110afb131c43645c6cdbd3a6a8f4e52",
+      "a4321d92ec8775501cadec6defb1d29b13ad8bc0b634b47d3dd4ad2834289a0e"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 4,
+    "numbered_actions": 4,
+    "review_flags": [],
+    "cells": [
+      "1) Air pressure is insufficient.",
+      "(1) Air is leaking out of pipe. (2) Intake or exhaust valve plate of air pump is worn or the spring is damaged. (3) Air pump piston ring or cylinder liner is severely worn. (4) Relief valve closing is not tight.",
+      "1) Check and troubleshoot the air leaking points. 2) Replace it 3) Replace piston ring and cylinder liner. 4) Check and replace relief valve."
+    ]
+  },
+  {
+    "physical": 70,
+    "printed": "61",
+    "caption": "Table3-21 Air brake system fault and troubleshooting",
+    "table": 3,
+    "row": 3,
+    "symptom": "2. Air cut-off brake valve does not reset.",
+    "cell_rectangles": [
+      [
+        51.13,
+        687.72,
+        177.72,
+        746.16
+      ],
+      [
+        177.72,
+        687.72,
+        376.44,
+        746.16
+      ],
+      [
+        376.44,
+        687.72,
+        544.07,
+        746.16
+      ]
+    ],
+    "cell_sha256": [
+      "52d8d2f768b7abdff90d990941f1dc13b4fb11a751c69030b4e994d4f5d24de8",
+      "06eda5e6165cddb91f926ffab339fd8f3dd73e899acbbf258c756f9558970173",
+      "9f4a6e3191e8605485e2589c2564fdf313f95abcbfd66655cc131150ae2871a8"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "2. Air cut-off brake valve does not reset.",
+      "(1) Dust enters air cut-off brake valve. (2) Oil or water enters air cut-off brake valve.",
+      "(1) Clean air cut-off brake valve. (2) Drain the oil or water in air reservoir. Clean air cut-off brake valve."
+    ]
+  },
+  {
+    "physical": 71,
+    "printed": "62",
+    "caption": "Table3-21 Air brake system fault and troubleshooting",
+    "table": 1,
+    "row": 2,
+    "symptom": "3. Air cut-off brake valve does not exhaust.",
+    "cell_rectangles": [
+      [
+        51.24,
+        76.2,
+        177.72,
+        134.64
+      ],
+      [
+        177.72,
+        76.2,
+        376.44,
+        134.64
+      ],
+      [
+        376.44,
+        76.2,
+        543.96,
+        134.64
+      ]
+    ],
+    "cell_sha256": [
+      "6ea8f1d2935835727b745fd97933e3984f5d035f68432ebee234905f6c064a6f",
+      "63123b582090f31a6b65d6b1205af6525eb459193d5dd636125a273f09729717",
+      "507c14a91f6cb5fb9530bc9b917f22c7f67c21ce87df5ee57c409c3f96f84b01"
+    ],
+    "matches_clip": [
+      true,
+      true,
+      true
+    ],
+    "numbered_causes": 2,
+    "numbered_actions": 2,
+    "review_flags": [],
+    "cells": [
+      "3. Air cut-off brake valve does not exhaust.",
+      "(1) Tappet is stuck. (2) Return spring is broke or its elastic force is weakened.",
+      "(1) Repair it to make tappet movement flexible without stuck. (2) Replace return spring."
+    ]
+  }
+]

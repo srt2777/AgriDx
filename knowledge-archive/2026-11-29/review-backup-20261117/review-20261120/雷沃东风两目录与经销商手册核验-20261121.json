@@ -1,0 +1,411 @@
+{
+  "recorded_at": "2026-11-21T10:15:06.498707+08:00",
+  "scope": "开发工作区本地手册采集、文件去重与选页读图。资料级库存与维修知识条库存分开记录。",
+  "raw_root_relative_to_workspace": "AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121",
+  "existing_index_commit": "7184b40c1f1c8344707ab48225871c78f8e78871",
+  "summary": {
+    "listed_pdf_links": 30,
+    "excluded_listings_before_download": 23,
+    "downloaded_from_two_lists": 7,
+    "additional_distributor_files": 2,
+    "fetched_and_hash_checked": 9,
+    "new_book_length_operator_manuals": 3,
+    "pages_in_new_book_length_operator_manuals": 326,
+    "new_translated_dealer_abridgments": 1,
+    "pages_in_abridgments": 42,
+    "existing_materials": 3,
+    "title_only_files": 2,
+    "accepted_knowledge_entries": 0
+  },
+  "duplicate_screen": {
+    "previous_workspace_paths_checked": 8097,
+    "representative_size_and_first_last_block_signatures": 1028,
+    "method": "工作区内PDF扩展名文件按字节数过滤后比较整件SHA；另外对相近页数原件抽取6页（卷首、内文和近卷尾），用排除水印的词序五元组筛查重排再版。候选重复另做逐页全文比对。跨语言改编或大幅变版仍需逐条比对。",
+    "registered_sources_checked": 167
+  },
+  "sourcing": "镜像站论文档不代表开放再分发许可。保留链接、哈希和资料定位。俄文、丹麦文或英文出口版须核实实装及市场版，国内保有量另证。",
+  "documents": [
+    {
+      "slug": "lovol-ta-general",
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "url": "https://truckmanualshub.com/files/a8ba21bf50360219261fa6626919b927b80d0b758ec19f5524ac8d26728f8108.pdf",
+      "listing_title": "Lovol TA Series Operation Manual [PDF]",
+      "sha256": "a8ba21bf50360219261fa6626919b927b80d0b758ec19f5524ac8d26728f8108",
+      "bytes": 37216,
+      "pages": 1,
+      "text_layer_pages": 0,
+      "result": "排除单页链接",
+      "models": [],
+      "assessment": "原件只有题名和Scribd外链，无技术正文。",
+      "visually_checked_evidence": [],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": []
+    },
+    {
+      "slug": "lovol-ta-550-854",
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf",
+      "listing_title": "Lovol TA550 / TA554 / TA600 / TA604 / TA650 / TA654 / TA700 / TA704 / TA750 / TA754 / TA800 / TA804 / TA820 / TA824 / TA850 / TA854 Operation Manual [PDF]",
+      "sha256": "a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb",
+      "bytes": 6218071,
+      "pages": 146,
+      "text_layer_pages": 145,
+      "result": "新增整机操作说明书",
+      "models": [
+        "TA550",
+        "TA554",
+        "TA600",
+        "TA604",
+        "TA650",
+        "TA654",
+        "TA700",
+        "TA704",
+        "TA750",
+        "TA754",
+        "TA800",
+        "TA804",
+        "TA820",
+        "TA824",
+        "TA850",
+        "TA854"
+      ],
+      "assessment": "封面由LOVOL Heavy Industry署名。含原件末尾反馈页；系列内驱动型式及液压系统配置不同，3.19.9为选配。",
+      "visually_checked_evidence": [
+        {
+          "pdf_physical": 1,
+          "printed_footer": null,
+          "locator": "封面：16个机型、发布方及资料类型"
+        },
+        {
+          "pdf_physical": 65,
+          "printed_footer": "56",
+          "locator": "3.20.6 表3-13 液压悬挂故障表，前三个提升异常现象"
+        },
+        {
+          "pdf_physical": 79,
+          "printed_footer": "70",
+          "locator": "5.1.9 表5-1 保养项目、动作、周期"
+        }
+      ],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": []
+    },
+    {
+      "slug": "lovol-td-series",
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "url": "https://truckmanualshub.com/files/15476714e9d609eb76381dbf89615efce655c96b4ff4f420d61ba3775770076c.pdf",
+      "listing_title": "Lovol TD Series wheeled tractor Operation Manual [PDF]",
+      "sha256": "15476714e9d609eb76381dbf89615efce655c96b4ff4f420d61ba3775770076c",
+      "bytes": 21865,
+      "pages": 1,
+      "text_layer_pages": 0,
+      "result": "排除单页链接",
+      "models": [],
+      "assessment": "原件只有题名和Scribd外链，无技术正文。",
+      "visually_checked_evidence": [],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": []
+    },
+    {
+      "slug": "lovol-te254-354",
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+      "listing_title": "Lovol TE Series Wheeled Tractor TE254 / TE304 / TE354 Opration Manual [PDF]",
+      "sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+      "bytes": 3349856,
+      "pages": 104,
+      "text_layer_pages": 104,
+      "result": "新增整机操作说明书",
+      "models": [
+        "TE254",
+        "TE304",
+        "TE354"
+      ],
+      "assessment": "封面由LOVOL Heavy Industry署名，含Q/LWZ 001与书末出版信息。故障章部分印刷页码在物理41页从1重新起算，另有无页脚页；须逐页读页脚、附物理页。",
+      "visually_checked_evidence": [
+        {
+          "pdf_physical": 1,
+          "printed_footer": null,
+          "locator": "封面：TE254、TE304、TE354"
+        },
+        {
+          "pdf_physical": 47,
+          "printed_footer": "7",
+          "locator": "3.16.1.1 表3-3 离合器故障、候选原因和措施"
+        },
+        {
+          "pdf_physical": 63,
+          "printed_footer": "52",
+          "locator": "5.1.7–5.1.8 冬季及长时存放保养"
+        }
+      ],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": []
+    },
+    {
+      "slug": "dongfeng-g2",
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf",
+      "listing_title": "DONGFENG DF254G2 / 304G2 / 354G2 / 404G2 Owner’s Manual [PDF]",
+      "sha256": "9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198",
+      "bytes": 3502806,
+      "pages": 76,
+      "text_layer_pages": 70,
+      "result": "新增整机操作说明书",
+      "models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "assessment": "DEVONN经销版英文手册，目录页附至末页；封面只列3款，前言和物理5规格表列4款含DF354G2。品牌依据为前言中的常州东风。与既有带“-6”后缀67页资料分列，不据共同机型数字扩用。",
+      "visually_checked_evidence": [
+        {
+          "pdf_physical": 1,
+          "printed_footer": null,
+          "locator": "DEVONN封面"
+        },
+        {
+          "pdf_physical": 45,
+          "printed_footer": "45",
+          "locator": "6.1.1 燃油及润滑油表"
+        },
+        {
+          "pdf_physical": 59,
+          "printed_footer": "58",
+          "locator": "8.1.1 发动机无法起动；按燃油系统、压缩及其他分栏"
+        }
+      ],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": []
+    },
+    {
+      "slug": "dongfeng-zb25-45",
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "url": "https://truckmanualshub.com/files/0582311854c51e6c06fa8e768fff766dad4fb68f24da65def0dcfbad0340c379.pdf",
+      "listing_title": "Dongfeng ZB25 / 35 / 45 Operator Manual [PDF]",
+      "sha256": "0582311854c51e6c06fa8e768fff766dad4fb68f24da65def0dcfbad0340c379",
+      "bytes": 22477839,
+      "pages": 112,
+      "text_layer_pages": 97,
+      "result": "既有手册重发",
+      "models": [
+        "ZB25",
+        "ZB35",
+        "ZB45"
+      ],
+      "assessment": "同已入库112页Factory Direct Tractors手册。",
+      "visually_checked_evidence": [],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": [],
+      "repackaging_check": {
+        "compared_local_sha256": "0cc72589eb35b4a430e16a97a3248b6a1d9c4be509956e3eca654bfd133cd1db",
+        "existing_sources": [
+          "SRC-DONGFENG-ZB25-ZB35-ZB45-EN"
+        ],
+        "normalized_full_pages_equal": 112,
+        "compared_pages": 112,
+        "method": "逐页按文字顺序去除收集站水印及空白，并统一软连字符，对比归一字符串；原样SHA独立保留。"
+      }
+    },
+    {
+      "slug": "dongfeng-df254g2-6",
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "url": "https://truckmanualshub.com/files/4e2ec45cce670f637c6510af0e01e180c7f6dbc5fb9637f4a3425a94cc238431.pdf",
+      "listing_title": "Dongfeng DF254G2-6 Service Manual PDF",
+      "sha256": "4e2ec45cce670f637c6510af0e01e180c7f6dbc5fb9637f4a3425a94cc238431",
+      "bytes": 3697578,
+      "pages": 67,
+      "text_layer_pages": 64,
+      "result": "既有手册重发",
+      "models": [],
+      "assessment": "同已入库67页G2-6服务手册。",
+      "visually_checked_evidence": [],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": [],
+      "repackaging_check": {
+        "compared_local_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+        "existing_sources": [
+          "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+        ],
+        "normalized_full_pages_equal": 67,
+        "compared_pages": 67,
+        "method": "逐页按文字顺序去除收集站水印及空白，并统一软连字符，对比归一字符串；原样SHA独立保留。"
+      }
+    },
+    {
+      "slug": "dongfeng-miniagro-504",
+      "landing": null,
+      "url": "https://miniagro.ua/image/catalog/instrukcia/instrukcijadonffeng504.pdf",
+      "listing_title": "Miniagro 504",
+      "sha256": "66aed55183e7d0b5625d302375244f5f76e924db5a4e7e0e280173dfc30e8d4e",
+      "bytes": 2245897,
+      "pages": 96,
+      "text_layer_pages": 94,
+      "result": "既有原件相同",
+      "models": [
+        "DF504",
+        "DF554"
+      ],
+      "assessment": "相同Miniagro地址，封面及正式手册指纹一致，不新增。",
+      "visually_checked_evidence": [],
+      "workspace_exact_matches": [
+        "AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/dongfeng-df504-554-miniagro.pdf"
+      ],
+      "registered_pdf_sha_matches": [
+        "SRC-DONGFENG-DF504-DF554-RU-MINIAGRO"
+      ]
+    },
+    {
+      "slug": "lovol-kellfri-dk-tb504",
+      "landing": null,
+      "url": "https://www.kellfri.dk/storage/15047120D5379C980CDE3A05E1BD599A96A204B82F053BD602BAD8B1B46F054A/946b4004951e444c97acfecc90da8ea2/pdf/media/3a7d957dc34d4750bdc0b8abc06fb8d1/40-TBM504C.100%20Traktor%2050%20hk%20TBM504C%202019%20DK.pdf",
+      "listing_title": "Kellfri Danmark 40-TBM504C",
+      "sha256": "9426261d5bdd4a874a3832c161848b820e2275f0f4f336bd8339d4e0b393e67f",
+      "bytes": 50886641,
+      "pages": 42,
+      "text_layer_pages": 39,
+      "result": "新增经销商译编操作保养资料",
+      "models": [
+        "TB504-C"
+      ],
+      "assessment": "Kellfri丹麦经销译编版，封面商品号40-TBM504C，内页注明FOTON LOVOL和TB504-C。42页实体中§5引用更长原厂原本页号，故不计完整原厂手册；技术规格页另标TB504C-3，须逐条核对配置。",
+      "visually_checked_evidence": [
+        {
+          "pdf_physical": 1,
+          "printed_footer": null,
+          "locator": "Kellfri 40-TBM504C 封面"
+        },
+        {
+          "pdf_physical": 28,
+          "printed_footer": "20",
+          "locator": "5.1.4–5.1.7 多档周期和冬季保养"
+        },
+        {
+          "pdf_physical": 29,
+          "printed_footer": "21",
+          "locator": "表5-1 LOVOL TB 保养计划（同时引用原版71–72页）"
+        }
+      ],
+      "workspace_exact_matches": [],
+      "registered_pdf_sha_matches": []
+    }
+  ],
+  "excluded": [
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol 1000 Series diesel engine User’s Handbook [PDF]",
+      "url": "https://truckmanualshub.com/files/9e055355826e503d4570895ab7cdbe6667c737fa86123c75a27b3886f0bdb616.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol 4LZ-7N Type (GV2W-001K) Self-propelled Grain Combine Harvester Parts Catalogue [PDF]",
+      "url": "https://truckmanualshub.com/files/204db87a7ac2acea4273261e5bc0481cc14c6d20ac13e5bdaf3df4dbdcf962f3.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol M Series 40-75HP Tractor Technical Specifications [PDF]",
+      "url": "https://truckmanualshub.com/files/9dd821918c3ae4e9a09c818e5cdaa8782c81cb4cfc1773f2e1dd1eb675419fd3.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol M120 Series (80-130HP) Technical Specifications [PDF]",
+      "url": "https://truckmanualshub.com/files/ace792410587663937508f8b1b334b8dfedde5cead61b477dc0e2857f891653f.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol Phaser and 1000 Series Engine Workshop Manual [PDF]",
+      "url": "https://truckmanualshub.com/files/a938f1c217d6fac9926d7df294262e0f53cd552ec16619c54049867fb331663e.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol TB2SA604-002K Wheeled Tractor Parts Catalogue [PDF]",
+      "url": "https://truckmanualshub.com/files/b806d9d12422d5b867d592ab7a7b8d30a7c2c5803998fa4820e7ff86bf29c1f1.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol TB554 Tractor Technical Specifications [PDF]",
+      "url": "https://truckmanualshub.com/files/46d3bab35f5e58f4ec813d423d8b718694dddcebe5b8ea9a2c17e12a1fdc14a7.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol TD Series Tractor (80-100HP) Technical Specifications [PDF]",
+      "url": "https://truckmanualshub.com/files/b6833293cd889ca0017e314c590363d15e9b65393e2de7b014d7c72e12ef8d75.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol TD1SA904-013K Tractor Parts Catalogue [PDF]",
+      "url": "https://truckmanualshub.com/files/2ffded943ce247937b9d5ea047b011f50a708a3bb4a0e7df7c1fa3a79340dd7f.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol TE254 / TB454 / TB554 Technical Specifications [PDF]",
+      "url": "https://truckmanualshub.com/files/6f548855b0b8f35c3d3597f61a5a5df842a91e3d7f6821c166df7ae1934c85a6.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol TE2LA404-001K Tractor Parts Catalogue [PDF]",
+      "url": "https://truckmanualshub.com/files/edb2cccb50628b67f69b8a9ccb7d251e20fea91c49c8ab9f2c68b2244aa03ca7.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol TL2A354-001K Tractor Parts Catalogue [PDF]",
+      "url": "https://truckmanualshub.com/files/331b031963ac45cef3d94de15e9752d14e9a590ee8fa1834927b30ff9981ddd3.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/lovol-tractor-workshop-technical-and-operation-manuals-parts-catalogues-pdf/",
+      "title": "Lovol Tractors (25 to 50HP) Technical Specifications [PDF]",
+      "url": "https://truckmanualshub.com/files/07f7b35bdb676b943ccbb21faf834827173690fe682702beb076fff84c1cafec.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "DONGFENG DF-254G2 / 304G2 / 354G2 / 404G2 Technical Specifications [PDF]",
+      "url": "https://truckmanualshub.com/files/f2d19e055e95fbd3398a4eb89a9872ab8425a05fa84f1e0de3cbe03724b48c4c.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "DongFeng DF304G2-E / DF404G2-E / DF504G3-E [PDF]",
+      "url": "https://truckmanualshub.com/files/a2194f7e9e9481415d1626d2836e03ee9693d3745d637af1e34ff222dea0ba6a.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "DongFeng DFH4180 Series User Manual [PDF]",
+      "url": "https://truckmanualshub.com/files/53d9ec1089bbab038d3f57604a9d3ab3ef3ff37e35cc5b64088f29065602e182.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "DongFeng Tractors [PDF]",
+      "url": "https://truckmanualshub.com/files/b3d136961f449e5041a7a2965992f398968173d1f418e7e07b749fb8e117b079.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "DongFeng Zb25 Tractor Engine Parts Manual [PDF]",
+      "url": "https://truckmanualshub.com/files/e0f609bf3d9dd0cc23a3a1da6340a79791065a5662a9142367a3a9c3093d4735.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "Dongfeng DFL3251A Service Manual (1)",
+      "url": "https://truckmanualshub.com/files/185da5c76351d73c4a0d24773ef8d1f73b96408c1e8549c38fe05ce2576c11f4.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "Dongfeng EQ1030T47D-820 Parts Catalogue.",
+      "url": "https://truckmanualshub.com/files/305fe8895ea76524b037ddfe2e886ae07cb5cf215eb094b9804013509f658df7.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "Dongfeng EQ1030 Parts Catalogue",
+      "url": "https://truckmanualshub.com/files/85ebde59ff857d2ec36195966ef27ddd5f6e1485b42bb9b865d7c0e6700ab96a.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "Dongfeng EQ1030T47D-820 Service Manual",
+      "url": "https://truckmanualshub.com/files/c957f3b695d2a4f352a2295e225a1e5cf57b3b2b8a70feb57355e672db8b6d7a.pdf"
+    },
+    {
+      "landing": "https://truckmanualshub.com/dongfeng-tractors-owners-service-repair-manuals-pdf/",
+      "title": "Dongfeng DFL3251AW1 Service Manual",
+      "url": "https://truckmanualshub.com/files/fc97bfe1f432618a84927ef59e94f0822834756b55bfaad37b6601a12683d633.pdf"
+    }
+  ]
+}

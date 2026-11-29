@@ -1,0 +1,523 @@
+{
+  "manual": "OMAL249107",
+  "manual_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+  "pdf_pages": 464,
+  "models": [
+    "7M-2304",
+    "7M-2504"
+  ],
+  "initial_serial": "100001",
+  "verification": "文件哈希、物理页与印刷页脚已复核；逐条比对症状、条件、技术数值与手册原表。未核验实车。",
+  "state": "候选，未计入主库",
+  "records": [
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-001",
+      "pdf_pages": [
+        381
+      ],
+      "printed_pages": [
+        "220B-3"
+      ],
+      "content_review": "已按所列原件页逐项比对正文并修订，适用性与检索仍待核验。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-002",
+      "pdf_pages": [
+        414
+      ],
+      "printed_pages": [
+        "220E-12"
+      ],
+      "content_review": "已按所列原件页逐项比对正文并修订，适用性与检索仍待核验。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-003",
+      "pdf_pages": [
+        414,
+        415
+      ],
+      "printed_pages": [
+        "220E-12",
+        "220E-13"
+      ],
+      "content_review": "已按所列原件页逐项比对正文并修订，适用性与检索仍待核验。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-004",
+      "pdf_pages": [
+        415,
+        416
+      ],
+      "printed_pages": [
+        "220E-13",
+        "220E-14"
+      ],
+      "content_review": "已按所列原件页逐项比对正文并修订，适用性与检索仍待核验。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-005",
+      "pdf_pages": [
+        417
+      ],
+      "printed_pages": [
+        "220E-15"
+      ],
+      "content_review": "已按所列原件页逐项比对正文并修订，适用性与检索仍待核验。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-006",
+      "pdf_pages": [
+        427,
+        428
+      ],
+      "printed_pages": [
+        "300BA-2",
+        "300BA-3"
+      ],
+      "content_review": "已按所列原件页逐项比对正文并修订，适用性与检索仍待核验。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-008",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-009",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-010",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-011",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-012",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-013",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-014",
+      "pdf_pages": [
+        421
+      ],
+      "printed_pages": [
+        "300A-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-015",
+      "pdf_pages": [
+        422
+      ],
+      "printed_pages": [
+        "300A-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-016",
+      "pdf_pages": [
+        422
+      ],
+      "printed_pages": [
+        "300A-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-017",
+      "pdf_pages": [
+        422
+      ],
+      "printed_pages": [
+        "300A-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-018",
+      "pdf_pages": [
+        422
+      ],
+      "printed_pages": [
+        "300A-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-019",
+      "pdf_pages": [
+        422
+      ],
+      "printed_pages": [
+        "300A-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-020",
+      "pdf_pages": [
+        422,
+        423
+      ],
+      "printed_pages": [
+        "300A-2",
+        "300A-3"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-021",
+      "pdf_pages": [
+        423
+      ],
+      "printed_pages": [
+        "300A-3"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-022",
+      "pdf_pages": [
+        423
+      ],
+      "printed_pages": [
+        "300A-3"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-023",
+      "pdf_pages": [
+        423,
+        424
+      ],
+      "printed_pages": [
+        "300A-3",
+        "300A-4"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-024",
+      "pdf_pages": [
+        424
+      ],
+      "printed_pages": [
+        "300A-4"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-025",
+      "pdf_pages": [
+        424
+      ],
+      "printed_pages": [
+        "300A-4"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-026",
+      "pdf_pages": [
+        424
+      ],
+      "printed_pages": [
+        "300A-4"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-027",
+      "pdf_pages": [
+        424
+      ],
+      "printed_pages": [
+        "300A-4"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-028",
+      "pdf_pages": [
+        425
+      ],
+      "printed_pages": [
+        "300A-5"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-029",
+      "pdf_pages": [
+        425
+      ],
+      "printed_pages": [
+        "300A-5"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-030",
+      "pdf_pages": [
+        425
+      ],
+      "printed_pages": [
+        "300A-5"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-031",
+      "pdf_pages": [
+        425
+      ],
+      "printed_pages": [
+        "300A-5"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-032",
+      "pdf_pages": [
+        425
+      ],
+      "printed_pages": [
+        "300A-5"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-033",
+      "pdf_pages": [
+        425
+      ],
+      "printed_pages": [
+        "300A-5"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-034",
+      "pdf_pages": [
+        425
+      ],
+      "printed_pages": [
+        "300A-5"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-035",
+      "pdf_pages": [
+        339
+      ],
+      "printed_pages": [
+        "210B-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-036",
+      "pdf_pages": [
+        339
+      ],
+      "printed_pages": [
+        "210B-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-037",
+      "pdf_pages": [
+        339
+      ],
+      "printed_pages": [
+        "210B-1"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+      "pdf_pages": [
+        339,
+        340,
+        414
+      ],
+      "printed_pages": [
+        "210B-1",
+        "210B-2",
+        "220E-12"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-039",
+      "pdf_pages": [
+        339,
+        340
+      ],
+      "printed_pages": [
+        "210B-1",
+        "210B-2"
+      ],
+      "merged_candidate": "KB-JD-7M-OMAL249107-100001-CN-038",
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "pdf_pages": [
+        340
+      ],
+      "printed_pages": [
+        "210B-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-041",
+      "pdf_pages": [
+        340
+      ],
+      "printed_pages": [
+        "210B-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-042",
+      "pdf_pages": [
+        340
+      ],
+      "printed_pages": [
+        "210B-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+      "pdf_pages": [
+        340
+      ],
+      "printed_pages": [
+        "210B-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+      "pdf_pages": [
+        340
+      ],
+      "printed_pages": [
+        "210B-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-045",
+      "pdf_pages": [
+        340
+      ],
+      "printed_pages": [
+        "210B-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-046",
+      "pdf_pages": [
+        340
+      ],
+      "printed_pages": [
+        "210B-2"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+      "pdf_pages": [
+        340,
+        341
+      ],
+      "printed_pages": [
+        "210B-2",
+        "210B-3"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-048",
+      "pdf_pages": [
+        341
+      ],
+      "printed_pages": [
+        "210B-3"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-049",
+      "pdf_pages": [
+        341
+      ],
+      "printed_pages": [
+        "210B-3"
+      ],
+      "content_review": "已对照所列手册页的故障表或保养表复核。仍待适用性和 Agent 检索验证。"
+    }
+  ]
+}

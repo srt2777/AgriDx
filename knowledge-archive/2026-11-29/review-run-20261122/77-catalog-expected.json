@@ -1,0 +1,832 @@
+[
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-001",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "风扇皮带的张力如何检查和调整",
+    "locator": "PDF物理第57页，印刷第54页，表5-1第13行；PDF物理第59页，印刷第56页，5.2.2.5；PDF物理第11页，印刷第8页，1.2 维修前停机取钥匙图示",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "1af733612c5f59e8524d9a087903f7f8a43c46bc03b1903c0b5287851a45e113",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "fan-belt"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-002",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "发动机机油从哪里检查、何时换油",
+    "locator": "PDF物理第56页，印刷第53页，表5-1第1行；PDF物理第57页，印刷第54页，表5-1第22行；PDF物理第59页，印刷第56页，5.2.2.6",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "58b97d59a7f9d8bb1b65f1a50cb732adca5010823e8cadeb62f6625e4419637d",
+    "partPaths": [
+      {
+        "component": "lubrication",
+        "part": "oil-dipstick"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-003",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "干式空气滤清器在粉尘环境下怎样维护",
+    "locator": "PDF物理第54页，印刷第51页，5.1.1；PDF物理第56页，印刷第53页，表5-1第2行；PDF物理第59页，印刷第56页，5.2.2.4及下方重要提示；PDF物理第80页，印刷第77页，表8-1 发动机空气滤清器型式",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "5211a0928712dfbf0f0a40843ccb8dd42ccb9efd084202a98da2657a15eb2078",
+    "partPaths": [
+      {
+        "component": "engine",
+        "part": "air-filter"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-004",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "液压转向油箱油位偏低时先检查什么",
+    "locator": "PDF物理第56页，印刷第53页，表5-1第4行；PDF物理第58页，印刷第55页，5.2.2.2",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "72b8f9f6814ae77c6aa554535908ed85f26d48d35976d537e7f87f865490cf11",
+    "partPaths": [
+      {
+        "component": "steering",
+        "part": "steering-reservoir"
+      },
+      {
+        "component": "steering",
+        "part": "steering-cylinder"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-005",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "四驱前桥摆销、转向油缸与主销的润滑周期",
+    "locator": "PDF物理第57页，印刷第54页，表5-1第14、15、27行；PDF物理第59页，印刷第56页，5.2.2.7；PDF物理第79页，印刷第76页，8.1、表8-1 三机型驱动型式",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "4a7ebefa489df77acca07e017f2552486339c8f5bc876a4bc2b7f30e0353a7d2",
+    "partPaths": [
+      {
+        "component": "chassis",
+        "part": "front-axle"
+      },
+      {
+        "component": "steering",
+        "part": "steering-pins"
+      },
+      {
+        "component": "steering",
+        "part": "steering-cylinder"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-006",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "传动系油尺在哪里、加油后何时复测",
+    "locator": "PDF物理第55页，印刷第52页，5.1.4及5.1.5；PDF物理第57页，印刷第54页，表5-1第24、35行；PDF物理第60页，印刷第57页，5.2.2.9",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "94e0274927b2b0d90ec98beb013befc919085b35779b3a60f4a6012aff6de14d",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "drivetrain-dipstick"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-007",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "提升器油位的停车姿态和油尺位置",
+    "locator": "PDF物理第55页，印刷第52页，5.1.5；PDF物理第60页，印刷第57页，5.2.2.10",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "96c9d15ee44adcc621409ca274bc66fba592e522205bd01967362b6934284693",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "lift-dipstick"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-008",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "燃油箱何时排除箱底沉积物",
+    "locator": "PDF物理第55页，印刷第52页，5.1.5；PDF物理第57页，印刷第54页，表5-1第32行；PDF物理第60页，印刷第57页，5.2.2.11",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "475da56c99689740fec34ae86b286283327915f2e41e16b3539693f15fb23fff",
+    "partPaths": [
+      {
+        "component": "fuel",
+        "part": "fuel-tank"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-009",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "散热器液位和芯体堵塞怎样例行检查",
+    "locator": "PDF物理第8页，印刷第5页，安全提示第6项；PDF物理第56页，印刷第53页，表5-1第5行；PDF物理第61页，印刷第58页，页面末重要提示",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "c26a7d4cf2571690fabb95f604f9d65e7bd127bd8b47e853a0c3dac1c7ebabfd",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "radiator"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-010",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "使用防冻液时何时更换、冬季还应检查什么",
+    "locator": "PDF物理第57页，印刷第54页，表5-1第37行；PDF物理第60页，印刷第57页，5.2.2.12；PDF物理第61页，印刷第58页，冬季防冻液浓度重要提示",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "e808eda7d52143be2fa171ebaf66102d9d6417b470924f252a5313347e271b3c",
+    "partPaths": []
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-011",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "蓄电池表面和接线端怎样保养",
+    "locator": "PDF物理第56页，印刷第53页，表5-1第3行；PDF物理第57页，印刷第54页，5.2.2.1；PDF物理第58页，印刷第55页，5.2.2.1续页 蓄电池端子维护",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "982729a77c001b32247978f055aba888faa3dad9aa8bfe6bfdbe75d5e1ea5fce",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-012",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "驾驶室空气滤芯的检查、清洁与更换周期",
+    "locator": "PDF物理第54页，印刷第51页，5.1.1、5.1.2；PDF物理第55页，印刷第52页，5.1.5；PDF物理第56页，印刷第53页，表5-1第11行；PDF物理第57页，印刷第54页，表5-1第30行；PDF物理第80页，印刷第77页，表8-1 安全架/驾驶室配置",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "c3a8dee778b187a47cbcd555f53e075b65e02b1eec6789cf582d479db9c7790a",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-filter"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-013",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "提升器滤油器的保养点与换芯条件",
+    "locator": "PDF物理第54页，印刷第51页，5.1.3标题；PDF物理第55页，印刷第52页，5.1.3续项；PDF物理第57页，印刷第54页，表5-1第20行；PDF物理第59页，印刷第56页，5.2.2.8",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "a412756a2192542ff1b66388ec82523a38be4bcc08142aa2299c924896a164e6",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-filter"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-014",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "换柴油滤芯或耗尽燃油后难起动怎样从低压油路排气",
+    "locator": "PDF物理第60页，印刷第57页，5.2.2.13；PDF物理第61页，印刷第58页，5.2.2.13续页",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "35d6a2096987e1115b84ed262152272f6110c927b6566f7e63e9c6c9c3669f84",
+    "partPaths": [
+      {
+        "component": "fuel",
+        "part": "fuel-filter"
+      },
+      {
+        "component": "fuel",
+        "part": "injection-pump"
+      }
+    ]
+  },
+  {
+    "brand": "潍河",
+    "entry_id": "KB-WEIHE-804RU-015",
+    "source_id": "SRC-WEIHE-804-904-1004-RU",
+    "title": "驻车制动手柄何时检查自由行程",
+    "locator": "PDF物理第55页，印刷第52页，5.1.4；PDF物理第57页，印刷第54页，表5-1第25行；PDF物理第25页，印刷第22页，3.4 起步重要提示第2项",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "bodyHash": "3cf62251cf0e766cbb233f7f6edb61075aa949c70535f7a68e7d0770d8bf09df",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "parking-brake-lever"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-001",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "怎样用发动机运转状态区分制动踏板下沉、发软或反冲",
+    "locator": "PDF物理第295页，印刷第150-6页，制动器故障排除／踏板下沉(发动机熄火时)、踏板无坚实感(发动机熄火时)、踏板行程过大或反冲(发动机运转时)",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "010175deb7a0f77fb3d7bce0ddbf98209ba1102835bd873fe9b947d198859225",
+    "partPaths": [
+      {
+        "component": "brakes",
+        "part": "brake-pedal"
+      },
+      {
+        "component": "brakes",
+        "part": "brake-piston-seal"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-002",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "PowrQuad Plus 变速箱油压低，原表列哪些供油和过滤因素",
+    "locator": "PDF物理第293页，印刷第150-4页，变速箱故障排除／变速箱油压力低(PowrQuadPlus)",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "6ee8807c2f0e00c8da291a1d2d0031fa7d57c12732cfec2789e353a4802dd4d9",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "gearbox-oil-filter"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-003",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "变速箱油温过高时，油多与油少如何分别处理",
+    "locator": "PDF物理第293页，印刷第150-4页，变速箱故障排除／变速箱油过热",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "9a2cd57b5981965ed25ad1dde29427f1178ac0d3ee14d1a0ea1a9b2fd071a598",
+    "partPaths": [
+      {
+        "component": "transmission",
+        "part": "gearbox-oil-filter"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-cooler"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-004",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "悬挂对牵引负荷反应迟钝或过于灵敏时该区分什么",
+    "locator": "PDF物理第296页，印刷第150-7页，悬挂架故障排除／不响应牵引力负荷或响应灵敏度不够、悬挂架太灵敏",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "90cd78851e7308f56be433d99ba4eb1a740d2832e05cea1bf12311c9d462702f",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-005",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "为什么后悬挂的位置调节会变差",
+    "locator": "PDF物理第296页，印刷第150-7页，悬挂架故障排除／位调节差",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "2ac5282067276cf2b9485247c660e65cd8ba62cf9479fad9baf493bdfb6cd178",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      },
+      {
+        "component": "electrical",
+        "part": "fuse"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-006",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "农具实际耕深不对时，拉杆、农具和传感器怎样分别核对",
+    "locator": "PDF物理第296页，印刷第150-7页，悬挂架故障排除／农具作业深度不正确",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "8b76c0cccaded57f455bc6e9cc5cdec0fd57e1250691e6841023c96e7f5ca8fc",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-linkage"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-007",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "停车熄火后悬挂架下降过快，原表指向哪里",
+    "locator": "PDF物理第296页，印刷第150-7页，悬挂架故障排除／在拖拉机停车后和发动机熄火后,悬挂架下降速度过快",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "5775f297efbc3628d5a6684fe49ca9031201704a40c70c1e4bc4c5befb68c691",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-008",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "所有悬挂控制失效与悬挂报警灯闪亮如何区分",
+    "locator": "PDF物理第296、297页，印刷第150-7、150-8页，悬挂架故障排除／悬挂架不运动(控制失灵,包括后提升/下降开关)、悬挂架报警指示灯闪亮",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "752cbfd08e2b933230a82de092b0d9286a33206e520bbbde3f5dae9c2e849506",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-control"
+      },
+      {
+        "component": "electrical",
+        "part": "fuse"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-009",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "农具运输离地高度不足有哪些几何和限位因素",
+    "locator": "PDF物理第296页，印刷第150-7页，悬挂架故障排除／运输离地高度不足",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "6a959bc57eaab198f93127debf1e1539d2c3209275bd3344239a9c2b19e6dfd0",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hitch-linkage"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-010",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "电瓶不充电时怎样区分接头、蓄电池和皮带",
+    "locator": "PDF物理第299页，印刷第150-10页，电气系统故障排除／电瓶不充电",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "d9aeece8206a9cdd1b827daa23fb7024c6ab23e1810a46bcde5ace3fdac927a3",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-011",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "钥匙接通而发动机还未起动就报电瓶电压低，有哪些可能",
+    "locator": "PDF物理第299页，印刷第150-10页，电气系统故障排除／电瓶电压低时保养提示指示灯闪亮(钥匙开关在接通位置和发动机未起动时)",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "d8ebb9758f8a7317d9ddaeda36e6521cb91b714567bf574d48665420d3032095",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "battery"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-012",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "起动机能转但转得慢，原表列哪些因素",
+    "locator": "PDF物理第299、300页，印刷第150-10、150-11页，电气系统故障排除／起动机转速慢",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "8b034cc4ad5e34df94cadc9369a380cf69a2f866a2d40f19cd89501208f78185",
+    "partPaths": [
+      {
+        "component": "electrical",
+        "part": "starter"
+      },
+      {
+        "component": "electrical",
+        "part": "battery"
+      },
+      {
+        "component": "electrical",
+        "part": "wiring"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-013",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "外接农具不动作、油缸反向或速度异常时为什么检查项目不同",
+    "locator": "PDF物理第298页，印刷第150-9页，选择控制阀(SCV)故障排除／农具不工作或不正确工作、分置油缸运动方向相反、分置油缸运动速度过快或过慢",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "3e9c94538580d67ada8d6eb31c15afd37fcd9b911e1076786b265dfa2e2794f8",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-valve"
+      },
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-cylinder"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-014",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "机械选择控制阀的计量旋钮转不动，手册先检查哪里",
+    "locator": "PDF物理第298页，印刷第150-9页，选择控制阀(SCV)故障排除／机械选择控制阀;计量阀旋钮转不动",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "0fc5ed326d91c81b3cf4a13aa854c98f55325c307c05de725a379d33a2948e6c",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-valve"
+      },
+      {
+        "component": "hydraulics",
+        "part": "scv-metering-control"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-015",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "选择控制阀锁不住和手柄不释放，调流方向为什么相反",
+    "locator": "PDF物理第298页，印刷第150-9页，选择控制阀(SCV)故障排除／选择控制阀手柄不能释放、锁定不能保持或很快松开",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "360f830ab7b4044144db60473b4411b2d37050d4d221ff4b4f548b6bfa25785a",
+    "partPaths": [
+      {
+        "component": "hydraulics",
+        "part": "hydraulic-valve"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-016",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "座椅下有水或加热器关不掉，怎样区分软管和排水管原因",
+    "locator": "PDF物理第301页，印刷第150-12页，驾驶室故障排除／加热器不能被关闭、座椅下漏水",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "a9b2358087c962acc2d477fbad70a7e0e8c9da918062f163c055f539203a4214",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-heater-hose"
+      },
+      {
+        "component": "cab",
+        "part": "cab-drain-hose"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-017",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "座椅避振卡住与避振完全不工作分别看什么",
+    "locator": "PDF物理第301、302页，印刷第150-13、150-12页，驾驶室故障排除／座椅避振不工作、座椅避振卡住",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "5c5c9b14797cc12a81504daca8971d1b3aa642658ffa3c6e35c57f5e4624e88a",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-seat-suspension"
+      },
+      {
+        "component": "electrical",
+        "part": "fuse"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-018",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "驾驶室进灰或风量不足时如何顺着进气路径核对",
+    "locator": "PDF物理第301页，印刷第150-12页，驾驶室故障排除／空调风机不能将灰尘挡在驾驶室外、空调风机气流不足",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "6b6ad9f00e518d6d9e2f56ce3dd2644745ef2b0997e9998908bb710e3f64bbf5",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-filter"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-019",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "驾驶室空调为何出现间歇性制冷",
+    "locator": "PDF物理第301页，印刷第150-12页，驾驶室故障排除／间歇制冷",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "864321d6cfc517136575ff1d827c043a1e338f256f370070a0966764a867dae7",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "condenser"
+      },
+      {
+        "component": "cooling",
+        "part": "radiator"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-020",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "驾驶室压力表偏低该查风机设置还是密封",
+    "locator": "PDF物理第301页，印刷第150-12页，驾驶室故障排除／驾驶室压力表读数低",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "61fd63c9c335a2c903be62777d09a3100d308c99e6fa6c6dcba2fd2fab1be06a",
+    "partPaths": [
+      {
+        "component": "cab",
+        "part": "cab-filter"
+      },
+      {
+        "component": "cab",
+        "part": "cab-weatherstrip"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-021",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "发动机温度低于正常时，测量链与冷却部件如何区分",
+    "locator": "PDF物理第290、291页，印刷第150-1、150-2页，发动机故障排除／低于发动机正常工作温度",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "60801ca300d9a2059e4be58868af9f99a73ad5c618c36dd0e3dfd4546910cc20",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "thermostat"
+      },
+      {
+        "component": "cooling",
+        "part": "temperature-sensor"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-022",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "发动机冒白烟，7M 表列哪些燃油、进气和负载因素",
+    "locator": "PDF物理第291、292页，印刷第150-2、150-3页，发动机故障排除／发动机冒白烟",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "2118b5310f3045ad66d211dda5c46dd4e40d4d44aaa54f210a99104bf38729f9",
+    "partPaths": [
+      {
+        "component": "engine",
+        "part": "air-filter"
+      },
+      {
+        "component": "engine",
+        "part": "turbocharger"
+      },
+      {
+        "component": "fuel",
+        "part": "injector"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-023",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "发动机敲缸如何区分冷却异常、正时故障与正常的控制动作",
+    "locator": "PDF物理第290页，印刷第150-1页，发动机故障排除／发动机敲缸",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "1ded9878e137685debba5c90a92c274ab25d1b8a32c886bb27b3f303af85ff9a",
+    "partPaths": [
+      {
+        "component": "cooling",
+        "part": "thermostat"
+      },
+      {
+        "component": "fuel",
+        "part": "injection-pump"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-024",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "发动机运转不稳或易憋灭，应怎样区分冷却、供油与喷油问题",
+    "locator": "PDF物理第290页，印刷第150-1页，发动机故障排除／发动机运转不稳或经常憋灭",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "112f626b62eff6d0ec0326a0d77f58050193c0d01f4c20c1a1fdf007ca472fe8",
+    "partPaths": [
+      {
+        "component": "fuel",
+        "part": "fuel-filter"
+      },
+      {
+        "component": "fuel",
+        "part": "fuel-tank"
+      },
+      {
+        "component": "fuel",
+        "part": "injector"
+      },
+      {
+        "component": "cooling",
+        "part": "thermostat"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-025",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "机油压力低，7M 手册如何区分缺油与油品不合",
+    "locator": "PDF物理第291页，印刷第150-2页，发动机故障排除／机油压力过低",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "ec291df6b8fa1a71fb6acab79b25e8f4addf9e0a13679d57e3c3b3ea24c7d5f1",
+    "partPaths": [
+      {
+        "component": "lubrication",
+        "part": "engine-oil-sump"
+      }
+    ]
+  },
+  {
+    "brand": "约翰迪尔",
+    "entry_id": "KB-JD-7M-K5-TS-026",
+    "source_id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "title": "机油消耗高时，外漏、通气阻塞和增压器故障如何区分",
+    "locator": "PDF物理第291页，印刷第150-2页，发动机故障排除／机油消耗量高",
+    "models": [
+      "7M-2204"
+    ],
+    "bodyHash": "418d6e1e285d21ca9f9194e98d5baf57d372fa8a2bdb7f5bcdf0614db86a00f9",
+    "partPaths": [
+      {
+        "component": "lubrication",
+        "part": "crankcase-breather"
+      },
+      {
+        "component": "engine",
+        "part": "turbocharger"
+      }
+    ]
+  }
+]

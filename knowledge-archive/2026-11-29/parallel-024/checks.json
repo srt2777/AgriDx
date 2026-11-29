@@ -1,0 +1,541 @@
+[
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-01",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "后桥二轴圆锥轴承何时重新预紧，1.5～2.5 N·m 量在哪里",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-MD-001",
+    "question": "雷沃TE254后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+    "expected_facts": [
+      "0.12 mm 超过本节的 0.1 mm 游隙门限。",
+      "调2号锁紧螺母，测1号主动锥齿轮的转动力矩，目标1.5～2.5 N·m。",
+      "调后锁住螺母，该读数不能作螺母拧紧扭矩。"
+    ],
+    "expected_terms": [
+      "0.1 mm",
+      "1.5～2.5 N·m",
+      "主动锥齿轮",
+      "锁紧螺母"
+    ],
+    "expected_pages": [
+      {
+        "page": 69,
+        "printed": "58"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。实车须能识别图示二轴、主动锥齿轮及锁紧螺母。",
+    "negative_models": [
+      "TD904",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254这次拆的是四驱前桥中央传动，能用这里的二轴数据吗？",
+        "expected": "本节给后桥二轴，前驱动桥另按第5.7节和实车部件核对。"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+        "expected": "排除本条 TE 首版证据，使用雷沃 TD904 对应版次及后桥图号核对。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+        "expected": "排除本条，封面列 TE354，带 L 后缀的型号需另核整机手册。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave3 server/knowledge/scope.ts 的 configureIndexedModels、resolveScope、archiveApplicability。以当前正式型号目录及候选条目声明在只读进程中验证。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TD904",
+          "question": "雷沃TD904后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L后桥二轴两只圆锥轴承游隙量到0.12 mm，调预紧时量小锥齿轮还是拧螺母的力矩？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-02",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "调整后桥差速器轴承预紧时，两侧垫片怎样配，转动力矩要增加多少",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-MD-002",
+    "question": "雷沃TE304后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+    "expected_facts": [
+      "两侧轴承座与壳体间的调整垫片数量相同。",
+      "测主传动主动锥齿轮的转动力矩，调整后比调整前增加0.4～0.7 N·m。"
+    ],
+    "expected_terms": [
+      "相同数量",
+      "主动锥齿轮",
+      "增加 0.4～0.7 N·m"
+    ],
+    "expected_pages": [
+      {
+        "page": 70,
+        "printed": "59"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。实车须有本节所示由两侧轴承座垫片调整预紧的差速器。",
+    "negative_models": [
+      "TD904",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304只有一次总转动力矩读数0.6 N·m，就能判差速器预紧合格吗？",
+        "expected": "本条核对调整前后的增加量，需要原始读数与调后读数。单个总读数不足以判定。"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+        "expected": "排除本条 TE 首版证据，使用雷沃 TD904 对应版次及后桥图号核对。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+        "expected": "排除本条，封面列 TE354，带 L 后缀的型号需另核整机手册。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave3 server/knowledge/scope.ts 的 configureIndexedModels、resolveScope、archiveApplicability。以当前正式型号目录及候选条目声明在只读进程中验证。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TD904",
+          "question": "雷沃TD904后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L后桥差速器两侧是靠垫片调的，0.4～0.7 N·m 是最后读数，还是调整前后要增加的量？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-03",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "后桥锥齿轮副大修后，印痕与侧隙难以同时合适时怎样验收",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-MD-003",
+    "question": "雷沃TE354后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+    "expected_facts": [
+      "印痕和齿侧间隙都需复查。",
+      "两项冲突时优先校正印痕，侧隙至少0.1 mm。",
+      "0.08 mm 低于下限，需继续调整并复查。"
+    ],
+    "expected_terms": [
+      "接触印痕",
+      "0.1 mm",
+      "0.08 mm"
+    ],
+    "expected_pages": [
+      {
+        "page": 70,
+        "printed": "59"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。适用工况为图示后桥锥齿轮副大修、换件或磨损后的啮合复查。",
+    "negative_models": [
+      "TD904",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354后桥齿侧间隙一到0.1 mm就能当正常装配目标交车吗？",
+        "expected": "0.1 mm 是要求冲突时仍须遵守的侧隙下限，需一并复查印痕。单看下限不能判断整副合格。"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+        "expected": "排除本条 TE 首版证据，使用雷沃 TD904 对应版次及后桥图号核对。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+        "expected": "排除本条，封面列 TE354，带 L 后缀的型号需另核整机手册。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave3 server/knowledge/scope.ts 的 configureIndexedModels、resolveScope、archiveApplicability。以当前正式型号目录及候选条目声明在只读进程中验证。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TD904",
+          "question": "雷沃TD904后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L后桥换过锥齿轮副，啮合印痕已经合适，可侧隙只有0.08 mm，能交车吗？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-04",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "后桥主传动小锥齿轮损坏，应更换哪些齿轮，修后复查什么",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-MD-004",
+    "question": "雷沃TE254后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+    "expected_facts": [
+      "主动与从动锥齿轮应成对更换，装回核对方向。",
+      "一并更换轴承属于手册建议。",
+      "装后复查接触印痕与齿侧间隙。"
+    ],
+    "expected_terms": [
+      "一副更换",
+      "安装方向",
+      "建议",
+      "接触印痕",
+      "齿侧间隙"
+    ],
+    "expected_pages": [
+      {
+        "page": 70,
+        "printed": "59"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。限本册图5-6所示的后桥主传动齿轮副更换。",
+    "negative_models": [
+      "TD904",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254这次坏的是变速箱普通换挡齿轮，也按5.5节把相邻齿轮成对换吗？",
+        "expected": "本节的成对要求针对后桥主传动锥齿轮副，普通换挡齿轮应回到其装配资料。"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+        "expected": "排除本条 TE 首版证据，使用雷沃 TD904 对应版次及后桥图号核对。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+        "expected": "排除本条，封面列 TE354，带 L 后缀的型号需另核整机手册。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave3 server/knowledge/scope.ts 的 configureIndexedModels、resolveScope、archiveApplicability。以当前正式型号目录及候选条目声明在只读进程中验证。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TD904",
+          "question": "雷沃TD904后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L后桥大锥齿轮看着还好，小锥齿轮打坏了。能只配一个小齿轮吗，装回要验哪两项？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-05",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "后桥主动锥齿轮的前进、倒挡接触印痕各看哪一面，位置和高度怎样判",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-MD-005",
+    "question": "雷沃TE304检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+    "expected_facts": [
+      "前进挡看主动小锥齿轮的凹面，倒挡看凸面。",
+      "正常印痕位于齿高中央附近，略偏向齿的小端。",
+      "高度不小于齿高的50%。纵向60%判据须待厂方勘误或另一受控版次核实。"
+    ],
+    "expected_terms": [
+      "凹齿面",
+      "凸齿面",
+      "小端",
+      "50%"
+    ],
+    "expected_pages": [
+      {
+        "page": 71,
+        "printed": "60"
+      },
+      {
+        "page": 70,
+        "printed": "59"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。须辨认后桥主动锥齿轮的凹、凸齿面及前进、倒挡工况。",
+    "negative_models": [
+      "TD904",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "这本雷沃TE304的英文首版能直接用印痕长度60%作为单一验收线吗？",
+        "expected": "暂缓判断。第70页正文写长度不低于齿长的60%，第71页表5-2第1项写长度低于齿宽的60%，方向和文字所指基准均不同。"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+        "expected": "排除本条 TE 首版证据，使用雷沃 TD904 对应版次及后桥图号核对。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+        "expected": "排除本条，封面列 TE354，带 L 后缀的型号需另核整机手册。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave3 server/knowledge/scope.ts 的 configureIndexedModels、resolveScope、archiveApplicability。以当前正式型号目录及候选条目声明在只读进程中验证。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TD904",
+          "question": "雷沃TD904检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L检修后桥，压出的前进、倒挡印痕应分别看小锥齿轮哪一面，高度至少要占多少？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-06",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "按后桥锥齿轮印痕图调整时，二轴前轴承套垫片如何改变小锥齿轮的位置",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-MD-006",
+    "question": "雷沃TE354后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+    "expected_facts": [
+      "将前进、倒挡印痕与同一异常示例比对。",
+      "二轴前轴承套加垫片使主动小锥齿轮前移，减垫片使其后移。",
+      "直箭头表示齿轮移动方向，调后复查印痕与侧隙。"
+    ],
+    "expected_terms": [
+      "二轴前轴承套",
+      "向前移",
+      "向后移",
+      "直箭头",
+      "移动方向"
+    ],
+    "expected_pages": [
+      {
+        "page": 71,
+        "printed": "60"
+      },
+      {
+        "page": 72,
+        "printed": "61"
+      },
+      {
+        "page": 70,
+        "printed": "59"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。实车须有图示二轴前轴承套及其调整垫片，并已取得可与表5-2比对的齿面印痕。",
+    "negative_models": [
+      "TD904",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354只知道后桥响，还没取齿面印痕，能断定要增加二轴垫片吗？",
+        "expected": "不能由响声决定增减。需要先检验前进、倒挡印痕并判定与原表哪种异常相符。"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+        "expected": "排除本条 TE 首版证据，使用雷沃 TD904 对应版次及后桥图号核对。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+        "expected": "排除本条，封面列 TE354，带 L 后缀的型号需另核整机手册。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave3 server/knowledge/scope.ts 的 configureIndexedModels、resolveScope、archiveApplicability。以当前正式型号目录及候选条目声明在只读进程中验证。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TD904",
+          "question": "雷沃TD904后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L后桥印痕与表5-2对得上，图示需把小锥齿轮往前移。二轴前轴承套垫片加还是减，直箭头看什么？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  }
+]

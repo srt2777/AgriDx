@@ -1,0 +1,46 @@
+{
+  "commit": "b3b6a1bb7395e6e1e6766d2408dfd59602766f17",
+  "added": 74,
+  "corrected_links": 138,
+  "source_counts": {
+    "纽荷兰": 15,
+    "凯斯": 36,
+    "道依茨法尔": 23
+  },
+  "edition_or_code_candidates_deferred": 24,
+  "total_new_technical": 4214,
+  "local_inventory": 9192,
+  "external_files": [
+    {
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "url": "https://download.s21i.faiusr.com/12428345/0/12/ABUIABA9GAAguKy-lwYorLu8IA.pdf?f=%E7%BA%BD%E8%8D%B7%E5%85%B0T6000%E7%B3%BB%E5%88%97%E6%8B%96%E6%8B%89%E6%9C%BA%E9%AB%98%E6%95%88%E6%8C%87%E5%8D%97.pdf&v=1659885112",
+      "received": 6347699,
+      "equal_to_cached": true
+    },
+    {
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "url": "https://download.s21i.co99.net/12428345/0/11/ABUIABA9GAAg3-HYlAYoqLKHPw.pdf?f=%E5%87%AF%E6%96%AFMagnum%E7%B3%BB%E5%88%97%E6%93%8D%E4%BD%9C%E4%BF%9D%E5%85%BB%E9%AB%98%E6%95%88%E6%8C%87%E5%8D%97.pdf&v=1654012127",
+      "received": 15417478,
+      "equal_to_cached": true
+    },
+    {
+      "url": "https://www.agroscopio.com/wp-content/uploads/2021/06/TRACTOR-CAIMAN-LA2204-MANUAL-DE-USUARIO.pdf",
+      "validated_ranges": 89,
+      "matched_bytes": 23204244,
+      "sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23"
+    }
+  ],
+  "index_errors": 0,
+  "index_warnings": 32,
+  "new_warnings": [],
+  "tests": {
+    "tests": 1229,
+    "pass": 1204,
+    "fail": 0,
+    "skipped": 25
+  },
+  "browser_questions": 12,
+  "public_version": "4.1.54",
+  "github_push": "HTTP 403 account suspended",
+  "production_gate_new": 500000
+}

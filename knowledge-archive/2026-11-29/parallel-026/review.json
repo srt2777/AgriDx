@@ -1,0 +1,3472 @@
+[
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-01",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "油浴式空滤每班看哪里，多尘时、50小时和200小时各做什么",
+    "summary": "每班（10小时）检查油浴式空气滤清器的油位。在多尘环境作业，每班还要清洁空滤。每50小时检查并清除油面上的尘土，每200小时清洁和保养油盆。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。实车须装有带油盆的油浴式空气滤清器。每班清洁指多尘作业工况。",
+    "component_ids": [
+      "engine"
+    ],
+    "part_ids": [
+      "air-filter"
+    ],
+    "part_names": [
+      "油浴式空气滤清器",
+      "油盆"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "each shift (every 10h)",
+          "dusty environment",
+          "every 50h",
+          "dedust the oil surface"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1周期说明、5.1.1(1)多尘作业、5.1.2(2)油面。",
+        "clip_pdf_points": [
+          52,
+          346,
+          559,
+          686
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "9eb7a0f6d2fce83fb6dd137708b03e63b094c98a35a418020808c2f22a064588",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1周期说明",
+            "anchors": [
+              "each shift (every 10h)"
+            ],
+            "clip_pdf_points": [
+              52,
+              346,
+              559,
+              390
+            ],
+            "clip_normalized_text_sha256": "9d18fd012ca321c0f61d3ab4aa69e572c9b3c3626c98dcaba6370d1d3bd8e15f"
+          },
+          {
+            "evidence_location": "5.1.1(1)多尘作业",
+            "anchors": [
+              "dusty environment"
+            ],
+            "clip_pdf_points": [
+              52,
+              426,
+              559,
+              458
+            ],
+            "clip_normalized_text_sha256": "56604abf3ed1b372181a52af18f1f1a3612ee168dd0fc0afca2cff032b2305f9"
+          },
+          {
+            "evidence_location": "5.1.2(2)油面",
+            "anchors": [
+              "every 50h",
+              "dedust the oil surface"
+            ],
+            "clip_pdf_points": [
+              52,
+              636,
+              559,
+              686
+            ],
+            "clip_normalized_text_sha256": "a5e04704da8568d75954f5c9047e6d244efebba93bf542286e631e07e5a1af05"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 200h",
+          "oil basin of oil-bath type air cleaner"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.3标题、5.1.3(3)油盆。",
+        "clip_pdf_points": [
+          52,
+          60,
+          559,
+          144
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "858ed2241a737888e10535a591b38c0a29633cab194eb74a82c6ee0f1f11d64f",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.3标题",
+            "anchors": [
+              "every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              60,
+              559,
+              78
+            ],
+            "clip_normalized_text_sha256": "8358f31fa952be5fec32139dcccedf84cd31c98f8a7c89ee774755d84ba8b0ad"
+          },
+          {
+            "evidence_location": "5.1.3(3)油盆",
+            "anchors": [
+              "oil basin of oil-bath type air cleaner"
+            ],
+            "clip_pdf_points": [
+              52,
+              126,
+              559,
+              144
+            ],
+            "clip_normalized_text_sha256": "27310c6d6cfb27ec8cfe7d9e5defd815e099ed20c25a3f4e86ad04e32f46ab46"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Oil-bath type air cleaner",
+          "Each shift",
+          "Maintain and clean",
+          "Every 200h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第2项、表5-1第22项。",
+        "clip_pdf_points": [
+          52,
+          121,
+          559,
+          498
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "fbe1745f64df0b868ca050e293ba12695590cd2ff749a44f4e7ad41f39a25476",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第2项",
+            "anchors": [
+              "Oil-bath type air cleaner",
+              "Each shift"
+            ],
+            "clip_pdf_points": [
+              52,
+              121,
+              559,
+              139
+            ],
+            "clip_normalized_text_sha256": "7294049d0ba059810805f081cb288e7eaa75337266bee8dee0e8acafadf07b15"
+          },
+          {
+            "evidence_location": "表5-1第22项",
+            "anchors": [
+              "Maintain and clean",
+              "Every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              480,
+              559,
+              498
+            ],
+            "clip_normalized_text_sha256": "ef884fa11e95cbcfe5318f511d5b242f289d9e248cb8443e57ac17aadf6f11ea"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "enrich",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-002"
+    ],
+    "dedup_note": "TD-MT-002 的每班油位、50小时除尘和200小时油盆维保为相同作业。补本册的型号、原页和多尘班次条件，单独计数为零。",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+    "existing_title": "油浴式空气滤清器怎样检查油位和清理油盆",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第97、98、103页。印刷第88、89、94页。表5-1、5.1.2～5.1.3、5.2.2.4",
+    "merge_method": "按型号及原册保存独立 TE 分册正文和页码。原 TD 机型和数值保持其独立来源范围。",
+    "expected_catalog_change": 0,
+    "packet_evidence": {
+      "source_title": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+      "publisher": "LOVOL Heavy Industry Co., Ltd.",
+      "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+      "model_evidence_pdf_pages": [
+        1,
+        3
+      ],
+      "pdf_pages": 104,
+      "pdf_bytes": 3349856,
+      "working_tree": "development-knowledge-wave4-20261122",
+      "baseline_git_commit": "3ecb3f96bb28f5abd6a08208a1c749c65858a755",
+      "source_register": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+      "existing_card_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+      "manual_urls_note": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+      "manufacturer_hosted_url_for_this_edition": null,
+      "registered_pdf_head": {
+        "http_status": 200,
+        "media_type": "application/pdf",
+        "content_length": 3349856,
+        "checked_on": "2026-11-22"
+      },
+      "reviewed_section": "5.1 Technical maintenance procedures, 5.1.1–5.1.8 and Table 5-1",
+      "contiguous_physical_pages": [
+        61,
+        62,
+        63,
+        64
+      ],
+      "section_map": [
+        {
+          "page": 61,
+          "printed": "50",
+          "role": "5.1级次、5.1.1每班和5.1.2每50小时。"
+        },
+        {
+          "page": 62,
+          "printed": "51",
+          "role": "5.1.3至5.1.6，200、400、800、1600小时。"
+        },
+        {
+          "page": 63,
+          "printed": "52",
+          "role": "5.1.7冬季条件、5.1.8停放月数与换油后工时。"
+        },
+        {
+          "page": 64,
+          "printed": "53",
+          "role": "表5-1第1至36行，部件、操作、点数和间隔。"
+        }
+      ],
+      "verification": "使用Poppler逐页以120 dpi渲染并目视核对四张原页。用PyMuPDF回核逐项文字、裁区和页脚。原件哈希、大小、总页数均与来源登记相符。",
+      "text_evidence_method": "PyMuPDF 1.28.2。页哈希按page.get_text(\"text\", sort=False)的UTF-8字节计算。坐标是PDF左上原点的pt。裁区文本按相同顺序读取，做Unicode NFKC、casefold、删除全部空白，再计算UTF-8 SHA-256。evidence_spans给出每段及其窄裁区。",
+      "physical_machine_inspected": false,
+      "applicability_basis": "封面及版权页确认三款型号和2015年11月第一版。按驱动实际配置、可维护滤件、独立泵润滑结构等具体条件使用，未核某台整机、实际年款和中国排放阶段。",
+      "baseline_entries_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave4-20261122/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+      "baseline_entries_sha256": "487bc9d68aaf078bb21b1fc8f0b66e3e38dee0b763594dab5d2b3f93eb07b4ec",
+      "baseline_all_entries_checked": 11557,
+      "existing_same_source_count": 18,
+      "existing_same_exact_model_count_all_sources": 18,
+      "matched_existing_alternate_evidence": [],
+      "same_source_ids_and_titles": [
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-002",
+          "title": "离合器踏板踩下后仍未完全分离，挂挡有响声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-003",
+          "title": "拖拉机起步、离合器接合时整车抖动"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-004",
+          "title": "挂挡困难与挂上后自动跳挡，互锁连杆的影响有何不同"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-006",
+          "title": "变速箱乱挡时应查哪些导向、啮合部位"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-007",
+          "title": "变速箱发出异响或敲击声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-009",
+          "title": "后桥主动锥齿轮轴承或差速器轴承过热"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-013",
+          "title": "制动时车辆跑偏，除了左右踏板还需查什么"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-014",
+          "title": "前轮轮胎严重磨损，驱动轮胎面装反是否有关"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-015",
+          "title": "前轴摆动时，哪些紧固和几何问题值得核查"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-017",
+          "title": "四驱传动轴护套工作时发热"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-023",
+          "title": "动力转向与手动转向的手感和油缸反应不一致"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-024",
+          "title": "转向响应迟钝，阀芯和联接间隙分别有何影响"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-025",
+          "title": "悬挂轻载和重载都不能提升"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-026",
+          "title": "农具轻载能升，重载时升得慢或不升"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-028",
+          "title": "农具在缓慢提升过程中抖动"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-029",
+          "title": "提升后农具频繁点头，熄火后仅靠自重也下降很快"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-030",
+          "title": "提升手柄处于提升位时分配器发出尖锐响声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-047",
+          "title": "前照灯远近光均不亮与倒车灯不亮各查什么"
+        }
+      ],
+      "baseline_body_review": "读取已登记TE故障卡全文，并检查TD分册相近的油路、空滤、燃油、前桥、踏板及冷却系统原知识卡。审阅024后桥候选标题及适用部位。共同工序使用独立TE来源分册，新增限本包能识别的维修检查任务。",
+      "neighbour_packet_024_ids": [
+        "KB-LOVOL-TE-SM034-MD-001",
+        "KB-LOVOL-TE-SM034-MD-002",
+        "KB-LOVOL-TE-SM034-MD-003",
+        "KB-LOVOL-TE-SM034-MD-004",
+        "KB-LOVOL-TE-SM034-MD-005",
+        "KB-LOVOL-TE-SM034-MD-006"
+      ],
+      "proposed_record_count": 16,
+      "proposed_new_count": 10,
+      "proposed_existing_enrichments": 6,
+      "counting_basis": "每组只有一个检修对象或相互配套的检查任务。较高级包含低级、同表重复、不同点数和同一任务在多章出现均不增加条数。跨册已有工序补独立分册证据，增加0条。最终计数需整合后验证。",
+      "schedule_hours": [
+        10,
+        50,
+        200,
+        400,
+        800,
+        1600
+      ],
+      "shift_basis": "5.1将每班定义为每10小时。第5.1.2、.3、.4、.5、.6各自第(1)项均写包含前一级的全部工作。换油后100小时只用于5.1.8免特殊封存条件。",
+      "table_row_ledger": [
+        {
+          "table_row": 1,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            104,
+            559,
+            121
+          ],
+          "clip_normalized_text_sha256": "132f3c62e161ab84e2fdb295ff2385eb632ad7f6aa8488d6985356d7e8f399d6",
+          "review_procedure": "TE034-026-02"
+        },
+        {
+          "table_row": 2,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            121,
+            559,
+            139
+          ],
+          "clip_normalized_text_sha256": "7294049d0ba059810805f081cb288e7eaa75337266bee8dee0e8acafadf07b15",
+          "review_procedure": "TE034-026-01"
+        },
+        {
+          "table_row": 3,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            138,
+            559,
+            156
+          ],
+          "clip_normalized_text_sha256": "9216d46f4c177a7343b543fd45b64761b297b2aea0ecbae4bae0001cebba583b",
+          "review_procedure": null,
+          "disposition": "暂存旁证。原表只写Air pump、每班查油位。未明确实装气泵的型式、注油结构及安装配置，未建油品或维修工序记录。"
+        },
+        {
+          "table_row": 4,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            156,
+            559,
+            173
+          ],
+          "clip_normalized_text_sha256": "b20bc05ffa82f7caca5d9a57fc481d31182179adb9b60ef473dad93c88fd9720",
+          "review_procedure": "TE034-026-14",
+          "disposition": "表的油位措辞与正文fluid level不一致。以5.1.1(3)的液位和实装系统为准，未作加机油指令。"
+        },
+        {
+          "table_row": 5,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            173,
+            559,
+            191
+          ],
+          "clip_normalized_text_sha256": "78811d7ade7c14ecb3f0ebe8f6f80511651b345f3b5dd94ed08ff8156471ac89",
+          "review_procedure": "TE034-026-12",
+          "disposition": "表的油位措辞与正文fluid level不一致。以5.1.1(3)的液位和实装系统为准，未作加机油指令。"
+        },
+        {
+          "table_row": 6,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            190,
+            559,
+            208
+          ],
+          "clip_normalized_text_sha256": "d3e4aeed6b7a927a6b267a3ef1aa50758c1151b19774d92efe9dfa288f007bc0",
+          "review_procedure": "TE034-026-13"
+        },
+        {
+          "table_row": 7,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            208,
+            559,
+            226
+          ],
+          "clip_normalized_text_sha256": "76ce99ce091e97970571efb42432beef9964275e7bd53470405e000d23244b7b",
+          "review_procedure": "TE034-026-09"
+        },
+        {
+          "table_row": 8,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            225,
+            559,
+            243
+          ],
+          "clip_normalized_text_sha256": "8ccfd008dcb2b4fb87306af3ce08f47ed8a127593f8cbef815547554a5b4fb3e",
+          "review_procedure": "TE034-026-13"
+        },
+        {
+          "table_row": 9,
+          "interval": "Each shift",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            242,
+            559,
+            260
+          ],
+          "clip_normalized_text_sha256": "bbc2c078384738a097a369c466bb7609367a7dadf1824e090390412e272d7524",
+          "review_procedure": "TE034-026-07"
+        },
+        {
+          "table_row": 10,
+          "interval": "Each shift",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            260,
+            559,
+            278
+          ],
+          "clip_normalized_text_sha256": "ff648a656259f0ccc272496430c0e367a1c9f7be787186a321fd6a8c1ea37ed7",
+          "review_procedure": "TE034-026-07"
+        },
+        {
+          "table_row": 11,
+          "interval": "Every 50h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            277,
+            559,
+            295
+          ],
+          "clip_normalized_text_sha256": "b4f9be3b0d9b8867a46ba54c05b721d8790d08b6fce05552917b54b2c5262cb6",
+          "review_procedure": "TE034-026-11"
+        },
+        {
+          "table_row": 12,
+          "interval": "Every 50h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            295,
+            559,
+            312
+          ],
+          "clip_normalized_text_sha256": "a726a1deaf64e709e7a95cfa507e41a4fe459fff95fef17eb59d7a3fa79ec963",
+          "review_procedure": "TE034-026-13"
+        },
+        {
+          "table_row": 13,
+          "interval": "Every 50h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            312,
+            559,
+            330
+          ],
+          "clip_normalized_text_sha256": "3635000ce3be26c0c4f2f3c41e69b713678a9672e714f706f483d2318e022994",
+          "review_procedure": "TE034-026-13"
+        },
+        {
+          "table_row": 14,
+          "interval": "Every 50h",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            329,
+            559,
+            347
+          ],
+          "clip_normalized_text_sha256": "80370216f8780a1a4107c24bc4d911ceab62c11a453b627b72512500d7e2fbe3",
+          "review_procedure": "TE034-026-05"
+        },
+        {
+          "table_row": 15,
+          "interval": "Every 50h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            347,
+            559,
+            365
+          ],
+          "clip_normalized_text_sha256": "268721d6390b5863a09f4d3c850aa8856830b9e2288e31ce07ba89c2fdc0d4a6",
+          "review_procedure": "TE034-026-13"
+        },
+        {
+          "table_row": 16,
+          "interval": "Every 50h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            364,
+            559,
+            382
+          ],
+          "clip_normalized_text_sha256": "12b51c2f195cfc650699a19dba218aa1cddb981a0cadfaed755f97c60da52aae",
+          "review_procedure": "TE034-026-13"
+        },
+        {
+          "table_row": 17,
+          "interval": "Every 200h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            381,
+            559,
+            399
+          ],
+          "clip_normalized_text_sha256": "99bebaecb4a82a718bfb7531b09d5a01c72838acca56cfb9556df5064abae576",
+          "review_procedure": "TE034-026-10"
+        },
+        {
+          "table_row": 18,
+          "interval": "Every 200h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            399,
+            559,
+            417
+          ],
+          "clip_normalized_text_sha256": "990519df685f26c5b6b66632074047e29eb253ac94fc50e46a4d33d74f40fe90",
+          "review_procedure": "TE034-026-02"
+        },
+        {
+          "table_row": 19,
+          "interval": "Every 200h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            416,
+            559,
+            446
+          ],
+          "clip_normalized_text_sha256": "7de3ff8441428013b7ba97aea53c75d6084c404c0381600074be4dae3d17033d",
+          "review_procedure": "TE034-026-03"
+        },
+        {
+          "table_row": 20,
+          "interval": "Every 200h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            446,
+            559,
+            464
+          ],
+          "clip_normalized_text_sha256": "2421733418882af8a63aee8edcc87cf9e9e7ce9aba04d254f7d90ede7ca58bf5",
+          "review_procedure": "TE034-026-09"
+        },
+        {
+          "table_row": 21,
+          "interval": "Every 200h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            463,
+            559,
+            481
+          ],
+          "clip_normalized_text_sha256": "da6390bab16dab958f59df7197e5ffffec7a18618cc7b50c476764297dddd271",
+          "review_procedure": "TE034-026-02"
+        },
+        {
+          "table_row": 22,
+          "interval": "Every 200h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            480,
+            559,
+            498
+          ],
+          "clip_normalized_text_sha256": "ef884fa11e95cbcfe5318f511d5b242f289d9e248cb8443e57ac17aadf6f11ea",
+          "review_procedure": "TE034-026-01"
+        },
+        {
+          "table_row": 23,
+          "interval": "Every 200h",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            498,
+            559,
+            516
+          ],
+          "clip_normalized_text_sha256": "38f700c5b3694c4700258c0ca053e9430bf9c4dc77b42ddc8a4673da05c215d1",
+          "review_procedure": "TE034-026-04",
+          "disposition": "表写200小时，本册400小时正文也要求查位。与800小时换油合在同一分动箱维护组。"
+        },
+        {
+          "table_row": 24,
+          "interval": "Every 400h",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            515,
+            559,
+            533
+          ],
+          "clip_normalized_text_sha256": "44ef09572d8fc0b2c0742a70c91eed91873beffa0bd6efa1eeb6b4637f9fccc3",
+          "review_procedure": "TE034-026-13"
+        },
+        {
+          "table_row": 25,
+          "interval": "Every 400h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            533,
+            559,
+            550
+          ],
+          "clip_normalized_text_sha256": "c607cc2ffef6d363500ff98e180d1494b681593a1bbcba1e65eca0a2d9524b5a",
+          "review_procedure": "TE034-026-07"
+        },
+        {
+          "table_row": 26,
+          "interval": "Every 400h",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            550,
+            559,
+            568
+          ],
+          "clip_normalized_text_sha256": "49892c3f8b8742a7a9badf5f595b8e0388adffe21d338e646db1768a03727f1c",
+          "review_procedure": "TE034-026-07"
+        },
+        {
+          "table_row": 27,
+          "interval": "Every 400h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            567,
+            559,
+            585
+          ],
+          "clip_normalized_text_sha256": "9e333a71e267b6bf620cbeaf918053cb2d3ae2b764125ee45207258e7534b152",
+          "review_procedure": "TE034-026-05"
+        },
+        {
+          "table_row": 28,
+          "interval": "Every 400h",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            585,
+            559,
+            602
+          ],
+          "clip_normalized_text_sha256": "c7c019af1abc63d74d49ce86b20884078ad47bf80412332d2fb584b53294384b",
+          "review_procedure": "TE034-026-05"
+        },
+        {
+          "table_row": 29,
+          "interval": "Every 800h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            602,
+            559,
+            620
+          ],
+          "clip_normalized_text_sha256": "11bc701790a7a9a35772014760ecfb3e9931c8b269b56e46f0536e3290182672",
+          "review_procedure": "TE034-026-10"
+        },
+        {
+          "table_row": 30,
+          "interval": "Every 800h",
+          "points": 4,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            619,
+            559,
+            637
+          ],
+          "clip_normalized_text_sha256": "707ba862dfd36e691188f5d25dc128a0c0b35344a84a3967a2918891aeef553d",
+          "review_procedure": "TE034-026-15"
+        },
+        {
+          "table_row": 31,
+          "interval": "Every 800h",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            637,
+            559,
+            667
+          ],
+          "clip_normalized_text_sha256": "9ff81828eb6b71c5073f803970048272a94a180650846595d8b4e2859de6424e",
+          "review_procedure": "TE034-026-09"
+        },
+        {
+          "table_row": 32,
+          "interval": "Every 800h",
+          "points": 2,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            666,
+            559,
+            684
+          ],
+          "clip_normalized_text_sha256": "59bb0bfb2b5de7a54b38ecee739c7ca8b98d524d5844811e2267ce684b1de013",
+          "review_procedure": "TE034-026-04"
+        },
+        {
+          "table_row": 33,
+          "interval": "Every 1600h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            684,
+            559,
+            701
+          ],
+          "clip_normalized_text_sha256": "bcd37b493d9f4e78fb7fca6607c9d98d4ac0594c2ecb13ac4470bdc246290028",
+          "review_procedure": "TE034-026-12"
+        },
+        {
+          "table_row": 34,
+          "interval": "Every 1600h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            701,
+            559,
+            731
+          ],
+          "clip_normalized_text_sha256": "81253a1bf5cb43be1beef9394673e5836be77d5d2efba42b67fd092ca0d76779",
+          "review_procedure": "TE034-026-12"
+        },
+        {
+          "table_row": 35,
+          "interval": "Every 1600h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            730,
+            559,
+            748
+          ],
+          "clip_normalized_text_sha256": "02904db9c72e186a4d88f249932ccba99ee69c4e71c1b74de04ff7930abc15a6",
+          "review_procedure": "TE034-026-05"
+        },
+        {
+          "table_row": 36,
+          "interval": "Every 1600h",
+          "points": 1,
+          "physical_page": 64,
+          "printed": "53",
+          "clip_pdf_points": [
+            52,
+            748,
+            559,
+            782
+          ],
+          "clip_normalized_text_sha256": "1bafa901fccc962fa144a6befb898b76fd8124e179f564c853b99b0da3238b09",
+          "review_procedure": "TE034-026-05"
+        }
+      ],
+      "non_entry_evidence": [
+        {
+          "page": 61,
+          "printed": "50",
+          "locator": "5.1.1(1)(3)(5)(8)，5.1.2(6)。62页5.1.3～.5末项",
+          "decision": "每班整机除泥油污、液位巡视及查漏，或转引柴油机各级保养。具体工作已归系统。缺乏新增工艺细节的总则和转引未单列。"
+        },
+        {
+          "page": 62,
+          "printed": "51",
+          "locator": "5.1.6(2)",
+          "decision": "英文写拆发动机与起动机并换脂，未说明具体润滑部位，不生成拆机换脂指令。"
+        },
+        {
+          "page": 62,
+          "printed": "51",
+          "locator": "5.1.6(5)(6)",
+          "decision": "1600小时查主传动齿侧间隙、啮合印痕和轴承间隙及预紧，必要时调整。该条未指明前后桥，留作周期旁证，不另增024后桥工序。保养完毕短时试运转检查各机构，不推定试运分钟数或负载。"
+        },
+        {
+          "page": 63,
+          "printed": "52",
+          "locator": "5.1.7(1)(3)",
+          "decision": "原文谈冷却水。没有实车冷却介质、冷机状态及压力条件的证明，不将加热水或放水迁移到采用防冻液的系统。"
+        }
+      ],
+      "excluded_conflicting_claims": [
+        "本节及表5-1均未列140小时级，不据该数值建卡。",
+        "同一分动箱查油位在表列200小时、正文400小时均出现，800小时是清洗和换油。",
+        "表第4、5项沿用油位措辞，正文将电池与散热器列为液位，不推导加入机油。",
+        "表的点数不转成气门或踏板间隙、缸数、喷油压力或润滑剂用量。",
+        "第62页800小时清洗散热器的特定化学配方未作为跨材质通用作业处方收录。"
+      ],
+      "retrieval_status": "本包输出的是原页审核与输入样例，未对网站或知识库索引执行写入。候选型号适用性验证单独记录在checks.json。"
+    }
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-02",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "发动机停机多久读油位，200小时换油时哪些部件要清洗或更换",
+    "summary": "每班检查发动机油底壳油位，停机等待30分钟再读数，油位不足按规定补充。每200小时更换油底壳机油，清洗油底壳、吸油盘和机油滤网。表5-1第18项另列每200小时更换机油滤清器。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。对应有油底壳、吸油盘、滤网及表列机油滤清器的柴油机。清洗或更换须先分清滤网和滤清器。",
+    "component_ids": [
+      "lubrication"
+    ],
+    "part_ids": [
+      "engine-oil-sump",
+      "oil-filter"
+    ],
+    "part_names": [
+      "发动机油底壳",
+      "吸油盘",
+      "机油滤网",
+      "机油滤清器"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "oil sump",
+          "stopping and waiting for 30min"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.1(3)停机读数条件。",
+        "clip_pdf_points": [
+          52,
+          487,
+          559,
+          518
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "a1e3a0205caa8bbc81b29c9ea550bbcf9c3e8fbb999efa17dcc2ea141f2bf22b",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.1(3)停机读数条件",
+            "anchors": [
+              "oil sump",
+              "stopping and waiting for 30min"
+            ],
+            "clip_pdf_points": [
+              52,
+              487,
+              559,
+              518
+            ],
+            "clip_normalized_text_sha256": "a1e3a0205caa8bbc81b29c9ea550bbcf9c3e8fbb999efa17dcc2ea141f2bf22b"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 200h",
+          "oil absorption disc",
+          "oil filter screen"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.3(2)换油和清洗。",
+        "clip_pdf_points": [
+          52,
+          60,
+          559,
+          126
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "59e4985a18a8268791ed0227144ac9d51d3cd8e7fc2057de45a80fc184464456",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.3(2)换油和清洗",
+            "anchors": [
+              "every 200h",
+              "oil absorption disc",
+              "oil filter screen"
+            ],
+            "clip_pdf_points": [
+              52,
+              60,
+              559,
+              126
+            ],
+            "clip_normalized_text_sha256": "59e4985a18a8268791ed0227144ac9d51d3cd8e7fc2057de45a80fc184464456"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Engine oil sump",
+          "Each shift",
+          "Oil filter",
+          "Replace filter",
+          "Change lubricant",
+          "Every 200h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第1项、表5-1第18项、表5-1第21项。",
+        "clip_pdf_points": [
+          52,
+          104,
+          559,
+          481
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "aaf13afbd4f4d6fb06911f39a4db1e5a928f4bb3b96c41d00ceaf108b7c9e170",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第1项",
+            "anchors": [
+              "Engine oil sump",
+              "Each shift"
+            ],
+            "clip_pdf_points": [
+              52,
+              104,
+              559,
+              121
+            ],
+            "clip_normalized_text_sha256": "132f3c62e161ab84e2fdb295ff2385eb632ad7f6aa8488d6985356d7e8f399d6"
+          },
+          {
+            "evidence_location": "表5-1第18项",
+            "anchors": [
+              "Oil filter",
+              "Replace filter"
+            ],
+            "clip_pdf_points": [
+              52,
+              399,
+              559,
+              417
+            ],
+            "clip_normalized_text_sha256": "990519df685f26c5b6b66632074047e29eb253ac94fc50e46a4d33d74f40fe90"
+          },
+          {
+            "evidence_location": "表5-1第21项",
+            "anchors": [
+              "Engine oil sump",
+              "Change lubricant",
+              "Every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              463,
+              559,
+              481
+            ],
+            "clip_normalized_text_sha256": "da6390bab16dab958f59df7197e5ffffec7a18618cc7b50c476764297dddd271"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "enrich",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-012"
+    ],
+    "dedup_note": "TD-MT-001 已收同一油底壳油位检查，其 TD 分册写停机15分钟。本册明确为30分钟，另写200小时清洗吸油盘及滤网。按来源分别返回读数条件，不另建一条同名工序。",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "existing_title": "停机多久可以用油尺检查发动机油位",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第96、97、104页。印刷第87、88、95页。5.1.1、5.1.3、5.2.2.7",
+    "merge_method": "按型号及原册保存独立 TE 分册正文和页码。原 TD 机型和数值保持其独立来源范围。",
+    "expected_catalog_change": 0,
+    "cross_packet_reconciliation": {
+      "packet": "028",
+      "basis": "本包负责第5.1节的周期及随班检查，第028包负责5.10～5.14实作。",
+      "deduplication": "油底壳查油、换油与机油滤清器操作出现两章时，同一工作不因章次重复计数。"
+    }
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-03",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-003",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "提升器滤芯必须每200小时换新吗，400和800小时的液压保养分别查什么",
+    "summary": "每班检查液压提升器油位，必要时补充。每200小时清洁提升器滤清器，必要时更换滤芯。每400小时清洁保养液压系统滤清器。每800小时更换液压系统油，清洗吸油滤网并检查油液清洁度，必要时清洗提升器壳体内腔并换入新油。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。实车须有手册所述液压提升器和可维护滤网。按所列部位辨认滤件，油液清洁度用于决定是否清洗提升器壳。",
+    "component_ids": [
+      "hydraulics"
+    ],
+    "part_ids": [
+      "hydraulic-filter"
+    ],
+    "part_names": [
+      "液压提升器",
+      "提升器滤清器及滤芯",
+      "液压系统滤清器",
+      "吸油滤网",
+      "提升器壳体内腔"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 200h",
+          "oil filter of lifter",
+          "if necessary",
+          "every 400h",
+          "filter of hydraulic system",
+          "every 800h",
+          "Change oil in hydraulic system",
+          "oil absorption filter screen",
+          "chamber of lifter housing"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.3标题、5.1.3(4)提升器滤件、5.1.4标题、5.1.4(6)系统滤件、5.1.5(2)系统换油、5.1.5(5)吸油滤网和油液清洁度。",
+        "clip_pdf_points": [
+          52,
+          60,
+          559,
+          531
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "62955630719a21a7dd54b1953b24c5e34b2db3d5337cc53254af618855d79ffe",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.3标题",
+            "anchors": [
+              "every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              60,
+              559,
+              78
+            ],
+            "clip_normalized_text_sha256": "8358f31fa952be5fec32139dcccedf84cd31c98f8a7c89ee774755d84ba8b0ad"
+          },
+          {
+            "evidence_location": "5.1.3(4)提升器滤件",
+            "anchors": [
+              "oil filter of lifter",
+              "if necessary"
+            ],
+            "clip_pdf_points": [
+              52,
+              143,
+              559,
+              163
+            ],
+            "clip_normalized_text_sha256": "6ff6f9ad56b553e0f966d937edf2609d55bca599924b3ebc59c2ef9939bfbda7"
+          },
+          {
+            "evidence_location": "5.1.4标题",
+            "anchors": [
+              "every 400h"
+            ],
+            "clip_pdf_points": [
+              52,
+              210,
+              559,
+              229
+            ],
+            "clip_normalized_text_sha256": "de611f1497ab1cc95110c0982b8393e4daaabda8d6d1a1717823ae33c7d82fc9"
+          },
+          {
+            "evidence_location": "5.1.4(6)系统滤件",
+            "anchors": [
+              "filter of hydraulic system"
+            ],
+            "clip_pdf_points": [
+              52,
+              331,
+              559,
+              351
+            ],
+            "clip_normalized_text_sha256": "a3fba5118cdc7c8bf0d2e001506e6230b920cacc8ca1214d1e93f602d08eed1a"
+          },
+          {
+            "evidence_location": "5.1.5(2)系统换油",
+            "anchors": [
+              "every 800h",
+              "Change oil in hydraulic system"
+            ],
+            "clip_pdf_points": [
+              52,
+              398,
+              559,
+              453
+            ],
+            "clip_normalized_text_sha256": "1d547b42fcb0cf95e3c5644bed6687e08c282ca3854624f7261168add21b7e3e"
+          },
+          {
+            "evidence_location": "5.1.5(5)吸油滤网和油液清洁度",
+            "anchors": [
+              "oil absorption filter screen",
+              "chamber of lifter housing"
+            ],
+            "clip_pdf_points": [
+              52,
+              502,
+              559,
+              531
+            ],
+            "clip_normalized_text_sha256": "7c067781048198c8c40c936b536dfec9df15ea11d58d3c608588b53f44213a32"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Lifter oil filter",
+          "Replace or clean",
+          "Every 200h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第19项。",
+        "clip_pdf_points": [
+          52,
+          416,
+          559,
+          446
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "7de3ff8441428013b7ba97aea53c75d6084c404c0381600074be4dae3d17033d",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第19项",
+            "anchors": [
+              "Lifter oil filter",
+              "Replace or clean",
+              "Every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              416,
+              559,
+              446
+            ],
+            "clip_normalized_text_sha256": "7de3ff8441428013b7ba97aea53c75d6084c404c0381600074be4dae3d17033d"
+          }
+        ]
+      },
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "hydraulic lifter"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.1(3)每班油位。",
+        "clip_pdf_points": [
+          52,
+          487,
+          559,
+          518
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "a1e3a0205caa8bbc81b29c9ea550bbcf9c3e8fbb999efa17dcc2ea141f2bf22b",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.1(3)每班油位",
+            "anchors": [
+              "hydraulic lifter"
+            ],
+            "clip_pdf_points": [
+              52,
+              487,
+              559,
+              518
+            ],
+            "clip_normalized_text_sha256": "a1e3a0205caa8bbc81b29c9ea550bbcf9c3e8fbb999efa17dcc2ea141f2bf22b"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-025",
+      "KB-LOVOL-TE-SM034-TS-028"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-013",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-018"
+    ],
+    "dedup_note": "同源TS-025、028从不提升或抖动排查滤网堵塞，TD-MT-013仅其配置区分两个位置。本册独有的200、400、800小时联动清洁和条件换芯按一组归并。同一滤件没有因在后级复查而重复计数。",
+    "source_caveat": "三个名称沿原文保留。这四页没有给出三者互为同件或不同总成的关系。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-04",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-004",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "四驱分动箱查油位为何同时见到200和400小时，热机换油是哪一级",
+    "summary": "表5-1第23项把分动箱查油位列在每200小时。正文5.1.4(2)在每400小时保养中再次要求检查，必要时补油。两处是同一项油位检查。每800小时清洗分动箱并更换润滑油，正文要求在发动机尚热时进行。表5-1第32项也列800小时换油。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须确认实车为四轮驱动并装有配套分动箱。油位与换油是两个动作，发动机尚热是换油条件。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "transfer-case"
+    ],
+    "part_names": [
+      "分动箱"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 400h",
+          "fluid level in transfer case",
+          "every 800h",
+          "Cleaning the transfer case",
+          "engine is still hot"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.4(2)油位与补充、5.1.5标题、5.1.5(4)热态清洗和换油。",
+        "clip_pdf_points": [
+          52,
+          211,
+          559,
+          502
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "27bbf185d9377f4e8a5697d680c3c3a1318366c65a68ea37443c45b214d4aabb",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.4(2)油位与补充",
+            "anchors": [
+              "every 400h",
+              "fluid level in transfer case"
+            ],
+            "clip_pdf_points": [
+              52,
+              211,
+              559,
+              266
+            ],
+            "clip_normalized_text_sha256": "9e97778bd297cfd9a9391b221b8dd2e05a5729f30fbfc8ac7fc6214ed5763f99"
+          },
+          {
+            "evidence_location": "5.1.5标题",
+            "anchors": [
+              "every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              399,
+              559,
+              417
+            ],
+            "clip_normalized_text_sha256": "e834167a81639682acaba5d5524940f40ac7364004067df9e50279fbdf0e25c2"
+          },
+          {
+            "evidence_location": "5.1.5(4)热态清洗和换油",
+            "anchors": [
+              "Cleaning the transfer case",
+              "engine is still hot"
+            ],
+            "clip_pdf_points": [
+              52,
+              481,
+              559,
+              502
+            ],
+            "clip_normalized_text_sha256": "5f0b620ea19ffc7c81d4efe54bb583bdb70ded1b0fe9ef71b9c6146ef84623ac"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Transfer case",
+          "Check the oil level",
+          "Every 200h",
+          "Change lubricant",
+          "Every 800h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第23项、表5-1第32项。",
+        "clip_pdf_points": [
+          52,
+          498,
+          559,
+          684
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "7d9f31a260e00a6dc7dbda6000c10092889a86837a2c59cda66ecbe9f0ae06ef",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第23项",
+            "anchors": [
+              "Transfer case",
+              "Check the oil level",
+              "Every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              498,
+              559,
+              516
+            ],
+            "clip_normalized_text_sha256": "38f700c5b3694c4700258c0ca053e9430bf9c4dc77b42ddc8a4673da05c215d1"
+          },
+          {
+            "evidence_location": "表5-1第32项",
+            "anchors": [
+              "Transfer case",
+              "Change lubricant",
+              "Every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              666,
+              559,
+              684
+            ],
+            "clip_normalized_text_sha256": "59bb0bfb2b5de7a54b38ecee739c7ca8b98d524d5844811e2267ce684b1de013"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-017"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "400小时级须包含200小时级。本册正文与表对查油位首次列项的位置不同。单条保留两处，800小时换油为另一动作。同源TS-017所指为传动轴护套发热。",
+    "source_caveat": "该首版在200小时表项及400小时正文均写查油位。保留两处及各自语义，不把400小时当作可略过表中200小时的授权，也不将“尚热”解释为需要发动机运转。",
+    "part_definitions": [
+      {
+        "id": "transfer-case",
+        "component": "transmission",
+        "name": "分动箱",
+        "evidence_terms": [
+          "分动箱"
+        ]
+      }
+    ],
+    "drive_configuration": "4WD",
+    "requires_explicit_drive": true
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-05",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "实装四驱前桥的摆动轴、主销油杯、桥内油位与两处传动润滑油怎样分开保养",
+    "summary": "表5-1把四驱前桥摆动轴两处加脂列在每50小时，把前驱动桥主销油杯两处加脂列在每400小时。每400小时检查前驱动桥油位，必要时补油。每1600小时更换前驱动桥主传动和最终传动的润滑油，表中第35、36项分别列出这两个部位。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。必须明确实车有四驱前桥及对应油杯。核对前桥主传动和轮端最终传动的实际位置。",
+    "component_ids": [
+      "chassis",
+      "transmission",
+      "steering"
+    ],
+    "part_ids": [
+      "front-axle",
+      "front-axle-pivot",
+      "steering-pins",
+      "axle-final-drive"
+    ],
+    "part_names": [
+      "前驱动桥摆动轴",
+      "主销油杯",
+      "前桥主传动",
+      "前桥最终传动"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 400h",
+          "fluid level in front drive axle",
+          "every 1600h",
+          "main drive and final drive of front drive axle"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.4标题、5.1.4(3)前驱动桥油位、5.1.6标题、5.1.6(3)主传动和最终传动。",
+        "clip_pdf_points": [
+          52,
+          212,
+          559,
+          699
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "f2ea6b526a5fc8e22b40cb30ab2786b2854f8904018ceb30a61012bc00e2a2d7",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.4标题",
+            "anchors": [
+              "every 400h"
+            ],
+            "clip_pdf_points": [
+              52,
+              212,
+              559,
+              228
+            ],
+            "clip_normalized_text_sha256": "de611f1497ab1cc95110c0982b8393e4daaabda8d6d1a1717823ae33c7d82fc9"
+          },
+          {
+            "evidence_location": "5.1.4(3)前驱动桥油位",
+            "anchors": [
+              "fluid level in front drive axle"
+            ],
+            "clip_pdf_points": [
+              52,
+              265,
+              559,
+              284
+            ],
+            "clip_normalized_text_sha256": "1192e136540e06cba16ce04643de916884fea2ecf15bfd749ee5f3bbafb9a7dd"
+          },
+          {
+            "evidence_location": "5.1.6标题",
+            "anchors": [
+              "every 1600h"
+            ],
+            "clip_pdf_points": [
+              52,
+              635,
+              559,
+              653
+            ],
+            "clip_normalized_text_sha256": "fed226be405cf050d51d8d3e6231d3e058ba6068037bf0bc4030d24681788c15"
+          },
+          {
+            "evidence_location": "5.1.6(3)主传动和最终传动",
+            "anchors": [
+              "main drive and final drive of front drive axle"
+            ],
+            "clip_pdf_points": [
+              52,
+              683,
+              559,
+              699
+            ],
+            "clip_normalized_text_sha256": "c446b74ba856a0f4a4cddab5687c0621a0c6be22aa189d69fc471426d8d09a98"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Pendulum shaft, front axle of 4DW",
+          "Every 50h",
+          "Front drive axle",
+          "Check the oil level",
+          "Kingpin oil cup, front drive axle",
+          "Every 400h",
+          "Main drive, front drive",
+          "Every 1600h",
+          "Final drive, front drive axle"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第14项、表5-1第27项、表5-1第28项、表5-1第35项、表5-1第36项。",
+        "clip_pdf_points": [
+          52,
+          329,
+          559,
+          782
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "46e40141ede37d19cfa1cb04ddaaec8615f588fd042c228ce68ade8f0f04913a",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第14项",
+            "anchors": [
+              "Pendulum shaft, front axle of 4DW",
+              "Every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              329,
+              559,
+              347
+            ],
+            "clip_normalized_text_sha256": "80370216f8780a1a4107c24bc4d911ceab62c11a453b627b72512500d7e2fbe3"
+          },
+          {
+            "evidence_location": "表5-1第27项",
+            "anchors": [
+              "Front drive axle",
+              "Check the oil level"
+            ],
+            "clip_pdf_points": [
+              52,
+              567,
+              559,
+              585
+            ],
+            "clip_normalized_text_sha256": "9e333a71e267b6bf620cbeaf918053cb2d3ae2b764125ee45207258e7534b152"
+          },
+          {
+            "evidence_location": "表5-1第28项",
+            "anchors": [
+              "Kingpin oil cup, front drive axle",
+              "Every 400h"
+            ],
+            "clip_pdf_points": [
+              52,
+              585,
+              559,
+              602
+            ],
+            "clip_normalized_text_sha256": "c7c019af1abc63d74d49ce86b20884078ad47bf80412332d2fb584b53294384b"
+          },
+          {
+            "evidence_location": "表5-1第35项",
+            "anchors": [
+              "Main drive, front drive",
+              "Every 1600h"
+            ],
+            "clip_pdf_points": [
+              52,
+              730,
+              559,
+              748
+            ],
+            "clip_normalized_text_sha256": "02904db9c72e186a4d88f249932ccba99ee69c4e71c1b74de04ff7930abc15a6"
+          },
+          {
+            "evidence_location": "表5-1第36项",
+            "anchors": [
+              "Final drive, front drive axle",
+              "Every 1600h"
+            ],
+            "clip_pdf_points": [
+              52,
+              748,
+              559,
+              782
+            ],
+            "clip_normalized_text_sha256": "1bafa901fccc962fa144a6befb898b76fd8124e179f564c853b99b0da3238b09"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "enrich",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-014",
+      "KB-LOVOL-TE-SM034-TS-017"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-015",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-016"
+    ],
+    "dedup_note": "TD-MT-014已有四驱前桥查油位和换油，TD-MT-015涉及摆动轴加脂。合并成一个TE前驱桥分册计划，50/400/1600小时不拆计，TD的A、B孔号及轮毂检查孔方位不移入。",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "existing_title": "四驱前桥轮端与中央壳体油位应从哪里查",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第97、100、105、106页。印刷第88、91、96、97页。5.1.4、5.1.6、5.2.2.12～5.2.2.13、图5-4",
+    "merge_method": "按型号及原册保存独立 TE 分册正文和页码。原 TD 机型和数值保持其独立来源范围。",
+    "expected_catalog_change": 0,
+    "source_caveat": "表第14项原印“4DW”，按其前桥摆动轴语境保留。第27、28、35、36项明确写前驱动桥或前驱传动。",
+    "drive_configuration": "4WD",
+    "requires_explicit_drive": true,
+    "cross_packet_reconciliation": {
+      "packet": "028",
+      "basis": "本包负责第5.1节的周期及随班检查，第028包负责5.10～5.14实作。",
+      "deduplication": "前驱桥油位及两处换油的400/1600小时周期只保留一次，按需要并入上下文适配的操作卡。"
+    }
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-06",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-006",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "出车巡检和400小时保养时，车轮、轮毂轴承与转向各查什么",
+    "summary": "每班检查前后轮固定螺母和前后轮胎气压，松动时紧固、气压不足时补气。每400小时检查前轮前束及前轮轴承松紧，按需调整，更换前轮轮毂润滑剂。同一级还要检查方向盘转动角，必要时调整。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。适用车轮、轮毂轴承及转向器须能按本机资料辨认。胎压、前束、轴承设定及方向盘角度限值须查实装规格。",
+    "component_ids": [
+      "chassis",
+      "steering"
+    ],
+    "part_ids": [
+      "wheel-fastener",
+      "tyre",
+      "front-wheel-hub",
+      "wheel-bearing"
+    ],
+    "part_names": [
+      "前后车轮螺母和轮胎",
+      "前轮轮毂及轴承",
+      "方向盘"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "nuts of front and rear wheels",
+          "front and rear tires pressure"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.1(2)车轮紧固、5.1.1(6)胎压。",
+        "clip_pdf_points": [
+          52,
+          458,
+          559,
+          572
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "56b9342d6f349dff7629c742877ebebeab9b017d4234bd7b5445509c9fae4ba8",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.1(2)车轮紧固",
+            "anchors": [
+              "nuts of front and rear wheels"
+            ],
+            "clip_pdf_points": [
+              52,
+              458,
+              559,
+              487
+            ],
+            "clip_normalized_text_sha256": "e5909c56069b003fb2d3114b894548fadb2ed66c561d35555831e0071056ef8f"
+          },
+          {
+            "evidence_location": "5.1.1(6)胎压",
+            "anchors": [
+              "front and rear tires pressure"
+            ],
+            "clip_pdf_points": [
+              52,
+              554,
+              559,
+              572
+            ],
+            "clip_normalized_text_sha256": "ba3bab069743d6f07cf26ee6844e8228a740135c392a48260778a04a9ae1f9d2"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 400h",
+          "front wheel toe-in",
+          "front wheel bearing",
+          "lubricant in front wheel hub",
+          "spinning angle of steering wheel"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.4标题、5.1.4(4)～(5)前束、轴承、轮毂与方向盘。",
+        "clip_pdf_points": [
+          52,
+          210,
+          559,
+          333
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "b6c3442242d8bf650357ecae269644d83a8347bec54f9ce71aae3cae4efc2037",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.4标题",
+            "anchors": [
+              "every 400h"
+            ],
+            "clip_pdf_points": [
+              52,
+              210,
+              559,
+              229
+            ],
+            "clip_normalized_text_sha256": "de611f1497ab1cc95110c0982b8393e4daaabda8d6d1a1717823ae33c7d82fc9"
+          },
+          {
+            "evidence_location": "5.1.4(4)～(5)前束、轴承、轮毂与方向盘",
+            "anchors": [
+              "front wheel toe-in",
+              "front wheel bearing",
+              "lubricant in front wheel hub",
+              "spinning angle of steering wheel"
+            ],
+            "clip_pdf_points": [
+              52,
+              283,
+              559,
+              333
+            ],
+            "clip_normalized_text_sha256": "b82b6e8ad298d660e9067038faeee6580b1079e8185c5e6c38a1e995f744ffb5"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-014",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-034"
+    ],
+    "dedup_note": "同源TS-014、015是偏磨及摆动的故障排查。本组记录每班巡检到400小时机械复查，未按车轮左右单列，也不迁移TD两驱轴承间隙。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-07",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-007",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "离合与制动踏板每班如何检查，踏板毂在什么时候加脂",
+    "summary": "每班检查和调整离合器、制动踏板的自由行程。每400小时给踏板毂加润滑脂，表5-1第25、26项分别列离合踏板毂1处和制动踏板毂2处。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。限装有相应机械踏板及可润滑踏板毂的车辆。行程量及调整方法须以实车配置为准。",
+    "component_ids": [
+      "transmission",
+      "brakes"
+    ],
+    "part_ids": [
+      "clutch-pedal",
+      "brake-pedal"
+    ],
+    "part_names": [
+      "离合器踏板及踏板毂",
+      "制动踏板及踏板毂"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "free travel of clutch pedal and brake pedal"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.1(7)踏板自由行程。",
+        "clip_pdf_points": [
+          52,
+          571,
+          559,
+          591
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "5ece94db96a2231ebabea0e33cacdc4b163aa3a2088347ad103251067cffbdb9",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.1(7)踏板自由行程",
+            "anchors": [
+              "free travel of clutch pedal and brake pedal"
+            ],
+            "clip_pdf_points": [
+              52,
+              571,
+              559,
+              591
+            ],
+            "clip_normalized_text_sha256": "5ece94db96a2231ebabea0e33cacdc4b163aa3a2088347ad103251067cffbdb9"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Clutch",
+          "Adjust the free travel",
+          "Each shift",
+          "Brake",
+          "Clutch pedal hub",
+          "Adding grease",
+          "Every 400h",
+          "Brake pedal hub"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第9项、表5-1第10项、表5-1第25项、表5-1第26项。",
+        "clip_pdf_points": [
+          52,
+          242,
+          559,
+          568
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "85f5b086fca3570047a7c44b7fb4b0690e52597e7ee94fae84c577c618aa74d8",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第9项",
+            "anchors": [
+              "Clutch",
+              "Adjust the free travel",
+              "Each shift"
+            ],
+            "clip_pdf_points": [
+              52,
+              242,
+              559,
+              260
+            ],
+            "clip_normalized_text_sha256": "bbc2c078384738a097a369c466bb7609367a7dadf1824e090390412e272d7524"
+          },
+          {
+            "evidence_location": "表5-1第10项",
+            "anchors": [
+              "Brake",
+              "Adjust the free travel"
+            ],
+            "clip_pdf_points": [
+              52,
+              260,
+              559,
+              278
+            ],
+            "clip_normalized_text_sha256": "ff648a656259f0ccc272496430c0e367a1c9f7be787186a321fd6a8c1ea37ed7"
+          },
+          {
+            "evidence_location": "表5-1第25项",
+            "anchors": [
+              "Clutch pedal hub",
+              "Adding grease",
+              "Every 400h"
+            ],
+            "clip_pdf_points": [
+              52,
+              533,
+              559,
+              550
+            ],
+            "clip_normalized_text_sha256": "c607cc2ffef6d363500ff98e180d1494b681593a1bbcba1e65eca0a2d9524b5a"
+          },
+          {
+            "evidence_location": "表5-1第26项",
+            "anchors": [
+              "Brake pedal hub",
+              "Adding grease",
+              "Every 400h"
+            ],
+            "clip_pdf_points": [
+              52,
+              550,
+              559,
+              568
+            ],
+            "clip_normalized_text_sha256": "49892c3f8b8742a7a9badf5f595b8e0388adffe21d338e646db1768a03727f1c"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-013"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-024",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-028"
+    ],
+    "dedup_note": "原故障卡将行程列为分离异常或制动跑偏的线索。此处将每班踏板复查和400小时两类踏板毂实际注脂点配对，不分左右踏板增加条数。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-08",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-008",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "离合器积油怎样定期排出，保养离合器轴承时润滑脂用在哪里",
+    "summary": "每50小时打开离合器放油塞，排出积存的油。每1600小时保养离合器前轴承和分离轴承时，手册要求将这两只轴承浸入已熔化的耐热润滑脂中润滑。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须能确认离合器放油塞和原册所指前轴承、分离轴承，轴承保养由熟悉该结构的维修人员进行。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "clutch-release"
+    ],
+    "part_names": [
+      "离合器放油塞",
+      "离合器前轴承",
+      "离合器分离轴承"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "every 50h",
+          "clutch drain plug",
+          "deposited oil"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.2标题、5.1.2(5)排积油。",
+        "clip_pdf_points": [
+          52,
+          637,
+          559,
+          745
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "ad38a756edec928867075358a576bd54ae381d1e73624d27dddba3d51d7942a0",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.2标题",
+            "anchors": [
+              "every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              637,
+              559,
+              653
+            ],
+            "clip_normalized_text_sha256": "8c4b8604be254c17ece3d0759af1aaefba9732903d0a75dc3fd5bc4a4356ace4"
+          },
+          {
+            "evidence_location": "5.1.2(5)排积油",
+            "anchors": [
+              "clutch drain plug",
+              "deposited oil"
+            ],
+            "clip_pdf_points": [
+              52,
+              728,
+              559,
+              745
+            ],
+            "clip_normalized_text_sha256": "ce3021769246ed6a7584c2ff35bbb3353dc07fd9c99749b96911b0cb5e287fc0"
+          }
+        ]
+      },
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 1600h",
+          "front bearing and release bearing of clutch",
+          "heat-resistance grease"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.6标题、5.1.6(4)两只轴承。",
+        "clip_pdf_points": [
+          52,
+          635,
+          559,
+          714
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "7d08885f023c4116098b666b8d85ac968645e92e17a0393afc617a7b0652762f",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.6标题",
+            "anchors": [
+              "every 1600h"
+            ],
+            "clip_pdf_points": [
+              52,
+              635,
+              559,
+              653
+            ],
+            "clip_normalized_text_sha256": "fed226be405cf050d51d8d3e6231d3e058ba6068037bf0bc4030d24681788c15"
+          },
+          {
+            "evidence_location": "5.1.6(4)两只轴承",
+            "anchors": [
+              "front bearing and release bearing of clutch",
+              "heat-resistance grease"
+            ],
+            "clip_pdf_points": [
+              52,
+              697,
+              559,
+              714
+            ],
+            "clip_normalized_text_sha256": "5eac4c6f8bf18ea8e731c6ad6043485537b5bee3cb6d13d9e9e4aa9ddf0c1eb7"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-003"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "与行程或摩擦片故障不同，此处是离合器放油塞和两只轴承的定点保养。踏板毂的润滑另属踏板总成。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-09",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-009",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "喷油泵的润滑油与喷油压力分别在什么工时核查",
+    "summary": "对适用的喷油泵，表5-1列每班检查泵内润滑油位、每200小时更换泵的润滑油。每800小时由维修人员检查并调整喷油泵的喷油压力。第31项的2是作业点数，本节没有给出压力设定值。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。润滑油项须核实实装喷油泵有独立可检查、可更换的润滑油。喷油压力校验须先核对实际泵型号及配套标定资料。",
+    "component_ids": [
+      "fuel"
+    ],
+    "part_ids": [
+      "injection-pump"
+    ],
+    "part_names": [
+      "喷油泵",
+      "喷油泵润滑部位"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 800h",
+          "fuel injecting pressure of injection pump"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.5标题、5.1.5(7)喷油压力。",
+        "clip_pdf_points": [
+          52,
+          400,
+          559,
+          568
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "afdb712ccc9e6f3f40174e6417d87e1de6654816811f973d1ada11f06a53d018",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.5标题",
+            "anchors": [
+              "every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              400,
+              559,
+              418
+            ],
+            "clip_normalized_text_sha256": "e834167a81639682acaba5d5524940f40ac7364004067df9e50279fbdf0e25c2"
+          },
+          {
+            "evidence_location": "5.1.5(7)喷油压力",
+            "anchors": [
+              "fuel injecting pressure of injection pump"
+            ],
+            "clip_pdf_points": [
+              52,
+              550,
+              559,
+              568
+            ],
+            "clip_normalized_text_sha256": "9f8f7b1252b261d0a8f0f2e49f8606d02df98573aaf01da6efc5e4442a3e0d92"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Injector pump",
+          "Check the oil level",
+          "Each shift",
+          "Change lubricant",
+          "Every 200h",
+          "Adjust",
+          "pressure",
+          "Every 800h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第7项、表5-1第20项、表5-1第31项。",
+        "clip_pdf_points": [
+          52,
+          208,
+          559,
+          667
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "5ee93c081427cdd297bd1948869297dcf5d246170a677c497666b63951470f8b",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第7项",
+            "anchors": [
+              "Injector pump",
+              "Check the oil level",
+              "Each shift"
+            ],
+            "clip_pdf_points": [
+              52,
+              208,
+              559,
+              226
+            ],
+            "clip_normalized_text_sha256": "76ce99ce091e97970571efb42432beef9964275e7bd53470405e000d23244b7b"
+          },
+          {
+            "evidence_location": "表5-1第20项",
+            "anchors": [
+              "Injector pump",
+              "Change lubricant",
+              "Every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              446,
+              559,
+              464
+            ],
+            "clip_normalized_text_sha256": "2421733418882af8a63aee8edcc87cf9e9e7ce9aba04d254f7d90ede7ca58bf5"
+          },
+          {
+            "evidence_location": "表5-1第31项",
+            "anchors": [
+              "Injector pump",
+              "Adjust",
+              "pressure",
+              "Every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              637,
+              559,
+              667
+            ],
+            "clip_normalized_text_sha256": "9ff81828eb6b71c5073f803970048272a94a180650846595d8b4e2859de6424e"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-022"
+    ],
+    "dedup_note": "TD-MT-022限ZHB泵润滑，未覆盖本册对800小时喷油压力的复查。本条合并同一泵的润滑和压力校验，不按三个周期拆卡。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-10",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "柴油滤芯多久换，燃油箱及油箱滤器多久清洗",
+    "summary": "表5-1第17项要求每200小时更换柴油滤清器滤芯。正文5.1.5(8)要求每800小时清洗燃油箱及其滤器，表第29项也把燃油箱清洁列在800小时。更换柴油滤芯和清洗油箱滤器对应不同的部位。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须确认实车的柴油滤清器滤芯、燃油箱及其滤器，按实装结构辨认各件。",
+    "component_ids": [
+      "fuel"
+    ],
+    "part_ids": [
+      "fuel-filter",
+      "fuel-tank"
+    ],
+    "part_names": [
+      "柴油滤清器滤芯",
+      "燃油箱",
+      "燃油箱滤器"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 800h",
+          "fuel tank and its filter"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.5标题、5.1.5(8)燃油箱及其滤器。",
+        "clip_pdf_points": [
+          52,
+          400,
+          559,
+          587
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "1dc6a9fbd34abd689128bf15c5ae321ce1124879bbf635725d3f7529602b83cc",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.5标题",
+            "anchors": [
+              "every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              400,
+              559,
+              418
+            ],
+            "clip_normalized_text_sha256": "e834167a81639682acaba5d5524940f40ac7364004067df9e50279fbdf0e25c2"
+          },
+          {
+            "evidence_location": "5.1.5(8)燃油箱及其滤器",
+            "anchors": [
+              "fuel tank and its filter"
+            ],
+            "clip_pdf_points": [
+              52,
+              568,
+              559,
+              587
+            ],
+            "clip_normalized_text_sha256": "39227b74b6630cc63967c04e3021cf0ecc472faf33d62864f908d475efaaa63b"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Diesel filter",
+          "Replace filter element",
+          "Every 200h",
+          "Fuel tank",
+          "Maintain and clean",
+          "Every 800h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第17项、表5-1第29项。",
+        "clip_pdf_points": [
+          52,
+          381,
+          559,
+          620
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "6884429d304fed886d88403ca0edcf9e5e9b0a88a5f58269e6ccb0ad3df9ab0f",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第17项",
+            "anchors": [
+              "Diesel filter",
+              "Replace filter element",
+              "Every 200h"
+            ],
+            "clip_pdf_points": [
+              52,
+              381,
+              559,
+              399
+            ],
+            "clip_normalized_text_sha256": "99bebaecb4a82a718bfb7531b09d5a01c72838acca56cfb9556df5064abae576"
+          },
+          {
+            "evidence_location": "表5-1第29项",
+            "anchors": [
+              "Fuel tank",
+              "Maintain and clean",
+              "Every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              602,
+              559,
+              620
+            ],
+            "clip_normalized_text_sha256": "11bc701790a7a9a35772014760ecfb3e9931c8b269b56e46f0536e3290182672"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "enrich",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-011"
+    ],
+    "dedup_note": "TD-MT-019已有燃油箱800小时清洗。TE分册补油箱滤器及与200小时柴油滤芯更换的区别，滤芯更换操作可由配套操作章续证。原TD底部塞位置不外推。",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+    "existing_title": "清除柴油箱底部沉积物从哪里排放",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第97、100、107页。印刷第88、91、98页。5.1.5、表5-1、5.2.2.18",
+    "merge_method": "按型号及原册保存独立 TE 分册正文和页码。原 TD 机型和数值保持其独立来源范围。",
+    "expected_catalog_change": 0,
+    "cross_packet_reconciliation": {
+      "packet": "028",
+      "basis": "本包负责第5.1节的周期及随班检查，第028包负责5.10～5.14实作。",
+      "deduplication": "柴油滤芯200小时更换仅列作燃油供给维护步骤。与028实作交叉时不再新增基本换芯工序。"
+    }
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-11",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "风扇皮带每隔多久检查，5.1.2如何用手指判断挠度",
+    "summary": "每50小时检查风扇皮带张紧度。第5.1.2(3)项要求用手指按压皮带，挠度应为15～20毫米，超出该段给出的范围时调整。表5-1第11项核实同一检查周期。本段没有规定按压力，15～20毫米仅对应这里的手指按压描述。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。限本册所述可人工检查张紧度的风扇皮带。该保养表项目用于识别检查周期。定量检查须同时核对本机风扇皮带专节。",
+    "component_ids": [
+      "cooling"
+    ],
+    "part_ids": [
+      "fan-belt"
+    ],
+    "part_names": [
+      "风扇皮带"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "every 50h",
+          "Use finger to press the belt",
+          "15~20"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.2标题、5.1.2(3)手指按压与挠度。",
+        "clip_pdf_points": [
+          52,
+          636,
+          559,
+          714
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "09897041550d11197d324bd07209b26fe250f3efc7527192c646e83aa035b13f",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.2标题",
+            "anchors": [
+              "every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              636,
+              559,
+              654
+            ],
+            "clip_normalized_text_sha256": "8c4b8604be254c17ece3d0759af1aaefba9732903d0a75dc3fd5bc4a4356ace4"
+          },
+          {
+            "evidence_location": "5.1.2(3)手指按压与挠度",
+            "anchors": [
+              "Use finger to press the belt",
+              "15~20"
+            ],
+            "clip_pdf_points": [
+              52,
+              684,
+              559,
+              714
+            ],
+            "clip_normalized_text_sha256": "d322be530c4751013f979207d497de7a6f0942c4a6b006193d4b71757cf5f655"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Fan belt",
+          "Check its tension",
+          "Every 50h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第11项。",
+        "clip_pdf_points": [
+          52,
+          277,
+          559,
+          295
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "b4f9be3b0d9b8867a46ba54c05b721d8790d08b6fce05552917b54b2c5262cb6",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第11项",
+            "anchors": [
+              "Fan belt",
+              "Check its tension",
+              "Every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              277,
+              559,
+              295
+            ],
+            "clip_normalized_text_sha256": "b4f9be3b0d9b8867a46ba54c05b721d8790d08b6fce05552917b54b2c5262cb6"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "enrich",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-005"
+    ],
+    "dedup_note": "TD-MT-005已收风扇皮带张紧检查。不同原册参数分开，TE保养节给15～20毫米且未定按力，TD的29.4～49.0 N及15±3 mm不得随TE返回。",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "existing_title": "风扇皮带张力应怎样测量和调整",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第99、104页。印刷第90、95页。表5-1第13项、5.2.2.6",
+    "merge_method": "按型号及原册保存独立 TE 分册正文和页码。原 TD 机型和数值保持其独立来源范围。",
+    "expected_catalog_change": 0,
+    "source_caveat": "5.1.2(3)的手指按压描述不应与同册5.10的定力检查合成单一合格区间。",
+    "cross_packet_reconciliation": {
+      "packet": "028",
+      "physical_page": 80,
+      "printed": "68",
+      "locator": "5.10及图5-18",
+      "basis": "由028审核员读原页并回报，归其选页证据。",
+      "reported": "定力29.4～49.0 N时给出15±3 mm。保留定力和无指定力两种原文工况。",
+      "deduplication": "合并到同一TE来源、同一工序，并保留各自限定工况。"
+    }
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-12",
+    "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "散热器、整个冷却系统和防冻液在保养表中各是什么周期",
+    "summary": "每班检查散热器内液位。每800小时保养列有清洗散热器。表5-1第33项将发动机冷却系统的维护清洁列为每1600小时，第34项另规定采用防冻液的系统每1600小时更换防冻液。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。区分散热器和整套冷却系统。更换防冻液条款限已确认采用防冻液的系统。清洁介质和方法须与具体散热器材质、配套资料相符。",
+    "component_ids": [
+      "cooling"
+    ],
+    "part_ids": [
+      "radiator",
+      "engine-coolant"
+    ],
+    "part_names": [
+      "散热器",
+      "发动机冷却系统",
+      "防冻液"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 800h",
+          "clean the radiator"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.5标题、5.1.5(3)散热器。",
+        "clip_pdf_points": [
+          52,
+          399,
+          559,
+          483
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "92ffc53eeb1fa85693e41f2c4143754827c17ead026434d50ea0ed4dcac1f43a",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.5标题",
+            "anchors": [
+              "every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              399,
+              559,
+              418
+            ],
+            "clip_normalized_text_sha256": "e834167a81639682acaba5d5524940f40ac7364004067df9e50279fbdf0e25c2"
+          },
+          {
+            "evidence_location": "5.1.5(3)散热器",
+            "anchors": [
+              "clean the radiator"
+            ],
+            "clip_pdf_points": [
+              52,
+              453,
+              559,
+              483
+            ],
+            "clip_normalized_text_sha256": "1974959e978ef76b16628ff192c3f46fae470920a84c0549bb718e9de0c48a46"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Engine cooling system",
+          "Maintain and clean",
+          "Every 1600h",
+          "antifreeze adopted",
+          "Change antifreeze"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第33项、表5-1第34项。",
+        "clip_pdf_points": [
+          52,
+          684,
+          559,
+          731
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "3ed2ca99f8dd0a478fa7dfd02a52cec8d3454c96b37e25c4bc174be107b5e838",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第33项",
+            "anchors": [
+              "Engine cooling system",
+              "Maintain and clean",
+              "Every 1600h"
+            ],
+            "clip_pdf_points": [
+              52,
+              684,
+              559,
+              701
+            ],
+            "clip_normalized_text_sha256": "bcd37b493d9f4e78fb7fca6607c9d98d4ac0594c2ecb13ac4470bdc246290028"
+          },
+          {
+            "evidence_location": "表5-1第34项",
+            "anchors": [
+              "antifreeze adopted",
+              "Change antifreeze",
+              "Every 1600h"
+            ],
+            "clip_pdf_points": [
+              52,
+              701,
+              559,
+              731
+            ],
+            "clip_normalized_text_sha256": "81253a1bf5cb43be1beef9394673e5836be77d5d2efba42b67fd092ca0d76779"
+          }
+        ]
+      },
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "fluid level in the oil sump, radiator"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.1(3)散热器液位。",
+        "clip_pdf_points": [
+          52,
+          486,
+          559,
+          516
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "a1e3a0205caa8bbc81b29c9ea550bbcf9c3e8fbb999efa17dcc2ea141f2bf22b",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.1(3)散热器液位",
+            "anchors": [
+              "fluid level in the oil sump, radiator"
+            ],
+            "clip_pdf_points": [
+              52,
+              486,
+              559,
+              516
+            ],
+            "clip_normalized_text_sha256": "a1e3a0205caa8bbc81b29c9ea550bbcf9c3e8fbb999efa17dcc2ea141f2bf22b"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "enrich",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-020"
+    ],
+    "dedup_note": "TD-MT-020已有防冻液更换。本册另区分800小时散热器、1600小时冷却系统及采用防冻液的配置，未把TD的两年期限加入TE。",
+    "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+    "existing_title": "防冻液多久更换，入冬如何检查",
+    "existing_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "existing_locator": "PDF物理第100、107、108页。印刷第91、98、99页。表5-1、5.2.2.20",
+    "merge_method": "按型号及原册保存独立 TE 分册正文和页码。原 TD 机型和数值保持其独立来源范围。",
+    "expected_catalog_change": 0,
+    "source_caveat": "表第5项误用油位措辞。5.1.5(3)的化学清洗写法未交代散热器材质、防护或完整工艺，此处仅收可证的对象和周期。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-13",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-013",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "对照表5-1，水泵轴、后轮毂以及转向和前轮的加脂点各在哪一级",
+    "summary": "实车带有相应润滑点时，每班向发动机水泵轴和后轮毂加脂。表5-1把转向油缸、前轴主销套、前轴中央摆销套和前桥摆轴列在每50小时的加脂项目中，每400小时给前轮的两处润滑点加脂。先核对实车装有哪种前轴和润滑点，再按相应表行作业。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。仅适用确有表列加脂点的水泵、轮毂和转向／前轴结构。不同前轴名称对应的油嘴以实车辨认为准，不能把相近的摆销和摆轴描述累加成每台车的固定点数。",
+    "component_ids": [
+      "cooling",
+      "chassis",
+      "steering"
+    ],
+    "part_ids": [
+      "coolant-pump",
+      "steering-cylinder",
+      "steering-pins",
+      "front-axle-pivot"
+    ],
+    "part_names": [
+      "发动机水泵轴",
+      "后轮毂",
+      "转向油缸",
+      "前轴主销套与中央摆销套",
+      "前桥摆轴",
+      "前轮加脂点"
+    ],
+    "pages": [
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Engine water pump shaft",
+          "Adding grease",
+          "Each shift",
+          "Rear hub",
+          "Steering cylinder",
+          "Every 50h",
+          "Sleeve pipe of front shaft king pin",
+          "Central sway pin sleeve, front shaft",
+          "Swing axle, front axle",
+          "Front wheel",
+          "Every 400h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第6项、表5-1第8项、表5-1第12项、表5-1第13项、表5-1第15项、表5-1第16项、表5-1第24项。",
+        "clip_pdf_points": [
+          52,
+          190,
+          559,
+          533
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "f8188eb5643b2e835bc73123048ade3ad35c6f0ca9c4f6fdd8accb8cfe7e795f",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第6项",
+            "anchors": [
+              "Engine water pump shaft",
+              "Adding grease",
+              "Each shift"
+            ],
+            "clip_pdf_points": [
+              52,
+              190,
+              559,
+              208
+            ],
+            "clip_normalized_text_sha256": "d3e4aeed6b7a927a6b267a3ef1aa50758c1151b19774d92efe9dfa288f007bc0"
+          },
+          {
+            "evidence_location": "表5-1第8项",
+            "anchors": [
+              "Rear hub",
+              "Adding grease",
+              "Each shift"
+            ],
+            "clip_pdf_points": [
+              52,
+              225,
+              559,
+              243
+            ],
+            "clip_normalized_text_sha256": "8ccfd008dcb2b4fb87306af3ce08f47ed8a127593f8cbef815547554a5b4fb3e"
+          },
+          {
+            "evidence_location": "表5-1第12项",
+            "anchors": [
+              "Steering cylinder",
+              "Every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              295,
+              559,
+              312
+            ],
+            "clip_normalized_text_sha256": "a726a1deaf64e709e7a95cfa507e41a4fe459fff95fef17eb59d7a3fa79ec963"
+          },
+          {
+            "evidence_location": "表5-1第13项",
+            "anchors": [
+              "Sleeve pipe of front shaft king pin",
+              "Every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              312,
+              559,
+              330
+            ],
+            "clip_normalized_text_sha256": "3635000ce3be26c0c4f2f3c41e69b713678a9672e714f706f483d2318e022994"
+          },
+          {
+            "evidence_location": "表5-1第15项",
+            "anchors": [
+              "Central sway pin sleeve, front shaft",
+              "Every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              347,
+              559,
+              365
+            ],
+            "clip_normalized_text_sha256": "268721d6390b5863a09f4d3c850aa8856830b9e2288e31ce07ba89c2fdc0d4a6"
+          },
+          {
+            "evidence_location": "表5-1第16项",
+            "anchors": [
+              "Swing axle, front axle",
+              "Every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              364,
+              559,
+              382
+            ],
+            "clip_normalized_text_sha256": "12b51c2f195cfc650699a19dba218aa1cddb981a0cadfaed755f97c60da52aae"
+          },
+          {
+            "evidence_location": "表5-1第24项",
+            "anchors": [
+              "Front wheel",
+              "Adding grease",
+              "Every 400h"
+            ],
+            "clip_pdf_points": [
+              52,
+              515,
+              559,
+              533
+            ],
+            "clip_normalized_text_sha256": "44ef09572d8fc0b2c0742a70c91eed91873beffa0bd6efa1eeb6b4637f9fccc3"
+          }
+        ]
+      },
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "adding the grease"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.1(4)指向润滑表。",
+        "clip_pdf_points": [
+          52,
+          518,
+          559,
+          536
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "68f9804b4cd7e2435187a70a541f4aea86763413a9f48015f25e5d92bc12ce13",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.1(4)指向润滑表",
+            "anchors": [
+              "adding the grease"
+            ],
+            "clip_pdf_points": [
+              52,
+              518,
+              559,
+              536
+            ],
+            "clip_normalized_text_sha256": "68f9804b4cd7e2435187a70a541f4aea86763413a9f48015f25e5d92bc12ce13"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-015",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-016"
+    ],
+    "dedup_note": "按加脂路线归并。表第14及28项的四驱前桥专用部位归入本包第05组，第25、26项踏板毂归第07组。表内点数不作为独立条目。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-14",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-014",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "蓄电池随班看什么，接线端子如何做50小时防腐保养",
+    "summary": "每班查液位的条款包含蓄电池。实车使用可检查液位的蓄电池时，核对液位。每50小时给蓄电池接线端子涂润滑脂，以防腐蚀。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。液位检查仅用于可检查液位的电池。端子维护针对蓄电池接线端子。",
+    "component_ids": [
+      "electrical"
+    ],
+    "part_ids": [
+      "battery"
+    ],
+    "part_names": [
+      "蓄电池",
+      "蓄电池接线端子"
+    ],
+    "pages": [
+      {
+        "page": 61,
+        "printed": "50",
+        "anchors": [
+          "fluid level",
+          "battery",
+          "every 50h",
+          "battery terminals",
+          "avoid corrosion"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+        "evidence_location": "5.1.1(3)包括蓄电池的液位检查、5.1.2标题、5.1.2(4)端子防腐。",
+        "clip_pdf_points": [
+          52,
+          487,
+          559,
+          730
+        ],
+        "page_text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+        "clip_normalized_text_sha256": "ee501e09c9339d759d9359ca60631d1c99499a4d8ab23a71205fd48a5b53b71e",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.1(3)包括蓄电池的液位检查",
+            "anchors": [
+              "fluid level",
+              "battery"
+            ],
+            "clip_pdf_points": [
+              52,
+              487,
+              559,
+              517
+            ],
+            "clip_normalized_text_sha256": "a1e3a0205caa8bbc81b29c9ea550bbcf9c3e8fbb999efa17dcc2ea141f2bf22b"
+          },
+          {
+            "evidence_location": "5.1.2标题",
+            "anchors": [
+              "every 50h"
+            ],
+            "clip_pdf_points": [
+              52,
+              637,
+              559,
+              654
+            ],
+            "clip_normalized_text_sha256": "8c4b8604be254c17ece3d0759af1aaefba9732903d0a75dc3fd5bc4a4356ace4"
+          },
+          {
+            "evidence_location": "5.1.2(4)端子防腐",
+            "anchors": [
+              "battery terminals",
+              "avoid corrosion"
+            ],
+            "clip_pdf_points": [
+              52,
+              714,
+              559,
+              730
+            ],
+            "clip_normalized_text_sha256": "70deaa1d855f4d45476a79e6897fa139750e216bd33a06075271280b32de83cf"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Battery",
+          "Each shift"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1第4项。",
+        "clip_pdf_points": [
+          52,
+          156,
+          559,
+          173
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "b20bc05ffa82f7caca5d9a57fc481d31182179adb9b60ef473dad93c88fd9720",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1第4项",
+            "anchors": [
+              "Battery",
+              "Each shift"
+            ],
+            "clip_pdf_points": [
+              52,
+              156,
+              559,
+              173
+            ],
+            "clip_normalized_text_sha256": "b20bc05ffa82f7caca5d9a57fc481d31182179adb9b60ef473dad93c88fd9720"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=61",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-007"
+    ],
+    "dedup_note": "TD-MT-007针对密封电池的三色观察孔，本册写的是液位检查及端子涂脂，实装电池维护方式有别。",
+    "source_caveat": "表5-1第4项“Check the oil level”与5.1.1(3)并列液位项目用词不符。本册这四页未给蓄电池补充介质和液位刻度。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-15",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-015",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "发动机进排气门在哪一级检查间隙，表里的4表示什么",
+    "summary": "每800小时检查并调整发动机气门间隙。表5-1第30项将部位写为发动机进、排气，4列在作业点数栏。间隙大小和测量温度须对照实装发动机的配套资料。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须核对实装柴油机型号及进排气门结构，再核对规定的测量状态与间隙。",
+    "component_ids": [
+      "engine"
+    ],
+    "part_ids": [
+      "engine-valve"
+    ],
+    "part_names": [
+      "发动机进气门",
+      "发动机排气门"
+    ],
+    "pages": [
+      {
+        "page": 62,
+        "printed": "51",
+        "anchors": [
+          "every 800h",
+          "valve clearance of engine"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+        "evidence_location": "5.1.5标题、5.1.5(6)发动机气门间隙。",
+        "clip_pdf_points": [
+          52,
+          399,
+          559,
+          550
+        ],
+        "page_text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+        "clip_normalized_text_sha256": "31ff3f5f5a3a30672f854ac5c31fbbec78ab069ea4c53600ce54c285be08add1",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.5标题",
+            "anchors": [
+              "every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              399,
+              559,
+              418
+            ],
+            "clip_normalized_text_sha256": "e834167a81639682acaba5d5524940f40ac7364004067df9e50279fbdf0e25c2"
+          },
+          {
+            "evidence_location": "5.1.5(6)发动机气门间隙",
+            "anchors": [
+              "valve clearance of engine"
+            ],
+            "clip_pdf_points": [
+              52,
+              532,
+              559,
+              550
+            ],
+            "clip_normalized_text_sha256": "42b3689a1b575382fca34ed8ae775a85cf04e497e0ef3ddb65245b794eccea39"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "printed": "53",
+        "anchors": [
+          "Points",
+          "Intake and exhaust, engine",
+          "Adjust valve clearance",
+          "Every 800h"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=64",
+        "evidence_location": "表5-1作业点数列表头、表5-1第30项。",
+        "clip_pdf_points": [
+          52,
+          75,
+          559,
+          637
+        ],
+        "page_text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+        "clip_normalized_text_sha256": "6c67329e3c150507dee8eaec887e5ca1da83d4bd9932d3cff34feb2cd31caab6",
+        "evidence_spans": [
+          {
+            "evidence_location": "表5-1作业点数列表头",
+            "anchors": [
+              "Points"
+            ],
+            "clip_pdf_points": [
+              52,
+              75,
+              559,
+              104
+            ],
+            "clip_normalized_text_sha256": "98a95fa9b9968fe5d89f236914a9074932f24661b614c681e957eb519ee6bfd2"
+          },
+          {
+            "evidence_location": "表5-1第30项",
+            "anchors": [
+              "Intake and exhaust, engine",
+              "Adjust valve clearance",
+              "Every 800h"
+            ],
+            "clip_pdf_points": [
+              52,
+              619,
+              559,
+              637
+            ],
+            "clip_normalized_text_sha256": "707ba862dfd36e691188f5d25dc128a0c0b35344a84a3967a2918891aeef553d"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=62",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [],
+    "dedup_note": "正文和表行是同一气门间隙检修项目。进气、排气和表中4个点均未拆成额外条目。"
+  },
+  {
+    "packet": "026",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-16",
+    "entry_id": "KB-LOVOL-TE-SM034-PM-016",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "冬季停用拖拉机，气温、停放月数和换油后工时分别怎样决定保养",
+    "summary": "环境温度低于5℃时，手册要求冷启动后先预热再作业，按季节和气温选燃油、润滑油，严寒时建议停入保温棚或车库。停存少于1个月且换油后使用不足100小时，5.1.8允许免做特殊封存措施。停存超过1个月，按第6章执行专门存放保养。恰好1个月在该段未明确。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。冬季项目看实际环境温度。封存项目同时看停放时长和换油后的累计使用工时，限本册所述条件。",
+    "component_ids": [
+      "machine"
+    ],
+    "part_ids": [],
+    "part_names": [
+      "整机",
+      "发动机",
+      "燃油及润滑油"
+    ],
+    "pages": [
+      {
+        "page": 63,
+        "printed": "52",
+        "anchors": [
+          "Special maintenance for winter",
+          "below 5°C",
+          "After cold starting engine",
+          "prior to work",
+          "season and air temperature",
+          "heat retaining shed",
+          "less than 1month",
+          "has not been used for 100h",
+          "more than 1 month",
+          "storage"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=63",
+        "evidence_location": "5.1.7温度条件、5.1.7(2)冷启动后、5.1.7(4)～(5)油料和停放场所、5.1.8封存的时长和用油工时。",
+        "clip_pdf_points": [
+          52,
+          59,
+          559,
+          305
+        ],
+        "page_text_sha256": "4c930a28ced53fa2c9a392b3ba0c07e87301a7fdbcb255fc782c7112f2b5e417",
+        "clip_normalized_text_sha256": "187a3c34e36ade855edd0f0a4de9e492da779e074bfee2977e0a1c0fa43c5b43",
+        "evidence_spans": [
+          {
+            "evidence_location": "5.1.7温度条件",
+            "anchors": [
+              "Special maintenance for winter",
+              "below 5°C"
+            ],
+            "clip_pdf_points": [
+              52,
+              59,
+              559,
+              108
+            ],
+            "clip_normalized_text_sha256": "75541a307714f860c4e180bdb38967e6fcd466fdd46b2ff805ddae438fb99bf1"
+          },
+          {
+            "evidence_location": "5.1.7(2)冷启动后",
+            "anchors": [
+              "After cold starting engine",
+              "prior to work"
+            ],
+            "clip_pdf_points": [
+              52,
+              128,
+              559,
+              147
+            ],
+            "clip_normalized_text_sha256": "b6bdcbb45310f5cbee5e9f86b4ea1421e76189409fc07b37f65fa7431d81ff2e"
+          },
+          {
+            "evidence_location": "5.1.7(4)～(5)油料和停放场所",
+            "anchors": [
+              "season and air temperature",
+              "heat retaining shed"
+            ],
+            "clip_pdf_points": [
+              52,
+              175,
+              559,
+              224
+            ],
+            "clip_normalized_text_sha256": "0d5a53883285aef9979f90763a97611b01e9010797bbf24470b53128f2938004"
+          },
+          {
+            "evidence_location": "5.1.8封存的时长和用油工时",
+            "anchors": [
+              "less than 1month",
+              "has not been used for 100h",
+              "more than 1 month",
+              "storage"
+            ],
+            "clip_pdf_points": [
+              52,
+              243,
+              559,
+              305
+            ],
+            "clip_normalized_text_sha256": "7ba92aeb70104da1b38cad9769c4e7caad2dec161677549a9e5d277338a26448"
+          }
+        ]
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=63",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "原册由雷沃重工署名，TruckManualsHub 分发。来源登记所载链接指向第三方托管原件。",
+    "decision": "new",
+    "related_existing_ids": [],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-042"
+    ],
+    "dedup_note": "TD-MT-042涉及封存风扇皮带的操作，未给本册“少于1个月且换油后不足100小时”的判定。本组保留两个触发条件，冬季不得自动认作长期封存。",
+    "source_caveat": "5.1.7(1)(3)针对冷却水的历史做法，不能从中推导给采用防冻液的系统加热水、排放防冻液或开启热机压力盖。5.1.8只指向第6章，此包没有审查第6章具体封存步骤。"
+  }
+]

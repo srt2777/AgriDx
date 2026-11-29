@@ -1,0 +1,22 @@
+{
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "write": true,
+  "training_videos": 9,
+  "video_entries": 32,
+  "training_pdf": 7,
+  "training_pdf_entries": 252,
+  "changed": {
+    "知识库/工具/生成总览.py": {
+      "before": "a64284648898d58b69d1045294f81d71269219e73568e30d4848e3c5621bfcab",
+      "after": "731b3e7ada7352cf63c05547fe28e6a35459ff57288c9c5ffeccf12685e00eab"
+    },
+    "知识库/现有知识库概要.md": {
+      "before": "b75fc5837d6cbf370324183fe07c1b18295f7ab61ef03d262727621d29440466",
+      "after": "d2a6c84e056aa97b4a20ff70e1e983e070835b327c8944614e893910d53abced"
+    },
+    "知识库/总览数据.json": {
+      "before": "a2971fd2a2f0e1f4cbc9e6fdbd8f7bde8dec446c524cca031b55e2fd66015b71",
+      "after": "0f2b2b92712ba067a410e133d36abcf21c55d187aba269d6a2211a05fdb50a5a"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "reviewer": "039",
+  "review_date": "2026-11-23",
+  "collation": "第026、028包，仅decision=enrich。13个工序，8个既有条目，新增0条。",
+  "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+  "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+  "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+  "pdf_bytes": 3349856,
+  "pdf_pages": 104,
+  "baseline_git_commit": "3ecb3f96bb28f5abd6a08208a1c749c65858a755",
+  "primary_edition": "SRC-LOVOL-TD-TL2-SM-02-EN",
+  "baseline_inputs": {
+    "parallel-026/review.json": "1beaf21bf33e147e8aac5816df7adce1a4b7f971a6d9cf8970f8e3102d666a9a",
+    "parallel-026/checks.json": "99d9cc9e225e3930f37a00dfcc005b431285c3145b77912498bf90e34c4d4e02",
+    "parallel-028/review.json": "144c2cb6b61b5ba8c56e48677ee9c199ca330d099be9e69284ecc41e70544c4b",
+    "parallel-028/checks.json": "be9ce85993a663840ae5713b51e5a24972049b38053603b9b27e449157602171"
+  },
+  "verification": "原件以Poppler pdftoppm -r 105 -png逐页渲染，目视核对所列页的图号、引线、表格行列及印刷页。PyMuPDF 1.28.2逐项核验上游裁区、文本及哈希。未实车试验。",
+  "pages": {
+    "1": {
+      "printed": null,
+      "scope": "封面列 TE254、TE304、TE354、Operation Manual、雷沃重工。",
+      "text_sha256": "bfc1a9ae7fa7abb3854803af49a8d4833cdea1a57b5fab9eb7a4f54733656bcb",
+      "preview_png_sha256": "f7443563d7b5212d46c9d8889977f6231a5eebf34c7b34839db3bad430efde29"
+    },
+    "3": {
+      "printed": null,
+      "scope": "出版记录列 TE-SM-03.4、2015年11月第一版第一次印刷及同三型号。",
+      "text_sha256": "323f8194181a8234b2e32fd06503f514f67a743d2c8641b5663c1cda2726258b",
+      "preview_png_sha256": "9f9505d4860f789450240cf206e1600d49c387c80cd6cfd315f4f7be492957cf"
+    },
+    "20": {
+      "printed": "11",
+      "scope": "图1-21要求保养和调整前停机并拔下启动钥匙。",
+      "text_sha256": "e8e8f1375a00dca32004fe44a963e3a3f719f3ee391e2fd5fa48cd9550b0286e",
+      "preview_png_sha256": "5bb0b97bb4cff03bd8e5502aaef257d177b5d3823b7bc55219845c6c5f25d1cd"
+    },
+    "61": {
+      "printed": "50",
+      "scope": "5.1每班为10小时。5.1.1多尘清洁空滤、散热器液位及油底壳停机等30分钟。5.1.2每50小时空滤油面除尘，风扇皮带手指按压15～20毫米。",
+      "text_sha256": "68e65d7175bd58c8fedd3af4939693b18fc59002d86c19c406865194376e1e4d",
+      "preview_png_sha256": "88cb26bc90937f9fd3f9909314ea6fde1110457ca4ad7d8a5e33b612fbdde927"
+    },
+    "62": {
+      "printed": "51",
+      "scope": "5.1.3每200小时更换机油并清洗油底壳、吸油盘和机油滤网，清洁油浴空滤油盆。5.1.4每400小时查前驱动桥油位。5.1.5每800小时清洗散热器、燃油箱及其滤器。5.1.6每1600小时更换前驱动桥主传动和最终传动油。",
+      "text_sha256": "3161193789937ceff7a6d77a05ed1fec3f2a4d1866d390afa96908fedb4baaa4",
+      "preview_png_sha256": "869187fed6ef1b6dcd7c3f2aab80f72fca77bf112c86a291a79f228e2a7c51f5"
+    },
+    "64": {
+      "printed": "53",
+      "scope": "表5-1第1、2、5项每班检查，第11、14项每50小时。第17、18、21、22项每200小时，第27、28项每400小时，第29项每800小时，第33～36项每1600小时。第14、28项的2在点数栏。",
+      "text_sha256": "77f4b2f89d83b335f91625a5746002b8f881102d15c71abf6c190033298f94d3",
+      "preview_png_sha256": "42f7873730e8a8003219f644c0ad48df43422d98a30a78567b1997f39d60c0ea"
+    },
+    "79": {
+      "printed": "67",
+      "scope": "第5.10节风扇皮带张紧度调整的标题在页底，正文续下页。",
+      "text_sha256": "cadec50ad38ae17d0e8edb9a78f9f993920581d71257acca94988d148f970e12",
+      "preview_png_sha256": "df64f322eca6d2c3afa1df71f830d6ece6283b02f01fd49ac73af44148a5144c"
+    },
+    "80": {
+      "printed": "68",
+      "scope": "第5.10节和图5-18皮带跨中定力检查及发电机调整架；图5-19 A为左前方油尺，图5-20 A为底部放油螺塞。5.11(2)给出机油温度和新旧机油、不同等级机油禁混用要求。",
+      "text_sha256": "212d49a18a67389ea296d2efa2d19b3f839f425a3e4e73948911a8377d1b74c5",
+      "preview_png_sha256": "7fa7960d1f14aba2a75ea061581d6ca9339f8a5018f46a32055bf46c08868e76"
+    },
+    "81": {
+      "printed": "69",
+      "scope": "5.12及图5-21燃油纸滤芯、5.13及图5-22 A机油滤清器总成、5.14及图5-23四驱前桥。前驱动桥A为油尺及加油位置，B为观察溢油位置。正文另列主传动和左右最终传动放油部位。",
+      "text_sha256": "1e0f48bfa210d45afd614284fdbebe6fa11ed99724fd80b7eda04b721f063ec6",
+      "preview_png_sha256": "23da03759537bd3849a9f7a5984aa928a1123bee09b69706c7bc49175ad16331"
+    },
+    "87": {
+      "printed": "82",
+      "scope": "表8-1表题为两轮驱动，三个机型共用的 Type 单元格为4×4；实车驱动型式须确认。",
+      "text_sha256": "f10aaed11d4ff54eca7a95bdfc4d1aa12348f126d8538dcedadba044a7fb8821",
+      "preview_png_sha256": "398680eeb69476f84254ddf3a8ceb19147d5baa632099ae607895330bf7907a0"
+    }
+  },
+  "curation_notes": [
+    "前桥第14项给摆动轴。目录front-axle-pivot专指前桥摆座。已按前桥、主销和最终传动挂接，摆座未获得零件证据。",
+    "图5-23只确认B处溢油，原文没有指认为通气塞或主传动、轮端放油螺塞。图5-4的B用于排油只归TD。",
+    "油位按TE停机30分钟。50小时手按15～20毫米没有明示力值，图5-18定力29.4～49.0 N时15±3 mm。原TD历史题名、正文、主册页码、机型和分层保存在基线及单条指纹中。"
+  ],
+  "primary_snapshots": {
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-001": {
+      "original_title": "停机多久可以用油尺检查发动机油位",
+      "primary_index_sha256": "4f4933316d5ba6e00af62197cbe58f7223fe988c948a2409c83668f275d1435e",
+      "primary_card_section_sha256": "bf251ce99fc06807e4417c159b010523cb601231c03bda036b2bd8c1c6ca9507",
+      "primary_navigation_sha256": "94ecdf2a62ea6859c7aeee1bffbb6edcfcc42cbfa5269185f63bad0ffa9a9209",
+      "procedures": [
+        "TE034-026-02",
+        "TE034-028-02",
+        "TE034-028-03"
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-002": {
+      "original_title": "油浴式空气滤清器怎样检查油位和清理油盆",
+      "primary_index_sha256": "04f4d1ac499669ce6ba2386ccbcd4b45974b24fb9dc68a88752f3374a468e167",
+      "primary_card_section_sha256": "0dd8e7f5635e4b4d3568889c74915fdcd2cb9200ad1efd47cb9298dfb8bb24ab",
+      "primary_navigation_sha256": "1a827d82688f99f330b76bc25b896b755aa0c27e5d121f83b52ff2639a3455a7",
+      "procedures": [
+        "TE034-026-01"
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-005": {
+      "original_title": "风扇皮带张力应怎样测量和调整",
+      "primary_index_sha256": "61a2e804b1f76cdf0d1f420bd30a15815ee0c2f1101fbde3353985c2d5477cb7",
+      "primary_card_section_sha256": "c6a2e336ac40de5d5c6f2baf281f8661110c2189867c7b136d26ae4bcebe4141",
+      "primary_navigation_sha256": "b720ee087eea93652075b6ec39b376a1c31863cdccecad166215c438b619e4de",
+      "procedures": [
+        "TE034-026-11",
+        "TE034-028-01"
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-011": {
+      "original_title": "串联柴油滤清器的级次和纸滤芯保养周期",
+      "primary_index_sha256": "4b68d89746d38ad00a93b58a55a31e63c98393c3f5f99177857652ccc58d4891",
+      "primary_card_section_sha256": "256fbe0f41facc031f233785691138fe5b1fc56bbbe1c2cf7256e2143bf9d869",
+      "primary_navigation_sha256": "3d772226d4fb38e9a5b3e2a9169dc14c09c1c3fa6b646852692d18d698de8889",
+      "procedures": [
+        "TE034-028-04"
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-012": {
+      "original_title": "旋装机油滤清器在什么位置，何时整体更换",
+      "primary_index_sha256": "706553eef1b162c289e2cecc7a84a74a11e7c9508d148de563755e923f789cef",
+      "primary_card_section_sha256": "cc64a19af1a2a52c11b59894ebfd48b23aa6c670051ac943006dabfb8ee4124b",
+      "primary_navigation_sha256": "ff9aa4a2b978ae91e19de9ae4f6438ac94614da68f7d9eaf2599b66704e66852",
+      "procedures": [
+        "TE034-028-05"
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-014": {
+      "original_title": "四驱前桥轮端与中央壳体油位应从哪里查",
+      "primary_index_sha256": "508adb4dc881abde47dc135891c78ff085e5387215fed9cfea02a40a0f329415",
+      "primary_card_section_sha256": "71990ff1272b3a8d0063376194bf127d7a5f7983a369ce1e24e261a7ee52e5a6",
+      "primary_navigation_sha256": "d566e53f4189d46f7ea1d101b61a82db54b6fd1663b5ea2b6af3164e76bc4d59",
+      "procedures": [
+        "TE034-026-05",
+        "TE034-028-06",
+        "TE034-028-07"
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-019": {
+      "original_title": "清除柴油箱底部沉积物从哪里排放",
+      "primary_index_sha256": "da1835d4e908f5dca4c9cc6eb1e5477045aa3885da0a340e69cbe5d13e32ae7d",
+      "primary_card_section_sha256": "53dbf0603ab281fcf755de660d42d35604e63943e559fbb078d188c055100e75",
+      "primary_navigation_sha256": "e75f9ef6c00c1d1388c01afaf4a24f4878662d3a385c13d33341a1ff4eb23b54",
+      "procedures": [
+        "TE034-026-10"
+      ]
+    },
+    "KB-LOVOL-TD-TL2-SM-02-EN-MT-020": {
+      "original_title": "防冻液多久更换，入冬如何检查",
+      "primary_index_sha256": "f605c4cfac09b43ae4cb98f44b6d2f7329a7851a05f23b4744caeaf64ad6b68f",
+      "primary_card_section_sha256": "99925af51850b749bc5a318a0282e825c9531e912f8dcf33af3001486535fc9d",
+      "primary_navigation_sha256": "2cd203a41f7d62a0ab31676776d46f4c6a22093abf3b4e2df037640a54c39d9d",
+      "procedures": [
+        "TE034-026-12"
+      ]
+    }
+  }
+}

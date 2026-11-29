@@ -1,0 +1,480 @@
+[
+  {
+    "book": "omal235255",
+    "procedure": "JL31334,0001594",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "title": "蓄电池冻住后要回温到多少，怎样安全测电量",
+    "summary": "电瓶释放的气体遇火花或明火可爆炸。检查电量要用电压表或电解液比重计，禁止用金属物跨接两极试电。电瓶冻结时应暂停充电，先使电瓶本体回温到 16°C（60°F），并让火源远离电瓶。",
+    "scope": "适用于约翰迪尔天津中国版 OMAL235255 H1 的 6M-1654、6M-1854、6M-2104。须核对整机铭牌及随机手册。",
+    "pages": [
+      {
+        "page": 114,
+        "printed": "130-4",
+        "anchors": [
+          "电压表或液体比重计",
+          "16°C（60°F）"
+        ]
+      }
+    ],
+    "part_ids": [
+      "battery"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "同册 MT-030 讲每周清洁、拆装和搬运，R005-004 只要求检查电量。两者均未写明冻结时的充电条件、指定测量工具和禁止跨接试电。这是单独的蓄电池充电安全问题。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec31d",
+    "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "html_sha256": "cc057893210467e41d354c17e068a2ad59533e5e22e2634b046deee66469efcc"
+  },
+  {
+    "book": "omal235255",
+    "procedure": "JL31334,0001596",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "title": "接通起动开关后起动机毫无动作，怎样查蓄电池和电缆",
+    "summary": "接通起动开关而起动机没有动作时，检查整个起动系统。先确认蓄电池有电，再沿起动电缆检查线体有无破损或磨损、各接头有无松动或腐蚀。检查后仍不能起动，联系约翰迪尔经销商。",
+    "scope": "适用于约翰迪尔天津中国版 OMAL235255 H1 的 6M-1654、6M-1854、6M-2104。须核对整机铭牌及随机手册。",
+    "pages": [
+      {
+        "page": 115,
+        "printed": "130-5",
+        "anchors": [
+          "检查电瓶是否已充电",
+          "接头无松动或腐蚀现象"
+        ]
+      }
+    ],
+    "part_ids": [
+      "starter",
+      "battery",
+      "wiring"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-OMAL235255-H1-CN-018",
+    "reason": "CN-018 已从印刷页 135-3 记录了相同故障和电量、接头检查。130-5 补充检查电缆本体的损伤与磨损，以及检查无效后的处理。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec31f",
+    "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "html_sha256": "db034af0b4559656037404c8a2ce9b543238fe9a95f56a9b4bba64ba9295ada7"
+  },
+  {
+    "book": "omal235255",
+    "procedure": "JL31334,0001597",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "title": "上路前和按需保养时要试哪些车灯，烧坏的灯泡如何处理",
+    "summary": "上公路前先试车灯和其他电气设备。按需保养时逐项点亮工作灯、前照灯、转向信号灯及仪表板照明，确认都能正常工作。发现灯泡烧坏就更换，故障仍无法排除则联系约翰迪尔经销商。",
+    "scope": "适用于约翰迪尔天津中国版 OMAL235255 H1 的 6M-1654、6M-1854、6M-2104。须核对整机铭牌及随机手册。 按实车安装的灯具逐项检查。",
+    "pages": [
+      {
+        "page": 96,
+        "printed": "90-2",
+        "anchors": [
+          "在公路上行驶之前",
+          "检查灯和其他电气设备"
+        ]
+      },
+      {
+        "page": 115,
+        "printed": "130-5",
+        "anchors": [
+          "转向信号灯、仪表板灯",
+          "更换烧坏的灯泡"
+        ]
+      }
+    ],
+    "part_ids": [
+      "headlamp"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "同册 MT-031、MT-032、MT-034 分别讲保险丝及继电器编号。此处是全车灯具的功能检查和灯泡处理。另册 OMAL232272 的 KB-JD-6M-20261013-037 限 G4 车型，亦未列出本按需清单。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec320",
+    "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "html_sha256": "b4b784eaeee67651edcddfa1caa359a4559b6378d203eada251128a35c746cc0",
+    "supporting_chapters": [
+      {
+        "page": 96,
+        "printed": "90-2",
+        "procedure": "JL31334,0001503",
+        "title": "灯检查",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec2ee",
+        "html_sha256": "8433734a881f2dd00f7804931974d64cc50e696fa2218e1782d4d70a5f3ce4ca"
+      }
+    ]
+  },
+  {
+    "book": "omal235255",
+    "procedure": "JL31334,0001599",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "title": "更换发动机风扇皮带时如何锁住张紧器、穿入新带和拔销",
+    "summary": "拔下起动钥匙，打开机罩并断开蓄电池负极。拆掉风扇的四个螺母，把风扇向前推。用 15 毫米扳手按图示箭头转动惰轮螺钉 C，让 A、B 两孔对齐，插入直径 5 毫米的金属销。取下旧带和护罩上的三个扩张塞，将新带对折，从风扇与护罩之间穿入，按实车带轮图装带。恢复张力时先轻转惰轮，卸去金属销所受的压力再拔销，张紧器会自行回位，随后按拆卸的反序装复。日检发现交流发电机皮带磨损到需要更换时，本册要求联系经销商。",
+    "scope": "适用于约翰迪尔天津中国版 OMAL235255 H1 的 6M-1654、6M-1854、6M-2104。须核对整机铭牌及随机手册。 皮带走向图 CQ282893 为带空调压缩机的驾驶室式布置，装带前须与实车带轮布置相符。",
+    "pages": [
+      {
+        "page": 96,
+        "printed": "90-2",
+        "anchors": [
+          "检查交流发电机皮带是否磨损",
+          "与约翰·迪尔经销商联系"
+        ]
+      },
+      {
+        "page": 116,
+        "printed": "130-6",
+        "anchors": [
+          "更换发动机风扇皮带",
+          "拔下拖拉机上的起动开关钥匙"
+        ]
+      },
+      {
+        "page": 117,
+        "printed": "130-7",
+        "anchors": [
+          "15 毫米（19/32 英寸）",
+          "直径为5 毫米（.2 英寸）"
+        ]
+      },
+      {
+        "page": 118,
+        "printed": "130-8",
+        "anchors": [
+          "按照与上述步骤相反的顺序进行",
+          "JL31334,0001599"
+        ]
+      }
+    ],
+    "part_ids": [
+      "fan-belt"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "同册 CN-010、CN-017 提到松损皮带可致过热或充电异常，R005-002 是日检。本工序补出了定位销、工具、穿带和卸力拔销。物理第 118 页只有收尾一步，主要操作和走向图在第 117 页。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec322",
+    "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "html_sha256": "8d7e195b9b12b28f316c59f0dfe62dde1ced307652be106a918863585db3c733",
+    "supporting_chapters": [
+      {
+        "page": 96,
+        "printed": "90-2",
+        "procedure": "JL31334,0001505",
+        "title": "润滑点，保养和检查",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec2f0",
+        "html_sha256": "ca3d51c94a5fb093eb4acc64f86ed38b1d844b253126c3e8512a06955f65baaa"
+      }
+    ]
+  },
+  {
+    "book": "omal235255",
+    "procedure": "JL31334,000159B",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "title": "按需核对胎压时怎样用前后轮规格和实际负荷查表",
+    "summary": "按需检查胎压时，第 130 节指向第 60 节的配重表。先选前轮或后轮，再对实装轮胎规格和负荷查表。例如在 17 磅/平方英寸一列，420/85R28 前轮的表列最大负荷为 2000 公斤，520/85R42 后轮为 3350 公斤。表值供参考，实际胎压还取决于车型、轮胎制造商、负荷和工况。运输约占总使用时间 20% 时，按轮胎供应商的建议提高胎压。",
+    "scope": "适用于约翰迪尔天津中国版 OMAL235255 H1 的 6M-1654、6M-1854、6M-2104。须核对整机铭牌及随机手册。 表中举例仅限所列前后轮规格和该列压力。实装轮胎供应商的载荷与胎压资料须一起核对。",
+    "pages": [
+      {
+        "page": 67,
+        "printed": "60-3",
+        "anchors": [
+          "表中列出的压力仅供参考",
+          "最大负荷（公斤）"
+        ]
+      },
+      {
+        "page": 77,
+        "printed": "65-6",
+        "anchors": [
+          "正确的胎压不仅取决于工况和负荷",
+          "占拖拉机总使用时间的20％"
+        ]
+      },
+      {
+        "page": 118,
+        "printed": "130-8",
+        "anchors": [
+          "检查轮胎充气压力",
+          "第60 节中的“配重”"
+        ]
+      }
+    ],
+    "part_ids": [
+      "tyre"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "沿按需清单明确援引的第 60 节查到该版前、后轮载荷表，并对照第 65 节的运输条件。同册 R005-002 只写每日检查轮胎状态。其他 G4 册中厂家首选压力范围不能充当本表。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec324",
+    "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "html_sha256": "23057df825bea9804f621ce087003bdefcc9cb7154101495989986612f4a32d0",
+    "supporting_chapters": [
+      {
+        "page": 67,
+        "printed": "60-3",
+        "procedure": "JL31334,00015A4",
+        "title": "轮胎充气压力",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec2c4",
+        "html_sha256": "1726d2abb1b0ed0d36bd873891529d0caa1e77cbe89c4fba139ded7ce29be9e0"
+      },
+      {
+        "page": 77,
+        "printed": "65-6",
+        "procedure": "JL31334,00015B7",
+        "title": "充气压力",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec2d7",
+        "html_sha256": "a4210a839bbcfa57035e90f224c4738a14d0e6a7b1df9a708e8fbe10922fc8ec"
+      }
+    ]
+  },
+  {
+    "book": "omal235255",
+    "procedure": "JL31334,000159B",
+    "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+    "models": [
+      "6M-1654",
+      "6M-1854",
+      "6M-2104"
+    ],
+    "title": "仅凭按需清单能否确定燃油滤芯的更换周期和冷却液液位的检查周期",
+    "summary": "第 130 节按需清单将初级和最终燃油滤清器的检查指向“每 250 小时”章，把冷却液液位指向“每 2000 小时”章。第 90 节另列每天或每 10 小时查冷却液液位，第 105 节在每 500 小时的保养中说明初、次级燃油滤清器同时更换。按需清单另将驻车制动器的检查调整和喷嘴的功能检查交给经销商。",
+    "scope": "适用于约翰迪尔天津中国版 OMAL235255 H1 的 6M-1654、6M-1854、6M-2104。须核对整机铭牌及随机手册。 本行仅保留按需清单与正文的对照，数值的含义分别是章节名、检查间隔和更换所属保养章。",
+    "pages": [
+      {
+        "page": 96,
+        "printed": "90-2",
+        "anchors": [
+          "保养— 每天或每10 小时",
+          "检查冷却液液位"
+        ]
+      },
+      {
+        "page": 103,
+        "printed": "105-2",
+        "anchors": [
+          "保养— 每500 小时",
+          "必须同时更换两个滤清器"
+        ]
+      },
+      {
+        "page": 118,
+        "printed": "130-8",
+        "anchors": [
+          "检查最终滤清器和初级燃油滤清器",
+          "检查冷却液液位"
+        ]
+      }
+    ],
+    "part_ids": [
+      "fuel-filter"
+    ],
+    "decision": "hold",
+    "existing_id": null,
+    "reason": "不将跨章节提示单列为新的周期工序。检查液位、双滤芯更换、驻车制动器和喷嘴已分别见 KB-CNOM-R005-002、KB-JD-6M-OMAL235255-H1-MT-014、KB-CNOM-R005-004 和 KB-JD-6M-OMAL235255-H1-MT-022。两个参见数字不足以支持“250 小时换燃油滤芯”或“2000 小时才查液位”。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec324",
+    "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "html_sha256": "23057df825bea9804f621ce087003bdefcc9cb7154101495989986612f4a32d0",
+    "supporting_chapters": [
+      {
+        "page": 96,
+        "printed": "90-2",
+        "procedure": "JL31334,0001505",
+        "title": "润滑点，保养和检查",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec2f0",
+        "html_sha256": "ca3d51c94a5fb093eb4acc64f86ed38b1d844b253126c3e8512a06955f65baaa"
+      },
+      {
+        "page": 103,
+        "printed": "105-2",
+        "procedure": "CO00263,0000B6D",
+        "title": "更换燃油滤清器",
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec2fd",
+        "html_sha256": "9bfef1793c1d7f49bad17112c69f69527e1da7e6b6a8380675a9a32f6c843ea6"
+      }
+    ]
+  },
+  {
+    "book": "omal249107",
+    "procedure": "DX,GREA4",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "title": "指定钼润滑脂时如何按气温选稠度，替代脂需要含多少二硫化钼",
+    "summary": "按一个保养间隔内预计的环境温度选脂。图 TS1674 将迪尔 HD 钼润滑脂的适用范围标为 −30 至 50°C，NLGI 0 号为 −30 至 10°C，1 号为 −20 至 30°C，2 号为 −10 至 50°C。该工序首选迪尔 HD 钼润滑脂。替代品须同时达到 NLGI GC-LB 性能分类并含 3% 至 5% 二硫化钼。使用不同种类润滑脂前，应先向供应商确认增稠剂相容性。",
+    "scope": "适用于中国版 OMAL249107（15SEP2026）的 7M-2304、7M-2504，整机序列号从 100001 起。使用时先核对所保养部位在本机手册中指定的脂种。",
+    "pages": [
+      {
+        "page": 327,
+        "printed": "200E-3",
+        "anchors": [
+          "John Deere HD 钼润滑脂",
+          "含3%—5% 二硫化钼"
+        ]
+      }
+    ],
+    "part_ids": [],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "三册左栏原厂章节和温度图相同，合并为一个选脂问题，并保留三套适用信息。7M 的既有 035–037 为润滑部位、工况或周期。目录没有脂种对应的零件编号，本章也未指定某个润滑点。OMAL249104 的来源记录及原 PDF 哈希已在 checkpoint 对上，汇总时须恢复该册来源及序列号门控。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa80bdb770",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "8ded74a7bade9ca0cdfedbcf03e048fa8d2b8697074ebaf21f9093b4d740fb23",
+    "minimum_machine_serial": "100001",
+    "matched_editions": [
+      {
+        "book": "oml227172",
+        "procedure": "DX,GREA4",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "适用于中国版 OML227172 E6 的 6R-2304，须核对实车配置及所保养部位指定的脂种。",
+        "minimum_machine_serial": null,
+        "pages": [
+          {
+            "page": 254,
+            "printed": "200E-3",
+            "anchors": [
+              "John Deere HD 钼润滑脂",
+              "含3%—5% 二硫化钼"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa80bdb770",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "8ded74a7bade9ca0cdfedbcf03e048fa8d2b8697074ebaf21f9093b4d740fb23",
+        "registry_status": "active"
+      },
+      {
+        "book": "omal249104",
+        "procedure": "DX,GREA4",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "适用于中国版 OMAL249104（15SEP2026）的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。须核对随机手册及所保养部位指定的脂种。",
+        "minimum_machine_serial": "100001",
+        "pages": [
+          {
+            "page": 214,
+            "printed": "200E-3",
+            "anchors": [
+              "John Deere HD 钼润滑脂",
+              "含3%—5% 二硫化钼"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa80bdb770",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "html_sha256": "8ded74a7bade9ca0cdfedbcf03e048fa8d2b8697074ebaf21f9093b4d740fb23",
+        "registry_status": "checkpoint_source_pending_active_registration"
+      }
+    ]
+  },
+  {
+    "book": "omal249107",
+    "procedure": "DX,GREA5",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "title": "多用途润滑脂如何按气温选用，替代锂基脂须满足什么条件",
+    "summary": "按本次保养到下次保养之间预计的气温选脂。图 RG30200 中，迪尔多用途锂基脂和 Grease-Gard Premium 的范围均为 −20 至 50°C，NLGI 1 号为 −20 至 30°C，2 号为 −10 至 50°C。册中也列出迪尔锂基复合脂、Grease-Gard Premium Plus 和 SD 聚脲脂。选其他产品时，须满足 NLGI GC-LB，且为符合 ISO-L-X-BCEB 2 或 DIN K 2 K-10 的锂基脂，使用非合成基础油，该基础油在 40°C 时的运动黏度为 100 至 220 mm²/s。应避免混用，拟混用前向供应商核实相容性。",
+    "scope": "适用于中国版 OMAL249107（15SEP2026）的 7M-2304、7M-2504，整机序列号从 100001 起。使用时先核对所保养部位在本机手册中指定的脂种。",
+    "pages": [
+      {
+        "page": 327,
+        "printed": "200E-3",
+        "anchors": [
+          "ISO-L-X-BCEB 2 或DIN K 2 K-10",
+          "100—220 毫米²/秒"
+        ]
+      }
+    ],
+    "part_ids": [],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "三册右栏的工序、图表与替代脂要求相同，以一条记录关联三册。此处是多用途脂，旁栏钼脂的二硫化钼含量和前页自动润滑系统、极压脂的规格均不能移入。另册 KB2000-20261015-JD6M-173 仅讲混用限制。目录没有通用润滑脂对应的零件。OMAL249104 的来源登记和 100001 起始序列号需由汇总端处理。",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa83c70900",
+    "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+    "html_sha256": "7e0dd100e5e2b349c3c145ff2090c9adc1cb5b94cb91cc31356ca742120d0e58",
+    "minimum_machine_serial": "100001",
+    "matched_editions": [
+      {
+        "book": "oml227172",
+        "procedure": "DX,GREA5",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "适用于中国版 OML227172 E6 的 6R-2304，须核对实车配置及所保养部位指定的脂种。",
+        "minimum_machine_serial": null,
+        "pages": [
+          {
+            "page": 254,
+            "printed": "200E-3",
+            "anchors": [
+              "ISO-L-X-BCEB 2 或DIN K 2 K-10",
+              "100—220 毫米²/秒"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa83c70900",
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "html_sha256": "7e0dd100e5e2b349c3c145ff2090c9adc1cb5b94cb91cc31356ca742120d0e58",
+        "registry_status": "active"
+      },
+      {
+        "book": "omal249104",
+        "procedure": "DX,GREA5",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "适用于中国版 OMAL249104（15SEP2026）的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。须核对随机手册及所保养部位指定的脂种。",
+        "minimum_machine_serial": "100001",
+        "pages": [
+          {
+            "page": 214,
+            "printed": "200E-3",
+            "anchors": [
+              "ISO-L-X-BCEB 2 或DIN K 2 K-10",
+              "100—220 毫米²/秒"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa83c70900",
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "html_sha256": "7e0dd100e5e2b349c3c145ff2090c9adc1cb5b94cb91cc31356ca742120d0e58",
+        "registry_status": "checkpoint_source_pending_active_registration"
+      }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "test_scope": "目标工作树的完整知识目录复制品；项目本地问答服务，未公开发布。",
+  "product_base": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave3-20261122",
+  "pdf_sha256": "280ae49626908a8c596119ea38ee6bbafb63aafbec956146a2b06215880df575",
+  "baseline_vs_currently_generated_patch": {
+    "supplied_sha256": "067fc9a426bc367ba61114265b0abecb8a0f66fb6fbefbae2070b219fcc21908",
+    "fresh_sha256": "067fc9a426bc367ba61114265b0abecb8a0f66fb6fbefbae2070b219fcc21908",
+    "identical": true
+  },
+  "initial_copy_needed_files": [],
+  "dry_run_files": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-TRANS2015_2026-11-14.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json",
+    "知识库/原始农机说明书/东方红/YTO-1604-1804-TRANS2015/来源记录.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json"
+  ],
+  "second_apply_changed_files": [],
+  "git_apply_checked": true,
+  "git_reverse_apply_checked": true,
+  "external_pdf_archive_validation": {
+    "sources": 174,
+    "entries": 11557,
+    "knowledge_documents": 237,
+    "retained_pdf_files": 15,
+    "link_only_pdf_sources": 121,
+    "entry_types": {
+      "安全操作": 951,
+      "操作/维护知识": 4603,
+      "维护/故障知识": 5255,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52
+    },
+    "errors": 0,
+    "warnings": 51,
+    "info": 3014,
+    "findings": 3065,
+    "affected_entries": 2932,
+    "by_rule": {
+      "status.unspecified": 2881,
+      "source.external": 120,
+      "source.level": 13,
+      "body.length": 51
+    },
+    "by_category": {
+      "verification": 2881,
+      "source": 133,
+      "body_format": 51
+    },
+    "role_schema": {
+      "entries_with_roles": 3611,
+      "entries_with_risk_level": 0,
+      "roles": {
+        "symptom": 2943,
+        "cause": 2946,
+        "check": 1240,
+        "action": 3580,
+        "retest": 0
+      },
+      "role_basis": {
+        "原文标记": 3611
+      },
+      "risk_levels": {},
+      "note": "未标注表示尚未整理，不表示无该角色或低风险"
+    }
+  },
+  "model_component_part_full_section_tests": 18,
+  "question_count": 30,
+  "positive_question_count": 20,
+  "matching_entry_cited_positive": 20,
+  "matching_entry_first_positive": 16,
+  "positive_answers_with_all_checked_terms": 4,
+  "negative_question_count": 10,
+  "negative_questions_excluding_source": 10,
+  "archive_entries": 11557,
+  "learning_entries": 6875,
+  "snapshot_sha256": "0006097fbeaa55932bd966c7a83776c4c4114d3e07dec26ee987018b260f38e3",
+  "question_records": "local-qa.json",
+  "expected_answers": "checks.json",
+  "by_configuration": {
+    "exact_model": {
+      "runs": 10,
+      "cited_expected": 10,
+      "all_terms_in_answer": 0
+    },
+    "explicit_rear_drive": {
+      "runs": 10,
+      "cited_expected": 10,
+      "all_terms_in_answer": 4
+    },
+    "outside_model": {
+      "runs": 10,
+      "cited_expected": 0,
+      "all_terms_in_answer": 0
+    }
+  }
+}

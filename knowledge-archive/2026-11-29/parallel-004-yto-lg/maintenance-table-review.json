@@ -1,0 +1,2186 @@
+[
+  {
+    "table": "5-1a",
+    "number": 1,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "发动机油底壳",
+      "task": "检查液面高",
+      "points": "",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "addf49be07d19c0889726e5d24bb38a43acebcf0ec6b5778ef26d51339b45bb4"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 2,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "空气滤清器",
+      "task": "检查",
+      "points": "1",
+      "interval": "每班",
+      "remark": "必要时清洗"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "07cee3566cf4998a8ad2cfc3087580dac555cdd2e9ce47d8a094f5dbe89bd666"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 3,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "储气筒",
+      "task": "检查",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "89cf040d4a5249ac4f65d130f6a323c0800b38c32ec052d52ffa622bd4b13438"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 4,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "液压转向油箱",
+      "task": "检查液面高",
+      "points": "1",
+      "interval": "每班",
+      "remark": "必要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-022",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "3722731fae803fbb8adcc244316aafea6dc7de7cfcbfd825c0495c33ec4eb43e"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 5,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "散热器（水箱）",
+      "task": "检查液面高",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          6,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "05f92008ddc355113b94b0d5de72b8b693c7c368a67a57d2fcda8bbae52d2efd"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 6,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "发动机水泵轴",
+      "task": "注润滑脂",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          7,
+          7
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "5a9c8bcfdd2716d9372f3a99ebc7e9387f1c85d26afcde931dd5ecb975e414db"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 7,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "离合器踏板行程/离合器贮液罐",
+      "task": "检查、调整/检查\n液面高度",
+      "points": "1/1",
+      "interval": "每班",
+      "remark": "必要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          8,
+          8
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "90c8d79353244e86d1eab2f67fcb460cda82fe024a1c3df4a9eb42b0a87b6357"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 8,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "制动器踏板行程",
+      "task": "检查、调整",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          9,
+          9
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "96db854ba89857b1380fc2d71fe179b18f129ba3f2cdff6d7a2e10b5a84f0a6d"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 9,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "燃油箱",
+      "task": "检查",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          10,
+          10
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "d0fa7809f44b0c6bda79f9a03cf050f0ddb2abf1645b37656b84dcec5c864169"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 10,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "动力输出离合器油压表",
+      "task": "检查结合油压",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          11,
+          11
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "6457bb11cdda70d5d04e0eafd193873c2ad322eacb4632a374bdb8faac57d4f4"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 11,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "分动箱中间轴支轴承",
+      "task": "注润滑脂",
+      "points": "1",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          12,
+          12
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "fff01d66e86db2626c7bc905217dd7baff46760e454a6108357f3e2c1120b2ed"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 12,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "驾驶室空气滤清器",
+      "task": "保养、清洗",
+      "points": "2",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-014",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          13,
+          13
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "c3e96ae6ed0fe90e30ec98ea20f66d5ed06a4c56c3c855d15ab9b780ca2ce058"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 13,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "风扇皮带",
+      "task": "检查张紧度",
+      "points": "1",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          14,
+          14
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "b83e7b3443078ba6a06f747570e0c9850478e7f9a3f21552b43fc2992b5857da"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 14,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "燃油沉淀杯",
+      "task": "放水、检查",
+      "points": "1",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-003",
+    "disposition": "原网页已覆盖，保留原ID",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          15,
+          15
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "734f34a86a9e6107c94a230f03a4ce511df9a1f2c76f030b6c00371f3e379616"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 15,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥摆轴",
+      "task": "注润滑脂",
+      "points": "2",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          16,
+          16
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "975c495f40fa632a0ee62a6e9b5ac4e72ebbfa94092960ce6af18bea4589fe9b"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 16,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "检查液面高度",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          17,
+          17
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "f6dd6ae2985fd3156291aab8e7843ea94b19c1ab30eb66bbdcb08407de0e1bd1"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 17,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "检查液面高度",
+      "points": "2",
+      "interval": "每工作200h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          18,
+          18
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "910ebc50abcc04b52b78e093c6856dfcbff1032cc1976ee5f96827648d5d7abb"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 18,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "柴油滤清器",
+      "task": "清洗或更换滤芯",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          19,
+          19
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "5206d5a8c56dae119e46c2cfd55bcd5968dc8f55be376ef6e994788fd5aa490e"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 19,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "提升器机油滤清器",
+      "task": "清洗或更换滤芯",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-021",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          20,
+          20
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "19651ce7ce6b7988ff9c4a98a49e744d93e1175d3db5f93f0d099c0cfc556297"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 20,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "发动机油底壳",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-004",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          21,
+          21
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "b20722e165c9e197d7e6c8ddc1b7e974c0a6478c50299201e913978cc74c7235"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 21,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "空气滤清器",
+      "task": "保养、清洗",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": "需要时更换"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          22,
+          22
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "3cb6ed3e6765f2b1c61fed72b6cdf4ba173e437904b4ce0975aea944ce698fb2"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 22,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "传动系/提升器/后桥最终传动",
+      "task": "检查油面高度",
+      "points": "1",
+      "interval": "每工作400h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-023",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          23,
+          23
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "9f9cf86a3d2a43a9b04e63f58c60db6aed8ae8a7991e89c1c7df9d3eec18d572"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 23,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "手/脚制动器",
+      "task": "调整",
+      "points": "2",
+      "interval": "每工作400h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-005",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          24,
+          24
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "7a6be0ffb71e59d3c6df4e9f1f9ff0f564ded6c0d0933ee487915a6da63c9fd8"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 24,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "检查油面高度",
+      "points": "1",
+      "interval": "每工作400h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          25,
+          25
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "8e1742016df454bbe394b38710d47ccb8bba3e4eeae41e0bcca9bcdec8691eb4"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 25,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "检查油面高度",
+      "points": "2",
+      "interval": "每工作400h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          26,
+          26
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "062c3b8c838e7193d2e8ae223ff3bc2e7a0873e02dce1a0c6548aab4b292649b"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 26,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "液压转向油箱滤清器",
+      "task": "清洗、保养",
+      "points": "1",
+      "interval": "每工作400h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-022",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          27,
+          27
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "b3b9cb1b3f546f68bf6b0db2af79e185fd62563ed6d5d6ed7a7fe621739900c1"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 27,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "驾驶室空气滤清器",
+      "task": "更换滤芯",
+      "points": "1",
+      "interval": "每工作800h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-014",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          28,
+          28
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "c1ba833c8de51f4e5c9a1670caa3ef779cabaf7b2357e3da258702bb3bd7207a"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 28,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作500h",
+      "remark": "首次100h\n之后"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          29,
+          29
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "0ad885a67c5cffb9309b8db70db91df0592bcde9df08adfb8240c324f86b07a5"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 29,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "更换润滑油",
+      "points": "2",
+      "interval": "每工作500h",
+      "remark": "首次100h\n之后"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          30,
+          30
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "51f289754c5f7ccf218d1510ec91821118f2b8e44ba0732b70a05df7581151e1"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 30,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "传动系/提升器/后桥最终传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作500h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-023",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          31,
+          31
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "5ec819c86c6717b300693e5b3298b319c23d7a9a6746e71a95f3dad861b844d5"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 31,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "液压转向油箱",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作500h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-022",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          32,
+          32
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "06e8db35a792c5b400f9f08111563285aa9affb76184a32c62a290fee8c0857f"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 32,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "燃油箱",
+      "task": "保养、清洗",
+      "points": "1",
+      "interval": "每工作800h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-007",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          33,
+          33
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "358d912d35e675ffe91e47ec6a34637484744e92c44105989845d3e64fd8f7ba"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 33,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "",
+      "task": "",
+      "points": "",
+      "interval": "",
+      "remark": ""
+    },
+    "entry_id": null,
+    "disposition": "原表空白，排除",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          34,
+          34
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "d9cce60e7634af931b188a221f3372c917d937c9c16b6bcb27f4bbd117d1f6c0"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 34,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "发动机冷却系统（带驾驶室取暖）",
+      "task": "保养、清洗",
+      "points": "1",
+      "interval": "每工作1600h",
+      "remark": "无35 项"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-013",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          35,
+          35
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "a98abf5820dcd3d4bad2972c7871f4212acfadf659a76d27d051cda7a56b60e9"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 35,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "采用防冻液的发动机冷却系统",
+      "task": "更换防冻液",
+      "points": "1",
+      "interval": "每工作1600h",
+      "remark": "无34 项"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-013",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          36,
+          36
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "cb55f965ae36e3f11f731224c083956212868c9a8df9349e0fa1d0c933774233"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 36,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作1600h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          37,
+          37
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "6137a006be0db24d50bd57f80316be787fb47b636980b691c505c9b83235133d"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 37,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "更换润滑油",
+      "points": "2",
+      "interval": "每工作1600h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          38,
+          38
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "0eda22c7ce6f6b253420bd06aea88cd13d9e4bf5b6f09d502ca0988c6989d2a5"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 38,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "传动系/提升器/后桥最终传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作1600h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-023",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          39,
+          39
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "cb221f3090016359cb82a56eb135168d06ba00fc8846c37e637384585b43837e"
+      }
+    ]
+  },
+  {
+    "table": "5-1a",
+    "number": 39,
+    "engine": "东方红6A3L",
+    "row": {
+      "location": "驱动轮轴轴承",
+      "task": "注润滑脂",
+      "points": "2",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 61,
+        "printed_page": 55,
+        "table": "5-1a",
+        "physical_table_rows": [
+          40,
+          40
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=61",
+        "file": "proof/cells-61.json",
+        "fingerprint": "b59101344f03965e099e5fcf71041918107594a7580526febe1f4898fc84c0cc"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 1,
+    "engine": "上柴7H",
+    "row": {
+      "location": "发动机油底壳",
+      "task": "检查液面高",
+      "points": "",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "f7d4f5aa2cbcd8fe627d4e38461933f10568bda048ce9c5f8c454adbf8762c2c"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 2,
+    "engine": "上柴7H",
+    "row": {
+      "location": "空气滤清器",
+      "task": "检查",
+      "points": "1",
+      "interval": "每班",
+      "remark": "必要时清洗"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "21ee46d77d423987201c3378c99c10e17e61955e6a9c00407426deb714c6e1b6"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 3,
+    "engine": "上柴7H",
+    "row": {
+      "location": "储气筒",
+      "task": "检查",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "69f6a90d23b4fd6ae26446f80208edc28ce7885729d60cb1eeae010eeb40bf96"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 4,
+    "engine": "上柴7H",
+    "row": {
+      "location": "液压转向油箱",
+      "task": "检查液面高",
+      "points": "1",
+      "interval": "每班",
+      "remark": "必要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-022",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "c0a3186b145cbb45863abbf87058b8af4b96340d325663c1f6c2f8d7869024cf"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 5,
+    "engine": "上柴7H",
+    "row": {
+      "location": "散热器（水箱）",
+      "task": "检查液面高",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          6,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "2102db8df4e636b7cbb76a1861f7bee23da5fe3e74086ea1f5756d430dfd8aed"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 6,
+    "engine": "上柴7H",
+    "row": {
+      "location": "发动机水泵轴",
+      "task": "注润滑脂",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          7,
+          7
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "129239f5e89a02da88223ad5522095c308e2e6ccf722c6ebe539ffde369d1757"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 7,
+    "engine": "上柴7H",
+    "row": {
+      "location": "离合器踏板行程/离合器贮液罐",
+      "task": "检查、调整/检查\n液面高度",
+      "points": "1/1",
+      "interval": "每班",
+      "remark": "必要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          8,
+          8
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "910053841bde4f014c39b21d4975d6ac9219d9202d1b4c59ccd01045a471a1d3"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 8,
+    "engine": "上柴7H",
+    "row": {
+      "location": "制动器踏板行程",
+      "task": "检查、调整",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          9,
+          9
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "e2b696eb0072985aa705ad3439b471ee8b583fed8b2ac5a5d0f7877c059da0ce"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 9,
+    "engine": "上柴7H",
+    "row": {
+      "location": "燃油箱",
+      "task": "检查",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          10,
+          10
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "0e6dd63c8e8d08214eff0e6e32e167831be4c897d158a9f31004f067afd927d4"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 10,
+    "engine": "上柴7H",
+    "row": {
+      "location": "动力输出离合器油压表",
+      "task": "检查结合油压",
+      "points": "1",
+      "interval": "每班",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-002",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          11,
+          11
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "5a3551d05b3dd02404605623e5c1946f0065881708cfdf6890d294bbe576f4ec"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 11,
+    "engine": "上柴7H",
+    "row": {
+      "location": "分动箱中间轴支轴承",
+      "task": "注润滑脂",
+      "points": "1",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          12,
+          12
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "d5ef08232cc3a2a740508bc6ce344ae3283541c456378d356705a98c1e3fbc71"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 12,
+    "engine": "上柴7H",
+    "row": {
+      "location": "驾驶室空气滤清器",
+      "task": "保养、清洗",
+      "points": "2",
+      "interval": "每工作50h",
+      "remark": "必要时清洗"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-014",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          13,
+          13
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "3120229bd41023db57f9a4f9e31440561990d359af056632f6050db1bb59f630"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 13,
+    "engine": "上柴7H",
+    "row": {
+      "location": "风扇皮带",
+      "task": "检查张紧度",
+      "points": "1",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          14,
+          14
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "6863a5034326294dab20eb1425f6be960d4e8ecb80d064bb3a19ad410f37f043"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 14,
+    "engine": "上柴7H",
+    "row": {
+      "location": "燃油沉淀杯",
+      "task": "放水、检查",
+      "points": "1",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-003",
+    "disposition": "原网页已覆盖，保留原ID",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          15,
+          15
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "74c266ecf656eb1d587c1f8f299d14c1a7ff94c5c72533a2b0edfd5360464511"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 15,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥摆轴",
+      "task": "注润滑脂",
+      "points": "2",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          16,
+          16
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "e416dc16d1e6f8c185787649bc099db363f087823090512b59e9defb497883b8"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 16,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "检查液面高度",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          17,
+          17
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "aa98acb5ef67b2c214e0bcc4186a687b2063b51f4ad4fcee4312e4ff2889df4f"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 17,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "检查液面高度",
+      "points": "2",
+      "interval": "每工作200h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          18,
+          18
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "98bc07381d735227462210a7e476f611f32905d4ab207338c95f1291da010da5"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 18,
+    "engine": "上柴7H",
+    "row": {
+      "location": "柴油滤清器",
+      "task": "清洗或\n更换滤芯",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          19,
+          19
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "3097b0616c968222a71fdc005829c29e633d6c78f6bc8634fa369cca6355d354"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 19,
+    "engine": "上柴7H",
+    "row": {
+      "location": "提升器机油滤清器",
+      "task": "清洗或更换滤\n芯",
+      "points": "1",
+      "interval": "每工作60h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-021",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          20,
+          20
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "bc2f70d9a6bd4b3dfd7a890ad4d98130499326dea35ade9999e834b34cbf7af3"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 20,
+    "engine": "上柴7H",
+    "row": {
+      "location": "发动机油底壳",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-004",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          21,
+          21
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "210bee9483f87d559ec9b5edefab078dd8289aed0584ee008952223297d355d1"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 21,
+    "engine": "上柴7H",
+    "row": {
+      "location": "空气滤清器",
+      "task": "保养、清洗",
+      "points": "1",
+      "interval": "每工作200h",
+      "remark": "需要时更换"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-012",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          22,
+          22
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "f99bbee1695632594ff1632066d6b7ba39e3bda25d251441d73270e550eb0b09"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 22,
+    "engine": "上柴7H",
+    "row": {
+      "location": "传动系/提升器/后桥最终传动",
+      "task": "检查油面高度",
+      "points": "1",
+      "interval": "每工作400h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-023",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          23,
+          23
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "2cd7a9f9b5f942e8d3efb9863d579e07d603e96580cb49f30cfe2d19646a771f"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 23,
+    "engine": "上柴7H",
+    "row": {
+      "location": "手/脚制动器",
+      "task": "调整",
+      "points": "2",
+      "interval": "每工作400h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-005",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          24,
+          24
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "ff1a3e010eb8a252e9d7cf32096152a4c45d8a862ce5947a7e217730668bf72f"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 24,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "检查油面高度",
+      "points": "1",
+      "interval": "每工作400h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          25,
+          25
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "00fd1d3b9200a6bf242473cb3964d26a7cdc921eab86871adb3f245ba63813b7"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 25,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "检查油面高度",
+      "points": "2",
+      "interval": "每工作400h",
+      "remark": "需要时加注"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          26,
+          26
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "8753a6afd4541910df529d08c3584f664e1f51a737298444da3308c1eb0980ec"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 26,
+    "engine": "上柴7H",
+    "row": {
+      "location": "液压转向油箱滤清器",
+      "task": "清洗、保养",
+      "points": "1",
+      "interval": "每工作400h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-022",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          27,
+          27
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "300cd71b1494c31d92642674c418267f4e3d2c0ff63ad16f17d940285bdd89fc"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 27,
+    "engine": "上柴7H",
+    "row": {
+      "location": "驾驶室空气滤清器",
+      "task": "更换滤芯",
+      "points": "1",
+      "interval": "每工作800h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-014",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          28,
+          28
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "2a8cafd6f9964318988bbea556f251fe944e1387a2a9e4d9974b31460b8c8ddc"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 28,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作500h",
+      "remark": "首次100h\n之后"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          29,
+          29
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "f0ed5dd05cabb01714fdcacc27828b4ff026cd6e43a40ab8e3ba0fcb9fcb0f8a"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 29,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "更换润滑油",
+      "points": "2",
+      "interval": "每工作500h",
+      "remark": "首次100h\n之后"
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          30,
+          30
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "887789763acc84600a13550bc8477161fc121868f22e26dc1fab1d4ed1b9451f"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 30,
+    "engine": "上柴7H",
+    "row": {
+      "location": "传动系/提升器/后桥最终传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作500h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-023",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          31,
+          31
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "f17e666d3d56a2ad55a1124b8a125a63eecfc51192e2375b5d6432aaeb63d0a4"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 31,
+    "engine": "上柴7H",
+    "row": {
+      "location": "液压转向油箱",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作500h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-022",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          32,
+          32
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "3679cbbee4e8e3c6e1a2e811f507e759fce03605b6965f7aef53cc3735e71c18"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 32,
+    "engine": "上柴7H",
+    "row": {
+      "location": "燃油箱",
+      "task": "保养、清洗",
+      "points": "1",
+      "interval": "每工作800h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-007",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          33,
+          33
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "72d7ea52a3328f131262be9129bbeb8aeb12d899b8bd1ea9ded066cebc998325"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 33,
+    "engine": "上柴7H",
+    "row": {
+      "location": "",
+      "task": "",
+      "points": "",
+      "interval": "",
+      "remark": ""
+    },
+    "entry_id": null,
+    "disposition": "原表空白，排除",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          34,
+          34
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "6d38ae7b083214127bcd68b73551d4c838d0df55be02d7866e5c6042d3ba2037"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 34,
+    "engine": "上柴7H",
+    "row": {
+      "location": "",
+      "task": "",
+      "points": "",
+      "interval": "",
+      "remark": ""
+    },
+    "entry_id": null,
+    "disposition": "原表空白，排除",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          35,
+          35
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "361297fcf6ba3820ed68c2d41ce58e493e408563b207122f3f786ca84a406ba1"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 35,
+    "engine": "上柴7H",
+    "row": {
+      "location": "采用防冻液的发动机冷却系统",
+      "task": "更换防冻液",
+      "points": "1",
+      "interval": "每工作1600h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-013",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          36,
+          36
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "183ebb21730429dd2f4596d0644c1dfe693fd41b4d32c83ac96825882772b65e"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 36,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥中央传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作1600h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 63,
+        "printed_page": 57,
+        "table": "5-1b",
+        "physical_table_rows": [
+          37,
+          37
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=63",
+        "file": "proof/cells-63.json",
+        "fingerprint": "b8a1e7bb3ac46bcffbe121d8bc752a1f77692be27345f51d76a12c556f712e1c"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 37,
+    "engine": "上柴7H",
+    "row": {
+      "location": "前驱动桥末端传动",
+      "task": "更换润滑油",
+      "points": "2",
+      "interval": "每工作1600h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M02",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-1b",
+        "physical_table_rows": [
+          1,
+          1
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "e9233f1b8b17d4c362d78845c635025c189d091ce1233f3f4868dd4f3f1fd3c7"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 38,
+    "engine": "上柴7H",
+    "row": {
+      "location": "传动系/提升器/后桥最终传动",
+      "task": "更换润滑油",
+      "points": "1",
+      "interval": "每工作1600h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-EBUY-LGMT-023",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-1b",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "2ab95610b74e76fdb64d424fbb10cdf8507d8222b989587cacda32400455571b"
+      }
+    ]
+  },
+  {
+    "table": "5-1b",
+    "number": 39,
+    "engine": "上柴7H",
+    "row": {
+      "location": "驱动轮轴轴承",
+      "task": "注润滑脂",
+      "points": "2",
+      "interval": "每工作50h",
+      "remark": ""
+    },
+    "entry_id": "KB-YTO-LG17-M03",
+    "disposition": "按位置、动作和周期合并，同项跨机型不重计",
+    "original": [
+      {
+        "pdf_page": 64,
+        "printed_page": 58,
+        "table": "5-1b",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=64",
+        "file": "proof/cells-64.json",
+        "fingerprint": "46d02c8b5bd4757e06a247f0657f2ed6ec0f7253d964210a64eb8568404d0dfe"
+      }
+    ]
+  }
+]

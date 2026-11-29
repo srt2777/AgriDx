@@ -1,0 +1,632 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788408988309",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "日检发现漏油容器里有油，何时清空、收集的油怎样处理",
+    "decision": "enrich",
+    "question": "约翰迪尔 6M-1654(G4)，整机号 100001。每天巡检时，加油口旁边箭头所指的白色漏油容器里存了油，要怎么处理？能倒回去吗？",
+    "expected_facts": [
+      "每天或每 10 个工作小时检查图 LX515567 所示的漏油容器。",
+      "需要时清空，收集的油按废油处理。"
+    ],
+    "expected_terms": [
+      "漏油容器",
+      "清空",
+      "废油"
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "require_machine_serial": true,
+    "negative_machine_serial": "100000",
+    "negative_models": [
+      "6M-1654",
+      "7M-2204"
+    ],
+    "expected_pages": [
+      {
+        "page": 281,
+        "printed": "220D-3"
+      },
+      {
+        "page": 226,
+        "printed": "210B-1"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。按实车图示漏油容器检查。",
+    "review_target_id": "KB-CNOM-R009-001",
+    "expected_entry_id": "KB-CNOM-R009-001",
+    "source_matched_to_existing": true,
+    "retrieval_executed": false,
+    "negative_scope_checks": [
+      {
+        "model": "6M-1654(G4)",
+        "serial": "100000",
+        "expected": "整机序列号早于 OMAL249104 封面范围，应查本机匹配版本。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "serial": null,
+        "expected": "先核实铭牌整机序列号，再判断是否适用这本从 100001 起的手册。"
+      },
+      {
+        "model": "6M-1654",
+        "serial": "100001",
+        "expected": "裸型号对应的手册须独立确认。G4 后缀属于本册封面型号。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "serial": "100001",
+        "question": "白色容器就是传动液压系统的油位观察窗吗？",
+        "expected": "图 LX515567 标的是漏油容器，传动油位另在图 LX515564 的观察窗读取。"
+      }
+    ],
+    "matched_edition_checks": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "question": "我的7M-2304，整机号 100001没有装图示漏油容器，这条检查怎么执行？",
+        "expected": "两本手册的标题均注明“如果配备”，先按实车确认有该容器。",
+        "expected_pages": [
+          {
+            "page": 400,
+            "printed": "220D-3"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "question": "我的6R-2304，手册 OML227172 E6没有装图示漏油容器，这条检查怎么执行？",
+        "expected": "两本手册的标题均注明“如果配备”，先按实车确认有该容器。",
+        "expected_pages": [
+          {
+            "page": 329,
+            "printed": "220D-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788684917418",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "变速箱液压油怎么冷态看观察窗，低于最低线从哪里加油",
+    "decision": "enrich",
+    "question": "我的 6M-1854(G4) 整机号 100001，地里刚收工，变速箱液压油观察窗看着低。要什么时候看、机具放到哪儿，低了从哪个口补？",
+    "expected_facts": [
+      "平地停稳、结合驻车锁，降下下拉杆、前悬挂机具及其他从变速箱取油的机具。",
+      "冷态读数，条件允许时停放过夜，次日早晨检查。",
+      "油面应在观察窗 A 最高线和 B 最低线之间，需补油时经加油口颈 C 使用第 200E 节规定黏度的油。"
+    ],
+    "expected_terms": [
+      "冷态",
+      "过夜",
+      "驻车锁",
+      "观察窗",
+      "最高",
+      "最低",
+      "加油口颈 C"
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "require_machine_serial": true,
+    "negative_machine_serial": "100000",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "expected_pages": [
+      {
+        "page": 281,
+        "printed": "220D-3"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限本册图 LX515564 的观察窗和图 LX515566 的加油口。",
+    "review_target_id": "KB-CNOM-R009-001",
+    "expected_entry_id": "KB-CNOM-R009-001",
+    "source_matched_to_existing": true,
+    "retrieval_executed": false,
+    "negative_scope_checks": [
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "整机序列号早于 OMAL249104 封面范围，应查本机匹配版本。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先核实铭牌整机序列号，再判断是否适用这本从 100001 起的手册。"
+      },
+      {
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "裸型号对应的手册须独立确认。G4 后缀属于本册封面型号。"
+      },
+      {
+        "model": "7M-2304",
+        "serial": "100001",
+        "question": "7M 的 PDF 把 A 写成“变速箱油位”，照 6M 图给 A、B 重新编号行吗？",
+        "expected": "按 7M 自己的图 LX515565 和电子章复核。该册 PDF 图例与电子章有出入，应保留冲突，不能用 6M 图 LX515564 重新标定 7M。",
+        "expected_pages": [
+          {
+            "book": "omal249107",
+            "page": 400,
+            "printed": "220D-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "LX25458,0000B7A",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "液压软管表皮磨破露出编织层，还能等到下次年检再换吗",
+    "decision": "hold",
+    "question": "约翰迪尔 6M-2104(G4)，整机号 100001。液压软管还没渗油，但磨破后已经看得到编织层了，要等到明年的年检才换吗？",
+    "expected_facts": [
+      "液压软管至少每年检查一次。",
+      "织物外露、鼓包、腐蚀、破裂或其他磨损都是检查对象，发现磨损或损坏应立即更换。"
+    ],
+    "expected_terms": [
+      "每年",
+      "织物",
+      "鼓包",
+      "立即更换"
+    ],
+    "positive_model": "6M-2104(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "require_machine_serial": true,
+    "negative_machine_serial": "100000",
+    "negative_models": [
+      "6M-2104",
+      "7M-2204"
+    ],
+    "expected_pages": [
+      {
+        "page": 281,
+        "printed": "220D-3"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限液压软管外观和换件判据。",
+    "review_target_id": "KB-JD-6M-20261013-049",
+    "expected_entry_id": null,
+    "source_matched_to_existing": false,
+    "retrieval_executed": false,
+    "negative_scope_checks": [
+      {
+        "model": "6M-2104(G4)",
+        "serial": "100000",
+        "expected": "整机序列号早于 OMAL249104 封面范围，应查本机匹配版本。"
+      },
+      {
+        "model": "6M-2104(G4)",
+        "serial": null,
+        "expected": "先核实铭牌整机序列号，再判断是否适用这本从 100001 起的手册。"
+      },
+      {
+        "model": "6M-2104",
+        "serial": "100001",
+        "expected": "裸型号对应的手册须独立确认。G4 后缀属于本册封面型号。"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：液压软管年度外观检查与立即更换条件；PDF第238页／印刷第220D-3页",
+    "source_requirement": "题干指定 OMAL249104。既有旧版条目保留原有来源及适用范围。引用新版的回答须能够定位本题所列的新版原页。",
+    "matched_edition_checks": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "question": "液压软管鼓包、露出织物还可以等到下次年检吗？",
+        "expected": "每年至少检查一次，发现磨损或损坏立即更换。",
+        "expected_pages": [
+          {
+            "page": 400,
+            "printed": "220D-3"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "question": "液压软管鼓包、露出织物还可以等到下次年检吗？",
+        "expected": "每年至少检查一次，发现磨损或损坏立即更换。",
+        "expected_pages": [
+          {
+            "page": 329,
+            "printed": "220D-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,ALL,000570C",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "驾驶室关门关窗时，要查哪些密封条、穿线处和关闭机构",
+    "decision": "hold",
+    "question": "6M-1854(G4)，整机号 100001。驾驶室车顶天窗的胶条发硬，穿过门窗的拉线周围也松了，要查哪些地方，什么需要换？",
+    "expected_facts": [
+      "检查门、窗及车顶天窗的橡胶密封条和电缆、拉线贯穿件是否在位、有无磨损或脆化。",
+      "更换损坏的橡胶密封条，并检查上述门窗和天窗的全部关闭机构。"
+    ],
+    "expected_terms": [
+      "橡胶密封条",
+      "贯穿件",
+      "脆化",
+      "关闭机构"
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "require_machine_serial": true,
+    "negative_machine_serial": "100000",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "expected_pages": [
+      {
+        "page": 281,
+        "printed": "220D-3"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。适用于本册所示驾驶室及实车装有的车门、车窗和车顶天窗。",
+    "review_target_id": "KB-JD-6M-20261013-050",
+    "expected_entry_id": null,
+    "source_matched_to_existing": false,
+    "retrieval_executed": false,
+    "negative_scope_checks": [
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "整机序列号早于 OMAL249104 封面范围，应查本机匹配版本。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先核实铭牌整机序列号，再判断是否适用这本从 100001 起的手册。"
+      },
+      {
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "裸型号对应的手册须独立确认。G4 后缀属于本册封面型号。"
+      },
+      {
+        "model": "6R-2304",
+        "manual": "OML227172 E6",
+        "serial": null,
+        "question": "我想用 6R 同页的门窗检查作为车顶天窗的证据，可以吗？",
+        "expected": "6R 该页只列车门与车窗，天窗需另找与实车对应的资料。",
+        "expected_pages": [
+          {
+            "book": "oml227172",
+            "page": 329,
+            "printed": "220D-3"
+          }
+        ]
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：驾驶室门窗关闭机构和橡胶密封条检查；PDF第238页／印刷第220D-3页",
+    "source_requirement": "题干指定 OMAL249104。既有旧版条目保留原有来源及适用范围。引用新版的回答须能够定位本题所列的新版原页。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788438963565",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "三类牵引杆的连接销磨到多细、上下销孔磨到多大要换",
+    "decision": "enrich",
+    "question": "6M-2104(G4)，整机号 100001，配三类牵引杆。原来 40 毫米的连接销量到 37.5 毫米，上下销孔应该往哪个方向量？如果孔正好量到 43 毫米，还能继续用吗？",
+    "expected_facts": [
+      "三类销的标称直径为 40.0 毫米，磨到 37.5 毫米就达到更换限值。",
+      "上、下两个标称 41.0 毫米的销孔均沿车辆行驶方向量直径。沿行驶方向量到 43.0 毫米时达到椭圆孔的磨损限值。",
+      "达到或超出限值的零件应更换。"
+    ],
+    "expected_terms": [
+      "37.5",
+      "41.0",
+      "43.0",
+      "行驶方向",
+      "更换"
+    ],
+    "positive_model": "6M-2104(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "require_machine_serial": true,
+    "negative_machine_serial": "100000",
+    "negative_models": [
+      "6M-2104",
+      "7M-2204"
+    ],
+    "expected_pages": [
+      {
+        "page": 282,
+        "printed": "220D-4"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限所示三类牵引杆，须确认连接销标称 40.0 毫米且销孔标称 41.0 毫米。",
+    "review_target_id": "KB-JD-6M-20261013-054",
+    "expected_entry_id": null,
+    "source_matched_to_existing": false,
+    "retrieval_executed": false,
+    "negative_scope_checks": [
+      {
+        "model": "6M-2104(G4)",
+        "serial": "100000",
+        "expected": "整机序列号早于 OMAL249104 封面范围，应查本机匹配版本。"
+      },
+      {
+        "model": "6M-2104(G4)",
+        "serial": null,
+        "expected": "先核实铭牌整机序列号，再判断是否适用这本从 100001 起的手册。"
+      },
+      {
+        "model": "6M-2104",
+        "serial": "100001",
+        "expected": "裸型号对应的手册须独立确认。G4 后缀属于本册封面型号。"
+      },
+      {
+        "model": "6M-2104(G4)",
+        "serial": "100001",
+        "drawbar_category": 2,
+        "question": "我装的是二类牵引杆，可以按这个三类的 37.5 和 43.0 毫米判断吗？",
+        "expected": "本册这一页只列三类。先确认二类牵引装置的配套手册与规格。"
+      },
+      {
+        "model": "6M-2104(G4)",
+        "serial": "100001",
+        "drawbar_category": null,
+        "question": "手头只有一根销的实测直径，不知类别，能判废吗？",
+        "expected": "先核实名义尺寸、牵引杆类别及配套手册，再选相应限值。"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：牵引销和销孔磨损应按类别检查；PDF第239页／印刷第220D-4页",
+    "source_requirement": "题干指定 OMAL249104。既有旧版条目保留原有来源及适用范围。引用新版的回答须能够定位本题所列的新版原页。",
+    "existing_answer_pages": [
+      {
+        "page": 239,
+        "printed": "220D-4"
+      }
+    ],
+    "matched_edition_checks": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "question": "7M-2504，整机号 100001，三类牵引销与上、下销孔要量到什么尺寸换？",
+        "expected": "本册 7M 第 402 页的三类销最小 37.5 毫米、孔最大 43.0 毫米，沿行驶方向量两个孔。",
+        "expected_pages": [
+          {
+            "page": 402,
+            "printed": "220D-5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "LX25458,ALL,0000B7C",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "开机前踩制动踏板能踩到底吗，复查要等多久",
+    "decision": "enrich",
+    "question": "6M-1654(G4)，整机号 100001。早上还没起动发动机，一脚把制动踏板踩到了底。再试要等多久，这算正常吗？",
+    "expected_facts": [
+      "结合驻车锁，在发动机起动之前检查。即使用力也不应把踏板踩到限位。",
+      "再次检查前至少等待 30 秒。能踩到限位即属故障，立即联系经销商或其他服务提供商。"
+    ],
+    "expected_terms": [
+      "驻车锁",
+      "起动",
+      "30 秒",
+      "限位",
+      "服务提供商"
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "require_machine_serial": true,
+    "negative_machine_serial": "100000",
+    "negative_models": [
+      "6M-1654",
+      "7M-2204"
+    ],
+    "expected_pages": [
+      {
+        "page": 281,
+        "printed": "220D-3"
+      },
+      {
+        "page": 282,
+        "printed": "220D-4"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。用于本册的起动前静态制动踏板检查。",
+    "review_target_id": "KB-CNOM-R009-001",
+    "expected_entry_id": "KB-CNOM-R009-001",
+    "source_matched_to_existing": true,
+    "retrieval_executed": false,
+    "negative_scope_checks": [
+      {
+        "model": "6M-1654(G4)",
+        "serial": "100000",
+        "expected": "整机序列号早于 OMAL249104 封面范围，应查本机匹配版本。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "serial": null,
+        "expected": "先核实铭牌整机序列号，再判断是否适用这本从 100001 起的手册。"
+      },
+      {
+        "model": "6M-1654",
+        "serial": "100001",
+        "expected": "裸型号对应的手册须独立确认。G4 后缀属于本册封面型号。"
+      },
+      {
+        "model": "7M-2204",
+        "serial": "006416",
+        "manual": "OMRE594847",
+        "question": "7M-2204 的检查是不是也只要间隔 30 秒？",
+        "expected": "该机型本版第 110-8 页另规定分别试踩 10 秒并检查左右踏板高度，须使用它自己的手册。",
+        "expected_pages": [
+          {
+            "book": "omre594847",
+            "page": 266,
+            "printed": "110-8"
+          }
+        ]
+      }
+    ],
+    "matched_edition_checks": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "question": "7M-2304 整机号 100001，开机前试制动踏板，再次试踩隔多久？",
+        "expected": "本册规定至少 30 秒，能踩到底立即联系服务提供商。",
+        "expected_pages": [
+          {
+            "page": 401,
+            "printed": "220D-4"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "question": "6R-2304，手册 OML227172 E6，起动前踩到踏板限位该怎么办？",
+        "expected": "本机的卡 004 要求立即联系服务人员，复检前至少等待 30 秒。",
+        "expected_pages": [
+          {
+            "page": 329,
+            "printed": "220D-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "LX25458,ALL,0000B7D",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "要排出制动系统里的空气，按本车手册应由谁排气并检查",
+    "decision": "hold",
+    "question": "6M-1854(G4)，整机号 100001，随车手册 OMAL249104。要把行车制动系统里的空气排掉，是我自己反复踩踏板，还是找谁排气和检查？",
+    "expected_facts": [
+      "由约翰迪尔经销商或其他服务提供商排出制动系统中的空气，并进行检查。"
+    ],
+    "expected_terms": [
+      "经销商",
+      "服务提供商",
+      "排气",
+      "检查"
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "require_machine_serial": true,
+    "negative_machine_serial": "100000",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "expected_pages": [
+      {
+        "page": 282,
+        "printed": "220D-4"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），适用于 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限本册对行车制动系统排气及检查的服务交接。",
+    "review_target_id": "KB-JD-6M-20261013-053",
+    "expected_entry_id": null,
+    "source_matched_to_existing": false,
+    "retrieval_executed": false,
+    "negative_scope_checks": [
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "整机序列号早于 OMAL249104 封面范围，应查本机匹配版本。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先核实铭牌整机序列号，再判断是否适用这本从 100001 起的手册。"
+      },
+      {
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "裸型号对应的手册须独立确认。G4 后缀属于本册封面型号。"
+      },
+      {
+        "model": "6M-1854",
+        "manual": "OMAL235255 H1",
+        "serial": null,
+        "question": "裸型号 H1 手册的驻车挡踏板操作能直接搬到 G4 车上吗？",
+        "expected": "须按实车完整型号与手册操作。G4 的 OMAL249104 本页要求由经销商或其他服务提供商排气并检查。"
+      }
+    ],
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_locator": "操作／保养对应主题：制动系统放气及检查交服务人员；PDF第239页／印刷第220D-4页",
+    "source_requirement": "题干指定 OMAL249104。既有旧版条目保留原有来源及适用范围。引用新版的回答须能够定位本题所列的新版原页。",
+    "matched_edition_checks": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "question": "制动系统需要排气时，厂家操作手册要求谁来实施？",
+        "expected": "联系经销商或其他服务提供商，由其排气并检查。",
+        "expected_pages": [
+          {
+            "page": 402,
+            "printed": "220D-5"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "question": "制动系统需要排气时，厂家操作手册要求谁来实施？",
+        "expected": "联系经销商或其他服务提供商，由其排气并检查。",
+        "expected_pages": [
+          {
+            "page": 329,
+            "printed": "220D-3"
+          }
+        ]
+      }
+    ]
+  }
+]

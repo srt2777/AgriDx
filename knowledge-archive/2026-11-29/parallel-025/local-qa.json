@@ -1,0 +1,1326 @@
+{
+  "service": "createDiagnosticService(parseDiagnosticRequest(...))",
+  "mode": "knowledge_only",
+  "archive_entries": 11558,
+  "snapshot_sha256": "23914aa2669b2defd15a82ba20109178e13ff58fd3bb907e5c1e8db02503d807",
+  "results": [
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "exact_model",
+      "model": "1604",
+      "question": "东方红1604一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "你咨询的是东方红 1604。你描述的是“一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 仪表或操纵杆上的差速锁指示通常反映操纵机构位置或开关状态，不一定直接反映锁止件啮合状态；把指示信号当作锁止完成的唯一证据可能导致误判，需结合行驶表现综合判断（TK-3895，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-TRANS2015-005。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "翘板开关",
+        "两后轮同速",
+        "分离位置",
+        "电磁阀"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-013",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第59、20、42页，原件无印刷页码。一侧后轮严重滑转、车速下降时怎样接合和分离差速锁"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-005",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第20、30、52页；原件未标印刷页；主离合器外操纵调后怎样分别复核总泵间隙和助力器空行程"
+        },
+        {
+          "id": "TK-3895",
+          "source": null,
+          "locator": "差速锁接合与转向／TK-3895"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "exact_model",
+      "model": "1804",
+      "question": "东方红1804一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "你咨询的是东方红 1804。你描述的是“一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 仪表或操纵杆上的差速锁指示通常反映操纵机构位置或开关状态，不一定直接反映锁止件啮合状态；把指示信号当作锁止完成的唯一证据可能导致误判，需结合行驶表现综合判断（TK-3895，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-TRANS2015-005。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "翘板开关",
+        "两后轮同速",
+        "分离位置",
+        "电磁阀"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-013",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第59、20、42页，原件无印刷页码。一侧后轮严重滑转、车速下降时怎样接合和分离差速锁"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-005",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第20、30、52页；原件未标印刷页；主离合器外操纵调后怎样分别复核总泵间隙和助力器空行程"
+        },
+        {
+          "id": "TK-3895",
+          "source": null,
+          "locator": "差速锁接合与转向／TK-3895"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "explicit_4wd",
+      "model": "1604",
+      "question": "东方红1604四轮驱动，一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "你咨询的是东方红 1604。你描述的是“，一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 四驱车辆前后桥之间也存在转速差，轴间差速器或分动器结构允许前后桥以不同转速旋转；若轴间无差速且路面附着良好，转向时传动系会产生寄生功率和轮胎滑移（TK-3876，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-HYD2015-002。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "翘板开关",
+        "两后轮同速",
+        "分离位置",
+        "电磁阀"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-013",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第59、20、42页，原件无印刷页码。一侧后轮严重滑转、车速下降时怎样接合和分离差速锁"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "explicit_4wd",
+      "model": "1804",
+      "question": "东方红1804四轮驱动，一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "你咨询的是东方红 1804。你描述的是“，一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 四驱车辆前后桥之间也存在转速差，轴间差速器或分动器结构允许前后桥以不同转速旋转；若轴间无差速且路面附着良好，转向时传动系会产生寄生功率和轮胎滑移（TK-3876，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-HYD2015-002。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "翘板开关",
+        "两后轮同速",
+        "分离位置",
+        "电磁阀"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-013",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第59、20、42页，原件无印刷页码。一侧后轮严重滑转、车速下降时怎样接合和分离差速锁"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "other_model",
+      "model": "LG1604",
+      "question": "东方红LG1604一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGOM-001、KB-YTO-EBUY-LGOM-002、KB-YTO-EBUY-LGOM-003、KB-YTO-EBUY-LGFL-007、KB-YTO-EBUY-LGFL-009。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LGOM-001",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGOM-001",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：一、拖拉机仪表板"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGOM-002",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：一、拖拉机仪表板"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGOM-003",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：一、拖拉机仪表板"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-007",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第2组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-009",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-6第2组"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "other_model",
+      "model": "LD1804",
+      "question": "东方红LD1804一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "你咨询的是东方红 LD1804。你描述的是“一侧后轮严重打滑，车速也下来了。仪表板的差速锁开关怎么用，驶出打滑处后怎样解除？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 下列为网页列出的候选，不是确诊。1. 启动时间过长造成电磁开关主触点粘死（KB-YTO-EBUY-LDFL-027，待验证）\n- 下列为网页列出的候选，不是确诊。1. 保险丝断，（KB-YTO-EBUY-LDFL-028，待验证）\n- 下列为网页列出的候选，不是确诊。1. 电子电压调节器损坏（KB-YTO-EBUY-LDFL-029，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LDOM-007、KB-YTO-EBUY-LDFL-027、KB-YTO-EBUY-LDFL-028、KB-YTO-EBUY-LDFL-029、KB-YTO-EBUY-LDOM-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LDOM-007",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LDOM-007",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：起动部分：由起动电动机、起动开关等组成。"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDFL-027",
+          "source": "SRC-YTO-EBUY-LDFL",
+          "locator": "故障表10；原行号12"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDFL-028",
+          "source": "SRC-YTO-EBUY-LDFL",
+          "locator": "故障表11；原行号1"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDFL-029",
+          "source": "SRC-YTO-EBUY-LDFL",
+          "locator": "故障表11；原行号6"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDOM-001",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：第二节电器控制系统使用与调整"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "boundary_question",
+      "model": "1804",
+      "question": "东方红1804的后桥差速锁需要等仪表到1.6 MPa才能接合吗？离开打滑处会自动松开吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "第58页1.6～2.0 MPa对应动力输出。第59页未指定差速锁压力，需分离时将翘板开关推到分离位置。",
+      "answer": "你咨询的是东方红 1804。你描述的是“的后桥差速锁需要等仪表到1.6 MPa才能接合吗？离开打滑处会自动松开吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 差速锁接合后，两侧半轴转速被强制相等，普通差速器的转速分配关系不再适用；此时转弯时内外轮转速差只能由轮胎滑移吸收，转向阻力和轮胎磨损随之增加（TK-3882，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-TRANS2015-009。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-013",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第59、20、42页，原件无印刷页码。一侧后轮严重滑转、车速下降时怎样接合和分离差速锁"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3882",
+          "source": null,
+          "locator": "差速锁接合与转向／TK-3882"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-01",
+      "case": "boundary_question",
+      "model": "LG1604",
+      "question": "东方红LG1604可以照本册1604的差速锁开关方法操作吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-013",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "LG1604是另列的型号，应核其手册及实装差速锁型式。",
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": null,
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": []
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "exact_model",
+      "model": "1604",
+      "question": "东方红1604要接540转机具。教程说出厂装的是哪根动力输出轴，另一根放在哪，调整由它带动的农具前要先做什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-010、KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-HYD2015-003、KB-YTO-1604-1804-HYD2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "1000",
+        "540",
+        "备件箱",
+        "分离动力输出离合器"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-003",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第6、15、25、26页；原件未标印刷页；动力输出分离后轴还持续转动时定位卸压和轴制动"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-008",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第45、46、47页；原件未标印刷页；三类悬挂调平时区分提升杆与上拉杆的调整范围"
+        },
+        {
+          "id": "TK-0521",
+          "source": null,
+          "locator": "动力输出轴／TK-0521"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "exact_model",
+      "model": "1804",
+      "question": "东方红1804要接540转机具。教程说出厂装的是哪根动力输出轴，另一根放在哪，调整由它带动的农具前要先做什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-010、KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-HYD2015-003、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "1000",
+        "540",
+        "备件箱",
+        "分离动力输出离合器"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-003",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第6、15、25、26页；原件未标印刷页；动力输出分离后轴还持续转动时定位卸压和轴制动"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-0521",
+          "source": null,
+          "locator": "动力输出轴／TK-0521"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "explicit_4wd",
+      "model": "1604",
+      "question": "东方红1604四轮驱动，要接540转机具。教程说出厂装的是哪根动力输出轴，另一根放在哪，调整由它带动的农具前要先做什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-010、KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-HYD2015-003、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "1000",
+        "540",
+        "备件箱",
+        "分离动力输出离合器"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-003",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第6、15、25、26页；原件未标印刷页；动力输出分离后轴还持续转动时定位卸压和轴制动"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-0521",
+          "source": null,
+          "locator": "动力输出轴／TK-0521"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "explicit_4wd",
+      "model": "1804",
+      "question": "东方红1804四轮驱动，要接540转机具。教程说出厂装的是哪根动力输出轴，另一根放在哪，调整由它带动的农具前要先做什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-010、KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-HYD2015-003、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "1000",
+        "540",
+        "备件箱",
+        "分离动力输出离合器"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-003",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第6、15、25、26页；原件未标印刷页；动力输出分离后轴还持续转动时定位卸压和轴制动"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-0521",
+          "source": null,
+          "locator": "动力输出轴／TK-0521"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "other_model",
+      "model": "LG1604",
+      "question": "东方红LG1604要接540转机具。教程说出厂装的是哪根动力输出轴，另一根放在哪，调整由它带动的农具前要先做什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGOM-028、KB-YTO-EBUY-LGOM-020、KB-YTO-EBUY-LGMT-002、KB-YTO-LG17-F05、KB-YTO-EBUY-LGFL-002。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LGOM-028",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGOM-028",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：八、动力输出装置的使用"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGOM-020",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：三、悬挂机构的使用"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGMT-002",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第56页，印刷第50页，第五章第一节，每班技术保养第3～10项；PDF物理第61页，印刷第55页表5-1a第3～10行 / PDF物理第63页，印刷第57页表5-1b第3～10行"
+        },
+        {
+          "id": "KB-YTO-LG17-F05",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第93页，印刷第87页，表7-3第1组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-002",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第93页，印刷第87页，表7-3第2组"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "other_model",
+      "model": "LD1804",
+      "question": "东方红LD1804要接540转机具。教程说出厂装的是哪根动力输出轴，另一根放在哪，调整由它带动的农具前要先做什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LDOM-025、KB-YTO-EBUY-LDOM-018、KB-YTO-EBUY-LDOM-026、KB-YTO-EBUY-LDOM-020、KB-YTO-EBUY-LDOM-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LDOM-025",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LDOM-025",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：八、动力输出装置的使用"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDOM-018",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：三、悬挂机构的使用"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDOM-026",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：图4-39独立式动力输出操纵"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDOM-020",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：四、牵引拖挂装置的使用"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDOM-001",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：第二节电器控制系统使用与调整"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "boundary_question",
+      "model": "1604",
+      "question": "这台东方红1604已换过轴头，可只看出厂记录就认定它是1000转吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "应结合实装轴头及农具额定转速核对。出厂说明仅表示交付时配置。",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-010。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "TK-1399",
+          "source": null,
+          "locator": "多缸一致性与工况比较／TK-1399"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "boundary_question",
+      "model": "LD1804",
+      "question": "东方红LD1804的备用轴头也放在同一位置吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-010",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "本册列1604和1804，LD1804的出厂配置应查其配套资料。",
+      "answer": "你咨询的是东方红 LD1804。你描述的是“的备用轴头也放在同一位置吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 下列为网页列出的候选，不是确诊。原文未单独列出原因，不补造。（KB-YTO-EBUY-LDFL-023，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LDAD-018、KB-YTO-EBUY-LDFL-023、KB-YTO-EBUY-LDAD-013、KB-YTO-EBUY-LDAD-014。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LDAD-018",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LDAD-018",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：a.将位置控制操纵手柄P向前扳到底。"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDFL-023",
+          "source": "SRC-YTO-EBUY-LDFL",
+          "locator": "故障表9；原行号5"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDAD-013",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：图6-14 调整位置控制"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDAD-014",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：⑴位置控制的调整见图6-14。"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-02",
+      "case": "pressure_cross_check",
+      "model": "1804",
+      "question": "东方红1804仪表盘液压油压力表显示2.1 MPa，能按第58页接通动力输出吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-HYD2015-002",
+      "source_id": "SRC-YTO-1604-1804-HYD2015",
+      "expected_boundary": "读数超过2.0 MPa，原页禁止使用动力输出。",
+      "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-HYD2015-002、KB-YTO-1604-1804-HYD2015-003、KB-YTO-1604-1804-TRANS2015-010、KB-YTO-1604-1804-HYD2015-005。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-HYD2015-002",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-002",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第25、26、29、30、37页；原件未标印刷页；动力输出液压读数偏低但仪表没有报警时怎样判断"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-003",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第6、15、25、26页；原件未标印刷页；动力输出分离后轴还持续转动时定位卸压和轴制动"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-005",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第14、23、33、34页；原件未标印刷页；双作用液压输出改接单作用时确认外部油管回路"
+        },
+        {
+          "id": "TK-5503",
+          "source": null,
+          "locator": "喷雾泵负荷与流量匹配／TK-5503"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "exact_model",
+      "model": "1604",
+      "question": "东方红1604准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-TRANS2015-003、KB-YTO-1604-1804-TRANS2015-005、KB-YTO-1604-1804-TRANS2015-010。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "固定螺栓",
+        "配重连接螺栓",
+        "螺杆",
+        "定位销"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-003",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第48、49页；原件未标印刷页；换前轮轮距后查图核对限位螺钉和最大转向角；补充：PDF物理第49、17、48页，原件无印刷页码。前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-005",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第20、30、52页；原件未标印刷页；主离合器外操纵调后怎样分别复核总泵间隙和助力器空行程"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "TK-3904",
+          "source": null,
+          "locator": "行星最终传动与承载／TK-3904"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "exact_model",
+      "model": "1804",
+      "question": "东方红1804准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-TRANS2015-003、KB-YTO-1604-1804-TRANS2015-005、KB-YTO-1604-1804-TRANS2015-010。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "固定螺栓",
+        "配重连接螺栓",
+        "螺杆",
+        "定位销"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-003",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第48、49页；原件未标印刷页；换前轮轮距后查图核对限位螺钉和最大转向角；补充：PDF物理第49、17、48页，原件无印刷页码。前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-005",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第20、30、52页；原件未标印刷页；主离合器外操纵调后怎样分别复核总泵间隙和助力器空行程"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "TK-3904",
+          "source": null,
+          "locator": "行星最终传动与承载／TK-3904"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "explicit_4wd",
+      "model": "1604",
+      "question": "东方红1604四轮驱动，准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-TRANS2015-003、KB-YTO-1604-1804-TRANS2015-005、KB-YTO-1604-1804-TRANS2015-010。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "固定螺栓",
+        "配重连接螺栓",
+        "螺杆",
+        "定位销"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-003",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第48、49页；原件未标印刷页；换前轮轮距后查图核对限位螺钉和最大转向角；补充：PDF物理第49、17、48页，原件无印刷页码。前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-005",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第20、30、52页；原件未标印刷页；主离合器外操纵调后怎样分别复核总泵间隙和助力器空行程"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "TK-0510",
+          "source": null,
+          "locator": "四轮驱动与前桥／TK-0510"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "explicit_4wd",
+      "model": "1804",
+      "question": "东方红1804四轮驱动，准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-TRANS2015-003、KB-YTO-1604-1804-TRANS2015-005、KB-YTO-1604-1804-TRANS2015-010。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "固定螺栓",
+        "配重连接螺栓",
+        "螺杆",
+        "定位销"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-003",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第48、49页；原件未标印刷页；换前轮轮距后查图核对限位螺钉和最大转向角；补充：PDF物理第49、17、48页，原件无印刷页码。前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-005",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第20、30、52页；原件未标印刷页；主离合器外操纵调后怎样分别复核总泵间隙和助力器空行程"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-010",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第23、58页；原件未标印刷页；换动力输出轴头时分清六键与二十键及目标转速；补充：PDF物理第58、23页，原件无印刷页码。动力输出出厂装哪根轴头，540转轴头放在哪，调农具前先分离什么"
+        },
+        {
+          "id": "TK-0510",
+          "source": null,
+          "locator": "四轮驱动与前桥／TK-0510"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "other_model",
+      "model": "LG1604",
+      "question": "东方红LG1604准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGAD-024、KB-YTO-EBUY-LGMT-021、KB-YTO-EBUY-LGAD-017、KB-YTO-EBUY-LGFL-009、KB-YTO-EBUY-LGAD-006。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LGAD-024",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGAD-024",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：二、后轮轮距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGMT-021",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第19行 / PDF物理第63页，印刷第57页表5-1b第19行；PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第67页，印刷第61页，第五章第二节第12项、图5-9，提升器机油滤清器；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-017",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：⑺灵敏度调节连接杆的调整见图6-18。"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-009",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-6第2组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-006",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：⑵ 离合器踏板高度的调整"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "other_model",
+      "model": "LD1804",
+      "question": "东方红LD1804准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "你咨询的是东方红 LD1804。你描述的是“准备调后轮轮距，后轮毂图上的8和9哪个是配重连接螺栓，右边10和11分别是什么？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 行星架常通过花键或螺栓与最终传动轮毂相连，把放大后的扭矩传给驱动轮（TK-3904，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LDAD-029、KB-YTO-EBUY-LDMT-002、KB-YTO-EBUY-LDAD-020、KB-YTO-EBUY-LDOM-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LDAD-029",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LDAD-029",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：二、后轮轮距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDMT-002",
+          "source": "SRC-YTO-EBUY-LDMT",
+          "locator": "栏目：一、 每班技术保养"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDAD-020",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：⑺灵敏度调节连接杆的调整见图6-18。"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDOM-001",
+          "source": "SRC-YTO-EBUY-LDOM",
+          "locator": "栏目：第二节电器控制系统使用与调整"
+        },
+        {
+          "id": "TK-3904",
+          "source": null,
+          "locator": "行星最终传动与承载／TK-3904"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "boundary_question",
+      "model": "1804",
+      "question": "能按图给东方红1804后轮配重连接螺栓9一个紧固扭矩，或者卸掉定位销11吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "第47页只给零件标号，未规定该扭矩或拆销工序。",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-HYD2015-001、KB-YTO-1604-1804-HYD2015-003。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-001",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第12、19页；原件未标印刷页；转向无助力时定位独立转向回路和安全阀"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-003",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第6、15、25、26页；原件未标印刷页；动力输出分离后轴还持续转动时定位卸压和轴制动"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-013",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第59、20、42页，原件无印刷页码。一侧后轮严重滑转、车速下降时怎样接合和分离差速锁"
+        },
+        {
+          "id": "TK-0731",
+          "source": null,
+          "locator": "车架轴承与紧固／TK-0731"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-03",
+      "case": "boundary_question",
+      "model": "LG1604",
+      "question": "东方红LG1604前轮毂上的11也一定是这个定位销吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-004",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "本图对象是1604、1804图示后轮轮毂，LG1604前轮毂需查本车前轮装配图。",
+      "answer": "你咨询的是东方红 LG1604。你描述的是“前轮毂上的11也一定是这个定位销吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 发动机曲轴后油封、变速箱主动轴轴承盖处油封、动力输出离合器前轴与变速箱主动轴之间的油封，任一处失效都可能进油。（KB-YTO-EBUY-LGFL-004，待验证）\n- 前中央传动齿轮接触印痕不佳、中央传动轴承间隙过大或磨损、差速器轴严重磨损或咬死、行星齿轮或垫片磨损、最终传动齿轮副啮合不良。（KB-YTO-EBUY-LGFL-013，待验证）\n- 拨叉轴定位槽磨损、锁定销弹簧压力不足、齿轮轴轴承磨损使轴倾斜，以及同步器或啮合套花键磨损都是候选原因。（KB-YTO-LG17-F06，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGFL-004、KB-YTO-EBUY-LGFL-013、KB-YTO-EBUY-LGOM-021、KB-YTO-EBUY-LGAD-024、KB-YTO-LG17-F06。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LGFL-004",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGFL-004",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第4组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-013",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第3组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGOM-021",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：三、悬挂机构的使用"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-024",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：二、后轮轮距的调整"
+        },
+        {
+          "id": "KB-YTO-LG17-F06",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第2组"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "exact_model",
+      "model": "1604",
+      "question": "东方红1604查前轮轮距，出厂的1904在装配图哪一幅？左上还有一个1604，可以直接当成最小前轮距吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-003、KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-TRANS2015-009。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "1904",
+        "上排",
+        "1704"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-003",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第48、49页；原件未标印刷页；换前轮轮距后查图核对限位螺钉和最大转向角；补充：PDF物理第49、17、48页，原件无印刷页码。前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-4828",
+          "source": null,
+          "locator": "干式湿式制动差别／TK-4828"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "exact_model",
+      "model": "1804",
+      "question": "东方红1804查前轮轮距，出厂的1904在装配图哪一幅？左上还有一个1604，可以直接当成最小前轮距吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": null,
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [
+        "1904",
+        "上排",
+        "1604",
+        "1704"
+      ],
+      "citations": []
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "explicit_4wd",
+      "model": "1604",
+      "question": "东方红1604四轮驱动，查前轮轮距，出厂的1904在装配图哪一幅？左上还有一个1604，可以直接当成最小前轮距吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-003、KB-YTO-1604-1804-TRANS2015-004、KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-007。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [
+        "1904",
+        "上排",
+        "1704"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-003",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第48、49页；原件未标印刷页；换前轮轮距后查图核对限位螺钉和最大转向角；补充：PDF物理第49、17、48页，原件无印刷页码。前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-004",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第47、50页；原件未标印刷页；后轮轮距调不动时定位齿轮齿条和下轴瓦；补充：PDF物理第47页，原件无印刷页码。看后轮轮毂结构图时，怎样分清固定螺栓8、配重连接螺栓9和定位销11"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-0515",
+          "source": null,
+          "locator": "四轮驱动与前桥／TK-0515"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "explicit_4wd",
+      "model": "1804",
+      "question": "东方红1804四轮驱动，查前轮轮距，出厂的1904在装配图哪一幅？左上还有一个1604，可以直接当成最小前轮距吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请核对铭牌上的完整型号、实际前桥驱动型式，以及要查的是前桥还是后桥。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": null,
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [
+        "1904",
+        "上排",
+        "1604",
+        "1704"
+      ],
+      "citations": []
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "other_model",
+      "model": "LG1604",
+      "question": "东方红LG1604查前轮轮距，出厂的1904在装配图哪一幅？左上还有一个1604，可以直接当成最小前轮距吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": null,
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": []
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "other_model",
+      "model": "LD1804",
+      "question": "东方红LD1804查前轮轮距，出厂的1904在装配图哪一幅？左上还有一个1604，可以直接当成最小前轮距吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。\n\n本次检索没有找到支持这一问题的资料，这不代表没有该机型手册。请补充现场信息后再缩小检索范围。\n\n为了缩小范围，先确认：\n1. 请确认本次设备的品牌与完整型号，哪项需要更正？",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": null,
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": []
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "boundary_question",
+      "model": "1604",
+      "question": "能从1904这幅图直接选55°最大转向角，把前桥限位螺钉X设为19 mm吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "两页未给出轮距与角度的逐项映射，表4-1也未标X单位。须按实车轮辋与前桥文件确认。",
+      "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-003、KB-YTO-1604-1804-HYD2015-009、KB-YTO-1604-1804-HYD2015-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "target_cited": true,
+      "tested_source_cited": true,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-003",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第48、49页；原件未标印刷页；换前轮轮距后查图核对限位螺钉和最大转向角；补充：PDF物理第49、17、48页，原件无印刷页码。前轮距图上1904在哪个装配位置，最左边的1604能直接作为轮距下限吗"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-009",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第45、46、47页；原件未标印刷页；下拉杆横摆不合适时换限位杆锁销孔"
+        },
+        {
+          "id": "KB-YTO-1604-1804-HYD2015-001",
+          "source": "SRC-YTO-1604-1804-HYD2015",
+          "locator": "PDF物理第12、19页；原件未标印刷页；转向无助力时定位独立转向回路和安全阀"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-4777",
+          "source": null,
+          "locator": "转向几何与轮胎磨耗／TK-4777"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-025-04",
+      "case": "boundary_question",
+      "model": "LD1804",
+      "question": "东方红LD1804也可采用图中七个前轮距位置吗？",
+      "expected_entry_id": "KB-YTO-1604-1804-TRANS2015-003",
+      "source_id": "SRC-YTO-1604-1804-TRANS2015",
+      "expected_boundary": "本册未列LD1804，须按LD1804实装规格和手册核对。",
+      "answer": "你咨询的是东方红 LD1804。你描述的是“也可采用图中七个前轮距位置吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 下列为网页列出的候选，不是确诊。原文未单独列出原因，不补造。（KB-YTO-EBUY-LDFL-023，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LDAD-029、KB-YTO-EBUY-LDFL-023、KB-YTO-EBUY-LDAD-013、KB-YTO-EBUY-LDAD-014、KB-YTO-EBUY-LDAD-018。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "provider": "knowledge-base",
+      "answer_mode": "local-evidence",
+      "first_id": "KB-YTO-EBUY-LDAD-029",
+      "target_cited": false,
+      "tested_source_cited": false,
+      "missing_expected_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LDAD-029",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：二、后轮轮距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDFL-023",
+          "source": "SRC-YTO-EBUY-LDFL",
+          "locator": "故障表9；原行号5"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDAD-013",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：图6-14 调整位置控制"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDAD-014",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：⑴位置控制的调整见图6-14。"
+        },
+        {
+          "id": "KB-YTO-EBUY-LDAD-018",
+          "source": "SRC-YTO-EBUY-LDAD",
+          "locator": "栏目：a.将位置控制操纵手柄P向前扳到底。"
+        }
+      ]
+    }
+  ]
+}

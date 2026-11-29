@@ -1,0 +1,1619 @@
+[
+  {
+    "reviewer": "044",
+    "reviewed_at": "2026-11-23",
+    "group_id": "KUBOTA-M7-JP-ARU-168",
+    "group_title": "久保田日本版 M7 扶手控制单元报告的蓄电池高、低电压",
+    "brand": "久保田",
+    "title": "久保田日本版 M7 ARU 168.0 蓄电池电压偏高",
+    "entry_type": "维护/故障知识",
+    "component_id": "electrical",
+    "part_ids": [
+      "battery"
+    ],
+    "physical_parts": [
+      "蓄电池"
+    ],
+    "decision": "new",
+    "decision_baseline": "development-knowledge-wave4-20261122 本地产品知识库",
+    "existing_id": null,
+    "proposed_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+    "decision_detail": "相对 w4 的待整合条目。沿用日本第四代暂存包中本报码的稳定 ID，并补上日本第一、二代各三机型的独立原页。",
+    "source_ids": [
+      "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6"
+    ],
+    "models": [
+      "M7-131",
+      "M7-151",
+      "M7-171",
+      "M7-132",
+      "M7-152",
+      "M7-172",
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "market": "JP",
+    "language": "ja-JP",
+    "summary": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 0，表示蓄电池电压偏高。该行要求核对蓄电池型号，并检查充电系统。",
+    "scope": "按日本版手册品番、封面机型和仪表控制器 ARU 识别。原行未标变速箱配置、序列号或电压触发门槛。",
+    "controller": "ARU",
+    "controller_zh": "扶手控制单元",
+    "p_code": null,
+    "spn": 168,
+    "fmi": 0,
+    "aliases": [
+      "ARU 168.0"
+    ],
+    "actions": [
+      "核对蓄电池型号。",
+      "检查充电系统。"
+    ],
+    "paired_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+    "alias_note": "原表分别印出 ARU、168 及 FMI，此处以“控制器 SPN.FMI”作检索写法。这一行未印 P 码。",
+    "row_evidence": "每册同页有上下相邻的两条独立记录，各自具备完整的控制器、SPN、FMI、内容和处置单元格。两栏之间的整行横线将高、低电压处置分开。",
+    "evidence_limit": "原表给出电压高低和操作建议，未给伏特数、持续时间、诊断针脚、充电电流及发电机更换条件。",
+    "candidate": {
+      "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-m7-code-candidates.jsonl",
+      "line_1based": 12,
+      "id": "826628d916e40eda37ec0efc48a34670a8f16525449a785a7d8c6022d259e59a",
+      "source_state": "source and translation review needed",
+      "file_sha256": "4e9283a476acd536fe755f6255c6d1e3b57ff9f507118bd986fd9b3f9779c33e",
+      "line_sha256": "a11a22b5850a05e6d826b05d6a3ebe82ee6132af4c9d1e4bf8e01b13aefa305b"
+    },
+    "sources": [
+      {
+        "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "publisher": "株式会社クボタ",
+        "title": "クボタトラクタ 取扱説明書",
+        "document_type": "拖拉机整机操作说明书",
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J070-1011-7",
+        "models": [
+          "M7-131",
+          "M7-151",
+          "M7-171"
+        ],
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=193002e668758ea9762904da1a22337c",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=193002e668758ea9762904da1a22337c",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa.pdf",
+        "origin_register": {
+          "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-jp-originals.jsonl",
+          "line_1based": 58
+        },
+        "manual_sha256": "3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa",
+        "manual_bytes": 79064125,
+        "manual_pdf_pages": 328,
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "basis": "封面机型栏列出这三种型号，封底同一展开页「品番」栏印有本版编号。"
+        },
+        "market_evidence": {
+          "service_physical_page": 2,
+          "regulation_physical_page": 127,
+          "regulation_printed_page": 83,
+          "basis": "书内列日本国内农机客服，SCR 一节提到日本国内排气法规。"
+        },
+        "controller_legend": {
+          "physical_page": 302,
+          "printed_page": 258,
+          "table_on_page": 1,
+          "row_with_headers": 2,
+          "columns_1based": [
+            4,
+            5
+          ],
+          "raw_cells": [
+            "ARU",
+            "アームレストユニット"
+          ],
+          "meaning_zh": "扶手控制单元",
+          "cell_rects_pt": [
+            [
+              306.66,
+              121.122,
+              373.26,
+              140.082
+            ],
+            [
+              373.26,
+              121.122,
+              559.2,
+              140.082
+            ]
+          ]
+        },
+        "display_configuration": {
+          "physical_page": 301,
+          "printed_page": 257,
+          "note": "故障码显示在电子仪表液晶屏，Premium 和 Premium High 规格的终端也显示警告消息。高低电压两条报码在表内均未另加此配置限制。"
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table_on_page": 1,
+          "row_with_headers": 4,
+          "data_row": 2,
+          "subrows_with_headers_counted": [
+            4
+          ],
+          "original_column_order": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "p_code": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0,
+          "configuration_cell": null,
+          "raw_cells": [
+            "ARU",
+            "168",
+            "0",
+            "バッテリの電圧が高い",
+            "バッテリの型式を確認してください。\n充電システムを点検してください。"
+          ],
+          "raw_row_sha256": "9157a0d5df4a7cd158b9df0d1d8b241c55280a47db03c60ef1cc1ca6c67c82d5",
+          "cells": [
+            [
+              "ARU",
+              "168",
+              "0",
+              "バッテリの電圧が高い",
+              "バッテリの型式を確認してください。充電システムを点検してください。"
+            ]
+          ],
+          "cells_sha256": "67a2cebf7e0e8f24f2f98367f7679407896d61b2f5da92dd98829c406a6b1cd9",
+          "edition_row_sha256": "285090086a94e32b3375c99f97affb3e83bb80aad49c004c90fcf7ccf3b33a1c",
+          "label_zh": "蓄电池电压偏高",
+          "action_zh": "核对蓄电池型号。检查充电系统。",
+          "table_rect_pt": [
+            53.73,
+            83.996,
+            559.92,
+            796.002
+          ],
+          "row_rect_pt": [
+            53.73,
+            180.653,
+            559.92,
+            213.102
+          ],
+          "cell_rects_pt": {
+            "controller": [
+              53.73,
+              180.653,
+              95.76,
+              213.102
+            ],
+            "spn": [
+              95.76,
+              180.653,
+              138.84,
+              213.102
+            ],
+            "fmi": [
+              138.84,
+              180.653,
+              171.72,
+              213.102
+            ],
+            "description": [
+              171.72,
+              180.653,
+              311.7,
+              213.102
+            ],
+            "action": [
+              311.7,
+              180.653,
+              559.92,
+              213.102
+            ]
+          },
+          "adjacent_rows": {
+            "previous": [
+              "VCU1",
+              "520358",
+              "19"
+            ],
+            "next": [
+              "ARU",
+              "168",
+              "1"
+            ]
+          },
+          "row_image": {
+            "clip_pt": [
+              52,
+              179,
+              561,
+              215
+            ],
+            "width_px": 1018,
+            "height_px": 72,
+            "rgb_samples_sha256": "29cf43f92cdc1f72c97df3a9318cc4720ee96470c10e7d3d3680c16e68b51139"
+          }
+        },
+        "source_record_sha256": "b3f0657fce27e38c484370dad9adf9e9479df58c86e110511e913e33e2cf6726"
+      },
+      {
+        "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "publisher": "株式会社クボタ",
+        "title": "クボタトラクタ 取扱説明書",
+        "document_type": "拖拉机整机操作说明书",
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J036-9413-7",
+        "models": [
+          "M7-132",
+          "M7-152",
+          "M7-172"
+        ],
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067.pdf",
+        "origin_register": {
+          "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-jp-originals.jsonl",
+          "line_1based": 59
+        },
+        "manual_sha256": "bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067",
+        "manual_bytes": 90885678,
+        "manual_pdf_pages": 338,
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "basis": "封面机型栏列出这三种型号，封底同一展开页「品番」栏印有本版编号。"
+        },
+        "market_evidence": {
+          "service_physical_page": 2,
+          "regulation_physical_page": 135,
+          "regulation_printed_page": 91,
+          "basis": "书内列日本国内农机客服，SCR 一节提到日本国内排气法规。"
+        },
+        "controller_legend": {
+          "physical_page": 315,
+          "printed_page": 271,
+          "table_on_page": 1,
+          "row_with_headers": 2,
+          "columns_1based": [
+            4,
+            5
+          ],
+          "raw_cells": [
+            "ARU",
+            "アームレストユニット"
+          ],
+          "meaning_zh": "扶手控制单元",
+          "cell_rects_pt": [
+            [
+              306.66,
+              121.676,
+              373.26,
+              140.082
+            ],
+            [
+              373.26,
+              121.676,
+              559.2,
+              140.082
+            ]
+          ]
+        },
+        "display_configuration": {
+          "physical_page": 314,
+          "printed_page": 270,
+          "note": "故障码显示在电子仪表液晶屏，Premium 和 Premium High 规格的终端也显示警告消息。高低电压两条报码在表内均未另加此配置限制。"
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table_on_page": 1,
+          "row_with_headers": 4,
+          "data_row": 2,
+          "subrows_with_headers_counted": [
+            4
+          ],
+          "original_column_order": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "p_code": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0,
+          "configuration_cell": null,
+          "raw_cells": [
+            "ARU",
+            "168",
+            "0",
+            "バッテリの電圧が高い",
+            "バッテリの型式を確認してください。\n充電システムを点検してください。"
+          ],
+          "raw_row_sha256": "9157a0d5df4a7cd158b9df0d1d8b241c55280a47db03c60ef1cc1ca6c67c82d5",
+          "cells": [
+            [
+              "ARU",
+              "168",
+              "0",
+              "バッテリの電圧が高い",
+              "バッテリの型式を確認してください。充電システムを点検してください。"
+            ]
+          ],
+          "cells_sha256": "67a2cebf7e0e8f24f2f98367f7679407896d61b2f5da92dd98829c406a6b1cd9",
+          "edition_row_sha256": "4b8345c36aa8e370fbc575c33c3b6cad6836a6402e4eb1b2e8f114f2167c086f",
+          "label_zh": "蓄电池电压偏高",
+          "action_zh": "核对蓄电池型号。检查充电系统。",
+          "table_rect_pt": [
+            53.73,
+            85.002,
+            559.92,
+            796.002
+          ],
+          "row_rect_pt": [
+            53.73,
+            181.122,
+            559.92,
+            213.102
+          ],
+          "cell_rects_pt": {
+            "controller": [
+              53.73,
+              181.122,
+              95.76,
+              213.102
+            ],
+            "spn": [
+              95.76,
+              181.122,
+              138.84,
+              213.102
+            ],
+            "fmi": [
+              138.84,
+              181.122,
+              171.72,
+              213.102
+            ],
+            "description": [
+              171.72,
+              181.122,
+              311.7,
+              213.102
+            ],
+            "action": [
+              311.7,
+              181.122,
+              559.92,
+              213.102
+            ]
+          },
+          "adjacent_rows": {
+            "previous": [
+              "VCU1",
+              "520358",
+              "19"
+            ],
+            "next": [
+              "ARU",
+              "168",
+              "1"
+            ]
+          },
+          "row_image": {
+            "clip_pt": [
+              52,
+              180,
+              561,
+              215
+            ],
+            "width_px": 1018,
+            "height_px": 70,
+            "rgb_samples_sha256": "94dfe85ba963a0371a1846027b4c3c16a4d36f2350d35d17d0c6d3616106ebc7"
+          }
+        },
+        "source_record_sha256": "90ffb5dd64bf9e987a90f96497dcc750c907cfa32754357aa6655b9fc58bf74a"
+      },
+      {
+        "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "publisher": "株式会社クボタ",
+        "title": "クボタトラクタ 取扱説明書",
+        "document_type": "拖拉机整机操作说明书",
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J037-3430-6",
+        "models": [
+          "M7-134",
+          "M7-154",
+          "M7-174"
+        ],
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5.pdf",
+        "origin_register": {
+          "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-jp-originals.jsonl",
+          "line_1based": 60
+        },
+        "manual_sha256": "2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5",
+        "manual_bytes": 46876672,
+        "manual_pdf_pages": 336,
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "basis": "封面机型栏列出这三种型号，封底同一展开页「品番」栏印有本版编号。"
+        },
+        "market_evidence": {
+          "service_physical_page": 2,
+          "regulation_physical_page": 66,
+          "regulation_printed_page": 58,
+          "basis": "书内列日本国内农机客服，SCR 一节提到日本国内排气法规。"
+        },
+        "controller_legend": {
+          "physical_page": 312,
+          "printed_page": 304,
+          "table_on_page": 1,
+          "row_with_headers": 8,
+          "columns_1based": [
+            1,
+            2
+          ],
+          "raw_cells": [
+            "ARU",
+            "アームレストユニット"
+          ],
+          "meaning_zh": "扶手控制单元",
+          "cell_rects_pt": [
+            [
+              28.3,
+              212.922,
+              169.292,
+              229.522
+            ],
+            [
+              169.292,
+              212.922,
+              549.94,
+              229.522
+            ]
+          ]
+        },
+        "display_configuration": {
+          "physical_page": 311,
+          "printed_page": 303,
+          "note": "故障码显示在电子仪表液晶屏，Premium 和 Premium High 规格的终端也显示警告消息。高低电压两条报码在表内均未另加此配置限制。"
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table_on_page": 1,
+          "row_with_headers": 4,
+          "data_row": 2,
+          "subrows_with_headers_counted": [
+            4
+          ],
+          "original_column_order": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "p_code": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 0,
+          "configuration_cell": null,
+          "raw_cells": [
+            "ARU",
+            "168",
+            "0",
+            "バッテリの電圧が高い",
+            "バッテリの型式を確認してください。\n充電システムを点検してください。"
+          ],
+          "raw_row_sha256": "9157a0d5df4a7cd158b9df0d1d8b241c55280a47db03c60ef1cc1ca6c67c82d5",
+          "cells": [
+            [
+              "ARU",
+              "168",
+              "0",
+              "バッテリの電圧が高い",
+              "バッテリの型式を確認してください。充電システムを点検してください。"
+            ]
+          ],
+          "cells_sha256": "67a2cebf7e0e8f24f2f98367f7679407896d61b2f5da92dd98829c406a6b1cd9",
+          "edition_row_sha256": "9ef6faeba995045ee8542d33df70e647db30a547bd0828eb757c1b408c30090c",
+          "label_zh": "蓄电池电压偏高",
+          "action_zh": "核对蓄电池型号。检查充电系统。",
+          "table_rect_pt": [
+            45.345,
+            76.093,
+            566.967,
+            756.951
+          ],
+          "row_rect_pt": [
+            45.345,
+            140.719,
+            566.967,
+            165.419
+          ],
+          "cell_rects_pt": {
+            "controller": [
+              45.345,
+              140.719,
+              110.555,
+              165.419
+            ],
+            "spn": [
+              110.555,
+              140.719,
+              175.755,
+              165.419
+            ],
+            "fmi": [
+              175.755,
+              140.719,
+              240.956,
+              165.419
+            ],
+            "description": [
+              240.956,
+              140.719,
+              371.356,
+              165.419
+            ],
+            "action": [
+              371.356,
+              140.719,
+              566.967,
+              165.419
+            ]
+          },
+          "adjacent_rows": {
+            "previous": [
+              "VCU1",
+              "520358",
+              "19"
+            ],
+            "next": [
+              "ARU",
+              "168",
+              "1"
+            ]
+          },
+          "row_image": {
+            "clip_pt": [
+              44,
+              139,
+              568,
+              167
+            ],
+            "width_px": 1048,
+            "height_px": 56,
+            "rgb_samples_sha256": "44aba369f98bccfe8c0f4dabbf96bccf547b8d465f4fb9382a3986f4ce49d417"
+          }
+        },
+        "source_record_sha256": "3244350129a09feb30426f61deac0fc817043d0c5928aee6ecff250ceb6405c0"
+      }
+    ],
+    "prior_staging": {
+      "package_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+      "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "provenance_file": "domestic-priority/manual-batch-audit/bulk-sources/kubota-m7-134-reviewed/provenance.jsonl",
+      "line_1based": 12,
+      "row_sha256": "0d3d0f2cc13de88036ebbe8664f13b6c0944e27bad96aad965e7392941e50b8b",
+      "existing_edition": "3J037-3430-6",
+      "existing_models": [
+        "M7-134",
+        "M7-154",
+        "M7-174"
+      ],
+      "historical_checkout_index": "bulk-source-validation/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+      "historical_checkout_line": 8305,
+      "additional_verified_editions": [
+        "3J070-1011-7",
+        "3J036-9413-7"
+      ]
+    },
+    "counting": {
+      "packet_group_count": 1,
+      "packet_distinct_fault_facts": 2,
+      "this_record_fault_facts": 1,
+      "this_record_edition_rows": 3,
+      "packet_distinct_books": 3,
+      "packet_edition_rows": 6,
+      "packet_distinct_models": 9,
+      "product_writes": 0
+    },
+    "fingerprint_recipe": {
+      "manual_sha256": "完整本地 PDF 原字节。",
+      "raw_row_sha256": "按原列序将 raw_cells 五个字符串连同行内换行序列化为 UTF-8 紧凑 JSON，再取 SHA-256。",
+      "cells_sha256": "cells 是含一行的嵌套数组，单元格去全部空白。对 UTF-8 紧凑 JSON 取 SHA-256。",
+      "edition_row_sha256": "按 edition、manual_sha256、physical_page、printed_page、raw_cells、row、table 七个键组装对象，再对键递归排序的 UTF-8 紧凑 JSON 取 SHA-256。",
+      "source_record_sha256": "去掉 source_record_sha256 后对来源对象按键递归排序的 UTF-8 紧凑 JSON 取 SHA-256。",
+      "rgb_samples_sha256": "PyMuPDF 1.28.2，左上原点，坐标单位 pt，按整数 clip_pt、2 倍缩放、csRGB、alpha=False、annots=False 得到 pix.samples 原字节。",
+      "json_encoding": "所有紧凑 JSON 均使用 ensure_ascii=False、逗号与冒号分隔、无尾换行。",
+      "archive_manifest": "对排序后的 [归档文件相对路径, 文件原字节 SHA-256] 元组列表按上述紧凑 JSON 计算。",
+      "linked_card_manifest": "按相对产品路径排序，再序列化 [路径, 文件原字节 SHA-256] 的数组。"
+    },
+    "dedup_scope": {
+      "path": "development-knowledge-wave4-20261122",
+      "git_head": "af96584dccd324bb5f09fef6730f03c286329c26",
+      "entries_checked": 11581,
+      "entries_sha256": "775d25e380223ad63c5e8d94541747788f12a7a309c5aba3a8c731a11e767931",
+      "sources_checked": 174,
+      "sources_json_sha256": "568299c130812bf29a25572932623e0a9f762ede41251b8b7902ec32e62f98ca",
+      "linked_documents_checked": 237,
+      "linked_documents_missing": 0,
+      "linked_doc_manifest_sha256": "5e14869064e3512d7d27c088a2cacee8697e2c8ddb8d323418cf2b6afc4181f1",
+      "kubota_entries_checked": 792,
+      "kubota_sources_checked": 8,
+      "kubota_linked_documents_checked": 16,
+      "patterns": {
+        "model_family": "(?<![a-z0-9])m\\s*[- ]?\\s*7(?:\\s*[- ]?\\s*1[357][124](?![a-z0-9])|(?![a-z0-9]))",
+        "japanese_editions": "3j(?:070[-\\s]*1011[-\\s]*7|036[-\\s]*9413[-\\s]*7|037[-\\s]*3430[-\\s]*6)",
+        "aru_spn_fmi": "\\baru[\\s:/-]*(?:spn\\s*[:#=]?\\s*)?0*168\\s*(?:[.·,:/-]|fmi\\s*[:=#]?)\\s*0*[01](?![.\\d])",
+        "numeric_only": "(?<![a-z0-9])0*168\\s*(?:[.·/:]|fmi\\s*[:=#]?)\\s*0*[01](?![.\\d])"
+      },
+      "hit_counts": {
+        "entries": {
+          "model_family": 0,
+          "japanese_editions": 0,
+          "aru_spn_fmi": 0,
+          "numeric_only": 0
+        },
+        "sources": {
+          "model_family": 0,
+          "japanese_editions": 0,
+          "aru_spn_fmi": 0,
+          "numeric_only": 0
+        },
+        "linked_cards": {
+          "model_family": 0,
+          "japanese_editions": 0,
+          "aru_spn_fmi": 0,
+          "numeric_only": 2
+        }
+      },
+      "same_fact_ids": [],
+      "cross_brand_numeric_matches": [
+        {
+          "entry_id": "KB-ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN-018",
+          "source_id": "SRC-ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN",
+          "model": "TJA8080 / TJA8090 / TJA8100",
+          "title": "蓄电池电压信号与供电阈值报码",
+          "locator": "PDF物理第115页；印刷第114页；FAULT CODE LIST FOR ENGINE ECU",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN_2026-11-14.md",
+          "first_matched_line": 134
+        },
+        {
+          "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SUPPLY",
+          "source_id": "SRC-JD-8R-OMRE314063-D1-EU",
+          "model": "8245R / 8270R / 8295R / 8320R / 8345R",
+          "title": "AutoPowr 控制器及其传感器供电电压低",
+          "locator": "PDF物理第407页；印刷页脚 130-24；407页1表22行、1表23行、1表35行",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-8R-OMRE314063-D1-欧洲版诊断故障码.md",
+          "first_matched_line": 1137
+        }
+      ],
+      "same_brand_battery_title_match_count": 29,
+      "same_brand_near_matches": [
+        {
+          "entry_id": "KB-KB-LX-20261013-029",
+          "source_id": "SRC-KB-LX2620-6C82063118",
+          "model": "LX2620/LX2620SU",
+          "title": "充电警灯运行中亮需查充电系统",
+          "locator": "操作／保养对应主题：充电警灯运行中亮需查充电系统；PDF第59页／印刷第57页",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_LX2620_20261013扩充.md"
+        },
+        {
+          "entry_id": "KB-KB-L2501-9Y11111210-013",
+          "source_id": "SRC-KB-L2501-9Y11111210",
+          "model": "L2501",
+          "title": "发动机运行后充电灯不灭核对发电机 L 端子",
+          "locator": "PDF物理第411页；印刷第9-S2页；原厂维修排查",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-L2501-9Y11111210_2026-11-14.md"
+        },
+        {
+          "entry_id": "KB2000-20261015-KBM6060-124",
+          "source_id": "SRC-KB-M6060-3C13199724",
+          "model": "M6060 / M7060（美国版；ROPS）",
+          "title": "M系列ERROR-60与ERROR-63供电及调校故障代码",
+          "locator": "正文主题：M系列ERROR-60与ERROR-63供电及调校故障代码；PDF物理第126页；印刷页码104",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_KBM6060_20261015.md"
+        }
+      ],
+      "search_method": "按 NFKC 及大小写归一匹配型号、三种品番、含控制器报码和仅数字报码，检查全部目录、来源及目录关联的知识卡。人工对照已收久保田充电警灯、供电故障和其他品牌相同 SPN/FMI 的知识卡。",
+      "archive": {
+        "path_pattern": "review-combined-*",
+        "directory_count": 60,
+        "files_checked": {
+          "wave_entries": 58,
+          "snapshot_entries": 60,
+          "held": 58,
+          "snapshot_sources": 60,
+          "family_cards": 22
+        },
+        "inspected_file_manifest_sha256": "ee598d0f369715045903da18b77702032d94904805b2c92e75dcf3602db80f5d",
+        "archives_with_australian_match": 22,
+        "matched_archived_entry_ids": [
+          "KB-KB-M7-3J03691449-007",
+          "KB-KB-M7-3J03691449-011"
+        ],
+        "target_japanese_edition_entry_ids": [],
+        "edition_records_found": [
+          {
+            "entry_id": "KB-KB-M7-3J03691449-007",
+            "source_id": "SRC-KB-M7-3J03691449",
+            "model": "M7132 / M7152 / M7172",
+            "title": "VCU1 520353.19 开关面板通信异常的供电和线束检查",
+            "locator": "PDF物理第316页；印刷第308页；电子控制器故障排查，报码表",
+            "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-M7-3J03691449_2026-11-14.md"
+          },
+          {
+            "entry_id": "KB-KB-M7-3J03691449-011",
+            "source_id": "SRC-KB-M7-3J03691449",
+            "model": "M7132 / M7152 / M7172",
+            "title": "ARU 168.0 扶手控制器电池电压偏高和偏低的检查",
+            "locator": "PDF物理第316页；印刷第308页；电子控制器故障排查，报码表",
+            "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-M7-3J03691449_2026-11-14.md"
+          }
+        ],
+        "representative_entry_index": "review-combined-20261114bh/entries.jsonl",
+        "representative_index_line": 844,
+        "representative_card": "review-combined-20261114bh/snapshot/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-M7-3J03691449_2026-11-14.md",
+        "card_section_start_line": 82,
+        "card_section_end_line": 87,
+        "card_section_raw_sha256": "cf66446feaa21e4557c32ec5f0e01b0db0d3916fa070a39b090eadb89ad34fe3",
+        "representative_source": "review-combined-20261114bh/snapshot/知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+        "archived_source_id": "SRC-KB-M7-3J03691449",
+        "archived_entry_id": "KB-KB-M7-3J03691449-011",
+        "archived_manual_edition": "3J036-9144-9",
+        "archived_models": [
+          "M7132",
+          "M7152",
+          "M7172"
+        ],
+        "archived_market": "AU",
+        "archived_language": "en-AU",
+        "archived_manual_sha256_as_registered": "61a18a97caa3aee6276b8988050d8d9c4c37a77484a79eea1fcd1e02081f78a5",
+        "archived_physical_page": 316,
+        "archived_printed_page": 308,
+        "finding": "澳大利亚英语版已用一张卡并列高、低电压两种处置。机型名采用 M7132 等写法。日本二代物理页也为 316，页脚为 272，须按品番和市场区分。澳版信息来自既有归档记录。",
+        "same_codes_other_market_entry_ids": [
+          "KB-KB-M7-3J03691449-011"
+        ],
+        "title_word_only_matches": [
+          {
+            "entry_id": "KB-KB-M7-3J03691449-007",
+            "reason": "标题中有供电，报码为 VCU1 520353.19，对应开关面板通信。"
+          }
+        ]
+      }
+    },
+    "same_row_codes": [
+      "ARU 168.0"
+    ],
+    "required_market": "JP"
+  },
+  {
+    "reviewer": "044",
+    "reviewed_at": "2026-11-23",
+    "group_id": "KUBOTA-M7-JP-ARU-168",
+    "group_title": "久保田日本版 M7 扶手控制单元报告的蓄电池高、低电压",
+    "brand": "久保田",
+    "title": "久保田日本版 M7 ARU 168.1 蓄电池电压偏低",
+    "entry_type": "维护/故障知识",
+    "component_id": "electrical",
+    "part_ids": [
+      "battery"
+    ],
+    "physical_parts": [
+      "蓄电池"
+    ],
+    "decision": "new",
+    "decision_baseline": "development-knowledge-wave4-20261122 本地产品知识库",
+    "existing_id": null,
+    "proposed_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+    "decision_detail": "相对 w4 的待整合条目。沿用日本第四代暂存包中本报码的稳定 ID，并补上日本第一、二代各三机型的独立原页。",
+    "source_ids": [
+      "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+      "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+      "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6"
+    ],
+    "models": [
+      "M7-131",
+      "M7-151",
+      "M7-171",
+      "M7-132",
+      "M7-152",
+      "M7-172",
+      "M7-134",
+      "M7-154",
+      "M7-174"
+    ],
+    "market": "JP",
+    "language": "ja-JP",
+    "summary": "在所列日本版 M7 上，扶手控制单元 ARU 报 SPN 168、FMI 1，表示蓄电池电压偏低。该行列出两种处置，可给蓄电池充电或更换蓄电池。",
+    "scope": "按日本版手册品番、封面机型和仪表控制器 ARU 识别。原行未标变速箱配置、序列号或电压触发门槛。",
+    "controller": "ARU",
+    "controller_zh": "扶手控制单元",
+    "p_code": null,
+    "spn": 168,
+    "fmi": 1,
+    "aliases": [
+      "ARU 168.1"
+    ],
+    "actions": [
+      "给蓄电池充电或更换蓄电池。"
+    ],
+    "paired_entry_id": "KB-KUBOTA-M7-134-174-JP-012",
+    "alias_note": "原表分别印出 ARU、168 及 FMI，此处以“控制器 SPN.FMI”作检索写法。这一行未印 P 码。",
+    "row_evidence": "每册同页有上下相邻的两条独立记录，各自具备完整的控制器、SPN、FMI、内容和处置单元格。两栏之间的整行横线将高、低电压处置分开。",
+    "evidence_limit": "原表给出电压高低和操作建议，未给伏特数、持续时间、诊断针脚、充电电流及发电机更换条件。",
+    "candidate": {
+      "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-m7-code-candidates.jsonl",
+      "line_1based": 13,
+      "id": "bff2492b39568ae332e8fdfb2b5c90127839831627c9684eb11c49e8512a9746",
+      "source_state": "source and translation review needed",
+      "file_sha256": "4e9283a476acd536fe755f6255c6d1e3b57ff9f507118bd986fd9b3f9779c33e",
+      "line_sha256": "dd511cdf1be1abe247d65e1c1ee7d5807d426d793e462bc785e91228302880db"
+    },
+    "sources": [
+      {
+        "source_id": "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "publisher": "株式会社クボタ",
+        "title": "クボタトラクタ 取扱説明書",
+        "document_type": "拖拉机整机操作说明书",
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J070-1011-7",
+        "models": [
+          "M7-131",
+          "M7-151",
+          "M7-171"
+        ],
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=193002e668758ea9762904da1a22337c",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=193002e668758ea9762904da1a22337c",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa.pdf",
+        "origin_register": {
+          "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-jp-originals.jsonl",
+          "line_1based": 58
+        },
+        "manual_sha256": "3c2d9e36b3401992b6cc222b67c29d2ffc8bfa135baadc6bededb4e10ca6bdaa",
+        "manual_bytes": 79064125,
+        "manual_pdf_pages": 328,
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "basis": "封面机型栏列出这三种型号，封底同一展开页「品番」栏印有本版编号。"
+        },
+        "market_evidence": {
+          "service_physical_page": 2,
+          "regulation_physical_page": 127,
+          "regulation_printed_page": 83,
+          "basis": "书内列日本国内农机客服，SCR 一节提到日本国内排气法规。"
+        },
+        "controller_legend": {
+          "physical_page": 302,
+          "printed_page": 258,
+          "table_on_page": 1,
+          "row_with_headers": 2,
+          "columns_1based": [
+            4,
+            5
+          ],
+          "raw_cells": [
+            "ARU",
+            "アームレストユニット"
+          ],
+          "meaning_zh": "扶手控制单元",
+          "cell_rects_pt": [
+            [
+              306.66,
+              121.122,
+              373.26,
+              140.082
+            ],
+            [
+              373.26,
+              121.122,
+              559.2,
+              140.082
+            ]
+          ]
+        },
+        "display_configuration": {
+          "physical_page": 301,
+          "printed_page": 257,
+          "note": "故障码显示在电子仪表液晶屏，Premium 和 Premium High 规格的终端也显示警告消息。高低电压两条报码在表内均未另加此配置限制。"
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "physical_page": 303,
+          "printed_page": 259,
+          "table_on_page": 1,
+          "row_with_headers": 5,
+          "data_row": 3,
+          "subrows_with_headers_counted": [
+            5
+          ],
+          "original_column_order": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "p_code": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1,
+          "configuration_cell": null,
+          "raw_cells": [
+            "ARU",
+            "168",
+            "1",
+            "バッテリの電圧が低い",
+            "バッテリを充電または交換してください。"
+          ],
+          "raw_row_sha256": "df057318668d1c86f88ab6502ce13d0ab483deedf4febc5389e0fb362ef8e7d3",
+          "cells": [
+            [
+              "ARU",
+              "168",
+              "1",
+              "バッテリの電圧が低い",
+              "バッテリを充電または交換してください。"
+            ]
+          ],
+          "cells_sha256": "585ac7899c96e8bc9643544d4786f4506510714e4462ac94282f81bed730c604",
+          "edition_row_sha256": "2184afb3cb0374e339e3a4571fa4506980295755490ec74d123f552b55276c21",
+          "label_zh": "蓄电池电压偏低",
+          "action_zh": "给蓄电池充电或更换蓄电池。",
+          "table_rect_pt": [
+            53.73,
+            83.996,
+            559.92,
+            796.002
+          ],
+          "row_rect_pt": [
+            53.73,
+            213.102,
+            559.92,
+            230.369
+          ],
+          "cell_rects_pt": {
+            "controller": [
+              53.73,
+              213.102,
+              95.76,
+              230.369
+            ],
+            "spn": [
+              95.76,
+              213.102,
+              138.84,
+              230.369
+            ],
+            "fmi": [
+              138.84,
+              213.102,
+              171.72,
+              230.369
+            ],
+            "description": [
+              171.72,
+              213.102,
+              311.7,
+              230.369
+            ],
+            "action": [
+              311.7,
+              213.102,
+              559.92,
+              230.369
+            ]
+          },
+          "adjacent_rows": {
+            "previous": [
+              "ARU",
+              "168",
+              "0"
+            ],
+            "next": [
+              "ARU",
+              "581",
+              "23"
+            ]
+          },
+          "row_image": {
+            "clip_pt": [
+              52,
+              212,
+              561,
+              232
+            ],
+            "width_px": 1018,
+            "height_px": 40,
+            "rgb_samples_sha256": "263b2e59ef780963d5c61888b3ae009e99556716b789fa4962081bb40de88668"
+          }
+        },
+        "source_record_sha256": "86ef8c2dad2e3e9f28758aaf7e439e53d1c09ee81d609bc475afcde390dd6875"
+      },
+      {
+        "source_id": "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "publisher": "株式会社クボタ",
+        "title": "クボタトラクタ 取扱説明書",
+        "document_type": "拖拉机整机操作说明书",
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J036-9413-7",
+        "models": [
+          "M7-132",
+          "M7-152",
+          "M7-172"
+        ],
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=c850371fda6892fbfd1c5a5b457e5777",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067.pdf",
+        "origin_register": {
+          "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-jp-originals.jsonl",
+          "line_1based": 59
+        },
+        "manual_sha256": "bff4040e3dd3977678b79e610b543981ea497c147436dca143daa3e3e5794067",
+        "manual_bytes": 90885678,
+        "manual_pdf_pages": 338,
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "basis": "封面机型栏列出这三种型号，封底同一展开页「品番」栏印有本版编号。"
+        },
+        "market_evidence": {
+          "service_physical_page": 2,
+          "regulation_physical_page": 135,
+          "regulation_printed_page": 91,
+          "basis": "书内列日本国内农机客服，SCR 一节提到日本国内排气法规。"
+        },
+        "controller_legend": {
+          "physical_page": 315,
+          "printed_page": 271,
+          "table_on_page": 1,
+          "row_with_headers": 2,
+          "columns_1based": [
+            4,
+            5
+          ],
+          "raw_cells": [
+            "ARU",
+            "アームレストユニット"
+          ],
+          "meaning_zh": "扶手控制单元",
+          "cell_rects_pt": [
+            [
+              306.66,
+              121.676,
+              373.26,
+              140.082
+            ],
+            [
+              373.26,
+              121.676,
+              559.2,
+              140.082
+            ]
+          ]
+        },
+        "display_configuration": {
+          "physical_page": 314,
+          "printed_page": 270,
+          "note": "故障码显示在电子仪表液晶屏，Premium 和 Premium High 规格的终端也显示警告消息。高低电压两条报码在表内均未另加此配置限制。"
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "physical_page": 316,
+          "printed_page": 272,
+          "table_on_page": 1,
+          "row_with_headers": 5,
+          "data_row": 3,
+          "subrows_with_headers_counted": [
+            5
+          ],
+          "original_column_order": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "p_code": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1,
+          "configuration_cell": null,
+          "raw_cells": [
+            "ARU",
+            "168",
+            "1",
+            "バッテリの電圧が低い",
+            "バッテリを充電または交換してください。"
+          ],
+          "raw_row_sha256": "df057318668d1c86f88ab6502ce13d0ab483deedf4febc5389e0fb362ef8e7d3",
+          "cells": [
+            [
+              "ARU",
+              "168",
+              "1",
+              "バッテリの電圧が低い",
+              "バッテリを充電または交換してください。"
+            ]
+          ],
+          "cells_sha256": "585ac7899c96e8bc9643544d4786f4506510714e4462ac94282f81bed730c604",
+          "edition_row_sha256": "5659ee62e4456327ddc6db4a963b365bf9f216d07983afcdbbb29d44bc21e2a5",
+          "label_zh": "蓄电池电压偏低",
+          "action_zh": "给蓄电池充电或更换蓄电池。",
+          "table_rect_pt": [
+            53.73,
+            85.002,
+            559.92,
+            796.002
+          ],
+          "row_rect_pt": [
+            53.73,
+            213.102,
+            559.92,
+            232.062
+          ],
+          "cell_rects_pt": {
+            "controller": [
+              53.73,
+              213.102,
+              95.76,
+              232.062
+            ],
+            "spn": [
+              95.76,
+              213.102,
+              138.84,
+              232.062
+            ],
+            "fmi": [
+              138.84,
+              213.102,
+              171.72,
+              232.062
+            ],
+            "description": [
+              171.72,
+              213.102,
+              311.7,
+              232.062
+            ],
+            "action": [
+              311.7,
+              213.102,
+              559.92,
+              232.062
+            ]
+          },
+          "adjacent_rows": {
+            "previous": [
+              "ARU",
+              "168",
+              "0"
+            ],
+            "next": [
+              "ARU",
+              "581",
+              "23"
+            ]
+          },
+          "row_image": {
+            "clip_pt": [
+              52,
+              212,
+              561,
+              234
+            ],
+            "width_px": 1018,
+            "height_px": 44,
+            "rgb_samples_sha256": "32c780236637902f8840d68d648a763144b6da19371223ea6c2455366cae23e3"
+          }
+        },
+        "source_record_sha256": "6ab7c675dffd47b3d0269752f054c00830f5fab74f2f28af412fd0420760aee8"
+      },
+      {
+        "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "publisher": "株式会社クボタ",
+        "title": "クボタトラクタ 取扱説明書",
+        "document_type": "拖拉机整机操作说明书",
+        "market": "日本",
+        "language": "ja-JP",
+        "edition": "3J037-3430-6",
+        "models": [
+          "M7-134",
+          "M7-154",
+          "M7-174"
+        ],
+        "official_pdf_url": "https://agriculture.kubota.co.jp/after-support/manual/download.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+        "official_notice_url": "https://agriculture.kubota.co.jp/after-support/manual/notice.html?hash=9e406957d45fcb6c6f38c2ada7bace91",
+        "local_pdf_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5.pdf",
+        "origin_register": {
+          "path": "domestic-priority/manual-batch-audit/bulk-sources/kubota-jp-originals.jsonl",
+          "line_1based": 60
+        },
+        "manual_sha256": "2b483d4b4bf15c9c6fc7de005c844c15b9b617b3d82831d85cf33d3f149fe7f5",
+        "manual_bytes": 46876672,
+        "manual_pdf_pages": 336,
+        "cover": {
+          "physical_page": 1,
+          "printed_page": null,
+          "basis": "封面机型栏列出这三种型号，封底同一展开页「品番」栏印有本版编号。"
+        },
+        "market_evidence": {
+          "service_physical_page": 2,
+          "regulation_physical_page": 66,
+          "regulation_printed_page": 58,
+          "basis": "书内列日本国内农机客服，SCR 一节提到日本国内排气法规。"
+        },
+        "controller_legend": {
+          "physical_page": 312,
+          "printed_page": 304,
+          "table_on_page": 1,
+          "row_with_headers": 8,
+          "columns_1based": [
+            1,
+            2
+          ],
+          "raw_cells": [
+            "ARU",
+            "アームレストユニット"
+          ],
+          "meaning_zh": "扶手控制单元",
+          "cell_rects_pt": [
+            [
+              28.3,
+              212.922,
+              169.292,
+              229.522
+            ],
+            [
+              169.292,
+              212.922,
+              549.94,
+              229.522
+            ]
+          ]
+        },
+        "display_configuration": {
+          "physical_page": 311,
+          "printed_page": 303,
+          "note": "故障码显示在电子仪表液晶屏，Premium 和 Premium High 规格的终端也显示警告消息。高低电压两条报码在表内均未另加此配置限制。"
+        },
+        "evidence": {
+          "section": "不調と処置／制御ユニットの不調と処置／エラー（警告）コード一覧表",
+          "physical_page": 313,
+          "printed_page": 305,
+          "table_on_page": 1,
+          "row_with_headers": 5,
+          "data_row": 3,
+          "subrows_with_headers_counted": [
+            5
+          ],
+          "original_column_order": [
+            "制御ユニット",
+            "SPN",
+            "FMI",
+            "内容",
+            "対処方法"
+          ],
+          "p_code": null,
+          "controller": "ARU",
+          "spn": 168,
+          "fmi": 1,
+          "configuration_cell": null,
+          "raw_cells": [
+            "ARU",
+            "168",
+            "1",
+            "バッテリの電圧が低い",
+            "バッテリを充電または交換してください。"
+          ],
+          "raw_row_sha256": "df057318668d1c86f88ab6502ce13d0ab483deedf4febc5389e0fb362ef8e7d3",
+          "cells": [
+            [
+              "ARU",
+              "168",
+              "1",
+              "バッテリの電圧が低い",
+              "バッテリを充電または交換してください。"
+            ]
+          ],
+          "cells_sha256": "585ac7899c96e8bc9643544d4786f4506510714e4462ac94282f81bed730c604",
+          "edition_row_sha256": "c10ccb563f48d53ba6bd52c06a3985034dc0d614f6154b56434f45ab52279a9b",
+          "label_zh": "蓄电池电压偏低",
+          "action_zh": "给蓄电池充电或更换蓄电池。",
+          "table_rect_pt": [
+            45.345,
+            76.093,
+            566.967,
+            756.951
+          ],
+          "row_rect_pt": [
+            45.345,
+            165.419,
+            566.967,
+            180.519
+          ],
+          "cell_rects_pt": {
+            "controller": [
+              45.345,
+              165.419,
+              110.555,
+              180.519
+            ],
+            "spn": [
+              110.555,
+              165.419,
+              175.755,
+              180.519
+            ],
+            "fmi": [
+              175.755,
+              165.419,
+              240.956,
+              180.519
+            ],
+            "description": [
+              240.956,
+              165.419,
+              371.356,
+              180.519
+            ],
+            "action": [
+              371.356,
+              165.419,
+              566.967,
+              180.519
+            ]
+          },
+          "adjacent_rows": {
+            "previous": [
+              "ARU",
+              "168",
+              "0"
+            ],
+            "next": [
+              "ARU",
+              "581",
+              "23"
+            ]
+          },
+          "row_image": {
+            "clip_pt": [
+              44,
+              164,
+              568,
+              182
+            ],
+            "width_px": 1048,
+            "height_px": 36,
+            "rgb_samples_sha256": "746ae42965279376d5d971eb8b8f4bf17364084b47b982da9e8393feae11117d"
+          }
+        },
+        "source_record_sha256": "7e917c29fbcf333e8fe9b361158a1bfc199168adbe9d9d368bb5c6604f43d1f4"
+      }
+    ],
+    "prior_staging": {
+      "package_entry_id": "KB-KUBOTA-M7-134-174-JP-013",
+      "source_id": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+      "provenance_file": "domestic-priority/manual-batch-audit/bulk-sources/kubota-m7-134-reviewed/provenance.jsonl",
+      "line_1based": 13,
+      "row_sha256": "2f74460a85d4612f2f87f3bb98f596b752e7a7d3bdbfc2cc6490e69aad6466f4",
+      "existing_edition": "3J037-3430-6",
+      "existing_models": [
+        "M7-134",
+        "M7-154",
+        "M7-174"
+      ],
+      "historical_checkout_index": "bulk-source-validation/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+      "historical_checkout_line": 8306,
+      "additional_verified_editions": [
+        "3J070-1011-7",
+        "3J036-9413-7"
+      ]
+    },
+    "counting": {
+      "packet_group_count": 1,
+      "packet_distinct_fault_facts": 2,
+      "this_record_fault_facts": 1,
+      "this_record_edition_rows": 3,
+      "packet_distinct_books": 3,
+      "packet_edition_rows": 6,
+      "packet_distinct_models": 9,
+      "product_writes": 0
+    },
+    "fingerprint_recipe": {
+      "manual_sha256": "完整本地 PDF 原字节。",
+      "raw_row_sha256": "按原列序将 raw_cells 五个字符串连同行内换行序列化为 UTF-8 紧凑 JSON，再取 SHA-256。",
+      "cells_sha256": "cells 是含一行的嵌套数组，单元格去全部空白。对 UTF-8 紧凑 JSON 取 SHA-256。",
+      "edition_row_sha256": "按 edition、manual_sha256、physical_page、printed_page、raw_cells、row、table 七个键组装对象，再对键递归排序的 UTF-8 紧凑 JSON 取 SHA-256。",
+      "source_record_sha256": "去掉 source_record_sha256 后对来源对象按键递归排序的 UTF-8 紧凑 JSON 取 SHA-256。",
+      "rgb_samples_sha256": "PyMuPDF 1.28.2，左上原点，坐标单位 pt，按整数 clip_pt、2 倍缩放、csRGB、alpha=False、annots=False 得到 pix.samples 原字节。",
+      "json_encoding": "所有紧凑 JSON 均使用 ensure_ascii=False、逗号与冒号分隔、无尾换行。",
+      "archive_manifest": "对排序后的 [归档文件相对路径, 文件原字节 SHA-256] 元组列表按上述紧凑 JSON 计算。",
+      "linked_card_manifest": "按相对产品路径排序，再序列化 [路径, 文件原字节 SHA-256] 的数组。"
+    },
+    "dedup_scope": {
+      "path": "development-knowledge-wave4-20261122",
+      "git_head": "af96584dccd324bb5f09fef6730f03c286329c26",
+      "entries_checked": 11581,
+      "entries_sha256": "775d25e380223ad63c5e8d94541747788f12a7a309c5aba3a8c731a11e767931",
+      "sources_checked": 174,
+      "sources_json_sha256": "568299c130812bf29a25572932623e0a9f762ede41251b8b7902ec32e62f98ca",
+      "linked_documents_checked": 237,
+      "linked_documents_missing": 0,
+      "linked_doc_manifest_sha256": "5e14869064e3512d7d27c088a2cacee8697e2c8ddb8d323418cf2b6afc4181f1",
+      "kubota_entries_checked": 792,
+      "kubota_sources_checked": 8,
+      "kubota_linked_documents_checked": 16,
+      "patterns": {
+        "model_family": "(?<![a-z0-9])m\\s*[- ]?\\s*7(?:\\s*[- ]?\\s*1[357][124](?![a-z0-9])|(?![a-z0-9]))",
+        "japanese_editions": "3j(?:070[-\\s]*1011[-\\s]*7|036[-\\s]*9413[-\\s]*7|037[-\\s]*3430[-\\s]*6)",
+        "aru_spn_fmi": "\\baru[\\s:/-]*(?:spn\\s*[:#=]?\\s*)?0*168\\s*(?:[.·,:/-]|fmi\\s*[:=#]?)\\s*0*[01](?![.\\d])",
+        "numeric_only": "(?<![a-z0-9])0*168\\s*(?:[.·/:]|fmi\\s*[:=#]?)\\s*0*[01](?![.\\d])"
+      },
+      "hit_counts": {
+        "entries": {
+          "model_family": 0,
+          "japanese_editions": 0,
+          "aru_spn_fmi": 0,
+          "numeric_only": 0
+        },
+        "sources": {
+          "model_family": 0,
+          "japanese_editions": 0,
+          "aru_spn_fmi": 0,
+          "numeric_only": 0
+        },
+        "linked_cards": {
+          "model_family": 0,
+          "japanese_editions": 0,
+          "aru_spn_fmi": 0,
+          "numeric_only": 2
+        }
+      },
+      "same_fact_ids": [],
+      "cross_brand_numeric_matches": [
+        {
+          "entry_id": "KB-ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN-018",
+          "source_id": "SRC-ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN",
+          "model": "TJA8080 / TJA8090 / TJA8100",
+          "title": "蓄电池电压信号与供电阈值报码",
+          "locator": "PDF物理第115页；印刷第114页；FAULT CODE LIST FOR ENGINE ECU",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN_2026-11-14.md",
+          "first_matched_line": 134
+        },
+        {
+          "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SUPPLY",
+          "source_id": "SRC-JD-8R-OMRE314063-D1-EU",
+          "model": "8245R / 8270R / 8295R / 8320R / 8345R",
+          "title": "AutoPowr 控制器及其传感器供电电压低",
+          "locator": "PDF物理第407页；印刷页脚 130-24；407页1表22行、1表23行、1表35行",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-8R-OMRE314063-D1-欧洲版诊断故障码.md",
+          "first_matched_line": 1137
+        }
+      ],
+      "same_brand_battery_title_match_count": 29,
+      "same_brand_near_matches": [
+        {
+          "entry_id": "KB-KB-LX-20261013-029",
+          "source_id": "SRC-KB-LX2620-6C82063118",
+          "model": "LX2620/LX2620SU",
+          "title": "充电警灯运行中亮需查充电系统",
+          "locator": "操作／保养对应主题：充电警灯运行中亮需查充电系统；PDF第59页／印刷第57页",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_LX2620_20261013扩充.md"
+        },
+        {
+          "entry_id": "KB-KB-L2501-9Y11111210-013",
+          "source_id": "SRC-KB-L2501-9Y11111210",
+          "model": "L2501",
+          "title": "发动机运行后充电灯不灭核对发电机 L 端子",
+          "locator": "PDF物理第411页；印刷第9-S2页；原厂维修排查",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-L2501-9Y11111210_2026-11-14.md"
+        },
+        {
+          "entry_id": "KB2000-20261015-KBM6060-124",
+          "source_id": "SRC-KB-M6060-3C13199724",
+          "model": "M6060 / M7060（美国版；ROPS）",
+          "title": "M系列ERROR-60与ERROR-63供电及调校故障代码",
+          "locator": "正文主题：M系列ERROR-60与ERROR-63供电及调校故障代码；PDF物理第126页；印刷页码104",
+          "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_KBM6060_20261015.md"
+        }
+      ],
+      "search_method": "按 NFKC 及大小写归一匹配型号、三种品番、含控制器报码和仅数字报码，检查全部目录、来源及目录关联的知识卡。人工对照已收久保田充电警灯、供电故障和其他品牌相同 SPN/FMI 的知识卡。",
+      "archive": {
+        "path_pattern": "review-combined-*",
+        "directory_count": 60,
+        "files_checked": {
+          "wave_entries": 58,
+          "snapshot_entries": 60,
+          "held": 58,
+          "snapshot_sources": 60,
+          "family_cards": 22
+        },
+        "inspected_file_manifest_sha256": "ee598d0f369715045903da18b77702032d94904805b2c92e75dcf3602db80f5d",
+        "archives_with_australian_match": 22,
+        "matched_archived_entry_ids": [
+          "KB-KB-M7-3J03691449-007",
+          "KB-KB-M7-3J03691449-011"
+        ],
+        "target_japanese_edition_entry_ids": [],
+        "edition_records_found": [
+          {
+            "entry_id": "KB-KB-M7-3J03691449-007",
+            "source_id": "SRC-KB-M7-3J03691449",
+            "model": "M7132 / M7152 / M7172",
+            "title": "VCU1 520353.19 开关面板通信异常的供电和线束检查",
+            "locator": "PDF物理第316页；印刷第308页；电子控制器故障排查，报码表",
+            "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-M7-3J03691449_2026-11-14.md"
+          },
+          {
+            "entry_id": "KB-KB-M7-3J03691449-011",
+            "source_id": "SRC-KB-M7-3J03691449",
+            "model": "M7132 / M7152 / M7172",
+            "title": "ARU 168.0 扶手控制器电池电压偏高和偏低的检查",
+            "locator": "PDF物理第316页；印刷第308页；电子控制器故障排查，报码表",
+            "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-M7-3J03691449_2026-11-14.md"
+          }
+        ],
+        "representative_entry_index": "review-combined-20261114bh/entries.jsonl",
+        "representative_index_line": 844,
+        "representative_card": "review-combined-20261114bh/snapshot/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/KB-M7-3J03691449_2026-11-14.md",
+        "card_section_start_line": 82,
+        "card_section_end_line": 87,
+        "card_section_raw_sha256": "cf66446feaa21e4557c32ec5f0e01b0db0d3916fa070a39b090eadb89ad34fe3",
+        "representative_source": "review-combined-20261114bh/snapshot/知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+        "archived_source_id": "SRC-KB-M7-3J03691449",
+        "archived_entry_id": "KB-KB-M7-3J03691449-011",
+        "archived_manual_edition": "3J036-9144-9",
+        "archived_models": [
+          "M7132",
+          "M7152",
+          "M7172"
+        ],
+        "archived_market": "AU",
+        "archived_language": "en-AU",
+        "archived_manual_sha256_as_registered": "61a18a97caa3aee6276b8988050d8d9c4c37a77484a79eea1fcd1e02081f78a5",
+        "archived_physical_page": 316,
+        "archived_printed_page": 308,
+        "finding": "澳大利亚英语版已用一张卡并列高、低电压两种处置。机型名采用 M7132 等写法。日本二代物理页也为 316，页脚为 272，须按品番和市场区分。澳版信息来自既有归档记录。",
+        "same_codes_other_market_entry_ids": [
+          "KB-KB-M7-3J03691449-011"
+        ],
+        "title_word_only_matches": [
+          {
+            "entry_id": "KB-KB-M7-3J03691449-007",
+            "reason": "标题中有供电，报码为 VCU1 520353.19，对应开关面板通信。"
+          }
+        ]
+      }
+    },
+    "same_row_codes": [
+      "ARU 168.1"
+    ],
+    "required_market": "JP"
+  }
+]

@@ -1,0 +1,2248 @@
+{
+  "service": "createDiagnosticService(parseDiagnosticRequest(...)), diagnosisMode=knowledge_only",
+  "archive_entries": 11557,
+  "learning_entries": 6875,
+  "snapshot_sha256": "0006097fbeaa55932bd966c7a83776c4c4114d3e07dec26ee987018b260f38e3",
+  "catalog_checks": [
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "model": "1604",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "model": "1604",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "model": "1804",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "model": "1804",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "model": "1604",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "model": "1804",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "model": "1604",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "model": "1604",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "model": "1804",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "model": "1804",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "model": "1604",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "model": "1604",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "model": "1804",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "model": "1804",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "model": "1604",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "model": "1604",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "model": "1804",
+      "component": "transmission",
+      "part": "differential-bearing",
+      "exact_body": true,
+      "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+    },
+    {
+      "entry_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "model": "1804",
+      "component": "transmission",
+      "part": "rear-bevel-drive",
+      "exact_body": true,
+      "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+    }
+  ],
+  "results": [
+    {
+      "procedure": "YTO-TR-023-01",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "exact_model",
+      "question": "东方红1604换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？",
+      "answer": "你咨询的是东方红 1604。你描述的是“换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 差速器内齿轮和轴承依靠齿轮油润滑和散热，油位不足或油品劣化会加剧齿面磨损和轴承损坏；润滑状态影响摩擦分配，从而间接影响差速器的扭矩分配特性（TK-3875，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-007。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-007",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 16,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.24）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "台阶",
+        "大圆锥齿轮中心线",
+        "H3",
+        "D3"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3875",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3875"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-01",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "exact_model",
+      "question": "东方红1804换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？",
+      "answer": "你咨询的是东方红 1804。你描述的是“换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 差速器内齿轮和轴承依靠齿轮油润滑和散热，油位不足或油品劣化会加剧齿面磨损和轴承损坏；润滑状态影响摩擦分配，从而间接影响差速器的扭矩分配特性（TK-3875，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-007。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-007",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 16,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.24）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "台阶",
+        "大圆锥齿轮中心线",
+        "H3",
+        "D3"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3875",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3875"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-01",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1604四轮驱动，图示后中央传动总成。请查这本培训教程：换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？",
+      "answer": "你咨询的是东方红 1604。你描述的是“，图示后中央传动总成。请查这本培训教程：换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 四驱车辆前后桥之间也存在转速差，轴间差速器或分动器结构允许前后桥以不同转速旋转；若轴间无差速且路面附着良好，转向时传动系会产生寄生功率和轮胎滑移（TK-3876，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-011。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-007",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 33,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "台阶",
+        "大圆锥齿轮中心线",
+        "H3",
+        "D3"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-01",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1804四轮驱动，图示后中央传动总成。请查这本培训教程：换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？",
+      "answer": "你咨询的是东方红 1804。你描述的是“，图示后中央传动总成。请查这本培训教程：换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 四驱车辆前后桥之间也存在转速差，轴间差速器或分动器结构允许前后桥以不同转速旋转；若轴间无差速且路面附着良好，转向时传动系会产生寄生功率和轮胎滑移（TK-3876，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-011。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-007",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 33,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "台阶",
+        "大圆锥齿轮中心线",
+        "H3",
+        "D3"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-01",
+      "eligible": false,
+      "model": "LG1604",
+      "configuration_case": "outside_model",
+      "question": "东方红LG1604换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？",
+      "answer": "你咨询的是东方红 LG1604。你描述的是“换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 齿轮副调整不当，差速器轴磨损咬死，行星齿轮或垫片磨损，差速器轴承磨损或损坏，均在后桥故障表内。（KB-YTO-EBUY-LGFL-007，待验证）\n- 前中央传动齿轮接触印痕不佳、中央传动轴承间隙过大或磨损、差速器轴严重磨损或咬死、行星齿轮或垫片磨损、最终传动齿轮副啮合不良。（KB-YTO-EBUY-LGFL-013，待验证）\n- 传动轴弯曲或严重变形，或中间支撑轴承座松动。（KB-YTO-EBUY-LGFL-014，待验证）\n\n建议按以下顺序处理：\n1. 检查传动轴形状，并查看中间支撑轴承座固定状态。（KB-YTO-EBUY-LGFL-014）\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGAD-008、KB-YTO-EBUY-LGFL-007、KB-YTO-EBUY-LGAD-009、KB-YTO-EBUY-LGFL-013、KB-YTO-EBUY-LGFL-014。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "matching_id": null,
+      "first_id": "KB-YTO-EBUY-LGAD-008",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGAD-008",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：一、小锥齿轮轴承的预紧和安装距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-007",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第2组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-009",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：三、中央传动锥齿轮啮合的检查与调整(图6-6)"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-013",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第3组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-014",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第4组"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-01",
+      "eligible": false,
+      "model": "LN2104",
+      "configuration_case": "outside_model",
+      "question": "东方红LN2104换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？",
+      "answer": "你咨询的是东方红 LN2104。你描述的是“换小锥齿轮，壳体上H1从哪量到哪？差速器左右轴承座刚算过一个S，可以拿来装吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n通用原理参考（非本机结论，尚需核对）：\n- 差速器内齿轮和轴承依靠齿轮油润滑和散热，油位不足或油品劣化会加剧齿面磨损和轴承损坏；润滑状态影响摩擦分配，从而间接影响差速器的扭矩分配特性（TK-3875，无手册页码）\n\n资料中列出的可能方向：\n- 主动螺旋圆锥齿轮轴承游隙过大（KB-YTO-LN2104-OM2018-022，待验证）\n- 齿轮啮合印痕异常（KB-YTO-LN2104-OM2018-022，待验证）\n- 差速器轴或轴承磨损（KB-YTO-LN2104-OM2018-022，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-LN2104-OM2018-022、KB-YTO-LN2104-OM2018-023、KB-YTO-LN2104-OM2018-021、KB-YTO-LN2104-OM2018-059。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "matching_id": null,
+      "first_id": "KB-YTO-LN2104-OM2018-022",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-LN2104-OM2018-022",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥中央传动噪声怎样查啮合印痕与差速器"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-023",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥轴承发热时区分预紧过大与油量不足"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-021",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；变速箱敲击异响时检查润滑油与齿轮轴承"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-059",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第57页；印刷第51页；末端传动外侧轴承的左右加脂点和周期"
+        },
+        {
+          "id": "TK-3875",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3875"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-02",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "exact_model",
+      "question": "东方红1604修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？",
+      "answer": "你咨询的是东方红 1604。你描述的是“修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 起动机起动时飞轮齿圈处于静止状态，驱动齿轮必须先完成轴向滑移并完全啮入齿圈齿槽后，电磁开关的主触点才允许闭合接通大电流以旋转曲轴（TK-2725，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-008",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 25,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.31）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "两只隔套",
+        "分动箱主动齿轮",
+        "塞尺",
+        "490"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-2725",
+          "source": null,
+          "locator": "啮合机构与齿圈关系／TK-2725"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-02",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "exact_model",
+      "question": "东方红1804修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？",
+      "answer": "你咨询的是东方红 1804。你描述的是“修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 起动机起动时飞轮齿圈处于静止状态，驱动齿轮必须先完成轴向滑移并完全啮入齿圈齿槽后，电磁开关的主触点才允许闭合接通大电流以旋转曲轴（TK-2725，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-008",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 25,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.31）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "两只隔套",
+        "分动箱主动齿轮",
+        "塞尺",
+        "490"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-2725",
+          "source": null,
+          "locator": "啮合机构与齿圈关系／TK-2725"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-02",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1604四轮驱动，图示后中央传动总成。请查这本培训教程：修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？",
+      "answer": "你咨询的是东方红 1604。你描述的是“，图示后中央传动总成。请查这本培训教程：修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 在四轮驱动拖拉机接合前驱时，前后驱动桥通过分动箱与传动轴机械刚性连通（TK-4893，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-008",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 37,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.35）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "两只隔套",
+        "分动箱主动齿轮",
+        "塞尺",
+        "490"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-001",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第21、45、46页；原件未标印刷页；前驱接不上时先区分机械拨杆与选装湿式分动箱"
+        },
+        {
+          "id": "TK-4893",
+          "source": null,
+          "locator": "制动力分配与附着／TK-4893"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-02",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1804四轮驱动，图示后中央传动总成。请查这本培训教程：修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？",
+      "answer": "你咨询的是东方红 1804。你描述的是“，图示后中央传动总成。请查这本培训教程：修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 在四轮驱动拖拉机接合前驱时，前后驱动桥通过分动箱与传动轴机械刚性连通（TK-4893，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-008",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 37,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.35）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "两只隔套",
+        "分动箱主动齿轮",
+        "塞尺",
+        "490"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-001",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第21、45、46页；原件未标印刷页；前驱接不上时先区分机械拨杆与选装湿式分动箱"
+        },
+        {
+          "id": "TK-4893",
+          "source": null,
+          "locator": "制动力分配与附着／TK-4893"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-02",
+      "eligible": false,
+      "model": "LG1604",
+      "configuration_case": "outside_model",
+      "question": "东方红LG1604修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？",
+      "answer": "你咨询的是东方红 LG1604。你描述的是“修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 传动轴弯曲或严重变形，或中间支撑轴承座松动。（KB-YTO-EBUY-LGFL-014，待验证）\n- 齿轮副调整不当，差速器轴磨损咬死，行星齿轮或垫片磨损，差速器轴承磨损或损坏，均在后桥故障表内。（KB-YTO-EBUY-LGFL-007，待验证）\n\n建议按以下顺序处理：\n1. 检查传动轴形状，并查看中间支撑轴承座固定状态。（KB-YTO-EBUY-LGFL-014）\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGAD-008、KB-YTO-EBUY-LGFL-014、KB-YTO-EBUY-LGAD-009、KB-YTO-LG17-M03、KB-YTO-EBUY-LGFL-007。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "matching_id": null,
+      "first_id": "KB-YTO-EBUY-LGAD-008",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGAD-008",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：一、小锥齿轮轴承的预紧和安装距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-014",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第4组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-009",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：三、中央传动锥齿轮啮合的检查与调整(图6-6)"
+        },
+        {
+          "id": "KB-YTO-LG17-M03",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第6行 / PDF物理第63页，印刷第57页表5-1b第6行；PDF物理第61页，印刷第55页表5-1a第11行 / PDF物理第63页，印刷第57页表5-1b第11行；PDF物理第61页，印刷第55页表5-1a第15行 / PDF物理第63页，印刷第57页表5-1b第15行；PDF物理第61页，印刷第55页表5-1a第39行 / PDF物理第64页，印刷第58页表5-1b第39行"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-007",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第2组"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-02",
+      "eligible": false,
+      "model": "LN2104",
+      "configuration_case": "outside_model",
+      "question": "东方红LN2104修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？",
+      "answer": "你咨询的是东方红 LN2104。你描述的是“修后桥，准备拿塞尺量小锥齿轮轴的P。第二只隔套和分动箱主动齿轮要先装吗？这一步就照490 N·m拧吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n通用原理参考（非本机结论，尚需核对）：\n- 起动机起动时飞轮齿圈处于静止状态，驱动齿轮必须先完成轴向滑移并完全啮入齿圈齿槽后，电磁开关的主触点才允许闭合接通大电流以旋转曲轴（TK-2725，无手册页码）\n\n资料中列出的可能方向：\n- 主动螺旋圆锥齿轮轴承游隙过大（KB-YTO-LN2104-OM2018-022，待验证）\n- 齿轮啮合印痕异常（KB-YTO-LN2104-OM2018-022，待验证）\n- 差速器轴或轴承磨损（KB-YTO-LN2104-OM2018-022，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-LN2104-OM2018-022、KB-YTO-LN2104-OM2018-023、KB-YTO-LN2104-OM2018-021、KB-YTO-LN2104-OM2018-MT-001。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-008",
+      "matching_id": null,
+      "first_id": "KB-YTO-LN2104-OM2018-022",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-LN2104-OM2018-022",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥中央传动噪声怎样查啮合印痕与差速器"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-023",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥轴承发热时区分预紧过大与油量不足"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-021",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；变速箱敲击异响时检查润滑油与齿轮轴承"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-MT-001",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第20页；印刷第14页；第三章第二节 柴油机空转磨合"
+        },
+        {
+          "id": "TK-2725",
+          "source": null,
+          "locator": "啮合机构与齿圈关系／TK-2725"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-03",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "exact_model",
+      "question": "东方红1604后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+      "answer": "你咨询的是东方红 1604。你描述的是“后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 差速器内齿轮和轴承依靠齿轮油润滑和散热，油位不足或油品劣化会加剧齿面磨损和轴承损坏；润滑状态影响摩擦分配，从而间接影响差速器的扭矩分配特性（TK-3875，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-011",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 37,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "unknown",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.36）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "左轴承座",
+        "不装调整垫片",
+        "四个螺钉",
+        "98"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3875",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3875"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-03",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "exact_model",
+      "question": "东方红1804后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+      "answer": "你咨询的是东方红 1804。你描述的是“后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 差速器内齿轮和轴承依靠齿轮油润滑和散热，油位不足或油品劣化会加剧齿面磨损和轴承损坏；润滑状态影响摩擦分配，从而间接影响差速器的扭矩分配特性（TK-3875，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-011",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 37,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "unknown",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.36）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "左轴承座",
+        "不装调整垫片",
+        "四个螺钉",
+        "98"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3875",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3875"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-03",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1604四轮驱动，图示后中央传动总成。请查这本培训教程：后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+      "answer": "后桥主传动锥齿轮的小锥齿轮轴装好后，把差速器连同大圆锥齿轮一起放入后传动箱壳体。差速器轴承调整的左座试装阶段先不装调整垫片，用四个螺钉将左轴承座按98 N·m拧紧，再进行右座试装和测量。98 N·m对应这一阶段的左座螺钉。图中15为差速器左轴承座，26为右轴承座。\n\n中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 - 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。限无垫片试装左轴承座的四颗螺钉。右座试装和小锥齿轮轴锁紧螺母各有单独工序。 东方红-1604/1804拖拉机培训教程（传动系） PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整 KB-YTO-1604-1804-TRANS2015-011",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-011",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 38,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.27）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "cited_edition": true,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-03",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1804四轮驱动，图示后中央传动总成。请查这本培训教程：后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+      "answer": "后桥主传动锥齿轮的小锥齿轮轴装好后，把差速器连同大圆锥齿轮一起放入后传动箱壳体。差速器轴承调整的左座试装阶段先不装调整垫片，用四个螺钉将左轴承座按98 N·m拧紧，再进行右座试装和测量。98 N·m对应这一阶段的左座螺钉。图中15为差速器左轴承座，26为右轴承座。\n\n中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 - 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。限无垫片试装左轴承座的四颗螺钉。右座试装和小锥齿轮轴锁紧螺母各有单独工序。 东方红-1604/1804拖拉机培训教程（传动系） PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整 KB-YTO-1604-1804-TRANS2015-011",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-011",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 38,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.27）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "cited_edition": true,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-03",
+      "eligible": false,
+      "model": "LG1604",
+      "configuration_case": "outside_model",
+      "question": "东方红LG1604后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+      "answer": "你咨询的是东方红 LG1604。你描述的是“后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 齿轮副调整不当，差速器轴磨损咬死，行星齿轮或垫片磨损，差速器轴承磨损或损坏，均在后桥故障表内。（KB-YTO-EBUY-LGFL-007，待验证）\n- 轴承或齿轮间隙不合要求、油量不足、润滑油质量差，都是候选。（KB-YTO-EBUY-LGFL-006，待验证）\n- 前中央传动齿轮接触印痕不佳、中央传动轴承间隙过大或磨损、差速器轴严重磨损或咬死、行星齿轮或垫片磨损、最终传动齿轮副啮合不良。（KB-YTO-EBUY-LGFL-013，待验证）\n\n建议按以下顺序处理：\n1. 查看油位和油质，并按中央传动调整章节检查轴承及齿轮间隙。（KB-YTO-EBUY-LGFL-006）\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGFL-007、KB-YTO-EBUY-LGAD-008、KB-YTO-EBUY-LGAD-009、KB-YTO-EBUY-LGFL-006、KB-YTO-EBUY-LGFL-013。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "matching_id": null,
+      "first_id": "KB-YTO-EBUY-LGFL-007",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGFL-007",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第2组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-008",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：一、小锥齿轮轴承的预紧和安装距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-009",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：三、中央传动锥齿轮啮合的检查与调整(图6-6)"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-006",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第1组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-013",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第3组"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-03",
+      "eligible": false,
+      "model": "LN2104",
+      "configuration_case": "outside_model",
+      "question": "东方红LN2104后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+      "answer": "你咨询的是东方红 LN2104。你描述的是“后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n通用原理参考（非本机结论，尚需核对）：\n- 差速器内齿轮和轴承依靠齿轮油润滑和散热，油位不足或油品劣化会加剧齿面磨损和轴承损坏；润滑状态影响摩擦分配，从而间接影响差速器的扭矩分配特性（TK-3875，无手册页码）\n\n资料中列出的可能方向：\n- 主动螺旋圆锥齿轮轴承游隙过大（KB-YTO-LN2104-OM2018-022，待验证）\n- 齿轮啮合印痕异常（KB-YTO-LN2104-OM2018-022，待验证）\n- 差速器轴或轴承磨损（KB-YTO-LN2104-OM2018-022，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-LN2104-OM2018-022、KB-YTO-LN2104-OM2018-023、KB-YTO-LN2104-OM2018-021、KB-YTO-LN2104-OM2018-024。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-011",
+      "matching_id": null,
+      "first_id": "KB-YTO-LN2104-OM2018-022",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-LN2104-OM2018-022",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥中央传动噪声怎样查啮合印痕与差速器"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-023",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥轴承发热时区分预紧过大与油量不足"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-021",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；变速箱敲击异响时检查润滑油与齿轮轴承"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-024",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；最终传动异响时检查驱动轴固定螺钉和锁片"
+        },
+        {
+          "id": "TK-3875",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3875"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-04",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "exact_model",
+      "question": "东方红1604后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+      "answer": "你咨询的是东方红 1604。你描述的是“后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 主动齿轮轴承预紧可消除轴向游隙、提高支承刚度，使齿轮在载荷下保持正确位置；预紧不足会导致齿轮偏摆和啮合印痕变化，预紧过大则增加摩擦发热和轴承磨损（TK-3848，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-012",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 34,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "unknown",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.38）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "三颗",
+        "润滑",
+        "交错",
+        "Rp"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3848",
+          "source": null,
+          "locator": "主减速器受力与啮合／TK-3848"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-04",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "exact_model",
+      "question": "东方红1804后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+      "answer": "你咨询的是东方红 1804。你描述的是“后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 主动齿轮轴承预紧可消除轴向游隙、提高支承刚度，使齿轮在载荷下保持正确位置；预紧不足会导致齿轮偏摆和啮合印痕变化，预紧过大则增加摩擦发热和轴承磨损（TK-3848，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-012",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 34,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "unknown",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.38）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "三颗",
+        "润滑",
+        "交错",
+        "Rp"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3848",
+          "source": null,
+          "locator": "主减速器受力与啮合／TK-3848"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-04",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1604四轮驱动，图示后中央传动总成。请查这本培训教程：后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+      "answer": "在差速器和大圆锥齿轮已装壳、左轴承座按试装要求固定后，先量右座法兰本身的厚度D1。右轴承座先不加垫片，用三颗润滑过的螺钉定位。转动大锥齿轮，同时逐步、交错拧紧三颗螺钉，使差速器轴承预紧。课件以中央传动圆锥齿轮副的转动力矩［（1.0～1.5）＋Rp］N·m作终点。Rp的定义和取值须由适配维修文件核实，才能给出该机的数值终点。页内的90°位于螺钉布置描述中，未给出转角紧固工序。\n\n中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 - 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。限无垫片试装右轴承座。三颗润滑螺钉的孔位文字含混，按本总成适用图纸核实；本条给出试装状态，Rp取值须另核。 东方红-1604/1804拖拉机培训教程（传动系） PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整 KB-YTO-1604-1804-TRANS2015-012",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-012",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 37,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.30）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "cited_edition": true,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-04",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1804四轮驱动，图示后中央传动总成。请查这本培训教程：后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+      "answer": "在差速器和大圆锥齿轮已装壳、左轴承座按试装要求固定后，先量右座法兰本身的厚度D1。右轴承座先不加垫片，用三颗润滑过的螺钉定位。转动大锥齿轮，同时逐步、交错拧紧三颗螺钉，使差速器轴承预紧。课件以中央传动圆锥齿轮副的转动力矩［（1.0～1.5）＋Rp］N·m作终点。Rp的定义和取值须由适配维修文件核实，才能给出该机的数值终点。页内的90°位于螺钉布置描述中，未给出转角紧固工序。\n\n中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 - 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。机械结合分动箱与选装电液总成分开。培训图参数按实际齿轮、传动总成及生产批次核对。LX、LG、LD、LY 等改款依各自资料。 中国一拖第三装配厂《东方红-1604/1804拖拉机培训教程（传动系）》。仅限东方红1604、1804四轮驱动拖拉机，且实装为本册所示后中央传动螺旋锥齿轮副、开式四行星齿轮差速器及相应轴承座。限无垫片试装右轴承座。三颗润滑螺钉的孔位文字含混，按本总成适用图纸核实；本条给出试装状态，Rp取值须另核。 东方红-1604/1804拖拉机培训教程（传动系） PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整 KB-YTO-1604-1804-TRANS2015-012",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-012",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 37,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.30）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "cited_edition": true,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-3876",
+          "source": null,
+          "locator": "差速器运动与附着／TK-3876"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-04",
+      "eligible": false,
+      "model": "LG1604",
+      "configuration_case": "outside_model",
+      "question": "东方红LG1604后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+      "answer": "你咨询的是东方红 LG1604。你描述的是“后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 齿轮副调整不当，差速器轴磨损咬死，行星齿轮或垫片磨损，差速器轴承磨损或损坏，均在后桥故障表内。（KB-YTO-EBUY-LGFL-007，待验证）\n- 前中央传动齿轮接触印痕不佳、中央传动轴承间隙过大或磨损、差速器轴严重磨损或咬死、行星齿轮或垫片磨损、最终传动齿轮副啮合不良。（KB-YTO-EBUY-LGFL-013，待验证）\n- 可能是驱动轴锁紧螺钉松动、锁片损坏，也可能是轴承磨损或损坏。（KB-YTO-EBUY-LGFL-008，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGFL-007、KB-YTO-EBUY-LGAD-009、KB-YTO-EBUY-LGAD-008、KB-YTO-EBUY-LGFL-013、KB-YTO-EBUY-LGFL-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "matching_id": null,
+      "first_id": "KB-YTO-EBUY-LGFL-007",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGFL-007",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第2组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-009",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：三、中央传动锥齿轮啮合的检查与调整(图6-6)"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-008",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：一、小锥齿轮轴承的预紧和安装距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-013",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第3组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-008",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第3组"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-04",
+      "eligible": false,
+      "model": "LN2104",
+      "configuration_case": "outside_model",
+      "question": "东方红LN2104后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+      "answer": "你咨询的是东方红 LN2104。你描述的是“后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n通用原理参考（非本机结论，尚需核对）：\n- 主动齿轮轴承预紧可消除轴向游隙、提高支承刚度，使齿轮在载荷下保持正确位置；预紧不足会导致齿轮偏摆和啮合印痕变化，预紧过大则增加摩擦发热和轴承磨损（TK-3848，无手册页码）\n\n资料中列出的可能方向：\n- 主动螺旋圆锥齿轮轴承游隙过大（KB-YTO-LN2104-OM2018-022，待验证）\n- 齿轮啮合印痕异常（KB-YTO-LN2104-OM2018-022，待验证）\n- 差速器轴或轴承磨损（KB-YTO-LN2104-OM2018-022，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-LN2104-OM2018-022、KB-YTO-LN2104-OM2018-023、KB-YTO-LN2104-OM2018-021、KB-YTO-LN2104-OM2018-024。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-012",
+      "matching_id": null,
+      "first_id": "KB-YTO-LN2104-OM2018-022",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-LN2104-OM2018-022",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥中央传动噪声怎样查啮合印痕与差速器"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-023",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥轴承发热时区分预紧过大与油量不足"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-021",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；变速箱敲击异响时检查润滑油与齿轮轴承"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-024",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；最终传动异响时检查驱动轴固定螺钉和锁片"
+        },
+        {
+          "id": "TK-3848",
+          "source": null,
+          "locator": "主减速器受力与啮合／TK-3848"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-05",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "exact_model",
+      "question": "东方红1604后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？",
+      "answer": "你咨询的是东方红 1604。你描述的是“后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 起动机驱动齿轮位于飞轮齿圈外缘，起动时轴向移出与齿圈啮合（TK-2721，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-009",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 16,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.13）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "0.25",
+        "0.33",
+        "0.29",
+        "0.27",
+        "转动力矩"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-2721",
+          "source": null,
+          "locator": "啮合机构与齿圈关系／TK-2721"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-05",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "exact_model",
+      "question": "东方红1804后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？",
+      "answer": "你咨询的是东方红 1804。你描述的是“后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 起动机驱动齿轮位于飞轮齿圈外缘，起动时轴向移出与齿圈啮合（TK-2721，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-008。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-009",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 16,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.13）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "0.25",
+        "0.33",
+        "0.29",
+        "0.27",
+        "转动力矩"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-011",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、42页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-2721",
+          "source": null,
+          "locator": "啮合机构与齿圈关系／TK-2721"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-05",
+      "eligible": true,
+      "model": "1604",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1604四轮驱动，图示后中央传动总成。请查这本培训教程：后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？",
+      "answer": "你咨询的是东方红 1604。你描述的是“，图示后中央传动总成。请查这本培训教程：后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 在四轮驱动拖拉机接合前驱时，前后驱动桥通过分动箱与传动轴机械刚性连通（TK-4893，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-012。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-009",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 28,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.21）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "0.25",
+        "0.33",
+        "0.29",
+        "0.27",
+        "转动力矩"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-4893",
+          "source": null,
+          "locator": "制动力分配与附着／TK-4893"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-05",
+      "eligible": true,
+      "model": "1804",
+      "configuration_case": "explicit_rear_drive",
+      "question": "东方红1804四轮驱动，图示后中央传动总成。请查这本培训教程：后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？",
+      "answer": "你咨询的是东方红 1804。你描述的是“，图示后中央传动总成。请查这本培训教程：后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 在四轮驱动拖拉机接合前驱时，前后驱动桥通过分动箱与传动轴机械刚性连通（TK-4893，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-1604-1804-TRANS2015-007、KB-YTO-1604-1804-TRANS2015-009、KB-YTO-1604-1804-TRANS2015-008、KB-YTO-1604-1804-TRANS2015-012。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "expected_candidate": {
+        "entryId": "KB-YTO-1604-1804-TRANS2015-009",
+        "sourceId": "SRC-YTO-1604-1804-TRANS2015",
+        "relevance": {
+          "score": 28,
+          "method": "keyword-weighted-overlap",
+          "calibrated": false,
+          "level": "high"
+        },
+        "coverage": {
+          "symptom": false,
+          "causes": false,
+          "checks": false,
+          "repair": false
+        },
+        "coverageSufficient": false,
+        "modelMatch": "exact",
+        "referenceVerification": "verified",
+        "verificationBasis": "document-review",
+        "sourceIndexed": true,
+        "riskLevel": "unknown",
+        "directEligible": false,
+        "excluded": false,
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.21）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        }
+      },
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "matching_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "first_id": "KB-YTO-1604-1804-TRANS2015-007",
+      "cited_edition": true,
+      "missing_answer_terms": [
+        "0.25",
+        "0.33",
+        "0.29",
+        "0.27",
+        "转动力矩"
+      ],
+      "citations": [
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-007",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、53页；原件未标印刷页；更换中央传动锥齿轮后怎样算小齿轮安装距垫片；补充：PDF物理第53、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-009",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、55、56、57页；原件未标印刷页；差速器轴承重新装配后在三处测后锥齿轮侧隙；补充：PDF物理第56、57页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-008",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第42、54、55页；原件未标印刷页；小锥齿轮轴换轴承后复核预紧和转动力矩；补充：PDF物理第54、55页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "KB-YTO-1604-1804-TRANS2015-012",
+          "source": "SRC-YTO-1604-1804-TRANS2015",
+          "locator": "PDF物理第55、56页；原件未标印刷页；中央传动和差速器的安装调整"
+        },
+        {
+          "id": "TK-4893",
+          "source": null,
+          "locator": "制动力分配与附着／TK-4893"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-05",
+      "eligible": false,
+      "model": "LG1604",
+      "configuration_case": "outside_model",
+      "question": "东方红LG1604后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？",
+      "answer": "你咨询的是东方红 LG1604。你描述的是“后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n资料中列出的可能方向：\n- 齿轮副调整不当，差速器轴磨损咬死，行星齿轮或垫片磨损，差速器轴承磨损或损坏，均在后桥故障表内。（KB-YTO-EBUY-LGFL-007，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-EBUY-LGAD-009、KB-YTO-EBUY-LGAD-008、KB-YTO-EBUY-LGFL-007、KB-YTO-EBUY-LGOM-021、KB-YTO-EBUY-LGOM-022。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "matching_id": null,
+      "first_id": "KB-YTO-EBUY-LGAD-009",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-EBUY-LGAD-009",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：三、中央传动锥齿轮啮合的检查与调整(图6-6)"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGAD-008",
+          "source": "SRC-YTO-EBUY-LGAD",
+          "locator": "栏目：一、小锥齿轮轴承的预紧和安装距的调整"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGFL-007",
+          "source": "SRC-YTO-LG-201701-OM-CN",
+          "locator": "PDF物理第94页，印刷第88页，表7-5第2组"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGOM-021",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：三、悬挂机构的使用"
+        },
+        {
+          "id": "KB-YTO-EBUY-LGOM-022",
+          "source": "SRC-YTO-EBUY-LGOM",
+          "locator": "栏目：四、牵引拖挂装置的使用"
+        }
+      ]
+    },
+    {
+      "procedure": "YTO-TR-023-05",
+      "eligible": false,
+      "model": "LN2104",
+      "configuration_case": "outside_model",
+      "question": "东方红LN2104后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？",
+      "answer": "你咨询的是东方红 LN2104。你描述的是“后桥，大锥齿轮三个位置平均齿侧隙0.27毫米，师傅说必须0.29才能交车，是一定要换垫片吗？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。\n\n通用原理参考（非本机结论，尚需核对）：\n- 起动机驱动齿轮位于飞轮齿圈外缘，起动时轴向移出与齿圈啮合（TK-2721，无手册页码）\n\n资料中列出的可能方向：\n- 主动螺旋圆锥齿轮轴承游隙过大（KB-YTO-LN2104-OM2018-022，待验证）\n- 齿轮啮合印痕异常（KB-YTO-LN2104-OM2018-022，待验证）\n- 差速器轴或轴承磨损（KB-YTO-LN2104-OM2018-022，待验证）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-YTO-LN2104-OM2018-022、KB-YTO-LN2104-OM2018-IM-009、KB-YTO-LN2104-OM2018-023、KB-YTO-LN2104-OM2018-061。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "route": "local",
+      "reason": "local_requested",
+      "provider": "knowledge-base",
+      "model_label": "kb-rag-engine (本地知识引擎)",
+      "answer_mode": "local-evidence",
+      "expected_id": "KB-YTO-1604-1804-TRANS2015-009",
+      "matching_id": null,
+      "first_id": "KB-YTO-LN2104-OM2018-022",
+      "cited_edition": false,
+      "missing_answer_terms": [],
+      "citations": [
+        {
+          "id": "KB-YTO-LN2104-OM2018-022",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥中央传动噪声怎样查啮合印痕与差速器"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-IM-009",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第40、48页；印刷第34、42页；悬挂总成及配套机械限制表1、表2"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-023",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第66页；印刷第60页；后桥轴承发热时区分预紧过大与油量不足"
+        },
+        {
+          "id": "KB-YTO-LN2104-OM2018-061",
+          "source": "SRC-YTO-LN2104-OM2018",
+          "locator": "PDF物理第60页；印刷第54页；柴油反复夹带沉积物时检查燃油箱底部放油位置"
+        },
+        {
+          "id": "TK-2721",
+          "source": null,
+          "locator": "啮合机构与齿圈关系／TK-2721"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "write": true,
+  "patch_sha256": "66baa87e9fbe413b8f2b1dbe197920ec819496e4427ea19f06f2a2f9a955498e",
+  "files": {
+    "server/knowledge/archive.ts": {
+      "before": "34a42e9516da69fdc40e52535f71827bd108c26436e17c6f9019fc6057c57d81",
+      "after": "eab8179b23875284ffbe04125838b97850e4f3da3126cc9abfe83c238799b0e9"
+    },
+    "server/knowledge/types.ts": {
+      "before": "d72278cbf60676de8e6dda1cce327e44d362fab784d84f177e21c853d807e71b",
+      "after": "1b6722c7c5c9671ed9f553fbe76aaf9e1146f4ae7dd2559496702abffc46bcbb"
+    },
+    "server/knowledge/scope.ts": {
+      "before": "d4ea6c1bc9b5a75fab0f0a46dfdc726effe50d8001b97bcf88abbdc896a97c71",
+      "after": "66374e0e9eceeca90b55c09c0a6dc41be0b552fb9d5dde057af78a597f1788f6"
+    },
+    "server/diagnosis/reply.ts": {
+      "before": "fc7b3b97fd6e9e17ac23bae974600684c4fc484970847feac909241718324b99",
+      "after": "e03da626494b992be0f39c5b965caf27faaf62bbae8cc516e13b9c4502342da3"
+    },
+    "server/knowledge/trial-reports.ts": {
+      "before": "b0b8ab150b40d221f64e5ab12e255ac9726f7930f99e35dd36b7de060a04a55d",
+      "after": "0ec8219e3225c58b53548a7c6aa3492361f62a6382a96a30f836a2173ab03063"
+    },
+    "tests/knowledge-trial-report-scope.test.ts": {
+      "before": "b61a401b6337c8b473025651e6376761d9428a9c958753da2a735142c651cebe",
+      "after": "ea857ef551c07927a889cb9e7fdde40681b29b03c50d9b77ebab3a22738db699"
+    }
+  }
+}

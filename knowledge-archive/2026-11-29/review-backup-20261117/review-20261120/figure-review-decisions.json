@@ -1,0 +1,14 @@
+[
+  {
+    "source_id": "SRC-YTO-LN2104-OM2018",
+    "manual_sha256": "3345a270e36ff204ad9df4da575a064b5edcd7a5e80d99c79c44459d8d9bf6d3",
+    "physical_page": 64,
+    "labels": [
+      "图5-34",
+      "图5-35"
+    ],
+    "entry_id": "KB-YTO-LN2104-OM2018-018",
+    "section_sha256": "4e54111dbc21644a0c692542e058f07661c37421a435e03808707999d55bd74f",
+    "reason": "目视核对印刷第58页的地板检修窗及盖板，原编号018首句已写橡胶盖和金属盖。两张图均不单独生成知识条。"
+  }
+]

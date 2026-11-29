@@ -1,0 +1,111 @@
+{
+  "commit": "3fbe180cc2fc1d9d5bc3d3bee6a2e50b51351673",
+  "manual_sha256": "97153a8f827330536d38176d0be883ff8beee7791a9e4fda0a34c93b48ca69a6",
+  "faults": 26,
+  "maintenance": 37,
+  "source_table_rows": 99,
+  "reviewed_agent": {
+    "baseCommit": "0661226267b958375700fb6b5fabea95c7b15c78",
+    "checkedEntries": 63,
+    "addedEntries": 63,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 126,
+    "rejectedModels": 63
+  },
+  "catalog": {
+    "commit": "3fbe180cc2fc1d9d5bc3d3bee6a2e50b51351673",
+    "version": "4.1.73",
+    "removedVisible": [],
+    "entries": 63,
+    "matchedPairs": 126,
+    "matchedPartPaths": 132,
+    "failedPairs": 0,
+    "failures": []
+  },
+  "questions": 12,
+  "public_questions": 2,
+  "index_errors": 0,
+  "index_warnings": 32,
+  "test_summary": [
+    "ℹ pass 1206",
+    "ℹ fail 0",
+    "ℹ skipped 25"
+  ],
+  "local": {
+    "commit": "3fbe180cc2fc1d9d5bc3d3bee6a2e50b51351673",
+    "version": "4.1.73",
+    "overview_version": "4.1.73",
+    "overview_index_hash_matches": true,
+    "overview_total_matches": true,
+    "archive_ids": 11009,
+    "technical_ids": 9311,
+    "new_technical_ids": 4333,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 4325,
+    "learning_entries": 6875,
+    "all_library_entries": 17884
+  },
+  "public_development": {
+    "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "version": "4.1.54",
+    "overview_version": "4.1.53",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10050,
+    "technical_ids": 8352,
+    "new_technical_ids": 3374,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3366,
+    "learning_entries": 6875,
+    "all_library_entries": 16925
+  },
+  "github": {
+    "commit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "version": "4.1.56",
+    "overview_version": "4.1.55",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10222,
+    "technical_ids": 8524,
+    "new_technical_ids": 3546,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3538,
+    "learning_entries": 6875,
+    "all_library_entries": 17097
+  },
+  "push": "HTTP 403 Your account is suspended"
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+  "cases": 54,
+  "counts": {
+    "DF-G2-原题": 27,
+    "DF-G2-错型": 27
+  },
+  "modes": {
+    "knowledge_only": 54
+  },
+  "externalUnavailableLocalFallbacks": 0,
+  "fallbacks": [],
+  "failures": []
+}

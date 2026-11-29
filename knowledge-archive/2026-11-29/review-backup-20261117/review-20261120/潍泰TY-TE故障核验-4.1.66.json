@@ -1,0 +1,135 @@
+{
+  "version": "4.1.66",
+  "knowledge_version": "2026.11.47",
+  "commit": "58b536e72e2acc706522e721bf93b8a913a2e097",
+  "base": "764bd3a191463db903b1b0b2a3259ca77ecbd0da",
+  "github_main": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+  "source": "SRC-WT-TYTE-20-70HP-EN",
+  "manual_sha256": "198b4fade0ee2c6458dd23f09bf0f48a54af50d175705d13082697c79878300a",
+  "manual_bytes": 5107840,
+  "manual_pages": 127,
+  "source_scope": "官网 TY/TE 底盘，英文封面 20–70 hp；第24、88、90、95、100、105页限定系列、编码和两驱/四驱。铭牌示例的排放阶段不扩及整册。",
+  "source_cells": {
+    "pages": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "original_rows": 46,
+    "used_rows": 32,
+    "unique_entries": 31,
+    "other_rows": 14,
+    "cross_page_entries": 1
+  },
+  "verification": {
+    "agent": {
+      "baseCommit": "764bd3a191463db903b1b0b2a3259ca77ecbd0da",
+      "checkedEntries": 31,
+      "addedEntries": 31,
+      "modifiedEntries": 0,
+      "bodyOnlyEntries": 0,
+      "matchedModels": 702,
+      "rejectedModels": 31
+    },
+    "catalog": {
+      "entries": 31,
+      "checks": 2278,
+      "exclusionChecks": 22,
+      "catalogQueries": 1081
+    },
+    "browser_catalog": {
+      "commit": "58b536e72e2acc706522e721bf93b8a913a2e097",
+      "version": "4.1.66",
+      "removedVisible": [],
+      "entries": 31,
+      "matchedPairs": 702,
+      "matchedPartPaths": 1484,
+      "failedPairs": 0,
+      "failures": []
+    },
+    "browser_questions": {
+      "positive": 8,
+      "negative": 6,
+      "safe_mode_positive": 3
+    },
+    "index_errors": [],
+    "overview_hashes_checked": 5,
+    "full_verify": {
+      "tests": 1223,
+      "pass": 1198,
+      "fail": 0,
+      "skipped": 25
+    },
+    "source_substitution_rejected": true,
+    "content_structure_audit": {
+      "scanned": 17507,
+      "archive": 10625,
+      "learning": 6875,
+      "research": 7,
+      "types": {
+        "安全操作": 950,
+        "操作/维护知识": 4340,
+        "维护/故障知识": 4587,
+        "机型资料": 115,
+        "资料缺口": 8,
+        "资料索引": 530,
+        "系统适用边界": 32,
+        "资料核验": 11,
+        "系统安装/调试": 52,
+        "通识学习": 6875
+      },
+      "issues": [],
+      "scope": "All local indexed bodies checked for missing content, duplicate IDs and notice titles. Not an expert review or live-link/full-text verification. Metadata/navigation entries remain provenance, not repair instructions."
+    }
+  },
+  "counts": {
+    "local_total": 8927,
+    "local_new": 3949,
+    "main_total": 8524,
+    "main_new": 3546,
+    "local_new_remaining": 496051,
+    "main_new_remaining": 496454
+  },
+  "post_main": {
+    "baseCommit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "checkedEntries": 407,
+    "addedEntries": 403,
+    "modifiedEntries": 4,
+    "bodyOnlyEntries": 1,
+    "matchedModels": 3136,
+    "rejectedModels": 407
+  },
+  "public_development": {
+    "version": "4.1.54",
+    "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "checks": [
+      {
+        "query": "潍泰 TT254 悬挂提升农具时一边抖一边慢慢升，滤芯和吸油管要查哪里？",
+        "status": 200,
+        "this_batch_citations": []
+      },
+      {
+        "query": "潍泰 TT500-D 后桥中央传动噪声增大",
+        "status": 200,
+        "this_batch_citations": []
+      }
+    ]
+  },
+  "release": {
+    "local_review": "Codex按原页自审，独立人工复核未记录",
+    "github_status": "403 account suspended",
+    "production_updated": false
+  },
+  "next": {
+    "schedule_rows_located": 36,
+    "maintenance_drafts": 12,
+    "counted_in_inventory": 0,
+    "discrepancy": "表4-1第23行与第4.1.4(2)节分别在200和400小时列变速箱油位检查，保留两处原页，暂不下单一周期结论。"
+  }
+}

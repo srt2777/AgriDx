@@ -1,0 +1,1842 @@
+{
+  "counts": {
+    "scope": {
+      "total": 78,
+      "failed": 0
+    },
+    "catalog": {
+      "total": 45,
+      "failed": 0
+    },
+    "replies": {
+      "total": 16,
+      "failed": 1
+    }
+  },
+  "scope": [
+    {
+      "procedure": "TE034-026-01",
+      "model": "TE254",
+      "query": "雷沃TE254，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-01",
+      "model": "TE304",
+      "query": "雷沃TE304，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-01",
+      "model": "TE354",
+      "query": "雷沃TE354，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-01",
+      "model": "TA704",
+      "query": "雷沃TA704，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-01",
+      "model": "TE354L",
+      "query": "雷沃TE354L，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-02",
+      "model": "TE254",
+      "query": "雷沃TE254，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-02",
+      "model": "TE304",
+      "query": "雷沃TE304，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-02",
+      "model": "TE354",
+      "query": "雷沃TE354，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-02",
+      "model": "TA704",
+      "query": "雷沃TA704，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-02",
+      "model": "TE354L",
+      "query": "雷沃TE354L，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-05",
+      "model": "TE254",
+      "query": "雷沃TE254，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-05",
+      "model": "TE304",
+      "query": "雷沃TE304，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-05",
+      "model": "TE354",
+      "query": "雷沃TE354，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-05",
+      "model": "TA704",
+      "query": "雷沃TA704，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-05",
+      "model": "TE354L",
+      "query": "雷沃TE354L，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-05",
+      "model": "TE304",
+      "query": "雷沃TE304两轮驱动前桥，能用这条保养要求吗？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-05",
+      "model": "TE304",
+      "query": "雷沃TE304还未核实驱动形式，能按这条维修吗？",
+      "expected": "pending",
+      "observed": "pending",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-10",
+      "model": "TE254",
+      "query": "雷沃TE254，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-10",
+      "model": "TE304",
+      "query": "雷沃TE304，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-10",
+      "model": "TE354",
+      "query": "雷沃TE354，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-10",
+      "model": "TA704",
+      "query": "雷沃TA704，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-10",
+      "model": "TE354L",
+      "query": "雷沃TE354L，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-11",
+      "model": "TE254",
+      "query": "雷沃TE254，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-11",
+      "model": "TE304",
+      "query": "雷沃TE304，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-11",
+      "model": "TE354",
+      "query": "雷沃TE354，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-11",
+      "model": "TA704",
+      "query": "雷沃TA704，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-11",
+      "model": "TE354L",
+      "query": "雷沃TE354L，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-12",
+      "model": "TE254",
+      "query": "雷沃TE254，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-12",
+      "model": "TE304",
+      "query": "雷沃TE304，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-12",
+      "model": "TE354",
+      "query": "雷沃TE354，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-12",
+      "model": "TA704",
+      "query": "雷沃TA704，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-026-12",
+      "model": "TE354L",
+      "query": "雷沃TE354L，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-01",
+      "model": "TE254",
+      "query": "雷沃TE254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-01",
+      "model": "TE304",
+      "query": "雷沃TE304的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-01",
+      "model": "TE354",
+      "query": "雷沃TE354的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-01",
+      "model": "TE354L",
+      "query": "雷沃TE354L的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-01",
+      "model": "TA254",
+      "query": "雷沃TA254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-01",
+      "model": "TD904",
+      "query": "雷沃TD904的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-02",
+      "model": "TE254",
+      "query": "雷沃TE254日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-02",
+      "model": "TE304",
+      "query": "雷沃TE304日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-02",
+      "model": "TE354",
+      "query": "雷沃TE354日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-02",
+      "model": "TE354L",
+      "query": "雷沃TE354L日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-02",
+      "model": "TA254",
+      "query": "雷沃TA254日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-02",
+      "model": "TD904",
+      "query": "雷沃TD904日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-03",
+      "model": "TE254",
+      "query": "雷沃TE254换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-03",
+      "model": "TE304",
+      "query": "雷沃TE304换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-03",
+      "model": "TE354",
+      "query": "雷沃TE354换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-03",
+      "model": "TE354L",
+      "query": "雷沃TE354L换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-03",
+      "model": "TA254",
+      "query": "雷沃TA254换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-03",
+      "model": "TD904",
+      "query": "雷沃TD904换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-04",
+      "model": "TE254",
+      "query": "雷沃TE254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-04",
+      "model": "TE304",
+      "query": "雷沃TE304的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-04",
+      "model": "TE354",
+      "query": "雷沃TE354的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-04",
+      "model": "TE354L",
+      "query": "雷沃TE354L的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-04",
+      "model": "TA254",
+      "query": "雷沃TA254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-04",
+      "model": "TD904",
+      "query": "雷沃TD904的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-05",
+      "model": "TE254",
+      "query": "雷沃TE254发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-05",
+      "model": "TE304",
+      "query": "雷沃TE304发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-05",
+      "model": "TE354",
+      "query": "雷沃TE354发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-05",
+      "model": "TE354L",
+      "query": "雷沃TE354L发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-05",
+      "model": "TA254",
+      "query": "雷沃TA254发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-05",
+      "model": "TD904",
+      "query": "雷沃TD904发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TE254",
+      "query": "雷沃TE254确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TE304",
+      "query": "雷沃TE304确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TE354",
+      "query": "雷沃TE354确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TE354L",
+      "query": "雷沃TE354L确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TA254",
+      "query": "雷沃TA254确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TD904",
+      "query": "雷沃TD904确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TE354",
+      "query": "雷沃TE354是两轮驱动，前桥加油参考哪儿？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-06",
+      "model": "TE354",
+      "query": "雷沃TE354，驱动型式没核对，前桥油位如何查？",
+      "expected": "pending",
+      "observed": "pending",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TE254",
+      "query": "雷沃TE254四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TE304",
+      "query": "雷沃TE304四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TE354",
+      "query": "雷沃TE354四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+      "expected": "matched",
+      "observed": "matched",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TE354L",
+      "query": "雷沃TE354L四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TA254",
+      "query": "雷沃TA254四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TD904",
+      "query": "雷沃TD904四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TE304",
+      "query": "雷沃TE304是两轮驱动，前桥加油参考哪儿？",
+      "expected": "excluded",
+      "observed": "excluded",
+      "pass": true
+    },
+    {
+      "procedure": "TE034-028-07",
+      "model": "TE304",
+      "query": "雷沃TE304，驱动型式没核对，前桥油位如何查？",
+      "expected": "pending",
+      "observed": "pending",
+      "pass": true
+    }
+  ],
+  "catalog": [
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "oil-dipstick",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "engine-oil-sump",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "oil-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "oil-dipstick",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "engine-oil-sump",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "oil-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "oil-dipstick",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "engine-oil-sump",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "component": "lubrication",
+      "part": "oil-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+      "component": "engine",
+      "part": "air-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+      "component": "engine",
+      "part": "air-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+      "component": "engine",
+      "part": "air-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "component": "cooling",
+      "part": "fan-belt",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "component": "electrical",
+      "part": "alternator",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "component": "cooling",
+      "part": "fan-belt",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "component": "electrical",
+      "part": "alternator",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "component": "cooling",
+      "part": "fan-belt",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "component": "electrical",
+      "part": "alternator",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+      "component": "lubrication",
+      "part": "oil-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+      "component": "lubrication",
+      "part": "oil-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+      "component": "lubrication",
+      "part": "oil-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "chassis",
+      "part": "front-axle",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "transmission",
+      "part": "axle-final-drive",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "steering",
+      "part": "steering-pins",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "chassis",
+      "part": "front-axle",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "transmission",
+      "part": "axle-final-drive",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "steering",
+      "part": "steering-pins",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "chassis",
+      "part": "front-axle",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "transmission",
+      "part": "axle-final-drive",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "component": "steering",
+      "part": "steering-pins",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "component": "fuel",
+      "part": "fuel-tank",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "component": "fuel",
+      "part": "fuel-tank",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "component": "fuel",
+      "part": "fuel-tank",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "component": "cooling",
+      "part": "radiator",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE254",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "component": "cooling",
+      "part": "engine-coolant",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "component": "cooling",
+      "part": "radiator",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE304",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "component": "cooling",
+      "part": "engine-coolant",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "component": "cooling",
+      "part": "radiator",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    },
+    {
+      "model": "TE354",
+      "eid": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "component": "cooling",
+      "part": "engine-coolant",
+      "sourceIds": [
+        "SRC-LOVOL-TE-SM-03-4-2015-EN"
+      ],
+      "pass": true
+    }
+  ],
+  "replies": [
+    {
+      "label": "TE034-026-01",
+      "model": "TE254",
+      "query": "雷沃TE254，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "safe",
+      "answer": "这本手册的图表记载，这组工时只适用于带油盆的油浴式空气滤清器。每班（10小时）查油位，多尘作业每班清洁空滤。每50小时检查油面并清除尘土，每200小时清洁和保养油盆。干式纸滤芯须按实装滤清器说明保养。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。须实装带油盆的油浴式空气滤清器。每班清洁适用于多尘作业。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第61、62、64页，印刷第50、51、53页 KB-LOVOL-TD-TL2-SM-02-EN-MT-002\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-003",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.3标题、5.1.3(4)提升器滤件、5.1.4标题、5.1.4(6)系统滤件、5.1.5(2)系统换油、5.1.5(5)吸油滤网和油液清洁度；PDF物理第64页，印刷第53页，表5-1第19项；PDF物理第61页，印刷第50页，5.1.1(3)每班油位",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-006",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61页，印刷第50页，5.1.1(2)车轮紧固、5.1.1(6)胎压；PDF物理第62页，印刷第51页，5.1.4标题、5.1.4(4)～(5)前束、轴承、轮毂与方向盘",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-TS-013",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第49页，印刷第9页，表3-5故障项6",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-3303",
+          "locator": "故障码状态与冻结帧／TK-3303",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-026-02",
+      "model": "TE304",
+      "query": "雷沃TE304，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，每班（10小时）查发动机油底壳的油位，停机等待30分钟再读油尺。每200小时更换机油，清洗油底壳、吸油盘和机油滤网。表5-1第18项另列每200小时更换机油滤清器。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。核对柴油机配套的油底壳、机油尺、放油螺塞和滤清器。图5-19、图5-20各自使用字母 A。换油温度指机油，油量和螺塞扭矩另查配套资料。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页 KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-003",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.3标题、5.1.3(4)提升器滤件、5.1.4标题、5.1.4(6)系统滤件、5.1.5(2)系统换油、5.1.5(5)吸油滤网和油液清洁度；PDF物理第64页，印刷第53页，表5-1第19项；PDF物理第61页，印刷第50页，5.1.1(3)每班油位",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-004",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.4(2)油位与补充、5.1.5标题、5.1.5(4)热态清洗和换油；PDF物理第64页，印刷第53页，表5-1第23项、表5-1第32项",
+          "usage": "reference-only",
+          "applicability": "pending"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-1627",
+          "locator": "油箱通气与吸油条件／TK-1627",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-026-05",
+      "model": "TE304",
+      "query": "雷沃TE304，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "safe",
+      "answer": "这本手册的图表记载，实装四驱前桥时，表5-1第14项列前桥摆动轴每50小时两处加脂，第28项列主销油杯每400小时两处加脂。每400小时检查前驱动桥油位，必要时补油。每1600小时更换前桥主传动和最终传动的润滑油。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。须明确实车为四轮驱动，核对图5-23所示前驱动桥、油尺和溢油位置及对应润滑点。表5-1第14项原印 4DW。表8-1表题写两驱而型式行写 4×4，按实装配置匹配。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第62、64、81、87页，印刷第51、53、69、82页 KB-LOVOL-TD-TL2-SM-02-EN-MT-014\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62、64、81、87页，印刷第51、53、69、82页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-007",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61页，印刷第50页，5.1.1(7)踏板自由行程；PDF物理第64页，印刷第53页，表5-1第9项、表5-1第10项、表5-1第25项、表5-1第26项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-TS-017",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第50页，该页未印页码，表3-6故障项4",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-3930",
+          "locator": "前桥摆动与地面适应／TK-3930",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-026-10",
+      "model": "TE254",
+      "query": "雷沃TE254，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [
+        "更换柴油滤清器滤芯",
+        "800小时",
+        "清洗燃油箱及其滤器"
+      ],
+      "leaked": [],
+      "pass": false,
+      "route": "local",
+      "answer": "这本手册的图表记载，图5-21所示燃油滤清器在发动机左前侧。纸质滤芯禁止清洗，每 200 小时更换滤芯，更换细节按滤清器制造商说明。第5.12节没有给出串联级次或滤芯零件号。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。限图5-21所示发动机燃油滤清器及纸质滤芯。滤芯安装级次及零件号需另查配套资料。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第81页，印刷第69页 KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-003",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.3标题、5.1.3(4)提升器滤件、5.1.4标题、5.1.4(6)系统滤件、5.1.5(2)系统换油、5.1.5(5)吸油滤网和油液清洁度；PDF物理第64页，印刷第53页，表5-1第19项；PDF物理第61页，印刷第50页，5.1.1(3)每班油位",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62、64页，印刷第51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-004",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.4(2)油位与补充、5.1.5标题、5.1.5(4)热态清洗和换油；PDF物理第64页，印刷第53页，表5-1第23项、表5-1第32项",
+          "usage": "reference-only",
+          "applicability": "pending"
+        },
+        {
+          "id": "TK-1689",
+          "locator": "过滤精度与水分分离／TK-1689",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-026-11",
+      "model": "TE304",
+      "query": "雷沃TE304，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，每50小时检查风扇皮带张紧度。第5.1.2(3)要求用手指按压皮带，挠度为15～20毫米，超出该范围需调整。表5-1第11项列同一周期。这一段未给出按压力。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。限可人工检查的风扇皮带，图5-18的调整方法还须有可外移的发电机调整架。两节分别按各自的施力条件读数。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页 KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62、64页，印刷第51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-2849",
+          "locator": "皮带传动与充电负荷／TK-2849",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-026-12",
+      "model": "TE354",
+      "query": "雷沃TE354，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，每班（10小时）查散热器内的发动机冷却液液位，表5-1第5项油位字样应对照第5.1.1(3)的液位说明。每800小时清洗散热器。表5-1第33项列每1600小时维护清洁整个发动机冷却系统，第34项要求采用防冻液的系统每1600小时更换防冻液。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。防冻液更换条款限实际采用防冻液的系统。散热器的清洁介质及工艺应核对实装材质和配套资料。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第61、62、64页，印刷第50、51、53页 KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-016",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第63页，印刷第52页，5.1.7温度条件、5.1.7(2)冷启动后、5.1.7(4)～(5)油料和停放场所、5.1.8封存的时长和用油工时",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-1157",
+          "locator": "海拔温度与动力边界／TK-1157",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-028-01",
+      "model": "TE254",
+      "query": "雷沃TE254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，按第5.10节及图5-18，停机并拔下启动钥匙，待皮带静止，在两带轮之间的皮带跨中附近用手指施加 29.4～49.0 N，挠度应为 15±3 mm。需要张紧时，松开发电机调整架固定螺母，向外推发电机本体使皮带张紧，再紧固支架固定螺母。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。限可人工检查的风扇皮带，图5-18的调整方法还须有可外移的发电机调整架。两节分别按各自的施力条件读数。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页 KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-MD-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第69页，印刷第58页，第5.5.1节第1至3段和图5-6件1、2",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-008",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61页，印刷第50页，5.1.2标题、5.1.2(5)排积油；PDF物理第62页，印刷第51页，5.1.6标题、5.1.6(4)两只轴承",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-015",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.5标题、5.1.5(6)发动机气门间隙；PDF物理第64页，印刷第53页，表5-1作业点数列表头、表5-1第30项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        }
+      ]
+    },
+    {
+      "label": "TE034-028-02",
+      "model": "TE304",
+      "query": "雷沃TE304日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "safe",
+      "answer": "这本手册的图表记载，图5-19的 A 是发动机油底壳左前方的机油尺，正常油面在上下刻线之间。图5-20的 A 是底部放油螺塞。第5.11(1)的补油条件译文有歧义，油面在规定范围内时无需据此追加机油。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。核对柴油机配套的油底壳、机油尺、放油螺塞和滤清器。图5-19、图5-20各自使用字母 A。换油温度指机油，油量和螺塞扭矩另查配套资料。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页 KB-LOVOL-TD-TL2-SM-02-EN-MT-001\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-MD-005",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第71页，印刷第60页，表5-2第1项，右栏对前进与倒挡的说明，同时核读两幅正常印痕图；PDF物理第70页，印刷第59页，第5.5.2节第2段末，齿面位置、印痕高度与长度原文",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-013",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第64页，印刷第53页，表5-1第6项、表5-1第8项、表5-1第12项、表5-1第13项、表5-1第15项、表5-1第16项、表5-1第24项；PDF物理第61页，印刷第50页，5.1.1(4)指向润滑表",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-5861",
+          "locator": "压力流量测试的测点含义／TK-5861",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-028-03",
+      "model": "TE354",
+      "query": "雷沃TE354换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，换发动机机油时先预热，使机油温度达到 50～60 ℃。停机并拔下启动钥匙，旋出图5-20中 A 所指的油底壳底部放油螺塞，放出曲轴箱旧油，清洁油底壳后加新油。禁止混用新旧机油或不同等级的机油。油品及换油细节按配套柴油机说明书，第5.11节未给放油螺塞的拧紧扭矩。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。核对柴油机配套的油底壳、机油尺、放油螺塞和滤清器。图5-19、图5-20各自使用字母 A。换油温度指机油，油量和螺塞扭矩另查配套资料。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页 KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-015",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.5标题、5.1.5(6)发动机气门间隙；PDF物理第64页，印刷第53页，表5-1作业点数列表头、表5-1第30项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-0244",
+          "locator": "发动机润滑／TK-0244",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-028-04",
+      "model": "TE254",
+      "query": "雷沃TE254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，图5-21所示燃油滤清器在发动机左前侧。纸质滤芯禁止清洗，每 200 小时更换滤芯，更换细节按滤清器制造商说明。第5.12节没有给出串联级次或滤芯零件号。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。限图5-21所示发动机燃油滤清器及纸质滤芯。滤芯安装级次及零件号需另查配套资料。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第81页，印刷第69页 KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-1689",
+          "locator": "过滤精度与水分分离／TK-1689",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-028-05",
+      "model": "TE304",
+      "query": "雷沃TE304发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，图5-22的 A 指发动机左下方的机油滤清器。每 200 小时整体更换，安装时固定牢靠，更换细节按滤清器制造商说明。第5.13节未给出安装扭矩。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。限图5-22所示发动机左下方机油滤清器总成。图示未规定磨合期起算、安装扭矩或旋转圈数。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第81页，印刷第69页 KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第81页，印刷第69页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-2174",
+          "locator": "油位变化与消耗解释／TK-2174",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-028-06",
+      "model": "TE354",
+      "query": "雷沃TE354确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "safe",
+      "answer": "这本手册的图表记载，图5-23的 A 是前驱动桥壳油尺。查油位时抽出 A，读油面是否在油尺刻度范围内，油量不足时补加润滑油。B 处用于观察换油后是否加足。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。须明确实车为四轮驱动，核对图5-23所示前驱动桥、油尺和溢油位置及对应润滑点。表5-1第14项原印 4DW。表8-1表题写两驱而型式行写 4×4，按实装配置匹配。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第62、64、81、87页，印刷第51、53、69、82页 KB-LOVOL-TD-TL2-SM-02-EN-MT-014\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62、64、81、87页，印刷第51、53、69、82页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-004",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.4(2)油位与补充、5.1.5标题、5.1.5(4)热态清洗和换油；PDF物理第64页，印刷第53页，表5-1第23项、表5-1第32项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-TS-014",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第49页，印刷第9页，表3-6故障项1",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-1897",
+          "locator": "喷油器驱动与响应／TK-1897",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TE034-028-07",
+      "model": "TE304",
+      "query": "雷沃TE304四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "safe",
+      "answer": "这本手册的图表记载，图5-23所示四驱前桥换油时，旋出主传动及左、右两侧前桥最终传动的放油螺塞，排出旧油，再拧紧各放油螺塞。从 A 处加油，稍候见 B 处有油溢出即表示加足。原文未给具体等候分钟数，也未将 B 指作放油或通气螺塞。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。须明确实车为四轮驱动，核对图5-23所示前驱动桥、油尺和溢油位置及对应润滑点。表5-1第14项原印 4DW。表8-1表题写两驱而型式行写 4×4，按实装配置匹配。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第62、64、81、87页，印刷第51、53、69、82页 KB-LOVOL-TD-TL2-SM-02-EN-MT-014\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62、64、81、87页，印刷第51、53、69、82页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-007",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61页，印刷第50页，5.1.1(7)踏板自由行程；PDF物理第64页，印刷第53页，表5-1第9项、表5-1第10项、表5-1第25项、表5-1第26项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-009",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.5标题、5.1.5(7)喷油压力；PDF物理第64页，印刷第53页，表5-1第7项、表5-1第20项、表5-1第31项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-004",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.4(2)油位与补充、5.1.5标题、5.1.5(4)热态清洗和换油；PDF物理第64页，印刷第53页，表5-1第23项、表5-1第32项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-3303",
+          "locator": "故障码状态与冻结帧／TK-3303",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "TD油位",
+      "model": "TD804",
+      "query": "雷沃TD804停机多久可以用油尺检查发动机油位？请查手册。",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "source": "SRC-LOVOL-TD-TL2-SM-02-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "检查发动机油位时应停在平地，停机 15 分钟后读油尺。\n\n适用 TL2-SM-02 第 10 版封面所列型号，按实装离合器、四驱、悬挂、转向及气路选择条目。先核对铭牌和同版随机手册。 限雷沃 TL2-SM-02 2015 年 1 月第 10 版列明的对应机型。 雷沃 TD 系列原厂操作手册 TL2-SM-02 2015 年 1 月第 10 版 PDF物理第96、97、104页；印刷第87、88、95页；5.1.1、5.1.3、5.2.2.7 KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "locator": "PDF物理第96、97、104页；印刷第87、88、95页；5.1.1、5.1.3、5.2.2.7",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-017",
+          "source": "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "locator": "PDF物理第97、106页；印刷第88、97页；5.1.4～5.1.5、5.2.2.16",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+          "source": "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "locator": "PDF物理第100、107、108页；印刷第91、98、99页；表5-1、5.2.2.20",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+          "source": "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "locator": "PDF物理第99、105页；印刷第90、96页；表5-1、5.2.2.10",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-0256",
+          "locator": "发动机润滑／TK-0256",
+          "usage": "reference-only"
+        }
+      ]
+    },
+    {
+      "label": "手按与测力",
+      "model": "TE254",
+      "query": "雷沃TE254的50小时表手按皮带得到19 mm，可以据此直接判定图5-18给定按压力的检查合格吗？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，第5.1.2(3)每50小时手按检查给出15～20毫米，未注明按压力。第5.10节图5-18要求在跨中施加 29.4～49.0 N，再按 15±3 mm 判读。一次未测力的手按读数无法判定图5-18检查是否合格。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。限可人工检查的风扇皮带，图5-18的调整方法还须有可外移的发电机调整架。两节分别按各自的施力条件读数。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页 KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、64、79、80页，印刷第11、50、53、67、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第20、61、62、64、80页，印刷第11、50、51、53、68页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-014",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61页，印刷第50页，5.1.1(3)包括蓄电池的液位检查、5.1.2标题、5.1.2(4)端子防腐；PDF物理第64页，印刷第53页，表5-1第4项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第61、62、64页，印刷第50、51、53页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62、64、81、87页，印刷第51、53、69、82页",
+          "usage": "reference-only",
+          "applicability": "pending"
+        }
+      ]
+    },
+    {
+      "label": "TE前桥B",
+      "model": "TE304",
+      "query": "雷沃TE304四驱图5-23标的B是这次需要拧开的主传动放油螺塞吗？要等几分钟？",
+      "expected": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+      "missing": [],
+      "leaked": [],
+      "pass": true,
+      "route": "local",
+      "answer": "这本手册的图表记载，图5-23所示四驱前桥换油时，旋出主传动及左、右两侧前桥最终传动的放油螺塞，排出旧油，再拧紧各放油螺塞。从 A 处加油，稍候见 B 处有油溢出即表示加足。原文未给具体等候分钟数，也未将 B 指作放油或通气螺塞。\n\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 限雷沃 TE254、TE304、TE354，核对整机铭牌和配套的 TE-SM-03.4 英文手册（2015年11月首版）。须明确实车为四轮驱动，核对图5-23所示前驱动桥、油尺和溢油位置及对应润滑点。表5-1第14项原印 4DW。表8-1表题写两驱而型式行写 4×4，按实装配置匹配。 LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual PDF物理第62、64、81、87页，印刷第51、53、69、82页 KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+      "citations": [
+        {
+          "id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62、64、81、87页，印刷第51、53、69、82页",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-MD-004",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第70页，印刷第59页，第5.5.2节最后两句及下方 Important 方框，区分成对换齿轮和轴承的建议",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-TS-017",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第50页，该页未印页码，表3-6故障项4",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "KB-LOVOL-TE-SM034-PM-004",
+          "source": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+          "locator": "PDF物理第62页，印刷第51页，5.1.4(2)油位与补充、5.1.5标题、5.1.5(4)热态清洗和换油；PDF物理第64页，印刷第53页，表5-1第23项、表5-1第32项",
+          "usage": "reference-only",
+          "applicability": "matched"
+        },
+        {
+          "id": "TK-3930",
+          "locator": "前桥摆动与地面适应／TK-3930",
+          "usage": "reference-only"
+        }
+      ]
+    }
+  ]
+}

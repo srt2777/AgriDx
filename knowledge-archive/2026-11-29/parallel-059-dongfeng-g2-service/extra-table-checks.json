@@ -1,0 +1,524 @@
+[
+  {
+    "ref": "sealFront",
+    "page": 73,
+    "table": 0,
+    "row": 1,
+    "expect": {
+      "0": "1",
+      "2": "Cased rubber oil seal SD 60×90×12",
+      "3": "4",
+      "4": "Final Drive"
+    }
+  },
+  {
+    "ref": "sealFront",
+    "page": 73,
+    "table": 0,
+    "row": 2,
+    "expect": {
+      "0": "3",
+      "2": "Cased rubber oil seal W 50×72×7",
+      "3": "4",
+      "4": "Front wheel drive axle"
+    }
+  },
+  {
+    "ref": "sealFront",
+    "page": 73,
+    "table": 0,
+    "row": 3,
+    "expect": {
+      "0": "4",
+      "2": "Cased rubber oil seal PD 50×72×12",
+      "3": "6",
+      "4": "4 in Front wheel drive axle 2 in Final drive"
+    }
+  },
+  {
+    "ref": "sealFront",
+    "page": 73,
+    "table": 0,
+    "row": 5,
+    "expect": {
+      "0": "6",
+      "2": "Cased rubber oil seal SD 35×56×12",
+      "3": "1",
+      "4": "Front wheel drive axle"
+    }
+  },
+  {
+    "ref": "sealLift",
+    "page": 73,
+    "table": 0,
+    "row": 9,
+    "expect": {
+      "0": "10",
+      "2": "O-ring seal 10.6×1.8",
+      "3": "2",
+      "4": "Hydraulic lift"
+    }
+  },
+  {
+    "ref": "sealLift",
+    "page": 73,
+    "table": 0,
+    "row": 10,
+    "expect": {
+      "0": "11",
+      "2": "O-ring seal 10.6×2.65",
+      "3": "11",
+      "4": "1 in rear axle, 1 in hydraulic lift 1 on PTO shaft, 8 in Brake"
+    }
+  },
+  {
+    "ref": "sealLift",
+    "page": 73,
+    "table": 0,
+    "row": 11,
+    "expect": {
+      "0": "12",
+      "2": "O-ring seal 11.8×2.65",
+      "3": "1",
+      "4": "Hydraulic lift"
+    }
+  },
+  {
+    "ref": "sealLift",
+    "page": 73,
+    "table": 0,
+    "row": 12,
+    "expect": {
+      "0": "13",
+      "2": "O-ring seal 15×2.65",
+      "3": "4",
+      "4": "2 in Rear axle 2 in Hydraulic lift"
+    }
+  },
+  {
+    "ref": "sealLift",
+    "page": 73,
+    "table": 0,
+    "row": 17,
+    "expect": {
+      "0": "18",
+      "2": "O-ring seal 38.7×5.3",
+      "3": "2",
+      "4": "Hydraulic lift"
+    }
+  },
+  {
+    "ref": "sealLift",
+    "page": 73,
+    "table": 0,
+    "row": 19,
+    "expect": {
+      "0": "20",
+      "2": "O-ring seal 73×3.55",
+      "3": "1",
+      "4": "Hydraulic lift"
+    }
+  },
+  {
+    "ref": "sealLift",
+    "page": 73,
+    "table": 0,
+    "row": 20,
+    "expect": {
+      "0": "21",
+      "2": "O-ring seal 92.5×5.30",
+      "3": "1",
+      "4": "Hydraulic lift"
+    }
+  },
+  {
+    "ref": "sealTransfer1",
+    "page": 73,
+    "table": 0,
+    "row": 4,
+    "expect": {
+      "0": "5",
+      "2": "Cased rubber oil seal PG 25×42×10",
+      "3": "2",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "sealTransfer1",
+    "page": 73,
+    "table": 0,
+    "row": 7,
+    "expect": {
+      "0": "8",
+      "2": "Cased rubber oil seal PG 25×42×10",
+      "3": "1",
+      "4": "Drive shaft (DF-304G2 & 354G2)"
+    }
+  },
+  {
+    "ref": "sealDrive",
+    "page": 74,
+    "table": 0,
+    "row": 3,
+    "expect": {
+      "0": "31",
+      "2": "O-ring seal 48.7×3.55",
+      "3": "3",
+      "4": "2 on Drive shaft 1 in Front wheel drive axle"
+    }
+  },
+  {
+    "ref": "sealDrive",
+    "page": 74,
+    "table": 0,
+    "row": 6,
+    "expect": {
+      "0": "34",
+      "2": "O-ring seal 48.7×3.55",
+      "3": "1",
+      "4": "Drive shaft (DF-304G2 & 354G2)"
+    }
+  },
+  {
+    "ref": "sealTransfer2",
+    "page": 74,
+    "table": 0,
+    "row": 9,
+    "expect": {
+      "0": "37",
+      "2": "O-ring seal 9×2.65",
+      "3": "1",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "sealTransfer2",
+    "page": 74,
+    "table": 0,
+    "row": 10,
+    "expect": {
+      "0": "38",
+      "2": "O-ring seal 15×2.65",
+      "3": "1",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "sealTransfer2",
+    "page": 74,
+    "table": 0,
+    "row": 11,
+    "expect": {
+      "0": "39",
+      "2": "O-ring seal 45×3.55",
+      "3": "1",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "tboxB1",
+    "page": 74,
+    "table": 1,
+    "row": 5,
+    "expect": {
+      "0": "5",
+      "2": "Ball bearing 205",
+      "3": "1",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "tboxB1",
+    "page": 74,
+    "table": 1,
+    "row": 10,
+    "expect": {
+      "0": "10",
+      "2": "Ball bearing 304",
+      "3": "1",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "tboxB1",
+    "page": 74,
+    "table": 1,
+    "row": 13,
+    "expect": {
+      "0": "13",
+      "2": "Ball bearing 50205",
+      "3": "2",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "rearBear1",
+    "page": 74,
+    "table": 1,
+    "row": 14,
+    "expect": {
+      "0": "14",
+      "2": "Ball bearing 50307",
+      "3": "3",
+      "4": "1 in Gearbox 2 in Final drive,"
+    }
+  },
+  {
+    "ref": "benDrive",
+    "page": 74,
+    "table": 1,
+    "row": 15,
+    "expect": {
+      "0": "15",
+      "2": "Ball bearing 60205",
+      "3": "1",
+      "4": "Drive shaft (DF-304G2 & 354G2)"
+    }
+  },
+  {
+    "ref": "rearBear1",
+    "page": 74,
+    "table": 1,
+    "row": 16,
+    "expect": {
+      "0": "16",
+      "2": "Ball bearing 2007114",
+      "3": "2",
+      "4": "Final drive."
+    }
+  },
+  {
+    "ref": "rearBear2",
+    "page": 75,
+    "table": 0,
+    "row": 0,
+    "expect": {
+      "0": "17",
+      "2": "Ball bearing 7211",
+      "3": "2",
+      "4": "Final drive."
+    }
+  },
+  {
+    "ref": "rearBear2",
+    "page": 75,
+    "table": 0,
+    "row": 1,
+    "expect": {
+      "0": "18",
+      "2": "Ball bearing 7507",
+      "3": "1",
+      "4": "Rear axle"
+    }
+  },
+  {
+    "ref": "rearBear2",
+    "page": 75,
+    "table": 0,
+    "row": 2,
+    "expect": {
+      "0": "19",
+      "2": "Ball bearing 27307E",
+      "3": "1",
+      "4": "Rear axle"
+    }
+  },
+  {
+    "ref": "needle",
+    "page": 75,
+    "table": 0,
+    "row": 4,
+    "expect": {
+      "0": "21",
+      "2": "Needle 3×23.8",
+      "3": "78",
+      "4": "PTO shaft"
+    }
+  },
+  {
+    "ref": "needle",
+    "page": 75,
+    "table": 0,
+    "row": 5,
+    "expect": {
+      "0": "22",
+      "2": "Needle 2.5×19.8",
+      "3": "28",
+      "4": "Gearbox"
+    }
+  },
+  {
+    "ref": "tboxB2",
+    "page": 75,
+    "table": 0,
+    "row": 7,
+    "expect": {
+      "0": "24",
+      "2": "Needle 4524906",
+      "3": "2",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "ballDrive",
+    "page": 75,
+    "table": 0,
+    "row": 8,
+    "expect": {
+      "0": "25",
+      "2": "Steel ball 9",
+      "3": "12",
+      "4": "Drive shaft (DF-304G2 & 354G2)"
+    }
+  },
+  {
+    "ref": "needle",
+    "page": 75,
+    "table": 0,
+    "row": 9,
+    "expect": {
+      "0": "26",
+      "2": "Steel ball 9.5",
+      "3": "4",
+      "4": "Gear box"
+    }
+  },
+  {
+    "ref": "needle",
+    "page": 75,
+    "table": 0,
+    "row": 10,
+    "expect": {
+      "0": "27",
+      "2": "Steel ball 9.5",
+      "3": "1",
+      "4": "on PTO shaft"
+    }
+  },
+  {
+    "ref": "tboxB2",
+    "page": 75,
+    "table": 0,
+    "row": 12,
+    "expect": {
+      "0": "29",
+      "2": "Steel ball 10",
+      "3": "1",
+      "4": "Transfer case"
+    }
+  },
+  {
+    "ref": "rearTyre",
+    "page": 55,
+    "table": 0,
+    "row": 1,
+    "expect": {
+      "0": "",
+      "1": "DF 254G2",
+      "2": "DF 304G2 & 354G2",
+      "3": "DF 404G2"
+    }
+  },
+  {
+    "ref": "rearTyre",
+    "page": 55,
+    "table": 0,
+    "row": 4,
+    "expect": {
+      "0": "Rear",
+      "1": "100-150kpa (8.3-24)",
+      "2": "100-150 kPa (9.5-24)",
+      "3": "220-250 kpa (15-19.5)"
+    }
+  },
+  {
+    "ref": "rearTyre",
+    "page": 55,
+    "table": 0,
+    "row": 5,
+    "expect": {
+      "1": "310 kPa (14-17.5 NHS industrial)",
+      "2": "280 kPa (15-19.5 industrial)",
+      "3": "150kp (12.4-24 industrial)"
+    }
+  },
+  {
+    "ref": "capEngine",
+    "page": 5,
+    "table": 0,
+    "row": 0,
+    "expect": {
+      "3": "DF254G2",
+      "6": "DF304G2",
+      "7": "DF354G2",
+      "8": "DF404G2"
+    }
+  },
+  {
+    "ref": "capEngine",
+    "page": 5,
+    "table": 0,
+    "row": 9,
+    "expect": {
+      "3": "Y385T-29",
+      "4": "390T",
+      "6": "390T",
+      "7": "TY395J",
+      "8": "ZN490T"
+    }
+  },
+  {
+    "ref": "capEngine",
+    "page": 5,
+    "table": 0,
+    "row": 27,
+    "expect": {
+      "1": "Engine sump",
+      "3": "4L",
+      "4": "5L",
+      "5": "5L",
+      "7": "4.5L",
+      "8": "5.5L"
+    }
+  },
+  {
+    "ref": "dip",
+    "page": 51,
+    "table": 0,
+    "row": 0,
+    "expect": {
+      "0": "DF 254G2",
+      "1": "5L"
+    }
+  },
+  {
+    "ref": "dip",
+    "page": 51,
+    "table": 0,
+    "row": 1,
+    "expect": {
+      "0": "DF 304G2",
+      "1": "5L"
+    }
+  },
+  {
+    "ref": "dip",
+    "page": 51,
+    "table": 0,
+    "row": 2,
+    "expect": {
+      "0": "DF 354G2",
+      "1": "4.5L"
+    }
+  },
+  {
+    "ref": "dip",
+    "page": 51,
+    "table": 0,
+    "row": 3,
+    "expect": {
+      "0": "DF 404G2",
+      "1": "5L"
+    }
+  }
+]

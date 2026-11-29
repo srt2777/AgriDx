@@ -1,0 +1,157 @@
+{
+  "hours": "UTC",
+  "checked_at": "2026-11-22T13:08:55.880968+00:00",
+  "source_sha256": "8fc6eafd10f84448a0cd62ad34d817fff98d80e85bda102bfcb560b9a3131d3c",
+  "checks": {
+    "pdf_cells_rechecked": 3474,
+    "coded_rows_matching_three_cells_online": 1137,
+    "part_and_reporter_anchors": 1062,
+    "original_draft_code_rows_rechecked": 457,
+    "positive_reference_scope_cases": 2655,
+    "negative_reference_scope_cases": 4530,
+    "knowledge_ids": 115,
+    "released_codes": 531,
+    "full_source_dtype_rows": 1158,
+    "verified_official_chapters": 22
+  },
+  "transfer_files": {
+    "review.json": "1d42900524cbc27794d5c765fac6344a42200ee2d53f680a4b97671132ba75b6",
+    "checks.json": "83d186923a4aad33c7bcc3a246f6576231bca9abe3dddfa05c6fbe32491264bb",
+    "draft-dispositions.json": "f732dc30a4b318d2a17e96b06715f30830ed7d434ca9b913416c830176f0f669",
+    "source-audit.json": "6ad23fbad2f6c6f9de6a9eb36752999a98b21107bc7d086759e4e192027a7ea7"
+  },
+  "product_api_retrieval_run": false,
+  "product_or_github_modified_by_reviewer": false,
+  "current_wave3_local_worktree": {
+    "status": "read-only snapshot",
+    "HEAD": "b5d413302496e35679dab5f8e91e42c2463d33d9",
+    "index_sha256": "597b6a71a53d84a9fdda363aa60ef7cdcdcb6372c136e3984e31362f30852845",
+    "sources_sha256": "b8049b8220f5e0702da00537eb7be88f0e16a6654fb23a007cc71108bd83e6c9",
+    "hierarchy_sha256": "fdc4dcbffb112ab454de4c6687bd7426466b160650e7e1d7a70d2a613a4cfaaf",
+    "matching_source_ids": [
+      "SRC-JD-8R-OMRE314063-D1-EU"
+    ],
+    "matching_entry_ids": [
+      "KB-JD-8R-EU-D1-DTC-ECU-AIR-FILTER",
+      "KB-JD-8R-EU-D1-DTC-ECU-CAC",
+      "KB-JD-8R-EU-D1-DTC-ECU-COOLANT",
+      "KB-JD-8R-EU-D1-DTC-ECU-EXHAUST-TEMP",
+      "KB-JD-8R-EU-D1-DTC-ECU-FAN",
+      "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS",
+      "KB-JD-8R-EU-D1-DTC-ECU-FUEL-TEMP",
+      "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-PRESS",
+      "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP",
+      "KB-JD-8R-EU-D1-DTC-ECU-OIL-PRESS",
+      "KB-JD-8R-EU-D1-DTC-ECU-RAIL",
+      "KB-JD-8R-EU-D1-DTC-ECU-TURBO-SPEED",
+      "KB-JD-8R-EU-D1-DTC-ECU-WATER"
+    ],
+    "hierarchy_for_matching_ids": {
+      "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-pressure-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-WATER": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "water-separator"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-OIL-PRESS": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "engine-oil-pressure-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-PRESS": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "intake-manifold-pressure-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-TURBO-SPEED": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "turbocharger-speed-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "intake-temperature-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-AIR-FILTER": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-COOLANT": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-RAIL": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-rail-pressure-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-FUEL-TEMP": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-temperature-sensor"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-EXHAUST-TEMP": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-CAC": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "charge-air-cooler"
+          ]
+        }
+      ],
+      "KB-JD-8R-EU-D1-DTC-ECU-FAN": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "cooling-fan-drive"
+          ]
+        }
+      ]
+    }
+  },
+  "reference_scope_only": "独立审包程序检查条件和查证资料的一致性。开发或线上产品检索由集成方执行。"
+}

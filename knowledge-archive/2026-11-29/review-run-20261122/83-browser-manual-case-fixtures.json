@@ -1,0 +1,2283 @@
+[
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-131 手册 3J070-1011-7，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-131"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第302页，印刷第258页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-131 手册 3J070-1011-7，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-131"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第302页，印刷第258页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-151 手册 3J070-1011-7，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-151"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第302页，印刷第258页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-151 手册 3J070-1011-7，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-151"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第302页，印刷第258页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-171 手册 3J070-1011-7，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-171"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第302页，印刷第258页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-171 手册 3J070-1011-7，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-171"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第302页，印刷第258页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-132 手册 3J036-9413-7，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-132"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第315页，印刷第271页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-132 手册 3J036-9413-7，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-132"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第315页，印刷第271页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-152 手册 3J036-9413-7，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-152"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第315页，印刷第271页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-152 手册 3J036-9413-7，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-152"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第315页，印刷第271页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-172 手册 3J036-9413-7，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-172"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第315页，印刷第271页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-172 手册 3J036-9413-7，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-172"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第315页，印刷第271页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134 手册 3J037-3430-6，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134 手册 3J037-3430-6，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154 手册 3J037-3430-6，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154 手册 3J037-3430-6，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-174 手册 3J037-3430-6，仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-174"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-174 手册 3J037-3430-6，仪表报码 ECU 110.0，怎么处理？"
+        }
+      ],
+      "model": "M7-174"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-151，手册 3J070-1011-7，仪表报 P0217。手册要求暂停后查哪三项？"
+        }
+      ],
+      "model": "M7-151"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第302页，印刷第258页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-172，手册 3J036-9413-7，发动机 ECU 报 SPN 110、FMI 0。对应哪个 P 码，该怎么处理？"
+        }
+      ],
+      "model": "M7-172"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第315页，印刷第271页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我的日本版 M7-154，品番 3J037-3430-6 同时查到 P0217 和 ECU 110.0。故障表中算几件事？看哪个印刷页？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-131 手册 3J070-1011-7，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-131"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-151 手册 3J070-1011-7，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-151"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-171 手册 3J070-1011-7，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-171"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-132 手册 3J036-9413-7，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-132"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-152 手册 3J036-9413-7，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-152"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-172 手册 3J036-9413-7，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-172"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134 手册 3J037-3430-6，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154 手册 3J037-3430-6，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-174 手册 3J037-3430-6，仪表报码 ARU 168.0，怎么处理？"
+        }
+      ],
+      "model": "M7-174"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-131，手册 3J070-1011-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-131"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-151，手册 3J070-1011-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-151"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-171，手册 3J070-1011-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-171"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-132，手册 3J036-9413-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-132"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-152，手册 3J036-9413-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-152"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-172，手册 3J036-9413-7，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-172"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134，手册 3J037-3430-6，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154，手册 3J037-3430-6，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-174，手册 3J037-3430-6，扶手控制单元报 ARU 168.0。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-174"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.0（SPN 168、FMI 0） 表示蓄电池电压偏高。核对蓄电池型号。检查充电系统。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-131 手册 3J070-1011-7，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-131"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-151 手册 3J070-1011-7，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-151"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-171 手册 3J070-1011-7，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-171"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-132 手册 3J036-9413-7，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-132"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-152 手册 3J036-9413-7，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-152"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-172 手册 3J036-9413-7，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-172"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134 手册 3J037-3430-6，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154 手册 3J037-3430-6，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-174 手册 3J037-3430-6，仪表报码 ARU 168.1，怎么处理？"
+        }
+      ],
+      "model": "M7-174"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-131，手册 3J070-1011-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-131"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-151，手册 3J070-1011-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-151"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-171，手册 3J070-1011-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-171"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-131-171-JP-3J070-1011-7",
+        "PDF物理第303页，印刷第259页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-132，手册 3J036-9413-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-132"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-152，手册 3J036-9413-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-152"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-172，手册 3J036-9413-7，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-172"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-132-172-JP-3J036-9413-7",
+        "PDF物理第316页，印刷第272页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134，手册 3J037-3430-6，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154，手册 3J037-3430-6，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-174，手册 3J037-3430-6，扶手控制单元报 ARU 168.1。应查哪一页，手册建议怎么做？"
+        }
+      ],
+      "model": "M7-174"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第313页，印刷第305页"
+      ]
+    ],
+    "answer": "ARU 168.1（SPN 168、FMI 1） 表示蓄电池电压偏低。给蓄电池充电或更换蓄电池。该行未给电压门槛、充电电流或发电机更换条件。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日版 M7-154 报 SPN110 FMI0，手册怎么处理？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我的随车手册 3J037-3430-6，M7-154 显示 ECU 110.0。"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154，P0217 与 ECU 000110.00 是同一件事吗？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田positive",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154，这行怎么处置？"
+        }
+      ],
+      "model": "M7-154",
+      "faultCodes": [
+        "ECU SPN 110 FMI 0"
+      ]
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [
+      [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+        "PDF物理第312页，印刷第304页"
+      ]
+    ],
+    "answer": "P0217 与 ECU 110.0（SPN 110、FMI 0） 在原表同一行，表示发动机过热。中断作业，检查冷却液量、散热器翅片和风扇皮带张紧度。该行只列上述检查。触发温度、皮带张力数值和重启等待时间须另查本机手册。"
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "M7-154 仪表报码 P0217，怎么处理？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国销售的 M7-154，实车 P0217，日本版是否适用？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-153 的 P0217。"
+        }
+      ],
+      "model": "M7-153"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M704K 的 P0217。"
+        }
+      ],
+      "model": "M704K"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-131，手册 3J037-3430-6，P0217。"
+        }
+      ],
+      "model": "M7-131"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154，ACU 110.0 是 ECU 过热吗？"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154，ACU 报 P0217。"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-154，抄到 ACU 110.0 与 P0217。"
+        }
+      ],
+      "model": "M7-154"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134 的 ECU 报 110.3，是本页的 P0217 吗？"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134，只有 SPN 110。"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134，ACU P204F。"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134，ARU 168.3。"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版 M7-134，ECU 168.0。"
+        }
+      ],
+      "model": "M7-134"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本版，只知道 P0217。"
+        }
+      ]
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "久保田negative",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "约翰迪尔",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "中国版 7M-2204，整机序列号 004001，ECU 000110.00。"
+        }
+      ],
+      "model": "7M-2204"
+    },
+    "prefix": "KB-KUBOTA-M7-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 approved",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的①号样机在 467.7 小时时提升器不动，原报告记了什么原因和处置？试验结束后它还能提升多少载荷？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 free-text",
+    "input": {
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的①号样机提升器不动，试验后加载了多少？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 machine-serial",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的整机编号 41909393，提升器在试验中发生了什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 primary",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的 LT19GK0071 中，①号样机提升器故障的原因和处置是什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 appraisal",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的 GT201941086 采信的试验里，①号样机提升器实际如何处理？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 same-chain",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "查东方红 SK604 的 GT201941086 与 LT19GK0071，①号样机的提升器不动是什么原因？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 report-only",
+    "input": {
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LT19GK0071 的①号样机提升器为什么不动，试验后加载多少？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 appraisal-only",
+    "input": {
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "GT201941086 的①号样机提升器发生过什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 auto",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "auto",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的①号样机在 467.7 小时时提升器不动，原报告记了什么原因和处置？试验结束后它还能提升多少载荷？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。"
+  },
+  {
+    "case": "SK604 document-role",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的推广鉴定报告 GT201941086 第十表有分配器卡阀的逐台记录吗？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "河南省农业机械试验鉴定站的推广鉴定报告 GT201941086 在第 6 节仅评价主机型 SK604，采信了可靠性检验报告 LT19GK0071。逐台故障原始记录位于 LT19GK0071 第十表。推广鉴定报告记载的是采信关系，见其 PDF 物理第 12 页（印刷第 11 页）。[推广鉴定报告第 6 节](https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf#page=12)"
+  },
+  {
+    "case": "SK604 same-unit",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK504-2",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK504-2 提升器不提升，①号样机当时采取了什么处置？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 other-yto-model",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "LX804",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 LX804 的提升器不提升，能否用 467.7 h 的那行解释？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 other-yto-model-2",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "ME704",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 ME704 的试验样机提升器不提升，怎样处理？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 other-brand",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "雷沃",
+      "model": "M1004-B",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "雷沃 M1004-B 的试验样机提升缓慢，报告中是怎么处理的？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 wrong-brand-exact-model",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "久保田",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "久保田 SK604 的①号样机提升器不动是什么问题？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 lx-report",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的 2009KSS047 报告中①号提升器故障，原因是什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。"
+  },
+  {
+    "case": "SK604 near-report",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的 LT19GK0072 报告中①号提升器故障，原表记录了什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。"
+  },
+  {
+    "case": "SK604 unregistered-report",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的报告编号 AB202109999，①号样机提升器故障的原因是什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。"
+  },
+  {
+    "case": "SK604 wrong-pair",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的 2009KSS047 和 LT19GK0071 中①号提升器试验查到了什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。"
+  },
+  {
+    "case": "SK604 wrong-model-right-report",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "LX804",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 LX804 的 LT19GK0071 可靠性试验报告里，提升器故障是什么原因？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。"
+  },
+  {
+    "case": "SK604 other-sample",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的②号样机在 467.7 小时时提升器不提升，原报告记了什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 other-serial",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 的整机编号 41909392，提升器是分配器卡阀吗？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 bare-other-serial",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604，41909392 的提升器不提升，当时怎么处理？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 conflicting-sample-identities",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红 SK604 在 LT19GK0071 中的①号样机，整机号41909392，提升器发生过什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。"
+  },
+  {
+    "case": "SK604 different-vehicle",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我这台东方红 SK604 整机编号 41909999，试验报告说我的提升器是卡阀吗？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 only-brand",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红拖拉机提升器不提升，试验样机后来换了什么？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [],
+    "answer": null
+  },
+  {
+    "case": "SK604 in-use-vehicle",
+    "input": {
+      "machineType": "拖拉机",
+      "brand": "东方红",
+      "model": "SK604",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "我的东方红 SK604 提升器不提升，是不是要直接更换整个分配器？"
+        }
+      ]
+    },
+    "prefix": "KB-TRIAL-YTO-SK604-",
+    "evidence": [
+      [
+        "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+        "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+      ]
+    ],
+    "answer": "LT19GK0071 记录过一台 SK604 试验样机提升器不提升。①号样机 41909393 在 467.7 h 时的原因栏写“分配器卡阀”，处置仅写“更换”，未说明换下什么零件。这个案例只能供核对，仅凭在用车的相同现象无法判定卡阀，也没有直接更换整个分配器的依据。"
+  }
+]

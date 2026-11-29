@@ -1,0 +1,423 @@
+[
+  {
+    "id": "KB-YTO-EBUY-LGFL-001",
+    "question": "主离合器起步抖动，要看从动盘还是双作用分离杠杆？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-1.3",
+      "7-2.3"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-002",
+    "question": "湿式动力输出离合器分离不彻底，回油背压应低于多少？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-3.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-003",
+    "question": "挂挡困难或挂不上挡，同步器和啮合套端面怎么查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-4.1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-004",
+    "question": "变速箱离合器处进油，从曲轴后油封到两轴之间共有哪三处？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-4.4"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-005",
+    "question": "变速箱有异响，如何区分断齿、轴承磨损和缺油？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-4.5"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-006",
+    "question": "后桥壳体过热，是轴承间隙、油位还是油质的问题？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-5.1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-007",
+    "question": "后桥中央传动噪声增大，差速器轴、行星齿轮和轴承要怎么区分？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-5.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-008",
+    "question": "后桥最终传动声音异常，驱动轴锁片还是轴承损坏？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-5.3"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-009",
+    "question": "制动时向一侧跑偏，怎么排查左右踏板行程、后轮胎压和杆件？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-6.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-010",
+    "question": "起步抖动时制动踏板行程太小、回位弹簧无力怎么处理？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-6.3"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-011",
+    "question": "制动器分离不彻底并发热，要查驻车制动还是踏板回位弹簧？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-6.4"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-012",
+    "question": "轮胎早期磨损，前束和胎压要如何区分？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-7.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-013",
+    "question": "前驱动桥噪声大，中央齿轮印痕、差速器和最终传动哪几处要查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-7.3"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-014",
+    "question": "分动箱传动轴发热，怎么区分轴弯曲和中间支撑轴承座松动？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-7.4"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-015",
+    "question": "农具完全提升不了，回油阀、吸油管堵塞和升降软轴怎样区分？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-9.1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-016",
+    "question": "提升农具时边抖边升得慢，滤油器和吸油管路要怎么查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-9.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-017",
+    "question": "农具提升后抖动又沉得快，主阀套和油缸的O形圈该查哪里？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-9.3"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-018",
+    "question": "轻农具能提升、重的一挂就升不动，两个安全阀和进油路怎么查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-9.4"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-019",
+    "question": "提升臂到最高点安全阀就开，哪个提升行程需要重调？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-9.5"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-020",
+    "question": "农具不能下降，下降速度旋钮、升降拉线和力调节传感杆怎么查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-9.6"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-021",
+    "question": "起动机完全不转，如何区分蓄电池、搭铁电缆和启动控制电路？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-10.1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-022",
+    "question": "起动机转速低、启动无力，换向器油污和碳刷磨损怎么处理？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-10.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-023",
+    "question": "松开启动开关起动机还不停，电磁开关触点粘死怎么处理？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-10.3"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-024",
+    "question": "刚打开点火开关充电报警灯不亮，励磁线路和灯丝怎么排查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-11.1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-025",
+    "question": "发动机启动后充电报警灯一直亮且不发电，整流二极管和励磁线圈要查哪里？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-11.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-026",
+    "question": "发电机充电不足，皮带和励磁碳刷要查哪些，免维护蓄电池能补液吗？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-11.3",
+      "P64-BAT"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-027",
+    "question": "拖拉机频繁烧灯泡，是电压调节器还是灯泡自身问题？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-11.4"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-028",
+    "question": "发电机有不正常响声，安装和轴承应该如何区分？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-11.5"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-029",
+    "question": "蓄电池容量不足、启动无力，如何区分停车漏电、极桩脏和极板短路？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-12.1",
+      "P64-BAT"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-030",
+    "question": "充电时发现电解液有褐色物质且容量不足，启动时间和电池固定要查什么？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-12.2",
+      "P64-BAT"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-031",
+    "question": "蓄电池外壳破裂，通气孔、短路急剧放电和底座固定怎么区分？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-12.3",
+      "P64-BAT"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-032",
+    "question": "水温表总指示低温，线路、水温传感器断路和水温表怎样区分？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-13.1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-033",
+    "question": "水温表一直指示高温，原表的传感器短路和仪表故障怎么排查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-13.2"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGFL-034",
+    "question": "燃油表显示异常，插接件、油量传感器和仪表怎么逐项检查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "7-13.3"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-002",
+    "question": "每班保养的制动踏板、离合器贮液罐和储气筒怎样检查？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "P56",
+      "T3-10"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-004",
+    "question": "200小时换发动机油底壳润滑油，提升器滤芯也是同一周期吗？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "P57-200",
+      "P57-400",
+      "T19-20"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-005",
+    "question": "400小时手脚制动器几个调整点，前驱动桥油位和转向油箱滤清器怎么保养？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "P57-400",
+      "T22-26"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-006",
+    "question": "东方红6A3L和上柴7H发动机选CH-4、CF-4还是SCF机油？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "P57-200",
+      "P57-400"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-007",
+    "question": "800小时要换驾驶室滤芯和洗燃油箱，转向与传动油为什么还有500小时的表项？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "P58-5",
+      "T27",
+      "T30-32",
+      "A1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-008",
+    "question": "1600小时需要检查起动机和前驱动桥哪些部位？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "P58-6",
+      "T34-38"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-011",
+    "question": "YTDH传动油首次60小时、240小时要过滤还是全换，500小时后多久换油？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "A1",
+      "P59"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-012",
+    "question": "发动机空气滤清器和柴油滤清器多久清洗，风扇皮带多久查张紧度？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "T1-2",
+      "T13",
+      "T18",
+      "T20-21",
+      "P10"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-013",
+    "question": "1600小时防冻液什么时候更换，带驾驶室取暖的6A3L和上柴7H第34项有何区别？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "T34-35",
+      "P58-6",
+      "P10"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-014",
+    "question": "驾驶室空气滤清器多久清洗换芯，纸质滤芯最多清洗几次？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "T12",
+      "T27",
+      "P65-CAB"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-021",
+    "question": "提升器机油滤清器是60小时、200小时还是磨合240小时后每300小时？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "T19",
+      "P57-200",
+      "P67-12",
+      "P67-13"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-022",
+    "question": "液压转向油箱滤清器400小时怎么清洗，换油写500还是800小时？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "T4",
+      "T26",
+      "T31",
+      "P58-5",
+      "P64-HOSE",
+      "P68"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGMT-023",
+    "question": "传动系提升器后桥最终传动处的油位怎么量，500、800、1500和1600小时怎么读？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "T22",
+      "T30",
+      "T38",
+      "P58-5",
+      "P68",
+      "A1"
+    ]
+  },
+  {
+    "id": "KB-YTO-EBUY-LGOM-019",
+    "question": "驾驶室空调干燥瓶什么时候换，压缩机油视液镜应在什么范围？",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "refs": [
+      "AC",
+      "P40-AC"
+    ]
+  }
+]

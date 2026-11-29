@@ -1,0 +1,56 @@
+{
+  "packet": "005",
+  "baseline": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+  "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+  "counts": {
+    "candidate_procedures": 7,
+    "retained_questions": 6,
+    "excluded_preparatory_action": 1,
+    "supplementary_procedures_not_counted": 2,
+    "new_sources": 0,
+    "baseline_index_rows_scanned": 11180,
+    "same_model_entries_reviewed": 54
+  },
+  "source_verification": {
+    "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+    "pdf_retrieved_hash_matched": true,
+    "matched_online_html": 9,
+    "matched_online_toc": 1
+  },
+  "agent": {
+    "baseCommit": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+    "checkedEntries": 6,
+    "addedEntries": 6,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 18,
+    "rejectedModels": 6
+  },
+  "catalog": {
+    "entries": 6,
+    "checks": 78,
+    "exclusionChecks": 0,
+    "catalogQueries": 57
+  },
+  "index": {
+    "errors": 0,
+    "warnings": 32,
+    "new_entry_findings": 0
+  },
+  "natural": {
+    "matched_first": 6,
+    "full_answer": 3,
+    "safety_only_with_citation": [
+      "KB-CNOM-R005-003",
+      "KB-CNOM-R005-004",
+      "KB-CNOM-R005-006"
+    ],
+    "model_boundaries_passed": 3,
+    "transcript": "natural-proof.json"
+  },
+  "build_server": "passed",
+  "historical_component_fingerprint": "passed",
+  "second_apply_changed_files": 0,
+  "full_test_log": "tests.log",
+  "full_suite_finished_at_handoff": false
+}

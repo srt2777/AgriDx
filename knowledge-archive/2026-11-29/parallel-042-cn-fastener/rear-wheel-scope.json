@@ -1,0 +1,211 @@
+{
+  "packet": "041",
+  "input_packet": "review-run-20261122/parallel-review/packet-041.json",
+  "reviewer": "042",
+  "input_baseline": "c1b0f5158c2c79f5079015caa6a3e02bd70c9629",
+  "candidate_group": 1,
+  "decision": "hold",
+  "install": false,
+  "procedure": "OULXA64,6R,MW67,0005FDC",
+  "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+  "title": "紧固后轮螺栓 — 齿条和小齿轮车桥，轮毂直径 100 毫米，带双锥形夹紧套筒（6R 175 到 6R 250）",
+  "model_reviewed": "6R-2304",
+  "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+  "local_pdf": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/deere-expansion/china-working/OML227172.pdf",
+  "original": {
+    "book": "oml227172",
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa853464b5",
+    "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa853464b5.html",
+    "html_sha256": "6b045741b2aa7e66f1a8f6a6796decd6f560587f5cbe03195cdc51dba405317e"
+  },
+  "pages": [
+    {
+      "page": 182,
+      "printed": "80-1",
+      "anchors": [
+        "车桥概况",
+        "LX521931",
+        "6R-2304",
+        "D—齿条和小齿轮车桥，轴直径",
+        "100 毫米",
+        "凸缘车桥，螺栓直径（不适用）",
+        "xl90995,1668668213347-14-17NOV22"
+      ]
+    },
+    {
+      "page": 197,
+      "printed": "80C-2",
+      "anchors": [
+        "齿轮齿条车桥— 调整钢制和铸造后轮的轮距",
+        "用垫木卡住前轮",
+        "用千斤支架固定住拖拉机",
+        "LX299210"
+      ]
+    },
+    {
+      "page": 198,
+      "printed": "80C-3",
+      "anchors": [
+        "LX299212",
+        "不要紧固或松开这些螺栓",
+        "LX299213",
+        "首先插入螺栓2 和螺栓3",
+        "2-1-3-4",
+        "90°",
+        "LX299214"
+      ]
+    },
+    {
+      "page": 199,
+      "printed": "80C-4",
+      "anchors": [
+        "5-6-7-8-9-10",
+        "1-2-3-4-5-6-7-8-9-10",
+        "300 牛·米",
+        "600 牛·米",
+        "LX299216",
+        "LX299217",
+        "各个螺栓四遍",
+        "至少100 米",
+        "工作3 小时后、10 小时后和第一周的每天",
+        "250 小时",
+        "CO00263,00022DB-14-26JAN22"
+      ]
+    },
+    {
+      "page": 325,
+      "printed": "220C-1",
+      "anchors": [
+        "6R 175 到6R 250",
+        "双锥形夹紧套筒",
+        "交叉紧固所有的车轮螺栓",
+        "LX299218",
+        "LX514950",
+        "A—车轮螺栓（轮毂法兰上的轮辋）",
+        "B—轮毂螺栓（后桥上的轮毂）",
+        "从编号1 开始，沿顺时针方向",
+        "600 牛米（445 磅英尺）",
+        "OULXA64,6R,MW67,0005FDC-14-10MAY23"
+      ]
+    }
+  ],
+  "configuration_evidence": [
+    {
+      "book": "oml227172",
+      "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85a47ff2",
+      "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa85a47ff2.html",
+      "html_sha256": "cd4fd12e319de3e7faf78d5c83c208a1cd9f0728f23063ab3f3f75c750e75937",
+      "printed": "80-1",
+      "finding": "单独的 6R-2304 表格行将 D 栏齿条和小齿轮后桥轴径列为 100 毫米。图 LX521931 将 C 的法兰车桥螺栓直径标为不适用。此表没有轮毂夹紧套筒型式一栏。"
+    },
+    {
+      "book": "oml227172",
+      "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa854a89ee",
+      "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa854a89ee.html",
+      "html_sha256": "180b3ae01f77549de2816f921c5a174e2cdccd06a7e6b1eb3000bb6447695a70",
+      "printed": "80C-2 至 80C-4",
+      "finding": "中文版钢制或铸造后轮的轮距调整工序可独立查到十颗轮毂螺栓的装配顺序。图 LX299214 至 LX299217 与 LX299218 的轮毂正面、100 标记及内圈编号位置吻合。此工序未给出中国型号与 6R 175 到 6R 250 的名称对照。"
+    },
+    {
+      "book": "oml227172",
+      "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa853464b5",
+      "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa853464b5.html",
+      "html_sha256": "6b045741b2aa7e66f1a8f6a6796decd6f560587f5cbe03195cdc51dba405317e",
+      "printed": "220C-1",
+      "finding": "此工序原文点名齿条和小齿轮、100 毫米、双锥形夹紧套筒和 6R 175 到 6R 250。两处引用 80C 的相关标题。"
+    },
+    {
+      "book": "oml227172",
+      "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa853464b4",
+      "chapter_asset_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/oml227172/oml227172_09001faa853464b4.html",
+      "html_sha256": "14ed8aff35fa7d679269064abd3463b53509702f1950c297633bff6b344f1a8a",
+      "printed": "220C-1",
+      "finding": "同页左栏另列十孔法兰后桥，图 LX315167。A 是 600 牛米，B 按颜色为金色 280、灰色或蓝灰色 265 牛米。两个图例不能混用。"
+    },
+    {
+      "url": "https://www.deere.com.cn/zh/拖拉机/6r系列拖拉机/6r-2304/",
+      "finding": "厂家中国产品页确认本机配齿条式后桥，并区分单、双胎。产品参数未指明双锥套筒，也未将中国型号与某个海外型号等同。"
+    }
+  ],
+  "verified_procedure_for_illustrated_assembly": [
+    "220C-1 图 LX299218 和 LX514950 的 A 是轮辋至轮毂法兰的车轮螺栓，交叉紧固。B 是轮毂至后桥的螺栓，从 1 号起沿顺时针紧固。该配置两组终扭矩都是 600 牛米。",
+    "80C-2/3 的轮距安装程序要求停在坚实水平地面、结合驻车锁、取钥匙、垫住前轮，举升后以支架支承。图 LX299212 中单独用箭头标出的小螺钉不可当顶丝松紧。",
+    "80C-3/4 先按原文就位 2、3 号，再依 2-1-3-4 插入，以角尺从相差 90° 的两个方向检查轮毂与轴垂直，再依 5 至 10 插入并复核垂直。装配步骤 13、14 对图中十颗轮毂螺栓按所标 1 至 10 的号码次序先 300、再 600 牛米。步骤 15 另从 1 号起按实际圆周顺时针以 600 牛米紧固四遍。两个次序在图中不同。300 牛米初拧不外推到外圈 A。",
+    "调整后行驶至少 100 米查扭矩。工作 3 小时、10 小时及首周每天复紧，此后每 250 小时复紧。"
+  ],
+  "scope_decision": "型号表直接证实轴径和轴型，80C 调轮距工序、图示和扭矩也相符。现证据没有明确把 6R-2304 或具体配置号列入 220C-1 标出的机型和双锥套筒组合。保留页证供确认实车原配夹紧套筒或原厂配置号后复用，本批不将该段作为 6R-2304 型号级答案。无需把 230 马力解释为海外型号。",
+  "compared_entries": [
+    {
+      "entry_id": "KB2000-20261015-JD6M-110",
+      "finding": "6M 分册图为单锥形夹紧衬套，外圈 A 600、内圈 B 550 牛米。"
+    },
+    {
+      "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-268",
+      "finding": "8R 图按标配或重负荷轮毂另给装配次序及扭矩。"
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL235255-H1-MT-005",
+      "finding": "十颗钢制后轮至轮毂螺栓，范围是外圈车轮连接。"
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "finding": "换轮或调距后的通用检查时点为 4、8 及后续 100 工时；不是双锥套紧固工序。"
+    }
+  ],
+  "dedup_scope": {
+    "index": "development-knowledge-wave4-20261122",
+    "entries_checked": 11581,
+    "linked_documents_checked": 237,
+    "entries_sha256": "775d25e380223ad63c5e8d94541747788f12a7a309c5aba3a8c731a11e767931",
+    "term_hits": {
+      "OULXA64,6R,MW67,0005FDC": {
+        "index_matches": [],
+        "linked_documents": 0
+      },
+      "CO00263,00022DB": {
+        "index_matches": [],
+        "linked_documents": 0
+      },
+      "LX299218": {
+        "index_matches": [],
+        "linked_documents": 0
+      },
+      "LX514950": {
+        "index_matches": [],
+        "linked_documents": 0
+      },
+      "LX299216": {
+        "index_matches": [],
+        "linked_documents": 0
+      },
+      "LX299217": {
+        "index_matches": [],
+        "linked_documents": 0
+      },
+      "双锥形": {
+        "index_matches": [],
+        "linked_documents": 0
+      },
+      "单锥形夹紧衬套": {
+        "index_matches": [
+          "KB2000-20261015-JD6M-110"
+        ],
+        "linked_documents": 0
+      }
+    }
+  },
+  "scope_counterexamples": [
+    {
+      "configuration": "相同轴径、单锥形夹紧衬套",
+      "expected": "6M OMAL249104 的图给出的内圈 B 终扭矩为 550 牛米。直径相同不足以定为双锥套。"
+    },
+    {
+      "configuration": "同页十孔法兰轴与华夫轮辋",
+      "expected": "应查 LX315167 及紧固件颜色，不得把双锥套 B 600 牛米套给法兰轴 B。"
+    },
+    {
+      "configuration": "同名 2304 或仅知道马力、看不到夹紧套筒",
+      "expected": "先识别车系、随车手册及后桥轮毂总成，不能用数值相近代替型号与安装证据。"
+    }
+  ]
+}

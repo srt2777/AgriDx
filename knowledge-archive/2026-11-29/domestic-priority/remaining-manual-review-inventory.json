@@ -1,0 +1,4943 @@
+{
+  "overlap": 1,
+  "remaining_candidates": 2353,
+  "sources": 247,
+  "verified入库": 0,
+  "by_state": {
+    "local_original_hash_matches": 2011,
+    "original_missing_locally": 38,
+    "non_pdf_original_needs_check": 304
+  },
+  "items": [
+    {
+      "source_id": "SRC-YANMAR-EF494T-TM201106",
+      "brand": "洋马",
+      "models": [
+        "EF494T"
+      ],
+      "title": "Technical Manual Diesel Tractor EF-494T",
+      "source_type": "拖拉机维修手册",
+      "scope_boundary": "限 2011-06 技术手册的 EF494T。改型、市场、选装件和序列号需对照实车，已目视核对引用选页。制动、电气与液压检修适用相应维修人员边界。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 78,
+      "with_declared_pdf_evidence": 78,
+      "local_original": "yanmar-expansion/EF494T.pdf",
+      "pdf_pages": 239,
+      "url": "https://www.yanmar.com/media/en_th/com/maintenance/catalog/100242.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TJW1233-1842-912-001-00-KO-202004",
+      "brand": "ISEKI",
+      "models": [
+        "TJW1233"
+      ],
+      "title": "ISEKI TJW1233 韩国版拖拉机使用说明书",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限韩国版 ISEKI TJW1233，按第5页铭牌配置执行。发动机 SPN/FMI 与原机仪表三字段报码各自保留原体系。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 66,
+      "with_declared_pdf_evidence": 66,
+      "local_original": "iseki/candidate-originals/TYM-ISEKI-TJW1233-ko.pdf",
+      "pdf_pages": 310,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/4e666d26-edfd-48cb-b420-e23f1db98e07.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TJV755-TJV985-19719400010-KO-20251030",
+      "brand": "ISEKI",
+      "models": [
+        "TJV755",
+        "TJV985"
+      ],
+      "title": "ISEKI TJV755 / TJV985 韩国版使用说明书（韩文，TYM 发布）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 TYM 韩国版手册明列的 ISEKI TJV755、TJV985。与日版同名型号的配置等价关系需另核。三字段报码按仪表三栏抄录并和 SPN/FMI 分开。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 63,
+      "with_declared_pdf_evidence": 63,
+      "local_original": "iseki/candidate-originals/TYM-ISEKI-TJV755-TJV985-ko.pdf",
+      "pdf_pages": 413,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/1659e7dd-3c8d-49da-ac2b-baf30b951ebb.pdf"
+    },
+    {
+      "source_id": "SRC-KIOTI-CS2530CH-CS2530CH-EU-GMW0117",
+      "brand": "KIOTI",
+      "models": [
+        "CS2530CH",
+        "CS2530CH-EU"
+      ],
+      "title": "KIOTI CS2530 Series Sub-Compact Tractor Workshop Manual",
+      "source_type": "拖拉机整机维修手册",
+      "scope_boundary": "仅限页眉列出的 CS2530CH、CS2530CH-EU 及本册对应的 US/EU 配置。CS2530 系列其他完整后缀、变体及未标明的排放规格不推定等同。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 53,
+      "with_declared_pdf_evidence": 53,
+      "local_original": "kioti-expansion/CS2530.pdf",
+      "pdf_pages": 599,
+      "url": "https://kioti-api.files.svdcdn.com/production/manual/KIOTI-CS2530-OM-250409.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TJ75-0708-01-100-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TJ75"
+      ],
+      "title": "ISEKI TJ75 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版封面明列 TJ75。电液换挡、悬挂及驾驶室条目只用于图示相符配置；排放阶段原件未明。屏幕英文提示用于故障定位。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 49,
+      "with_declared_pdf_evidence": 49,
+      "local_original": "iseki/candidate-originals/OM-TJ75-0708-01-100.pdf",
+      "pdf_pages": 117,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TJ75/OM-TJ75-0708-01-100.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-RTS18-RTS20-RTS22-RTS23-RTS25-1825-912-001-3-JA",
+      "brand": "ISEKI",
+      "models": [
+        "RTS18",
+        "RTS20",
+        "RTS22",
+        "RTS23",
+        "RTS25",
+        "RTS20C",
+        "RTS22C",
+        "RTS23C",
+        "RTS25C",
+        "RTS23SCY",
+        "RTS23QCY",
+        "RTS23GQCY",
+        "RTS25SCY",
+        "RTS25QCY",
+        "RTS25GQCY",
+        "RTS25CSCY",
+        "RTS25CQCY",
+        "RTS25CGQCY"
+      ],
+      "title": "ISEKI RTS18 / RTS20 / RTS22 / RTS23 / RTS25 拖拉机使用说明书（日文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本原厂日文版所列 RTS18、RTS20、RTS22、RTS23、RTS25 及分型。C 为半履带，G 为 HST，CY 为安全驾驶室，按具体条目所列设备确认。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 46,
+      "with_declared_pdf_evidence": 46,
+      "local_original": "iseki/candidate-originals/ISEKI-RTS18-20-22-23-25-ja.pdf",
+      "pdf_pages": 221,
+      "url": "https://tonoko.or.jp/pdf/tractor-manual-iseki-rts23gqcy-a14d.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TG5395-TG5475-1747-912-101-1-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TG5395",
+        "TG5475"
+      ],
+      "title": "ISEKI TG5395 / TG5475 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用于本册所列 TG5395、TG5475 及相符的实机配置。未建立与其他型号、中国销售版本或国内排放阶段的对应关系。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 46,
+      "with_declared_pdf_evidence": 46,
+      "local_original": "iseki/TG5395-TG5475-EN.pdf",
+      "pdf_pages": 137,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TG5395-TG5475/OM-TG5395-5475-1747-912-101-1-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TLE3400H3-1834-912-102-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TLE3400H3"
+      ],
+      "title": "ISEKI TLE3400H3 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用于 TLE3400H3。匹配原装 E3CD-WTB11、三范围静液压传动及相符配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 44,
+      "with_declared_pdf_evidence": 44,
+      "local_original": "iseki/candidate-originals/Operators-Manual-ISEKI-TLE3400-H3-1834-912-102-0-EN-Latest.pdf",
+      "pdf_pages": 98,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TLE3400/Operators-Manual-ISEKI-TLE3400-H3-1834-912-102-0-EN-Latest.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TG6407-TG6507-TG6557-TG6687-1815-912-105-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TG6407",
+        "TG6507",
+        "TG6557",
+        "TG6687"
+      ],
+      "title": "ISEKI TG6407 / TG6507 / TG6557 / TG6687 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本英文出口版所列 TG6407、TG6507、TG6557、TG6687。选取通用排查和四列配置均标适用的报码。不同页与地区版本出现 TG6657 写法，本批未建立两型号等价关系。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 41,
+      "with_declared_pdf_evidence": 41,
+      "local_original": "iseki/TG6407-TG6507-TG6557-TG6687-EN.pdf",
+      "pdf_pages": 172,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TG6407-6507-6687/archive/OM-TG6407_6507_6557_6687-1815-912-105-0-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-NTA-1792-912-001-3-JA",
+      "brand": "ISEKI",
+      "models": [
+        "NTA25",
+        "NTA28",
+        "NTA31",
+        "NTA35",
+        "NTA28FF",
+        "NTA31FF",
+        "NTA35FF",
+        "NTA28C",
+        "NTA35C",
+        "NTA28N",
+        "NTA31N",
+        "NTA35N",
+        "NTA31FFN",
+        "NTA35FFN",
+        "NTA40",
+        "NTA45",
+        "NTA40FF",
+        "NTA45FF",
+        "NTA50FF",
+        "NTA55FF",
+        "NTA40FFC",
+        "NTA45FFC",
+        "NTA50FFC",
+        "NTA55FFC",
+        "NTA40FFN",
+        "NTA40FFN2",
+        "NTA25SGQ",
+        "NTA28SGQ",
+        "NTA31SGQ",
+        "NTA35SGQ",
+        "NTA28FFSGQ",
+        "NTA31FFSGQ",
+        "NTA35FFSGQ",
+        "NTA40SGQ",
+        "NTA45SGQ",
+        "NTA40FFSGQ",
+        "NTA45FFSGQ",
+        "NTA50FFSGQ",
+        "NTA55FFSGQ",
+        "NTA40FFCSGQ",
+        "NTA45FFCSGQ",
+        "NTA50FFCSGQ",
+        "NTA55FFCSGQ"
+      ],
+      "title": "ISEKI GEAS NTA 拖拉机使用说明书（日文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限日本原厂 1792-912-001-3 各型号与相符 SG 或 SGQ 配置。FF 是高速、N 是低床、C 是半履带，按铭牌和原条目匹配。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 40,
+      "with_declared_pdf_evidence": 40,
+      "local_original": "iseki/candidate-originals/ISEKI-NTA50FF-SGQCY-ja.pdf",
+      "pdf_pages": 255,
+      "url": "https://tonoko.or.jp/pdf/tractor-manual-iseki-nta50ff-sgqcy.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TXGS24-1845-912-101-0A-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TXGS24"
+      ],
+      "title": "ISEKI TXGS24 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册 TXGS24。发动机规格核对原配 E3112-XB11；轮栓与油品按本册车型及实机配置。未将另一下载文件视为该印刷版本。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 38,
+      "with_declared_pdf_evidence": 38,
+      "local_original": "iseki/candidate-originals/OM-TXGS24-1845-912-101-0A-EN-r1.pdf",
+      "pdf_pages": 95,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TXGS24/OM-TXGS24-1845-912-101-0A-EN-r1.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TX2160-HST-TX3OM84071500-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TX2160F (HST)",
+        "TX2160 (HST)"
+      ],
+      "title": "ISEKI TX2160 静液压传动型使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 HST 说明书的 TX2160F (HST) 四驱、TX2160 (HST) 两驱。确认传动类型后使用；另有同名机械传动册。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 37,
+      "with_declared_pdf_evidence": 37,
+      "local_original": "iseki/candidate-originals/OM-TX2160-HST-.pdf",
+      "pdf_pages": 72,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TX/OM-TX2160-HST-.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TF317F-TF321F-TF325F-9311-01-200-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TF317F",
+        "TF321F",
+        "TF325F"
+      ],
+      "title": "ISEKI TF317F / TF321F / TF325F 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 TF317F、TF321F、TF325F。原册同时列机械变速与静液压变速，助力转向和静液压专用程序须核实实机配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 36,
+      "with_declared_pdf_evidence": 36,
+      "local_original": "iseki/candidate-originals/OM-TF317F-321F-325F-9311-01-200.pdf",
+      "pdf_pages": 84,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TF317-321-325-330/OM-TF317F-321F-325F-9311-01-200.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TK527F-TK532F-TK538F-TK546F-0110-01-300-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TK527F",
+        "TK532F",
+        "TK538F",
+        "TK546F",
+        "TK538FH"
+      ],
+      "title": "ISEKI TK527F / TK532F / TK538F / TK546F 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册封面所列 TK527F、TK532F、TK538F、TK546F 及正文明确的 TK538FH。按明列机械传动、动力换向或静液压配置核对适用范围。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 36,
+      "with_declared_pdf_evidence": 36,
+      "local_original": "iseki/candidate-originals/OM-TK-0110-01-300.pdf",
+      "pdf_pages": 122,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TK527F-532F-538F-546F/OM-TK-0110-01-300.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TM3215-TM3245-TM3265-1774-912-101-1-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TM3215",
+        "TM3245",
+        "TM3265",
+        "TM3215F",
+        "TM3245F",
+        "TM3265F",
+        "TM3215FH",
+        "TM3245FH",
+        "TM3265FH"
+      ],
+      "title": "ISEKI TM3215 / TM3245 / TM3265 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "本册封面及规格表所列车型；F 为机械型，FH 为静液压型。通用排查以本册为准，机械离合及发动机规格须核对完整后缀与发动机铭牌。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 35,
+      "with_declared_pdf_evidence": 35,
+      "local_original": "iseki/candidate-originals/Operators-Manual-ISEKI-TM3215-3245-3265-1774-912-101-1-EN.pdf",
+      "pdf_pages": 113,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TM3215-3265/Operators-Manual-ISEKI-TM3215-3245-3265-1774-912-101-1-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TS3110-TS3510-TS4510-TS453531OP81120500-G-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TS3110",
+        "TS3510",
+        "TS4510"
+      ],
+      "title": "ISEKI TS3110 / TS3510 / TS4510 拖拉机使用说明书（英文版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本原厂英文版列明的 TS3110、TS3510、TS4510 及原装配置。两驱四驱、单离合双离合及各后缀以规格表和机器铭牌为准。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 34,
+      "with_declared_pdf_evidence": 34,
+      "local_original": "iseki/candidate-originals/OM-TS3110-3510-4510.pdf",
+      "pdf_pages": 28,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TS/OM-TS3110-3510-4510.pdf"
+    },
+    {
+      "source_id": "SRC-KB-M7-3J03691449",
+      "brand": "久保田",
+      "models": [
+        "M7132",
+        "M7152",
+        "M7172"
+      ],
+      "title": "Kubota M7132/M7152/M7172 Australian Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 3J036-9144-9 澳洲英语版 M7132、M7152 与 M7172，以及所查报码对应控制器确实安装的实车。欧洲英语版手册编号不同，有变更的附加配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 32,
+      "with_declared_pdf_evidence": 32,
+      "local_original": "kubota-expansion/au-originals/61a18a97caa3aee6276b8988050d8d9c4c37a77484a79eea1fcd1e02081f78a5.pdf",
+      "pdf_pages": 334,
+      "url": "https://media.kubota.io/uploads/3J036-9144-9-OPS-M7002-Tier4.pdf"
+    },
+    {
+      "source_id": "SRC-NH-WORKMASTER25S-92157405",
+      "brand": "纽荷兰",
+      "models": [
+        "WORKMASTER25S"
+      ],
+      "title": "OPERATOR’S MANUAL — Workmaster 25S Compact Tractor",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用纽荷兰 Workmaster 25S，制造商 92157405 英语首版（2023 年 12 月），PIN LSM0W25STP0021943 起。核对铭牌、设备配置及本车手册。故障表列出候选原因和排查对象。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 31,
+      "with_declared_pdf_evidence": 31,
+      "local_original": "new-holland/workmaster-25s.pdf",
+      "pdf_pages": 212,
+      "url": "https://cnhi-p-001-delivery.sitecorecontenthub.cloud/api/public/content/9845574bad53453ab23f2e422263b6ae?v=9ca00b91"
+    },
+    {
+      "source_id": "SRC-ISEKI-TA537F-TA545F-8811-01-500-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TA537F",
+        "TA545F"
+      ],
+      "title": "ISEKI TA537F / TA545F 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册标注的 TA537F、TA545F。四驱车型按对应配置，传动说明区分主离合和 PTO 离合。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 30,
+      "with_declared_pdf_evidence": 30,
+      "local_original": "iseki/candidate-originals/OM-TA537F-545F.pdf",
+      "pdf_pages": 58,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TA-530-537-538-545/OM-TA537F-545F.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TE4270-TE42OM85101500-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TE4270"
+      ],
+      "title": "ISEKI TE4270 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册 TE4270。前束和安全开关按驱动或离合配置查。表格行无法一致核对间隔的项目留待复核。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 30,
+      "with_declared_pdf_evidence": 30,
+      "local_original": "iseki/candidate-originals/OM-TE4270-TE420M85101500.pdf",
+      "pdf_pages": 34,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TE3210-TE4270-TE4320-TE4370/OM-TE4270-TE420M85101500.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TS1910-TS2220-TS1922OP82020300-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TS1910",
+        "TS2220"
+      ],
+      "title": "ISEKI TS1910 / TS2220 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 TS1910 与 TS2220 的原厂英文 82020300 版。文中若体系图列其他 TS 机，忽略其他车型专栏。两驱、四驱及动力转向须以铭牌确认。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 30,
+      "with_declared_pdf_evidence": 30,
+      "local_original": "iseki/candidate-originals/OM-TS1910-2220.pdf",
+      "pdf_pages": 41,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TS/OM-TS1910-2220.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TD4411-TD4451-B-1300-00-86027-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TD4411",
+        "TD4451"
+      ],
+      "title": "ISEKI TD4411 / TD4451 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 TD4411、TD4451。加注量按型号区分，前桥规格区分二驱和四驱。独立泵油只用于 TD4411 对应泵。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 29,
+      "with_declared_pdf_evidence": 29,
+      "local_original": "iseki/candidate-originals/OM-TD4411-4451-86027.pdf",
+      "pdf_pages": 38,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TD4411-4451/OM-TD4411-4451-86027.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TJA8080-TJA8090-TJA8100-1807-912-101-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TJA8080",
+        "TJA8090",
+        "TJA8100"
+      ],
+      "title": "ISEKI TJA8080 / TJA8090 / TJA8100 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "本手册所列 TJA8080、TJA8090、TJA8100。车辆 ECU 和发动机 ECU 故障表分开；报码应核对仪表控制器来源。当前仅收录明确的发动机 ECU 表行。故障码用于定位排查证据。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 29,
+      "with_declared_pdf_evidence": 29,
+      "local_original": "iseki/TJA8080-TJA8090-TJA8100-EN.pdf",
+      "pdf_pages": 140,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TJA8xxxx/OM-TJA8080-8090-8100-1807-912-101-0-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TLE4490-1833-912-101-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TLE4490",
+        "TLE4490F"
+      ],
+      "title": "ISEKI TLE4490 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "本手册覆盖英文出口版 TLE4490 及其手册明列的 TLE4490F 规格，具体检修须核对铭牌后缀。原手册第90页发动机型号 E4CG-WB34，不扩到相似型号。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 29,
+      "with_declared_pdf_evidence": 29,
+      "local_original": "iseki/TLE4490-EN.pdf",
+      "pdf_pages": 104,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TLE-4490/Operators-Manual-ISEKI-TLE4490-1833-912-101-0-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TH4295-TH4335-TH4365-F3-FH3-1772-912-102-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TH4295F3",
+        "TH4295FH3",
+        "TH4335F3",
+        "TH4335FH3",
+        "TH4365F3",
+        "TH4365FH3"
+      ],
+      "title": "ISEKI TH4295F3/FH3、TH4335F3/FH3、TH4365F3/FH3 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "适用于英文版明列 F3 机械型或 FH3 静液压型及匹配的实机配置。故障条目按具体传动范围索引；基型数字名无后缀时需另核。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 28,
+      "with_declared_pdf_evidence": 28,
+      "local_original": "iseki/TH4295F3-TH4335F3-TH4365F3-EN.pdf",
+      "pdf_pages": 119,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TH4295-4335-4365/Operators-Manual-ISEKI-TH4295F3-FH3-1772-912-102-0-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TLE3410-1834-912-103-1A-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TLE3410"
+      ],
+      "title": "ISEKI TLE3410 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册 TLE3410，发动机维修参数核对 E3FH-TDEB04。本册列静液压和机械变速配置，专属变速规格暂缓。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 28,
+      "with_declared_pdf_evidence": 28,
+      "local_original": "iseki/candidate-originals/OM-TLE3410-1834-912-103-1A-EN.pdf",
+      "pdf_pages": 114,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TLE3410/OM-TLE3410-1834-912-103-1A-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TC213F-0002-01-500-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TC213F"
+      ],
+      "title": "ISEKI TC213F 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 TC213F。按铭牌区分 E4 与 GE4 子配置。适用的安全互锁、发动机与机械传动规格按配置核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 27,
+      "with_declared_pdf_evidence": 27,
+      "local_original": "iseki/candidate-originals/OM-TC213F.pdf",
+      "pdf_pages": 84,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TC213/OM-TC213F.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TE3210-TE32OM821071000-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TE3210"
+      ],
+      "title": "ISEKI TE3210 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 TE3210，按二驱与四驱区分前桥保养。本文给出旧版原书规格与检查方向。材料选型以实机相符要求为准。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 27,
+      "with_declared_pdf_evidence": 27,
+      "local_original": "iseki/candidate-originals/OM-TE3210.pdf",
+      "pdf_pages": 35,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TE3210-TE4270-TE4320-TE4370/OM-TE3210.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TM3185F3-1776-912-102-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TM3185F3"
+      ],
+      "title": "ISEKI TM3185F3 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "只覆盖英文出口版明确列出的四驱 TM3185F3。维护与故障排查须核对实机规格及 E673L-D 发动机。TM3185 系列名称、TM3185H3 或其他后缀不视为等价。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 27,
+      "with_declared_pdf_evidence": 27,
+      "local_original": "iseki/TM3185-EN.pdf",
+      "pdf_pages": 97,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TM3185/Operators-Manual-ISEKI-TM3185-1776-912-102-0-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TXG23-0805-01-250-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TXG23"
+      ],
+      "title": "ISEKI TXG23 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 TXG23。维修与规格按相符底盘和发动机编号核对。E4 等市场代号与中国排放阶段分别核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 27,
+      "with_declared_pdf_evidence": 27,
+      "local_original": "iseki/candidate-originals/OM-TXG23-0805-01-250.pdf",
+      "pdf_pages": 84,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TXG23/OM-TXG23-0805-01-250.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-K110E-ECU-KR",
+      "brand": "TYM",
+      "models": [
+        "K110E"
+      ],
+      "title": "TYM K110E 사용설명서（TYM K110E 拖拉机操作说明书）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅本册韩国版 K110E 的 D34P 发动机与相应 ECU 故障表。原表并列仪表错误码、DTC 与显示等级，按实车铭牌和控制器核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 27,
+      "with_declared_pdf_evidence": 27,
+      "local_original": "deere-expansion/tym-working/K110E.pdf",
+      "pdf_pages": 158,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/5a854657-f60a-4266-8fcb-f9d6f3369cdb.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TA525F-TA530F-E4-9010-02-500-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TA525F",
+        "TA530F"
+      ],
+      "title": "ISEKI TA525F / TA530F 拖拉机使用说明书（英文扫描版）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "适用于原件列明 TA525F、TA530F 的对应四驱配置。封底市场标识 E4 不外推到国内排放阶段。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 26,
+      "with_declared_pdf_evidence": 26,
+      "local_original": "iseki/candidate-originals/OM-TA530F.pdf",
+      "pdf_pages": 56,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TA-530-537-538-545/OM-TA530F.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TXG237F3-1739-912-102-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TXG237F3"
+      ],
+      "title": "ISEKI TXG237F3 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅限本册所列完整车型 TXG237F3。区分座椅、HST 踏板等起动条件，发动机数据限配套 E3112-B59。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 26,
+      "with_declared_pdf_evidence": 26,
+      "local_original": "iseki/candidate-originals/Operators-Manual-ISEKI-TXG237F3-1739-912-102-0-EN.pdf",
+      "pdf_pages": 96,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TXG237/Operators-Manual-ISEKI-TXG237F3-1739-912-102-0-EN.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T25NH-11819120020",
+      "brand": "TYM",
+      "models": [
+        "T25NH"
+      ],
+      "title": "T25 (NH) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限手册编号 1181-912-002-0 的北美 T25 NH。铭牌、市场和配置需对照实车。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 25,
+      "with_declared_pdf_evidence": 25,
+      "local_original": "yanmar-expansion/TYM-T25-current.pdf",
+      "pdf_pages": 147,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/qn2bekx1/t25nh-1181_912_002_0-_operator_manual_na_221213.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TG6370-TG6400-TG6490-TG6620-TG6670-1815-912-103-1E-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TG6370",
+        "TG6400",
+        "TG6490",
+        "TG6620",
+        "TG6670"
+      ],
+      "title": "ISEKI TG6370 / TG6400 / TG6490 / TG6620 / TG6670 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册明列 TG6370、TG6400、TG6490、TG6620、TG6670；按本册区分标准型、HST 和双离合，发动机规格仅用于对应原机型。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 24,
+      "with_declared_pdf_evidence": 24,
+      "local_original": "iseki/candidate-originals/OM-TG6370-6400-6490-6620-6670-1815-912-103-1E-EN.pdf",
+      "pdf_pages": 162,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TG6370-6490-6670/OM-TG6370-6400-6490-6620-6670-1815-912-103-1E-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TM3217-TM3247-TM3267-1774-912-102-1A-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TM3217",
+        "TM3247",
+        "TM3267"
+      ],
+      "title": "ISEKI TM3217 / TM3247 / TM3267 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本英文出口版封面明列 TM3217、TM3247、TM3267。选取故障表中通用项，离合器和机型专用规格另待精确后缀审查。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 23,
+      "with_declared_pdf_evidence": 23,
+      "local_original": "iseki/TM3217-3247-3267-EN.pdf",
+      "pdf_pages": 114,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TM3217-3267/OM-TM3217-3247-3267-1774-912-102-1A-EN.pdf"
+    },
+    {
+      "source_id": "SRC-KB-B2301-B2601-9Y11111560",
+      "brand": "久保田",
+      "models": [
+        "B2301",
+        "B2601"
+      ],
+      "title": "Kubota B2301 / B2601 Workshop Manual",
+      "source_type": "拖拉机整机维修手册",
+      "scope_boundary": "仅适用本册所列 B2301、B2601 及相符配置。故障表用于缩小维修检查范围。内部拆检、系统测压及安全联锁按原厂规程由合格人员执行。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 23,
+      "with_declared_pdf_evidence": 23,
+      "local_original": "kubota-expansion/B2301-B2601-full-drive.pdf",
+      "pdf_pages": 341,
+      "url": "https://s7609befdab33e790.jimcontent.com/download/version/1631824812/module/7046731113/name/B2301%2BB2601%2BWorkshop%2BService%2BManual.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TG5330-TG5390-TG5470-1748-912-101-1-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TG5330",
+        "TG5390",
+        "TG5470"
+      ],
+      "title": "ISEKI TG5330 / TG5390 / TG5470 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册明列 TG5330、TG5390、TG5470 的通用故障排查。离合器、换挡机构与仪表的专用版本需要另核配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 22,
+      "with_declared_pdf_evidence": 22,
+      "local_original": "iseki/candidate-originals/OM-TG5330-5390-5470-1748-912-101-1-EN.pdf",
+      "pdf_pages": 151,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TG3/OM-TG5330-5390-5470-1748-912-101-1-EN.pdf"
+    },
+    {
+      "source_id": "SRC-ISEKI-TG6375-TG6405-TG6495-TG6625-TG6675-1815-912-104-0-EN",
+      "brand": "ISEKI",
+      "models": [
+        "TG6375",
+        "TG6405",
+        "TG6495",
+        "TG6625",
+        "TG6675"
+      ],
+      "title": "ISEKI TG6375 / TG6405 / TG6495 / TG6625 / TG6675 拖拉机使用说明书（英文）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册所列 TG6375、TG6405、TG6495、TG6625、TG6675。当前限正文通用故障排查，按列区分的传动故障与报警暂缓。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 22,
+      "with_declared_pdf_evidence": 22,
+      "local_original": "iseki/candidate-originals/Operators-Manual-ISEKI-TG6xx5-1815-912-104-0-EN-.pdf",
+      "pdf_pages": 166,
+      "url": "https://www.turfparts.ie/wp-content/uploads/simple-file-list/ISEKI/Iseki-Owners-Manuals/TG6375-6495-6405-6675/Operators-Manual-ISEKI-TG6xx5-1815-912-104-0-EN-.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-20225-OM2011",
+      "brand": "Belarus",
+      "models": [
+        "2022.5"
+      ],
+      "title": "Belarus 2022.5 Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限明斯克拖拉机厂 BELARUS 2022.5 的 2011 年版原图和配置。后悬挂、液压阀组和前 PTO 按实际装车确认。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 21,
+      "with_declared_pdf_evidence": 21,
+      "local_original": "yanmar-expansion/mtz-originals/2022.5-Tier4.pdf",
+      "pdf_pages": 331,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/MTZ_2022.5_Tier_4_User_Manual_eng.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-1221-SERIES-OM2009",
+      "brand": "Belarus",
+      "models": [
+        "1221.2",
+        "1221B.2",
+        "1221.3"
+      ],
+      "title": "Belarus 1221.2 / 1221В.2 / 1221.3 Operators Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 1221.2、1221В.2、1221.3 原册所列配置。型号中的西里尔字母 В 按拉丁视觉同形 B 输入。倒驾离合器及制动条款仅用于 1221B.2 并有对应机构。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 19,
+      "with_declared_pdf_evidence": 19,
+      "local_original": "yanmar-expansion/mtz-originals/1221.2-1221.3.pdf",
+      "pdf_pages": 295,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/1221.2_1221.3_En_Year_2009.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-3222-3522-OM2010",
+      "brand": "Belarus",
+      "models": [
+        "3222",
+        "3522"
+      ],
+      "title": "BELARUS 3222/3522 Руководство по эксплуатации",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "原件封面列 3222/3522，物理第10页指向随车 Deutz TCD 2013 L06-4V 手册。仅采用两种 3522 版本共同流程，或明确适用且仅索引至 3222 的专有条目。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 19,
+      "with_declared_pdf_evidence": 19,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/3222-3522-1.pdf",
+      "pdf_pages": 377,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%203222%2C%203522.zip"
+    },
+    {
+      "source_id": "SRC-ZETOR-HORTUS-CL65-HS65-201902",
+      "brand": "Zetor",
+      "models": [
+        "HORTUS CL65",
+        "HORTUS HS65"
+      ],
+      "title": "Zetor Hortus HS CL Operator’s Manual 2/2019",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限原厂 2/2019 英语版 HORTUS CL65 与 HORTUS HS65，规格表发动机为 Deutz TCD2.9L4，厂家目录为 Stage IIIB。两款离合器形式不同，选用各自配置章节。故障表为检查线索。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 19,
+      "with_declared_pdf_evidence": 19,
+      "local_original": "zetor-expansion/originals/6e8d1c8cff2c9111d829ae487b8dd43e2e177fc99265f651a6499db2e057e07b.pdf",
+      "pdf_pages": 142,
+      "url": "https://www.cals.cz/zetorservice/files/1/NEW/PDF/Hortus_CL_HS/Hortus_GB.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T654-15709400100",
+      "brand": "TYM",
+      "models": [
+        "T654SC",
+        "T654SM"
+      ],
+      "title": "T654SC, SM Operator’s Manual for Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 1570-940-010-0 所列 T654SC/T654SM，市场及强制润滑等配置需对照实车。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 17,
+      "with_declared_pdf_evidence": 17,
+      "local_original": "yanmar-expansion/TYM-T654.pdf",
+      "pdf_pages": 189,
+      "url": "https://tym-new.euwest01.umbraco.io/media/lp2fjjut/t654_operator_manual_en_june_2020.pdf"
+    },
+    {
+      "source_id": "SRC-KB-M5091-3B69399711",
+      "brand": "久保田",
+      "models": [
+        "M5091",
+        "M5111"
+      ],
+      "title": "KUBOTA TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 澳大利亚英语版手册覆盖型号 M5091 / M5111，以实机铭牌、市场、配置和手册编号核准。序列号范围及中国排放阶段待核实。已核对列明的选页。 仅凭 M5091/M5111 型号不能区分本册澳大利亚英语版与既有 M5-091/M5-111 其他版次。引用本代码时须确认实机所用手册编号 3B693-9971-1。版次不明时先查铭牌和随车手册。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 16,
+      "with_declared_pdf_evidence": 16,
+      "local_original": "kubota-expansion/M5091-M5111.pdf",
+      "pdf_pages": 155,
+      "url": "https://media.kubota.io/uploads/M5091-M511101-Tractor-Operator-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-MAHINDRA-5145-5155-4WD-0000003014IM",
+      "brand": "Mahindra",
+      "models": [
+        "5145",
+        "5155"
+      ],
+      "title": "Operator’s Manual 5145/5155 - 4WD, Tier-4 Final",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用于 0000003014IM 2020 年 12 月英语版所列 Mahindra 5145、5155 四轮驱动 Tier-4 Final。按本机铭牌和设备配置核对。不要把本手册的 Tier 4 Final 替换为中国国四。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 16,
+      "with_declared_pdf_evidence": 16,
+      "local_original": "mahindra-expansion/5100-1.pdf",
+      "pdf_pages": 145,
+      "url": "https://www.mahindrausa.com/wp-content/uploads/2024/03/5100-Series-Operator-Manual-1.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-35225-OM2011",
+      "brand": "Belarus",
+      "models": [
+        "3522.5"
+      ],
+      "title": "Belarus 3522.5 Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 BELARUS 3522.5 2011 年版的复合电控系统 CECS、EHS 阀段及对应悬挂机组。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 15,
+      "with_declared_pdf_evidence": 15,
+      "local_original": "yanmar-expansion/mtz-originals/3522.5-Operator.pdf",
+      "pdf_pages": 337,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/Manual_3522.5_eng.pdf"
+    },
+    {
+      "source_id": "SRC-BRANSON-3620-4820-5520-B20W-202009",
+      "brand": "Branson",
+      "models": [
+        "3620",
+        "4820",
+        "5520"
+      ],
+      "title": "Branson 3620/4820/5520 Tractor Service Manual B20W-202009",
+      "source_type": "拖拉机维修手册",
+      "scope_boundary": "限 B20W-202009 维修手册直接列出的 Branson 3620、4820、5520。该分发本从前言起，物理第1及3页和章节页眉确认版本和整机，标准型图示须与现场配置匹配。由具备相应能力的维修人员使用。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 15,
+      "with_declared_pdf_evidence": 15,
+      "local_original": "branson-expansion/3620-4820-5520.pdf",
+      "pdf_pages": 510,
+      "url": "https://drive.google.com/file/d/1s6KiZko3ugoy9MQos0Bu0QQSy12Xwrnj/view?usp=sharing"
+    },
+    {
+      "source_id": "SRC-KB-L2501-9Y11111210",
+      "brand": "久保田",
+      "models": [
+        "L2501"
+      ],
+      "title": "Kubota L2501 Workshop Manual",
+      "source_type": "拖拉机整机维修手册",
+      "scope_boundary": "仅适用本册所列 L2501 及相符配置。故障表用于缩小维修检查范围。内部拆检、系统测压及安全联锁按原厂规程由合格人员执行。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 14,
+      "with_declared_pdf_evidence": 14,
+      "local_original": "kubota-expansion/L2501-Workshop-full.pdf",
+      "pdf_pages": 444,
+      "url": "https://drive.google.com/file/d/1ABbm9t25SaQN9BWfeOADBuk32sqpSugj/view"
+    },
+    {
+      "source_id": "SRC-LANDINI-MISTRAL-AMERICA-3676163M1",
+      "brand": "Landini",
+      "models": [
+        "Mistral America 40",
+        "Mistral America 45",
+        "Mistral America 50"
+      ],
+      "title": "MISTRAL AMERICA 40 - 45 - 50 TRAINING MANUAL",
+      "source_type": "拖拉机维修培训资料（选取有完整上下文的故障表）",
+      "scope_boundary": "仅 Landini Mistral America 40／45／50 的 3676163M1 2004-07 版，按实车总成核对，由维修人员作业。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 14,
+      "with_declared_pdf_evidence": 14,
+      "local_original": "deere-expansion/landini-working/Mistral-America.pdf",
+      "pdf_pages": 374,
+      "url": "https://truckmanualshub.com/files/853cb32c59e9197cdc3d08f0ccd22614aa586266a9f39bf39322cb88c4704d7a.pdf"
+    },
+    {
+      "source_id": "SRC-LS-MT3E-STAGEV-5213130107",
+      "brand": "LS Tractor",
+      "models": [
+        "MT345E",
+        "MT345HE",
+        "MT350E",
+        "MT350HE",
+        "MT355E",
+        "MT355HE"
+      ],
+      "title": "LS Tractor Operator’s Manual MT345E/HE, MT350E/HE, MT355E/HE Stage V",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用 52131301/07 英文 Stage V 手册列出的 MT345E、MT345HE、MT350E、MT350HE、MT355E、MT355HE，对照实车铭牌和对应传动配置。封底 DATE 原印 20240000，具体出版日待核实。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 14,
+      "with_declared_pdf_evidence": 14,
+      "local_original": "ls-expansion/MT345_MT350_MT355.pdf",
+      "pdf_pages": 214,
+      "url": "https://lstractorusa.com/wp-content/themes/weicks-media-base-theme/owner-manuals/MT345E_MT345HE_MT350E_MT350HE_MT355E_MT355HE_Manual.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-1025-FAULT2008",
+      "brand": "Belarus",
+      "models": [
+        "1025",
+        "1025.2",
+        "1025.3"
+      ],
+      "title": "БЕЛАРУС 1025/1025.2/1025.3 Перечень возможных неисправностей и способы их устранения",
+      "source_type": "原厂故障排查手册",
+      "scope_boundary": "限封面及表 1 三种 1025 整机。电气章节图按 2008 年 1 月原厂设计，依相应起动电压、统一驾驶室电气图及元件配置选用。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 13,
+      "with_declared_pdf_evidence": 13,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/1025-troubleshooting-1.pdf",
+      "pdf_pages": 66,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%201025%2C%201025.2%2C%201025.3.%20%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B5%D0%B8%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%B8%20%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D1%8B%20%D0%B8%D1%85%20%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F.zip"
+    },
+    {
+      "source_id": "SRC-BRANSON-K68-K72-K78-7845-K72W-201504",
+      "brand": "Branson",
+      "models": [
+        "K68",
+        "K68R",
+        "K72",
+        "K72R",
+        "K78",
+        "K78R",
+        "7845",
+        "7845R"
+      ],
+      "title": "Branson K-series and 7845(R) Tractor Service Manual",
+      "source_type": "拖拉机维修手册",
+      "scope_boundary": "仅适用原件所列 K68/K68R、K72/K72R、K78/K78R、7845/7845R 和该版电气回路。发布本从前言起，适用机型按第31页规格及对应章节页眉确定。不同发动机、驾驶室、传动配置按实车铭牌和电路图核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 13,
+      "with_declared_pdf_evidence": 13,
+      "local_original": "branson-expansion/k-series-7845R.pdf",
+      "pdf_pages": 518,
+      "url": "https://drive.google.com/file/d/163rHlZ1GwNqA2Jt1oQGlHxYk4BbzClaf/view?usp=sharing"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-9100-9130-DTV-216",
+      "brand": "Farmtrac",
+      "models": [
+        "9100 DT V",
+        "9105 DT V",
+        "9120 DT V",
+        "9125 DT V",
+        "9130 DT V"
+      ],
+      "title": "Farmtrac 9100 DT V, 9105 DT V, 9120 DT V, 9125 DT V, 9130 DT V Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 216 所列 9100 DT V、9105 DT V、9120 DT V、9125 DT V、9130 DT V 及原册实际配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 13,
+      "with_declared_pdf_evidence": 13,
+      "local_original": "yanmar-expansion/farmtrac-originals/FT9100-9130-EN216.pdf",
+      "pdf_pages": 81,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/09/FT9100_9120_FT9130-DT-V-OPERATORS-MANUAL-i.I.pdf"
+    },
+    {
+      "source_id": "SRC-NH-WORKMASTER35-40-92157413",
+      "brand": "纽荷兰",
+      "models": [
+        "WORKMASTER35",
+        "WORKMASTER40"
+      ],
+      "title": "OPERATOR’S MANUAL — Workmaster 35 / Workmaster 40 Compact Tractor",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限纽荷兰 Workmaster 35 与 40，北美公开英语首版 92157413，2023 年 11 月。Workmaster 35 为 PIN LSM0W35RTP0014395 起，Workmaster 40 为 PIN LSM0W40RCP0014022 起。核对铭牌与对应硬件。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 13,
+      "with_declared_pdf_evidence": 13,
+      "local_original": "new-holland/workmaster-35-40.pdf",
+      "pdf_pages": 234,
+      "url": "https://cnhi-p-001-delivery.sitecorecontenthub.cloud/api/public/content/c784024cc2f9424282d70ca1c09412ff?v=c0942d76"
+    },
+    {
+      "source_id": "SRC-BELARUS-21223-21224-OM2016",
+      "brand": "Belarus",
+      "models": [
+        "2122.3",
+        "2122.4"
+      ],
+      "title": "BELARUS 2122.3 / 2122.4 Руководство по эксплуатации",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 2122.3 与 2122.4 两车型 2016 年版的 EHS1、流量限制单元和图示液压配置。按实际灯位置区分报码。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 11,
+      "with_declared_pdf_evidence": 11,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/2122.3-2122.4-2016-1.pdf",
+      "pdf_pages": 247,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%202122.3%2C%202122.4%20%282016%20%D0%B3.%29.zip"
+    },
+    {
+      "source_id": "SRC-TYM-T115-13459300010",
+      "brand": "TYM",
+      "models": [
+        "T115"
+      ],
+      "title": "T115 Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限编号 1345-930-001-0 的 T115 及随车配置核验。官方目录以 T115SP NA 发布，对照原 PDF 封底标题为 T115；以控制面板、铭牌和手册编号核实。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 11,
+      "with_declared_pdf_evidence": 11,
+      "local_original": "yanmar-expansion/TYM-T115SP.pdf",
+      "pdf_pages": 249,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/oo5le2fz/t115sp_na_operator_manual.pdf"
+    },
+    {
+      "source_id": "SRC-VALTRA-T5-VERSU-M1212A1V1101B",
+      "brand": "Valtra",
+      "models": [
+        "T145V 2A1",
+        "T155V 2A1",
+        "T175EV 2A1",
+        "T195V 2A1",
+        "T215V 2A1",
+        "T235V 2A1",
+        "T255V 2A1"
+      ],
+      "title": "OPERATOR'S MANUAL T SERIES Versu",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 Valtra T5 Versu 本册列出的完整 2A1 型号 T145V、T155V、T175EV、T195V、T215V、T235V、T255V。维修时核对铭牌完整型号及对应实车装配。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 11,
+      "with_declared_pdf_evidence": 11,
+      "local_original": "deere-expansion/valtra-working/validated-OM_M1212A1V1101B_VT_T5_EN.pdf",
+      "pdf_pages": 616,
+      "url": "https://apps.valtradev.com/resources/my-valtra-machine/1/OM_M1212A1V1101B_VT_T5_EN.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-15234-PPT2015",
+      "brand": "Belarus",
+      "models": [
+        "1523.4"
+      ],
+      "title": "Partial Powershift Transmission of MTZ-1523.4 Model Tractor, Supplement to Operator’s Manual",
+      "source_type": "部分动力换挡传动维修说明补充手册",
+      "scope_boundary": "限 MTZ 1523.4 部分动力换挡装配。封面和目录明确两种控制版本，第9至11节为操纵杆控制差异。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 10,
+      "with_declared_pdf_evidence": 10,
+      "local_original": "yanmar-expansion/mtz-originals/1523.4-Powershift.pdf",
+      "pdf_pages": 57,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/PPT_of_MTZ%20_1523.4_year_2015.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-25221-30221-OM2008",
+      "brand": "Belarus",
+      "models": [
+        "2522.1",
+        "2822.1",
+        "3022.1"
+      ],
+      "title": "BELARUS 2522.1 / 2822.1 / 3022.1 Руководство по эксплуатации",
+      "source_type": "拖拉机整机手册维修和电控补充",
+      "scope_boundary": "只适用封面三种 .1 后缀车型的附录配置。封面还列基础手册所述其他车型，补充手册的条款须以三种 .1 型范围为准。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 10,
+      "with_declared_pdf_evidence": 10,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/2522.1-3022.1-1.pdf",
+      "pdf_pages": 47,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%202522.1%2C%202822.1%2C%203022.1.zip"
+    },
+    {
+      "source_id": "SRC-BELARUS-80-82-OM-ED8",
+      "brand": "Belarus",
+      "models": [
+        "80.1",
+        "80.2",
+        "82.1",
+        "82.2",
+        "82P"
+      ],
+      "title": "Operation and Service Manual Belarus Series 80.1/80.2/82.1/82.2/82Р",
+      "source_type": "拖拉机整机使用与检修手册",
+      "scope_boundary": "限第8版所列五个型号，82P 对应原件的西里尔字母 82Р。机械液压助力转向和静液压转向独立识别，80.1/80.2 是单驱动桥。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 10,
+      "with_declared_pdf_evidence": 10,
+      "local_original": "yanmar-expansion/mtz-originals/80.1-82.2.pdf",
+      "pdf_pages": 143,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/80.1_80.2_82.1_82.2_82P_ENG_manual.pdf"
+    },
+    {
+      "source_id": "SRC-VALTRA-A-SA-87315300",
+      "brand": "Valtra",
+      "models": [
+        "A650",
+        "A750",
+        "A750L",
+        "A850",
+        "A950",
+        "A990"
+      ],
+      "title": "Manual del Operador Tractor serie A",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 Valtra 87315300 南美西语原册列出的 A650、A750、A750L、A850、A950、A990。核对本车铭牌、发动机及所装零部件。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 10,
+      "with_declared_pdf_evidence": 10,
+      "local_original": "deere-expansion/valtra-working/Valtra-Linea-A.pdf",
+      "pdf_pages": 198,
+      "url": "https://www.valtra.com/content/dam/public/valtra/es-ar/pos-venda/manuales-del-operador/Tractores-Valtra-Linea-A.pdf"
+    },
+    {
+      "source_id": "SRC-ZETOR-SERIES6-202501",
+      "brand": "Zetor",
+      "models": [
+        "6130",
+        "6140",
+        "6150",
+        "6170"
+      ],
+      "title": "Zetor Series 6 6130/6140/6150/6170 Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限原厂 Series 6 英语 01/2025 版，型号为 6130、6140、6150、6170。使用对应布局与配装，规格不得类推到其他品牌同号机。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 10,
+      "with_declared_pdf_evidence": 10,
+      "local_original": "zetor-expansion/originals/14e3651a0313528075f867aef9f98efbd033916561ea7fb7cbf5204411e1cb61.pdf",
+      "pdf_pages": 248,
+      "url": "https://www.cals.cz/zetorservice/files/1/NEW/PDF/Series_6/6_Series_EN_web.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-1025-OM2008",
+      "brand": "Belarus",
+      "models": [
+        "1025",
+        "1025.2",
+        "1025.3"
+      ],
+      "title": "Belarus 1025/1025.2/1025.3 Operation Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册所列明斯克拖拉机厂 BELARUS 1025、1025.2、1025.3 及原图装配。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 9,
+      "local_original": "yanmar-expansion/mtz-originals/1025-Series.pdf",
+      "pdf_pages": 205,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/1025-Series%20Manual.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-1523-SERIES-OM2009",
+      "brand": "Belarus",
+      "models": [
+        "1523",
+        "1523B",
+        "1523.3",
+        "1523B.3"
+      ],
+      "title": "Belarus 1523/1523B/1523.3/1523B.3 Operating Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "只适用封面所列 1523、1523B、1523.3、1523B.3 原装布置。检修依湿式或干式制动、液压机械控制等配置确认。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 9,
+      "local_original": "yanmar-expansion/mtz-originals/1523-Series.pdf",
+      "pdf_pages": 312,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/1523-Series%20Manual.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-15236-OM2014",
+      "brand": "Belarus",
+      "models": [
+        "1523.6"
+      ],
+      "title": "BELARUS 1523.6 Руководство по эксплуатации",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 1523.6 的公开 2014 原厂图。仅收与 2015 ГМТ 两原厂资料一致且相应装配存在的维修动作。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 9,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/1523.6-2014-1.pdf",
+      "pdf_pages": 223,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%201523.6%20%282014%20%D0%B3%D0%BE%D0%B4%29.zip"
+    },
+    {
+      "source_id": "SRC-KB-MGX-3Y20699718",
+      "brand": "久保田",
+      "models": [
+        "M100GX",
+        "M110GX",
+        "M126GX",
+        "M135GX"
+      ],
+      "title": "Kubota M100GX/M110GX/M126GX/M135GX Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "只适用澳洲英语版列出的 M100GX、M110GX、M126GX、M135GX，按实车和显示区域核对。旧印刷版 3Y206-9971-1 的相同故障表未重复收录。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 9,
+      "local_original": "kubota-expansion/au-originals/2fd973e76a99d31596bdd4fb032ac30da9a011039e806cbb4a70b4489d588cb3.pdf",
+      "pdf_pages": 185,
+      "url": "https://media.kubota.io/uploads/M135GX-OM-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-900-OM2009",
+      "brand": "Belarus",
+      "models": [
+        "900",
+        "900.3",
+        "920",
+        "920.2",
+        "920.3",
+        "950",
+        "950.3",
+        "952",
+        "952.2",
+        "952.3"
+      ],
+      "title": "MTZ tractors 900/900.3, 920/920.2/920.3, 950/950.3, 952/952.2/952.3 Operating Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限封面 10 种 900 系列原厂构型。电气附录按起动电压、配电开关、仪表和暖风电动机版本区分。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 8,
+      "local_original": "yanmar-expansion/mtz-originals/9203-9523.pdf",
+      "pdf_pages": 316,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/920.3_952.3_English_big_User_Manual.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-9525-OM2013",
+      "brand": "Belarus",
+      "models": [
+        "952.5"
+      ],
+      "title": "Belarus 952.5 Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限明斯克拖拉机厂所列 BELARUS 952.5 与图示配置，封面编号带 B。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 8,
+      "local_original": "yanmar-expansion/mtz-originals/952.5-Tier4.pdf",
+      "pdf_pages": 188,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/MTZ_952.5-Tier_4_User_Manual_Eng.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-22H-26H-30H-143",
+      "brand": "Farmtrac",
+      "models": [
+        "22 H",
+        "26 H",
+        "30 H"
+      ],
+      "title": "Farmtrac 22 H 2WD/4WD, 26 H 2WD/4WD, 30 H 4WD Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 143 所列 22 H 及 26 H 的两驱或四驱，以及 30 H 的四驱。前驱动桥作业限实车有对应油腔。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 8,
+      "local_original": "yanmar-expansion/farmtrac-originals/FT26-30H.pdf",
+      "pdf_pages": 51,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/06/Instrukcja-obslugi-26-30-H.pdf"
+    },
+    {
+      "source_id": "SRC-KIROVETS-K424-OM2017",
+      "brand": "Kirovets",
+      "models": [
+        "K-424"
+      ],
+      "title": "Трактор «КИРОВЕЦ» К-424. Инструкция по эксплуатации",
+      "source_type": "拖拉机整机操作与维护说明书",
+      "scope_boundary": "限 2017 年俄版 К-424-0000010ИЭ 描述的首代 К-424（ЯМЗ-53625、六个前进挡）。按实车确认配置并由服务人员执行。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 8,
+      "local_original": "kirovets-expansion/K-424.pdf",
+      "pdf_pages": 155,
+      "url": "https://kpp700.ru/wp-content/uploads/biblioteka/ptz-k-424-instrukciya-po-ekspluatacii-2017.pdf"
+    },
+    {
+      "source_id": "SRC-KIROVETS-K525-OM202305",
+      "brand": "Kirovets",
+      "models": [
+        "K-525"
+      ],
+      "title": "Кировец К-5. Инструкция по эксплуатации и техническому обслуживанию",
+      "source_type": "拖拉机整机操作与维护说明书",
+      "scope_boundary": "限俄版 525-00.00.010 ИЭ（2023年5月）表2的 К-525 Пр 配置，ЯМЗ-53645-31 与原装 Командпост 4А。检修按全册安全条件由服务中心执行。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 8,
+      "local_original": "kirovets-expansion/K-5.pdf",
+      "pdf_pages": 208,
+      "url": "https://kpp700.ru/wp-content/uploads/biblioteka/ptz-k-5-instrukciya-po-ekspluatacii-2023.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T455-T555-11779400010",
+      "brand": "TYM",
+      "models": [
+        "T455NH",
+        "T455SH",
+        "T555NH",
+        "T555SH"
+      ],
+      "title": "T455 / T555 (NH, SH) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册所列 T455/T555 NH 或 SH 的实际配置。轮距图仅明确适用 NH。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 8,
+      "local_original": "yanmar-expansion/TYM-T455-T555.pdf",
+      "pdf_pages": 161,
+      "url": "https://tym-new.euwest01.umbraco.io/media/k4lfv4or/t455_t555nhsh-1177_940_001_0-_operator_manual_221124.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-510-512-OM2009",
+      "brand": "Belarus",
+      "models": [
+        "510",
+        "512"
+      ],
+      "title": "Belarus 510/512 Operating Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 BELARUS 510/512，物理第4页明确 4×2 与 4×4、Д244 柴油机和 9 前进挡/2 倒挡的手动变速箱。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "yanmar-expansion/mtz-originals/510-512.pdf",
+      "pdf_pages": 125,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/510-_512_Eng_2009.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-9216-OM2015",
+      "brand": "Belarus",
+      "models": [
+        "921.6"
+      ],
+      "title": "BELARUS 921.6 Руководство по эксплуатации",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 921.6 封面 2015 年原厂图示总成。贸易公司下载目录标 2016，按原件封面标 2015。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/921.6-2016-1.pdf",
+      "pdf_pages": 200,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%20921.6%20%282016%20%D0%B3%D0%BE%D0%B4%29.zip"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-555DTC-V-220",
+      "brand": "Farmtrac",
+      "models": [
+        "555DTC V"
+      ],
+      "title": "Farmtrac 555DTc V Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 220（2024 年 V 版）所列 555DTc V 及图示原装配置，以手册页为准。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "yanmar-expansion/farmtrac-originals/FT555DTC.pdf",
+      "pdf_pages": 64,
+      "url": "https://farmtrac.pl/wp-content/uploads/2025/12/Instrukcja-FARMTRAC-555-DTC-V-w.-V-08.pdf"
+    },
+    {
+      "source_id": "SRC-KB-BX1880-AU-K287471311",
+      "brand": "久保田",
+      "models": [
+        "BX1880-AU",
+        "BX2380-AU",
+        "BX2680-AU"
+      ],
+      "title": "KUBOTA TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 封面所示 AU 版，装有辅助阀手册覆盖型号 BX1880-AU / BX2380-AU / BX2680-AU，以实机铭牌、市场、配置和手册编号核准。序列号范围及中国排放阶段待核实。已核对列明的选页。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "kubota-expansion/au-originals/4e2f22d7d74b9acb8a7ede7e1521b8bd988b01a9584cf38630960c822515a44f.pdf",
+      "pdf_pages": 110,
+      "url": "https://media.kubota.io/uploads/BX1880-BX2380-BX2680-Tractor-Operator-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-KIROVETS-K7M-OM202302",
+      "brand": "Kirovets",
+      "models": [
+        "K-730M",
+        "K-735M",
+        "K-739M",
+        "K-742M"
+      ],
+      "title": "Кировец К-7М. Инструкция по эксплуатации и техническому обслуживанию",
+      "source_type": "拖拉机整机操作与维护说明书",
+      "scope_boundary": "限俄版原厂 7М-00.00.010 ИЭ（2023年2月）第4页列出的 ЯМЗ 标准型及 ТМЗ 标准1型。转向和升降检修按原册安全条件由服务中心执行。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "kirovets-expansion/K-7M-oem.pdf",
+      "pdf_pages": 222,
+      "url": "https://kirovets-ptz.com/upload/iblock/491/54bup67vurolc97d4a3zaf3vov43vl8t/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D1%8D%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%9A-7%D0%9C.pdf"
+    },
+    {
+      "source_id": "SRC-SOLIS-50XL-60XL-300344321A",
+      "brand": "Solis",
+      "models": [
+        "50XL",
+        "60XL"
+      ],
+      "title": "Solis 50XL / 60XL Stage V Manual do Operador",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用于本册葡萄牙版 50XL、60XL Stage V，对照整机铭牌及原厂签绘部件；相近非 XL 和不同排放市场须另查原厂手册。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "solis-expansion/50XL-60XL-PT.pdf",
+      "pdf_pages": 174,
+      "url": "https://solistractors.pt/wp-content/uploads/2024/05/Manual_SOLIS_50XL-60XL_PT.pdf"
+    },
+    {
+      "source_id": "SRC-SOLIS-75XL-90XL-300441834A",
+      "brand": "Solis",
+      "models": [
+        "75XL",
+        "90XL"
+      ],
+      "title": "Solis 75XL / 90XL Stage V Manual do Operador",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用于本册葡萄牙版 75XL、90XL Stage V，对照整机铭牌及原厂签绘部件；相近非 XL 和不同排放市场须另查原厂手册。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "solis-expansion/75XL-90XL-PT.pdf",
+      "pdf_pages": 200,
+      "url": "https://solistractors.pt/wp-content/uploads/2023/09/Manual_SOLIS_75XL-90XL_PT.pdf"
+    },
+    {
+      "source_id": "SRC-ZETOR-SERIES5-5100-202601",
+      "brand": "Zetor",
+      "models": [
+        "5100"
+      ],
+      "title": "Zetor Series 5 5100 Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限原厂 Series 5 的 5100、英语 01/2026 版。原册正文第51页标明 Stage V。以本机铭牌及对应回路图核对，带选装的项目须确认配装。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 7,
+      "local_original": "zetor-expansion/originals/2aad486e3869b8fdd6b3cd21b6f748161f2d0fa8ac73fd819a61113334343900.pdf",
+      "pdf_pages": 148,
+      "url": "https://www.cals.cz/zetorservice/files/1/NEW/PDF/Series_5/%C5%98ada-5_5100_EN.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-10224-MMZ-OM2009",
+      "brand": "Belarus",
+      "models": [
+        "1022.4"
+      ],
+      "title": "BELARUS 1022.4 (Д-245S3A) Руководство по эксплуатации",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 2009 年 D-245S3A 版 1022.4 原图对应的机械、电气与液压结构。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/1022.4-mmz-1.pdf",
+      "pdf_pages": 356,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%201022.4%20%D1%81%20%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%BC%20%D0%9C%D0%9C%D0%97.zip"
+    },
+    {
+      "source_id": "SRC-BELARUS-2022-2022V-OM2003",
+      "brand": "Belarus",
+      "models": [
+        "2022",
+        "2022V"
+      ],
+      "title": "MTZ 2022 / 2022V Operation Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 2022 与 2022V 2003年原册。所列维护选页未印页码，凭 PDF 页和工序定位。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "yanmar-expansion/mtz-originals/2022-Series.pdf",
+      "pdf_pages": 265,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/2022_User_Manual_Eng.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-6100-DTV-PWR-181",
+      "brand": "Farmtrac",
+      "models": [
+        "6100 DT V PWR"
+      ],
+      "title": "Farmtrac 6100 DT V PWR Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 181 所列 6100 DT V PWR，参照其传动配置和铭牌。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "yanmar-expansion/farmtrac-originals/FT6100DTVPWR.pdf",
+      "pdf_pages": 76,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/09/OM-FT-6100DT-V-PWR.pdf"
+    },
+    {
+      "source_id": "SRC-KB-B2301-6C54563111",
+      "brand": "久保田",
+      "models": [
+        "B2301",
+        "B2601"
+      ],
+      "title": "KUBOTA TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 澳大利亚英语版手册覆盖型号 B2301 / B2601，以实机铭牌、市场、配置和手册编号核准。序列号范围及中国排放阶段待核实。已核对列明的选页。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "kubota-expansion/au-originals/0451d88f9f2148194659e64f372810ff3e3ddf2139a62c1ab3adc39770cd9519.pdf",
+      "pdf_pages": 92,
+      "url": "https://media.kubota.io/uploads/B2301-B2601-Tractor-Operator-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-KB-B26TL-3274163124",
+      "brand": "久保田",
+      "models": [
+        "B26TL"
+      ],
+      "title": "KUBOTA TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 美国英语版手册覆盖型号 B26TL，以实机铭牌、市场、配置和手册编号核准。序列号范围及中国排放阶段待核实。已核对列明的选页。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "kubota-expansion/au-originals/159d727cfd924b1721692a9fb7a4ca65ee0122b4f20fbd1d32f7ed4aabf8cbe6.pdf",
+      "pdf_pages": 107,
+      "url": "https://media.kubota.io/uploads/B26TL-Tractor-Operator-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-KB-L3240-TD17019742",
+      "brand": "久保田",
+      "models": [
+        "L3240",
+        "L3540",
+        "L3940",
+        "L4240",
+        "L4740",
+        "L5040",
+        "L5240",
+        "L5740"
+      ],
+      "title": "KUBOTA TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 澳大利亚英语版手册覆盖型号 L3240 / L3540 / L3940 / L4240 / L4740 / L5040 / L5240 / L5740，以实机铭牌、市场、配置和手册编号核准。序列号范围及中国排放阶段待核实。已核对列明的选页。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "kubota-expansion/au-originals/1d28ddbf68e001ede94888514f362d7b0b916fc65f30912c44eb460095d0fc21.pdf",
+      "pdf_pages": 157,
+      "url": "https://media.kubota.io/uploads/L3240-L5740-Tractor-Operator-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-KB-M5091N-M5101N-3B88399711",
+      "brand": "久保田",
+      "models": [
+        "M5091N",
+        "M5101N"
+      ],
+      "title": "Kubota M5091N/M5101N Australian Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅限 M5091N 与 M5101N 澳大利亚英语版。区分 M5091/M5111 标准机，同一码可代表不同回路。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "kubota-expansion/au-originals/f7e198ea973272a4ea4f3b205b62a42378920118ed99022b7fb5d085ad1da8c8.pdf",
+      "pdf_pages": 152,
+      "url": "https://media.kubota.io/uploads/M5091N-M5101N01-Tractor-Operator-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-KB-M7040SU-3C34199711",
+      "brand": "久保田",
+      "models": [
+        "M7040SU",
+        "M7040SUD"
+      ],
+      "title": "KUBOTA TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 美国英语版手册覆盖型号 M7040SU / M7040SUD，以实机铭牌、市场、配置和手册编号核准。序列号范围及中国排放阶段待核实。已核对列明的选页。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "kubota-expansion/au-originals/efca7c277d0c03c555bdfb266960b630f5902273640e1c599a4f16adca7bcc99.pdf",
+      "pdf_pages": 90,
+      "url": "https://media.kubota.io/uploads/M7040SU-M7040SUD-Tractor-Operator-Manual.pdf"
+    },
+    {
+      "source_id": "SRC-KIROVETS-K7-OM2018",
+      "brand": "Kirovets",
+      "models": [
+        "K-730",
+        "K-735",
+        "K-739",
+        "K-740",
+        "K-742"
+      ],
+      "title": "Кировец К-730/К-735/К-739/К-740/К-742. Инструкция по эксплуатации и техническому обслуживанию",
+      "source_type": "拖拉机整机操作与维护说明书",
+      "scope_boundary": "限俄版手册 7-00.00.010ИЭ 封面所列 2018 年 К-730/735/739/740/742。以本册对应部件和实物铭牌为准，折腰区安全隔离后由服务中心检修。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "kirovets-expansion/K-730-K-742.pdf",
+      "pdf_pages": 239,
+      "url": "https://kpp700.ru/wp-content/uploads/biblioteka/ptz-k-7-k-730-k-742-instrukciya-2018.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T854-T1104-18719300011",
+      "brand": "TYM",
+      "models": [
+        "T854",
+        "T954",
+        "T1004",
+        "T1054",
+        "T1104"
+      ],
+      "title": "T954, T1054, T1104 (US) / T854, T954, T1004, T1054, T1104 (EU) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册 T954/T1054/T1104 美规、T854/T954/T1004/T1054/T1104 欧规及同型仪表、控制器和配置；部分报码仅在相应回路存在时适用。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": "yanmar-expansion/TYM-T1104.pdf",
+      "pdf_pages": 189,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/hqinwzct/t1104_operator_manual_en_october_2022.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-821-921-OM",
+      "brand": "Belarus",
+      "models": [
+        "821",
+        "821.2",
+        "821.3",
+        "921",
+        "921.2",
+        "921.3",
+        "921.4"
+      ],
+      "title": "MTZ 821/821.2/821.3/921/921.2/921.3/921.4 Operation Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限封面所列七个果园拖拉机型号，物理第4页列各型号对应的发动机，具体总成依实车。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 5,
+      "local_original": "yanmar-expansion/mtz-originals/821-921-Series.pdf",
+      "pdf_pages": 106,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/MTZ_921_User_Manual_En.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-9100-9130-DTV-PWR-214",
+      "brand": "Farmtrac",
+      "models": [
+        "9100 DT V PWR",
+        "9105 DT V PWR",
+        "9120 DT V PWR",
+        "9125 DT V PWR",
+        "9130 DT V PWR"
+      ],
+      "title": "Farmtrac 9100 DT V PWR, 9105 DT V PWR, 9120 DT V PWR, 9125 DT V PWR, 9130 DT V PWR Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 214 所列五款 DT V PWR。核实实际变速箱、制动和电控配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 5,
+      "local_original": "yanmar-expansion/farmtrac-originals/eb061da139507ed87e939b5304c36d8d0120cc0eb9e349c4a17af2b9914bfd39.pdf",
+      "pdf_pages": 80,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/06/Instrukcja-obslugi-9100-9120-9130-DT-V-PWR-09-2024.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T3025C-241226",
+      "brand": "TYM",
+      "models": [
+        "T3025C"
+      ],
+      "title": "T3025 (CH) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限官方北美目录以 T3025C 发布的驾驶室车型。PDF物理第139页标题为 T3025 (CH)，印刷标记241226。核对实车配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 5,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/cceb70ab60f339a62bd99446cebce41451060bb984f2f48d0e298817fb6d01e4.pdf",
+      "pdf_pages": 139,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/2vekjj2m/t3025c-operator-manual-en-jan-2025.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-21226-OM2014",
+      "brand": "Belarus",
+      "models": [
+        "2122.6"
+      ],
+      "title": "BELARUS 2122.6 Руководство по эксплуатации",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 2014 年 2122.6 所示传动、转向与脉宽型 EHS。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 4,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/2122.6-2014-1.pdf",
+      "pdf_pages": 247,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%202122.6%20%282014%20%D0%B3%D0%BE%D0%B4%29.zip"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-6050E-4WD-158",
+      "brand": "Farmtrac",
+      "models": [
+        "6050E 4WD"
+      ],
+      "title": "Farmtrac 6050E 4WD Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 158 的 6050E 4WD 图示配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 4,
+      "local_original": "yanmar-expansion/farmtrac-originals/0d59b043dc653548bbe0be8c3b629cfb05e4e9beabcbf4931f328bf2973347d9.pdf",
+      "pdf_pages": 61,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/06/Instrukcja-obslugi-6050E-4WD-V.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-6075EC-PRO-4WD-198",
+      "brand": "Farmtrac",
+      "models": [
+        "6075EC PRO 4WD"
+      ],
+      "title": "Farmtrac 6075EC PRO 4WD Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 198 所列 6075EC PRO 4WD，按照实车铭牌核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 4,
+      "local_original": "yanmar-expansion/farmtrac-originals/0e746ee83c3393d457dfa90f1e19ba753d7815c6651ae8da4b95ad2593e0aa0e.pdf",
+      "pdf_pages": 67,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/06/instrukcja-obslugi-6075EC-PRO-V.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T224NH-13979120021",
+      "brand": "TYM",
+      "models": [
+        "T224NH"
+      ],
+      "title": "T224 (NH) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅适用于本册所列 T224 NH 图示配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 4,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/24cde2526553f51bc0cbae8cba75b505a11c96d6bb0ef6de7a06b4900462c713.pdf",
+      "pdf_pages": 147,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/cfepca3e/t224nh_operator_manual_na_221125.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T264NH-13639120021",
+      "brand": "TYM",
+      "models": [
+        "T264NH"
+      ],
+      "title": "T264 (NH) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限该原件所列 T264 NH。以 PDF 出版页标示的 1363-912-002-1 为准。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 4,
+      "local_original": "yanmar-expansion/TYM-T264.pdf",
+      "pdf_pages": 147,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/urvlpai3/t264nh-1363_912_002_0-_operator_manual_na_221103.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T394NCST-12369400011",
+      "brand": "TYM",
+      "models": [
+        "T394NC",
+        "T394ST"
+      ],
+      "title": "T394 (NC, ST) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版页所列 T394 NC、ST，空调内容仅用于装有对应空调的车辆。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 4,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/3f47deaa9fe91cd49db5623ed793126e7accb023c07331e9fc9a1e989fe25b01.pdf",
+      "pdf_pages": 175,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/apnfqg3z/t394ncst-1236_940_001_1-_operator_manual_na_221213.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-TS130-10139300011",
+      "brand": "TYM",
+      "models": [
+        "TS130CP6ANBV",
+        "TS130CP6ANBVG"
+      ],
+      "title": "T130 트랙터 사용자 설명서（TYM T130 系列拖拉机操作说明书）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅韩国版 T130 系列中封底列明的 TS130CP6ANBV、TS130CP6ANBVG。按铭牌与实际装配核对，本册最近更新日期为 2026-01-13。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 4,
+      "local_original": "deere-expansion/tym-working/T130-CP6ANBV.pdf",
+      "pdf_pages": 293,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/5864abd4-f911-446a-9dbb-fb37bfb578f9.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-22-26-30-121",
+      "brand": "Farmtrac",
+      "models": [
+        "22 2WD",
+        "22 4WD",
+        "26 2WD",
+        "26 4WD",
+        "30 4WD"
+      ],
+      "title": "Farmtrac 22 2WD/4WD, 26 2WD/4WD, 30 4WD Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 121 图示 Farmtrac 22、26 两驱或四驱及 30 四驱机械变速机型。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/farmtrac-originals/ace00ba6eb11dd2ce7f4fc770783558f3ea5b37bec354801b7bda5598f658a47.pdf",
+      "pdf_pages": 49,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/06/Instrukcja-obslugi-22-26-30.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-26-PRO-4WD-222",
+      "brand": "Farmtrac",
+      "models": [
+        "26 PRO 4WD"
+      ],
+      "title": "Farmtrac 26 Pro 4WD Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 222 图示 Farmtrac 26 Pro 4WD，按铭牌确认同系列配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/farmtrac-originals/8402fb314a7ddc1095d214d23b96a57b339e330f5b0c62282be790431e8c6d57.pdf",
+      "pdf_pages": 51,
+      "url": "https://farmtrac.pl/wp-content/uploads/2025/07/Instrukcja-FARMTRAC-26-Pro-4WD-w.-I-25r.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-6100-DTV-217",
+      "brand": "Farmtrac",
+      "models": [
+        "6100 DT V"
+      ],
+      "title": "Farmtrac 6100 DT V Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 217 原册 6100 DT V 机械变速 12×12 或 24×24。另有 PWR 版本，按铭牌确认。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/farmtrac-originals/6ca83de9358dac0a3dc578799f9de321171c29703b1c3ef586d9e2cd077c89d1.pdf",
+      "pdf_pages": 74,
+      "url": "https://farmtrac.pl/wp-content/uploads/2020/06/Instrukcja-FARMTRAC-FT6100-DT-V-24x24_12x12-w.VI-08.pdf"
+    },
+    {
+      "source_id": "SRC-FARMTRAC-680-DTV-184",
+      "brand": "Farmtrac",
+      "models": [
+        "680 DT V"
+      ],
+      "title": "Farmtrac 680 DT V Instrukcja obsługi",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版物 184 所列 680 DT V，依据车辆配置识别。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/farmtrac-originals/7174d997b301c6718237da6e6d0d1b7fb0a4bb1e0975a31595d15faec85a8cc9.pdf",
+      "pdf_pages": 68,
+      "url": "https://farmtrac.pl/wp-content/uploads/2021/11/Instrukcja-obslugi-FT680-DT-V-w.III_.pdf"
+    },
+    {
+      "source_id": "SRC-LANDINI-LANDPOWER-TDI-3681715M1",
+      "brand": "Landini",
+      "models": [
+        "Landpower 125 TDI",
+        "Landpower 135 TDI",
+        "Landpower 145 TDI",
+        "Landpower 165 TDI",
+        "Landpower 185 TDI"
+      ],
+      "title": "Landpower TDI Operation and maintenance manual",
+      "source_type": "拖拉机整机使用维护手册",
+      "scope_boundary": "仅 2005 年 Landini 3681 715 M1 所列 Landpower 125／135／145／165／185 TDI，核对铭牌与实车装配。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "deere-expansion/landini-working/Landpower-4.pdf",
+      "pdf_pages": 204,
+      "url": "https://truckmanualshub.com/files/c96552feff1a3e458568c1480bd83d80cc489d63a377a55e2d02767ae960a924.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-5835R-221202",
+      "brand": "TYM",
+      "models": [
+        "5835R"
+      ],
+      "title": "TYM 5835R Operator’s Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限厂商 221202 目录对应、PDF 第 1 页前言明确的 5835R 及本册所示 DPF。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/TYM-5835R.pdf",
+      "pdf_pages": 146,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/rzan23je/5835r_operator_manual_221202.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T254NC-11139120020",
+      "brand": "TYM",
+      "models": [
+        "T254NC"
+      ],
+      "title": "T254 (NC) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册列明的 T254 NC 原厂配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/7b21316e6057cb4312d22ddf8a94ebc9c397919e5257dd6790c06dbba73c27de.pdf",
+      "pdf_pages": 143,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/lfoegz1s/t254nc-1113_912_002_0-_operator_manual_na_221125.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T254NHUS-11119120021",
+      "brand": "TYM",
+      "models": [
+        "T254NHUS",
+        "T254NH"
+      ],
+      "title": "T254NHUS Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限出版页 T254NHUS，即目录的北美 T254NH，核对实际市场配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/1021d7d2446d5c131b03a0c19aa9853d0d19ac9ae881fab698a2493e2da0e4c4.pdf",
+      "pdf_pages": 141,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/qu5oczom/t254nh-1111_912_002_1-_operator_manual_na_221125.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T394NHSH-12359120023",
+      "brand": "TYM",
+      "models": [
+        "T394NH",
+        "T394SH"
+      ],
+      "title": "T394 (NH, SH) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册列明的 T394 NH/SH HST 配置。以 PDF 出版页标记221213为准。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/192c5734ed873f54db4e678e8b347edcb93fb32b247c54c110c29293415a03a3.pdf",
+      "pdf_pages": 178,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/jvgjrvzw/t394nhsh-1235_912_002_3-_operator_manual_na_221103.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T454-T554-NCST-17469400011",
+      "brand": "TYM",
+      "models": [
+        "T454NC",
+        "T454ST",
+        "T554NC",
+        "T554ST"
+      ],
+      "title": "T454 / T554 (NC, ST) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册所列 T454/T554 NC、ST。空调内容限配有手册所示驾驶室空调的车辆。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/2d2ae3431aa48d9dea931eea3504cd4cea603ea960cd32d547e384243f84ee3d.pdf",
+      "pdf_pages": 183,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/1xjnxwg2/t454_t554ncst-1746_940_001_1-_operator_manual_na_221214.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T454-T554-NHSH-17489400011",
+      "brand": "TYM",
+      "models": [
+        "T454NH",
+        "T454SH",
+        "T554NH",
+        "T554SH"
+      ],
+      "title": "T454 / T554 (NH, SH) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册所列 T454/T554 NH、SH 实际装配的 HST 与发动机。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/d51e87e64f04fafee32d8e8b938baa1be7bd725386159ba41dd1f39a653ceaa7.pdf",
+      "pdf_pages": 165,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/bsnlpiqt/t454_t554nhsh-1748_940_001_1-_operator_manual_na_221214.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T494-T574-13869400011",
+      "brand": "TYM",
+      "models": [
+        "T494NC",
+        "T494NC-B",
+        "T494ST",
+        "T494ST-B",
+        "T574NC",
+        "T574NC-B",
+        "T574ST",
+        "T574ST-B"
+      ],
+      "title": "T494 / T574 (NC, NC-B, ST, ST-B) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限封底所列 T494/T574 与 NC、NC-B、ST、ST-B 后缀及实际装配的控制器，按本册图识别。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/TYM-T494-T574.pdf",
+      "pdf_pages": 177,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/lzaj34kc/t494_t574ncst-1386_940_001_1-_operator_manual_na_221215.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T494-T574-NHSH-13879400011",
+      "brand": "TYM",
+      "models": [
+        "T494NH",
+        "T494NH-B",
+        "T494SH",
+        "T494SH-B",
+        "T574NH",
+        "T574NH-B",
+        "T574SH",
+        "T574SH-B"
+      ],
+      "title": "T494 / T574 (NH, NH-B, SH, SH-B) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册 T494/T574 NH、NH-B、SH、SH-B 实际装配。空调内容限对应空调系统。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/8cf3d287fb1de13e7bc55d129040893fad9f2fd5597d2a51ad210368a3e9fefc.pdf",
+      "pdf_pages": 167,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/mxynxmkw/t494_t574nhsh-1387_940_001_1-_operator_manual_na_221215.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T5088-TAAQ017U0A0",
+      "brand": "TYM",
+      "models": [
+        "T5088"
+      ],
+      "title": "TYM T5088 사용설명서（TYM T5088 拖拉机操作说明书）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅原厂韩语手册 TAAQ017U0A0 所列 T5088 与相关装配。封底最近更新 2026-03-10。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "deere-expansion/tym-working/T5088.pdf",
+      "pdf_pages": 245,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/03f60211-f46b-4484-8f99-56638e4ce4cf.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T754-18029490100",
+      "brand": "TYM",
+      "models": [
+        "T754SC",
+        "T754SM"
+      ],
+      "title": "T754SC, SM Operator’s Manual for Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限该版原册所列 T754SC/SM 和对应装配条件。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/c3a0a146b0302f8aa4317a91f38ce74c827553326763a7614a48d264bc5621fa.pdf",
+      "pdf_pages": 198,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/xqsivbuu/t754_t754sm-sc_operator_manual_en_june_2020.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T793-T893-T993-KR-A",
+      "brand": "TYM",
+      "models": [
+        "T793",
+        "T893",
+        "T993"
+      ],
+      "title": "동양트랙터 T993/T893/T793 사용자 설명서（TYM 拖拉机操作说明书）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅原厂韩文手册所列 T793、T893、T993。第170物理页区分 Caterpillar 3054C-DINA 与 3054C-DIT 及不同传动，按实车核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 3,
+      "local_original": "deere-expansion/tym-working/T793-T893-T993.pdf",
+      "pdf_pages": 220,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/3df63884-e366-4396-9abd-900abe3e40d6.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-1022-SERIES-OM2008",
+      "brand": "Belarus",
+      "models": [
+        "1022",
+        "1022.2",
+        "1022.3"
+      ],
+      "title": "BELARUS 1022 / 1022.2 / 1022.3 Руководство по эксплуатации",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 2008 年第 2 版 1022、1022.2、1022.3 三档行星变速箱与图示滤器、转向和控制线路。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "yanmar-expansion/mtz-originals/tradehouse/1022-series-1.pdf",
+      "pdf_pages": 27,
+      "url": "https://www.mtz-td.ru/pdf/BELARUS%201022%2C%201022.2%2C%201022.3.zip"
+    },
+    {
+      "source_id": "SRC-BELARUS-12204-MERCER-2011",
+      "brand": "Belarus",
+      "models": [
+        "1220.4"
+      ],
+      "title": "MTZ 1220.4 with D-245.2S3A M (MERCER) engine, Operators Manual Supplement",
+      "source_type": "拖拉机电气使用与维修补充手册",
+      "scope_boundary": "限 1220.4 配 D-245.2S3A M 和 MERCER 的原厂补充版本，只覆盖本册修订内容。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "yanmar-expansion/mtz-originals/1220.4-supplement.pdf",
+      "pdf_pages": 7,
+      "url": "https://www.mtzequipment.com/sites/default/files/manuals/new_manuals/1220.4_Supplement_to_User_Manual_English_2018.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-12214-SB2-2016",
+      "brand": "Belarus",
+      "models": [
+        "1221.4"
+      ],
+      "title": "Service Bulletin 2-2016 БЭ, PTO Indication and Speed Sensor",
+      "source_type": "拖拉机维修通报",
+      "scope_boundary": "限 1221.4 装该通报所示车速与后 PTO 脉冲感应器的规格，原厂分销发布条目标为 1221.4。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "yanmar-expansion/mtz-originals/2-2016-12214-PTO.pdf",
+      "pdf_pages": 7,
+      "url": "https://www.mtzequipment.com/sites/default/files/service_bulletins/new%20redaction%2027%20nov%202017/2-2016_1221.4%20Introduction%20the%20PTO%20indication%20system_Speed%20sensor%20adjustment%20in%20Operator%27s%20Manual.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-K57E-KR",
+      "brand": "TYM",
+      "models": [
+        "K57E"
+      ],
+      "title": "K57E 사용설명서",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅本册韩国版 TYM K57E，印刷3-2列 A2300T5-KT_4 发动机。维修前核对型号、实车装配与维修程序。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "deere-expansion/tym-working/K57E.pdf",
+      "pdf_pages": 120,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/c30ba6e7-aeeb-4f4c-8167-c1d45319d103.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-K58P-TA00072317A",
+      "brand": "TYM",
+      "models": [
+        "K58P"
+      ],
+      "title": "TYM K58(P) 사용자 설명서（TYM K58P 拖拉机操作说明书）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅原厂韩国版 K58P 的仪表报码窗口及本册对应配置。先核对整机铭牌和报警显示位置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "deere-expansion/tym-working/K58P.pdf",
+      "pdf_pages": 178,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/e08f0e10-d474-445c-b3f8-cc13f54aafd2.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T110P-KR",
+      "brand": "TYM",
+      "models": [
+        "T110P"
+      ],
+      "title": "T110(P)-사용자 설명서（TYM T110P 拖拉机操作说明书）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 TYM 韩文目录题为 T110(P) 的 T110P，PDF 规格页列 D34P (DL03-MEA09)／机械同步前进16、倒退16；对照铭牌、发动机和实车配置。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "deere-expansion/tym-working/T110P.pdf",
+      "pdf_pages": 195,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/e1f4b604-a5ca-4fdb-9c7a-40d4af7afefb.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T474NCST-13829400011",
+      "brand": "TYM",
+      "models": [
+        "T474NC",
+        "T474NC-B",
+        "T474ST",
+        "T474ST-B"
+      ],
+      "title": "T474 (NC, NC-B, ST, ST-B) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册 T474 NC、NC-B、ST、ST-B 实际装配。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/d83c709d19dd013d8dcff71172a2f34fc6c8ec419e238d88a2fcfc7ff4efbd4f.pdf",
+      "pdf_pages": 171,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/n3qdhhqr/t474ncst-1382_940_001_1-_operator_manual_na_221213.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-T474NHSH-13839120021",
+      "brand": "TYM",
+      "models": [
+        "T474NH",
+        "T474NH-B",
+        "T474SH",
+        "T474SH-B"
+      ],
+      "title": "T474 (NH, NH-B, SH, SH-B) Operator’s Manual for TYM Tractors",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册 T474 NH、NH-B、SH、SH-B 实际装配。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "yanmar-expansion/tym-acquisition/originals/d3b1e613ab008ae13ac67d6e21e1b4f60961dcdfe75182f57bf65ba4e6b7ed13.pdf",
+      "pdf_pages": 169,
+      "url": "https://tym-north-america.useast01.umbraco.io/media/mnvgzqy1/t474nhsh-1383_912_002_1-_operator_manual_na_221213.pdf"
+    },
+    {
+      "source_id": "SRC-TYM-TX62-TX69-CQPANV-10079050021",
+      "brand": "TYM",
+      "models": [
+        "TX62CQPANV",
+        "TX69CQPANV"
+      ],
+      "title": "TYM T62/T69 CQPANV 사용자 설명서（TYM TX62CQPANV 与 TX69CQPANV 拖拉机操作说明书）",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅原厂韩国版编号 10079050021 封底所列 TX62CQPANV、TX69CQPANV，按实车部件与配置核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 2,
+      "local_original": "deere-expansion/tym-working/TX69-CQPANV.pdf",
+      "pdf_pages": 200,
+      "url": "https://ko-origin.tym.world/ko/uploads/download/78f26e89-a524-4b63-97f7-b6b02e6d8074.pdf"
+    },
+    {
+      "source_id": "SRC-BELARUS-1221-SB12-2020",
+      "brand": "Belarus",
+      "models": [
+        "1221T.2",
+        "1221.2",
+        "1221V.2",
+        "1221.3",
+        "1221.4"
+      ],
+      "title": "Operation Bulletin 12-2020 БЭ, Dry Friction Service Brake Pressure Disks",
+      "source_type": "拖拉机维护修订通报",
+      "scope_boundary": "限正文维护表明确列出的 1221T.2 / 1221.2 / 1221V.2 / 1221.3 / 1221.4 干式摩擦制动。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 1,
+      "local_original": "yanmar-expansion/mtz-originals/12-2020-brakes.pdf",
+      "pdf_pages": 1,
+      "url": "https://www.mtzequipment.com/sites/default/files/service_bulletins/new%20redaction%2027%20nov%202017/2020/12-2020%20ENG.pdf"
+    },
+    {
+      "source_id": "SRC-MIFACE-17MI142-DEUTZ-D3006",
+      "brand": "DEUTZ",
+      "models": [
+        "D3006"
+      ],
+      "title": "Farm Laborer Run Over by Tractor with Broken Parking Brake - Michigan: Report 17MI142",
+      "source_type": "拖拉机现场故障调查",
+      "scope_boundary": "第 17MI142 号报告中的 Deutz D 30 06 单台设备，制造年份和序列号未知。本条用于排查驻车制动失效带来的溜车风险。故障件与维修规格按对应整机的原厂手册另行确认。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 1,
+      "local_original": "field-cases/17MI142-Deutz-3006.pdf",
+      "pdf_pages": 13,
+      "url": "https://stacks.cdc.gov/view/cdc/164907/cdc_164907_DS1.pdf"
+    },
+    {
+      "source_id": "SRC-VALTRA-S3-EAME-ACT0002520-1",
+      "brand": "Valtra",
+      "models": [
+        "S233",
+        "S263",
+        "S293",
+        "S323",
+        "S353"
+      ],
+      "title": "VALTRA_S3 — 4. Mantenimiento",
+      "source_type": "拖拉机整机手册维护分册",
+      "scope_boundary": "仅 Valtra S3 EAME 原册 ACT0002520 版 1 所列 S233、S263、S293、S323、S353，按原厂表的配套总成、仪表来源及控制器核对。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 1,
+      "local_original": "deere-expansion/valtra-working/latam-s3-m.pdf",
+      "pdf_pages": 100,
+      "url": "https://www.valtra.com/content/dam/public/valtra/es-ar/pos-venda/manuales-del-operador/l%C3%ADnea-s/Serie-S-Mantenimiento.pdf"
+    },
+    {
+      "source_id": "SRC-VALTRA-T5-DIRECT-M1212A1D1101B",
+      "brand": "Valtra",
+      "models": [
+        "T145D 2A1",
+        "T155D 2A1",
+        "T175ED 2A1",
+        "T195D 2A1",
+        "T215D 2A1",
+        "T235D 2A1"
+      ],
+      "title": "OPERATOR'S MANUAL T SERIES Direct",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "仅 Valtra T5 Direct 本册列出的完整 2A1 型号 T145D、T155D、T175ED、T195D、T215D、T235D。维修时核对铭牌完整型号及对应实车装配。",
+      "market_priority": false,
+      "state": "local_original_hash_matches",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 1,
+      "local_original": "deere-expansion/valtra-working/validated-OM_M1212A1D1101B_VT_T5_EN.pdf",
+      "pdf_pages": 606,
+      "url": "https://apps.valtradev.com/resources/my-valtra-machine/1/OM_M1212A1D1101B_VT_T5_EN.pdf"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BDF9AD",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Engine Control Unit (ECU) Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 26,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80bdf9ad"
+    },
+    {
+      "source_id": "SRC-LS-MT458-5213090109",
+      "brand": "LS Tractor",
+      "models": [
+        "MT458",
+        "MT468"
+      ],
+      "title": "LS TRACTOR OPERATOR’S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限 LS Tractor MT458、MT468 对应的 Stage V 版次。应核对铭牌、实际传动、制动和液压配置。原表所列为可能原因及检查方向。",
+      "market_priority": false,
+      "state": "original_missing_locally",
+      "candidate_entries": 14,
+      "with_declared_pdf_evidence": 14,
+      "local_original": null,
+      "pdf_pages": 242,
+      "url": "https://lstractorusa.com/wp-content/themes/weicks-media-base-theme/owner-manuals/MT458_MT468_Manuals.pdf"
+    },
+    {
+      "source_id": "SRC-JD-OMAR259982-09001FAA80379BDD",
+      "brand": "约翰迪尔",
+      "models": [
+        "8130",
+        "8230",
+        "8330",
+        "8430",
+        "8530"
+      ],
+      "title": "omar259982 - 8130, 8230, 8330, 8430 and 8530 Tractors (North American Edition) — Engine Control Unit (ECU) Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8130、8230、8330、8430、8530。核对控制器前缀、市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 11,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar259982/09001faa80379bdd"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA849CF1BA",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Hydraulic System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa849cf1ba"
+    },
+    {
+      "source_id": "SRC-JD-OMLVU28866-09001FAA8210A2ED",
+      "brand": "约翰迪尔",
+      "models": [
+        "3033R",
+        "3039R",
+        "3046R"
+      ],
+      "title": "omlvu28866 - 3033R, 3039R and 3046R Compact Utility Tractors Operator's Manual (North American Edition) — Engine",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 3033R、3039R、3046R。核对市场及驾驶室、传动配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omlvu28866/09001faa8210a2ed"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ42016-09001FAA84F41D66",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045E (FT4)",
+        "5055E (FT4)",
+        "5065E (FT4)",
+        "5075E (FT4)"
+      ],
+      "title": "omsj42016 - 5045E, 5055E, 5065E and 5075E FT4 (MY18-) Tractors (North America) — Service Interval Chart—Daily or 10 Hours / Every 50 Hours / First 100 Hours / Every 250 Hours / Every 375 Hours",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 5045E、5055E、5065E、5075E Final Tier 4，自 2018 车型年起。核对实车年份、铭牌、传动、型号与装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj42016/09001faa84f41d66"
+    },
+    {
+      "source_id": "SRC-JD-OMSU31337-09001FAA8299B2A6",
+      "brand": "约翰迪尔",
+      "models": [
+        "5075E",
+        "5078E",
+        "5085E",
+        "5090E"
+      ],
+      "title": "omsu31337 - 5075E, 5078E, 5085E and 5090E Tractors -: (South American and African Edition) — Engine Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "适用南美洲及非洲版。核对销售市场、序列与配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 9,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu31337/09001faa8299b2a6"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494987787404",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Central Control Unit Service Codes (CCU)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494987787404"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BE2500",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Hitch Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80be2500"
+    },
+    {
+      "source_id": "SRC-LS-MT122-5212161119",
+      "brand": "LS Tractor",
+      "models": [
+        "MT122",
+        "MT125"
+      ],
+      "title": "LS TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 LS Tractor MT122、MT125，并核对铭牌及具体配置。故障表内容是候选原因和检查方向。检查及维修前按手册警告使用驻车制动并将变速箱置于空挡。",
+      "market_priority": false,
+      "state": "original_missing_locally",
+      "candidate_entries": 8,
+      "with_declared_pdf_evidence": 8,
+      "local_original": null,
+      "pdf_pages": 196,
+      "url": "https://lstractorusa.com/wp-content/themes/weicks-media-base-theme/owner-manuals/MT122_MT125_Manuals.pdf"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA849CF1BC",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Engine",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 7,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa849cf1bc"
+    },
+    {
+      "source_id": "SRC-JD-OMAR259982-09001FAA80379BD8",
+      "brand": "约翰迪尔",
+      "models": [
+        "8130",
+        "8230",
+        "8330",
+        "8430",
+        "8530"
+      ],
+      "title": "omar259982 - 8130, 8230, 8330, 8430 and 8530 Tractors (North American Edition) — Armrest Control Unit (ACU) Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8130、8230、8330、8430、8530。核对控制器前缀、市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar259982/09001faa80379bd8"
+    },
+    {
+      "source_id": "SRC-JD-OMLVU28866-09001FAA8210A2EF",
+      "brand": "约翰迪尔",
+      "models": [
+        "3033R",
+        "3039R",
+        "3046R"
+      ],
+      "title": "omlvu28866 - 3033R, 3039R and 3046R Compact Utility Tractors Operator's Manual (North American Edition) — Machine",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 3033R、3039R、3046R。核对市场及驾驶室、传动配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omlvu28866/09001faa8210a2ef"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BCB4B8",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Cab Load Center Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80bcb4b8"
+    },
+    {
+      "source_id": "SRC-KIOTI-CX2510-TB150",
+      "brand": "KIOTI",
+      "models": [
+        "CX2510",
+        "CX2510H"
+      ],
+      "title": "KIOTI CX2510 / CX2510H Owner's Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 CX2510（机械传动）与 CX2510H（静液压传动）。按铭牌、美国市场和实车传动配置匹配。",
+      "market_priority": false,
+      "state": "original_missing_locally",
+      "candidate_entries": 6,
+      "with_declared_pdf_evidence": 6,
+      "local_original": null,
+      "pdf_pages": 186,
+      "url": "https://kioti-api.files.svdcdn.com/production/manual/CX2510-OM-ENGLISH-200122.pdf?dm=1720551886"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA84C00F31",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Operator's Cab",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa84c00f31"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BE2503",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Electrical System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80be2503"
+    },
+    {
+      "source_id": "SRC-JD-OMSU31337-09001FAA8299B2BA",
+      "brand": "约翰迪尔",
+      "models": [
+        "5075E",
+        "5078E",
+        "5085E",
+        "5090E"
+      ],
+      "title": "omsu31337 - 5075E, 5078E, 5085E and 5090E Tractors -: (South American and African Edition) — Electrical System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "适用南美洲及非洲版。核对销售市场、序列与配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu31337/09001faa8299b2ba"
+    },
+    {
+      "source_id": "SRC-KIOTI-CK40-TC250",
+      "brand": "KIOTI",
+      "models": [
+        "CK2640",
+        "CK3540",
+        "CK4040"
+      ],
+      "title": "KIOTI CK2640 / CK3540 / CK4040 Owner's Manual",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本版 CK2640、CK3540、CK4040，按实车美国市场、传动、发动机与手册配置匹配。",
+      "market_priority": false,
+      "state": "original_missing_locally",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 5,
+      "local_original": null,
+      "pdf_pages": 274,
+      "url": "https://kioti-api.files.svdcdn.com/production/manual/KIOTI-CK40-Owners-Manual_EN.pdf?dm=1784125960"
+    },
+    {
+      "source_id": "SRC-LS-XP8084-B3E78A50",
+      "brand": "LS Tractor",
+      "models": [
+        "XP8084",
+        "XP8094",
+        "XP8101"
+      ],
+      "title": "LS TRACTOR OPERATOR'S MANUAL",
+      "source_type": "拖拉机整机操作说明书",
+      "scope_boundary": "限本册列明的 XP8084、XP8094、XP8101，按实车识别驾驶室、滤座和传动配置。具体日期与地区销售配置待核实。",
+      "market_priority": false,
+      "state": "original_missing_locally",
+      "candidate_entries": 5,
+      "with_declared_pdf_evidence": 5,
+      "local_original": null,
+      "pdf_pages": 288,
+      "url": "https://lstractorusa.com/wp-content/themes/weicks-media-base-theme/owner-manuals/XP8084_XP8094_XP8101_Manuals.pdf"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494987781229",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Engine Control Unit Service Codes (ECU)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494987781229"
+    },
+    {
+      "source_id": "SRC-JD-OMLVU28866-09001FAA8210A2EE",
+      "brand": "约翰迪尔",
+      "models": [
+        "3033R",
+        "3039R",
+        "3046R"
+      ],
+      "title": "omlvu28866 - 3033R, 3039R and 3046R Compact Utility Tractors Operator's Manual (North American Edition) — Electrical System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 3033R、3039R、3046R。核对市场及驾驶室、传动配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omlvu28866/09001faa8210a2ee"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA8328E912",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Códigos de diagnóstico de la unidad de control del chasis (CCU)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版 7200J、7215J、7230J。核对实车市场、发动机认证版本和液压阀装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa8328e912"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA84B20E3C",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Localización de averías en el puesto del operador",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版 7200J、7215J、7230J。核对实车市场、发动机认证版本和液压阀装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa84b20e3c"
+    },
+    {
+      "source_id": "SRC-JD-OMSU31337-09001FAA8299B2B1",
+      "brand": "约翰迪尔",
+      "models": [
+        "5075E",
+        "5078E",
+        "5085E",
+        "5090E"
+      ],
+      "title": "omsu31337 - 5075E, 5078E, 5085E and 5090E Tractors -: (South American and African Edition) — Brakes Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "适用南美洲及非洲版。核对销售市场、序列与配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu31337/09001faa8299b2b1"
+    },
+    {
+      "source_id": "SRC-JD-OMSU31337-09001FAA8299B2B4",
+      "brand": "约翰迪尔",
+      "models": [
+        "5075E",
+        "5078E",
+        "5085E",
+        "5090E"
+      ],
+      "title": "omsu31337 - 5075E, 5078E, 5085E and 5090E Tractors -: (South American and African Edition) — Pick-Up Hitch Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "适用南美洲及非洲版。核对销售市场、序列与配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu31337/09001faa8299b2b4"
+    },
+    {
+      "source_id": "SRC-JD-OMTR129420-09001FAA85141D57",
+      "brand": "约翰迪尔",
+      "models": [
+        "9RT 470",
+        "9RT 520",
+        "9RT 570"
+      ],
+      "title": "omtr129420 - 9RT Tractors (Serial No. 926001-) European Edition G2 — Engine",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMTR129420 欧洲 G2 版本，自整机序列号 926001 起的农业版。按规格表农业列确认完整型号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 4,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omtr129420/09001faa85141d57"
+    },
+    {
+      "source_id": "SRC-JD-OMAL171426-09001FAA810349BE",
+      "brand": "约翰迪尔",
+      "models": [
+        "6230 Premium",
+        "6330 Premium",
+        "6430 Premium"
+      ],
+      "title": "omal171426 - Premium Tractors 6230, 6330 and 6430 -: (North American Edition) — BCU Control Unit",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMAL171426 北美 6230、6330、6430 Premium。核对 Premium 型号、实际传动和报码控制器，基础版不得套用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal171426/09001faa810349be"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA849CF1BB",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Selective Control Valves (SCVs)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa849cf1bb"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA84E5940F",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Transmission",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa84e5940f"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494941046536",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Transmission Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494941046536"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494941046551",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Brakes Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494941046551"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494986413361",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Operator Enclosure Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494986413361"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494986419951",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Electrical System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494986419951"
+    },
+    {
+      "source_id": "SRC-JD-OMAR259982-09001FAA80379BDA",
+      "brand": "约翰迪尔",
+      "models": [
+        "8130",
+        "8230",
+        "8330",
+        "8430",
+        "8530"
+      ],
+      "title": "omar259982 - 8130, 8230, 8330, 8430 and 8530 Tractors (North American Edition) — Cab Control Unit (CAB) Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版。核对控制器前缀及本机配装。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar259982/09001faa80379bda"
+    },
+    {
+      "source_id": "SRC-JD-OMAR259982-09001FAA8038B734",
+      "brand": "约翰迪尔",
+      "models": [
+        "8130",
+        "8230",
+        "8330",
+        "8430",
+        "8530"
+      ],
+      "title": "omar259982 - 8130, 8230, 8330, 8430 and 8530 Tractors (North American Edition) — Brake Control Unit (BRC) Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8130、8230、8330、8430、8530。核对控制器前缀、市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar259982/09001faa8038b734"
+    },
+    {
+      "source_id": "SRC-JD-OMAR276032-09001FAA80DB88D0",
+      "brand": "约翰迪尔",
+      "models": [
+        "8225R",
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omar276032 - Tractores 8225R, 8245R, 8270R, 8295R, 8320R y 8345R (n° de serie 016001—) — Códigos de diagnóstico de la caja de fusibles de la cabina (CLC)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版，整机序列号从 016001 起。按本册 CLC 表核对灯具位置、线束和实车配装。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar276032/09001faa80db88d0"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA8328E98E",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Códigos de diagnóstico de la unidad de control del equipo del tractor (TEC)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版。核对实车市场和控制单元。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa8328e98e"
+    },
+    {
+      "source_id": "SRC-JD-OMRE274654-09001FAA80AB54EC",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045D",
+        "5045E",
+        "5055D",
+        "5055E",
+        "5065E",
+        "5075E"
+      ],
+      "title": "OMRE274654 §150 Engine Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅英文版 OMRE274654 所列对应整机，按实机型号和配置核对。手册的故障表列出候选原因和检查对象，维修及内部检测按厂家要求由有资质人员完成。再核查出厂市场、序列号、排放代际，目前未获对应说明，不能用同名 FT4/中国 5E 配置替代。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre274654/09001faa80ab54ec"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BCB4B7",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Cab Control Unit Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80bcb4b7"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BE2501",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Selective Control Valve Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80be2501"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BE2504",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Operator Enclosure Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80be2504"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA85141D57",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Engine",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅北美 G2，整机序列号从 130001 起。核对实际装配和油路。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa85141d57"
+    },
+    {
+      "source_id": "SRC-JD-OMTR129420-09001FAA85141D56",
+      "brand": "约翰迪尔",
+      "models": [
+        "9RT 470",
+        "9RT 520",
+        "9RT 570"
+      ],
+      "title": "omtr129420 - 9RT Tractors (Serial No. 926001-) European Edition G2 — Electrical System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMTR129420 欧洲 G2 版本，自整机序列号 926001 起的农业版。按规格表农业列确认完整型号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 3,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omtr129420/09001faa85141d56"
+    },
+    {
+      "source_id": "SRC-JD-OMAL171426-09001FAA80CE59FF",
+      "brand": "约翰迪尔",
+      "models": [
+        "6230 Premium",
+        "6330 Premium",
+        "6430 Premium"
+      ],
+      "title": "omal171426 - Premium Tractors 6230, 6330 and 6430 -: (North American Edition) — BIF Control Unit",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMAL171426 北美 6230、6330、6430 Premium。核对 Premium 型号、实际传动和报码控制器，基础版不得套用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal171426/09001faa80ce59ff"
+    },
+    {
+      "source_id": "SRC-JD-OMAL171426-09001FAA80CE5A02",
+      "brand": "约翰迪尔",
+      "models": [
+        "6230 Premium",
+        "6330 Premium",
+        "6430 Premium"
+      ],
+      "title": "omal171426 - Premium Tractors 6230, 6330 and 6430 -: (North American Edition) — DSM Control Unit",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 6230 Premium、6330 Premium、6430 Premium。维修前验证本册一致的北美机型与实车装备，保留原表报码与市场。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal171426/09001faa80ce5a02"
+    },
+    {
+      "source_id": "SRC-JD-OMAL219592-09001FAA830707B2",
+      "brand": "约翰迪尔",
+      "models": [
+        "6110M",
+        "6120M",
+        "6130M",
+        "6135M",
+        "6145M"
+      ],
+      "title": "omal219592 - 6110M, 6120M, 6130M,   6135M and 6145M Tractors  4-Cylinder Engines 4045U -: (European Edition) — Transmission",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅欧洲 4045U 四缸机型。核对仪表、传动和实际装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal219592/09001faa830707b2"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA849CF1BD",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Electrical System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa849cf1bd"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX154941000152875",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Hitch Control Unit Service Codes (HCU)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX154941000152875"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494941046558",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Hitch Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494941046558"
+    },
+    {
+      "source_id": "SRC-JD-OMLVU28866-09001FAA821EA332",
+      "brand": "约翰迪尔",
+      "models": [
+        "3033R",
+        "3039R",
+        "3046R"
+      ],
+      "title": "omlvu28866 - 3033R, 3039R and 3046R Compact Utility Tractors Operator's Manual (North American Edition) — Heater and Air Conditioning System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 3033R、3039R、3046R。维修前验证本册一致的北美机型与实车装备，保留原表报码与市场。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omlvu28866/09001faa821ea332"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA81137CAF",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Localización de anomalías de la transmisión",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版 7200J、7215J、7230J。核对实车市场、发动机认证版本和液压阀装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa81137caf"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA81137CC7",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Localización de averías de válvulas de control selectivo (VCS)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版 7200J、7215J、7230J。核对实车市场、发动机认证版本和液压阀装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa81137cc7"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA832998FD",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Localización de averías del motor",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版 7200J、7215J、7230J。核对实车市场、发动机认证版本和液压阀装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa832998fd"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA83299A3A",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Localización de averías del sistema hidráulico",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版 7200J、7215J、7230J。核对实车市场、发动机认证版本和液压阀装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa83299a3a"
+    },
+    {
+      "source_id": "SRC-JD-OMRE274654-09001FAA803120F8",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045D",
+        "5045E",
+        "5055D",
+        "5055E",
+        "5065E",
+        "5075E"
+      ],
+      "title": "OMRE274654 §150 Rockshaft and Quick-Coupler 3-Point Hitch Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅英文版 OMRE274654 所列对应整机，按实机型号和配置核对。手册的故障表列出候选原因和检查对象，维修及内部检测按厂家要求由有资质人员完成。再核查出厂市场、序列号、排放代际，目前未获对应说明，不能用同名 FT4/中国 5E 配置替代。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre274654/09001faa803120f8"
+    },
+    {
+      "source_id": "SRC-JD-OMRE274654-09001FAA80514E78",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045D",
+        "5045E",
+        "5055D",
+        "5055E",
+        "5065E",
+        "5075E"
+      ],
+      "title": "OMRE274654 §150 Remote Hydraulic Cylinders Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅英文版 OMRE274654 所列对应整机，按实机型号和配置核对。手册的故障表列出候选原因和检查对象，维修及内部检测按厂家要求由有资质人员完成。再核查出厂市场、序列号、排放代际，目前未获对应说明，不能用同名 FT4/中国 5E 配置替代。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre274654/09001faa80514e78"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BDF9A9",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Central Control Unit Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80bdf9a9"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BDF9B0",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Hitch Control Center (HCC) Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80bdf9b0"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BE24FF",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Hydraulic System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80be24ff"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80C266A9",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — PDU Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80c266a9"
+    },
+    {
+      "source_id": "SRC-JD-OMRE589337-09001FAA834A4D1A",
+      "brand": "约翰迪尔",
+      "models": [
+        "7210R",
+        "7230R",
+        "7250R",
+        "7270R",
+        "7290R",
+        "7310R"
+      ],
+      "title": "omre589337 - 7R Tractors (Serial No. 094001-) North American Edition I7 — Electrical System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMRE589337 北美 I7 版本，自整机序列号 094001 起。按本机序列号与原厂配置确认适用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589337/09001faa834a4d1a"
+    },
+    {
+      "source_id": "SRC-JD-OMRE589337-09001FAA834A4D1B",
+      "brand": "约翰迪尔",
+      "models": [
+        "7210R",
+        "7230R",
+        "7250R",
+        "7270R",
+        "7290R",
+        "7310R"
+      ],
+      "title": "omre589337 - 7R Tractors (Serial No. 094001-) North American Edition I7 — Operator Enclosure",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMRE589337 北美 I7 版本，自整机序列号 094001 起。按本机序列号与原厂配置确认适用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589337/09001faa834a4d1b"
+    },
+    {
+      "source_id": "SRC-JD-OMRE589337-09001FAA834A4D1D",
+      "brand": "约翰迪尔",
+      "models": [
+        "7210R",
+        "7230R",
+        "7250R",
+        "7270R",
+        "7290R",
+        "7310R"
+      ],
+      "title": "omre589337 - 7R Tractors (Serial No. 094001-) North American Edition I7 — Steering System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMRE589337 北美 I7 版本，自整机序列号 094001 起。按本机序列号与原厂配置确认适用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589337/09001faa834a4d1d"
+    },
+    {
+      "source_id": "SRC-JD-OMSU31337-09001FAA8299B2A9",
+      "brand": "约翰迪尔",
+      "models": [
+        "5075E",
+        "5078E",
+        "5085E",
+        "5090E"
+      ],
+      "title": "omsu31337 - 5075E, 5078E, 5085E and 5090E Tractors -: (South American and African Edition) — Transmission Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "适用南美洲及非洲版。核对销售市场、序列与配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu31337/09001faa8299b2a9"
+    },
+    {
+      "source_id": "SRC-JD-OMSU31337-09001FAA8299B2B7",
+      "brand": "约翰迪尔",
+      "models": [
+        "5075E",
+        "5078E",
+        "5085E",
+        "5090E"
+      ],
+      "title": "omsu31337 - 5075E, 5078E, 5085E and 5090E Tractors -: (South American and African Edition) — Selective Control Valves Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "适用南美洲及非洲版。核对销售市场、序列与配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu31337/09001faa8299b2b7"
+    },
+    {
+      "source_id": "SRC-JD-OMTR129420-09001FAA85141D5B",
+      "brand": "约翰迪尔",
+      "models": [
+        "9RT 470",
+        "9RT 520",
+        "9RT 570"
+      ],
+      "title": "omtr129420 - 9RT Tractors (Serial No. 926001-) European Edition G2 — Operator’s Station",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMTR129420 欧洲 G2 版本，自整机序列号 926001 起的农业版。按规格表农业列确认完整型号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 2,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omtr129420/09001faa85141d5b"
+    },
+    {
+      "source_id": "SRC-JD-OMAL171426-09001FAA80CE5A05",
+      "brand": "约翰迪尔",
+      "models": [
+        "6230 Premium",
+        "6330 Premium",
+        "6430 Premium"
+      ],
+      "title": "omal171426 - Premium Tractors 6230, 6330 and 6430 -: (North American Edition) — ECU Control Unit",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMAL171426 北美 6230、6330、6430 Premium。核对 Premium 型号、实际传动和报码控制器，基础版不得套用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal171426/09001faa80ce5a05"
+    },
+    {
+      "source_id": "SRC-JD-OMAL171426-09001FAA80CE5A18",
+      "brand": "约翰迪尔",
+      "models": [
+        "6230 Premium",
+        "6330 Premium",
+        "6430 Premium"
+      ],
+      "title": "omal171426 - Premium Tractors 6230, 6330 and 6430 -: (North American Edition) — UIC Control Unit",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMAL171426 北美 6230、6330、6430 Premium。核对 Premium 型号、实际传动和报码控制器，基础版不得套用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal171426/09001faa80ce5a18"
+    },
+    {
+      "source_id": "SRC-JD-OMAL226005-09001FAA838C174B",
+      "brand": "约翰迪尔",
+      "models": [
+        "6110M",
+        "6120M",
+        "6130M",
+        "6135M",
+        "6145M"
+      ],
+      "title": "omal226005 - Tractors 6110M, 6120M, 6130M, 6135M, and 6145M (MY18-19)4-cylinder engines 4045U -: (European Edition) — Hydraulic System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅欧洲 MY18–19 车型年 4045U 四缸机型。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal226005/09001faa838c174b"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA849CF191",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Inspect Hydraulic Hoses",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa849cf191"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA849CF193",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Check Brakes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa849cf193"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA849CF1A0",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Change Engine Oil (6-Cylinder Engines)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa849cf1a0"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA84BE992D",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Check Engine Ground Connection",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa84be992d"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA84BF077A",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Check Engine Drive Belt for Wear",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa84bf077a"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA84BF181A",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Check Oil Level of Transmission and Hydraulic System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa84bf181a"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA84F2B322",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Replace Fuel Filters (6-Cylinder Engines)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa84f2b322"
+    },
+    {
+      "source_id": "SRC-JD-OMAL234641-09001FAA84F2E52A",
+      "brand": "约翰迪尔",
+      "models": [
+        "6R 145",
+        "6R 155",
+        "6R 165",
+        "6R 175",
+        "6R 185",
+        "6R 195",
+        "6R 215"
+      ],
+      "title": "omal234641 - Tractors 6R 145, 6R 155, 6R 165, 6R 175, 6R 185, 6R 195, and 6R 215 (MY22- ) -: (North American Edition) — Check Air Intake Hoses (6-Cylinder Engines)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版，自 2022 车型年起。核对实际车型年和传动、液压配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234641/09001faa84f2e52a"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494941046563",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Selective Control Valve Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494941046563"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494941046605",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Tractor Operation Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494941046605"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494941046702",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Powershift Control Unit Service Codes (PCU)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494941046702"
+    },
+    {
+      "source_id": "SRC-JD-OMAR178070-RXRX15494999903788",
+      "brand": "约翰迪尔",
+      "models": [
+        "8120",
+        "8220",
+        "8320",
+        "8420",
+        "8520"
+      ],
+      "title": "omar178070 - 8120, 8220, 8320, 8420, and 8520 tractors (north american edition) — Engine Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 8120、8220、8320、8420、8520。核对市场、序列号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omar178070/RXRX15494999903788"
+    },
+    {
+      "source_id": "SRC-JD-OMLVU28866-09001FAA8210A2F0",
+      "brand": "约翰迪尔",
+      "models": [
+        "3033R",
+        "3039R",
+        "3046R"
+      ],
+      "title": "omlvu28866 - 3033R, 3039R and 3046R Compact Utility Tractors Operator's Manual (North American Edition) — Brakes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 3033R、3039R、3046R。核对市场及驾驶室、传动配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omlvu28866/09001faa8210a2f0"
+    },
+    {
+      "source_id": "SRC-JD-OMLVU28866-09001FAA8210A2F1",
+      "brand": "约翰迪尔",
+      "models": [
+        "3033R",
+        "3039R",
+        "3046R"
+      ],
+      "title": "omlvu28866 - 3033R, 3039R and 3046R Compact Utility Tractors Operator's Manual (North American Edition) — Steering",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 3033R、3039R、3046R。核对市场及驾驶室、传动配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omlvu28866/09001faa8210a2f1"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA81137CBB",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Frenos",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版。核对实车市场和控制单元。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa81137cbb"
+    },
+    {
+      "source_id": "SRC-JD-OMR566381-09001FAA8328E916",
+      "brand": "约翰迪尔",
+      "models": [
+        "7200J",
+        "7215J",
+        "7230J"
+      ],
+      "title": "omr566381 - Tractores 7200J, 7215J y 7230J — Códigos de diagnóstico de la unidad de control de instrumentos (ICU)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "西语版。核对实车市场和控制单元。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omr566381/09001faa8328e916"
+    },
+    {
+      "source_id": "SRC-JD-OMRE274654-09001FAA801BCA3A",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045D",
+        "5045E",
+        "5055D",
+        "5055E",
+        "5065E",
+        "5075E"
+      ],
+      "title": "OMRE274654 §150 Brakes Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅英文版 OMRE274654 所列对应整机，按实机型号和配置核对。手册的故障表列出候选原因和检查对象，维修及内部检测按厂家要求由有资质人员完成。再核查出厂市场、序列号、排放代际，目前未获对应说明，不能用同名 FT4/中国 5E 配置替代。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre274654/09001faa801bca3a"
+    },
+    {
+      "source_id": "SRC-JD-OMRE274654-09001FAA801BD387",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045D",
+        "5045E",
+        "5055D",
+        "5055E",
+        "5065E",
+        "5075E"
+      ],
+      "title": "OMRE274654 §150 Transmission Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅英文版 OMRE274654 所列对应整机，按实机型号和配置核对。手册的故障表列出候选原因和检查对象，维修及内部检测按厂家要求由有资质人员完成。再核查出厂市场、序列号、排放代际，目前未获对应说明，不能用同名 FT4/中国 5E 配置替代。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre274654/09001faa801bd387"
+    },
+    {
+      "source_id": "SRC-JD-OMRE274654-09001FAA803120F6",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045D",
+        "5045E",
+        "5055D",
+        "5055E",
+        "5065E",
+        "5075E"
+      ],
+      "title": "OMRE274654 §150 Hydraulic System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅英文版 OMRE274654 所列对应整机，按实机型号和配置核对。手册的故障表列出候选原因和检查对象，维修及内部检测按厂家要求由有资质人员完成。再核查出厂市场、序列号、排放代际，目前未获对应说明，不能用同名 FT4/中国 5E 配置替代。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre274654/09001faa803120f6"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80BDF9AC",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Cab Switch Module Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80bdf9ac"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80DAAF3F",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Engine Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80daaf3f"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80DAAF40",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Transmission Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "整机序列号从 016001 起。先核对序列号、变速箱、悬架和所装控制器。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80daaf40"
+    },
+    {
+      "source_id": "SRC-JD-OMRE314063-09001FAA80DAAF58",
+      "brand": "约翰迪尔",
+      "models": [
+        "8245R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R"
+      ],
+      "title": "omre314063 - 8245R, 8270R, 8295R, 8320R and 8345R Tractors (S. N. 016001—) — Armrest Control Unit Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "本册整机序列号从 016001 起。核对控制器前缀、传动和实际装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre314063/09001faa80daaf58"
+    },
+    {
+      "source_id": "SRC-JD-OMRE317037-09001FAA8115E541",
+      "brand": "约翰迪尔",
+      "models": [
+        "8235R",
+        "8260R",
+        "8285R",
+        "8310R",
+        "8335R",
+        "8360R"
+      ],
+      "title": "omre317037 - 8235R, 8260R, 8285R, 8310R, 8335R and 8360RTractors (S. N. 041001—) L3 -: (North American Edition) — Electrical System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅北美 L3 流程，整机序列号从 041001 起。核对实车控制器前缀和装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre317037/09001faa8115e541"
+    },
+    {
+      "source_id": "SRC-JD-OMRE317037-09001FAA81202EA5",
+      "brand": "约翰迪尔",
+      "models": [
+        "8235R",
+        "8260R",
+        "8285R",
+        "8310R",
+        "8335R",
+        "8360R"
+      ],
+      "title": "omre317037 - 8235R, 8260R, 8285R, 8310R, 8335R and 8360RTractors (S. N. 041001—) L3 -: (North American Edition) — Chassis Control Unit (CCU) Diagnostic Trouble Codes",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅北美 L3 流程，整机序列号从 041001 起。核对实车控制器前缀和装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre317037/09001faa81202ea5"
+    },
+    {
+      "source_id": "SRC-JD-OMRE589337-09001FAA834A4CB5",
+      "brand": "约翰迪尔",
+      "models": [
+        "7210R",
+        "7230R",
+        "7250R",
+        "7270R",
+        "7290R",
+        "7310R"
+      ],
+      "title": "omre589337 - 7R Tractors (Serial No. 094001-) North American Edition I7 — Engine",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMRE589337 北美 I7 版本，自整机序列号 094001 起。按本机序列号与原厂配置确认适用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589337/09001faa834a4cb5"
+    },
+    {
+      "source_id": "SRC-JD-OMRE589337-09001FAA834A4CB6",
+      "brand": "约翰迪尔",
+      "models": [
+        "7210R",
+        "7230R",
+        "7250R",
+        "7270R",
+        "7290R",
+        "7310R"
+      ],
+      "title": "omre589337 - 7R Tractors (Serial No. 094001-) North American Edition I7 — Transmission",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMRE589337 北美 I7 版本，自整机序列号 094001 起。按本机序列号与原厂配置确认适用。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589337/09001faa834a4cb6"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ14615-09001FAA81A5D474",
+      "brand": "约翰迪尔",
+      "models": [
+        "5085E",
+        "5100E"
+      ],
+      "title": "omsj14615 - 5085E and 5100E (IT4) Tractors Operator's Manual (North American, February 2013) -: (North American Edition) — Electrical System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 2013 年 2 月北美 IT4 版。核对排放标签和实车配装。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj14615/09001faa81a5d474"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ42016-09001FAA81C70AB6",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045E (FT4)",
+        "5055E (FT4)",
+        "5065E (FT4)",
+        "5075E (FT4)"
+      ],
+      "title": "omsj42016 - 5045E, 5055E, 5065E and 5075E FT4 (MY18-) Tractors (North America) — Transmission Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 5045E、5055E、5065E、5075E Final Tier 4，自 2018 车型年起。核对实车年份、铭牌、传动、型号与装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj42016/09001faa81c70ab6"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ42016-09001FAA835C7EBD",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045E (FT4)",
+        "5055E (FT4)",
+        "5065E (FT4)",
+        "5075E (FT4)"
+      ],
+      "title": "omsj42016 - 5045E, 5055E, 5065E and 5075E FT4 (MY18-) Tractors (North America) — Check Coolant Level",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 5045E、5055E、5065E、5075E Final Tier 4，自 2018 车型年起。核对实车年份、铭牌、传动、型号与装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj42016/09001faa835c7ebd"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ42016-09001FAA835CD1C6",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045E (FT4)",
+        "5055E (FT4)",
+        "5065E (FT4)",
+        "5075E (FT4)"
+      ],
+      "title": "omsj42016 - 5045E, 5055E, 5065E and 5075E FT4 (MY18-) Tractors (North America) — Drain Water and Sediment from Fuel Filters",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 5045E、5055E、5065E、5075E Final Tier 4，自 2018 车型年起。核对实车年份、铭牌、传动、型号与装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj42016/09001faa835cd1c6"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ42016-09001FAA835CD1C8",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045E (FT4)",
+        "5055E (FT4)",
+        "5065E (FT4)",
+        "5075E (FT4)"
+      ],
+      "title": "omsj42016 - 5045E, 5055E, 5065E and 5075E FT4 (MY18-) Tractors (North America) — Replace Fuel Filter / Water Separator",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 5045E、5055E、5065E、5075E Final Tier 4，自 2018 车型年起。核对实车年份、铭牌、传动、型号与装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj42016/09001faa835cd1c8"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ42016-09001FAA8367230C",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045E (FT4)",
+        "5055E (FT4)",
+        "5065E (FT4)",
+        "5075E (FT4)"
+      ],
+      "title": "omsj42016 - 5045E, 5055E, 5065E and 5075E FT4 (MY18-) Tractors (North America) — Inspect Alternator/Fan Belt Tensioner",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 5045E、5055E、5065E、5075E Final Tier 4，自 2018 车型年起。核对实车年份、铭牌、传动、型号与装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj42016/09001faa8367230c"
+    },
+    {
+      "source_id": "SRC-JD-OMSJ42016-09001FAA8389E4FB",
+      "brand": "约翰迪尔",
+      "models": [
+        "5045E (FT4)",
+        "5055E (FT4)",
+        "5065E (FT4)",
+        "5075E (FT4)"
+      ],
+      "title": "omsj42016 - 5045E, 5055E, 5065E and 5075E FT4 (MY18-) Tractors (North America) — Electrical System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美版 5045E、5055E、5065E、5075E Final Tier 4，自 2018 车型年起。核对实车年份、铭牌、传动、型号与装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj42016/09001faa8389e4fb"
+    },
+    {
+      "source_id": "SRC-JD-OMSU30108-09001FAA819CDD47",
+      "brand": "约翰迪尔",
+      "models": [
+        "5085M",
+        "5100M",
+        "5100MH",
+        "5115M",
+        "5115ML"
+      ],
+      "title": "omsu30108 - 5085M, 5100M, 5100MH, 5115M and 5115ML (IT4) Tractors Operator's Manual (North American, October 2012) -: (North American Edition) — Engine",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 2012 年 10 月北美 IT4 版。核对整机标牌和使用的液压、变速箱或驾驶室型式。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu30108/09001faa819cdd47"
+    },
+    {
+      "source_id": "SRC-JD-OMSU31337-09001FAA8299B2AC",
+      "brand": "约翰迪尔",
+      "models": [
+        "5075E",
+        "5078E",
+        "5085E",
+        "5090E"
+      ],
+      "title": "omsu31337 - 5075E, 5078E, 5085E and 5090E Tractors -: (South American and African Edition) — Hydraulic System Troubleshooting",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "适用南美洲及非洲版。核对销售市场、序列与配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu31337/09001faa8299b2ac"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA8348EDCF",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Engine Water Pump Weep Hole",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美 G2 版，自整机序列号 130001 起。按本册规格核对完整型号、发动机和传动实物配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa8348edcf"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA8348EDD0",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Fuel Tank Sump",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美 G2 版，自整机序列号 130001 起。按本册规格核对完整型号、发动机和传动实物配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa8348edd0"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA8348EDD6",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Hydraulic System Oil Level",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美 G2 版，自整机序列号 130001 起。按本册规格核对完整型号、发动机和传动实物配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa8348edd6"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA8348F2CA",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Engine Primary and Secondary Air Filters",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美 G2 版，自整机序列号 130001 起。按本册规格核对完整型号、发动机和传动实物配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa8348f2ca"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA8348F2F4",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Fuel Filters",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美 G2 版，自整机序列号 130001 起。按本册规格核对完整型号、发动机和传动实物配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa8348f2f4"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA84684BDC",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Fuel Tank Vent Filter",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "北美 G2 版，自整机序列号 130001 起。按本册规格核对完整型号、发动机和传动实物配置。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa84684bdc"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA85141D56",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Electrical System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅北美 G2，整机序列号从 130001 起。核对实际装配和油路。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa85141d56"
+    },
+    {
+      "source_id": "SRC-JD-OMTA28704-09001FAA85141D5C",
+      "brand": "约翰迪尔",
+      "models": [
+        "7R 210",
+        "7R 230",
+        "7R 250",
+        "7R 270",
+        "7R 290",
+        "7R 310",
+        "7R 330",
+        "7R 350"
+      ],
+      "title": "omta28704 - 7R Tractors (Serial No. 130001-) North American Edition G2 — Selective Control Valve (SCV)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅北美 G2，整机序列号从 130001 起。核对实际装配和油路。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omta28704/09001faa85141d5c"
+    },
+    {
+      "source_id": "SRC-JD-OMTR129420-09001FAA85141D59",
+      "brand": "约翰迪尔",
+      "models": [
+        "9RT 470",
+        "9RT 520",
+        "9RT 570"
+      ],
+      "title": "omtr129420 - 9RT Tractors (Serial No. 926001-) European Edition G2 — Hydraulic System",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMTR129420 欧洲 G2 版本，自整机序列号 926001 起的农业版。按规格表农业列确认完整型号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omtr129420/09001faa85141d59"
+    },
+    {
+      "source_id": "SRC-JD-OMTR129420-09001FAA85141D5C",
+      "brand": "约翰迪尔",
+      "models": [
+        "9RT 470",
+        "9RT 520",
+        "9RT 570"
+      ],
+      "title": "omtr129420 - 9RT Tractors (Serial No. 926001-) European Edition G2 — Selective Control Valve (SCV)",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMTR129420 欧洲 G2 版本，自整机序列号 926001 起的农业版。按规格表农业列确认完整型号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omtr129420/09001faa85141d5c"
+    },
+    {
+      "source_id": "SRC-JD-OMTR129420-09001FAA85141DAE",
+      "brand": "约翰迪尔",
+      "models": [
+        "9RT 470",
+        "9RT 520",
+        "9RT 570"
+      ],
+      "title": "omtr129420 - 9RT Tractors (Serial No. 926001-) European Edition G2 — Transmission",
+      "source_type": "拖拉机整机操作说明书 HTML 章节",
+      "scope_boundary": "仅 OMTR129420 欧洲 G2 版本，自整机序列号 926001 起的农业版。按规格表农业列确认完整型号和实车装配。",
+      "market_priority": false,
+      "state": "non_pdf_original_needs_check",
+      "candidate_entries": 1,
+      "with_declared_pdf_evidence": 0,
+      "local_original": null,
+      "pdf_pages": null,
+      "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omtr129420/09001faa85141dae"
+    }
+  ]
+}

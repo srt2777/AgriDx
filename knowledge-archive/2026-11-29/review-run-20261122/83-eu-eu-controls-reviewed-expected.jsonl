@@ -1,0 +1,10 @@
+{"code": "BRC 522280.0", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER", "page": 388, "printed": "130-5", "meaning": "辅助制动压力高于预期。发动机运转时把车辆置于驻车挡，往返操作辅助制动杆，再重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522280.1", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-AUXILIARY-PRESSURE-LEVER", "page": 388, "printed": "130-5", "meaning": "辅助制动压力低于预期。发动机运转时把车辆置于驻车挡，往返操作辅助制动杆，再重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 2602.18", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-OIL-LEVEL-LOW", "page": 399, "printed": "130-16", "meaning": "液压油液位过低。原表要求检查液压油位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "JDL 237.2", "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY", "page": 400, "printed": "130-17", "meaning": "JDLink 注册异常，车辆识别信息无效。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "JDL 237.13", "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY", "page": 400, "printed": "130-17", "meaning": "JDLink 尚未收到车辆识别信息。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "JDL 237.19", "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY", "page": 400, "printed": "130-17", "meaning": "JDLink 的车辆识别信息与 JDLink 网站登记的信息不一致。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "JDL 523821.13", "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY", "page": 400, "printed": "130-17", "meaning": "JDLink 注册异常，车辆识别信息不唯一。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "JDL 523821.31", "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-REGISTRATION-IDENTITY", "page": 400, "printed": "130-17", "meaning": "JDLink 登记信息与本机不匹配。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 522620.5", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT", "page": 419, "printed": "130-36", "meaning": "喇叭电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 522620.6", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-HORN-CIRCUIT", "page": 419, "printed": "130-36", "meaning": "喇叭电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}

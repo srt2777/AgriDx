@@ -1,0 +1,886 @@
+[
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-01",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-001",
+    "positive_model": "TD854",
+    "question": "雷沃TD854大修后做液压磨合，悬挂要带多重升降几次？原地转向另查什么？",
+    "expected_terms": [
+      "约 800 kg",
+      "至少 20 次",
+      "前轮跟随",
+      "各转 10 次"
+    ],
+    "expected_pages": [
+      75
+    ],
+    "expected_printed_pages": [
+      "66"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854的悬挂也可以按这册约800公斤、升降20次验收吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854的悬挂也可以按这册约800公斤、升降20次验收吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-001"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD854",
+        "question": "雷沃TD854最大提升力就是800公斤，规定必须几秒到顶吗？",
+        "expected": "约800 kg是试载，至少20次是循环次数。本节要求观察提升时间，未给秒数或最大提升力。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-02",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-002",
+    "positive_model": "TD1004",
+    "question": "雷沃TD1004的16前8倒梭式变速箱用哪张磨合表？四个牵引负荷各运行多久，和爬行档车型能混用挡位明细吗？",
+    "expected_terms": [
+      "表3-5",
+      "7 小时",
+      "19 小时",
+      "36 小时",
+      "38 小时",
+      "100 小时",
+      "四分之三油门"
+    ],
+    "expected_pages": [
+      76,
+      77,
+      78
+    ],
+    "expected_printed_pages": [
+      "67",
+      "68",
+      "69"
+    ],
+    "negative_model": "TE354",
+    "negative_question": "雷沃TE354的整车磨合负荷也能直接用TD的100小时四阶段表吗？",
+    "negative_expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-002"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TE354",
+        "question": "雷沃TE354的整车磨合负荷也能直接用TD的100小时四阶段表吗？",
+        "expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-002"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD1004",
+        "question": "雷沃TD1004有16个前进档，我不知道是爬行档还是梭式换挡，能先照表3-4选每一档的工时吗？",
+        "expected": "先核对换挡机构。同为16前8倒，爬行档版查表3-4，梭式版查表3-5，具体挡位的分配不同。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-03",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-003",
+    "positive_model": "TD804",
+    "question": "雷沃TD804散热器芯外表有草屑和油污，怎样先外洗？拆下浸洗时清洗剂的浓度和温度是多少？",
+    "expected_terms": [
+      "压缩空气吹干",
+      "1%～2%",
+      "80～100 ℃",
+      "清水冲净"
+    ],
+    "expected_pages": [
+      107,
+      108
+    ],
+    "expected_printed_pages": [
+      "98",
+      "99"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854的散热器可直接用TD这项拆下浸洗浓度与温度吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-003"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854的散热器可直接用TD这项拆下浸洗浓度与温度吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-003"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD804",
+        "question": "雷沃TD804要加防冻液，是否也按1%～2%配、加热到80～100℃再灌进去？",
+        "expected": "这两个数值针对拆下的散热器浸洗溶液。防冻液应按本机冷却系统的独立要求选配。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-04",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-004",
+    "positive_model": "TD904",
+    "question": "雷沃TD904带断气制动拖车，储气筒多少压力才能走？0.70 MPa在手册里指什么，熄火就掉压怎么判断？",
+    "expected_terms": [
+      "0.45 MPa",
+      "0.70 MPa",
+      "迅速下降",
+      "系统漏气"
+    ],
+    "expected_pages": [
+      68
+    ],
+    "expected_printed_pages": [
+      "59"
+    ],
+    "negative_model": "TE354",
+    "negative_question": "雷沃TE354拖车制动的最低行驶压力可以直接照这本TD手册吗？",
+    "negative_expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-004"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TE354",
+        "question": "雷沃TE354拖车制动的最低行驶压力可以直接照这本TD手册吗？",
+        "expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-004"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD904",
+        "question": "雷沃TD904自身的液压脚制动，也要按0.70 MPa调节吗？",
+        "expected": "0.70 MPa是本册拖车断气系统储气筒的一般平衡压力，不是拖拉机脚制动的液压调定值。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-05",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-005",
+    "positive_model": "TD800",
+    "question": "雷沃TD800的半分置提升器犁耕，怎么把每一趟的耕深定住？换成带限深轮的机具又由谁控深？",
+    "expected_terms": [
+      "力位综合调节",
+      "挡块移到手柄处",
+      "浮动位",
+      "限深轮"
+    ],
+    "expected_pages": [
+      56,
+      57
+    ],
+    "expected_printed_pages": [
+      "47",
+      "48"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854可照这套TD半分置提升器的耕深挡块和浮动位置操作吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-005"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854可照这套TD半分置提升器的耕深挡块和浮动位置操作吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-005"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD800",
+        "question": "雷沃TD800是分置式，是否也要找图3-60那只蝶形螺母才能让机具浮动？",
+        "expected": "图3-60和上述挡块操作属于半分置型。分置型浮动应查图3-61的手柄最前定位位置。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-06",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-006",
+    "positive_model": "TD1104",
+    "question": "雷沃TD1104有两路液压多路阀，单作用油缸接A口还是B口？C、D手柄和E螺钉各怎样用，接快换前怎么卸压？",
+    "expected_terms": [
+      "A1、B1",
+      "A2、B2",
+      "单作用油缸的油管接 A1 或 A2",
+      "E 螺钉逆时针旋出",
+      "前后移动输出手柄"
+    ],
+    "expected_pages": [
+      59,
+      60
+    ],
+    "expected_printed_pages": [
+      "50",
+      "51"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854可以照TD图3-65旋E螺钉，并把单作用缸接A2吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-006"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854可以照TD图3-65旋E螺钉，并把单作用缸接A2吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-006"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD1104",
+        "question": "雷沃TD1104只有半分置提升器缸盖上的简单输出口，也要找多路阀E螺钉、D手柄和A2吗？",
+        "expected": "图3-64、3-65的C/D、A/B和E属于选装多路阀。缸盖简单输出另见第3.16.2节。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-07",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-007",
+    "positive_model": "TD754",
+    "question": "雷沃TD754下拉杆有三个孔，平常作业和长途转移悬挂机具时，提升杆各用哪个孔，后孔留给谁？",
+    "expected_terms": [
+      "中孔 B",
+      "前孔 C",
+      "后孔 A",
+      "连接限位杆"
+    ],
+    "expected_pages": [
+      61
+    ],
+    "expected_printed_pages": [
+      "52"
+    ],
+    "negative_model": "TE354",
+    "negative_question": "雷沃TE354下拉杆的A/B/C孔可直接按TD这张图决定使用位置吗？",
+    "negative_expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-007"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TE354",
+        "question": "雷沃TE354下拉杆的A/B/C孔可直接按TD这张图决定使用位置吗？",
+        "expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-007"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD754",
+        "question": "雷沃TD754下拉杆的后孔A可以当作提升杆长途运输的前孔用吗？",
+        "expected": "图3-66将后孔A列给限位杆，长途运输悬挂机具时提升杆接前孔C。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-08",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-008",
+    "positive_model": "TD820",
+    "question": "雷沃TD820的悬挂限位套有长孔、前孔和后孔，犁耕、旋耕以及卸下机具时怎么插销？",
+    "expected_terms": [
+      "长孔时保留摆动余量",
+      "插前孔时固定",
+      "后孔暂放销",
+      "插入圆孔"
+    ],
+    "expected_pages": [
+      63,
+      66
+    ],
+    "expected_printed_pages": [
+      "54",
+      "57"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854限位套的前后孔是否与TD图3-69完全相同？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-008"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854限位套的前后孔是否与TD图3-69完全相同？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-008"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD820",
+        "question": "雷沃TD820使用图3-69的伸缩限位杆，能把犁耕左右余量定成5厘米吗？",
+        "expected": "该节只要求犁、耙作业允许一定横摆，没有给毫米或厘米值。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-09",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-009",
+    "positive_model": "TD954",
+    "question": "雷沃TD954的悬挂犁立柱高560毫米，上拉杆应先接哪个支座孔？上下两个孔各按什么高度选？",
+    "expected_terms": [
+      "不高于 510 mm",
+      "不低于 610 mm",
+      "560 mm 可先选中孔"
+    ],
+    "expected_pages": [
+      62,
+      63
+    ],
+    "expected_printed_pages": [
+      "53",
+      "54"
+    ],
+    "negative_model": "TE354",
+    "negative_question": "雷沃TE354的上拉杆也能按510与610毫米两个高度分孔吗？",
+    "negative_expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-009"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TE354",
+        "question": "雷沃TE354的上拉杆也能按510与610毫米两个高度分孔吗？",
+        "expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-009"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD954",
+        "question": "雷沃TD954的上拉杆本身长560毫米，可据此断定应接中孔吗？",
+        "expected": "本节的高度指农具立柱，不是上拉杆自身长度。应先量机具立柱。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-10",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-010",
+    "positive_model": "TD900",
+    "question": "雷沃TD900悬挂犁左右已调平，但要调大耕幅，右下悬挂点应前移还是后移？调的是哪一处？",
+    "expected_terms": [
+      "犁本身的耕幅调节器",
+      "右下悬挂点前移",
+      "耕幅增加"
+    ],
+    "expected_pages": [
+      62
+    ],
+    "expected_printed_pages": [
+      "53"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854配另一种犁，能照这本TD册的右下悬挂点方向调整吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-010"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854配另一种犁，能照这本TD册的右下悬挂点方向调整吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-010"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD900",
+        "question": "雷沃TD900要加深第一铧，是否就照这个办法向前移右下悬挂点？",
+        "expected": "这个动作调整耕幅。犁架横向水平和各铧耕深另由该节的提升杆调整。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-11",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-011",
+    "positive_model": "TD1000",
+    "question": "雷沃TD1000装着图3-57的空调面板，夏天制冷和冬天取暖时，暖风器水阀、压缩机和风速开关各放哪？",
+    "expected_terms": [
+      "关闭这两个水开关",
+      "左端空调压缩机开关",
+      "关闭压缩机",
+      "让热水循环"
+    ],
+    "expected_pages": [
+      54,
+      55
+    ],
+    "expected_printed_pages": [
+      "45",
+      "46"
+    ],
+    "negative_model": "TE354",
+    "negative_question": "雷沃TE354的驾驶室面板也能按TD图3-57左右开关位置操作吗？",
+    "negative_expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-011"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TE354",
+        "question": "雷沃TE354的驾驶室面板也能按TD图3-57左右开关位置操作吗？",
+        "expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-011"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD1000",
+        "question": "雷沃TD1000空调按图3-57设置正确但没有冷风，是否就能认定制冷剂不足？",
+        "expected": "原节说明面板和暖风水路的使用，不能据正常设置单独确诊制冷剂或压缩机故障。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-12",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012",
+    "positive_model": "TD904",
+    "question": "雷沃TD904分箱复装，发动机接变速箱的M12螺栓和变速箱接后桥的M12×1.5锁紧螺母各用多少扭矩？同表其他规格是多少？",
+    "expected_terms": [
+      "扭矩扳手",
+      "105～128 N·m",
+      "130～150 N·m",
+      "337～412 N·m"
+    ],
+    "expected_pages": [
+      144,
+      145
+    ],
+    "expected_printed_pages": [
+      "135",
+      "136"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854的发动机与变速箱壳连接螺栓可以照TD表11-2规定的扭矩紧固吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854的发动机与变速箱壳连接螺栓可以照TD表11-2规定的扭矩紧固吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD904",
+        "question": "雷沃TD904转向盘固定螺母也是M16，能直接取发动机至变速箱的247～290 N·m吗？",
+        "expected": "不能从直径套用。此值限表11-2的发动机至变速箱壳M16、10.9级螺栓。转向盘固定螺母是另一个连接位置。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-13",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-013",
+    "positive_model": "TD854",
+    "question": "雷沃TD854的动力输出轴和轴头是不是同一只油封？SG60×90×12和FB70×90×10D分别对应哪里，每台套几件？",
+    "expected_terms": [
+      "SG60×90×12",
+      "FB70×90×10D",
+      "GB/T 9877.1",
+      "每台套也是 2 件"
+    ],
+    "expected_pages": [
+      145
+    ],
+    "expected_printed_pages": [
+      "136"
+    ],
+    "negative_model": "TE354",
+    "negative_question": "雷沃TE354的动力输出轴头漏油，能直接订TD表11-3列的FB70×90×10D吗？",
+    "negative_expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-013"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TE354",
+        "question": "雷沃TE354的动力输出轴头漏油，能直接订TD表11-3列的FB70×90×10D吗？",
+        "expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-013"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD854",
+        "question": "雷沃TD854两种动力输出轴油封都带90这个数，能在同一个安装位置相互替代吗？",
+        "expected": "只有外径标记相同。表11-3将两者列在不同位置，完整规格及标准也不同。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-14",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-014",
+    "positive_model": "TD1004",
+    "question": "雷沃TD1004要备主分离轴承和副离合器轴承，7016AC是给哪个座的？另一只是什么型号，表里各列几个？",
+    "expected_terms": [
+      "996712",
+      "Special",
+      "7016AC",
+      "GB/T 292",
+      "每台套 1 件"
+    ],
+    "expected_pages": [
+      145,
+      146
+    ],
+    "expected_printed_pages": [
+      "136",
+      "137"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854双作用离合器能直接订TD表11-4的996712和7016AC吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-014"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854双作用离合器能直接订TD表11-4的996712和7016AC吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-014"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD1004",
+        "question": "雷沃TD1004的7016AC可以只因同为角接触球轴承就替代996712吗？",
+        "expected": "原册分别列在副、主两个安装位置，没有列作互换或替代件。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-15",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-015",
+    "positive_model": "TD950",
+    "question": "雷沃TD950要订制动泵和制动活塞密封圈。堵头、阀杆和出油管接头各是什么规格？活塞上两行FT800件号怎样区分？",
+    "expected_terms": [
+      "20×2.65G",
+      "25×3.55G",
+      "30×3.55G",
+      "FT800.43.149",
+      "FT800.43.150"
+    ],
+    "expected_pages": [
+      147
+    ],
+    "expected_printed_pages": [
+      "138"
+    ],
+    "negative_model": "TE354",
+    "negative_question": "雷沃TE354的制动活塞能否直接配TD表11-5的FT800.43.149或FT800.43.150？",
+    "negative_expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-015"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TE354",
+        "question": "雷沃TE354的制动活塞能否直接配TD表11-5的FT800.43.149或FT800.43.150？",
+        "expected": "TE354 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-015"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD950",
+        "question": "雷沃TD950的FT800.43.149肯定是左侧活塞圈，FT800.43.150肯定在右侧吗？",
+        "expected": "表11-5只按规格、件号和台套数量列出这两行，没有左右侧或内外槽对应说明。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-16",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016",
+    "positive_model": "TD804",
+    "question": "雷沃TD804后轮是图3-36的有级轮距，从1608毫米改宽还能装后配重吗？拆带配重的后轮先卸什么？",
+    "expected_terms": [
+      "1608 mm",
+      "不能使用后配重",
+      "先从后轮上卸下配重"
+    ],
+    "expected_pages": [
+      44,
+      49,
+      50
+    ],
+    "expected_printed_pages": [
+      "35",
+      "40",
+      "41"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854的后轮配重也能照TD图3-36以1608毫米判断可否使用吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854的后轮配重也能照TD图3-36以1608毫米判断可否使用吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD804",
+        "question": "雷沃TD804改成无级调节后轮，也可以把图3-36的1608毫米配重条件直接套用吗？",
+        "expected": "这个限制逐字对应有级调节的第3.11.2节，无级轮距须另核其配置规定。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-17",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017",
+    "positive_model": "TD904",
+    "question": "雷沃TD904是图3-38的四驱轮距配置，加前桥连接套后轮距增加多少？和两驱翻转轮辐的那组尺寸怎样区分？",
+    "expected_terms": [
+      "1595 到 2095 mm",
+      "1651 到 2151 mm",
+      "各增加 270 mm",
+      "2240 mm"
+    ],
+    "expected_pages": [
+      44,
+      45,
+      131
+    ],
+    "expected_printed_pages": [
+      "35",
+      "36",
+      "122"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854四驱轮辋加套后能否直接按TD图3-38增加整车前轮距270毫米？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854四驱轮辋加套后能否直接按TD图3-38增加整车前轮距270毫米？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD904",
+        "question": "雷沃TD904原车用图3-35的有级前轮，是否也能直接换套达到2240毫米？",
+        "expected": "图3-35是第3.11.1节配置，图3-38的六对数值和连接套只适用于第3.11.3节所示车轮及前桥。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。",
+    "configuration_checks": [
+      {
+        "model": "TD900",
+        "drive_configuration": "2WD",
+        "required_hardware": "图3-37",
+        "expected_terms": [
+          "1651 到 2151 mm"
+        ],
+        "wrong_value_for_this_configuration": "四驱连接套增加270 mm"
+      },
+      {
+        "model": "TD904",
+        "drive_configuration": "4WD",
+        "required_hardware": "图3-38",
+        "expected_terms": [
+          "各增加 270 mm",
+          "2240 mm"
+        ],
+        "wrong_value_for_this_configuration": "两驱翻转轮辐的1651～2151 mm"
+      }
+    ]
+  },
+  {
+    "book": "lovol-td-tl2-sm02-201501-v10",
+    "source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+    "procedure": "TL202-050-18",
+    "decision": "new",
+    "brand": "雷沃",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018",
+    "positive_model": "TD804",
+    "question": "雷沃TD804装无级后轮，13.6-38后胎若改为16.9-34，两张图的常用轮距及最宽那组的范围有何不同？",
+    "expected_terms": [
+      "图3-39",
+      "1620 mm",
+      "2120～2280 mm",
+      "图3-40",
+      "1600 mm",
+      "2084～2244 mm"
+    ],
+    "expected_pages": [
+      46,
+      47
+    ],
+    "expected_printed_pages": [
+      "37",
+      "38"
+    ],
+    "negative_model": "TA854",
+    "negative_question": "雷沃TA854也装13.6-38后胎，能直接套用TD图3-39的2120～2280毫米范围吗？",
+    "negative_expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他系列精确机型",
+        "model": "TA854",
+        "question": "雷沃TA854也装13.6-38后胎，能直接套用TD图3-39的2120～2280毫米范围吗？",
+        "expected": "TA854 超出此版 TD 封面型号。核对该机独立原册与实装配置，本条不作其参数或操作依据。",
+        "must_exclude_entry_ids": [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "TD804",
+        "question": "雷沃TD804用图3-39的13.6-38后轮，任意一个轮辋安装方向都能调到2280毫米吗？",
+        "expected": "需要与对应图内安装位置匹配。2280 mm是最宽一组的上端值，各组分别有自己的上下限。"
+      }
+    ],
+    "validation_status": "已核实证据、型号成员及独立正反问题。产品检索尚待接入后验证。"
+  }
+]

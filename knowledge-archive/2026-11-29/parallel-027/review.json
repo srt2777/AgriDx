@@ -1,0 +1,294 @@
+[
+  {
+    "packet": "027",
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-027-01",
+    "entry_id": "KB-YTO-1604-1804-TRANS2015-005",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "brand": "东方红",
+    "models": [
+      "1604",
+      "1804"
+    ],
+    "title": "主离合器总泵推杆从哪里开始退回，助力器推杆怎样另行复核",
+    "summary": "先把主离合器踏板高度调至140～150 mm。松开踏板端总泵推杆的锁紧螺母，旋转推杆至刚好接触活塞，从接触位置退回1/7～1/2牙（0.2～0.7 mm），再锁紧该螺母。与外分离杠杆相连的气压助力器有另一根推杆，应单独将它的空行程调至4～6 mm，再锁紧助力器推杆的锁紧螺母。课件只给出相对接触点的退回方向，未指定从哪侧观察或顺、逆时针旋向。",
+    "entry_type": "维护/故障知识",
+    "scope": "限中国一拖第三装配厂本册所列东方红1604、1804四轮驱动机型，且实装为干式单片、气助力脚踏主离合器。上述数值用于主离合器外操纵调整。行车制动器、湿式电液副离合器及其他机型需查各自资料。",
+    "drive_configuration": "4WD",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "clutch-pedal",
+      "clutch-release"
+    ],
+    "part_names": [
+      "主离合器踏板",
+      "离合器总泵推杆与活塞",
+      "气压助力器推杆",
+      "外分离杠杆",
+      "两处推杆锁紧螺母"
+    ],
+    "pages": [
+      {
+        "page": 52,
+        "printed": "无印刷页码",
+        "printed_page": null,
+        "anchors": [
+          "主离合器操纵机构的调整",
+          "踏板高度调整为140～150mm",
+          "使推杆与活塞相碰后，退回1/7～1/2牙",
+          "0.2～0.7mm",
+          "空行程调整到4～6 mm",
+          "锁紧推杆的锁紧螺母"
+        ],
+        "visual_anchors": [
+          "左图上部为踏板、总泵和储油筒，下部为气压助力器。右侧第⑴项写总泵推杆接触活塞后的退回量，第⑵项另写助力器推杆空行程。图上未标踏板高度的尺寸界线或推杆旋向。"
+        ],
+        "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=52",
+        "image": "../yanmar-expansion/yto-domestic/1604-1804-transmission/52.jpg",
+        "image_sha256": "a949889e90649d17eeeb8dab1d58aaa538500838b0e4ec83b01cce7ea9ff9657"
+      },
+      {
+        "page": 30,
+        "printed": "无印刷页码",
+        "printed_page": null,
+        "anchors": [
+          "3.离合器总泵",
+          "4.离合器踏板",
+          "6.离合器外分离杠杆",
+          "7.离合器助力器",
+          "离合器总泵5活塞杆"
+        ],
+        "visual_anchors": [
+          "图下图例把总泵列为3、踏板列为4、外分离杠杆列为6、助力器列为7。右侧工作原理正文另把总泵称为5。故以部件名称和装配位置定位。"
+        ],
+        "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=30",
+        "image": "../yanmar-expansion/yto-domestic/1604-1804-transmission/30.jpg",
+        "image_sha256": "bdecbd9b913efbeed01d1c462e78c5957627b86619e8974edc720c5fd5a4488d"
+      },
+      {
+        "page": 20,
+        "printed": "无印刷页码",
+        "printed_page": null,
+        "anchors": [
+          "干式、单片",
+          "主离合器气助力脚踏板操纵",
+          "付离合器湿式多片，电液控制"
+        ],
+        "visual_anchors": [
+          "传动系统规格表的离合器行分别写明两型号的主离合器与湿式副离合器配置。"
+        ],
+        "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=20",
+        "image": "../yanmar-expansion/yto-domestic/1604-1804-transmission/20.jpg",
+        "image_sha256": "49b53fd026f445866793d1f2d52679da37c1dcb67a62bac688dc5646b5be3e3d"
+      }
+    ],
+    "pdf_url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf",
+    "chapter_url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=52",
+    "pdf_sha256": "280ae49626908a8c596119ea38ee6bbafb63aafbec956146a2b06215880df575",
+    "decision": "enrich",
+    "related_existing_ids": [
+      "KB-YTO-1604-1804-TRANS2015-005",
+      "KB-YTO-1604-1804-TRANS2015-006",
+      "KB-YTO-1604-1804-HYD2015-006"
+    ],
+    "dedup_note": "同册005已有踏板高度、总泵间隙和助力器推杆空行程三组数值。原条未写松锁、使总泵推杆刚接触活塞、按牙数退回再锁紧的工序，沿用005。006讨论摩擦盘磨损后调分离杠杆的条件，液压册006讨论换管后排气。",
+    "existing_id": "KB-YTO-1604-1804-TRANS2015-005",
+    "existing_title": "主离合器外操纵调后怎样分别复核总泵间隙和助力器空行程",
+    "measurement": {
+      "instruments": [],
+      "observation": "分别复核踏板高度、总泵推杆与活塞的间隙、气压助力器推杆空行程。第52页未指定量具、踏板高度测量基面或锁紧扭矩。"
+    },
+    "evidence_limits": [
+      "第52页使用“牙”并给出对应的毫米间隙。原页未列螺距、旋向、踏板自由行程数值或行车制动总泵调整数据。",
+      "第30页总泵编号在图例与正文中不一致。借助踏板端总泵、外分离杠杆端助力器的位置区分两根推杆。"
+    ],
+    "source_identity": {
+      "title": "东方红-1604/1804拖拉机培训教程（传动系）",
+      "issuer": "中国一拖第三装配厂",
+      "type": "拖拉机传动系厂方培训教程",
+      "version_basis": "原件无版次号。PDF创建元数据为2015-04-14，原附件路径为2015-04-15。",
+      "public_pdf": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf",
+      "local_pdf": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/yanmar-expansion/yto-domestic/originals/yto-1604-1804-transmission.pdf",
+      "pdf_bytes": 2735686,
+      "physical_pages": 59,
+      "pdf_sha256": "280ae49626908a8c596119ea38ee6bbafb63aafbec956146a2b06215880df575",
+      "public_download_check": {
+        "http_status": 200,
+        "bytes": 2735686,
+        "sha256": "280ae49626908a8c596119ea38ee6bbafb63aafbec956146a2b06215880df575"
+      },
+      "identity_evidence": [
+        {
+          "page": 1,
+          "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=1",
+          "anchors": [
+            "东方红-1604/1804拖拉机",
+            "中国一拖第三装配厂"
+          ]
+        },
+        {
+          "page": 16,
+          "printed": "无印刷页码",
+          "printed_page": null,
+          "anchors": [
+            "东方红-1604",
+            "东方红-1804",
+            "4×4"
+          ],
+          "visual_anchors": [
+            "整机主要技术参数表的两列型号为东方红-1604和东方红-1804，型式为4×4。"
+          ],
+          "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=16",
+          "image": "../yanmar-expansion/yto-domestic/1604-1804-transmission/16.jpg",
+          "image_sha256": "ddc664d202ace25274b59541207d2ad24276abee4fa06bb28fdfbbc8bc049a01"
+        }
+      ]
+    },
+    "review_baseline": {
+      "worktree": "development-knowledge-wave4-20261122",
+      "head": "3ecb3f96bb28f5abd6a08208a1c749c65858a755",
+      "knowledge_card": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-TRANS2015_2026-11-14.md",
+      "existing_entries_reviewed": [
+        "KB-YTO-1604-1804-TRANS2015-004",
+        "KB-YTO-1604-1804-TRANS2015-005",
+        "KB-YTO-1604-1804-TRANS2015-006",
+        "KB-YTO-1604-1804-HYD2015-006"
+      ],
+      "parallel_compared": {
+        "023": [
+          "KB-YTO-1604-1804-TRANS2015-007",
+          "KB-YTO-1604-1804-TRANS2015-008",
+          "KB-YTO-1604-1804-TRANS2015-011",
+          "KB-YTO-1604-1804-TRANS2015-012",
+          "KB-YTO-1604-1804-TRANS2015-009"
+        ],
+        "025": [
+          "KB-YTO-1604-1804-TRANS2015-013",
+          "KB-YTO-1604-1804-TRANS2015-010",
+          "KB-YTO-1604-1804-TRANS2015-004",
+          "KB-YTO-1604-1804-TRANS2015-003"
+        ]
+      },
+      "selected_pages": [
+        50,
+        51,
+        52
+      ],
+      "page_50_disposition": {
+        "evidence": {
+          "page": 50,
+          "printed": "无印刷页码",
+          "printed_page": null,
+          "anchors": [
+            "后轮距的调整",
+            "无级调节范围520mm",
+            "四种基础轮距",
+            "将固定螺栓8松开"
+          ],
+          "visual_anchors": [
+            "上方说明后轮轮距及基础轮距，下方是轮毂引线图和齿条、小齿轮调整操作。"
+          ],
+          "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=50",
+          "image": "../yanmar-expansion/yto-domestic/1604-1804-transmission/50.jpg",
+          "image_sha256": "9cba672276f3acffa520d35716594f6c6361167747a2cc4a778954bcbb0151cf"
+        },
+        "related_existing_ids": [
+          "KB-YTO-1604-1804-TRANS2015-004"
+        ],
+        "decision": "exclude_from_clutch_review",
+        "reason": "本页讲后轮轮距和轮毂。004已载下轴瓦、螺栓及520 mm调节范围，025另补第47页的轮毂图号。本次主离合器、制动操纵审核仅登记该页工况，不把轮距参数写入操纵条目。"
+      }
+    }
+  },
+  {
+    "packet": "027",
+    "book": "yto-1604-1804-trans2015",
+    "procedure": "YTO-TR-027-02",
+    "entry_id": "KB-YTO-1604-1804-TRANS2015-006",
+    "source_id": "SRC-YTO-1604-1804-TRANS2015",
+    "brand": "东方红",
+    "models": [
+      "1604",
+      "1804"
+    ],
+    "title": "主离合器外部调整仍达不到踏板自由行程时，用哪些螺母校正分离杠杆",
+    "summary": "从动盘摩擦盘磨损后，若调整总泵和助力器推杆仍达不到踏板自由行程要求，才按本工序检查分离杠杆。离合器总成紧固在飞轮后端时，测飞轮1后端表面到分离杠杆3端部的距离。超出66±0.4时，用六只5号调整螺母修正。调整后复核六个杠杆端部处于同一平面，相差不得大于0.4，再按正文用锁紧螺母c锁紧。第51页这两项尺寸均未标单位，使用前须核实本总成的装配资料。",
+    "entry_type": "维护/故障知识",
+    "scope": "限中国一拖第三装配厂本册所示东方红1604、1804四轮驱动机型的六分离杠杆主离合器。摩擦盘磨损、总泵和助力器推杆的外部调整仍达不到踏板自由行程要求，是教程列出的内调条件。实际单位和紧固要求须由适配装配文件确认。",
+    "drive_configuration": "4WD",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "clutch-release"
+    ],
+    "part_names": [
+      "发动机飞轮",
+      "从动盘",
+      "分离杠杆",
+      "六只5号调整螺母",
+      "锁紧螺母c"
+    ],
+    "pages": [
+      {
+        "page": 51,
+        "printed": "无印刷页码",
+        "printed_page": null,
+        "anchors": [
+          "离合器总成紧固于飞轮1后端",
+          "飞轮后端表面至分离杠杆3的端部",
+          "66±0.4",
+          "用6个调整螺母5进行调整",
+          "相差不得大于0.4",
+          "从动盘摩擦盘2磨损后",
+          "调好后用锁紧螺母c锁紧"
+        ],
+        "visual_anchors": [
+          "上方正文给出装配状态、距离、六只调整螺母和六端同平面要求。下方剖视图沿用第29页部件标号，正文的字母c未列入第29页图例。"
+        ],
+        "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=51",
+        "image": "../yanmar-expansion/yto-domestic/1604-1804-transmission/51.jpg",
+        "image_sha256": "5c9c9288a668dd6f44e60a7fee4ef5b7c031fd11c810c9b315972c6042b98e31"
+      },
+      {
+        "page": 29,
+        "printed": "无印刷页码",
+        "printed_page": null,
+        "anchors": [
+          "1-发动机飞轮",
+          "2-从动盘",
+          "3-分离杠杆",
+          "5-调整螺母",
+          "9-锁紧螺钉"
+        ],
+        "visual_anchors": [
+          "左侧图例对应右侧离合器剖视图，编号1、2、3、5分别指飞轮、从动盘、分离杠杆和调整螺母。9号另列为锁紧螺钉。"
+        ],
+        "url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=29",
+        "image": "../yanmar-expansion/yto-domestic/1604-1804-transmission/29.jpg",
+        "image_sha256": "1dcad472f2b1211b53a36a339b142d46435164b92609cb5a2642c58b1173f704"
+      }
+    ],
+    "pdf_url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf",
+    "chapter_url": "https://img.nongji360.com/f/2015/04/15/110439614212.pdf#page=51",
+    "pdf_sha256": "280ae49626908a8c596119ea38ee6bbafb63aafbec956146a2b06215880df575",
+    "decision": "enrich",
+    "related_existing_ids": [
+      "KB-YTO-1604-1804-TRANS2015-006",
+      "KB-YTO-1604-1804-TRANS2015-005"
+    ],
+    "dedup_note": "同册006已载外部调整无效时的检查条件、66±0.4和六端相差不大于0.4。补入总成紧固于飞轮后端的测量状态、六只5号调整螺母及正文所称锁紧螺母c，沿用006。同册005只处理外部两根推杆。",
+    "existing_id": "KB-YTO-1604-1804-TRANS2015-006",
+    "existing_title": "外部调整仍无法恢复主离合器自由行程时核对六个分离杠杆",
+    "measurement": {
+      "instruments": [],
+      "observation": "以飞轮后端表面和3号分离杠杆端部为测距两端，另查六个杠杆端部的平面差。第51页未指定量具、这两项尺寸的单位或踏板自由行程目标。"
+    },
+    "evidence_limits": [
+      "第51页只称锁紧螺母c，未标锁紧扭矩。第29页另列9号锁紧螺钉，课件未将c与9号对应。",
+      "66±0.4用于飞轮后端表面至杠杆端部的距离。0.4的另一处用途是六端平面差的上限。"
+    ]
+  }
+]

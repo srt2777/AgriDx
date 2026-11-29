@@ -1,0 +1,51 @@
+{
+  "added_ids": [],
+  "added_source_ids": [],
+  "before_entries": 11605,
+  "after_entries": 11605,
+  "before_sources": 179,
+  "after_sources": 179,
+  "original_hashes": {
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "53d8a4c61552fa6e0b97d97dbe1b466bde10d271d36cd2e079fb63b6a8061866",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "c3abde91a219d3dfbce9307d30e3f5176244a9da775a5f9de4d87f2dd776c4cd",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json": "ce0abbb943913f34be7d7f4871fb42e1df36f59bff83552c96fe64ee37a4ef69"
+  },
+  "dedup": {
+    "other_entries": 11604,
+    "other_sources": 177,
+    "other_cards": 232,
+    "identity_hits": 0
+  },
+  "written": false,
+  "indexed_files": [],
+  "proof": {
+    "review_sha256": "b5f2af4b68c4a40f56fbe9f864989e609bfa82adf7741efd782f4e9f02330f44",
+    "row_sha256": "3cdfbb152623bc502579ef71e4276d93fff136130d4dbc62bb9fa097b1039376",
+    "documents": [
+      {
+        "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+        "pdf": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/evidence/LT19GK0071.pdf",
+        "bytes": 2415506,
+        "sha256": "5a88a43e4ceac35bd0dd934981ebbc58a141b9244b8b7db41a43b527c4f62ec2",
+        "physical_pages_checked": [
+          1,
+          3,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "source_id": "SRC-APPRAISAL-YTO-SK604-GT201941086",
+        "pdf": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/evidence/GT201941086.pdf",
+        "bytes": 4041451,
+        "sha256": "46aa44886184ce508256e1f2e0224df6e063ff70232b00238253ca57e9cd2283",
+        "physical_pages_checked": [
+          1,
+          2,
+          12
+        ]
+      }
+    ]
+  }
+}

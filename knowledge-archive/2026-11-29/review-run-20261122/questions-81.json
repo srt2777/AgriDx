@@ -1,0 +1,235 @@
+[
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "东方红LG1504配上柴发动机，电控没电，两只保险盒都有 F01。哪个在转换器前，哪个给 ECU 继电器？",
+    "expected": "KB-YTO-LG17-EL01",
+    "prefix": "KB-YTO-LG17-EL01",
+    "page": "28",
+    "answerTerms": [
+      "30 A",
+      "15 A"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1404",
+    "identity": "",
+    "query": "东方红LG1404配上柴，查发动机 ECU-PCV 或 ECU-V18 的保险，24 V 四路盒分别是哪一档、多少安？",
+    "expected": "KB-YTO-LG17-EL02",
+    "prefix": "KB-YTO-LG17-EL02",
+    "page": "29",
+    "answerTerms": [
+      "ECU-V18",
+      "10 A"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1604",
+    "identity": "",
+    "query": "东方红LG1604配上柴，诊断插座有九针。电源是哪两针，车辆CAN和发动机CAN各对哪两针？",
+    "expected": "KB-YTO-LG17-EL03",
+    "prefix": "KB-YTO-LG17-EL03",
+    "page": "29",
+    "answerTerms": [
+      "CAN1",
+      "CAN2"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "LG1504配东方红柴油机，十六档保险盒上 ECU15 和 ECU30 分别查哪个编号、多少安？",
+    "expected": "KB-YTO-LG17-EL04",
+    "prefix": "KB-YTO-LG17-EL04",
+    "page": "27",
+    "answerTerms": [
+      "ECU15",
+      "ECU30"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1604",
+    "identity": "",
+    "query": "LG1604配上柴，前雨刷正常但后雨刷和旋转警示灯同时没反应，洗玻璃喷液又是哪一路？",
+    "expected": "KB-YTO-LG17-EL05",
+    "prefix": "KB-YTO-LG17-EL05",
+    "page": "28",
+    "answerTerms": [
+      "刮水器"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1404",
+    "identity": "",
+    "query": "LG1404配上柴，后动力输出和差速锁都没反应，电控悬挂正常，这几路保险怎样区分？",
+    "expected": "KB-YTO-LG17-EL06",
+    "prefix": "KB-YTO-LG17-EL06",
+    "page": "28",
+    "answerTerms": [
+      "差速锁"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "约翰迪尔 6M-1854(G4)，整机序列号 100001。驾驶室 USB 充电器没电，角柱显示器和带压缩机、加热器的座椅各用哪只保险丝？",
+    "expected": "KB-CNOM-R015-001",
+    "prefix": "KB-CNOM-R015-001",
+    "page": "264",
+    "answerTerms": [
+      "F03/7_PLBC",
+      "10 A"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "国行 6M-1854(G4)，序列号 100001。驾驶室三孔插座的 ELX 保险丝有 10 A 和 30 A 两个标注，怎样按 ECE 或 SAE 判断？BAT 那路用哪一只？",
+    "expected": "KB-CNOM-R015-004",
+    "prefix": "KB-CNOM-R015-004",
+    "page": "264",
+    "answerTerms": [
+      "ECE",
+      "SAE"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "约翰迪尔 6M-1854(G4)，序列号 100001。起动机没反应，PLB-U 里的起动马达保险丝和两只起动机继电器各在哪个位置、多少安？",
+    "expected": "KB-CNOM-R015-007",
+    "prefix": "KB-CNOM-R015-007",
+    "page": "269",
+    "answerTerms": [
+      "F18_PLBU",
+      "K02_PLBU"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104",
+    "query": "6M-1854(G4) 整机号 100001，随车册是 OMAL249104。后挡泥板转向灯和刹车灯都要换，我怕拧断灯座。这两个插头分别是哪一个，灯座各往哪边转？",
+    "expected": "KB-CNOM-R016-004",
+    "prefix": "KB-CNOM-R016-004",
+    "page": "274",
+    "answerTerms": [
+      "逆时针",
+      "灯座"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1854(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100001",
+    "query": "我的 6M-1854(G4) 整机序列号是 100001，随车手册为 OMAL249104。准备复查前悬挂与主车架的连接，左右两侧既有金色又有灰蓝色螺栓，各该用多大扭矩？",
+    "expected": "KB-CNOM-R017-001",
+    "prefix": "KB-CNOM-R017-001",
+    "page": "278",
+    "answerTerms": [
+      "550",
+      "500"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-2104(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100001",
+    "query": "我的 6M-2104(G4) 整机序列号是 100001，随车手册为 OMAL249104。车上装的是图示 III 类牵引杆。我手边两组都是两颗螺钉，D、E 是否同样紧？另两组 B、C 各用多少？",
+    "expected": "KB-CNOM-R017-002",
+    "prefix": "KB-CNOM-R017-002",
+    "page": "278",
+    "answerTerms": [
+      "490",
+      "610"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "1604",
+    "identity": "四轮驱动，图示后中央传动总成",
+    "query": "东方红1604后桥，差速器和大锥齿轮刚放进壳体。左轴承座要先垫起来吗？先用几颗螺钉拧多少？",
+    "expected": "KB-YTO-1604-1804-TRANS2015-011",
+    "prefix": "KB-YTO-1604-1804-TRANS2015-011",
+    "page": "55",
+    "answerTerms": [
+      "98"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "1804",
+    "identity": "四轮驱动，图示后中央传动总成",
+    "query": "东方红1804后桥右边差速器轴承座试装，三颗螺钉怎么收紧，要上油、转大锥齿轮吗？只看1.0到1.5牛米就可以停吗？",
+    "expected": "KB-YTO-1604-1804-TRANS2015-012",
+    "prefix": "KB-YTO-1604-1804-TRANS2015-012",
+    "page": "55",
+    "answerTerms": [
+      "润滑",
+      "交错"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "我的发动机是东方红柴油机，两只保险盒的 F01 各管什么？",
+    "prefix": "KB-YTO-LG17-EL01",
+    "eligible": false
+  },
+  {
+    "brand": "东方红",
+    "model": "LG1504",
+    "identity": "",
+    "query": "九针诊断座 CAN1 CAN2 在哪几个针脚？柴油机牌子没确认。",
+    "prefix": "KB-YTO-LG17-EL03",
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "整机号 100001",
+    "query": "后挡泥板转向灯座该往哪个方向转？",
+    "prefix": "KB-CNOM-R016-004",
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100000",
+    "query": "这本书驾驶室 USB 是哪一只保险丝？",
+    "prefix": "KB-CNOM-R015-001",
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6M-1654(G4)",
+    "identity": "随车手册 OMAL249104，整机号 100001",
+    "query": "我的是二类牵引杆，四组固定螺钉什么扭矩？",
+    "prefix": "KB-CNOM-R017-002",
+    "eligible": false
+  }
+]

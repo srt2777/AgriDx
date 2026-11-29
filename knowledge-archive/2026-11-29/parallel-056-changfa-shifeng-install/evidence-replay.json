@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "packet": "053",
+  "records": 22,
+  "by_brand": {
+    "常发": 13,
+    "时风": 9
+  },
+  "original_video_files": 5,
+  "same_manual_pdf_distributions": 2,
+  "verified_matching_pdf_text_pages": 58,
+  "verified_pdf_locations": 13,
+  "verified_unique_video_frames": 116,
+  "verified_positive_questions": 22,
+  "verified_wrong_model_questions": 22,
+  "verified_other_scope_questions": 22,
+  "product_retrieval_executed": false,
+  "review_sha256": "48669cb6cb480a3dc81743e81e23096b5e37f0c82c20d342203abe54629807de",
+  "checks_sha256": "8b1f45e7125965b39f9ae2386f4eb35bdbeb205575dabf58984dbec4ff850773"
+}

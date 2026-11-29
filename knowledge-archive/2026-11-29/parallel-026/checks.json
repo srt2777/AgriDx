@@ -1,0 +1,1541 @@
+[
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-01",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "油浴式空滤每班看哪里，多尘时、50小时和200小时各做什么",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-002",
+    "question": "雷沃TE254，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+    "expected_facts": [
+      "每班（10小时）查油位，多尘作业每班清洁空滤。",
+      "50小时检查油面并除尘，200小时维护清洁油盆。"
+    ],
+    "expected_terms": [
+      "油位",
+      "多尘",
+      "油面",
+      "200小时",
+      "油盆"
+    ],
+    "expected_pages": [
+      {
+        "page": 61,
+        "printed": "50"
+      },
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。实车须装有带油盆的油浴式空气滤清器。每班清洁指多尘作业工况。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254实车是干式纸滤芯，能照这个周期往里面加油吗？",
+        "expected": "油位和油盆条款仅对应油浴式结构，干式滤芯须核实配套资料。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "expected_catalog_change": 0,
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，装的是带油盆的空滤，地里灰大。除了到200小时洗油盆，平时还要查什么？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-02",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "发动机停机多久读油位，200小时换油时哪些部件要清洗或更换",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "question": "雷沃TE304，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+    "expected_facts": [
+      "每班检查油位。TE 首版规定停机等待30分钟。",
+      "200小时换机油、清洗油底壳、吸油盘及滤网。表5-1另列更换机油滤清器。"
+    ],
+    "expected_terms": [
+      "30分钟",
+      "吸油盘",
+      "机油滤网",
+      "更换机油滤清器"
+    ],
+    "expected_pages": [
+      {
+        "page": 61,
+        "printed": "50"
+      },
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。对应有油底壳、吸油盘、滤网及表列机油滤清器的柴油机。清洗或更换须先分清滤网和滤清器。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304能直接套用雷沃另一册的停机15分钟读数吗？",
+        "expected": "本册第5.1.1(3)写30分钟。另册数值只随其配套型号返回。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "expected_catalog_change": 0,
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，刚熄火就能看油底壳油位吗？200小时换机油时吸油盘、机油滤网和机滤各怎么处理？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-03",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "提升器滤芯必须每200小时换新吗，400和800小时的液压保养分别查什么",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-003",
+    "question": "雷沃TE354，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+    "expected_facts": [
+      "200小时清洁提升器滤清器，需要时才更换滤芯。",
+      "400小时清洁系统滤清器。800小时换系统油、清洗吸油滤网、查油液清洁度，清洗提升器内腔视需要。"
+    ],
+    "expected_terms": [
+      "必要时更换滤芯",
+      "400小时",
+      "800小时",
+      "吸油滤网",
+      "油液清洁度"
+    ],
+    "expected_pages": [
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      },
+      {
+        "page": 61,
+        "printed": "50"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。实车须有手册所述液压提升器和可维护滤网。按所列部位辨认滤件，油液清洁度用于决定是否清洗提升器壳。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354第5.1节所列三个滤清名称是否已经证明实车有三个独立滤芯？",
+        "expected": "该节没有给出图号或数量对应关系。应对照实车润滑油路和配件资料辨认，不能按三个周期推算三个实体滤芯。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，提升器到200小时就要硬性换芯吗？再往后吸油滤网、壳体和液压油怎么安排？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-04",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "四驱分动箱查油位为何同时见到200和400小时，热机换油是哪一级",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-004",
+    "question": "雷沃TE254，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+    "expected_facts": [
+      "表5-1第23项是200小时检查，正文5.1.4(2)在400小时级再次检查并按需补油，共一项油位检查。",
+      "800小时清洗分动箱并更换润滑油。正文要求发动机尚热，表第32项也列800小时。"
+    ],
+    "expected_terms": [
+      "200小时",
+      "400小时",
+      "必要时补油",
+      "800小时",
+      "发动机尚热"
+    ],
+    "expected_pages": [
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须确认实车为四轮驱动并装有配套分动箱。油位与换油是两个动作，发动机尚热是换油条件。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254保养单只给一个分动箱油位行，能把原表改成140小时、或把400小时当作首次换油吗？",
+        "expected": "这四页没有140小时级。表中200小时、正文400小时都是查油位，换油列在800小时。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      },
+      {
+        "model": "TE254",
+        "question": "雷沃TE254两轮驱动前桥，能用这条保养要求吗？",
+        "expected": "排除本条四驱证据。"
+      },
+      {
+        "model": "TE254",
+        "question": "雷沃TE254还未核实驱动形式，能按这条维修吗？",
+        "expected": "待核实四驱配置，生产检索中应保留为 pending。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，这台四驱前桥拖拉机的分动箱，正文写400小时，表格为何写200小时？哪一次要趁热换油？",
+          "observed": "excluded"
+        }
+      ],
+      "drive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254两轮驱动前桥，能用这条保养要求吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE254",
+          "question": "雷沃TE254还未核实驱动形式，能按这条维修吗？",
+          "observed": "pending"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-05",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "实装四驱前桥的摆动轴、主销油杯、桥内油位与两处传动润滑油怎样分开保养",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "question": "雷沃TE304，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+    "expected_facts": [
+      "摆动轴两点50小时加脂，主销油杯两点400小时加脂。",
+      "400小时查前驱桥油位，按需补。1600小时更换前桥主传动和最终传动润滑油。"
+    ],
+    "expected_terms": [
+      "50小时",
+      "主销油杯",
+      "400小时",
+      "1600小时",
+      "主传动和最终传动"
+    ],
+    "expected_pages": [
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。必须明确实车有四驱前桥及对应油杯。核对前桥主传动和轮端最终传动的实际位置。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304没有装驱动前桥，能按这里给前桥主传动换油吗？",
+        "expected": "须实装四驱前桥、主传动和最终传动。此分册要求核对驱动型式。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      },
+      {
+        "model": "TE304",
+        "question": "雷沃TE304两轮驱动前桥，能用这条保养要求吗？",
+        "expected": "排除本条四驱证据。"
+      },
+      {
+        "model": "TE304",
+        "question": "雷沃TE304还未核实驱动形式，能按这条维修吗？",
+        "expected": "待核实四驱配置，生产检索中应保留为 pending。"
+      }
+    ],
+    "retrieval_executed": false,
+    "expected_catalog_change": 0,
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，这台四驱前桥的摆动轴和主销油杯多久打脂？桥内查油位和换主传动、最终传动油各在什么时候？",
+          "observed": "excluded"
+        }
+      ],
+      "drive": [
+        {
+          "model": "TE304",
+          "question": "雷沃TE304两轮驱动前桥，能用这条保养要求吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304还未核实驱动形式，能按这条维修吗？",
+          "observed": "pending"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-06",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "出车巡检和400小时保养时，车轮、轮毂轴承与转向各查什么",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-006",
+    "question": "雷沃TE354，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+    "expected_facts": [
+      "每班查轮母紧固及轮胎气压，按需处理。",
+      "400小时查前束、前轮轴承松紧、方向盘转动角，按需调整，并更换前轮轮毂润滑剂。"
+    ],
+    "expected_terms": [
+      "前后轮固定螺母",
+      "轮胎气压",
+      "前轮前束",
+      "前轮轴承松紧",
+      "方向盘转动角"
+    ],
+    "expected_pages": [
+      {
+        "page": 61,
+        "printed": "50"
+      },
+      {
+        "page": 62,
+        "printed": "51"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。适用车轮、轮毂轴承及转向器须能按本机资料辨认。胎压、前束、轴承设定及方向盘角度限值须查实装规格。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354这四页给出了胎压、前束毫米数和方向盘游隙角吗？",
+        "expected": "这几项只有检查要求。定值和测量条件须按该车配置另核，方向盘转动角也不能自行解释成自由行程。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，出车前查轮胎和轮母，做400小时保养时轮毂、前束和方向盘还需查什么？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-07",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "离合与制动踏板每班如何检查，踏板毂在什么时候加脂",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-007",
+    "question": "雷沃TE254，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+    "expected_facts": [
+      "每班检查和调整两类踏板的自由行程。",
+      "两类踏板毂每400小时加脂，离合1处、制动2处。"
+    ],
+    "expected_terms": [
+      "自由行程",
+      "400小时",
+      "离合踏板毂1处",
+      "制动踏板毂2处"
+    ],
+    "expected_pages": [
+      {
+        "page": 61,
+        "printed": "50"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。限装有相应机械踏板及可润滑踏板毂的车辆。行程量及调整方法须以实车配置为准。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254表5-1中制动项的2能作为2毫米自由行程吗？",
+        "expected": "2是点数，表中没有这种行程数值。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，出车前两种踏板查什么，到了400小时给哪里加脂，制动踏板毂有几处？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-08",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "离合器积油怎样定期排出，保养离合器轴承时润滑脂用在哪里",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-008",
+    "question": "雷沃TE304，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+    "expected_facts": [
+      "50小时打开离合器放油塞排积油。",
+      "1600小时保养的润滑对象是离合器前轴承及分离轴承。"
+    ],
+    "expected_terms": [
+      "50小时",
+      "放油塞",
+      "1600小时",
+      "前轴承",
+      "分离轴承",
+      "耐热润滑脂"
+    ],
+    "expected_pages": [
+      {
+        "page": 61,
+        "printed": "50"
+      },
+      {
+        "page": 62,
+        "printed": "51"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须能确认离合器放油塞和原册所指前轴承、分离轴承，轴承保养由熟悉该结构的维修人员进行。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304是否要把润滑脂从放油孔灌入离合器壳？",
+        "expected": "5.1.2(5)规定放油孔用于排积油。5.1.6(4)的润滑对象仅为两只轴承。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，离合器下面的放油塞多久排一次积油？大保养时耐热润滑脂到底给哪两只轴承？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-09",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "喷油泵的润滑油与喷油压力分别在什么工时核查",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-009",
+    "question": "雷沃TE354，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+    "expected_facts": [
+      "有相应独立润滑结构时每班查泵油位、200小时换泵润滑油。",
+      "800小时检查并调整喷油泵喷油压力。表第31项没有压力数值。"
+    ],
+    "expected_terms": [
+      "每班",
+      "200小时",
+      "润滑油",
+      "800小时",
+      "喷油压力",
+      "作业点数"
+    ],
+    "expected_pages": [
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。润滑油项须核实实装喷油泵有独立可检查、可更换的润滑油。喷油压力校验须先核对实际泵型号及配套标定资料。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354未查到泵型号，能按表中2直接设成2 MPa吗？",
+        "expected": "2位于Points栏，不是压力值。核实泵型与标定资料后再安排专业校验。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，喷油泵是先查油位还是查喷油压力？200和800小时各做哪一步？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-10",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "柴油滤芯多久换，燃油箱及油箱滤器多久清洗",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+    "question": "雷沃TE254，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+    "expected_facts": [
+      "200小时要求对柴油滤清器更换滤芯。",
+      "燃油箱及其滤器在800小时清洗，表第29项列燃油箱清洁。"
+    ],
+    "expected_terms": [
+      "200小时",
+      "更换柴油滤清器滤芯",
+      "800小时",
+      "清洗燃油箱及其滤器"
+    ],
+    "expected_pages": [
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须确认实车的柴油滤清器滤芯、燃油箱及其滤器，按实装结构辨认各件。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254能凭表第17项认定本机是两级串联，且只需更换第一级吗？",
+        "expected": "本表没有级次、布置或滤材说明。如需判定级次，要另对照本机燃油系统图。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "expected_catalog_change": 0,
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，柴油滤芯和燃油箱上的滤器都在200小时换新吗？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-11",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "风扇皮带每隔多久检查，5.1.2如何用手指判断挠度",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "question": "雷沃TE304，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+    "expected_facts": [
+      "表5-1及第5.1.2节均将张紧度检查列入50小时。",
+      "第5.1.2(3)写手指按压15～20毫米，该段没有给定施力值。"
+    ],
+    "expected_terms": [
+      "50小时",
+      "手指",
+      "15～20毫米"
+    ],
+    "expected_pages": [
+      {
+        "page": 61,
+        "printed": "50"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。限本册所述可人工检查张紧度的风扇皮带。该保养表项目用于识别检查周期。定量检查须同时核对本机风扇皮带专节。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304能从这四页补出固定的按压力，或照TD的15±3毫米验收吗？",
+        "expected": "该保养节没有N数。须核对本机同版操作专节。TD参数随其型号保留。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "expected_catalog_change": 0,
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，风扇皮带多久查一次？第5.1.2项写的是手指按下多少毫米？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-12",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "散热器、整个冷却系统和防冻液在保养表中各是什么周期",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-020",
+    "question": "雷沃TE354，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+    "expected_facts": [
+      "每班看散热器液位，800小时列散热器清洗。",
+      "1600小时整套冷却系统维护清洁，同级换防冻液限实际采用防冻液。"
+    ],
+    "expected_terms": [
+      "800小时",
+      "清洗散热器",
+      "1600小时",
+      "采用防冻液",
+      "更换防冻液"
+    ],
+    "expected_pages": [
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      },
+      {
+        "page": 61,
+        "printed": "50"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。区分散热器和整套冷却系统。更换防冻液条款限已确认采用防冻液的系统。清洁介质和方法须与具体散热器材质、配套资料相符。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354表内散热器一行写oil level，要给散热器加机油吗？",
+        "expected": "表第5项操作栏术语与5.1.1(3)液位不一致。应按系统内正确冷却介质核对液位，不能据误写添加机油。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "expected_catalog_change": 0,
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，800小时要洗散热器，就等于要更换防冻液吗？冷却系统在表里另列在哪一级？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-13",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "对照表5-1，水泵轴、后轮毂以及转向和前轮的加脂点各在哪一级",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-013",
+    "question": "雷沃TE254，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+    "expected_facts": [
+      "实装有表列加脂点时，水泵轴和后轮毂每班加脂。",
+      "转向油缸、前轴主销套、中央摆销套及前桥摆轴按实装配置对应50小时项目。第24项前轮两处400小时加脂。"
+    ],
+    "expected_terms": [
+      "水泵轴",
+      "后轮毂",
+      "转向油缸",
+      "50小时",
+      "400小时",
+      "两处"
+    ],
+    "expected_pages": [
+      {
+        "page": 64,
+        "printed": "53"
+      },
+      {
+        "page": 61,
+        "printed": "50"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。仅适用确有表列加脂点的水泵、轮毂和转向／前轴结构。不同前轴名称对应的油嘴以实车辨认为准，不能把相近的摆销和摆轴描述累加成每台车的固定点数。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254表中几个不同的前轴摆动部位应当直接相加，当成每台车都有的油嘴数吗？",
+        "expected": "应先核实前桥型式并按部位辨认，表行名称和点数不足以认定所有前桥结构同时装在一台车上。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，水泵轴和后轮毂随班加脂吗？转向油缸、前轴销套和前轮又在哪一级打脂？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-14",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "蓄电池随班看什么，接线端子如何做50小时防腐保养",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-014",
+    "question": "雷沃TE304，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+    "expected_facts": [
+      "每班液位检查限可检查液位的电池。",
+      "50小时给蓄电池接线端子涂脂防腐。"
+    ],
+    "expected_terms": [
+      "可检查液位",
+      "50小时",
+      "接线端子",
+      "涂润滑脂",
+      "防腐蚀"
+    ],
+    "expected_pages": [
+      {
+        "page": 61,
+        "printed": "50"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。液位检查仅用于可检查液位的电池。端子维护针对蓄电池接线端子。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304免维护封闭电池是否应撬开盖，或按表第4项文字往里面加机油？",
+        "expected": "不支持。表第4项将液位套写为oil level，正文写fluid level，不支持向电池加油或打开封闭电池。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，电池端子到50小时怎样防腐？每班查液位适合什么电池？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-15",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "发动机进排气门在哪一级检查间隙，表里的4表示什么",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-015",
+    "question": "雷沃TE354，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+    "expected_facts": [
+      "每800小时检查并调整。",
+      "表中4是作业点数，未给冷/热态条件、毫米值或缸数。"
+    ],
+    "expected_terms": [
+      "800小时",
+      "气门间隙",
+      "作业点数",
+      "实装发动机"
+    ],
+    "expected_pages": [
+      {
+        "page": 62,
+        "printed": "51"
+      },
+      {
+        "page": 64,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。须核对实装柴油机型号及进排气门结构，再核对规定的测量状态与间隙。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354这张表足够按4毫米调气门或推算本机一定有四个气缸吗？",
+        "expected": "不能用点数推算气门间隙或缸数。需核对发动机铭牌及对应技术规格。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，发动机进排气门间隙多久查？表内的4是毫米还是点数？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-026-16",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "冬季停用拖拉机，气温、停放月数和换油后工时分别怎样决定保养",
+    "decision": "new",
+    "expected_entry_id": "KB-LOVOL-TE-SM034-PM-016",
+    "question": "雷沃TE254，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+    "expected_facts": [
+      "低于5℃有冬季保养，冷启动后先预热，油料按季节气温确定。",
+      "20天且换油后60小时符合少于1个月且不足100小时的免特殊封存条件。",
+      "六周超过1个月，转第6章。恰满一个月没有明确分支。"
+    ],
+    "expected_terms": [
+      "低于5℃",
+      "预热",
+      "少于1个月",
+      "不足100小时",
+      "超过1个月",
+      "第6章"
+    ],
+    "expected_pages": [
+      {
+        "page": 63,
+        "printed": "52"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，须核对整机铭牌及 TE-SM-03.4（2015年11月英文首版）配套关系。冬季项目看实际环境温度。封存项目同时看停放时长和换油后的累计使用工时，限本册所述条件。",
+    "negative_models": [
+      "TA704",
+      "TE354L"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254恰满1个月或停20天但换油后已跑100小时，能直接套“免特殊封存”吗？",
+        "expected": "不能从本段推出。恰好1个月未归入原文少于或超过1个月的两种分支。换油后达到100小时也不满足该豁免条件。"
+      },
+      {
+        "model": "TA704",
+        "question": "雷沃TA704，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+        "expected": "应排除 TE 首版分册。TA704 有独立型号和资料。"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+        "expected": "应排除 TE 首版分册，封面 TE354 未包含 L 后缀。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "wave4正式归档loadArchive配置型号目录，再以每条候选的TE分册元数据只读调用resolveScope和archiveApplicability。这里验证型号选择，未加载候选到生产检索。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "TA704",
+          "question": "雷沃TA704，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L，天气3℃，换油后用了60小时，准备停20天。如果改停六周，入库要求一样吗？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  }
+]

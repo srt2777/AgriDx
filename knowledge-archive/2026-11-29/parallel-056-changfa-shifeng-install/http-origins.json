@@ -1,0 +1,130 @@
+[
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1199",
+    "landing": {
+      "url": "https://www.changfanz.com/archives/vtlj/1199.html",
+      "http": 200,
+      "contains_asset": true,
+      "body_bytes": 67455,
+      "sha256": "8a3836f13eb64c7a0ff951aec6c42601335ea645a3f03b3fb1c7b1fc951314c3"
+    },
+    "assets": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/95fc4f9141150a3ecf4bd60b0c0b13a2.mp4",
+        "http": 206,
+        "range": "bytes 0-63/21734655",
+        "mime": "video/mp4",
+        "compared_original_total_bytes": 21734655,
+        "first_64_sha256": "209c677f0204c8a5aec3fced727dff113ba7caf651fc9516ed711345ba859b51"
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1200",
+    "landing": {
+      "url": "https://www.changfanz.com/archives/vtlj/1200.html",
+      "http": 200,
+      "contains_asset": true,
+      "body_bytes": 67473,
+      "sha256": "503b796f2efecfbe08dad1efee2ee2bb27281afe9bcbe83d53f6f2d3a7972413"
+    },
+    "assets": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4",
+        "http": 206,
+        "range": "bytes 0-63/19286724",
+        "mime": "video/mp4",
+        "compared_original_total_bytes": 19286724,
+        "first_64_sha256": "4984b579e2aa4f2dbba9f743af1374778f76df8327b4489a08bc133ac3d9e023"
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1201",
+    "landing": {
+      "url": "https://www.changfanz.com/archives/vtlj/1201.html",
+      "http": 200,
+      "contains_asset": true,
+      "body_bytes": 67479,
+      "sha256": "05cc60112bf9d78a4389f935ec1d66c5d0c3e8d0c147c119b3a7393856ee08e1"
+    },
+    "assets": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/268d43179d591bdb739c97d4a634e2a6.mp4",
+        "http": 206,
+        "range": "bytes 0-63/20987832",
+        "mime": "video/mp4",
+        "compared_original_total_bytes": 20987832,
+        "first_64_sha256": "7ecc5cc31fd64fb5221ee17c6a11d8c1df69b52365af1f23915907e1262dfd5d"
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1203",
+    "landing": {
+      "url": "https://www.changfanz.com/archives/vtlj/1203.html",
+      "http": 200,
+      "contains_asset": true,
+      "body_bytes": 67473,
+      "sha256": "c3963408e03940f38e8e8c8fbe91293909d7f0c11df8f7064af25a5c11c4851e"
+    },
+    "assets": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4",
+        "http": 206,
+        "range": "bytes 0-63/20025575",
+        "mime": "video/mp4",
+        "compared_original_total_bytes": 20025575,
+        "first_64_sha256": "ea23437b22bfbac2685179185981ecabe74edf2ca0a4a0e280441735677c9bf9"
+      }
+    ]
+  },
+  {
+    "source": "SRC-CF-CN-CFH1804-M-HVT-1206",
+    "landing": {
+      "url": "https://www.changfanz.com/archives/vtlj/1206.html",
+      "http": 200,
+      "contains_asset": true,
+      "body_bytes": 67467,
+      "sha256": "48c0d849e412c198e1ba5e72716ac4b19b1ab53c4f322caf6747f300a4bcff3d"
+    },
+    "assets": [
+      {
+        "url": "https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4",
+        "http": 206,
+        "range": "bytes 0-63/17310702",
+        "mime": "video/mp4",
+        "compared_original_total_bytes": 17310702,
+        "first_64_sha256": "6f8e1727554fce2f87918ad383ea8e1c528666c3ca93e306408f7c4451294675"
+      }
+    ]
+  },
+  {
+    "source": "SRC-SHIFENG-SF240-SF244-RU",
+    "landing": {
+      "url": "https://agrozone.com.ua/ru/index.php?route=information/information&information_id=10",
+      "http": 200,
+      "contains_asset": true,
+      "body_bytes": 50429,
+      "sha256": "efe519a5e3042ef6ddbaff247ce5bf5ec549a457f91df538bb9dc60594bde6a0"
+    },
+    "assets": [
+      {
+        "url": "https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf",
+        "http": 206,
+        "range": "bytes 0-63/1662032",
+        "mime": "application/pdf",
+        "compared_original_total_bytes": 1662032,
+        "first_64_sha256": "ac171e747c20964954cc8c0744afea04d0f55ac49cbacc095a27f3f51e1c3cb7"
+      },
+      {
+        "url": "https://agrozone.com.ua/catalogs/Xingtai/SF244_manual.pdf",
+        "http": 206,
+        "range": "bytes 0-63/1778954",
+        "mime": "application/pdf",
+        "compared_original_total_bytes": 1778954,
+        "first_64_sha256": "a1a99c3719e2c8fe0017ff477b5552ad0e81917e040e5c343330e2c2e95f1203"
+      }
+    ]
+  }
+]

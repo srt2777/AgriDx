@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+  "physical_pages": 101,
+  "decisions": {
+    "new": 23,
+    "enrich": 8
+  },
+  "natural_case_decisions": 31,
+  "source_table_rows": 158,
+  "image_label_crops": 13,
+  "historical_regenerated_rows": 251,
+  "historical_cell_groups": 158,
+  "numeric_table_checks": {
+    "run_in_gears": 24,
+    "run_in_hour_totals": [
+      12,
+      16,
+      24,
+      30
+    ],
+    "torque_rows": 8,
+    "tire_pressure_rows": 2
+  },
+  "baseline_files_match": {
+    "entries.jsonl": false,
+    "hierarchy.json": false,
+    "sources.json": false,
+    "kb-version.json": true
+  },
+  "preflight": {
+    "in_memory_new_records": 23,
+    "same_id_merge_targets": 8,
+    "in_memory_changed_paths": [
+      "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LG1404-LG1504-LG1604-201701整机说明书.md",
+      "知识库/原始农机说明书/东方红/LG1404-LG1504-LG1604-201701/来源记录.md",
+      "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+      "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+      "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json"
+    ],
+    "written_files": 0
+  }
+}

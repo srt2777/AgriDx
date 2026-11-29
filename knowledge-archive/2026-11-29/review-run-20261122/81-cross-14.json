@@ -1,0 +1,30 @@
+{
+  "packet": "014",
+  "write": true,
+  "proposals": [
+    {
+      "entry_id": "KB-JD-6M-20261013-028",
+      "title": "燃油滤清器积水时，排放螺钉松几圈，输油泵要运转多久",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-029",
+      "title": "燃油箱怎样排水和沉积物，排放螺钉用什么工具、怎样复紧",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-030",
+      "title": "检修时怎样给电瓶断电，拆装电瓶时正负极各是什么顺序",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json"
+  ]
+}
+

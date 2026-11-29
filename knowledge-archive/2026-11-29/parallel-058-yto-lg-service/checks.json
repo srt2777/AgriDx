@@ -1,0 +1,1913 @@
+[
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-01",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-001",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404大修回来，发动机三个油门各跑几分钟？动力输出轴也要空转15分钟吗？",
+    "expected_terms": [
+      "各运转5分钟",
+      "合计15分钟",
+      "中油门挂挡接合、空转5分钟"
+    ],
+    "expected_pages": [
+      16
+    ],
+    "expected_printed_pages": [
+      "10"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404大修回来，发动机三个油门各跑几分钟？动力输出轴也要空转15分钟吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504大修回来，发动机三个油门各跑几分钟？动力输出轴也要空转15分钟吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604大修回来，发动机三个油门各跑几分钟？动力输出轴也要空转15分钟吗？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504刚大修，也能按这册安排发动机和后输出的空转吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-001"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504刚大修，也能按这册安排发动机和后输出的空转吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-001"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404的旋耕机已经接土带负荷，可以照动力输出轴空转5分钟这一步磨合吗？",
+        "expected": "该项规定空转。带负荷工况另查机具及拖拉机的配套要求。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-02",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-002",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504换了提升器以后按大修磨合，挂多重、快速升降几次，外接阀要保压多久查漏？",
+    "expected_terms": [
+      "约1200 kg",
+      "不少于20次",
+      "各10次",
+      "每个位置保压2～3分钟"
+    ],
+    "expected_pages": [
+      16,
+      17
+    ],
+    "expected_printed_pages": [
+      "10",
+      "11"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404换了提升器以后按大修磨合，挂多重、快速升降几次，外接阀要保压多久查漏？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504换了提升器以后按大修磨合，挂多重、快速升降几次，外接阀要保压多久查漏？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604换了提升器以后按大修磨合，挂多重、快速升降几次，外接阀要保压多久查漏？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的液压磨合能直接挂这册的1200公斤吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-002"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的液压磨合能直接挂这册的1200公斤吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-002"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504日常接好农具，操作完也把外接阀留在供油位两三分钟吗？",
+        "expected": "持续保压属检漏磨合。正常输出完成后手柄回中，同时核对实装配置。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-03",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-003",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604整机磨合到七八千牛阶段，低四和中一各跑多久？哪几个带载档要接前桥？",
+    "expected_terms": [
+      "7～8 kN",
+      "共24小时",
+      "低Ⅴ、低Ⅵ和中Ⅱ"
+    ],
+    "expected_pages": [
+      17,
+      18
+    ],
+    "expected_printed_pages": [
+      "11",
+      "12"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404整机磨合到七八千牛阶段，低四和中一各跑多久？哪几个带载档要接前桥？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504整机磨合到七八千牛阶段，低四和中一各跑多久？哪几个带载档要接前桥？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604整机磨合到七八千牛阶段，低四和中一各跑多久？哪几个带载档要接前桥？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304可以把这张LG三机型牵引磨合表直接照搬吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-003"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304可以把这张LG三机型牵引磨合表直接照搬吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-003"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604在倒四档带11～12千牛，也安排半小时吗？",
+        "expected": "倒档每档0.5小时只列在空载行。表3-1没有给倒档安排11～12 kN带载磨合。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-04",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-004",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404刚跑完磨合，转入正常作业前，滤清器、冷却水和踏板还要处理哪些？",
+    "expected_terms": [
+      "磨合结束立即",
+      "用清水清洗冷却系统",
+      "更换转向液压油",
+      "离合器、制动器自由行程"
+    ],
+    "expected_pages": [
+      18
+    ],
+    "expected_printed_pages": [
+      "12"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404刚跑完磨合，转入正常作业前，滤清器、冷却水和踏板还要处理哪些？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504刚跑完磨合，转入正常作业前，滤清器、冷却水和踏板还要处理哪些？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604刚跑完磨合，转入正常作业前，滤清器、冷却水和踏板还要处理哪些？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的磨合收尾能按这册三个LG的条目办理吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-004"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的磨合收尾能按这册三个LG的条目办理吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-004"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404装的是进口前桥，能把第六节第一项的前桥热放油工序直接搬过来吗？",
+        "expected": "该项原文对进口前桥有明确例外，应先核对实际桥的配套保养说明。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-05",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-005",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504在零下10℃加哪号轻柴油？油箱多大，加之前要沉淀多久？",
+    "expected_terms": [
+      "280 L",
+      "−5～−14℃为−20号",
+      "至少沉淀48小时"
+    ],
+    "expected_pages": [
+      7,
+      14
+    ],
+    "expected_printed_pages": [
+      "1",
+      "8"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404在零下10℃加哪号轻柴油？油箱多大，加之前要沉淀多久？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504在零下10℃加哪号轻柴油？油箱多大，加之前要沉淀多久？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604在零下10℃加哪号轻柴油？油箱多大，加之前要沉淀多久？"
+      }
+    ],
+    "negative_model": "LX1504",
+    "negative_question": "东方红LX1504的油箱也是280升，还可以用这张温区牌号表吗？",
+    "negative_expected": "LX1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-005"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LX1504",
+        "question": "东方红LX1504的油箱也是280升，还可以用这张温区牌号表吗？",
+        "expected": "LX1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-005"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504在−35℃，表2-7明确规定用哪一号柴油？",
+        "expected": "最冷一栏止于−29℃，该表没有给−35℃的选油依据。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-06",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-006",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604配上柴，准备全车用油时机油、前桥和传动箱各备多少升？前桥两头都是12升吗？",
+    "expected_terms": [
+      "上柴发动机机油15～19 L",
+      "传动箱用同种油75 L",
+      "总共12 L"
+    ],
+    "expected_pages": [
+      14,
+      67
+    ],
+    "expected_printed_pages": [
+      "8",
+      "61"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404配上柴，准备全车用油时机油、前桥和传动箱各备多少升？前桥两头都是12升吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504配上柴，准备全车用油时机油、前桥和传动箱各备多少升？前桥两头都是12升吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604配上柴，准备全车用油时机油、前桥和传动箱各备多少升？前桥两头都是12升吗？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的传动箱也能照LG这张表备75升油吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-006"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的传动箱也能照LG这张表备75升油吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-006"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "同一台东方红LG1604装一拖发动机，油底壳也按上柴15～19升吗？",
+        "expected": "一拖发动机列27 L。应按实装发动机和油尺复核。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-07",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-007",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404是上柴机，换转向泵该核对哪个型号和旋向？139毫米是单侧还是全程？",
+    "expected_terms": [
+      "CB-1316N",
+      "均为左旋",
+      "16 mL/r",
+      "单侧最大行程139 mm"
+    ],
+    "expected_pages": [
+      12
+    ],
+    "expected_printed_pages": [
+      "6"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404是上柴机，换转向泵该核对哪个型号和旋向？139毫米是单侧还是全程？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504是上柴机，换转向泵该核对哪个型号和旋向？139毫米是单侧还是全程？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604是上柴机，换转向泵该核对哪个型号和旋向？139毫米是单侧还是全程？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的转向泵也能用这册LG的CB-1316N吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-007"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的转向泵也能用这册LG的CB-1316N吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-007"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404是一拖发动机，能按上柴泵号CB-1316N直接采购吗？",
+        "expected": "表2-4一拖配置对应HLCB-D16/16左旋恒流稳流泵。须核对实装铭牌。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-08",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-008",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504配上柴，换起动机和发电机该看多少千瓦、多少安？ECU是24伏，要买24伏起动机吗？",
+    "expected_terms": [
+      "起动机12 V、5.5 kW",
+      "发电机14 V、150 A",
+      "电压转换器"
+    ],
+    "expected_pages": [
+      13,
+      29
+    ],
+    "expected_printed_pages": [
+      "7",
+      "23"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404配上柴，换起动机和发电机该看多少千瓦、多少安？ECU是24伏，要买24伏起动机吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504配上柴，换起动机和发电机该看多少千瓦、多少安？ECU是24伏，要买24伏起动机吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604配上柴，换起动机和发电机该看多少千瓦、多少安？ECU是24伏，要买24伏起动机吗？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304起动机电瓶的功率容量也照这张LG表核对吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-008"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304起动机电瓶的功率容量也照这张LG表核对吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-008"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504装一拖发动机，能仅凭整机型号订上柴那套5.5千瓦起动机吗？",
+        "expected": "一拖列12 V、4 kW，发电机列14 V、100 A。蓄电池另有选装。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-09",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-009",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604带旋耕机耕作时万向轴能折多少度？到地头升起后是只量拖拉机这一端吗？",
+    "expected_terms": [
+      "不大于10°",
+      "两端夹角均不大于30°",
+      "带负荷运转避免急转弯"
+    ],
+    "expected_pages": [
+      8,
+      48
+    ],
+    "expected_printed_pages": [
+      "2",
+      "42"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404带旋耕机耕作时万向轴能折多少度？到地头升起后是只量拖拉机这一端吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504带旋耕机耕作时万向轴能折多少度？到地头升起后是只量拖拉机这一端吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604带旋耕机耕作时万向轴能折多少度？到地头升起后是只量拖拉机这一端吗？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的PTO机具可否直接照LG的地头夹角规定？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-009"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的PTO机具可否直接照LG的地头夹角规定？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-009"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604正在带负荷直线耕作，能把30度当地里正常工作的上限吗？",
+        "expected": "一般耕作检查输出轴与万向节传动轴的10°限值，30°属于地头提升后的两端检查。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-10",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-010",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404机械手柄挂前桥时顶齿，能带着牵引负荷硬推吗？上硬路后怎么办？",
+    "expected_terms": [
+      "卸去牵引负荷",
+      "直线低速",
+      "少量相对转动",
+      "通过困难地段后分离"
+    ],
+    "expected_pages": [
+      11,
+      37
+    ],
+    "expected_printed_pages": [
+      "5",
+      "31"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404机械手柄挂前桥时顶齿，能带着牵引负荷硬推吗？上硬路后怎么办？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504机械手柄挂前桥时顶齿，能带着牵引负荷硬推吗？上硬路后怎么办？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604机械手柄挂前桥时顶齿，能带着牵引负荷硬推吗？上硬路后怎么办？"
+      }
+    ],
+    "negative_model": "LX1504",
+    "negative_question": "东方红LX1504挂前桥手感重，可以直接照LG机械分动箱这套操作吗？",
+    "negative_expected": "LX1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-010"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LX1504",
+        "question": "东方红LX1504挂前桥手感重，可以直接照LG机械分动箱这套操作吗？",
+        "expected": "LX1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-010"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404实车是按钮控制的电液分动箱，还要找机械拉杆向下推吗？",
+        "expected": "先确认实装电液控制。手柄方向和通过齿轮相对转动挂接的说明限机械分动箱。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-11",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-011",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504单边后轮空转，脚踏机械差速锁锁住后，驶出软地怎样解除才好转弯？",
+    "expected_terms": [
+      "向外拨入地板锁定槽",
+      "拨出锁定槽并松开",
+      "转向前确认已分离"
+    ],
+    "expected_pages": [
+      36,
+      33
+    ],
+    "expected_printed_pages": [
+      "30",
+      "27"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404单边后轮空转，脚踏机械差速锁锁住后，驶出软地怎样解除才好转弯？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504单边后轮空转，脚踏机械差速锁锁住后，驶出软地怎样解除才好转弯？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604单边后轮空转，脚踏机械差速锁锁住后，驶出软地怎样解除才好转弯？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504若单边后轮打滑，机械差速锁也是同一锁定槽吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-011"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504若单边后轮打滑，机械差速锁也是同一锁定槽吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-011"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504配电液差速锁，能按脚踏杆向外推入地板槽来保持接合吗？",
+        "expected": "地板锁定槽属于机械踏板式，应核对电液控制开关和实装说明。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-12",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-012",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604发动机橙灯亮，哪个翘板能让仪表闪报码？闪完上哪本说明书找原因？",
+    "expected_terms": [
+      "0位断路",
+      "按到1位",
+      "按故障顺序闪烁",
+      "配套使用说明书"
+    ],
+    "expected_pages": [
+      23,
+      26
+    ],
+    "expected_printed_pages": [
+      "17",
+      "20"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404发动机橙灯亮，哪个翘板能让仪表闪报码？闪完上哪本说明书找原因？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504发动机橙灯亮，哪个翘板能让仪表闪报码？闪完上哪本说明书找原因？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604发动机橙灯亮，哪个翘板能让仪表闪报码？闪完上哪本说明书找原因？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304的故障闪码，能照这册LG三机型的开关位置查吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-012"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304的故障闪码，能照这册LG三机型的开关位置查吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-012"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604只看见油水分离红灯常亮，能按这一条直接宣布是某个发动机故障码吗？",
+        "expected": "闪码要由发动机诊断翘板及发动机故障报警灯读出。油水分离灯属另一项指示。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-13",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-013",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404上柴机前后工作灯和前照灯各查哪一路？制动灯的保险也是20安吗？",
+    "expected_terms": [
+      "后工作灯F06（20 A）",
+      "前工作灯F07（30 A）",
+      "前照灯F08（20 A）",
+      "制动灯F10（7.5 A）"
+    ],
+    "expected_pages": [
+      27,
+      28
+    ],
+    "expected_printed_pages": [
+      "21",
+      "22"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404上柴机前后工作灯和前照灯各查哪一路？制动灯的保险也是20安吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504上柴机前后工作灯和前照灯各查哪一路？制动灯的保险也是20安吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604上柴机前后工作灯和前照灯各查哪一路？制动灯的保险也是20安吗？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504上柴配套的灯光保险能直接抄LG这个十六档盒吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-013"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504上柴配套的灯光保险能直接抄LG这个十六档盒吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-013"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404实车配一拖柴油机，能按上柴车身盒F02（7.5 A）认作启动开关电源吗？",
+        "expected": "不能按上柴表认定。一拖十六档盒的F02标为ECU30，额定20 A。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-14",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-014",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504一拖发动机，PD0611盒的ECU继电器电源和输出是什么颜色、哪个插头？总电源继电器是什么型号？",
+    "expected_terms": [
+      "DJ7051-7.8-21的黄线",
+      "绿线接ECU继电器输出",
+      "HFV7/012-HT-R",
+      "PD0611-1205"
+    ],
+    "expected_pages": [
+      30
+    ],
+    "expected_printed_pages": [
+      "24"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404一拖发动机，PD0611盒的ECU继电器电源和输出是什么颜色、哪个插头？总电源继电器是什么型号？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504一拖发动机，PD0611盒的ECU继电器电源和输出是什么颜色、哪个插头？总电源继电器是什么型号？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604一拖发动机，PD0611盒的ECU继电器电源和输出是什么颜色、哪个插头？总电源继电器是什么型号？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304的中央控制盒也能直接套这套插头线色吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-014"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304的中央控制盒也能直接套这套插头线色吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-014"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504装上柴发动机，九针诊断座能用这个图的DJ7051绿线当ECU输出吗？",
+        "expected": "该图属于一拖发动机中央控制盒。上柴专用诊断座按另一张图的针位字母识别。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-15",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-015",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604提升泵和低压控制泵铭牌怎么分？主油缸、选配小油缸各多大？",
+    "expected_terms": [
+      "CBTL-F430-AFXR",
+      "CBTL-F410-AFXR",
+      "130×162 mm",
+      "70×175 mm"
+    ],
+    "expected_pages": [
+      12,
+      43
+    ],
+    "expected_printed_pages": [
+      "6",
+      "37"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404提升泵和低压控制泵铭牌怎么分？主油缸、选配小油缸各多大？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504提升泵和低压控制泵铭牌怎么分？主油缸、选配小油缸各多大？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604提升泵和低压控制泵铭牌怎么分？主油缸、选配小油缸各多大？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504提升泵的排量能直接套LG的30毫升每转吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-015"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504提升泵的排量能直接套LG的30毫升每转吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-015"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604只有主缸，能把70×175毫米作为主缸规格订货吗？",
+        "expected": "70×175 mm属于选装辅助油缸。主油缸标130×162 mm。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-16",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-016",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404装回提升器，壳体三种长度的M16都是一个力矩吗？分配器和主油缸又是多少？",
+    "expected_terms": [
+      "均为240 N·m",
+      "M8×1.25为26 N·m",
+      "均为450 N·m",
+      "M18×55为280 N·m"
+    ],
+    "expected_pages": [
+      43
+    ],
+    "expected_printed_pages": [
+      "37"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404装回提升器，壳体三种长度的M16都是一个力矩吗？分配器和主油缸又是多少？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504装回提升器，壳体三种长度的M16都是一个力矩吗？分配器和主油缸又是多少？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604装回提升器，壳体三种长度的M16都是一个力矩吗？分配器和主油缸又是多少？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304的壳体螺栓能直接照LG1404同直径的240牛米吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-016"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304的壳体螺栓能直接照LG1404同直径的240牛米吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-016"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404拆的是分配器连接螺栓，可以借提升油缸的450牛米吗？",
+        "expected": "按连接件辨认。分配器的M8×1.25为26 N·m，450 N·m对应表内的提升油缸M20×1.5螺栓。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-17",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-017",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504土壤一软犁就扎太深，怎么从力调换到力位综合？灵敏度拨哪边反应慢？",
+    "expected_terms": [
+      "刚有上升趋势",
+      "地头用快速升降",
+      "四档",
+      "向前降低反应速度"
+    ],
+    "expected_pages": [
+      45,
+      46
+    ],
+    "expected_printed_pages": [
+      "39",
+      "40"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404土壤一软犁就扎太深，怎么从力调换到力位综合？灵敏度拨哪边反应慢？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504土壤一软犁就扎太深，怎么从力调换到力位综合？灵敏度拨哪边反应慢？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604土壤一软犁就扎太深，怎么从力调换到力位综合？灵敏度拨哪边反应慢？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的两个手柄也能完全照这台LG图4-31摆放吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-017"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的两个手柄也能完全照这台LG图4-31摆放吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-017"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504改装成电控提升器，能照图里的机械手柄1、2来设耕深吗？",
+        "expected": "图4-31的手柄布局仅对应图示机械提升器，先核对实装电控装置的说明。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-18",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-018",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604重农具下降太快，怎么调慢、运输时怎样锁高？重接连杆后要看哪里会碰？",
+    "expected_terms": [
+      "逆时针转到底",
+      "不能升降",
+      "防护板没有干涉"
+    ],
+    "expected_pages": [
+      46,
+      48,
+      85,
+      86
+    ],
+    "expected_printed_pages": [
+      "40",
+      "42",
+      "79",
+      "80"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404重农具下降太快，怎么调慢、运输时怎样锁高？重接连杆后要看哪里会碰？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504重农具下降太快，怎么调慢、运输时怎样锁高？重接连杆后要看哪里会碰？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604重农具下降太快，怎么调慢、运输时怎样锁高？重接连杆后要看哪里会碰？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304农具掉落可直接按本册LG的旋钮方向和结构处理吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-018"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304农具掉落可直接按本册LG的旋钮方向和结构处理吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-018"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604已用运输液压锁锁高，能直接钻到悬起的农具下面清洗吗？",
+        "expected": "按原册，缺少安全措施时严禁在升起的农具下调整、清洗或工作。旋钮用于运输锁高。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-19",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-019",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404要吊下提升器，驾驶室底板和选配油缸先怎样处理？台上退提升轴要保护哪边的油封？",
+    "expected_terms": [
+      "支牢驾驶室底板",
+      "油缸与活塞一同取出",
+      "右油封端保护器",
+      "木槌"
+    ],
+    "expected_pages": [
+      7,
+      80,
+      81
+    ],
+    "expected_printed_pages": [
+      "1",
+      "74",
+      "75"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404要吊下提升器，驾驶室底板和选配油缸先怎样处理？台上退提升轴要保护哪边的油封？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504要吊下提升器，驾驶室底板和选配油缸先怎样处理？台上退提升轴要保护哪边的油封？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604要吊下提升器，驾驶室底板和选配油缸先怎样处理？台上退提升轴要保护哪边的油封？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的提升器能按这本LG的三颗缸体螺栓直接拆吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-019"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的提升器能按这本LG的三颗缸体螺栓直接拆吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-019"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404实车只有一只主油缸，也要寻找并拆下说明书里的辅助缸吗？",
+        "expected": "本册的辅助缸属于选装。实装有时才执行脱开步骤，吊装总成之前仍须解开其他连接并支牢。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-20",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-020",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504更换后桥差速器左右轴承，预紧到底在哪根轴上量、标准多少？调侧隙时垫片能只加一边吗？",
+    "expected_terms": [
+      "2.5～4 N·m",
+      "测量点在小锥齿轮轴上",
+      "两侧调整量之和要为零"
+    ],
+    "expected_pages": [
+      77,
+      78
+    ],
+    "expected_printed_pages": [
+      "71",
+      "72"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404更换后桥差速器左右轴承，预紧到底在哪根轴上量、标准多少？调侧隙时垫片能只加一边吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504更换后桥差速器左右轴承，预紧到底在哪根轴上量、标准多少？调侧隙时垫片能只加一边吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604更换后桥差速器左右轴承，预紧到底在哪根轴上量、标准多少？调侧隙时垫片能只加一边吗？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504后桥差速器轴承是否也照LG的2.5～4牛米验收？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-020"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504后桥差速器轴承是否也照LG的2.5～4牛米验收？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-020"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504正在单独装小锥齿轮自己的两个轴承，也用差速器这组2.5～4牛米吗？",
+        "expected": "两者测点表述相近但所调总成不同，小锥齿轮自身轴承要看第六章第二节第一项。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-21",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-021",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604换过前轮距后急转碰机罩，左右限位螺钉应当怎样调和锁紧？原册给了几毫米吗？",
+    "expected_terms": [
+      "松螺母B",
+      "两端螺钉的外露长度应相同",
+      "锁紧B",
+      "不碰机罩"
+    ],
+    "expected_pages": [
+      89,
+      90
+    ],
+    "expected_printed_pages": [
+      "83",
+      "84"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404换过前轮距后急转碰机罩，左右限位螺钉应当怎样调和锁紧？原册给了几毫米吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504换过前轮距后急转碰机罩，左右限位螺钉应当怎样调和锁紧？原册给了几毫米吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604换过前轮距后急转碰机罩，左右限位螺钉应当怎样调和锁紧？原册给了几毫米吗？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304的前轮限位方向和外露长度能直接照LG1404图6-26执行吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-021"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304的前轮限位方向和外露长度能直接照LG1404图6-26执行吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-021"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604改装其他前轮和限位支座，能把这张图任一轮距的外露毫米数直接套用吗？",
+        "expected": "本册只对图示结构及14.9-28给出调节关系，没给各轮距的外露长度表，须核对实装。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-22",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-022",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404查转向油路，直行不打方向时油去哪？万一没有泵压，为什么手上还能勉强转？",
+    "expected_terms": [
+      "恒流泵来油回油壶",
+      "压力油进入油缸一腔",
+      "作手压泵",
+      "单向阀关闭"
+    ],
+    "expected_pages": [
+      87,
+      88
+    ],
+    "expected_printed_pages": [
+      "81",
+      "82"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404查转向油路，直行不打方向时油去哪？万一没有泵压，为什么手上还能勉强转？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504查转向油路，直行不打方向时油去哪？万一没有泵压，为什么手上还能勉强转？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604查转向油路，直行不打方向时油去哪？万一没有泵压，为什么手上还能勉强转？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的转向油路也能直接按LG这张图识别阀位吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-022"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的转向油路也能直接按LG这张图识别阀位吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-022"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404转向供油已经失压，这段应急原理是否规定还可正常带负荷作业？",
+        "expected": "本段说明失压时手压泵作用，不提供继续作业的许可或负荷范围。先检查故障。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-23",
+    "decision": "new",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-LG17-SVC-023",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504收到一套散装配重，前架12片和后部4片各应合计多重？540公斤是一片吗？",
+    "expected_terms": [
+      "前部最大配重540 kg",
+      "后部最大配重300 kg",
+      "前配重架装12片",
+      "后部装4片"
+    ],
+    "expected_pages": [
+      9,
+      38
+    ],
+    "expected_printed_pages": [
+      "3",
+      "32"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404收到一套散装配重，前架12片和后部4片各应合计多重？540公斤是一片吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504收到一套散装配重，前架12片和后部4片各应合计多重？540公斤是一片吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604收到一套散装配重，前架12片和后部4片各应合计多重？540公斤是一片吗？"
+      }
+    ],
+    "negative_model": "LX1504",
+    "negative_question": "东方红LX1504的散装配重也能凭LG一书确定片数和重量吗？",
+    "negative_expected": "LX1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-LG17-SVC-023"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LX1504",
+        "question": "东方红LX1504的散装配重也能凭LG一书确定片数和重量吗？",
+        "expected": "LX1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-LG17-SVC-023"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504把后双轮的整车或后轴质量当成后配重质量清点，可以吗？",
+        "expected": "后配重组是4片合计300 kg。后双轮质量、前后轴质量和配重总质量分列。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-24",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGAD-008",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604换后桥小锥齿轮，锁紧螺母和轴转起来的力矩分别是多少？安装距该拿哪三个尺寸算？",
+    "expected_terms": [
+      "245 N·m",
+      "1.5～2.5 N·m",
+      "S＝H2＋H3−H1",
+      "轴上电刻安装距"
+    ],
+    "expected_pages": [
+      76,
+      77
+    ],
+    "expected_printed_pages": [
+      "70",
+      "71"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404换后桥小锥齿轮，锁紧螺母和轴转起来的力矩分别是多少？安装距该拿哪三个尺寸算？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504换后桥小锥齿轮，锁紧螺母和轴转起来的力矩分别是多少？安装距该拿哪三个尺寸算？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604换后桥小锥齿轮，锁紧螺母和轴转起来的力矩分别是多少？安装距该拿哪三个尺寸算？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的小锥齿轮也能按本册245牛米和这套垫片公式调吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGAD-008"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的小锥齿轮也能按本册245牛米和这套垫片公式调吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGAD-008"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604量的是差速器左右轴承的旋转阻力矩，能用这条的1.5～2.5牛米判合格吗？",
+        "expected": "此数属于小锥齿轮自身轴承。差速器左右锥轴承另在小锥齿轮轴上测2.5～4 N·m。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-25",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGFL-012",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404用14.9-28和18.4-38，前后胎跑运输、下地犁地各充多少千帕？",
+    "expected_terms": [
+      "147～196 kPa",
+      "98～118 kPa",
+      "前14.9-28、后18.4-38"
+    ],
+    "expected_pages": [
+      11,
+      69,
+      95
+    ],
+    "expected_printed_pages": [
+      "5",
+      "63",
+      "89"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404用14.9-28和18.4-38，前后胎跑运输、下地犁地各充多少千帕？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504用14.9-28和18.4-38，前后胎跑运输、下地犁地各充多少千帕？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604用14.9-28和18.4-38，前后胎跑运输、下地犁地各充多少千帕？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504有轮胎早磨，也能不看轮胎配置直接用这套LG胎压吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGFL-012"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504有轮胎早磨，也能不看轮胎配置直接用这套LG胎压吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGFL-012"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404换成其他胎型或后双轮，能把表5-3当作轮胎厂家给的全负荷压力表吗？",
+        "expected": "原表只按运输和耕地列前后驱动轮值，没有给改装胎、双轮的承载分级。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-26",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGAD-011",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504两边脚刹调好后，手刹拉几个齿应该能制住？接下来调哪根软轴？",
+    "expected_terms": [
+      "90～110 mm",
+      "左右踏板自由行程基本一致",
+      "5个棘齿"
+    ],
+    "expected_pages": [
+      79
+    ],
+    "expected_printed_pages": [
+      "73"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404两边脚刹调好后，手刹拉几个齿应该能制住？接下来调哪根软轴？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504两边脚刹调好后，手刹拉几个齿应该能制住？接下来调哪根软轴？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604两边脚刹调好后，手刹拉几个齿应该能制住？接下来调哪根软轴？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504手刹拉五齿能否单凭这本LG册验收？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGAD-011"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504手刹拉五齿能否单凭这本LG册验收？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGAD-011"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504两边脚刹行程还不一致，能先调手刹到五个齿就交车吗？",
+        "expected": "先使左右行车踏板行程符合原册且基本一致，再调停车软轴并验证可靠制动。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-27",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGAD-012",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604修提升器分配器，32号挡圈油里热到多少度，哪一面贴O形圈？油缸安全阀可以留车上查吗？",
+    "expected_terms": [
+      "50℃",
+      "平面向上",
+      "曲面朝O形圈33",
+      "油缸安全阀只在试验台检查"
+    ],
+    "expected_pages": [
+      80,
+      81,
+      82
+    ],
+    "expected_printed_pages": [
+      "74",
+      "75",
+      "76"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404修提升器分配器，32号挡圈油里热到多少度，哪一面贴O形圈？油缸安全阀可以留车上查吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504修提升器分配器，32号挡圈油里热到多少度，哪一面贴O形圈？油缸安全阀可以留车上查吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604修提升器分配器，32号挡圈油里热到多少度，哪一面贴O形圈？油缸安全阀可以留车上查吗？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504提升器挡圈也按图6-10的方向和温度装吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGAD-012"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504提升器挡圈也按图6-10的方向和温度装吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGAD-012"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604要查油缸安全阀，能照多路阀系统安全阀的方法留在车上验压吗？",
+        "expected": "油缸安全阀只在试验台检查。可在整车或试验台检查的是多路阀上的系统安全阀。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-28",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGOM-007",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404上柴版前大灯泡烧了，近光和远光分别是哪种？跟一拖机一样吗？",
+    "expected_terms": [
+      "近光H3、远光H7",
+      "均为H1、12 V、55 W",
+      "橡胶护罩"
+    ],
+    "expected_pages": [
+      13,
+      14,
+      31
+    ],
+    "expected_printed_pages": [
+      "7",
+      "8",
+      "25"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404上柴版前大灯泡烧了，近光和远光分别是哪种？跟一拖机一样吗？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504上柴版前大灯泡烧了，近光和远光分别是哪种？跟一拖机一样吗？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604上柴版前大灯泡烧了，近光和远光分别是哪种？跟一拖机一样吗？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504的大灯能凭本册直接买H1吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGOM-007"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504的大灯能凭本册直接买H1吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGOM-007"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404是一拖发动机，能用表里上柴远近光全是H1的配置选灯吗？",
+        "expected": "一拖栏为近光H3、远光H7，各12 V、55 W。先核对实装灯座。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-29",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGOM-023",
+    "positive_model": "LG1504",
+    "question": "东方红LG1504接外置油缸时快换头有压力插不上，熄火以后按什么顺序操作？哪一片带浮动？",
+    "expected_terms": [
+      "第一片带浮动",
+      "ZG1/2英寸",
+      "前后移动液压输出手柄",
+      "手柄回中"
+    ],
+    "expected_pages": [
+      50
+    ],
+    "expected_printed_pages": [
+      "44"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404接外置油缸时快换头有压力插不上，熄火以后按什么顺序操作？哪一片带浮动？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504接外置油缸时快换头有压力插不上，熄火以后按什么顺序操作？哪一片带浮动？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604接外置油缸时快换头有压力插不上，熄火以后按什么顺序操作？哪一片带浮动？"
+      }
+    ],
+    "negative_model": "LG1304",
+    "negative_question": "东方红LG1304的外接阀也一定是首片浮动和ZG1/2快换吗？",
+    "negative_expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGOM-023"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LG1304",
+        "question": "东方红LG1304的外接阀也一定是首片浮动和ZG1/2快换吗？",
+        "expected": "LG1304不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGOM-023"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1504",
+        "question": "东方红LG1504的阀是后加装的不同快换系统，也能假定三个阀片都有浮动吗？",
+        "expected": "本段明示基本型三片、第一片带浮动。改装阀须识别实际阀片及接头。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-30",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGAD-004",
+    "positive_model": "LG1604",
+    "question": "东方红LG1604的主离合器轴承一直贴着分离爪，是不是都得调出两毫米？怎么分单作用和双作用？",
+    "expected_terms": [
+      "预压力出厂已确定",
+      "无需调这处预压",
+      "2～2.5 mm"
+    ],
+    "expected_pages": [
+      72,
+      74,
+      75
+    ],
+    "expected_printed_pages": [
+      "66",
+      "68",
+      "69"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404的主离合器轴承一直贴着分离爪，是不是都得调出两毫米？怎么分单作用和双作用？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504的主离合器轴承一直贴着分离爪，是不是都得调出两毫米？怎么分单作用和双作用？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604的主离合器轴承一直贴着分离爪，是不是都得调出两毫米？怎么分单作用和双作用？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504分离轴承是否能直接用本册双作用间隙值？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGAD-004"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504分离轴承是否能直接用本册双作用间隙值？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGAD-004"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1604",
+        "question": "东方红LG1604确认是气助力单作用，能把图6-3的2～2.5毫米拿来调轴承吗？",
+        "expected": "单作用图6-1为出厂预压的免维护结构，图6-3的间隙属于双作用。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  },
+  {
+    "book": "yto-lg-201701-cn",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "procedure": "LG17-058-31",
+    "decision": "enrich",
+    "brand": "东方红",
+    "expected_entry_id": "KB-YTO-EBUY-LGOM-022",
+    "positive_model": "LG1404",
+    "question": "东方红LG1404要接单轴挂车，能用32毫米的摆式牵引销吗？拖挂销多粗、多高？",
+    "expected_terms": [
+      "不能牵单轴挂车",
+      "直径43 mm",
+      "中点离地731 mm",
+      "同步或稍早"
+    ],
+    "expected_pages": [
+      7,
+      13,
+      49
+    ],
+    "expected_printed_pages": [
+      "1",
+      "7",
+      "43"
+    ],
+    "positive_model_variants": [
+      {
+        "model": "LG1404",
+        "question": "东方红LG1404要接单轴挂车，能用32毫米的摆式牵引销吗？拖挂销多粗、多高？"
+      },
+      {
+        "model": "LG1504",
+        "question": "东方红LG1504要接单轴挂车，能用32毫米的摆式牵引销吗？拖挂销多粗、多高？"
+      },
+      {
+        "model": "LG1604",
+        "question": "东方红LG1604要接单轴挂车，能用32毫米的摆式牵引销吗？拖挂销多粗、多高？"
+      }
+    ],
+    "negative_model": "LF1504",
+    "negative_question": "东方红LF1504能按LG这册的43毫米挂钩销订件吗？",
+    "negative_expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+    "must_exclude_entry_ids_for_negative_model": [
+      "KB-YTO-EBUY-LGOM-022"
+    ],
+    "negative_scope_checks": [
+      {
+        "kind": "其他精确型号",
+        "model": "LF1504",
+        "question": "东方红LF1504能按LG这册的43毫米挂钩销订件吗？",
+        "expected": "LF1504不在本册封面三种四驱型号内。核对该机独立原册、铭牌及实装配置。",
+        "must_exclude_entry_ids": [
+          "KB-YTO-EBUY-LGOM-022"
+        ]
+      },
+      {
+        "kind": "同型其他工况、装置或误用",
+        "model": "LG1404",
+        "question": "东方红LG1404装的是摆式牵引杆，图纸上731毫米是不是这个牵引销的高度？",
+        "expected": "731 mm是拖挂装置挂钩销中点高度，摆式牵引销中点位置为480或590 mm。"
+      }
+    ],
+    "validation_status": "已逐题核对现有型号归属、证据和适用限制。自然问题作为接入验收样本，未执行产品检索。"
+  }
+]

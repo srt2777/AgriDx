@@ -1,0 +1,2963 @@
+{
+  "new_unique_knowledge_count": 0,
+  "edition_attachment_count": 28,
+  "old_pdf": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/df404g2-6-public-mirror.pdf",
+  "old_sha256": "08926366dd46ffd8263258946d59577c8411a11e0380db46d9b51111def3eaf4",
+  "g2_original": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/review-run-20261122/83-df-origin/DEVONN.pdf",
+  "g2_original_sha256": "b501475991548ab59cec1fec98a434682dd71419052ea4b5de4bda1a8b4b9ca4",
+  "merge_policy": "按原ID挂该机型证据和问答；版本间不相同的地方须保留独立答案，不覆盖G2-6原回答。",
+  "existing_card_updates": [
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-001",
+      "existing_title": "每班核对机油尺及存放后重新测油位",
+      "existing_markdown_section_sha256": "1dd85a9521c99612537061f8df17f7a657e0db2656d357b1c3a6eadc21b8b42d",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43页；印刷第43页；6.2.1 A.a",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "new engines",
+          "pdf_points": [
+            224.18,
+            188.08,
+            280.76,
+            199.35
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "5 to 10 minutes",
+          "pdf_points": [
+            202.68,
+            202.84,
+            275.34,
+            214.11
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "replenish if necessary",
+          "pdf_points": [
+            432.13,
+            202.84,
+            531.8,
+            214.11
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 46,
+          "printed_page": 46,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+          "short_anchor": "new engines",
+          "pdf_points": [
+            320.08,
+            423.43,
+            383.46,
+            438.95
+          ]
+        },
+        {
+          "physical_pdf_page": 46,
+          "printed_page": 46,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+          "short_anchor": "5 to 10 minutes",
+          "pdf_points": [
+            390.35,
+            452.77,
+            470.68,
+            468.29
+          ]
+        },
+        {
+          "physical_pdf_page": 46,
+          "printed_page": 46,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+          "short_anchor": "replenish if necessary",
+          "pdf_points": [
+            320.08,
+            482.11,
+            432.33,
+            497.63
+          ]
+        }
+      ],
+      "new_source_answer": "新发动机或长期存放后，按日常保养项低速运转5至10分钟，复核机油尺读数后按需补油。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-002",
+      "existing_title": "每班润滑转向连接、前驱转向臂和水泵轴承",
+      "existing_markdown_section_sha256": "cfe8003a6172763d550ed4fe7e614e535d940e532f7a8dbae2dc295851182a95",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43页；印刷第43页；6.2.1 B.b",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "jaws of steering tie rod",
+          "pdf_points": [
+            198.73,
+            290.8,
+            305.36,
+            302.07
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "steering arms of the front",
+          "pdf_points": [
+            362.05,
+            290.8,
+            476.43,
+            302.07
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "water pump of engine",
+          "pdf_points": [
+            247.46,
+            305.44,
+            349.04,
+            316.71
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 46,
+          "printed_page": 46,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+          "short_anchor": "jaws of steering tie rod",
+          "pdf_points": [
+            110.62,
+            404.41,
+            283.24,
+            434.57
+          ]
+        },
+        {
+          "physical_pdf_page": 46,
+          "printed_page": 46,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+          "short_anchor": "steering arms of the front",
+          "pdf_points": [
+            374.02,
+            632.59,
+            499.45,
+            648.11
+          ]
+        },
+        {
+          "physical_pdf_page": 46,
+          "printed_page": 46,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=46",
+          "short_anchor": "water pump of engine",
+          "pdf_points": [
+            320.02,
+            661.99,
+            431.73,
+            677.51
+          ]
+        }
+      ],
+      "new_source_answer": "日常用脂润滑前轮左右轮毂、转向横拉杆两端、前驱转向臂和发动机水泵轴承。",
+      "scope_difference": "G2正文将两侧前轮毂列入日保养；G2-6该行未列轮毂，且称每班保养。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-003",
+      "existing_title": "新机轻负载磨合 50 小时更换发动机及喷油泵润滑油",
+      "existing_markdown_section_sha256": "331ce6b515468652bcdca2ac5ce0617556d7e48fcf4b2fb17471e48b570381ae",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43页；印刷第43页；6.2.2 A",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "running-in with light load",
+          "pdf_points": [
+            213.96,
+            384.4,
+            337.03,
+            395.67
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "engine sump and the injection pump",
+          "pdf_points": [
+            357.88,
+            399.04,
+            532.28,
+            410.31
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "strainer with clean diesel",
+          "pdf_points": [
+            407.53,
+            413.68,
+            522.8,
+            424.95
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "running-in with light load",
+          "pdf_points": [
+            110.62,
+            302.23,
+            284.42,
+            332.39
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "engine sump and the injection pump",
+          "pdf_points": [
+            110.62,
+            346.21,
+            280.73,
+            376.43
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "strainer with clean diesel",
+          "pdf_points": [
+            110.62,
+            390.25,
+            285.07,
+            420.47
+          ]
+        }
+      ],
+      "new_source_answer": "新机轻载磨合50小时后更换油底壳及喷油泵润滑油，更换机油滤芯并清洁油底壳、滤清器和滤网。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-004",
+      "existing_title": "磨合 50 小时和每 100 小时查离合器踏板自由行程",
+      "existing_markdown_section_sha256": "d336eba0a4b1acff7f0867f618a230f562ac70ebb0762ff172c7248f3577b9a5",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43页；印刷第43页；6.2.2 B 与 6.2.3 B",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "after the tractor is used for 50 hours",
+          "pdf_points": [
+            144.12,
+            443.08,
+            311.34,
+            454.35
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "free travel of the clutch pedal",
+          "pdf_points": [
+            359.88,
+            443.08,
+            495.33,
+            454.35
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "100 working hours",
+          "pdf_points": [
+            231.14,
+            492.64,
+            316.4,
+            503.91
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "after the tractor is used for 50 hours",
+          "pdf_points": [
+            110.62,
+            438.07,
+            293.88,
+            453.59
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "free travel of the clutch pedal",
+          "pdf_points": [
+            110.62,
+            452.77,
+            276.29,
+            482.93
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "100 working hours",
+          "pdf_points": [
+            129.58,
+            519.32,
+            295.45,
+            547.56
+          ]
+        }
+      ],
+      "new_source_answer": "磨合50小时检查离合器踏板自由行程，后续每100小时复查并在必要时调整。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-005",
+      "existing_title": "每 100 小时更换机油、机油滤芯和柴油滤芯",
+      "existing_markdown_section_sha256": "3f20759d790a270d75e680cc93d86abd68cf182d00c72168cfe42a336d12e619",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43页；印刷第43页；6.2.3 A.a、b",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "100 working hours",
+          "pdf_points": [
+            231.14,
+            492.64,
+            316.4,
+            503.91
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "clean the strainer",
+          "pdf_points": [
+            297.38,
+            522.04,
+            376.5,
+            533.31
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "cavity of filters",
+          "pdf_points": [
+            404.53,
+            536.68,
+            476.24,
+            547.95
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "100 working hours",
+          "pdf_points": [
+            129.58,
+            519.32,
+            295.45,
+            547.56
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "clean the strainer",
+          "pdf_points": [
+            149.56,
+            576.73,
+            239.25,
+            592.25
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "cavity of filters",
+          "pdf_points": [
+            127.6,
+            620.77,
+            202.23,
+            636.29
+          ]
+        }
+      ],
+      "new_source_answer": "每100小时更换发动机机油并清理滤网，更换机油和柴油滤芯、清理滤清器腔。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-006",
+      "existing_title": "每 100 小时查风扇皮带张紧和喷油泵油位",
+      "existing_markdown_section_sha256": "8e19d60a4432e77845ed8a10074baf64aeb392a7dd436ac08448316bb9622161",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43页；印刷第43页；6.2.3 A.c、d",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "100 working hours",
+          "pdf_points": [
+            231.14,
+            492.64,
+            316.4,
+            503.91
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "tension of fan belt",
+          "pdf_points": [
+            186.13,
+            551.32,
+            270.55,
+            562.59
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "oil level of injection pump",
+          "pdf_points": [
+            170.16,
+            565.96,
+            292.52,
+            577.23
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "100 working hours",
+          "pdf_points": [
+            129.58,
+            519.32,
+            295.45,
+            547.56
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "tension of fan belt",
+          "pdf_points": [
+            190.18,
+            635.41,
+            295.44,
+            650.93
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "oil level of injection pump",
+          "pdf_points": [
+            163.36,
+            664.81,
+            295.5,
+            680.33
+          ]
+        }
+      ],
+      "new_source_answer": "每100小时检查风扇皮带张紧并按需调整，核对喷油泵润滑油油位。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-008",
+      "existing_title": "每 250 小时检查后桥润滑油位",
+      "existing_markdown_section_sha256": "7df7684571e4855de8bfdbcc6c7bb0102ce1a4ac4fb7793b9f42045770d10a5a",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43页；印刷第43页；6.2.4 a",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "250 working hours",
+          "pdf_points": [
+            231.14,
+            630.28,
+            316.4,
+            641.55
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "oil level in rear axle",
+          "pdf_points": [
+            186.25,
+            659.68,
+            279.08,
+            670.95
+          ]
+        },
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "prescribed level",
+          "pdf_points": [
+            327.47,
+            659.68,
+            399.14,
+            670.95
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "250 working hours",
+          "pdf_points": [
+            334.36,
+            130.76,
+            500.29,
+            159.06
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "oil level in rear axle",
+          "pdf_points": [
+            373.97,
+            173.47,
+            473.7,
+            188.99
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "prescribed level",
+          "pdf_points": [
+            347.06,
+            188.17,
+            426.11,
+            203.69
+          ]
+        }
+      ],
+      "new_source_answer": "每250小时核对后桥润滑油位，并视读数补至规定液位。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-009",
+      "existing_title": "500 小时项目包含喷油雾化及气门间隙核查",
+      "existing_markdown_section_sha256": "331cf1d1d58390f458a676e6e2caa4120f8299ac4a763e0be898650ae844773b",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43至44页；印刷第43至44页；6.2.5 a、b",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "500 working hours",
+          "pdf_points": [
+            231.14,
+            723.88,
+            316.4,
+            735.15
+          ]
+        },
+        {
+          "physical_pdf_page": 44,
+          "printed_page": 44,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=44",
+          "short_anchor": "opening pressure",
+          "pdf_points": [
+            177.01,
+            53.92,
+            257.97,
+            65.19
+          ]
+        },
+        {
+          "physical_pdf_page": 44,
+          "printed_page": 44,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=44",
+          "short_anchor": "valve clearance",
+          "pdf_points": [
+            337.22,
+            83.2,
+            406.89,
+            94.47
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "500 working hours",
+          "pdf_points": [
+            334.36,
+            275.12,
+            500.29,
+            303.36
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "opening pressure",
+          "pdf_points": [
+            384.43,
+            303.19,
+            471.65,
+            318.71
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "valve clearance",
+          "pdf_points": [
+            380.94,
+            376.57,
+            459.35,
+            392.09
+          ]
+        }
+      ],
+      "new_source_answer": "每500小时检查喷油器开启压力和雾化，必要时清洁调整；检查并紧固缸盖螺母，按需调整气门间隙。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-010",
+      "existing_title": "500 小时项目包括冷却水路水垢和喷油泵润滑油",
+      "existing_markdown_section_sha256": "12e21aa68072dc94545b7a7bb555175c7aa7a1e481903988540bf9c3d3a9d062",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第43至44页；印刷第43至44页；6.2.5 c、d",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 43,
+          "printed_page": 43,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=43",
+          "short_anchor": "500 working hours",
+          "pdf_points": [
+            231.14,
+            723.88,
+            316.4,
+            735.15
+          ]
+        },
+        {
+          "physical_pdf_page": 44,
+          "printed_page": 44,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=44",
+          "short_anchor": "water scale",
+          "pdf_points": [
+            183.61,
+            97.84,
+            233.98,
+            109.11
+          ]
+        },
+        {
+          "physical_pdf_page": 44,
+          "printed_page": 44,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=44",
+          "short_anchor": "replace the lube oil",
+          "pdf_points": [
+            138.48,
+            112.6,
+            228.39,
+            123.87
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "500 working hours",
+          "pdf_points": [
+            334.36,
+            275.12,
+            500.29,
+            303.36
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "water scale",
+          "pdf_points": [
+            383.82,
+            405.91,
+            440.89,
+            421.43
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "replace the lube oil",
+          "pdf_points": [
+            331.18,
+            435.25,
+            430.3,
+            450.77
+          ]
+        }
+      ],
+      "new_source_answer": "每500小时清理冷却系水垢并更换喷油泵润滑油。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-011",
+      "existing_title": "1000 小时检查气门密封和喷油提前角",
+      "existing_markdown_section_sha256": "56401462c93ec6e38215e5e22dd3cbe2e12bb26a44aaccb5a9d52379a4fc3e5e",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第44页；印刷第44页；6.2.6 A.a、b",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 44,
+          "printed_page": 44,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=44",
+          "short_anchor": "1000 working hours",
+          "pdf_points": [
+            236.78,
+            132.88,
+            327.56,
+            144.15
+          ]
+        },
+        {
+          "physical_pdf_page": 44,
+          "printed_page": 44,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=44",
+          "short_anchor": "air tightness",
+          "pdf_points": [
+            188.89,
+            162.16,
+            243.8,
+            173.43
+          ]
+        },
+        {
+          "physical_pdf_page": 44,
+          "printed_page": 44,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=44",
+          "short_anchor": "advance angle of injection",
+          "pdf_points": [
+            189.49,
+            176.8,
+            311.13,
+            188.07
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "1000 working hours",
+          "pdf_points": [
+            342.34,
+            474.26,
+            501.28,
+            503.96
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "air tightness",
+          "pdf_points": [
+            403.27,
+            521.77,
+            464.14,
+            537.29
+          ]
+        },
+        {
+          "physical_pdf_page": 47,
+          "printed_page": 47,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=47",
+          "short_anchor": "advance angle of injection",
+          "pdf_points": [
+            320.08,
+            551.17,
+            489.24,
+            581.33
+          ]
+        }
+      ],
+      "new_source_answer": "每1000小时检查气门密封性和喷油提前角，按检查结果处理。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-027",
+      "existing_title": "变速箱异响时区分轴承、主传动齿轮和花键磨损",
+      "existing_markdown_section_sha256": "c270dc7a011e8d0bbccc9655922f849bcada18d248dcc7c8fb319ead2e69a1bd",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第51、52页；印刷第51、52页；7.2.3 第1项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "main drive gears",
+          "pdf_points": [
+            123.72,
+            92.08,
+            310.89,
+            116.43
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "spline shafts",
+          "pdf_points": [
+            136.32,
+            130.96,
+            196.15,
+            142.23
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "gear meshing zone print",
+          "pdf_points": [
+            370.21,
+            92.08,
+            496.59,
+            103.35
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "main drive gears",
+          "pdf_points": [
+            86.08,
+            160.29,
+            271.54,
+            190.76
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "spline shafts",
+          "pdf_points": [
+            98.68,
+            202.29,
+            167.35,
+            218.78
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "gear meshing zone print",
+          "pdf_points": [
+            342.68,
+            160.29,
+            462.6,
+            176.78
+          ]
+        }
+      ],
+      "new_source_answer": "变速箱异响可来自轴承或滚针损伤、主传动齿轮啮合异常或花键磨损。核查接触印痕与侧隙，按磨损情况换件。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-028",
+      "existing_title": "挂挡后自行跳挡时检查换档拨叉及轴上定位弹簧",
+      "existing_markdown_section_sha256": "e36c40238d590be4235ea87681e18994dc4fe576007bcfe23e6d074fbf93ca40",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第52页；印刷第52页；7.2.3 第2项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "shift fork excessively worn out",
+          "pdf_points": [
+            134.4,
+            182.8,
+            276.14,
+            194.07
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "fork shaft locking spring",
+          "pdf_points": [
+            135.12,
+            208.72,
+            248.75,
+            219.99
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "tooth profile or spline",
+          "pdf_points": [
+            138.6,
+            221.8,
+            251.97,
+            233.07
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "shift fork excessively worn out",
+          "pdf_points": [
+            98.2,
+            262.77,
+            268.88,
+            279.26
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "fork shaft locking spring",
+          "pdf_points": [
+            98.2,
+            290.79,
+            285.23,
+            307.28
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "tooth profile or spline",
+          "pdf_points": [
+            98.2,
+            318.81,
+            218.81,
+            335.3
+          ]
+        }
+      ],
+      "new_source_answer": "挂挡后跳挡，检查拨叉磨损变形、拨叉轴定位弹簧变弱、齿形或花键磨损，按判明部位换件。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-029",
+      "existing_title": "变速箱过热时同时检查油量过多和油量不足",
+      "existing_markdown_section_sha256": "3994545a9cb4438c7ac27e3eb7639d2a07da1193b2da5dd45c966e306717dc6d",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第52页；印刷第52页；7.2.3 第3项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "gearbox overheat",
+          "pdf_points": [
+            135.0,
+            260.56,
+            215.66,
+            271.83
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "gear backlash",
+          "pdf_points": [
+            133.44,
+            286.48,
+            195.24,
+            297.75
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "insufficient or excessive",
+          "pdf_points": [
+            138.72,
+            299.44,
+            255.69,
+            310.71
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "oil deteriorated",
+          "pdf_points": [
+            189.97,
+            338.32,
+            258.5,
+            349.59
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "gearbox overheat",
+          "pdf_points": [
+            99.46,
+            349.41,
+            201.45,
+            365.93
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "gear backlash",
+          "pdf_points": [
+            102.16,
+            393.81,
+            176.73,
+            410.3
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "insufficient or excessive",
+          "pdf_points": [
+            109.96,
+            407.85,
+            237.29,
+            424.34
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "oil deteriorated",
+          "pdf_points": [
+            171.31,
+            449.85,
+            250.64,
+            466.34
+          ]
+        }
+      ],
+      "new_source_answer": "变速箱过热时核对轴承间隙和齿侧隙是否太小、润滑油是否过量或不足，并检查油质。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-030",
+      "existing_title": "前轮摆动时检查轴承、主销衬套和转向连接",
+      "existing_markdown_section_sha256": "d27a1075137070787527cae4b4fa6cfa29e08adbcccaffa47da028597ed74db2",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第52页；印刷第52页；7.2.4 第1项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "front-wheel wobble",
+          "pdf_points": [
+            135.12,
+            398.44,
+            226.16,
+            409.71
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "kingpin bush",
+          "pdf_points": [
+            224.05,
+            424.36,
+            286.44,
+            435.63
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "pitman arm",
+          "pdf_points": [
+            135.12,
+            489.16,
+            187.45,
+            500.43
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "readjust toe-in",
+          "pdf_points": [
+            296.52,
+            450.28,
+            365.28,
+            461.55
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "front-wheel wobble",
+          "pdf_points": [
+            100.42,
+            544.89,
+            213.06,
+            561.41
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "kingpin bush",
+          "pdf_points": [
+            157.73,
+            577.65,
+            225.12,
+            594.14
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "pitman arm",
+          "pdf_points": [
+            100.42,
+            646.65,
+            161.77,
+            663.14
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "readjust toe-in",
+          "pdf_points": [
+            321.04,
+            617.54,
+            391.66,
+            631.97
+          ]
+        }
+      ],
+      "new_source_answer": "前轮摆动从轮毂轴承间隙和主销衬套、前束、球销球座和转向摇臂处固定螺母逐项检查，按结果调整、更换或紧固。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-031",
+      "existing_title": "前胎提前磨损时先核对气压与前束",
+      "existing_markdown_section_sha256": "2cab90798c028d6250d7d7602026296f71ba5b3e44e1a8de582f2d92116480ed",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第52页；印刷第52页；7.2.4 第2项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "front wheel tires",
+          "pdf_points": [
+            123.72,
+            528.16,
+            286.34,
+            552.39
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "wrongly adjusted toe-in",
+          "pdf_points": [
+            134.88,
+            450.28,
+            243.96,
+            461.55
+          ]
+        },
+        {
+          "physical_pdf_page": 52,
+          "printed_page": 52,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=52",
+          "short_anchor": "inflate tires to specified pressure",
+          "pdf_points": [
+            296.52,
+            566.92,
+            443.74,
+            578.19
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "front wheel tires",
+          "pdf_points": [
+            226.42,
+            692.01,
+            319.09,
+            708.53
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "wrongly adjusted toe-in",
+          "pdf_points": [
+            100.42,
+            605.25,
+            226.36,
+            621.74
+          ]
+        },
+        {
+          "physical_pdf_page": 66,
+          "printed_page": 65,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=66",
+          "short_anchor": "inflate tires to specified pressure",
+          "pdf_points": [
+            321.04,
+            723.87,
+            443.76,
+            754.16
+          ]
+        }
+      ],
+      "new_source_answer": "前胎过早磨损时先核对前束与前胎压力，按对应机型与实装胎规调整。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-032",
+      "existing_title": "全液压转向变重时检查吸油侧、油液和油缸",
+      "existing_markdown_section_sha256": "983269e2b66ebe87c769e6b2f8f995dccd67060a4bc25f0428fcba0c32efb937",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第53页；印刷第53页；7.2.5 第1项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "steering operation is heavy",
+          "pdf_points": [
+            135.12,
+            88.96,
+            258.01,
+            100.23
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "leakage in the cylinder",
+          "pdf_points": [
+            135.12,
+            166.84,
+            241.25,
+            178.11
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "suction pipe",
+          "pdf_points": [
+            466.22,
+            127.84,
+            521.63,
+            139.11
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "steering operation is heavy",
+          "pdf_points": [
+            100.48,
+            118.05,
+            256.91,
+            134.57
+          ]
+        },
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "oil level below the limit",
+          "pdf_points": [
+            99.04,
+            185.18,
+            205.76,
+            199.61
+          ]
+        },
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "oil viscosity",
+          "pdf_points": [
+            165.88,
+            197.24,
+            218.47,
+            211.67
+          ]
+        },
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "suction pipe",
+          "pdf_points": [
+            292.6,
+            161.06,
+            488.88,
+            187.55
+          ]
+        }
+      ],
+      "new_source_answer": "全液压转向沉重时检查油泵供油、吸油侧漏气、油位及油液黏度，按检查结果处理。",
+      "scope_difference": "G2第67页在本故障行列出油位过低；G2-6第53页在该行列油缸泄漏。不能把两项都写作两册共识。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-033",
+      "existing_title": "完全失去转向时检查转子随动轴装配与阀体单向阀",
+      "existing_markdown_section_sha256": "c2549a5304c5cd803252641daf92301f84cdf5ec98386f4a015cd233d5278a7c",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第53页；印刷第53页；7.2.5 第3至4项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "rotor and follow-up shaft",
+          "pdf_points": [
+            123.72,
+            296.44,
+            232.33,
+            307.71
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "steel ball check valve",
+          "pdf_points": [
+            195.37,
+            309.4,
+            287.99,
+            320.67
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "dealer for repairing",
+          "pdf_points": [
+            387.37,
+            283.48,
+            474.37,
+            294.75
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "rotor and follow-up shaft",
+          "pdf_points": [
+            97.54,
+            350.07,
+            221.5,
+            366.56
+          ]
+        },
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "steel ball check valve",
+          "pdf_points": [
+            170.41,
+            363.87,
+            279.42,
+            380.36
+          ]
+        },
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "dealer for repairing",
+          "pdf_points": [
+            385.95,
+            336.27,
+            486.62,
+            352.76
+          ]
+        }
+      ],
+      "new_source_answer": "完全失去转向时，原册将转子与随动轴装配位置、阀体钢球单向阀列为可能原因，并要求由经销维修方修理。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-034",
+      "existing_title": "提升无力或无动作时区分油源、阀件和油缸泄漏",
+      "existing_markdown_section_sha256": "240be14f25087bb65c51a5515e0baa97adeba43ac36ccae5e0153ae97db8c2ff",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第53页；印刷第53页；7.2.6 第1项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "insufficient lifting force",
+          "pdf_points": [
+            135.12,
+            411.16,
+            243.21,
+            422.43
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "oil strainer clogged",
+          "pdf_points": [
+            135.12,
+            475.84,
+            224.52,
+            487.11
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "main control valve seized",
+          "pdf_points": [
+            134.4,
+            553.72,
+            251.29,
+            564.99
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "distributor seal rings",
+          "pdf_points": [
+            184.69,
+            657.4,
+            277.28,
+            668.67
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 67,
+          "printed_page": 66,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=67",
+          "short_anchor": "insufficient lifting force",
+          "pdf_points": [
+            101.86,
+            503.31,
+            234.54,
+            519.83
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "oil strainer clogged",
+          "pdf_points": [
+            101.86,
+            75.39,
+            205.11,
+            91.88
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "main control valve seized",
+          "pdf_points": [
+            101.86,
+            144.33,
+            236.48,
+            160.82
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "distributor seal rings",
+          "pdf_points": [
+            160.53,
+            268.53,
+            267.85,
+            285.02
+          ]
+        }
+      ],
+      "new_source_answer": "提升无力或不工作时，先区别油位、油质、滤网和吸油漏气，再区分油泵密封、主控阀、安全阀、油缸及分配器密封泄漏。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-035",
+      "existing_title": "悬挂机具不能下降时区分锁止阀关闭与主阀卡滞",
+      "existing_markdown_section_sha256": "480ab523ee507d84c32f4f9141eac39e40d9ddc2af5d0c92b9cf20b4a4c0bce1",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第53页；印刷第53页；7.2.6 第2项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "implement not lowering",
+          "pdf_points": [
+            135.12,
+            670.36,
+            244.09,
+            681.63
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "main control valve seized",
+          "pdf_points": [
+            134.4,
+            553.72,
+            251.29,
+            564.99
+          ]
+        },
+        {
+          "physical_pdf_page": 53,
+          "printed_page": 53,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=53",
+          "short_anchor": "lock valve closed",
+          "pdf_points": [
+            162.48,
+            696.28,
+            240.97,
+            707.55
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "implement not lowering",
+          "pdf_points": [
+            101.86,
+            314.01,
+            236.54,
+            330.53
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "main control valve seized",
+          "pdf_points": [
+            101.86,
+            144.33,
+            236.48,
+            160.82
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "locking valve closed",
+          "pdf_points": [
+            88.48,
+            344.97,
+            195.15,
+            361.46
+          ]
+        }
+      ],
+      "new_source_answer": "悬挂机具不下降，分别核对锁止阀是否关闭及主控阀是否卡滞；按判断使用相应处理程序。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-036",
+      "existing_title": "蓄电池常亏电和充电时过热的检查区别",
+      "existing_markdown_section_sha256": "48abb533e49ddb6deec3fbbff7f3f82857868606da537ecedb006c51d9a9d0bb",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第54页；印刷第54页；7.3.1 第1至2项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "power always insufficient",
+          "pdf_points": [
+            135.0,
+            95.92,
+            286.28,
+            120.27
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "generator or regulator failure",
+          "pdf_points": [
+            134.4,
+            121.96,
+            267.58,
+            133.23
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "battery overheat",
+          "pdf_points": [
+            135.0,
+            160.84,
+            210.02,
+            172.11
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "check and adjust regulator",
+          "pdf_points": [
+            296.52,
+            173.68,
+            417.88,
+            184.95
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "power always insufficient",
+          "pdf_points": [
+            154.0,
+            476.43,
+            299.36,
+            492.95
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "generator or regulator failure",
+          "pdf_points": [
+            106.66,
+            537.63,
+            261.39,
+            554.12
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "battery overheat",
+          "pdf_points": [
+            107.32,
+            598.41,
+            201.93,
+            614.93
+          ]
+        },
+        {
+          "physical_pdf_page": 68,
+          "printed_page": 67,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=68",
+          "short_anchor": "short circuit among pole pieces",
+          "pdf_points": [
+            107.32,
+            495.63,
+            274.64,
+            512.12
+          ]
+        }
+      ],
+      "new_source_answer": "电池常亏电检查连接与发电机、充电调节器；充电过热时核对充电电流。该版还列极板短路或损坏。",
+      "scope_difference": "仅G2本版该故障行明确列极板内部问题。实装免维护蓄电池不能按敞口电池的拆修方法处理。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-037",
+      "existing_title": "发电机完全不发电时核对整流器、电刷和绕组",
+      "existing_markdown_section_sha256": "20349abce66f3e91bb58a6c2e188a5f129d549853c874c4d1f9f6a0cdf4fa9ee",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第54页；印刷第54页；7.3.2 第1项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "generator not working",
+          "pdf_points": [
+            135.0,
+            292.72,
+            237.84,
+            303.99
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "rectifier damaged",
+          "pdf_points": [
+            134.4,
+            305.68,
+            217.45,
+            316.95
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "collector ring",
+          "pdf_points": [
+            133.68,
+            331.6,
+            286.49,
+            355.83
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "insulation of earth circuit",
+          "pdf_points": [
+            133.68,
+            396.4,
+            247.47,
+            407.67
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "generator not working",
+          "pdf_points": [
+            107.32,
+            100.47,
+            235.95,
+            116.99
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "rectifier damaged",
+          "pdf_points": [
+            107.26,
+            119.07,
+            204.57,
+            135.56
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "collector ring",
+          "pdf_points": [
+            183.69,
+            161.07,
+            251.73,
+            177.56
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "insulation of earth circuit",
+          "pdf_points": [
+            131.64,
+            217.11,
+            261.03,
+            233.6
+          ]
+        }
+      ],
+      "new_source_answer": "发电机完全无输出时检查整流器、碳刷和集电环接触，再查定转子绕组及对地绝缘。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-038",
+      "existing_title": "发电机仍有输出但功率不足时检查皮带和整流部件",
+      "existing_markdown_section_sha256": "34aa8fe9e61c346a5b95fd9e89da0b53b49bc7e1fe73925b560e9291afccc3c7",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第54页；印刷第54页；7.3.2 第2项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "generator developing insufficient power",
+          "pdf_points": [
+            133.68,
+            422.32,
+            233.16,
+            446.55
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "generator belt loosened",
+          "pdf_points": [
+            134.4,
+            448.24,
+            242.17,
+            459.51
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "partial windings",
+          "pdf_points": [
+            206.28,
+            499.96,
+            279.08,
+            511.23
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "generator developing insufficient power",
+          "pdf_points": [
+            107.32,
+            245.85,
+            318.67,
+            262.34
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "generator belt loosened",
+          "pdf_points": [
+            107.32,
+            264.75,
+            235.96,
+            281.24
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "partial windings",
+          "pdf_points": [
+            104.32,
+            334.71,
+            219.95,
+            365.24
+          ]
+        }
+      ],
+      "new_source_answer": "仍有输出但不足时，检查皮带是否松、整流器、碳刷接触及定转子局部绕组短路。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-039",
+      "existing_title": "发电机输出电流忽高忽低时检查接线端子和刷簧",
+      "existing_markdown_section_sha256": "a137b6a978d4d7cccc74b1de3c3a366811e4d42b5ec7c78ffb747df09ed64d47",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第54页；印刷第54页；7.3.2 第3项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "generator output current unsteady",
+          "pdf_points": [
+            135.0,
+            538.96,
+            286.46,
+            563.19
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "carbon brush spring weakened",
+          "pdf_points": [
+            134.4,
+            616.72,
+            274.56,
+            627.99
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "terminals loosened",
+          "pdf_points": [
+            134.88,
+            642.64,
+            222.72,
+            653.91
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "generator output current unsteady",
+          "pdf_points": [
+            107.32,
+            367.77,
+            305.84,
+            384.29
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "carbon brush spring weakened",
+          "pdf_points": [
+            105.94,
+            456.69,
+            215.33,
+            487.16
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "terminals loosened",
+          "pdf_points": [
+            107.32,
+            498.69,
+            211.89,
+            515.18
+          ]
+        }
+      ],
+      "new_source_answer": "输出电流不稳定时检查皮带、定转子绕组将断或接近短路、碳刷弹簧和端子紧固。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-040",
+      "existing_title": "发电机机械异响时核对安装、轴承和转子擦碰",
+      "existing_markdown_section_sha256": "20705eed2bb3b5e7297c9b57fdd6e45f545ec5a1eea74447671821d95e407f3c",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第54页；印刷第54页；7.3.2 第4项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "abnormal sound from generator",
+          "pdf_points": [
+            135.0,
+            668.56,
+            280.72,
+            679.83
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "generator bearings damaged",
+          "pdf_points": [
+            135.12,
+            694.48,
+            264.72,
+            705.75
+          ]
+        },
+        {
+          "physical_pdf_page": 54,
+          "printed_page": 54,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=54",
+          "short_anchor": "rotor hitting stator",
+          "pdf_points": [
+            134.4,
+            707.44,
+            220.36,
+            718.71
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "abnormal sound from generator",
+          "pdf_points": [
+            107.32,
+            515.91,
+            276.75,
+            532.4
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "generator bearings damaged",
+          "pdf_points": [
+            107.32,
+            547.05,
+            264.03,
+            563.54
+          ]
+        },
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "rotor hitting stator",
+          "pdf_points": [
+            106.66,
+            561.03,
+            204.71,
+            577.52
+          ]
+        }
+      ],
+      "new_source_answer": "发电机机械异响检查安装位置、轴承和转子是否擦碰定子或其他部件。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-041",
+      "existing_title": "起动机完全不转时由外部供电查到换向器接触",
+      "existing_markdown_section_sha256": "40cfff4773e892466071c31dbd3bf946f3a95fd55e0af44f6bcd948462163a3f",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第55页；印刷第55页；7.3.3 第1项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "starter not working",
+          "pdf_points": [
+            135.12,
+            66.64,
+            222.6,
+            77.91
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "fuse blown",
+          "pdf_points": [
+            135.12,
+            118.48,
+            187.43,
+            129.75
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "battery nearly exhausted",
+          "pdf_points": [
+            134.4,
+            131.56,
+            246.61,
+            142.83
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "inner short circuit of starter",
+          "pdf_points": [
+            134.4,
+            170.32,
+            258.53,
+            181.59
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 69,
+          "printed_page": 68,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=69",
+          "short_anchor": "starter not working",
+          "pdf_points": [
+            107.32,
+            660.99,
+            217.28,
+            677.51
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "fuse blown",
+          "pdf_points": [
+            107.26,
+            89.91,
+            168.58,
+            106.4
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "battery nearly exhausted",
+          "pdf_points": [
+            106.66,
+            117.87,
+            239.3,
+            134.36
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "inner short circuit of starter",
+          "pdf_points": [
+            107.32,
+            159.87,
+            250.04,
+            176.36
+          ]
+        }
+      ],
+      "new_source_answer": "起动机完全不转时，由连接线、开关接点、熔丝和蓄电池查到碳刷换向器接触和起动机内部短路。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-042",
+      "existing_title": "起动机已转动但不能带动发动机时核查轴套与电枢",
+      "existing_markdown_section_sha256": "2145045614866389895468754ee9f4d14df4e698395520efd74fe32091b46c98",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第55页；印刷第55页；7.3.3 第2项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "shaft bushing excessively worn out",
+          "pdf_points": [
+            133.68,
+            222.16,
+            286.2,
+            246.39
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "commutator surface burnt",
+          "pdf_points": [
+            139.68,
+            286.96,
+            268.94,
+            298.23
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "poor connection of cable",
+          "pdf_points": [
+            133.44,
+            338.8,
+            236.97,
+            350.07
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "solenoid switch contacts ablated",
+          "pdf_points": [
+            133.2,
+            351.76,
+            280.81,
+            363.03
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "shaft bushing excessively worn out",
+          "pdf_points": [
+            104.32,
+            224.49,
+            274.67,
+            254.96
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "commutator surface burnt",
+          "pdf_points": [
+            106.66,
+            308.49,
+            246.07,
+            324.98
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "poor connection of cable",
+          "pdf_points": [
+            106.06,
+            392.49,
+            229.06,
+            408.98
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "solenoid switch contacts ablated",
+          "pdf_points": [
+            104.02,
+            420.51,
+            278.01,
+            437.0
+          ]
+        }
+      ],
+      "new_source_answer": "起动机转但带不动发动机时，检查轴套磨损、碳刷换向器、接线夹、电枢焊点、电磁开关触点与蓄电池电量。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-043",
+      "existing_title": "发动机起动后起动机持续运转的电磁开关检查",
+      "existing_markdown_section_sha256": "3edb8732fed1133f412126d5693219a781663095ac13e528c520bd43d7fc62de",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第55页；印刷第55页；7.3.3 第3项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "starter running continuously",
+          "pdf_points": [
+            123.72,
+            390.76,
+            262.2,
+            402.03
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "solenoid switch contacts ablated",
+          "pdf_points": [
+            133.2,
+            351.76,
+            280.81,
+            363.03
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "incorrect adjustment of the iron core travel",
+          "pdf_points": [
+            133.68,
+            429.52,
+            277.93,
+            453.75
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "starter running continuously",
+          "pdf_points": [
+            105.94,
+            457.59,
+            255.33,
+            474.08
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "solenoid switch contacts ablated",
+          "pdf_points": [
+            104.02,
+            420.51,
+            278.01,
+            437.0
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "incorrect adjustment of the iron core travel",
+          "pdf_points": [
+            104.32,
+            494.61,
+            281.87,
+            525.14
+          ]
+        }
+      ],
+      "new_source_answer": "发动机已起动而起动机仍转，检查电磁开关触点烧蚀及铁芯行程调整。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    },
+    {
+      "existing_entry_id": "KB-DONGFENG-DF254-DF404-G2-6-EN-SUP-044",
+      "existing_title": "起动机啮合前撞击齿圈端面时核对铁芯行程",
+      "existing_markdown_section_sha256": "f9d7af7523afd7440773271b1501b605f42900d0bf5367cfa49803f618453e2f",
+      "existing_source_id": "SRC-DONGFENG-DF254-DF404-G2-6-EN",
+      "existing_models": [
+        "DF254G2-6",
+        "DF304G2-6",
+        "DF354G2-6",
+        "DF404G2-6"
+      ],
+      "existing_registered_locator": "PDF物理第55页；印刷第55页；7.3.3 第4项",
+      "existing_evidence_anchors": [
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "end face of ring gear",
+          "pdf_points": [
+            188.65,
+            481.36,
+            286.37,
+            492.63
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "iron core travel",
+          "pdf_points": [
+            133.68,
+            429.52,
+            277.93,
+            453.75
+          ]
+        },
+        {
+          "physical_pdf_page": 55,
+          "printed_page": 55,
+          "url": "https://www.lkw-reparaturhandbuecher.com/files/dongfeng/Dongfeng%20DF404G2-6%20Service%20Manual%20PDF.pdf#page=55",
+          "short_anchor": "readjust the iron core travel",
+          "pdf_points": [
+            296.52,
+            507.4,
+            424.35,
+            518.67
+          ]
+        }
+      ],
+      "new_source_id": "SRC-DF-G2-DEVONN-OM-EN",
+      "new_models": [
+        "DF254G2",
+        "DF304G2",
+        "DF354G2",
+        "DF404G2"
+      ],
+      "new_evidence_anchors": [
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "end face of ring gear",
+          "pdf_points": [
+            331.06,
+            528.09,
+            444.02,
+            544.58
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "iron core travel",
+          "pdf_points": [
+            104.32,
+            494.61,
+            281.87,
+            525.14
+          ]
+        },
+        {
+          "physical_pdf_page": 70,
+          "printed_page": 69,
+          "url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf#page=70",
+          "short_anchor": "readjust the iron core travel",
+          "pdf_points": [
+            292.66,
+            557.43,
+            442.76,
+            573.92
+          ]
+        }
+      ],
+      "new_source_answer": "起动机在啮合前撞上齿圈端面，原表对应电磁开关铁芯行程太小，按相应总成资料调整。",
+      "scope_difference": "两册可独立支持该排查或维护操作。机型仍按原册分别索引。",
+      "new_unique_knowledge_count": 0
+    }
+  ]
+}

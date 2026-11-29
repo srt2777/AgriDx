@@ -1,0 +1,189 @@
+{
+  "executedAt": "2026-11-24T04:43:34.609Z",
+  "product": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "results": [
+    {
+      "name": "explicit-short",
+      "positive": false,
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "沃得",
+        "model": "WG2604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "沃得 WG2604 报告编号 20200103 1号样机在430.5小时提升抖动，发生了什么？"
+          }
+        ]
+      },
+      "expected": {
+        "entryIds": [],
+        "supportLevel": "none",
+        "aiAttempts": 0
+      },
+      "actualIds": [],
+      "rawResponse": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}}],\"diagnosticReply\":{\"topic\":\"报告编号 20200103 1号样机在430.5小时提升抖动，发生了什么？\",\"understanding\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\",\"supportLevel\":\"none\",\"causes\":[],\"suggestions\":[],\"questions\":[{\"text\":\"请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}],\"sourceNote\":\"此次没有引用其他报告或样机的故障行。\"},\"model\":\"kb-rag-engine (本地知识引擎)\",\"provider\":\"knowledge-base\",\"fellBack\":false,\"knowledgeChunks\":0,\"knowledgeSources\":[],\"roleFlow\":{\"symptom\":[],\"cause\":[],\"check\":[],\"action\":[],\"retest\":[],\"untaggedEntryIds\":[],\"generalKnowledgeIds\":[]},\"answerMode\":\"local-evidence\",\"localSummary\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\",\"coordination\":{\"requestedMode\":\"knowledge_only\",\"effectiveMode\":\"knowledge_only\",\"route\":\"local\",\"reason\":\"insufficient_evidence\",\"evidenceLevel\":\"none\",\"llmConfigured\":false,\"knowledgeIds\":[],\"aiRequired\":false,\"riskLevel\":\"unknown\",\"requiredCoverage\":[\"symptom\",\"causes\",\"checks\",\"repair\"],\"candidates\":[],\"directEligibleIds\":[],\"referenceOnlyIds\":[],\"excludedKnowledgeIds\":[],\"retrievalOutcome\":\"no_manual\"},\"coordinationMessage\":\"未找到可直接支持诊断的资料，尝试外部 AI 提供待验证的通用分析。\",\"diagnosisTrace\":{\"retrievalCount\":1,\"aiAttempts\":0,\"aiSuccesses\":0,\"aiProvider\":null,\"scoreMethod\":\"keyword-weighted-overlap\",\"contextChars\":0,\"sentKnowledgeIds\":[],\"timings\":{\"retrievalMs\":2498.8325830000003,\"decisionMs\":1.2200839999995878,\"externalAiMs\":0,\"totalMs\":2666.5975419999995},\"mainLoop\":{\"enabled\":false,\"ran\":false,\"status\":null,\"reason\":null,\"toolSteps\":0,\"toolEvents\":[]}}}"
+    },
+    {
+      "name": "trial-number-extra-digit",
+      "positive": false,
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "沃得",
+        "model": "WG2604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "沃得 WG2604 试验号 2020010319 1号样机在430.5小时提升抖动，发生了什么？"
+          }
+        ]
+      },
+      "expected": {
+        "entryIds": [],
+        "supportLevel": "none",
+        "aiAttempts": 0
+      },
+      "actualIds": [],
+      "rawResponse": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}}],\"diagnosticReply\":{\"topic\":\"试验号 2020010319 1号样机在430.5小时提升抖动，发生了什么？\",\"understanding\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\",\"supportLevel\":\"none\",\"causes\":[],\"suggestions\":[],\"questions\":[{\"text\":\"请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}],\"sourceNote\":\"此次没有引用其他报告或样机的故障行。\"},\"model\":\"kb-rag-engine (本地知识引擎)\",\"provider\":\"knowledge-base\",\"fellBack\":false,\"knowledgeChunks\":0,\"knowledgeSources\":[],\"roleFlow\":{\"symptom\":[],\"cause\":[],\"check\":[],\"action\":[],\"retest\":[],\"untaggedEntryIds\":[],\"generalKnowledgeIds\":[]},\"answerMode\":\"local-evidence\",\"localSummary\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\",\"coordination\":{\"requestedMode\":\"knowledge_only\",\"effectiveMode\":\"knowledge_only\",\"route\":\"local\",\"reason\":\"insufficient_evidence\",\"evidenceLevel\":\"none\",\"llmConfigured\":false,\"knowledgeIds\":[],\"aiRequired\":false,\"riskLevel\":\"unknown\",\"requiredCoverage\":[\"symptom\",\"causes\",\"checks\",\"repair\"],\"candidates\":[],\"directEligibleIds\":[],\"referenceOnlyIds\":[],\"excludedKnowledgeIds\":[],\"retrievalOutcome\":\"no_manual\"},\"coordinationMessage\":\"未找到可直接支持诊断的资料，尝试外部 AI 提供待验证的通用分析。\",\"diagnosisTrace\":{\"retrievalCount\":1,\"aiAttempts\":0,\"aiSuccesses\":0,\"aiProvider\":null,\"scoreMethod\":\"keyword-weighted-overlap\",\"contextChars\":0,\"sentKnowledgeIds\":[],\"timings\":{\"retrievalMs\":28.549417000000176,\"decisionMs\":1.646708000000217,\"externalAiMs\":0,\"totalMs\":38.49720799999977},\"mainLoop\":{\"enabled\":false,\"ran\":false,\"status\":null,\"reason\":null,\"toolSteps\":0,\"toolEvents\":[]}}}"
+    },
+    {
+      "name": "bare-unknown",
+      "positive": false,
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "沃得",
+        "model": "WG2604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "沃得 WG2604 202001033 的 1号样机在430.5小时提升抖动，发生了什么？"
+          }
+        ]
+      },
+      "expected": {
+        "entryIds": [],
+        "supportLevel": "none",
+        "aiAttempts": 0
+      },
+      "actualIds": [],
+      "rawResponse": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}}],\"diagnosticReply\":{\"topic\":\"202001033 的 1号样机在430.5小时提升抖动，发生了什么？\",\"understanding\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\",\"supportLevel\":\"none\",\"causes\":[],\"suggestions\":[],\"questions\":[{\"text\":\"请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}],\"sourceNote\":\"此次没有引用其他报告或样机的故障行。\"},\"model\":\"kb-rag-engine (本地知识引擎)\",\"provider\":\"knowledge-base\",\"fellBack\":false,\"knowledgeChunks\":0,\"knowledgeSources\":[],\"roleFlow\":{\"symptom\":[],\"cause\":[],\"check\":[],\"action\":[],\"retest\":[],\"untaggedEntryIds\":[],\"generalKnowledgeIds\":[]},\"answerMode\":\"local-evidence\",\"localSummary\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\",\"coordination\":{\"requestedMode\":\"knowledge_only\",\"effectiveMode\":\"knowledge_only\",\"route\":\"local\",\"reason\":\"insufficient_evidence\",\"evidenceLevel\":\"none\",\"llmConfigured\":false,\"knowledgeIds\":[],\"aiRequired\":false,\"riskLevel\":\"unknown\",\"requiredCoverage\":[\"symptom\",\"causes\",\"checks\",\"repair\"],\"candidates\":[],\"directEligibleIds\":[],\"referenceOnlyIds\":[],\"excludedKnowledgeIds\":[],\"retrievalOutcome\":\"no_manual\"},\"coordinationMessage\":\"未找到可直接支持诊断的资料，尝试外部 AI 提供待验证的通用分析。\",\"diagnosisTrace\":{\"retrievalCount\":1,\"aiAttempts\":0,\"aiSuccesses\":0,\"aiProvider\":null,\"scoreMethod\":\"keyword-weighted-overlap\",\"contextChars\":0,\"sentKnowledgeIds\":[],\"timings\":{\"retrievalMs\":12.951000000000022,\"decisionMs\":0.4063749999995707,\"externalAiMs\":0,\"totalMs\":17.773917000000438},\"mainLoop\":{\"enabled\":false,\"ran\":false,\"status\":null,\"reason\":null,\"toolSteps\":0,\"toolEvents\":[]}}}"
+    },
+    {
+      "name": "extra-digit-before-report",
+      "positive": false,
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "沃得",
+        "model": "WG2604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "沃得 WG2604 2020010320 报告的 1号样机在430.5小时提升抖动，发生了什么？"
+          }
+        ]
+      },
+      "expected": {
+        "entryIds": [],
+        "supportLevel": "none",
+        "aiAttempts": 0
+      },
+      "actualIds": [],
+      "rawResponse": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}}],\"diagnosticReply\":{\"topic\":\"2020010320 报告的 1号样机在430.5小时提升抖动，发生了什么？\",\"understanding\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\",\"supportLevel\":\"none\",\"causes\":[],\"suggestions\":[],\"questions\":[{\"text\":\"请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}],\"sourceNote\":\"此次没有引用其他报告或样机的故障行。\"},\"model\":\"kb-rag-engine (本地知识引擎)\",\"provider\":\"knowledge-base\",\"fellBack\":false,\"knowledgeChunks\":0,\"knowledgeSources\":[],\"roleFlow\":{\"symptom\":[],\"cause\":[],\"check\":[],\"action\":[],\"retest\":[],\"untaggedEntryIds\":[],\"generalKnowledgeIds\":[]},\"answerMode\":\"local-evidence\",\"localSummary\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\",\"coordination\":{\"requestedMode\":\"knowledge_only\",\"effectiveMode\":\"knowledge_only\",\"route\":\"local\",\"reason\":\"insufficient_evidence\",\"evidenceLevel\":\"none\",\"llmConfigured\":false,\"knowledgeIds\":[],\"aiRequired\":false,\"riskLevel\":\"unknown\",\"requiredCoverage\":[\"symptom\",\"causes\",\"checks\",\"repair\"],\"candidates\":[],\"directEligibleIds\":[],\"referenceOnlyIds\":[],\"excludedKnowledgeIds\":[],\"retrievalOutcome\":\"no_manual\"},\"coordinationMessage\":\"未找到可直接支持诊断的资料，尝试外部 AI 提供待验证的通用分析。\",\"diagnosisTrace\":{\"retrievalCount\":1,\"aiAttempts\":0,\"aiSuccesses\":0,\"aiProvider\":null,\"scoreMethod\":\"keyword-weighted-overlap\",\"contextChars\":0,\"sentKnowledgeIds\":[],\"timings\":{\"retrievalMs\":14.371208000000479,\"decisionMs\":0.3814170000005106,\"externalAiMs\":0,\"totalMs\":18.586291999999958},\"mainLoop\":{\"enabled\":false,\"ran\":false,\"status\":null,\"reason\":null,\"toolSteps\":0,\"toolEvents\":[]}}}"
+    },
+    {
+      "name": "explicit-short-word",
+      "positive": false,
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "沃得",
+        "model": "WG2604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "沃得 WG2604 检验编号 20200103 1号样机在430.5小时提升抖动，发生了什么？"
+          }
+        ]
+      },
+      "expected": {
+        "entryIds": [],
+        "supportLevel": "none",
+        "aiAttempts": 0
+      },
+      "actualIds": [],
+      "rawResponse": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}}],\"diagnosticReply\":{\"topic\":\"检验编号 20200103 1号样机在430.5小时提升抖动，发生了什么？\",\"understanding\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\",\"supportLevel\":\"none\",\"causes\":[],\"suggestions\":[],\"questions\":[{\"text\":\"请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\"}],\"sourceNote\":\"此次没有引用其他报告或样机的故障行。\"},\"model\":\"kb-rag-engine (本地知识引擎)\",\"provider\":\"knowledge-base\",\"fellBack\":false,\"knowledgeChunks\":0,\"knowledgeSources\":[],\"roleFlow\":{\"symptom\":[],\"cause\":[],\"check\":[],\"action\":[],\"retest\":[],\"untaggedEntryIds\":[],\"generalKnowledgeIds\":[]},\"answerMode\":\"local-evidence\",\"localSummary\":\"按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\\n\\n此次没有引用其他报告或样机的故障行。\\n\\n为了缩小范围，先确认：\\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。\",\"coordination\":{\"requestedMode\":\"knowledge_only\",\"effectiveMode\":\"knowledge_only\",\"route\":\"local\",\"reason\":\"insufficient_evidence\",\"evidenceLevel\":\"none\",\"llmConfigured\":false,\"knowledgeIds\":[],\"aiRequired\":false,\"riskLevel\":\"unknown\",\"requiredCoverage\":[\"symptom\",\"causes\",\"checks\",\"repair\"],\"candidates\":[],\"directEligibleIds\":[],\"referenceOnlyIds\":[],\"excludedKnowledgeIds\":[],\"retrievalOutcome\":\"no_manual\"},\"coordinationMessage\":\"未找到可直接支持诊断的资料，尝试外部 AI 提供待验证的通用分析。\",\"diagnosisTrace\":{\"retrievalCount\":1,\"aiAttempts\":0,\"aiSuccesses\":0,\"aiProvider\":null,\"scoreMethod\":\"keyword-weighted-overlap\",\"contextChars\":0,\"sentKnowledgeIds\":[],\"timings\":{\"retrievalMs\":11.231332999999722,\"decisionMs\":0.3831669999999576,\"externalAiMs\":0,\"totalMs\":13.765625},\"mainLoop\":{\"enabled\":false,\"ran\":false,\"status\":null,\"reason\":null,\"toolSteps\":0,\"toolEvents\":[]}}}"
+    },
+    {
+      "name": "correct-bare",
+      "positive": true,
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "沃得",
+        "model": "WG2604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "沃得 WG2604 202001032 的 1号样机在430.5小时提升抖动，发生了什么？"
+          }
+        ]
+      },
+      "expected": {
+        "entryIds": [
+          "KB-TRIAL-WD-WG2604-202001032-S1R3"
+        ],
+        "supportLevel": "reference_only",
+        "aiAttempts": 0
+      },
+      "actualIds": [
+        "KB-TRIAL-WD-WG2604-202001032-S1R3"
+      ],
+      "rawResponse": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"202001032 附表6数据第3行（该机序号 3）记载，沃得 WG2604 1号样机（底盘号 HYZ06845）累计负荷工作 430.5 h 时出现“提升抖动”。原因栏记“滤油器堵塞”，故障类别为 YB，排除方法为“更换滤芯”。修复用时 30 分钟。明确换下的部件是滤芯，原表未记滤芯规格及堵塞物。同一台样机累计完成 751.2 h。未记录当日抖动幅度或换芯后的压差。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。这次考核后测量与故障处置间的间隔未载明，不能据此判定处置当日的恢复效果。JS2020TJ01046 的鉴定主机型为 WG2404，第 6 节引用同底盘 WG2604 两台样机的试验结果。此故障行只属于上述 WG2604 样机。\\n\\n投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。 仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。 可靠性检验报告 202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。 KB-TRIAL-WD-WG2604-202001032-S1R3\"}}],\"diagnosticReply\":{\"topic\":\"202001032 的 1号样机在430.5小时提升抖动，发生了什么？\",\"understanding\":\"202001032 附表6数据第3行（该机序号 3）记载，沃得 WG2604 1号样机（底盘号 HYZ06845）累计负荷工作 430.5 h 时出现“提升抖动”。原因栏记“滤油器堵塞”，故障类别为 YB，排除方法为“更换滤芯”。修复用时 30 分钟。明确换下的部件是滤芯，原表未记滤芯规格及堵塞物。同一台样机累计完成 751.2 h。未记录当日抖动幅度或换芯后的压差。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。这次考核后测量与故障处置间的间隔未载明，不能据此判定处置当日的恢复效果。JS2020TJ01046 的鉴定主机型为 WG2404，第 6 节引用同底盘 WG2604 两台样机的试验结果。此故障行只属于上述 WG2604 样机。\",\"supportLevel\":\"reference_only\",\"causes\":[],\"suggestions\":[],\"questions\":[],\"sourceNote\":\"投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。 仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。 可靠性检验报告 202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。 KB-TRIAL-WD-WG2604-202001032-S1R3\"},\"model\":\"kb-rag-engine (本地知识引擎)\",\"provider\":\"knowledge-base\",\"fellBack\":false,\"knowledgeChunks\":1,\"knowledgeSources\":[{\"entryId\":\"KB-TRIAL-WD-WG2604-202001032-S1R3\",\"sourceId\":\"SRC-TRIAL-WD-WG2604-202001032\",\"source\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md\",\"heading\":\"KB-TRIAL-WD-WG2604-202001032-S1R3｜WG2604 1号机在430.5小时提升抖动，记录滤油器堵塞\",\"entryType\":\"维护/故障知识\",\"evidenceKind\":\"archive\",\"evidenceLabel\":\"资料：可靠性检验报告，PDF第12、10、5、11页，印刷第10、8、3、9页\",\"locator\":\"202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。\",\"version\":\"202001032\",\"applicability\":\"matched\",\"status\":\"已目视核对引用页原文。逐行核对样机、故障、处置和后续考核。\",\"retrieval\":{\"tier\":\"exact\",\"basis\":[\"归档品牌与明确型号适用性筛选\",\"向量语义亦支持（余弦 0.24）\"],\"referenceOnly\":false,\"recall\":\"keyword+vector\"},\"referenceVerification\":\"verified\",\"sourceIndexed\":true,\"sourceTitle\":\"可靠性检验报告\",\"scopeBoundary\":\"投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。\\n仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。\",\"models\":[\"WG2604\"],\"pages\":{\"pdf\":\"12、10、5、11\",\"printed\":\"10、8、3、9\"},\"usage\":\"reference-only\"}],\"roleFlow\":{\"symptom\":[],\"cause\":[],\"check\":[],\"action\":[],\"retest\":[],\"untaggedEntryIds\":[\"KB-TRIAL-WD-WG2604-202001032-S1R3\"],\"generalKnowledgeIds\":[]},\"answerMode\":\"local-evidence\",\"localSummary\":\"202001032 附表6数据第3行（该机序号 3）记载，沃得 WG2604 1号样机（底盘号 HYZ06845）累计负荷工作 430.5 h 时出现“提升抖动”。原因栏记“滤油器堵塞”，故障类别为 YB，排除方法为“更换滤芯”。修复用时 30 分钟。明确换下的部件是滤芯，原表未记滤芯规格及堵塞物。同一台样机累计完成 751.2 h。未记录当日抖动幅度或换芯后的压差。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。这次考核后测量与故障处置间的间隔未载明，不能据此判定处置当日的恢复效果。JS2020TJ01046 的鉴定主机型为 WG2404，第 6 节引用同底盘 WG2604 两台样机的试验结果。此故障行只属于上述 WG2604 样机。\\n\\n投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。 仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。 可靠性检验报告 202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。 KB-TRIAL-WD-WG2604-202001032-S1R3\",\"coordination\":{\"requestedMode\":\"knowledge_only\",\"effectiveMode\":\"knowledge_only\",\"route\":\"local\",\"reason\":\"local_requested\",\"evidenceLevel\":\"direct_reference\",\"llmConfigured\":false,\"knowledgeIds\":[\"KB-TRIAL-WD-WG2604-202001032-S1R3\"],\"aiRequired\":false,\"riskLevel\":\"unknown\",\"requiredCoverage\":[\"symptom\",\"causes\",\"checks\",\"repair\"],\"candidates\":[{\"entryId\":\"KB-TRIAL-WD-WG2604-202001032-S1R3\",\"sourceId\":\"SRC-TRIAL-WD-WG2604-202001032\",\"relevance\":{\"score\":24,\"method\":\"keyword-weighted-overlap\",\"calibrated\":false,\"level\":\"high\"},\"coverage\":{\"symptom\":false,\"causes\":false,\"checks\":false,\"repair\":false},\"coverageSufficient\":false,\"modelMatch\":\"exact\",\"referenceVerification\":\"verified\",\"verificationBasis\":\"document-review\",\"sourceIndexed\":true,\"riskLevel\":\"unknown\",\"directEligible\":true,\"excluded\":false,\"retrieval\":{\"tier\":\"exact\",\"basis\":[\"归档品牌与明确型号适用性筛选\",\"向量语义亦支持（余弦 0.24）\"],\"referenceOnly\":false,\"recall\":\"keyword+vector\"}}],\"directEligibleIds\":[\"KB-TRIAL-WD-WG2604-202001032-S1R3\"],\"referenceOnlyIds\":[],\"excludedKnowledgeIds\":[],\"retrievalOutcome\":\"no_manual\"},\"coordinationMessage\":\"按你的选择，仅使用本地知识库。\",\"diagnosisTrace\":{\"retrievalCount\":1,\"aiAttempts\":0,\"aiSuccesses\":0,\"aiProvider\":null,\"scoreMethod\":\"keyword-weighted-overlap\",\"contextChars\":0,\"sentKnowledgeIds\":[],\"timings\":{\"retrievalMs\":15.923584000000119,\"decisionMs\":4.857874999999694,\"externalAiMs\":0,\"totalMs\":32.559957999999824},\"mainLoop\":{\"enabled\":false,\"ran\":false,\"status\":null,\"reason\":null,\"toolSteps\":0,\"toolEvents\":[]}}}"
+    },
+    {
+      "name": "correct-trial-label",
+      "positive": true,
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "沃得",
+        "model": "WG2604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "沃得 WG2604 试验号 202001032 的 1号样机在430.5小时提升抖动，发生了什么？"
+          }
+        ]
+      },
+      "expected": {
+        "entryIds": [
+          "KB-TRIAL-WD-WG2604-202001032-S1R3"
+        ],
+        "supportLevel": "reference_only",
+        "aiAttempts": 0
+      },
+      "actualIds": [
+        "KB-TRIAL-WD-WG2604-202001032-S1R3"
+      ],
+      "rawResponse": "{\"choices\":[{\"message\":{\"role\":\"assistant\",\"content\":\"202001032 附表6数据第3行（该机序号 3）记载，沃得 WG2604 1号样机（底盘号 HYZ06845）累计负荷工作 430.5 h 时出现“提升抖动”。原因栏记“滤油器堵塞”，故障类别为 YB，排除方法为“更换滤芯”。修复用时 30 分钟。明确换下的部件是滤芯，原表未记滤芯规格及堵塞物。同一台样机累计完成 751.2 h。未记录当日抖动幅度或换芯后的压差。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。这次考核后测量与故障处置间的间隔未载明，不能据此判定处置当日的恢复效果。JS2020TJ01046 的鉴定主机型为 WG2404，第 6 节引用同底盘 WG2604 两台样机的试验结果。此故障行只属于上述 WG2604 样机。\\n\\n投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。 仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。 可靠性检验报告 202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。 KB-TRIAL-WD-WG2604-202001032-S1R3\"}}],\"diagnosticReply\":{\"topic\":\"试验号 202001032 的 1号样机在430.5小时提升抖动，发生了什么？\",\"understanding\":\"202001032 附表6数据第3行（该机序号 3）记载，沃得 WG2604 1号样机（底盘号 HYZ06845）累计负荷工作 430.5 h 时出现“提升抖动”。原因栏记“滤油器堵塞”，故障类别为 YB，排除方法为“更换滤芯”。修复用时 30 分钟。明确换下的部件是滤芯，原表未记滤芯规格及堵塞物。同一台样机累计完成 751.2 h。未记录当日抖动幅度或换芯后的压差。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。这次考核后测量与故障处置间的间隔未载明，不能据此判定处置当日的恢复效果。JS2020TJ01046 的鉴定主机型为 WG2404，第 6 节引用同底盘 WG2604 两台样机的试验结果。此故障行只属于上述 WG2604 样机。\",\"supportLevel\":\"reference_only\",\"causes\":[],\"suggestions\":[],\"questions\":[],\"sourceNote\":\"投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。 仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。 可靠性检验报告 202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。 KB-TRIAL-WD-WG2604-202001032-S1R3\"},\"model\":\"kb-rag-engine (本地知识引擎)\",\"provider\":\"knowledge-base\",\"fellBack\":false,\"knowledgeChunks\":1,\"knowledgeSources\":[{\"entryId\":\"KB-TRIAL-WD-WG2604-202001032-S1R3\",\"sourceId\":\"SRC-TRIAL-WD-WG2604-202001032\",\"source\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/沃得-WG2604-202001032-可靠性试验.md\",\"heading\":\"KB-TRIAL-WD-WG2604-202001032-S1R3｜WG2604 1号机在430.5小时提升抖动，记录滤油器堵塞\",\"entryType\":\"维护/故障知识\",\"evidenceKind\":\"archive\",\"evidenceLabel\":\"资料：可靠性检验报告，PDF第12、10、5、11页，印刷第10、8、3、9页\",\"locator\":\"202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。\",\"version\":\"202001032\",\"applicability\":\"matched\",\"status\":\"已目视核对引用页原文。逐行核对样机、故障、处置和后续考核。\",\"retrieval\":{\"tier\":\"exact\",\"basis\":[\"归档品牌与明确型号适用性筛选\",\"向量语义亦支持（余弦 0.22）\"],\"referenceOnly\":false,\"recall\":\"keyword+vector\"},\"referenceVerification\":\"verified\",\"sourceIndexed\":true,\"sourceTitle\":\"可靠性检验报告\",\"scopeBoundary\":\"投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。\\n仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。\",\"models\":[\"WG2604\"],\"pages\":{\"pdf\":\"12、10、5、11\",\"printed\":\"10、8、3、9\"},\"usage\":\"reference-only\"}],\"roleFlow\":{\"symptom\":[],\"cause\":[],\"check\":[],\"action\":[],\"retest\":[],\"untaggedEntryIds\":[\"KB-TRIAL-WD-WG2604-202001032-S1R3\"],\"generalKnowledgeIds\":[]},\"answerMode\":\"local-evidence\",\"localSummary\":\"202001032 附表6数据第3行（该机序号 3）记载，沃得 WG2604 1号样机（底盘号 HYZ06845）累计负荷工作 430.5 h 时出现“提升抖动”。原因栏记“滤油器堵塞”，故障类别为 YB，排除方法为“更换滤芯”。修复用时 30 分钟。明确换下的部件是滤芯，原表未记滤芯规格及堵塞物。同一台样机累计完成 751.2 h。未记录当日抖动幅度或换芯后的压差。2020-05-21附表3的考核后测量中，1号机加载46.81 kN，提升行程746 mm、用时2.8 s，30分钟静沉降1.6%。这次考核后测量与故障处置间的间隔未载明，不能据此判定处置当日的恢复效果。JS2020TJ01046 的鉴定主机型为 WG2404，第 6 节引用同底盘 WG2604 两台样机的试验结果。此故障行只属于上述 WG2604 样机。\\n\\n投档页面对应 WG2004。两台发生故障的样机均为 WG2604。1 号机的两次提升故障仅有同一条 2020-05-21 考核后悬挂测量可以对应。 仅适用于江苏沃得高新农业装备有限公司生产的WG2604在202001032中底盘号HYZ06845的此次事件。 可靠性检验报告 202001032，PDF物理第12、10、5、11页，印刷第10、8、3、9页。附表6数据第3行（该机序号 3）。同机后测见附表3第2行。机号见物理第5页，总时数见附表5。 KB-TRIAL-WD-WG2604-202001032-S1R3\",\"coordination\":{\"requestedMode\":\"knowledge_only\",\"effectiveMode\":\"knowledge_only\",\"route\":\"local\",\"reason\":\"local_requested\",\"evidenceLevel\":\"direct_reference\",\"llmConfigured\":false,\"knowledgeIds\":[\"KB-TRIAL-WD-WG2604-202001032-S1R3\"],\"aiRequired\":false,\"riskLevel\":\"unknown\",\"requiredCoverage\":[\"symptom\",\"causes\",\"checks\",\"repair\"],\"candidates\":[{\"entryId\":\"KB-TRIAL-WD-WG2604-202001032-S1R3\",\"sourceId\":\"SRC-TRIAL-WD-WG2604-202001032\",\"relevance\":{\"score\":25,\"method\":\"keyword-weighted-overlap\",\"calibrated\":false,\"level\":\"high\"},\"coverage\":{\"symptom\":false,\"causes\":false,\"checks\":false,\"repair\":false},\"coverageSufficient\":false,\"modelMatch\":\"exact\",\"referenceVerification\":\"verified\",\"verificationBasis\":\"document-review\",\"sourceIndexed\":true,\"riskLevel\":\"unknown\",\"directEligible\":true,\"excluded\":false,\"retrieval\":{\"tier\":\"exact\",\"basis\":[\"归档品牌与明确型号适用性筛选\",\"向量语义亦支持（余弦 0.22）\"],\"referenceOnly\":false,\"recall\":\"keyword+vector\"}}],\"directEligibleIds\":[\"KB-TRIAL-WD-WG2604-202001032-S1R3\"],\"referenceOnlyIds\":[],\"excludedKnowledgeIds\":[],\"retrievalOutcome\":\"no_manual\"},\"coordinationMessage\":\"按你的选择，仅使用本地知识库。\",\"diagnosisTrace\":{\"retrievalCount\":1,\"aiAttempts\":0,\"aiSuccesses\":0,\"aiProvider\":null,\"scoreMethod\":\"keyword-weighted-overlap\",\"contextChars\":0,\"sentKnowledgeIds\":[],\"timings\":{\"retrievalMs\":9.224583000000166,\"decisionMs\":0.5791250000002037,\"externalAiMs\":0,\"totalMs\":14.174291999999696},\"mainLoop\":{\"enabled\":false,\"ran\":false,\"status\":null,\"reason\":null,\"toolSteps\":0,\"toolEvents\":[]}}}"
+    }
+  ]
+}

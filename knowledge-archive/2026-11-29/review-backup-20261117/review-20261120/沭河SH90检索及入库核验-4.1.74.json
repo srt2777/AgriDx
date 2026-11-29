@@ -1,0 +1,131 @@
+{
+  "commit": "07163d7e0957abd62c7a70f1651984e5966d14ec",
+  "manual_sha256": "2eab2d91fb504bbeecc61710c4216f392ff33795b41b366d8e46568f4d0af9a4",
+  "pdf_pages": 204,
+  "faults": 44,
+  "maintenance": 21,
+  "source_table_rows": 46,
+  "exact_models": 10,
+  "reviewed_agent": {
+    "baseCommit": "3fbe180cc2fc1d9d5bc3d3bee6a2e50b51351673",
+    "checkedEntries": 65,
+    "addedEntries": 65,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 620,
+    "rejectedModels": 65
+  },
+  "catalog": {
+    "commit": "07163d7e0957abd62c7a70f1651984e5966d14ec",
+    "version": "4.1.74",
+    "removedVisible": [],
+    "entries": 65,
+    "matchedPairs": 620,
+    "matchedPartPaths": 800,
+    "failedPairs": 0,
+    "failures": []
+  },
+  "questions": 12,
+  "previous_batch_regression_questions": 12,
+  "public_questions": 2,
+  "public_new_batch_citations": [
+    [],
+    []
+  ],
+  "index_errors": 0,
+  "index_warnings": 32,
+  "test_summary": [
+    "ℹ tests 1232",
+    "ℹ pass 1207",
+    "ℹ fail 0",
+    "ℹ skipped 25"
+  ],
+  "local": {
+    "commit": "07163d7e0957abd62c7a70f1651984e5966d14ec",
+    "version": "4.1.74",
+    "overview_version": "4.1.74",
+    "overview_index_hash_matches": true,
+    "overview_total_matches": true,
+    "archive_ids": 11074,
+    "technical_ids": 9376,
+    "new_technical_ids": 4398,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 4390,
+    "learning_entries": 6875,
+    "all_library_entries": 17949
+  },
+  "public_development": {
+    "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "version": "4.1.54",
+    "overview_version": "4.1.53",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10050,
+    "technical_ids": 8352,
+    "new_technical_ids": 3374,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3366,
+    "learning_entries": 6875,
+    "all_library_entries": 16925
+  },
+  "github": {
+    "commit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "version": "4.1.56",
+    "overview_version": "4.1.55",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10222,
+    "technical_ids": 8524,
+    "new_technical_ids": 3546,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3538,
+    "learning_entries": 6875,
+    "all_library_entries": 17097
+  },
+  "push": "GitHub HTTPS 403: Your account is suspended.",
+  "conflicting_parameter": "主离合器踏板自由行程：PDF 120、158、160页分别列有不同范围；同条保留差异，不作单一调校设定。",
+  "development_site_refresh": {
+    "url": "https://agridx-v4-development.orangeglade33.chatgpt.site",
+    "sites_status": "active",
+    "upstream_branch": "dev-preview-built",
+    "upstream_artifact_commit": "547cda03c4a90e8facf6e0157b905bc3057e8be5",
+    "upstream_and_live_release_commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "upstream_and_live_release_version": "4.1.54",
+    "main_commit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "manual_development_workflow_dispatch": "HTTP 403: Sorry. Your account was suspended",
+    "production_deployment_requested": false
+  }
+}

@@ -1,0 +1,1088 @@
+{
+  "status": "依据原件逐项核验的本地待审稿，尚未入库或测试 Agent 引用。",
+  "accepted_entries": 0,
+  "draft_count": 15,
+  "source": {
+    "brand": "潍河",
+    "book_title": "Колесный трактор серии Weihe 804/904/1004 Инструкция по эксплуатации 山东潍河农业装备有限公司",
+    "publisher_on_cover": "山东潍河农业装备有限公司",
+    "models": [
+      "804",
+      "904",
+      "1004"
+    ],
+    "source_url": "https://weihe.ru/files/804_9041004.pdf",
+    "listing_url": "https://weihe.ru/documents/",
+    "language": "俄文",
+    "manual_sha256": "37f01b96239a3bd97c52e8a31c21529dcffb8745510bc7da95129cda3f36a3c9",
+    "manual_bytes": 8349229,
+    "manual_pdf_pages": 90,
+    "model_evidence": "PDF物理第1页封面、物理第79页/印刷第76页§8.1和表8-1、物理第80页/印刷第77页表8-1续。",
+    "source_scope": "俄文分发版整机使用说明书；封面未见手册编号、版本号或出版日期。适用该册列名且机械配置相符的车辆。该册的发动机规格列4C6-80C32、4C6-90C33、4C6-100C35；保留品牌、市场版本、后缀与实装的边界。中国排放阶段待核，不映射到WH前缀或(G4)机型。",
+    "source_storage": "授权全文再发布未有证据。留公开链接、原件指纹及自行整理提要。"
+  },
+  "comparison": {
+    "against_local_product_sha": "7184b40c1f1c8344707ab48225871c78f8e78871",
+    "maintenance_and_fault_index_rows_with_card_sections_checked": 9395,
+    "additional_safety_rows_with_card_sections_checked": 950,
+    "archive_rows": 11093,
+    "registered_sources": 167,
+    "manual_sha_matches": [],
+    "procedure": "逐条与技术索引比对归一标题、同品牌、该技术条在知识卡中的正文段。按题名术语命中和正文共同术语列出跨品牌同题样例，人工以来源与机型判断范围。"
+  },
+  "deferred": [
+    "电池观察窗同时涉及黑色、灰色、白色表述，保留原页核实，不用颜色单独判定更换。",
+    "5.2.2.14标题为发电机，段内同时写起动电机，800/1000/1600小时对应对象有歧义，排除。",
+    "5.2.2.3另列油浴式空气滤清器，而表8-1三款标注干式。未将油浴式步骤分配给这三款标配。",
+    "表5-1第10行与26、28行对前驱传动油位的部位和周期可能重叠，这批不分配前驱油位周期。",
+    "表5-1第33/34行列气门/喷油器数量与本册三机型发动机规格的匹配未核清。未生成参数、压力或调整条目。",
+    "未吸收有安全或俄译歧义的汽油清洗、化学除垢、发动机加油口定位、冷却液配制和故障表拆装操作。",
+    "同一事实仅生成一份待审稿。以上条目统一继承全册边界和其自身的配置限制。"
+  ],
+  "drafts": [
+    {
+      "draft_id": "WEIHE-804RU-MAINT-01",
+      "title": "风扇皮带的张力如何检查和调整",
+      "technical_summary": "每50小时检查。停机取下启动钥匙，在两带轮之间的皮带中段施加29.4～49.0 N，手册给出的下挠量为15±3 mm。偏离时松开调整支架固定螺母，向外移动发电机张紧皮带，再紧固支架螺母。",
+      "configuration": "限本册采用可移动发电机支架张紧风扇皮带的配置。",
+      "anchors": [
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第13行"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 56,
+          "section": "5.2.2.5"
+        },
+        {
+          "pdf_page": 11,
+          "printed_page": 8,
+          "section": "1.2 维修前停机取钥匙图示"
+        }
+      ],
+      "hierarchy_candidates": [
+        "cooling/fan-belt"
+      ],
+      "dedup_search_terms": [
+        "风扇皮带",
+        "风扇胶带",
+        "张紧",
+        "皮带中部",
+        "挠度"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-005",
+            "brand": "道依茨法尔",
+            "title": "风扇皮带挠度检查和空调压缩机自动张紧要区分",
+            "shared_terms": [
+              "张紧",
+              "挠度",
+              "风扇皮带"
+            ]
+          },
+          {
+            "entry_id": "KB-SHUHE-SH90-AGRISON-049",
+            "brand": "沭河",
+            "title": "风扇皮带张紧度按哪个载荷和挠度核对",
+            "shared_terms": [
+              "张紧",
+              "挠度",
+              "皮带中部",
+              "风扇皮带",
+              "风扇胶带"
+            ]
+          },
+          {
+            "entry_id": "KB-BENYE-CN-G4-202211-010",
+            "brand": "奔野",
+            "title": "风扇胶带用测力和挠度确认张紧度",
+            "shared_terms": [
+              "张紧",
+              "挠度",
+              "风扇胶带"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-02",
+      "title": "发动机机油从哪里检查、何时换油",
+      "technical_summary": "表5-1要求每10小时检查机油，每200小时换油。用发动机油底壳左前部的油尺读数，油面应在上下刻线之间；低于下线时补足。换油由油底壳底部放油螺塞排出旧油。",
+      "configuration": "限本册所示油底壳和油尺布置。加注口的俄文名称有歧义，未作为定位依据。",
+      "anchors": [
+        {
+          "pdf_page": 56,
+          "printed_page": 53,
+          "section": "表5-1第1行"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第22行"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 56,
+          "section": "5.2.2.6"
+        }
+      ],
+      "hierarchy_candidates": [
+        "lubrication/oil-dipstick"
+      ],
+      "dedup_search_terms": [
+        "发动机机油",
+        "油底壳",
+        "油尺",
+        "放油",
+        "换油"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-WZ-TSME-0377",
+            "brand": "五征",
+            "title": "在保养换油时，应拧下油底壳下部的放油螺塞，放尽脏油并清洗",
+            "shared_terms": [
+              "换油",
+              "放油",
+              "油底壳"
+            ]
+          },
+          {
+            "entry_id": "KB2000-20261015-WDWF21-063",
+            "brand": "沃得",
+            "title": "发动机油底壳油位检查及换油",
+            "shared_terms": [
+              "发动机机油",
+              "换油",
+              "放油",
+              "油尺",
+              "油底壳"
+            ]
+          },
+          {
+            "entry_id": "KB-ISEKI-TS3110-TS3510-TS4510-TS453531OP81120500-G-EN-003",
+            "brand": "ISEKI",
+            "title": "机油尺不旋入读数及两侧放油塞",
+            "shared_terms": [
+              "换油",
+              "放油",
+              "油尺",
+              "油底壳"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-03",
+      "title": "干式空气滤清器在粉尘环境下怎样维护",
+      "technical_summary": "干式主滤芯在多尘作业时每班或每10小时保养。取出主滤芯，用刷子清理壳体内部并清除集尘处的灰尘。主滤芯无法清洁或已损坏时更换，不用水或油洗。",
+      "configuration": "限干式主滤芯。表8-1把这三款的空气滤清器标为干式；油浴式小节另列。",
+      "anchors": [
+        {
+          "pdf_page": 54,
+          "printed_page": 51,
+          "section": "5.1.1"
+        },
+        {
+          "pdf_page": 56,
+          "printed_page": 53,
+          "section": "表5-1第2行"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 56,
+          "section": "5.2.2.4及下方重要提示"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 77,
+          "section": "表8-1 发动机空气滤清器型式"
+        }
+      ],
+      "hierarchy_candidates": [
+        "engine/air-filter"
+      ],
+      "dedup_search_terms": [
+        "干式空气滤清器",
+        "干式空滤",
+        "主滤芯",
+        "粉尘",
+        "空气滤芯"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-YTO-LF-MANUAL-003",
+            "brand": "东方红",
+            "title": "干式空气滤清器主滤芯与安全滤芯不能混同",
+            "shared_terms": [
+              "主滤芯",
+              "干式空气滤清器",
+              "干式空滤"
+            ]
+          },
+          {
+            "entry_id": "KB-JD-6M-OMAL235255-H1-MT-028",
+            "brand": "约翰迪尔",
+            "title": "驾驶室空气滤芯怎样随发动机主滤芯保养",
+            "shared_terms": [
+              "主滤芯",
+              "空气滤芯"
+            ]
+          },
+          {
+            "entry_id": "KB-YANMAR-EF494T-TM201106-005",
+            "brand": "洋马",
+            "title": "双层空气滤芯的粉尘工况保养",
+            "shared_terms": [
+              "空气滤芯",
+              "粉尘"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-04",
+      "title": "液压转向油箱油位偏低时先检查什么",
+      "technical_summary": "按表5-1每10小时检查转向油箱液位。油箱在发动机罩右侧，取出带油尺的箱盖。若看不到油迹，先查转向油缸、油管和连接处泄漏，再补至油尺中线。检查盖中央通气阀能否自由起落，油污影响活动时清理。",
+      "configuration": "限具有箱盖油尺、盖上通气阀的液压转向油箱；不得用这个中线判断传动油或提升器油位。",
+      "anchors": [
+        {
+          "pdf_page": 56,
+          "printed_page": 53,
+          "section": "表5-1第4行"
+        },
+        {
+          "pdf_page": 58,
+          "printed_page": 55,
+          "section": "5.2.2.2"
+        }
+      ],
+      "hierarchy_candidates": [
+        "steering/steering-reservoir",
+        "steering/steering-cylinder"
+      ],
+      "dedup_search_terms": [
+        "转向油箱",
+        "转向液压油箱",
+        "油缸",
+        "通气阀",
+        "油尺"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB2000-20261015-WDWF21-060",
+            "brand": "沃得",
+            "title": "液压转向油箱油位与通气阀检查",
+            "shared_terms": [
+              "油尺",
+              "油缸",
+              "转向油箱",
+              "通气阀"
+            ]
+          },
+          {
+            "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-006",
+            "brand": "雷沃",
+            "title": "液压转向油箱油尺无油迹时怎样检查",
+            "shared_terms": [
+              "油尺",
+              "转向油箱",
+              "通气阀"
+            ]
+          },
+          {
+            "entry_id": "KB2000-20261015-WDWF22-064",
+            "brand": "沃得",
+            "title": "液压转向油箱液位检查与通气阀维护",
+            "shared_terms": [
+              "油尺",
+              "转向油箱",
+              "通气阀"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-05",
+      "title": "四驱前桥摆销、转向油缸与主销的润滑周期",
+      "technical_summary": "四驱配置的转向油缸和前桥摆轴润滑列在50小时栏，主销润滑列在400小时栏。部位说明还要求给转向油缸两端球铰和拉杆球头加脂，同时查看拉杆球头螺母和油缸两端销螺母是否松动。",
+      "configuration": "限对应四驱前桥和转向机构。拉杆球头另见正文，本条未给它分配表中其他点位的周期。",
+      "anchors": [
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第14、15、27行"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 56,
+          "section": "5.2.2.7"
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 76,
+          "section": "8.1、表8-1 三机型驱动型式"
+        }
+      ],
+      "hierarchy_candidates": [
+        "chassis/front-axle",
+        "steering/steering-pins",
+        "steering/steering-cylinder"
+      ],
+      "dedup_search_terms": [
+        "摆轴",
+        "前桥",
+        "主销",
+        "转向油缸",
+        "球头"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-369",
+            "brand": "约翰迪尔",
+            "title": "前桥接头润滑：机械前轮驱动主销与转向油缸",
+            "shared_terms": [
+              "主销",
+              "前桥",
+              "转向油缸"
+            ]
+          },
+          {
+            "entry_id": "KB-WZ-TSME-0378",
+            "brand": "五征",
+            "title": "前桥的保护按维护保养要求对主销套管、前桥中央摆销套管、转",
+            "shared_terms": [
+              "主销",
+              "前桥",
+              "球头",
+              "转向油缸"
+            ]
+          },
+          {
+            "entry_id": "KB-JD-3B604-OMSU37974-I8-CN-019",
+            "brand": "约翰迪尔",
+            "title": "前轮摆振时检查轴承游隙、主销套和转向球头",
+            "shared_terms": [
+              "主销",
+              "前桥",
+              "球头"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-06",
+      "title": "传动系油尺在哪里、加油后何时复测",
+      "technical_summary": "每400小时查传动系油位，800小时换油。平地停车并熄火，抽出提升器前方、后桥壳上方的传动系油尺，擦净后插回测量。低于下刻线时补到上下线之间，加油5分钟后再读数。",
+      "configuration": "限图文所述带后桥油尺的传动系。提升器上盖有独立油尺，两者位置及读数条件不同。",
+      "anchors": [
+        {
+          "pdf_page": 55,
+          "printed_page": 52,
+          "section": "5.1.4及5.1.5"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第24、35行"
+        },
+        {
+          "pdf_page": 60,
+          "printed_page": 57,
+          "section": "5.2.2.9"
+        }
+      ],
+      "hierarchy_candidates": [
+        "transmission/drivetrain-dipstick"
+      ],
+      "dedup_search_terms": [
+        "传动系油尺",
+        "后桥油尺",
+        "传动系油位",
+        "传动油位",
+        "5分钟"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-SHUHE-SH90-AGRISON-057",
+            "brand": "沭河",
+            "title": "主变速杆右侧油尺何时读取传动油位",
+            "shared_terms": [
+              "5分钟",
+              "传动油位",
+              "传动系油尺"
+            ]
+          },
+          {
+            "entry_id": "KB2000-20261015-WDWF22-073",
+            "brand": "沃得",
+            "title": "传动系油位检查与换油操作",
+            "shared_terms": [
+              "5分钟",
+              "传动系油位"
+            ]
+          },
+          {
+            "entry_id": "KB-ISEKI-TLE3410-1834-912-103-1A-EN-017",
+            "brand": "ISEKI",
+            "title": "提升回路压力不足与传动油位",
+            "shared_terms": [
+              "传动油位"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-07",
+      "title": "提升器油位的停车姿态和油尺位置",
+      "technical_summary": "在平地停车，先把提升臂降到最低，再熄火。用提升器盖上的油尺检查；低于下限时补至上下刻线之间。800小时保养项目包含提升器换油。",
+      "configuration": "限具有独立提升器箱和上盖油尺的配置。未给出油品牌号或容量。",
+      "anchors": [
+        {
+          "pdf_page": 55,
+          "printed_page": 52,
+          "section": "5.1.5"
+        },
+        {
+          "pdf_page": 60,
+          "printed_page": 57,
+          "section": "5.2.2.10"
+        }
+      ],
+      "hierarchy_candidates": [
+        "hydraulics/lift-dipstick"
+      ],
+      "dedup_search_terms": [
+        "提升器盖",
+        "提升器油尺",
+        "提升器油位",
+        "提升臂",
+        "最低"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-018",
+            "brand": "雷沃",
+            "title": "检查提升器油位前提升臂应放到哪里",
+            "shared_terms": [
+              "提升器油位",
+              "提升器盖",
+              "提升臂",
+              "最低"
+            ]
+          },
+          {
+            "entry_id": "KB-SHUHE-SH90-AGRISON-058",
+            "brand": "沭河",
+            "title": "提升器油尺读数前提升臂放在什么位置",
+            "shared_terms": [
+              "提升器油尺",
+              "提升器盖",
+              "提升臂",
+              "最低"
+            ]
+          },
+          {
+            "entry_id": "KB-BENYE-CN-G4-202211-014",
+            "brand": "奔野",
+            "title": "分体提升器油尺检测需先降下提升臂",
+            "shared_terms": [
+              "提升器油尺",
+              "提升臂",
+              "最低"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-08",
+      "title": "燃油箱何时排除箱底沉积物",
+      "technical_summary": "每800小时的保养包括清洁燃油箱。平地停机后，从燃油箱下方放出沉积物；箱底可能蓄积水和杂质。燃油滤清器更换另有周期。",
+      "configuration": "仅指带底部放油螺塞的燃油箱。",
+      "anchors": [
+        {
+          "pdf_page": 55,
+          "printed_page": 52,
+          "section": "5.1.5"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第32行"
+        },
+        {
+          "pdf_page": 60,
+          "printed_page": 57,
+          "section": "5.2.2.11"
+        }
+      ],
+      "hierarchy_candidates": [
+        "fuel/fuel-tank"
+      ],
+      "dedup_search_terms": [
+        "燃油箱",
+        "燃油箱底",
+        "沉积物",
+        "放水",
+        "柴油箱"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-YTO-LF-20261013-B2-057",
+            "brand": "东方红",
+            "title": "燃油箱底部沉积物需停机排放",
+            "shared_terms": [
+              "沉积物",
+              "燃油箱",
+              "燃油箱底"
+            ]
+          },
+          {
+            "entry_id": "KB-YTO-LN2104-OM2018-061",
+            "brand": "东方红",
+            "title": "柴油反复夹带沉积物时检查燃油箱底部放油位置",
+            "shared_terms": [
+              "沉积物",
+              "燃油箱",
+              "燃油箱底"
+            ]
+          },
+          {
+            "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-019",
+            "brand": "雷沃",
+            "title": "清除柴油箱底部沉积物从哪里排放",
+            "shared_terms": [
+              "柴油箱",
+              "沉积物",
+              "燃油箱",
+              "燃油箱底"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-09",
+      "title": "散热器液位和芯体堵塞怎样例行检查",
+      "technical_summary": "表5-1要求每10小时检查散热器液位。开始作业前看有无漏水、盖子是否扣紧；发现芯体被草屑、尘土或油污堵塞，应清理。清洁水箱前先停机并等到冷却。",
+      "configuration": "本册水冷配置。水箱清洁和检查无须照搬其他机型的拆装方法或清洗压力。",
+      "anchors": [
+        {
+          "pdf_page": 8,
+          "printed_page": 5,
+          "section": "安全提示第6项"
+        },
+        {
+          "pdf_page": 56,
+          "printed_page": 53,
+          "section": "表5-1第5行"
+        },
+        {
+          "pdf_page": 61,
+          "printed_page": 58,
+          "section": "页面末重要提示"
+        }
+      ],
+      "hierarchy_candidates": [
+        "cooling/radiator"
+      ],
+      "dedup_search_terms": [
+        "散热器",
+        "水箱",
+        "散热器芯",
+        "草屑",
+        "散热格栅"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-JD-1404-OMSU38852-L4-CN-303",
+            "brand": "约翰迪尔",
+            "title": "发动机过热—散热器芯或格栅滤网不干净",
+            "shared_terms": [
+              "散热器",
+              "散热器芯"
+            ]
+          },
+          {
+            "entry_id": "KB-JD-5E-OMSU55602-G9-MT-2000B446",
+            "brand": "约翰迪尔",
+            "title": "冷却液泄漏检查散热器水箱底座和节温器壳体",
+            "shared_terms": [
+              "散热器",
+              "水箱"
+            ]
+          },
+          {
+            "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-439",
+            "brand": "约翰迪尔",
+            "title": "发动机过热—散热器芯、油冷却器或格栅滤网不干净",
+            "shared_terms": [
+              "散热器",
+              "散热器芯"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-10",
+      "title": "使用防冻液时何时更换、冬季还应检查什么",
+      "technical_summary": "对装有防冻液的冷却系统，表5-1列1600小时换液，正文给出2年或1600小时。换液时清洗系统，冷却后按规定补充新防冻液；冬季还要按环境温度复核浓度。",
+      "configuration": "只用于采用防冻液的配置；手册本节没有给出可通用于所有地区的浓度。",
+      "anchors": [
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第37行"
+        },
+        {
+          "pdf_page": 60,
+          "printed_page": 57,
+          "section": "5.2.2.12"
+        },
+        {
+          "pdf_page": 61,
+          "printed_page": 58,
+          "section": "冬季防冻液浓度重要提示"
+        }
+      ],
+      "hierarchy_candidates": [
+        "cooling"
+      ],
+      "dedup_search_terms": [
+        "防冻液",
+        "冷却液",
+        "1600小时",
+        "两年",
+        "浓度"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-WZ-TSME-0166",
+            "brand": "五征",
+            "title": "重要事项：1.如果发动机冷却液加注的不是防冻液而是普通水",
+            "shared_terms": [
+              "冷却液",
+              "防冻液"
+            ]
+          },
+          {
+            "entry_id": "KB-WZ-TSME-0403",
+            "brand": "五征",
+            "title": "重要事项：在冬季，应根据气温重条件经常检查防冻液的浓度",
+            "shared_terms": [
+              "浓度",
+              "防冻液"
+            ]
+          },
+          {
+            "entry_id": "KB-WZ-TSME-0404",
+            "brand": "五征",
+            "title": "如不合适就要立即恢复正常浓度，对于未使用防冻液的拖拉机待",
+            "shared_terms": [
+              "浓度",
+              "防冻液"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-11",
+      "title": "蓄电池表面和接线端怎样保养",
+      "technical_summary": "每10小时检查蓄电池表面清洁度。保持外露接线端清洁，检查接线端与电源线可靠连接，避免起动时因接触不良发热熔损。手册建议在接线端涂凡士林防氧化腐蚀。",
+      "configuration": "本册所述免维护蓄电池。该项不以观察窗单一颜色判定故障。",
+      "anchors": [
+        {
+          "pdf_page": 56,
+          "printed_page": 53,
+          "section": "表5-1第3行"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "5.2.2.1"
+        },
+        {
+          "pdf_page": 58,
+          "printed_page": 55,
+          "section": "5.2.2.1续页 蓄电池端子维护"
+        }
+      ],
+      "hierarchy_candidates": [
+        "electrical/battery",
+        "electrical/wiring"
+      ],
+      "dedup_search_terms": [
+        "蓄电池接线",
+        "蓄电池端子",
+        "接线端",
+        "凡士林",
+        "端子腐蚀"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "TF1000-ZLPL-051",
+            "brand": "中联",
+            "title": "启动时发动机转得过慢：蓄电池接线端子腐蚀或松动",
+            "shared_terms": [
+              "接线端",
+              "端子腐蚀",
+              "蓄电池接线"
+            ]
+          },
+          {
+            "entry_id": "TF1000-ZLPL-057",
+            "brand": "中联",
+            "title": "整个电气系统不工作：蓄电池接线端子腐蚀或松动",
+            "shared_terms": [
+              "接线端",
+              "端子腐蚀",
+              "蓄电池接线"
+            ]
+          },
+          {
+            "entry_id": "KB-JD-5E-OMSU55602-G9-MT-9D8168E1",
+            "brand": "约翰迪尔",
+            "title": "蓄电池接线端去腐蚀与负极拆装顺序",
+            "shared_terms": [
+              "接线端",
+              "端子腐蚀",
+              "蓄电池接线"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-12",
+      "title": "驾驶室空气滤芯的检查、清洁与更换周期",
+      "technical_summary": "装舒适驾驶室空气滤芯的车辆，每班检查驾驶室空气滤芯，表5-1列50小时清洁保养、800小时更换滤芯。不要用发动机干式主滤芯的清理方法代替驾驶室滤芯说明。",
+      "configuration": "仅适用于配备该滤芯的驾驶室，安全架开放式车辆排除。",
+      "anchors": [
+        {
+          "pdf_page": 54,
+          "printed_page": 51,
+          "section": "5.1.1、5.1.2"
+        },
+        {
+          "pdf_page": 55,
+          "printed_page": 52,
+          "section": "5.1.5"
+        },
+        {
+          "pdf_page": 56,
+          "printed_page": 53,
+          "section": "表5-1第11行"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第30行"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 77,
+          "section": "表8-1 安全架/驾驶室配置"
+        }
+      ],
+      "hierarchy_candidates": [
+        "cab/cab-filter"
+      ],
+      "dedup_search_terms": [
+        "驾驶室滤芯",
+        "驾驶室空气滤芯",
+        "驾驶室滤清器",
+        "新风滤芯",
+        "空调滤芯"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-ISEKI-RTS18-RTS20-RTS22-RTS23-RTS25-1825-912-001-3-JA-021",
+            "brand": "ISEKI",
+            "title": "空调滤芯月检与逆送风吹净",
+            "shared_terms": [
+              "空调滤芯"
+            ]
+          },
+          {
+            "entry_id": "KB-JD-6E-20261013-B2-024",
+            "brand": "约翰迪尔",
+            "title": "驾驶室滤清器选件一不水洗或吹洗",
+            "shared_terms": [
+              "驾驶室滤清器"
+            ]
+          },
+          {
+            "entry_id": "KB-JD-6M-20261013-023",
+            "brand": "约翰迪尔",
+            "title": "发动机初级空滤更换需同步驾驶室滤芯",
+            "shared_terms": [
+              "驾驶室滤芯"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-13",
+      "title": "提升器滤油器的保养点与换芯条件",
+      "technical_summary": "每200小时检查清洁提升器进油和回油滤清部位。手册标出的提升器滤油器在发动机右侧下方，后端盖内有网式滤芯。滤芯难以清洁或损坏时更换。",
+      "configuration": "指对应布置的提升器滤油器；本节不定位发动机旋装机油滤清器。",
+      "anchors": [
+        {
+          "pdf_page": 54,
+          "printed_page": 51,
+          "section": "5.1.3标题"
+        },
+        {
+          "pdf_page": 55,
+          "printed_page": 52,
+          "section": "5.1.3续项"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第20行"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 56,
+          "section": "5.2.2.8"
+        }
+      ],
+      "hierarchy_candidates": [
+        "hydraulics/hydraulic-filter"
+      ],
+      "dedup_search_terms": [
+        "提升器滤油器",
+        "提升器滤清器",
+        "网式滤芯",
+        "液压滤清器",
+        "进油滤网"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-WZ-TSME-0383",
+            "brand": "五征",
+            "title": "方法如下：旋开液压滤清器本体，取出网式滤芯，用汽油清洗干",
+            "shared_terms": [
+              "液压滤清器",
+              "网式滤芯"
+            ]
+          },
+          {
+            "entry_id": "KB-YTO-LF-20261013-B2-050",
+            "brand": "东方红",
+            "title": "提升器网式滤芯先清洗再判更换",
+            "shared_terms": [
+              "提升器滤清器",
+              "网式滤芯"
+            ]
+          },
+          {
+            "entry_id": "KB-DONGFENG-DF504-DF554-RU-030",
+            "brand": "东风",
+            "title": "每 200 小时检查提升器液压滤清器保养",
+            "shared_terms": [
+              "提升器滤清器",
+              "液压滤清器"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-14",
+      "title": "换柴油滤芯或耗尽燃油后难起动怎样从低压油路排气",
+      "technical_summary": "燃油滤芯更换或燃油箱耗空后，油路进气可能使发动机难起动。补足燃油并打开油路开关，用手油泵先从燃油滤清器放气螺钉处排气，出油无气泡后拧紧；再从喷油泵放气螺钉以同法排气并拧紧。",
+      "configuration": "仅适用于本册有手油泵和这两处放气螺钉的低压供油回路。不要据此松开高压油管或套用到电控共轨配置。",
+      "anchors": [
+        {
+          "pdf_page": 60,
+          "printed_page": 57,
+          "section": "5.2.2.13"
+        },
+        {
+          "pdf_page": 61,
+          "printed_page": 58,
+          "section": "5.2.2.13续页"
+        }
+      ],
+      "hierarchy_candidates": [
+        "fuel/fuel-filter",
+        "fuel/injection-pump"
+      ],
+      "dedup_search_terms": [
+        "燃油滤清器放气",
+        "喷油泵放气",
+        "手油泵",
+        "无气泡",
+        "难起动"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-WZ-TSME-0408",
+            "brand": "五征",
+            "title": "应在加满油箱，按以下步骤排除：先松开燃油滤清器放气螺钉“",
+            "shared_terms": [
+              "无气泡",
+              "燃油滤清器放气"
+            ]
+          },
+          {
+            "entry_id": "KB-ISEKI-NTA-1792-912-001-3-JA-010",
+            "brand": "ISEKI",
+            "title": "低压油路三档旋塞和回流无气泡验证",
+            "shared_terms": [
+              "无气泡"
+            ]
+          },
+          {
+            "entry_id": "KB-ISEKI-TE3210-TE32OM821071000-EN-008",
+            "brand": "ISEKI",
+            "title": "低压燃油排气的过滤器与喷油泵放气点",
+            "shared_terms": [
+              "喷油泵放气"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    },
+    {
+      "draft_id": "WEIHE-804RU-MAINT-15",
+      "title": "驻车制动手柄何时检查自由行程",
+      "technical_summary": "400小时保养时检查驻车制动手柄自由行程，需要时调整。该要求针对手柄，不能用行车制动踏板行程数值作为手柄的目标值。出车前应松开驻车制动，以免损伤工作部件。",
+      "configuration": "限配手动驻车制动手柄的车辆；本条引用的周期表和章节未给出手柄自由行程目标数值。",
+      "anchors": [
+        {
+          "pdf_page": 55,
+          "printed_page": 52,
+          "section": "5.1.4"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 54,
+          "section": "表5-1第25行"
+        },
+        {
+          "pdf_page": 25,
+          "printed_page": 22,
+          "section": "3.4 起步重要提示第2项"
+        }
+      ],
+      "hierarchy_candidates": [
+        "brakes/parking-brake-lever"
+      ],
+      "dedup_search_terms": [
+        "驻车制动手柄",
+        "停车制动手柄",
+        "手制动手柄",
+        "驻车制动",
+        "自由行程"
+      ],
+      "dedup": {
+        "indexed_same_brand_ids": [],
+        "exact_normalized_existing_title_ids": [],
+        "cross_brand_topic_sample": [
+          {
+            "entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-029",
+            "brand": "雷沃",
+            "title": "驻车制动手柄工作行程与定期检查分别是什么",
+            "shared_terms": [
+              "自由行程",
+              "驻车制动",
+              "驻车制动手柄"
+            ]
+          },
+          {
+            "entry_id": "KB-ISEKI-TJW1233-1842-912-001-00-KO-202004-029",
+            "brand": "ISEKI",
+            "title": "驻车制动手柄两档自由间隙核验",
+            "shared_terms": [
+              "自由行程",
+              "驻车制动",
+              "驻车制动手柄"
+            ]
+          },
+          {
+            "entry_id": "KB-WZ-TSME-0112",
+            "brand": "五征",
+            "title": "驻车制动标识，粘贴于底架板驻车制动手柄附近",
+            "shared_terms": [
+              "驻车制动",
+              "驻车制动手柄"
+            ]
+          }
+        ],
+        "conclusion": "跨品牌近似技术主题仅作复核线索。已核表中的潍河来源与适用机型首次出现，确切事实和配置须保留其来源范围。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2893 @@
+{
+  "review_base": "7184b40c1f1c8344707ab48225871c78f8e78871",
+  "model": "7M-2204",
+  "primary_source": {
+    "id": "SRC-JD-7M2204-OMRE578526-K5-CN",
+    "manual": "OMRE578526 K5",
+    "serial_from_inclusive": "004001",
+    "pdf_sha256": "2bf3320f358ef3653cd9c7543bea53b3cf7a1ecd60b45787f4902dbb7197339f",
+    "pdf_pages": 360,
+    "source_url": "https://secure.viewer.zmags.com/services/DownloadPDF?publicationID=3fb193ed&selectedPages=all",
+    "per_row_receipts": "天津7M三版原表K5逐行定位-4.1.75.json",
+    "copy_qualification": "本地K5原件带PROOF字样，所用条目同时比对两本独立版号的原版PDF及原厂HTML。"
+  },
+  "corroborating_editions": {
+    "omre589196": {
+      "edition": "I7",
+      "serial_from_inclusive": "004001",
+      "manufacturer": "约翰迪尔（天津）有限公司",
+      "cover_page": 1,
+      "pdf_pages": 366
+    },
+    "omre594847": {
+      "edition": "G9",
+      "serial_from_inclusive": "006416",
+      "manufacturer": "约翰迪尔（天津）有限公司",
+      "cover_page": 1,
+      "pdf_pages": 368
+    }
+  },
+  "qualification": "限上述中国机型与相应序列号、实装配置及随机手册。仅提供原书登记的故障线索，未把常见故障认定为单台实车诊断。I7/G9尚未登记为产品来源。",
+  "verified_records": 195,
+  "archive_index_titles_searched": 11093,
+  "same_exact_model_bodies_read": 18,
+  "same_exact_model_existing": [
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-001",
+      "title": "整个液压系统不工作时检查供油和吸网"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-002",
+      "title": "带农具时液压油过热的外部负荷和冷却检查"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+      "title": "后三点悬挂不随驾驶室控制手柄动作"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-004",
+      "title": "后三点悬挂下降过慢先核对下降速度旋钮"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-005",
+      "title": "车外提升下降开关失灵时核对开关插接件和线束"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-006",
+      "title": "外接油缸不能举升负荷的检查"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-007",
+      "title": "农具液压软管无法插入时核对公接头规格"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-009",
+      "title": "钥匙接通时起动机不动作的驻车联锁检查"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+      "title": "发动机运行时充电电压低报警检查"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-011",
+      "title": "空调风机只有最高挡时核对电阻总成"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-012",
+      "title": "带负载出现动力跳动或车轮抖动时的配重检查"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-022",
+      "title": "ECU 97 燃油含水输入故障和油水分离器积水区分"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-023",
+      "title": "ECU 157 共轨压力输入与压力下降区分"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-024",
+      "title": "ECU 174 燃油温度实际过高与输入电压区分"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-025",
+      "title": "ECU 647.05 风扇传动输出1电路"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-026",
+      "title": "ECU 1075.05 燃油滤清器座上的提升泵回路"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-027",
+      "title": "ECU 1136 控制单元温度高时检查气流"
+    },
+    {
+      "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-028",
+      "title": "ECU 1347.07 轨压控制报警先核查燃油滤芯"
+    }
+  ],
+  "counted_new": 0,
+  "prepared_cards": 26,
+  "unique_phenomena": 36,
+  "unique_k5_table_rows": 100,
+  "excluded_as_overlap": {
+    "液压与悬挂、SCV": {
+      "existing_ids": [
+        "KB-JD-7M2204-OMRE578526-K5-CN-001",
+        "KB-JD-7M2204-OMRE578526-K5-CN-002",
+        "KB-JD-7M2204-OMRE578526-K5-CN-003",
+        "KB-JD-7M2204-OMRE578526-K5-CN-004",
+        "KB-JD-7M2204-OMRE578526-K5-CN-005",
+        "KB-JD-7M2204-OMRE578526-K5-CN-006",
+        "KB-JD-7M2204-OMRE578526-K5-CN-007"
+      ],
+      "phenomena": [
+        "后提升/下降开关不能使悬挂架运动",
+        "悬挂架下降速度慢",
+        "悬挂架不随控制手柄动作",
+        "整个液压系统不工作",
+        "液压油过热",
+        "分置油缸不能提升负荷",
+        "软管接不上"
+      ]
+    },
+    "起动、充电与空调": {
+      "existing_ids": [
+        "KB-JD-7M2204-OMRE578526-K5-CN-009",
+        "KB-JD-7M2204-OMRE578526-K5-CN-010",
+        "KB-JD-7M2204-OMRE578526-K5-CN-011"
+      ],
+      "phenomena": [
+        "保养提示灯闪亮,表示充电电压过低(发动机运转时)",
+        "空调风机只能用大排风工作",
+        "起动机不工作"
+      ]
+    },
+    "车身跳动": {
+      "existing_ids": [
+        "KB-JD-7M2204-OMRE578526-K5-CN-012"
+      ],
+      "phenomena": [
+        "拖拉机颤动或跳动"
+      ]
+    }
+  },
+  "held_for_manual_context": [
+    "空调不制冷所列压缩机动作须与停机隔离条件对照后编写",
+    "高充电电压警告同时列电气负载过大，先对照电路章节",
+    "悬挂无力一行把中央拉杆位置与上高度限位配对，暂待原厂关联工序澄清"
+  ],
+  "drafts": [
+    {
+      "title": "怎样用发动机运转状态区分制动踏板下沉、发软或反冲",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "制动",
+      "parts": [
+        "制动阀",
+        "后制动器活塞密封圈",
+        "放气装置"
+      ],
+      "body": "熄火时踏板持续下沉，表列后制动器活塞密封圈泄漏、放气装置未正确关闭或制动阀的油泵控制系统泄漏。熄火时踏板发软对应系统内有空气。发动机运转时踏板行程过大或反冲，则应区分油泵控制系统泄漏、系统进气、后制动器活塞密封圈泄漏和放气装置未关好。三种情形均由经销维修处理。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "踏板下沉(发动机熄火时)",
+          "chapter": "制动器故障排除",
+          "primary_physical_pages": [
+            295
+          ],
+          "primary_printed_pages": [
+            "150-6"
+          ],
+          "first_row": 2,
+          "last_row": 4,
+          "rows": 3,
+          "row_reference_chapter": "09001faa8152ad3b",
+          "ordered_fact_sha256": "899771115e644b44734015f46b889132cfa7f2fc4e7ad166bdb32d8c2688e1ff",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                301
+              ],
+              "printed_pages": [
+                "150-6"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3b",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3b.html",
+              "chapter_sha256": "c1653c25d69d3464b8884d9a4af27f06eb8fc4dce68e916b5730903b87b5bb25"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                303
+              ],
+              "printed_pages": [
+                "150-6"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3b",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3b.html",
+              "chapter_sha256": "c1653c25d69d3464b8884d9a4af27f06eb8fc4dce68e916b5730903b87b5bb25"
+            }
+          }
+        },
+        {
+          "phenomenon": "踏板无坚实感(发动机熄火时)",
+          "chapter": "制动器故障排除",
+          "primary_physical_pages": [
+            295
+          ],
+          "primary_printed_pages": [
+            "150-6"
+          ],
+          "first_row": 1,
+          "last_row": 1,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3b",
+          "ordered_fact_sha256": "517583acf55b4e610c57799a0fe44f1f6374970b7e7703b553812773edfd1dcd",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                301
+              ],
+              "printed_pages": [
+                "150-6"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3b",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3b.html",
+              "chapter_sha256": "c1653c25d69d3464b8884d9a4af27f06eb8fc4dce68e916b5730903b87b5bb25"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                303
+              ],
+              "printed_pages": [
+                "150-6"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3b",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3b.html",
+              "chapter_sha256": "c1653c25d69d3464b8884d9a4af27f06eb8fc4dce68e916b5730903b87b5bb25"
+            }
+          }
+        },
+        {
+          "phenomenon": "踏板行程过大或反冲(发动机运转时)",
+          "chapter": "制动器故障排除",
+          "primary_physical_pages": [
+            295
+          ],
+          "primary_printed_pages": [
+            "150-6"
+          ],
+          "first_row": 5,
+          "last_row": 8,
+          "rows": 4,
+          "row_reference_chapter": "09001faa8152ad3b",
+          "ordered_fact_sha256": "442dcb3c390d48eb94860db045e6f6d258a5a7d4dddd5b31b316d912c11ce36e",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                301
+              ],
+              "printed_pages": [
+                "150-6"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3b",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3b.html",
+              "chapter_sha256": "c1653c25d69d3464b8884d9a4af27f06eb8fc4dce68e916b5730903b87b5bb25"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                303
+              ],
+              "printed_pages": [
+                "150-6"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3b",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3b.html",
+              "chapter_sha256": "c1653c25d69d3464b8884d9a4af27f06eb8fc4dce68e916b5730903b87b5bb25"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-009",
+          "title": "钥匙接通时起动机不动作的驻车联锁检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；钥匙接通时起动机不动作的驻车联锁检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-095",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "制动踏板下沉——后制动器活塞密封圈泄漏",
+          "locator": "§115 故障排除，制动系故障排除表；PDF物理第151页；印刷页脚 115-5；踏板下沉——后制动器活塞密封圈泄漏"
+        },
+        {
+          "entry_id": "TF1000-JD6E-047",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "制动踏板下沉：后制动器活塞密封圈泄漏",
+          "locator": "故障表/制动系统；PDF物理第181页；印刷300-8"
+        },
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-344",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "踏板下沉—后制动器活塞密封圈泄漏",
+          "locator": "PDF物理第146页；印刷页脚 115-5；制动系故障排除表"
+        }
+      ]
+    },
+    {
+      "title": "PowrQuad Plus 变速箱油压低，原表列哪些供油和过滤因素",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "传动",
+      "parts": [
+        "PowrQuad Plus 变速箱",
+        "液压油滤芯"
+      ],
+      "body": "油量不足时依规定补充正确的油。变速箱与液压系统的过滤器滤芯堵塞时，更换相应滤芯。此行只指 PowrQuad Plus 变速箱。",
+      "configuration": "限装PowrQuad Plus变速箱",
+      "evidence": [
+        {
+          "phenomenon": "变速箱油压力低(PowrQuadPlus)",
+          "chapter": "变速箱故障排除",
+          "primary_physical_pages": [
+            293
+          ],
+          "primary_printed_pages": [
+            "150-4"
+          ],
+          "first_row": 5,
+          "last_row": 6,
+          "rows": 2,
+          "row_reference_chapter": "09001faa8152ad39",
+          "ordered_fact_sha256": "16012de012e6d1b090ebe662576569119ae06200c730ff54a49695a67659e651",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                299
+              ],
+              "printed_pages": [
+                "150-4"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad39",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad39.html",
+              "chapter_sha256": "2a374a6420d4ee92b4b37abd995fda68e3a51b21d8a8cc5dd916657ee212c29e"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                301
+              ],
+              "printed_pages": [
+                "150-4"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad39",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad39.html",
+              "chapter_sha256": "2a374a6420d4ee92b4b37abd995fda68e3a51b21d8a8cc5dd916657ee212c29e"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-001",
+          "title": "整个液压系统不工作时检查供油和吸网",
+          "locator": "PDF物理第294页；印刷页脚 150-5；整个液压系统不工作时检查供油和吸网"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-330",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "变速箱油压力低—变速箱/液压油滤清器阻塞",
+          "locator": "PDF物理第145页；印刷页脚 115-4；变速箱故障排除表"
+        },
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-081",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "变速箱油压力低——变速箱/液压油滤清器阻塞",
+          "locator": "§115 故障排除，变速箱故障排除表；PDF物理第150页；印刷页脚 115-4；变速箱油压力低——变速箱/液压油滤清器阻塞"
+        },
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-280",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "变速箱油压力低——变速箱/液压油滤清器阻塞",
+          "locator": "§115 故障排除，变速箱故障排除表；PDF物理第187页；印刷页脚 115-4；变速箱油压力低——变速箱/液压油滤清器阻塞"
+        }
+      ]
+    },
+    {
+      "title": "变速箱油温过高时，油多与油少如何分别处理",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "传动",
+      "parts": [
+        "变速箱油冷却器",
+        "变速箱油滤芯"
+      ],
+      "body": "供油不足时补充规定油液，供油过多时按需排出多余油液。手册另列冷却器空气通道受堵和变速箱油滤芯阻塞，分别对应清理油冷却器和更换滤芯。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "变速箱油过热",
+          "chapter": "变速箱故障排除",
+          "primary_physical_pages": [
+            293
+          ],
+          "primary_printed_pages": [
+            "150-4"
+          ],
+          "first_row": 1,
+          "last_row": 4,
+          "rows": 4,
+          "row_reference_chapter": "09001faa8152ad39",
+          "ordered_fact_sha256": "6f31c0fd9d69e34a9cc7896c921be8b7dedb53fab289003d7331005bd7312e5c",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                299
+              ],
+              "printed_pages": [
+                "150-4"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad39",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad39.html",
+              "chapter_sha256": "2a374a6420d4ee92b4b37abd995fda68e3a51b21d8a8cc5dd916657ee212c29e"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                301
+              ],
+              "printed_pages": [
+                "150-4"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad39",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad39.html",
+              "chapter_sha256": "2a374a6420d4ee92b4b37abd995fda68e3a51b21d8a8cc5dd916657ee212c29e"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-002",
+          "title": "带农具时液压油过热的外部负荷和冷却检查",
+          "locator": "PDF物理第294页；印刷页脚 150-5；带农具时液压油过热的外部负荷和冷却检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-024",
+          "title": "ECU 174 燃油温度实际过高与输入电压区分",
+          "locator": "PDF物理第310页；印刷页脚 155-8；ECU 174 燃油温度实际过高与输入电压区分"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "TF1000-JD6E-178",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "变速箱油过热：油冷却器脏污或堵塞",
+          "locator": "故障表/传动与离合；PDF物理第180页；印刷300-7"
+        },
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-328",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "变速箱油过热—机油冷却器脏污或堵塞",
+          "locator": "PDF物理第145页；印刷页脚 115-4；变速箱故障排除表"
+        },
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-079",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "变速箱油过热——机油冷却器脏污或堵塞",
+          "locator": "§115 故障排除，变速箱故障排除表；PDF物理第150页；印刷页脚 115-4；变速箱油过热——机油冷却器脏污或堵塞"
+        }
+      ]
+    },
+    {
+      "title": "悬挂对牵引负荷反应迟钝或过于灵敏时该区分什么",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "悬挂",
+      "parts": [
+        "力位综合调节",
+        "下降速度控制"
+      ],
+      "body": "牵引响应迟钝或完全没有响应时，核对力位综合调节位置；系统复位后需重新启动系统，下降速度设置过慢则调整下降速度。如果响应过于灵敏，原表仅列力位综合调节设置不当，需调整。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "不响应牵引力负荷或响应灵敏度不够",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            296
+          ],
+          "primary_printed_pages": [
+            "150-7"
+          ],
+          "first_row": 17,
+          "last_row": 19,
+          "rows": 3,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "1b349692c6831209a2f23fa25401c0c75fd6320e73bc81989664f4b32e8ca96b",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                302
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        },
+        {
+          "phenomenon": "悬挂架太灵敏",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            296
+          ],
+          "primary_printed_pages": [
+            "150-7"
+          ],
+          "first_row": 20,
+          "last_row": 20,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "788d06512df0ded81bf40db0fbd586eb726134c54e346320ed40b3b56f4d616a",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                302
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-006",
+          "title": "外接油缸不能举升负荷的检查",
+          "locator": "PDF物理第298页；印刷页脚 150-9；外接油缸不能举升负荷的检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-6E-C2-FT-021",
+          "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+          "title": "三点悬挂对牵引负荷反应迟钝或过于灵敏，中央拉杆孔位怎样区分",
+          "locator": "PDF物理第162页；印刷第300-6页；提升器和三点悬挂架故障排除"
+        },
+        {
+          "entry_id": "TF1000-JD6B-070",
+          "source_id": "SRC-JD-6B-L1-OMSU54855",
+          "title": "悬挂对牵引负荷响应迟钝或无响应：牵引力控制旋钮处于Min最小位置",
+          "locator": "故障表/液压与三点悬挂；PDF物理第169页；印刷300-6"
+        },
+        {
+          "entry_id": "KB-JD-6E-G4-OMTR115296-035",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "悬挂架对牵引负荷响应过于灵敏",
+          "locator": "故障排除表；PDF第182页；印刷300-9"
+        }
+      ]
+    },
+    {
+      "title": "为什么后悬挂的位置调节会变差",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "悬挂",
+      "parts": [
+        "位控制",
+        "校正保险丝",
+        "位置传感器"
+      ],
+      "body": "先区分力位综合调节设置不对和系统已经复位，两者分别对应调整设置和重新启动系统。校正保险丝如被意外移动，原表要求钥匙开关关闭后将其放到备用位。若涉及手柄位置传感器电路或悬挂架位置传感器，交经销维修。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "位调节差",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            296
+          ],
+          "primary_printed_pages": [
+            "150-7"
+          ],
+          "first_row": 7,
+          "last_row": 10,
+          "rows": 4,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "fe969a841c610cab2a17f291838f5acc044df49905c7b0d8155bee4d0a86891c",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                302
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-004",
+          "title": "后三点悬挂下降过慢先核对下降速度旋钮",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂下降过慢先核对下降速度旋钮"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-456",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "位置控制不佳—控制杆位置传感器电路或悬挂架位置传感器故障",
+          "locator": "§300A 故障排除 — 程序；PDF物理第361页；印刷页脚 300A-5；位置控制不佳"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-454",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "悬挂架不随控制杆动作—控制杆位置传感器电路或悬挂架位置传感器故障",
+          "locator": "§300A 故障排除 — 程序；PDF物理第361页；印刷页脚 300A-5；悬挂架不随控制杆动作"
+        },
+        {
+          "entry_id": "KB-NH-T6000-CN-2021-FHTCH-9001",
+          "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "前悬挂故障码 9001 前悬挂位置传感器线路和校准",
+          "locator": "PDF物理第67页；前悬挂错误表；9001、9002、9006；原表无印刷页码"
+        }
+      ]
+    },
+    {
+      "title": "农具实际耕深不对时，拉杆、农具和传感器怎样分别核对",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "悬挂",
+      "parts": [
+        "提升拉杆",
+        "牵引力传感器"
+      ],
+      "body": "提升拉杆太短时调整拉杆；农具不能充分入土时查该农具的操作手册。如果问题在牵引力传感器，按拖拉机原表联系经销维修。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "农具作业深度不正确",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            296
+          ],
+          "primary_printed_pages": [
+            "150-7"
+          ],
+          "first_row": 14,
+          "last_row": 16,
+          "rows": 3,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "3b779229ed7018baa9ba49df7c454c37f6271e8102a2e622344ee56e180402c2",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                302
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-007",
+          "title": "农具液压软管无法插入时核对公接头规格",
+          "locator": "PDF物理第298页；印刷页脚 150-9；农具液压软管无法插入时核对公接头规格"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-011",
+          "title": "空调风机只有最高挡时核对电阻总成",
+          "locator": "PDF物理第300页；印刷页脚 150-11；空调风机只有最高挡时核对电阻总成"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "TF1000-JD6E-053",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "农具达不到所需作业深度：提升拉杆太短",
+          "locator": "故障表/液压与三点悬挂；PDF物理第182页；印刷300-9"
+        },
+        {
+          "entry_id": "KB-JD-5E-OMSU55602-G9-CN-011",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "title": "农具达不到设定耕深需核对提升拉杆和限位挡块",
+          "locator": "PDF物理第147页；印刷第115-5页；提升器和三点悬挂故障排除"
+        },
+        {
+          "entry_id": "TF1000-JD6B-025",
+          "source_id": "SRC-JD-6B-L1-OMSU54855",
+          "title": "农具未按要求深度作业：提升拉杆过短",
+          "locator": "故障表/液压与三点悬挂；PDF物理第169页；印刷300-6"
+        }
+      ]
+    },
+    {
+      "title": "停车熄火后悬挂架下降过快，原表指向哪里",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "悬挂",
+      "parts": [
+        "悬挂架内部油路"
+      ],
+      "body": "本条限定拖拉机已经停住且发动机已经熄火。该条件下悬挂架下降过快，故障表列内部油路泄漏，对应联系经销维修检查。不能用本条直接认定某个密封件已损坏。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "在拖拉机停车后和发动机熄火后,悬挂架下降速度过快",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            296
+          ],
+          "primary_printed_pages": [
+            "150-7"
+          ],
+          "first_row": 21,
+          "last_row": 21,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "b09cabf4a039ebaf94c9a4a4334d2176e566be125eaa89334c8352f86d231b20",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                302
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-004",
+          "title": "后三点悬挂下降过慢先核对下降速度旋钮",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂下降过慢先核对下降速度旋钮"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-470",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "拖拉机驻停后和发动机熄火后，悬挂架下沉速度太快—内部泄漏",
+          "locator": "§300A 故障排除 — 程序；PDF物理第362页；印刷页脚 300A-6；拖拉机驻停后和发动机熄火后，悬挂架下沉速度太快"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-471",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "拖拉机驻停后和发动机熄火后，悬挂架下沉速度太快—悬挂架手动排放阀打开",
+          "locator": "§300A 故障排除 — 程序；PDF物理第362页；印刷页脚 300A-6；拖拉机驻停后和发动机熄火后，悬挂架下沉速度太快"
+        },
+        {
+          "entry_id": "TF1000-JD6E-056",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "悬挂架下降过快：下降速度设定过快",
+          "locator": "故障表/液压与三点悬挂；PDF物理第182页；印刷300-9"
+        }
+      ]
+    },
+    {
+      "title": "所有悬挂控制失效与悬挂报警灯闪亮如何区分",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "悬挂",
+      "parts": [
+        "悬挂供电保险丝",
+        "后提升下降开关",
+        "提示灯"
+      ],
+      "body": "控制手柄和后方提升、下降开关均不能使悬挂动作时，原表列保险丝熔断，应更换对应保险丝。若表现是悬挂警报指示灯闪亮，则可能有一个或多个悬挂部件失效，应联系经销维修。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "悬挂架不运动(控制失灵,包括后提升/下降开关)",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            296
+          ],
+          "primary_printed_pages": [
+            "150-7"
+          ],
+          "first_row": 22,
+          "last_row": 22,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "786e7e51fd3a7475fff1595a0ed07ac647f23bfe68fedd047f334e4bbb476d3b",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                302
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        },
+        {
+          "phenomenon": "悬挂架报警指示灯闪亮",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            297
+          ],
+          "primary_printed_pages": [
+            "150-8"
+          ],
+          "first_row": 24,
+          "last_row": 24,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "f29c91615b82367942db6b4d46e819e411397af433d44b4f8349a415e74a68e3",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                303
+              ],
+              "printed_pages": [
+                "150-8"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                305
+              ],
+              "printed_pages": [
+                "150-8"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-005",
+          "title": "车外提升下降开关失灵时核对开关插接件和线束",
+          "locator": "PDF物理第297页；印刷页脚 150-8；车外提升下降开关失灵时核对开关插接件和线束"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-472",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "悬挂架不动（包括后部升/降开关在内的控制装置失灵）—保险丝失效",
+          "locator": "§300A 故障排除 — 程序；PDF物理第362页；印刷页脚 300A-6；悬挂架不动（包括后部升/降开关在内的控制装置失灵）"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-473",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "悬挂架不动（包括后部升/降开关在内的控制装置失灵）—保险丝完好无损，悬挂架无法移动",
+          "locator": "§300A 故障排除 — 程序；PDF物理第362页；印刷页脚 300A-6；悬挂架不动（包括后部升/降开关在内的控制装置失灵）"
+        },
+        {
+          "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-044",
+          "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+          "title": "后提升器外部控制失效",
+          "locator": "PDF物理第235、236页，印刷第221、222页，9.4.6 提升器 故障表"
+        }
+      ]
+    },
+    {
+      "title": "农具运输离地高度不足有哪些几何和限位因素",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "悬挂",
+      "parts": [
+        "中央拉杆",
+        "提升拉杆",
+        "上高度限位"
+      ],
+      "body": "中央拉杆过短或提升拉杆过短要分别调整。农具不水平时把农具调平，农具本身调整不当则依农具手册处理。上高度限位位置不对时还须调整上高度限位。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "运输离地高度不足",
+          "chapter": "悬挂架故障排除",
+          "primary_physical_pages": [
+            296
+          ],
+          "primary_printed_pages": [
+            "150-7"
+          ],
+          "first_row": 1,
+          "last_row": 5,
+          "rows": 5,
+          "row_reference_chapter": "09001faa8152ad3c",
+          "ordered_fact_sha256": "960321af70b743a70910b65bdf125cdf4c92e4b5cbc0f3b135a211cc043b3fe0",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                302
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-7"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3c",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3c.html",
+              "chapter_sha256": "1345b23d2330cf9402439353efb03fb226d3eebe46b6930f77e294cd5921abdc"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-007",
+          "title": "农具液压软管无法插入时核对公接头规格",
+          "locator": "PDF物理第298页；印刷页脚 150-9；农具液压软管无法插入时核对公接头规格"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-002",
+          "title": "带农具时液压油过热的外部负荷和冷却检查",
+          "locator": "PDF物理第294页；印刷页脚 150-5；带农具时液压油过热的外部负荷和冷却检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-298",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "运输离地高度不足——中央拉杆太长",
+          "locator": "§115 故障排除，提升器和三点悬挂故障排除表；PDF物理第189页；印刷页脚 115-6；运输离地高度不足——中央拉杆太长"
+        },
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-299",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "运输离地高度不足——提升拉杆太长",
+          "locator": "§115 故障排除，提升器和三点悬挂故障排除表；PDF物理第189页；印刷页脚 115-6；运输离地高度不足——提升拉杆太长"
+        },
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-300",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "运输离地高度不足——农具不水平",
+          "locator": "§115 故障排除，提升器和三点悬挂故障排除表；PDF物理第189页；印刷页脚 115-6；运输离地高度不足——农具不水平"
+        }
+      ]
+    },
+    {
+      "title": "电瓶不充电时怎样区分接头、蓄电池和皮带",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "电气",
+      "parts": [
+        "电瓶",
+        "接头",
+        "发电机皮带"
+      ],
+      "body": "接头松动或腐蚀时清洁并紧固。蓄电池确有硫化或损耗时，7M-2204 此版手册列更换电池。如发电机皮带松弛或有故障，调整张紧力或更换皮带。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "电瓶不充电",
+          "chapter": "电气系统故障排除",
+          "primary_physical_pages": [
+            299
+          ],
+          "primary_printed_pages": [
+            "150-10"
+          ],
+          "first_row": 14,
+          "last_row": 16,
+          "rows": 3,
+          "row_reference_chapter": "09001faa8152ad3f",
+          "ordered_fact_sha256": "9b335f304167db0005c136b4ec90d3feb2ad646ae58f9251c71e53ad1f9c6edf",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                305
+              ],
+              "printed_pages": [
+                "150-10"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3f",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3f.html",
+              "chapter_sha256": "4e181441a991043d564b837f43b28ef35b99479de034b6f4bee65860631cee02"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-10"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3f",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3f.html",
+              "chapter_sha256": "4e181441a991043d564b837f43b28ef35b99479de034b6f4bee65860631cee02"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-007",
+          "title": "农具液压软管无法插入时核对公接头规格",
+          "locator": "PDF物理第298页；印刷页脚 150-9；农具液压软管无法插入时核对公接头规格"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-OMSJ16412-L4-CN-023",
+          "source_id": "SRC-JD-OMSJ16412-L4-CN",
+          "title": "电瓶不充电检查端子、电池和交流发电机皮带",
+          "locator": "PDF物理第135页；印刷第115-6页；电气系统故障排除"
+        },
+        {
+          "entry_id": "KB-JD-3B-OMSU37973-A6-CN-023",
+          "source_id": "SRC-JD-3B-OMSU37973-A6-CN",
+          "title": "电瓶不能充电时检查端子和发电机皮带",
+          "locator": "PDF物理第159页；印刷第115-6页；电气系统"
+        },
+        {
+          "entry_id": "KB-JD-6E-C2-FT-028",
+          "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+          "title": "电瓶不充电时接线和发电机皮带与故障有什么关系",
+          "locator": "PDF物理第163页；印刷第300-7页；电气系统故障排除"
+        }
+      ]
+    },
+    {
+      "title": "钥匙接通而发动机还未起动就报电瓶电压低，有哪些可能",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "电气",
+      "parts": [
+        "电瓶",
+        "充电电路",
+        "保养提示灯"
+      ],
+      "body": "频繁起动、熄火可引起该提示，手册就这种工况列持续运转。电瓶自身故障列更换。若充电电压低或充电电路电阻高，由经销维修检查充电电路；提示灯本身故障则请其检查指示灯。这组原因专指钥匙接通而发动机未起动时的信号。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "电瓶电压低时保养提示指示灯闪亮(钥匙开关在接通位置和发动机未起动时)",
+          "chapter": "电气系统故障排除",
+          "primary_physical_pages": [
+            299
+          ],
+          "primary_printed_pages": [
+            "150-10"
+          ],
+          "first_row": 1,
+          "last_row": 5,
+          "rows": 5,
+          "row_reference_chapter": "09001faa8152ad3f",
+          "ordered_fact_sha256": "8aae2c77f5fe587108eeb8f67667abe92e0c32261a25b4dee4c9da3361511661",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                305
+              ],
+              "printed_pages": [
+                "150-10"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3f",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3f.html",
+              "chapter_sha256": "4e181441a991043d564b837f43b28ef35b99479de034b6f4bee65860631cee02"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-10"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3f",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3f.html",
+              "chapter_sha256": "4e181441a991043d564b837f43b28ef35b99479de034b6f4bee65860631cee02"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-009",
+          "title": "钥匙接通时起动机不动作的驻车联锁检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；钥匙接通时起动机不动作的驻车联锁检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-386",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "电瓶电压低（钥匙开关“接通”，发动机“关闭”）—充电电路电阻过高",
+          "locator": "§300A 故障排除 — 程序；PDF物理第357页；印刷页脚 300A-1；电瓶电压低（钥匙开关“接通”，发动机“关闭”）"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-385",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "电瓶电压低（钥匙开关“接通”，发动机“关闭”）—发动机运转状态下充电电压低",
+          "locator": "§300A 故障排除 — 程序；PDF物理第357页；印刷页脚 300A-1；电瓶电压低（钥匙开关“接通”，发动机“关闭”）"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-384",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "电瓶电压低（钥匙开关“接通”，发动机“关闭”）—电瓶损坏",
+          "locator": "§300A 故障排除 — 程序；PDF物理第357页；印刷页脚 300A-1；电瓶电压低（钥匙开关“接通”，发动机“关闭”）"
+        }
+      ]
+    },
+    {
+      "title": "起动机能转但转得慢，原表列哪些因素",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "电气",
+      "parts": [
+        "起动机",
+        "电瓶接头",
+        "曲轴箱机油"
+      ],
+      "body": "电瓶输出电压过低时，手册列更换电瓶。曲轴箱机油太稠时改用规定粘度的机油。电瓶接头松动或腐蚀时清理并紧固。该条针对转速慢，完全不动作另有起动联锁故障表。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "起动机转速慢",
+          "chapter": "电气系统故障排除",
+          "primary_physical_pages": [
+            299,
+            300
+          ],
+          "primary_printed_pages": [
+            "150-10",
+            "150-11"
+          ],
+          "first_row": 22,
+          "last_row": 24,
+          "rows": 3,
+          "row_reference_chapter": "09001faa8152ad3f",
+          "ordered_fact_sha256": "e111047a7a70c5245d16de15b89ba6e7ec5fc7bd491e60e0adb5c785d99fb591",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                305,
+                306
+              ],
+              "printed_pages": [
+                "150-10",
+                "150-11"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3f",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3f.html",
+              "chapter_sha256": "4e181441a991043d564b837f43b28ef35b99479de034b6f4bee65860631cee02"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                307,
+                308
+              ],
+              "printed_pages": [
+                "150-10",
+                "150-11"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3f",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3f.html",
+              "chapter_sha256": "4e181441a991043d564b837f43b28ef35b99479de034b6f4bee65860631cee02"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-009",
+          "title": "钥匙接通时起动机不动作的驻车联锁检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；钥匙接通时起动机不动作的驻车联锁检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-401",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "起动机转速太慢—曲轴箱机油粘度过稠",
+          "locator": "§300A 故障排除 — 程序；PDF物理第358页；印刷页脚 300A-2；起动机转速太慢"
+        },
+        {
+          "entry_id": "KB-ISEKI-TXGS24-1845-912-101-0A-EN-012",
+          "source_id": "SRC-ISEKI-TXGS24-1845-912-101-0A-EN",
+          "title": "起动机能转但转速偏慢的初查",
+          "locator": "PDF物理第79页；印刷第77页；故障排查"
+        },
+        {
+          "entry_id": "KB-JD-6E-C2-FT-003",
+          "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+          "title": "起动机转得很慢时，电瓶接头和机油有什么关系",
+          "locator": "PDF物理第163页；印刷第300-7页；电气系统故障排除"
+        }
+      ]
+    },
+    {
+      "title": "外接农具不动作、油缸反向或速度异常时为什么检查项目不同",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "外部液压",
+      "parts": [
+        "选择控制阀",
+        "软管",
+        "分置油缸"
+      ],
+      "body": "分置油缸反向时，原表列软管接反，处理是核对并纠正接法。农具不工作或动作不对时也列软管接错，该行另注明联系经销维修。油缸运动方向正确但速度过快或过慢时，应核对并调整流量。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "农具不工作或不正确工作",
+          "chapter": "选择控制阀(SCV)故障排除",
+          "primary_physical_pages": [
+            298
+          ],
+          "primary_printed_pages": [
+            "150-9"
+          ],
+          "first_row": 19,
+          "last_row": 19,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3d",
+          "ordered_fact_sha256": "61a9ddf532625ec6373562c11db07a67c199c30ff550bff33b479f47d4afdb5c",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                306
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            }
+          }
+        },
+        {
+          "phenomenon": "分置油缸运动方向相反",
+          "chapter": "选择控制阀(SCV)故障排除",
+          "primary_physical_pages": [
+            298
+          ],
+          "primary_printed_pages": [
+            "150-9"
+          ],
+          "first_row": 8,
+          "last_row": 8,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3d",
+          "ordered_fact_sha256": "336df9f57197da9c10a0e4306433971cc0cdd415e69ca3efc255be037bd028af",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                306
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            }
+          }
+        },
+        {
+          "phenomenon": "分置油缸运动速度过快或过慢",
+          "chapter": "选择控制阀(SCV)故障排除",
+          "primary_physical_pages": [
+            298
+          ],
+          "primary_printed_pages": [
+            "150-9"
+          ],
+          "first_row": 7,
+          "last_row": 7,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3d",
+          "ordered_fact_sha256": "c69fccaf745959c9252ed1dbcbb231742118fbaeb8c5fbd9c8f96281be2d5d35",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                306
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-006",
+          "title": "外接油缸不能举升负荷的检查",
+          "locator": "PDF物理第298页；印刷页脚 150-9；外接油缸不能举升负荷的检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-001",
+          "title": "整个液压系统不工作时检查供油和吸网",
+          "locator": "PDF物理第294页；印刷页脚 150-5；整个液压系统不工作时检查供油和吸网"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-NH-T14-20261031-0146",
+          "source_id": "SRC-NH-T1254B-T1404B-91783224",
+          "title": "遥控设备油缸运行过快或过慢：流量控制设置不正确",
+          "locator": "PDF第290页；印刷第8-4页"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-512",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "机具不工作或不正常工作—软管连接不正确",
+          "locator": "§300A 故障排除 — 程序；PDF物理第365页；印刷页脚 300A-9；机具不工作或不正常工作"
+        },
+        {
+          "entry_id": "TF1000-JD6B-033",
+          "source_id": "SRC-JD-6B-L1-OMSU54855",
+          "title": "2号选择控制阀处油缸行程方向相反：选择控制阀控制杆移到再生位置",
+          "locator": "故障表/液压与三点悬挂；PDF物理第170页；印刷300-7"
+        }
+      ]
+    },
+    {
+      "title": "机械选择控制阀的计量旋钮转不动，手册先检查哪里",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "外部液压",
+      "parts": [
+        "机械式选择控制阀",
+        "计量阀旋钮"
+      ],
+      "body": "本条只适用机械式选择控制阀。计量旋钮转不动时，手册列旋钮下面积垢，处理为清除旋钮下方污物。",
+      "configuration": "限机械式选择控制阀",
+      "evidence": [
+        {
+          "phenomenon": "机械选择控制阀;计量阀旋钮转不动",
+          "chapter": "选择控制阀(SCV)故障排除",
+          "primary_physical_pages": [
+            298
+          ],
+          "primary_printed_pages": [
+            "150-9"
+          ],
+          "first_row": 1,
+          "last_row": 1,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad3d",
+          "ordered_fact_sha256": "d2a9f11738d347f5a306e89baf9c774d0a3c38e5a6a380fadd1ed5820cdf878e",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                306
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-009",
+          "title": "钥匙接通时起动机不动作的驻车联锁检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；钥匙接通时起动机不动作的驻车联锁检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB2000-20261015-JD5E-122",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "选择控制阀检查与维护",
+          "locator": "正文主题：选择控制阀检查与维护；PDF物理第130页；印刷页码270B-1"
+        },
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-132",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "选择控制阀选择表",
+          "locator": "PDF物理第75页；印刷页脚 55-6；选择控制阀选择表"
+        },
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-313",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "选择控制阀选择表",
+          "locator": "§55 液压系统和选择控制阀，选择控制阀选择表；PDF物理第75页；印刷页脚 55-6；选择控制阀选择表"
+        }
+      ]
+    },
+    {
+      "title": "选择控制阀锁不住和手柄不释放，调流方向为什么相反",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "外部液压",
+      "parts": [
+        "选择控制阀手柄",
+        "锁定选择器",
+        "计量阀"
+      ],
+      "body": "锁定不能保持时，机械阀先核对选择开关位置，电控液压阀核对锁定时间。部分农具有压力限制，这一情形应降低计量阀流量，并核对锁定释放设置。相反，手柄不释放时，机械阀核对是否处于自动锁定位置，电控液压阀核对是否一直发出浮动指令，避免把手柄压在最前。手柄机构故障交经销维修。若是农具内部减压功能所致，原表要求提高流量；如属于流量控制或锁定释放设置问题，则调整释放设置。",
+      "configuration": "按实装机械式或电控液压选择控制阀区分",
+      "evidence": [
+        {
+          "phenomenon": "选择控制阀手柄不能释放",
+          "chapter": "选择控制阀(SCV)故障排除",
+          "primary_physical_pages": [
+            298
+          ],
+          "primary_printed_pages": [
+            "150-9"
+          ],
+          "first_row": 14,
+          "last_row": 18,
+          "rows": 5,
+          "row_reference_chapter": "09001faa8152ad3d",
+          "ordered_fact_sha256": "85d3d2a5e44f7c79576150f6cbfca98caaa94e6bd1dd48206f37e7a16afc9761",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                306
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            }
+          }
+        },
+        {
+          "phenomenon": "锁定不能保持或很快松开",
+          "chapter": "选择控制阀(SCV)故障排除",
+          "primary_physical_pages": [
+            298
+          ],
+          "primary_printed_pages": [
+            "150-9"
+          ],
+          "first_row": 10,
+          "last_row": 13,
+          "rows": 4,
+          "row_reference_chapter": "09001faa8152ad3d",
+          "ordered_fact_sha256": "437a23caad2f88a5745dec5051df5b7a6357569f88fe91070941087278ba8ee6",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                304
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                306
+              ],
+              "printed_pages": [
+                "150-9"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad3d",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad3d.html",
+              "chapter_sha256": "f80a3cfb2dfc80eab294504a4ccfee9414ee118cc7c0114150e82e63e00d20c9"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-006",
+          "title": "外接油缸不能举升负荷的检查",
+          "locator": "PDF物理第298页；印刷页脚 150-9；外接油缸不能举升负荷的检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-508",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "锁止不能保持或很快松开—选择控制阀控制杆不能很快释放到“空挡”位置",
+          "locator": "§300A 故障排除 — 程序；PDF物理第365页；印刷页脚 300A-9；锁止不能保持或很快松开"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-507",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "锁止不能保持或很快松开—锁止时间设置不正确",
+          "locator": "§300A 故障排除 — 程序；PDF物理第365页；印刷页脚 300A-9；锁止不能保持或很快松开"
+        },
+        {
+          "entry_id": "TF1000-ZLPL-050",
+          "source_id": "SRC-ZL-PL-202011",
+          "title": "液压方向控制阀手柄不能松开：控制手柄机械故障",
+          "locator": "故障表/液压与三点悬挂；PDF物理第114页；印刷114"
+        }
+      ]
+    },
+    {
+      "title": "座椅下有水或加热器关不掉，怎样区分软管和排水管原因",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "驾驶室",
+      "parts": [
+        "加热器软管",
+        "空调冷凝排水管"
+      ],
+      "body": "座椅下有水时，空调冷凝水排放管堵塞需疏通，暖风加热器软管漏水则需要更换该软管。加热器无法关闭是另一种现象，原表列软管接错，处理是联系经销维修。",
+      "configuration": "限配相应驾驶室及所述设备",
+      "evidence": [
+        {
+          "phenomenon": "加热器不能被关闭",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            301
+          ],
+          "primary_printed_pages": [
+            "150-12"
+          ],
+          "first_row": 7,
+          "last_row": 7,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "20db0e2a49e4a4535ecb3d679e07240368665737cc3ac988ecf09a8e82e4a6e1",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                309
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        },
+        {
+          "phenomenon": "座椅下漏水",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            301
+          ],
+          "primary_printed_pages": [
+            "150-12"
+          ],
+          "first_row": 20,
+          "last_row": 21,
+          "rows": 2,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "5fa0b66be20ed609fdd960ddeae3ce872ba945f4454c1fc54e7a64b41996484a",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                309
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-006",
+          "title": "外接油缸不能举升负荷的检查",
+          "locator": "PDF物理第298页；印刷页脚 150-9；外接油缸不能举升负荷的检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-007",
+          "title": "农具液压软管无法插入时核对公接头规格",
+          "locator": "PDF物理第298页；印刷页脚 150-9；农具液压软管无法插入时核对公接头规格"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-6M-20261013-112",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "6M加热器不能关闭",
+          "locator": "故障诊断表：6M加热器不能关闭；PDF第256页／印刷第300A-5页"
+        },
+        {
+          "entry_id": "KB-JD-6M-OMAL235255-H1-MT-027",
+          "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+          "title": "清完散热器后空调冷凝器怎样对中复位",
+          "locator": "PDF物理第112、113页；印刷第130-2、130-3页；清洁散热器和冷凝器"
+        },
+        {
+          "entry_id": "TF1000-JD6E-197",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "蒸发器芯舱漏水或滴水：空调排水管堵塞",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第186页；印刷300-13"
+        }
+      ]
+    },
+    {
+      "title": "座椅避振卡住与避振完全不工作分别看什么",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "驾驶室",
+      "parts": [
+        "座椅避振机构",
+        "保险丝"
+      ],
+      "body": "座椅避振卡住时，检查座椅下面是否被异物阻挡并清除异物。避振功能完全不工作时，原表列保险丝熔断，处理为更换相应保险丝。",
+      "configuration": "限配相应驾驶室及所述设备",
+      "evidence": [
+        {
+          "phenomenon": "座椅避振不工作",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            302
+          ],
+          "primary_printed_pages": [
+            "150-13"
+          ],
+          "first_row": 23,
+          "last_row": 23,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "786e7e51fd3a7475fff1595a0ed07ac647f23bfe68fedd047f334e4bbb476d3b",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                308
+              ],
+              "printed_pages": [
+                "150-13"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                310
+              ],
+              "printed_pages": [
+                "150-13"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        },
+        {
+          "phenomenon": "座椅避振卡住",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            301
+          ],
+          "primary_printed_pages": [
+            "150-12"
+          ],
+          "first_row": 22,
+          "last_row": 22,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "054a6d57e7aa875100bfd01446ffce11c19ee52f7e4aa849bb942604312d6bfa",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                309
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-001",
+          "title": "整个液压系统不工作时检查供油和吸网",
+          "locator": "PDF物理第294页；印刷页脚 150-5；整个液压系统不工作时检查供油和吸网"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-002",
+          "title": "带农具时液压油过热的外部负荷和冷却检查",
+          "locator": "PDF物理第294页；印刷页脚 150-5；带农具时液压油过热的外部负荷和冷却检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-497",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "座椅悬架不工作—保险丝失效",
+          "locator": "§300A 故障排除 — 程序；PDF物理第364页；印刷页脚 300A-8；座椅悬架不工作"
+        },
+        {
+          "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-054",
+          "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+          "title": "起动机完全不工作",
+          "locator": "PDF物理第238页，印刷第224页，9.4.10 电气系统 故障表"
+        },
+        {
+          "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-049",
+          "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+          "title": "液压系统完全不工作",
+          "locator": "PDF物理第236页，印刷第222页，9.4.7 液压系统 故障表"
+        }
+      ]
+    },
+    {
+      "title": "驾驶室进灰或风量不足时如何顺着进气路径核对",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "驾驶室",
+      "parts": [
+        "进气滤网",
+        "过滤器密封圈",
+        "蒸发器芯"
+      ],
+      "body": "驾驶室不能隔绝灰尘时，检查过滤器密封圈和安装状况，滤芯损坏则更换，明显漏气则封闭漏点。风量不足是另一条关联原因。针对风量不足，手册再列过滤器或进气滤网堵塞，以及加热器芯或蒸发器芯堵塞，两类均需清洁。",
+      "configuration": "限配相应驾驶室及所述设备",
+      "evidence": [
+        {
+          "phenomenon": "空调风机不能将灰尘挡在驾驶室外",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            301
+          ],
+          "primary_printed_pages": [
+            "150-12"
+          ],
+          "first_row": 1,
+          "last_row": 4,
+          "rows": 4,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "a041cd6f32723fb2cb28d45151cb35a84ed90d1c370871bdde285bc453f74fa7",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                309
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        },
+        {
+          "phenomenon": "空调风机气流不足",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            301
+          ],
+          "primary_printed_pages": [
+            "150-12"
+          ],
+          "first_row": 5,
+          "last_row": 6,
+          "rows": 2,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "93f0ed4e567883eee44593a639535d3088785744c49442ba72dc4be590cb162f",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                309
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-011",
+          "title": "空调风机只有最高挡时核对电阻总成",
+          "locator": "PDF物理第300页；印刷页脚 150-11；空调风机只有最高挡时核对电阻总成"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "TF1000-JD6E-145",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "驾驶室气流不足：蒸发器芯气流受阻",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第185页；印刷300-12"
+        },
+        {
+          "entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-485",
+          "source_id": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "驾驶室内进入过多灰尘—鼓风机气流不足",
+          "locator": "§300A 故障排除 — 程序；PDF物理第363页；印刷页脚 300A-7；驾驶室内进入过多灰尘"
+        },
+        {
+          "entry_id": "KB-ISEKI-TJV755-TJV985-19719400010-KO-20251030-038",
+          "source_id": "SRC-ISEKI-TJV755-TJV985-19719400010-KO-20251030",
+          "title": "驾驶室空调没有风或风量不足",
+          "locator": "PDF物理第348页；印刷第20页；사章 / 故障排查"
+        }
+      ]
+    },
+    {
+      "title": "驾驶室空调为何出现间歇性制冷",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "驾驶室",
+      "parts": [
+        "侧滤网",
+        "散热器",
+        "油冷却器冷凝器"
+      ],
+      "body": "手册在间歇制冷一行列出气流受阻，要求清洁侧滤网、散热器和油冷却器冷凝器处的通风表面。该条针对制冷时有时无，不能据此直接确认缺制冷剂。",
+      "configuration": "限配相应驾驶室及所述设备",
+      "evidence": [
+        {
+          "phenomenon": "间歇制冷",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            301
+          ],
+          "primary_printed_pages": [
+            "150-12"
+          ],
+          "first_row": 19,
+          "last_row": 19,
+          "rows": 1,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "a29dab09ffa9f2f414686a64bd892cafe74d9d2f83bab57a6a006ba07eb64eb8",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                309
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-011",
+          "title": "空调风机只有最高挡时核对电阻总成",
+          "locator": "PDF物理第300页；印刷页脚 150-11；空调风机只有最高挡时核对电阻总成"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-173",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "清洁前护栅、侧滤网、散热器和油冷却器",
+          "locator": "§100 维护—冷却系统，清洁前护栅、侧滤网、散热器和油冷却器；PDF物理第162页；印刷页脚 100-2；清洁前护栅、侧滤网、散热器和油冷却器"
+        },
+        {
+          "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-052",
+          "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+          "title": "驾驶室空调不能制冷",
+          "locator": "PDF物理第237、238页，印刷第223、224页，9.4.9 驾驶室 故障表"
+        },
+        {
+          "entry_id": "KB-ISEKI-TJ75-0708-01-100-EN-035",
+          "source_id": "SRC-ISEKI-TJ75-0708-01-100-EN",
+          "title": "驾驶室空调制冷不足",
+          "locator": "PDF物理第102页；印刷第101页；空调故障"
+        }
+      ]
+    },
+    {
+      "title": "驾驶室压力表偏低该查风机设置还是密封",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "驾驶室",
+      "parts": [
+        "驾驶室压力表",
+        "门窗密封条",
+        "新风滤芯"
+      ],
+      "body": "风机关闭或转速太低时，分别开启风机或提高转速。门窗未锁紧时锁好门窗，新风滤芯堵塞时清洁或更换。另查门窗密封条损坏及蒸发器壳、软管、制冷剂管、拉杆和线路穿出处漏气，分别换坏密封条或封闭开口。",
+      "configuration": "限配相应驾驶室及所述设备",
+      "evidence": [
+        {
+          "phenomenon": "驾驶室压力表读数低",
+          "chapter": "驾驶室故障排除",
+          "primary_physical_pages": [
+            301
+          ],
+          "primary_printed_pages": [
+            "150-12"
+          ],
+          "first_row": 8,
+          "last_row": 13,
+          "rows": 6,
+          "row_reference_chapter": "09001faa8152ad40",
+          "ordered_fact_sha256": "011598753a231f5f1cbd5f9b7f386474063b99d80b46e7582d664dbec00c98a1",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                307
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                309
+              ],
+              "printed_pages": [
+                "150-12"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa8152ad40",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa8152ad40.html",
+              "chapter_sha256": "c040274cf2af4b9144b0dd1915be7a963ba52d13065a09e5d7da68b1f2b71bd6"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-011",
+          "title": "空调风机只有最高挡时核对电阻总成",
+          "locator": "PDF物理第300页；印刷页脚 150-11；空调风机只有最高挡时核对电阻总成"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-6E-20261013-B2-025",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "驾驶室新风滤清器选件二检查密封",
+          "locator": "润滑和维护— 每250 小时：驾驶室新风滤清器选件二检查密封；PDF第146页／印刷第200D-6页"
+        },
+        {
+          "entry_id": "KB-JD-6M-20261013-050",
+          "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+          "title": "驾驶室门窗关闭机构和橡胶密封条检查",
+          "locator": "操作／保养对应主题：驾驶室门窗关闭机构和橡胶密封条检查；PDF第238页／印刷第220D-3页"
+        },
+        {
+          "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-021",
+          "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+          "title": "驾驶室进尘检查滤芯周边和门窗顶盖密封",
+          "locator": "PDF物理第237、238页，印刷第223、224页，9.4.9 驾驶室进尘与空调"
+        }
+      ]
+    },
+    {
+      "title": "发动机温度低于正常时，测量链与冷却部件如何区分",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "发动机冷却",
+      "parts": [
+        "节温器",
+        "温度表及传感器",
+        "电控粘性风扇"
+      ],
+      "body": "节温器可能失效，需要拆下检查。温度表或传感器故障时，还要检查仪表、传感器及连线。另一种可能是电控粘性风扇锁定，原表要求交经销维修。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "低于发动机正常工作温度",
+          "chapter": "发动机故障排除",
+          "primary_physical_pages": [
+            290,
+            291
+          ],
+          "primary_printed_pages": [
+            "150-1",
+            "150-2"
+          ],
+          "first_row": 22,
+          "last_row": 24,
+          "rows": 3,
+          "row_reference_chapter": "09001faa815c90bd",
+          "ordered_fact_sha256": "efee69236783b6995bc10e1de6a29ae2039a28af6376e68879795a9e8a9c62de",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                296,
+                297
+              ],
+              "printed_pages": [
+                "150-1",
+                "150-2"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                298,
+                299
+              ],
+              "printed_pages": [
+                "150-1",
+                "150-2"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-024",
+          "title": "ECU 174 燃油温度实际过高与输入电压区分",
+          "locator": "PDF物理第310页；印刷页脚 155-8；ECU 174 燃油温度实际过高与输入电压区分"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-270",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "低于发动机正常工作温度—温度表或传感器损坏",
+          "locator": "PDF物理第142页；印刷页脚 115-1；发动机故障排除表"
+        },
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-218",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "低于发动机正常工作温度——温度表或传感器损坏",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第184页；印刷页脚 115-1；低于发动机正常工作温度——温度表或传感器损坏"
+        },
+        {
+          "entry_id": "TF1000-JD5E-004",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "低于发动机正常工作温度：温度表或传感器损坏",
+          "locator": "故障表/发动机与进排气；PDF物理第137页；印刷300-1"
+        }
+      ]
+    },
+    {
+      "title": "发动机冒白烟，7M 表列哪些燃油、进气和负载因素",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "发动机",
+      "parts": [
+        "进气滤清器",
+        "喷油嘴",
+        "涡轮增压器"
+      ],
+      "body": "燃油标号不合要求时改用规定燃油；空气滤清器太脏或受堵则保养空滤。过载时降低负荷或降挡。喷油嘴脏、喷油正时不对或涡轮增压器不工作三种情况，均按表交经销维修。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "发动机冒白烟",
+          "chapter": "发动机故障排除",
+          "primary_physical_pages": [
+            291,
+            292
+          ],
+          "primary_printed_pages": [
+            "150-2",
+            "150-3"
+          ],
+          "first_row": 45,
+          "last_row": 50,
+          "rows": 6,
+          "row_reference_chapter": "09001faa815c90bd",
+          "ordered_fact_sha256": "481049033b1a2a5d7c099292dc86365d19803388f7606c5e09de29422163b3f2",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                297,
+                298
+              ],
+              "printed_pages": [
+                "150-2",
+                "150-3"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                299,
+                300
+              ],
+              "printed_pages": [
+                "150-2",
+                "150-3"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-009",
+          "title": "钥匙接通时起动机不动作的驻车联锁检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；钥匙接通时起动机不动作的驻车联锁检查"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-300",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "发动机冒白烟—涡轮增压器不起作用",
+          "locator": "PDF物理第144页；印刷页脚 115-3；发动机故障排除表"
+        },
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-051",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "发动机冒白烟——涡轮增压器不起作用",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第149页；印刷页脚 115-3；发动机冒白烟——涡轮增压器不起作用"
+        },
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-248",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "发动机冒白烟——涡轮增压器不起作用",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第186页；印刷页脚 115-3；发动机冒白烟——涡轮增压器不起作用"
+        }
+      ]
+    },
+    {
+      "title": "发动机敲缸如何区分冷却异常、正时故障与正常的控制动作",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "发动机",
+      "parts": [
+        "喷油泵",
+        "节温器",
+        "喷油调节系统"
+      ],
+      "body": "机油过少应补油。喷油泵正时失调交经销维修。冷却液温度过低要核查节温器，温度太高则按发动机过热条目检查。原表还说明，喷油调节系统随工作温度切换本身可以是正常现象，不能仅按一次声音判定部件故障。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "发动机敲缸",
+          "chapter": "发动机故障排除",
+          "primary_physical_pages": [
+            290
+          ],
+          "primary_printed_pages": [
+            "150-1"
+          ],
+          "first_row": 12,
+          "last_row": 16,
+          "rows": 5,
+          "row_reference_chapter": "09001faa815c90bd",
+          "ordered_fact_sha256": "06c1b7233a4353aa155c04f792d60e871232d76906029fd2d2f219118788fd80",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                296
+              ],
+              "printed_pages": [
+                "150-1"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                298
+              ],
+              "printed_pages": [
+                "150-1"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-003",
+          "title": "后三点悬挂不随驾驶室控制手柄动作",
+          "locator": "PDF物理第296页；印刷页脚 150-7；后三点悬挂不随驾驶室控制手柄动作"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-262",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "发动机敲缸—喷油泵正时错误",
+          "locator": "PDF物理第142页；印刷页脚 115-1；发动机故障排除表"
+        },
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-013",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "发动机敲缸——喷油泵正时错误",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第147页；印刷页脚 115-1；发动机敲缸——喷油泵正时错误"
+        },
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-210",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "发动机敲缸——喷油泵正时错误",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第184页；印刷页脚 115-1；发动机敲缸——喷油泵正时错误"
+        }
+      ]
+    },
+    {
+      "title": "发动机运转不稳或易憋灭，应怎样区分冷却、供油与喷油问题",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "发动机",
+      "parts": [
+        "燃油前置滤芯",
+        "燃油箱通气管",
+        "喷油器"
+      ],
+      "body": "冷却液温度偏低要检查节温器。燃油前置滤芯或燃油滤芯堵塞时，更换滤芯并冲洗前置滤清器。油中混入水、杂物或空气，应排放、冲洗、重新加注并排气。油箱通气口阻塞时清洗并吹干通气口。喷油器污染或失效，由经销维修检查。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "发动机运转不稳或经常憋灭",
+          "chapter": "发动机故障排除",
+          "primary_physical_pages": [
+            290
+          ],
+          "primary_printed_pages": [
+            "150-1"
+          ],
+          "first_row": 17,
+          "last_row": 21,
+          "rows": 5,
+          "row_reference_chapter": "09001faa815c90bd",
+          "ordered_fact_sha256": "7209d21fed18b5533d1c8eb21cdb4770eaeb688449433ba4fe8c2a42044b68cf",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                296
+              ],
+              "printed_pages": [
+                "150-1"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                298
+              ],
+              "printed_pages": [
+                "150-1"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-010",
+          "title": "发动机运行时充电电压低报警检查",
+          "locator": "PDF物理第299页；印刷页脚 150-10；发动机运行时充电电压低报警检查"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-001",
+          "title": "整个液压系统不工作时检查供油和吸网",
+          "locator": "PDF物理第294页；印刷页脚 150-5；整个液压系统不工作时检查供油和吸网"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-268",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "发动机运转不稳或经常憋灭—喷油器太脏或有故障",
+          "locator": "PDF物理第142页；印刷页脚 115-1；发动机故障排除表"
+        },
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-019",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "发动机运转不稳或经常憋灭——喷油器太脏或有故障",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第147页；印刷页脚 115-1；发动机运转不稳或经常憋灭——喷油器太脏或有故障"
+        },
+        {
+          "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-216",
+          "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "发动机运转不稳或经常憋灭——喷油器太脏或有故障",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第184页；印刷页脚 115-1；发动机运转不稳或经常憋灭——喷油器太脏或有故障"
+        }
+      ]
+    },
+    {
+      "title": "机油压力低，7M 手册如何区分缺油与油品不合",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "发动机润滑",
+      "parts": [
+        "曲轴箱",
+        "润滑油"
+      ],
+      "body": "油位偏低时补充机油。若使用的机油类型不正确，原表要求排出曲轴箱旧油，重新加注符合要求的品质和粘度的机油。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "机油压力过低",
+          "chapter": "发动机故障排除",
+          "primary_physical_pages": [
+            291
+          ],
+          "primary_printed_pages": [
+            "150-2"
+          ],
+          "first_row": 39,
+          "last_row": 40,
+          "rows": 2,
+          "row_reference_chapter": "09001faa815c90bd",
+          "ordered_fact_sha256": "d5c8127813c8391b6679ea4a93d39dc3b87671a539a00ad315267bd950688150",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                297
+              ],
+              "printed_pages": [
+                "150-2"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                299
+              ],
+              "printed_pages": [
+                "150-2"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-023",
+          "title": "ECU 157 共轨压力输入与压力下降区分",
+          "locator": "PDF物理第310页；印刷页脚 155-8；ECU 157 共轨压力输入与压力下降区分"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-024",
+          "title": "ECU 174 燃油温度实际过高与输入电压区分",
+          "locator": "PDF物理第310页；印刷页脚 155-8；ECU 174 燃油温度实际过高与输入电压区分"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-037",
+          "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+          "title": "变速箱润滑油压力低",
+          "locator": "PDF物理第234页，印刷第220页，9.4.2 变速箱 故障表"
+        },
+        {
+          "entry_id": "KB-JINMA-HHJM-35E-OM-EN-011",
+          "source_id": "SRC-JINMA-HHJM-35E-OM-EN",
+          "title": "机油压力过低或为零时检查润滑油路",
+          "locator": "PDF物理第78页；印刷第73页；第7.8节"
+        },
+        {
+          "entry_id": "KB-JD-6J-OMAL221437-B7-CN-017",
+          "source_id": "SRC-JD-6J-OMAL221437-B7-CN",
+          "title": "机油压力过低的停机与曲轴箱油位核对",
+          "locator": "PDF物理第156页；印刷页脚 135-2；机油压力过低的停机与曲轴箱油位核对"
+        }
+      ]
+    },
+    {
+      "title": "机油消耗高时，外漏、通气阻塞和增压器故障如何区分",
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "component": "发动机润滑",
+      "parts": [
+        "曲轴箱通气管",
+        "放油塞",
+        "涡轮增压器"
+      ],
+      "body": "机油粘度太低应改用规定粘度。外漏要查油管、衬垫周围和放油塞。曲轴箱下排气管阻塞要清理。涡轮增压器故障是此表另外列出的原因，应联系经销维修检查。",
+      "configuration": "核对本机所装系统和随机手册",
+      "evidence": [
+        {
+          "phenomenon": "机油消耗量高",
+          "chapter": "发动机故障排除",
+          "primary_physical_pages": [
+            291
+          ],
+          "primary_printed_pages": [
+            "150-2"
+          ],
+          "first_row": 41,
+          "last_row": 44,
+          "rows": 4,
+          "row_reference_chapter": "09001faa815c90bd",
+          "ordered_fact_sha256": "5d7e56f2ab39f026e7201b93b8bef7caf6d5586dd5c8777d75a647ec78c7e156",
+          "cross_evidence": {
+            "omre589196": {
+              "pdf_sha256": "a600e9939e6395388b0d4959f8cb371bd0f9e7478a5d46557fa7fad125601da7",
+              "physical_pages": [
+                297
+              ],
+              "printed_pages": [
+                "150-2"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre589196/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre589196/omre589196_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            },
+            "omre594847": {
+              "pdf_sha256": "390a5b74e8508adca4ed713468ae21512123cfe4ebd5975bdfe3b66fb03bcc82",
+              "physical_pages": [
+                299
+              ],
+              "printed_pages": [
+                "150-2"
+              ],
+              "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omre594847/09001faa815c90bd",
+              "downloadable_chapter": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omre594847/omre594847_09001faa815c90bd.html",
+              "chapter_sha256": "688f79ffc52603a29ac56e2a51866f972ba208080a4b0beae5f9db4ade341b7a"
+            }
+          }
+        }
+      ],
+      "same_model_related": [
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-022",
+          "title": "ECU 97 燃油含水输入故障和油水分离器积水区分",
+          "locator": "PDF物理第310页；印刷页脚 155-8；ECU 97 燃油含水输入故障和油水分离器积水区分"
+        },
+        {
+          "entry_id": "KB-JD-7M2204-OMRE578526-K5-CN-023",
+          "title": "ECU 157 共轨压力输入与压力下降区分",
+          "locator": "PDF物理第310页；印刷页脚 155-8；ECU 157 共轨压力输入与压力下降区分"
+        }
+      ],
+      "same_model_exact_phenomenon_in_body": [],
+      "other_model_similar_titles": [
+        {
+          "entry_id": "TF1000-JD6E-171",
+          "source_id": "SRC-JD-6E-G4-OMTR115296",
+          "title": "机油消耗量过大：涡轮增压器故障",
+          "locator": "故障表/发动机与进排气；PDF物理第177页；印刷300-4"
+        },
+        {
+          "entry_id": "KB-JD-1404-OMSU38852-L4-CN-289",
+          "source_id": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "机油消耗量高—曲轴箱下排气管阻塞",
+          "locator": "PDF物理第143页；印刷页脚 115-2；发动机故障排除表"
+        },
+        {
+          "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-040",
+          "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "机油消耗量高——曲轴箱下排气管阻塞",
+          "locator": "§115 故障排除，发动机故障排除表；PDF物理第148页；印刷页脚 115-2；机油消耗量高——曲轴箱下排气管阻塞"
+        }
+      ]
+    }
+  ]
+}

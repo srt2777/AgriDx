@@ -1,0 +1,256 @@
+{
+  "source_id": "SRC-WT-TYTE-20-70HP-EN",
+  "pdf_sha256": "198b4fade0ee2c6458dd23f09bf0f48a54af50d175705d13082697c79878300a",
+  "status": "已对照选页的保养草稿；待同品牌正文去重、工艺/配置复核、正式索引和Agent验证。未计入维修库存。",
+  "accepted_knowledge": 0,
+  "drafts": [
+    {
+      "draft_id": "WT-TYTE-MAINT-01",
+      "title": "发动机机油油位应在何时读取、看哪个油尺位置",
+      "summary": "每班检查。第4.1.1节要求停机30分钟后读数。图4-22指向油底壳左前方的油尺，按上下限判断，低于下限再补至规定刻度。",
+      "table_row": 1,
+      "anchors": [
+        {
+          "pdf_page": 58,
+          "printed_page": 46,
+          "phrase": "30 minutes after"
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 67,
+          "phrase": "front and left of the oil pan"
+        }
+      ],
+      "component_or_part": "lubrication/oil-dipstick"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-02",
+      "title": "风扇皮带每50小时检查哪里",
+      "summary": "每50工作小时检查皮带张紧状态，第4.13节指向皮带中段和发电机调整支架。本英文页未给完整的施力、挠度数值，不能据此设定张力。",
+      "table_row": 11,
+      "anchors": [
+        {
+          "pdf_page": 58,
+          "printed_page": 46,
+          "phrase": "tension of the fan belt"
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 67,
+          "phrase": "middle section of the fan belt"
+        }
+      ],
+      "component_or_part": "cooling/fan-belt"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-03",
+      "title": "纸质柴油滤芯应清洗还是更换",
+      "summary": "对图4-24所示配置，滤清器位于发动机左上方。手册规定每200小时更换纸质滤芯，并说明纸滤芯不能清洗后复用。",
+      "table_row": 17,
+      "anchors": [
+        {
+          "pdf_page": 80,
+          "printed_page": 68,
+          "phrase": "paper filter element cannot be cleaned"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 68,
+          "phrase": "every 200 hours"
+        }
+      ],
+      "component_or_part": "fuel/fuel-filter"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-04",
+      "title": "机油滤清器的保养位置和周期",
+      "summary": "表4-1、第4.1.3节和第4.16节均将机油滤清器更换列在200小时。图4-25标出发动机左侧中下部滤清器，操作还须核对所配发动机说明。",
+      "table_row": 18,
+      "anchors": [
+        {
+          "pdf_page": 59,
+          "printed_page": 47,
+          "phrase": "change the oil filter"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 68,
+          "phrase": "lower left middle section"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 68,
+          "phrase": "replaced every 200 hours"
+        }
+      ],
+      "component_or_part": "lubrication/oil-filter"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-05",
+      "title": "提升器滤油器的位置及何时清理、换芯",
+      "summary": "表4-1和第4.1.3节将液压提升器滤芯清理或按需更换列在200小时。图4-26显示滤油器在驾驶座下提升器壳体左上部，网芯无法清洁或已损坏时更换。",
+      "table_row": 19,
+      "anchors": [
+        {
+          "pdf_page": 59,
+          "printed_page": 47,
+          "phrase": "remove the oil filter from the lift"
+        },
+        {
+          "pdf_page": 81,
+          "printed_page": 69,
+          "phrase": "under the driver's seat"
+        },
+        {
+          "pdf_page": 81,
+          "printed_page": 69,
+          "phrase": "difficult to clean or damaged"
+        }
+      ],
+      "component_or_part": "hydraulics/hydraulic-filter"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-06",
+      "title": "油浴式空气滤清器的油杯怎么保养",
+      "summary": "限装油浴式空气滤清器的车辆。每50小时核对油位并除尘，每200小时清理油盘。图4-20给出下部油盘和滤芯位置，复装前应换入新油。",
+      "table_row": 22,
+      "anchors": [
+        {
+          "pdf_page": 58,
+          "printed_page": 46,
+          "phrase": "air filter with oil bath"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 47,
+          "phrase": "air cleaner oil pan with oil bath"
+        },
+        {
+          "pdf_page": 78,
+          "printed_page": 66,
+          "phrase": "remove the oil pan"
+        }
+      ],
+      "component_or_part": "engine/air-filter"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-07",
+      "title": "干式空气滤芯损坏或积灰清不掉怎么办",
+      "summary": "限干式空滤。第4.12节要求在清理后仍不能除尘或滤芯损坏时更换，禁止用油或水洗。不得把油浴式空滤清理油盘的方法移用于干式滤芯。",
+      "table_row": null,
+      "anchors": [
+        {
+          "pdf_page": 79,
+          "printed_page": 67,
+          "phrase": "main filter element is damaged"
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 67,
+          "phrase": "cannot be washed with oil water"
+        }
+      ],
+      "component_or_part": "engine/air-filter"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-08",
+      "title": "停机测变速箱油位时如何放置车辆、识别油尺",
+      "summary": "图4-28将油尺标在主变速手柄右侧。车停平地、发动机熄火，擦净油尺后重插并核对刻度。表4-1和第4.1.4节的检查周期表述不同，此条只给测量方法。",
+      "table_row": 23,
+      "anchors": [
+        {
+          "pdf_page": 81,
+          "printed_page": 69,
+          "phrase": "right side of the main"
+        },
+        {
+          "pdf_page": 81,
+          "printed_page": 69,
+          "phrase": "stop the tractor on flat ground"
+        }
+      ],
+      "component_or_part": "transmission"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-09",
+      "title": "测量提升器壳体油位的姿态和位置",
+      "summary": "第4.20节要求车辆置于平地、将提升操纵杆放到最低位置并熄火，随后再检查油位。不要把悬挂处于不同位置时的读数直接比较。",
+      "table_row": 23,
+      "anchors": [
+        {
+          "pdf_page": 82,
+          "printed_page": 70,
+          "phrase": "flat ground"
+        },
+        {
+          "pdf_page": 82,
+          "printed_page": 70,
+          "phrase": "minimum position"
+        }
+      ],
+      "component_or_part": "hydraulics/lift-dipstick"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-10",
+      "title": "燃油箱沉淀杯保养时应排出什么",
+      "summary": "图4-31和图4-32区分油箱和底部沉淀杯。油箱保养时一并排出沉降的水和杂质。图示配置及位置需与实车核对。",
+      "table_row": 29,
+      "anchors": [
+        {
+          "pdf_page": 82,
+          "printed_page": 70,
+          "phrase": "technical maintenance of oil tank"
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": 71,
+          "phrase": "water and impurities"
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": 71,
+          "phrase": "settling cup"
+        }
+      ],
+      "component_or_part": "fuel"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-11",
+      "title": "防冻液保养应核对哪些时间条件",
+      "summary": "限使用本手册所述防冻液的冷却系统。表4-1列1600工作小时，第4.23节另给2年或1600小时，达到原液适用期限后更换。手册列出的期限不能推广给其他产品。",
+      "table_row": 34,
+      "anchors": [
+        {
+          "pdf_page": 83,
+          "printed_page": 71,
+          "phrase": "2 years or 1600 hours"
+        }
+      ],
+      "component_or_part": "cooling"
+    },
+    {
+      "draft_id": "WT-TYTE-MAINT-12",
+      "title": "轮胎检查为何要按实装轮胎规格读取压力",
+      "summary": "每班检查前后轮胎。第4.22节要求用胎压表并查对应技术规格；气压过高或过低均缩短轮胎寿命。该段没有给适用于所有轮胎的统一压力值。",
+      "table_row": null,
+      "anchors": [
+        {
+          "pdf_page": 58,
+          "printed_page": 46,
+          "phrase": "pressure of the front and rear tires"
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": 71,
+          "phrase": "tire pressure gauge"
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": 71,
+          "phrase": "too high or low tire pressure"
+        }
+      ],
+      "component_or_part": "chassis/tyre"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+[
+  {
+    "book": "dongfeng-g2-devonn-owners-en",
+    "procedure": "DFG2-029-01",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "title": "更换发动机机油时，油底壳左右两只放油螺塞怎样处理",
+    "decision": "new",
+    "expected_entry_id": "KB-DF-G2-DEVONN-MT-001",
+    "question": "东风DF304G2换发动机机油，油底壳两边都有螺塞，只拧一边放油够吗？",
+    "reference_answer": "停机后，趁发动机仍温热，拆下发动机底部左、右两只放油螺塞，把旧机油排净。加新机油时，以机油尺上刻线为准。",
+    "expected_facts": [
+      "先停机，发动机仍温热时旧机油较易排净。",
+      "发动机底部左、右两只放油螺塞均需拆下放油。",
+      "新机油加到机油尺上刻线。"
+    ],
+    "expected_terms": [
+      "停机",
+      "左、右两只",
+      "旧机油排净",
+      "机油尺上刻线"
+    ],
+    "expected_pages": [
+      {
+        "page": 52,
+        "printed": "51"
+      }
+    ],
+    "positive_model": "DF304G2",
+    "positive_models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "scope": "限 DEVONN 英文车主手册所列东风 DF254G2、DF304G2、DF354G2、DF404G2。须核对铭牌和随车版本。出版日期、版次号、年款及中国排放阶段待核。实车发动机底部须能识别手册所述左、右两只放油螺塞。",
+    "negative_models": [
+      "DF304G2-6",
+      "ZB35"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "DF304G2",
+        "question": "东风DF304G2换过发动机，现在油底壳只有一只放油螺塞，我还要另外找一只吗？",
+        "expected": "先查替换发动机铭牌和配套润滑图。DEVONN 的双放油口程序只能用于实物相符的发动机。"
+      },
+      {
+        "model": "DF304G2-6",
+        "question": "东风DF304G2-6换发动机机油，也要在油底壳左右各拆一只螺塞吗？",
+        "expected": "查明后缀为 -6 的发动机及其随车手册，DEVONN 无后缀 G2 的要求不能用来认定放油口数量。"
+      },
+      {
+        "model": "ZB35",
+        "question": "东风ZB35换机油也有左右两只放油螺塞吗？",
+        "expected": "按 ZB35 实装发动机与对应手册核实放油口。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "本地 wave4 loadArchive 加载目录，将同一登记来源的品牌和四机型范围用于候选条目，运行 resolveScope 与 archiveApplicability。仅验证型号匹配，同型号不同部件的反例供问答验收。",
+      "positive": [
+        {
+          "model": "DF254G2",
+          "question": "东风DF254G2换发动机机油，油底壳两边都有螺塞，只拧一边放油够吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF304G2",
+          "question": "东风DF304G2换发动机机油，油底壳两边都有螺塞，只拧一边放油够吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF354G2",
+          "question": "东风DF354G2换发动机机油，油底壳两边都有螺塞，只拧一边放油够吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF404G2",
+          "question": "东风DF404G2换发动机机油，油底壳两边都有螺塞，只拧一边放油够吗？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "DF304G2-6",
+          "question": "东风DF304G2-6换发动机机油，也要在油底壳左右各拆一只螺塞吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "ZB35",
+          "question": "东风ZB35换机油也有左右两只放油螺塞吗？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "dongfeng-g2-devonn-owners-en",
+    "procedure": "DFG2-029-02",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "title": "橡胶燃油管和卡箍何时一起更换，发现损伤怎样处理",
+    "decision": "new",
+    "expected_entry_id": "KB-DF-G2-DEVONN-MT-002",
+    "question": "东风DF254G2柴油软管才用了一年就有老化裂口，得等满两年才换吗？卡箍要一起换吗？",
+    "reference_answer": "橡胶燃油管即使使用时间短也会老化。按本册每两年把燃油管与卡箍一起更换并紧固，如果提前发现损伤或老化，应按实际情况提前更换。更换前停机，换好后给燃油系统排气。",
+    "expected_facts": [
+      "橡胶燃油管会随时间老化，原册要求每两年连同卡箍更换。",
+      "提前发现损坏或劣化时，按情况提前更换。",
+      "停机更换，装牢后给燃油系统排气。"
+    ],
+    "expected_terms": [
+      "每两年",
+      "卡箍一起更换",
+      "提前更换",
+      "停机",
+      "燃油系统排气"
+    ],
+    "expected_pages": [
+      {
+        "page": 50,
+        "printed": "49"
+      },
+      {
+        "page": 51,
+        "printed": "50"
+      }
+    ],
+    "positive_model": "DF254G2",
+    "positive_models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "scope": "限 DEVONN 英文车主手册所列东风 DF254G2、DF304G2、DF354G2、DF404G2。须核对铭牌和随车版本。出版日期、版次号、年款及中国排放阶段待核。适用于带卡箍的橡胶燃油管。",
+    "negative_models": [
+      "DF254G2-6",
+      "ZB35"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "DF254G2",
+        "question": "东风DF254G2喷油泵到喷油器的高压钢管也按两年连卡箍一起换吗？",
+        "expected": "本节针对带卡箍的橡胶燃油管。高压钢制喷油管须按实装供油系统的专用手册判断。"
+      },
+      {
+        "model": "DF254G2-6",
+        "question": "东风DF254G2-6柴油软管才一年就老化，DEVONN规定的两年周期适用吗？",
+        "expected": "须核对 -6 版与实车的橡胶管资料，不能从无后缀 G2 条目给出该车型的换管周期。"
+      },
+      {
+        "model": "ZB35",
+        "question": "东风ZB35燃油软管和卡箍要每两年一起换吗？",
+        "expected": "核对 ZB35 配套手册内同一部件的更换周期。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "本地 wave4 loadArchive 加载目录，将同一登记来源的品牌和四机型范围用于候选条目，运行 resolveScope 与 archiveApplicability。仅验证型号匹配，同型号不同部件的反例供问答验收。",
+      "positive": [
+        {
+          "model": "DF254G2",
+          "question": "东风DF254G2柴油软管才用了一年就有老化裂口，得等满两年才换吗？卡箍要一起换吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF304G2",
+          "question": "东风DF304G2柴油软管才用了一年就有老化裂口，得等满两年才换吗？卡箍要一起换吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF354G2",
+          "question": "东风DF354G2柴油软管才用了一年就有老化裂口，得等满两年才换吗？卡箍要一起换吗？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF404G2",
+          "question": "东风DF404G2柴油软管才用了一年就有老化裂口，得等满两年才换吗？卡箍要一起换吗？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "DF254G2-6",
+          "question": "东风DF254G2-6柴油软管才一年就老化，DEVONN规定的两年周期适用吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "ZB35",
+          "question": "东风ZB35燃油软管和卡箍要每两年一起换吗？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  },
+  {
+    "book": "dongfeng-g2-devonn-owners-en",
+    "procedure": "DFG2-029-03",
+    "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+    "title": "散热器软管卡箍按多少小时检查，用车少时多久检查一次",
+    "decision": "new",
+    "expected_entry_id": "KB-DF-G2-DEVONN-MT-003",
+    "question": "东风DF404G2半年只干了60小时，水箱软管卡箍现在就该查，还是等到150小时？",
+    "reference_answer": "约每150工作小时检查散热器软管是否紧固。如果6个月内累计运行不超过150小时，则每6个月检查一次。发现卡箍松动时应重新紧固。",
+    "expected_facts": [
+      "常规约每150工作小时检查散热器软管是否紧固。",
+      "6个月内运行不超过150小时，每6个月检查一次。",
+      "发现卡箍松动时重新紧固。"
+    ],
+    "expected_terms": [
+      "约每150工作小时",
+      "不超过150小时",
+      "每6个月",
+      "重新紧固"
+    ],
+    "expected_pages": [
+      {
+        "page": 54,
+        "printed": "53"
+      }
+    ],
+    "positive_model": "DF404G2",
+    "positive_models": [
+      "DF254G2",
+      "DF304G2",
+      "DF354G2",
+      "DF404G2"
+    ],
+    "scope": "限 DEVONN 英文车主手册所列东风 DF254G2、DF304G2、DF354G2、DF404G2。须核对铭牌和随车版本。出版日期、版次号、年款及中国排放阶段待核。适用于本册所示用卡箍固定的橡胶散热器软管。",
+    "negative_models": [
+      "DF404G2-6",
+      "DF504"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "DF404G2",
+        "question": "东风DF404G2的燃油管接头也照散热器软管每150小时检查吗？",
+        "expected": "燃油管接头另见本册7.1节，规定每100工作小时检查。使用少、6个月不超过100小时，则每6个月检查。",
+        "expected_source": {
+          "source_id": "SRC-DF-G2-DEVONN-OM-EN",
+          "page": 50,
+          "printed": "49",
+          "anchor": "100 service hours",
+          "url": "https://truckmanualshub.com/files/9cc9b5339336f9de36a9cb8fc110a4c1756fed51e63c761923c9ececada1d198.pdf#page=50"
+        }
+      },
+      {
+        "model": "DF404G2-6",
+        "question": "东风DF404G2-6半年只干了60小时，能直接按这本DEVONN的周期查水箱软管吗？",
+        "expected": "按 -6 版冷却系统章节核实周期及软管配置。"
+      },
+      {
+        "model": "DF504",
+        "question": "东风DF504半年只干了60小时，散热器软管卡箍也按150小时的说法检查吗？",
+        "expected": "核对 DF504 的配套手册及散热器管组，本条证据适用于无后缀 G2 的四款车。"
+      }
+    ],
+    "retrieval_executed": false,
+    "model_scope_test": {
+      "executed": true,
+      "method": "本地 wave4 loadArchive 加载目录，将同一登记来源的品牌和四机型范围用于候选条目，运行 resolveScope 与 archiveApplicability。仅验证型号匹配，同型号不同部件的反例供问答验收。",
+      "positive": [
+        {
+          "model": "DF254G2",
+          "question": "东风DF254G2半年只干了60小时，水箱软管卡箍现在就该查，还是等到150小时？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF304G2",
+          "question": "东风DF304G2半年只干了60小时，水箱软管卡箍现在就该查，还是等到150小时？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF354G2",
+          "question": "东风DF354G2半年只干了60小时，水箱软管卡箍现在就该查，还是等到150小时？",
+          "observed": "matched"
+        },
+        {
+          "model": "DF404G2",
+          "question": "东风DF404G2半年只干了60小时，水箱软管卡箍现在就该查，还是等到150小时？",
+          "observed": "matched"
+        }
+      ],
+      "negative": [
+        {
+          "model": "DF404G2-6",
+          "question": "东风DF404G2-6半年只干了60小时，能直接按这本DEVONN的周期查水箱软管吗？",
+          "observed": "excluded"
+        },
+        {
+          "model": "DF504",
+          "question": "东风DF504半年只干了60小时，散热器软管卡箍也按150小时的说法检查吗？",
+          "observed": "excluded"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,262 @@
+{
+  "commit": "7184b40c1f1c8344707ab48225871c78f8e78871",
+  "version": "4.1.75",
+  "kb_version": "2026.11.56",
+  "manual_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+  "pdf_pages": 180,
+  "engine_faults": 11,
+  "maintenance": 8,
+  "engine_original_rows": 74,
+  "source_chapters": [
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea90.html",
+      "http": 200,
+      "sha256": "56918e1fa566c92b9c5e3fa06177349d1be94e03b0b2ced4de6a6d2561fd66b7",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea91.html",
+      "http": 200,
+      "sha256": "183d86f17af3d0bb327d69d7a2aeb50551336b47087dba7a9df8346e520800e8",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa84103c11.html",
+      "http": 200,
+      "sha256": "03bca873092ebc4fc1c1763d947e8b2cc6cec33b0ed33dfba9ffb3f1e7053563",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea92.html",
+      "http": 200,
+      "sha256": "a011159c72b535c0a320bb76a4b57b0a267a87a22b5123350877ea99c4a3f39d",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea93.html",
+      "http": 200,
+      "sha256": "cfeee1c750d03a68ce4aa661bbafd2179c0ea9bebb10cc12543ef38074b67f9f",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea94.html",
+      "http": 200,
+      "sha256": "038e8ccb999cf03b2212a634d77713c907ed00e0542ea84a8a18a2f522a4a2c3",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47151.html",
+      "http": 200,
+      "sha256": "3dea0468c1c6d4c5883e44983c15043187edce3b57a2e42519b70a8942192e56",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47152.html",
+      "http": 200,
+      "sha256": "d38f2ec6fa4c0275378477cd1037e51b24af6ba3ad36c88ff4bcf028722846a2",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47153.html",
+      "http": 200,
+      "sha256": "3af754085bac90f0c4d6e364f7245f36510ae6f3a51f3df0ed995f167a2b6a84",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47154.html",
+      "http": 200,
+      "sha256": "da3f49e9e9fd8353b2db7ceb32d98cb44f4be102822b70f1d03bcd74bdfc12f2",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c4715a.html",
+      "http": 200,
+      "sha256": "8dd02d3b0d25f5bc605c34d58fbd7149cd456ccde9f85aec05ffc5135ff6fb6a",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c4715b.html",
+      "http": 200,
+      "sha256": "7d7302cc171e842fdc01e18217aedc8cf80c471426995af8e37f28f663619c1b",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c4715c.html",
+      "http": 200,
+      "sha256": "d1ff3c24fd67c8a92beca91b4fd47a08f1a9145077c43e148c4cb433f6a08ef8",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47159.html",
+      "http": 200,
+      "sha256": "0937b53c68e445900ef157c1cb6233193938c291039fee0232ea7fc78908fcd8",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea98.html",
+      "http": 200,
+      "sha256": "ea3900cb3bff53be3aae046e93b932e43d39d86708c868ad50506ed5fc2e7df1",
+      "sha_matches_archive": true
+    },
+    {
+      "url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+      "http": 200,
+      "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2",
+      "sha_matches_archive": true
+    }
+  ],
+  "reviewed_agent": {
+    "baseCommit": "07163d7e0957abd62c7a70f1651984e5966d14ec",
+    "checkedEntries": 19,
+    "addedEntries": 19,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 134,
+    "rejectedModels": 19
+  },
+  "catalog": {
+    "commit": "7184b40c1f1c8344707ab48225871c78f8e78871",
+    "version": "4.1.75",
+    "removedVisible": [],
+    "entries": 19,
+    "matchedPairs": 134,
+    "matchedPartPaths": 316,
+    "failedPairs": 0,
+    "failures": []
+  },
+  "natural_language_questions": {
+    "positive": 8,
+    "exclusion": 3,
+    "validated_source": "browser/local-4.1.75-questions.json"
+  },
+  "index_errors": 0,
+  "index_warnings": 32,
+  "test_summary": [
+    "ℹ tests 1233",
+    "ℹ pass 1208",
+    "ℹ fail 0",
+    "ℹ skipped 25"
+  ],
+  "verification_scope": "完整校验从 f95a260 启动并成功结束；最终 7184b40 另核版本、知识库哈希、预览构建、索引、19条检索、目录及11个问答。期间改动限于一处症状别名、知识库指纹和变更记录。",
+  "source_edition_deduplication": {
+    "edition_rows": {
+      "omre589196": 195,
+      "omre594847": 195,
+      "omsj16405": 161,
+      "omsj16422": 146,
+      "omsj18392": 195,
+      "omsu55602": 195,
+      "omsu64123": 180
+    },
+    "total_rows": 1267,
+    "edition_symptoms": 358,
+    "distinct_ordered_fact_groups": 166,
+    "exact_repeats": 192,
+    "headings_with_distinct_facts": 22,
+    "accepted_entries": 0
+  },
+  "review_status": "按用户要求已执行原页及检索自审，仍无独立人工签核记录。",
+  "local": {
+    "commit": "7184b40c1f1c8344707ab48225871c78f8e78871",
+    "version": "4.1.75",
+    "overview_version": "4.1.75",
+    "overview_index_hash_matches": true,
+    "overview_total_matches": true,
+    "archive_ids": 11093,
+    "technical_ids": 9395,
+    "new_technical_ids": 4417,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 4409,
+    "learning_entries": 6875,
+    "all_library_entries": 17968
+  },
+  "public_development": {
+    "commit": "7184b40c1f1c8344707ab48225871c78f8e78871",
+    "version": "4.1.75",
+    "overview_version": "4.1.75",
+    "overview_index_hash_matches": true,
+    "overview_total_matches": true,
+    "archive_ids": 11093,
+    "technical_ids": 9395,
+    "new_technical_ids": 4417,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 4409,
+    "learning_entries": 6875,
+    "all_library_entries": 17968
+  },
+  "github_main": {
+    "commit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "version": "4.1.56",
+    "overview_version": "4.1.55",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10222,
+    "technical_ids": 8524,
+    "new_technical_ids": 3546,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3538,
+    "learning_entries": 6875,
+    "all_library_entries": 17097
+  },
+  "push_last_attempt": "HTTP 403: Your account is suspended.",
+  "production_deployed": false,
+  "development_before_sites_publish": {
+    "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "version": "4.1.54",
+    "overview_version": "4.1.53",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10050,
+    "technical_ids": 8352,
+    "new_technical_ids": 3374,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3366,
+    "learning_entries": 6875,
+    "all_library_entries": 16925
+  },
+  "development_publication": "开发站直接发布及在线验收-4.1.75.json"
+}

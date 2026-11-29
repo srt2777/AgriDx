@@ -1,0 +1,4828 @@
+{
+  "commit": "0661226267b958375700fb6b5fabea95c7b15c78",
+  "accepted_entries": 0,
+  "distinct_chapters": 120,
+  "distinct_marker_pages": 97,
+  "editions": 126,
+  "edition_counts": {
+    "omal249107": 31,
+    "oml227172": 37,
+    "omsu55602": 8,
+    "omsj18392": 37,
+    "omsu64123": 8,
+    "omsj16405": 2,
+    "omal235255": 2,
+    "omsj16422": 1
+  },
+  "note": "按机型和既有标题找人工复核对象。同页但不同工序须逐项对图。标题相似度不能证明重复，也不能证明新事实。",
+  "groups": [
+    {
+      "html_sha256": "214377d9512fc4fb6f692187721c491cffe7cbfb2f7ad343accf581c0b007ee3",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa84e5234e",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            393
+          ],
+          "procedure": "OULXA64,0005A14",
+          "revision_date": "2022-06-14",
+          "title": "更换挡泥板上的尾刹车灯/转向信号灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-009",
+              "title": "冷机换挡与转向同时迟缓时核对油温",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        },
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5234e",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            324
+          ],
+          "procedure": "OULXA64,0005A14",
+          "revision_date": "2022-06-14",
+          "title": "更换挡泥板上的尾刹车灯/转向信号灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "4e0f19646c18f19e5817f259e2693da794382141768fc221e209bd4a866e194d",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa84e5234a",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            392
+          ],
+          "procedure": "OULXA64,0005A10",
+          "revision_date": "2022-06-14",
+          "title": "更换发动机罩中工作灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+              "title": "发动机次级空气滤芯的换件条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-048",
+              "title": "两款发动机的750小时标准机油保养条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            }
+          ]
+        },
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5234a",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            322
+          ],
+          "procedure": "OULXA64,0005A10",
+          "revision_date": "2022-06-14",
+          "title": "更换发动机罩中工作灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "59ca547bb67610291b3616eacc6381d0e9b3211c2e789eb10eb1cc1562913911",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa853467af",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            398
+          ],
+          "procedure": "OULXA64,6R,MW67,0005FDE",
+          "revision_date": "2025-08-05",
+          "title": "检查机油油位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        },
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa853467af",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            327
+          ],
+          "procedure": "OULXA64,6R,MW67,0005FDE",
+          "revision_date": "2025-08-05",
+          "title": "检查机油油位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "6c55c095c145450af082d1e0d71151a77e2b4cf9efa3ac7cfc532061865f67ed",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa853467b0",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            398
+          ],
+          "procedure": "OULXA64,6R,MT,0005FE0",
+          "revision_date": "2025-08-08",
+          "title": "检查冷却液液位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-032",
+              "title": "制冷间歇时检查前部冷却组件气流",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第425页，印刷300A-5，官方章节 09001faa84c00f31"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-021",
+              "title": "冷却液足仍过热时核对风扇皮带及冷却气流",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第423页，印刷300A-3，官方章节 09001faa849cf1bc"
+            }
+          ]
+        },
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa853467b0",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            327
+          ],
+          "procedure": "OULXA64,6R,MT,0005FE0",
+          "revision_date": "2025-08-08",
+          "title": "检查冷却液液位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-008",
+              "title": "液压油过热时检查选择阀滞留和油冷却器",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；液压油过热时检查选择阀滞留和油冷却器"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-006",
+              "title": "变速箱油温高并伴压力异常时的冷却与供油检查",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；变速箱油温高并伴压力异常时的冷却与供油检查"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "ea039a338619ad4742338b843268099e2bfcb5aceda5dd8a759821952af3462f",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa845cbf9b",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            412
+          ],
+          "procedure": "DX,DEF,CHANGE,INLINE,FILT",
+          "revision_date": "2020-04-15",
+          "title": "更换柴油机废气处理液（DEF）内联滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+              "title": "变速箱与液压油滤清器的报警条件和同步更换",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339、340、414页；印刷页脚 210B-1、210B-2、220E-12"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-051",
+              "title": "收获作业后检查空气滤清器除尘阀",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第374页；印刷页脚 220A-1"
+            }
+          ]
+        },
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa845cbf9b",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            339
+          ],
+          "procedure": "DX,DEF,CHANGE,INLINE,FILT",
+          "revision_date": "2020-04-15",
+          "title": "更换柴油机废气处理液（DEF）内联滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "f20ee6990fb1cb4e51bad45b6fcb28e6bf355513c669e2c2c626b627f78dcf9b",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa84e52348",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            391
+          ],
+          "procedure": "OULXA64,0005A0E",
+          "revision_date": "2022-06-14",
+          "title": "更换发动机罩中的前大灯上近光大灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+              "title": "发动机次级空气滤芯的换件条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-048",
+              "title": "两款发动机的750小时标准机油保养条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            }
+          ]
+        },
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e52348",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            321
+          ],
+          "procedure": "OULXA64,0005A0E",
+          "revision_date": "2022-06-14",
+          "title": "更换发动机罩中的前大灯上近光大灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            145
+          ],
+          "procedure": "CP00834,0001519",
+          "revision_date": "2014-10-27",
+          "title": "发动机故障排除",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "TF1000-JD5E-129",
+              "title": "发动机爆震：发动机过热",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "故障表/发动机与进排气；PDF物理第137页；印刷300-1"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-066",
+              "title": "5E发动机过热",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "故障排除表；PDF第139页；印刷300-3"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-058",
+              "title": "5E发动机爆震",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "故障排除表；PDF第137页；印刷300-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "01955fbb7613173abac56b1ad0b7c2093a62d1e4cfe5fbad465273933120c24e",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b14d09",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            167
+          ],
+          "procedure": "JL31334,0000403",
+          "revision_date": "2016-02-22",
+          "title": "检查变速箱/液压系统油位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-003",
+              "title": "变速箱卡空挡检查变速杆与互锁拉线",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱卡空挡检查变速杆与互锁拉线"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-002",
+              "title": "变速箱油压力低时检查滤清器和泄压阀",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-001",
+              "title": "变速箱油过热时查悬挂反馈和液压泵连接",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油过热时查悬挂反馈和液压泵连接"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "03bca873092ebc4fc1c1763d947e8b2cc6cec33b0ed33dfba9ffb3f1e7053563",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa84103c11",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            120
+          ],
+          "procedure": "N400041,0003F25",
+          "revision_date": "2019-02-20",
+          "title": "润滑机械前轮驱动前桥 (DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB2000-20261015-JD5E-079",
+              "title": "机械前轮驱动拖拉机理想重量分布与打滑率",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "正文主题：机械前轮驱动拖拉机理想重量分布与打滑率；PDF物理第73页；印刷页码80A-1"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-012",
+              "title": "机械前驱桥壳体油与轮毂油规格不同",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "PDF第92页；印刷200A-6 机械前轮驱动前桥壳体油及轮毂油"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "03f0ece13a39432feafd09e8b6abc3fb290605eb00c3842ea6bba78950df4ac2",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206e7",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            168
+          ],
+          "procedure": "JL31334,000104B",
+          "revision_date": "2016-08-19",
+          "title": "润滑机械前轮驱动前桥主销（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "04d6f752646e640d05a68670f6fb15f501eb37677739318b8c3b42dc86c0da89",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85a4ff4b",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            332
+          ],
+          "procedure": "XL90995,1668998501261",
+          "revision_date": "2022-11-23",
+          "title": "更换机油",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "0858ce6fbb9f93b1868a5a138bd66aeaf1395a1b8ca04f6379d10480658f76b5",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84bfdce2",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            332
+          ],
+          "procedure": "OULXA64,6CYL,0005714",
+          "revision_date": "2020-10-02",
+          "title": "更换曲轴箱通气口中的油水分离器过滤器（如果配备）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "0937b53c68e445900ef157c1cb6233193938c291039fee0232ea7fc78908fcd8",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c47159",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            126
+          ],
+          "procedure": "N400041,0003AB1",
+          "revision_date": "2018-03-09",
+          "title": "更换变速箱/液压系统油",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "TF1000-JD5E-104",
+              "title": "变速箱油过热：液压系统内漏",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "故障表/传动与离合；PDF物理第140页；印刷300-4"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-048",
+              "title": "变速箱液压系统换油前降农具卸压",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "PDF第117、118页；印刷250A-1～250A-2 更换传动液压系统油"
+            },
+            {
+              "entry_id": "KB-JD-5E-OMSU55602-G9-MT-9D8118EB",
+              "title": "更换变速箱液压油滤清器后复查油位",
+              "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+              "locator": "PDF物理第109至110页；印刷第90-2至90-3页；更换变速箱油/液压油滤清器"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "0c0c9e77de194d8b3e77ab366f941ef5d8f470cc2f26361e51c2030b5df60abf",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa86118053",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            412
+          ],
+          "procedure": "220E,MP15,U3XIU22,1702383036864",
+          "revision_date": "2025-07-22",
+          "title": "更换柴油颗粒物滤清器（DPF）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+              "title": "变速箱与液压油滤清器的报警条件和同步更换",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339、340、414页；印刷页脚 210B-1、210B-2、220E-12"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-051",
+              "title": "收获作业后检查空气滤清器除尘阀",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第374页；印刷页脚 220A-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "0f537f70919308c614b7b60c5e468689cad2925132071aeb3c1fdb188bb3c68d",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b68b",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            117
+          ],
+          "procedure": "CO00263,0001FEE",
+          "revision_date": "2021-01-22",
+          "title": "检查软管和软管卡箍是否紧固",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6E-OMSU64123-C2-CN-024",
+              "title": "检查左右制动踏板是否异常沉降",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第142、161页；印刷第260-1、300-5页；检查制动踏板、制动系故障排除"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "12777dcd68eac1510dcdfecbfc89bf9771524b118860f8ea49e821ed777a808d",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6aa",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            130
+          ],
+          "procedure": "CO00263,000200C",
+          "revision_date": "2021-01-22",
+          "title": "更换前大灯灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "1361a298d4267c71ed35d40e8a901a8c7a4e290aee1ee24567fd507c725da0d5",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82af267a",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            179
+          ],
+          "procedure": "JL31334,00003A8",
+          "revision_date": "2015-01-13",
+          "title": "检查冷却液液位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "154b0f8df75292ef3b93433919ede7f8f6269b9cfdaf81dea7c0a0901c6fbf1b",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e52340",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            319
+          ],
+          "procedure": "OULXA64,6R,0005A06",
+          "revision_date": "2025-07-18",
+          "title": "检查止动装置 （AutoPowr™/IVT™ 变速箱）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-006",
+              "title": "变速箱油温高并伴压力异常时的冷却与供油检查",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；变速箱油温高并伴压力异常时的冷却与供油检查"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "1743189c3db551dd7d90da8a657842f9913e061eae19cdf6d14ce0a48c0febde",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5234b",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            322
+          ],
+          "procedure": "OULXA64,0005A11",
+          "revision_date": "2022-06-14",
+          "title": "更换驾驶室框架、驾驶室顶板或后挡泥板上工作灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-013",
+              "title": "驾驶室风机挡不住灰尘时检查滤芯密封和气流",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第351页；印刷页脚 300A-5；驾驶室风机挡不住灰尘时检查滤芯密封和气流"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "17ee14f4490cb61d6e955035d470f94f1a3048e31c59e0a9cea5af5fbba2ffcd",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206ec",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            171
+          ],
+          "procedure": "JL31334,0001050",
+          "revision_date": "2016-08-19",
+          "title": "检查机械前轮驱动前桥壳体油位（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-011",
+              "title": "前轮胎早期磨损检查前束和胎压",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮胎早期磨损检查前束和胎压"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-010",
+              "title": "前轮摆动的轮毂轴承与转向连接检查",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮摆动的轮毂轴承与转向连接检查"
+            },
+            {
+              "entry_id": "KB-JD-D7-REF-GEAR-OIL",
+              "title": "高地隙后桥齿轮箱如何区分油位检查、首次换油和定期换油",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第172、177页；印刷第95-8、95-13页；检查后桥齿轮箱油位（JD5-850H-1）、更换后桥齿轮箱油（JD5-850H-1）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "180a0361d372b2c5ec05d0b66885da2189278bd50ce66d40ec14dcb6fe5ef5b1",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85f251b1",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            333
+          ],
+          "procedure": "CO00263,1691980448326",
+          "revision_date": "2023-08-14",
+          "title": "更换发动机空气滤清器 — 初级空气滤清器滤芯",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "183d86f17af3d0bb327d69d7a2aeb50551336b47087dba7a9df8346e520800e8",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea91",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            121
+          ],
+          "procedure": "N400041,0003F16",
+          "revision_date": "2018-12-14",
+          "title": "润滑机械前轮驱动前桥主销（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB2000-20261015-JD5E-079",
+              "title": "机械前轮驱动拖拉机理想重量分布与打滑率",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "正文主题：机械前轮驱动拖拉机理想重量分布与打滑率；PDF物理第73页；印刷页码80A-1"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-012",
+              "title": "机械前驱桥壳体油与轮毂油规格不同",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "PDF第92页；印刷200A-6 机械前轮驱动前桥壳体油及轮毂油"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "18817fb70c70399dc6825fbfe9f19be3c65b1946e0193d24bba6565a737f36ce",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432663",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            334
+          ],
+          "procedure": "CP00834,1788683835930",
+          "revision_date": "2026-09-06",
+          "title": "更换变速箱和液压油滤清器或更换液压油前的注意事项",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+              "title": "变速箱与液压油滤清器的报警条件和同步更换",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339、340、414页；印刷页脚 210B-1、210B-2、220E-12"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "1dcfcf8c2c2c19d52947b539865631671e8054ff7acea8a83d254b68255e4731",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa849cf193",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            401
+          ],
+          "procedure": "LX25458,ALL,0000B7C",
+          "revision_date": "2025-07-10",
+          "title": "检查制动器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "1f5a1a6f0a3ca0362143b719cf7b02420b363569e50bb59c85a823aa417ea1d0",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432664",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            400
+          ],
+          "procedure": "CP00834,1788684184467",
+          "revision_date": "2026-09-06",
+          "title": "检查变速箱和液压系统油位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-010",
+              "title": "液压系统整体失效时先区分低油位与电路开路",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1ba"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+              "title": "变速箱与液压油滤清器的报警条件和同步更换",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339、340、414页；印刷页脚 210B-1、210B-2、220E-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "223af543d30fc45f2af681d66cf0ac7132dc69a511cd3a3a4dfa3249b5409825",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf1a8",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            339
+          ],
+          "procedure": "LX25458,ALL,0000B92",
+          "revision_date": "2025-07-10",
+          "title": "更换柴油颗粒物滤清器（DPF）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "22473eb27b0d6ac17561138415ff0f7d1aad8f4a98983a5b130a1a73d3c36b7c",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa831d73c7",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            166
+          ],
+          "procedure": "CP00612,00027F3",
+          "revision_date": "2016-05-13",
+          "title": "更换机油和滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-002",
+              "title": "变速箱油压力低时检查滤清器和泄压阀",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "24bd4013b212b26b7610bb58e74bc89b7d4452069f10ceb940d9731fc3a04b76",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84bf077a",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            327
+          ],
+          "procedure": "OULXA64,SP3,0005703",
+          "revision_date": "2025-08-05",
+          "title": "检查发动机传动皮带是否磨损",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-012",
+              "title": "起动机无咔哒声时检查过热保护倒计时和控制故障",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第350页；印刷页脚 300A-4；起动机无咔哒声时检查过热保护倒计时和控制故障"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "2537162b4b0b2d6750076db31d118d6149aa3d45f9dae221e3423921ea973e52",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432619",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            342
+          ],
+          "procedure": "CP00834,1788577983210",
+          "revision_date": "2026-09-04",
+          "title": "更换机油和滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-049",
+              "title": "机油和滤清器周期减半的三个列明条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "2553295a65046a928bc9642b6884a3d14a0fadc5064a2b61a633111c062f2a6d",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e52352",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            324
+          ],
+          "procedure": "OULXA64,0005A18",
+          "revision_date": "2022-06-14",
+          "title": "更换变速箱换挡装置照明灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-006",
+              "title": "变速箱油温高并伴压力异常时的冷却与供油检查",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；变速箱油温高并伴压力异常时的冷却与供油检查"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "29a4f606a08a202f7815265a785142ec14a4759fcd5d3386444e94d3cb7e0757",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829d7f59",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            167
+          ],
+          "procedure": "CP00834,00014A6",
+          "revision_date": "2014-10-24",
+          "title": "润滑转向主轴",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "29f8622338727b5eb8b4ecae4d067e856ad54f5129b3fdfaaea2d5f882ec0f0b",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411700",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            406
+          ],
+          "procedure": "OUYC278,1786351306743",
+          "revision_date": "2026-08-10",
+          "title": "更换发动机空气滤清器的初级滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+              "title": "发动机次级空气滤芯的换件条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-051",
+              "title": "收获作业后检查空气滤清器除尘阀",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第374页；印刷页脚 220A-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "2b49b9a23f55d3c85d14a4042608afc5694c84fbc61c49f5b715ecbce2ee4e05",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206e9",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            169
+          ],
+          "procedure": "JL31334,000104D",
+          "revision_date": "2016-08-10",
+          "title": "润滑机械前轮驱动前桥摆座（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "2c172e0f85beac209db0c4aab94ce8e171571a8f9066b91d156e3f84486bef56",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829d7bed",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            170
+          ],
+          "procedure": "CP00834,00014A0",
+          "revision_date": "2014-10-24",
+          "title": "润滑三点悬挂架提升拉杆",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-004",
+              "title": "三点悬挂运输离地高度不足的拉杆与防摆链检查",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第201页；印刷页脚 115-6；三点悬挂运输离地高度不足的拉杆与防摆链检查"
+            },
+            {
+              "entry_id": "KB-JD-D7-REF-HITCH",
+              "title": "三点悬挂提升无力或静置下沉时如何读提升力和静沉降记录",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第214页；印刷第125-6页；液压悬挂系统性能"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "2e211a1d8fc038c18be5a77450cfcf0c42e5a39893f72ce519fc2d802a31f215",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85642ed5",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            269
+          ],
+          "procedure": "CO00263,00023B9",
+          "revision_date": "2022-04-28",
+          "title": "关于机油更换的信息",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "2f0a4113553346320034c8f20724963949d57d957210ca82f11614f0a62edc28",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b69c",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            124
+          ],
+          "procedure": "CO00263,0001FFE",
+          "revision_date": "2021-01-22",
+          "title": "清洁电瓶",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "31050b7d29564b3db53e6700955e9ece3dab5d093056a2b1a3f2ba5ea587e7b0",
+      "editions": [
+        {
+          "book": "omsj16405",
+          "source_ids": [
+            "SRC-JD-JD5-OMSJ16405-E5-CN"
+          ],
+          "model_ids": [
+            "JD5-750-1",
+            "JD5-750-2",
+            "JD5-754-1",
+            "JD5-754-2",
+            "JD5-800-1",
+            "JD5-800-2",
+            "JD5-804-1",
+            "JD5-804-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj16405/09001faa82b23373",
+          "pdf_sha256": "cab6fd8c3a65f2cd61d0d9c37fed06260871854aec3c49249fab29193590fcfe",
+          "marker_pages": [
+            159
+          ],
+          "procedure": "JL31334,000043C",
+          "revision_date": "2015-01-29",
+          "title": "更换机械前轮驱动前桥壳体油（一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-135",
+              "title": "机械前轮驱动前桥壳体油",
+              "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+              "locator": "§80 燃油、润滑油和冷却液，机械前轮驱动前桥壳体油；PDF物理第133页；印刷页脚 80-7；机械前轮驱动前桥壳体油"
+            },
+            {
+              "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-170",
+              "title": "更换机械前轮驱动前桥壳体油——DANA1000小时与一拖1200小时",
+              "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+              "locator": "§95 润滑，更换机械前轮驱动前桥壳体油（DANA前桥）/更换机械前轮驱动前桥壳体油（一拖前桥）；PDF物理第158页；印刷页脚 95-9；更换机械前轮驱动前桥壳体油——DANA1000小时与一拖1200小时"
+            },
+            {
+              "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-166",
+              "title": "检查机械前轮驱动前桥壳体油位——DANA250小时与一拖400小时",
+              "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+              "locator": "§95 润滑，检查机械前轮驱动前桥壳体油位；PDF物理第155页；印刷页脚 95-6；检查机械前轮驱动前桥壳体油位——DANA250小时与一拖400小时"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "31d62c0e51beb80070bf9e1565846be6fd717196b1310a1d62504756c48d1b4e",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411157",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            390
+          ],
+          "procedure": "OUYC278,1786070126648",
+          "revision_date": "2026-08-06",
+          "title": "检查止动装置",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "3613bbc3de75312cad65cb7b49ea503051b3bfacc1fc1bafe0c6d2788c0b5bb2",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206f0",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            176
+          ],
+          "procedure": "JL31334,0001054",
+          "revision_date": "2016-08-19",
+          "title": "更换机械前轮驱动前桥壳体油（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "36377081cfe5a15c696a42afeb84a8c7d9a265918a7e0a8ed5ba8215746dd7af",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206eb",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            170
+          ],
+          "procedure": "JL31334,000104F",
+          "revision_date": "2016-08-10",
+          "title": "检查机械前轮驱动前桥壳体油位（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-011",
+              "title": "前轮胎早期磨损检查前束和胎压",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮胎早期磨损检查前束和胎压"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-010",
+              "title": "前轮摆动的轮毂轴承与转向连接检查",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮摆动的轮毂轴承与转向连接检查"
+            },
+            {
+              "entry_id": "KB-JD-D7-REF-GEAR-OIL",
+              "title": "高地隙后桥齿轮箱如何区分油位检查、首次换油和定期换油",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第172、177页；印刷第95-8、95-13页；检查后桥齿轮箱油位（JD5-850H-1）、更换后桥齿轮箱油（JD5-850H-1）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "36f3d2791b32a5f91bb84a88a8ff9e894cbddf4892113a8654b5e441b1e001c0",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829d8067",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            180
+          ],
+          "procedure": "CP00834,00014B2",
+          "revision_date": "2014-10-24",
+          "title": "检查冷却系统是否泄漏",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "39c457370c43041a566482a3d98f350e4e99c539b962650c60a277a1f9a2027c",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82dcb305",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            162
+          ],
+          "procedure": "JL31334,0000B5C",
+          "revision_date": "2015-08-10",
+          "title": "检查空挡起动系统",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-003",
+              "title": "变速箱卡空挡检查变速杆与互锁拉线",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱卡空挡检查变速杆与互锁拉线"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f8",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            206
+          ],
+          "procedure": "CP00834,0001523",
+          "revision_date": "2014-10-27",
+          "title": "前/后桥故障排除",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "3b5306065fee2354e58b7daf64503c624752243fc82952c5daa60ee1ac779ef7",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82af2679",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            179
+          ],
+          "procedure": "JL31334,00003A9",
+          "revision_date": "2016-02-22",
+          "title": "清洁前护栅、侧滤网、散热器和中冷器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5d5",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            200
+          ],
+          "procedure": "CP00834,000151C",
+          "revision_date": "2014-10-27",
+          "title": "制动系故障排除",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "3ccbefe584f69d3c5bdaf359013b8e21889c062b03910bc344a7f8ae6daa8b35",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa83355b82",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            184
+          ],
+          "procedure": "JL31334,0001089",
+          "revision_date": "2016-08-24",
+          "title": "更换初级/二级燃油滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-002",
+              "title": "变速箱油压力低时检查滤清器和泄压阀",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "3d16c64c961207150928a9a9902e20379edec4864ccd522cd48b60f1cfe9775e",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b14d0b",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            154
+          ],
+          "procedure": "JL31334,0000405",
+          "revision_date": "2016-02-22",
+          "title": "更换变速箱油/液压油滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-002",
+              "title": "变速箱油压力低时检查滤清器和泄压阀",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-001",
+              "title": "变速箱油过热时查悬挂反馈和液压泵连接",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油过热时查悬挂反馈和液压泵连接"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-003",
+              "title": "变速箱卡空挡检查变速杆与互锁拉线",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱卡空挡检查变速杆与互锁拉线"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "3da81347a8246705beb8b828e09996f2a37df48b7f4af2dd294cf7845a05014b",
+      "editions": [
+        {
+          "book": "omal235255",
+          "source_ids": [
+            "SRC-JD-6M-OMAL235255-H1-CN"
+          ],
+          "model_ids": [
+            "6M-1654",
+            "6M-1854",
+            "6M-2104"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec30a",
+          "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+          "marker_pages": [
+            109
+          ],
+          "procedure": "JL31334,000151D",
+          "revision_date": "2018-04-25",
+          "title": "更换发动机冷却液",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6M-OMAL235255-H1-CN-010",
+              "title": "发动机过热时检查冷却液、皮带、散热通道及节温器",
+              "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+              "locator": "PDF物理第119、120页；印刷第135-1、135-2页；发动机故障排除"
+            },
+            {
+              "entry_id": "KB-JD-6M-OMAL235255-H1-MT-029",
+              "title": "发动机曲轴减振器按小时还是按年限更换",
+              "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+              "locator": "PDF物理第114页；印刷第130-4页；更换曲轴减振器"
+            },
+            {
+              "entry_id": "KB-JD-6M-OMAL235255-H1-MT-028",
+              "title": "驾驶室空气滤芯怎样随发动机主滤芯保养",
+              "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+              "locator": "PDF物理第113页；印刷第130-3页；清洁驾驶室空气滤清器"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "40b2b9e41575afc282e553e7e3afd78a948e5ab849e456e7b2e8793bff7da265",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85a4ff4c",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            333
+          ],
+          "procedure": "XL90995,1669000304719",
+          "revision_date": "2022-11-23",
+          "title": "更换燃油过滤器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "4477b8889ba7b21996fcb375db368902a3f227f072697c303f12b404c6671cac",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005415614",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            420
+          ],
+          "procedure": "OUYC278,1786518484795",
+          "revision_date": "2026-08-12",
+          "title": "润滑拖拉机 — 润滑点",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-035",
+              "title": "极其潮湿和泥泞工况下的悬挂润滑点",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339页，印刷210B-1，官方章节 0000000005417936"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-036",
+              "title": "极其潮湿和泥泞工况下的万向节轴润滑点",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339页，印刷210B-1，官方章节 0000000005417936"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "45dc89046f150b44a57e7be25cf8d07539055a28cf023f2909732ed61d73c4a7",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82fe4f0b",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            161
+          ],
+          "procedure": "JL31334,0000D57",
+          "revision_date": "2016-02-19",
+          "title": "检查并紧固所有软管和软管卡箍",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "46a36eede90171641e5435d255246dd7286b45a1a02354679880902f7cd6ddad",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6bf",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            140
+          ],
+          "procedure": "CO00263,000201D",
+          "revision_date": "2021-01-22",
+          "title": "润滑后桥轴承",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6E-OMSU64123-C2-CN-023",
+              "title": "润滑后动力输出轴与复装卡环",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第141页；印刷第250D-1页；润滑动力输出轴"
+            },
+            {
+              "entry_id": "KB-JD-6E-C2-FT-037",
+              "title": "前桥与后桥最终传动异响时，故障表如何区分齿轮和轴承",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第165页；印刷第300-9页；前桥和后桥故障排除"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "491814889a87735cdb022107567d23b5a0bf51be1a2b82c7ed7aed8ac54fa1ee",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf1b2",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            344
+          ],
+          "procedure": "LX25458,ALL,0000B9B",
+          "revision_date": "2020-10-13",
+          "title": "润滑通用信息",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "4a01991c7c477129a220994a46edd6a20c2b0594bb43c6d5121936a2218a41de",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411692",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            407
+          ],
+          "procedure": "OUYC278,1786351326804",
+          "revision_date": "2026-08-10",
+          "title": "更换发动机空气滤清器的次级滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+              "title": "发动机次级空气滤芯的换件条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-051",
+              "title": "收获作业后检查空气滤清器除尘阀",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第374页；印刷页脚 220A-1"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "4af15ef548d11f6e067312342df5ea27d76b1daa2200ebbeb131a2d055aa7d74",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa861e2f1f",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            408
+          ],
+          "procedure": "220E,MP12,6CYL,MT,U3XIU22,1706170003804",
+          "revision_date": "2024-02-21",
+          "title": "更换冷却液",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-021",
+              "title": "冷却液足仍过热时核对风扇皮带及冷却气流",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第423页，印刷300A-3，官方章节 09001faa849cf1bc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "4d7424fa086e92f159c4706a7ae2f684dc94045dc332e9cc26fd45f7a9bc65a3",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206ed",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            171
+          ],
+          "procedure": "JL31334,0001051",
+          "revision_date": "2016-08-10",
+          "title": "检查机械前轮驱动前轮轮毂油位（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-010",
+              "title": "前轮摆动的轮毂轴承与转向连接检查",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮摆动的轮毂轴承与转向连接检查"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-011",
+              "title": "前轮胎早期磨损检查前束和胎压",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮胎早期磨损检查前束和胎压"
+            },
+            {
+              "entry_id": "KB-JD-D7-REF-GEAR-OIL",
+              "title": "高地隙后桥齿轮箱如何区分油位检查、首次换油和定期换油",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第172、177页；印刷第95-8、95-13页；检查后桥齿轮箱油位（JD5-850H-1）、更换后桥齿轮箱油（JD5-850H-1）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "4f842504a86c7de999110cd772ffbc4a36777b83d355e8378ea4ea73dcaee1be",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85f251b2",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            334
+          ],
+          "procedure": "CO00263,1691980448264",
+          "revision_date": "2023-08-14",
+          "title": "更换发动机空气滤清器 — 次级空气滤清器滤芯",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "50ff8c96e14b4134246e392b863ff3dca0e706c21ea00ae2e1eda9a6c1facaae",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa831ed744",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            159
+          ],
+          "procedure": "JL31334,0000EB6",
+          "revision_date": "2016-05-19",
+          "title": "检查发动机怠速",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "54ea4c96fbe50215deebde5f3c94d0c625be1a27841aa74f4cfb1e50b20af06b",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf18c",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            328
+          ],
+          "procedure": "LX25458,ALL,0000B75",
+          "revision_date": "2021-11-08",
+          "title": "检查前轮驱动桥（750 和 755）上的车桥壳体油位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "5a1540e2a83b40def2475ef108b5619347cec304728086b057bc41e91ab565bd",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411159",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            394
+          ],
+          "procedure": "OUYC278,1786070248385",
+          "revision_date": "2026-08-06",
+          "title": "更换变速箱换挡装置照明灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+              "title": "变速箱与液压油滤清器的报警条件和同步更换",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339、340、414页；印刷页脚 210B-1、210B-2、220E-12"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-008",
+              "title": "变速箱低油压区分供油不足和滤清器阻塞",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "600f234daaa74166af44318916f3de6796f8fe850a221c14ac7d2419d0208f10",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e52395",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            342
+          ],
+          "procedure": "OULXA64,00059CC",
+          "revision_date": "2021-01-26",
+          "title": "更换变速箱/液压油滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-008",
+              "title": "液压油过热时检查选择阀滞留和油冷却器",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；液压油过热时检查选择阀滞留和油冷却器"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-006",
+              "title": "变速箱油温高并伴压力异常时的冷却与供油检查",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；变速箱油温高并伴压力异常时的冷却与供油检查"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "664b74cde3607cfdd5ece5dbdc2b185c20376fbadce19311f733531ee971e928",
+      "editions": [
+        {
+          "book": "omal235255",
+          "source_ids": [
+            "SRC-JD-6M-OMAL235255-H1-CN"
+          ],
+          "model_ids": [
+            "6M-1654",
+            "6M-1854",
+            "6M-2104"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal235255/09001faa83dec2fb",
+          "pdf_sha256": "8fdeab9863486a1cb3ed2bd2646ca26a1dcc8b7887297215abed27f0ffe617df",
+          "marker_pages": [
+            101
+          ],
+          "procedure": "JL31334,0001589",
+          "revision_date": "2018-04-25",
+          "title": "润滑点，保养和检查",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6M-OMAL235255-H1-MT-030",
+              "title": "蓄电池端子每周保养和盖通气塞检查",
+              "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+              "locator": "PDF物理第114、115页；印刷第130-4、130-5页；电瓶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "68901d9058c4ec2927d5e7b28ab54aa6d0c51211e17a862f3065cf2ff2f7e104",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411704",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            410
+          ],
+          "procedure": "OUYC278,1786351422461",
+          "revision_date": "2026-08-27",
+          "title": "更换柴油机排放处理液（DEF）配量单元滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+              "title": "变速箱与液压油滤清器的报警条件和同步更换",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339、340、414页；印刷页脚 210B-1、210B-2、220E-12"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-055",
+              "title": "燃油滤清器出现水或沉淀物后的排放与输油泵运行时间",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第376页；印刷页脚 220A-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "6f20e2a69744a39a5fe9a3e9580c0b6eb778d1ef965d59e88deed10aa697bc18",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6c9",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            144
+          ],
+          "procedure": "CO00263,0002023",
+          "revision_date": "2021-01-22",
+          "title": "润滑三点悬挂架部件",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6E-C2-FT-018",
+              "title": "三点悬挂运输时农具离地间隙不足",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第161页；印刷第300-5页；提升器和三点悬挂架故障排除"
+            },
+            {
+              "entry_id": "KB-JD-6E-C2-FT-022",
+              "title": "三点悬挂提升缓慢或不能举升时先区分哪四项",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第162页；印刷第300-6页；提升器和三点悬挂架故障排除"
+            },
+            {
+              "entry_id": "KB-JD-6E-C2-FT-021",
+              "title": "三点悬挂对牵引负荷反应迟钝或过于灵敏，中央拉杆孔位怎样区分",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第162页；印刷第300-6页；提升器和三点悬挂架故障排除"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "7734125817cf3a7e73cf91efeef62ac3bac7193682df980b0a2e44bde025c3a1",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e52349",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            322
+          ],
+          "procedure": "OULXA64,0005A0F",
+          "revision_date": "2022-06-14",
+          "title": "更换发动机罩中的前大灯上远光大灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "7b10802d1a2f879dec057ffb84c834997e08614b0d187afaadb21508cf6e1502",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411691",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            405
+          ],
+          "procedure": "OUYC278,1786351271541",
+          "revision_date": "2026-08-13",
+          "title": "更换燃油滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-038",
+              "title": "变速箱与液压油滤清器的报警条件和同步更换",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第339、340、414页；印刷页脚 210B-1、210B-2、220E-12"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-055",
+              "title": "燃油滤清器出现水或沉淀物后的排放与输油泵运行时间",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第376页；印刷页脚 220A-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "7ba3ec660159d38a8181147b04799de5aabe726661ce9d86664c85f3600b62dc",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85345d39",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            308
+          ],
+          "procedure": "OULXA64,6R,MW67,0005FD7",
+          "revision_date": "2021-10-27",
+          "title": "检查燃油过滤器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-008",
+              "title": "液压油过热时检查选择阀滞留和油冷却器",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；液压油过热时检查选择阀滞留和油冷却器"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "7dcbc64665156de5e49a56db6d38d9b4f4de79f8117f71fdf07f1a31a79ada95",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b6b0",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            133
+          ],
+          "procedure": "CO00263,0002011",
+          "revision_date": "2021-01-22",
+          "title": "检查空挡起动系统",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "808cf354e697b1bc6043b0bdb74c5868d240d56c0be9aba7e50a24726043608f",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411158",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            394
+          ],
+          "procedure": "OUYC278,1786070203869",
+          "revision_date": "2026-08-06",
+          "title": "更换驾驶室照明灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-054",
+              "title": "驾驶室进风与循环滤芯清洁后的复装检查",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第375、376页；印刷页脚 220A-2、220A-3"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-029",
+              "title": "驾驶室送风偏弱时区分进风侧与换热器堵塞",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第425页，印刷300A-5，官方章节 09001faa84c00f31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "84cc583c6bb82697839480a38a3b78dae4bed43b8567f4345c54c59c0bdc6fed",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432067",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            392
+          ],
+          "procedure": "CP00834,1788506797948",
+          "revision_date": "2026-09-04",
+          "title": "更换驾驶室框架中转向信号灯和示廓灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-054",
+              "title": "驾驶室进风与循环滤芯清洁后的复装检查",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第375、376页；印刷页脚 220A-2、220A-3"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-029",
+              "title": "驾驶室送风偏弱时区分进风侧与换热器堵塞",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第425页，印刷300A-5，官方章节 09001faa84c00f31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "851a8bcf5f72cc01c162a38924d52f0211ba26b1d1592db817286cd0c0868450",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84f33ba7",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            263
+          ],
+          "procedure": "OULXA64,6R,0005AA2",
+          "revision_date": "2021-03-16",
+          "title": "服务检查（如果配备）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "86580c60f041446282404d7c13e15bc697dd52039dc537db3b07695a15edd94e",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411688",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            404
+          ],
+          "procedure": "OUYC278,1786351171975",
+          "revision_date": "2026-08-12",
+          "title": "更换发动机机油",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-048",
+              "title": "两款发动机的750小时标准机油保养条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+              "title": "发动机次级空气滤芯的换件条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "86cbba73f473fd99075f2f3d6efd8d909fc18f24c02db60da5c389a932e0bb9a",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432606",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            343
+          ],
+          "procedure": "CP00834,1788578056097",
+          "revision_date": "2026-09-04",
+          "title": "更换机油和滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-049",
+              "title": "机油和滤清器周期减半的三个列明条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "878075cb81d7cbeb15be332a28e1973a8143b839008840fdaa8d49b182aac8ff",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84f2b328",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            334
+          ],
+          "procedure": "OULXA64,6R,ALL,0005A8E",
+          "revision_date": "2023-05-17",
+          "title": "更换驾驶室空气滤清器和循环空气滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-013",
+              "title": "驾驶室风机挡不住灰尘时检查滤芯密封和气流",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第351页；印刷页脚 300A-5；驾驶室风机挡不住灰尘时检查滤芯密封和气流"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "8abdec8dab21fdf9f4cf42917eb65b2f80b79a97d7b1f67f6e0af0471b578e89",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa85099615",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            147
+          ],
+          "procedure": "CO00263,0002109",
+          "revision_date": "2021-06-15",
+          "title": "进行季节性稻田作业之前检查拖拉机",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "8bf62669764fb2d24a66c635f0b5092c0920e4ee567b5746fc4e8b979095391f",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005430403",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            400
+          ],
+          "procedure": "CP00834,1788312308549",
+          "revision_date": "2026-09-01",
+          "title": "检查车桥壳体和最终传动的油位 — 前轮驱动车桥",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-046",
+              "title": "发动机传动皮带年检与小时检查取先到者",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "8c81698447daf44cffe6d18e724d82725e54c2d1864c3ebe5f82971ce14841ca",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/0000000005350297",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            261
+          ],
+          "procedure": "S4AXW1N,1779088042231",
+          "revision_date": "2026-05-18",
+          "title": "更换变速箱和液压油滤清器或更换液压油前的注意事项",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-008",
+              "title": "液压油过热时检查选择阀滞留和油冷却器",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；液压油过热时检查选择阀滞留和油冷却器"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-006",
+              "title": "变速箱油温高并伴压力异常时的冷却与供油检查",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；变速箱油温高并伴压力异常时的冷却与供油检查"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "8c8956d5e76d4c1e3f783260664e7d3c024084950d8518e446ca9de813eb6a27",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206ee",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            171
+          ],
+          "procedure": "JL31334,0001052",
+          "revision_date": "2016-08-19",
+          "title": "检查机械前轮驱动前轮轮毂油位（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-010",
+              "title": "前轮摆动的轮毂轴承与转向连接检查",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮摆动的轮毂轴承与转向连接检查"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-011",
+              "title": "前轮胎早期磨损检查前束和胎压",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮胎早期磨损检查前束和胎压"
+            },
+            {
+              "entry_id": "KB-JD-D7-REF-GEAR-OIL",
+              "title": "高地隙后桥齿轮箱如何区分油位检查、首次换油和定期换油",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第172、177页；印刷第95-8、95-13页；检查后桥齿轮箱油位（JD5-850H-1）、更换后桥齿轮箱油（JD5-850H-1）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "8dd02d3b0d25f5bc605c34d58fbd7149cd456ccde9f85aec05ffc5135ff6fb6a",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c4715a",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            127
+          ],
+          "procedure": "N400041,0003AB2",
+          "revision_date": "2018-03-07",
+          "title": "更换机械前轮驱动前桥壳体油（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-5E-D0-012",
+              "title": "机械前驱桥壳体油与轮毂油规格不同",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "PDF第92页；印刷200A-6 机械前轮驱动前桥壳体油及轮毂油"
+            },
+            {
+              "entry_id": "KB2000-20261015-JD5E-079",
+              "title": "机械前轮驱动拖拉机理想重量分布与打滑率",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "正文主题：机械前轮驱动拖拉机理想重量分布与打滑率；PDF物理第73页；印刷页码80A-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "90ec5f4f24e1641314de4ce7ddf331c56e72b2d21bc804e9681f0322033b7544",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa854972ac",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            345
+          ],
+          "procedure": "CO00263,00022B9",
+          "revision_date": "2022-01-20",
+          "title": "润滑拖拉机 — 润滑点",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "922d11185f9d68d3ee84b7bcea040c4fab3975b2bd307ece1a048de09da055f9",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432605",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            344
+          ],
+          "procedure": "CP00834,1788578044807",
+          "revision_date": "2026-09-04",
+          "title": "更换机油和滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-049",
+              "title": "机油和滤清器周期减半的三个列明条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "92a28699185f8b85387bf59090b8730a62d45e793933209928c53dc80affd56d",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf19e",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            331
+          ],
+          "procedure": "LX25458,OOS,SP,0000B86",
+          "revision_date": "2022-06-08",
+          "title": "更换发动机机油滤芯",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "938680b37f6577ae4ee808b82fa20713478fa7449de1e885530eb633fe6e9621",
+      "editions": [
+        {
+          "book": "omsj16405",
+          "source_ids": [
+            "SRC-JD-JD5-OMSJ16405-E5-CN"
+          ],
+          "model_ids": [
+            "JD5-750-1",
+            "JD5-750-2",
+            "JD5-754-1",
+            "JD5-754-2",
+            "JD5-800-1",
+            "JD5-800-2",
+            "JD5-804-1",
+            "JD5-804-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj16405/09001faa82b9ed05",
+          "pdf_sha256": "cab6fd8c3a65f2cd61d0d9c37fed06260871854aec3c49249fab29193590fcfe",
+          "marker_pages": [
+            159
+          ],
+          "procedure": "JL31334,0000564",
+          "revision_date": "2015-03-09",
+          "title": "更换机械前轮驱动前轮轮毂油（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-171",
+              "title": "更换机械前轮驱动前轮轮毂油——DANA1000小时与一拖600小时",
+              "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+              "locator": "§95 润滑，更换机械前轮驱动前轮轮毂油（DANA前桥）/更换机械前轮驱动前轮轮毂油（一拖前桥）；PDF物理第160页；印刷页脚 95-11；更换机械前轮驱动前轮轮毂油——DANA1000小时与一拖600小时"
+            },
+            {
+              "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-136",
+              "title": "机械前轮驱动轮毂油",
+              "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+              "locator": "§80 燃油、润滑油和冷却液，机械前轮驱动轮毂油；PDF物理第133页；印刷页脚 80-7；机械前轮驱动轮毂油"
+            },
+            {
+              "entry_id": "KB-JD-JD5-OMSJ16405-E5-CN-170",
+              "title": "更换机械前轮驱动前桥壳体油——DANA1000小时与一拖1200小时",
+              "source_id": "SRC-JD-JD5-OMSJ16405-E5-CN",
+              "locator": "§95 润滑，更换机械前轮驱动前桥壳体油（DANA前桥）/更换机械前轮驱动前桥壳体油（一拖前桥）；PDF物理第158页；印刷页脚 95-9；更换机械前轮驱动前桥壳体油——DANA1000小时与一拖1200小时"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "93f451f5573ea313bdd22b67f2644babf10b2176935e7f40f3ec0f37619f9460",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa830a2a5e",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            163
+          ],
+          "procedure": "JL31334,0000DB4",
+          "revision_date": "2016-02-19",
+          "title": "调整手油门",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "98ed3cceab2132e15977030cd83e3c3a6f0342acd3d4589dc8fcf6f2d8a50457",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5d4",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            200
+          ],
+          "procedure": "CP00834,000151B",
+          "revision_date": "2014-10-27",
+          "title": "液压系统故障排除",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "9926d323a0fbc704fb2631e37e4486c31ac2d54a9db7e137fd415ed4de8bba1c",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa86117d19",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            403
+          ],
+          "procedure": "220E,MP02,6CYL,OULXA64,1702378891722",
+          "revision_date": "2024-09-16",
+          "title": "更换发动机机油滤芯",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-043",
+              "title": "发动机次级空气滤芯的换件条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-048",
+              "title": "两款发动机的750小时标准机油保养条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "9a8e6deb35e363b6e926adeaa2053983255e4f690e4a6909567d3062c7ea916d",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206e8",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            168
+          ],
+          "procedure": "JL31334,000104C",
+          "revision_date": "2016-08-19",
+          "title": "润滑机械前轮驱动前桥油缸（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "a011159c72b535c0a320bb76a4b57b0a267a87a22b5123350877ea99c4a3f39d",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea92",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            121
+          ],
+          "procedure": "N400041,0003F17",
+          "revision_date": "2018-12-14",
+          "title": "润滑机械前轮驱动前桥油缸（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB2000-20261015-JD5E-079",
+              "title": "机械前轮驱动拖拉机理想重量分布与打滑率",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "正文主题：机械前轮驱动拖拉机理想重量分布与打滑率；PDF物理第73页；印刷页码80A-1"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-012",
+              "title": "机械前驱桥壳体油与轮毂油规格不同",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "PDF第92页；印刷200A-6 机械前轮驱动前桥壳体油及轮毂油"
+            },
+            {
+              "entry_id": "TF1000-JD5E-122",
+              "title": "前轮上有轴向跳动：转向油缸销轴两端磨损严重",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "故障表/前桥与轮胎；PDF物理第144页；印刷300-8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "a3922c236ce9d9b1082ae09b91de7d361de67b83cd906780c71faf181c589e5b",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e678e9",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            337
+          ],
+          "procedure": "OULXA64,19,DX,DEF,CHANGE,FILT",
+          "revision_date": "2025-07-16",
+          "title": "更换柴油机排放处理液（DEF）配量单元滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "af20cabab02ce8957af8c0b49895494c7188edff6f6443fb01ac380f3f1280ea",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82fe4f73",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            152,
+            153
+          ],
+          "procedure": "JL31334,0000D59",
+          "revision_date": "2015-12-21",
+          "title": "更换空气滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-002",
+              "title": "变速箱油压力低时检查滤清器和泄压阀",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "af3e99e500535aeae27bc68abc693e89a1f647d7fd89481c06e533ed817fe8d6",
+      "editions": [
+        {
+          "book": "omsj16422",
+          "source_ids": [
+            "SRC-JD-904105412041354-OMSJ16422-L4-CN"
+          ],
+          "model_ids": [
+            "904",
+            "1054",
+            "1204",
+            "1354"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj16422/09001faa82ac562a",
+          "pdf_sha256": "51734a26edc79ca39679cbaba09f298c06b81f577a972033bdc25e7f38435c8d",
+          "marker_pages": [
+            109
+          ],
+          "procedure": "CP00612,0002204",
+          "revision_date": "2014-12-19",
+          "title": "检查空气滤清器滤芯",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-155",
+              "title": "存放空气滤清器滤芯",
+              "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+              "locator": "§90 一般维护和检查，存放空气滤清器滤芯；PDF物理第111页；印刷页脚 90-4；存放空气滤清器滤芯"
+            },
+            {
+              "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-153",
+              "title": "保养空气滤清器——双滤芯、初级滤芯清洁与排尘阀检查",
+              "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+              "locator": "§90 一般维护和检查，保养空气滤清器；PDF物理第108页；印刷页脚 90-1；保养空气滤清器"
+            },
+            {
+              "entry_id": "KB-JD-904105412041354-OMSJ16422-L4-CN-065",
+              "title": "油耗过高——空气滤清器堵塞或太脏",
+              "source_id": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+              "locator": "§115 故障排除，发动机故障排除表；PDF物理第149页；印刷页脚 115-3；油耗过高——空气滤清器堵塞或太脏"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "b62d43c12f18eb3c6ebffef8c3853209d1cc9287063306f951a355ecdca9322f",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85345d3a",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            309
+          ],
+          "procedure": "OULXA64,6R,MW67,0005FD8",
+          "revision_date": "2023-04-14",
+          "title": "检查 DEF 罐通气滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "b7e975e31b6c2d9476eb41631edf082f665bcb7729dfbd3f3974243b9b668597",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206e6",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            168
+          ],
+          "procedure": "JL31334,000104A",
+          "revision_date": "2016-08-10",
+          "title": "润滑机械前轮驱动前桥主销（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "b98fb095efd72f0945e4c4c31186828af8d2335d348f65db88dcf0012f4e8d16",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b14d0a",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            174
+          ],
+          "procedure": "JL31334,0000404",
+          "revision_date": "2016-02-22",
+          "title": "更换变速箱/液压系统油",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-001",
+              "title": "变速箱油过热时查悬挂反馈和液压泵连接",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油过热时查悬挂反馈和液压泵连接"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-003",
+              "title": "变速箱卡空挡检查变速杆与互锁拉线",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱卡空挡检查变速杆与互锁拉线"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-002",
+              "title": "变速箱油压力低时检查滤清器和泄压阀",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "bca59d0701143db847aba304abf41ab5dcd671e5c685d5d8b67b8f09b1b26a7e",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206f2",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            176
+          ],
+          "procedure": "JL31334,0001055",
+          "revision_date": "2016-08-19",
+          "title": "更换机械前轮驱动前轮轮毂油（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-010",
+              "title": "前轮摆动的轮毂轴承与转向连接检查",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第205页；印刷页脚 115-10；前轮摆动的轮毂轴承与转向连接检查"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "bd8fbb8d4dec33cdd9fb846635508a6fb16a3ffe08a09eb66eaa8566429251a1",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84f2b412",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            335
+          ],
+          "procedure": "OULXA64,750H,0005A8D",
+          "revision_date": "2023-05-17",
+          "title": "更换驾驶室空气滤清器的活性炭滤清器（如果配备）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-013",
+              "title": "驾驶室风机挡不住灰尘时检查滤芯密封和气流",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第351页；印刷页脚 300A-5；驾驶室风机挡不住灰尘时检查滤芯密封和气流"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "c2075c83b672d791d6542d846b644fdceb5e2f367339d4d473049fee9408576c",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e52351",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            324
+          ],
+          "procedure": "OULXA64,0005A17",
+          "revision_date": "2023-04-14",
+          "title": "更换驾驶室照明灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-013",
+              "title": "驾驶室风机挡不住灰尘时检查滤芯密封和气流",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第351页；印刷页脚 300A-5；驾驶室风机挡不住灰尘时检查滤芯密封和气流"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "c2aba5bf8d571c1cafb2669305e4611c9a8a763601e420aaf89c67dc9a2c7926",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206ef",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            175
+          ],
+          "procedure": "JL31334,0001053",
+          "revision_date": "2016-08-10",
+          "title": "更换机械前轮驱动前桥壳体油（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "c3b5c8d9e0d6ae48d5336f3b80fb0b3fc76d1f8dde258823789a39b5c4232dc3",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa849cf194",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            402
+          ],
+          "procedure": "LX25458,ALL,0000B7D",
+          "revision_date": "2025-07-10",
+          "title": "放气和检查制动系统",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "c505bef348ac7df17974f52cd60f63290f30bfa5ab8eac7bb440845b2346de22",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84f2b414",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            343
+          ],
+          "procedure": "OULXA64,6R,0005A8B",
+          "revision_date": "2021-09-22",
+          "title": "更换变速箱/液压油并清洁进油滤网 （ AutoPowr™/IVT™ 变速箱）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-008",
+              "title": "液压油过热时检查选择阀滞留和油冷却器",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；液压油过热时检查选择阀滞留和油冷却器"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-006",
+              "title": "变速箱油温高并伴压力异常时的冷却与供油检查",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第347页；印刷页脚 300A-1；变速箱油温高并伴压力异常时的冷却与供油检查"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "c694e13ed50d912df3d1e7720fb5cd7c51209735c03a890c88d8e745ca305ac4",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85345d38",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            307
+          ],
+          "procedure": "OULXA64,6R,MW67,0005FD6",
+          "revision_date": "2021-10-27",
+          "title": "清洁散热器、电磁硅油风扇、冷凝器和发动机环境",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-011",
+              "title": "发动机起动困难时区分供油泵无声和低压进空气",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第349页；印刷页脚 300A-3；发动机起动困难时区分供油泵无声和低压进空气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "c7109b82273bc0ce1037ef1254469cd9d87f987b34e173ed656facee07fd372c",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829c5651",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            162
+          ],
+          "procedure": "CP00834,0001436",
+          "revision_date": "2015-02-02",
+          "title": "检查紧固件的紧固程度",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "c741f6526167bbdb15488a83259ee2e5d3a2ca47cbf353234a3a006110653da6",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b14d0c",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            155
+          ],
+          "procedure": "JL31334,0000406",
+          "revision_date": "2016-02-22",
+          "title": "清洁变速箱/液压油油杓滤网",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-001",
+              "title": "变速箱油过热时查悬挂反馈和液压泵连接",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油过热时查悬挂反馈和液压泵连接"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-003",
+              "title": "变速箱卡空挡检查变速杆与互锁拉线",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱卡空挡检查变速杆与互锁拉线"
+            },
+            {
+              "entry_id": "KB-JD-OMSJ18392-D7-CN-002",
+              "title": "变速箱油压力低时检查滤清器和泄压阀",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第199页；印刷页脚 115-4；变速箱油压力低时检查滤清器和泄压阀"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "c7c53a3acb63aea47ca89117975b412fed525554c33e83a7409c27acb8713e2f",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5234c",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            323
+          ],
+          "procedure": "OULXA64,0005A12",
+          "revision_date": "2022-06-14",
+          "title": "更换驾驶室框架中转向信号灯和示廓灯的灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-013",
+              "title": "驾驶室风机挡不住灰尘时检查滤芯密封和气流",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第351页；印刷页脚 300A-5；驾驶室风机挡不住灰尘时检查滤芯密封和气流"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "c8255d7d85dbab0ba54e5fbf18390b5a0d27e1836a0c7be07b20a92e199c3427",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf10c",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            270,
+            271,
+            272,
+            273
+          ],
+          "procedure": "LX25458,ALL,0000AF9",
+          "revision_date": "2025-08-14",
+          "title": "更换机油和滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "ce6cbc51fc34d0a12b744d2542725ecc950aabf314a51da4a47c2d61f8210177",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa833206ea",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            169
+          ],
+          "procedure": "JL31334,000104E",
+          "revision_date": "2016-08-19",
+          "title": "润滑机械前轮驱动前桥摆座（ZF一拖前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "cfeee1c750d03a68ce4aa661bbafd2179c0ea9bebb10cc12543ef38074b67f9f",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea93",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            121
+          ],
+          "procedure": "N400041,0003F18",
+          "revision_date": "2018-12-14",
+          "title": "润滑机械前轮驱动前桥摆座（DANA前桥）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB2000-20261015-JD5E-079",
+              "title": "机械前轮驱动拖拉机理想重量分布与打滑率",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "正文主题：机械前轮驱动拖拉机理想重量分布与打滑率；PDF物理第73页；印刷页码80A-1"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-012",
+              "title": "机械前驱桥壳体油与轮毂油规格不同",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "PDF第92页；印刷200A-6 机械前轮驱动前桥壳体油及轮毂油"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "d247d63ab7d69fd842db0f90ba33a08dc82c0df910534f86160fecf5306e05c5",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411702",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            407
+          ],
+          "procedure": "OUYC278,1786351348089",
+          "revision_date": "2026-08-10",
+          "title": "更换驾驶室空气滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-051",
+              "title": "收获作业后检查空气滤清器除尘阀",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第374页；印刷页脚 220A-1"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-044",
+              "title": "更换发动机初级空滤时同步更换驾驶室两类滤芯",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "d5d94ede01e0d90cfd72f26cd7ab1ae71e1c029f0c8ff37099b9ac488e4be923",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa831e4419",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            165
+          ],
+          "procedure": "JL31334,0000EA0",
+          "revision_date": "2016-05-19",
+          "title": "检查机油油位",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-D7-REF-GEAR-OIL",
+              "title": "高地隙后桥齿轮箱如何区分油位检查、首次换油和定期换油",
+              "source_id": "SRC-JD-OMSJ18392-D7-CN",
+              "locator": "PDF物理第172、177页；印刷第95-8、95-13页；检查后桥齿轮箱油位（JD5-850H-1）、更换后桥齿轮箱油（JD5-850H-1）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "dde0974c150ecb2cca73f8945d1c0745bbc60e0b4f65b473149213fc85b53624",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa84e5232a",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            307
+          ],
+          "procedure": "OULXA64,0005A1C",
+          "revision_date": "2021-01-26",
+          "title": "清洁驾驶室空气滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-013",
+              "title": "驾驶室风机挡不住灰尘时检查滤芯密封和气流",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第351页；印刷页脚 300A-5；驾驶室风机挡不住灰尘时检查滤芯密封和气流"
+            },
+            {
+              "entry_id": "KB-JD-6R2304-OML227172-E6-CN-001",
+              "title": "发动机空气滤芯堵塞后的初级吹扫和更换判据",
+              "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+              "locator": "PDF物理第306页；印刷页脚 220A-1；发动机空气滤芯堵塞后的初级吹扫和更换判据"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "de2160bb06dd7ab0d50f707a7822094c26e55bd83801250141396351b95f6904",
+      "editions": [
+        {
+          "book": "omsu64123",
+          "source_ids": [
+            "SRC-JD-6E-OMSU64123-C2-CN"
+          ],
+          "model_ids": [
+            "6E-1204",
+            "6E-1204-P",
+            "6E-1404",
+            "6E-1404-P",
+            "6E-1404-L",
+            "6E-1404-PL",
+            "6E-1504-L",
+            "6E-1504-PL"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu64123/09001faa84e4b683",
+          "pdf_sha256": "03a11d8aba6ec93a0c487d2eada7fcb15606ff3e5571048a4beaf6cb52cfb743",
+          "marker_pages": [
+            112
+          ],
+          "procedure": "CO00263,0001FE7",
+          "revision_date": "2021-01-22",
+          "title": "发动机操作 — 磨合期检查",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-6E-OMSU64123-C2-CN-001",
+              "title": "日常检查发动机机油油位",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第110页；印刷第220-1页；检查机油油位"
+            },
+            {
+              "entry_id": "KB-JD-6E-C2-FT-008",
+              "title": "发动机排气冒黑烟或灰烟时检查什么",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第159页；印刷第300-3页；发动机故障排除"
+            },
+            {
+              "entry_id": "KB-JD-6E-OMSU64123-C2-CN-002",
+              "title": "更换发动机机油和机油滤清器",
+              "source_id": "SRC-JD-6E-OMSU64123-C2-CN",
+              "locator": "PDF物理第111页；印刷第220-2页；更换发动机机油和过滤器"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "e57f3cd0ed17c3e485628f6432f319f26c7d66236eab61e31e314449f87a34e1",
+      "editions": [
+        {
+          "book": "oml227172",
+          "source_ids": [
+            "SRC-JD-6R2304-OML227172-E6-CN"
+          ],
+          "model_ids": [
+            "6R-2304"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa8534985c",
+          "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+          "marker_pages": [
+            336
+          ],
+          "procedure": "OULXA64,6R,MW67,0005FEB",
+          "revision_date": "2022-06-09",
+          "title": "更换冷却液",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "ea3900cb3bff53be3aae046e93b932e43d39d86708c868ad50506ed5fc2e7df1",
+      "editions": [
+        {
+          "book": "omsu55602",
+          "source_ids": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ],
+          "model_ids": [
+            "5E-850",
+            "5E-854",
+            "5E-904",
+            "5E-954",
+            "5E-1000",
+            "5E-1004",
+            "5E-1200",
+            "5E-1204"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea98",
+          "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+          "marker_pages": [
+            125
+          ],
+          "procedure": "N400041,0003F1E",
+          "revision_date": "2018-12-14",
+          "title": "润滑后桥齿轮箱轴承（如果配备）",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-5E-OMSU55602-G9-CN-CK-83C47155",
+              "title": "选装后桥齿轮箱的油位检查和换油基准",
+              "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+              "locator": "PDF物理第123、128页；印刷第95-6、95-11页；检查后桥齿轮箱油位（如果配备）、更换后桥齿轮箱油（如果配备）"
+            },
+            {
+              "entry_id": "KB-JD-5E-D0-055",
+              "title": "后桥轴承润滑与潮湿工况周期",
+              "source_id": "SRC-JD-5E-D0-OMSJ34997",
+              "locator": "PDF第123页；印刷250C-1 润滑后桥轴承"
+            },
+            {
+              "entry_id": "KB-JD-5E-OMSU55602-G9-CN-CK-840FEA97",
+              "title": "潮湿泥泞作业后桥轴承的润滑周期",
+              "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+              "locator": "PDF物理第124页；印刷第95-7页；润滑后桥轴承"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "eaa3aa9f363e75d4f35e1830581d8684dd18e877e223356b76e059e3249e3893",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa830a887d",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            190
+          ],
+          "procedure": "JL31334,0000DB5",
+          "revision_date": "2016-02-22",
+          "title": "更换前大灯灯泡",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "eb36685eda063cca980cc7e3b5d02c33d5a88f4d48275dfa5519097ad9063227",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa831e4420",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            185
+          ],
+          "procedure": "JL31334,0000EA2",
+          "revision_date": "2016-05-19",
+          "title": "更换交流发电机/风扇皮带",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "f0250b610e30f0c97dbf7d6276886417137665fcaee69a8862a7d53b15e61271",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432604",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            345
+          ],
+          "procedure": "CP00834,1788578024427",
+          "revision_date": "2026-09-04",
+          "title": "更换机油和滤清器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-049",
+              "title": "机油和滤清器周期减半的三个列明条件",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第341页，印刷210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-047",
+              "title": "机油及机油滤清器的磨合与年度更换约束",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340、341页，印刷210B-2、210B-3，官方章节 0000000005417917"
+            },
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-007",
+              "title": "变速箱油温高时检查油位、冷却器和滤清器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第421页，印刷300A-1，官方章节 09001faa849cf1b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "f08dde9e16239c69f83ce31d1f27d83f7165e9e44bf95664f9747af9ee7d7d9f",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432678",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            418
+          ],
+          "procedure": "CP00834,1788684316785",
+          "revision_date": "2026-09-06",
+          "title": "润滑通用信息",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "f1cfa32b3be82cf14a1b132d6673f3e7e54749b386933eecfecdeb0ab7c2548b",
+      "editions": [
+        {
+          "book": "omal249107",
+          "source_ids": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ],
+          "model_ids": [
+            "7M-2304",
+            "7M-2504"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005411690",
+          "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+          "marker_pages": [
+            404
+          ],
+          "procedure": "OUYC278,1786351250503",
+          "revision_date": "2026-08-10",
+          "title": "更换曲轴箱通气孔油水分离器过滤器",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": [
+            {
+              "entry_id": "KB-JD-7M-OMAL249107-100001-CN-041",
+              "title": "多尘工况下检查DEF罐通气过滤器",
+              "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+              "locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html_sha256": "f1f374433883728f4fec45717d32a773b4c636846e86452299a416dcf47da32d",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa831e4323",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            159
+          ],
+          "procedure": "JL31334,0000E9F",
+          "revision_date": "2016-05-19",
+          "title": "清洁发动机曲轴通气管",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    },
+    {
+      "html_sha256": "f92235294899a58c2e28b80e9b831876bc0780533ba85569c6f922a35b421f3a",
+      "editions": [
+        {
+          "book": "omsj18392",
+          "source_ids": [
+            "SRC-JD-OMSJ18392-D7-CN"
+          ],
+          "model_ids": [
+            "JD5-850H-1",
+            "JD5-850-1",
+            "JD5-854-1",
+            "JD5-904-1",
+            "JD5-950-2",
+            "JD5-954-1",
+            "JD5-1000-2"
+          ],
+          "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b14d3e",
+          "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+          "marker_pages": [
+            186
+          ],
+          "procedure": "JL31334,000040B",
+          "revision_date": "2015-03-04",
+          "title": "清洁电瓶",
+          "state": "uncited_page",
+          "cited_entries": [],
+          "same_page_entries": [],
+          "compare_existing": []
+        }
+      ]
+    }
+  ]
+}

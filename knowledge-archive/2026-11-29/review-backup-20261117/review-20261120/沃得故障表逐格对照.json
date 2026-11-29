@@ -1,0 +1,3983 @@
+{
+  "source_sha256": {
+    "SRC-WD-WF1404-1604-2021": "06a139e0957f5172607e08b17f33ea64d51686f80d8fec1927452e69e8127b4b",
+    "SRC-WD-WF1404-1804-2022": "72b26175b22477d66423154bfab3e045fb2b394cbc985cd41282e29c4b5680d8"
+  },
+  "accepted_entries": 0,
+  "symptoms": [
+    {
+      "symptom": "离合器打滑",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            66
+          ],
+          "locations": [
+            [
+              66,
+              1,
+              [
+                84.3,
+                195.0,
+                550.7,
+                304.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "521e88254a3c4fb711c303f70234e485c25e815707d2102a8d656d086ae3bd6b"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              1,
+              [
+                84.5,
+                195.0,
+                550.7,
+                304.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "521e88254a3c4fb711c303f70234e485c25e815707d2102a8d656d086ae3bd6b"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "离合分离不彻底、挂档有响声",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            66
+          ],
+          "locations": [
+            [
+              66,
+              1,
+              [
+                84.3,
+                304.7,
+                550.7,
+                352.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "15f7686bc2b75ded6bb77cbb388845f360a38dfce7430bb5e59ce3219dda3e71"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              1,
+              [
+                84.5,
+                304.7,
+                550.7,
+                352.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "15f7686bc2b75ded6bb77cbb388845f360a38dfce7430bb5e59ce3219dda3e71"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "拖拉机起步时抖动",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            66
+          ],
+          "locations": [
+            [
+              66,
+              1,
+              [
+                84.3,
+                352.0,
+                550.7,
+                414.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "53a9095361992000df610f5135db2559da6b3f9c762cff35c10eb1a1bce6e049"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              1,
+              [
+                84.5,
+                352.0,
+                550.7,
+                414.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "53a9095361992000df610f5135db2559da6b3f9c762cff35c10eb1a1bce6e049"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "副离合手柄拉到顶时，动力输出轴仍不能停转",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            66
+          ],
+          "locations": [
+            [
+              66,
+              1,
+              [
+                84.3,
+                414.9,
+                550.7,
+                477.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "dcaa3c1378ad89aab0631bba987c8a8e7b02527dc5f6e8c4b0fa05aa6bd26260"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              1,
+              [
+                84.5,
+                414.9,
+                550.7,
+                478.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "dcaa3c1378ad89aab0631bba987c8a8e7b02527dc5f6e8c4b0fa05aa6bd26260"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "挂档困难或挂不上档",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            66
+          ],
+          "locations": [
+            [
+              66,
+              2,
+              [
+                84.3,
+                525.6,
+                550.7,
+                588.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "c9b203d5eb196533c2e1850605398ed1f91bddf009972df8c1e66abad724d7e6"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              2,
+              [
+                84.5,
+                525.7,
+                550.7,
+                588.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "c9b203d5eb196533c2e1850605398ed1f91bddf009972df8c1e66abad724d7e6"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "自动脱档",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            66
+          ],
+          "locations": [
+            [
+              66,
+              2,
+              [
+                84.3,
+                588.5,
+                550.7,
+                680.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "6c8b3dc408079f8d68fd575414b1f0a02efc17ef182e165a53cd71cd1a0ad78a"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              2,
+              [
+                84.5,
+                588.6,
+                550.7,
+                680.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "6c8b3dc408079f8d68fd575414b1f0a02efc17ef182e165a53cd71cd1a0ad78a"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "乱档",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            66
+          ],
+          "locations": [
+            [
+              66,
+              2,
+              [
+                84.3,
+                680.2,
+                550.7,
+                743.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "14020c1acab38ac93eb0e099df98e34aee7a491a4fdf1424dc3dff0524e76dca"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              2,
+              [
+                84.5,
+                680.4,
+                550.7,
+                743.3
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "14020c1acab38ac93eb0e099df98e34aee7a491a4fdf1424dc3dff0524e76dca"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "变速箱底部检查窗盖处漏油",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              1,
+              [
+                84.3,
+                85.2,
+                550.7,
+                132.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "c90faa41457eb68139f08a82af6bd057ada98ef51df1212c5cb3dbf8a8aa9d0c"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              1,
+              [
+                84.4,
+                85.3,
+                550.7,
+                132.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "c90faa41457eb68139f08a82af6bd057ada98ef51df1212c5cb3dbf8a8aa9d0c"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "变速箱内有杂音或敲击声",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              1,
+              [
+                84.3,
+                132.6,
+                550.7,
+                179.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "a5d2e37a2e746a623e72a6fd2a268db0b1690c392a2f5258de1af9ec1a07af47"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              1,
+              [
+                84.4,
+                132.6,
+                550.7,
+                180.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "a5d2e37a2e746a623e72a6fd2a268db0b1690c392a2f5258de1af9ec1a07af47"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "中央传动噪声增大",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              2,
+              [
+                84.3,
+                227.7,
+                550.7,
+                337.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "647c47dc9495c98c888ca8894eb10e696b142618e939ff0da7b7a90ab4142a0c"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.4,
+                227.7,
+                550.7,
+                337.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "647c47dc9495c98c888ca8894eb10e696b142618e939ff0da7b7a90ab4142a0c"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "小圆锥齿轮轴承和差速器轴承过热",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              2,
+              [
+                84.3,
+                337.4,
+                550.7,
+                400.3
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "154d85dd04123021e2e7ab7693b54afef129fc3e1076fd0906784c8a0f8222e9"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.4,
+                337.5,
+                550.7,
+                400.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "154d85dd04123021e2e7ab7693b54afef129fc3e1076fd0906784c8a0f8222e9"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "最终传动声音异常",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              2,
+              [
+                84.3,
+                400.3,
+                550.7,
+                447.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d0c7bdc7e2053e02605ba2f8ec8e7fae82e7344f072f70476c1d1f126a9d56eb"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.4,
+                400.4,
+                550.7,
+                447.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d0c7bdc7e2053e02605ba2f8ec8e7fae82e7344f072f70476c1d1f126a9d56eb"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "制动失灵",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              2,
+              [
+                84.3,
+                447.6,
+                550.7,
+                526.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "5f65fbfb4b2cdeeadc4a6a92a7649af06538629333ad3bf00a4816b4f704becd"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.4,
+                447.7,
+                550.7,
+                526.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "5f65fbfb4b2cdeeadc4a6a92a7649af06538629333ad3bf00a4816b4f704becd"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "制动时拖拉机跑偏",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              2,
+              [
+                84.3,
+                526.1,
+                550.7,
+                604.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d4975ca2793cc683f46de6b22675a81fe38e0f5052db7c18b79373237f3a2bca"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.4,
+                526.1,
+                550.7,
+                604.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d4975ca2793cc683f46de6b22675a81fe38e0f5052db7c18b79373237f3a2bca"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "前轮胎磨损严重",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            67
+          ],
+          "locations": [
+            [
+              67,
+              3,
+              [
+                84.3,
+                652.4,
+                550.7,
+                746.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "635053e15961cf33f0bba54272e3a765be1fa3f4d48c06d8d268af41933cfa78"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              3,
+              [
+                84.4,
+                652.5,
+                550.7,
+                746.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "635053e15961cf33f0bba54272e3a765be1fa3f4d48c06d8d268af41933cfa78"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "前轮摆动",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            68
+          ],
+          "locations": [
+            [
+              68,
+              1,
+              [
+                84.3,
+                85.2,
+                550.7,
+                179.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "2885476853208180171d44f907df5dd3b20d1be0ab0fec255fd0f28891359c5a"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.5,
+                85.3,
+                550.7,
+                179.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "2885476853208180171d44f907df5dd3b20d1be0ab0fec255fd0f28891359c5a"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "噪声大（四轮驱动型拖拉机）",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            68
+          ],
+          "locations": [
+            [
+              68,
+              1,
+              [
+                84.3,
+                179.4,
+                550.7,
+                257.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "24eda78bae851ab08c027ce309d6bfc72edb0b839b824d0087e010503081dc88"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.5,
+                179.4,
+                550.7,
+                257.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "24eda78bae851ab08c027ce309d6bfc72edb0b839b824d0087e010503081dc88"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "传动轴及护套发热（四轮驱动型拖拉机）",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            68
+          ],
+          "locations": [
+            [
+              68,
+              1,
+              [
+                84.3,
+                257.9,
+                550.7,
+                320.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "87784fba1864871268bc5a5ef00323fe9ea7c58b9dc2a87c3c34a6b7435dbc93"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.5,
+                257.9,
+                550.7,
+                320.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "87784fba1864871268bc5a5ef00323fe9ea7c58b9dc2a87c3c34a6b7435dbc93"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "分动箱噪声大（四轮驱动型拖拉机）",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            68
+          ],
+          "locations": [
+            [
+              68,
+              1,
+              [
+                84.3,
+                320.8,
+                550.7,
+                383.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "5bc0034c8bb791c408b80d5c169cc87f2f7bd2bff5846e01ced1681da885a663"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.5,
+                320.8,
+                550.7,
+                383.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "5bc0034c8bb791c408b80d5c169cc87f2f7bd2bff5846e01ced1681da885a663"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "漏油",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            68
+          ],
+          "locations": [
+            [
+              68,
+              2,
+              [
+                84.3,
+                431.5,
+                550.7,
+                510.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "48c1dec41e9dd821b190c68b945002b8f93b75d6a55dc67b4fa2ca8aa3a3149b"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              2,
+              [
+                84.5,
+                431.6,
+                550.7,
+                510.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "48c1dec41e9dd821b190c68b945002b8f93b75d6a55dc67b4fa2ca8aa3a3149b"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "转向沉重",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            68
+          ],
+          "locations": [
+            [
+              68,
+              2,
+              [
+                84.3,
+                510.0,
+                550.7,
+                713.3
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "a509efc0028cd121c1ea4fba26057a667f613261b5e040b92db0fd0b0d1222b9"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              2,
+              [
+                84.5,
+                510.1,
+                550.7,
+                713.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "a509efc0028cd121c1ea4fba26057a667f613261b5e040b92db0fd0b0d1222b9"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "转向失灵",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            68,
+            69
+          ],
+          "locations": [
+            [
+              68,
+              2,
+              [
+                84.3,
+                713.3,
+                550.7,
+                748.4
+              ]
+            ],
+            [
+              69,
+              1,
+              [
+                84.3,
+                85.2,
+                550.7,
+                120.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d76696ca48062a4a6adc1e0daa66eb3635ebb944574b28b93d80d567cd09e4e4",
+            "2fcc3035fec729d10f26f2ce7f71fa2176f83cf57173a754f4851991f7adc8f5"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            72,
+            73
+          ],
+          "locations": [
+            [
+              72,
+              2,
+              [
+                84.5,
+                713.4,
+                550.7,
+                748.7
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                84.4,
+                85.3,
+                550.7,
+                120.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d76696ca48062a4a6adc1e0daa66eb3635ebb944574b28b93d80d567cd09e4e4",
+            "2fcc3035fec729d10f26f2ce7f71fa2176f83cf57173a754f4851991f7adc8f5"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "无人力转向",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            69
+          ],
+          "locations": [
+            [
+              69,
+              1,
+              [
+                84.3,
+                120.5,
+                550.7,
+                199.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "ef0dda3c21bb9385c54f0e3297d9bc2ec8eb485e40e3157acf2ed1d406ac2b13"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              1,
+              [
+                84.4,
+                120.6,
+                550.7,
+                199.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "ef0dda3c21bb9385c54f0e3297d9bc2ec8eb485e40e3157acf2ed1d406ac2b13"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "转向不灵",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            69
+          ],
+          "locations": [
+            [
+              69,
+              1,
+              [
+                84.3,
+                199.0,
+                550.7,
+                261.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "8019abc28ace7a157ff75077e013589686722c60f663948b6e4f406cd7f7e834"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              1,
+              [
+                84.4,
+                199.1,
+                550.7,
+                262.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "8019abc28ace7a157ff75077e013589686722c60f663948b6e4f406cd7f7e834"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "提升无力或提升不起",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            69
+          ],
+          "locations": [
+            [
+              69,
+              2,
+              [
+                84.3,
+                309.7,
+                550.7,
+                481.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "2031a6a523a504ecf5a093a1ab77e7feb42f84cf5102ccbc37687b6b0826413a"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              2,
+              [
+                84.4,
+                309.8,
+                550.7,
+                481.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "2031a6a523a504ecf5a093a1ab77e7feb42f84cf5102ccbc37687b6b0826413a"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "农具不能下降",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            69
+          ],
+          "locations": [
+            [
+              69,
+              2,
+              [
+                84.3,
+                481.8,
+                550.7,
+                544.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "e2396ce79cb2015fd1bafca1d50fd2f828b671c62e378e965ffe8eaa90dc4692"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              2,
+              [
+                84.4,
+                481.9,
+                550.7,
+                544.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "e2396ce79cb2015fd1bafca1d50fd2f828b671c62e378e965ffe8eaa90dc4692"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "农具提升过程抖动",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            69
+          ],
+          "locations": [
+            [
+              69,
+              2,
+              [
+                84.3,
+                544.7,
+                550.7,
+                592.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "f6d7035e66585a6d1a261537f668c4f641a7d67547c77bd0b47cdc8988903ebf"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              2,
+              [
+                84.4,
+                544.8,
+                550.7,
+                592.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "f6d7035e66585a6d1a261537f668c4f641a7d67547c77bd0b47cdc8988903ebf"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "用液压输出时，无压力油或油压太低",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            69
+          ],
+          "locations": [
+            [
+              69,
+              2,
+              [
+                84.3,
+                592.0,
+                550.7,
+                670.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "7b41c98c56d6bce89fb0977e4dccbc49de942f14b6138c96b6930f552af95872"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              2,
+              [
+                84.4,
+                592.2,
+                550.7,
+                670.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "7b41c98c56d6bce89fb0977e4dccbc49de942f14b6138c96b6930f552af95872"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "气压不足",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            69,
+            70
+          ],
+          "locations": [
+            [
+              69,
+              3,
+              [
+                84.3,
+                718.3,
+                550.7,
+                749.9
+              ]
+            ],
+            [
+              70,
+              1,
+              [
+                84.3,
+                85.2,
+                550.7,
+                132.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "6e8bba7cf445799e6355ccee50d671ce5d03ede99e1008f4fa1a1144e96bf6cf",
+            "de5605d7e40a0b7e928bfe9d90ef111a87c1f7504449aa4765199d95d6d04983"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            73,
+            74
+          ],
+          "locations": [
+            [
+              73,
+              3,
+              [
+                84.4,
+                718.4,
+                550.7,
+                750.2
+              ]
+            ],
+            [
+              74,
+              1,
+              [
+                84.4,
+                85.3,
+                550.7,
+                132.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "6e8bba7cf445799e6355ccee50d671ce5d03ede99e1008f4fa1a1144e96bf6cf",
+            "de5605d7e40a0b7e928bfe9d90ef111a87c1f7504449aa4765199d95d6d04983"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "断气刹车阀不回位",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              1,
+              [
+                84.3,
+                132.6,
+                550.7,
+                179.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "ce82b7adb5fd6404dd2557ba0917dc283c68ad5f23d91770f1135b51d87b4cd8"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            74
+          ],
+          "locations": [
+            [
+              74,
+              1,
+              [
+                84.4,
+                132.6,
+                550.7,
+                179.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "ce82b7adb5fd6404dd2557ba0917dc283c68ad5f23d91770f1135b51d87b4cd8"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "断气刹车阀不排气",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              1,
+              [
+                84.3,
+                179.9,
+                550.7,
+                227.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "4893c55f0cfd4810c93bc70cfaa9b08d519d96bbd6b8fde9b756e1870fecc88d"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            74
+          ],
+          "locations": [
+            [
+              74,
+              1,
+              [
+                84.4,
+                179.9,
+                550.7,
+                227.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "4893c55f0cfd4810c93bc70cfaa9b08d519d96bbd6b8fde9b756e1870fecc88d"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "启动电动机不运转",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              2,
+              [
+                84.3,
+                306.2,
+                550.7,
+                415.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "cc072de121ff9809cabfdff2faa5111e746a5084e759097de3f88ec0dd8d9c58"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            74
+          ],
+          "locations": [
+            [
+              74,
+              2,
+              [
+                84.4,
+                306.3,
+                550.7,
+                416.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "cc072de121ff9809cabfdff2faa5111e746a5084e759097de3f88ec0dd8d9c58"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "起动电动机起动无力，不能起动发动机",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              2,
+              [
+                84.3,
+                415.9,
+                550.7,
+                525.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "48abe383e3f9a29a22223f15f0a2ef3c424186da0dc3000d4ac4674cf4ec7e06"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            74
+          ],
+          "locations": [
+            [
+              74,
+              2,
+              [
+                84.4,
+                416.0,
+                550.7,
+                525.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "48abe383e3f9a29a22223f15f0a2ef3c424186da0dc3000d4ac4674cf4ec7e06"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机已启动，但起动电动机继续旋转，发出尖锐的噪音",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              2,
+              [
+                84.3,
+                525.6,
+                550.7,
+                619.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "7fbbca38fd996b42321089835b03fb248c16032b2fe04dbd80689baad04bd585"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            74
+          ],
+          "locations": [
+            [
+              74,
+              2,
+              [
+                84.4,
+                525.7,
+                550.7,
+                619.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "7fbbca38fd996b42321089835b03fb248c16032b2fe04dbd80689baad04bd585"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发电机不发电",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            70
+          ],
+          "locations": [
+            [
+              70,
+              3,
+              [
+                84.3,
+                667.5,
+                550.7,
+                745.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "ca84dbb4d91eb396b4cf88711eb0f97750d056aa28ad0cf130e9b275e41d0510"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            74
+          ],
+          "locations": [
+            [
+              74,
+              3,
+              [
+                84.4,
+                667.5,
+                550.7,
+                746.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "ca84dbb4d91eb396b4cf88711eb0f97750d056aa28ad0cf130e9b275e41d0510"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发电机充电不足或电流不稳",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              1,
+              [
+                84.3,
+                85.2,
+                550.7,
+                148.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "a1179b699061acc79349cca6ff14c012b5b10d97875af0d175a25345c2f16484"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              1,
+              [
+                84.5,
+                85.3,
+                550.7,
+                148.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "a1179b699061acc79349cca6ff14c012b5b10d97875af0d175a25345c2f16484"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发电机充电电流过大，易烧灯泡",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              1,
+              [
+                84.3,
+                148.2,
+                550.7,
+                211.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "0f0226ede59aca3eedfb7c25e4503ae838ce97b1cc52475ecb1896e60a2e2c04"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              1,
+              [
+                84.5,
+                148.2,
+                550.7,
+                211.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "0f0226ede59aca3eedfb7c25e4503ae838ce97b1cc52475ecb1896e60a2e2c04"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "蓄电池经常性存电不足",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              1,
+              [
+                84.3,
+                211.1,
+                550.7,
+                305.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "0ebf9c020bf6619202ca01aebb3812fa52b3b9bb79f819e7d8e8df4e395fef1c"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              1,
+              [
+                84.5,
+                211.1,
+                550.7,
+                305.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "0ebf9c020bf6619202ca01aebb3812fa52b3b9bb79f819e7d8e8df4e395fef1c"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "蓄电池过充电（蒸馏水消耗过多，透气孔中有电解液冒出）",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              1,
+              [
+                84.3,
+                305.2,
+                550.7,
+                399.3
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "6a4c87b000004170b4484197e4646693ee7f26b9205e65fcbde5a0a2759744fe"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              1,
+              [
+                84.5,
+                305.2,
+                550.7,
+                399.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "6a4c87b000004170b4484197e4646693ee7f26b9205e65fcbde5a0a2759744fe"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "水温表指针总指低温",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.3,
+                447.1,
+                550.7,
+                494.4
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "929bfdd10783ba71335e8ccd5afe723967066f075af934c7167dfa1d5ddb1d56"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              2,
+              [
+                84.5,
+                447.2,
+                550.7,
+                494.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "929bfdd10783ba71335e8ccd5afe723967066f075af934c7167dfa1d5ddb1d56"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "水温表指针总指高温",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.3,
+                494.4,
+                550.7,
+                541.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d074b475938f0e8e031de37147b7ed9596bf8582b3be4dbfd4f670251d69e5f6"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              2,
+              [
+                84.5,
+                494.5,
+                550.7,
+                541.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d074b475938f0e8e031de37147b7ed9596bf8582b3be4dbfd4f670251d69e5f6"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "油压或气压表指示不正常",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              2,
+              [
+                84.3,
+                541.7,
+                550.7,
+                589.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d6655e37f71efac5bd8f7d18a8099ab00893370e462008cc07a95dd25b29b7ec"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              2,
+              [
+                84.5,
+                541.8,
+                550.7,
+                589.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "d6655e37f71efac5bd8f7d18a8099ab00893370e462008cc07a95dd25b29b7ec"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "前照灯无远近光",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              3,
+              [
+                84.3,
+                636.8,
+                550.7,
+                684.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "3ff6b784ff7f711cb1ae8f9a314076a95d48543927fed1aa276c41423dcb4036"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              3,
+              [
+                84.5,
+                636.9,
+                550.7,
+                684.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "3ff6b784ff7f711cb1ae8f9a314076a95d48543927fed1aa276c41423dcb4036"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "后灯不亮",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            71
+          ],
+          "locations": [
+            [
+              71,
+              3,
+              [
+                84.3,
+                684.1,
+                550.7,
+                715.8
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "dd0fb01331e7728fa2c84a2103a6f94d18a23a956f1c4198ec21207a39e00a81"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            75
+          ],
+          "locations": [
+            [
+              75,
+              3,
+              [
+                84.5,
+                684.2,
+                550.7,
+                716.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "dd0fb01331e7728fa2c84a2103a6f94d18a23a956f1c4198ec21207a39e00a81"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机起动困难",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.3,
+                132.6,
+                550.7,
+                293.6
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                148.7,
+                550.7,
+                164.8
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                164.8,
+                550.7,
+                180.9
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                180.9,
+                550.7,
+                197.0
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                197.0,
+                550.7,
+                213.1
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                213.1,
+                550.7,
+                229.2
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                229.2,
+                550.7,
+                245.3
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                245.3,
+                550.7,
+                261.4
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                261.4,
+                550.7,
+                277.5
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                277.5,
+                550.7,
+                293.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "86ef73e46b2a99c1659bfc4bd69b8c12224bbd7dc36b7988715a136fffeae5f7",
+            "a72096784bb143ceaa0a382b06a15f79fca09f8ed083007da2cd67e661eca76d",
+            "d0cb314732ce906955855674255e371118ae0b098365af23af6f37980798a43e",
+            "cf4b92084a698275b574fd1ca212863f63c1c55a0db677d083998316f59472d0",
+            "3f0d98f65b4bc8141a53b56ddcf64270ff324cfcc0f7460f5f392713a15b4d0d",
+            "bc64d1cece81580ccf92a8bcc43f1017f7dcd9fc78e9134241be39cb12685ac2",
+            "f8bf1851f35c6f352ffbe442f9731c6361e0f23cdbe511a5fc6c936908279715",
+            "929294b12d2c92bfc35426c0c20834cbcc18eb94c726c56539468e4ab25207fa",
+            "810bccd8c3d37f5d136f048baea89b94be759240303c553b3fbf8f59df9203e9",
+            "0929813c7d71643633011d2e62400c044fadff740ae348b3409fbd13d8dd95ae"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            76
+          ],
+          "locations": [
+            [
+              76,
+              1,
+              [
+                84.5,
+                132.6,
+                550.7,
+                293.7
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                148.7,
+                550.7,
+                164.8
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                164.8,
+                550.7,
+                180.9
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                180.9,
+                550.7,
+                197.1
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                197.1,
+                550.7,
+                213.1
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                213.1,
+                550.7,
+                229.2
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                229.2,
+                550.7,
+                245.3
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                245.3,
+                550.7,
+                261.4
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                261.4,
+                550.7,
+                277.5
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                277.5,
+                550.7,
+                293.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "86ef73e46b2a99c1659bfc4bd69b8c12224bbd7dc36b7988715a136fffeae5f7",
+            "a72096784bb143ceaa0a382b06a15f79fca09f8ed083007da2cd67e661eca76d",
+            "d0cb314732ce906955855674255e371118ae0b098365af23af6f37980798a43e",
+            "cf4b92084a698275b574fd1ca212863f63c1c55a0db677d083998316f59472d0",
+            "3f0d98f65b4bc8141a53b56ddcf64270ff324cfcc0f7460f5f392713a15b4d0d",
+            "bc64d1cece81580ccf92a8bcc43f1017f7dcd9fc78e9134241be39cb12685ac2",
+            "f8bf1851f35c6f352ffbe442f9731c6361e0f23cdbe511a5fc6c936908279715",
+            "929294b12d2c92bfc35426c0c20834cbcc18eb94c726c56539468e4ab25207fa",
+            "810bccd8c3d37f5d136f048baea89b94be759240303c553b3fbf8f59df9203e9",
+            "0929813c7d71643633011d2e62400c044fadff740ae348b3409fbd13d8dd95ae"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机爆震",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.3,
+                293.6,
+                550.7,
+                358.0
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                309.7,
+                550.7,
+                325.8
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                325.8,
+                550.7,
+                341.9
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                341.9,
+                550.7,
+                358.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "5ce4b1e5a0ae3aacac98917bbf0e7f1bc1f0eabe288f422e590d144a12315c94",
+            "3ef0ce772580a951e0d12f2391af18b2d378d805d5757b483b7c8bc681b62121",
+            "95a1e0207fd846e8f5e1c796ece3e01d62d3c17c952312db921c1abf1debbffc",
+            "f09767b2cd8a474d1306c6c529fc24d72be47123e7bd3ddbb58293d2a3bd818d"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            76
+          ],
+          "locations": [
+            [
+              76,
+              1,
+              [
+                84.5,
+                293.7,
+                550.7,
+                358.0
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                309.8,
+                550.7,
+                325.8
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                325.8,
+                550.7,
+                341.9
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                341.9,
+                550.7,
+                358.0
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "5ce4b1e5a0ae3aacac98917bbf0e7f1bc1f0eabe288f422e590d144a12315c94",
+            "3ef0ce772580a951e0d12f2391af18b2d378d805d5757b483b7c8bc681b62121",
+            "95a1e0207fd846e8f5e1c796ece3e01d62d3c17c952312db921c1abf1debbffc",
+            "f09767b2cd8a474d1306c6c529fc24d72be47123e7bd3ddbb58293d2a3bd818d"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机转速不稳或失速",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.3,
+                358.0,
+                550.7,
+                438.5
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                374.1,
+                550.7,
+                390.2
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                390.2,
+                550.7,
+                406.3
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                406.3,
+                550.7,
+                422.4
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                422.4,
+                550.7,
+                438.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "95a1e0207fd846e8f5e1c796ece3e01d62d3c17c952312db921c1abf1debbffc",
+            "6c3f1794fbe384cb8c837b3beb103be56330be79d6f2bef4d9f18bac6fc68a3f",
+            "3b5073886d8c9353986997945e5421e867cfdbdc8118d8854323eb55d4b4d496",
+            "9c92e1f1bc66396c2d2c0fdaaf1f0597157d37c3e94bb06385edc1ae27dffd02",
+            "b3934ad479b41bdd3bd76904d1fc01a2a7ef04082239fd48dd2428d39e42626e"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            76
+          ],
+          "locations": [
+            [
+              76,
+              1,
+              [
+                84.5,
+                358.0,
+                550.7,
+                438.5
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                374.1,
+                550.7,
+                390.3
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                390.3,
+                550.7,
+                406.4
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                406.4,
+                550.7,
+                422.5
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                422.5,
+                550.7,
+                438.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "95a1e0207fd846e8f5e1c796ece3e01d62d3c17c952312db921c1abf1debbffc",
+            "6c3f1794fbe384cb8c837b3beb103be56330be79d6f2bef4d9f18bac6fc68a3f",
+            "3b5073886d8c9353986997945e5421e867cfdbdc8118d8854323eb55d4b4d496",
+            "9c92e1f1bc66396c2d2c0fdaaf1f0597157d37c3e94bb06385edc1ae27dffd02",
+            "b3934ad479b41bdd3bd76904d1fc01a2a7ef04082239fd48dd2428d39e42626e"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机温度过低",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.3,
+                438.5,
+                550.7,
+                470.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "60717efbc8a1d2873e66b895a5646cab7b8013edb47199aa98531fe41b0de4d7"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            76
+          ],
+          "locations": [
+            [
+              76,
+              1,
+              [
+                84.5,
+                438.5,
+                550.7,
+                470.2
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "60717efbc8a1d2873e66b895a5646cab7b8013edb47199aa98531fe41b0de4d7"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机功率不足",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.3,
+                470.2,
+                550.7,
+                695.6
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                486.3,
+                550.7,
+                502.4
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                502.4,
+                550.7,
+                518.5
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                518.5,
+                550.7,
+                534.6
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                534.6,
+                550.7,
+                550.7
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                550.7,
+                550.7,
+                566.8
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                566.8,
+                550.7,
+                582.9
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                582.9,
+                550.7,
+                599.0
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                599.0,
+                550.7,
+                615.1
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                615.1,
+                550.7,
+                631.2
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                631.2,
+                550.7,
+                647.3
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                647.3,
+                550.7,
+                663.4
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                663.4,
+                550.7,
+                679.5
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                679.5,
+                550.7,
+                695.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "8615f55f5672406c09d62869aeb8b91762dc456991fa1374f473237df0f4ccab",
+            "88d5b805610c84e618a1d6b39a6bd3b4c86d69aa78e062dd64dc3b6deb8de5eb",
+            "aa29ce08cc19be6ec764304082552892cf736973c2f52ea742940dfc7d7173e1",
+            "6c3f1794fbe384cb8c837b3beb103be56330be79d6f2bef4d9f18bac6fc68a3f",
+            "b3934ad479b41bdd3bd76904d1fc01a2a7ef04082239fd48dd2428d39e42626e",
+            "8b787c176fab7b1e3b32ee8d4420b16cc0a32f89c37872c8557b60cf3c60b449",
+            "1a6df9f4fa6990094e3ca5331fcd536d4c961dd77dcd70c5ed9d84f84bc9706c",
+            "990207f531ed34f943f6d902c3412836b8123cf06776c2998bdd2ac68c5f63a5",
+            "f35e95987d7e5258677e0cae6c2964e5d1d85c42d37981b39fe92a4fa520cea8",
+            "3ef0ce772580a951e0d12f2391af18b2d378d805d5757b483b7c8bc681b62121",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37",
+            "84b06be6ae7b36b5cfe0767b6bb5b34633fe53b31ff90a7556ee5e03bf449bdc",
+            "bcc5cb63a9dea66e7ada4e44eee6553700098218260916b45794034da94d88b5",
+            "bc2515c92fffb8bda3ce17ede638314ec7b4709afdb35cb905447f5fad56911e"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            76
+          ],
+          "locations": [
+            [
+              76,
+              1,
+              [
+                84.5,
+                470.2,
+                550.7,
+                695.7
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                486.3,
+                550.7,
+                502.5
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                502.5,
+                550.7,
+                518.6
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                518.6,
+                550.7,
+                534.7
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                534.7,
+                550.7,
+                550.8
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                550.8,
+                550.7,
+                566.8
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                566.8,
+                550.7,
+                582.9
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                582.9,
+                550.7,
+                599.1
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                599.1,
+                550.7,
+                615.2
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                615.2,
+                550.7,
+                631.3
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                631.3,
+                550.7,
+                647.4
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                647.4,
+                550.7,
+                663.5
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                663.5,
+                550.7,
+                679.5
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                679.5,
+                550.7,
+                695.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "8615f55f5672406c09d62869aeb8b91762dc456991fa1374f473237df0f4ccab",
+            "88d5b805610c84e618a1d6b39a6bd3b4c86d69aa78e062dd64dc3b6deb8de5eb",
+            "aa29ce08cc19be6ec764304082552892cf736973c2f52ea742940dfc7d7173e1",
+            "6c3f1794fbe384cb8c837b3beb103be56330be79d6f2bef4d9f18bac6fc68a3f",
+            "b3934ad479b41bdd3bd76904d1fc01a2a7ef04082239fd48dd2428d39e42626e",
+            "8b787c176fab7b1e3b32ee8d4420b16cc0a32f89c37872c8557b60cf3c60b449",
+            "1a6df9f4fa6990094e3ca5331fcd536d4c961dd77dcd70c5ed9d84f84bc9706c",
+            "990207f531ed34f943f6d902c3412836b8123cf06776c2998bdd2ac68c5f63a5",
+            "f35e95987d7e5258677e0cae6c2964e5d1d85c42d37981b39fe92a4fa520cea8",
+            "3ef0ce772580a951e0d12f2391af18b2d378d805d5757b483b7c8bc681b62121",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37",
+            "84b06be6ae7b36b5cfe0767b6bb5b34633fe53b31ff90a7556ee5e03bf449bdc",
+            "bcc5cb63a9dea66e7ada4e44eee6553700098218260916b45794034da94d88b5",
+            "bc2515c92fffb8bda3ce17ede638314ec7b4709afdb35cb905447f5fad56911e"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "机油油压低",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            72
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.3,
+                695.6,
+                550.7,
+                731.7
+              ]
+            ],
+            [
+              72,
+              1,
+              [
+                146.6,
+                713.7,
+                550.7,
+                731.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "bbdfda4eb1487a7faafcd733e58251e0a322aee76e76870e9378fa6bf3eecbd4",
+            "9639788cd4d01938a04e0eb9b953d2607851c80222b938250222f2269e7ed01b"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            76
+          ],
+          "locations": [
+            [
+              76,
+              1,
+              [
+                84.5,
+                695.7,
+                550.7,
+                731.9
+              ]
+            ],
+            [
+              76,
+              1,
+              [
+                146.7,
+                713.7,
+                550.7,
+                731.9
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "bbdfda4eb1487a7faafcd733e58251e0a322aee76e76870e9378fa6bf3eecbd4",
+            "9639788cd4d01938a04e0eb9b953d2607851c80222b938250222f2269e7ed01b"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "机油油耗高",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            72,
+            73
+          ],
+          "locations": [
+            [
+              72,
+              1,
+              [
+                84.3,
+                731.7,
+                550.7,
+                747.9
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                84.3,
+                85.2,
+                550.7,
+                117.5
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                101.4,
+                550.7,
+                117.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "114c5ccf16d677e06f9f5eca1f0e7fbf619d2734a6a4ecfbe4d8350694511ed4",
+            "1bb253f12c19f151b62eab88086bf417d382492f4f1472171a46fd83a8e986fc",
+            "92bd84f62c72648a81b152e6a3181129287f27d21ba811f5418fbaec3f685f89"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            76,
+            77
+          ],
+          "locations": [
+            [
+              76,
+              1,
+              [
+                84.5,
+                731.9,
+                550.7,
+                748.0
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                84.5,
+                85.3,
+                550.7,
+                117.5
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                101.4,
+                550.7,
+                117.5
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "114c5ccf16d677e06f9f5eca1f0e7fbf619d2734a6a4ecfbe4d8350694511ed4",
+            "1bb253f12c19f151b62eab88086bf417d382492f4f1472171a46fd83a8e986fc",
+            "92bd84f62c72648a81b152e6a3181129287f27d21ba811f5418fbaec3f685f89"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机冒黑烟或灰烟",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              1,
+              [
+                84.3,
+                117.5,
+                550.7,
+                214.1
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                133.6,
+                550.7,
+                149.7
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                149.7,
+                550.7,
+                165.8
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                165.8,
+                550.7,
+                181.9
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                181.9,
+                550.7,
+                198.0
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                198.0,
+                550.7,
+                214.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "105a56ffb6313b05fcd9d533d7add99d29df90ef88a14ffdb03ac254e85c3b06",
+            "1a3e4c322fa0f03e9cfed09d39082219cf95af9351030eac94b39e240b580cd1",
+            "481ee081182db5f5c8af1ab5ce8eb6ec0c540ddef3163f6293132677ab498512",
+            "c92c3782b7ccc4754d95e25e098945a8e44fd0affd5ad10f17cacb2819428f7b",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37",
+            "3ef0ce772580a951e0d12f2391af18b2d378d805d5757b483b7c8bc681b62121"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            77
+          ],
+          "locations": [
+            [
+              77,
+              1,
+              [
+                84.5,
+                117.5,
+                550.7,
+                214.1
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                133.6,
+                550.7,
+                149.7
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                149.7,
+                550.7,
+                165.9
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                165.9,
+                550.7,
+                181.9
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                181.9,
+                550.7,
+                198.0
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                198.0,
+                550.7,
+                214.1
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "105a56ffb6313b05fcd9d533d7add99d29df90ef88a14ffdb03ac254e85c3b06",
+            "1a3e4c322fa0f03e9cfed09d39082219cf95af9351030eac94b39e240b580cd1",
+            "481ee081182db5f5c8af1ab5ce8eb6ec0c540ddef3163f6293132677ab498512",
+            "c92c3782b7ccc4754d95e25e098945a8e44fd0affd5ad10f17cacb2819428f7b",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37",
+            "3ef0ce772580a951e0d12f2391af18b2d378d805d5757b483b7c8bc681b62121"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机冒白烟",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              1,
+              [
+                84.3,
+                214.1,
+                550.7,
+                310.7
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                230.2,
+                550.7,
+                246.3
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                246.3,
+                550.7,
+                262.4
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                262.4,
+                550.7,
+                278.5
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                278.5,
+                550.7,
+                294.6
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                294.6,
+                550.7,
+                310.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "105a56ffb6313b05fcd9d533d7add99d29df90ef88a14ffdb03ac254e85c3b06",
+            "2db9e782bcc502952ce2d7a57d99e29995cc048a0abfbc9c47b22bcb59372dc7",
+            "39af011ab3ec5c2fd7f4c6b76f8073f7de6e075e7d5fd0d9a52033ae5a4de152",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37",
+            "7dbdb6065c3ac9d4b5c4f2a80108f0c7c580021bc86e43d328d9d2507f0ca04f",
+            "ad212b073857e1e1ef55c512d2a0f26591e392f9f488e3d601438bc037bed48b"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            77
+          ],
+          "locations": [
+            [
+              77,
+              1,
+              [
+                84.5,
+                214.1,
+                550.7,
+                310.7
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                230.2,
+                550.7,
+                246.3
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                246.3,
+                550.7,
+                262.5
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                262.5,
+                550.7,
+                278.6
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                278.6,
+                550.7,
+                294.6
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                294.6,
+                550.7,
+                310.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "105a56ffb6313b05fcd9d533d7add99d29df90ef88a14ffdb03ac254e85c3b06",
+            "2db9e782bcc502952ce2d7a57d99e29995cc048a0abfbc9c47b22bcb59372dc7",
+            "39af011ab3ec5c2fd7f4c6b76f8073f7de6e075e7d5fd0d9a52033ae5a4de152",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37",
+            "7dbdb6065c3ac9d4b5c4f2a80108f0c7c580021bc86e43d328d9d2507f0ca04f",
+            "ad212b073857e1e1ef55c512d2a0f26591e392f9f488e3d601438bc037bed48b"
+          ]
+        }
+      }
+    },
+    {
+      "symptom": "发动机过热",
+      "same_symptom": true,
+      "same_cause_remedy_columns": true,
+      "editions": {
+        "SRC-WD-WF1404-1604-2021": {
+          "pages": [
+            73
+          ],
+          "locations": [
+            [
+              73,
+              1,
+              [
+                84.3,
+                310.7,
+                550.7,
+                680.6
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                326.8,
+                550.7,
+                342.9
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                342.9,
+                550.7,
+                359.0
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                359.0,
+                550.7,
+                390.7
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                390.7,
+                550.7,
+                406.8
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                406.8,
+                550.7,
+                422.9
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                422.9,
+                550.7,
+                439.0
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                439.0,
+                550.7,
+                455.1
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                455.1,
+                550.7,
+                471.2
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                471.2,
+                550.7,
+                487.3
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                487.3,
+                550.7,
+                503.4
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                503.4,
+                550.7,
+                519.5
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                519.5,
+                550.7,
+                535.6
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                535.6,
+                550.7,
+                551.7
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                551.7,
+                550.7,
+                567.8
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                567.8,
+                550.7,
+                583.9
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                583.9,
+                550.7,
+                600.0
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                600.0,
+                550.7,
+                616.1
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                616.1,
+                550.7,
+                632.2
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                632.2,
+                550.7,
+                648.3
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                648.3,
+                550.7,
+                664.4
+              ]
+            ],
+            [
+              73,
+              1,
+              [
+                146.6,
+                664.4,
+                550.7,
+                680.6
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "27ebdc6f27dec61a8466acc77b2cd03edbfd0dc97488d26b707fac95f1d41a67",
+            "7a08eea4eb4e1570cc5ca1cab489e51289dcd9ccbbbe79af2cb03ab9a3ae1663",
+            "21debd09d1d419eda8ceb034ea8c55a6bc5a3eaeb4a0db1a1b897ef6ce54c0f7",
+            "7a2b59d8916e85e485a245b305f652bc57c0ea1db1b3e03d1b0b0b0c803bc428",
+            "ed8352322e0d612b89b5f2be5247675b24b88d22f4532f9c6d486cd679a70a33",
+            "11e2b9342d1c48b8894a6c9bfe40e8513e828a5cc2c1527899a067fc91802fef",
+            "9e354a5b83a8edaebf150bc1ef0e82bde734bacb531c7d0d15326ab61c8c370a",
+            "8fb638d6c2d15570f94ae08563d8de6528449d24793d453f5a32b011426d13f8",
+            "0200400b5f54feaa6f7e59e0ecc9590da173bfb94fc727cc2218b9cb3571af50",
+            "de068902408fc5ba0f2f0da5e710d530134e4e74c853ee9021223be13eba33d2",
+            "680cb22c2695d6694b1e6fe72e91dae05862a89d17f91ed93720b171321518e5",
+            "1a3e4c322fa0f03e9cfed09d39082219cf95af9351030eac94b39e240b580cd1",
+            "7a08eea4eb4e1570cc5ca1cab489e51289dcd9ccbbbe79af2cb03ab9a3ae1663",
+            "990207f531ed34f943f6d902c3412836b8123cf06776c2998bdd2ac68c5f63a5",
+            "39af011ab3ec5c2fd7f4c6b76f8073f7de6e075e7d5fd0d9a52033ae5a4de152",
+            "b0d248a15c875965d75e0e3a2922f3908d2938349a10bcbf5a64dbadb817e3d0",
+            "a7f35b607021a7587267e2a5c7bb03cee1a8cfc8078a512f97a833c692bacc97",
+            "071ecdd52b5b431e96012685c66378b1a083ecac6a14ccf22ea3f5556c7fb90c",
+            "25dc2f20aec39a2b4c6dd9b31e09a2f0cd6d2b00f27f631d90ca7373c91fd774",
+            "1dfbf59f82d83bb70201ec1842928c635c3604c6b00e5edaed2f219cf49cd253",
+            "92bd84f62c72648a81b152e6a3181129287f27d21ba811f5418fbaec3f685f89",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37"
+          ]
+        },
+        "SRC-WD-WF1404-1804-2022": {
+          "pages": [
+            77
+          ],
+          "locations": [
+            [
+              77,
+              1,
+              [
+                84.5,
+                310.7,
+                550.7,
+                680.7
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                326.8,
+                550.7,
+                342.9
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                342.9,
+                550.7,
+                359.1
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                359.1,
+                550.7,
+                390.8
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                390.8,
+                550.7,
+                406.8
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                406.8,
+                550.7,
+                422.9
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                422.9,
+                550.7,
+                439.0
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                439.0,
+                550.7,
+                455.1
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                455.1,
+                550.7,
+                471.3
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                471.3,
+                550.7,
+                487.4
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                487.4,
+                550.7,
+                503.5
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                503.5,
+                550.7,
+                519.5
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                519.5,
+                550.7,
+                535.6
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                535.6,
+                550.7,
+                551.7
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                551.7,
+                550.7,
+                567.9
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                567.9,
+                550.7,
+                584.0
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                584.0,
+                550.7,
+                600.1
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                600.1,
+                550.7,
+                616.2
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                616.2,
+                550.7,
+                632.3
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                632.3,
+                550.7,
+                648.3
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                648.3,
+                550.7,
+                664.5
+              ]
+            ],
+            [
+              77,
+              1,
+              [
+                146.7,
+                664.5,
+                550.7,
+                680.7
+              ]
+            ]
+          ],
+          "cell_pairs": [
+            "27ebdc6f27dec61a8466acc77b2cd03edbfd0dc97488d26b707fac95f1d41a67",
+            "7a08eea4eb4e1570cc5ca1cab489e51289dcd9ccbbbe79af2cb03ab9a3ae1663",
+            "21debd09d1d419eda8ceb034ea8c55a6bc5a3eaeb4a0db1a1b897ef6ce54c0f7",
+            "7a2b59d8916e85e485a245b305f652bc57c0ea1db1b3e03d1b0b0b0c803bc428",
+            "ed8352322e0d612b89b5f2be5247675b24b88d22f4532f9c6d486cd679a70a33",
+            "11e2b9342d1c48b8894a6c9bfe40e8513e828a5cc2c1527899a067fc91802fef",
+            "9e354a5b83a8edaebf150bc1ef0e82bde734bacb531c7d0d15326ab61c8c370a",
+            "8fb638d6c2d15570f94ae08563d8de6528449d24793d453f5a32b011426d13f8",
+            "0200400b5f54feaa6f7e59e0ecc9590da173bfb94fc727cc2218b9cb3571af50",
+            "de068902408fc5ba0f2f0da5e710d530134e4e74c853ee9021223be13eba33d2",
+            "680cb22c2695d6694b1e6fe72e91dae05862a89d17f91ed93720b171321518e5",
+            "1a3e4c322fa0f03e9cfed09d39082219cf95af9351030eac94b39e240b580cd1",
+            "7a08eea4eb4e1570cc5ca1cab489e51289dcd9ccbbbe79af2cb03ab9a3ae1663",
+            "990207f531ed34f943f6d902c3412836b8123cf06776c2998bdd2ac68c5f63a5",
+            "39af011ab3ec5c2fd7f4c6b76f8073f7de6e075e7d5fd0d9a52033ae5a4de152",
+            "b0d248a15c875965d75e0e3a2922f3908d2938349a10bcbf5a64dbadb817e3d0",
+            "a7f35b607021a7587267e2a5c7bb03cee1a8cfc8078a512f97a833c692bacc97",
+            "071ecdd52b5b431e96012685c66378b1a083ecac6a14ccf22ea3f5556c7fb90c",
+            "25dc2f20aec39a2b4c6dd9b31e09a2f0cd6d2b00f27f631d90ca7373c91fd774",
+            "1dfbf59f82d83bb70201ec1842928c635c3604c6b00e5edaed2f219cf49cd253",
+            "92bd84f62c72648a81b152e6a3181129287f27d21ba811f5418fbaec3f685f89",
+            "3373b5d5b818a27ffd8d0f6cb25e1eae5dc665f27cc7e4c861fb166edf970b37"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "component": "brakes",
+    "id": "trailer-air-brake-valve-linkage",
+    "name": "挂车气制动阀拉杆",
+    "evidence_terms": [
+      "挂车气制动阀拉杆",
+      "制动阀拉杆"
+    ]
+  },
+  {
+    "component": "transmission",
+    "id": "rear-axle-housing-fastener",
+    "name": "后桥壳连接螺栓",
+    "evidence_terms": [
+      "后桥壳连接螺栓"
+    ]
+  },
+  {
+    "component": "transmission",
+    "id": "drive-shaft-bearing",
+    "name": "传动轴轴承",
+    "evidence_terms": [
+      "传动轴轴承"
+    ]
+  },
+  {
+    "component": "transmission",
+    "id": "final-drive-oil-seal",
+    "name": "最终传动油封",
+    "evidence_terms": [
+      "最终传动油封"
+    ]
+  }
+]

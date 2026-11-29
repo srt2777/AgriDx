@@ -1,0 +1,346 @@
+[
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "图5-6的二轴圆锥轴承游隙到多少需要重调？转动力矩量在哪个齿轮上？",
+    "expected": "KB-LOVOL-TE-SM034-MD-001",
+    "prefix": "KB-LOVOL-TE-SM034-MD-001",
+    "page": "69",
+    "answerTerms": [
+      "0.1 mm",
+      "主动锥齿轮",
+      "1.5～2.5"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "差速器两侧垫片怎样配，差速器轴承预紧后的转动力矩要增加多少？",
+    "expected": "KB-LOVOL-TE-SM034-MD-002",
+    "prefix": "KB-LOVOL-TE-SM034-MD-002",
+    "page": "70",
+    "answerTerms": [
+      "相同数量",
+      "0.4～0.7"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "后桥锥齿轮的印痕已经合适，但侧隙是0.08 mm，表上最低要求是多少？",
+    "expected": "KB-LOVOL-TE-SM034-MD-003",
+    "prefix": "KB-LOVOL-TE-SM034-MD-003",
+    "page": "70",
+    "answerTerms": [
+      "0.1 mm",
+      "复调"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "主动锥齿轮损坏要更换哪些齿轮，修后要复查哪两项？",
+    "expected": "KB-LOVOL-TE-SM034-MD-004",
+    "prefix": "KB-LOVOL-TE-SM034-MD-004",
+    "page": "70",
+    "answerTerms": [
+      "按一副更换",
+      "接触印痕",
+      "齿侧间隙"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "后桥锥齿轮接触印痕，前进挡和倒挡各看哪一面？",
+    "expected": "KB-LOVOL-TE-SM034-MD-005",
+    "prefix": "KB-LOVOL-TE-SM034-MD-005",
+    "page": "71",
+    "answerTerms": [
+      "凹齿面",
+      "凸齿面",
+      "50%"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "表5-2图中，增加二轴前轴承套的垫片，主动锥齿轮往哪边移动？",
+    "expected": "KB-LOVOL-TE-SM034-MD-006",
+    "prefix": "KB-LOVOL-TE-SM034-MD-006",
+    "page": "71",
+    "answerTerms": [
+      "向前",
+      "向后"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "DEVONN 英文车主手册",
+    "query": "换发动机机油时，油底壳左右的放油螺塞要开哪一只？新油加到哪条刻线？",
+    "expected": "KB-DF-G2-DEVONN-MT-001",
+    "prefix": "KB-DF-G2-DEVONN-MT-001",
+    "page": "52",
+    "answerTerms": [
+      "左、右两只",
+      "上刻线"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "DEVONN 英文车主手册",
+    "query": "橡胶燃油管与卡箍多久一起更换？有老化能否等到下次？",
+    "expected": "KB-DF-G2-DEVONN-MT-002",
+    "prefix": "KB-DF-G2-DEVONN-MT-002",
+    "page": "50",
+    "answerTerms": [
+      "每两年",
+      "提前更换"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "DEVONN 英文车主手册",
+    "query": "散热器软管卡箍多少小时查一次？半年只用80小时怎么算？",
+    "expected": "KB-DF-G2-DEVONN-MT-003",
+    "prefix": "KB-DF-G2-DEVONN-MT-003",
+    "page": "54",
+    "answerTerms": [
+      "150",
+      "每6个月"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "四轮驱动 TE-SM-03.4 英文手册",
+    "query": "分动箱查油位的表格写200小时，正文400小时，这两处怎样对应？换油是哪一级？",
+    "expected": "KB-LOVOL-TE-SM034-PM-004",
+    "prefix": "KB-LOVOL-TE-SM034-PM-004",
+    "page": "62",
+    "answerTerms": [
+      "200小时",
+      "400小时",
+      "800小时"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "液压系统滤清器200小时要硬性换滤芯吗？400小时与800小时各查哪几项？",
+    "expected": "KB-LOVOL-TE-SM034-PM-003",
+    "prefix": "KB-LOVOL-TE-SM034-PM-003",
+    "page": "62",
+    "answerTerms": [
+      "必要时",
+      "400小时",
+      "800小时"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "离合与制动踏板毂每400小时加脂各有几处？自由行程每班怎么查？",
+    "expected": "KB-LOVOL-TE-SM034-PM-007",
+    "prefix": "KB-LOVOL-TE-SM034-PM-007",
+    "page": "64",
+    "answerTerms": [
+      "离合踏板毂1处",
+      "制动踏板毂2处"
+    ],
+    "forbiddenTerms": [],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "DEVONN 英文车主手册",
+    "query": "油底壳左右的放油螺塞要开哪一只？",
+    "expected": null,
+    "prefix": "KB-DF-G2-DEVONN-MT-001",
+    "page": "",
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "左、右两只"
+    ],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TD904",
+    "identity": "TE-SM-03.4 英文手册",
+    "query": "手册图5-6圆锥轴承的游隙到多少需要重调？转动力矩量在哪个齿轮上？",
+    "expected": null,
+    "prefix": "KB-LOVOL-TE-SM034-MD-",
+    "page": "",
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "1.5～2.5"
+    ],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "两轮驱动 TE-SM-03.4 英文手册",
+    "query": "分动箱油位是200小时还是400小时？热机换油是哪一级？",
+    "expected": null,
+    "prefix": "KB-LOVOL-TE-SM034-PM-004",
+    "page": "",
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "每800小时趁发动机尚热"
+    ],
+    "eligible": false
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "expected": "KB-DF-G2-DEVONN-HY-001",
+    "prefix": "KB-DF-G2-DEVONN-HY-001",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "件1",
+      "件3",
+      "中位",
+      "提升高度"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "prefix": "KB-DF-G2-DEVONN-HY-001",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "expected": "KB-DF-G2-DEVONN-HY-002",
+    "prefix": "KB-DF-G2-DEVONN-HY-002",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "地轮控制耕深",
+      "上拉杆",
+      "横向水平",
+      "右提升杆"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "prefix": "KB-DF-G2-DEVONN-HY-002",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "expected": "KB-DF-G2-DEVONN-HY-003",
+    "prefix": "KB-DF-G2-DEVONN-HY-003",
+    "page": "32",
+    "eligible": true,
+    "answerTerms": [
+      "约5 cm",
+      "螺母锁紧",
+      "止摆弹簧"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "prefix": "KB-DF-G2-DEVONN-HY-003",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "expected": "KB-DF-G2-DEVONN-HY-004",
+    "prefix": "KB-DF-G2-DEVONN-HY-004",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "件6",
+      "件7",
+      "最高位置",
+      "外部"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "prefix": "KB-DF-G2-DEVONN-HY-004",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "TL2-SM-02",
+    "query": "手册图5-6的二轴圆锥轴承游隙到多少需重调？预紧转动力矩量在哪里？",
+    "expected": null,
+    "prefix": "KB-LOVOL-TE-SM034-MD-001",
+    "page": "",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": [
+      "1.5～2.5"
+    ]
+  }
+]

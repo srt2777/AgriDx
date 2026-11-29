@@ -1,0 +1,14 @@
+{
+  "packet": "041",
+  "write": true,
+  "proposals": [
+    {
+      "entry_id": "KB-CNOM-R017-002",
+      "title": "6R-2304 的 III 类牵引杆，四组螺钉怎样认，100 工时保养怎样核对",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6R2304-OML227172-E6-CN"
+    }
+  ],
+  "changed": []
+}
+

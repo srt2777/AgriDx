@@ -1,0 +1,139 @@
+[
+  {
+    "version": "4.1.57",
+    "commit": "9d746e55459d5ab86ee56dd724de7ef2b531f2b2",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1210,
+      "pass": 1185,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.58",
+    "commit": "39cb7ea0975e458e59e79812c2ba2a9b28f1316e",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1212,
+      "pass": 1187,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.59",
+    "commit": "f651a0045af8b630870b1e3f2fafde0a5be18bdd",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1213,
+      "pass": 1188,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.60",
+    "commit": "1e6eddeda4f65996528c2291cdd66570912dc6ef",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1214,
+      "pass": 1189,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.61",
+    "commit": "589104ad5327921b3418a8aaf25c6e798d5a81b9",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1216,
+      "pass": 1191,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.62",
+    "commit": "4fb1c72dda7b66d9d0c2661f448a168b62d6d077",
+    "command": "npm run verify",
+    "status": "failed_historical_component_snapshot",
+    "results": {
+      "tests": 1217,
+      "pass": 1189,
+      "fail": 3,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.63",
+    "commit": "c86b8b6b3eca848141bcc258cb74f345e471a10b",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1217,
+      "pass": 1192,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.63",
+    "commit": "906cedfdb90d5234cea025462ee232d1c9ab993b",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1218,
+      "pass": 1193,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.64",
+    "commit": "a9585e9dc81553e19e38e647dbb3290815e965a5",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1219,
+      "pass": 1194,
+      "fail": 0,
+      "skipped": 25
+    }
+  },
+  {
+    "version": "4.1.65",
+    "commit": "764bd3a191463db903b1b0b2a3259ca77ecbd0da",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1221,
+      "pass": 1196,
+      "fail": 0,
+      "skipped": 25
+    },
+    "run": {
+      "started_at": "f4899c80f6e69e98867f22de4f38e6c16f26a920",
+      "finished_at": "764bd3a191463db903b1b0b2a3259ca77ecbd0da",
+      "difference": "总览两个旧指纹修正。项目代码、测试与知识正文相同。五个总览输入哈希及最终预览另行验证。"
+    }
+  },
+  {
+    "version": "4.1.66",
+    "commit": "58b536e72e2acc706522e721bf93b8a913a2e097",
+    "command": "npm run verify",
+    "status": "passed",
+    "results": {
+      "tests": 1223,
+      "pass": 1198,
+      "fail": 0,
+      "skipped": 25
+    }
+  }
+]

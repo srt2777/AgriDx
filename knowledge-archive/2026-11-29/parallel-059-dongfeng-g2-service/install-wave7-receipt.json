@@ -1,0 +1,62 @@
+{
+  "entries_before": 11716,
+  "entries_after": 11740,
+  "added": [
+    "KB-DF-G2-DEVONN-SVC-016",
+    "KB-DF-G2-DEVONN-SVC-017",
+    "KB-DF-G2-DEVONN-SVC-018",
+    "KB-DF-G2-DEVONN-SVC-019",
+    "KB-DF-G2-DEVONN-SVC-020",
+    "KB-DF-G2-DEVONN-SVC-021",
+    "KB-DF-G2-DEVONN-SVC-022",
+    "KB-DF-G2-DEVONN-SVC-023",
+    "KB-DF-G2-DEVONN-SVC-024",
+    "KB-DF-G2-DEVONN-SVC-025",
+    "KB-DF-G2-DEVONN-SVC-026",
+    "KB-DF-G2-DEVONN-SVC-027",
+    "KB-DF-G2-DEVONN-SVC-028",
+    "KB-DF-G2-DEVONN-SVC-029",
+    "KB-DF-G2-DEVONN-SVC-030",
+    "KB-DF-G2-DEVONN-SVC-031",
+    "KB-DF-G2-DEVONN-SVC-032",
+    "KB-DF-G2-DEVONN-SVC-033",
+    "KB-DF-G2-DEVONN-SVC-034",
+    "KB-DF-G2-DEVONN-SVC-035",
+    "KB-DF-G2-DEVONN-SVC-036",
+    "KB-DF-G2-DEVONN-SVC-037",
+    "KB-DF-G2-DEVONN-SVC-038",
+    "KB-DF-G2-DEVONN-SVC-039"
+  ],
+  "amended": [
+    "KB-DF-G2-DEVONN-MT-001",
+    "KB-DF-G2-DEVONN-MT-003",
+    "KB-DF-G2-DEVONN-SVC-015"
+  ],
+  "review_sha256": "d92cc4c69909ccbe8acb37da05b161e43c057c8b6566927622ba4e6578c1ad7e",
+  "checks_sha256": "02515a67212418e0ccc36f726572041971f8da7b4f0b7f08cd7c851813e509e9",
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave7-20261124",
+  "head": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+  "write": true,
+  "changed": {
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF254G2至DF404G2-英文车主手册故障表.md": {
+      "before": "1e981ab350a71086738ee4b96f44c4cbb1f7cd8cf4f07fa520faf498bcb95e4d",
+      "after": "b42e3da105acdb91fdbb6e54d86367cc27bd330dc167100a9b27fd15d130847e"
+    },
+    "知识库/原始农机说明书/东风/DF254-DF404-G2-DEVONN-EN/来源记录.md": {
+      "before": "8cf42d52d9956099c9a08c4bdd25ddaac74cbc84390ebc3a37b81ed096cf0bb9",
+      "after": "6c6e83e8877fd994c9efd5d2475a524a3764c6fb2ac42de78988ad0fc73553da"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": {
+      "before": "a31452f68024cb9e6d7f57aae34651de0ecbed9e52c0165cb6a49f1f8ee360c4",
+      "after": "81df03bc063ac7e55ee6953cd2a947e9bd2fdac7094ee30056a982d923cef165"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": {
+      "before": "e64e7ec8ce26bf325c3f315e8a6eda6958a4c8a0c6980f7879b3651635918ec3",
+      "after": "69807062588489bca137e4752d5b591e0e1848ada131ee81892532184bdf6dba"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json": {
+      "before": "74013bedacf2afacdbd6675ae7c818d9daf9b3933dd88e953e91a06866ffc93e",
+      "after": "e8022f0d102f4903725c9d8f7d56aba1576d3bf5189cfbc9037060b099002661"
+    }
+  }
+}

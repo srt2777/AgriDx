@@ -1,0 +1,59 @@
+{
+  "packet": "017",
+  "write": false,
+  "proposals": [
+    {
+      "entry_id": "KB-CNOM-R017-001",
+      "title": "前悬挂装置固定到主车架时，金色和灰蓝色螺栓各用多大扭矩",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R017-002",
+      "title": "III 类牵引杆的 B、C、D、E 四组固定螺钉各有几颗，分别怎样紧固",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-044",
+      "title": "冷却液膨胀水箱的 A、B 液位标记怎样读，补液前怎样卸压",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-040",
+      "title": "冷机和热机分别何时能读机油尺，读数越过网纹怎么办",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-042",
+      "title": "发动机传动皮带已经能看出磨损，应交给谁处理",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "title": "发动机进气软管和卡箍怎样检查，软管破裂有什么后果",
+      "decision": "held",
+      "reason": "旧 G4 册第 237 页、旧卡 045 已完整记录按发动机认管、紧卡箍及损坏进灰，使用的 LX515545 图片也相同。041 的 6R 与 030 的 7M 各用其他插图表达同一检查。没有新增处置或卡箍扭矩。部件表尚无进气软管或卡箍专项，既有 045 已挂在发动机系统。"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-046",
+      "title": "前驱桥壳体加注塞在哪一侧，查完油位后拧到多少",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    },
+    {
+      "entry_id": "KB-JD-6M-20261013-047",
+      "title": "前桥最终传动没有油位标记时，轮端油孔转到几点钟，装回油位塞有哪些要求",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6M-OMAL249104-100001-CN"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R017.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json"
+  ]
+}
+

@@ -1,0 +1,618 @@
+[
+  {
+    "packet": "024",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-01",
+    "entry_id": "KB-LOVOL-TE-SM034-MD-001",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "后桥二轴圆锥轴承何时重新预紧，1.5～2.5 N·m 量在哪里",
+    "summary": "轴承磨损后，两只圆锥轴承间的游隙大于 0.1 mm 时，应重新调整预紧。按图5-6调 2 号锁紧螺母，测 1 号主动锥齿轮的转动力矩，使其达到 1.5～2.5 N·m，调好后锁住螺母。该数值的测量对象是主动锥齿轮。本节未给出锁紧螺母的拧紧扭矩。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。实车须能识别图示二轴、主动锥齿轮及锁紧螺母。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "rear-bevel-drive"
+    ],
+    "part_names": [
+      "后桥主动锥齿轮（图5-6件1）",
+      "二轴圆锥轴承",
+      "锁紧螺母（件2）"
+    ],
+    "pages": [
+      {
+        "page": 69,
+        "printed": "58",
+        "anchors": [
+          "5.5.1",
+          "0.1mm",
+          "1.5~2.5",
+          "Lock nut"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=69",
+        "evidence_location": "第5.5.1节第1至3段和图5-6件1、2。",
+        "clip_pdf_points": [
+          52,
+          58,
+          560,
+          469
+        ],
+        "page_text_sha256": "7b9f7de20a9c94746f34ddb53dc9926d616a6c80fbc339a8dde51f2e0220e5c9",
+        "clip_normalized_text_sha256": "27a06da38bddc6f0641a58f4be793af0c96902f5d59ae4464b6b8577977ada0c"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=69",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-009"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-030"
+    ],
+    "dedup_note": "同源 TS-009 讲后桥轴承过热的可能原因。此条回答磨损游隙超过门限后，在何处测转动力矩及如何锁定。TD 手册另给锁紧扭矩，未借入 TE。",
+    "source_caveat": "第69页正文同时把螺母和相邻轴承称作2号，图5-6图声明确2号为锁紧螺母。按图号辨认，未给轴承附上2号。",
+    "packet_evidence": {
+      "source_title": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+      "publisher": "LOVOL Heavy Industry Co., Ltd.",
+      "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+      "model_evidence_pdf_pages": [
+        1,
+        3
+      ],
+      "pdf_pages": 104,
+      "pdf_bytes": 3349856,
+      "working_tree": "development-knowledge-wave3-20261122",
+      "source_register": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave3-20261122/知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+      "existing_card_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave3-20261122/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+      "pdf_author_website_printed_on_page_104": "http://www.fotonlovol.com.cn",
+      "current_manufacturer_url": "https://www.lovol.com/",
+      "manufacturer_hosted_url_for_this_edition": null,
+      "registered_pdf_head": {
+        "http_status": 200,
+        "media_type": "application/pdf",
+        "content_length": 3349856,
+        "checked_on": "2026-11-22"
+      },
+      "manual_urls_note": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+      "reviewed_section": "5.5 Main drive adjustment",
+      "contiguous_physical_pages": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "section_map": [
+        {
+          "page": 68,
+          "printed": "57",
+          "role": "第5.5节标题在页底，上方图5-5属于挂车气制动。"
+        },
+        {
+          "page": 69,
+          "printed": "58",
+          "role": "第5.5.1节，图5-6和件号。"
+        },
+        {
+          "page": 70,
+          "printed": "59",
+          "role": "第5.5.2节，后桥主传动调整与配对更换。"
+        },
+        {
+          "page": 71,
+          "printed": "60",
+          "role": "表5-2，正常与异常齿面印痕图。"
+        },
+        {
+          "page": 72,
+          "printed": "61",
+          "role": "表5-2续表，调整箭头的图例。"
+        }
+      ],
+      "verification": "逐页渲染检查物理第68至72页版面、图表、件号和页脚，并逐条核对PDF自带文本。",
+      "text_evidence_method": "PyMuPDF 1.28.2。page_text_sha256 为 page.get_text(\"text\", sort=False) 的 UTF-8 SHA-256。clip_pdf_points 以 PDF 左上角为原点，单位 pt，依次为 x0,y0,x1,y1。clip_normalized_text_sha256 对相同顺序的裁区文本做 Unicode NFKC、casefold、删除所有空白后，取 UTF-8 SHA-256。",
+      "physical_machine_inspected": false,
+      "applicability_basis": "已核手册封面、版次及后桥主传动的实物识别条件。未取得具体车辆铭牌、部件照片或测量记录，不能据此判定某台实车已经匹配。年款及中国排放阶段须另核。",
+      "baseline_entries_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave3-20261122/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+      "baseline_entries_sha256": "cdef14790c279e1468fa2a5eb6706db6ace5cf51e9a3000e798641259e75c881",
+      "baseline_all_entries_checked": 11557,
+      "existing_same_source_count": 18,
+      "existing_same_exact_model_count_all_sources": 18,
+      "same_source_ids_and_titles": [
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-002",
+          "title": "离合器踏板踩下后仍未完全分离，挂挡有响声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-003",
+          "title": "拖拉机起步、离合器接合时整车抖动"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-004",
+          "title": "挂挡困难与挂上后自动跳挡，互锁连杆的影响有何不同"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-006",
+          "title": "变速箱乱挡时应查哪些导向、啮合部位"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-007",
+          "title": "变速箱发出异响或敲击声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-009",
+          "title": "后桥主动锥齿轮轴承或差速器轴承过热"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-013",
+          "title": "制动时车辆跑偏，除了左右踏板还需查什么"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-014",
+          "title": "前轮轮胎严重磨损，驱动轮胎面装反是否有关"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-015",
+          "title": "前轴摆动时，哪些紧固和几何问题值得核查"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-017",
+          "title": "四驱传动轴护套工作时发热"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-023",
+          "title": "动力转向与手动转向的手感和油缸反应不一致"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-024",
+          "title": "转向响应迟钝，阀芯和联接间隙分别有何影响"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-025",
+          "title": "悬挂轻载和重载都不能提升"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-026",
+          "title": "农具轻载能升，重载时升得慢或不升"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-028",
+          "title": "农具在缓慢提升过程中抖动"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-029",
+          "title": "提升后农具频繁点头，熄火后仅靠自重也下降很快"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-030",
+          "title": "提升手柄处于提升位时分配器发出尖锐响声"
+        },
+        {
+          "entry_id": "KB-LOVOL-TE-SM034-TS-047",
+          "title": "前照灯远近光均不亮与倒车灯不亮各查什么"
+        }
+      ],
+      "baseline_body_review": "已读同源18条完整机型知识卡。与后桥最接近的 TS-009 为物理48页表3-5故障项2。另核 TD 手册 MT-030～033 原知识卡型号和正文，用于识别跨版取值。",
+      "proposed_record_count": 6,
+      "excluded_conflicting_claims": [
+        "正文与表5-2对印痕长向60%条件表述不同。未将其收作合格阈值。",
+        "正文“0.15~0.25”所在句缺少常规齿侧间隙的单位。未补写成带单位的正常范围。"
+      ],
+      "uncovered_sections_for_other_reviewers": [
+        {
+          "physical": [
+            61,
+            62,
+            63,
+            64
+          ],
+          "section": "5.1",
+          "topic": "定期保养和表5-1。可核油浴空滤、提升器滤清器、分动箱不同周期。"
+        },
+        {
+          "physical": [
+            73,
+            74,
+            75,
+            76
+          ],
+          "section": "5.6～5.7",
+          "topic": "转向、轮距和前驱动桥调整。须分开二驱前轮与四驱前桥，并独立核对各图。"
+        },
+        {
+          "physical": [
+            79,
+            80,
+            81,
+            82,
+            83
+          ],
+          "section": "5.10～5.18",
+          "topic": "风扇皮带、油底壳、滤清器、前驱动桥油位及燃油系统排气，可按实车配置审查。"
+        }
+      ]
+    }
+  },
+  {
+    "packet": "024",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-02",
+    "entry_id": "KB-LOVOL-TE-SM034-MD-002",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "调整后桥差速器轴承预紧时，两侧垫片怎样配，转动力矩要增加多少",
+    "summary": "在差速器两侧轴承座与壳体之间各装相同数量的调整垫片，调差速器圆锥轴承的预紧。以主传动主动锥齿轮的转动力矩作比较，调整后应比调整前增加 0.4～0.7 N·m。可用调整后与调整前的读数之差核对这个增量。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。实车须有本节所示由两侧轴承座垫片调整预紧的差速器。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "differential-bearing",
+      "rear-bevel-drive"
+    ],
+    "part_names": [
+      "差速器轴承",
+      "左右轴承座调整垫片",
+      "主传动主动锥齿轮"
+    ],
+    "pages": [
+      {
+        "page": 70,
+        "printed": "59",
+        "anchors": [
+          "same number",
+          "two sides",
+          "0.4~0.7"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+        "evidence_location": "第5.5.2节第2段开头，两侧垫片数及主动锥齿轮转动力矩增加量。",
+        "clip_pdf_points": [
+          52,
+          106,
+          560,
+          152
+        ],
+        "page_text_sha256": "4e96c62f056a22a8d83dd79cad8e559d9033fe9bf30695b148b818443e8c3d4b",
+        "clip_normalized_text_sha256": "6db938320b4bcdeeb95c3b16c749247e00d3ef13385441656b82fac99f2a1ef5"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-009"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-031"
+    ],
+    "dedup_note": "TS-009 仅将差速器轴承预紧列为过热原因。此条回答装调时的两侧配片和转动力矩增量。TD 的弹簧秤拉力是另一本书的独立工艺。"
+  },
+  {
+    "packet": "024",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-03",
+    "entry_id": "KB-LOVOL-TE-SM034-MD-003",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "后桥锥齿轮副大修后，印痕与侧隙难以同时合适时怎样验收",
+    "summary": "后桥主传动锥齿轮副大修、更换齿轮副或轴承后，应复查接触印痕和齿侧间隙。两项要求发生冲突时，手册让维修人员优先校正印痕，同时保留齿侧间隙至少 0.1 mm 的底线。即使印痕已合适，量到 0.08 mm 仍须继续调整并复查。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。适用工况为图示后桥锥齿轮副大修、换件或磨损后的啮合复查。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "rear-bevel-drive"
+    ],
+    "part_names": [
+      "后桥主传动锥齿轮副",
+      "主动锥齿轮",
+      "从动锥齿轮"
+    ],
+    "pages": [
+      {
+        "page": 70,
+        "printed": "59",
+        "anchors": [
+          "5.5.2",
+          "should prevail",
+          "0.1mm"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+        "evidence_location": "第5.5.2节第4、5段，印痕与侧隙的优先顺序、侧隙下限和复查工况。",
+        "clip_pdf_points": [
+          52,
+          57,
+          560,
+          317
+        ],
+        "page_text_sha256": "4e96c62f056a22a8d83dd79cad8e559d9033fe9bf30695b148b818443e8c3d4b",
+        "clip_normalized_text_sha256": "15902be85a10e32414165070c91f520eb3eb8e1cdba1f88f4e37499d29cf628f"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-009"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-032",
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-033"
+    ],
+    "dedup_note": "TS-009 把齿侧间隙过小列为过热原因，未给换件后印痕与侧隙不一致的验收要求。另一本 TD 手册的侧隙范围和最小值均不移用。",
+    "source_caveat": "同页常规侧隙印作0.15~0.25，该处没有印单位。本条仅采用同节明示为 mm 的下限，未补写常规范围的单位。"
+  },
+  {
+    "packet": "024",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-04",
+    "entry_id": "KB-LOVOL-TE-SM034-MD-004",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "后桥主传动小锥齿轮损坏，应更换哪些齿轮，修后复查什么",
+    "summary": "后桥主传动的主动锥齿轮与从动锥齿轮按一副更换，装回时核对安装方向。手册同时建议连同轴承更换。装好之后复查这副齿轮的接触印痕和齿侧间隙。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。限本册图5-6所示的后桥主传动齿轮副更换。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "rear-bevel-drive"
+    ],
+    "part_names": [
+      "后桥主动锥齿轮",
+      "从动锥齿轮",
+      "主传动轴承"
+    ],
+    "pages": [
+      {
+        "page": 70,
+        "printed": "59",
+        "anchors": [
+          "replaced in pair",
+          "with bearing",
+          "meshing mark and backlash"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+        "evidence_location": "第5.5.2节最后两句及下方 Important 方框，区分成对换齿轮和轴承的建议。",
+        "clip_pdf_points": [
+          52,
+          271,
+          560,
+          439
+        ],
+        "page_text_sha256": "4e96c62f056a22a8d83dd79cad8e559d9033fe9bf30695b148b818443e8c3d4b",
+        "clip_normalized_text_sha256": "2528bd33d93eeae0699774466b135286295aa88d14bdcc04f28279b628e208a5"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-009"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "TS-009 处理轴承过热原因，未回答损坏锥齿轮的配对更换。未将一般变速箱坏齿轮或轴承的故障建议当成齿轮配对依据。"
+  },
+  {
+    "packet": "024",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-05",
+    "entry_id": "KB-LOVOL-TE-SM034-MD-005",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "后桥主动锥齿轮的前进、倒挡接触印痕各看哪一面，位置和高度怎样判",
+    "summary": "按表5-2观察主动锥齿轮，前进挡看凹齿面，倒挡看凸齿面。两种工况都看印痕是否位于齿高中央附近、略偏向齿的小端，高度至少达到齿高的 50%。印痕沿齿长方向的 60% 要求在正文与表中写法不一致，需另核，暂缓以该项作验收结论。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。须辨认后桥主动锥齿轮的凹、凸齿面及前进、倒挡工况。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "rear-bevel-drive"
+    ],
+    "part_names": [
+      "后桥主动锥齿轮凹齿面",
+      "后桥主动锥齿轮凸齿面",
+      "轮齿小端"
+    ],
+    "pages": [
+      {
+        "page": 71,
+        "printed": "60",
+        "anchors": [
+          "concave face",
+          "convex face",
+          "50%",
+          "60%"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=71",
+        "evidence_location": "表5-2第1项，右栏对前进与倒挡的说明，同时核读两幅正常印痕图。",
+        "clip_pdf_points": [
+          355,
+          122,
+          559,
+          249
+        ],
+        "page_text_sha256": "bd875d05e0bc1a81c61f09007db6968650d27d15b34b5366792b1936d8fa2621",
+        "clip_normalized_text_sha256": "70a1ad2364eca3438fe4625c5f36aa90ef4f47ea4c3ad9c10a652983fe1e013b"
+      },
+      {
+        "page": 70,
+        "printed": "59",
+        "anchors": [
+          "60%",
+          "50%",
+          "toe"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+        "evidence_location": "第5.5.2节第2段末，齿面位置、印痕高度与长度原文。",
+        "clip_pdf_points": [
+          52,
+          129,
+          560,
+          201
+        ],
+        "page_text_sha256": "4e96c62f056a22a8d83dd79cad8e559d9033fe9bf30695b148b818443e8c3d4b",
+        "clip_normalized_text_sha256": "be55fc5672d6341b59ae3c9b0bbaf37e117ee731ca073a725ffad49c1fdcb1a6"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=71",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-009"
+    ],
+    "other_model_similar_ids": [
+      "KB-LOVOL-TD-TL2-SM-02-EN-MT-033"
+    ],
+    "dedup_note": "同源18条中没有凭凹凸面和前进倒挡判读印痕的记录。TD 手册的高度为55%，TE 这两处均为50%，两版不能互套。",
+    "source_caveat": "物理70页正文给长度不低于齿长的60%，物理71页表5-2第1项给长度低于齿宽的60%。此项未作数值验收规则。"
+  },
+  {
+    "packet": "024",
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-024-06",
+    "entry_id": "KB-LOVOL-TE-SM034-MD-006",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "brand": "雷沃",
+    "title": "按后桥锥齿轮印痕图调整时，二轴前轴承套垫片如何改变小锥齿轮的位置",
+    "summary": "先把前进挡和倒挡留下的印痕与表5-2异常印痕栏的同一行对照。按该行需要让主动锥齿轮向前移时，增加二轴前轴承套的调整垫片。需要向后移时，减少这处垫片。表末的直箭头表示齿轮的移动方向。调整后应复查印痕和齿侧间隙。",
+    "entry_type": "操作/维护知识",
+    "scope": "限雷沃 TE254、TE304、TE354，配套手册 TE-SM-03.4，2015年11月英文第一版。查验整机铭牌、配套手册版本，再对照图5-6辨认后桥主传动。实车须有图示二轴前轴承套及其调整垫片，并已取得可与表5-2比对的齿面印痕。",
+    "component_ids": [
+      "transmission"
+    ],
+    "part_ids": [
+      "rear-bevel-drive"
+    ],
+    "part_names": [
+      "后桥主动锥齿轮",
+      "二轴前轴承套",
+      "二轴前轴承套调整垫片"
+    ],
+    "pages": [
+      {
+        "page": 71,
+        "printed": "60",
+        "anchors": [
+          "Increasing",
+          "Decreasing",
+          "forward.",
+          "backward."
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=71",
+        "evidence_location": "表5-2第2项前两组图，右栏第(1)步分别给出增、减二轴前轴承套垫片的结果。",
+        "clip_pdf_points": [
+          356,
+          248,
+          460,
+          550
+        ],
+        "page_text_sha256": "bd875d05e0bc1a81c61f09007db6968650d27d15b34b5366792b1936d8fa2621",
+        "clip_normalized_text_sha256": "e7773744cf2a6f6fdf2350a666470807785e1545055ef6d8414244e3879d11b9"
+      },
+      {
+        "page": 72,
+        "printed": "61",
+        "anchors": [
+          "straight arrow"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=72",
+        "evidence_location": "表5-2续表下方 Note 对直箭头的图例说明。",
+        "clip_pdf_points": [
+          52,
+          337,
+          560,
+          360
+        ],
+        "page_text_sha256": "5ee812855b64d1d12dd715e0814cfe12ec4b3eee2785c817f7bd45d51e9b6d26",
+        "clip_normalized_text_sha256": "c77734efb517e8220f97b80ebdac373110a80543e06e92a0f38fa03933acff9f"
+      },
+      {
+        "page": 70,
+        "printed": "59",
+        "anchors": [
+          "meshing mark and backlash"
+        ],
+        "url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=70",
+        "evidence_location": "第5.5.2节末段，调整后两项都需核对。",
+        "clip_pdf_points": [
+          52,
+          271,
+          560,
+          317
+        ],
+        "page_text_sha256": "4e96c62f056a22a8d83dd79cad8e559d9033fe9bf30695b148b818443e8c3d4b",
+        "clip_normalized_text_sha256": "d761b1d39df4111e4092dc8bc9ec4eecf530e965589344cc9593d2e53a41a10b"
+      }
+    ],
+    "pdf_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
+    "chapter_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf#page=71",
+    "pdf_path": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/domestic-priority/manual-batch-audit/bulk-sources/lovol-dongfeng-manuals-20261121/lovol-te254-354.pdf",
+    "pdf_sha256": "0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44",
+    "manufacturer_url": "https://www.lovol.com/",
+    "source_distribution": "雷沃重工署名的原始版面由 TruckManualsHub 托管。现行厂商主页用于核对主体，2015年版 PDF 的厂商域名直链尚未核得。",
+    "decision": "new",
+    "related_existing_ids": [
+      "KB-LOVOL-TE-SM034-TS-009"
+    ],
+    "other_model_similar_ids": [],
+    "dedup_note": "TS-009 讲过热与间隙关系，并未写二轴前轴承套垫片的移动方向。此条处理表中已识别异常印痕之后的调位动作。"
+  }
+]

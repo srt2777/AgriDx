@@ -1,0 +1,531 @@
+{"code": "ECU 94.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS", "page": 395, "printed": "130-12", "meaning": "燃油压力传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 94.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS", "page": 395, "printed": "130-12", "meaning": "燃油压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 94.17", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-PRESS", "page": 395, "printed": "130-12", "meaning": "原表报告燃油压力低，未给出压力限值。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 97.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-WATER", "page": 395, "printed": "130-12", "meaning": "油水分离器传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 97.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-WATER", "page": 395, "printed": "130-12", "meaning": "油水分离器传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 97.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-WATER", "page": 395, "printed": "130-12", "meaning": "显示油水分离器已满，发动机功率受限。手册要求排出积水。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 100.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-OIL-PRESS", "page": 395, "printed": "130-12", "meaning": "发动机机油压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 100.18", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-OIL-PRESS", "page": 395, "printed": "130-12", "meaning": "显示发动机机油压力低。手册要求检查发动机机油液位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 100.1", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-OIL-PRESS", "page": 395, "printed": "130-12", "meaning": "原表将机油压力标为极低，要求检查机油液位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 100.31", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-OIL-PRESS", "page": 395, "printed": "130-12", "meaning": "发动机已停机，却仍检测到意料之外的机油压力。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 102.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-PRESS", "page": 395, "printed": "130-12", "meaning": "进气歧管压力传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 102.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-PRESS", "page": 395, "printed": "130-12", "meaning": "进气歧管压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 102.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-PRESS", "page": 395, "printed": "130-12", "meaning": "原表指出进气歧管压力传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 103.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-SPEED", "page": 395, "printed": "130-12", "meaning": "涡轮增压器转速极高。手册要求降低发动机转速和负荷。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 103.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-SPEED", "page": 395, "printed": "130-12", "meaning": "涡轮增压器转速传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 103.8", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-SPEED", "page": 395, "printed": "130-12", "meaning": "涡轮增压器转速报文异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 103.31", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-SPEED", "page": 395, "printed": "130-12", "meaning": "涡轮增压器转速传感器通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 105.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP", "page": 395, "printed": "130-12", "meaning": "进气歧管空气温度传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 105.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP", "page": 395, "printed": "130-12", "meaning": "进气歧管空气温度传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 105.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP", "page": 395, "printed": "130-12", "meaning": "进气歧管温度偏高。手册要求降低发动机转速与负荷。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 105.15", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP", "page": 395, "printed": "130-12", "meaning": "原表报告进气歧管温度偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 105.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INTAKE-TEMP", "page": 395, "printed": "130-12", "meaning": "显示发动机进气温度高。手册要求降低发动机负荷，并检查冷却系统内有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 107.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-AIR-FILTER", "page": 395, "printed": "130-12", "meaning": "显示发动机空气滤清器阻塞。按本机规程清洁或更换空气滤清器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 110.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT", "page": 395, "printed": "130-12", "meaning": "冷却液温度传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 110.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT", "page": 395, "printed": "130-12", "meaning": "冷却液温度传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 110.15", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT", "page": 395, "printed": "130-12", "meaning": "显示冷却液温度高。手册要求降低发动机转速与负荷，并检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 110.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT", "page": 395, "printed": "130-12", "meaning": "显示冷却液温度高。手册要求降低发动机转速与负荷，并检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 110.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT", "page": 395, "printed": "130-12", "meaning": "原表将冷却液温度标为极高，要求降低发动机负荷并检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 110.17", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-COOLANT", "page": 395, "printed": "130-12", "meaning": "显示冷却液温度低，原表要求等温度升高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 157.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-RAIL", "page": 395, "printed": "130-12", "meaning": "燃油共轨压力传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 157.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-RAIL", "page": 395, "printed": "130-12", "meaning": "燃油共轨压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 157.17", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-RAIL", "page": 395, "printed": "130-12", "meaning": "燃油共轨压力偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 157.10", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-RAIL", "page": 396, "printed": "130-13", "meaning": "燃油共轨压力波动异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 174.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-TEMP", "page": 395, "printed": "130-12", "meaning": "燃油温度传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 174.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-TEMP", "page": 396, "printed": "130-13", "meaning": "燃油温度传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 174.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-TEMP", "page": 395, "printed": "130-12", "meaning": "显示燃油温度高。手册要求检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 174.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FUEL-TEMP", "page": 396, "printed": "130-13", "meaning": "显示燃油温度高。手册要求检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1180.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EXHAUST-TEMP", "page": 396, "printed": "130-13", "meaning": "排气温度偏高。手册要求降低发动机转速与负荷，并检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1180.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EXHAUST-TEMP", "page": 397, "printed": "130-14", "meaning": "原表报告排气温度偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2630.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAC", "page": 397, "printed": "130-14", "meaning": "增压空气冷却器出口温度传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2630.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAC", "page": 397, "printed": "130-14", "meaning": "增压空气冷却器出口温度传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2630.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAC", "page": 397, "printed": "130-14", "meaning": "增压空气冷却器出口温度偏高。手册要求降低发动机转速与负荷，并检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2630.15", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAC", "page": 398, "printed": "130-15", "meaning": "增压空气冷却器出口温度偏高。手册要求检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2630.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAC", "page": 396, "printed": "130-13", "meaning": "增压空气冷却器温度偏高。手册要求降低发动机转速与负荷，并检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 647.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FAN", "page": 396, "printed": "130-13", "meaning": "发动机风扇驱动电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 647.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FAN", "page": 396, "printed": "130-13", "meaning": "发动机风扇驱动电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1639.1", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FAN", "page": 397, "printed": "130-14", "meaning": "发动机风扇转速偏低。手册要求检查风扇驱动系统。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1639.18", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FAN", "page": 397, "printed": "130-14", "meaning": "发动机风扇转速偏低。手册要求检查风扇驱动系统。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1639.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-FAN", "page": 397, "printed": "130-14", "meaning": "发动机风扇转速偏高。手册要求检查风扇驱动系统。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 237.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ID-VIN", "page": 385, "printed": "130-2", "meaning": "原表指出不同控制器记录的车辆识别号不一致。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 237.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ID-VIN", "page": 390, "printed": "130-7", "meaning": "原表指出不同控制器记录的车辆识别号不一致。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 237.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ID-VIN", "page": 391, "printed": "130-8", "meaning": "原表指出不同控制器记录的车辆识别号不一致。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 237.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ID-VIN", "page": 396, "printed": "130-13", "meaning": "原表指出不同控制器记录的车辆识别号不一致。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 237.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ID-VIN", "page": 396, "printed": "130-13", "meaning": "原表指出不同控制器记录的车辆识别号不一致。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 630.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-CAL", "page": 385, "printed": "130-2", "meaning": "报码定位到扶手控制单元的标定。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 974.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-HAND-THROTTLE", "page": 385, "printed": "130-2", "meaning": "手油门电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 974.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-HAND-THROTTLE", "page": 385, "printed": "130-2", "meaning": "手油门电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 974.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-HAND-THROTTLE", "page": 385, "printed": "130-2", "meaning": "手油门电路电压异常，发动机转速受到限制。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 1079.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SUPPLY", "page": 385, "printed": "130-2", "meaning": "扶手传感器供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 1080.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SUPPLY", "page": 385, "printed": "130-2", "meaning": "扶手传感器供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SUPPLY", "page": 385, "printed": "130-2", "meaning": "扶手传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 1080.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SUPPLY", "page": 385, "printed": "130-2", "meaning": "扶手传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 158.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SUPPLY", "page": 385, "printed": "130-2", "meaning": "扶手供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 2000.9", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-COMM", "page": 385, "printed": "130-2", "meaning": "ACU 报告与发动机控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 2003.9", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-COMM", "page": 385, "printed": "130-2", "meaning": "ACU 报告与变速箱控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 2020.9", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-COMM", "page": 385, "printed": "130-2", "meaning": "ACU 报告与悬架控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 2049.9", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-COMM", "page": 385, "printed": "130-2", "meaning": "ACU 报告与驾驶室控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 523923.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 385, "printed": "130-2", "meaning": "第 I 路选择控制阀操纵杆传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 523923.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 385, "printed": "130-2", "meaning": "第 I 路操纵杆传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 523923.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 385, "printed": "130-2", "meaning": "第 I 路操纵杆传感器电压异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524105.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 II 路操纵杆传感器电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524105.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 II 路操纵杆传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524105.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 II 路操纵杆传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524104.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 III 路操纵杆传感器电压异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524104.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 III 路操纵杆电压过高。原表要求查本机技术手册的诊断程序。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524104.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 III 路操纵杆传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524103.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 IV 路操纵杆传感器电压异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524103.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 IV 路操纵杆传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524103.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 IV 路操纵杆传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524102.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 V 路操纵杆传感器电压异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524102.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 V 路操纵杆传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524102.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-SCV", "page": 386, "printed": "130-3", "meaning": "第 V 路操纵杆传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 523953.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR", "page": 385, "printed": "130-2", "meaning": "AutoPowr 调速操纵杆传感器电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 523953.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR", "page": 385, "printed": "130-2", "meaning": "AutoPowr 调速操纵杆传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 523953.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR", "page": 385, "printed": "130-2", "meaning": "AutoPowr 调速操纵杆传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524101.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-FRONT-HITCH", "page": 386, "printed": "130-3", "meaning": "前悬挂操纵杆传感器电压异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524101.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-FRONT-HITCH", "page": 386, "printed": "130-3", "meaning": "前悬挂操纵杆传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524101.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-FRONT-HITCH", "page": 386, "printed": "130-3", "meaning": "前悬挂操纵杆传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524212.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-REAR-HITCH", "page": 386, "printed": "130-3", "meaning": "后悬挂操纵杆传感器电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524212.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-REAR-HITCH", "page": 386, "printed": "130-3", "meaning": "后悬挂操纵杆传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524212.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-REAR-HITCH", "page": 386, "printed": "130-3", "meaning": "后悬挂操纵杆传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ASU 524012.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ASU-SEAT", "page": 387, "printed": "130-4", "meaning": "主动座椅位置传感器电路电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ASU 524012.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ASU-SEAT", "page": 387, "printed": "130-4", "meaning": "主动座椅位置传感器电路电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ASU 524003.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ASU-SEAT", "page": 387, "printed": "130-4", "meaning": "主动座椅软硬度调节开关电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ASU 524004.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ASU-SEAT", "page": 387, "printed": "130-4", "meaning": "主动座椅高度调节开关电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ASU 524010.31", "entry_id": "KB-JD-8R-EU-D1-DTC-ASU-SEAT", "page": 387, "printed": "130-4", "meaning": "主动座椅升降电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 1079.3", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SUPPLY", "page": 388, "printed": "130-5", "meaning": "制动系统显示不可用，制动控制单元的传感器供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SUPPLY", "page": 388, "printed": "130-5", "meaning": "制动系统显示不可用，制动控制单元的传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 158.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SUPPLY", "page": 389, "printed": "130-6", "meaning": "制动系统功能受限，制动控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 168.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SUPPLY", "page": 389, "printed": "130-6", "meaning": "制动功能受限，控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 524016.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SUPPLY", "page": 389, "printed": "130-6", "meaning": "制动系统显示不可用，控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522279.5", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SECONDARY-VALVE", "page": 388, "printed": "130-5", "meaning": "辅助制动系统显示不可用，控制阀电流偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522279.6", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SECONDARY-VALVE", "page": 388, "printed": "130-5", "meaning": "辅助制动系统显示不可用，控制阀电流偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522279.13", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SECONDARY-VALVE", "page": 388, "printed": "130-5", "meaning": "辅助制动控制阀尚未标定。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522280.3", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SECONDARY-PRESS", "page": 388, "printed": "130-5", "meaning": "辅助制动功能受限，制动压力传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522280.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-SECONDARY-PRESS", "page": 388, "printed": "130-5", "meaning": "辅助制动功能受限，制动压力传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522281.5", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COOLING-VALVE", "page": 388, "printed": "130-5", "meaning": "前制动功能受限，制动冷却控制阀电流偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 522281.6", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COOLING-VALVE", "page": 388, "printed": "130-5", "meaning": "前制动功能受限，制动冷却控制阀电流偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523787.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COOLING-VALVE", "page": 388, "printed": "130-5", "meaning": "供电电压偏低使制动冷却控制阀关闭。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523652.2", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-HARNESS", "page": 388, "printed": "130-5", "meaning": "制动系统显示不可用。原表把控制单元电路故障指向线束连接错误或连接失效。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523837.0", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS", "page": 388, "printed": "130-5", "meaning": "踏板未踩下时，制动系统内仍检测到压力。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523837.3", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS", "page": 388, "printed": "130-5", "meaning": "前制动系统显示不可用，本行所指的是后部压力传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523837.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS", "page": 388, "printed": "130-5", "meaning": "前制动系统显示不可用，本行所指的是后部压力传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523840.0", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS", "page": 388, "printed": "130-5", "meaning": "前制动压力偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523840.1", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS", "page": 388, "printed": "130-5", "meaning": "前制动压力偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523840.3", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS", "page": 388, "printed": "130-5", "meaning": "前制动功能受限，前制动压力传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523840.4", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-BRAKE-PRESS", "page": 388, "printed": "130-5", "meaning": "前制动功能受限，前制动压力传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523844.5", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-VALVE", "page": 389, "printed": "130-6", "meaning": "前制动系统显示不可用，前制动控制阀电流偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 523844.6", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-FRONT-VALVE", "page": 389, "printed": "130-6", "meaning": "前制动系统显示不可用，前制动控制阀电流偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 524157.19", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-PEDAL", "page": 389, "printed": "130-6", "meaning": "前制动系统显示不可用，本码指向右制动踏板位置开关。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 524162.19", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-PEDAL", "page": 389, "printed": "130-6", "meaning": "前制动系统显示不可用，本码指向左制动踏板位置开关。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 639.12", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COMM", "page": 389, "printed": "130-6", "meaning": "原表指向制动控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 639.14", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COMM", "page": 389, "printed": "130-6", "meaning": "原表指向制动控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 2000.9", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COMM", "page": 389, "printed": "130-6", "meaning": "BRC 报告与发动机控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 2071.9", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COMM", "page": 389, "printed": "130-6", "meaning": "BRC 报告与底盘控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 2049.9", "entry_id": "KB-JD-8R-EU-D1-DTC-BRC-COMM", "page": 388, "printed": "130-5", "meaning": "原表指出制动控制单元与驾驶室控制单元之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "BRC 2602.18", "entry_id": "KB-JD-8R-EU-D1-DTC-HYD-LEVEL", "page": 389, "printed": "130-6", "meaning": "液压油液位偏低。原表要求减少液压装置使用，让油液回补储油箱，再按本机操作手册检查油位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 2602.18", "entry_id": "KB-JD-8R-EU-D1-DTC-HYD-LEVEL", "page": 411, "printed": "130-28", "meaning": "液压油液位偏低。原表要求减少液压装置使用，让油液回补储油箱，再按本机操作手册检查油位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2602.18", "entry_id": "KB-JD-8R-EU-D1-DTC-HYD-LEVEL", "page": 412, "printed": "130-29", "meaning": "液压油液位偏低。原表要求减少液压装置使用，让油液回补储油箱，再按本机操作手册检查油位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 91.2", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-THROTTLE", "page": 390, "printed": "130-7", "meaning": "脚油门传感器电路电压异常。原表要求使用手油门。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 91.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-THROTTLE", "page": 390, "printed": "130-7", "meaning": "脚油门传感器电路电压偏高。原表要求使用手油门。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 91.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-THROTTLE", "page": 390, "printed": "130-7", "meaning": "脚油门传感器电路电压偏低。原表要求使用手油门。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 158.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SUPPLY", "page": 390, "printed": "130-7", "meaning": "驾驶室控制单元供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 158.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SUPPLY", "page": 390, "printed": "130-7", "meaning": "驾驶室控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524016.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SUPPLY", "page": 390, "printed": "130-7", "meaning": "驾驶室控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 1079.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SUPPLY", "page": 390, "printed": "130-7", "meaning": "驾驶室控制单元的传感器供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SUPPLY", "page": 390, "printed": "130-7", "meaning": "驾驶室控制单元的传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 1504.8", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-SEAT", "page": 390, "printed": "130-7", "meaning": "驾驶室控制单元报码，原表定位到座椅开关电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524017.13", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-REVERSER", "page": 390, "printed": "130-7", "meaning": "换向操纵杆标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524018.31", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-REVERSER", "page": 390, "printed": "130-7", "meaning": "换向操纵杆故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524019.31", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-REVERSER", "page": 390, "printed": "130-7", "meaning": "换向操纵杆故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524021.31", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-REVERSER", "page": 390, "printed": "130-7", "meaning": "左手换向操纵杆电路故障。原表要求将车辆置于驻车位再复核。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524166.2", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "右制动开关电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524166.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "右制动电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524166.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "右制动电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524166.8", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "右制动踏板调整不当。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524166.13", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "右制动踏板标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524169.2", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "左制动开关电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524169.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "左制动电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524169.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "左制动电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524169.8", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "左制动踏板调整不当。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524169.13", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-BRAKE-PEDAL", "page": 390, "printed": "130-7", "meaning": "左制动踏板标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524173.2", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-CLUTCH-PEDAL", "page": 390, "printed": "130-7", "meaning": "离合器踏板传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524173.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-CLUTCH-PEDAL", "page": 390, "printed": "130-7", "meaning": "离合器踏板传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 524173.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CAB-CLUTCH-PEDAL", "page": 390, "printed": "130-7", "meaning": "离合器踏板传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 38.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-FUEL-LEVEL", "page": 391, "printed": "130-8", "meaning": "辅助燃油液位发送器电压偏高，仅在配备该发送器时引用。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 38.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-FUEL-LEVEL", "page": 391, "printed": "130-8", "meaning": "辅助燃油液位发送器电压偏低，仅在配备该发送器时引用。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 96.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-FUEL-LEVEL", "page": 391, "printed": "130-8", "meaning": "燃油液位传感器电路电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 96.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-FUEL-LEVEL", "page": 391, "printed": "130-8", "meaning": "燃油液位传感器电路电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 96.17", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-FUEL-LEVEL", "page": 391, "printed": "130-8", "meaning": "显示燃油液位低，原表要求补充燃油。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 567.5", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-DIFF-LOCK", "page": 391, "printed": "130-8", "meaning": "差速锁电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 569.5", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-DIFF-LOCK", "page": 391, "printed": "130-8", "meaning": "差速锁电磁阀电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 524223.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-DIFF-LOCK", "page": 392, "printed": "130-9", "meaning": "差速锁开关电路电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1079.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-SUPPLY", "page": 391, "printed": "130-8", "meaning": "底盘控制单元供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-SUPPLY", "page": 391, "printed": "130-8", "meaning": "底盘控制单元供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 524016.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-SUPPLY", "page": 392, "printed": "130-9", "meaning": "底盘控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1086.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-AIR-BRAKE", "page": 391, "printed": "130-8", "meaning": "气制动压力传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1086.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-AIR-BRAKE", "page": 391, "printed": "130-8", "meaning": "气制动压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1086.18", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-AIR-BRAKE", "page": 391, "printed": "130-8", "meaning": "气压不足以解除制动。手册要求等待压力升高，并按本机规程排除系统积水。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1638.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-TEMP", "page": 391, "printed": "130-8", "meaning": "液压油温度传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1638.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-TEMP", "page": 391, "printed": "130-8", "meaning": "液压油温度传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1638.0", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-TEMP", "page": 391, "printed": "130-8", "meaning": "液压油温度极高。手册要求减小负荷，并检查冷却系统有无杂物。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1638.16", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-TEMP", "page": 391, "printed": "130-8", "meaning": "显示液压油温度高。原表要求检查冷却系统有无杂物，并检查液压油位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 523916.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-FILTER", "page": 392, "printed": "130-9", "meaning": "液压油滤清器阻塞传感器电路电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 523916.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-FILTER", "page": 392, "printed": "130-9", "meaning": "液压油滤清器阻塞传感器电路电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1713.0", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-FILTER", "page": 391, "printed": "130-8", "meaning": "显示液压油滤清器阻塞。原表要求更换液压油滤清器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 523916.15", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-FILTER", "page": 391, "printed": "130-8", "meaning": "显示液压油滤清器阻塞。原表要求更换液压油滤清器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 523916.0", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-FILTER", "page": 391, "printed": "130-8", "meaning": "显示液压油经过旁通。原表要求更换液压油滤清器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 523916.16", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-HYD-FILTER", "page": 391, "printed": "130-8", "meaning": "显示液压油经过旁通。原表要求更换液压油滤清器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 524224.2", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-PTO-SWITCH", "page": 392, "printed": "130-9", "meaning": "后动力输出轴开关故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 524224.14", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-PTO-SWITCH", "page": 392, "printed": "130-9", "meaning": "后动力输出轴开关处于接通位置，但输出已停用。原表要求往返操作该开关复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 523749.16", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-PTO-CLUTCH", "page": 391, "printed": "130-8", "meaning": "动力输出轴过载导致离合器高温。原表要求让离合器冷却 15 秒，再尝试重新接合。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 168.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-SUPPLY", "page": 394, "printed": "130-11", "meaning": "驾驶室开关模块供电电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 3509.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-SUPPLY", "page": 394, "printed": "130-11", "meaning": "驾驶室开关模块的传感器供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 3509.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-SUPPLY", "page": 394, "printed": "130-11", "meaning": "驾驶室开关模块的传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523343.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "辅助操纵传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523343.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "辅助操纵传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523804.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "横向操纵传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523804.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "横向操纵传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523805.3", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "前后向操纵传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523805.4", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "前后向操纵传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523804.2", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "横向操纵杆定位开关电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CSM 523805.2", "entry_id": "KB-JD-8R-EU-D1-DTC-CSM-LEVER", "page": 394, "printed": "130-11", "meaning": "前后向操纵杆定位开关电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 108.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-BARO", "page": 395, "printed": "130-12", "meaning": "发动机控制器将故障定位到大气压力传感器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1136.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 396, "printed": "130-13", "meaning": "发动机控制器内部温度偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1136.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 396, "printed": "130-13", "meaning": "发动机控制器内部温度偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3509.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 396, "printed": "130-13", "meaning": "发动机控制器的传感器供电电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3510.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3511.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3512.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3513.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3509.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 396, "printed": "130-13", "meaning": "发动机控制器的传感器供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3510.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3511.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3512.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 3513.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TEMP-SUPPLY", "page": 397, "printed": "130-14", "meaning": "发动机控制器的传感器供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 412.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR-TEMP", "page": 396, "printed": "130-13", "meaning": "废气再循环（EGR）温度传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 412.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR-TEMP", "page": 396, "printed": "130-13", "meaning": "废气再循环（EGR）温度传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 412.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR-TEMP", "page": 396, "printed": "130-13", "meaning": "废气再循环温度偏高。原表要求降低发动机转速和负荷。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 412.0", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR-TEMP", "page": 395, "printed": "130-12", "meaning": "原表把废气再循环温度标为极高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 611.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "燃油喷射器电路电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 611.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "燃油喷射器电路电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 627.1", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "喷油器电路电流偏低，原行未指定气缸。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 651.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 1 缸喷油器电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 651.6", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 1 缸喷油器电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 651.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 1 缸喷油器燃油流量偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 651.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 1 缸喷油器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 651.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 1 缸喷油器标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 652.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 2 缸喷油器电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 652.6", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 2 缸喷油器电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 652.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 2 缸喷油器燃油流量偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 652.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 2 缸喷油器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 652.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 2 缸喷油器标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 653.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 3 缸喷油器电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 653.6", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 3 缸喷油器电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 653.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 3 缸喷油器燃油流量偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 653.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 3 缸喷油器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 653.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 3 缸喷油器标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 654.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 4 缸喷油器电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 654.6", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 4 缸喷油器电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 654.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 4 缸喷油器燃油流量偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 654.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 4 缸喷油器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 654.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 4 缸喷油器标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 655.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 5 缸喷油器电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 655.6", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 5 缸喷油器电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 655.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 5 缸喷油器燃油流量偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 655.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 5 缸喷油器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 655.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 5 缸喷油器标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 656.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 396, "printed": "130-13", "meaning": "第 6 缸喷油器燃油流量偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 656.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 6 缸喷油器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 656.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-INJECTOR", "page": 397, "printed": "130-14", "meaning": "第 6 缸喷油器标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 636.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAM", "page": 396, "printed": "130-13", "meaning": "凸轮轴位置传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 636.6", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAM", "page": 396, "printed": "130-13", "meaning": "凸轮轴位置传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 636.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAM", "page": 397, "printed": "130-14", "meaning": "原表指出凸轮轴位置传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 636.10", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAM", "page": 397, "printed": "130-14", "meaning": "原表指出凸轮轴位置传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 636.8", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CAM", "page": 397, "printed": "130-14", "meaning": "凸轮轴位置传感器通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 637.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CRANK", "page": 396, "printed": "130-13", "meaning": "曲轴位置传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 637.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CRANK", "page": 396, "printed": "130-13", "meaning": "曲轴位置传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 637.6", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CRANK", "page": 396, "printed": "130-13", "meaning": "曲轴位置传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 637.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CRANK", "page": 396, "printed": "130-13", "meaning": "曲轴位置传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 637.8", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-CRANK", "page": 396, "printed": "130-13", "meaning": "曲轴位置传感器通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 641.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-ACT", "page": 396, "printed": "130-13", "meaning": "涡轮增压器执行器供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 641.12", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-ACT", "page": 396, "printed": "130-13", "meaning": "涡轮增压器执行器通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 641.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-ACT", "page": 396, "printed": "130-13", "meaning": "原表指出涡轮增压器执行器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 641.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-ACT", "page": 396, "printed": "130-13", "meaning": "涡轮增压器执行器温度偏高。原表要求降低发动机转速和负荷。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2795.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-ACT", "page": 397, "printed": "130-14", "meaning": "涡轮增压器执行器未到达预期位置。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1347.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-HIGH-PUMP", "page": 397, "printed": "130-14", "meaning": "高压燃油泵控制阀电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1347.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-HIGH-PUMP", "page": 397, "printed": "130-14", "meaning": "高压燃油泵控制阀电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1347.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-HIGH-PUMP", "page": 397, "printed": "130-14", "meaning": "高压燃油泵达不到要求的压力。原表未给出压力数值。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2659.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 397, "printed": "130-14", "meaning": "废气再循环（EGR）系统的传感器电路故障，原行未指明具体传感器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2659.15", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 397, "printed": "130-14", "meaning": "废气再循环（EGR）系统的传感器电路故障，原行未指明具体传感器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2659.17", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 397, "printed": "130-14", "meaning": "废气再循环（EGR）系统的传感器电路故障，原行未指明具体传感器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2791.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 397, "printed": "130-14", "meaning": "废气再循环阀位置传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2791.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 397, "printed": "130-14", "meaning": "废气再循环阀位置传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2791.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 397, "printed": "130-14", "meaning": "废气再循环阀位置异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2791.13", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 397, "printed": "130-14", "meaning": "废气再循环阀位置异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2791.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 398, "printed": "130-15", "meaning": "废气再循环阀位置异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2791.31", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-EGR", "page": 398, "printed": "130-15", "meaning": "废气再循环阀标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2790.16", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-TEMP", "page": 397, "printed": "130-14", "meaning": "涡轮增压器出口温度偏高。原表要求降低发动机转速和负荷。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1172.3", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-TEMP", "page": 397, "printed": "130-14", "meaning": "涡轮增压器入口温度传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1172.4", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-TURBO-TEMP", "page": 397, "printed": "130-14", "meaning": "涡轮增压器入口温度传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1075.5", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-LIFT-PUMP", "page": 397, "printed": "130-14", "meaning": "燃油输油泵电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 1075.12", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-LIFT-PUMP", "page": 397, "printed": "130-14", "meaning": "原表指出输油泵故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2005.9", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-ARMREST", "page": 397, "printed": "130-14", "meaning": "发动机控制器报告扶手控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2005.14", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-ARMREST", "page": 398, "printed": "130-15", "meaning": "发动机控制器报告扶手控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ECU 2005.19", "entry_id": "KB-JD-8R-EU-D1-DTC-ECU-ARMREST", "page": 398, "printed": "130-15", "meaning": "发动机控制器报告扶手控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 158.4", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-SUPPLY", "page": 399, "printed": "130-16", "meaning": "悬挂控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 168.4", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-SUPPLY", "page": 399, "printed": "130-16", "meaning": "悬挂控制单元电压偏低。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 1079.3", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-SUPPLY", "page": 399, "printed": "130-16", "meaning": "悬挂控制单元的传感器供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-SUPPLY", "page": 399, "printed": "130-16", "meaning": "悬挂控制单元的传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 190.2", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-CAL", "page": 399, "printed": "130-16", "meaning": "标定因发动机转速过低而失败。原表要求先使发动机转速高于 1800 转/分，再按本机规程重新标定。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 1638.2", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-CAL", "page": 399, "printed": "130-16", "meaning": "标定因液压油温过低而失败。原表要求液压油温高于 50 ℃ 后，再按本机规程重新标定。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 630.13", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-CAL", "page": 399, "printed": "130-16", "meaning": "悬挂尚未标定，原表要求执行本机标定程序。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 1873.2", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-POSITION", "page": 399, "printed": "130-16", "meaning": "后悬挂位置检测系统电压异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 1873.3", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-POSITION", "page": 399, "printed": "130-16", "meaning": "后悬挂位置检测系统电压过高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 1873.4", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-POSITION", "page": 399, "printed": "130-16", "meaning": "后悬挂位置检测系统电压过低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 2005.9", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-MESSAGES", "page": 399, "printed": "130-16", "meaning": "悬挂控制系统未收到扶手控制单元 ACU 报文。原表要求查相应技术手册的诊断程序。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 2071.9", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-MESSAGES", "page": 399, "printed": "130-16", "meaning": "悬挂控制系统未收到 CCU 报文。原表要求查相应技术手册的诊断程序。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 2139.9", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-MESSAGES", "page": 399, "printed": "130-16", "meaning": "悬挂控制系统未收到驾驶室开关模块 CSM 报文。原表要求查相应技术手册的诊断程序。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HCC 2152.9", "entry_id": "KB-JD-8R-EU-D1-DTC-HCC-MESSAGES", "page": 399, "printed": "130-16", "meaning": "悬挂控制系统未收到后悬挂阀 HV1 报文。原表要求查相应技术手册的诊断程序。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HV1 158.3", "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-SUPPLY", "page": 400, "printed": "130-17", "meaning": "后悬挂控制阀供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HV1 158.4", "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-SUPPLY", "page": 400, "printed": "130-17", "meaning": "后悬挂控制阀供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HV1 2035.9", "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-SUPPLY", "page": 400, "printed": "130-17", "meaning": "HV1 报告与后悬挂控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HV1 4084.7", "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-POSITION", "page": 400, "printed": "130-17", "meaning": "后悬挂控制阀未到达浮动位置。原表给出的复核方法是往返操作外部操纵杆，或依本机规程重新起动发动机。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HV1 4084.16", "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-POSITION", "page": 400, "printed": "130-17", "meaning": "后悬挂控制阀阀芯越过指令指定的位置。原表给出的复核方法是往返操作外部操纵杆，或依本机规程重新起动发动机。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HV1 4084.18", "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-POSITION", "page": 400, "printed": "130-17", "meaning": "后悬挂控制阀阀芯未到达指令指定的位置。原表给出的复核方法是往返操作外部操纵杆，或依本机规程重新起动发动机。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "HV1 4085.7", "entry_id": "KB-JD-8R-EU-D1-DTC-HV1-POSITION", "page": 400, "printed": "130-17", "meaning": "后悬挂控制阀未到达中位。原表给出的复核方法是往返操作外部操纵杆，或依本机规程重新起动发动机。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "JDL 639.9", "entry_id": "KB-JD-8R-EU-D1-DTC-JDL-CAN", "page": 400, "printed": "130-17", "meaning": "JDLink 未检测到 CAN 总线报文。原表要求检查线束连接。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 630.2", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-CAL", "page": 401, "printed": "130-18", "meaning": "主显示单元标定异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 629.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "原表指出主显示单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2040.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "原表指出主显示单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2000.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告发动机控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2003.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告变速箱控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2005.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告扶手控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2011.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告制动控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2019.12", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告转向控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2019.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告转向控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2020.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告悬架控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2030.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告车辆负载中心控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2034.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告选择控制阀控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2035.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告悬挂架控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2049.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 402, "printed": "130-19", "meaning": "主显示单元报告驾驶室控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2050.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 402, "printed": "130-19", "meaning": "主显示单元报告驾驶室负载中心控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2071.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 402, "printed": "130-19", "meaning": "主显示单元报告底盘控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2139.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 403, "printed": "130-20", "meaning": "主显示单元报告驾驶室开关模块通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2240.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 405, "printed": "130-22", "meaning": "主显示单元报告拖拉机机具控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2025.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告自动温控单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2036.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告前动力输出轴控制单元通信异常。限配有前动力输出的车辆。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2038.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 401, "printed": "130-18", "meaning": "主显示单元报告 CommandCenter 控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2054.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 402, "printed": "130-19", "meaning": "主显示单元报告主动座椅控制单元通信异常。限配备 ActiveSeat 主动座椅的车辆。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 2213.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-COMM", "page": 405, "printed": "130-22", "meaning": "主显示单元未收到选择控制阀控制单元报文。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PDU 523791.14", "entry_id": "KB-JD-8R-EU-D1-DTC-PDU-START-AID", "page": 406, "printed": "130-23", "meaning": "起动辅助装置尚未预热时发动机不能起动。原表要求等其预热后再起动。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 754.18", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-PRESS", "page": 407, "printed": "130-24", "meaning": "变速箱离合器压力偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 755.18", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-PRESS", "page": 407, "printed": "130-24", "meaning": "变速箱离合器压力偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 756.18", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-PRESS", "page": 407, "printed": "130-24", "meaning": "变速箱离合器压力偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524230.3", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-PRESS", "page": 408, "printed": "130-25", "meaning": "变速箱离合器压力偏高。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524234.4", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-PRESS", "page": 408, "printed": "130-25", "meaning": "离合器使能压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524230.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-PRESS", "page": 408, "printed": "130-25", "meaning": "启用变速箱离合器的电磁阀电路故障。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524228.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-VALVE", "page": 407, "printed": "130-24", "meaning": "驻车油路阀块的电磁阀电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524228.11", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-VALVE", "page": 407, "printed": "130-24", "meaning": "驻车油路阀块的阀故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 619.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-VALVE", "page": 407, "printed": "130-24", "meaning": "驻车制动电磁阀电路电流偏低。原表要求将车辆置于驻车位再复核。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524232.16", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-PRESS", "page": 407, "printed": "130-24", "meaning": "驻车制动压力偏高。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524232.18", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-PRESS", "page": 407, "printed": "130-24", "meaning": "显示变速箱油压低，本行指驻车制动压力偏低。原表要求检查液压油液位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524232.1", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-PRESS", "page": 408, "printed": "130-25", "meaning": "驻车制动压力偏低。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524232.17", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-PRESS", "page": 408, "printed": "130-25", "meaning": "驻车制动压力偏低。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524232.2", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-PRESS", "page": 408, "printed": "130-25", "meaning": "驻车制动压力传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524232.4", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-PRESS", "page": 408, "printed": "130-25", "meaning": "驻车制动压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524248.31", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-PARK-MOTION", "page": 407, "printed": "130-24", "meaning": "车辆在驻车位时仍检测到移动。原表要求先停住车辆，再往返操作换挡选择器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 127.1", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-OIL", "page": 407, "printed": "130-24", "meaning": "变速箱油压极低。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524242.0", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-OIL", "page": 407, "printed": "130-24", "meaning": "变速箱油压极高。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 177.17", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-OIL", "page": 407, "printed": "130-24", "meaning": "显示变速箱油温偏低。原表要求把车辆置于驻车位，让发动机怠速运转，等油温升高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 158.1", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SUPPLY", "page": 407, "printed": "130-24", "meaning": "变速箱控制器供电电压偏低。原表要求将车辆置于驻车位再复核。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 168.1", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SUPPLY", "page": 407, "printed": "130-24", "meaning": "变速箱控制器供电电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SUPPLY", "page": 407, "printed": "130-24", "meaning": "变速箱控制器的传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 734.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-SOL", "page": 407, "printed": "130-24", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 735.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-SOL", "page": 407, "printed": "130-24", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 737.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-SOL", "page": 407, "printed": "130-24", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 738.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-SOL", "page": 407, "printed": "130-24", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 739.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-SOL", "page": 407, "printed": "130-24", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 523917.8", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-CLUTCH-SOL", "page": 408, "printed": "130-25", "meaning": "C1 离合器未能接合同步器。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 736.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-REVERSE-SOL", "page": 407, "printed": "130-24", "meaning": "倒挡制动电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 2000.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-COMM", "page": 407, "printed": "130-24", "meaning": "变速箱所报的通信故障指向发动机控制单元。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 2005.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-COMM", "page": 408, "printed": "130-25", "meaning": "变速箱所报的通信故障指向扶手控制单元。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524243.31", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-COMM", "page": 408, "printed": "130-25", "meaning": "变速操纵杆报码指向与扶手控制单元的通信异常。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524244.31", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-COMM", "page": 408, "printed": "130-25", "meaning": "变速操纵杆报码指向与扶手控制单元的通信异常。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524245.31", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-COMM", "page": 408, "printed": "130-25", "meaning": "变速操纵杆报码指向与扶手控制单元的通信异常。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524253.2", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-COMM", "page": 408, "printed": "130-25", "meaning": "变速箱报告扶手控制单元故障。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 523917.7", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SPEED", "page": 408, "printed": "130-25", "meaning": "差速转速传感器故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524233.2", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SPEED", "page": 408, "printed": "130-25", "meaning": "液压传动部分的转速传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTI 524247.2", "entry_id": "KB-JD-8R-EU-D1-DTC-PTI-SPEED", "page": 408, "printed": "130-25", "meaning": "变速箱转速传感器电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 127.1", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-OIL", "page": 409, "printed": "130-26", "meaning": "变速箱油压极低。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 177.17", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-OIL", "page": 409, "printed": "130-26", "meaning": "因变速箱温度较低，最高挡位受限。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 190.18", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-OIL", "page": 409, "printed": "130-26", "meaning": "发动机转速过低，不能满足变速箱润滑需要。原表要求提高发动机转速或降低车轮转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 168.3", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SUPPLY", "page": 409, "printed": "130-26", "meaning": "变速箱控制器供电电压偏高。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 168.4", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SUPPLY", "page": 409, "printed": "130-26", "meaning": "变速箱控制器供电电压偏低。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 158.1", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SUPPLY", "page": 409, "printed": "130-26", "meaning": "变速箱控制器供电电压偏低。原表要求先置空挡或驻车位，再减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 598.2", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-PRESS", "page": 409, "printed": "130-26", "meaning": "离合器压力开关电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 123.3", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-PRESS", "page": 409, "printed": "130-26", "meaning": "离合器压力传感器电路电压偏高。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 123.4", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-PRESS", "page": 409, "printed": "130-26", "meaning": "离合器压力传感器电路电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 2000.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-COMM", "page": 409, "printed": "130-26", "meaning": "变速箱所报的通信故障指向发动机控制单元。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 2005.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-COMM", "page": 409, "printed": "130-26", "meaning": "变速箱所报的通信故障指向扶手控制单元。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 2020.9", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-COMM", "page": 409, "printed": "130-26", "meaning": "变速箱所报的通信故障指向悬架控制单元。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 619.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-VALVE", "page": 409, "printed": "130-26", "meaning": "驻车制动电磁阀电路故障。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524228.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-VALVE", "page": 409, "printed": "130-26", "meaning": "驻车油路阀块的电磁阀电路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524228.11", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-VALVE", "page": 410, "printed": "130-27", "meaning": "驻车油路阀块的阀故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 734.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 409, "printed": "130-26", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 735.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 409, "printed": "130-26", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 737.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 409, "printed": "130-26", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 738.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 409, "printed": "130-26", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 739.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 409, "printed": "130-26", "meaning": "离合器电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524271.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 410, "printed": "130-27", "meaning": "变速箱离合器电路故障。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524272.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 410, "printed": "130-27", "meaning": "变速箱离合器电路故障。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524273.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-CLUTCH-SOL", "page": 410, "printed": "130-27", "meaning": "变速箱离合器电路故障。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 736.5", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-REV-BRAKE", "page": 409, "printed": "130-26", "meaning": "倒挡制动电磁阀电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 810.2", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-COUNTERSHAFT", "page": 409, "printed": "130-26", "meaning": "中间轴转速传感器故障。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524232.16", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-PRESS", "page": 410, "printed": "130-27", "meaning": "驻车制动压力偏高。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524232.17", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-PRESS", "page": 410, "printed": "130-27", "meaning": "驻车制动压力偏低。原表要求将车辆置于驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524232.3", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-PRESS", "page": 410, "printed": "130-27", "meaning": "驻车制动压力传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524232.4", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-PRESS", "page": 410, "printed": "130-27", "meaning": "驻车制动压力传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524248.31", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-PARK-MOTION", "page": 410, "printed": "130-27", "meaning": "车辆在驻车位时仍检测到移动。原表要求先停住车辆，再往返操作换挡选择器。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524267.16", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SLIP", "page": 410, "printed": "130-27", "meaning": "变速箱离合器打滑。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524267.31", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SLIP", "page": 410, "printed": "130-27", "meaning": "变速箱离合器打滑。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524267.15", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SLIP", "page": 410, "printed": "130-27", "meaning": "变速箱离合器打滑。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 123.18", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-SLIP", "page": 409, "printed": "130-26", "meaning": "变速箱离合器打滑程度偏高。原表要求置空挡或驻车位再复核。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 2003.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-COMM", "page": 411, "printed": "130-28", "meaning": "前桥悬架报告与变速箱控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 2005.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-COMM", "page": 411, "printed": "130-28", "meaning": "前桥悬架报告与扶手控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 2049.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-COMM", "page": 411, "printed": "130-28", "meaning": "前桥悬架报告与驾驶室控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 2071.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-COMM", "page": 411, "printed": "130-28", "meaning": "前桥悬架报告与底盘控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 522290.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-POS", "page": 411, "printed": "130-28", "meaning": "悬浮前桥位置传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523950.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-POS", "page": 411, "printed": "130-28", "meaning": "悬浮前桥位置传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 522290.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-POS", "page": 411, "printed": "130-28", "meaning": "悬浮前桥位置传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523950.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-POS", "page": 411, "printed": "130-28", "meaning": "悬浮前桥位置传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523652.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-HARNESS", "page": 411, "printed": "130-28", "meaning": "前桥悬架报码，原表指出线束接错或连接失效。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523974.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-PRESS", "page": 411, "printed": "130-28", "meaning": "前桥悬架压力传感器电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523974.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-PRESS", "page": 411, "printed": "130-28", "meaning": "前桥悬架压力传感器电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523974.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-PRESS", "page": 411, "printed": "130-28", "meaning": "压力传感器故障，悬架标定失败。原表要求按本机规程重新标定。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 522287.5", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-LOCK-VALVES", "page": 411, "printed": "130-28", "meaning": "悬架解锁阀电磁线圈电路电流偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 522287.6", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-LOCK-VALVES", "page": 411, "printed": "130-28", "meaning": "悬架解锁阀电磁线圈电路电流偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 522288.5", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-LOCK-VALVES", "page": 411, "printed": "130-28", "meaning": "悬架锁止阀电磁线圈电路电流偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 522288.6", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-LOCK-VALVES", "page": 411, "printed": "130-28", "meaning": "悬架锁止阀电磁线圈电路电流偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 158.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元供电电压偏低。原表要求减小电气负荷或提高发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 168.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 168.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523216.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "控制单元向第 I、II 路选择控制阀供电的电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523216.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "控制单元向第 I、II 路选择控制阀供电的电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523217.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "控制单元向第 VI 路选择控制阀供电的电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523217.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "控制单元向第 VI 路选择控制阀供电的电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523219.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "控制单元向第 III、IV 路选择控制阀供电的电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523219.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SUPPLY", "page": 412, "printed": "130-29", "meaning": "控制单元向第 III、IV 路选择控制阀供电的电压偏低。原表要求减小电气负荷或提高发动机转速。切断电源后检查保险丝。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 639.12", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "原表指出选择控制阀控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 639.14", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "原表指出选择控制阀控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2005.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "SCC 报告与扶手控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2049.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "SCC 报告与驾驶室控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2071.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "SCC 报告与底盘控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2161.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元与第 I 路选择控制阀之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2162.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元与第 II 路选择控制阀之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2163.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元与第 III 路选择控制阀之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2164.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元与第 IV 路选择控制阀之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2165.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元与第 V 路选择控制阀之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2166.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元与第 VI 路选择控制阀之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 2167.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-COMM", "page": 412, "printed": "130-29", "meaning": "选择控制阀控制单元与第 VII 路选择控制阀之间通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 1079.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-IMPLEMENT-CONNECTOR", "page": 412, "printed": "130-29", "meaning": "选装机具连接器电压偏高，原表要求检查机具线束及连接器。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-IMPLEMENT-CONNECTOR", "page": 412, "printed": "130-29", "meaning": "选装机具连接器电压偏低，原表要求检查机具线束及连接器。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523693.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 412, "printed": "130-29", "meaning": "第 I 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523693.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 412, "printed": "130-29", "meaning": "第 I 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523923.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 I 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523923.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 I 路选择控制阀操纵杆故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523694.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 412, "printed": "130-29", "meaning": "第 II 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523694.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 412, "printed": "130-29", "meaning": "第 II 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524105.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 II 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524105.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 II 路选择控制阀操纵杆故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524104.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 III 路选择控制阀操纵杆故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524104.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 III 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524103.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 IV 路选择控制阀操纵杆故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524103.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 IV 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523695.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 412, "printed": "130-29", "meaning": "第 V 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523695.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 412, "printed": "130-29", "meaning": "第 V 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523695.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 412, "printed": "130-29", "meaning": "第 V 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524102.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 V 路选择控制阀操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524102.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-LEVERS", "page": 413, "printed": "130-30", "meaning": "第 V 路选择控制阀操纵杆故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523786.7", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-REMOTE-POS", "page": 413, "printed": "130-30", "meaning": "选择控制阀远程位置传感器电路故障，原行未指定传感器编号。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523785.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-REMOTE-POS", "page": 413, "printed": "130-30", "meaning": "选择控制阀 2 号远程位置传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523785.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-REMOTE-POS", "page": 413, "printed": "130-30", "meaning": "选择控制阀 2 号远程位置传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523785.7", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-REMOTE-POS", "page": 413, "printed": "130-30", "meaning": "选择控制阀 2 号远程位置传感器电路故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523786.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-REMOTE-POS", "page": 413, "printed": "130-30", "meaning": "选择控制阀 1 号远程位置传感器电路电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523786.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-REMOTE-POS", "page": 413, "printed": "130-30", "meaning": "选择控制阀 1 号远程位置传感器电路电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524015.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-EXTERNAL", "page": 413, "printed": "130-30", "meaning": "第 III 路选择控制阀外部控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524015.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-EXTERNAL", "page": 413, "printed": "130-30", "meaning": "第 III 路选择控制阀外部控制单元通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524015.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-EXTERNAL", "page": 413, "printed": "130-30", "meaning": "第 III 路选择控制阀外部控制单元故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524038.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-EXTERNAL", "page": 413, "printed": "130-30", "meaning": "第 IV 路选择控制阀外部控制单元故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524101.19", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-FRONT-HITCH", "page": 413, "printed": "130-30", "meaning": "前悬挂操纵杆故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 524101.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-FRONT-HITCH", "page": 413, "printed": "130-30", "meaning": "前悬挂操纵杆通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 84.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 414, "printed": "130-31", "meaning": "AutoTrac 显示不可用，本码指向底盘控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 177.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 414, "printed": "130-31", "meaning": "AutoTrac 显示不可用，本码指向底盘控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 524.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 414, "printed": "130-31", "meaning": "AutoTrac 显示不可用，本码指向变速箱控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1504.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 414, "printed": "130-31", "meaning": "AutoTrac 显示不可用，本码指向驾驶室控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523349.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 415, "printed": "130-32", "meaning": "AutoTrac 显示不可用，本码指向扶手控制单元通信故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523698.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 415, "printed": "130-32", "meaning": "AutoTrac 显示不可用，本码指向 GreenStar 显示器通信故障。仅在实机装有该显示器时引用。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523768.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 415, "printed": "130-32", "meaning": "AutoTrac 显示不可用，本码指向前桥悬架控制单元通信故障。限已装前桥悬架的车辆。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 524221.9", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-COMM", "page": 416, "printed": "130-33", "meaning": "AutoTrac 显示不可用，本码指向 GPS 接收机横摆角速度信息通信异常。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1079.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE", "page": 414, "printed": "130-31", "meaning": "车轮转角传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 522451.0", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE", "page": 414, "printed": "130-31", "meaning": "车轮转角传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523826.0", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE", "page": 415, "printed": "130-32", "meaning": "车轮转角传感器电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 522451.1", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE", "page": 414, "printed": "130-31", "meaning": "车轮转角传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523826.1", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE", "page": 415, "printed": "130-32", "meaning": "车轮转角传感器电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 522451.14", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE", "page": 414, "printed": "130-31", "meaning": "车轮转角传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523789.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-ROAD-ANGLE", "page": 415, "printed": "130-32", "meaning": "转向控制系统未检测到车轮转角传感器。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1807.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 414, "printed": "130-31", "meaning": "方向盘位置传感器供电电压偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1807.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 414, "printed": "130-31", "meaning": "方向盘位置传感器供电电压偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1807.5", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 414, "printed": "130-31", "meaning": "方向盘位置传感器电路电流偏低。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1807.6", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 414, "printed": "130-31", "meaning": "方向盘位置传感器电路电流偏高。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1807.10", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 414, "printed": "130-31", "meaning": "方向盘位置传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 1807.14", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 414, "printed": "130-31", "meaning": "方向盘位置传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523824.10", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 415, "printed": "130-32", "meaning": "方向盘位置传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523824.14", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 415, "printed": "130-32", "meaning": "方向盘位置传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523824.3", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 415, "printed": "130-32", "meaning": "方向盘位置传感器供电电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523824.4", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 415, "printed": "130-32", "meaning": "方向盘位置传感器供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523824.5", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 415, "printed": "130-32", "meaning": "方向盘位置传感器电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523824.6", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-HANDWHEEL", "page": 415, "printed": "130-32", "meaning": "方向盘位置传感器电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523768.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 尚未标定，原表指出转向控制单元标定故障。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523795.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523795.11", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523795.13", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.7", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.12", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523826.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523826.7", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 415, "printed": "130-32", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523826.12", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-CAL", "page": 416, "printed": "130-33", "meaning": "显示 AutoTrac 不可用，原表指出转向控制单元标定故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523810.0", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-VALVE", "page": 415, "printed": "130-32", "meaning": "转向阀供电电压偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523810.1", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-VALVE", "page": 415, "printed": "130-32", "meaning": "转向阀供电电压偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.2", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-FLOW", "page": 415, "printed": "130-32", "meaning": "转向系统流量计传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.8", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-FLOW", "page": 415, "printed": "130-32", "meaning": "转向系统流量计传感器故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.5", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-FLOW", "page": 415, "printed": "130-32", "meaning": "流量计传感器电路电流偏低。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.6", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-FLOW", "page": 415, "printed": "130-32", "meaning": "流量计传感器电路电流偏高。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.10", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-MOTION", "page": 415, "printed": "130-32", "meaning": "系统检测到车辆在转向，但没有检测到方向盘动作。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523826.10", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-MOTION", "page": 416, "printed": "130-33", "meaning": "系统检测到车辆在转向，但没有检测到方向盘动作。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523822.14", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-MOTION", "page": 415, "printed": "130-32", "meaning": "方向盘有动作，系统却未检测到车辆转向。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SSU 523826.14", "entry_id": "KB-JD-8R-EU-D1-DTC-SSU-MOTION", "page": 416, "printed": "130-33", "meaning": "方向盘有动作，系统却未检测到车辆转向。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEC 629.12", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEC 639.14", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEC 630.2", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEC 639.12", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEI 629.12", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEI 630.2", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEI 639.12", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEI 639.14", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "原表指出拖拉机机具控制单元通信异常。原表要求依本机规程重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEC 1231.14", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "检测到机具总线上接入的设备不相容。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "TEI 1231.14", "entry_id": "KB-JD-8R-EU-D1-DTC-TEC-COMM", "page": 418, "printed": "130-35", "meaning": "检测到机具总线上接入的设备不相容。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2050.9", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-COMM", "page": 419, "printed": "130-36", "meaning": "车辆负载中心 VLC 报告驾驶室负载中心控制单元通信故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 1550.5", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-AC", "page": 419, "printed": "130-36", "meaning": "空调离合器电路电流偏低。原表要求检查压缩机。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 1550.6", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-AC", "page": 419, "printed": "130-36", "meaning": "空调离合器电路电流偏高。原表要求检查线束及压缩机。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2348.5", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "远光灯电流偏低，原表要求检查灯泡。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2348.6", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "远光灯电流偏高，原表指向线路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2350.5", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "近光灯电流偏低，原表要求检查灯泡。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2350.6", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "近光灯电流偏高，原表指向线路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2354.5", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "发动机罩前外侧灯电流偏低，原表要求检查灯泡。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2354.6", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "发动机罩前外侧灯电流偏高，原表指向线路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2356.5", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "发动机罩前内侧灯电流偏低，原表要求检查灯泡。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2356.6", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "发动机罩前内侧灯电流偏高，原表指向线路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2388.5", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "中央射灯电流偏低，原表要求检查灯泡。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "VLC 2388.6", "entry_id": "KB-JD-8R-EU-D1-DTC-VLC-LIGHTS", "page": 419, "printed": "130-36", "meaning": "中央射灯电流偏高，原表指向线路故障。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}

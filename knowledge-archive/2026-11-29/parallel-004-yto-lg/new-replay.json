@@ -1,0 +1,995 @@
+{
+  "source": "SRC-YTO-LG-201701-OM-CN",
+  "cases": [
+    {
+      "id": "KB-YTO-LG17-F01",
+      "query": "主离合器打滑，压盘和碟形弹簧从哪里查？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F01",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第1组；PDF物理第92页，印刷第86页，表7-2第1组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F01",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第1组；PDF物理第92页，印刷第86页，表7-2第1组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F01",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第1组；PDF物理第92页，印刷第86页，表7-2第1组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F01、KB-YTO-LG17-F03、KB-YTO-LG17-F05、KB-YTO-LG17-F02、KB-YTO-EBUY-LGAD-005。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“主离合器打滑，压盘和碟形弹簧从哪里查？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F02",
+      "query": "主离合器分离不彻底，气助力挂挡有响声时气压至少多少？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F02",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第2组；PDF物理第92–93页，印刷第86–87页，表7-2第2组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F02",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第2组；PDF物理第92–93页，印刷第86–87页，表7-2第2组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F02",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第2组；PDF物理第92–93页，印刷第86–87页，表7-2第2组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F02、KB-YTO-EBUY-LGFL-028。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“主离合器分离不彻底，气助力挂挡有响声时气压至少多少？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F03",
+      "query": "主副离合器都分不开，分离爪和碟形弹簧怎么看？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F03",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第4组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F03",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第4组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F03",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第4组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F03、KB-YTO-LG17-F01、KB-YTO-LG17-F04、KB-YTO-EBUY-LGFL-002、KB-YTO-LG17-F02。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“主副离合器都分不开，分离爪和碟形弹簧怎么看？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F04",
+      "query": "副离合器分离不开，操纵软轴、外操纵杆该怎么查？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F04",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第5组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F04",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第5组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F04",
+          "locator": "PDF物理第92页，印刷第86页，表7-1第5组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F04、KB-YTO-EBUY-LGFL-002、KB-YTO-LG17-F02、KB-YTO-EBUY-LGAD-007、KB-YTO-EBUY-LGFL-011。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F05",
+      "query": "湿式动力输出离合器打滑，油压、活塞或密封圈怎么区分？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F05",
+          "locator": "PDF物理第93页，印刷第87页，表7-3第1组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F05",
+          "locator": "PDF物理第93页，印刷第87页，表7-3第1组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F05",
+          "locator": "PDF物理第93页，印刷第87页，表7-3第1组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F05、KB-YTO-LG17-F01、KB-YTO-EBUY-LGOM-028、KB-YTO-EBUY-LGOM-026、KB-YTO-EBUY-LGMT-002。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F06",
+      "query": "变速箱自动脱挡，锁定销弹簧和拨叉轴定位槽怎么查？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F06",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第2组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F06",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第2组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F06",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第2组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F06、KB-YTO-LG17-F07、KB-YTO-EBUY-LGFL-004、KB-YTO-EBUY-LGFL-005、KB-YTO-LG17-F01。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“变速箱自动脱挡，锁定销弹簧和拨叉轴定位槽怎么查？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F07",
+      "query": "换挡乱挡，拨头、拨槽和互锁销哪里会磨损？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F07",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第3组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F07",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第3组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F07",
+          "locator": "PDF物理第93页，印刷第87页，表7-4第3组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F07、KB-YTO-EBUY-LGFL-012。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“换挡乱挡，拨头、拨槽和互锁销哪里会磨损？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F08",
+      "query": "刹车不灵，除了制动摩擦片还要查踏板和摇臂哪里？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F08",
+          "locator": "PDF物理第94页，印刷第88页，表7-6第1组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F08",
+          "locator": "PDF物理第94页，印刷第88页，表7-6第1组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F08",
+          "locator": "PDF物理第94页，印刷第88页，表7-6第1组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F08。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F09",
+      "query": "前轮摆动，前桥摆轴衬套、轮圈和前束怎么排查？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F09",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第1组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F09",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第1组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F09",
+          "locator": "PDF物理第95页，印刷第89页，表7-7第1组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F09、KB-YTO-LG17-M03、KB-YTO-EBUY-LGAD-023。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F10",
+      "query": "液压转向漏油，转向器后盖、轴径和接头胶圈如何区别？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F10",
+          "locator": "PDF物理第95页，印刷第89页，表7-8第1组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F10",
+          "locator": "PDF物理第95页，印刷第89页，表7-8第1组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F10",
+          "locator": "PDF物理第95页，印刷第89页，表7-8第1组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F10、KB-YTO-LG17-F11。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F11",
+      "query": "方向盘转向沉重，恒流齿轮泵、钢球单向阀和安全阀如何检查？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F11",
+          "locator": "PDF物理第95页，印刷第89页，表7-8第2组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F11",
+          "locator": "PDF物理第95页，印刷第89页，表7-8第2组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F11",
+          "locator": "PDF物理第95页，印刷第89页，表7-8第2组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F11。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F12",
+      "query": "前照灯远近光都不亮，先看什么开关和保险丝？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F12",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第1组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F12",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第1组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F12",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第1组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F12、KB-YTO-LG17-F16、KB-YTO-LG17-F13、KB-YTO-EBUY-LGFL-024、KB-YTO-LG17-F14。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F13",
+      "query": "踩刹车后制动灯不亮，灯泡还是制动灯开关坏了？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F13",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第2组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F13",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第2组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F13",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第2组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F13、KB-YTO-LG17-F14、KB-YTO-LG17-F16、KB-YTO-EBUY-LGFL-024、KB-YTO-LG17-F12。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F14",
+      "query": "转向灯不亮或不闪烁，怎么判断闪光器和转向灯开关？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F14",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第3组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F14",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第3组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F14",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第3组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F14、KB-YTO-LG17-F13、KB-YTO-LG17-F16、KB-YTO-EBUY-LGFL-024、KB-YTO-LG17-F12。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F15",
+      "query": "电喇叭不响或声音变差，调音螺钉和开关触点怎么查？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F15",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第4组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F15",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第4组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F15",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第4组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F15、KB-YTO-LG17-F16、KB-YTO-LG17-F12、KB-YTO-EBUY-LGOM-007、KB-YTO-EBUY-LGFL-023。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“电喇叭不响或声音变差，调音螺钉和开关触点怎么查？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-F16",
+      "query": "后工作灯不亮，工作灯开关和线路怎么排查？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F16",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第5组"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F16",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第5组"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-F16",
+          "locator": "PDF物理第99页，印刷第93页，表7-14第5组"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-F16、KB-YTO-LG17-F13、KB-YTO-LG17-F14、KB-YTO-EBUY-LGFL-024、KB-YTO-LG17-F12。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-M01",
+      "query": "右侧车梯后高压滤油器首次多久保养，之后每隔几个小时换滤芯？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M01",
+          "locator": "PDF物理第101页，印刷第95页，附录二图Ⅰ、图Ⅱ及更换步骤第1～4项"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M01",
+          "locator": "PDF物理第101页，印刷第95页，附录二图Ⅰ、图Ⅱ及更换步骤第1～4项"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M01",
+          "locator": "PDF物理第101页，印刷第95页，附录二图Ⅰ、图Ⅱ及更换步骤第1～4项"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-M01、KB-YTO-EBUY-LGMT-004、KB-YTO-EBUY-LGMT-007、KB-YTO-EBUY-LGMT-003、KB-YTO-EBUY-LGMT-005。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-M02",
+      "query": "前驱动桥中央和末端传动首次100小时、500小时换油与油位检查怎么对应？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M02",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第16～17行 / PDF物理第63页，印刷第57页表5-1b第16～17行；PDF物理第61页，印刷第55页表5-1a第24～25行 / PDF物理第63页，印刷第57页表5-1b第24～25行；PDF物理第61页，印刷第55页表5-1a第28～29行 / PDF物理第63页，印刷第57页表5-1b第28～29行；PDF物理第61页，印刷第55页表5-1a第36～37行 / PDF物理第63–64页，印刷第57–58页表5-1b第36～37行；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M02",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第16～17行 / PDF物理第63页，印刷第57页表5-1b第16～17行；PDF物理第61页，印刷第55页表5-1a第24～25行 / PDF物理第63页，印刷第57页表5-1b第24～25行；PDF物理第61页，印刷第55页表5-1a第28～29行 / PDF物理第63页，印刷第57页表5-1b第28～29行；PDF物理第61页，印刷第55页表5-1a第36～37行 / PDF物理第63–64页，印刷第57–58页表5-1b第36～37行；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M02",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第16～17行 / PDF物理第63页，印刷第57页表5-1b第16～17行；PDF物理第61页，印刷第55页表5-1a第24～25行 / PDF物理第63页，印刷第57页表5-1b第24～25行；PDF物理第61页，印刷第55页表5-1a第28～29行 / PDF物理第63页，印刷第57页表5-1b第28～29行；PDF物理第61页，印刷第55页表5-1a第36～37行 / PDF物理第63–64页，印刷第57–58页表5-1b第36～37行；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-M02、KB-YTO-EBUY-LGFL-013、KB-YTO-EBUY-LGMT-006、KB-YTO-EBUY-LGMT-008、KB-YTO-EBUY-LGMT-021。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“前驱动桥中央和末端传动首次100小时、500小时换油与油位检查怎么对应？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    },
+    {
+      "id": "KB-YTO-LG17-M03",
+      "query": "水泵轴每班打黄油吗，分动箱中间轴和驱动轮轴承多少小时加脂？",
+      "positive": [
+        {
+          "model": "LG1404",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M03",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第6行 / PDF物理第63页，印刷第57页表5-1b第6行；PDF物理第61页，印刷第55页表5-1a第11行 / PDF物理第63页，印刷第57页表5-1b第11行；PDF物理第61页，印刷第55页表5-1a第15行 / PDF物理第63页，印刷第57页表5-1b第15行；PDF物理第61页，印刷第55页表5-1a第39行 / PDF物理第64页，印刷第58页表5-1b第39行"
+        },
+        {
+          "model": "LG1504",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M03",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第6行 / PDF物理第63页，印刷第57页表5-1b第6行；PDF物理第61页，印刷第55页表5-1a第11行 / PDF物理第63页，印刷第57页表5-1b第11行；PDF物理第61页，印刷第55页表5-1a第15行 / PDF物理第63页，印刷第57页表5-1b第15行；PDF物理第61页，印刷第55页表5-1a第39行 / PDF物理第64页，印刷第58页表5-1b第39行"
+        },
+        {
+          "model": "LG1604",
+          "rank": 1,
+          "top": "KB-YTO-LG17-M03",
+          "locator": "PDF物理第61页，印刷第55页表5-1a第6行 / PDF物理第63页，印刷第57页表5-1b第6行；PDF物理第61页，印刷第55页表5-1a第11行 / PDF物理第63页，印刷第57页表5-1b第11行；PDF物理第61页，印刷第55页表5-1a第15行 / PDF物理第63页，印刷第57页表5-1b第15行；PDF物理第61页，印刷第55页表5-1a第39行 / PDF物理第64页，印刷第58页表5-1b第39行"
+        }
+      ],
+      "negative": [
+        {
+          "brand": "东方红",
+          "model": "LF1504",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1504(G4)",
+          "leaks": []
+        },
+        {
+          "brand": "东方红",
+          "model": "LG1804",
+          "leaks": []
+        },
+        {
+          "brand": "雷沃",
+          "model": "LG1504",
+          "leaks": []
+        }
+      ],
+      "diagnosis": {
+        "supportLevel": "manual",
+        "sourceNote": "本次可参考匹配且已核对的资料：KB-YTO-LG17-M03、KB-YTO-EBUY-LGMT-024、KB-YTO-LG17-F09、KB-YTO-EBUY-LGFL-014、KB-YTO-EBUY-LGAD-008。文献核对不代表本机已经确诊或实车验证。",
+        "citedExact": true,
+        "understanding": "你咨询的是东方红 LG1504。你描述的是“水泵轴每班打黄油吗，分动箱中间轴和驱动轮轴承多少小时加脂？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。"
+      }
+    }
+  ],
+  "failed": [],
+  "wrongModelLeaks": []
+}

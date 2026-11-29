@@ -1,0 +1,58 @@
+{
+  "packet": "008",
+  "write": false,
+  "proposals": [
+    {
+      "title": "换胎或左右换轮后怎样复查车轮固定螺栓和螺母",
+      "decision": "needs_existing_scope",
+      "existing": "KB-JD-7M-OMAL249107-100001-CN-040"
+    },
+    {
+      "entry_id": "KB-CNOM-R008-002",
+      "title": "翻新发动机的首次换油时间如何随磨合油种类确定",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R008-003",
+      "title": "保养后怎样通过“复位保养计数器”清零并重新设置提醒",
+      "decision": "new"
+    },
+    {
+      "title": "燃油箱放空或换过燃油滤清器后如何用钥匙开关排气",
+      "decision": "needs_existing_scope",
+      "existing": "KB-JD-6M-20261013-062"
+    },
+    {
+      "title": "更换变速箱油滤清器、液压油滤清器前怎样停放机具和控制油温",
+      "decision": "needs_existing_scope",
+      "existing": "KB-JD-6M-20261013-072"
+    },
+    {
+      "title": "液压软管多久检查一次，发现哪些损伤应立即更换",
+      "decision": "needs_existing_scope",
+      "existing": "KB-JD-6M-20261013-049"
+    },
+    {
+      "title": "第一次起动或长时间停用后，燃油箱和车身哪些部位要先清理",
+      "decision": "needs_existing_scope",
+      "existing": "KB2000-20261015-JD6M-184"
+    },
+    {
+      "title": "换轮胎、改轮距或调整转向限位后怎样检查前轮干涉",
+      "decision": "needs_existing_scope",
+      "existing": "KB-JD-6M-20261013-B2-096"
+    },
+    {
+      "title": "恶劣工况的统一缩短比例和磨合期通用项目清单",
+      "decision": "held",
+      "reason": "这是条件提醒及跨节索引。具体的轮件复查和机油滤清器首次更换已逐条审阅，第 210B 节实际保养表另在 009 包。此处不新增保养事实，也不能把单个油品或单项工况的折减比例推广到全车。"
+    }
+  ],
+  "changed": [
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-中国版维修保养工序-R008.md",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json"
+  ]
+}
+

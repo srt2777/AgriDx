@@ -1,0 +1,183 @@
+{
+  "reviewer": "048",
+  "completed_at": "2026-11-24T11:39:32+08:00",
+  "product_worktree": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123",
+  "head": "9d6fb684b0a55901006d305db3152d47d55e4593",
+  "knowledge_card": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-SK604-LT19GK0071-可靠性试验.md",
+  "entry_id": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+  "models": [
+    "SK604"
+  ],
+  "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+  "installation": {
+    "new_distinct_trial_faults": 1,
+    "new_cards": 1,
+    "new_source_records": 2,
+    "new_navigation_entries": 1,
+    "field_work_orders": 0,
+    "on_vehicle_repair_acceptance": 0,
+    "local_only": true,
+    "commit": null,
+    "deployment": null,
+    "written_report": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/installation.json",
+    "scope_update": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/report-scope.json",
+    "idempotence": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/repeat.json",
+    "dedup_before_install": {
+      "other_entries": 11589,
+      "other_sources": 177,
+      "other_cards": 232,
+      "identity_hits": 0
+    }
+  },
+  "sources": [
+    {
+      "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+      "version": "LT19GK0071",
+      "date": "2019-07-31",
+      "role": "样机可靠性试验故障行及试验后测量",
+      "pdf": "https://td.sxwhkj.com/UpStore/ReliableSrc/2020/21b7c09e-882a-4988-b646-3b5f8a898834.pdf",
+      "source_record": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/原始农机说明书/东方红/SK604-LT19GK0071/来源记录.md",
+      "source_record_sha256": "c047d0255d33715d2c8663376152c52a7a06c4f03ba0d5907642abab11d3d7c8",
+      "source_record_bytes": 1457,
+      "original": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/evidence/LT19GK0071.pdf",
+      "pdf_sha256": "5a88a43e4ceac35bd0dd934981ebbc58a141b9244b8b7db41a43b527c4f62ec2",
+      "pdf_bytes": 2415506,
+      "pdf_pages": 11,
+      "verified_physical_pages": [
+        1,
+        3,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "source_id": "SRC-APPRAISAL-YTO-SK604-GT201941086",
+      "version": "GT201941086",
+      "date": "2020-06-15",
+      "role": "采信关系及可靠性评价的主机型范围",
+      "pdf": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf",
+      "source_record": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/原始农机说明书/东方红/SK604-GT201941086/来源记录.md",
+      "source_record_sha256": "d897187d04a4fc8670eb56ca573d217869d6e8fa8e10a697da1cdefbd68ed61c",
+      "source_record_bytes": 1142,
+      "original": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/evidence/GT201941086.pdf",
+      "pdf_sha256": "46aa44886184ce508256e1f2e0224df6e063ff70232b00238253ca57e9cd2283",
+      "pdf_bytes": 4041451,
+      "pdf_pages": 12,
+      "verified_physical_pages": [
+        1,
+        2,
+        12
+      ]
+    }
+  ],
+  "recorded_case": {
+    "machine_serial": "41909393",
+    "sample": 1,
+    "event_hours": 467.7,
+    "symptom": "提升器不提升",
+    "reported_cause": "分配器卡阀",
+    "class": "Ⅱ",
+    "remedy_cell": "更换",
+    "replaced_component": null,
+    "immediate_repair_retest": null,
+    "end_of_use_trial_hours": 750.0,
+    "post_trial": {
+      "date": "2019-07-27",
+      "load_position": "框架上",
+      "load_kN": 9.93,
+      "lift_seconds": 2.05,
+      "static_drop_mm_in_30_min": 16
+    },
+    "maximum_lift_rating": null
+  },
+  "catalog": {
+    "passed": true,
+    "status": 200,
+    "selected": {
+      "brand": "东方红",
+      "model": "SK604",
+      "component": "hydraulics",
+      "part": "hydraulic-valve",
+      "entries": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "sourceUrl": "https://td.sxwhkj.com/UpStore/ReliableSrc/2020/21b7c09e-882a-4988-b646-3b5f8a898834.pdf"
+        }
+      ]
+    }
+  },
+  "http_question_tests": {
+    "total": 27,
+    "passed": 27,
+    "by_kind": {
+      "case": 9,
+      "link": 1,
+      "excluded": 10,
+      "report-conflict": 6,
+      "field": 1
+    },
+    "endpoint": "HTTP POST /api/chat on local wave-5 app",
+    "health": {
+      "status": 200,
+      "version": "4.1.83"
+    },
+    "knowledge_snapshot_sha256": "b5c4799a3b2bdd58e7706b36105b648b94466f2a2763a4e129f7e6aa30a9dcbd",
+    "replies": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/runtime.json",
+    "real_external_model_requests": 0
+  },
+  "validation": {
+    "index_errors": 0,
+    "index_warnings_whole_wave": 55,
+    "findings_for_this_case_or_either_source": 0,
+    "both_external_pdfs_verified": true,
+    "creditable_case_source": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+    "linked_appraisal": "SRC-APPRAISAL-YTO-SK604-GT201941086",
+    "indexed_locator_exactly_in_body": true,
+    "body_chars": 1119,
+    "full_wave_agent_check_vs_head": {
+      "baseCommit": "af96584dccd324bb5f09fef6730f03c286329c26",
+      "checkedEntries": 25,
+      "addedEntries": 24,
+      "modifiedEntries": 1,
+      "bodyOnlyEntries": 0,
+      "matchedModels": 117,
+      "rejectedModels": 25
+    },
+    "targeted_node_tests": {
+      "total": 83,
+      "passed": 83,
+      "failed": 0,
+      "log": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/targeted.log"
+    },
+    "build_server": "passed",
+    "build_log": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/build.log",
+    "index_results": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/index.json",
+    "complete_product_test_suite": "coordinated by parent task",
+    "public_deployment_verified": false
+  },
+  "files_with_048_changes": [
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-SK604-LT19GK0071-可靠性试验.md",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/原始农机说明书/东方红/SK604-LT19GK0071/来源记录.md",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/原始农机说明书/东方红/SK604-GT201941086/来源记录.md",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/server/knowledge/trial-reports.ts",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/tests/knowledge-trial-report-scope.test.ts",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/整理后的知识库/农用拖拉机知识库/sources.json",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/server/knowledge/archive.ts",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/server/knowledge/scope.ts",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/server/knowledge/types.ts",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/server/knowledge/retriever.ts",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/server/diagnosis/reply.ts",
+    "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave5-20261123/server/diagnosis/router.ts"
+  ],
+  "review_materials": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/parallel-048-yto-case-install/evidence",
+  "product_card_sha256": "f2f1d87e8de9daeb7de4fe9dd3646371d25e7a6d60bec5ac7243bbf7c79295a8"
+}

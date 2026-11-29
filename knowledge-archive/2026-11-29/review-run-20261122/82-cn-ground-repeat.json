@@ -1,0 +1,14 @@
+{
+  "packet": "040",
+  "write": true,
+  "proposals": [
+    {
+      "entry_id": "KB-JD-6M-20261013-033",
+      "title": "6R-2304 发动机搭铁线应检查哪些部位，固定螺钉仍很紧时怎样处理损坏的电缆",
+      "decision": "enrich_edition",
+      "source": "SRC-JD-6R2304-OML227172-E6-CN"
+    }
+  ],
+  "changed": []
+}
+

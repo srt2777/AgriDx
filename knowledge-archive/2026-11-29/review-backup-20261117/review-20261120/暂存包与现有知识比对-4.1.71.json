@@ -1,0 +1,4145 @@
+{
+  "commit": "b3b6a1bb7395e6e1e6766d2408dfd59602766f17",
+  "accepted": 0,
+  "packages": 39,
+  "unique_missing_ids": 420,
+  "findings": {
+    "registered_pdf": 40,
+    "source_or_scope_to_review": 380
+  },
+  "note": "标题与机型命中是复核线索。不同编号、标题或相同 PDF 均不能单独决定知识增删。未核对原页的记录不计入新增。",
+  "by_package": [
+    {
+      "package": "kubota-mr-reviewed",
+      "technical": 95,
+      "missing_id": 95,
+      "candidates": [
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-002",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-2 提升臂传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-003",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-3 Monroe行程传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-004",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-4 位置控制手柄传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-005",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-5 罩体位置传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-006",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-6 Monroe角度旋钮异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-007",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-7 提升高度限制旋钮异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-008",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-8 牵引负荷传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-011",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-11 加速传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-013",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-13 加速传感器相位异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-014",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-14 工作灵敏度调节旋钮异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-015",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-15 下降速度调节旋钮异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-016",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-16 发动机转速上限设定旋钮异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-017",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-17 加速传感器副通道异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-019",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-19 Rexia换挡手柄传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-020",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-20 离合器踏板传感器异常（ALL NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-021",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-21 耕深调节旋钮异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-022",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-22 前轮转角传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-024",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-24 三点悬挂提升阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-025",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-25 Monroe阀缩回侧异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-027",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-27 激光平地控制传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-028",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-28 三点悬挂下降阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-029",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-29 Monroe阀伸出侧异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-031",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-31 主变速一挡阀异常（1357NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-032",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-32 主变速二挡阀异常（2468NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-033",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-33 主变速三挡阀异常（1357NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-034",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-34 主变速四挡阀异常（2468NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-035",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-35 一／三挡侧高低挡阀异常（1357NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-036",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-36 一／三挡侧离合器阀异常（1357NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-037",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-37 二／四挡侧高低挡阀异常（2468NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-038",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-38 二／四挡侧离合器阀异常（2468NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-039",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-39 动力输出PTO阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-042",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-42 控制器ECU内部异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-043",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-43 主离合器阀异常（ALL NG）",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-047",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-47 四轮驱动控制阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-048",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-48 倍速转向阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-049",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-49 AD左阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-050",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-50 AD右阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-051",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-51 制动控制阀异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-060",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-60 模拟基准5 V异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-061",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-61 ST G传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-062",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-62 起动继电器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-063",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "ERROR-63 加速传感器调整值异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M001",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "发动机机油更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M002",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "机油滤清器更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M003",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "发动机起动情况定检",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M004",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "发动机排气状态定检",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M005",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "排气管和消声器状态定检",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M006",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "变速箱油更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M007",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "液压油滤清器更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M008",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "前差速器壳体润滑油更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M009",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "前轮两侧壳体润滑油更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M010",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "前车轮端壳体油更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M011",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "发动机起动系统检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M012",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "车轮安装螺栓检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M013",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "离合器壳体积水排查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M014",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "车身注脂周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M015",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "动力转向软管的检查与更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M016",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "燃油软管的检查与更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M017",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "蓄电池电解液的使用小时及年度检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M018",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "空气滤清器内外滤芯分开保养",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M019",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "低马力组发电机皮带定期检查与调整",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M020",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "高马力组散热风扇皮带调整周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M021",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "离合器踏板调整的磨合与定期周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M022",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "制动踏板定期检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M023",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "前轮前束与转向拉杆定期检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M024",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "散热器软管的检查与换件周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M025",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "燃油箱放水周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M026",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "油冷却器软管检查与更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M027",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "发动机进气软管检查与更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M028",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "燃油滤清器更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M029",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "燃油分离器清洁周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M030",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "前差速器壳体前后游隙调整周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M031",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "发动机气门间隙检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M032",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "喷油器定期检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M033",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "曲轴箱通风阀检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M034",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "低马力组油气分离器滤芯更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M035",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "EGR冷却器检查和清洁周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M036",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "燃油供油泵检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M037",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "涡轮增压器检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M038",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "进气加热器检查周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M039",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "EGR系统检查和清洁周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M040",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "DPF消声器专业清洁周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M041",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "驾驶室支承橡胶垫定期检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M042",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "排气歧管年度检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M043",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "DPF差压传感器管年度检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M044",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "EGR连管年度检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M045",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "散热器清洗的时间间隔",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M046",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "冷却液更换时间间隔",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M047",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "主提升油缸软管更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M048",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "MA配置Monroe水平油缸软管更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M049",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "高马力组差速锁软管更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M050",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "PCV阀软管更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M051",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "低马力组油气分离器软管更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M052",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "DPF差压传感器软管更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-MR-3L500-8971-3-JP-M053",
+          "source": "SRC-KUBOTA-MR-3L500-8971-3-JP",
+          "title": "增压压力传感器软管更换周期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "kubota-m7-134-reviewed",
+      "technical": 78,
+      "missing_id": 78,
+      "candidates": [
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-001",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "P0217 发动机过热报警",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-002",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "P204F AdBlue 余量不足或需要核对尿素箱泄漏",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-003",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "P208B AdBlue 解冻不良",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-004",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520350.19 VCU1 与仪表盘 DBM 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-005",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520351.19 VCU1 与车辆控制器 VCU2 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-006",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520352.19 VCU1 与发动机控制器 ECU 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-007",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520353.19 VCU1 与开关面板 SWP 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-008",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520354.19 VCU1 与变速箱控制器 TCU 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-009",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520355.19 VCU1 与行驶控制器 VDC 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-010",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520357.19 VCU1 与扶手控制器 ARU 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-011",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU1 520358.19 VCU1 与排气后处理控制器 ACU 通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-012",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 168.0 扶手控制器报告蓄电池电压过高",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-013",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 168.1 扶手控制器报告蓄电池电压过低",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-014",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 581.23 变速箱锁定开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-015",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 604.23 换向变速空挡开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-016",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522001.23 辅助液压控制锁开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-017",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522003.23 三点悬挂锁定开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-018",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522004.23 转速记忆 A 或 B 开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-019",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522007.23 地头管理进入或退出开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-020",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522010.23 巡航控制开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-021",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522011.23 快速升降开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-022",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522013.23 换向前进或后退开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-023",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522015.23 ESC 键工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-024",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522016.23 主页键工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-025",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522027.23 辅助控制装置与装载机选择开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-026",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522028.23 操纵杆锁定开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-027",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522029.23 变速箱模式选择开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-028",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522030.23 换向联锁开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-029",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522034.23 四轮驱动开关异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-030",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522035.23 差速锁开关异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-031",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522042.23 装载机操纵杆第三与第四联功能开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-032",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 522117.23 扶手 F1 到 F4 功能开关工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-033",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "ARU 523037.23 转速记忆增加或减少键工作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-034",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 696.19 起动时踩着加速踏板后出现转速通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-035",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 1873.2 后提升臂传感器或线束异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-036",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 11014.9 三点悬挂外部升降按钮的信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-037",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 11031.0 右侧牵引力传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-038",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 11032.0 左侧牵引力传感器异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-039",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521004.19 第一联辅助液压控制阀通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-040",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521005.19 第二联辅助液压控制阀通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-041",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521006.19 第三联辅助液压控制阀通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-042",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521007.19 第四联辅助液压控制阀通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-043",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521008.19 第五联辅助液压控制阀通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-044",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521009.19 第六联辅助液压控制阀通信异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-045",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521010.9 辅助液压控制阀开关保持按下引起信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-046",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 521013.12 转向控制器继电器报码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-047",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522004.7 PTO 缺少选挡或模式设定时报告操作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-048",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522005.9 后 PTO 左右外部操纵开关信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-049",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522007.9 前后 PTO 离合器控制开关信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-050",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522017.3 转向角传感器或线束异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-051",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522024.9 前三点悬挂外部上升或下降开关信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-052",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522029.2 换向手柄前进、后退、中立按下或提起位置异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-053",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522034.24 地头控制编程缺少动作输入",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-054",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522035.25 地头控制回放被车速状态或三点悬挂锁定中止",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-055",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522078.3 前悬架行程传感器的故障与调校报码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-056",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522081.9 悬架自动模式或锁止模式选择开关信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-057",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522083.3 前悬架手动升降开关信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-058",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 522089.9 后置 PTO 左右外部起停开关持续按下信号",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-059",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523001.31 离开座椅时操作换向联锁开关触发报码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-060",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523003.31 同时操作前进和后退换向开关触发异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-061",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523007.31 自动 PTO 因驾驶员离座停止",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-062",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523008.31 手动操作前或后 PTO 时离座的异常报码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-063",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523009.31 扶手与翼子板 PTO 开关同时操作报码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-064",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523010.31 转速记忆升降按钮同时输入异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-065",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523011.31 地头控制运行时离开座椅报码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-066",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523012.31 驻车制动仍施加时控制器记录操作异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-067",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523013.31 手油门处于最低位时转速记忆指令被拒绝",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-068",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523014.31 发动机转速下降使前或后 PTO 停止",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-069",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523107.9 前装载机操纵杆的换向切换与联锁信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-070",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523110.9 装载机操纵杆加挡与减挡开关信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-071",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523121.9 PTO 离座检测设定开关信号异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-072",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "VCU2 523205.23 TIM 农具管理的启动、自动控制和指示灯异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-073",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "NAC 520192.8 GPS 信号错误或暂时无信号",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-074",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "NAC 520192.9 GPS 配置错误时重新核对导航设置",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-075",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "NAC 520196.10 导航控制器本身配置或软件异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-076",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "NAC 520196.15 导航速度设定无效时核对报码和功能范围",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-077",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "NAC 520210.14 发动机起动前后的自动转向开关次序异常",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-KUBOTA-M7-134-174-JP-078",
+          "source": "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6",
+          "title": "SC 520203.31 道路行驶中自动转向安全功能被触发",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "deere-8r-serial-proof/reviewed-8r",
+      "technical": 59,
+      "missing_id": 59,
+      "candidates": [
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-001",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "多次尝试起动后触发保护时等待两分钟",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-002",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "充电电压低时查传动带和接头，高时查发电机接线",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-003",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "整车电气无电时先确认电池总开关和主熔丝",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-004",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "机具负载感应回路未解除时可能增加起动负荷",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-005",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "难起动且燃油管进气时按该版钥匙运转位排气",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-006",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "预热期间发动机声响改变时分辨先导喷射切换",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-007",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "油门推到顶仍受限时区分设定转速、冷油和主动减额",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-008",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "机油消耗量过大时先从粘度、外漏和通气阀缩小范围",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-009",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "停机后悬挂下沉过快时区分手动排放阀开启和内泄",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-010",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "只有机外升降键失灵时先查运输锁与显示器锁",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-011",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "液压油过热时对照机具负载接法、油位和冷却器",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-012",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "驾驶室进尘大时查滤芯周边密封和新风回风流量",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-013",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "制冷不工作时先确认HVAC实际开启并检查冷凝器",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-014",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "远置油缸不抬时核对SCV手柄分配和快接状态",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-015",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "SCV软管插不进去时检查配合标准和残余压力",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-016",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "SCV锁一下就松或退不回中位时核对定时与解锁",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-017",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "拖拉机带机具朝一侧漂移时处理牵引侧向力",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-018",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "发动机和变速箱相接处渗液压油时先查变速箱通气网",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-019",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "起步过猛或过慢时区分PST起步挡与IVT响应设置",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-020",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "制动触发自动离合过快或过慢时复核踏板联锁和灵敏度",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-021",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "仪表车轮速度显示异常时核对轮胎尺寸标定和轮滑反馈",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-022",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "CommandCenter先记录故障码的活动状态和计数再清除",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-023",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "保养STC快接要用释放工具并成套检查三枚密封定位件",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-024",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "开机罩发现空滤潮湿时先排查进气气门积水与碎屑",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-025",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "先清除加注溅出的尿素残迹再判断是否SCR泄漏",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-026",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "双束雷达车速不准先检查喇叭口积泥和线束",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-027",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "冷却液除气罐压力盖O形圈密封看罐颈接触印迹",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-028",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "角柱灯闪且五秒报警配合界面信息定位燃油含水",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-029",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "单涡轮进气各卡箍扭矩由图上连接位置分别确定",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-030",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "带液体配重的轮胎用气液压力表按规定气门位测胎压",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-031",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "A3主空滤累计清洁次数和内滤免清洁规则",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-032",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "后差速器中心箱体单独放油时确认102牛米放油塞",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-033",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "变速液压滤杯内滤芯与壳体底螺母分用两种扭矩",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-034",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "1300和1500前驱桥换油后使用不同孔判断液位",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-035",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "内联尿素滤清器更新补偿滤芯并区分壳体与放油塞扭矩",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE593243-A3-SERVICE-036",
+          "source": "SRC-JD-8R-OMRE593243-A3-CN",
+          "title": "DEF配量装置换滤须先解冻并与内联滤器配件区分",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-001",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "变速液压油查位需先热油到20至45度后停机静置",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-002",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "共用传动油乳化与发黑焦糊的排查方向",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-003",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "老版动力换挡变速箱告警从PTP控制器读取完整报码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-004",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "装ILS版本运输高度异常时识别悬架调平条件",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-005",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "三点悬挂位置跟随不稳时检查负荷深度位置和启用状态",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-006",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "牵引负荷扰动时悬挂响应异常先核查深度综合调节",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-007",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "TouchSet深度失控时检查运输锁并在排气后重新定相",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-008",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "老版侧控制台固态驱动鸣叫与故障报警区分",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-009",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "老版风机停转与只剩换气档的电气分支",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-010",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "老版空调间歇制冷时先核对前部散热组件进风",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-011",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "老版不转向时区分驻车位置、转向滤芯和F13电源",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-012",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "低转速高挡位转弯半径变大时区分泵流量和路况",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-013",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "G6收到红停码时处理警报及驻车离座自动停机",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-014",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "G6显示器从指定控制单元查未在主页面出现的故障码",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-015",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "冷却液泵下滴流孔以机油与冷却液区别相应密封",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-016",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "反复换燃油滤芯仍见水或污物从油箱底排放并保护螺纹",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-017",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "检查选装空气制动罐自动排放要观察开关循环",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-018",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "16速变速箱驻车机构需在受控场地验证坡面保持",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-019",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "Vari-Cool风扇传动导脂口和补脂异常的判别",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-020",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "选装分离器半杯水提示反冲且每五次清理滤芯",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-021",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "从差速器壳左前油管取出液压吸油滤网按图清理",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-022",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "拖车空气制动干燥器滤清器停机放压后更换",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-JD-8R-OMRE581929-G6-SERVICE-023",
+          "source": "SRC-JD-8R-OMRE581929-G6-CN",
+          "title": "G6大修保养同时核对曲轴阻尼器和变速箱扭振减振器",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/case-optum-reviewed",
+      "technical": 40,
+      "missing_id": 40,
+      "candidates": [
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-001",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "填充滤芯适用出厂日期和首保壳体要求",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-002",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "一级和二级燃油滤芯更换周期不同",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-003",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "空滤报警时按快拆结构拆外滤并用内滤污染判断失效",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-004",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "由油水分离滤芯下方传感器放水",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-005",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "冷机防冻液位以COLD FULL线以上10毫米以内为准",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-006",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "远程阀快接插拔后检查回收罐油量",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-007",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "驾驶室泡沫预滤、主滤与回风滤芯的不同清洁边界",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-008",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "冷却器组展开顺序、清洗方向与限压",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-009",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "有六个通气塞的可维护蓄电池检查及拆线顺序",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-010",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "CVT共用油路日常查位与换油后查位使用不同刻线",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-011",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "燃油滤芯15牛米紧固及排水传感器回装",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-012",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "核查中冷空气接头与CVT油冷却接头渗漏位置",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-013",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "轮边减速器排油孔转到最低及中心桥和轮边查位",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-014",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "后桥加脂需车辆分三次轮位以均匀分布",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-015",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "润滑泵滤芯检测阀分离后清洁",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-016",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "吸油滤芯先回油后按壳体标记确认底板就位",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-017",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "催化剂手动管理菜单与失败后逐项核查前提",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-018",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "久置前等待尿素系统停机及复机更新供液主滤芯",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-019",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "结冻尿素由车载加热器解冻及暂时限扭识别",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-020",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "三针电源接口和七针农具信号接头的针脚功能",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-021",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "离合器校准报码 U36 另查ECU驱动供电",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-022",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "报码 U51 需区分CVT的转速窗口和PTO缺转速信号",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-023",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "PTO报码 U70 指扭矩传感器校正值超出范围",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-024",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "快速填充报码 U75 U76 查离合器电磁阀和内部机构",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-025",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "同步器电位计报码 U91 U92 U95 U96 U99 U100 定位档位",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-026",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "档位结合报码 U93 U94 U97 U98 U101 U102 定位A或B离合器",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-027",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "同步器中位报码 U103 U104 U105 对应三组中位",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-028",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "报码 U106 与 U107 分辨驻车未结合和离合器未工作",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-029",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "报码 U108 无扭矩盘信号时核对装配和校准状态",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-030",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "报码 U109 排查静液压单元工作位置及输入输出反馈",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-031",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "悬挂报码 1070 核对换控制器后的油缸设置",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-032",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "PTO校正报码 U55 分辨阀芯方向错误和扭矩校正时PTO开启",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-033",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "PTO校准报码 U113 U126 U150 U153 U154 U159 定位阀头",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-034",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "前桥悬浮校准报码 U11 U12 U17 区分暂停、移车和方向冲突",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-035",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "前悬浮报码 U15 U16 定位活塞侧和活塞杆侧蓄能器",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-036",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "前悬浮报码 U251 U252 U253 U254 区分压力读数和压力建立故障",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-037",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "前悬挂报码 U110 U111 区分位置未升与未降",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-038",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "电子驻车报码 U115 U175 U179 U180 检查档位、子系统及校正值",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-039",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "CVT校正开始前消除2开头变速箱码并识别CL和CH",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-040",
+          "source": "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE",
+          "title": "CVT校正Syn阶段选择整套或逐步并保留校正数据",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "case-jx-workshop/case-jx-reviewed",
+      "technical": 31,
+      "missing_id": 31,
+      "candidates": [
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-001",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "主离合器打滑时查碟簧与摩擦面油污",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-002",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "主离合器接合冲击时区分外部铰点与摩擦盘轮毂故障",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-003",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "主离合器踩下仍带动传动时核对盘片变形和外拉杆",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-004",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "踩放主离合器伴响时按原厂表排查分离轴承",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-005",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "机械同步换向会跳出时查外拉杆和同步器牙",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-006",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "带爬行挡的换向箱很难切换时区分外连杆、离合器和内部机构",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-007",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "电液四驱不能接合时查开关、继电器和电磁阀卡开",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-008",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "电液四驱持续接合时区分供油、控制失电与密封内漏",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-009",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "踩制动时四驱未如原厂设计接合检查主泵压力开关",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-010",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "行驶中主变速空位仍响时查后桥主减速器轴承",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-011",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "液压差速锁无法结合时查回油位卡阀和油压保持",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-012",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "液压差速锁无法解除时检查供油位卡滞与分离弹簧",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-013",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "制动联动未解除差速锁时查制动缸相关开关",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-014",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "机械PTO带载打滑掉速时查离合与作动手柄",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-015",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "机械PTO选速难切换时先查外选速杆卡滞",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-016",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "左右制动力不均时先核对轮胎气压和对应制动盘",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-017",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "驻车已松仍卡轮时查制动摩擦材料烧结",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-018",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "液压提升跳动时检查泵吸油侧漏气和滤芯限制",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-019",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "悬挂反应过快检查止回球密封和阀控制活塞",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-020",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "悬挂反应迟缓先分出回油口堵塞和控制阀芯卡滞",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-021",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "悬挂机具运行时反复升降且熄火下沉时查保载内漏",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-022",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "提升臂到顶时溢流阀动作须先核对行程调整",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-023",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "悬挂举升力低且升得慢时分辨安全阀和泵效率",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-024",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "转向器轴侧和端盖侧外漏按图定位密封",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-025",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "转向盘变重时分辨止回球、压力限制阀与转向轴锈滞",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-026",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "方向盘自由行程过大按图检查花键和阀连接的间隙",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-027",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "转向器维修后反向或冲击时核对油缸软管接序",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-028",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "车辆行驶时需不断修方向先查转向缸内泄和回油阀",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-029",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "转向器不能回中或方向盘自行转动时查回位片簧和阀套",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-030",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "空调制冷不足的停机目检覆盖皮带、换热器和温控探头",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-JX-84176557-SERVICE-031",
+          "source": "SRC-CASEIH-JX-84176557-SERVICE-GUIDE",
+          "title": "电子冷媒检漏探头按原手册检查接头下侧",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/case-puma-reviewed",
+      "technical": 25,
+      "missing_id": 25,
+      "candidates": [
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-001",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "作业前检查液压填充滤芯护板是否受撞变形",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-002",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "PUMA半轴轴承润滑周期与普通黄油点分开",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-003",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "辨认驾驶室双外滤及座椅后方回风滤芯",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-004",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "机油300小时双放油口排放和复测上限",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-005",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "通气口出现油污时提前检查曲轴箱呼吸滤芯",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-006",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "首个50工时将液压磨合填充滤芯换为工作滤芯",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-007",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "换变速液压油和主滤时另查前桥与边减保养到期",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-008",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "空气外滤与内滤在功率不足或堵塞告警时分别检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-009",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "钥匙接通时短时亮灯与持续故障灯区分",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-010",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "运输液压锁与行驶减震的状态和车速条件",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-011",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "严重换挡冲击时核对PUMA全动力自动校正的入口和状态",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-012",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "全动力换挡报码 2328 指中速传感器没有输出",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-013",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "全动力换挡报码 2347 2348 2349 2350 区分档域和反向离合器",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-014",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "扶手ARU报码 2102 2103 2106 2107 分辨换向与自动换挡输入",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-015",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "扶手ARU报码 2108 2109 2110 2111 定位升档或瞬时杆空挡开关",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-016",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "后五号远程阀报码 4156 4157 4198 区分命令丢失、命令不可信和离线",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-017",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "后五号远程阀报码 4158 4159 分辨存储错误与保护状态",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-018",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "后五号远程阀报码 4160 或 4161 查对应模块供电",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-019",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "后五号远程阀行程与中位报码 4162 4163 4164 4165 4168 4169",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-020",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "后五号远程阀报码 4166 和 4167 区分驱动器与位置反馈",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-021",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "扶手报码 4009 4010 4052 4053 分辨Aux3操纵杆与拨轮",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-022",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "扶手ARU报码 4040 4041 4042 区分供电阈值和CAN离线",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-023",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "扶手ARU报码 4044 4045 区分闪存与数据储存",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-024",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "报码 14904 14914 分别定位扶手和电子驻车制动节点",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-CASEIH-PUMA-CN-2021-SERVICE-025",
+          "source": "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE",
+          "title": "PUMA报码 3297 且换外部滤芯仍掉力时检查油箱吸油滤网",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-reviewed",
+      "technical": 39,
+      "missing_id": 24,
+      "candidates": [
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-016",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U16 离合器校准时发动机转速下降过快",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-017",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U17 座椅开关未激活",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-018",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U19 检查油温过低和温度输入",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-019",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U20 手刹到位信号未收到",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-020",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "校准 U21 或 U22 时先区分变速箱与转向程序的发动机转速",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-021",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U23 换向前进位置输入缺失",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-022",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U26 离合器踏板未抬起",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-023",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U31 检查实际车轮静止及驻车制动",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-024",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U36 离合器电流达到上限仍未带动负荷",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-025",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "同步器低档域高档域校准 U49 U87 U89 的分支检查",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-026",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "同步器连接器互换时 U84 和 U85 分别定位哪组",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-027",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "PTO 扭矩校准 U55 表示动力输出仍开启",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-028",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "PTO 校准 U58 U59 U79 区分线路开短路和传感器安装",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-029",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "变速箱校准 U77 与 U78 检查扭矩盘和传感器",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-030",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "电子牵引校准报码 1068 检查提升高度限制旋钮",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-031",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "前悬架校准 U01 到 U04 检查前桥电位计与线路",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-032",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "前悬架校准 U05 检查是否能到两个行程端点",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-033",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "前悬架升高无响应或超时 U07 U08 的排查",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-034",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "前悬架下降指令 U09 无响应时区分卸载阀与供压",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-035",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "前悬架锁止阀 U13 至 U16 区分开路与交叉连接",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-036",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "前悬架校准 U17 或 U18 读取压力开关线路",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-037",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "远程液压阀校准 U61 至 U64 定位未回中位的操纵杆",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-038",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "转向校准 U72 或 U73 核对接近传感器回路",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        },
+        {
+          "id": "KB-NH-T6000-CN-2021-SERVICE-039",
+          "source": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+          "title": "转向 LVDT 校准 U74 检查传感器连接与转向阀",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "valtra-workshop/valtra-workshop-reviewed",
+      "technical": 19,
+      "missing_id": 19,
+      "candidates": [
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-001",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "维修机械主离合器测量盘片外沿跳动和碟形变形",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-002",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "档位保持不住时核对拨叉中位与高低锁止销位置",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-003",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "变速箱侧盖复装前锁止销入孔且拨叉均回中",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-004",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "输入轴和小齿轮轴同步环压入间隙使用不同磨损下限",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-005",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "主减速锥齿小齿轮与大盘齿原厂要求成对更换",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-006",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "主减速小齿轮后轴承用壳体记号计算垫片厚度",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-007",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "后PTO摩擦槽已消失时成套核对钢片与摩擦片",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-008",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "车速同步PTO轴前盖装前用垫片调整轴承游隙",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-009",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "后PTO离合器轴用调节螺母设定轴承游隙",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-010",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "后PTO更换后轴承或密封座时检查相邻垫片为零间隙",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-011",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "后PTO卡匣油封更新需辨认车速同步版本并正向压入",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-012",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "脚制动自由行程测量和末端传动型别决定调整方法",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-013",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "配反向驾驶的后制动踏板须在前踏板后调整",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-014",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "制动排气时左右踏板解锁并独立排放两侧",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-015",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "Valmet HPR转向系统主限压测试条件",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-016",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "转向冲击阀用手泵分两侧独立核对开启压力",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-017",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "转向优先阀清洁要先区分OLS80与OLS120结构",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-018",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "转向缸早型端盖检查锁线入槽和密封唇方向",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-019",
+          "source": "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE",
+          "title": "Sige前桥转向缸安装和后型密封套件识别",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "domestic-trial-additional/reviewed",
+      "technical": 15,
+      "missing_id": 15,
+      "candidates": [
+        {
+          "id": "KB-TRIAL-DF2204D-201901121-001",
+          "source": "SRC-TRIAL-DF2204D-201901121",
+          "title": "水箱水管漏水时检查喉箍松动",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF2204D-201901121-002",
+          "source": "SRC-TRIAL-DF2204D-201901121",
+          "title": "制动灯不亮时查线路接插件",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF2204D-201901121-003",
+          "source": "SRC-TRIAL-DF2204D-201901121",
+          "title": "分配器接头漏油时检查接头O形圈",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF2204D-201901121-004",
+          "source": "SRC-TRIAL-DF2204D-201901121",
+          "title": "左右转向不一致时核对转向油缸进气",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF2204D-201901121-005",
+          "source": "SRC-TRIAL-DF2204D-201901121",
+          "title": "机械挂挡不顺时先查离合器分离行程",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF454-15-2019-YJ0023-001",
+          "source": "SRC-TRIAL-DF454-15-2019-YJ0023",
+          "title": "上输水管漏水时检查喉箍是否损坏",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF454-15-2019-YJ0023-002",
+          "source": "SRC-TRIAL-DF454-15-2019-YJ0023",
+          "title": "排气管晃动时检查固定螺丝",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF454-15-2019-YJ0023-003",
+          "source": "SRC-TRIAL-DF454-15-2019-YJ0023",
+          "title": "机械脚油门加速无力时检查油门拉线",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF454-15-2019-YJ0023-004",
+          "source": "SRC-TRIAL-DF454-15-2019-YJ0023",
+          "title": "分配器漏油时核对O形密封圈",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-DF454-15-2019-YJ0023-005",
+          "source": "SRC-TRIAL-DF454-15-2019-YJ0023",
+          "title": "整机无法起动时查看起动供电保险丝",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-BEIYE-504-2-201701252-001",
+          "source": "SRC-TRIAL-BEIYE-504-2-201701252",
+          "title": "制动灯开关失效案例",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-BEIYE-504-2-201701252-002",
+          "source": "SRC-TRIAL-BEIYE-504-2-201701252",
+          "title": "沉淀杯渗油时检查固定螺母",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-BEIYE-504-2-201701252-003",
+          "source": "SRC-TRIAL-BEIYE-504-2-201701252",
+          "title": "提升油管渗油时检查连接处紧固状态",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-BEIYE-504-2-201701252-004",
+          "source": "SRC-TRIAL-BEIYE-504-2-201701252",
+          "title": "配重松动时检查紧固螺栓断裂",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRIAL-BEIYE-504-2-201701252-005",
+          "source": "SRC-TRIAL-BEIYE-504-2-201701252",
+          "title": "动力输出轴油封漏油的位置确认",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "china-workshop-journal/reviewed",
+      "technical": 7,
+      "missing_id": 7,
+      "candidates": [
+        {
+          "id": "KB-WD-1404-CASE202103050-001",
+          "source": "SRC-WD-1404-CASE202103050",
+          "title": "沃得1404大修后冒烟敲击且停机无法再启动的活塞销卡簧案例",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-YTO-1002-CASE202103050"
+          ]
+        },
+        {
+          "id": "KB-TRACTOR-PUMP-II-CASE202405036-001",
+          "source": "SRC-TRACTOR-PUMP-II-CASE202405036",
+          "title": "Ⅱ号喷油泵发动机起动后飞车的调速器启动弹簧缺失案例",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-PUMP-II-CASE202405036-002",
+          "source": "SRC-TRACTOR-PUMP-II-CASE202405036",
+          "title": "Ⅱ号喷油泵配套输油泵台架验收区分闭端压力和零背压流量",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-PUMP-II-CASE202405036-003",
+          "source": "SRC-TRACTOR-PUMP-II-CASE202405036",
+          "title": "Ⅱ号喷油泵台架密封检查在停台后观察阀座和接头",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-PUMP-II-CASE202405036-004",
+          "source": "SRC-TRACTOR-PUMP-II-CASE202405036",
+          "title": "用两处拉杆量值之差检查Ⅱ号泵启动行程",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-PUMP-II-CASE202405036-005",
+          "source": "SRC-TRACTOR-PUMP-II-CASE202405036",
+          "title": "机械全程调速器怠速上下偏移时核对拉杆动作方向",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-PUMP-II-CASE202405036-006",
+          "source": "SRC-TRACTOR-PUMP-II-CASE202405036",
+          "title": "Ⅱ号喷油泵完成流量调试后仍需分别测供油预行程",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "china-workshop-journal/steering-reviewed",
+      "technical": 5,
+      "missing_id": 5,
+      "candidates": [
+        {
+          "id": "KB-STEERING-202204028-SNH-001",
+          "source": "SRC-STEERING-202204028-SNH",
+          "title": "SNH转向盘自由行程与转向轴滚珠座调整",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-STEERING-202204028-SNH-002",
+          "source": "SRC-STEERING-202204028-SNH",
+          "title": "SNH固定销与转向螺母松动时检查配合间隙",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-STEERING-202204028-SNH-003",
+          "source": "SRC-STEERING-202204028-SNH",
+          "title": "SNH前轮轴承间隙按阻力和退回圈数调整",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-STEERING-202204028-SNH-004",
+          "source": "SRC-STEERING-202204028-SNH",
+          "title": "SNH前轴摇摆轴套有轴向间隙时检查垫片",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-STEERING-202204028-YTO802-001",
+          "source": "SRC-STEERING-202204028-YTO802",
+          "title": "东方红802转向杆自由行程与分离杠杆检查",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "deere-5e-g9-faults-reviewed",
+      "technical": 16,
+      "missing_id": 4,
+      "candidates": [
+        {
+          "id": "KB-JD-5E-OMSU55602-G9-CN-012",
+          "source": "SRC-JD-5E-OMSU55602-G9-CN",
+          "title": "前驱动桥中央壳与轮边漏油有不同密封件",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-OMSU55602-G9-CN-013",
+          "source": "SRC-JD-5E-OMSU55602-G9-CN",
+          "title": "前驱动桥中央传动噪声上升检查锥齿轮游隙与差速器",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-OMSU55602-G9-CN-024",
+          "source": "SRC-JD-5E-OMSU55602-G9-CN",
+          "title": "分置油缸举不起负载时分别核对负载软管和缸尺寸",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-OMSU55602-G9-CN-026",
+          "source": "SRC-JD-5E-OMSU55602-G9-CN",
+          "title": "制动踏板下沉时核对后制动器活塞密封",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [
+            [
+              0.75,
+              "TF1000-JD5E-018"
+            ]
+          ],
+          "registered_sources_for_pdf": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "jinma-oem/jinma-164y-reviewed",
+      "technical": 24,
+      "missing_id": 4,
+      "candidates": [
+        {
+          "id": "KB-JINMA-HHJM-164Y-OM-EN-002",
+          "source": "SRC-JINMA-HHJM-164Y-OM-EN",
+          "title": "起动困难时检查气缸压缩密封",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JINMA-HHJM-164Y-OM-EN"
+          ]
+        },
+        {
+          "id": "KB-JINMA-HHJM-164Y-OM-EN-003",
+          "source": "SRC-JINMA-HHJM-164Y-OM-EN",
+          "title": "柴油机起动困难时检查蓄电池电压",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [
+            [
+              0.629,
+              "KB-JINMA-HHJM-164Y-OM-EN-001"
+            ]
+          ],
+          "registered_sources_for_pdf": [
+            "SRC-JINMA-HHJM-164Y-OM-EN"
+          ]
+        },
+        {
+          "id": "KB-JINMA-HHJM-164Y-OM-EN-005",
+          "source": "SRC-JINMA-HHJM-164Y-OM-EN",
+          "title": "动力下降时检查喷油嘴针阀与气门间隙",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JINMA-HHJM-164Y-OM-EN"
+          ]
+        },
+        {
+          "id": "KB-JINMA-HHJM-164Y-OM-EN-006",
+          "source": "SRC-JINMA-HHJM-164Y-OM-EN",
+          "title": "两缸出力不均时核对喷油泵两缸供油",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JINMA-HHJM-164Y-OM-EN"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "china-workshop-journal/hydraulic-cases-reviewed",
+      "technical": 3,
+      "missing_id": 3,
+      "candidates": [
+        {
+          "id": "KB-TRACTOR-AUX-HYDRAULIC-202110-001",
+          "source": "SRC-TRACTOR-AUX-HYDRAULIC-202110-CASES",
+          "title": "某804提升器抖动喷油随转速升高的辅助油箱进气案例",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-AUX-HYDRAULIC-202110-002",
+          "source": "SRC-TRACTOR-AUX-HYDRAULIC-202110-CASES",
+          "title": "某2104合油系统高温案例中双联泵分支试验未奏效",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-AUX-HYDRAULIC-202110-003",
+          "source": "SRC-TRACTOR-AUX-HYDRAULIC-202110-CASES",
+          "title": "某2104辅助油箱回油受限时出现液面异常的试验",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "china-workshop-journal/throttle-cases-reviewed",
+      "technical": 2,
+      "missing_id": 2,
+      "candidates": [
+        {
+          "id": "KB-TRACTOR-THROTTLE-202302-001",
+          "source": "SRC-TRACTOR-THROTTLE-202302-CASES",
+          "title": "手油门不能达到最高转速而脚油门正常的信号线短路案例",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        },
+        {
+          "id": "KB-TRACTOR-THROTTLE-202302-002",
+          "source": "SRC-TRACTOR-THROTTLE-202302-CASES",
+          "title": "脚油门无响应而手油门正常的接插件退针案例",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "domestic-next-three/dongfeng-zb-reviewed",
+      "technical": 39,
+      "missing_id": 2,
+      "candidates": [
+        {
+          "id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-002",
+          "source": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+          "title": "柴油机不着车时排查气缸压缩不足",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-DONGFENG-ZB25-ZB35-ZB45-EN"
+          ]
+        },
+        {
+          "id": "KB-DONGFENG-ZB25-ZB35-ZB45-EN-003",
+          "source": "SRC-DONGFENG-ZB25-ZB35-ZB45-EN",
+          "title": "柴油机不着车时核对喷油正时与低温条件",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-DONGFENG-ZB25-ZB35-ZB45-EN"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "benye-reviewed",
+      "technical": 44,
+      "missing_id": 1,
+      "candidates": [
+        {
+          "id": "KB-BENYE-BY350-BY404-35-40-EN-023",
+          "source": "SRC-BENYE-BY350-BY404-35-40-EN",
+          "title": "图示盘式制动的左右踏板行程校对",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-BENYE-BY350-BY404-35-40-EN"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/snh1004-case-reviewed",
+      "technical": 1,
+      "missing_id": 1,
+      "candidates": [
+        {
+          "id": "KB-NH-SNH1004-20210819-FUEL-REPAIR-001",
+          "source": "SRC-NH-SNH1004-20210819-FUEL-REPAIR-CASE",
+          "title": "行驶中熄火且换两级滤芯后复发时查低压输油泵入口滤网",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "deere-5e-service-reviewed",
+      "technical": 14,
+      "missing_id": 1,
+      "candidates": [
+        {
+          "id": "KB-JD-5E-OMSU55602-G9-MT-D5C3C4E4",
+          "source": "SRC-JD-5E-OMSU55602-G9-CN",
+          "title": "换变速箱液压油时区分是否还需排放机械前驱减速箱",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JD-5E-OMSU55602-G9-CN"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "deere-7m-100001-ready",
+      "technical": 49,
+      "missing_id": 1,
+      "candidates": [
+        {
+          "id": "KB-JD-7M-OMAL249107-100001-CN-039",
+          "source": "SRC-JD-7M-OMAL249107-100001-CN",
+          "title": "液压油滤更换条件",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JD-7M-OMAL249107-100001-CN"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "excluded-notices",
+      "technical": 1,
+      "missing_id": 1,
+      "candidates": [
+        {
+          "id": "KB-WZ-TSME-0012",
+          "source": "SRC-WZ-TSME-201803",
+          "title": "全国服务热线：400-6582-999四、任何公司模仿",
+          "status": "source_or_scope_to_review",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": []
+        }
+      ]
+    },
+    {
+      "package": "jinma-oem/jinma-35e-reviewed",
+      "technical": 35,
+      "missing_id": 1,
+      "candidates": [
+        {
+          "id": "KB-JINMA-HHJM-35E-OM-EN-002",
+          "source": "SRC-JINMA-HHJM-35E-OM-EN",
+          "title": "起动阻力异常偏小时检查气缸压缩",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [],
+          "registered_sources_for_pdf": [
+            "SRC-JINMA-HHJM-35E-OM-EN"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "yto-454-504-reviewed",
+      "technical": 21,
+      "missing_id": 1,
+      "candidates": [
+        {
+          "id": "KB-YTO-454-MF504-OM-RU-018",
+          "source": "SRC-YTO-454-MF504-OM-RU",
+          "title": "液压悬挂无法提升时检查操纵连杆和回油阀卡滞",
+          "status": "registered_pdf",
+          "same_title_and_scope": [],
+          "closest_titles": [
+            [
+              0.667,
+              "KB-YTO-454-MF504-OM-RU-017"
+            ]
+          ],
+          "registered_sources_for_pdf": [
+            "SRC-YTO-454-MF504-OM-RU"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/case-magnum-reviewed",
+      "technical": 36,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-ecm-reviewed",
+      "technical": 37,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-numeric-reviewed",
+      "technical": 48,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-option-reviewed",
+      "technical": 23,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-other-reviewed",
+      "technical": 30,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "deere-16412-reviewed",
+      "technical": 32,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "deere-6e-c2-reviewed",
+      "technical": 24,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "domestic-reliability-next-reviewed",
+      "technical": 37,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "domestic-reliability-reviewed",
+      "technical": 34,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "dongfeng-504-reviewed",
+      "technical": 41,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "dongfeng-g2-reviewed",
+      "technical": 17,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "lovol-yto-originals/lovol-td-reviewed",
+      "technical": 44,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "manufacturer-g4-next/fl220-reviewed",
+      "technical": 23,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "shifeng-reviewed",
+      "technical": 22,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "wode-wd1000-wd1004-reviewed",
+      "technical": 12,
+      "missing_id": 0,
+      "candidates": []
+    },
+    {
+      "package": "yto-x-reviewed",
+      "technical": 30,
+      "missing_id": 0,
+      "candidates": []
+    }
+  ]
+}

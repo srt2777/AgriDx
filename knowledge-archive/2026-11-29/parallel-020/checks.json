@@ -1,0 +1,271 @@
+[
+  {
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-01",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "上柴发动机电控失电时，两个保险盒的 F01 分别保护哪一路",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-LG17-EL01",
+    "question": "东方红LG1504配上柴发动机，电控没电，两只保险盒都有 F01。哪个在转换器前，哪个给 ECU 继电器？",
+    "expected_facts": [
+      "十六档盒F01为30 A，保护电压转换器12 V供电。",
+      "座椅左后方的DC24 V四路盒F01为15 A，供ECU继电器。"
+    ],
+    "expected_pages": [
+      {
+        "page": 28,
+        "printed": "22"
+      },
+      {
+        "page": 29,
+        "printed": "23"
+      },
+      {
+        "page": 27,
+        "printed": "21"
+      }
+    ],
+    "positive_model": "LG1504",
+    "positive_models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "negative_models": [
+      "C1202",
+      "LG1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "换成同型号配东方红柴油机，也能把 F01 当作上柴电压转换器的30 A电源吗？",
+        "expected": "不能套用；东方红柴油机与上柴使用不同的布置图。"
+      },
+      {
+        "model": "C1202",
+        "question": "东方红C1202履带机也能照这个档位查电路吗？",
+        "expected": "C1202未在本册型号范围，须查C1202本机手册和实际配线。"
+      }
+    ],
+    "retrieval_executed": false
+  },
+  {
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-02",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "上柴专用 24 V 四路熔断器盒怎样按 ECU 回路查 F02、F03、F04",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-LG17-EL02",
+    "question": "东方红LG1404配上柴，查发动机 ECU-PCV 或 ECU-V18 的保险，24 V 四路盒分别是哪一档、多少安？",
+    "expected_facts": [
+      "ECU-PCV 属于 F04，5 A，同组有 ECU-V11、ECU-V55。",
+      "ECU-V18 属于 F03，10 A，同组有 ECU-V01、ECU-V58。",
+      "F02 为 5 A，对应 ECU-V12、ECU-V13。"
+    ],
+    "expected_pages": [
+      {
+        "page": 29,
+        "printed": "23"
+      }
+    ],
+    "positive_model": "LG1404",
+    "positive_models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "negative_models": [
+      "C1202",
+      "LG1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "仪表台十六档盒的 F03 可以当作这个 ECU-V18 的 F03 吗？",
+        "expected": "先确认盒体。这里的F03仅限上柴专用的DC24 V四路盒。"
+      },
+      {
+        "model": "C1202",
+        "question": "东方红C1202履带机也能照这个档位查电路吗？",
+        "expected": "C1202未在本册型号范围，须查C1202本机手册和实际配线。"
+      }
+    ],
+    "retrieval_executed": false
+  },
+  {
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-03",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "上柴九针诊断插座的供电、车辆 CAN 和发动机 CAN 分别在哪几针",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-LG17-EL03",
+    "question": "东方红LG1604配上柴，诊断插座有九针。电源是哪两针，车辆CAN和发动机CAN各对哪两针？",
+    "expected_facts": [
+      "A 搭铁、B 正12 V。",
+      "车辆 CAN1 的高、低线依次是 C、D。",
+      "发动机 CAN2 的高、低线依次是 F、G。"
+    ],
+    "expected_pages": [
+      {
+        "page": 29,
+        "printed": "23"
+      }
+    ],
+    "positive_model": "LG1604",
+    "positive_models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "negative_models": [
+      "C1202",
+      "LG1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "上柴 ECU 用 24 V，那么九针诊断座 B 脚也是正 24 V 吗？",
+        "expected": "图示 B 针是正12 V。"
+      },
+      {
+        "model": "C1202",
+        "question": "东方红C1202履带机也能照这个档位查电路吗？",
+        "expected": "C1202未在本册型号范围，须查C1202本机手册和实际配线。"
+      }
+    ],
+    "retrieval_executed": false
+  },
+  {
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-04",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "东方红柴油机配置的 ECU15 与 ECU30 各用十六档保险盒哪一档",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-LG17-EL04",
+    "question": "LG1504配东方红柴油机，十六档保险盒上 ECU15 和 ECU30 分别查哪个编号、多少安？",
+    "expected_facts": [
+      "ECU15 对应 F03、30 A。",
+      "ECU30 对应 F02、20 A。",
+      "使用东方红柴油机的图和同规格片式保险。"
+    ],
+    "expected_pages": [
+      {
+        "page": 27,
+        "printed": "21"
+      },
+      {
+        "page": 28,
+        "printed": "22"
+      }
+    ],
+    "positive_model": "LG1504",
+    "positive_models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为东方红柴油机并配图示电气系统。",
+    "negative_models": [
+      "C1202",
+      "LG1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "LG1504改配上柴，同样把十六档盒 F02 当作 ECU30 的 20 A 保险吗？",
+        "expected": "不适用。上柴十六档盒的F02标明启动开关电源，额定7.5 A。"
+      },
+      {
+        "model": "C1202",
+        "question": "东方红C1202履带机也能照这个档位查电路吗？",
+        "expected": "C1202未在本册型号范围，须查C1202本机手册和实际配线。"
+      }
+    ],
+    "retrieval_executed": false
+  },
+  {
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-05",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "上柴机型前刮水器、后刮水器和玻璃洗涤器分别查哪一路片式保险",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-LG17-EL05",
+    "question": "LG1604配上柴，前雨刷正常但后雨刷和旋转警示灯同时没反应，洗玻璃喷液又是哪一路？",
+    "expected_facts": [
+      "后刮水器与旋转警示灯同用F15，7.5 A。",
+      "前刮水器单列F13，7.5 A。",
+      "洗涤器与喇叭同用F12，7.5 A。"
+    ],
+    "expected_pages": [
+      {
+        "page": 28,
+        "printed": "22"
+      }
+    ],
+    "positive_model": "LG1604",
+    "positive_models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统。",
+    "negative_models": [
+      "C1202",
+      "LG1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "LG1604没确认发动机，只看车上的前雨刷坏了就能定成 F13 吗？",
+        "expected": "须先核对柴油机配置和十六档盒图，F13 结论限上柴配置。"
+      },
+      {
+        "model": "C1202",
+        "question": "东方红C1202履带机也能照这个档位查电路吗？",
+        "expected": "C1202未在本册型号范围，须查C1202本机手册和实际配线。"
+      }
+    ],
+    "retrieval_executed": false
+  },
+  {
+    "book": "yto-lg-201701",
+    "procedure": "LG17-020-06",
+    "source_id": "SRC-YTO-LG-201701-OM-CN",
+    "title": "上柴机型后动力输出和电控悬挂失电时分别核对哪只保险",
+    "decision": "new",
+    "expected_entry_id": "KB-YTO-LG17-EL06",
+    "question": "LG1404配上柴，后动力输出和差速锁都没反应，电控悬挂正常，这几路保险怎样区分？",
+    "expected_facts": [
+      "后动力输出与差速锁用F09，10 A。",
+      "电控悬挂EHR用F16，7.5 A。",
+      "只确定供电对应关系，检查实车确认是否熔断。"
+    ],
+    "expected_pages": [
+      {
+        "page": 28,
+        "printed": "22"
+      }
+    ],
+    "positive_model": "LG1404",
+    "positive_models": [
+      "LG1404",
+      "LG1504",
+      "LG1604"
+    ],
+    "scope": "第一拖拉机股份有限公司《东方红LG1404/LG1504/LG1604轮式拖拉机使用保养说明书》，前言署2017年1月。限东方红LG1404、LG1504、LG1604，且实车为上柴柴油机并配图示电气系统且装相应功能。",
+    "negative_models": [
+      "C1202",
+      "LG1804"
+    ],
+    "negative_scope_checks": [
+      {
+        "question": "后动力输出没反应，能直接断定F09断了吗？",
+        "expected": "不能。手册表只写供电关系，需检查实车。"
+      },
+      {
+        "model": "C1202",
+        "question": "东方红C1202履带机也能照这个档位查电路吗？",
+        "expected": "C1202未在本册型号范围，须查C1202本机手册和实际配线。"
+      }
+    ],
+    "retrieval_executed": false
+  }
+]

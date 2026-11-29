@@ -1,0 +1,75 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787808198043",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "question": "我的约翰迪尔 6M-1854(G4) 整机序列号是 100001，装有前动力输出轴。750 小时时该换什么？油有焦味时怎么处理？到了 1500 小时还要换什么？",
+    "expected_facts": [
+      "750 工作小时更换前动力输出轴油滤清器。",
+      "换滤时发现油有烧焦气味或颜色发黑，也要换油。",
+      "1500 工作小时同时换前动力输出轴油和油滤清器。"
+    ],
+    "expected_terms": [
+      "750",
+      "油滤清器",
+      "烧焦",
+      "发黑",
+      "1500"
+    ],
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "negative_models": [
+      "6M-1854",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "不引用本来源的保养时点。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先补充铭牌整机序列号，再判断本册适用性。"
+      },
+      {
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "不把无 G4 后缀的型号纳入本来源。"
+      },
+      {
+        "model": "7M-2504",
+        "serial": "100001",
+        "expected": "其他手册可能有相似保养要求，本来源不适用。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "front_pto_equipped": false,
+        "expected": "该车无前动力输出轴，不列此项。"
+      }
+    ],
+    "scope": "正例用本册所列 G4 型号、整机序列号从 100001 起并已配前动力输出轴。负例检验机型、序列号与选装件条件。",
+    "expected_pages": [
+      {
+        "page": 239,
+        "printed": "210B-14"
+      },
+      {
+        "page": 240,
+        "printed": "210B-15"
+      },
+      {
+        "page": 293,
+        "printed": "220E-11"
+      }
+    ]
+  }
+]

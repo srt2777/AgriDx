@@ -1,0 +1,105 @@
+[
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "expected": "KB-DF-G2-DEVONN-HY-001",
+    "prefix": "KB-DF-G2-DEVONN-HY-001",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "件1",
+      "件3",
+      "中位",
+      "提升高度"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6 图4-1里，件2碰到耕深挡块和提升限位挡块分别代表什么？手柄该回哪个位置？",
+    "prefix": "KB-DF-G2-DEVONN-HY-001",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "expected": "KB-DF-G2-DEVONN-HY-002",
+    "prefix": "KB-DF-G2-DEVONN-HY-002",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "地轮控制耕深",
+      "上拉杆",
+      "横向水平",
+      "右提升杆"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6的带地轮犁如何分配耕深、纵向和横向调整？第二趟右轮入沟后要复查哪两根杆？",
+    "prefix": "KB-DF-G2-DEVONN-HY-002",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "expected": "KB-DF-G2-DEVONN-HY-003",
+    "prefix": "KB-DF-G2-DEVONN-HY-003",
+    "page": "32",
+    "eligible": true,
+    "answerTerms": [
+      "约5 cm",
+      "螺母锁紧",
+      "止摆弹簧"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6上防摆链的横向余量，犁耕和旋耕分别要多少？拆下农具后下拉杆怎么防止碰到轮胎？",
+    "prefix": "KB-DF-G2-DEVONN-HY-003",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "expected": "KB-DF-G2-DEVONN-HY-004",
+    "prefix": "KB-DF-G2-DEVONN-HY-004",
+    "page": "31",
+    "eligible": true,
+    "answerTerms": [
+      "件6",
+      "件7",
+      "最高位置",
+      "外部"
+    ]
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6用完外接单作用油缸后提升器不工作。手册里的锁阀和外供油口堵头分别对应哪个位置？",
+    "prefix": "KB-DF-G2-DEVONN-HY-004",
+    "eligible": false,
+    "answerTerms": [],
+    "forbiddenTerms": []
+  }
+]

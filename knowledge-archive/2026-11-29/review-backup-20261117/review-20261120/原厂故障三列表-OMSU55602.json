@@ -1,0 +1,6444 @@
+{
+  "book": "omsu55602",
+  "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+  "chapter_count": 12,
+  "row_count": 195,
+  "continuation_rows": 19,
+  "rows": [
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 1,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "27af84eb7056df6f9fecba058176a3cdd0385a68ebb03674a6ee841b0a220bfd",
+        "04d23cb6b40f1c48c1eb52d8600dee3321e8af3a0c663a8f32c9b70b7d6aebbb"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          106.6,
+          308.6,
+          116.6
+        ],
+        [
+          413.0,
+          106.6,
+          473.0,
+          116.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 2,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "af6a2c6dc68cfb6a0b317542cbc6fcb8976e4b47d39b75d6e4de73bcf97584b6",
+        "d0088430d680d2d015b08ba946b6753f45a0766f916a10a0e1aec3daf244956a"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          131.5,
+          268.6,
+          141.5
+        ],
+        [
+          413.0,
+          131.5,
+          463.0,
+          141.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 3,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "21694692f3840a8f27a0d36ff9be8c124a8cbeaf837bd13b0d88fd0489149e4b",
+        "e537d5bfecb47dbc5fce149e4270b66340a072b7cc5bd932c74b96e46f20ddb6"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          156.4,
+          308.6,
+          166.4
+        ],
+        [
+          413.0,
+          156.4,
+          503.0,
+          166.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 4,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "a2160a7919cd9040dcdd5d78ce6675f71e2a038bee9a0453078db5ace2b0a32b",
+        "a9a82a15ec797562f2d3013f505334df4537b2650506f98bde55945c7465acf3"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          181.4,
+          318.6,
+          191.4
+        ],
+        [
+          413.0,
+          181.4,
+          463.0,
+          191.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 5,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "382474d192014fdea681a1cd9564e2e6da65698dd7c5686aaea25ba9eed4c5e8",
+        "38a0767f78039f945c1f023b842d046ab82f79e83f2637b5ca2d24295e272522"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          206.4,
+          298.6,
+          216.4
+        ],
+        [
+          413.0,
+          206.4,
+          533.0,
+          216.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 6,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "733b0df044680f10c74ed148f7a9f7c73b7dd6049977be503bd6643c0ca25ea3",
+        "16db191063083abeed48196eb1cbf94b65f0b64ff1e4649714e074261be6635c"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          231.3,
+          328.6,
+          241.3
+        ],
+        [
+          413.0,
+          231.3,
+          493.0,
+          241.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 7,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "f631399cb7b028affd4f82befde36b6aa4715d3cb181fe85833cb2ffa57c5cfa",
+        "e2f0c742f3ccd93d74c64e2882ff4236d7a81552f944b4e122b8eb26a95c8499"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          256.3,
+          308.6,
+          266.3
+        ],
+        [
+          413.0,
+          256.3,
+          573.0,
+          267.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 8,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "22e1f9cfcd14db0f0d2be4e09cca6dbdb0e41ad545f957a7b4a4a803a6c8498f",
+        "53ca220b99e448a77f635dafff685bc00f58c3ef59dc602b66bed7abd5d59f10"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          292.3,
+          378.6,
+          303.1
+        ],
+        [
+          413.0,
+          292.3,
+          573.0,
+          303.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 9,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "b4da58e85558a88237c1b668d4c930ca9be3caa45551d5b4ec532beb7059e45b",
+        "cecca20d4982dcf78d5e56eeac8a4f09087def543fe1cb1f21e092a6a290203f"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          328.2,
+          308.6,
+          338.2
+        ],
+        [
+          413.0,
+          328.2,
+          483.0,
+          338.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 10,
+      "symptom": "发动机起动困难或不能起动",
+      "cell_sha256": [
+        "e1a522dff62d20137248c99cf2953ca3879bbcf961e4a74413bab3c559886331",
+        "52b6ef0d7997a3ce950f7478e96d6e9b07739077ffede4605ae3d407160eb9e5",
+        "abcedfc9a4986d412da8d1bf4aa623ef01f4978cbb5d8df75b07496958d1e739"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          184.1,
+          116.6
+        ],
+        [
+          238.6,
+          353.2,
+          328.6,
+          363.2
+        ],
+        [
+          413.0,
+          353.2,
+          566.3,
+          364.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 11,
+      "symptom": "发动机敲缸",
+      "cell_sha256": [
+        "643773b596bfd778f0800e8f455e5ef975b21145d9149102ecbcfe2b889f97b9",
+        "d2ef6f9ecb70f3b9e0af5251d345379c13ac292cd5864254435654330018a91c",
+        "93b84c56e17c81ce32766f727f8df0fc064db1275a4233943b07b0d0c9686dbb"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          378.2,
+          114.1,
+          388.2
+        ],
+        [
+          238.6,
+          378.2,
+          278.6,
+          388.2
+        ],
+        [
+          413.0,
+          378.2,
+          443.0,
+          388.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 12,
+      "symptom": "发动机敲缸",
+      "cell_sha256": [
+        "643773b596bfd778f0800e8f455e5ef975b21145d9149102ecbcfe2b889f97b9",
+        "8dc7b2c95c12124c3a4446853aaeafe853cb9979f073f3b42d331722acfb2a01",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          378.2,
+          114.1,
+          388.2
+        ],
+        [
+          238.6,
+          403.1,
+          308.6,
+          413.1
+        ],
+        [
+          413.0,
+          403.1,
+          536.3,
+          413.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 13,
+      "symptom": "发动机敲缸",
+      "cell_sha256": [
+        "643773b596bfd778f0800e8f455e5ef975b21145d9149102ecbcfe2b889f97b9",
+        "e95af19406f78e42a6b04d3f98c62bc7586174095d99147145b87557f8c659f3",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          378.2,
+          114.1,
+          388.2
+        ],
+        [
+          238.6,
+          428.1,
+          298.6,
+          438.1
+        ],
+        [
+          413.0,
+          428.1,
+          526.3,
+          438.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 14,
+      "symptom": "发动机敲缸",
+      "cell_sha256": [
+        "643773b596bfd778f0800e8f455e5ef975b21145d9149102ecbcfe2b889f97b9",
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "4f89549f2b530df5978420a2304f0a58c67289356c62990428fe33f1fe3e6d99"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          378.2,
+          114.1,
+          388.2
+        ],
+        [
+          238.6,
+          453.0,
+          288.6,
+          463.0
+        ],
+        [
+          413.0,
+          453.0,
+          523.0,
+          463.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 15,
+      "symptom": "发动机运转不稳或经常憋灭",
+      "cell_sha256": [
+        "bd58e9207d0138f6b74892296c0c6c7eaed9e1e8f73857d25b089b04645732b6",
+        "e95af19406f78e42a6b04d3f98c62bc7586174095d99147145b87557f8c659f3",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          478.0,
+          184.1,
+          488.0
+        ],
+        [
+          238.6,
+          478.0,
+          298.6,
+          488.0
+        ],
+        [
+          413.0,
+          478.0,
+          526.3,
+          488.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 16,
+      "symptom": "发动机运转不稳或经常憋灭",
+      "cell_sha256": [
+        "bd58e9207d0138f6b74892296c0c6c7eaed9e1e8f73857d25b089b04645732b6",
+        "b4da58e85558a88237c1b668d4c930ca9be3caa45551d5b4ec532beb7059e45b",
+        "cecca20d4982dcf78d5e56eeac8a4f09087def543fe1cb1f21e092a6a290203f"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          478.0,
+          184.1,
+          488.0
+        ],
+        [
+          238.6,
+          502.9,
+          308.6,
+          512.9
+        ],
+        [
+          413.0,
+          502.9,
+          483.0,
+          512.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 17,
+      "symptom": "发动机运转不稳或经常憋灭",
+      "cell_sha256": [
+        "bd58e9207d0138f6b74892296c0c6c7eaed9e1e8f73857d25b089b04645732b6",
+        "22e1f9cfcd14db0f0d2be4e09cca6dbdb0e41ad545f957a7b4a4a803a6c8498f",
+        "a5c1bc4a9e43edf12d1bbb4dd8c658e59bd1810e285abe7af358aa5e630af6b0"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          478.0,
+          184.1,
+          488.0
+        ],
+        [
+          238.6,
+          527.9,
+          378.6,
+          538.7
+        ],
+        [
+          413.0,
+          527.9,
+          573.0,
+          538.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 18,
+      "symptom": "发动机运转不稳或经常憋灭",
+      "cell_sha256": [
+        "bd58e9207d0138f6b74892296c0c6c7eaed9e1e8f73857d25b089b04645732b6",
+        "e9c3e758d532d1127df553f26100e931c12c9aa58aca02b586b58ebb04926624",
+        "017874e4e2a00937bafada1949cbb8536ea69f503103e1e34d695efed7daa204"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          478.0,
+          184.1,
+          488.0
+        ],
+        [
+          238.6,
+          563.8,
+          328.6,
+          573.8
+        ],
+        [
+          413.0,
+          563.8,
+          566.3,
+          574.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 19,
+      "symptom": "发动机运转不稳或经常憋灭",
+      "cell_sha256": [
+        "bd58e9207d0138f6b74892296c0c6c7eaed9e1e8f73857d25b089b04645732b6",
+        "f631399cb7b028affd4f82befde36b6aa4715d3cb181fe85833cb2ffa57c5cfa",
+        "7bafb5524ada6464f2b2b5d13898a31c62ebbc4f8b89b2496ee0c4a2472b1e5d"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          478.0,
+          184.1,
+          488.0
+        ],
+        [
+          238.6,
+          588.8,
+          308.6,
+          598.8
+        ],
+        [
+          413.0,
+          588.8,
+          483.0,
+          598.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 20,
+      "symptom": "低于发动机正常工作温度",
+      "cell_sha256": [
+        "33159ae9b3f01c87aae1d004a2e649fc1a969507b403dd5b7b9a8e976d439874",
+        "86e18f1e2ed40b0f8286debee3512aede4a52dc97f5af9deec4608ab4f980e16",
+        "0817a6b00f693ac4c6a807aa84d25ac6222c41d24347513a14576abb55f1fb38"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          613.8,
+          174.1,
+          623.8
+        ],
+        [
+          238.6,
+          613.8,
+          328.6,
+          623.8
+        ],
+        [
+          413.0,
+          613.8,
+          503.0,
+          623.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 21,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "a546b3fd311501bf0d43413054ca4d3386571685fd7e2b8e1caa7e5e9bc90ec9",
+        "36daabea2770db9c6625ab16f1875cfc3a588b6b3a5f19826e8fd67b282d3748"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          238.6,
+          638.7,
+          298.6,
+          648.7
+        ],
+        [
+          413.0,
+          638.7,
+          483.0,
+          648.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 22,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "1d1ff30455d081071bd49c3456b8e1112dc6e832feda443b39a8675d0dab6fcd",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          238.6,
+          663.7,
+          288.6,
+          673.7
+        ],
+        [
+          413.0,
+          663.7,
+          536.3,
+          674.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 23,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "e6aa0dbab60a6a5fb14fcd0bd8ceabbb429d8dfa246ac68e5fc55e6697f6f975",
+        "b858ce020cf870dc27d664fd296a2871fff6481b5942f3a09820bf956f125d7c"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          238.6,
+          688.7,
+          278.6,
+          698.7
+        ],
+        [
+          413.0,
+          688.7,
+          483.0,
+          698.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 24,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "b4da58e85558a88237c1b668d4c930ca9be3caa45551d5b4ec532beb7059e45b",
+        "cecca20d4982dcf78d5e56eeac8a4f09087def543fe1cb1f21e092a6a290203f"
+      ],
+      "physical_page": 143,
+      "printed_page": "115-1",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          238.6,
+          713.6,
+          308.6,
+          723.6
+        ],
+        [
+          413.0,
+          713.6,
+          483.0,
+          723.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 25,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "f631399cb7b028affd4f82befde36b6aa4715d3cb181fe85833cb2ffa57c5cfa",
+        "7bafb5524ada6464f2b2b5d13898a31c62ebbc4f8b89b2496ee0c4a2472b1e5d"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          85.6,
+          274.0,
+          95.6
+        ],
+        [
+          378.4,
+          85.6,
+          448.4,
+          95.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 26,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "4f89549f2b530df5978420a2304f0a58c67289356c62990428fe33f1fe3e6d99"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          110.5,
+          254.0,
+          120.5
+        ],
+        [
+          378.4,
+          110.5,
+          488.4,
+          120.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 27,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "33159ae9b3f01c87aae1d004a2e649fc1a969507b403dd5b7b9a8e976d439874",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          135.5,
+          314.0,
+          145.5
+        ],
+        [
+          378.4,
+          135.5,
+          491.8,
+          146.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 28,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "b8886612bce569e57e7a6f6d38a8cdb838c97a581cfb92cf96f8ad2e8fb25f4c",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          160.5,
+          274.0,
+          170.5
+        ],
+        [
+          378.4,
+          160.5,
+          491.8,
+          171.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 29,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "52b6ef0d7997a3ce950f7478e96d6e9b07739077ffede4605ae3d407160eb9e5",
+        "abcedfc9a4986d412da8d1bf4aa623ef01f4978cbb5d8df75b07496958d1e739"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          185.4,
+          294.0,
+          195.4
+        ],
+        [
+          378.4,
+          185.4,
+          531.8,
+          196.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 30,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "8dc7b2c95c12124c3a4446853aaeafe853cb9979f073f3b42d331722acfb2a01",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          210.4,
+          274.0,
+          220.4
+        ],
+        [
+          378.4,
+          210.4,
+          501.8,
+          221.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 31,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "685f575bd76684e98f56f624220ab31f51dd5b6f81fd61a15e546d2eff067bfc",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          235.3,
+          294.0,
+          245.3
+        ],
+        [
+          378.4,
+          235.3,
+          491.8,
+          246.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 32,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "d68076a5e6c2c23f7247a422806e666f38ba6bce74dcc971163c90e5521c4a9f",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          260.3,
+          254.0,
+          270.3
+        ],
+        [
+          378.4,
+          260.3,
+          491.8,
+          271.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 33,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "e4e34eabbc852274da10af078272626730a7fa63a173bfe683841193b7708eee",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          285.2,
+          254.0,
+          295.2
+        ],
+        [
+          378.4,
+          285.2,
+          491.8,
+          296.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 34,
+      "symptom": "功率不足",
+      "cell_sha256": [
+        "7f71b8dbc6b93f5a0b001e85e4fa9015f133c2ae5aa874607d0fb2f4f0b45ae0",
+        "b61b6f07a45faa3444938b4aa5a82841860f7327ee5b7e18d5bb7c4009b41c16",
+        "b9f7e63945917b70416ce07063366c5f8e58b34e8642a99257ac60657f18bed2"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 143,
+      "bboxes": [
+        [
+          64.1,
+          638.7,
+          104.1,
+          648.7
+        ],
+        [
+          204.0,
+          310.2,
+          254.0,
+          320.2
+        ],
+        [
+          378.4,
+          310.2,
+          458.4,
+          320.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 35,
+      "symptom": "机油压力低",
+      "cell_sha256": [
+        "9a6df3b2a15cb998a1ade1c55c0416dbe0329825121aa4adc9e187853cbbc240",
+        "7495b3438523ce7592efbd4076fdf4e0eaaf8fb941ee6dff8546c66f6eb6ff3e",
+        "93b84c56e17c81ce32766f727f8df0fc064db1275a4233943b07b0d0c9686dbb"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          335.1,
+          79.5,
+          345.1
+        ],
+        [
+          204.0,
+          335.1,
+          254.0,
+          345.1
+        ],
+        [
+          378.4,
+          335.1,
+          408.4,
+          345.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 36,
+      "symptom": "机油压力低",
+      "cell_sha256": [
+        "9a6df3b2a15cb998a1ade1c55c0416dbe0329825121aa4adc9e187853cbbc240",
+        "54692a376e45b2184dddc0b2f801985431e32b34b574ae6f36f631136d103c29",
+        "b23ea19556ee2c4b92bff36631e4414e12fac4ff160624e7b98d76c15f212a00"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          335.1,
+          79.5,
+          345.1
+        ],
+        [
+          204.0,
+          360.1,
+          274.0,
+          370.1
+        ],
+        [
+          378.4,
+          360.1,
+          538.4,
+          370.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 37,
+      "symptom": "机油消耗量高",
+      "cell_sha256": [
+        "67db178b844dbe6ad8bbf2896cd670c9de0f80a38a4cdd55c3e8b4fb80c0d4b0",
+        "e0597c3ebbaec5fe556659f409acd10d6d47839cae566f421d2b058cb96b6a0c",
+        "3e9a5cb9b32cede4fc6f25529ac95c52c9e40c9d3eec393621ebeff3e5aadf29"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          396.1,
+          89.5,
+          406.1
+        ],
+        [
+          204.0,
+          396.1,
+          294.0,
+          406.1
+        ],
+        [
+          378.4,
+          396.1,
+          468.4,
+          406.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 38,
+      "symptom": "机油消耗量高",
+      "cell_sha256": [
+        "67db178b844dbe6ad8bbf2896cd670c9de0f80a38a4cdd55c3e8b4fb80c0d4b0",
+        "aba08f250e2e052c4d7492a98c0d9050a28a7aec302d88832b7011f822df743e",
+        "0aecd5be7ad405868599448aa6d410e54b7ed39ce7564e1e341c1948801fbc08"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          396.1,
+          89.5,
+          406.1
+        ],
+        [
+          204.0,
+          421.0,
+          244.0,
+          431.0
+        ],
+        [
+          378.4,
+          421.0,
+          538.4,
+          431.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 39,
+      "symptom": "机油消耗量高",
+      "cell_sha256": [
+        "67db178b844dbe6ad8bbf2896cd670c9de0f80a38a4cdd55c3e8b4fb80c0d4b0",
+        "f679e0183eb697d7456ea67d14be8d32e113135ebc4038476361664e50dfca1d",
+        "ed0bc92d704f7ee3a9b0e1da13a5f3d2382576f85a350e00a9fba47450d23cdd"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          396.1,
+          89.5,
+          406.1
+        ],
+        [
+          204.0,
+          457.0,
+          294.0,
+          467.0
+        ],
+        [
+          378.4,
+          457.0,
+          438.4,
+          467.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 40,
+      "symptom": "发动机冒黑烟或灰烟",
+      "cell_sha256": [
+        "8b67ae65f04c4b5628d1d6d5f94cf8065d39b713affc35df6a5107fb2173134b",
+        "f631399cb7b028affd4f82befde36b6aa4715d3cb181fe85833cb2ffa57c5cfa",
+        "7bafb5524ada6464f2b2b5d13898a31c62ebbc4f8b89b2496ee0c4a2472b1e5d"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          482.0,
+          119.5,
+          492.0
+        ],
+        [
+          204.0,
+          482.0,
+          274.0,
+          492.0
+        ],
+        [
+          378.4,
+          482.0,
+          448.4,
+          492.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 41,
+      "symptom": "发动机冒黑烟或灰烟",
+      "cell_sha256": [
+        "8b67ae65f04c4b5628d1d6d5f94cf8065d39b713affc35df6a5107fb2173134b",
+        "72d0f8186a0b841c098dc80370ccbbb7cf7094e9c19cfe9db13dc8604ce4c219",
+        "b858ce020cf870dc27d664fd296a2871fff6481b5942f3a09820bf956f125d7c"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          482.0,
+          119.5,
+          492.0
+        ],
+        [
+          204.0,
+          506.9,
+          304.0,
+          516.9
+        ],
+        [
+          378.4,
+          506.9,
+          448.4,
+          516.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 42,
+      "symptom": "发动机冒黑烟或灰烟",
+      "cell_sha256": [
+        "8b67ae65f04c4b5628d1d6d5f94cf8065d39b713affc35df6a5107fb2173134b",
+        "a546b3fd311501bf0d43413054ca4d3386571685fd7e2b8e1caa7e5e9bc90ec9",
+        "36daabea2770db9c6625ab16f1875cfc3a588b6b3a5f19826e8fd67b282d3748"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          482.0,
+          119.5,
+          492.0
+        ],
+        [
+          204.0,
+          531.9,
+          264.0,
+          541.9
+        ],
+        [
+          378.4,
+          531.9,
+          448.4,
+          541.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 43,
+      "symptom": "发动机冒黑烟或灰烟",
+      "cell_sha256": [
+        "8b67ae65f04c4b5628d1d6d5f94cf8065d39b713affc35df6a5107fb2173134b",
+        "1ac95349ad24a620c6b6c02e0719d5365606f4e8c9293279565cdbb28425a580",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          482.0,
+          119.5,
+          492.0
+        ],
+        [
+          204.0,
+          556.9,
+          254.0,
+          566.9
+        ],
+        [
+          378.4,
+          556.9,
+          501.8,
+          567.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 44,
+      "symptom": "发动机冒黑烟或灰烟",
+      "cell_sha256": [
+        "8b67ae65f04c4b5628d1d6d5f94cf8065d39b713affc35df6a5107fb2173134b",
+        "9af785edcbaf81d4d20d6b6714579295ea191eac0498ce5feabcf933cda74cee",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          482.0,
+          119.5,
+          492.0
+        ],
+        [
+          204.0,
+          581.8,
+          274.0,
+          591.8
+        ],
+        [
+          378.4,
+          581.8,
+          491.8,
+          592.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 45,
+      "symptom": "发动机冒黑烟或灰烟",
+      "cell_sha256": [
+        "8b67ae65f04c4b5628d1d6d5f94cf8065d39b713affc35df6a5107fb2173134b",
+        "889b72c64d55053df94d2f3a7662e78377bb7d03f620e45ca448ac0ecb493b51",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          482.0,
+          119.5,
+          492.0
+        ],
+        [
+          204.0,
+          606.8,
+          284.0,
+          616.8
+        ],
+        [
+          378.4,
+          606.8,
+          491.8,
+          617.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 46,
+      "symptom": "发动机冒白烟",
+      "cell_sha256": [
+        "121e37fa3927a3a8d5b8642d754c46854fe71a84c8030aeecd10676084219dc7",
+        "7de1cc090b9a440d31ad014db83e1134f3b3102ae48e74b9a7a7366474d52bd1",
+        "7bafb5524ada6464f2b2b5d13898a31c62ebbc4f8b89b2496ee0c4a2472b1e5d"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          631.7,
+          89.5,
+          641.7
+        ],
+        [
+          204.0,
+          631.7,
+          274.0,
+          641.7
+        ],
+        [
+          378.4,
+          631.7,
+          448.4,
+          641.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 47,
+      "symptom": "发动机冒白烟",
+      "cell_sha256": [
+        "121e37fa3927a3a8d5b8642d754c46854fe71a84c8030aeecd10676084219dc7",
+        "c663a7f3142a601dc2c31182ce4c18a0fd61729f4b305845c104f8f62c78aaf8",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          631.7,
+          89.5,
+          641.7
+        ],
+        [
+          204.0,
+          656.7,
+          274.0,
+          666.7
+        ],
+        [
+          378.4,
+          656.7,
+          491.8,
+          667.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 48,
+      "symptom": "发动机冒白烟",
+      "cell_sha256": [
+        "121e37fa3927a3a8d5b8642d754c46854fe71a84c8030aeecd10676084219dc7",
+        "1f71a28ebae3688540fa54060eabda03729c6a1a0097cbd63a5c7140fd7fb38e",
+        "e029d773334dc08b55694e3a9c3d2373dae6dd8afa1827be8843a08cb2b62d4b"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          631.7,
+          89.5,
+          641.7
+        ],
+        [
+          204.0,
+          681.6,
+          254.0,
+          691.6
+        ],
+        [
+          378.4,
+          681.6,
+          428.4,
+          691.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 49,
+      "symptom": "发动机冒白烟",
+      "cell_sha256": [
+        "121e37fa3927a3a8d5b8642d754c46854fe71a84c8030aeecd10676084219dc7",
+        "8f9827a659a57e26e64a0851605686366896501a8ddbaca3dfc707f0907ba468",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 144,
+      "printed_page": "115-2",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          631.7,
+          89.5,
+          641.7
+        ],
+        [
+          204.0,
+          706.6,
+          254.0,
+          716.6
+        ],
+        [
+          378.4,
+          706.6,
+          491.8,
+          717.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 50,
+      "symptom": "发动机冒白烟",
+      "cell_sha256": [
+        "121e37fa3927a3a8d5b8642d754c46854fe71a84c8030aeecd10676084219dc7",
+        "685f575bd76684e98f56f624220ab31f51dd5b6f81fd61a15e546d2eff067bfc",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          631.7,
+          89.5,
+          641.7
+        ],
+        [
+          238.6,
+          85.6,
+          328.6,
+          95.6
+        ],
+        [
+          413.0,
+          85.6,
+          526.3,
+          96.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 51,
+      "symptom": "发动机冒白烟",
+      "cell_sha256": [
+        "121e37fa3927a3a8d5b8642d754c46854fe71a84c8030aeecd10676084219dc7",
+        "c9516349c911818abb1bc033bae6815d3c5b24f61d059bb817fc026354335ddc",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          631.7,
+          89.5,
+          641.7
+        ],
+        [
+          238.6,
+          110.5,
+          388.6,
+          120.5
+        ],
+        [
+          413.0,
+          110.5,
+          536.3,
+          121.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 52,
+      "symptom": "发动机冒白烟",
+      "cell_sha256": [
+        "121e37fa3927a3a8d5b8642d754c46854fe71a84c8030aeecd10676084219dc7",
+        "cdea28145ed3b09945a6e1929d5eb56fad07df04c295aac97d0f75908ed4150b",
+        "cf19f4c9541db5a1c95cabe17f32272316a77590c18aac828c66b6961608cb1b"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 144,
+      "bboxes": [
+        [
+          29.5,
+          631.7,
+          89.5,
+          641.7
+        ],
+        [
+          238.6,
+          135.5,
+          288.6,
+          145.5
+        ],
+        [
+          413.0,
+          135.5,
+          523.0,
+          145.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 53,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "ca7d4b185029f1c4f64198e6c9ebba82a931ea1ae9be1929dea64004cbce4431",
+        "a354a1625721ca44f4ca8c32a8ff2d9cdb62ad4d074c7056c77226b3f0d1d211"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          160.5,
+          358.6,
+          170.5
+        ],
+        [
+          413.0,
+          160.5,
+          473.0,
+          170.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 54,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "a546b3fd311501bf0d43413054ca4d3386571685fd7e2b8e1caa7e5e9bc90ec9",
+        "f7ec6ac9adc175595c4e57423b1529620d7c984fe7ef3734d5d35fbf7cfc0d1f"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          185.4,
+          298.6,
+          195.4
+        ],
+        [
+          413.0,
+          185.4,
+          483.0,
+          195.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 55,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "280a97bd41b7d0a6557b5b3b14ca1c82e35ad84c60d69603f58f32a4a29bac8d",
+        "109b3959cf35429060b8abba0a94a943ec082e98f310b3360b71c0e554ebf400"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          210.4,
+          328.6,
+          220.4
+        ],
+        [
+          413.0,
+          210.4,
+          526.4,
+          221.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 56,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "9ecf0b7cf8af76683105a72ea8fc7b14863750261b2dc1eafe04d80a64b70e75",
+        "44cf7c625e4a00f8c6d9b64f085899e6163c28f114d6d240fbe25416bcbba3fc"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          235.3,
+          308.6,
+          245.3
+        ],
+        [
+          413.0,
+          235.3,
+          573.0,
+          246.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 57,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "705a6d0b6e131c5ec541a69163d93c4cfc8683b401e5c56f624a3685a57a30b8",
+        "8820e0b4878643ce7fb4bb9a20b3658a62597b2c506d3f7512c05b76ca5305ab"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          271.3,
+          308.6,
+          281.3
+        ],
+        [
+          413.0,
+          271.3,
+          453.0,
+          281.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 58,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "5bd663f69a03cb607c0e52c09567f9e2b8229b3b57d6002ed825a52099505e01",
+        "103ced7132965c80396aff58ce11b122194b515ba051388978a079282b40e601"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          296.2,
+          318.6,
+          306.2
+        ],
+        [
+          413.0,
+          296.2,
+          483.0,
+          306.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 59,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "85ab1b4b2fc3fa00062c0b774a2ddb4cc55bf05f10b1afa7f4f4d2957bb225e3",
+        "c0f144f4b1259dd51fd6f3afeef52504f99f7e195c664caa31c1c06f64e06d1e"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          321.2,
+          318.6,
+          331.2
+        ],
+        [
+          413.0,
+          321.2,
+          473.0,
+          331.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 60,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "1f71a28ebae3688540fa54060eabda03729c6a1a0097cbd63a5c7140fd7fb38e",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          346.2,
+          288.6,
+          356.2
+        ],
+        [
+          413.0,
+          346.2,
+          526.3,
+          357.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 61,
+      "symptom": "发动机过热",
+      "cell_sha256": [
+        "fb842094a27e88ef8e1193eeeacb371c0122c28191965880fd1251115ac41c75",
+        "86e18f1e2ed40b0f8286debee3512aede4a52dc97f5af9deec4608ab4f980e16",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          160.5,
+          114.1,
+          170.5
+        ],
+        [
+          238.6,
+          371.1,
+          328.6,
+          381.1
+        ],
+        [
+          413.0,
+          371.1,
+          526.3,
+          382.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 62,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "f631399cb7b028affd4f82befde36b6aa4715d3cb181fe85833cb2ffa57c5cfa",
+        "0bf509cdeaaebf883692bd992fb660ea8b9bde4b42f8af7f1bab63615dc78c0f"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          396.1,
+          308.6,
+          406.1
+        ],
+        [
+          413.0,
+          396.1,
+          503.0,
+          406.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 63,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "7de1cc090b9a440d31ad014db83e1134f3b3102ae48e74b9a7a7366474d52bd1",
+        "ff200f9f682324432138e676b0f0e8fa00b8732569fbdb4c2b8b278bc5f02298"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          421.0,
+          308.6,
+          431.0
+        ],
+        [
+          413.0,
+          421.0,
+          503.0,
+          431.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 64,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "72d0f8186a0b841c098dc80370ccbbb7cf7094e9c19cfe9db13dc8604ce4c219",
+        "b858ce020cf870dc27d664fd296a2871fff6481b5942f3a09820bf956f125d7c"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          446.0,
+          338.6,
+          456.0
+        ],
+        [
+          413.0,
+          446.0,
+          483.0,
+          456.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 65,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "a546b3fd311501bf0d43413054ca4d3386571685fd7e2b8e1caa7e5e9bc90ec9",
+        "36daabea2770db9c6625ab16f1875cfc3a588b6b3a5f19826e8fd67b282d3748"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          471.0,
+          298.6,
+          481.0
+        ],
+        [
+          413.0,
+          471.0,
+          483.0,
+          481.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 66,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "b8886612bce569e57e7a6f6d38a8cdb838c97a581cfb92cf96f8ad2e8fb25f4c",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          495.9,
+          308.6,
+          505.9
+        ],
+        [
+          413.0,
+          495.9,
+          536.3,
+          506.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 67,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "2e1209dc0776e0e30d8c2f01b6079fd5ae69400d7456cd21a1e061f96a3fdb0b",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          520.9,
+          298.6,
+          530.9
+        ],
+        [
+          413.0,
+          520.9,
+          526.3,
+          531.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 68,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "889b72c64d55053df94d2f3a7662e78377bb7d03f620e45ca448ac0ecb493b51",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          545.9,
+          318.6,
+          555.9
+        ],
+        [
+          413.0,
+          545.9,
+          536.3,
+          556.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 69,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "5cf56c6394515a00a479f3d094eab9c6fa97abead7efb03eba9fcae27b5b9231",
+        "f9a11c4f0c8d476e26234bc6963f67781f949798e16a79e3bbf24bc61f2642f3"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          570.8,
+          298.6,
+          580.8
+        ],
+        [
+          413.0,
+          570.8,
+          513.0,
+          581.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 70,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "571a793c6de0ebfebde7d4f178600d1822c30d5e7dec66058bf13dbda4379f40",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          595.8,
+          298.6,
+          605.8
+        ],
+        [
+          413.0,
+          595.8,
+          526.3,
+          606.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 71,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "05bdccacedf6ed8759030666913c6a816e3cc1cf3a2d694e9eb1a1d6dc888053",
+        "b9f7e63945917b70416ce07063366c5f8e58b34e8642a99257ac60657f18bed2"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          620.7,
+          278.6,
+          630.7
+        ],
+        [
+          413.0,
+          620.7,
+          493.0,
+          630.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 72,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "f95d50644141b5a356fa315fea959ef1651baab323eb70842117a2c7e473ce63",
+        "2ea5bb6b81fa1b2b8116d58f0941aaf6c9f025fa636f0f1840d9d4c9d2062ca2"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          645.7,
+          298.6,
+          655.7
+        ],
+        [
+          413.0,
+          645.7,
+          453.0,
+          655.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 73,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "39747652eb43a722cf83549d65fe44fdb2542c919117037f9085300cd21c5ab9",
+        "ed0bc92d704f7ee3a9b0e1da13a5f3d2382576f85a350e00a9fba47450d23cdd"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          670.6,
+          318.6,
+          680.6
+        ],
+        [
+          413.0,
+          670.6,
+          473.0,
+          680.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d2",
+      "ordinal": 74,
+      "symptom": "油耗过高",
+      "cell_sha256": [
+        "02edb34747971a654ee6f29f32cfaed3a51894023ea66ccc9f54b7c5edf3da76",
+        "9af785edcbaf81d4d20d6b6714579295ea191eac0498ce5feabcf933cda74cee",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 145,
+      "printed_page": "115-3",
+      "label_page": 145,
+      "bboxes": [
+        [
+          64.1,
+          396.1,
+          104.1,
+          406.1
+        ],
+        [
+          238.6,
+          695.6,
+          308.6,
+          705.6
+        ],
+        [
+          413.0,
+          695.6,
+          526.3,
+          706.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 1,
+      "symptom": "变速箱油过热",
+      "cell_sha256": [
+        "298e12db43d21cf8668d24b65d11f216005e3eb7820bcf099d9d77127734ffc7",
+        "305f56724164d818950619b9a872c931e77ba0457be12391c5f882a94e852fe2",
+        "dd777caedd18f7862410f8c84554291c5463a1de76874f4452c2a3e8df2f7a71"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          106.6,
+          89.5,
+          116.6
+        ],
+        [
+          204.0,
+          106.6,
+          244.0,
+          116.6
+        ],
+        [
+          378.4,
+          106.6,
+          428.4,
+          116.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 2,
+      "symptom": "变速箱油过热",
+      "cell_sha256": [
+        "298e12db43d21cf8668d24b65d11f216005e3eb7820bcf099d9d77127734ffc7",
+        "f5788d4a962355d5c7874f8020bf5e7367e618a56572805068f058ffae3720e3",
+        "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          106.6,
+          89.5,
+          116.6
+        ],
+        [
+          204.0,
+          131.5,
+          316.8,
+          142.3
+        ],
+        [
+          378.4,
+          131.5,
+          428.4,
+          141.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 3,
+      "symptom": "变速箱油过热",
+      "cell_sha256": [
+        "298e12db43d21cf8668d24b65d11f216005e3eb7820bcf099d9d77127734ffc7",
+        "17a976ad7f202b6ebd3b1d20d478f640426d42e14b3ec1db3cbf9efaefb9f165",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          106.6,
+          89.5,
+          116.6
+        ],
+        [
+          204.0,
+          156.4,
+          264.0,
+          166.4
+        ],
+        [
+          378.4,
+          156.4,
+          491.8,
+          167.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 4,
+      "symptom": "变速箱油过热",
+      "cell_sha256": [
+        "298e12db43d21cf8668d24b65d11f216005e3eb7820bcf099d9d77127734ffc7",
+        "ea98cecba1e3daa46b43ca0526156705a70a4b4f8588511369b76c1a61793031",
+        "a90678182b537ab7e658917ee14b6b8cc4582b4b0a13cb545eff8284b5e7a8e2"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          106.6,
+          89.5,
+          116.6
+        ],
+        [
+          204.0,
+          181.4,
+          304.0,
+          191.4
+        ],
+        [
+          378.4,
+          181.4,
+          478.4,
+          191.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 5,
+      "symptom": "变速箱油过热",
+      "cell_sha256": [
+        "298e12db43d21cf8668d24b65d11f216005e3eb7820bcf099d9d77127734ffc7",
+        "d3392c01c7509489e2575af6b6db3d23704e1ccf941f6587bd083e9ec1166cb8",
+        "42178651d1894b34f1eb7ae7214d94408507e77d10a5d653ca1e30f22d4f8fa1"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          106.6,
+          89.5,
+          116.6
+        ],
+        [
+          204.0,
+          206.4,
+          334.0,
+          216.4
+        ],
+        [
+          378.4,
+          206.4,
+          545.1,
+          217.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 6,
+      "symptom": "变速箱油过热",
+      "cell_sha256": [
+        "298e12db43d21cf8668d24b65d11f216005e3eb7820bcf099d9d77127734ffc7",
+        "5aa0183de38d02e63d661454627e418065ec97eed1d569afda5724a7e2bb4d47",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          106.6,
+          89.5,
+          116.6
+        ],
+        [
+          204.0,
+          242.3,
+          304.0,
+          252.3
+        ],
+        [
+          378.4,
+          242.3,
+          491.8,
+          253.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 7,
+      "symptom": "变速箱油压力低",
+      "cell_sha256": [
+        "7e4cc7a878d5a4651712ec70843538c88d5af8eb21e7f32168c3ba4307c6a0f2",
+        "305f56724164d818950619b9a872c931e77ba0457be12391c5f882a94e852fe2",
+        "cd47f2aa69fdff0911e52aad50838fcdf3142b9a847c7a333b31acaf1ccf371e"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          267.3,
+          99.5,
+          277.3
+        ],
+        [
+          204.0,
+          267.3,
+          244.0,
+          277.3
+        ],
+        [
+          378.4,
+          267.3,
+          478.4,
+          277.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 8,
+      "symptom": "变速箱油压力低",
+      "cell_sha256": [
+        "7e4cc7a878d5a4651712ec70843538c88d5af8eb21e7f32168c3ba4307c6a0f2",
+        "f5788d4a962355d5c7874f8020bf5e7367e618a56572805068f058ffae3720e3",
+        "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          267.3,
+          99.5,
+          277.3
+        ],
+        [
+          204.0,
+          292.3,
+          316.8,
+          303.1
+        ],
+        [
+          378.4,
+          292.3,
+          428.4,
+          302.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 9,
+      "symptom": "变速箱油压力低",
+      "cell_sha256": [
+        "7e4cc7a878d5a4651712ec70843538c88d5af8eb21e7f32168c3ba4307c6a0f2",
+        "cdedd2c5b57402e5601f4e29861f8581ff99391857048f23985ecfe9875677e8",
+        "b66422b5e722865e769ed300af6c5d138ff43f5aec4815705bb140182c22658e"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          267.3,
+          99.5,
+          277.3
+        ],
+        [
+          204.0,
+          317.2,
+          254.0,
+          327.2
+        ],
+        [
+          378.4,
+          317.2,
+          478.4,
+          328.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 10,
+      "symptom": "变速箱卡在空挡位置或很难换到其他挡",
+      "cell_sha256": [
+        "97f0edd49ef6048cff3f33f827562cfb7efaeed06eabc8a0f4ee453b035a3cdb",
+        "9b5f860aa51d909fe50eb9bfbc4f21fb40584fdcc1352f841ba73b5c21a02886",
+        "eca692c1ecca40103fbbd57a08d352a6fbe4f9f4cebcd39cb4dc18905081738a"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          342.2,
+          189.5,
+          352.2
+        ],
+        [
+          204.0,
+          342.2,
+          314.0,
+          352.2
+        ],
+        [
+          378.4,
+          342.2,
+          498.4,
+          352.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d3",
+      "ordinal": 11,
+      "symptom": "变速箱卡在空挡位置或很难换到其他挡",
+      "cell_sha256": [
+        "97f0edd49ef6048cff3f33f827562cfb7efaeed06eabc8a0f4ee453b035a3cdb",
+        "5fcf0207785780ca36009ccdf7c74b62a0f065d25eac5438029932c551a0fcdf",
+        "4d26d70147c4af0b48f3e34e89997fbc09e8a6621558c15708503f483b4c7350"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          342.2,
+          189.5,
+          352.2
+        ],
+        [
+          204.0,
+          372.2,
+          304.0,
+          382.2
+        ],
+        [
+          378.4,
+          372.2,
+          538.4,
+          382.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 1,
+      "symptom": "整个液压系统不工作",
+      "cell_sha256": [
+        "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+        "305f56724164d818950619b9a872c931e77ba0457be12391c5f882a94e852fe2",
+        "cd47f2aa69fdff0911e52aad50838fcdf3142b9a847c7a333b31acaf1ccf371e"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          464.0,
+          119.5,
+          474.0
+        ],
+        [
+          204.0,
+          464.0,
+          244.0,
+          474.0
+        ],
+        [
+          378.4,
+          464.0,
+          478.4,
+          474.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 2,
+      "symptom": "整个液压系统不工作",
+      "cell_sha256": [
+        "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+        "0c1be7511a1ce7130f909f6b084fd70491b7cd3e44ec74a1d1dfae79d0582689",
+        "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          464.0,
+          119.5,
+          474.0
+        ],
+        [
+          204.0,
+          488.9,
+          316.8,
+          499.8
+        ],
+        [
+          378.4,
+          488.9,
+          428.4,
+          498.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 3,
+      "symptom": "整个液压系统不工作",
+      "cell_sha256": [
+        "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+        "d59fddec0c3b26ef743e856d9f8791b782d878b676d58d57e632f3a2366ea165",
+        "4fe56a4cfaa893348196619ac9c0ca68f416c3f7f85a0ab7853b3a84cff236c8"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          464.0,
+          119.5,
+          474.0
+        ],
+        [
+          204.0,
+          513.9,
+          324.0,
+          523.9
+        ],
+        [
+          378.4,
+          513.9,
+          438.4,
+          523.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 4,
+      "symptom": "整个液压系统不工作",
+      "cell_sha256": [
+        "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+        "728c482fb7b7f55ef5c9b1f8f19cfa690442b8afaeac588c3e6b2a015eb2caf8",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          464.0,
+          119.5,
+          474.0
+        ],
+        [
+          204.0,
+          538.8,
+          284.0,
+          548.8
+        ],
+        [
+          378.4,
+          538.8,
+          491.8,
+          549.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 5,
+      "symptom": "整个液压系统不工作",
+      "cell_sha256": [
+        "2e0e82a880a7fe36daf7cdd94c142d2296ef20c8409d49b5a9cfd398e9a31270",
+        "5aa0183de38d02e63d661454627e418065ec97eed1d569afda5724a7e2bb4d47",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          464.0,
+          119.5,
+          474.0
+        ],
+        [
+          204.0,
+          563.8,
+          304.0,
+          573.8
+        ],
+        [
+          378.4,
+          563.8,
+          491.8,
+          574.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 6,
+      "symptom": "液压油过热",
+      "cell_sha256": [
+        "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+        "305f56724164d818950619b9a872c931e77ba0457be12391c5f882a94e852fe2",
+        "cd47f2aa69fdff0911e52aad50838fcdf3142b9a847c7a333b31acaf1ccf371e"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          588.8,
+          79.5,
+          598.8
+        ],
+        [
+          204.0,
+          588.8,
+          244.0,
+          598.8
+        ],
+        [
+          378.4,
+          588.8,
+          478.4,
+          598.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 7,
+      "symptom": "液压油过热",
+      "cell_sha256": [
+        "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+        "f5788d4a962355d5c7874f8020bf5e7367e618a56572805068f058ffae3720e3",
+        "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          588.8,
+          79.5,
+          598.8
+        ],
+        [
+          204.0,
+          613.7,
+          316.8,
+          624.6
+        ],
+        [
+          378.4,
+          613.7,
+          428.4,
+          623.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 8,
+      "symptom": "液压油过热",
+      "cell_sha256": [
+        "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+        "17a976ad7f202b6ebd3b1d20d478f640426d42e14b3ec1db3cbf9efaefb9f165",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          588.8,
+          79.5,
+          598.8
+        ],
+        [
+          204.0,
+          638.7,
+          264.0,
+          648.7
+        ],
+        [
+          378.4,
+          638.7,
+          491.8,
+          649.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 9,
+      "symptom": "液压油过热",
+      "cell_sha256": [
+        "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+        "d3392c01c7509489e2575af6b6db3d23704e1ccf941f6587bd083e9ec1166cb8",
+        "42178651d1894b34f1eb7ae7214d94408507e77d10a5d653ca1e30f22d4f8fa1"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          588.8,
+          79.5,
+          598.8
+        ],
+        [
+          204.0,
+          663.7,
+          334.0,
+          673.7
+        ],
+        [
+          378.4,
+          663.7,
+          545.1,
+          674.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d4",
+      "ordinal": 10,
+      "symptom": "液压油过热",
+      "cell_sha256": [
+        "eefaa06eee33b6c0d8b50974c76f417a2d453dfba040f85a68cb94a0f668fc96",
+        "ea98cecba1e3daa46b43ca0526156705a70a4b4f8588511369b76c1a61793031",
+        "a90678182b537ab7e658917ee14b6b8cc4582b4b0a13cb545eff8284b5e7a8e2"
+      ],
+      "physical_page": 146,
+      "printed_page": "115-4",
+      "label_page": 146,
+      "bboxes": [
+        [
+          29.5,
+          588.8,
+          79.5,
+          598.8
+        ],
+        [
+          204.0,
+          699.6,
+          304.0,
+          709.6
+        ],
+        [
+          378.4,
+          699.6,
+          478.4,
+          709.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d5",
+      "ordinal": 1,
+      "symptom": "踏板无坚实感",
+      "cell_sha256": [
+        "a2c1543da5d9c60a9ba6b7035efd20804ffee602309eeedb6fa5137ad099bad9",
+        "4ae2b0c2215414d564b145744429ad07bc922dfd82ba30e06844730bf3589f3e",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          106.6,
+          124.1,
+          116.6
+        ],
+        [
+          238.6,
+          106.6,
+          298.6,
+          116.6
+        ],
+        [
+          413.0,
+          106.6,
+          526.3,
+          117.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d5",
+      "ordinal": 2,
+      "symptom": "踏板下沉",
+      "cell_sha256": [
+        "52c8dc4cbec9f26644a5e8e974dd036fd1731ca52c7fc68bbc077015892b31bf",
+        "36bfc3256bf191638cab3c23c24b80e462c736c556040de01a96f6344b8d2e27",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          131.5,
+          104.1,
+          141.5
+        ],
+        [
+          238.6,
+          131.5,
+          348.6,
+          141.5
+        ],
+        [
+          413.0,
+          131.5,
+          526.3,
+          142.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d5",
+      "ordinal": 3,
+      "symptom": "踏板行程过大",
+      "cell_sha256": [
+        "888a2461d5d854231ba5ee41f6f6ccabe8d2dbb92317314a6d1473496c658c9e",
+        "4ae2b0c2215414d564b145744429ad07bc922dfd82ba30e06844730bf3589f3e",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          156.4,
+          124.1,
+          166.4
+        ],
+        [
+          238.6,
+          156.4,
+          298.6,
+          166.4
+        ],
+        [
+          413.0,
+          156.4,
+          526.3,
+          167.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5d5",
+      "ordinal": 4,
+      "symptom": "在运输过程中制动器粘滞",
+      "cell_sha256": [
+        "d527ac7f4b7f724e6fe2de3022623f2aa86babd5411448bb3c620099ed684663",
+        "de792a3544bd5bbe070881ea6f26730387d7f0999e756a5721fba14c90619452",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          181.4,
+          174.1,
+          191.4
+        ],
+        [
+          238.6,
+          181.4,
+          288.6,
+          191.4
+        ],
+        [
+          413.0,
+          181.4,
+          526.3,
+          192.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 1,
+      "symptom": "运输离地高度不足",
+      "cell_sha256": [
+        "93c79feb60a387231c4a21bbee2483310ad1a42fd55d70e191244b5648978ca6",
+        "2c48060b2f5b417aecf1fcce002f2d03dc9f3e13bb7dca560fb03045d21cd042",
+        "1301189d5cd1ad0deed23eda27b33acb88d459540a632d6cf97ce0d964d65b1a"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          273.3,
+          144.1,
+          283.3
+        ],
+        [
+          238.6,
+          273.3,
+          298.6,
+          283.3
+        ],
+        [
+          413.0,
+          273.3,
+          473.0,
+          283.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 2,
+      "symptom": "运输离地高度不足",
+      "cell_sha256": [
+        "93c79feb60a387231c4a21bbee2483310ad1a42fd55d70e191244b5648978ca6",
+        "c1c3470948a00bf914e4dcb352221bc982e0946dd09ba041e57ccfb7ea67a5c1",
+        "45c6082d5038c5f43d254ab66ffba1197a535f540534d48c6018b6e942fbc0f6"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          273.3,
+          144.1,
+          283.3
+        ],
+        [
+          238.6,
+          298.2,
+          298.6,
+          308.2
+        ],
+        [
+          413.0,
+          298.2,
+          473.0,
+          308.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 3,
+      "symptom": "运输离地高度不足",
+      "cell_sha256": [
+        "93c79feb60a387231c4a21bbee2483310ad1a42fd55d70e191244b5648978ca6",
+        "6e1c8814347e41cedf9bc4214eb0ed9231a9fb7d9849e2feb353261f76604254",
+        "bc48046eccbcf2b817c2df9e00c7d4e1d3651cc1e7f4b23431f9c550bc5c0a58"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          273.3,
+          144.1,
+          283.3
+        ],
+        [
+          238.6,
+          323.2,
+          288.6,
+          333.2
+        ],
+        [
+          413.0,
+          323.2,
+          463.0,
+          333.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 4,
+      "symptom": "运输离地高度不足",
+      "cell_sha256": [
+        "93c79feb60a387231c4a21bbee2483310ad1a42fd55d70e191244b5648978ca6",
+        "5cf56c6394515a00a479f3d094eab9c6fa97abead7efb03eba9fcae27b5b9231",
+        "f9a11c4f0c8d476e26234bc6963f67781f949798e16a79e3bbf24bc61f2642f3"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          273.3,
+          144.1,
+          283.3
+        ],
+        [
+          238.6,
+          348.1,
+          298.6,
+          358.1
+        ],
+        [
+          413.0,
+          348.1,
+          493.0,
+          358.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 5,
+      "symptom": "运输离地高度不足",
+      "cell_sha256": [
+        "93c79feb60a387231c4a21bbee2483310ad1a42fd55d70e191244b5648978ca6",
+        "c85bfe52a98a65391e4e3935df2944a92abaff05c2b60ebd06767ccb6c5bf892",
+        "21aaf9b1af3bdb1d2c034c47cc5b8bbe86345ffb270cd84d40890b83c5875623"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          273.3,
+          144.1,
+          283.3
+        ],
+        [
+          238.6,
+          373.1,
+          368.6,
+          383.1
+        ],
+        [
+          413.0,
+          373.1,
+          523.0,
+          383.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 6,
+      "symptom": "运输离地高度不足",
+      "cell_sha256": [
+        "93c79feb60a387231c4a21bbee2483310ad1a42fd55d70e191244b5648978ca6",
+        "eea5dcadda562c3d690baf7313047ade57c421771735ab61307770bf8842fb1d",
+        "dcf5f63079ad8087a8a35ca665cfc4a80f1e595d429119b97d9c1bcef4924ade"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          273.3,
+          144.1,
+          283.3
+        ],
+        [
+          238.6,
+          398.1,
+          318.6,
+          408.1
+        ],
+        [
+          413.0,
+          398.1,
+          463.0,
+          408.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 7,
+      "symptom": "悬挂架下降缓慢",
+      "cell_sha256": [
+        "b17f098d60b6813c32ea5e826e003a0630d71a6e713486907b29ffb0a1c9d2e2",
+        "239507f406425504e79f415fc351e0991f72df61bfa30e53a5363d006b0300c6",
+        "50624b717fd1eb4450d530f5373d14e9f01466c2a5757e7b9251509e740998cc"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          423.0,
+          134.1,
+          433.0
+        ],
+        [
+          238.6,
+          423.0,
+          348.6,
+          433.0
+        ],
+        [
+          413.0,
+          423.0,
+          513.0,
+          433.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 8,
+      "symptom": "悬挂架不能提升或提升速度慢",
+      "cell_sha256": [
+        "275faea58949b35e6b1dc0a7c3c13a88a592bb477ceaa67e60222d4303f991ce",
+        "4e6c7fb8a2f8e530ac0b9c056d32121f492504041b2bc1c1fee13bf5e19f6887",
+        "8cc0a85c837299892d7f4f96d335397dde783e27ca30a041488d4b08fbecfb76"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          448.0,
+          194.1,
+          458.0
+        ],
+        [
+          238.6,
+          448.0,
+          328.6,
+          458.0
+        ],
+        [
+          413.0,
+          448.0,
+          453.0,
+          458.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 9,
+      "symptom": "悬挂架不能提升或提升速度慢",
+      "cell_sha256": [
+        "275faea58949b35e6b1dc0a7c3c13a88a592bb477ceaa67e60222d4303f991ce",
+        "7495b3438523ce7592efbd4076fdf4e0eaaf8fb941ee6dff8546c66f6eb6ff3e",
+        "812b3ba76be9bc25c557abb0950fdbe035a6bcc42568b8014c28f63ceddd4c00"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          448.0,
+          194.1,
+          458.0
+        ],
+        [
+          238.6,
+          473.0,
+          288.6,
+          483.0
+        ],
+        [
+          413.0,
+          473.0,
+          503.0,
+          483.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 10,
+      "symptom": "悬挂架不能提升或提升速度慢",
+      "cell_sha256": [
+        "275faea58949b35e6b1dc0a7c3c13a88a592bb477ceaa67e60222d4303f991ce",
+        "574ed18c137c2725851deec853dc26c6e17f5a10fbf6919e1f1ed274fb7a9b6c",
+        "c0f79567ea995d6ca2a13eb71600e5085e948afd2a29f0193c27f90e1ca0a395"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          448.0,
+          194.1,
+          458.0
+        ],
+        [
+          238.6,
+          497.9,
+          308.6,
+          507.9
+        ],
+        [
+          413.0,
+          497.9,
+          443.0,
+          507.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 11,
+      "symptom": "悬挂架不能提升或提升速度慢",
+      "cell_sha256": [
+        "275faea58949b35e6b1dc0a7c3c13a88a592bb477ceaa67e60222d4303f991ce",
+        "0c1be7511a1ce7130f909f6b084fd70491b7cd3e44ec74a1d1dfae79d0582689",
+        "cf2101265caa5e2d5e02566336fdf23d9a2bfc6a3c9f396306a23523d1d29608"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          448.0,
+          194.1,
+          458.0
+        ],
+        [
+          238.6,
+          522.8,
+          351.3,
+          533.7
+        ],
+        [
+          413.0,
+          522.8,
+          463.0,
+          532.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 12,
+      "symptom": "农具不按要求的深度作业",
+      "cell_sha256": [
+        "9ebe57a3a6a1d44ec1af6e068060a31f7890c5d11f7d1ca25c8db698825a0a1b",
+        "f930ed6910b93ab11485b9b83e51ac56db2e9235ad8a60b647ef604faa59a169",
+        "45c6082d5038c5f43d254ab66ffba1197a535f540534d48c6018b6e942fbc0f6"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          547.8,
+          174.1,
+          557.8
+        ],
+        [
+          238.6,
+          547.8,
+          298.6,
+          557.8
+        ],
+        [
+          413.0,
+          547.8,
+          473.0,
+          557.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 13,
+      "symptom": "农具不按要求的深度作业",
+      "cell_sha256": [
+        "9ebe57a3a6a1d44ec1af6e068060a31f7890c5d11f7d1ca25c8db698825a0a1b",
+        "1ffdb46235b9c4d9f61f52fbad1bd0abb396594b95eec5256a179608a22b745c",
+        "f9a11c4f0c8d476e26234bc6963f67781f949798e16a79e3bbf24bc61f2642f3"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          547.8,
+          174.1,
+          557.8
+        ],
+        [
+          238.6,
+          572.8,
+          278.6,
+          582.8
+        ],
+        [
+          413.0,
+          572.8,
+          493.0,
+          582.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 14,
+      "symptom": "农具不按要求的深度作业",
+      "cell_sha256": [
+        "9ebe57a3a6a1d44ec1af6e068060a31f7890c5d11f7d1ca25c8db698825a0a1b",
+        "ed3c1cf03b139fbf58f21dabf37cdcdb27e5ce86f2387654044e2f2a8fef4e03",
+        "f11f51970c8c056bbcabbe324627b0fed1c86784a27bbdd5f961d8fc2da80560"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          547.8,
+          174.1,
+          557.8
+        ],
+        [
+          238.6,
+          597.7,
+          318.6,
+          607.7
+        ],
+        [
+          413.0,
+          597.7,
+          473.0,
+          607.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 15,
+      "symptom": "农具不按要求的深度作业",
+      "cell_sha256": [
+        "9ebe57a3a6a1d44ec1af6e068060a31f7890c5d11f7d1ca25c8db698825a0a1b",
+        "ff6cb0d7542da365caa7d28a5f4cb6191992d9de16b8d1cbfeef7944d53fab4a",
+        "7f96147766130b42777e37e9c8f73dfb96295757a28123388fd2e82b4fdced7e"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          547.8,
+          174.1,
+          557.8
+        ],
+        [
+          238.6,
+          622.7,
+          338.6,
+          632.7
+        ],
+        [
+          413.0,
+          622.7,
+          553.0,
+          632.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 16,
+      "symptom": "不足以牵引负荷或无悬挂架响应",
+      "cell_sha256": [
+        "66a1c28ed0d61b182353aba24a07c5683a26fb3d437e584395fcc91f4021c116",
+        "5d0b7131fbf2b57b7f460eb789eec2d4ecc263da44998e350c45fd651ddb4fbe",
+        "67321fbde18ce376b7ec82f9e85d5895ea8a58704bd1f2165ff5ad6422e9f6c5"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          647.6,
+          204.1,
+          657.6
+        ],
+        [
+          238.6,
+          647.6,
+          378.6,
+          657.6
+        ],
+        [
+          413.0,
+          647.6,
+          553.0,
+          657.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 17,
+      "symptom": "不足以牵引负荷或无悬挂架响应",
+      "cell_sha256": [
+        "66a1c28ed0d61b182353aba24a07c5683a26fb3d437e584395fcc91f4021c116",
+        "913f141ca572fad410cf3c51f63240e0817acdef689c2b14550bc1d5c7244e30",
+        "0d5d9ecf1317099db3291deb08aa375ab06399e900962289e36ad91c14dafcbf"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          647.6,
+          204.1,
+          657.6
+        ],
+        [
+          238.6,
+          672.6,
+          404.7,
+          683.5
+        ],
+        [
+          413.0,
+          672.6,
+          463.0,
+          682.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 18,
+      "symptom": "不足以牵引负荷或无悬挂架响应",
+      "cell_sha256": [
+        "66a1c28ed0d61b182353aba24a07c5683a26fb3d437e584395fcc91f4021c116",
+        "f930ed6910b93ab11485b9b83e51ac56db2e9235ad8a60b647ef604faa59a169",
+        "45c6082d5038c5f43d254ab66ffba1197a535f540534d48c6018b6e942fbc0f6"
+      ],
+      "physical_page": 147,
+      "printed_page": "115-5",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          647.6,
+          204.1,
+          657.6
+        ],
+        [
+          238.6,
+          708.6,
+          298.6,
+          718.6
+        ],
+        [
+          413.0,
+          708.6,
+          473.0,
+          718.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 19,
+      "symptom": "不足以牵引负荷或无悬挂架响应",
+      "cell_sha256": [
+        "66a1c28ed0d61b182353aba24a07c5683a26fb3d437e584395fcc91f4021c116",
+        "1ffdb46235b9c4d9f61f52fbad1bd0abb396594b95eec5256a179608a22b745c",
+        "f9a11c4f0c8d476e26234bc6963f67781f949798e16a79e3bbf24bc61f2642f3"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 147,
+      "bboxes": [
+        [
+          64.1,
+          647.6,
+          204.1,
+          657.6
+        ],
+        [
+          204.0,
+          85.6,
+          244.0,
+          95.6
+        ],
+        [
+          378.4,
+          85.6,
+          458.4,
+          95.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 20,
+      "symptom": "悬挂架太灵敏",
+      "cell_sha256": [
+        "9f1d793dd951693674f9d6f5d573cd4833c01a90f6c22173af81841a49009d2c",
+        "01e8e13d7d7f7737c22a84c1563e215dc0e51ef1e69c89c848225ea0a86da973",
+        "7dcad2df441b3c3726138e904d259c5dd7b9b50a0a983d82a05e72028d68bc0b"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          110.5,
+          89.5,
+          120.5
+        ],
+        [
+          204.0,
+          110.5,
+          364.0,
+          120.5
+        ],
+        [
+          378.4,
+          110.5,
+          518.4,
+          120.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 21,
+      "symptom": "悬挂架太灵敏",
+      "cell_sha256": [
+        "9f1d793dd951693674f9d6f5d573cd4833c01a90f6c22173af81841a49009d2c",
+        "081ee4f8fb59a5c343535c30f67c1a25402e3b85cf447b5c9c4eb6a025ced9be",
+        "7733bf8d7eb377c10976677715513f40bacdcda1d77516e4a32e30813cfa78a3"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          110.5,
+          89.5,
+          120.5
+        ],
+        [
+          204.0,
+          135.5,
+          294.0,
+          145.5
+        ],
+        [
+          378.4,
+          135.5,
+          428.4,
+          145.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 22,
+      "symptom": "悬挂架下降过快",
+      "cell_sha256": [
+        "bdb3cab60c038cfff863a22e1efab9f60f175bd526c724816d7bb4a0f2e8ebdb",
+        "e4800dce338b2d404676e5d7909ef1a134ffdaff1f5cb746a44fc6f0b75b7a44",
+        "50624b717fd1eb4450d530f5373d14e9f01466c2a5757e7b9251509e740998cc"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          160.5,
+          99.5,
+          170.5
+        ],
+        [
+          204.0,
+          160.5,
+          294.0,
+          170.5
+        ],
+        [
+          378.4,
+          160.5,
+          478.4,
+          170.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa83062e88",
+      "ordinal": 23,
+      "symptom": "提升器控制杆“飘移”使得控制杆过松。",
+      "cell_sha256": [
+        "71e27ad9086848824a2108d053d84a1655b84f5d83b3d2d4749b4499e2e253bf",
+        "539ad07347fb4c48448bde58e3fdde3ffaa1efbf65304219e67ab3e5a6fe0d74",
+        "f1231f590eea36eeb0bc849958d4b7bf57ca044d1afa325c870df07a9ec040a2"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          185.4,
+          189.5,
+          195.4
+        ],
+        [
+          204.0,
+          185.4,
+          254.0,
+          195.4
+        ],
+        [
+          378.4,
+          185.4,
+          541.8,
+          196.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f3",
+      "ordinal": 1,
+      "symptom": "油缸行程方向相反",
+      "cell_sha256": [
+        "b567f2572396f2322ddf644713b0b0d5485df3fc1cb6ff0c0d42c905c434c2da",
+        "c1350890a759726ba2e1b6aac74218d118743ce38e0c227d4a66f09f7d4ed949",
+        "6a665f822b08bdf366345fe2089ee5b411d7bf7eac1c24c29c35c94fda3e934d"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          299.3,
+          109.5,
+          309.3
+        ],
+        [
+          204.0,
+          299.3,
+          274.0,
+          309.3
+        ],
+        [
+          378.4,
+          299.3,
+          438.4,
+          309.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f3",
+      "ordinal": 2,
+      "symptom": "软管接不上",
+      "cell_sha256": [
+        "9ebeb6332fdec567962c260fb0ed823ef79235004dd21bc90b262d249c788e9e",
+        "b807d3853ddd66c30473600eb1c533cf41ca2a01cdf4333e2ebdb973cbd7ac57",
+        "8207d6ecf4012aa7f129aa4e08bd58a6b83ed429ca17d619e57050e3d6207a34"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          324.2,
+          79.5,
+          334.2
+        ],
+        [
+          204.0,
+          324.2,
+          284.0,
+          334.2
+        ],
+        [
+          378.4,
+          324.2,
+          512.3,
+          335.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f3",
+      "ordinal": 3,
+      "symptom": "油缸不能提升负荷",
+      "cell_sha256": [
+        "3160dcd1836955bb7ff2c4f89501697c94d50ec3fc3fc526a9009d316ae421e5",
+        "a91616c85fcfd507660ff24feb65efe3933b27da7b94557726d9886ee8341a50",
+        "8cc0a85c837299892d7f4f96d335397dde783e27ca30a041488d4b08fbecfb76"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          349.1,
+          109.5,
+          359.1
+        ],
+        [
+          204.0,
+          349.1,
+          224.0,
+          359.1
+        ],
+        [
+          378.4,
+          349.1,
+          418.4,
+          359.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f3",
+      "ordinal": 4,
+      "symptom": "油缸不能提升负荷",
+      "cell_sha256": [
+        "3160dcd1836955bb7ff2c4f89501697c94d50ec3fc3fc526a9009d316ae421e5",
+        "84e65f1c91381a616da301d60b3f6e02e93476f02ca762887006e34c15aed2a8",
+        "2efcc3e03a0bf4a062ca9fe9471544bd15739d0d34ca0796eb10813bb4d1033a"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          349.1,
+          109.5,
+          359.1
+        ],
+        [
+          204.0,
+          374.1,
+          264.0,
+          384.1
+        ],
+        [
+          378.4,
+          374.1,
+          438.4,
+          384.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f3",
+      "ordinal": 5,
+      "symptom": "油缸不能提升负荷",
+      "cell_sha256": [
+        "3160dcd1836955bb7ff2c4f89501697c94d50ec3fc3fc526a9009d316ae421e5",
+        "d70dde464f8859221d6bc74b7b5b50111664eb3d4bb8b65bcf63e1b25272a8a7",
+        "a1ce7e48dae30fb59244a76d25610915a410264602868ce1ca2758759d0dfe31"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          349.1,
+          109.5,
+          359.1
+        ],
+        [
+          204.0,
+          399.1,
+          294.0,
+          409.1
+        ],
+        [
+          378.4,
+          399.1,
+          458.4,
+          409.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f3",
+      "ordinal": 6,
+      "symptom": "2 号选择控制阀上行程方向相反",
+      "cell_sha256": [
+        "3c34f4286c1e0b2ff50cdcae0b33159953bb5c6387f2f8bfbde0479aca44e9a6",
+        "5f18e13669744a5bbc7a25de416d76e00cdb4e80c41fe6ff56de212351cb2d8a",
+        "6817d58af5e25d00f7e7448c0cb15946a4b41297abdc80192714b5bba971eb16"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          424.0,
+          168.4,
+          434.9
+        ],
+        [
+          204.0,
+          424.0,
+          354.0,
+          434.0
+        ],
+        [
+          378.4,
+          424.0,
+          458.4,
+          434.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 1,
+      "symptom": "电瓶不充电",
+      "cell_sha256": [
+        "b6dfcb25d79c368a8c38e8d43df3e8745806b6a6b28ab8d9c1588e2dbc1c3421",
+        "0a305dc6b7b8ce944c29131ff88499cdde47820ed40a70d9db407605bec6ecdf",
+        "517f5099b10373c18ecbd16dd52aa0540252e6e4a240f5d4adfce6d676f0af45"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          515.9,
+          79.5,
+          525.9
+        ],
+        [
+          204.0,
+          515.9,
+          274.0,
+          525.9
+        ],
+        [
+          378.4,
+          515.9,
+          448.4,
+          525.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 2,
+      "symptom": "电瓶不充电",
+      "cell_sha256": [
+        "b6dfcb25d79c368a8c38e8d43df3e8745806b6a6b28ab8d9c1588e2dbc1c3421",
+        "bdd88d43a986493dd5c3e42e468dc7d1cb6532fa6ea2fe2c6f940bd64dac3c7f",
+        "2d2c7b60e5c0f01eceb2d6c8c3b544fc82e3d047b7e7276eb0659e83d6f1737a"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          515.9,
+          79.5,
+          525.9
+        ],
+        [
+          204.0,
+          540.8,
+          274.0,
+          550.8
+        ],
+        [
+          378.4,
+          540.8,
+          478.4,
+          550.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 3,
+      "symptom": "电瓶不充电",
+      "cell_sha256": [
+        "b6dfcb25d79c368a8c38e8d43df3e8745806b6a6b28ab8d9c1588e2dbc1c3421",
+        "9ba528dfc44cc6c6d4ce0ef126704314ae41fadfe0d0b35f32cc5cb36ed636e3",
+        "9291849e8d779bb371deb9dcd29a99bf0aa14e08d187251d3283356a8a43c735"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          515.9,
+          79.5,
+          525.9
+        ],
+        [
+          204.0,
+          565.8,
+          346.8,
+          576.6
+        ],
+        [
+          378.4,
+          565.8,
+          498.4,
+          575.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 4,
+      "symptom": "发动机运行时充电系统指示灯亮起",
+      "cell_sha256": [
+        "58cc69b83840697398325a21d267faca3d56d12625a5ee36e08064e1ae0e5d14",
+        "4997f41b39081ae37598076d5ce67968764737b859842fb5f145f145ee03ad87",
+        "7f571a8eac43746f840a75057cfe03d7a3346e8f149c6e85dbf8db06367068e3"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          590.8,
+          179.5,
+          600.8
+        ],
+        [
+          204.0,
+          590.8,
+          264.0,
+          600.8
+        ],
+        [
+          378.4,
+          590.8,
+          418.4,
+          600.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 5,
+      "symptom": "发动机运行时充电系统指示灯亮起",
+      "cell_sha256": [
+        "58cc69b83840697398325a21d267faca3d56d12625a5ee36e08064e1ae0e5d14",
+        "4b63b5a19cef50f2211491f64d1291f2a46f4c82a6f9777e1703c72469f0b9a6",
+        "2d2c7b60e5c0f01eceb2d6c8c3b544fc82e3d047b7e7276eb0659e83d6f1737a"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          590.8,
+          179.5,
+          600.8
+        ],
+        [
+          204.0,
+          615.7,
+          244.0,
+          625.7
+        ],
+        [
+          378.4,
+          615.7,
+          478.4,
+          625.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 6,
+      "symptom": "发动机运行时充电系统指示灯亮起",
+      "cell_sha256": [
+        "58cc69b83840697398325a21d267faca3d56d12625a5ee36e08064e1ae0e5d14",
+        "3c3a9eb0f00369d327586d90366c754093c87ab761c0a8f95882a1cc27e1336e",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          590.8,
+          179.5,
+          600.8
+        ],
+        [
+          204.0,
+          640.7,
+          274.0,
+          650.7
+        ],
+        [
+          378.4,
+          640.7,
+          491.8,
+          651.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 7,
+      "symptom": "发动机运行时充电系统指示灯亮起",
+      "cell_sha256": [
+        "58cc69b83840697398325a21d267faca3d56d12625a5ee36e08064e1ae0e5d14",
+        "18d281ae8605fc3f798cfe8f71b21628e12e22f8b4990cb649ceff9fd6d82a26",
+        "103ced7132965c80396aff58ce11b122194b515ba051388978a079282b40e601"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          590.8,
+          179.5,
+          600.8
+        ],
+        [
+          204.0,
+          665.6,
+          316.8,
+          676.4
+        ],
+        [
+          378.4,
+          665.6,
+          448.4,
+          675.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 8,
+      "symptom": "起动机不能工作",
+      "cell_sha256": [
+        "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+        "07d5d03e6a6f4b67c858147368a90f6c29ac231f768710b0907a7babe53797f6",
+        "e3e19eff8ae5b639e73037ea3a9360241836d9277aa2599e14e7b689e9a75bdf"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          690.6,
+          99.5,
+          700.6
+        ],
+        [
+          204.0,
+          690.6,
+          284.0,
+          700.6
+        ],
+        [
+          378.4,
+          690.6,
+          498.4,
+          700.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 9,
+      "symptom": "起动机不能工作",
+      "cell_sha256": [
+        "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+        "2b10e2b3feed95f166549b2d5bdcd7f37cf45a87770fcad96edf4d5b635ca5e8",
+        "2acd79a3e5712090d44d2ad00229bc06d754b88dbc4d30d44c0ab88f8d4bb02f"
+      ],
+      "physical_page": 148,
+      "printed_page": "115-6",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          690.6,
+          99.5,
+          700.6
+        ],
+        [
+          204.0,
+          715.5,
+          334.0,
+          725.5
+        ],
+        [
+          378.4,
+          715.5,
+          518.4,
+          725.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 10,
+      "symptom": "起动机不能工作",
+      "cell_sha256": [
+        "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+        "8f96467d7ecbbe2ab405c58d5e56818782b37007d4fe2a081501d4f793e78674",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          690.6,
+          99.5,
+          700.6
+        ],
+        [
+          238.6,
+          85.6,
+          318.6,
+          95.6
+        ],
+        [
+          413.0,
+          85.6,
+          536.3,
+          96.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 11,
+      "symptom": "起动机不能工作",
+      "cell_sha256": [
+        "de6b0efe8d1d2c4fd57956f391816876480591e7c8befb48ce773261777621b6",
+        "d9d456fa0b0aada7f93d55b3567e5d06133b26c2a2aae2799dccff8ffa48b45a",
+        "67ed5a23e131d9a423b694314ce5dee14c9f077680d84d75ecccce935117f8e7"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 148,
+      "bboxes": [
+        [
+          29.5,
+          690.6,
+          99.5,
+          700.6
+        ],
+        [
+          238.6,
+          110.5,
+          288.6,
+          120.5
+        ],
+        [
+          413.0,
+          110.5,
+          463.0,
+          120.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 12,
+      "symptom": "起动机起动过慢",
+      "cell_sha256": [
+        "c5cd221d85f0fbfe52dc7e44c2d201d2f8d256e3a5941132979780511d08f557",
+        "8f96467d7ecbbe2ab405c58d5e56818782b37007d4fe2a081501d4f793e78674",
+        "2d2c7b60e5c0f01eceb2d6c8c3b544fc82e3d047b7e7276eb0659e83d6f1737a"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          135.5,
+          134.1,
+          145.5
+        ],
+        [
+          238.6,
+          135.5,
+          318.6,
+          145.5
+        ],
+        [
+          413.0,
+          135.5,
+          513.0,
+          145.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 13,
+      "symptom": "起动机起动过慢",
+      "cell_sha256": [
+        "c5cd221d85f0fbfe52dc7e44c2d201d2f8d256e3a5941132979780511d08f557",
+        "cc055997c38a2d4c7d9da6d875a584dd3e813ac8a3fcc1f07f62fee1960df4d9",
+        "3e9a5cb9b32cede4fc6f25529ac95c52c9e40c9d3eec393621ebeff3e5aadf29"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          135.5,
+          134.1,
+          145.5
+        ],
+        [
+          238.6,
+          160.5,
+          318.6,
+          170.5
+        ],
+        [
+          413.0,
+          160.5,
+          503.0,
+          170.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 14,
+      "symptom": "起动机起动过慢",
+      "cell_sha256": [
+        "c5cd221d85f0fbfe52dc7e44c2d201d2f8d256e3a5941132979780511d08f557",
+        "0a305dc6b7b8ce944c29131ff88499cdde47820ed40a70d9db407605bec6ecdf",
+        "2b4813d24926a195bf4ba3ae65e2da863a2e72a7fe43f1798e3368ea307bb4e3"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          135.5,
+          134.1,
+          145.5
+        ],
+        [
+          238.6,
+          185.4,
+          308.6,
+          195.4
+        ],
+        [
+          413.0,
+          185.4,
+          503.0,
+          195.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 15,
+      "symptom": "照明系统不工作；其它电气系统功能正常",
+      "cell_sha256": [
+        "e53b71a2bc6dc1c87ee3939f1ca94516e06f2c6f1bc4ed02f716efa3c620019a",
+        "d9d456fa0b0aada7f93d55b3567e5d06133b26c2a2aae2799dccff8ffa48b45a",
+        "67ed5a23e131d9a423b694314ce5dee14c9f077680d84d75ecccce935117f8e7"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          210.4,
+          224.1,
+          221.2
+        ],
+        [
+          238.6,
+          210.4,
+          288.6,
+          220.4
+        ],
+        [
+          413.0,
+          210.4,
+          463.0,
+          220.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 16,
+      "symptom": "整个电气系统不工作",
+      "cell_sha256": [
+        "32d3b527d1d18d2d1f4037f37b47c85b569c4dcbee16b7543e1f014eba53d6c4",
+        "b989b47342da4d402b4063aa635cf8ac6b00b332cfff4e38d630669be16f9f73",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          240.3,
+          154.1,
+          250.3
+        ],
+        [
+          238.6,
+          240.3,
+          308.6,
+          250.3
+        ],
+        [
+          413.0,
+          240.3,
+          526.3,
+          251.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 17,
+      "symptom": "整个电气系统不工作",
+      "cell_sha256": [
+        "32d3b527d1d18d2d1f4037f37b47c85b569c4dcbee16b7543e1f014eba53d6c4",
+        "86f7d7a1e15c9bd4c62a5d052b52b7dd8ca11b4603d260d07c4f9b8c6decda07",
+        "176a647a94811b1b8c6ceb3f388b03cdd36372bcc11b4e0763980ba7ed8c239e"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          240.3,
+          154.1,
+          250.3
+        ],
+        [
+          238.6,
+          265.3,
+          298.6,
+          275.3
+        ],
+        [
+          413.0,
+          265.3,
+          483.0,
+          275.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 18,
+      "symptom": "整个电气系统不工作",
+      "cell_sha256": [
+        "32d3b527d1d18d2d1f4037f37b47c85b569c4dcbee16b7543e1f014eba53d6c4",
+        "bdd88d43a986493dd5c3e42e468dc7d1cb6532fa6ea2fe2c6f940bd64dac3c7f",
+        "2d2c7b60e5c0f01eceb2d6c8c3b544fc82e3d047b7e7276eb0659e83d6f1737a"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          240.3,
+          154.1,
+          250.3
+        ],
+        [
+          238.6,
+          290.2,
+          308.6,
+          300.2
+        ],
+        [
+          413.0,
+          290.2,
+          513.0,
+          300.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 19,
+      "symptom": "整个电气系统不工作",
+      "cell_sha256": [
+        "32d3b527d1d18d2d1f4037f37b47c85b569c4dcbee16b7543e1f014eba53d6c4",
+        "d9d456fa0b0aada7f93d55b3567e5d06133b26c2a2aae2799dccff8ffa48b45a",
+        "67ed5a23e131d9a423b694314ce5dee14c9f077680d84d75ecccce935117f8e7"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          240.3,
+          154.1,
+          250.3
+        ],
+        [
+          238.6,
+          315.2,
+          288.6,
+          325.2
+        ],
+        [
+          413.0,
+          315.2,
+          463.0,
+          325.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82b28189",
+      "ordinal": 20,
+      "symptom": "继电器卡住或不起作用；故障反复出现",
+      "cell_sha256": [
+        "3e94b2e0e7f3991b501bb11fa1f549d97aaca2d9153e410aa0ae8991c2388894",
+        "327c90416c999bfd49540f7fd726bff67bb122a5b49711227cf1e19111bf2b26",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          340.2,
+          224.1,
+          351.0
+        ],
+        [
+          238.6,
+          340.2,
+          288.6,
+          350.2
+        ],
+        [
+          413.0,
+          340.2,
+          526.3,
+          351.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 1,
+      "symptom": "驾驶室的所有电气开关均不工作",
+      "cell_sha256": [
+        "9894476e427570ac8938f3161f1062786d2dc7809e2a5acd2b46263205f081b8",
+        "4e70614ce7f72be10d74d68dbf729d5473887748f50e0a3ee7e9936bc780fb44",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          437.0,
+          204.1,
+          447.0
+        ],
+        [
+          238.6,
+          437.0,
+          368.6,
+          447.8
+        ],
+        [
+          413.0,
+          437.0,
+          526.3,
+          447.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 2,
+      "symptom": "车窗雨刷和喷洗器与运转",
+      "cell_sha256": [
+        "7c060f539b21b57cbf73bc3d45009f5e458861863c467695ae5adc70237c83ff",
+        "d9d456fa0b0aada7f93d55b3567e5d06133b26c2a2aae2799dccff8ffa48b45a",
+        "67ed5a23e131d9a423b694314ce5dee14c9f077680d84d75ecccce935117f8e7"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          462.0,
+          174.1,
+          472.0
+        ],
+        [
+          238.6,
+          462.0,
+          288.6,
+          472.0
+        ],
+        [
+          413.0,
+          462.0,
+          463.0,
+          472.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 3,
+      "symptom": "车窗雨刷和喷洗器与运转",
+      "cell_sha256": [
+        "7c060f539b21b57cbf73bc3d45009f5e458861863c467695ae5adc70237c83ff",
+        "4c14ff3b9ea4739ef79731e69c3055131cf1a18130468c947175835fdd964119",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          462.0,
+          174.1,
+          472.0
+        ],
+        [
+          238.6,
+          486.9,
+          288.6,
+          496.9
+        ],
+        [
+          413.0,
+          486.9,
+          526.3,
+          497.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 4,
+      "symptom": "车窗雨刷和喷洗器与运转",
+      "cell_sha256": [
+        "7c060f539b21b57cbf73bc3d45009f5e458861863c467695ae5adc70237c83ff",
+        "bba4cf918d01285aa4ca4b2b96e1636a8812546f0e71e3131de690afd76679d1",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          462.0,
+          174.1,
+          472.0
+        ],
+        [
+          238.6,
+          511.9,
+          278.6,
+          521.8
+        ],
+        [
+          413.0,
+          511.9,
+          526.3,
+          522.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 5,
+      "symptom": "车窗雨刷和喷洗器与运转",
+      "cell_sha256": [
+        "7c060f539b21b57cbf73bc3d45009f5e458861863c467695ae5adc70237c83ff",
+        "6f9ac2508b0474112dc570b5c101ce3f836fd586c7cd0dfced10532cd179d3cc",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          462.0,
+          174.1,
+          472.0
+        ],
+        [
+          238.6,
+          536.9,
+          358.6,
+          546.9
+        ],
+        [
+          413.0,
+          536.9,
+          526.3,
+          547.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 6,
+      "symptom": "工作灯不工作",
+      "cell_sha256": [
+        "8c1be5c427c5216f0dc45eaf0d5a6d29573ccc407f5be9d1508cbb6ebace8237",
+        "d9d456fa0b0aada7f93d55b3567e5d06133b26c2a2aae2799dccff8ffa48b45a",
+        "67ed5a23e131d9a423b694314ce5dee14c9f077680d84d75ecccce935117f8e7"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          561.8,
+          124.1,
+          571.8
+        ],
+        [
+          238.6,
+          561.8,
+          288.6,
+          571.8
+        ],
+        [
+          413.0,
+          561.8,
+          463.0,
+          571.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 7,
+      "symptom": "工作灯不工作",
+      "cell_sha256": [
+        "8c1be5c427c5216f0dc45eaf0d5a6d29573ccc407f5be9d1508cbb6ebace8237",
+        "4c14ff3b9ea4739ef79731e69c3055131cf1a18130468c947175835fdd964119",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          561.8,
+          124.1,
+          571.8
+        ],
+        [
+          238.6,
+          586.7,
+          288.6,
+          596.7
+        ],
+        [
+          413.0,
+          586.7,
+          526.3,
+          597.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 8,
+      "symptom": "工作灯不工作",
+      "cell_sha256": [
+        "8c1be5c427c5216f0dc45eaf0d5a6d29573ccc407f5be9d1508cbb6ebace8237",
+        "6f9ac2508b0474112dc570b5c101ce3f836fd586c7cd0dfced10532cd179d3cc",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          561.8,
+          124.1,
+          571.8
+        ],
+        [
+          238.6,
+          611.7,
+          358.6,
+          621.7
+        ],
+        [
+          413.0,
+          611.7,
+          526.3,
+          622.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 9,
+      "symptom": "驾驶室灯不工作",
+      "cell_sha256": [
+        "c4dafe4d4376895d2f9337b15f39ca0856f9e772947481c37184401a4cc70ba5",
+        "d9d456fa0b0aada7f93d55b3567e5d06133b26c2a2aae2799dccff8ffa48b45a",
+        "67ed5a23e131d9a423b694314ce5dee14c9f077680d84d75ecccce935117f8e7"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          636.7,
+          134.1,
+          646.7
+        ],
+        [
+          238.6,
+          636.7,
+          288.6,
+          646.7
+        ],
+        [
+          413.0,
+          636.7,
+          463.0,
+          646.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 10,
+      "symptom": "驾驶室灯不工作",
+      "cell_sha256": [
+        "c4dafe4d4376895d2f9337b15f39ca0856f9e772947481c37184401a4cc70ba5",
+        "0deeb94e15ae7711461919ef91417d143dbfe19888120c7201d695d51c4db900",
+        "57c13c1c49e690d95ec7c65daddd246ec5f12e41adbf967d2f2332988bf2b599"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          636.7,
+          134.1,
+          646.7
+        ],
+        [
+          238.6,
+          661.6,
+          308.6,
+          671.6
+        ],
+        [
+          413.0,
+          661.6,
+          566.3,
+          672.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 11,
+      "symptom": "驾驶室灯不工作",
+      "cell_sha256": [
+        "c4dafe4d4376895d2f9337b15f39ca0856f9e772947481c37184401a4cc70ba5",
+        "47bcd45eeea01bf414896ea49d941f79681e45b29296e50b8d25fe13dd4e4a41",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 149,
+      "printed_page": "115-7",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          636.7,
+          134.1,
+          646.7
+        ],
+        [
+          238.6,
+          686.6,
+          288.6,
+          696.6
+        ],
+        [
+          413.0,
+          686.6,
+          526.3,
+          697.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa82aed580",
+      "ordinal": 12,
+      "symptom": "驾驶室灯不工作",
+      "cell_sha256": [
+        "c4dafe4d4376895d2f9337b15f39ca0856f9e772947481c37184401a4cc70ba5",
+        "6f9ac2508b0474112dc570b5c101ce3f836fd586c7cd0dfced10532cd179d3cc",
+        "961667f08cd3facf99621811f8e6c7230396a69b45ad3b7fdce0094de97c7391"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 149,
+      "bboxes": [
+        [
+          64.1,
+          636.7,
+          134.1,
+          646.7
+        ],
+        [
+          204.0,
+          85.6,
+          324.0,
+          95.6
+        ],
+        [
+          378.4,
+          85.6,
+          491.8,
+          96.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f5",
+      "ordinal": 1,
+      "symptom": "离合器打滑",
+      "cell_sha256": [
+        "d8acfde5f288e1e89d516f4c2b9d3de2da1382b904d359b443a0ad567ef1efbe",
+        "35b69de5e9981c00ecec7410149b6ba5f2a9f13ea737122516e4ef1d79f7ae58",
+        "9a5c846092b86830ecc492306032159dab824110e0a748744bfafcc2fc609853"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          177.4,
+          79.5,
+          187.4
+        ],
+        [
+          204.0,
+          177.4,
+          314.0,
+          187.4
+        ],
+        [
+          378.4,
+          177.4,
+          428.4,
+          187.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f5",
+      "ordinal": 2,
+      "symptom": "离合器打滑",
+      "cell_sha256": [
+        "d8acfde5f288e1e89d516f4c2b9d3de2da1382b904d359b443a0ad567ef1efbe",
+        "05fd4c99bd6053f417f6dc8228e8c8872c4e08c66a32df67cb746aa4bf82ebd7",
+        "5e8e44d63ab6b1d7eccdda1062c141ab3b2eddfe780efd74a1bc733ef066c370"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          177.4,
+          79.5,
+          187.4
+        ],
+        [
+          204.0,
+          202.4,
+          304.0,
+          212.4
+        ],
+        [
+          378.4,
+          202.4,
+          428.4,
+          212.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f5",
+      "ordinal": 3,
+      "symptom": "离合器打滑",
+      "cell_sha256": [
+        "d8acfde5f288e1e89d516f4c2b9d3de2da1382b904d359b443a0ad567ef1efbe",
+        "376460d7f2a913111b6396ba36ce0b4bc1383505ba5490b0f59b376284bc12b5",
+        "40dad6491755365c21f6c681fa542c108601d47fc8bd1ef86e2fde2aabf42864"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          177.4,
+          79.5,
+          187.4
+        ],
+        [
+          204.0,
+          227.3,
+          264.0,
+          237.3
+        ],
+        [
+          378.4,
+          227.3,
+          418.4,
+          237.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f5",
+      "ordinal": 4,
+      "symptom": "离合器打滑",
+      "cell_sha256": [
+        "d8acfde5f288e1e89d516f4c2b9d3de2da1382b904d359b443a0ad567ef1efbe",
+        "6b8de4038dd2d3cba5d676899bbb387c9bfa07a1ade35e6fa1a6d70421aacbfa",
+        "fcce39087816c61e2ed30d04b276eb22dc467f37f7ecaed1a9cf1c6a250290a3"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          177.4,
+          79.5,
+          187.4
+        ],
+        [
+          204.0,
+          252.3,
+          344.0,
+          262.3
+        ],
+        [
+          378.4,
+          252.3,
+          508.4,
+          262.3
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f5",
+      "ordinal": 5,
+      "symptom": "离合器分离不彻底挂档有响声",
+      "cell_sha256": [
+        "fcbee3be787fc0d34b036fd36043a40b944972d9f10c8ad3f989b6b5858a7053",
+        "417126d71bc064217493a788bff3fa839654894f3bacc1bd08a8f8c45569ec49",
+        "e11f4c6bbca85d24896985e16d23a335595a0273cb1bf56782cc12fe13064489"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          277.3,
+          159.5,
+          287.3
+        ],
+        [
+          204.0,
+          277.3,
+          284.0,
+          287.3
+        ],
+        [
+          378.4,
+          277.3,
+          540.7,
+          288.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f5",
+      "ordinal": 6,
+      "symptom": "离合器分离不彻底挂档有响声",
+      "cell_sha256": [
+        "fcbee3be787fc0d34b036fd36043a40b944972d9f10c8ad3f989b6b5858a7053",
+        "79b4a2261f6a1c3d21dacfc0702dafdd2aed0d38768f177223cd611f72f75882",
+        "e16f0220f0d35025e84c97842594106b4d2fe547d472cf77580b2cb1c548ea4e"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          277.3,
+          159.5,
+          287.3
+        ],
+        [
+          204.0,
+          302.2,
+          344.0,
+          312.2
+        ],
+        [
+          378.4,
+          302.2,
+          428.4,
+          312.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f5",
+      "ordinal": 7,
+      "symptom": "离合器分离不彻底挂档有响声",
+      "cell_sha256": [
+        "fcbee3be787fc0d34b036fd36043a40b944972d9f10c8ad3f989b6b5858a7053",
+        "7b5cfb17e7514813821e760d612b56ca19b20fca6dadb302eb8d61914636ce3c",
+        "d6bdef5b1175621dde8415112780da093a33bca4d229b9dd9e29ba37ce83ae43"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          277.3,
+          159.5,
+          287.3
+        ],
+        [
+          204.0,
+          327.1,
+          314.0,
+          337.1
+        ],
+        [
+          378.4,
+          327.1,
+          458.4,
+          337.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f6",
+      "ordinal": 1,
+      "symptom": "前轮轮胎早期磨损",
+      "cell_sha256": [
+        "27c91b4086da5e4ebcd3ad40c5a95ef2579215e6c9b064718e6309972f1e3229",
+        "6d57ec9c11a32a6bc98474e3977f6d3633020b9445f12116a63ec20f4ef9c777",
+        "0a93ceb08bd58f6abe48c41822cb62a0d8267c95674679a838c85d1692d2987d"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          419.0,
+          109.5,
+          429.0
+        ],
+        [
+          204.0,
+          419.0,
+          294.0,
+          429.0
+        ],
+        [
+          378.4,
+          419.0,
+          418.4,
+          429.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f6",
+      "ordinal": 2,
+      "symptom": "前轮轮胎早期磨损",
+      "cell_sha256": [
+        "27c91b4086da5e4ebcd3ad40c5a95ef2579215e6c9b064718e6309972f1e3229",
+        "67f4d557d07cc17fa027cb642c7af405c9be3310d1127c7d9dcc961545341314",
+        "41dd57eacff7de5ccd9c8e320c898007584e52f4175a39decd3377ab91925b42"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          419.0,
+          109.5,
+          429.0
+        ],
+        [
+          204.0,
+          443.9,
+          264.0,
+          453.9
+        ],
+        [
+          378.4,
+          443.9,
+          428.4,
+          453.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f6",
+      "ordinal": 3,
+      "symptom": "前轮摆动",
+      "cell_sha256": [
+        "5f1ffece1a0b2be3777cecbe2cc6c91f48fda83a1a3c5a4fb571425016b1d1d2",
+        "90230d12bc0ed6d1ead5dc67faf71f00d1d2609bc97976cbb3ed8466c94a564d",
+        "f65c42a2540befe5ba3f648d20350d260eaf531a1b48bbe04ae4aa47ae574906"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          468.9,
+          69.5,
+          478.9
+        ],
+        [
+          204.0,
+          468.9,
+          294.0,
+          478.9
+        ],
+        [
+          378.4,
+          468.9,
+          398.4,
+          478.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f6",
+      "ordinal": 4,
+      "symptom": "前轮摆动",
+      "cell_sha256": [
+        "5f1ffece1a0b2be3777cecbe2cc6c91f48fda83a1a3c5a4fb571425016b1d1d2",
+        "bbb98f26cc9731980a5ca2bd0bdff8676b8f7b186b9d81930feb3786b6eb1d66",
+        "916afcd85322d73219f218d2ee1e6b7857a59cf29b3af965e438737a692d4c51"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          468.9,
+          69.5,
+          478.9
+        ],
+        [
+          204.0,
+          493.9,
+          294.0,
+          503.9
+        ],
+        [
+          378.4,
+          493.9,
+          398.4,
+          503.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f6",
+      "ordinal": 5,
+      "symptom": "前轮摆动",
+      "cell_sha256": [
+        "5f1ffece1a0b2be3777cecbe2cc6c91f48fda83a1a3c5a4fb571425016b1d1d2",
+        "d07c853e85af89b6845f3c268a621e5d0f69840d8d8fb14c5e3750e3288cefb6",
+        "916afcd85322d73219f218d2ee1e6b7857a59cf29b3af965e438737a692d4c51"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          468.9,
+          69.5,
+          478.9
+        ],
+        [
+          204.0,
+          518.8,
+          324.0,
+          528.8
+        ],
+        [
+          378.4,
+          518.8,
+          398.4,
+          528.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f6",
+      "ordinal": 6,
+      "symptom": "前轮摆动",
+      "cell_sha256": [
+        "5f1ffece1a0b2be3777cecbe2cc6c91f48fda83a1a3c5a4fb571425016b1d1d2",
+        "d18af54d9ed3fcadeef2c2813df950b13c3277be755b406c6fba64343ca4e0f1",
+        "916afcd85322d73219f218d2ee1e6b7857a59cf29b3af965e438737a692d4c51"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          468.9,
+          69.5,
+          478.9
+        ],
+        [
+          204.0,
+          543.8,
+          344.0,
+          553.8
+        ],
+        [
+          378.4,
+          543.8,
+          398.4,
+          553.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 1,
+      "symptom": "漏油",
+      "cell_sha256": [
+        "7daa96b23c9a47cc3ab672ac30445ed6e618fc60111cd1ef4ad51c169565d03c",
+        "608fb3e6448afed2c9d1124c1774c1c375840db4a44b7215c75010bc5d064134",
+        "a3504da510103cee0bccf05989849a7fc5f45a553d71554e856ae9bb4f638383"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          635.6,
+          49.5,
+          645.6
+        ],
+        [
+          204.0,
+          635.6,
+          294.0,
+          645.6
+        ],
+        [
+          378.4,
+          635.6,
+          418.4,
+          645.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 2,
+      "symptom": "漏油",
+      "cell_sha256": [
+        "7daa96b23c9a47cc3ab672ac30445ed6e618fc60111cd1ef4ad51c169565d03c",
+        "b64ad3638116c137f25dc159974d9350c2c55d99b3bf2659d78cfae85f794929",
+        "f137703cd614893bbe54e313d3b13306379d31c5b7170a8daad92c600d8038bb"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          635.6,
+          49.5,
+          645.6
+        ],
+        [
+          204.0,
+          660.6,
+          324.0,
+          670.6
+        ],
+        [
+          378.4,
+          660.6,
+          428.4,
+          670.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 3,
+      "symptom": "漏油",
+      "cell_sha256": [
+        "7daa96b23c9a47cc3ab672ac30445ed6e618fc60111cd1ef4ad51c169565d03c",
+        "2c7b5464f98c060acc40a63c47ce0f0ee9551a970b2941b7189d7e972fc9e419",
+        "617c8c147df003243b1489b9f2fac7c1ea9d510e462cebec3c4b82a5e3ebe974"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          635.6,
+          49.5,
+          645.6
+        ],
+        [
+          204.0,
+          685.6,
+          274.0,
+          695.6
+        ],
+        [
+          378.4,
+          685.6,
+          418.4,
+          695.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 4,
+      "symptom": "转向沉重",
+      "cell_sha256": [
+        "916ed937ad4680d2c7c669de251e6370e308611cb5fac1eb8a1ed4b7fca65aa2",
+        "75bbce8cbf80e413a33050c23ca84759654488a26e5988a1160cba55c43d6c94",
+        "28a2c52460d0af8d2558fcc077a2b00fe406b988c0cc6ef483c93aa8ff21d669"
+      ],
+      "physical_page": 150,
+      "printed_page": "115-8",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          710.5,
+          69.5,
+          720.5
+        ],
+        [
+          204.0,
+          710.5,
+          334.0,
+          720.5
+        ],
+        [
+          378.4,
+          710.5,
+          428.4,
+          720.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 5,
+      "symptom": "转向沉重",
+      "cell_sha256": [
+        "916ed937ad4680d2c7c669de251e6370e308611cb5fac1eb8a1ed4b7fca65aa2",
+        "ae9f72568f6b8d090a1b8e1ba42139844214b2cdccd9d9013098ac2eedf0a4ac",
+        "7f51f8618d386e8de67ea7a28324a4558affaba6e6daf8bd7ba4c59f94203a50"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          710.5,
+          69.5,
+          720.5
+        ],
+        [
+          238.6,
+          85.6,
+          308.6,
+          95.6
+        ],
+        [
+          413.0,
+          85.6,
+          493.0,
+          95.6
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 6,
+      "symptom": "转向沉重",
+      "cell_sha256": [
+        "916ed937ad4680d2c7c669de251e6370e308611cb5fac1eb8a1ed4b7fca65aa2",
+        "44159e21eebd5e9574f1d70c1e9c7c31cd25b712b9bd96e0684c23a73c28cef8",
+        "790905b3cc529b3006c313bf7bd10af97c6cdcf94aa3e2c75fb4e4f22189369c"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 150,
+      "bboxes": [
+        [
+          29.5,
+          710.5,
+          69.5,
+          720.5
+        ],
+        [
+          238.6,
+          110.5,
+          378.6,
+          121.3
+        ],
+        [
+          413.0,
+          110.5,
+          493.0,
+          120.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 7,
+      "symptom": "转向失灵",
+      "cell_sha256": [
+        "f2bfd4ee95963ef9806772a3e0aa39cbddb0988d7e36cd20b91f118c94db6437",
+        "af83a123c69aaee5c5033a3b93a5b9e97d6c7329a3119ac192dc8c90f1d11c9c",
+        "bab0d7390fc15b29abe98425b3e7d68e2f2bececd2a4865c066e9efe9c73d7d0"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          135.5,
+          104.1,
+          145.5
+        ],
+        [
+          238.6,
+          135.5,
+          288.6,
+          145.5
+        ],
+        [
+          413.0,
+          135.5,
+          463.0,
+          145.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 8,
+      "symptom": "转向失灵",
+      "cell_sha256": [
+        "f2bfd4ee95963ef9806772a3e0aa39cbddb0988d7e36cd20b91f118c94db6437",
+        "20bc7d5197802278b133b250f155e767d2f7c4b50290530ed26a5347fb7c4dd3",
+        "e2c8bfda402354de199ab7b43180c30e21ef3c7ba496c1d84fe781ac6bc0569c"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          135.5,
+          104.1,
+          145.5
+        ],
+        [
+          238.6,
+          160.5,
+          378.6,
+          170.5
+        ],
+        [
+          413.0,
+          160.5,
+          493.0,
+          170.5
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 9,
+      "symptom": "转向失灵",
+      "cell_sha256": [
+        "f2bfd4ee95963ef9806772a3e0aa39cbddb0988d7e36cd20b91f118c94db6437",
+        "a2d6cc39c274be39c7d613e055c826ca45bf43dcb97a31a7e18f53611e150b64",
+        "2dd1c24e026fac02ead00072cf32b5a1c7a845d735931cd250e205911b45928e"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          135.5,
+          104.1,
+          145.5
+        ],
+        [
+          238.6,
+          185.4,
+          358.6,
+          195.4
+        ],
+        [
+          413.0,
+          185.4,
+          555.8,
+          196.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f7",
+      "ordinal": 10,
+      "symptom": "无人力转向",
+      "cell_sha256": [
+        "c3c17f828a094adf5f0a5c7db88d64227f090283eccddaa6fccaa05a1ced61e7",
+        "22b2cd7314f7fa7d3631cee5c389b6fa98707d10f6833635b3d3b096f5165f52",
+        "1e2b682e1d62ca68bec7afadb8f2386333b12ccb346c2fb2c5f4ca8836d1f200"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          210.4,
+          114.1,
+          220.4
+        ],
+        [
+          238.6,
+          210.4,
+          328.6,
+          220.4
+        ],
+        [
+          413.0,
+          210.4,
+          483.0,
+          220.4
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 1,
+      "symptom": "前驱动桥中央传动噪声增大",
+      "cell_sha256": [
+        "e5e09f895dba74e4d119cf4d07365ca1017421158ec2ee22566d1c847364245b",
+        "8dd9f5ed0086c2da2a0bf8a154061415d172d3be4d813916cd86f6bf2a54ccca",
+        "0a93ceb08bd58f6abe48c41822cb62a0d8267c95674679a838c85d1692d2987d"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          302.2,
+          184.1,
+          312.2
+        ],
+        [
+          238.6,
+          302.2,
+          358.6,
+          312.2
+        ],
+        [
+          413.0,
+          302.2,
+          453.0,
+          312.2
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 2,
+      "symptom": "前驱动桥中央传动噪声增大",
+      "cell_sha256": [
+        "e5e09f895dba74e4d119cf4d07365ca1017421158ec2ee22566d1c847364245b",
+        "9c6fcb5f9b2c83d941f703b711b49598f0e61f5d7d123c13f03bbd096ab46a20",
+        "03c2692b433135ac820794711b59deee0fd2b2641101f20ae016c72e75a5c479"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          302.2,
+          184.1,
+          312.2
+        ],
+        [
+          238.6,
+          327.1,
+          308.6,
+          337.1
+        ],
+        [
+          413.0,
+          327.1,
+          493.0,
+          337.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 3,
+      "symptom": "前驱动桥中央传动噪声增大",
+      "cell_sha256": [
+        "e5e09f895dba74e4d119cf4d07365ca1017421158ec2ee22566d1c847364245b",
+        "8574d5f7a00e7f4c0208092764f91672790e4f9053140eaeac41c46d4195a30c",
+        "57015060dfeaff245735ed6a79decc3eb8089f666e7a8a72e5d8cb264d8d06f1"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          302.2,
+          184.1,
+          312.2
+        ],
+        [
+          238.6,
+          352.1,
+          318.6,
+          362.1
+        ],
+        [
+          413.0,
+          352.1,
+          473.0,
+          362.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 4,
+      "symptom": "前驱动桥中央传动噪声增大",
+      "cell_sha256": [
+        "e5e09f895dba74e4d119cf4d07365ca1017421158ec2ee22566d1c847364245b",
+        "86c88b48cb8f7d95e0df9a6ae04e50356ccbc2411c670706eb010d373dbd44d3",
+        "9b767c7c6c6ab25fd915a260ff9ae079ecdf30bf1b38187daa562c4ec7902299"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          302.2,
+          184.1,
+          312.2
+        ],
+        [
+          238.6,
+          377.1,
+          328.6,
+          387.1
+        ],
+        [
+          413.0,
+          377.1,
+          503.0,
+          387.1
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 5,
+      "symptom": "前驱动桥中央传动噪声增大",
+      "cell_sha256": [
+        "e5e09f895dba74e4d119cf4d07365ca1017421158ec2ee22566d1c847364245b",
+        "b1f41b731ce0224770b67b033a1c00889bfdb902d72a3eb3d559562d6a5a3fce",
+        "edd441a61a70ff8306bc2353c7e19755d52cc044322cc43ca8e8b05167db8eab"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          302.2,
+          184.1,
+          312.2
+        ],
+        [
+          238.6,
+          402.0,
+          338.6,
+          412.0
+        ],
+        [
+          413.0,
+          402.0,
+          483.0,
+          412.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 6,
+      "symptom": "前驱动桥最终传动声音异常",
+      "cell_sha256": [
+        "70af737734bf649a94567c8cb43d57929985d374747b36350cac0e44e73e302a",
+        "f829aa6cf3f1917efd9b6e6f1655a28acffb0d8b36851a79f959b7f213b4c6a0",
+        "0a93ceb08bd58f6abe48c41822cb62a0d8267c95674679a838c85d1692d2987d"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          427.0,
+          184.1,
+          437.0
+        ],
+        [
+          238.6,
+          427.0,
+          348.6,
+          437.0
+        ],
+        [
+          413.0,
+          427.0,
+          453.0,
+          437.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 7,
+      "symptom": "前驱动桥最终传动声音异常",
+      "cell_sha256": [
+        "70af737734bf649a94567c8cb43d57929985d374747b36350cac0e44e73e302a",
+        "d179c35e906d66bc02a3bcacf70aed44cf406df63b33942071db0daebcd0eccf",
+        "49f4e710f786adc1b8a804e93b5653c7cb19a630c7f67048072920ae7745f009"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          427.0,
+          184.1,
+          437.0
+        ],
+        [
+          238.6,
+          452.0,
+          308.6,
+          462.0
+        ],
+        [
+          413.0,
+          452.0,
+          453.0,
+          462.0
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 8,
+      "symptom": "前驱动桥中央传动及最终传动漏油",
+      "cell_sha256": [
+        "1680e7213e0a9c7c3e6ed5736b5d3a37dda245cc78bbf653c7d632c276f958e4",
+        "fbdc8765dbd0bc1eb2bbee2135814557fa69c6bd642a2f68418f068b27d336f4",
+        "7ce16d27573512c25a2a527f104216909e1047dc92175b6f09b472f869401971"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          476.9,
+          214.1,
+          486.9
+        ],
+        [
+          238.6,
+          476.9,
+          358.6,
+          486.9
+        ],
+        [
+          413.0,
+          476.9,
+          473.0,
+          486.9
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 9,
+      "symptom": "前驱动桥中央传动及最终传动漏油",
+      "cell_sha256": [
+        "1680e7213e0a9c7c3e6ed5736b5d3a37dda245cc78bbf653c7d632c276f958e4",
+        "84f7408576c0fb33a323cacaa4ddded6bd7f396665fa67255098cd1dc1b13a18",
+        "b8adc2e78431469d025524be84d63723f68726b9394783cb08228caa2a548c62"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          476.9,
+          214.1,
+          486.9
+        ],
+        [
+          238.6,
+          501.9,
+          346.3,
+          512.7
+        ],
+        [
+          413.0,
+          501.9,
+          460.8,
+          512.7
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 10,
+      "symptom": "前驱动桥中央传动及最终传动漏油",
+      "cell_sha256": [
+        "1680e7213e0a9c7c3e6ed5736b5d3a37dda245cc78bbf653c7d632c276f958e4",
+        "142d55cd8e164f0821154371463954fdc4bb86b12219b290730f7885fbb83a4b",
+        "1fc6945a0983bb886fd000ca8d5440fc3e571ccac93b1529a51358509698cb3d"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          476.9,
+          214.1,
+          486.9
+        ],
+        [
+          238.6,
+          526.8,
+          358.6,
+          536.8
+        ],
+        [
+          413.0,
+          526.8,
+          473.0,
+          536.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 11,
+      "symptom": "后桥最终传动有敲击声",
+      "cell_sha256": [
+        "74ca1cef858497c7b3c33be5898b4ebd85146c74fb8c6f37e4af70c380441322",
+        "6aebde4899eb40e02baefd1f02cdbd0b370ad7959f2c497ebf921ca4ad99602b",
+        "0afd573a8a2e2927185bfad5ae033605b74c6abf98dd8481f4642ddbab5bfbf4"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          551.8,
+          164.1,
+          561.8
+        ],
+        [
+          238.6,
+          551.8,
+          318.6,
+          561.8
+        ],
+        [
+          413.0,
+          551.8,
+          453.0,
+          561.8
+        ]
+      ]
+    },
+    {
+      "chapter_id": "09001faa829de5f8",
+      "ordinal": 12,
+      "symptom": "后桥最终传动有敲击声",
+      "cell_sha256": [
+        "74ca1cef858497c7b3c33be5898b4ebd85146c74fb8c6f37e4af70c380441322",
+        "d179c35e906d66bc02a3bcacf70aed44cf406df63b33942071db0daebcd0eccf",
+        "49f4e710f786adc1b8a804e93b5653c7cb19a630c7f67048072920ae7745f009"
+      ],
+      "physical_page": 151,
+      "printed_page": "115-9",
+      "label_page": 151,
+      "bboxes": [
+        [
+          64.1,
+          551.8,
+          164.1,
+          561.8
+        ],
+        [
+          238.6,
+          576.8,
+          308.6,
+          586.8
+        ],
+        [
+          413.0,
+          576.8,
+          453.0,
+          586.8
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1117 @@
+{
+  "commit": "2dfc5184d6627b96e47585bcc5cd01b94602103d",
+  "accepted": 0,
+  "packages": 39,
+  "unique_absent_ids": 632,
+  "repeated_absent_ids": 0,
+  "rows": [
+    {
+      "package": "kubota-mr-reviewed",
+      "technical": 95,
+      "absent_ids": 95,
+      "new_sources": [
+        "SRC-KUBOTA-MR-3L500-8971-3-JP"
+      ],
+      "sources": [
+        "SRC-KUBOTA-MR-3L500-8971-3-JP"
+      ],
+      "missing_ids": [
+        "KB-KUBOTA-MR-3L500-8971-3-JP-002",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-003",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-004",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-005",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-006",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-007",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-008",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-011",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-013",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-014",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-015",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-016",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-017",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-019",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-020",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-021",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-022",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-024",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-025",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-027",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-028",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-029",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-031",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-032",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-033",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-034",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-035",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-036",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-037",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-038",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-039",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-042",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-043",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-047",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-048",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-049",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-050",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-051",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-060",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-061",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-062",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-063",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M001",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M002",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M003",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M004",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M005",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M006",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M007",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M008",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M009",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M010",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M011",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M012",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M013",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M014",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M015",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M016",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M017",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M018",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M019",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M020",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M021",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M022",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M023",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M024",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M025",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M026",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M027",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M028",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M029",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M030",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M031",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M032",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M033",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M034",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M035",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M036",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M037",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M038",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M039",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M040",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M041",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M042",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M043",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M044",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M045",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M046",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M047",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M048",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M049",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M050",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M051",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M052",
+        "KB-KUBOTA-MR-3L500-8971-3-JP-M053"
+      ]
+    },
+    {
+      "package": "kubota-m7-134-reviewed",
+      "technical": 78,
+      "absent_ids": 78,
+      "new_sources": [
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6"
+      ],
+      "sources": [
+        "SRC-KUBOTA-M7-134-174-JP-3J037-3430-6"
+      ],
+      "missing_ids": [
+        "KB-KUBOTA-M7-134-174-JP-001",
+        "KB-KUBOTA-M7-134-174-JP-002",
+        "KB-KUBOTA-M7-134-174-JP-003",
+        "KB-KUBOTA-M7-134-174-JP-004",
+        "KB-KUBOTA-M7-134-174-JP-005",
+        "KB-KUBOTA-M7-134-174-JP-006",
+        "KB-KUBOTA-M7-134-174-JP-007",
+        "KB-KUBOTA-M7-134-174-JP-008",
+        "KB-KUBOTA-M7-134-174-JP-009",
+        "KB-KUBOTA-M7-134-174-JP-010",
+        "KB-KUBOTA-M7-134-174-JP-011",
+        "KB-KUBOTA-M7-134-174-JP-012",
+        "KB-KUBOTA-M7-134-174-JP-013",
+        "KB-KUBOTA-M7-134-174-JP-014",
+        "KB-KUBOTA-M7-134-174-JP-015",
+        "KB-KUBOTA-M7-134-174-JP-016",
+        "KB-KUBOTA-M7-134-174-JP-017",
+        "KB-KUBOTA-M7-134-174-JP-018",
+        "KB-KUBOTA-M7-134-174-JP-019",
+        "KB-KUBOTA-M7-134-174-JP-020",
+        "KB-KUBOTA-M7-134-174-JP-021",
+        "KB-KUBOTA-M7-134-174-JP-022",
+        "KB-KUBOTA-M7-134-174-JP-023",
+        "KB-KUBOTA-M7-134-174-JP-024",
+        "KB-KUBOTA-M7-134-174-JP-025",
+        "KB-KUBOTA-M7-134-174-JP-026",
+        "KB-KUBOTA-M7-134-174-JP-027",
+        "KB-KUBOTA-M7-134-174-JP-028",
+        "KB-KUBOTA-M7-134-174-JP-029",
+        "KB-KUBOTA-M7-134-174-JP-030",
+        "KB-KUBOTA-M7-134-174-JP-031",
+        "KB-KUBOTA-M7-134-174-JP-032",
+        "KB-KUBOTA-M7-134-174-JP-033",
+        "KB-KUBOTA-M7-134-174-JP-034",
+        "KB-KUBOTA-M7-134-174-JP-035",
+        "KB-KUBOTA-M7-134-174-JP-036",
+        "KB-KUBOTA-M7-134-174-JP-037",
+        "KB-KUBOTA-M7-134-174-JP-038",
+        "KB-KUBOTA-M7-134-174-JP-039",
+        "KB-KUBOTA-M7-134-174-JP-040",
+        "KB-KUBOTA-M7-134-174-JP-041",
+        "KB-KUBOTA-M7-134-174-JP-042",
+        "KB-KUBOTA-M7-134-174-JP-043",
+        "KB-KUBOTA-M7-134-174-JP-044",
+        "KB-KUBOTA-M7-134-174-JP-045",
+        "KB-KUBOTA-M7-134-174-JP-046",
+        "KB-KUBOTA-M7-134-174-JP-047",
+        "KB-KUBOTA-M7-134-174-JP-048",
+        "KB-KUBOTA-M7-134-174-JP-049",
+        "KB-KUBOTA-M7-134-174-JP-050",
+        "KB-KUBOTA-M7-134-174-JP-051",
+        "KB-KUBOTA-M7-134-174-JP-052",
+        "KB-KUBOTA-M7-134-174-JP-053",
+        "KB-KUBOTA-M7-134-174-JP-054",
+        "KB-KUBOTA-M7-134-174-JP-055",
+        "KB-KUBOTA-M7-134-174-JP-056",
+        "KB-KUBOTA-M7-134-174-JP-057",
+        "KB-KUBOTA-M7-134-174-JP-058",
+        "KB-KUBOTA-M7-134-174-JP-059",
+        "KB-KUBOTA-M7-134-174-JP-060",
+        "KB-KUBOTA-M7-134-174-JP-061",
+        "KB-KUBOTA-M7-134-174-JP-062",
+        "KB-KUBOTA-M7-134-174-JP-063",
+        "KB-KUBOTA-M7-134-174-JP-064",
+        "KB-KUBOTA-M7-134-174-JP-065",
+        "KB-KUBOTA-M7-134-174-JP-066",
+        "KB-KUBOTA-M7-134-174-JP-067",
+        "KB-KUBOTA-M7-134-174-JP-068",
+        "KB-KUBOTA-M7-134-174-JP-069",
+        "KB-KUBOTA-M7-134-174-JP-070",
+        "KB-KUBOTA-M7-134-174-JP-071",
+        "KB-KUBOTA-M7-134-174-JP-072",
+        "KB-KUBOTA-M7-134-174-JP-073",
+        "KB-KUBOTA-M7-134-174-JP-074",
+        "KB-KUBOTA-M7-134-174-JP-075",
+        "KB-KUBOTA-M7-134-174-JP-076",
+        "KB-KUBOTA-M7-134-174-JP-077",
+        "KB-KUBOTA-M7-134-174-JP-078"
+      ]
+    },
+    {
+      "package": "deere-8r-serial-proof/reviewed-8r",
+      "technical": 59,
+      "absent_ids": 59,
+      "new_sources": [
+        "SRC-JD-8R-OMRE581929-G6-CN",
+        "SRC-JD-8R-OMRE593243-A3-CN"
+      ],
+      "sources": [
+        "SRC-JD-8R-OMRE581929-G6-CN",
+        "SRC-JD-8R-OMRE593243-A3-CN"
+      ],
+      "missing_ids": [
+        "KB-JD-8R-OMRE581929-G6-SERVICE-001",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-002",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-003",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-004",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-005",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-006",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-007",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-008",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-009",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-010",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-011",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-012",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-013",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-014",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-015",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-016",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-017",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-018",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-019",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-020",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-021",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-022",
+        "KB-JD-8R-OMRE581929-G6-SERVICE-023",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-001",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-002",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-003",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-004",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-005",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-006",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-007",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-008",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-009",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-010",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-011",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-012",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-013",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-014",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-015",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-016",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-017",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-018",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-019",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-020",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-021",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-022",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-023",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-024",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-025",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-026",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-027",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-028",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-029",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-030",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-031",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-032",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-033",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-034",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-035",
+        "KB-JD-8R-OMRE593243-A3-SERVICE-036"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-numeric-reviewed",
+      "technical": 48,
+      "absent_ids": 48,
+      "new_sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-NH-T6000-CN-2021-EDC-1002",
+        "KB-NH-T6000-CN-2021-EDC-1003",
+        "KB-NH-T6000-CN-2021-EDC-1006",
+        "KB-NH-T6000-CN-2021-EDC-1008",
+        "KB-NH-T6000-CN-2021-EDC-1009",
+        "KB-NH-T6000-CN-2021-EDC-1010",
+        "KB-NH-T6000-CN-2021-EDC-1012",
+        "KB-NH-T6000-CN-2021-EDC-1014",
+        "KB-NH-T6000-CN-2021-EDC-1019",
+        "KB-NH-T6000-CN-2021-EDC-1021",
+        "KB-NH-T6000-CN-2021-EDC-1023",
+        "KB-NH-T6000-CN-2021-EDC-1025",
+        "KB-NH-T6000-CN-2021-EDC-1027",
+        "KB-NH-T6000-CN-2021-EDC-1029",
+        "KB-NH-T6000-CN-2021-EDC-1030",
+        "KB-NH-T6000-CN-2021-EDC-1032",
+        "KB-NH-T6000-CN-2021-EDC-1053",
+        "KB-NH-T6000-CN-2021-EDC-1063",
+        "KB-NH-T6000-CN-2021-EDC-1070",
+        "KB-NH-T6000-CN-2021-TCU-2007",
+        "KB-NH-T6000-CN-2021-TCU-2009",
+        "KB-NH-T6000-CN-2021-TCU-2011",
+        "KB-NH-T6000-CN-2021-TCU-2021",
+        "KB-NH-T6000-CN-2021-TCU-2024",
+        "KB-NH-T6000-CN-2021-TCU-2026",
+        "KB-NH-T6000-CN-2021-TCU-2037",
+        "KB-NH-T6000-CN-2021-TCU-2046",
+        "KB-NH-T6000-CN-2021-TCU-2049",
+        "KB-NH-T6000-CN-2021-TCU-2051",
+        "KB-NH-T6000-CN-2021-TCU-2055",
+        "KB-NH-T6000-CN-2021-TCU-2059",
+        "KB-NH-T6000-CN-2021-TCU-2075",
+        "KB-NH-T6000-CN-2021-TCU-2300",
+        "KB-NH-T6000-CN-2021-TCU-2302",
+        "KB-NH-T6000-CN-2021-TCU-2303",
+        "KB-NH-T6000-CN-2021-TCU-2310",
+        "KB-NH-T6000-CN-2021-TCU-2316",
+        "KB-NH-T6000-CN-2021-TCU-2328",
+        "KB-NH-T6000-CN-2021-TCU-2331",
+        "KB-NH-T6000-CN-2021-TCU-2336",
+        "KB-NH-T6000-CN-2021-TCU-2342",
+        "KB-NH-T6000-CN-2021-TCU-2347",
+        "KB-NH-T6000-CN-2021-TCU-2351",
+        "KB-NH-T6000-CN-2021-TCU-2377",
+        "KB-NH-T6000-CN-2021-TCU-2400",
+        "KB-NH-T6000-CN-2021-TCU-2403",
+        "KB-NH-T6000-CN-2021-TCU-2415",
+        "KB-NH-T6000-CN-2021-TCU-2421"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/case-optum-reviewed",
+      "technical": 40,
+      "absent_ids": 40,
+      "new_sources": [
+        "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-CASEIH-OPTUM-CVT-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-001",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-002",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-003",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-004",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-005",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-006",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-007",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-008",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-009",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-010",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-011",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-012",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-013",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-014",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-015",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-016",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-017",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-018",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-019",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-020",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-021",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-022",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-023",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-024",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-025",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-026",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-027",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-028",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-029",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-030",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-031",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-032",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-033",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-034",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-035",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-036",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-037",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-038",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-039",
+        "KB-CASEIH-OPTUM-CVT-CN-2021-SERVICE-040"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-reviewed",
+      "technical": 39,
+      "absent_ids": 39,
+      "new_sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-NH-T6000-CN-2021-SERVICE-001",
+        "KB-NH-T6000-CN-2021-SERVICE-002",
+        "KB-NH-T6000-CN-2021-SERVICE-003",
+        "KB-NH-T6000-CN-2021-SERVICE-004",
+        "KB-NH-T6000-CN-2021-SERVICE-005",
+        "KB-NH-T6000-CN-2021-SERVICE-006",
+        "KB-NH-T6000-CN-2021-SERVICE-007",
+        "KB-NH-T6000-CN-2021-SERVICE-008",
+        "KB-NH-T6000-CN-2021-SERVICE-009",
+        "KB-NH-T6000-CN-2021-SERVICE-010",
+        "KB-NH-T6000-CN-2021-SERVICE-011",
+        "KB-NH-T6000-CN-2021-SERVICE-012",
+        "KB-NH-T6000-CN-2021-SERVICE-013",
+        "KB-NH-T6000-CN-2021-SERVICE-014",
+        "KB-NH-T6000-CN-2021-SERVICE-015",
+        "KB-NH-T6000-CN-2021-SERVICE-016",
+        "KB-NH-T6000-CN-2021-SERVICE-017",
+        "KB-NH-T6000-CN-2021-SERVICE-018",
+        "KB-NH-T6000-CN-2021-SERVICE-019",
+        "KB-NH-T6000-CN-2021-SERVICE-020",
+        "KB-NH-T6000-CN-2021-SERVICE-021",
+        "KB-NH-T6000-CN-2021-SERVICE-022",
+        "KB-NH-T6000-CN-2021-SERVICE-023",
+        "KB-NH-T6000-CN-2021-SERVICE-024",
+        "KB-NH-T6000-CN-2021-SERVICE-025",
+        "KB-NH-T6000-CN-2021-SERVICE-026",
+        "KB-NH-T6000-CN-2021-SERVICE-027",
+        "KB-NH-T6000-CN-2021-SERVICE-028",
+        "KB-NH-T6000-CN-2021-SERVICE-029",
+        "KB-NH-T6000-CN-2021-SERVICE-030",
+        "KB-NH-T6000-CN-2021-SERVICE-031",
+        "KB-NH-T6000-CN-2021-SERVICE-032",
+        "KB-NH-T6000-CN-2021-SERVICE-033",
+        "KB-NH-T6000-CN-2021-SERVICE-034",
+        "KB-NH-T6000-CN-2021-SERVICE-035",
+        "KB-NH-T6000-CN-2021-SERVICE-036",
+        "KB-NH-T6000-CN-2021-SERVICE-037",
+        "KB-NH-T6000-CN-2021-SERVICE-038",
+        "KB-NH-T6000-CN-2021-SERVICE-039"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-ecm-reviewed",
+      "technical": 37,
+      "absent_ids": 37,
+      "new_sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-NH-T6000-CN-2021-ECM-3001",
+        "KB-NH-T6000-CN-2021-ECM-3006",
+        "KB-NH-T6000-CN-2021-ECM-3010",
+        "KB-NH-T6000-CN-2021-ECM-3015",
+        "KB-NH-T6000-CN-2021-ECM-3019",
+        "KB-NH-T6000-CN-2021-ECM-3023",
+        "KB-NH-T6000-CN-2021-ECM-3028",
+        "KB-NH-T6000-CN-2021-ECM-3033",
+        "KB-NH-T6000-CN-2021-ECM-3047",
+        "KB-NH-T6000-CN-2021-ECM-3051",
+        "KB-NH-T6000-CN-2021-ECM-3060",
+        "KB-NH-T6000-CN-2021-ECM-3088",
+        "KB-NH-T6000-CN-2021-ECM-3090",
+        "KB-NH-T6000-CN-2021-ECM-3093",
+        "KB-NH-T6000-CN-2021-ECM-3096",
+        "KB-NH-T6000-CN-2021-ECM-3102",
+        "KB-NH-T6000-CN-2021-ECM-3104",
+        "KB-NH-T6000-CN-2021-ECM-3107",
+        "KB-NH-T6000-CN-2021-ECM-3120",
+        "KB-NH-T6000-CN-2021-ECM-3124",
+        "KB-NH-T6000-CN-2021-ECM-3131",
+        "KB-NH-T6000-CN-2021-ECM-3145",
+        "KB-NH-T6000-CN-2021-ECM-3160",
+        "KB-NH-T6000-CN-2021-ECM-3177",
+        "KB-NH-T6000-CN-2021-ECM-3179",
+        "KB-NH-T6000-CN-2021-ECM-3210",
+        "KB-NH-T6000-CN-2021-ECM-3227",
+        "KB-NH-T6000-CN-2021-ECM-3238",
+        "KB-NH-T6000-CN-2021-ECM-3239",
+        "KB-NH-T6000-CN-2021-ECM-3245",
+        "KB-NH-T6000-CN-2021-ECM-3253",
+        "KB-NH-T6000-CN-2021-ECM-3278",
+        "KB-NH-T6000-CN-2021-ECM-3297",
+        "KB-NH-T6000-CN-2021-ECM-3316",
+        "KB-NH-T6000-CN-2021-ECM-3334",
+        "KB-NH-T6000-CN-2021-ECM-3375",
+        "KB-NH-T6000-CN-2021-ECM-3376"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/case-magnum-reviewed",
+      "technical": 36,
+      "absent_ids": 36,
+      "new_sources": [
+        "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-001",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-002",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-003",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-004",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-005",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-006",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-007",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-008",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-009",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-010",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-011",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-012",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-013",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-014",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-015",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-016",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-017",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-018",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-019",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-020",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-021",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-022",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-023",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-024",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-025",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-026",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-027",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-028",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-029",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-030",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-031",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-032",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-033",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-034",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-035",
+        "KB-CASEIH-MAGNUM-CN-2021-SERVICE-036"
+      ]
+    },
+    {
+      "package": "case-jx-workshop/case-jx-reviewed",
+      "technical": 31,
+      "absent_ids": 31,
+      "new_sources": [
+        "SRC-CASEIH-JX-84176557-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-CASEIH-JX-84176557-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-CASEIH-JX-84176557-SERVICE-001",
+        "KB-CASEIH-JX-84176557-SERVICE-002",
+        "KB-CASEIH-JX-84176557-SERVICE-003",
+        "KB-CASEIH-JX-84176557-SERVICE-004",
+        "KB-CASEIH-JX-84176557-SERVICE-005",
+        "KB-CASEIH-JX-84176557-SERVICE-006",
+        "KB-CASEIH-JX-84176557-SERVICE-007",
+        "KB-CASEIH-JX-84176557-SERVICE-008",
+        "KB-CASEIH-JX-84176557-SERVICE-009",
+        "KB-CASEIH-JX-84176557-SERVICE-010",
+        "KB-CASEIH-JX-84176557-SERVICE-011",
+        "KB-CASEIH-JX-84176557-SERVICE-012",
+        "KB-CASEIH-JX-84176557-SERVICE-013",
+        "KB-CASEIH-JX-84176557-SERVICE-014",
+        "KB-CASEIH-JX-84176557-SERVICE-015",
+        "KB-CASEIH-JX-84176557-SERVICE-016",
+        "KB-CASEIH-JX-84176557-SERVICE-017",
+        "KB-CASEIH-JX-84176557-SERVICE-018",
+        "KB-CASEIH-JX-84176557-SERVICE-019",
+        "KB-CASEIH-JX-84176557-SERVICE-020",
+        "KB-CASEIH-JX-84176557-SERVICE-021",
+        "KB-CASEIH-JX-84176557-SERVICE-022",
+        "KB-CASEIH-JX-84176557-SERVICE-023",
+        "KB-CASEIH-JX-84176557-SERVICE-024",
+        "KB-CASEIH-JX-84176557-SERVICE-025",
+        "KB-CASEIH-JX-84176557-SERVICE-026",
+        "KB-CASEIH-JX-84176557-SERVICE-027",
+        "KB-CASEIH-JX-84176557-SERVICE-028",
+        "KB-CASEIH-JX-84176557-SERVICE-029",
+        "KB-CASEIH-JX-84176557-SERVICE-030",
+        "KB-CASEIH-JX-84176557-SERVICE-031"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-other-reviewed",
+      "technical": 30,
+      "absent_ids": 30,
+      "new_sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-NH-T6000-CN-2021-ADIC-14013",
+        "KB-NH-T6000-CN-2021-ADIC-14015",
+        "KB-NH-T6000-CN-2021-ADIC-14021",
+        "KB-NH-T6000-CN-2021-ADIC-14051",
+        "KB-NH-T6000-CN-2021-ADIC-14061",
+        "KB-NH-T6000-CN-2021-ADIC-14900",
+        "KB-NH-T6000-CN-2021-DLOCK-7014",
+        "KB-NH-T6000-CN-2021-DLOCK-7024",
+        "KB-NH-T6000-CN-2021-FHTCH-9001",
+        "KB-NH-T6000-CN-2021-FHTCH-9003",
+        "KB-NH-T6000-CN-2021-FPTO-8007",
+        "KB-NH-T6000-CN-2021-FPTO-8033",
+        "KB-NH-T6000-CN-2021-FSUSP-10001",
+        "KB-NH-T6000-CN-2021-FSUSP-10004",
+        "KB-NH-T6000-CN-2021-FSUSP-10008",
+        "KB-NH-T6000-CN-2021-FSUSP-10010",
+        "KB-NH-T6000-CN-2021-FWD-6020",
+        "KB-NH-T6000-CN-2021-HVAC-16111",
+        "KB-NH-T6000-CN-2021-HVAC-16120",
+        "KB-NH-T6000-CN-2021-HVAC-16125",
+        "KB-NH-T6000-CN-2021-HVAC-16129",
+        "KB-NH-T6000-CN-2021-HVAC-16130",
+        "KB-NH-T6000-CN-2021-RPTO-5003",
+        "KB-NH-T6000-CN-2021-RPTO-5007",
+        "KB-NH-T6000-CN-2021-RPTO-5027",
+        "KB-NH-T6000-CN-2021-RPTO-5033",
+        "KB-NH-T6000-CN-2021-RPTO-5034",
+        "KB-NH-T6000-CN-2021-STR-15002",
+        "KB-NH-T6000-CN-2021-STR-15008",
+        "KB-NH-T6000-CN-2021-STR-15012"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/case-puma-reviewed",
+      "technical": 25,
+      "absent_ids": 25,
+      "new_sources": [
+        "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-CASEIH-PUMA-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-001",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-002",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-003",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-004",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-005",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-006",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-007",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-008",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-009",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-010",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-011",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-012",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-013",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-014",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-015",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-016",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-017",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-018",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-019",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-020",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-021",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-022",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-023",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-024",
+        "KB-CASEIH-PUMA-CN-2021-SERVICE-025"
+      ]
+    },
+    {
+      "package": "manufacturer-g4-next/fl220-reviewed",
+      "technical": 23,
+      "absent_ids": 23,
+      "new_sources": [
+        "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN"
+      ],
+      "sources": [
+        "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN"
+      ],
+      "missing_ids": [
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-001",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-002",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-003",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-004",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-005",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-006",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-007",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-008",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-009",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-010",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-011",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-012",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-013",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-014",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-015",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-016",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-017",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-018",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-019",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-020",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-021",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-022",
+        "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-023"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/nh-t6000-option-reviewed",
+      "technical": 23,
+      "absent_ids": 23,
+      "new_sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-NH-T6000-CN-2021-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-NH-T6000-CN-2021-FEHR-4500",
+        "KB-NH-T6000-CN-2021-FEHR-4502",
+        "KB-NH-T6000-CN-2021-FEHR-4504",
+        "KB-NH-T6000-CN-2021-FEHR-4506",
+        "KB-NH-T6000-CN-2021-FEHR-4510",
+        "KB-NH-T6000-CN-2021-FEHR-4512",
+        "KB-NH-T6000-CN-2021-FEHR-4560",
+        "KB-NH-T6000-CN-2021-FEHR-4564",
+        "KB-NH-T6000-CN-2021-FEHR-4565",
+        "KB-NH-T6000-CN-2021-REHR-4100",
+        "KB-NH-T6000-CN-2021-REHR-4102",
+        "KB-NH-T6000-CN-2021-REHR-4104",
+        "KB-NH-T6000-CN-2021-REHR-4106",
+        "KB-NH-T6000-CN-2021-REHR-4110",
+        "KB-NH-T6000-CN-2021-REHR-4112",
+        "KB-NH-T6000-CN-2021-REHR-4170",
+        "KB-NH-T6000-CN-2021-REHR-4171",
+        "KB-NH-T6000-CN-2021-REHR-4176",
+        "KB-NH-T6000-CN-2021-REHR-4184",
+        "KB-NH-T6000-CN-2021-REHR-4190",
+        "KB-NH-T6000-CN-2021-REHR-4194",
+        "KB-NH-T6000-CN-2021-REHR-4199",
+        "KB-NH-T6000-CN-2021-REHR-4300"
+      ]
+    },
+    {
+      "package": "valtra-workshop/valtra-workshop-reviewed",
+      "technical": 19,
+      "absent_ids": 19,
+      "new_sources": [
+        "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE"
+      ],
+      "sources": [
+        "SRC-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-GUIDE"
+      ],
+      "missing_ids": [
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-001",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-002",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-003",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-004",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-005",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-006",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-007",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-008",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-009",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-010",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-011",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-012",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-013",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-014",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-015",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-016",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-017",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-018",
+        "KB-VALTRA-MEGA-MEZZO-HITECH-39210211-SERVICE-019"
+      ]
+    },
+    {
+      "package": "domestic-trial-additional/reviewed",
+      "technical": 15,
+      "absent_ids": 15,
+      "new_sources": [
+        "SRC-TRIAL-BEIYE-504-2-201701252",
+        "SRC-TRIAL-DF2204D-201901121",
+        "SRC-TRIAL-DF454-15-2019-YJ0023"
+      ],
+      "sources": [
+        "SRC-TRIAL-BEIYE-504-2-201701252",
+        "SRC-TRIAL-DF2204D-201901121",
+        "SRC-TRIAL-DF454-15-2019-YJ0023"
+      ],
+      "missing_ids": [
+        "KB-TRIAL-BEIYE-504-2-201701252-001",
+        "KB-TRIAL-BEIYE-504-2-201701252-002",
+        "KB-TRIAL-BEIYE-504-2-201701252-003",
+        "KB-TRIAL-BEIYE-504-2-201701252-004",
+        "KB-TRIAL-BEIYE-504-2-201701252-005",
+        "KB-TRIAL-DF2204D-201901121-001",
+        "KB-TRIAL-DF2204D-201901121-002",
+        "KB-TRIAL-DF2204D-201901121-003",
+        "KB-TRIAL-DF2204D-201901121-004",
+        "KB-TRIAL-DF2204D-201901121-005",
+        "KB-TRIAL-DF454-15-2019-YJ0023-001",
+        "KB-TRIAL-DF454-15-2019-YJ0023-002",
+        "KB-TRIAL-DF454-15-2019-YJ0023-003",
+        "KB-TRIAL-DF454-15-2019-YJ0023-004",
+        "KB-TRIAL-DF454-15-2019-YJ0023-005"
+      ]
+    },
+    {
+      "package": "china-workshop-journal/reviewed",
+      "technical": 7,
+      "absent_ids": 7,
+      "new_sources": [
+        "SRC-TRACTOR-PUMP-II-CASE202405036",
+        "SRC-WD-1404-CASE202103050"
+      ],
+      "sources": [
+        "SRC-TRACTOR-PUMP-II-CASE202405036",
+        "SRC-WD-1404-CASE202103050"
+      ],
+      "missing_ids": [
+        "KB-TRACTOR-PUMP-II-CASE202405036-001",
+        "KB-TRACTOR-PUMP-II-CASE202405036-002",
+        "KB-TRACTOR-PUMP-II-CASE202405036-003",
+        "KB-TRACTOR-PUMP-II-CASE202405036-004",
+        "KB-TRACTOR-PUMP-II-CASE202405036-005",
+        "KB-TRACTOR-PUMP-II-CASE202405036-006",
+        "KB-WD-1404-CASE202103050-001"
+      ]
+    },
+    {
+      "package": "china-workshop-journal/steering-reviewed",
+      "technical": 5,
+      "absent_ids": 5,
+      "new_sources": [
+        "SRC-STEERING-202204028-SNH",
+        "SRC-STEERING-202204028-YTO802"
+      ],
+      "sources": [
+        "SRC-STEERING-202204028-SNH",
+        "SRC-STEERING-202204028-YTO802"
+      ],
+      "missing_ids": [
+        "KB-STEERING-202204028-SNH-001",
+        "KB-STEERING-202204028-SNH-002",
+        "KB-STEERING-202204028-SNH-003",
+        "KB-STEERING-202204028-SNH-004",
+        "KB-STEERING-202204028-YTO802-001"
+      ]
+    },
+    {
+      "package": "jinma-oem/jinma-164y-reviewed",
+      "technical": 24,
+      "absent_ids": 4,
+      "new_sources": [],
+      "sources": [
+        "SRC-JINMA-HHJM-164Y-OM-EN"
+      ],
+      "missing_ids": [
+        "KB-JINMA-HHJM-164Y-OM-EN-002",
+        "KB-JINMA-HHJM-164Y-OM-EN-003",
+        "KB-JINMA-HHJM-164Y-OM-EN-005",
+        "KB-JINMA-HHJM-164Y-OM-EN-006"
+      ]
+    },
+    {
+      "package": "deere-5e-g9-faults-reviewed",
+      "technical": 16,
+      "absent_ids": 4,
+      "new_sources": [],
+      "sources": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ],
+      "missing_ids": [
+        "KB-JD-5E-OMSU55602-G9-CN-012",
+        "KB-JD-5E-OMSU55602-G9-CN-013",
+        "KB-JD-5E-OMSU55602-G9-CN-024",
+        "KB-JD-5E-OMSU55602-G9-CN-026"
+      ]
+    },
+    {
+      "package": "china-workshop-journal/hydraulic-cases-reviewed",
+      "technical": 3,
+      "absent_ids": 3,
+      "new_sources": [
+        "SRC-TRACTOR-AUX-HYDRAULIC-202110-CASES"
+      ],
+      "sources": [
+        "SRC-TRACTOR-AUX-HYDRAULIC-202110-CASES"
+      ],
+      "missing_ids": [
+        "KB-TRACTOR-AUX-HYDRAULIC-202110-001",
+        "KB-TRACTOR-AUX-HYDRAULIC-202110-002",
+        "KB-TRACTOR-AUX-HYDRAULIC-202110-003"
+      ]
+    },
+    {
+      "package": "china-workshop-journal/throttle-cases-reviewed",
+      "technical": 2,
+      "absent_ids": 2,
+      "new_sources": [
+        "SRC-TRACTOR-THROTTLE-202302-CASES"
+      ],
+      "sources": [
+        "SRC-TRACTOR-THROTTLE-202302-CASES"
+      ],
+      "missing_ids": [
+        "KB-TRACTOR-THROTTLE-202302-001",
+        "KB-TRACTOR-THROTTLE-202302-002"
+      ]
+    },
+    {
+      "package": "domestic-next-three/dongfeng-zb-reviewed",
+      "technical": 39,
+      "absent_ids": 2,
+      "new_sources": [],
+      "sources": [
+        "SRC-DONGFENG-ZB25-ZB35-ZB45-EN"
+      ],
+      "missing_ids": [
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-002",
+        "KB-DONGFENG-ZB25-ZB35-ZB45-EN-003"
+      ]
+    },
+    {
+      "package": "jinma-oem/jinma-35e-reviewed",
+      "technical": 35,
+      "absent_ids": 1,
+      "new_sources": [],
+      "sources": [
+        "SRC-JINMA-HHJM-35E-OM-EN"
+      ],
+      "missing_ids": [
+        "KB-JINMA-HHJM-35E-OM-EN-002"
+      ]
+    },
+    {
+      "package": "deere-5e-service-reviewed",
+      "technical": 14,
+      "absent_ids": 1,
+      "new_sources": [],
+      "sources": [
+        "SRC-JD-5E-OMSU55602-G9-CN"
+      ],
+      "missing_ids": [
+        "KB-JD-5E-OMSU55602-G9-MT-D5C3C4E4"
+      ]
+    },
+    {
+      "package": "yto-454-504-reviewed",
+      "technical": 21,
+      "absent_ids": 1,
+      "new_sources": [],
+      "sources": [
+        "SRC-YTO-454-MF504-OM-RU"
+      ],
+      "missing_ids": [
+        "KB-YTO-454-MF504-OM-RU-018"
+      ]
+    },
+    {
+      "package": "benye-reviewed",
+      "technical": 44,
+      "absent_ids": 1,
+      "new_sources": [],
+      "sources": [
+        "SRC-BENYE-BY350-BY404-35-40-EN"
+      ],
+      "missing_ids": [
+        "KB-BENYE-BY350-BY404-35-40-EN-023"
+      ]
+    },
+    {
+      "package": "deere-7m-100001-ready",
+      "technical": 49,
+      "absent_ids": 1,
+      "new_sources": [],
+      "sources": [
+        "SRC-JD-7M-OMAL249107-100001-CN"
+      ],
+      "missing_ids": [
+        "KB-JD-7M-OMAL249107-100001-CN-039"
+      ]
+    },
+    {
+      "package": "cnh-china-manuals/snh1004-case-reviewed",
+      "technical": 1,
+      "absent_ids": 1,
+      "new_sources": [
+        "SRC-NH-SNH1004-20210819-FUEL-REPAIR-CASE"
+      ],
+      "sources": [
+        "SRC-NH-SNH1004-20210819-FUEL-REPAIR-CASE"
+      ],
+      "missing_ids": [
+        "KB-NH-SNH1004-20210819-FUEL-REPAIR-001"
+      ]
+    },
+    {
+      "package": "excluded-notices",
+      "technical": 1,
+      "absent_ids": 1,
+      "new_sources": [],
+      "sources": [
+        "SRC-WZ-TSME-201803"
+      ],
+      "missing_ids": [
+        "KB-WZ-TSME-0012"
+      ]
+    },
+    {
+      "package": "yto-x-reviewed",
+      "technical": 30,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-YTO-X604-LX954-RU"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "deere-6e-c2-reviewed",
+      "technical": 24,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-JD-6E-OMSU64123-C2-CN"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "domestic-reliability-reviewed",
+      "technical": 34,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-704-B-YJW202404003",
+        "SRC-DMC1404-1-DMC2240204",
+        "SRC-GT1204-1-WT202105008",
+        "SRC-LWS2604-YH2020WJ01327"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "dongfeng-g2-reviewed",
+      "technical": 17,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-DONGFENG-DF254-DF404-G2-6-EN"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "domestic-reliability-next-reviewed",
+      "technical": 37,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-TRIAL-JD-3B-504-TJ-2014K-10",
+        "SRC-TRIAL-RG2104-WJ2017IKKX020",
+        "SRC-TRIAL-TAIJIU-704-A-LT20GK0251",
+        "SRC-TRIAL-TF2004-WJ2018DKKX027",
+        "SRC-TRIAL-YTO-LX804-2009KSS047"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "wode-wd1000-wd1004-reviewed",
+      "technical": 12,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-WD1000-WD1004-2010-023"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "shifeng-reviewed",
+      "technical": 22,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-SHIFENG-SF240-SF244-RU"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "dongfeng-504-reviewed",
+      "technical": 41,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-DONGFENG-DF504-DF554-RU-MINIAGRO"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "lovol-yto-originals/lovol-td-reviewed",
+      "technical": 44,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-LOVOL-TD-TL2-SM-02-EN"
+      ],
+      "missing_ids": []
+    },
+    {
+      "package": "deere-16412-reviewed",
+      "technical": 32,
+      "absent_ids": 0,
+      "new_sources": [],
+      "sources": [
+        "SRC-JD-OMSJ16412-L4-CN"
+      ],
+      "missing_ids": []
+    }
+  ]
+}

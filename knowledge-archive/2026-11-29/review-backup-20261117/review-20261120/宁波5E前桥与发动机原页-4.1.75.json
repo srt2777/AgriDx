@@ -1,0 +1,434 @@
+{
+  "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+  "pdf_pages": 180,
+  "engine_original_rows": 74,
+  "records": [
+    {
+      "entry_id": "KB-JD-5E-G9-CH-001",
+      "pages": [
+        119,
+        121
+      ],
+      "printed": [
+        "95-2",
+        "95-4"
+      ],
+      "chapters": [
+        {
+          "title": "润滑机械前轮驱动前桥主销（DANA前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea90",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea90.html",
+          "sha256": "56918e1fa566c92b9c5e3fa06177349d1be94e03b0b2ced4de6a6d2561fd66b7"
+        },
+        {
+          "title": "润滑机械前轮驱动前桥主销（ZF一拖前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea91",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea91.html",
+          "sha256": "183d86f17af3d0bb327d69d7a2aeb50551336b47087dba7a9df8346e520800e8"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-002",
+      "pages": [
+        120,
+        121
+      ],
+      "printed": [
+        "95-3",
+        "95-4"
+      ],
+      "chapters": [
+        {
+          "title": "润滑机械前轮驱动前桥 (DANA前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa84103c11",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa84103c11.html",
+          "sha256": "03bca873092ebc4fc1c1763d947e8b2cc6cec33b0ed33dfba9ffb3f1e7053563"
+        },
+        {
+          "title": "润滑机械前轮驱动前桥油缸（ZF一拖前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea92",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea92.html",
+          "sha256": "a011159c72b535c0a320bb76a4b57b0a267a87a22b5123350877ea99c4a3f39d"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-003",
+      "pages": [
+        121,
+        122
+      ],
+      "printed": [
+        "95-4",
+        "95-5"
+      ],
+      "chapters": [
+        {
+          "title": "润滑机械前轮驱动前桥摆座（DANA前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea93",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea93.html",
+          "sha256": "cfeee1c750d03a68ce4aa661bbafd2179c0ea9bebb10cc12543ef38074b67f9f"
+        },
+        {
+          "title": "润滑机械前轮驱动前桥摆座（ZF一拖前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea94",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea94.html",
+          "sha256": "038e8ccb999cf03b2212a634d77713c907ed00e0542ea84a8a18a2f522a4a2c3"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-004",
+      "pages": [
+        122,
+        123
+      ],
+      "printed": [
+        "95-5",
+        "95-6"
+      ],
+      "chapters": [
+        {
+          "title": "检查机械前轮驱动前桥壳体油位（DANA前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c47151",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47151.html",
+          "sha256": "3dea0468c1c6d4c5883e44983c15043187edce3b57a2e42519b70a8942192e56"
+        },
+        {
+          "title": "检查机械前轮驱动前桥壳体油位（ZF一拖前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c47152",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47152.html",
+          "sha256": "d38f2ec6fa4c0275378477cd1037e51b24af6ba3ad36c88ff4bcf028722846a2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-005",
+      "pages": [
+        123
+      ],
+      "printed": [
+        "95-6"
+      ],
+      "chapters": [
+        {
+          "title": "检查机械前轮驱动前轮轮毂油位（DANA前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c47153",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47153.html",
+          "sha256": "3af754085bac90f0c4d6e364f7245f36510ae6f3a51f3df0ed995f167a2b6a84"
+        },
+        {
+          "title": "检查机械前轮驱动前轮轮毂油位（ZF一拖前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c47154",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47154.html",
+          "sha256": "da3f49e9e9fd8353b2db7ceb32d98cb44f4be102822b70f1d03bcd74bdfc12f2"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-006",
+      "pages": [
+        127,
+        128
+      ],
+      "printed": [
+        "95-10",
+        "95-11"
+      ],
+      "chapters": [
+        {
+          "title": "更换机械前轮驱动前桥壳体油（DANA前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c4715a",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c4715a.html",
+          "sha256": "8dd02d3b0d25f5bc605c34d58fbd7149cd456ccde9f85aec05ffc5135ff6fb6a"
+        },
+        {
+          "title": "更换机械前轮驱动前桥壳体油（ZF一拖前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c4715b",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c4715b.html",
+          "sha256": "7d7302cc171e842fdc01e18217aedc8cf80c471426995af8e37f28f663619c1b"
+        },
+        {
+          "title": "更换机械前轮驱动前轮轮毂油（ZF一拖前桥）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c4715c",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c4715c.html",
+          "sha256": "d1ff3c24fd67c8a92beca91b4fd47a08f1a9145077c43e148c4cb433f6a08ef8"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-007",
+      "pages": [
+        126,
+        160
+      ],
+      "printed": [
+        "95-9",
+        "125-7"
+      ],
+      "chapters": [
+        {
+          "title": "更换变速箱/液压系统油",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa83c47159",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa83c47159.html",
+          "sha256": "0937b53c68e445900ef157c1cb6233193938c291039fee0232ea7fc78908fcd8"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-008",
+      "pages": [
+        124,
+        125
+      ],
+      "printed": [
+        "95-7",
+        "95-8"
+      ],
+      "chapters": [
+        {
+          "title": "润滑后桥齿轮箱轴承（如果配备）",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa840fea98",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa840fea98.html",
+          "sha256": "ea3900cb3bff53be3aae046e93b932e43d39d86708c868ad50506ed5fc2e7df1"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-009",
+      "pages": [
+        143
+      ],
+      "printed": [
+        "115-1"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "发动机起动困难或不能起动",
+      "first_row": 1,
+      "last_row": 10,
+      "source_rows": 10
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-010",
+      "pages": [
+        143
+      ],
+      "printed": [
+        "115-1"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "发动机敲缸",
+      "first_row": 11,
+      "last_row": 14,
+      "source_rows": 4
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-011",
+      "pages": [
+        143
+      ],
+      "printed": [
+        "115-1"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "发动机运转不稳或经常憋灭",
+      "first_row": 15,
+      "last_row": 19,
+      "source_rows": 5
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-012",
+      "pages": [
+        143
+      ],
+      "printed": [
+        "115-1"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "低于发动机正常工作温度",
+      "first_row": 20,
+      "last_row": 20,
+      "source_rows": 1
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-013",
+      "pages": [
+        143,
+        144
+      ],
+      "printed": [
+        "115-1",
+        "115-2"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "功率不足",
+      "first_row": 21,
+      "last_row": 34,
+      "source_rows": 14
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-014",
+      "pages": [
+        144
+      ],
+      "printed": [
+        "115-2"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "机油压力低",
+      "first_row": 35,
+      "last_row": 36,
+      "source_rows": 2
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-015",
+      "pages": [
+        144
+      ],
+      "printed": [
+        "115-2"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "机油消耗量高",
+      "first_row": 37,
+      "last_row": 39,
+      "source_rows": 3
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-016",
+      "pages": [
+        144
+      ],
+      "printed": [
+        "115-2"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "发动机冒黑烟或灰烟",
+      "first_row": 40,
+      "last_row": 45,
+      "source_rows": 6
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-017",
+      "pages": [
+        144,
+        145
+      ],
+      "printed": [
+        "115-2",
+        "115-3"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "发动机冒白烟",
+      "first_row": 46,
+      "last_row": 52,
+      "source_rows": 7
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-018",
+      "pages": [
+        145
+      ],
+      "printed": [
+        "115-3"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "发动机过热",
+      "first_row": 53,
+      "last_row": 61,
+      "source_rows": 9
+    },
+    {
+      "entry_id": "KB-JD-5E-G9-CH-019",
+      "pages": [
+        145
+      ],
+      "printed": [
+        "115-3"
+      ],
+      "chapters": [
+        {
+          "title": "发动机故障排除",
+          "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d2",
+          "direct_html": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d2.html",
+          "sha256": "00721948471d19f6913f0c3c829d0b409416eef783c4cb7a884325d1edf2aea2"
+        }
+      ],
+      "symptom": "油耗过高",
+      "first_row": 62,
+      "last_row": 74,
+      "source_rows": 13
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "audited_rows": 27,
+  "decisions": {
+    "new": 24,
+    "amend": 3
+  },
+  "working_archive": 11692,
+  "file_sha256": {
+    "review.json": "d92cc4c69909ccbe8acb37da05b161e43c057c8b6566927622ba4e6578c1ad7e",
+    "checks.json": "02515a67212418e0ccc36f726572041971f8da7b4f0b7f08cd7c851813e509e9"
+  },
+  "counted_as_new": 0
+}

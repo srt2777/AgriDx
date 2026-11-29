@@ -1,0 +1,649 @@
+{
+  "commit": "e8aa351d01001f71c44041e25a8192441af6a980",
+  "version": "4.1.81",
+  "removedVisible": [],
+  "entries": 171,
+  "matchedPairs": 655,
+  "matchedPartPaths": 751,
+  "failedPairs": 90,
+  "failures": [
+    {
+      "id": "KB-JD-6M-20261013-028",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-028",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-029",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-029",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-030",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-030",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "electrical",
+      "part": "battery",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-030",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-039",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-040",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-040",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "lubrication",
+      "part": "oil-dipstick",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-042",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-044",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-046",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-046",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "chassis",
+      "part": "front-axle",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-047",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-049",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-049",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "hydraulics",
+      "part": "hydraulic-hose",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-054",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-055",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-055",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "lubrication",
+      "part": "oil-filter",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-057",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-057",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "lubrication",
+      "part": "oil-dipstick",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-062",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-062",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "component": "fuel",
+      "part": "fuel-filter",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-072",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-6M-20261013-B2-096",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB2000-20261015-JD6M-110",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB2000-20261015-JD6M-184",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)",
+      "found": false
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "found": true
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "component": "chassis",
+      "part": "wheel-rim",
+      "found": true
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "component": "chassis",
+      "part": "wheel-fastener",
+      "found": true
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "component": "chassis",
+      "part": "tyre",
+      "found": true
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "found": true
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "component": "chassis",
+      "part": "wheel-rim",
+      "found": true
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "component": "chassis",
+      "part": "wheel-fastener",
+      "found": true
+    },
+    {
+      "id": "KB-JD-7M-OMAL249107-100001-CN-040",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "component": "chassis",
+      "part": "tyre",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-007",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-007",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "component": "lubrication",
+      "part": "moly-grease",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-007",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-007",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "component": "lubrication",
+      "part": "moly-grease",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-008",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-008",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "component": "lubrication",
+      "part": "multipurpose-grease",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-008",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R007-008",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "component": "lubrication",
+      "part": "multipurpose-grease",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R008-003",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R008-003",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "service-hour-meter",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R008-003",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R008-003",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "service-hour-meter",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R008-003",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R008-003",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "service-hour-meter",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "headlamp",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "headlamp",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "headlamp",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R015-011",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-004",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-005",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-005",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-005",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-005",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-005",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-005",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-1654(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-1854(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "lamp-bulb",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R016-006",
+      "brand": "约翰迪尔",
+      "model": "6M-2104(G4)",
+      "component": "electrical",
+      "part": "wiring",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R022-002",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R022-002",
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "component": "electrical",
+      "part": "commandcenter-display",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R022-002",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "found": true
+    },
+    {
+      "id": "KB-CNOM-R022-002",
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "component": "electrical",
+      "part": "commandcenter-display",
+      "found": true
+    }
+  ]
+}

@@ -1,0 +1,1804 @@
+{
+  "sha256": "198b4fade0ee2c6458dd23f09bf0f48a54af50d175705d13082697c79878300a",
+  "source": "SRC-WT-TYTE-20-70HP-EN",
+  "models_by_specification_page": {
+    "90": "500 600 700 504 604 704",
+    "95": "400 450 404 454",
+    "100": "250 300 350 254 304 354",
+    "105": "450-D 500-D 600-D 454-D 504-D 604-D 704-D"
+  },
+  "model_drive_types": {
+    "TT500": "2WD",
+    "TT600": "2WD",
+    "TT700": "2WD",
+    "TT504": "4WD",
+    "TT604": "4WD",
+    "TT704": "4WD",
+    "TT400": "2WD",
+    "TT450": "2WD",
+    "TT404": "4WD",
+    "TT454": "4WD",
+    "TT250": "2WD",
+    "TT300": "2WD",
+    "TT350": "2WD",
+    "TT254": "4WD",
+    "TT304": "4WD",
+    "TT354": "4WD",
+    "TT450-D": "2WD",
+    "TT500-D": "2WD",
+    "TT600-D": "2WD",
+    "TT454-D": "4WD",
+    "TT504-D": "4WD",
+    "TT604-D": "4WD",
+    "TT704-D": "4WD"
+  },
+  "reviewed": [
+    {
+      "entry_id": "KB-WT-TYTE-FT-001",
+      "title": "起步时整机抖动，如何区分离合器与壳体松动",
+      "source_cells": [
+        {
+          "page": 47,
+          "locator": "2-4/3",
+          "bbox": [
+            55.2,
+            678.3,
+            539.8,
+            754.0
+          ],
+          "label": "3. The tractor shakes when starting",
+          "hashes": [
+            "4630e9d351c8eddfcc0145a5f72d26809475609647bb9e6cc1136a8c99ddc051",
+            "d1cc1d36f88b90f81658da5f84aab68ce9ab6af399e49a5731f5f7f27fd5a0ba",
+            "3ed31575b2b85ac9c568ac012d355fda1661737bd90171f4003a287a38dbf72b"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.219,
+          "id": "KB2000-20261015-WTTT-052",
+          "title": "离合器起步抖动：飞轮与壳体固定螺钉松动候选分支"
+        },
+        {
+          "overlap": 0.179,
+          "id": "KB-WT-TT-20261013-C3-003",
+          "title": "拖拉机起步抖动的离合器与紧固检查"
+        },
+        {
+          "overlap": 0.118,
+          "id": "KB-WT-TT-20261014-R100-008",
+          "title": "潍泰TT起步时抖动：分离杠杆头部不齐候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-002",
+      "title": "变速箱难换挡或挂不进挡",
+      "source_cells": [
+        {
+          "page": 48,
+          "locator": "2-5/1",
+          "bbox": [
+            55.2,
+            119.3,
+            539.8,
+            195.0
+          ],
+          "label": "1. Difficult or impossible to switch transmission",
+          "hashes": [
+            "59b1d762a0d9afdef5db2d4c682cf7b58a17e8e2ebb2793307e83c3beae9be1a",
+            "f95081ad5112109be82c8acdec0dc1f21bcfa7b84ff9d1a58267a40de84b516f",
+            "36adb607e4c626e822f1dbc345f3811c0aeab35b542489dc8f2e8136ee008a92"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.136,
+          "id": "KB-WT-TT-20261013-C3-004",
+          "title": "挂挡困难或挂不上挡的变速操纵候选"
+        },
+        {
+          "overlap": 0.1,
+          "id": "KB-WT-TT-20261014-R100-011",
+          "title": "潍泰TT挂挡困难或挂不上挡：变速杆拨头磨损候选分支"
+        },
+        {
+          "overlap": 0.097,
+          "id": "KB-WT-TT-20261014-R100-010",
+          "title": "潍泰TT挂挡困难或挂不上挡：变速联锁拉杆过长候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-003",
+      "title": "变速箱内部敲击或异响",
+      "source_cells": [
+        {
+          "page": 48,
+          "locator": "2-5/4",
+          "bbox": [
+            55.2,
+            397.0,
+            539.8,
+            458.2
+          ],
+          "label": "4. There is noise or knocking in the gearbox",
+          "hashes": [
+            "980c640feb2f706145c363504e79362bf3aa7e43a801f9b36b2e81e2b1b51af2",
+            "ee05e047dd27ed241829871a92eb2f3d4bf7034ebd6a7ef05197e56947fe66be",
+            "c3c3ff315a9b9c486563fea6d56409d1e2123843d35ee06b1dacb0833328d6da"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.143,
+          "id": "KB-WT-TT-20261014-R100-019",
+          "title": "潍泰TT变速箱内有杂音或敲击声：变速箱轴承磨损候选分支"
+        },
+        {
+          "overlap": 0.136,
+          "id": "KB-WT-TT-20261013-C3-007",
+          "title": "变速箱杂音或敲击声的机械与油液候选"
+        },
+        {
+          "overlap": 0.133,
+          "id": "KB-WT-TT-20261014-R100-018",
+          "title": "潍泰TT变速箱内有杂音或敲击声：齿轮磨损或损坏候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-004",
+      "title": "后桥中央传动噪声增大",
+      "source_cells": [
+        {
+          "page": 48,
+          "locator": "2-6/1",
+          "bbox": [
+            55.2,
+            521.0,
+            539.8,
+            625.7
+          ],
+          "label": "1. Central transmission noise increase",
+          "hashes": [
+            "492bd776568f5bbd9a6b9cb0d291da776d8a58d4bf299e1fe9c339aec779033f",
+            "8cfee722aef5308437f4edd8ab567323f81255c35892ee129c0fa64d4dab2c5c",
+            "1dd0570a41cea83b12d33106293df87fff32515011e79e0a5f76872650fb12c1"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.643,
+          "id": "KB-WT-TT-20261013-C3-008",
+          "title": "后桥中央传动噪声增大的候选检查"
+        },
+        {
+          "overlap": 0.292,
+          "id": "KB-WT-TT-20261014-R100-022",
+          "title": "潍泰TT中央传动噪声增大：中央传动齿轮啮合异常候选分支"
+        },
+        {
+          "overlap": 0.269,
+          "id": "KB-WT-TT-20261014-R100-023",
+          "title": "潍泰TT中央传动噪声增大：行星齿轮或垫片磨损候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-005",
+      "title": "小锥齿轮轴承与差速器轴承发热",
+      "source_cells": [
+        {
+          "page": 48,
+          "locator": "2-6/2",
+          "bbox": [
+            55.2,
+            625.7,
+            539.8,
+            686.9
+          ],
+          "label": "2. Small bevel gear overheated bearing and differential bearing",
+          "hashes": [
+            "bdcbbc8d259242ba97c0b753159a1ab70af73e593a2deb6c2ff11bea3b73bd81",
+            "5ef7255e5025dfb18ffef7c6a2a48942dcd5d6418fbadd03814b93e397ed657e",
+            "db5ebd2151a67588210a0d9f9126013199b5e1f403a7d707dbfd2a64f2e11afb"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.389,
+          "id": "KB-WT-TT-20261013-C3-009",
+          "title": "小圆锥齿轮轴承及差速器轴承过热"
+        },
+        {
+          "overlap": 0.233,
+          "id": "KB-WT-TT-20261014-R100-025",
+          "title": "潍泰TT小圆锥齿轮轴承和差速器轴承过热：润滑不良候选分支"
+        },
+        {
+          "overlap": 0.219,
+          "id": "KB-WT-TT-20261014-R100-024",
+          "title": "潍泰TT小圆锥齿轮轴承和差速器轴承过热：轴承预紧力过大候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-006",
+      "title": "制动效果差时如何查踏板和摩擦片",
+      "source_cells": [
+        {
+          "page": 48,
+          "locator": "2-6/4",
+          "bbox": [
+            55.2,
+            719.1,
+            539.8,
+            780.0
+          ],
+          "label": "4. Brake failure",
+          "hashes": [
+            "a899b1794490bad6958dfaa2b8017adeba0ea8cea13545c166b19fb1e779cf86",
+            "8b16d39b47bfdde44cc88ed41d42864f16bb80374af19d3c3764fcc589e0cd7a",
+            "5baa8948bf4abaf4fbc481ced2868085ebdc99a4214deedfd8849e5d534aa0d3"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.167,
+          "id": "KB-WT-TT-20261013-C3-011",
+          "title": "制动失灵的踏板行程与摩擦片候选"
+        },
+        {
+          "overlap": 0.107,
+          "id": "KB-WT-TT-20261014-R100-029",
+          "title": "潍泰TT制动失灵：制动摩擦片磨损候选分支"
+        },
+        {
+          "overlap": 0.103,
+          "id": "KB-WT-TT-20261014-R100-030",
+          "title": "潍泰TT制动器发热：摩擦片不回位候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-007",
+      "title": "制动器松开后仍发热",
+      "source_cells": [
+        {
+          "page": 49,
+          "locator": "2-6/5",
+          "bbox": [
+            55.2,
+            56.0,
+            539.8,
+            115.7
+          ],
+          "label": "5. Brake heating",
+          "hashes": [
+            "4d07bd542ece4a800732a047f6dc0d0d870dc7af527789a4f915e42bd76d99c0",
+            "a6c82880c3a0a29d9555d72185b34509ba5a611cc12da9b5276f4d777b27e0b3",
+            "a037159896330356c1e5ced90972d1254443fe8210350f76b3f18539cd4d9f1f"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.176,
+          "id": "KB-WT-TT-20261013-C3-012",
+          "title": "制动器发热的回位和分离检查"
+        },
+        {
+          "overlap": 0.13,
+          "id": "KB-WT-TT-20261014-R100-030",
+          "title": "潍泰TT制动器发热：摩擦片不回位候选分支"
+        },
+        {
+          "overlap": 0.125,
+          "id": "KB2000-20261015-WTTT-075",
+          "title": "制动器需调整的异常工况"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-008",
+      "title": "制动跑偏时为什么要比较两侧胎压",
+      "source_cells": [
+        {
+          "page": 49,
+          "locator": "2-6/6",
+          "bbox": [
+            55.2,
+            115.7,
+            539.8,
+            189.0
+          ],
+          "label": "6. Tractor deflects when braking",
+          "hashes": [
+            "40ee1ce9e024307721cc7bd0388bee3465d22ba79a9d73b52f418a98274dd470",
+            "ec36a65833db773a57594df5c8e8997ebcc2ed1f00ff1267f6504bfea24fd180",
+            "8442b333eac54f9a0ec9a43e964da5f782d57fe11a281a055c34c1ec229ef0e0"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.12,
+          "id": "KB-WT-TT-20261013-C3-013",
+          "title": "制动时跑偏的左右制动力与胎压检查"
+        },
+        {
+          "overlap": 0.057,
+          "id": "KB-WT-TT-20261014-R100-033",
+          "title": "潍泰TT制动时拖拉机跑偏：单侧制动摩擦片损坏候选分支"
+        },
+        {
+          "overlap": 0.054,
+          "id": "KB-WT-TT-20261014-R100-032",
+          "title": "潍泰TT制动时拖拉机跑偏：左右制动踏板行程不一致候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-009",
+      "title": "前轮摆动与主销、轮辋的检查",
+      "source_cells": [
+        {
+          "page": 49,
+          "locator": "2-7/2",
+          "bbox": [
+            55.2,
+            446.9,
+            539.8,
+            549.1
+          ],
+          "label": "2 Front wheel swing",
+          "hashes": [
+            "90652e77a53b584c5dbc2a50f8bfc086e6003bf77fa22c17e763b635135618c4",
+            "db9e57dcd91dd9e3eb84fc9193f17cac871d131b4ee9630b5cab8cb812ae9c70",
+            "5f988e36e7ef92cd871f921c2391fa3d2caef0b5e4fec826e30e76edfdf24a36"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.167,
+          "id": "KB-WT-TT-20261014-R100-039",
+          "title": "潍泰TT前轮摆动：转向主销磨损候选分支"
+        },
+        {
+          "overlap": 0.143,
+          "id": "KB-WT-TT-20261013-C3-015",
+          "title": "前轮摆动的连接、前束与支承候选"
+        },
+        {
+          "overlap": 0.12,
+          "id": "KB-WT-TT-20261014-R100-038",
+          "title": "潍泰TT前轮摆动：前束调整不当候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing",
+            "wheel-rim"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-010",
+      "title": "四驱传动噪声大时应检查哪些部位",
+      "source_cells": [
+        {
+          "page": 49,
+          "locator": "2-7/3",
+          "bbox": [
+            55.2,
+            549.1,
+            539.8,
+            697.1
+          ],
+          "label": "3 4-wheel drive tractors with high noise level)",
+          "hashes": [
+            "f0662883e782a957a0b8a0326021d804c19fdb9a24fcdc1ad01e0b21def762b9",
+            "513335b0f0951f9f43cbf2b206a2e39e387581b18e1e54069436f8278b0a7315",
+            "23d677b2cc6860ef9c995933e2a219a4d2f208d3057ecf468607b2e398ed4786"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.167,
+          "id": "KB-WT-TT-20261013-C3-008",
+          "title": "后桥中央传动噪声增大的候选检查"
+        },
+        {
+          "overlap": 0.15,
+          "id": "KB-WT-TYTE-FT-004",
+          "title": "后桥中央传动噪声增大"
+        },
+        {
+          "overlap": 0.103,
+          "id": "KB-WT-TT-20261014-R100-041",
+          "title": "潍泰TT四轮驱动型前部传动噪声大：中央传动轴承间隙或损坏候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "4wd-intermediate-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-011",
+      "title": "液压转向器和油管接合处漏油",
+      "source_cells": [
+        {
+          "page": 50,
+          "locator": "2-8/1",
+          "bbox": [
+            55.2,
+            125.3,
+            539.8,
+            225.1
+          ],
+          "label": "1 Oil leakage",
+          "hashes": [
+            "d01250e8bd248b65855395fb6e77f71699dcc6f48dc83b1b92f2cff715586219",
+            "8a9a94fe4f1fb0ad0fdcfcb797c0b5e0f60f4337e1f6697fb06e628626ab0625",
+            "e94cb2792523e2b24c6e369a3a91dbbf5ea97336735975e6c75b365ca932bf96"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.238,
+          "id": "KB2000-20261015-WTTT-057",
+          "title": "潍泰TT液压转向系统轴颈处漏油"
+        },
+        {
+          "overlap": 0.174,
+          "id": "KB-WT-TT-20261013-C3-016",
+          "title": "液压转向漏油的接头、密封与紧固候选"
+        },
+        {
+          "overlap": 0.161,
+          "id": "KB-WT-TT-20261014-R100-046",
+          "title": "潍泰TT液压转向系统漏油：转向器结合面胶圈损坏候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-012",
+      "title": "缓慢转向较轻、急转或带负荷时发沉",
+      "source_cells": [
+        {
+          "page": 50,
+          "locator": "2-8/2",
+          "bbox": [
+            55.2,
+            225.1,
+            539.8,
+            452.9
+          ],
+          "label": "2 Difficult steering",
+          "hashes": [
+            "75832be75e3d33eaefebd0ee63c3785d45e375e91087c3f81d0e2bc9fbe647cd",
+            "8384c596baeb67e5b453c550028c563ec9c0c882db0221e9aea1b485539eee2b",
+            "6351a9b92269b227e584b1c440e12a52073ea36d05e7772bfa0ea730f9183594"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.071,
+          "id": "KB2000-20261015-WTTT-058",
+          "title": "潍泰TT转向沉重且轻负荷轻增加负荷沉"
+        },
+        {
+          "overlap": 0.056,
+          "id": "KB-WT-TT-20261014-R100-047",
+          "title": "潍泰TT转向沉重：慢转轻快转重的供油或滤网分支候选分支"
+        },
+        {
+          "overlap": 0.049,
+          "id": "KB-WT-TT-20261014-R100-061",
+          "title": "潍泰TT轻负荷能提升而重负荷不能提升或提升缓慢：油缸密封圈漏油候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir",
+            "steering-valve",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-013",
+      "title": "转向失灵，连接轴和油缸有何关联",
+      "source_cells": [
+        {
+          "page": 50,
+          "locator": "2-8/3",
+          "bbox": [
+            55.2,
+            452.9,
+            539.8,
+            528.6
+          ],
+          "label": "3 Control failure",
+          "hashes": [
+            "1e3d2315e5402cad5a349e931cac2d1c1693f521f2585fced81baadb4576732b",
+            "2550c072fcbb8a8c8fdce7f94ff10e2b5d6611f4ac1b1ffce1413dac0cbb163f",
+            "de248d60163a8d6bf991f8304dc4a737df15fdca7f7391dc2715f58ed169829b"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.167,
+          "id": "KB-WT-TT-20261013-C3-018",
+          "title": "液压转向失灵的机械联接与油缸候选"
+        },
+        {
+          "overlap": 0.1,
+          "id": "KB-WT-TT-20261014-R100-051",
+          "title": "潍泰TT转向失灵：转向器联动轴开口损坏候选分支"
+        },
+        {
+          "overlap": 0.1,
+          "id": "KB-WT-TT-20261014-R100-050",
+          "title": "潍泰TT转向失灵：转向器拨销折断或变形候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-014",
+      "title": "转向器动作不灵敏或响应迟缓",
+      "source_cells": [
+        {
+          "page": 50,
+          "locator": "2-8/5",
+          "bbox": [
+            55.2,
+            599.4,
+            539.8,
+            730.6
+          ],
+          "label": "5. Rotation insensitive control",
+          "hashes": [
+            "b71081620e6241357279d09c2dd393b17cde9d0501c952290fdd667843b76bff",
+            "b788a4b293b6cdb33f9c51512b1d2a32f0a5ba230c1e88b14e8430829933108f",
+            "36dac055efea780ec16a81ead608a1f12e837e498686f602a3fe340b092c4fac"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.13,
+          "id": "KB-WT-TT-20261013-C3-020",
+          "title": "液压转向不灵敏的间隙与回位候选"
+        },
+        {
+          "overlap": 0.1,
+          "id": "KB-WT-TT-20261014-R100-054",
+          "title": "潍泰TT转向不灵敏：阀芯与阀套间隙过大候选分支"
+        },
+        {
+          "overlap": 0.097,
+          "id": "KB-WT-TT-20261014-R100-055",
+          "title": "潍泰TT转向不灵敏：联动轴与拨销间隙过大候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-015",
+      "title": "悬挂能提轻农具，提重农具缓慢或提不动",
+      "source_cells": [
+        {
+          "page": 51,
+          "locator": "2-9/2",
+          "bbox": [
+            55.2,
+            341.7,
+            539.8,
+            480.1
+          ],
+          "label": "2 Light goods can be increased, but it is not possible to increase heavy goods or slowly increase their weight.",
+          "hashes": [
+            "f65a2fd9b9300bc203526ad28cb3f2ae81d450d7db968c0cfaf50d7ed6a98d36",
+            "f49dade7d0ea341169ebf7726d3068ccef0eb3759ca27ac8029db8ea65c83477",
+            "83bd1b5c02839e45ff7e760d725dc0e855b0802d22e4d55510d64085f7f494e9"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.136,
+          "id": "KB-WT-TT-20261013-C3-023",
+          "title": "农具提升时抖动且提升缓慢"
+        },
+        {
+          "overlap": 0.086,
+          "id": "KB-WT-TT-20261014-R100-062",
+          "title": "潍泰TT农具提升过程抖动、提升缓慢：滤油器堵塞候选分支"
+        },
+        {
+          "overlap": 0.073,
+          "id": "KB-WT-TT-20261014-R100-061",
+          "title": "潍泰TT轻负荷能提升而重负荷不能提升或提升缓慢：油缸密封圈漏油候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-filter",
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-016",
+      "title": "农具提升时一边抖动一边缓慢上升",
+      "source_cells": [
+        {
+          "page": 51,
+          "locator": "2-9/3",
+          "bbox": [
+            55.2,
+            480.1,
+            539.8,
+            555.8
+          ],
+          "label": "3 Swing and slowly rise in the process of upgrading agricultural tools",
+          "hashes": [
+            "72962f24ca032be465ba79c1e6c8bf4c335bd2335dbe8d22727a3caf4c90148b",
+            "da8ed84e7fc107f675e9059c0c3a953fc06a4fbd06d4da8d4cd1597047a9cffe",
+            "b8f9dab0f8ffab3d887692189e40738dcdc800cd3ac5793788e5e5bc4936b7eb"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.353,
+          "id": "KB-WT-TT-20261013-C3-023",
+          "title": "农具提升时抖动且提升缓慢"
+        },
+        {
+          "overlap": 0.161,
+          "id": "KB-WT-TT-20261014-R100-062",
+          "title": "潍泰TT农具提升过程抖动、提升缓慢：滤油器堵塞候选分支"
+        },
+        {
+          "overlap": 0.132,
+          "id": "KB-WT-TT-20261014-R100-063",
+          "title": "潍泰TT农具提升过程抖动、提升缓慢：吸油管路接头或O形圈漏气候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-filter",
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-017",
+      "title": "悬挂频繁回升，停机后农具很快下沉",
+      "source_cells": [
+        {
+          "page": 51,
+          "locator": "2-9/4",
+          "bbox": [
+            55.2,
+            555.8,
+            539.8,
+            718.0
+          ],
+          "label": "4 \"Agricultural tools in the process of frequent lifting, the static settlement after the engine is shut down is fast",
+          "hashes": [
+            "0532ef11ef8f7246b3cfa1c24c408fb9c2e4d618ea828b5063ffdb90a4c62020",
+            "f9a24371d27df9322f5652031a7453757c450828b8305e52b14f35fbae363a4c",
+            "f37cab28fa91117cd01920de67b7696dab6d28fad65178c818407c2e05e8f929"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.075,
+          "id": "KB-WT-TT-20261014-R100-065",
+          "title": "潍泰TT农具提升后频繁点头、熄火后沉降快：下降阀密封不严候选分支"
+        },
+        {
+          "overlap": 0.074,
+          "id": "KB-WT-TYTE-FT-015",
+          "title": "悬挂能提轻农具，提重农具缓慢或提不动"
+        },
+        {
+          "overlap": 0.071,
+          "id": "KB2000-20261015-WTTT-038",
+          "title": "液压锁使用与悬挂农具长距离行驶安全"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder",
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-018",
+      "title": "农具提升到最高位置时摇臂有尖叫声",
+      "source_cells": [
+        {
+          "page": 52,
+          "locator": "2-9/5",
+          "bbox": [
+            55.2,
+            56.0,
+            539.8,
+            125.4
+          ],
+          "label": "5 The sharp sound of the rocker arm in the lifting position",
+          "hashes": [
+            "7832300b1b482f9849fb0d0653a68b0ffbb690cc28d71b12213750d4cf601918",
+            "2f2a124d5c0f769a79ca74fc19624270d41980c83af0b6293fbafe6e811ed268",
+            "234dd3cf921eebed2fe447e5d473236a45398caefc9ef0b5dc98152e3a39d9db"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.136,
+          "id": "KB-WT-TT-20261013-C3-023",
+          "title": "农具提升时抖动且提升缓慢"
+        },
+        {
+          "overlap": 0.12,
+          "id": "KB-WT-TYTE-FT-016",
+          "title": "农具提升时一边抖动一边缓慢上升"
+        },
+        {
+          "overlap": 0.103,
+          "id": "KB-WT-TT-20261013-C3-024",
+          "title": "农具提升后频繁点头与熄火后静沉下降快"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-019",
+      "title": "气刹系统气压不足要区分哪些原因",
+      "source_cells": [
+        {
+          "page": 52,
+          "locator": "2-10/1",
+          "bbox": [
+            55.2,
+            364.1,
+            539.8,
+            478.4
+          ],
+          "label": "1 Insufficient air pressure",
+          "hashes": [
+            "06f6901a3fd286b7d6b2f07a61332f67fc11436c7b21e6df63b95d9265c69a0d",
+            "489f767b032e6ef8f48219bfefce22dffa0309ab5edfcca3b6f89887283dab19",
+            "0c38d06d67be4d74acc8737de4707a30a8b241e3a9198c15ae0a54275ed63861"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.259,
+          "id": "KB-WT-TT-20261014-R100-069",
+          "title": "潍泰TT气刹系统气压不足：气刹管路漏气候选分支"
+        },
+        {
+          "overlap": 0.226,
+          "id": "KB-WT-TT-20261014-R100-070",
+          "title": "潍泰TT气刹系统气压不足：气泵阀片或弹簧损坏候选分支"
+        },
+        {
+          "overlap": 0.185,
+          "id": "KB-WT-TT-20261013-C3-027",
+          "title": "气制动系统气压不足的漏气、气泵与仪表候选"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor",
+            "brake-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-020",
+      "title": "气制动排气阀松开后不回位",
+      "source_cells": [
+        {
+          "page": 52,
+          "locator": "2-10/2",
+          "bbox": [
+            55.2,
+            478.4,
+            539.8,
+            558.9
+          ],
+          "label": "2 Exhaust brake valve does not return to its original position",
+          "hashes": [
+            "3c03d4879fab1997a959e292accd1c4ffe6758d09457cd03a22f926e8c8d7e95",
+            "ff3a303eecf4a67f7622da4a7c6288373588a83bdbecaee60a1fc7c490e2a69f",
+            "2373d1ce460dab09142b0bc9dd9970c8607814b920ecab0c900438a1d0d842e8"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.188,
+          "id": "KB-WT-TYTE-FT-007",
+          "title": "制动器松开后仍发热"
+        },
+        {
+          "overlap": 0.115,
+          "id": "KB-WT-TT-20261014-R100-030",
+          "title": "潍泰TT制动器发热：摩擦片不回位候选分支"
+        },
+        {
+          "overlap": 0.095,
+          "id": "KB-WT-TT-20261013-C3-028",
+          "title": "断气刹车阀不回位的污染检查"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-exhaust-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-021",
+      "title": "气制动排气阀不通气",
+      "source_cells": [
+        {
+          "page": 52,
+          "locator": "2-10/3",
+          "bbox": [
+            55.2,
+            558.9,
+            539.8,
+            615.3
+          ],
+          "label": "3 Exhaust brake valve is not ventilated",
+          "hashes": [
+            "fc1360a4ad74c3892b987e9a41407fa75a788049a666992b1f73dd4f3f92561b",
+            "9a12ec6740bdc35408dcc68793c481ba861f3f164f85e775d3e56345f154efa7",
+            "b4707febfe2ba659ce99027fde878f9923d3e809f444c21ffa3189a5e9720e68"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.357,
+          "id": "KB-WT-TYTE-FT-020",
+          "title": "气制动排气阀松开后不回位"
+        },
+        {
+          "overlap": 0.105,
+          "id": "KB2000-20261015-WTTT-010",
+          "title": "气制动储气罐定期放水维护周期"
+        },
+        {
+          "overlap": 0.087,
+          "id": "KB2000-20261015-WTTT-076",
+          "title": "拖车气制动同步性要求与防滞后翻车风险"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-exhaust-valve",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-022",
+      "title": "起动机完全不转时从哪里查起",
+      "source_cells": [
+        {
+          "page": 53,
+          "locator": "2-11/1",
+          "bbox": [
+            55.2,
+            56.0,
+            539.8,
+            209.8
+          ],
+          "label": "1. Starting motor does not work",
+          "hashes": [
+            "bac3b25a9e3da2ec9620fdcad596858b499a4138ae2b72dc811d84b8566c6cc0",
+            "e1e5bb9376c2ca96ba3b21c714db8f311263c9f6f3a10c5998f730912971f661",
+            "6189f81585d54688db66c39a6f604f1048cc87c4a940671c6e51bf1cfaeed96f"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.1,
+          "id": "KB-WT-TRACTOR-MANUAL-003",
+          "title": "禁止跨接短路起动发动机"
+        },
+        {
+          "overlap": 0.091,
+          "id": "KB2000-20261015-WTTT-069",
+          "title": "起动机与离合器轴承润滑维护"
+        },
+        {
+          "overlap": 0.087,
+          "id": "KB2000-20261015-WTTT-045",
+          "title": "起动机安全操作与撞齿/空转应急"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-023",
+      "title": "发动机着车后起动机仍转并发出尖响",
+      "source_cells": [
+        {
+          "page": 53,
+          "locator": "2-11/3",
+          "bbox": [
+            55.2,
+            374.8,
+            539.8,
+            554.3
+          ],
+          "label": "3 The engine started, but the engine continued to turn, making a sharp noise.",
+          "hashes": [
+            "9a418d04389534ce59c8e9ea91c016287a82e7459fb5152c2f81e37991a75094",
+            "9177d0a57f4f5f69adf4137ca11b56a90eb5cba667f47c6040a4197a3f574b68",
+            "e396a7a06c9549641a0edd12bfc7a2883074f1c0d4c185767b846f4171a66dd5"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.163,
+          "id": "KB-WT-TT-20261014-R100-080",
+          "title": "潍泰TT发动机已起动但起动机继续旋转并发出尖锐响声：起动机杠杆脱钩或螺钉松脱候选分支"
+        },
+        {
+          "overlap": 0.159,
+          "id": "KB-WT-TT-20261014-R100-079",
+          "title": "潍泰TT发动机已起动但起动机继续旋转并发出尖锐响声：起动机开关接触盘与触点粘连候选分支"
+        },
+        {
+          "overlap": 0.154,
+          "id": "KB-WT-TT-20261013-C3-032",
+          "title": "发动机已起动但起动机继续转并有尖锐噪声"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "relay",
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-024",
+      "title": "发电机完全不发电时有哪些检查分支",
+      "source_cells": [
+        {
+          "page": 53,
+          "locator": "2-12/1",
+          "bbox": [
+            55.2,
+            647.3,
+            539.8,
+            737.1
+          ],
+          "label": "1 Generator does not generate electricity",
+          "hashes": [
+            "bc5da288ca1e0f7141f68e17d12cd9f54e3b4ec0f8ed2daa475c7dfad264928e",
+            "24fca863eaf935490b4d1f07d0c1cb99113343e879f45f1537b2c12e4a6ac7ce",
+            "2e229f05dc42b3de38f5f0055aa0fe3cf91c38552417c6c5c887520b6df58b83"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.148,
+          "id": "KB-WT-TT-20261014-R100-081",
+          "title": "潍泰TT发电机不发电：发电机接线异常候选分支"
+        },
+        {
+          "overlap": 0.138,
+          "id": "KB-WT-TT-20261014-R100-082",
+          "title": "潍泰TT发电机不发电：发电机转子线圈断路候选分支"
+        },
+        {
+          "overlap": 0.13,
+          "id": "KB-WT-TYTE-FT-022",
+          "title": "起动机完全不转时从哪里查起"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "wiring",
+            "diode",
+            "brush",
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-025",
+      "title": "发电机充电不足与皮带、滑环和电池的关系",
+      "source_cells": [
+        {
+          "page": 54,
+          "locator": "2-12/2",
+          "bbox": [
+            55.2,
+            56.0,
+            539.8,
+            180.9
+          ],
+          "label": "2 Generator under charged",
+          "hashes": [
+            "980f766ba0ec57c7348efb1679a9c9e9b0f17b334df3879d4bb446bdd9aac420",
+            "12f7edc75e5cf4b5c8b7491c4292412d62e98904e9f53bf31172132340e80ef9",
+            "b83bc2b08498e181d9ad95eff1cdd225bfeb51357c2836e452ac4eab596bcfd2"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.375,
+          "id": "KB-WT-TT-20261013-C3-034",
+          "title": "发电机充电不足的皮带、碳刷和电池候选"
+        },
+        {
+          "overlap": 0.206,
+          "id": "KB-WT-TT-20261014-R100-084",
+          "title": "潍泰TT发电机充电不足：发电机碳刷接触或滑环油污候选分支"
+        },
+        {
+          "overlap": 0.188,
+          "id": "KB-WT-TT-20261014-R100-083",
+          "title": "潍泰TT发电机充电不足：发电机传动V带松弛候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "brush",
+            "charge-regulator",
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-026",
+      "title": "充电过强同时反复烧灯泡",
+      "source_cells": [
+        {
+          "page": 54,
+          "locator": "2-12/3",
+          "bbox": [
+            55.2,
+            180.9,
+            539.8,
+            249.4
+          ],
+          "label": "3 The excessive charging current of the generator may cause the bulb to burn out",
+          "hashes": [
+            "f3268f91c983102b435f29a7653ad03ea7c4eb76dcfcd0d3458388a0a83450ea",
+            "98fba8266d663388982e8f7b3ae3e9d567f662e9b371cd4e04c56094c18e0a1c",
+            "3bd791ec451c6bdb42f3b167ba9509574fcb9844ae8705e37987978d1abe49d2"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.125,
+          "id": "KB-WT-TT-20261013-C3-035",
+          "title": "充电电流过大且容易烧灯泡的调节器候选"
+        },
+        {
+          "overlap": 0.086,
+          "id": "KB-WT-TT-20261014-R100-085",
+          "title": "潍泰TT发电机充电流过大、易烧灯泡：电压调节器调节电压过高候选分支"
+        },
+        {
+          "overlap": 0.053,
+          "id": "KB2000-20261015-WTTT-085",
+          "title": "蓄电池充电安全注意事项"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-027",
+      "title": "蓄电池放置时电量掉得快",
+      "source_cells": [
+        {
+          "page": 54,
+          "locator": "2-13/2",
+          "bbox": [
+            55.2,
+            408.4,
+            539.8,
+            618.4
+          ],
+          "label": "2 Excessive self discharge",
+          "hashes": [
+            "765104f62c3c66f26f87edfeb919bc7fc7e29085ceea389cc8a53923a6b472b0",
+            "71d2c059bff9917dd390e5b37d83f32233598ade07ce455ec8a4f1604ee87004",
+            "07a31f84b322ed69d2c1787ca59a14d97e3aa22b2f5c39bcde873a9eff36f53b"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.111,
+          "id": "KB2000-20261015-WTTT-085",
+          "title": "蓄电池充电安全注意事项"
+        },
+        {
+          "overlap": 0.105,
+          "id": "KB2000-20261015-WTTT-084",
+          "title": "蓄电池日常维护与加水禁忌"
+        },
+        {
+          "overlap": 0.105,
+          "id": "KB2000-20261015-WTTT-066",
+          "title": "蓄电池电极接头防腐蚀维护"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-028",
+      "title": "水温表一直指低温或一直指高温时怎样区分电路故障",
+      "source_cells": [
+        {
+          "page": 54,
+          "locator": "2-14/1",
+          "bbox": [
+            55.2,
+            711.3,
+            539.8,
+            772.2
+          ],
+          "label": "1 Water temperature indicator always refers to low temperature",
+          "hashes": [
+            "716c1fab2510cd75a0059121f432a0d526f5c9b525c784812c7bff15dc8239d0",
+            "0aeb03df7658021c851b83313e927237513b4c0e1f8412ae883c5ac94ea0d4f5",
+            "563229f075078500484f4a5d9b61e64402391a411109d7f11fc5d675e2a1e0b6"
+          ]
+        },
+        {
+          "page": 55,
+          "locator": "2-14/2",
+          "bbox": [
+            55.3,
+            56.2,
+            539.7,
+            137.5
+          ],
+          "label": "2 The water temperature indicator always points to high temperature",
+          "hashes": [
+            "d92adcab3d66c9a70dc0be330e76759679675fb0e973a981e015291ffd64ba23",
+            "9290434fb1513da3bed0d8363744df8fc68067dd9ddd33373273eaf2152723be",
+            "c9541476804d2c2f5c992a9929bc05e3575cf436b5f55a7b5f899f5dba253056"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.133,
+          "id": "KB-WT-TT-20261013-C3-039",
+          "title": "水温表总指高温的短路与仪表候选"
+        },
+        {
+          "overlap": 0.129,
+          "id": "KB-WT-TT-20261013-C3-038",
+          "title": "水温表总指低温的线路与传感器候选"
+        },
+        {
+          "overlap": 0.108,
+          "id": "KB-WT-TT-20261014-R100-092",
+          "title": "潍泰TT水温表指针总指高温：水温表线路短路候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-029",
+      "title": "机油压力表显示异常时怎样核对指示回路",
+      "source_cells": [
+        {
+          "page": 55,
+          "locator": "2-14/3",
+          "bbox": [
+            55.3,
+            137.5,
+            539.7,
+            198.7
+          ],
+          "label": "3 Incorrect display of oil pressure gauge",
+          "hashes": [
+            "9e57778ea4bd58b2da4e344ab86fa91ebbed44f6743a265895778e64f70d7fb4",
+            "35c5e67285e9342b30588df94cbc737a5c97b2a6d5e515c7463d65b7df53cad9",
+            "802fde457a8deb2621ef5bb12f372701a04087ede27685b0415a8abd2e98efbc"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.143,
+          "id": "KB2000-20261015-WTTT-012",
+          "title": "机油压力表读数分区及工作状态判定"
+        },
+        {
+          "overlap": 0.081,
+          "id": "KB-WT-TT-20261014-R100-094",
+          "title": "潍泰TT油压表指示不正常：油压表传感器电路异常候选分支"
+        },
+        {
+          "overlap": 0.065,
+          "id": "KB-WT-TT-20261013-C3-040",
+          "title": "油压表指示不正常的电路与传感器候选"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-pressure-switch"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-030",
+      "title": "前照灯远近光都不亮",
+      "source_cells": [
+        {
+          "page": 55,
+          "locator": "2-15/1",
+          "bbox": [
+            55.3,
+            308.2,
+            539.7,
+            381.5
+          ],
+          "label": "1 Front lights lack of far and near lights",
+          "hashes": [
+            "133fdd49f50a25a7de88b93784756682149cb761d95317eddb74ae69678bab0e",
+            "3542484ae4f2a1ebc9167abfa7aaff6fe1632be089b18be6c39030a9dadb6811",
+            "18781b2931330b32b2dc706bbb222a135d1c3de6378659c31c5e154556af4bcb"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.19,
+          "id": "KB-WT-TT-20261013-C3-042",
+          "title": "前照灯无远近光的线路、保险丝与开关候选"
+        },
+        {
+          "overlap": 0.16,
+          "id": "KB-WT-TT-20261014-R100-098",
+          "title": "潍泰TT前照灯无远近光：前照灯变光开关异常候选分支"
+        },
+        {
+          "overlap": 0.148,
+          "id": "KB-WT-TT-20261014-R100-097",
+          "title": "潍泰TT前照灯无远近光：前照灯线路或保险丝故障候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-WT-TYTE-FT-031",
+      "title": "尾灯不亮时如何区分后灯开关和线路断线",
+      "source_cells": [
+        {
+          "page": 55,
+          "locator": "2-15/2",
+          "bbox": [
+            55.3,
+            381.5,
+            539.7,
+            416.1
+          ],
+          "label": "2 Tail light doesn't work",
+          "hashes": [
+            "9a967229c60f3182e76782e1ccd6c75d5e0bce7d16a798fff4c76d871a0cca7f",
+            "c6e94c2730cc61a8b178d8e953198f6f2d5eba1f3451b63d80e8ba6e87996f74",
+            "d725ed3ee6e910eae09cc52578e3dc23ced3bdc5bfbb44187929b1a70369ed79"
+          ]
+        }
+      ],
+      "nearest_brand_titles": [
+        {
+          "overlap": 0.217,
+          "id": "KB-WT-TT-20261013-C3-043",
+          "title": "后灯不亮的线路和开关检查"
+        },
+        {
+          "overlap": 0.179,
+          "id": "KB-WT-TT-20261014-R100-100",
+          "title": "潍泰TT后灯不亮：后灯开关异常候选分支"
+        },
+        {
+          "overlap": 0.179,
+          "id": "KB-WT-TT-20261014-R100-099",
+          "title": "潍泰TT后灯不亮：后灯线路断路候选分支"
+        }
+      ],
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "rear-lamp-switch",
+            "wiring"
+          ]
+        }
+      ]
+    }
+  ],
+  "other_printed_rows": [
+    {
+      "page": 47,
+      "locator": "2-4/1",
+      "bbox": [
+        55.2,
+        514.9,
+        539.8,
+        617.1
+      ],
+      "label": "1. Clutch axle box",
+      "hashes": [
+        "13ade556c4b94021906093b78b45ecf40fb7913a2dbdde7241f6884ac212b377",
+        "8aa9e9e299639a90db8cd7cba5cf7342ca8a187dc698368863b74bdb63ea087e",
+        "0083fa3e5121f06ffacd895381f012f374427547a4b76bb924bc1ee220f27ff4"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 47,
+      "locator": "2-4/2",
+      "bbox": [
+        55.2,
+        617.1,
+        539.8,
+        678.3
+      ],
+      "label": "2. The clutch is not fully closed, it is hot",
+      "hashes": [
+        "044b7c05f0748db222e0ca285371a0c89845e13b03428c5baa39340b5ae3e5f3",
+        "4078525f0c0646ccb839dbc2251af377005eb881173f215eaf414b5460f23e59",
+        "b246eef457634ba96739caf9eb3c5a986b7991c478a48c39a3832d8bafbe21c8"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 48,
+      "locator": "2-5/2",
+      "bbox": [
+        55.2,
+        195.0,
+        539.8,
+        297.2
+      ],
+      "label": "2. Automatic transmission position",
+      "hashes": [
+        "262956b03102e5fdb978539f2f8390a7e031d2a1392affae29794e00e9e404b0",
+        "5523460357149b3baf79980204a1e447652eb9d07ca5735b85b3d82cd2ae2260",
+        "85b1614808d2b15574cbe59d4a971d279acd8daf9c0ea3f5c6082a9d874994a0"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 48,
+      "locator": "2-5/3",
+      "bbox": [
+        55.2,
+        297.2,
+        539.8,
+        397.0
+      ],
+      "label": "3. shift",
+      "hashes": [
+        "6912c56a2d16cb480fac668e4e9b0755643f8d7cc90881903532a19ce2de928a",
+        "753f930fb5af4ac4798acb89e218ca1bf57440ea01f8636e47dd9b87f3a5bf6c",
+        "7dbc83b8bb6711c983edc2d8185867ecb8e375273be0941cb97852c72911cdbc"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 48,
+      "locator": "2-6/3",
+      "bbox": [
+        55.2,
+        686.9,
+        539.8,
+        719.1
+      ],
+      "label": "3. Ultimate abnormal sound transmission",
+      "hashes": [
+        "19547c086bf074a60403f565a5725f276fbfce4064e5ad964f92702dbef67709",
+        "2f247cb32f55c6e469ac18f419e8f55dfc0742f68a680961fa0cf0ee74e0f9c4",
+        "56f323e55cbdc5b6dfe2017391c2d614cd012f969c0165c5e8ab397d78adcec4"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 49,
+      "locator": "2-7/1",
+      "bbox": [
+        55.2,
+        269.9,
+        539.8,
+        446.9
+      ],
+      "label": "1. The front tire has been severely worn",
+      "hashes": [
+        "39622da2682ff4b8ffde31962b3cc65722c91d6c9fd44cdda3836f19b010f918",
+        "6a61738bf6688f91295707251f1c4909f4b184a3e73ee4fa0c6200827b010f72",
+        "976c5c6e3873d39de881468951d8bdee922dbf65f612a6b4c2efe63d4f468abc"
+      ],
+      "decision": "含前轮定位和前桥状态的英文用词不清，待与本册调整章节核对。"
+    },
+    {
+      "page": 49,
+      "locator": "2-7/4",
+      "bbox": [
+        55.2,
+        697.1,
+        539.8,
+        729.4
+      ],
+      "label": "4 Tractors with four drive wheels)",
+      "hashes": [
+        "7e1004def93043c27f8f1035f9b327a31fa4620a45e644ea5890bd5a06fa7a38",
+        "e10168437a172e2c2a339ba3f9cbb53cb098e628fa553e9456cc425b05115b91",
+        "1cdb21682b451119b14bedb3af3397d76ed6489cd546a44f0b2d45c82ece0cb4"
+      ],
+      "decision": "现象栏仅写四驱车型。"
+    },
+    {
+      "page": 49,
+      "locator": "2-7/5",
+      "bbox": [
+        55.2,
+        729.4,
+        539.8,
+        764.0
+      ],
+      "label": "5 Tractors with four drive wheels)",
+      "hashes": [
+        "cb414b2ffad05d3f8fdcc930c2d3152a90d74fce3f03c35cdb7d5b2d7a1ecfd5",
+        "269080743e3b080d1885562da56a173a956d1f7070f0ade33a3cd2fdba70f76b",
+        "d94f003970adfdce32abd0e3da01b622501b6c71fef98ee53faffa0131bd6892"
+      ],
+      "decision": "现象栏仅写四驱车型。"
+    },
+    {
+      "page": 50,
+      "locator": "2-8/4",
+      "bbox": [
+        55.2,
+        528.6,
+        539.8,
+        599.4
+      ],
+      "label": "4. No hand turn",
+      "hashes": [
+        "c9567b5230604a6a2dd210ca57a598eb017eb504631cd4f63fd36ade94e16c48",
+        "acb417ddd655f69d095788ca85d045b43554099056876764980d9db3adddd4cd",
+        "05fbd945520853c7c6e732bfc61576764821eb1d908f011163e2ba4e1d7b7b74"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 51,
+      "locator": "2-9/1",
+      "bbox": [
+        55.2,
+        89.2,
+        539.8,
+        341.7
+      ],
+      "label": "1 Not only heavy goods, not light goods",
+      "hashes": [
+        "7e2d9e472440508be7be306e7f9e1c7f3455477cf886d71b3fed0d7589c2d15e",
+        "9892d77888c1a372f90cf780f62d685c79b84cb2e6b1477d25eb32e0a700928a",
+        "4b2910a999d78dceb62e7822aa3d3e43132717c6e9ad625801c4e477a8c192fe"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 52,
+      "locator": "2-9/6",
+      "bbox": [
+        55.2,
+        125.4,
+        539.8,
+        271.1
+      ],
+      "label": "6 No hydraulic output or weak out of cylinder head",
+      "hashes": [
+        "a3c756566424d7c0fd023e5c4e9ac97a7b9d98759a60aa6b72757b5ab8eaefd5",
+        "0faa99ee7b6ed6b203b6c1378904583ef27c4d12aa9f1f67ea7a34230f93bd9f",
+        "a7f49e5e9c912cc1bbafb7b3955a8500cc4ed37ca9bb7cb868793f3084a885a1"
+      ],
+      "decision": "英文现象或处置表述有歧义，待相邻章节对照。"
+    },
+    {
+      "page": 53,
+      "locator": "2-11/2",
+      "bbox": [
+        55.2,
+        209.8,
+        539.8,
+        374.8
+      ],
+      "label": "2 Starting the engine is not successful",
+      "hashes": [
+        "2f71e0ef70e3f7bc45c11a64c90a60b835ff8373a38894a3d0627ef2d1d35295",
+        "a7905a1fee164f227dc0aeb1d3fbd695dae2801cf6d9e53d09538d478ab9fc1c",
+        "32c83942d6570c20acaf7a6e8a1372d48577a2eae04e5a0073ab87750701c201"
+      ],
+      "decision": "需区分未成功着车与起动机带动无力，英文标题宽泛。"
+    },
+    {
+      "page": 54,
+      "locator": "2-13/1",
+      "bbox": [
+        55.2,
+        320.7,
+        539.8,
+        408.4
+      ],
+      "label": "1 Insufficient battery capacity prevents engine starting",
+      "hashes": [
+        "a9f3823367829432785d2db68dfcefaa9a746140d0548f6acbef61468500c2ea",
+        "8a47ac510b62b9a173e42f7984c170ae3ef88dbe4e2fc3ce001b99d8790f2626",
+        "8b96d85e471e5dd60d96ed2301b4e528b7bddd413612094b89f171dd52b8756a"
+      ],
+      "decision": "电解液与充电操作依赖电池类型，待复核实装边界。"
+    },
+    {
+      "page": 55,
+      "locator": "2-14/4",
+      "bbox": [
+        55.3,
+        198.7,
+        539.7,
+        233.3
+      ],
+      "label": "4 The barometer display is incorrect",
+      "hashes": [
+        "bba8542469a7f208d0dc058f5fab449546322f1fd322935ac919a69535cdd5a4",
+        "24d4f0f8d112ef4cc4b1bc4f643f014f8cefb9562f74185b181b2c1d77d6ea28",
+        "625c930994ad17e890e25e0b7151b97f040637045613a10c0a82f7c7667616a7"
+      ],
+      "decision": "barometer所在气路及适用配置需核对。"
+    }
+  ]
+}

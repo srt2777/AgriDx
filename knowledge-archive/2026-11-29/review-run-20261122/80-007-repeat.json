@@ -1,0 +1,46 @@
+{
+  "packet": "007",
+  "write": false,
+  "proposals": [
+    {
+      "entry_id": "KB-CNOM-R007-001",
+      "title": "蓄电池冻住后要回温到多少，怎样安全测电量",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-JD-6M-OMAL235255-H1-CN-018",
+      "title": "接通起动开关后起动机毫无动作，怎样查蓄电池和电缆",
+      "decision": "enrich"
+    },
+    {
+      "entry_id": "KB-CNOM-R007-003",
+      "title": "上路前和按需保养时要试哪些车灯，烧坏的灯泡如何处理",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R007-004",
+      "title": "更换发动机风扇皮带时如何锁住张紧器、穿入新带和拔销",
+      "decision": "new"
+    },
+    {
+      "entry_id": "KB-CNOM-R007-005",
+      "title": "按需核对胎压时怎样用前后轮规格和实际负荷查表",
+      "decision": "new"
+    },
+    {
+      "title": "仅凭按需清单能否确定燃油滤芯的更换周期和冷却液液位的检查周期",
+      "decision": "held",
+      "reason": "不将跨章节提示单列为新的周期工序。检查液位、双滤芯更换、驻车制动器和喷嘴已分别见 KB-CNOM-R005-002、KB-JD-6M-OMAL235255-H1-MT-014、KB-CNOM-R005-004 和 KB-JD-6M-OMAL235255-H1-MT-022。两个参见数字不足以支持“250 小时换燃油滤芯”或“2000 小时才查液位”。"
+    },
+    {
+      "title": "指定钼润滑脂时如何按气温选稠度，替代脂需要含多少二硫化钼",
+      "decision": "needs_part"
+    },
+    {
+      "title": "多用途润滑脂如何按气温选用，替代锂基脂须满足什么条件",
+      "decision": "needs_part"
+    }
+  ],
+  "changed": []
+}
+

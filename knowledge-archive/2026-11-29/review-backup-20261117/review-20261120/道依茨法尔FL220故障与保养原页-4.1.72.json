@@ -1,0 +1,635 @@
+{
+  "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+  "manual_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+  "pdf_pages": 267,
+  "records": [
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-024",
+      "title": "发动机转速忽高忽低或自行熄火",
+      "pages": [
+        231
+      ],
+      "table_rows": [
+        "231.1.16",
+        "231.1.17",
+        "231.1.18",
+        "231.1.19"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-025",
+      "title": "发动机出现敲击声",
+      "pages": [
+        231
+      ],
+      "table_rows": [
+        "231.1.20",
+        "231.1.21"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-026",
+      "title": "发动机带负荷时动力不足",
+      "pages": [
+        232
+      ],
+      "table_rows": [
+        "232.1.2",
+        "232.1.3",
+        "232.1.4",
+        "232.1.5",
+        "232.1.6",
+        "232.1.7",
+        "232.1.8",
+        "232.1.9",
+        "232.1.10",
+        "232.1.11",
+        "232.1.12",
+        "232.1.13",
+        "232.1.14",
+        "232.1.15"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-027",
+      "title": "发动机过热时检查哪些部位",
+      "pages": [
+        232
+      ],
+      "table_rows": [
+        "232.1.16",
+        "232.1.17",
+        "232.1.19",
+        "232.1.21",
+        "232.1.22",
+        "232.1.23",
+        "232.1.24"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-028",
+      "title": "发动机工作温度一直偏低",
+      "pages": [
+        232
+      ],
+      "table_rows": [
+        "232.1.25",
+        "232.1.26"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-029",
+      "title": "发动机润滑油压力低",
+      "pages": [
+        232
+      ],
+      "table_rows": [
+        "232.1.27",
+        "232.1.28",
+        "232.1.29",
+        "232.1.30"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-030",
+      "title": "发动机机油消耗量偏高",
+      "pages": [
+        232,
+        233
+      ],
+      "table_rows": [
+        "232.1.31",
+        "232.1.32",
+        "233.1.1",
+        "233.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-031",
+      "title": "柴油消耗偏高时如何区分负荷与发动机问题",
+      "pages": [
+        233
+      ],
+      "table_rows": [
+        "233.1.4",
+        "233.1.5",
+        "233.1.6",
+        "233.1.7",
+        "233.1.8",
+        "233.1.9",
+        "233.1.10",
+        "233.1.11",
+        "233.1.12",
+        "233.1.13"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-032",
+      "title": "排气冒白烟和冒黑烟的故障表区别",
+      "pages": [
+        233
+      ],
+      "table_rows": [
+        "233.1.14",
+        "233.1.15",
+        "233.1.16",
+        "233.1.17"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-033",
+      "title": "变速箱工作油温偏高",
+      "pages": [
+        233
+      ],
+      "table_rows": [
+        "233.2.2",
+        "233.2.3",
+        "233.2.4"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-034",
+      "title": "变速箱有异响",
+      "pages": [
+        233
+      ],
+      "table_rows": [
+        "233.2.5",
+        "233.2.6",
+        "233.2.7"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-035",
+      "title": "离合器踏板操纵反应不良",
+      "pages": [
+        234
+      ],
+      "table_rows": [
+        "234.1.3",
+        "234.1.4"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-036",
+      "title": "跳挡或挂入后难以摘挡",
+      "pages": [
+        234
+      ],
+      "table_rows": [
+        "234.1.5",
+        "234.1.6",
+        "234.1.7",
+        "234.1.8"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-037",
+      "title": "变速箱润滑油压力低",
+      "pages": [
+        234
+      ],
+      "table_rows": [
+        "234.1.9",
+        "234.1.10"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-038",
+      "title": "离合器接合时突然出现很大的响声",
+      "pages": [
+        234
+      ],
+      "table_rows": [
+        "234.1.13",
+        "234.1.14"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-039",
+      "title": "动力输出离合器带负荷打滑",
+      "pages": [
+        234
+      ],
+      "table_rows": [
+        "234.2.2",
+        "234.2.3"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-040",
+      "title": "前轮轮胎过早磨损",
+      "pages": [
+        235
+      ],
+      "table_rows": [
+        "235.1.2",
+        "235.1.3",
+        "235.1.5",
+        "235.1.6"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-041",
+      "title": "制动踏板行程过长",
+      "pages": [
+        235
+      ],
+      "table_rows": [
+        "235.2.2",
+        "235.2.3",
+        "235.2.4",
+        "235.2.5",
+        "235.2.6",
+        "235.2.7",
+        "235.2.8"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-042",
+      "title": "踩住制动踏板后踏板下沉",
+      "pages": [
+        235
+      ],
+      "table_rows": [
+        "235.2.9"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-043",
+      "title": "操纵提升手柄后提升器不动作",
+      "pages": [
+        235
+      ],
+      "table_rows": [
+        "235.3.2",
+        "235.3.3",
+        "235.3.4",
+        "235.3.5",
+        "235.3.6"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-044",
+      "title": "后提升器外部控制失效",
+      "pages": [
+        235,
+        236
+      ],
+      "table_rows": [
+        "235.3.7",
+        "236.1.1"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-045",
+      "title": "提升器升不到顶或提升缓慢",
+      "pages": [
+        236
+      ],
+      "table_rows": [
+        "236.1.2",
+        "236.1.3"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-046",
+      "title": "提升器下降太慢与牵引调节反应慢或过强",
+      "pages": [
+        236
+      ],
+      "table_rows": [
+        "236.1.4",
+        "236.1.5",
+        "236.1.6",
+        "236.1.7",
+        "236.1.8"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-047",
+      "title": "机具达不到要求耕深",
+      "pages": [
+        236
+      ],
+      "table_rows": [
+        "236.1.9"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-048",
+      "title": "发动机停机后后悬挂提升器快速下沉",
+      "pages": [
+        236
+      ],
+      "table_rows": [
+        "236.1.11"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-049",
+      "title": "液压系统完全不工作",
+      "pages": [
+        236
+      ],
+      "table_rows": [
+        "236.2.2",
+        "236.2.3",
+        "236.2.4",
+        "236.2.5"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-050",
+      "title": "液压油过热时核对阀杆中位与散热",
+      "pages": [
+        236
+      ],
+      "table_rows": [
+        "236.2.6",
+        "236.2.7",
+        "236.2.8",
+        "236.2.9",
+        "236.2.10"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-051",
+      "title": "液压方向控制阀操纵杆不能解锁",
+      "pages": [
+        237
+      ],
+      "table_rows": [
+        "237.1.12"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-052",
+      "title": "驾驶室空调不能制冷",
+      "pages": [
+        237,
+        238
+      ],
+      "table_rows": [
+        "237.2.10",
+        "238.1.2",
+        "238.1.3",
+        "238.1.4",
+        "238.1.5"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-053",
+      "title": "起动时发动机转动很慢",
+      "pages": [
+        238
+      ],
+      "table_rows": [
+        "238.2.2",
+        "238.2.3",
+        "238.2.4"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-054",
+      "title": "起动机完全不工作",
+      "pages": [
+        238
+      ],
+      "table_rows": [
+        "238.2.5",
+        "238.2.6",
+        "238.2.7",
+        "238.2.8",
+        "238.2.9"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-055",
+      "title": "蓄电池充不进电",
+      "pages": [
+        238,
+        239
+      ],
+      "table_rows": [
+        "238.2.13",
+        "238.2.14",
+        "238.2.15",
+        "239.1.1",
+        "239.1.2"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-056",
+      "title": "照明单独失效与全车电气系统失效的区别",
+      "pages": [
+        239
+      ],
+      "table_rows": [
+        "239.1.3",
+        "239.1.4",
+        "239.1.6",
+        "239.1.7"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-057",
+      "title": "蓄电池总开关在哪里，拆装接线按什么顺序",
+      "pages": [
+        152
+      ],
+      "manual_section": "6.1.2 图6-2"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-058",
+      "title": "主保险盒的位置与熔丝反复熔断的处理",
+      "pages": [
+        153
+      ],
+      "manual_section": "6.2 图6-3和6-4"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-059",
+      "title": "小保险盒的 ECU、OBD、KEY 和 PREHE 保险丝额定电流",
+      "pages": [
+        156
+      ],
+      "manual_section": "6.2 图6-7 小保险盒标记表"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-060",
+      "title": "发动机控制器在仪表台哪一侧",
+      "pages": [
+        156
+      ],
+      "manual_section": "6.3 图6-8和6-9"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-061",
+      "title": "发动机机油尺怎样读数",
+      "pages": [
+        182,
+        183
+      ],
+      "manual_section": "8.7.2 图8-4至8-6"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-062",
+      "title": "日常检查冷却液看哪个水箱的刻度",
+      "pages": [
+        183,
+        184
+      ],
+      "manual_section": "8.7.3 图8-7"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-063",
+      "title": "主燃油箱和副燃油箱放油螺塞怎样辨认",
+      "pages": [
+        185
+      ],
+      "manual_section": "8.7.4 图8-8至8-10"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-064",
+      "title": "四驱前桥摆动支座的润滑位置",
+      "pages": [
+        188,
+        189
+      ],
+      "manual_section": "8.8.3 图8-17和8-18"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-065",
+      "title": "免维护蓄电池观察窗的三种颜色怎样判断",
+      "pages": [
+        191
+      ],
+      "manual_section": "8.8.5 图8-20"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-066",
+      "title": "蓄电池拆下存放时的环境和补充充电周期",
+      "pages": [
+        191,
+        192
+      ],
+      "manual_section": "8.8.5 蓄电池存放"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-067",
+      "title": "后悬挂三点联接按哪张图找润滑点",
+      "pages": [
+        192
+      ],
+      "manual_section": "8.8.6 图8-21和8-22"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-068",
+      "title": "前后车轮的轮辋与轮盘、轮盘与轮毂紧固扭矩怎样区分",
+      "pages": [
+        193,
+        194,
+        195
+      ],
+      "manual_section": "8.8.8 图8-23至8-25及紧固表"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-069",
+      "title": "前配重和后配重紧固件怎样按规格查扭矩",
+      "pages": [
+        194,
+        195
+      ],
+      "manual_section": "8.8.8 图8-24至8-27及配重紧固表"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-070",
+      "title": "三点悬挂连接件按螺纹查哪一行紧固扭矩",
+      "pages": [
+        195
+      ],
+      "manual_section": "8.8.8 图8-28及三点联接紧固表"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-071",
+      "title": "更换发动机机油后怎样检查放油螺塞密封",
+      "pages": [
+        198,
+        199
+      ],
+      "manual_section": "8.9.3 图8-32至8-35"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-072",
+      "title": "更换发动机机油滤芯时怎样处理密封圈和复查",
+      "pages": [
+        199,
+        200
+      ],
+      "manual_section": "8.9.4 图8-36至8-38"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-073",
+      "title": "清洁散热器组时怎样保护周边部件",
+      "pages": [
+        201
+      ],
+      "manual_section": "8.9.5 图8-39"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-074",
+      "title": "更换燃油预滤器时如何辨认集水杯与密封面",
+      "pages": [
+        203,
+        204
+      ],
+      "manual_section": "8.9.7 图8-41和8-42"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-075",
+      "title": "差速锁保养时要检查接合还是分离",
+      "pages": [
+        210
+      ],
+      "manual_section": "8.11.2 差速锁"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-076",
+      "title": "驾驶室暖风刚开启就没有出风怎样排查",
+      "pages": [
+        214,
+        215
+      ],
+      "manual_section": "8.12.5 图8-56"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-077",
+      "title": "驾驶室空调季前检查怎样看储液干燥器视窗",
+      "pages": [
+        215,
+        216
+      ],
+      "manual_section": "8.12.6 图8-57和8-58"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-078",
+      "title": "更换冷却液时发动机和散热器从哪里放液",
+      "pages": [
+        218,
+        219
+      ],
+      "manual_section": "8.13.1 图8-61至8-63"
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-079",
+      "title": "静液压转向回路排气后从哪里复核补油",
+      "pages": [
+        225,
+        226
+      ],
+      "manual_section": "8.14.3 图8-72和8-73"
+    }
+  ]
+}

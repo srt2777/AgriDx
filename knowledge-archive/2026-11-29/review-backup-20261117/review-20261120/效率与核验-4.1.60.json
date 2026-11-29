@@ -1,0 +1,47 @@
+{
+  "previous": "f651a0045af8b630870b1e3f2fafde0a5be18bdd",
+  "current": "1e6eddeda4f65996528c2291cdd66570912dc6ef",
+  "manuals": 13,
+  "pages": 1186,
+  "prior_pending": 514,
+  "current_pending": 484,
+  "same_pages_and_queue": true,
+  "modified_cache_rejected": true,
+  "seconds": {
+    "full1": 28.767,
+    "incremental1": 0.8,
+    "incremental2": 0.704,
+    "full2": 30.922
+  },
+  "catalog": {
+    "entries": 43,
+    "checks": 1408,
+    "exclusionChecks": 64,
+    "catalogQueries": 736
+  },
+  "agent_delta": {
+    "baseCommit": "f651a0045af8b630870b1e3f2fafde0a5be18bdd",
+    "checkedEntries": 43,
+    "addedEntries": 43,
+    "modifiedEntries": 0,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 656,
+    "rejectedModels": 43
+  },
+  "knowledge_index_errors": 0,
+  "next_manual_scope_review": {
+    "source_id": "SRC-YTO-X604-LX954-RU",
+    "pdf_sha256": "6b0a927d7de5022419140895c56cdd3c587a183f7b13b73c2e1a597f87fbbc57",
+    "physical_page": 99,
+    "excluded_section": "6.2.3",
+    "reason": "原页明确为重型自卸车轮胎换位。",
+    "adjacent_section": "6.2.4 农业轮胎，待核对适用机型及上下文。",
+    "accepted_entries": 0
+  },
+  "live_manual": {
+    "url": "https://agking.com.au/wp-content/uploads/2023/02/Operator-manual-of-904-tractor.pdf",
+    "matched_bytes": 5505038,
+    "manual_sha256": "768dffbe9f6664f41ca3181cec1a07723ceeed0492b460d66253f146561db2de",
+    "http_ranges_verified": 73
+  }
+}

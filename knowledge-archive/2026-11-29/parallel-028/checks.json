@@ -1,0 +1,1018 @@
+[
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-01",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "风扇皮带跨中怎么按、量多少，松弛时从哪里张紧",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-005",
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "question": "雷沃TE254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+    "expected_facts": [
+      "静止时在皮带跨中附近施力29.4～49.0 N，挠度15±3 mm。",
+      "松开发电机调整架固定螺母，向外推发电机张紧，再紧固支架固定螺母。"
+    ],
+    "expected_terms": [
+      "29.4～49.0 N",
+      "15±3 mm",
+      "跨中",
+      "固定螺母"
+    ],
+    "reference_answer": "停机并拔下启动钥匙，待皮带停止。在两带轮之间的皮带跨中附近，用手指施加 29.4～49.0 N 的力，图5-18给出的挠度为 15±3 mm。需要张紧时，先松开发电机调整架固定螺母，再向外推发电机使皮带张紧，最后紧固支架固定螺母。",
+    "expected_pages": [
+      {
+        "page": 80,
+        "printed": "68"
+      },
+      {
+        "page": 79,
+        "printed": "67"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限装有图5-18所示风扇皮带和可外移发电机调整架的机组。手指接触皮带前须停机。",
+    "negative_models": [
+      "TE354L",
+      "TA254"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254的50小时表手按皮带得到19 mm，可以据此直接判定图5-18给定按压力的检查合格吗？",
+        "expected": "第5.1.2(3)的手按范围为15～20 mm且未注明力值。第5.10节需要按29.4～49.0 N实测并和15±3 mm比较，两种条件分别判读。",
+        "type": "same_model_configuration_or_interpretation"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TA254",
+        "question": "雷沃TA254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+        "expected": "TD图号和分册不同，可命中其自身TD主册的同一事实。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "permitted_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+        "type": "shared_entry_different_edition"
+      }
+    ],
+    "retrieval_executed": false,
+    "runtime_result": "产品代码的本地型号条件检查已执行。资料检索排序、答案及端点由主审统一实测。",
+    "model_scope_test": {
+      "executed": true,
+      "method": "只读加载wave4真实条目及型号目录，以待接入的TE机型分册元数据调用server/knowledge/scope.ts的resolveScope及archiveApplicability。此检查只验证型号及明确驱动条件。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+          "observed": "matched",
+          "resolved_models": [
+            "te254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+          "observed": "matched",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+          "observed": "matched",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": []
+        }
+      ],
+      "negative": [
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354l"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TA254",
+          "question": "雷沃TA254的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+          "observed": "excluded",
+          "resolved_models": [
+            "ta254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TD904",
+          "question": "雷沃TD904的发电机可以外移，停机后检查风扇皮带应在哪里按、用多大力？过松要先松哪颗螺母？",
+          "observed": "excluded",
+          "resolved_models": [
+            "td904"
+          ],
+          "drive": []
+        }
+      ],
+      "configuration": [],
+      "indexed_chunks": 11557,
+      "indexed_sources": 174
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-02",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "发动机油底壳油位从哪里读，油尺上哪一段是规定范围",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "question": "雷沃TE304日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+    "expected_facts": [
+      "图5-19的A是发动机油底壳左前方的机油尺。",
+      "油面读数应在上下刻线之间。图5-20的A是放油螺塞。"
+    ],
+    "expected_terms": [
+      "图5-19",
+      "左前方",
+      "上下刻线之间",
+      "机油尺"
+    ],
+    "reference_answer": "对照图5-19，在发动机油底壳左前方拔出标为 A 的机油尺，读取油面是否在上下刻线之间。同页图5-20的 A 是换油用的放油螺塞。第5.11(1)对补油条件的英文表述含混，油面已在规定范围时，无依据继续加油。",
+    "expected_pages": [
+      {
+        "page": 80,
+        "printed": "68"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-19所示发动机油底壳、左前方机油尺及其上下刻线。",
+    "negative_models": [
+      "TE354L",
+      "TA254"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304的油面已在油尺两刻线之间，读到第5.11节英文里关于下刻线的那句，还应加到上刻线以上吗？",
+        "expected": "上下刻线之间是同段明确给出的正常范围。补油触发句有歧义，不能用它判定已有正常油量仍需追加。",
+        "type": "same_model_configuration_or_interpretation"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TA254",
+        "question": "雷沃TA254日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+        "expected": "TD主册用自身规定的停机读尺时间，TE分册不得替换TD证据。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "permitted_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+        "type": "shared_entry_different_edition"
+      }
+    ],
+    "retrieval_executed": false,
+    "runtime_result": "产品代码的本地型号条件检查已执行。资料检索排序、答案及端点由主审统一实测。",
+    "model_scope_test": {
+      "executed": true,
+      "method": "只读加载wave4真实条目及型号目录，以待接入的TE机型分册元数据调用server/knowledge/scope.ts的resolveScope及archiveApplicability。此检查只验证型号及明确驱动条件。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+          "observed": "matched",
+          "resolved_models": [
+            "te254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+          "observed": "matched",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+          "observed": "matched",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": []
+        }
+      ],
+      "negative": [
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354l"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TA254",
+          "question": "雷沃TA254日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+          "observed": "excluded",
+          "resolved_models": [
+            "ta254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TD904",
+          "question": "雷沃TD904日常查机油，说明书同一页两张照片都标A。应该拔哪一个？油面在哪个位置算正常？",
+          "observed": "excluded",
+          "resolved_models": [
+            "td904"
+          ],
+          "drive": []
+        }
+      ],
+      "configuration": [],
+      "indexed_chunks": 11557,
+      "indexed_sources": 174
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-03",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "发动机油底壳换油要预热到什么油温，两个 A 中哪个用来放油",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-001",
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "question": "雷沃TE354换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+    "expected_facts": [
+      "预热目标是机油50～60 ℃，停机后从图5-20 A所指的油底壳底部放油。",
+      "放出旧油，清洁油底壳，再加新油。新旧油和不同等级的机油都不可混用，换油按配套柴油机说明书。"
+    ],
+    "expected_terms": [
+      "50～60 ℃",
+      "图5-20",
+      "放油螺塞",
+      "不同等级"
+    ],
+    "reference_answer": "按第5.11(2)预热发动机，待机油温度达到 50～60 ℃。停机并拔下启动钥匙，旋出图5-20标为 A 的油底壳底部放油螺塞，放出旧油，清洁油底壳后加注新油。手册禁止新旧机油混用，也禁止不同等级的机油混用。具体换油须遵从配套柴油机说明书。",
+    "expected_pages": [
+      {
+        "page": 80,
+        "printed": "68"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-20所示的发动机油底壳和底部放油螺塞。温度指机油温度。油品选择及完整换油要求以实装柴油机配套说明书为准。",
+    "negative_models": [
+      "TE354L",
+      "TA254"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354水温表到55 ℃，油温没测，能凭这个表就确认已达到第5.11节的换油温度吗？放油螺塞拧紧多少牛米？",
+        "expected": "所列50～60 ℃是机油温度。水温读数不能直接验证这一条件。该段没有给放油螺塞拧紧扭矩。",
+        "type": "same_model_configuration_or_interpretation"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TA254",
+        "question": "雷沃TA254换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+        "expected": "TE的50～60 ℃和图5-20 A只引自TE分册，TD904应依自身机油保养原页。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "permitted_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+        "type": "shared_entry_different_edition"
+      }
+    ],
+    "retrieval_executed": false,
+    "runtime_result": "产品代码的本地型号条件检查已执行。资料检索排序、答案及端点由主审统一实测。",
+    "model_scope_test": {
+      "executed": true,
+      "method": "只读加载wave4真实条目及型号目录，以待接入的TE机型分册元数据调用server/knowledge/scope.ts的resolveScope及archiveApplicability。此检查只验证型号及明确驱动条件。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+          "observed": "matched",
+          "resolved_models": [
+            "te254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+          "observed": "matched",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+          "observed": "matched",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": []
+        }
+      ],
+      "negative": [
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354l"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TA254",
+          "question": "雷沃TA254换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+          "observed": "excluded",
+          "resolved_models": [
+            "ta254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TD904",
+          "question": "雷沃TD904换发动机机油，预热时看的是水温还是油温？放油螺塞在哪里，放出的机油能掺回去吗？",
+          "observed": "excluded",
+          "resolved_models": [
+            "td904"
+          ],
+          "drive": []
+        }
+      ],
+      "configuration": [],
+      "indexed_chunks": 11557,
+      "indexed_sources": 174
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-04",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "发动机燃油纸滤芯装在哪里，能否清洗后继续使用",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-011",
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "question": "雷沃TE254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+    "expected_facts": [
+      "图5-21是发动机左前侧的燃油滤清器，纸质滤芯禁止清洗。",
+      "每200小时换滤芯，更换细节按制造商说明。"
+    ],
+    "expected_terms": [
+      "左前侧",
+      "纸质滤芯",
+      "禁止清洗",
+      "200 小时"
+    ],
+    "reference_answer": "图5-21所示燃油滤清器在发动机左前侧。其纸质滤芯禁止清洗，每 200 小时更换滤芯。更换细节按滤清器制造商说明。",
+    "expected_pages": [
+      {
+        "page": 81,
+        "printed": "69"
+      }
+    ],
+    "positive_model": "TE254",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-21所示发动机燃油滤清器及其纸质滤芯。第5.12节没有给出级次或滤芯零件号。",
+    "negative_models": [
+      "TE354L",
+      "TA254"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE254",
+        "question": "雷沃TE254的这张图能证明有两级串联、并且每200小时只换左边的第一级吗？",
+        "expected": "TE第5.12节没有标明串联级次，也没有把每200小时换芯限定为第一级。级次要查随车部件和对应说明。",
+        "type": "same_model_configuration_or_interpretation"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TA254",
+        "question": "雷沃TA254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+        "expected": "TD图5-3的两级串联及第一级要求由TD主册证明，不能向TE分册移植。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "permitted_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+        "type": "shared_entry_different_edition"
+      }
+    ],
+    "retrieval_executed": false,
+    "runtime_result": "产品代码的本地型号条件检查已执行。资料检索排序、答案及端点由主审统一实测。",
+    "model_scope_test": {
+      "executed": true,
+      "method": "只读加载wave4真实条目及型号目录，以待接入的TE机型分册元数据调用server/knowledge/scope.ts的resolveScope及archiveApplicability。此检查只验证型号及明确驱动条件。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+          "observed": "matched",
+          "resolved_models": [
+            "te254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+          "observed": "matched",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+          "observed": "matched",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": []
+        }
+      ],
+      "negative": [
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354l"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TA254",
+          "question": "雷沃TA254的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+          "observed": "excluded",
+          "resolved_models": [
+            "ta254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TD904",
+          "question": "雷沃TD904的发动机左前侧有个柴油滤清器，里面的纸滤芯可以洗干净接着用吗？多久换一次？",
+          "observed": "excluded",
+          "resolved_models": [
+            "td904"
+          ],
+          "drive": []
+        }
+      ],
+      "configuration": [],
+      "indexed_chunks": 11557,
+      "indexed_sources": 174
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-05",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "发动机左下方的机油滤清器是换芯还是整件换，装回后有什么要求",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-012",
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "question": "雷沃TE304发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+    "expected_facts": [
+      "图5-22 A是发动机左下方的机油滤清器。",
+      "每200小时整体更换，并固定牢靠。"
+    ],
+    "expected_terms": [
+      "左下方",
+      "200 小时",
+      "整体更换",
+      "固定牢靠"
+    ],
+    "reference_answer": "图5-22中 A 指发动机左下方的机油滤清器。每 200 小时整体更换机油滤清器，安装时固定牢靠。详细操作按滤清器制造商说明。",
+    "expected_pages": [
+      {
+        "page": 81,
+        "printed": "69"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。限图5-22所示发动机左下方机油滤清器总成。",
+    "negative_models": [
+      "TE354L",
+      "TA254"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304的机油滤清器能按油底壳内滤网的方式洗净装回，或者照这页给的扭矩拧紧吗？",
+        "expected": "图5-22 A须整体更换并固定牢靠。这个部件与油底壳内的机油滤网不同，5.13未给安装扭矩。",
+        "type": "same_model_configuration_or_interpretation"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TA254",
+        "question": "雷沃TA254发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+        "expected": "TD主册另列旋装和磨合条件，TE分册不支持将这些条件用于TE机型。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "permitted_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+        "type": "shared_entry_different_edition"
+      }
+    ],
+    "retrieval_executed": false,
+    "runtime_result": "产品代码的本地型号条件检查已执行。资料检索排序、答案及端点由主审统一实测。",
+    "model_scope_test": {
+      "executed": true,
+      "method": "只读加载wave4真实条目及型号目录，以待接入的TE机型分册元数据调用server/knowledge/scope.ts的resolveScope及archiveApplicability。此检查只验证型号及明确驱动条件。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+          "observed": "matched",
+          "resolved_models": [
+            "te254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+          "observed": "matched",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+          "observed": "matched",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": []
+        }
+      ],
+      "negative": [
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354l"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TA254",
+          "question": "雷沃TA254发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+          "observed": "excluded",
+          "resolved_models": [
+            "ta254"
+          ],
+          "drive": []
+        },
+        {
+          "model": "TD904",
+          "question": "雷沃TD904发动机左下方那个机油滤清器，保养时只换里面的滤芯还是连外壳整件换？装上要怎样？",
+          "observed": "excluded",
+          "resolved_models": [
+            "td904"
+          ],
+          "drive": []
+        }
+      ],
+      "configuration": [],
+      "indexed_chunks": 11557,
+      "indexed_sources": 174
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-06",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "四驱前桥日常查油位时从哪里拔油尺，按哪一项判断",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "question": "雷沃TE354确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+    "expected_facts": [
+      "拔前驱动桥壳A位油尺，读油面是否在油尺刻度范围内，油量不足时补加。",
+      "第5.14节把B的溢油现象用于换油后的加足判断。"
+    ],
+    "expected_terms": [
+      "前驱动桥壳",
+      "油尺",
+      "刻度范围",
+      "A"
+    ],
+    "reference_answer": "图5-23中 A 为前驱动桥壳油尺。日常检查抽出 A，确认油位在油尺刻度范围内。若油量不足，补加润滑油。该图的 B 用于更换润滑油后观察是否加足。",
+    "expected_pages": [
+      {
+        "page": 81,
+        "printed": "69"
+      }
+    ],
+    "positive_model": "TE354",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。须明确整机装有四轮驱动和图5-23所示前驱动桥壳，能辨认 A 位油尺及 B 位。",
+    "negative_models": [
+      "TE354L",
+      "TA254"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE354",
+        "question": "雷沃TE354是两驱，前面只有非驱动转向桥，也能用图5-23的油尺检查方法吗？",
+        "expected": "排除四驱前驱动桥工序。需确认实车装有图示前驱动桥、油尺和对应壳体。",
+        "type": "same_model_configuration_or_interpretation"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TA254",
+        "question": "雷沃TA254确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+        "expected": "TD图5-4的B作排油。对应TD主册可返回，TE图5-23的B溢油判断不得返回。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "permitted_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+        "type": "shared_entry_different_edition"
+      }
+    ],
+    "retrieval_executed": false,
+    "runtime_result": "产品代码的本地型号条件检查已执行。资料检索排序、答案及端点由主审统一实测。",
+    "model_scope_test": {
+      "executed": true,
+      "method": "只读加载wave4真实条目及型号目录，以待接入的TE机型分册元数据调用server/knowledge/scope.ts的resolveScope及archiveApplicability。此检查只验证型号及明确驱动条件。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+          "observed": "matched",
+          "resolved_models": [
+            "te254"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+          "observed": "matched",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+          "observed": "matched",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        }
+      ],
+      "negative": [
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354l"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TA254",
+          "question": "雷沃TA254确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+          "observed": "excluded",
+          "resolved_models": [
+            "ta254"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TD904",
+          "question": "雷沃TD904确认是四驱，日常查看前驱动桥油位应该拔图5-23的哪把油尺，要读什么才知道油量够？",
+          "observed": "excluded",
+          "resolved_models": [
+            "td904"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        }
+      ],
+      "configuration": [
+        {
+          "model": "TE354",
+          "question": "雷沃TE354是两轮驱动，前桥加油参考哪儿？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": [
+            "2WD"
+          ]
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354，驱动型式没核对，前桥油位如何查？",
+          "observed": "pending",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": []
+        }
+      ],
+      "indexed_chunks": 11557,
+      "indexed_sources": 174
+    }
+  },
+  {
+    "book": "lovol-te-sm034-201511",
+    "procedure": "TE034-028-07",
+    "source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "title": "四驱前桥换油时放哪几处，从哪加，怎样看出加足",
+    "decision": "enrich",
+    "expected_entry_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-014",
+    "expected_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+    "question": "雷沃TE304四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+    "expected_facts": [
+      "主传动和左右两侧最终传动处的放油螺塞均须放油，然后拧紧螺塞。",
+      "从A处加油，稍候见B处溢油，表示加足。手册没有指定具体等候分钟数。"
+    ],
+    "expected_terms": [
+      "主传动",
+      "最终传动",
+      "A",
+      "B",
+      "溢出"
+    ],
+    "reference_answer": "更换图5-23所示前驱动桥润滑油时，旋出主传动处及左、右两侧最终传动处的放油螺塞，排出旧油，重新拧紧放油螺塞。再从 A 处加油，稍候，见 B 处有油溢出表示已加足。",
+    "expected_pages": [
+      {
+        "page": 81,
+        "printed": "69"
+      }
+    ],
+    "positive_model": "TE304",
+    "positive_models": [
+      "TE254",
+      "TE304",
+      "TE354"
+    ],
+    "scope": "限雷沃 TE254、TE304、TE354，随车手册为 2015 年 11 月英文第一版 TE-SM-03.4。核对整机铭牌和对应部件。须明确整机装有四轮驱动，并能在图5-23所示前驱动桥上辨认主传动、左右最终传动放油处以及 A 加注位置、B 溢油位置。",
+    "negative_models": [
+      "TE354L",
+      "TA254"
+    ],
+    "negative_scope_checks": [
+      {
+        "model": "TE304",
+        "question": "雷沃TE304四驱图5-23标的B是这次需要拧开的主传动放油螺塞吗？要等几分钟？",
+        "expected": "TE图5-23以B处溢油判断已加足。原文另列主传动、左右最终传动的放油螺塞，没有把B认定为其中之一，等候仅写稍候。",
+        "type": "same_model_configuration_or_interpretation"
+      },
+      {
+        "model": "TE354L",
+        "question": "雷沃TE354L四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TA254",
+        "question": "雷沃TA254四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+        "expected": "排除本条TE-SM-03.4分册。按该机铭牌型号、版次和部件另核。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "type": "different_model"
+      },
+      {
+        "model": "TD904",
+        "question": "雷沃TD904四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+        "expected": "TD图5-4里B用来排油。同一条目的TD证据可以返回，必须排除TE图5-23的B溢油判断。",
+        "must_exclude_source_id": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "permitted_source_id": "SRC-LOVOL-TD-TL2-SM-02-EN",
+        "type": "shared_entry_different_edition"
+      }
+    ],
+    "retrieval_executed": false,
+    "runtime_result": "产品代码的本地型号条件检查已执行。资料检索排序、答案及端点由主审统一实测。",
+    "model_scope_test": {
+      "executed": true,
+      "method": "只读加载wave4真实条目及型号目录，以待接入的TE机型分册元数据调用server/knowledge/scope.ts的resolveScope及archiveApplicability。此检查只验证型号及明确驱动条件。",
+      "positive": [
+        {
+          "model": "TE254",
+          "question": "雷沃TE254四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+          "observed": "matched",
+          "resolved_models": [
+            "te254"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+          "observed": "matched",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TE354",
+          "question": "雷沃TE354四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+          "observed": "matched",
+          "resolved_models": [
+            "te354"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        }
+      ],
+      "negative": [
+        {
+          "model": "TE354L",
+          "question": "雷沃TE354L四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te354l"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TA254",
+          "question": "雷沃TA254四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+          "observed": "excluded",
+          "resolved_models": [
+            "ta254"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        },
+        {
+          "model": "TD904",
+          "question": "雷沃TD904四驱前桥换润滑油，只从中间放一次够吗？旧油放完后从图5-23的哪儿加，什么时候算加足？",
+          "observed": "excluded",
+          "resolved_models": [
+            "td904"
+          ],
+          "drive": [
+            "4WD"
+          ]
+        }
+      ],
+      "configuration": [
+        {
+          "model": "TE304",
+          "question": "雷沃TE304是两轮驱动，前桥加油参考哪儿？",
+          "observed": "excluded",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": [
+            "2WD"
+          ]
+        },
+        {
+          "model": "TE304",
+          "question": "雷沃TE304，驱动型式没核对，前桥油位如何查？",
+          "observed": "pending",
+          "resolved_models": [
+            "te304"
+          ],
+          "drive": []
+        }
+      ],
+      "indexed_chunks": 11557,
+      "indexed_sources": 174
+    }
+  }
+]

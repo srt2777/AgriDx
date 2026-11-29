@@ -1,0 +1,64 @@
+{
+  "before": {
+    "entries": 11672,
+    "sources": 192
+  },
+  "after": {
+    "entries": 11672,
+    "sources": 192
+  },
+  "new_entries": [],
+  "new_video_sources": [],
+  "new_manuals": 0,
+  "existing_manuals": 1,
+  "model_counts": {
+    "CFH1804-M": 13,
+    "SF240": 8,
+    "SF244": 9
+  },
+  "component_only_instead_of_part": [
+    [
+      "KB-CF-CN-CFH1804-M-HVT-1201-001",
+      "brake-valve"
+    ],
+    [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-007",
+      "air-brake-compressor"
+    ],
+    [
+      "KB-SHIFENG-SF240-SF244-RU-SVC-008",
+      "air-brake-compressor"
+    ]
+  ],
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave6-20261124",
+  "write": true,
+  "packet_sha256": {
+    "review.json": "48669cb6cb480a3dc81743e81e23096b5e37f0c82c20d342203abe54629807de",
+    "checks.json": "8b1f45e7125965b39f9ae2386f4eb35bdbeb205575dabf58984dbec4ff850773",
+    "evidence/source-audit.json": "6e5f51b1ea5754afaf6c4a233a4f54b5bdd80e9d2d7d6bdd4f4ad4cb33736dfc",
+    "evidence/verification.json": "092de7e85ccf75328648ac2caa3e51587145439096140da86b5fe18cc2f96528",
+    "evidence/verify.py": "ab0ca15ea7cf90caf4d74b76cd0807c18eb9acec342728516724d34f536e6a10"
+  },
+  "evidence": {
+    "ok": true,
+    "packet": "053",
+    "records": 22,
+    "by_brand": {
+      "常发": 13,
+      "时风": 9
+    },
+    "original_video_files": 5,
+    "same_manual_pdf_distributions": 2,
+    "verified_matching_pdf_text_pages": 58,
+    "verified_pdf_locations": 13,
+    "verified_unique_video_frames": 116,
+    "verified_positive_questions": 22,
+    "verified_wrong_model_questions": 22,
+    "verified_other_scope_questions": 22,
+    "product_retrieval_executed": false,
+    "review_sha256": "48669cb6cb480a3dc81743e81e23096b5e37f0c82c20d342203abe54629807de",
+    "checks_sha256": "8b1f45e7125965b39f9ae2386f4eb35bdbeb205575dabf58984dbec4ff850773"
+  },
+  "lookup_sha256": "18559652809b99a7ccac0dc6e611137b27a36626a23eed6ebe680d9447e99b13",
+  "changed": {}
+}

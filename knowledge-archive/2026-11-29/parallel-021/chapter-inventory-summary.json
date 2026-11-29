@@ -1,0 +1,16 @@
+{
+  "printed_grid_rows": 1176,
+  "states": {
+    "三列标题": 20,
+    "已交付中文知识": 531,
+    "本批外已定位原行": 296,
+    "旧草案逐项核过后暂缓": 59,
+    "跨列标题": 18,
+    "空白代码格": 1,
+    "缺具体对端的通用通信提示": 234,
+    "同码重复或同格多码，暂缓": 17
+  },
+  "unambiguous_selected_codes": 531,
+  "raw_coded_rows": 1137,
+  "distinct_controller_code_keys": 1129
+}

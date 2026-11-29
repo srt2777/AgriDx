@@ -1,0 +1,134 @@
+{
+  "commit": "0661226267b958375700fb6b5fabea95c7b15c78",
+  "source_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+  "faults": 33,
+  "maintenance": 23,
+  "existing_scope_edits": 3,
+  "local_technical": 9248,
+  "local_unique_new": 4270,
+  "github_main": {
+    "commit": "c70ab3e382794259d511be3b20ebcfa6e4b1893a",
+    "version": "4.1.56",
+    "overview_version": "4.1.55",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10222,
+    "technical_ids": 8524,
+    "new_technical_ids": 3546,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3538,
+    "learning_entries": 6875,
+    "all_library_entries": 17097
+  },
+  "public_development": {
+    "commit": "970afec2b5ed1868008be6069e50884bb644e936",
+    "version": "4.1.54",
+    "overview_version": "4.1.53",
+    "overview_index_hash_matches": false,
+    "overview_total_matches": true,
+    "archive_ids": 10050,
+    "technical_ids": 8352,
+    "new_technical_ids": 3374,
+    "baseline_ids_reclassified_technical": 0,
+    "removed_baseline_technical_ids": [
+      "KB-WZ-TSME-0003",
+      "KB-WZ-TSME-0005",
+      "KB-WZ-TSME-0006",
+      "KB-WZ-TSME-0010",
+      "KB-WZ-TSME-0011",
+      "KB-WZ-TSME-0012",
+      "KB-WZ-TSME-0015",
+      "KB-WZ-TSME-0016"
+    ],
+    "baseline_ids_reclassified_non_technical": 0,
+    "net_technical_inventory_growth": 3366,
+    "learning_entries": 6875,
+    "all_library_entries": 16925
+  },
+  "proof_rows": {
+    "row_count": 129,
+    "entries_using_rows": 33,
+    "manual_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23"
+  },
+  "common_qa": {
+    "baseCommit": "b3b6a1bb7395e6e1e6766d2408dfd59602766f17",
+    "checkedEntries": 59,
+    "addedEntries": 56,
+    "modifiedEntries": 3,
+    "bodyOnlyEntries": 0,
+    "matchedModels": 177,
+    "rejectedModels": 59
+  },
+  "catalog": {
+    "commit": "0661226267b958375700fb6b5fabea95c7b15c78",
+    "version": "4.1.72",
+    "removedVisible": [],
+    "entries": 59,
+    "matchedPairs": 177,
+    "matchedPartPaths": 240,
+    "failedPairs": 0,
+    "failures": []
+  },
+  "browser_queries": 13,
+  "wrong_context_queries": 3,
+  "public_questions_verified": 3,
+  "errors": 0,
+  "warnings": 32,
+  "new_warnings": 0,
+  "notice_screen": {
+    "scanned": 17828,
+    "archive": 10946,
+    "learning": 6875,
+    "research": 7,
+    "types": {
+      "安全操作": 950,
+      "操作/维护知识": 4426,
+      "维护/故障知识": 4822,
+      "机型资料": 115,
+      "资料缺口": 8,
+      "资料索引": 530,
+      "系统适用边界": 32,
+      "资料核验": 11,
+      "系统安装/调试": 52,
+      "通识学习": 6875
+    },
+    "issues": [],
+    "scope": "All local indexed bodies checked for missing content, duplicate IDs and notice titles. Not an expert review or live-link/full-text verification. Metadata/navigation entries remain provenance, not repair instructions."
+  },
+  "tests": {
+    "tests": 1230,
+    "pass": 1205,
+    "fail": 0,
+    "skipped": 25
+  },
+  "full_build": true,
+  "next_review": {
+    "distinct_chapters": 120,
+    "editions": 126,
+    "distinct_marker_pages": 97,
+    "edition_counts": {
+      "omal249107": 31,
+      "oml227172": 37,
+      "omsu55602": 8,
+      "omsj18392": 37,
+      "omsu64123": 8,
+      "omsj16405": 2,
+      "omal235255": 2,
+      "omsj16422": 1
+    },
+    "accepted_entries": 0
+  },
+  "github_delivery": "HTTP 403，GitHub 返回账号暂停；此批仅本地提交。",
+  "production": "未发布，保持累计新增500000条门槛。"
+}

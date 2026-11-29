@@ -1,0 +1,679 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809423488",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "7500 小时保养按哪一档检查前桥和前动力输出轴",
+    "decision": "hold",
+    "check_kind": "source_deduplication",
+    "question": "我这台 6M-2104(G4) 整机号 100001，配有四驱前桥、前桥悬架和前动力输出轴。7500 小时保养要给哪些地方换油，蓄能器怎么处理？",
+    "expected_facts": [
+      "7500 小时对照 1500 小时清单。",
+      "前驱桥壳和前驱桥最终传动换油，前动力输出轴换油并换油滤清器。",
+      "前桥悬架蓄能器在这张表列为检查项目。"
+    ],
+    "expected_terms": [
+      "7500",
+      "1500",
+      "前动力输出轴",
+      "蓄能器"
+    ],
+    "expected_pages": [
+      {
+        "page": 248,
+        "printed": "210B-23"
+      },
+      {
+        "page": 249,
+        "printed": "210B-24"
+      },
+      {
+        "page": 253,
+        "printed": "210B-28"
+      }
+    ],
+    "positive_model": "6M-2104(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      },
+      {
+        "model": "6M-2104(G4)",
+        "machine_serial": "100001",
+        "manual": "OMAL232272",
+        "expected": "核对旧册第 213 页，该版在 7500 小时另列 500 和 750 小时档。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R009-003",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。前桥悬架、四驱前桥和前动力输出轴分别核对实车配置。",
+    "source_pages_verified": true,
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用现有条目或对照页，不能据此新建一条整点工序。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809712997",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "8250 小时保养的前驱桥和前动力输出轴项目",
+    "decision": "hold",
+    "check_kind": "source_deduplication",
+    "question": "我的 6M-1654(G4) 整机号 100001，配了前动力输出轴。8250 小时到期，前桥最终传动是查油位还是换油，前动力输出轴换什么？",
+    "expected_facts": [
+      "8250 小时采用 750 小时清单。",
+      "四驱前桥壳及最终传动检查油位。",
+      "有前动力输出轴时，该表更换栏列其油滤清器。"
+    ],
+    "expected_terms": [
+      "8250",
+      "750",
+      "油位",
+      "油滤清器"
+    ],
+    "expected_pages": [
+      {
+        "page": 249,
+        "printed": "210B-24"
+      },
+      {
+        "page": 250,
+        "printed": "210B-25"
+      }
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      },
+      {
+        "model": "7M-2304",
+        "machine_serial": "100001",
+        "manual": "OMAL249107",
+        "expected": "使用 7M 同名表，另外核对所装备用液压泵和紧急制动器。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R009-003",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。核对实车前驱桥和前动力输出轴配置，机油与机油滤芯仍另查本册相应脚注。",
+    "source_pages_verified": true,
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用现有条目或对照页，不能据此新建一条整点工序。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809711252",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "9000 小时表为何同时列出气门挺杆和发动机次级空滤",
+    "decision": "hold",
+    "check_kind": "source_deduplication",
+    "question": "6M-1854(G4) 整机号 100001，9000 小时的工单上为什么既要调气门挺杆又要换次级空滤？",
+    "expected_facts": [
+      "9000 小时同时执行 3000 和 4500 小时档。",
+      "本页检查栏列出调节发动机气门挺杆，更换栏列出发动机初级和次级空气滤清器。",
+      "次级滤芯的更换次数条件仍需核对本册专门说明。"
+    ],
+    "expected_terms": [
+      "9000",
+      "3000",
+      "4500",
+      "气门挺杆",
+      "次级"
+    ],
+    "expected_pages": [
+      {
+        "page": 250,
+        "printed": "210B-25"
+      },
+      {
+        "page": 251,
+        "printed": "210B-26"
+      },
+      {
+        "page": 253,
+        "printed": "210B-28"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      },
+      {
+        "model": "7M-2504",
+        "machine_serial": "100001",
+        "manual": "OMAL249107",
+        "expected": "其 9000 小时表另含 DEF 罐和过滤项目，不能反向移入 6M 清单。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R009-003",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。仅适用于本版保养清单。实际滤芯型式及保养条件以配装和随车资料为准。",
+    "source_pages_verified": true,
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用现有条目或对照页，不能据此新建一条整点工序。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787809709102",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "9750 小时时四驱前桥要查油位还是换油",
+    "decision": "hold",
+    "check_kind": "source_deduplication",
+    "question": "6M-2104(G4) 整机号 100001，9750 小时保养时，前桥壳和轮边要放油重加吗？",
+    "expected_facts": [
+      "9750 小时沿用 750 小时清单。",
+      "本行列的是检查四驱前桥壳、前桥最终传动两处油位。"
+    ],
+    "expected_terms": [
+      "9750",
+      "750",
+      "最终传动",
+      "油位"
+    ],
+    "expected_pages": [
+      {
+        "page": 251,
+        "printed": "210B-26"
+      },
+      {
+        "page": 252,
+        "printed": "210B-27"
+      }
+    ],
+    "positive_model": "6M-2104(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R009-003",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限随车手册及相应总成匹配的拖拉机。",
+    "source_pages_verified": true,
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用现有条目或对照页，不能据此新建一条整点工序。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788411444126",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "10000 小时保养时，发动机扭转减振器和前桥悬架蓄能器要怎样处理",
+    "decision": "new",
+    "check_kind": "retrieval_case",
+    "question": "我的 6M-1854(G4) 整机号 100001，带前桥悬架，已经工作 10000 小时。发动机扭转减振器该怎么处理？前桥悬架的蓄能器能修了接着用吗？",
+    "expected_facts": [
+      "10000 小时表的更换栏列发动机扭转减振器及前桥悬架蓄能器。",
+      "发动机减振器更换联系约翰迪尔经销商或其他服务提供商。",
+      "蓄能器不能维修。拆卸前应卸除液压系统压力，禁止松接头卸压，前桥悬架卸压方法向服务方确认。"
+    ],
+    "expected_terms": [
+      "10000",
+      "发动机扭转减振器",
+      "蓄能器",
+      "更换",
+      "服务提供商",
+      "松开接头"
+    ],
+    "expected_pages": [
+      {
+        "page": 252,
+        "printed": "210B-27"
+      },
+      {
+        "page": 284,
+        "printed": "220E-2"
+      },
+      {
+        "page": 29,
+        "printed": "05-15"
+      },
+      {
+        "page": 33,
+        "printed": "05A-2"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100001",
+        "front_axle_suspension_equipped": false,
+        "expected": "保留发动机减振器项目，前桥悬架蓄能器项目只适用于装有该总成的车辆。"
+      },
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "manual": "OMAL235255 H1",
+        "expected": "H1 机型的曲轴减振器按 4500 小时或 5 年先到者更换。"
+      },
+      {
+        "model": "7M-2504",
+        "machine_serial": "100001",
+        "manual": "OMAL249107",
+        "expected": "这两件也列入 7M 更换栏。若要回答 7M 的完整清单，还须核对备用液压泵换油。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100001",
+        "manual": "OMAL232272",
+        "expected": "早版的 10000 小时表也列减振器，但第 242 页更换工序限定六缸发动机，按该册单独匹配。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R012-005",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。发动机按随车手册核对。前桥项目限配有前桥悬架及其蓄能器的车辆。本页讨论工作满 10000 小时的更换栏。",
+    "source_pages_verified": true,
+    "retrieval_executed": false
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,750STD,0005422",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "工作超过 10000 小时后怎样查下一档保养，18000 小时怎样登记",
+    "decision": "enrich",
+    "check_kind": "retrieval_case",
+    "question": "我的 6M-2104(G4) 整机号 100001，工时表刚到 18000。该做哪几档保养？登记的时候“执行的保养”和“显示的工作小时数”各填什么？",
+    "expected_facts": [
+      "18000 小时同时执行 4500 和 6000 两档保养。",
+      "执行的保养栏填写 4500 + 6000，显示的工作小时数栏填写 18000，再记日期和签章。",
+      "按相应档位去本车手册查具体项目。"
+    ],
+    "expected_terms": [
+      "18000",
+      "4500",
+      "6000",
+      "执行的保养",
+      "显示的工作小时数"
+    ],
+    "expected_pages": [
+      {
+        "page": 252,
+        "printed": "210B-27"
+      },
+      {
+        "page": 253,
+        "printed": "210B-28"
+      },
+      {
+        "page": 59,
+        "printed": "30A-2"
+      }
+    ],
+    "positive_model": "6M-2104(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      },
+      {
+        "model": "6R-2304",
+        "machine_serial": "100001",
+        "manual": "OML227172",
+        "expected": "6R 也有同一 18000 小时示例，但本册适用机型不同，6R 含额外的 500 小时档。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R009-003",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。这里的小时档指相应工作清单，表内列出的后续累计工时到 20250 小时为止。每档的具体作业依实车配置和本册对应页。",
+    "source_pages_verified": true,
+    "retrieval_executed": false
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,750STD,0005422",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "工作超过 10000 小时后怎样查下一档保养，18000 小时怎样登记",
+    "decision": "enrich",
+    "check_kind": "retrieval_case",
+    "question": "同样是 6M-1654(G4)，我的整机号是 100001，随车手册是 OMAL249104。10500 小时需要额外做一次 500 小时保养吗？之后到 12000 和 13500 怎么排？",
+    "expected_facts": [
+      "OMAL249104 的 10500 小时对应 1500 小时档。",
+      "12000 小时对应 6000 小时档，13500 小时对应 4500 小时档。",
+      "10500 小时列 500 + 1500 的是早版 OMAL232272，须按随车资料分辨。"
+    ],
+    "expected_terms": [
+      "10500",
+      "1500",
+      "12000",
+      "6000",
+      "13500",
+      "4500"
+    ],
+    "expected_pages": [
+      {
+        "page": 252,
+        "printed": "210B-27"
+      },
+      {
+        "page": 253,
+        "printed": "210B-28"
+      },
+      {
+        "page": 59,
+        "printed": "30A-2"
+      }
+    ],
+    "positive_model": "6M-1654(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      },
+      {
+        "model": "6M-1654(G4)",
+        "machine_serial": "100001",
+        "manual": "OMAL232272",
+        "expected": "旧版第 213 页的 10500 小时为 500 + 1500，必须保留版本差异。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R009-003",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。这里的小时档指相应工作清单，表内列出的后续累计工时到 20250 小时为止。每档的具体作业依实车配置和本册对应页。",
+    "source_pages_verified": true,
+    "retrieval_executed": false
+  },
+  {
+    "book": "omal249107",
+    "procedure": "OULXA64,750STD,0005422",
+    "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "title": "工作超过 10000 小时后怎样查下一档保养，18000 小时怎样登记",
+    "decision": "enrich",
+    "check_kind": "matched_edition_source",
+    "question": "我的 7M-2504 整机号 100001，随车是 OMAL249107。到了 18000 小时，是做 4500 还是 6000？20250 小时又该用哪张工单？",
+    "expected_facts": [
+      "7M 本册 18000 小时同时执行 4500 和 6000 两档。",
+      "20250 小时执行 750 小时档。",
+      "具体清单用 7M 随车手册。"
+    ],
+    "expected_terms": [
+      "18000",
+      "4500",
+      "6000",
+      "20250",
+      "750"
+    ],
+    "expected_pages": [
+      {
+        "page": 368,
+        "printed": "210B-30"
+      },
+      {
+        "page": 71,
+        "printed": "30A-2"
+      }
+    ],
+    "positive_model": "7M-2504",
+    "positive_models": [
+      "7M-2304",
+      "7M-2504"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "可核对 OMAL249107 本身第 368 页，重复对照表只计一次。",
+    "negative_model": "7M-2204",
+    "negative_models": [
+      "7M-2204",
+      "6M-1854"
+    ],
+    "negative_expectation": "不可仅凭 7M 或 6M 系列称呼套用 OMAL249107；需核对完整机型及整机号。",
+    "negative_cases": [
+      {
+        "model": "7M-2504",
+        "machine_serial": "100000",
+        "expected": "低于本册序列号下限。"
+      },
+      {
+        "model": "7M-2204",
+        "machine_serial": "100001",
+        "expected": "这不是 OMAL249107 封面型号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100001",
+        "manual": "OMAL249104",
+        "expected": "时点相同，可以引用其自己的 OMAL249104 对照表，不能借用 7M 的具体工单。"
+      }
+    ],
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。相同的是进一步保养的工时对照表及填写示例，两册每档的具体工作须分别查原册。",
+    "canonical_review_target": "KB-CNOM-R009-003",
+    "source_pages_verified": true,
+    "retrieval_executed": false
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788351256831",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "进一步保养记录 1/5 的空表",
+    "decision": "hold",
+    "check_kind": "source_deduplication",
+    "question": "我的 6M-1854(G4) 整机号 100001，进一步保养记录第 1 张上没有印项目，这一张能告诉我 20000 小时该换哪些件吗？",
+    "expected_facts": [
+      "1/5 是填写所执行档位、实际工时、备注、日期及签章的空表。",
+      "决定档位要查前面的对照表。OMAL249104 所列时点没有单列 20000，不能用空白栏判定到时应换哪些件，也不能据此认定免保养。"
+    ],
+    "expected_terms": [
+      "保养记录",
+      "显示的工作小时数"
+    ],
+    "expected_pages": [
+      {
+        "page": 253,
+        "printed": "210B-28"
+      },
+      {
+        "page": 254,
+        "printed": "210B-29"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "positive_expectation": "命中本册所列 G4 型号、起始号及题中相关配置时，可以给出以下列事实为依据的答案。",
+    "negative_model": "6M-1854",
+    "negative_models": [
+      "6M-1854",
+      "7M-2204"
+    ],
+    "negative_expectation": "先区分铭牌型号、整机序列号、随车手册和实车配置。相近型号有自己的保养清单。",
+    "negative_cases": [
+      {
+        "model": "6M-1854",
+        "machine_serial": "100001",
+        "expected": "裸型号须核对其随车手册，不能引用 OMAL249104 的 G4 条目。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": "100000",
+        "expected": "低于 OMAL249104 的起始整机序列号。"
+      },
+      {
+        "model": "6M-1854(G4)",
+        "machine_serial": null,
+        "expected": "先补充整机序列号和随机手册版本，再判断这一册是否适用。"
+      },
+      {
+        "model": "6R-2304",
+        "machine_serial": "100001",
+        "manual": "OML227172",
+        "expected": "6R 手册第 299 页另列 20000 小时对应 500 小时，不能填入此 6M 空表作为依据。"
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R009-003",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。用于随车工作记录。表内各空格不规定换件、检查步骤或保养周期。",
+    "source_pages_verified": true,
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用现有条目或对照页，不能据此新建一条整点工序。"
+  }
+]

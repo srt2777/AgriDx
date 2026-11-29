@@ -1,0 +1,559 @@
+{
+  "commit": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+  "cases": 565,
+  "counts": {
+    "久保田positive": 61,
+    "久保田negative": 15,
+    "SK604 approved": 1,
+    "SK604 free-text": 1,
+    "SK604 machine-serial": 1,
+    "SK604 primary": 1,
+    "SK604 appraisal": 1,
+    "SK604 same-chain": 1,
+    "SK604 report-only": 1,
+    "SK604 appraisal-only": 1,
+    "SK604 auto": 1,
+    "SK604 document-role": 1,
+    "SK604 same-unit": 1,
+    "SK604 other-yto-model": 1,
+    "SK604 other-yto-model-2": 1,
+    "SK604 other-brand": 1,
+    "SK604 wrong-brand-exact-model": 1,
+    "SK604 lx-report": 1,
+    "SK604 near-report": 1,
+    "SK604 unregistered-report": 1,
+    "SK604 wrong-pair": 1,
+    "SK604 wrong-model-right-report": 1,
+    "SK604 other-sample": 1,
+    "SK604 other-serial": 1,
+    "SK604 bare-other-serial": 1,
+    "SK604 conflicting-sample-identities": 1,
+    "SK604 different-vehicle": 1,
+    "SK604 only-brand": 1,
+    "SK604 in-use-vehicle": 1,
+    "雷沃TD positive": 18,
+    "雷沃TD natural": 18,
+    "雷沃TD series": 18,
+    "雷沃TD condition": 18,
+    "雷沃TD action": 18,
+    "雷沃TD context-action": 18,
+    "雷沃TD limit-variation": 3,
+    "国产样机 approved": 12,
+    "国产样机 primary-and-serial": 12,
+    "国产样机 bare-model": 12,
+    "国产样机 report-only": 12,
+    "国产样机 appraisal": 12,
+    "国产样机 trial-and-appraisal": 12,
+    "国产样机 wrong-model": 12,
+    "国产样机 wrong-ordinal": 12,
+    "国产样机 wrong-serial": 12,
+    "国产样机 wrong-sample-no-hour": 12,
+    "国产样机 conflicting-identity": 12,
+    "国产样机 different-trial": 12,
+    "国产样机 incompatible-reports": 12,
+    "国产样机 unregistered-report": 12,
+    "国产样机 wrong-event-hour": 12,
+    "国产样机 auto": 4,
+    "国产样机 verified-report-wrong-brand": 4,
+    "国产样机 superseded-number": 3,
+    "国产样机 appraisal-other-model-WG2204": 1,
+    "国产样机 appraisal-other-model-WG2004": 1,
+    "沃得数字报告号": 7,
+    "井关 完整报码": 20,
+    "井关 仅有 SPN": 1,
+    "井关 仅有 FMI": 1,
+    "井关 控制器": 1,
+    "井关 错误 FMI": 1,
+    "井关 多报冲突": 1,
+    "井关 错手册": 1,
+    "井关 错型号": 1,
+    "井关 错品牌": 1,
+    "井关 结构字段冲突": 1,
+    "井关 补报 FMI": 1,
+    "常发 原题": 13,
+    "常发 自然改写": 13,
+    "常发 错整机": 13,
+    "常发 同机错工况": 13,
+    "时风 原题": 9,
+    "时风 自然改写": 9,
+    "时风 错整机": 9,
+    "时风 同机错工况": 9,
+    "常发 同部件拆换": 13,
+    "时风 同部件拆换": 9,
+    "时风 发动机配套正例": 3,
+    "时风 发动机或整机冲突": 6,
+    "时风 变速箱范围": 2
+  },
+  "modes": {
+    "knowledge_only": 490,
+    "auto": 75
+  },
+  "externalUnavailableLocalFallbacks": 25,
+  "fallbacks": [
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD1004，爬行档整机走合，四个负荷的工时分配和油门开度各是多少？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-002",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第76、77、78页，印刷第67、68、69页；PDF物理第76页，印刷第67页，表3-4表头、牵引负荷及油门开度；PDF物理第77页，印刷第68页，表3-4末行与表3-5标题、负荷及油门行；PDF物理第78页，印刷第69页，表3-5续表，负荷表头和末行工时"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD800，半分置提升器带犁时，每趟靠什么保持相同耕深？换带限深轮的机具呢？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-005",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第56、57页，印刷第47、48页；PDF物理第56页，印刷第47页，第3.16.1.1节标题和适用装置；PDF物理第57页，印刷第48页，第3.16.1.1节，图3-60旁力位综合调节和浮动两段"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD1104，单作用油缸接这组多路阀要选哪个口？手柄与切换螺钉怎么认？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-006",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第59、60页，印刷第50、51页；PDF物理第59页，印刷第50页，第3.16.3节图3-64，选装阀数、C/D手柄和A/B端口对应；PDF物理第60页，印刷第51页，第3.16.3节图3-65，E螺钉、接头卸压和使用后的中位"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD754，长距离运输悬挂机具，提升杆接下拉杆哪个孔？还空着的后孔做什么？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-007",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第61页，印刷第52页，第3.16.4.1、3.16.4.4节，图3-66的A/B/C孔与干涉检查"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD954，机具立柱高560毫米时，上拉杆先装哪个孔？多高换上孔或下孔？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-009",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第62、63页，印刷第53、54页；PDF物理第62页，印刷第53页，第3.16.4.6节，上拉杆三孔支座和机具立柱高度；PDF物理第63页，印刷第54页，承接第3.16.4.6节的图3-68上拉杆支座示意，图题截断，以前页正文定值"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD900，耕幅要调宽时，右下悬挂点是向前还是向后？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-010",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第62页，印刷第53页，第3.16.4.5节悬挂犁调整示例之耕幅段"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD1000，空调面板选取暖、制冷或只通风时，发动机侧两个水阀怎样开关？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-011",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第54、55页，印刷第45、46页；PDF物理第54页，印刷第45页，第3.15.10.1至3.15.10.2节及图3-56、3-57，通风与制冷；PDF物理第55页，印刷第46页，第3.15.10.3节，暖风器水路及压缩机开关"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD904，分箱后发动机接变速箱和后桥锁紧螺母的扭矩各是多少？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第144、145页，印刷第135、136页；PDF物理第144页，印刷第135页，表11-2表头和前五行，发动机至变速箱壳、变速箱至后桥壳；PDF物理第145页，印刷第136页，表11-2后注，主紧固件必须用扭矩扳手"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD1004，主分离轴承和副离合器轴承装在哪个座？两只轴承的型号和数量各是多少？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-014",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第145、146页，印刷第136、137页；PDF物理第145页，印刷第136页，表11-4标题及滚动轴承字段；PDF物理第146页，印刷第137页，表11-4续表，副离合器轴承座、主分离轴承座相邻两行"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD804，有级轮距的后轮装着后配重，换掉1608毫米的设定后还能用配重吗？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第44、49、50页，印刷第35、40、41页；PDF物理第44页，印刷第35页，第3.11.2节图3-36，非无级后轮距的调节方式和1608 mm配重限制；PDF物理第49页，印刷第40页，第3.13.1节图3-44，后轮配重装置；PDF物理第50页，印刷第41页，第3.13.1节续，拆带配重后轮的注意事项"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD904，四驱的图3-38前桥连接套装上后，轮距增加多少？和两驱翻转轮辐有什么区别？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第44、45、131页，印刷第35、36、122页；PDF物理第44页，印刷第35页，第3.11.3.1节图3-37，两驱前桥翻转和未翻转轮辐的两组位置；PDF物理第45页，印刷第36页，第3.11.3.1节图3-38，四驱原轮辐组合及加装连接套的六对轮距；PDF物理第131页，印刷第122页，表8-1，封面16个型号的两驱、四驱分栏"
+        ]
+      ]
+    },
+    {
+      "case": "雷沃TD natural",
+      "question": "雷沃TD804，16.9-34和13.6-38两种后胎，常用后轮距和最宽一组各是多少？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018",
+          "SRC-LOVOL-TD-TL2-SM-02-EN",
+          "PDF物理第46、47页，印刷第37、38页；PDF物理第46页，印刷第37页，第3.11.3.2节及图3-39，13.6-38后胎的常用轮距及图内七组范围；PDF物理第47页，印刷第38页，第3.11.3.3节及图3-40，16.9-34后胎、调节次序与胎纹方向"
+        ]
+      ]
+    },
+    {
+      "case": "井关 错品牌",
+      "question": "SPN 9501 FMI 00",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": []
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，副离合叉头上的销轴怎么验，调节套管应反转几圈？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1200-002",
+          "SRC-CF-CN-CFH1804-M-HVT-1200",
+          "原厂视频 [03:09–03:37](https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=189,217)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1200-001",
+          "SRC-CF-CN-CFH1804-M-HVT-1200",
+          "原厂视频 [02:24–03:08](https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=144,188)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1200-003",
+          "SRC-CF-CN-CFH1804-M-HVT-1200",
+          "原厂视频 [01:42–02:23](https://www.changfanz.com/uploads/20250512/f99268190c4d93b4b6cd60e15f3f0dce.mp4#t=102,143)"
+        ]
+      ]
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，空气滤清器保养指示器的绿色和红区分别代表什么，保养完怎样复位？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-001",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [00:41–01:07](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=41,67)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-003",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:56–02:25](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145)、[02:29–03:15](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-004",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [03:15–03:58](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-002",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:08–02:00](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120)、[02:14–02:26](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146)"
+        ]
+      ]
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，主滤芯多尘工况多久清灰，压缩空气清灰方向和压力是多少？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-002",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:08–02:00](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120)、[02:14–02:26](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-004",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [03:15–03:58](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-003",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:56–02:25](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145)、[02:29–03:15](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-001",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [00:41–01:07](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=41,67)"
+        ]
+      ]
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，内滤芯怎样清理，密封圈怎么核对，装回时先装哪一个？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-003",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:56–02:25](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145)、[02:29–03:15](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-004",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [03:15–03:58](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-002",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:08–02:00](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120)、[02:14–02:26](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146)"
+        ]
+      ]
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，主滤芯正常多少小时更换，安全滤芯要随外芯换几次？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-004",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [03:15–03:58](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=195,238)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-003",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:56–02:25](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=116,145)、[02:29–03:15](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=149,195)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1203-002",
+          "SRC-CF-CN-CFH1804-M-HVT-1203",
+          "原厂视频 [01:08–02:00](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=68,120)、[02:14–02:26](https://www.changfanz.com/uploads/20250512/732bf07b688b43004eee4ff39b16fe03.mp4#t=134,146)"
+        ]
+      ]
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，作业前风扇叶片和水管要查什么，干活时挡草网哪里要看？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1206-001",
+          "SRC-CF-CN-CFH1804-M-HVT-1206",
+          "原厂视频 [00:41–01:14](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=41,74)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1206-002",
+          "SRC-CF-CN-CFH1804-M-HVT-1206",
+          "原厂视频 [01:15–01:37](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=75,97)"
+        ]
+      ]
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，原厂课说复查水箱液位要等多久，仪表水温多少才满足课程列出的冷却条件？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1206-002",
+          "SRC-CF-CN-CFH1804-M-HVT-1206",
+          "原厂视频 [01:15–01:37](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=75,97)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1206-001",
+          "SRC-CF-CN-CFH1804-M-HVT-1206",
+          "原厂视频 [00:41–01:14](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=41,74)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1206-003",
+          "SRC-CF-CN-CFH1804-M-HVT-1206",
+          "原厂视频 [00:17–00:27](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=17,27)、[01:37–02:00](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=97,120)"
+        ]
+      ]
+    },
+    {
+      "case": "常发 自然改写",
+      "question": "常发CFH1804-M，出厂冷却液适用的最低环境温度是多少，多久换、补液需要同牌号吗？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1206-003",
+          "SRC-CF-CN-CFH1804-M-HVT-1206",
+          "原厂视频 [00:17–00:27](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=17,27)、[01:37–02:00](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=97,120)"
+        ],
+        [
+          "KB-CF-CN-CFH1804-M-HVT-1206-001",
+          "SRC-CF-CN-CFH1804-M-HVT-1206",
+          "原厂视频 [00:41–01:14](https://www.changfanz.com/uploads/20250512/e905ff65a0cbb25957fa6b04d45a70ff.mp4#t=41,74)"
+        ]
+      ]
+    },
+    {
+      "case": "时风 自然改写",
+      "question": "时风SF240，原机发动机空载磨合时低中高转速各要多少分钟，如何观察异常？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+          "SRC-SHIFENG-SF240-SF244-RU",
+          "PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3)"
+        ],
+        [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-003",
+          "SRC-SHIFENG-SF240-SF244-RU",
+          "PDF物理第12页，印刷第12页。第3.1.1节图3-1与调整1～4项、成组换带段、停机警告。俄文原页 [第12页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=12)"
+        ]
+      ]
+    },
+    {
+      "case": "时风 自然改写",
+      "question": "时风SF244，变速箱带载磨合的三个负荷各用多少工时，Ⅱ至Ⅳ挡的时间如何分配？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-002",
+          "SRC-SHIFENG-SF240-SF244-RU",
+          "PDF物理第4、2页，印刷第4、2页。第2.1.5节表2。第1节整机配置表。俄文原页 [第4页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=4)、[第2页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=2)"
+        ],
+        [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+          "SRC-SHIFENG-SF240-SF244-RU",
+          "PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3)"
+        ]
+      ]
+    },
+    {
+      "case": "时风 自然改写",
+      "question": "时风SF244，离合器分离轴承的间隙公差是多少，分离杠杆调到哪个平面，踏板自由行程怎么验？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-004",
+          "SRC-SHIFENG-SF240-SF244-RU",
+          "PDF物理第13、14页，印刷第13、14页。第3.1.2节调整段及图3-2。图3-3踏板行程和件4拉杆图及图注。俄文原页 [第13页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=13)、[第14页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=14)"
+        ]
+      ]
+    },
+    {
+      "case": "时风 自然改写",
+      "question": "时风SF240，用储油桶给车加柴油，静置多久、从桶底上方多高取油才符合这本手册？",
+      "attempts": 1,
+      "provider": "knowledge-base",
+      "reason": "provider_unavailable",
+      "route": "local",
+      "refs": [
+        [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-009",
+          "SRC-SHIFENG-SF240-SF244-RU",
+          "PDF物理第45页，印刷第45页。第4.1.1节第2项(1)至(2)。俄文原页 [第45页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=45)"
+        ],
+        [
+          "KB-SHIFENG-SF240-SF244-RU-SVC-001",
+          "SRC-SHIFENG-SF240-SF244-RU",
+          "PDF物理第3页，印刷第3页。第2.1.2节发动机空载磨合及其下警告段。俄文原页 [第3页](https://tractormanualz.com/wp-content/uploads/2019/01/Shifeng-240-244-Tractor-Operator-Manual.pdf#page=3)"
+        ]
+      ]
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "source_id": "SRC-YTO-LX-MANUAL",
+    "pdf_sha256": "0a004ecb3f603b5148f877f45a69e72a6990b94074a15f4dae472e1c94cc9410",
+    "contents_pages": [5, 6],
+    "basis": "对照原厂 PDF 实际渲染页。物理第 5 页有目录标题，第 6 页为目录续页，列章节标题、引导线及索引页码。原 PDF 的文字层编码失效，OCR 也漏识了目录标题。"
+  }
+]

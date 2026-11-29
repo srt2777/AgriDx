@@ -1,0 +1,132 @@
+[
+  {
+    "brand": "雷沃",
+    "model": "TA804",
+    "identity": "",
+    "query": "换挡时乱挡，手册把原因指向哪个限位件？",
+    "expected": "KB-LOVOL-TA-EN-TS-007",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "3-9",
+    "answerTerms": [
+      "换挡轴行程限位板"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA550",
+    "identity": "",
+    "query": "松开起动开关后起动机仍持续转动，手册列了哪些触点可能粘连？",
+    "expected": "KB-LOVOL-TA-EN-TS-032",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "3-14",
+    "answerTerms": [
+      "起动继电器",
+      "钥匙"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA654",
+    "identity": "",
+    "query": "农具空载能升，带负荷后升得慢或升不动，手册列了哪些原因？",
+    "expected": "KB-LOVOL-TA-EN-TS-025",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "3-13",
+    "answerTerms": [
+      "液压滤网",
+      "溢流阀"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA854",
+    "identity": "四驱",
+    "query": "前驱动桥传动轴发热，原表是什么原因？",
+    "expected": "KB-LOVOL-TA-EN-TS-047",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "3-19",
+    "answerTerms": [
+      "传动轴",
+      "中间轴承座"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA704",
+    "identity": "装有气制动系统",
+    "query": "气制动储气压力不足，手册列出哪些原因？",
+    "expected": "KB-LOVOL-TA-EN-TS-053",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "3-21",
+    "answerTerms": [
+      "管路漏气",
+      "气泵"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA600",
+    "identity": "",
+    "query": "水温表指针总在低温端或高温端，原因有哪些区别？",
+    "expected": "KB-LOVOL-TA-EN-TS-039",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "3-17",
+    "answerTerms": [
+      "断路",
+      "短路"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA824",
+    "identity": "",
+    "query": "发电机充电电流过高且灯泡容易烧坏，原表列出哪些原因？",
+    "expected": "KB-LOVOL-TA-EN-TS-035",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "3-15",
+    "answerTerms": [
+      "调节器",
+      "线圈"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA804-G4",
+    "identity": "",
+    "query": "前驱动桥传动轴发热，原表指向哪里？",
+    "expected": "KB-LOVOL-TA-EN-TS-047",
+    "prefix": "KB-LOVOL-TA-EN-TS-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA800",
+    "identity": "两驱",
+    "query": "前驱动桥传动轴发热，原表列哪些原因？",
+    "expected": "KB-LOVOL-TA-EN-TS-047",
+    "prefix": "KB-LOVOL-TA-EN-TS-047",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TA704",
+    "identity": "无气制动",
+    "query": "气压不足，断气制动阀不排气，手册列哪些原因？",
+    "expected": "KB-LOVOL-TA-EN-TS-054",
+    "prefix": "KB-LOVOL-TA-EN-TS-054",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  }
+]

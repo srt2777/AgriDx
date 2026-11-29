@@ -1,0 +1,12 @@
+{
+  "commit": "af96584dccd324bb5f09fef6730f03c286329c26",
+  "version": "4.1.82",
+  "removedVisible": [],
+  "entries": 39,
+  "sourceViews": 49,
+  "matchedPairs": 241,
+  "matchedPartPaths": 276,
+  "excludedPartPaths": 112,
+  "failedPairs": 0,
+  "failures": []
+}

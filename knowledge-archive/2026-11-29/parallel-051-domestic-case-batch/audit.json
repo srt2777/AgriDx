@@ -1,0 +1,685 @@
+{
+  "reviewer": "051",
+  "reviewed_at": "2026-11-24T12:05:15+08:00",
+  "scope": "四份公开可靠性试验与对应鉴定。每份抽取3行；原表相邻行仅作排错对照。",
+  "counts": {
+    "new_distinct_trial_faults": 12,
+    "models": 4,
+    "tested_machines": 8,
+    "trial_report_pdfs": 4,
+    "corroborating_appraisal_pdfs": 4,
+    "field_service_work_orders": 0,
+    "public_filing_html_snapshots": 4,
+    "post_tests_as_independent_entries": 0,
+    "product_writes": 0
+  },
+  "by_model": {
+    "LX1200": {
+      "brand": "东方红",
+      "trial_title": "检验报告（东方红-LX1200 轮式拖拉机）",
+      "trial_report": "LT11GK0121",
+      "appraisal_report": "B2013TJ02086",
+      "working_period_shown_on_fault_table": [
+        "2011-11-05",
+        "2012-04-22"
+      ],
+      "rows_in_original_fault_table": 8,
+      "verified_and_selected": 3,
+      "trial_pdf": "evidence/LT11GK0121.pdf",
+      "appraisal_pdf": "evidence/B2013TJ02086.pdf",
+      "source_urls": [
+        "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/14/a0b46f01-1b4e-4a25-b204-d16e4612017d.pdf",
+        "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/14/168fdc0e-85a6-47da-a3f5-9d4450e5253b.pdf"
+      ],
+      "filing": {
+        "url": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1617242",
+        "path": "evidence/filing-1617242.html",
+        "sha256": "5276c9b95f7cf3991a16875aeabf748071e0f1ed0cdad18ddb8f5736858cbdd4",
+        "bytes": 38144,
+        "trial_number_as_listed": "LT11GK0121",
+        "trial_and_appraisal_anchors_verified": true
+      },
+      "appraisal_relationship": "投档页列出LT11GK0121，附第一拖拉机股份有限公司的国四投档承诺。合订PDF物理34–38页是原LX1200部级推广鉴定B2013TJ02086。其印刷3页第2.3节列明国家拖拉机质量监督检验中心、2011-11-05至2012-04-22、2×750 h、两台田间作业比例均70.0%、负荷系数62.3%与62.7%、MTBF 250 h及Q 82.01分，与试验原件相符。该节没有逐字列出LT11GK0121。"
+    },
+    "M1404-X": {
+      "brand": "雷沃",
+      "trial_title": "检验报告（可靠性使用检验，M1404-X，含报告号更正说明）",
+      "trial_report": "NJJC20180802-BK",
+      "appraisal_report": "GT202037225",
+      "working_period_shown_on_fault_table": [
+        "2018-08-01",
+        "2018-10-25"
+      ],
+      "rows_in_original_fault_table": 9,
+      "verified_and_selected": 3,
+      "trial_pdf": "evidence/NJJC20180802-BK.pdf",
+      "appraisal_pdf": "evidence/GT202037225.pdf",
+      "source_urls": [
+        "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/7a2f70ee-15d7-490d-8f5f-ad2fa185b48b.pdf",
+        "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2022/781d3a7a-0cf0-498b-a48e-4399fb45e51b.pdf"
+      ],
+      "filing": {
+        "url": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2145046",
+        "path": "evidence/filing-2145046.html",
+        "sha256": "50f08f94b06ae941e3b314f8d5fd37e1a77668d33d0e80abb141cd85878f3f16",
+        "bytes": 36451,
+        "trial_number_as_listed": "NJJC20180802-BK",
+        "trial_and_appraisal_anchors_verified": true
+      },
+      "appraisal_relationship": "山东省站GT202037225印刷7页第6节把山东宝鼎NJJC20180802-BK列为M1404-5X可靠性评价依据，说明试验对象是符合相同功率代号要求的M1404-X。检测方2020-10-28盖章更正说明将正文多录一个0的NJJC201800802-BK改为NJJC20180802-BK。附表1的商标栏为斜杠，品牌字段按雷沃重工制造商归类。"
+    },
+    "WG2604": {
+      "brand": "沃得",
+      "trial_title": "可靠性检验报告（WG2604 型轮式拖拉机）",
+      "trial_report": "202001032",
+      "appraisal_report": "JS2020TJ01046",
+      "working_period_shown_on_fault_table": [
+        "2019-12-25",
+        "2020-05-02"
+      ],
+      "rows_in_original_fault_table": 8,
+      "verified_and_selected": 3,
+      "trial_pdf": "evidence/202001032.pdf",
+      "appraisal_pdf": "evidence/JS2020TJ01046.pdf",
+      "source_urls": [
+        "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/9049260e-6828-4774-bd41-1e8db3f37824.pdf",
+        "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2021/fc024ad9-1916-4c12-b5c9-2c04c7281507.pdf"
+      ],
+      "filing": {
+        "url": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=828996",
+        "path": "evidence/filing-828996.html",
+        "sha256": "1c7a2998141da75ee4a19e25cca6f18422099ff72c83476f204dddd5428ac975",
+        "bytes": 35701,
+        "trial_number_as_listed": "202001032",
+        "trial_and_appraisal_anchors_verified": true
+      },
+      "appraisal_relationship": "WG2004投档页所挂JS2020TJ01046以WG2404为主机型，同单元有WG2204、WG2004。第6节明确引用省站202001032号委托检验报告中两台同底盘WG2604的试验结果。2×750 h为评价所写的试验时数，逐台累计表实列751.2 h和751.0 h。"
+    },
+    "DF1404-X1": {
+      "brand": "东风",
+      "trial_title": "可靠性试验报告（DF1404-X1 型轮式拖拉机）",
+      "trial_report": "YH2021WJ01225",
+      "appraisal_report": "JS2022TJ01042",
+      "working_period_shown_on_fault_table": [
+        "2021-07-05",
+        "2021-12-03"
+      ],
+      "rows_in_original_fault_table": 9,
+      "verified_and_selected": 3,
+      "trial_pdf": "evidence/YH2021WJ01225.pdf",
+      "appraisal_pdf": "evidence/JS2022TJ01042.pdf",
+      "source_urls": [
+        "https://td.sxwhkj.com/UpStore/ReliableSrc/2023/df29910e-d671-4946-9d6f-ee6bb554d602.pdf",
+        "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2023/77a51545-87d5-46d5-9511-b0efe8c244d6.pdf"
+      ],
+      "filing": {
+        "url": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1635665",
+        "path": "evidence/filing-1635665.html",
+        "sha256": "cff1f61ff1e74e244cd8f58b862146093f6c82512345238009820e6e16ead5b9",
+        "bytes": 36588,
+        "trial_number_as_listed": "YH2021WJ01225",
+        "trial_and_appraisal_anchors_verified": true
+      },
+      "appraisal_relationship": "江苏省站JS2022TJ01042印刷7页第6节明确引用江苏沿海YH2021WJ01225报告及DF1404-X1两台样机。总体检验日期为2021-06-30至12-06，故障记录表的使用试验起止为07-05至12-03，考核后制动试验日期为12-06。投档产品现名另带(G4)，本次样机保持原报型号。"
+    }
+  },
+  "fingerprint_recipe": {
+    "document": "SHA-256 of original PDF bytes; the HTML filing has a separate SHA-256.",
+    "page_pixels": "PyMuPDF 1.28.2; page.get_pixmap(matrix=Matrix(1,1),colorspace=csGRAY,alpha=False); SHA-256 of pixmap.samples. Physical pages are 1-based.",
+    "row_evidence": "SHA-256 of UTF-8 json.dumps(row_evidence,ensure_ascii=False,sort_keys=True,separators=(comma,colon)); no trailing newline.",
+    "summary": "SHA-256 of exact UTF-8 text, without trailing newline."
+  },
+  "dedup": {
+    "normalization": "Unicode NFKC+casefold，去空白、下划线和常见连接号；报告号（含有效别名）、各整机/底盘号、下载URL的UUID、整份试验/鉴定文件散列为强身份项。机型文本单列。另逐份查同机型+小时数+症状+原因，审读近似条目和相邻行。",
+    "baselines": [
+      {
+        "root": "development-knowledge-wave5-20261123",
+        "head": "d292ba223236c601a2b8aee674ad5dfc437234d5",
+        "entries_count": 11605,
+        "sources_count": 179,
+        "cards_count": 233,
+        "entries_sha256": "53d8a4c61552fa6e0b97d97dbe1b466bde10d271d36cd2e079fb63b6a8061866",
+        "sources_sha256": "c3abde91a219d3dfbce9307d30e3f5176244a9da775a5f9de4d87f2dd776c4cd",
+        "card_set_sha256": "617e81d91ab6f72d6c20f7898b8eddf141ad787e944e3179326765b242d9154f",
+        "identity_hits": {
+          "entries": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "sources": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "cards": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          }
+        },
+        "model_text_hits": {
+          "entries": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "sources": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "cards": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          }
+        },
+        "model_hour_symptom_cause_hits": [],
+        "comparable_existing_entries": [
+          {
+            "entry_id": "KB-LV-CN-M1004-B-YC2017-009-S1R3",
+            "model": "M1004-B",
+            "title": "液压油面过低导致提升缓慢",
+            "source_id": "SRC-LV-CN-M1004-B-YC2017-009",
+            "locator": "PDF第12页；印刷第9页；附表6；样机1第3行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M1404-5X-NJJC2021010701-S2R3",
+            "model": "M1404-5X",
+            "title": "液压分配器接头松动漏油",
+            "source_id": "SRC-LV-CN-M1404-5X-NJJC2021010701",
+            "locator": "PDF第8页；印刷第6页；附表5；样机2第3行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M1204-B-NJJC20180806-AK-S1R1",
+            "model": "M1204-B",
+            "title": "齿轮泵回油管接头松动漏油",
+            "source_id": "SRC-LV-CN-M1204-B-NJJC20180806-AK",
+            "locator": "PDF第8页；印刷第6页；附表5；样机63321TB55J3105123第1行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M804-B-W201401123-II-S1R2",
+            "model": "M804-B",
+            "title": "充电调节器触点接触不良",
+            "source_id": "SRC-LV-CN-M804-B-W201401123-II",
+            "locator": "PDF第9页；印刷第8页；附表5；样机TC2DE00255第2行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M754-B-W2010-293-II-S2R9",
+            "model": "M754-B",
+            "title": "风扇皮带过松打滑",
+            "source_id": "SRC-LV-CN-M754-B-W2010-293-II",
+            "locator": "PDF第7页；印刷第6页；附表5；样机TB12058AW第9行"
+          },
+          {
+            "entry_id": "KB-LWS2604-YH2020WJ01327-003",
+            "model": "LWS2604",
+            "title": "无法起动的样机更换了失效继电器",
+            "source_id": "SRC-LWS2604-YH2020WJ01327",
+            "locator": "PDF物理第13页；印刷第11页；附表5；1号样机 239.5 h"
+          },
+          {
+            "entry_id": "KB-704-B-YJW202404003-005",
+            "model": "704-B",
+            "title": "机罩无法闭合时更换损坏的锁扣",
+            "source_id": "SRC-704-B-YJW202404003",
+            "locator": "PDF物理第10页；印刷第8页；表6；2号样机 201.7 h"
+          },
+          {
+            "entry_id": "KB-TRIAL-TAIJIU-704-A-LT20GK0251-007",
+            "model": "704-A",
+            "title": "挂挡困难由离合器分离不彻底引起",
+            "source_id": "SRC-TRIAL-TAIJIU-704-A-LT20GK0251",
+            "locator": "PDF物理第13页；印刷第11页；表十一；样机2号 668.4 h"
+          },
+          {
+            "entry_id": "KB-TRIAL-YTO-LX804-2009KSS047-001",
+            "model": "LX804",
+            "title": "农具抖动并沉降快与单向阀漏油",
+            "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+            "locator": "PDF物理第10页；印刷第8页；表九；样机1号 112.3 h"
+          },
+          {
+            "entry_id": "KB-TRIAL-YTO-LX804-2009KSS047-003",
+            "model": "LX804",
+            "title": "试验中分离轴承发生损坏并更换",
+            "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+            "locator": "PDF物理第10页；印刷第8页；表九；样机2号 114.5 h"
+          },
+          {
+            "entry_id": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+            "model": "SK604",
+            "title": "SK604 样机在 467.7 小时提升器不提升，报告记录分配器卡阀和换件处置",
+            "source_id": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+            "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。"
+          }
+        ]
+      },
+      {
+        "root": "field-cases-20261120",
+        "head": "59da7cc51ad639523c8d3978ddfd32c55b012e5b",
+        "entries_count": 9832,
+        "sources_count": 146,
+        "cards_count": 180,
+        "entries_sha256": "fcda169eb34811421bdf9f5a1ec6438b2d5a71afcf0d72c107016976eb11e89a",
+        "sources_sha256": "69fcb35c5571837af36d306639fcf00c16bfa6f0fe0f053e11f13c1fd3df8002",
+        "card_set_sha256": "ced4be7ea27cece7b9382da1c04d9e6bd4d0bcda122534fd5a6e8fca97184036",
+        "identity_hits": {
+          "entries": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "sources": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "cards": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          }
+        },
+        "model_text_hits": {
+          "entries": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "sources": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "cards": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          }
+        },
+        "model_hour_symptom_cause_hits": [],
+        "comparable_existing_entries": [
+          {
+            "entry_id": "KB-LV-CN-M1004-B-YC2017-009-S1R3",
+            "model": "M1004-B",
+            "title": "液压油面过低导致提升缓慢",
+            "source_id": "SRC-LV-CN-M1004-B-YC2017-009",
+            "locator": "PDF第12页；印刷第9页；附表6；样机1第3行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M1404-5X-NJJC2021010701-S2R3",
+            "model": "M1404-5X",
+            "title": "液压分配器接头松动漏油",
+            "source_id": "SRC-LV-CN-M1404-5X-NJJC2021010701",
+            "locator": "PDF第8页；印刷第6页；附表5；样机2第3行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M1204-B-NJJC20180806-AK-S1R1",
+            "model": "M1204-B",
+            "title": "齿轮泵回油管接头松动漏油",
+            "source_id": "SRC-LV-CN-M1204-B-NJJC20180806-AK",
+            "locator": "PDF第8页；印刷第6页；附表5；样机63321TB55J3105123第1行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M804-B-W201401123-II-S1R2",
+            "model": "M804-B",
+            "title": "充电调节器触点接触不良",
+            "source_id": "SRC-LV-CN-M804-B-W201401123-II",
+            "locator": "PDF第9页；印刷第8页；附表5；样机TC2DE00255第2行"
+          },
+          {
+            "entry_id": "KB-LV-CN-M754-B-W2010-293-II-S2R9",
+            "model": "M754-B",
+            "title": "风扇皮带过松打滑",
+            "source_id": "SRC-LV-CN-M754-B-W2010-293-II",
+            "locator": "PDF第7页；印刷第6页；附表5；样机TB12058AW第9行"
+          },
+          {
+            "entry_id": "KB-LWS2604-YH2020WJ01327-003",
+            "model": "LWS2604",
+            "title": "无法起动的样机更换了失效继电器",
+            "source_id": "SRC-LWS2604-YH2020WJ01327",
+            "locator": "PDF物理第13页；印刷第11页；附表5；1号样机 239.5 h"
+          },
+          {
+            "entry_id": "KB-704-B-YJW202404003-005",
+            "model": "704-B",
+            "title": "机罩无法闭合时更换损坏的锁扣",
+            "source_id": "SRC-704-B-YJW202404003",
+            "locator": "PDF物理第10页；印刷第8页；表6；2号样机 201.7 h"
+          },
+          {
+            "entry_id": "KB-TRIAL-TAIJIU-704-A-LT20GK0251-007",
+            "model": "704-A",
+            "title": "挂挡困难由离合器分离不彻底引起",
+            "source_id": "SRC-TRIAL-TAIJIU-704-A-LT20GK0251",
+            "locator": "PDF物理第13页；印刷第11页；表十一；样机2号 668.4 h"
+          },
+          {
+            "entry_id": "KB-TRIAL-YTO-LX804-2009KSS047-001",
+            "model": "LX804",
+            "title": "农具抖动并沉降快与单向阀漏油",
+            "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+            "locator": "PDF物理第10页；印刷第8页；表九；样机1号 112.3 h"
+          },
+          {
+            "entry_id": "KB-TRIAL-YTO-LX804-2009KSS047-003",
+            "model": "LX804",
+            "title": "试验中分离轴承发生损坏并更换",
+            "source_id": "SRC-TRIAL-YTO-LX804-2009KSS047",
+            "locator": "PDF物理第10页；印刷第8页；表九；样机2号 114.5 h"
+          }
+        ]
+      },
+      {
+        "root": "field-cases/pipeline/review/snapshot",
+        "head": null,
+        "entries_count": 6362,
+        "sources_count": 60,
+        "cards_count": 94,
+        "entries_sha256": "9a19f64b3c745ac87610d2bdd5e22357d7590083cd71e61a3554759eac6fba62",
+        "sources_sha256": "309d6df3c1f4635efd1889791c5a3f30e2526ad57850266b14099d426584e9c3",
+        "card_set_sha256": "664b51c2b8e1e48a87e2561f1034f3092314d60a284c9cd10d50cfb3e5f253c2",
+        "identity_hits": {
+          "entries": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "sources": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "cards": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          }
+        },
+        "model_text_hits": {
+          "entries": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "sources": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "cards": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          }
+        },
+        "model_hour_symptom_cause_hits": [],
+        "comparable_existing_entries": []
+      },
+      {
+        "root": "field-cases/pipeline/review-yto-1002-case/snapshot",
+        "head": null,
+        "entries_count": 6362,
+        "sources_count": 60,
+        "cards_count": 94,
+        "entries_sha256": "fa8eaab53ddba59425f869da34a510288c1c843a50b0ba6c0fc93ac1e678b052",
+        "sources_sha256": "5d0c9d65c3835fdae8d04766e5f5350a2f08ca4642fc13027da86dfb0f606f78",
+        "card_set_sha256": "2019996102bb613331337dd4b5f90aeee1b2b54221b71648f7e3eb193b534e2b",
+        "identity_hits": {
+          "entries": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "sources": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          },
+          "cards": {
+            "yto": [],
+            "lv": [],
+            "wd": [],
+            "df": []
+          }
+        },
+        "model_text_hits": {
+          "entries": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "sources": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          },
+          "cards": {
+            "yto": {
+              "count": 0,
+              "examples": []
+            },
+            "lv": {
+              "count": 0,
+              "examples": []
+            },
+            "wd": {
+              "count": 0,
+              "examples": []
+            },
+            "df": {
+              "count": 0,
+              "examples": []
+            }
+          }
+        },
+        "model_hour_symptom_cause_hits": [],
+        "comparable_existing_entries": []
+      }
+    ],
+    "older_domestic_work": {
+      "file_count": 1314,
+      "pdf_hashes_checked": 69,
+      "text_files_checked": 1245,
+      "scope": "field-cases根目录与pipeline输入、两批domestic-case原始OCR及既有事实摘录、yanmar东方红/国内雷沃/东风已审核增量、当地保留PDF、已存在parallel-*的review/checks/receipt记录。全文快照与索引另列于baselines。此处PDF按原始字节查重，既有OCR/文字另做身份匹配。",
+      "inventory_sha256": "02e72ccf245b2ce5fc378d19f80c18e332da7e05dd924379eb995d28a892d69c",
+      "strong_identity_hits": []
+    },
+    "strong_marker_or_full_event_hits": 0,
+    "case_identity": "规范报告编号＋实际机型＋整机/底盘号＋故障发生小时＋原表行；同次处置、试验后数据和鉴定采信均不拆条。"
+  },
+  "held_candidates": [
+    {
+      "filing": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=930410",
+      "model": "DF2204",
+      "trial": {
+        "document_number": "201601019",
+        "url": "https://td.sxwhkj.com/UpStore/ReliableSrc/2021/3c71d83d-69c9-4916-a4bd-a2ec46b905cb.pdf",
+        "sha256": "3458e8cd4265ae46098c44cfd7fb368a82b6bdb5b7c87d4f9b033fdaeedad812",
+        "locator": "物理11／印刷8，附表6，试验地点为新疆裕民县江克斯乡切格尔村。",
+        "page_pixels": {
+          "physical_page": 11,
+          "width": 612,
+          "height": 854,
+          "gray8_bitmap_sha256": "391b44f439ee0fcd9dc5cfbe52c0020f40a331c686c7e5c6e806ff27d8f7c1cb"
+        }
+      },
+      "appraisal": {
+        "document_number": "S2016TJ01164",
+        "url": "https://td.sxwhkj.com/UpStore/SpreadCertRpt/2019/ccbdf14e-c0fa-4124-a680-5b4d8f8c6599.pdf",
+        "sha256": "35df0a73437fb00df56783eb3b791cd4e70cbc7519aea37b4772926030fe5c0b",
+        "locator": "物理6／印刷4，第2.4节把试验地点写为山东潍坊、利津，未逐字列试验号。",
+        "page_pixels": {
+          "physical_page": 6,
+          "width": 595,
+          "height": 841,
+          "gray8_bitmap_sha256": "816f47f503981e15037549f3189f5684d4cf571edaefc39f11bd0bd72cb1a6f5"
+        }
+      },
+      "reason": "同型号、同期及整项指标相近，试验地点在两份报告中不同，且鉴定第2.4节未列原试验号。暂留作跨报告辨别题，新增事件数为零。"
+    }
+  ],
+  "scope_checks": {
+    "ran_live_product_retrieval": false,
+    "live_or_production_changes": false,
+    "review_json_sha256": "bce6713f0c24c947cb6ba781fd049abead7f5ffca57e63a9c9c07b92092add28",
+    "checks_json_sha256": "fc5e7d97593f76799b124a8bbc65d6428e4c56b89bd63dd5b80d69639ef18dd5"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "车型": [
+    "LG1404",
+    "LG1504",
+    "LG1604"
+  ],
+  "来源": "SRC-YTO-LG-201701-OM-CN",
+  "本地完成": {
+    "新增唯一ID": 23,
+    "旧ID补证": 8,
+    "旧厂家网页另附纸本选页": 7,
+    "同一原纸册的旧卡追加证据": 1,
+    "适用型号数": 3
+  },
+  "原件复核": {
+    "sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+    "全册物理页": 101,
+    "去重引用原页": 46,
+    "表格行": 158,
+    "图示标签裁区": 13
+  },
+  "产品核验": {
+    "HTTP逐问准确及正确唯一来源": {
+      "positive": 93,
+      "wrong-model": 31,
+      "different-condition": 31
+    },
+    "Agent逐问检索": {
+      "positive": 93,
+      "counter": 31,
+      "wrong": 31
+    },
+    "Agent逐来源详情": 38,
+    "网页与纸册按车型分选": 84,
+    "配重零件目录路径": 9,
+    "归档全库错误": 0,
+    "全库原有或并行批次审计警告": 111,
+    "跨批核验": {
+      "baseCommit": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+      "checkedEntries": 127,
+      "addedEntries": 71,
+      "modifiedEntries": 56,
+      "bodyOnlyEntries": 2,
+      "matchedModels": 569,
+      "rejectedModels": 127
+    },
+    "边界与版次单测通过": 9,
+    "万向轴高风险同义词": {
+      "Edge浏览器": 3,
+      "本地HTTP": 3,
+      "范围": "3个机型均返回高风险、安全停车、10°和30°以及原册物理8和48页。",
+      "安全路由回归": 15
+    }
+  },
+  "范围说明": "柴油温度和机油容量标题标明原表和适用工况；七个网页资料保留原始栏目及默认来源。遇到其他发动机或轴承，应使用对应装置的原册条目。全部产品检索和HTTP结果在本地W7验证，开发站发布另行核验。",
+  "零件导航": {
+    "知识编号": "KB-YTO-LG17-SVC-023",
+    "前配重块": "chassis/front-ballast-weight",
+    "后配重块": "chassis/rear-ballast-weight",
+    "前配重架": "chassis/front-weight-bracket",
+    "依据": "PDF物理第9、38页，印刷第3、32页"
+  },
+  "验收文件SHA256": {
+    "original-proof.json": "e9a805d077486602a4b3458e67fe07105a0011b28423a6520d4f44cd7d3a5200",
+    "agent-receipt.json": "dbb47206b93693b09ec1daa648fce918fa0ac55f247b47c0d9a742154dc525da",
+    "full-http.json": "90e3704223f39af75574fe79a62fddc2ff5ddf271d5350e3976f8073c07efd91",
+    "ballast-navigation.json": "c4ef9ae92605eb8e9cb9264c676cc0c4e19bc4d7417be8dce44b331f82e30b55",
+    "browser-replay-155.json": "205979fd036b27b3fb378b95643f206dce563a78f75d8f949268a6d33beea575",
+    "问答与逐页来源-155.json": "9e1dbac3e4a69db0a6e54b00790aba2f33e552cf60e1f830d034a6dc3284b26a",
+    "index-proof.txt": "fadd89ab7ce490218fdf3c2e0f9134c633c8b16b3b60e528575f8264fad78269",
+    "archive-tests.tap": "e0cc12b9febb93ba68ba62e489a56437d771bc4464ef6ffe578b83bac24a6261",
+    "integrated-retrieval.log": "8163b7dd95d7185e7d5f7c808d9136f0c1c9824ca648e221fba8d55a5074543c",
+    "typecheck.log": "a036e5760a492178428d01eaf3058a80a639403c7175570bc4e466e7968453b5",
+    "browser-safety-3.json": "b00fab231d932752680c22d4c11cbef3589a58fcbd8ee095ca8f2caf8f3f1bb3",
+    "edge-safety-browser.json": "f6ec9af09bf2cd71cfedcecebd692d568f6c1e2b2dc452a694b6f4c267c5045a",
+    "edge-safety-browser-trace.json": "2b19c6cb0cdf3cf15b220adff9d0a2b5a6cd513b40dfe29fc53cc164d9c14c11",
+    "edge-safety-router.tap": "8ddc18f2a70d84f1d9f670996c8bde78e2e2861d406de9e48aea4d1d79dddef2"
+  }
+}

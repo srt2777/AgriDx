@@ -1,0 +1,1192 @@
+[
+  {
+    "ref": "7-1.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F01",
+    "symptom": "1. 离合器打滑",
+    "locator": "PDF物理第92页，印刷第86页，表7-1第1组",
+    "original": [
+      {
+        "pdf_page": 92,
+        "printed_page": 86,
+        "table": "7-1",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=92",
+        "file": "proof/cells-92.json",
+        "fingerprint": "88807fac3b9852bd84f512d562c8997f2b50f952fcd1c6aea48b5b5be5ce2e35"
+      }
+    ]
+  },
+  {
+    "ref": "7-1.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F02",
+    "symptom": "2. 主离合器分离不彻底，挂挡有响声",
+    "locator": "PDF物理第92页，印刷第86页，表7-1第2组",
+    "original": [
+      {
+        "pdf_page": 92,
+        "printed_page": 86,
+        "table": "7-1",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=92",
+        "file": "proof/cells-92.json",
+        "fingerprint": "7d9501d375053633a8ea22ad9b0e82f00dfd028195d4788ea84ee4047e0d43f5"
+      }
+    ]
+  },
+  {
+    "ref": "7-1.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-001",
+    "symptom": "3. 拖拉机起步抖动",
+    "locator": "PDF物理第92页，印刷第86页，表7-1第3组",
+    "original": [
+      {
+        "pdf_page": 92,
+        "printed_page": 86,
+        "table": "7-1",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=92",
+        "file": "proof/cells-92.json",
+        "fingerprint": "73e5d4208921299e5face8fe69cd06ceee396eff7ee98d24036ee09d97b939ab"
+      }
+    ]
+  },
+  {
+    "ref": "7-1.4",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F03",
+    "symptom": "4. 主副离合器不分离",
+    "locator": "PDF物理第92页，印刷第86页，表7-1第4组",
+    "original": [
+      {
+        "pdf_page": 92,
+        "printed_page": 86,
+        "table": "7-1",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=92",
+        "file": "proof/cells-92.json",
+        "fingerprint": "b9497ab3440611903172041f2290c1fbf33d3580a5734a5fd2e8d397b037b786"
+      }
+    ]
+  },
+  {
+    "ref": "7-1.5",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F04",
+    "symptom": "5. 副离合器分离不彻底",
+    "locator": "PDF物理第92页，印刷第86页，表7-1第5组",
+    "original": [
+      {
+        "pdf_page": 92,
+        "printed_page": 86,
+        "table": "7-1",
+        "physical_table_rows": [
+          6,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=92",
+        "file": "proof/cells-92.json",
+        "fingerprint": "0e777a0941ce867221b6bd70a98311119c47297082f19f1d6250bb163209b022"
+      }
+    ]
+  },
+  {
+    "ref": "7-2.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F01",
+    "symptom": "1.离合器打滑",
+    "locator": "PDF物理第92页，印刷第86页，表7-2第1组",
+    "original": [
+      {
+        "pdf_page": 92,
+        "printed_page": 86,
+        "table": "7-2",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=92",
+        "file": "proof/cells-92.json",
+        "fingerprint": "1c25fa1ab673b1f724c04e965d0f624ce8b8dca4d0e479c3f12122d20c91923e"
+      }
+    ]
+  },
+  {
+    "ref": "7-2.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F02",
+    "symptom": "2 主离合器分离不彻底，挂档有响声",
+    "locator": "PDF物理第92–93页，印刷第86–87页，表7-2第2组",
+    "original": [
+      {
+        "pdf_page": 92,
+        "printed_page": 86,
+        "table": "7-2",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=92",
+        "file": "proof/cells-92.json",
+        "fingerprint": "769611b16f3695bba11fa45bfbf94ff6d639f8df6ab9ee54cf95d5361cc1f2c3"
+      },
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-2",
+        "physical_table_rows": [
+          1,
+          1
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "4b2f2e0e3931fcb54fe2018d12c8e7a498931f0406e7c260a5230f124e08c638"
+      }
+    ]
+  },
+  {
+    "ref": "7-2.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-001",
+    "symptom": "3.拖拉机起步抖动",
+    "locator": "PDF物理第93页，印刷第87页，表7-2第3组",
+    "original": [
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-2",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "3afb15ac208fbedb0dfa908f1ae321854620725d214f46a42d2df909b01c1cd4"
+      }
+    ]
+  },
+  {
+    "ref": "7-3.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F05",
+    "symptom": "1.离合器打滑",
+    "locator": "PDF物理第93页，印刷第87页，表7-3第1组",
+    "original": [
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-3",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "fd044094c106cec962ac687878fe849f6c5b851bbef415f1d294dd1555ff9962"
+      }
+    ]
+  },
+  {
+    "ref": "7-3.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-002",
+    "symptom": "2.离合器分离不彻底",
+    "locator": "PDF物理第93页，印刷第87页，表7-3第2组",
+    "original": [
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-3",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "3b10065b8ad7b2aac1caac1d416fa591507e054a53d0912c0a837304302f3258"
+      }
+    ]
+  },
+  {
+    "ref": "7-4.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-003",
+    "symptom": "1．挂档困难或挂\n不上档",
+    "locator": "PDF物理第93页，印刷第87页，表7-4第1组",
+    "original": [
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-4",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "92df650f661a511fa190847e357f888bc4c70d59deaa9e1ac5dfebe66ee10c58"
+      }
+    ]
+  },
+  {
+    "ref": "7-4.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F06",
+    "symptom": "2．自动脱档",
+    "locator": "PDF物理第93页，印刷第87页，表7-4第2组",
+    "original": [
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-4",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "6e6cea1b81fd7ed663c29648b01ed945673fe18f4d516bc13ff4a7dd80b3f90e"
+      }
+    ]
+  },
+  {
+    "ref": "7-4.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F07",
+    "symptom": "3．乱档",
+    "locator": "PDF物理第93页，印刷第87页，表7-4第3组",
+    "original": [
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-4",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "390476afe9227fee66dcc1e988b7de11225c2c2fcc03ba81cef56014e81b6740"
+      }
+    ]
+  },
+  {
+    "ref": "7-4.4",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-004",
+    "symptom": "4．变速箱内离合\n器处进油",
+    "locator": "PDF物理第93页，印刷第87页，表7-4第4组",
+    "original": [
+      {
+        "pdf_page": 93,
+        "printed_page": 87,
+        "table": "7-4",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=93",
+        "file": "proof/cells-93.json",
+        "fingerprint": "28fe4525828658858e86b300c9c9b4ebea1832dda65ba26d640bd51b4895fb10"
+      }
+    ]
+  },
+  {
+    "ref": "7-4.5",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-005",
+    "symptom": "5．变速箱有异响",
+    "locator": "PDF物理第94页，印刷第88页，表7-4第5组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-4",
+        "physical_table_rows": [
+          1,
+          1
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "f405b214ae35b136675c9947a40f12fa28722c3c301ddf0a97fad44beb3d7146"
+      }
+    ]
+  },
+  {
+    "ref": "7-5.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-006",
+    "symptom": "1．后桥壳体\n过热",
+    "locator": "PDF物理第94页，印刷第88页，表7-5第1组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-5",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "161cdef89c81385a5ae981f680af6633ba6b29c089270160f05462c08edb57d9"
+      }
+    ]
+  },
+  {
+    "ref": "7-5.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-007",
+    "symptom": "2．中央传动\n噪声增大",
+    "locator": "PDF物理第94页，印刷第88页，表7-5第2组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-5",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "e2df666eb2e7dcf155705e0e069fc910c826730e626b6eab4c1740cbe0babfd9"
+      }
+    ]
+  },
+  {
+    "ref": "7-5.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-008",
+    "symptom": "3. 最终传\n动声音异常",
+    "locator": "PDF物理第94页，印刷第88页，表7-5第3组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-5",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "05df599db793c44993ac7cd231fe8413ad32eef3a3a5551ca27a7213d44a0957"
+      }
+    ]
+  },
+  {
+    "ref": "7-6.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F08",
+    "symptom": "1．制动不灵",
+    "locator": "PDF物理第94页，印刷第88页，表7-6第1组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-6",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "24c39fe2b89c2f27624f90aba94f7ffbb846ed66361a4f7cee04550dca19cafe"
+      }
+    ]
+  },
+  {
+    "ref": "7-6.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-009",
+    "symptom": "2．制动时拖\n拉机跑偏",
+    "locator": "PDF物理第94页，印刷第88页，表7-6第2组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-6",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "1e7efd9e3613f95e05966c723e373104bc33cc0f56f636fc627644cced825628"
+      }
+    ]
+  },
+  {
+    "ref": "7-6.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-010",
+    "symptom": "3．拖拉机起\n步时有抖动\n现象",
+    "locator": "PDF物理第94页，印刷第88页，表7-6第3组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-6",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "9ae025078797b362d47dce66a490b47b0f6e40086dbfeb2fb22aa0a8df2fc90a"
+      }
+    ]
+  },
+  {
+    "ref": "7-6.4",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-011",
+    "symptom": "4．制动器分\n离不彻底，\n发热",
+    "locator": "PDF物理第94页，印刷第88页，表7-6第4组",
+    "original": [
+      {
+        "pdf_page": 94,
+        "printed_page": 88,
+        "table": "7-6",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=94",
+        "file": "proof/cells-94.json",
+        "fingerprint": "6ddaa4d3914b01f8a57fe85dba5f7d932f08454e8fb2761b0fce5e15c63a2cc9"
+      }
+    ]
+  },
+  {
+    "ref": "7-7.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F09",
+    "symptom": "1．前轮摆动",
+    "locator": "PDF物理第95页，印刷第89页，表7-7第1组",
+    "original": [
+      {
+        "pdf_page": 95,
+        "printed_page": 89,
+        "table": "7-7",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=95",
+        "file": "proof/cells-95.json",
+        "fingerprint": "f7ea2f4cbfa8581e5befc7d45e03cc4a8acba71fd91193469b09ebe06f200cc7"
+      }
+    ]
+  },
+  {
+    "ref": "7-7.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-012",
+    "symptom": "2．轮胎早期\n磨损",
+    "locator": "PDF物理第95页，印刷第89页，表7-7第2组",
+    "original": [
+      {
+        "pdf_page": 95,
+        "printed_page": 89,
+        "table": "7-7",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=95",
+        "file": "proof/cells-95.json",
+        "fingerprint": "7b2dfba4d324fef1c7aaeeb9803c447ed885e49fba80862c5047404c75ddeb91"
+      }
+    ]
+  },
+  {
+    "ref": "7-7.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-013",
+    "symptom": "3. 前驱动\n桥噪声大",
+    "locator": "PDF物理第95页，印刷第89页，表7-7第3组",
+    "original": [
+      {
+        "pdf_page": 95,
+        "printed_page": 89,
+        "table": "7-7",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=95",
+        "file": "proof/cells-95.json",
+        "fingerprint": "49ed5e971c1bc24711e69d0ac0e259376402ef18b6724c2de77de409ea68df93"
+      }
+    ]
+  },
+  {
+    "ref": "7-7.4",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-014",
+    "symptom": "4. 分动箱\n传动轴发热",
+    "locator": "PDF物理第95页，印刷第89页，表7-7第4组",
+    "original": [
+      {
+        "pdf_page": 95,
+        "printed_page": 89,
+        "table": "7-7",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=95",
+        "file": "proof/cells-95.json",
+        "fingerprint": "3e3dc132377ee0d7a7d47d7f3dc6fc29ca00abb9da9ad55ff1eaaf7c5765a17e"
+      }
+    ]
+  },
+  {
+    "ref": "7-8.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F10",
+    "symptom": "1．漏油",
+    "locator": "PDF物理第95页，印刷第89页，表7-8第1组",
+    "original": [
+      {
+        "pdf_page": 95,
+        "printed_page": 89,
+        "table": "7-8",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=95",
+        "file": "proof/cells-95.json",
+        "fingerprint": "57ee9a66b0e9355d5d7ec4a80e13b7ab9124b6cd16a39d2bcbe0d06ff5e6b046"
+      }
+    ]
+  },
+  {
+    "ref": "7-8.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F11",
+    "symptom": "2．转向沉重",
+    "locator": "PDF物理第95页，印刷第89页，表7-8第2组",
+    "original": [
+      {
+        "pdf_page": 95,
+        "printed_page": 89,
+        "table": "7-8",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=95",
+        "file": "proof/cells-95.json",
+        "fingerprint": "289f4953fa3ed2a45a8f588fd2a0683415b0d6849b446a22f3bff92ec8bd85bb"
+      }
+    ]
+  },
+  {
+    "ref": "7-9.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-015",
+    "symptom": "1．农具不能提升",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第1组",
+    "original": [
+      {
+        "pdf_page": 96,
+        "printed_page": 90,
+        "table": "7-9",
+        "physical_table_rows": [
+          2,
+          2
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=96",
+        "file": "proof/cells-96.json",
+        "fingerprint": "2ee940817a112aaad68b0af0ebd72ea2e8ec849986d8ba4bb603b9a2b60452d8"
+      }
+    ]
+  },
+  {
+    "ref": "7-9.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-016",
+    "symptom": "2．农具提升过程抖动，提升缓\n慢",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第2组",
+    "original": [
+      {
+        "pdf_page": 96,
+        "printed_page": 90,
+        "table": "7-9",
+        "physical_table_rows": [
+          3,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=96",
+        "file": "proof/cells-96.json",
+        "fingerprint": "b1c1d346ada37c842b056ddbc5bd9780dd5d81402b57add6de6fa1fc8e97f7e1"
+      }
+    ]
+  },
+  {
+    "ref": "7-9.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-017",
+    "symptom": "3．农具提升后频繁“抖动”，发\n动及熄火后静沉降快",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第3组",
+    "original": [
+      {
+        "pdf_page": 96,
+        "printed_page": 90,
+        "table": "7-9",
+        "physical_table_rows": [
+          4,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=96",
+        "file": "proof/cells-96.json",
+        "fingerprint": "f87df4ab1b47b728bee4d1afbd4426704288864b99339d5234cf46232ca93c05"
+      }
+    ]
+  },
+  {
+    "ref": "7-9.4",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-018",
+    "symptom": "4．轻负荷能提升，重负荷不能\n提升",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第4组",
+    "original": [
+      {
+        "pdf_page": 96,
+        "printed_page": 90,
+        "table": "7-9",
+        "physical_table_rows": [
+          5,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=96",
+        "file": "proof/cells-96.json",
+        "fingerprint": "f7dd22ea4d3b9f4b4a8a9557be39349e83611f31f0487c852b154095c791170b"
+      }
+    ]
+  },
+  {
+    "ref": "7-9.5",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-019",
+    "symptom": "5．提升处于最高位置时安全阀\n开启",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第5组",
+    "original": [
+      {
+        "pdf_page": 96,
+        "printed_page": 90,
+        "table": "7-9",
+        "physical_table_rows": [
+          6,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=96",
+        "file": "proof/cells-96.json",
+        "fingerprint": "d135f2f97f45bfff3eda5cb3115f65b8baa6aff84eef5cda53d0755c01d4511a"
+      }
+    ]
+  },
+  {
+    "ref": "7-9.6",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-020",
+    "symptom": "6．农具不能下降",
+    "locator": "PDF物理第96页，印刷第90页，表7-9第6组",
+    "original": [
+      {
+        "pdf_page": 96,
+        "printed_page": 90,
+        "table": "7-9",
+        "physical_table_rows": [
+          7,
+          7
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=96",
+        "file": "proof/cells-96.json",
+        "fingerprint": "29121810cda06729b9a8a0af803bb3644b15c070c197f00dfd697c776ba4b1a0"
+      }
+    ]
+  },
+  {
+    "ref": "7-10.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-021",
+    "symptom": "起动机不运转",
+    "locator": "PDF物理第96页，印刷第90页，表7-10第1组",
+    "original": [
+      {
+        "pdf_page": 96,
+        "printed_page": 90,
+        "table": "7-10",
+        "physical_table_rows": [
+          2,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=96",
+        "file": "proof/cells-96.json",
+        "fingerprint": "a367eb1d4b7f57a05f02ec34564d1f567f73fc7285fe4f9770a021c0aa8debd8"
+      }
+    ]
+  },
+  {
+    "ref": "7-10.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-022",
+    "symptom": "起动机转速低，启动无力",
+    "locator": "PDF物理第97页，印刷第91页，表7-10第2组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-10",
+        "physical_table_rows": [
+          1,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "07a54efb4c0f9b0aa178dde72c44e70b6902a8901345dead227dbb0498d5a346"
+      }
+    ]
+  },
+  {
+    "ref": "7-10.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-023",
+    "symptom": "松开启动开关后，起动电\n机仍然运转",
+    "locator": "PDF物理第97页，印刷第91页，表7-10第3组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-10",
+        "physical_table_rows": [
+          7,
+          7
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "23c870b65f5964f7ca8b0b8260d2541dc287aa1607d2a3c2d3827e284bdf0cc9"
+      }
+    ]
+  },
+  {
+    "ref": "7-11.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-024",
+    "symptom": "打开点火起动开关后蓄电\n池充电报警灯不亮",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第1组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-11",
+        "physical_table_rows": [
+          2,
+          6
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "459877148e1271a809596b680cafe39f624409d605866d77cbcc8c8f7133387d"
+      }
+    ]
+  },
+  {
+    "ref": "7-11.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-025",
+    "symptom": "打开点火起动开关启动发\n动机后，蓄电池充电报警\n灯常亮，发电机不发电",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第2组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-11",
+        "physical_table_rows": [
+          7,
+          10
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "bfc997b33cd8d8b85da28c61892f9216514e219a9916d8677890e4dcbba2bbf4"
+      }
+    ]
+  },
+  {
+    "ref": "7-11.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-026",
+    "symptom": "发电机充电不足",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第3组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-11",
+        "physical_table_rows": [
+          11,
+          14
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "85595ce7cf8b460ce48251d1467a88e267c7e65c51fae9fca13a758b8bb16865"
+      }
+    ]
+  },
+  {
+    "ref": "7-11.4",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-027",
+    "symptom": "拖拉机易烧灯泡",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第4组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-11",
+        "physical_table_rows": [
+          15,
+          16
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "98ab99b5ff8125352124280cbf0e0c1c527b3a781896a82ffe96d295e9a348b8"
+      }
+    ]
+  },
+  {
+    "ref": "7-11.5",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-028",
+    "symptom": "发电机有不正常响声",
+    "locator": "PDF物理第97页，印刷第91页，表7-11第5组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-11",
+        "physical_table_rows": [
+          17,
+          17
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "1891b2e7792fe0a1e911a2ef317d66857e31f6ad891580ca7bc6fbd6d36c87fb"
+      }
+    ]
+  },
+  {
+    "ref": "7-12.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-029",
+    "symptom": "容量不足，启动发动机无\n力",
+    "locator": "PDF物理第97–98页，印刷第91–92页，表7-12第1组",
+    "original": [
+      {
+        "pdf_page": 97,
+        "printed_page": 91,
+        "table": "7-12",
+        "physical_table_rows": [
+          2,
+          3
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=97",
+        "file": "proof/cells-97.json",
+        "fingerprint": "33ea5b3a3c7c8ad91f05147e82cb33033c7e72543f8e777668f5d543d8cef08e"
+      },
+      {
+        "pdf_page": 98,
+        "printed_page": 92,
+        "table": "7-12",
+        "physical_table_rows": [
+          1,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=98",
+        "file": "proof/cells-98.json",
+        "fingerprint": "3dd8dd88b98608371403e099725847f66b6bb6630b28159232d232293ef40611"
+      }
+    ]
+  },
+  {
+    "ref": "7-12.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-030",
+    "symptom": "充电时蓄电池电解液中有\n褐色物质，蓄电池容量不\n足",
+    "locator": "PDF物理第98页，印刷第92页，表7-12第2组",
+    "original": [
+      {
+        "pdf_page": 98,
+        "printed_page": 92,
+        "table": "7-12",
+        "physical_table_rows": [
+          5,
+          7
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=98",
+        "file": "proof/cells-98.json",
+        "fingerprint": "842899f3e1631c4488275ca33396167de4c5737bd55229729e801ab1e3ba0bc9"
+      }
+    ]
+  },
+  {
+    "ref": "7-12.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-031",
+    "symptom": "蓄电池外壳破裂",
+    "locator": "PDF物理第98页，印刷第92页，表7-12第3组",
+    "original": [
+      {
+        "pdf_page": 98,
+        "printed_page": 92,
+        "table": "7-12",
+        "physical_table_rows": [
+          8,
+          10
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=98",
+        "file": "proof/cells-98.json",
+        "fingerprint": "b72360aab21a038c1483ef0502f7b68c184c85eac225e24d79b1c11e85ced0de"
+      }
+    ]
+  },
+  {
+    "ref": "7-13.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-032",
+    "symptom": "水温表总指示低温",
+    "locator": "PDF物理第98页，印刷第92页，表7-13第1组",
+    "original": [
+      {
+        "pdf_page": 98,
+        "printed_page": 92,
+        "table": "7-13",
+        "physical_table_rows": [
+          2,
+          4
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=98",
+        "file": "proof/cells-98.json",
+        "fingerprint": "89185f8abdc791ecc3582073bf719d9ff1b3736451e3805e606f1ed38771296c"
+      }
+    ]
+  },
+  {
+    "ref": "7-13.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-033",
+    "symptom": "水温表总指示高温",
+    "locator": "PDF物理第98页，印刷第92页，表7-13第2组",
+    "original": [
+      {
+        "pdf_page": 98,
+        "printed_page": 92,
+        "table": "7-13",
+        "physical_table_rows": [
+          5,
+          7
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=98",
+        "file": "proof/cells-98.json",
+        "fingerprint": "fb91538f0879162c3a41e2aab25859b1116af9192de809b3972389c7eb6d5365"
+      }
+    ]
+  },
+  {
+    "ref": "7-13.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "原有编号按PDF补正",
+    "entry_id": "KB-YTO-EBUY-LGFL-034",
+    "symptom": "燃油表指示不正常",
+    "locator": "PDF物理第98页，印刷第92页，表7-13第3组",
+    "original": [
+      {
+        "pdf_page": 98,
+        "printed_page": 92,
+        "table": "7-13",
+        "physical_table_rows": [
+          8,
+          10
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=98",
+        "file": "proof/cells-98.json",
+        "fingerprint": "5969f8f087c2b9374e9d3feff3aa2e3a3cca3d6864cb689bdee6fc08973fa2e4"
+      }
+    ]
+  },
+  {
+    "ref": "7-14.1",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F12",
+    "symptom": "前照灯无远近光",
+    "locator": "PDF物理第99页，印刷第93页，表7-14第1组",
+    "original": [
+      {
+        "pdf_page": 99,
+        "printed_page": 93,
+        "table": "7-14",
+        "physical_table_rows": [
+          2,
+          5
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=99",
+        "file": "proof/cells-99.json",
+        "fingerprint": "b0abfcc4b6790699833b69889a0faf0a842dd6e25fcafd237e5807c35004d4bf"
+      }
+    ]
+  },
+  {
+    "ref": "7-14.2",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F13",
+    "symptom": "制动灯不亮",
+    "locator": "PDF物理第99页，印刷第93页，表7-14第2组",
+    "original": [
+      {
+        "pdf_page": 99,
+        "printed_page": 93,
+        "table": "7-14",
+        "physical_table_rows": [
+          6,
+          9
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=99",
+        "file": "proof/cells-99.json",
+        "fingerprint": "fae61b16de966c33b86f73887d1b023f56b82df5013db971f795fb5fee54b8a5"
+      }
+    ]
+  },
+  {
+    "ref": "7-14.3",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F14",
+    "symptom": "转向灯不亮或不闪烁",
+    "locator": "PDF物理第99页，印刷第93页，表7-14第3组",
+    "original": [
+      {
+        "pdf_page": 99,
+        "printed_page": 93,
+        "table": "7-14",
+        "physical_table_rows": [
+          10,
+          13
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=99",
+        "file": "proof/cells-99.json",
+        "fingerprint": "5e8e28fbcfde7025c4eb8d59f098e2c989367c57c1b7baeeb7130235a4b378b5"
+      }
+    ]
+  },
+  {
+    "ref": "7-14.4",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F15",
+    "symptom": "电喇叭不响或音质差",
+    "locator": "PDF物理第99页，印刷第93页，表7-14第4组",
+    "original": [
+      {
+        "pdf_page": 99,
+        "printed_page": 93,
+        "table": "7-14",
+        "physical_table_rows": [
+          14,
+          17
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=99",
+        "file": "proof/cells-99.json",
+        "fingerprint": "d482eb7dddc6940fcf693030d2f1156112f864f0b4244dcc4e073e28f6292090"
+      }
+    ]
+  },
+  {
+    "ref": "7-14.5",
+    "source": "SRC-YTO-LG-201701-OM-CN",
+    "disposition": "与配置并列的独立新增问题",
+    "entry_id": "KB-YTO-LG17-F16",
+    "symptom": "后工作灯不亮",
+    "locator": "PDF物理第99页，印刷第93页，表7-14第5组",
+    "original": [
+      {
+        "pdf_page": 99,
+        "printed_page": 93,
+        "table": "7-14",
+        "physical_table_rows": [
+          18,
+          21
+        ],
+        "url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf#page=99",
+        "file": "proof/cells-99.json",
+        "fingerprint": "fef12208ffb8e2ee1cc240c09066de15c7cbd3eb9724b53842e67efcb3f143e0"
+      }
+    ]
+  }
+]

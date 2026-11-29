@@ -1,0 +1,46 @@
+[
+  {
+    "query": "东方红6A3L和上柴7H发动机选CH-4、CF-4还是SCF机油？",
+    "identityConflict": false
+  },
+  {
+    "query": "东方红6A3L柴油机用哪种油？",
+    "identityConflict": false
+  },
+  {
+    "query": "东方红6A3L配套说明",
+    "identityConflict": false
+  },
+  {
+    "query": "东方红6A3LX拖拉机",
+    "identityConflict": true
+  },
+  {
+    "query": "东方红6A3L拖拉机",
+    "identityConflict": true
+  },
+  {
+    "query": "东方红LG1604拖拉机",
+    "identityConflict": true
+  },
+  {
+    "query": "东方红6A3L发动机与东方红LG1604故障",
+    "identityConflict": true
+  },
+  {
+    "query": "雷沃LG1504机油",
+    "identityConflict": true
+  },
+  {
+    "query": "东方红LG1504两轮驱动型的转向沉重是哪些原因？",
+    "sourceReturned": false,
+    "ids": []
+  },
+  {
+    "query": "东方红LG1504四轮驱动型的转向沉重是哪些原因？",
+    "sourceReturned": true,
+    "ids": [
+      "KB-YTO-LG17-F11"
+    ]
+  }
+]

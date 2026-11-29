@@ -1,0 +1,79 @@
+{
+  "approved_packet_count": 6,
+  "held_crawler_candidates": 12,
+  "runtime_retrieval_executed": false,
+  "original_pdf_bytes": 6669467,
+  "original_pdf_sha256": "771153af0fcf1d5580fcc238fc7f27d8039a283961ba057d52662d252b034d8b",
+  "original_pdf_pages": 101,
+  "crawler_source_exact_model_hits_by_parsed_source_snapshot": {
+    "工作树": 0
+  },
+  "crawler_exact_model_hits_live_entries": 0,
+  "corpus_entries_at_validation": 11446,
+  "comparison_head": "b5d413302496e35679dab5f8e91e42c2463d33d9",
+  "rows": [
+    {
+      "id": "KB-YTO-LG17-EL01",
+      "decision": "new",
+      "pages": [
+        28,
+        29,
+        27
+      ],
+      "expected_existing_main_conflict": false,
+      "positive_negative_questions_verified": true,
+      "page_image_hashes_verified": true
+    },
+    {
+      "id": "KB-YTO-LG17-EL02",
+      "decision": "new",
+      "pages": [
+        29
+      ],
+      "expected_existing_main_conflict": false,
+      "positive_negative_questions_verified": true,
+      "page_image_hashes_verified": true
+    },
+    {
+      "id": "KB-YTO-LG17-EL03",
+      "decision": "new",
+      "pages": [
+        29
+      ],
+      "expected_existing_main_conflict": false,
+      "positive_negative_questions_verified": true,
+      "page_image_hashes_verified": true
+    },
+    {
+      "id": "KB-YTO-LG17-EL04",
+      "decision": "new",
+      "pages": [
+        27,
+        28
+      ],
+      "expected_existing_main_conflict": false,
+      "positive_negative_questions_verified": true,
+      "page_image_hashes_verified": true
+    },
+    {
+      "id": "KB-YTO-LG17-EL05",
+      "decision": "new",
+      "pages": [
+        28
+      ],
+      "expected_existing_main_conflict": false,
+      "positive_negative_questions_verified": true,
+      "page_image_hashes_verified": true
+    },
+    {
+      "id": "KB-YTO-LG17-EL06",
+      "decision": "new",
+      "pages": [
+        28
+      ],
+      "expected_existing_main_conflict": false,
+      "positive_negative_questions_verified": true,
+      "page_image_hashes_verified": true
+    }
+  ]
+}

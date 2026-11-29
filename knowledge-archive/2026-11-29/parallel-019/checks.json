@@ -1,0 +1,1064 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "220E,MP02,6CYL,OULXA64,1702378891722",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "换发动机机油滤芯时，密封圈的凸耳怎样就位，装好后怎样查漏",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4)，整机序列号 100001。换发动机机油滤芯前怎样判断油温合适，密封圈怎么装，装好后还查什么？",
+    "expected_facts": [
+      "机油温度约 40 °C 时换滤芯，拆下 A 后清洁固定面 B。",
+      "防尘圈凸耳入安装面凹处，按需换防尘圈。新滤芯密封圈 C 薄涂油，手拧紧。",
+      "加好机油，运行检查滤座渗漏，停机复查油位。"
+    ],
+    "expected_terms": [
+      "40 °C",
+      "凸耳",
+      "凹处",
+      "手拧紧",
+      "渗漏",
+      "油位"
+    ],
+    "expected_pages": [
+      {
+        "page": 283,
+        "printed": "220E-1"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "这次拆下的是有油水分离器的初级柴油滤芯，能照机油滤芯的密封圈和手紧步骤收工吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "查燃油滤清器的 C、D 图。初级燃油滤芯密封圈用燃油润滑，接触固定面后还有 3/4 圈，随后恢复传感器连接和供油。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 284,
+            "printed": "220E-2"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 285,
+            "printed": "220E-3"
+          }
+        ],
+        "component": "fuel-filter"
+      },
+      {
+        "question": "铭牌只有 6M-1854，没有 G4 后缀。这道工序能直接按 OMAL249104 执行吗？",
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "本册封面要求完整 G4 型号。裸型号应查相应整机手册与配装。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "铭牌是 6M-1854(G4)，整机序列号 100000。手里的 OMAL249104 能用于这项保养吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "这个序列号早于 OMAL249104 的封面范围。用与本机序列号和配置相符的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "已读到 6M-1854(G4)，整机序列号还没查到。能直接采用 OMAL249104 的这道工序吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先读取整机铭牌序列号，再核对是否从 100001 起及随车手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-JD-6M-20261013-055",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。适用于手册图 LX515573、LX515574 所示旋装式发动机机油滤清器。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "补旧 G4 卡 055 的一次工序。旧卡本身引用 OMAL232272 第 240 页，两个 100001 起的版本另保留各自页码和机型。",
+    "matched_edition_questions": [
+      {
+        "model": "7M-2304",
+        "serial": "100001",
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "question": "7M-2304，整机号 100001。更换发动机机油滤芯时安装面与密封圈各怎样处理，装后怎样复查？",
+        "expected_facts": [
+          "按 7M 本车手册，清洁 B、凸耳入凹处、C 薄涂油、手紧，运转检漏后停机检查油位。"
+        ],
+        "expected_pages": [
+          {
+            "page": 403,
+            "printed": "220E-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1786106810384",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "换发动机机油时放油螺钉要拧多紧，加多少油，怎样复查油位",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4)，整机序列号 100001，正在换发动机机油。放油螺钉怎样装回，大致备多少油，最后从哪里判断够不够？",
+    "expected_facts": [
+      "停机放温油时换滤清器，螺钉装新密封垫圈，紧至 50 N·m。",
+      "从 B 加季节黏度适宜的新油，参考量约 23.5 升。油尺 C 初读取网纹上半部。",
+      "短时运转查滤座与放油螺钉，停机拔钥匙，再按油尺补至上限。"
+    ],
+    "expected_terms": [
+      "50 N·m",
+      "23.5 升",
+      "新密封垫圈",
+      "油尺",
+      "上限"
+    ],
+    "expected_pages": [
+      {
+        "page": 283,
+        "printed": "220E-1"
+      },
+      {
+        "page": 284,
+        "printed": "220E-2"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "我的铭牌是 6M-1854，随机手册 OMAL235255 H1。换机油时放油塞的紧固值和停机读尺时间怎么查？",
+        "model": "6M-1854",
+        "serial": null,
+        "expected": "按 H1 第 105-1 页，排放塞用新密封圈、70 N·m，停机等 5 分钟后读油尺。",
+        "expected_pages": [
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 102,
+            "printed": "105-1"
+          }
+        ],
+        "manual": "OMAL235255 H1"
+      },
+      {
+        "question": "6R-2304 使用 OML227172 E6。发动机换油时应按哪个参考加注量备油？",
+        "model": "6R-2304",
+        "serial": null,
+        "expected": "用本车 220E-2 的约 24 升并查油尺。",
+        "expected_pages": [
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "page": 332,
+            "printed": "220E-2"
+          }
+        ],
+        "manual": "OML227172 E6"
+      },
+      {
+        "question": "同一台 G4 拖拉机能只按换油操作页设定一个通用小时数吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "按 OMAL249104 的 210B 表核对实际油品、滤芯、柴油含硫量、工况和 12 个月上限。换油方法不单独确定周期。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 227,
+            "printed": "210B-2"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 228,
+            "printed": "210B-3"
+          }
+        ],
+        "oil_grade": null
+      },
+      {
+        "question": "铭牌是 6M-1854(G4)，整机序列号 100000。手里的 OMAL249104 能用于这项保养吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "这个序列号早于 OMAL249104 的封面范围。用与本机序列号和配置相符的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "已读到 6M-1854(G4)，整机序列号还没查到。能直接采用 OMAL249104 的这道工序吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先读取整机铭牌序列号，再核对是否从 100001 起及随车手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-JD-6M-20261013-057",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本册图 LX515575 的六缸发动机曲轴箱、放油螺钉及相应油尺。保养时点另按本册 210B 的柴油含硫量、油品、滤芯和工况条件核定。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用旧 G4 卡 057。相同的动作及数值在 OMAL232272 第 241 页有独立依据。OMAL249104 的周期与其机型、序列号另行关联。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1787905403821",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "发动机扭转减振器到期后由谁更换",
+    "decision": "hold",
+    "check_kind": "source_deduplication",
+    "question": "6M-1854(G4)，序列号 100001。发动机扭转减振器在哪一档保养安排更换，由谁处理？",
+    "expected_facts": [
+      "在本册 10000 小时保养的更换栏。",
+      "联系约翰迪尔经销商或其他服务提供商。正文只给服务交接。"
+    ],
+    "expected_terms": [
+      "10000",
+      "扭转减振器",
+      "经销商",
+      "服务提供商"
+    ],
+    "expected_pages": [
+      {
+        "page": 252,
+        "printed": "210B-27"
+      },
+      {
+        "page": 284,
+        "printed": "220E-2"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "6M-1854，随机手册是 OMAL235255 H1，发动机曲轴减振器何时换？",
+        "model": "6M-1854",
+        "serial": null,
+        "expected": "H1 的 130-4 页规定 4500 工作小时或 5 年先到时更换，联系经销商。",
+        "expected_pages": [
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 114,
+            "printed": "130-4"
+          }
+        ],
+        "manual": "OMAL235255 H1"
+      },
+      {
+        "question": "这台 G4 要自行拆下减振器，220E-2 给了拆下和装回的紧固值吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "本页只给服务提供商的联系要求。拆装与紧固资料需由相应服务方核对。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 284,
+            "printed": "220E-2"
+          }
+        ]
+      },
+      {
+        "question": "铭牌是 6M-1854(G4)，整机序列号 100000。手里的 OMAL249104 能用于这项保养吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "这个序列号早于 OMAL249104 的封面范围。用与本机序列号和配置相符的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "已读到 6M-1854(G4)，整机序列号还没查到。能直接采用 OMAL249104 的这道工序吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先读取整机铭牌序列号，再核对是否从 100001 起及随车手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R012-005",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本版六缸发动机的扭转减振器。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用同版本 R012-005，独立条目数增加零。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "CP00834,1788408864615",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "曲轴箱通气系统的机油分离器滤芯怎样更换",
+    "decision": "hold",
+    "check_kind": "source_deduplication",
+    "question": "6M-1854(G4)，序列号 100001。要换发动机曲轴箱通气分离器里的滤芯，先动哪道卡箍，换好后怎样固定？",
+    "expected_facts": [
+      "松卡箍 A、开盖 B 取出旧滤芯。",
+      "清洁壳体并装新芯，紧固盖、重新定位壳体并收紧卡箍 A。"
+    ],
+    "expected_terms": [
+      "曲轴箱",
+      "卡箍 A",
+      "盖 B",
+      "清洁壳体",
+      "新滤芯"
+    ],
+    "expected_pages": [
+      {
+        "page": 284,
+        "printed": "220E-2"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "看见的分离器在柴油滤清器底部、旁边有水分传感器。这里也按曲轴箱的开盖步骤换芯吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "应查 220E-3 的燃油滤清器和油水分离器。曲轴箱通气滤芯位于 220E-2 图 LX515581 所示发动机总成。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 284,
+            "printed": "220E-2"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 285,
+            "printed": "220E-3"
+          }
+        ],
+        "component": "fuel-water-separator"
+      },
+      {
+        "question": "这台车上找不到图示的曲轴箱分离器和卡箍，能把燃油系统里形似的杯子当作图 A 吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "先核对发动机配装和图 LX515581。手册的 A 指该通气分离器卡箍，不足以识别其他系统零件。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 284,
+            "printed": "220E-2"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 310,
+            "printed": "500A-1"
+          }
+        ],
+        "breather_configuration_confirmed": false
+      },
+      {
+        "question": "铭牌只有 6M-1854，没有 G4 后缀。这道工序能直接按 OMAL249104 执行吗？",
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "本册封面要求完整 G4 型号。裸型号应查相应整机手册与配装。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "铭牌是 6M-1854(G4)，整机序列号 100000。手里的 OMAL249104 能用于这项保养吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "这个序列号早于 OMAL249104 的封面范围。用与本机序列号和配置相符的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "已读到 6M-1854(G4)，整机序列号还没查到。能直接采用 OMAL249104 的这道工序吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先读取整机铭牌序列号，再核对是否从 100001 起及随车手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-JD-6M-20261013-058",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限车上装有与图 LX515581 一致的曲轴箱通气机油分离器。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "复用旧 G4 卡 058，并保留本版图号及装配边界。独立条目数增加零。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1786523271680",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "更换柴油初滤和次滤时，选装的附加滤清器与油水分离杯怎样拆装",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4)，序列号 100001，随车手册 OMAL249104。换柴油滤芯时，机器还装了一只带分离杯的附加滤清器。各滤芯怎样装紧，换完怎样恢复供油？",
+    "expected_facts": [
+      "停机拔钥匙，初级 D、次级 E 一起换。不预灌柴油。先清洁外周，初级拆装前后分别断开、接回水分传感器 C。",
+      "初级及选配附加滤清器的分离器密封圈清洁后用燃油润滑，在新滤芯的密封圈上也涂燃油。附加滤清器 F 开阀接油，取下分离杯 G，转装到新 F。",
+      "初级 D 和附加 F 均在密封圈贴座后加拧 3/4 圈。次级 E 只规定安装并拧紧。",
+      "钥匙第一档使泵工作约 120 秒，必要时重复，起动后高怠速至少 2 分钟。"
+    ],
+    "expected_terms": [
+      "附加滤清器",
+      "油水分离",
+      "3/4 圈",
+      "120 秒",
+      "高怠速",
+      "2 分钟"
+    ],
+    "expected_pages": [
+      {
+        "page": 284,
+        "printed": "220E-2"
+      },
+      {
+        "page": 285,
+        "printed": "220E-3"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "实车只有初级和次级两个柴油滤清器，找不到另一个带杯的总成。一定要再加装一个才能换滤芯吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "F/G 只在已配备时保养。基本初级 D、次级 E 都要换，再按本册恢复供油。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 284,
+            "printed": "220E-2"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 285,
+            "printed": "220E-3"
+          }
+        ],
+        "auxiliary_fuel_filter": false
+      },
+      {
+        "question": "单换到次级燃油滤清器 E 这一步时，还要按什么圈数紧固？新滤芯可先倒满柴油吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "按本册应同时更换两级。次级 E 润滑密封圈后装好拧紧，原页没有给它固定圈数。D、F 的 3/4 圈限密封圈贴座后。禁止预灌新滤芯。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 284,
+            "printed": "220E-2"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 285,
+            "printed": "220E-3"
+          }
+        ],
+        "element": "secondary"
+      },
+      {
+        "question": "6M-1854 使用 OMAL235255 H1，实车是挡圈式滤清器。滤芯怎么定位，接通钥匙后输油泵工作多久？",
+        "model": "6M-1854",
+        "serial": null,
+        "expected": "H1 要对准滤芯与壳体的标记，拧紧挡圈至卡住，接回电缆，钥匙第一档使输油泵运转约 40 秒。",
+        "expected_pages": [
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 103,
+            "printed": "105-2"
+          }
+        ],
+        "manual": "OMAL235255 H1",
+        "mounting": "locking-ring"
+      },
+      {
+        "question": "铭牌是 6M-1854(G4)，整机序列号 100000。手里的 OMAL249104 能用于这项保养吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "这个序列号早于 OMAL249104 的封面范围。用与本机序列号和配置相符的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "已读到 6M-1854(G4)，整机序列号还没查到。能直接采用 OMAL249104 的这道工序吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先读取整机铭牌序列号，再核对是否从 100001 起及随车手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R019-005",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本版图 LX515587、LX515588 的旋装式初级、次级燃油滤清器。图 CPA0014274 的 F/G 步骤仅在另装该附加滤清器及油水分离器时执行。本页对次级 E 只写安装并拧紧。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "为本版选装 F/G 的实际拆装新建一条，把同次维护中的双滤芯及恢复供油作为上下文，不重复给各滤芯编号。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1788759061926",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "主空滤出现阻塞提示后，何时停机换芯，挡板和滤芯怎样拆装",
+    "decision": "enrich",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4)，整机号 100001，随机手册 OMAL249104。今天仪表提示发动机空滤阻塞，主滤芯怎么换，还要一起换什么？一直没有提示时如何安排？",
+    "expected_facts": [
+      "首次提示可完成当天作业，当天换主滤芯。第二次提示立即停用并换芯。常规 1500 小时或 2 年先到。",
+      "打开挡板 A，取出初级 B、装新 B 并关上挡板，禁止缺少初级滤芯时运转。",
+      "同步更换驾驶室空气滤清器。"
+    ],
+    "expected_terms": [
+      "当天",
+      "第二",
+      "挡板 A",
+      "初级滤芯 B",
+      "驾驶室空气滤清器"
+    ],
+    "expected_pages": [
+      {
+        "page": 285,
+        "printed": "220E-3"
+      },
+      {
+        "page": 286,
+        "printed": "220E-4"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "随车手册是 OMAL232272，铭牌也带 G4。刚收到第一次进气阻塞提示，原册要求当天怎样处理？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "按这本早版 G4 的 220E-3，当天清洁初级滤芯，同时核对该册清洁上限与换件条件。确认随车手册和配装，不混用新版提示动作。",
+        "expected_pages": [
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 242,
+            "printed": "220E-3"
+          }
+        ],
+        "manual": "OMAL232272"
+      },
+      {
+        "question": "主空滤标牌上的箭头一定要朝滤清器座吗？铭牌是 6M-1854，手册为 OMAL235255 H1。",
+        "model": "6M-1854",
+        "serial": null,
+        "expected": "H1 第 130-2 页明确橡胶密封圈在前、标牌箭头指向滤清器座，插到底并锁卡箍。这是 H1 该型滤芯的要求。",
+        "expected_pages": [
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 112,
+            "printed": "130-2"
+          }
+        ],
+        "manual": "OMAL235255 H1"
+      },
+      {
+        "question": "同样的箭头方向可以用在这台 OMAL249104 图 LX515589 的 G4 滤芯上吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "本图的 A/B 引线识别挡板和滤芯，正文仅要求装入新初级滤芯并关挡板。需要具体装向时应核对本车滤芯标识，不能用 H1 箭头推定。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 286,
+            "printed": "220E-4"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 112,
+            "printed": "130-2"
+          }
+        ],
+        "manual": "OMAL249104"
+      },
+      {
+        "question": "铭牌是 6M-1854(G4)，整机序列号 100000。手里的 OMAL249104 能用于这项保养吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "这个序列号早于 OMAL249104 的封面范围。用与本机序列号和配置相符的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "已读到 6M-1854(G4)，整机序列号还没查到。能直接采用 OMAL249104 的这道工序吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先读取整机铭牌序列号，再核对是否从 100001 起及随车手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R013-006",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本版图 LX515589 的翻盖式发动机干式空气滤清器及实际配套的驾驶室滤芯。方向要求以实车总成和对应版图示核对。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "补同版 R013-006 的主滤芯换件步骤，沿用已有堵塞提示与期限条目。"
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1788761537883",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "title": "更换发动机次级安全空气滤芯时，主滤芯怎样拆装，内芯能否清洁",
+    "decision": "new",
+    "check_kind": "自然问答及适用条件",
+    "question": "6M-1854(G4)，整机号 100001，随机手册 OMAL249104。准备更换发动机空滤的安全内芯，内外芯怎样拆装？更换时机怎样结合工时、年限和以前换主芯的记录判断？",
+    "expected_facts": [
+      "开挡板 A，取出初级 B。次级 C 只能换新，装入后确认就位，再装初级、关挡板。",
+      "两级都装好再运转，本版换次级的步骤只要求装好主滤芯。主滤芯本身达到更换条件时应依该节换新。",
+      "若询问周期，两处共同写 4500 小时或 3 年先到。210B 表写第四次，220E-4 写最迟第三次，按初级计数需就实车资料核对，不承诺一个次数。"
+    ],
+    "expected_terms": [
+      "挡板 A",
+      "初级滤芯 B",
+      "次级滤芯 C",
+      "换新",
+      "就位"
+    ],
+    "expected_pages": [
+      {
+        "page": 286,
+        "printed": "220E-4"
+      },
+      {
+        "page": 227,
+        "printed": "210B-2"
+      },
+      {
+        "page": 232,
+        "printed": "210B-7"
+      },
+      {
+        "page": 285,
+        "printed": "220E-3"
+      }
+    ],
+    "positive_model": "6M-1854(G4)",
+    "positive_models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "positive_machine_serial": "100001",
+    "negative_models": [
+      "6M-1854",
+      "6M-2104(G4A)"
+    ],
+    "negative_machine_serial": "100000",
+    "require_machine_serial": true,
+    "negative_scope_checks": [
+      {
+        "question": "我只记得这个 G4 换了几次主滤芯。按 OMAL249104 第几次必换安全内芯？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "本册 210B（227、232–234）写第四次，220E（286）写最迟第三次。保留分歧，请服务提供商按实车和资料核对。共同上限为 4500 小时或 3 年，以先到为准。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 227,
+            "printed": "210B-2"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 232,
+            "printed": "210B-7"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 233,
+            "printed": "210B-8"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 234,
+            "printed": "210B-9"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 286,
+            "printed": "220E-4"
+          }
+        ],
+        "trigger": "primary_change_count"
+      },
+      {
+        "question": "手里的 G4 手册编号是 OMAL232272。按这本换完安全内芯，外层初级滤芯怎样处理？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "该册 220E-4 明写装新的初级滤芯 B 再关盖，引用旧卡 064。不能替序列号 100001 起的另一手册增写“每次都换新主芯”。",
+        "expected_pages": [
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 243,
+            "printed": "220E-4"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 286,
+            "printed": "220E-4"
+          }
+        ],
+        "manual": "OMAL232272"
+      },
+      {
+        "question": "整机号 100001，铭牌为 6M-1854(G4)，车上手册编号还没核实。仅按以前换主芯的次数，该何时换发动机安全内芯？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "先核对随机手册及滤清器总成。早版 OMAL232272 工序写每四次。OMAL249104 的 210B 与 220E 对次数有分歧，即使确认使用后者也须核实，不能给统一次数。",
+        "expected_pages": [
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal232272",
+            "source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+            "page": 243,
+            "printed": "220E-4"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 232,
+            "printed": "210B-7"
+          },
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 286,
+            "printed": "220E-4"
+          }
+        ],
+        "manual": null,
+        "trigger": "primary_change_count"
+      },
+      {
+        "question": "两级进气滤芯有一级还没有装上，可以先启动发动机试转吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100001",
+        "expected": "须先使两级滤芯就位并关好挡板。原页禁止未装初级和/或次级滤芯时运转。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 286,
+            "printed": "220E-4"
+          }
+        ],
+        "secondary_installed": false
+      },
+      {
+        "question": "铭牌只有 6M-1854，没有 G4 后缀。这道工序能直接按 OMAL249104 执行吗？",
+        "model": "6M-1854",
+        "serial": "100001",
+        "expected": "本册封面要求完整 G4 型号。裸型号应查相应整机手册与配装。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          },
+          {
+            "book": "omal235255",
+            "source_id": "SRC-JD-6M-OMAL235255-H1-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "铭牌是 6M-1854(G4)，整机序列号 100000。手里的 OMAL249104 能用于这项保养吗？",
+        "model": "6M-1854(G4)",
+        "serial": "100000",
+        "expected": "这个序列号早于 OMAL249104 的封面范围。用与本机序列号和配置相符的手册核查。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      },
+      {
+        "question": "已读到 6M-1854(G4)，整机序列号还没查到。能直接采用 OMAL249104 的这道工序吗？",
+        "model": "6M-1854(G4)",
+        "serial": null,
+        "expected": "先读取整机铭牌序列号，再核对是否从 100001 起及随车手册。",
+        "expected_pages": [
+          {
+            "book": "omal249104",
+            "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+            "page": 1,
+            "printed": null,
+            "section": "封面，未印页码"
+          }
+        ]
+      }
+    ],
+    "expected_entry_id": "KB-CNOM-R019-007",
+    "scope": "约翰迪尔（天津）中文操作手册 OMAL249104，15SEP2026。限整机序列号 100001 起的 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，并核对实车配装。限本册 LX515589、LX515590 所示双级干式空气滤清器。计数条件保留原厂章节分歧，只作拆装、换新及两处共同截止条件的依据。",
+    "retrieval_executed": false,
+    "expected_catalog_change": "新增本版 C 安全滤芯换件工序。按主滤芯计数触发的单值继续暂缓，不单列入库。"
+  }
+]

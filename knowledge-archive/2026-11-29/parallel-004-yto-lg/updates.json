@@ -1,0 +1,3595 @@
+{
+  "source_id": "SRC-YTO-LG-201701-OM-CN",
+  "legacy_header_note": "本页保留东方红e购网页的历史条目编号。标有 SRC-YTO-LG-201701-OM-CN 的条目已对照第一拖拉机股份有限公司2017年1月署期的整机说明书重新整理，可按每条的物理页、印刷页和表号核验。",
+  "entries": {
+    "KB-YTO-EBUY-LGFL-001": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-001",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "拖拉机起步抖动",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表2；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-001",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "主离合器起步抖动时检查从动盘，并区分双作用分离杠杆",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第92页，印刷第86页，表7-1第3组；PDF物理第93页，印刷第87页，表7-2第3组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "先识别全独立操纵双作用或单作用主离合器，并按对应表检查。"
+      },
+      "before_section_sha256": "c265a1251e2d94fb0b71e6265b5f4b1f192ea2636ef0fd986564cdadf83d2966",
+      "after_section": "## KB-YTO-EBUY-LGFL-001｜主离合器起步抖动时检查从动盘，并区分双作用分离杠杆\n\n- 故障现象：主离合器接合起步时发生抖动。\n- 可能原因：两种表都列摩擦片、从动盘沾油及从动盘翘曲。双作用机构还列分离杠杆高度失调。\n- 诊断步骤：查看盘面油迹或翘曲，并按实装单作用或双作用机构核对范围。\n- 维修建议：沾油时按表清洗，主离合器从动盘翘曲过大时更换。双作用机构若分离杠杆高度不对，重新调整。\n- 适用限制：先识别全独立操纵双作用或单作用主离合器，并按对应表检查。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表2；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第92页，印刷第86页，表7-1第3组；PDF物理第93页，印刷第87页，表7-2第3组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-002": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-002",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "离合器分离不彻底",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表3；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-002",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "湿式动力输出离合器分离不彻底，检查回油背压和摩擦片烧结",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第93页，印刷第87页，表7-3第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限电液操纵湿式动力输出离合器。"
+      },
+      "before_section_sha256": "1fdc66b9a47e37ef2ba286c39310b2383f1402dc0d70a1f5f065caee5417fc77",
+      "after_section": "## KB-YTO-EBUY-LGFL-002｜湿式动力输出离合器分离不彻底，检查回油背压和摩擦片烧结\n\n- 故障现象：湿式动力输出离合器解除结合后仍分离不彻底。\n- 可能原因：回油不畅使背压偏高，或者摩擦片早期磨损、烧结，都可能导致这一现象。\n- 诊断步骤：检查回油通路。原表要求回油背压低于0.1 MPa。摩擦片早期烧结时还应查压力与润滑油路，安全阀开启压力应不小于1.6 MPa。\n- 维修建议：恢复回油和润滑条件，查明压力问题并更换烧结的摩擦片。\n- 适用限制：限电液操纵湿式动力输出离合器。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表3；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第93页，印刷第87页，表7-3第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-003": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-003",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "挂档困难或挂不上档",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表4；原行号1",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-003",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "变速箱挂挡困难或挂不上挡时检查离合器与同步器接合面",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第93页，印刷第87页，表7-4第1组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "按实装变速箱和换挡机构检查。"
+      },
+      "before_section_sha256": "1db3033bd3a1546d293b57358557e6acaada9901a4bc28d2e0a3cb068cd5b3d3",
+      "after_section": "## KB-YTO-EBUY-LGFL-003｜变速箱挂挡困难或挂不上挡时检查离合器与同步器接合面\n\n- 故障现象：挂挡困难或无法把挡位挂入。\n- 可能原因：离合器未完全分离，或同步器、啮合套的端面或接合锥面磨损、损坏。\n- 诊断步骤：先确认离合器是否脱开，再检查实装的同步器、啮合套接合面。\n- 维修建议：离合器分离问题按其相应故障表处理。接合零件受损时修理或更换。\n- 适用限制：按实装变速箱和换挡机构检查。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表4；原行号1。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第93页，印刷第87页，表7-4第1组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "gear-synchronizer"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-004": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-004",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "变速箱内离合器处进油",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表4；原行号4",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-004",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "变速箱离合器处进油时定位三处油封",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第93页，印刷第87页，表7-4第4组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "按实装变速箱和换挡机构检查。"
+      },
+      "before_section_sha256": "1ce3cdc89eddd0d2823ab8e38f24dd8203d0744afc882530ce98c1342dee23df",
+      "after_section": "## KB-YTO-EBUY-LGFL-004｜变速箱离合器处进油时定位三处油封\n\n- 故障现象：变速箱内离合器位置出现油液。\n- 可能原因：发动机曲轴后油封、变速箱主动轴轴承盖处油封、动力输出离合器前轴与变速箱主动轴之间的油封，任一处失效都可能进油。\n- 诊断步骤：先区分漏油来自发动机后端、主动轴轴承盖还是两轴之间。\n- 维修建议：确认漏点后更换对应油封。\n- 适用限制：按实装变速箱和换挡机构检查。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表4；原行号4。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第93页，印刷第87页，表7-4第4组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-005": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-005",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "变速箱有异响",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表4；原行号5",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-005",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "变速箱异响时检查轮齿、轴承和润滑油",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第94页，印刷第88页，表7-4第5组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "按实装变速箱和换挡机构检查。"
+      },
+      "before_section_sha256": "0a40cdb4819562bfb17fb527af17d9ba6d3125fffa564d5d774592e8e8d14aa9",
+      "after_section": "## KB-YTO-EBUY-LGFL-005｜变速箱异响时检查轮齿、轴承和润滑油\n\n- 故障现象：变速箱运行中有异响。\n- 可能原因：齿轮过度磨损、齿面剥落或断齿，轴承严重磨损或损坏，油量不足或油质不符合规定，均见原表。\n- 诊断步骤：分别检查变速箱齿轮齿面及齿形、变速箱轴承和油液。\n- 维修建议：确认齿轮或轴承损坏则更换对应件；润滑油不足补足，油质不合规定则更换。\n- 适用限制：按实装变速箱和换挡机构检查。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表4；原行号5。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第94页，印刷第88页，表7-4第5组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gears",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-006": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-006",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "后桥壳体过热",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表5；原行号1",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-006",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "后桥壳体过热时按间隙、油量和油质排查",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第94页，印刷第88页，表7-5第1组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限后桥壳体，不套用前桥部位的间隙。"
+      },
+      "before_section_sha256": "a435808f8b3513443afbbd219346338c4ef72cad1c6531135d502e0702dc12bc",
+      "after_section": "## KB-YTO-EBUY-LGFL-006｜后桥壳体过热时按间隙、油量和油质排查\n\n- 故障现象：后桥壳体过热。\n- 可能原因：轴承或齿轮间隙不合要求、油量不足、润滑油质量差，都是候选。\n- 诊断步骤：查看油位和油质，并按中央传动调整章节检查轴承及齿轮间隙。\n- 维修建议：间隙不当按规定调整或按情况更换轴承；油量不足补到规定油面。油质差时放掉旧油，按原书用柴油或煤油清洗壳内并加入合格润滑油。\n- 适用限制：限后桥壳体，不套用前桥部位的间隙。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表5；原行号1。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第94页，印刷第88页，表7-5第1组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-007": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-007",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "中央传动噪声增大",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表5；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-007",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "后桥中央传动噪声增大时检查齿轮副与差速器",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第94页，印刷第88页，表7-5第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限后桥中央传动。"
+      },
+      "before_section_sha256": "d5742ccf3aafe01b91d54259e21a434137eb543409ae6bd0f56078d05bd18b45",
+      "after_section": "## KB-YTO-EBUY-LGFL-007｜后桥中央传动噪声增大时检查齿轮副与差速器\n\n- 故障现象：中央传动噪声增大。\n- 可能原因：齿轮副调整不当，差速器轴磨损咬死，行星齿轮或垫片磨损，差速器轴承磨损或损坏，均在后桥故障表内。\n- 诊断步骤：区分啮合调整问题与差速器轴、行星齿轮、垫片和轴承的磨损损坏。\n- 维修建议：按要求重调齿轮副，严重磨损的轴承须更换；其余三组按查实的部位更换对应件。\n- 适用限制：限后桥中央传动。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表5；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第94页，印刷第88页，表7-5第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-008": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-008",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "最终传动声音异常",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表5；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-008",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "后桥最终传动异响时检查驱动轴锁紧件和轴承",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第94页，印刷第88页，表7-5第3组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限本册后桥最终传动。"
+      },
+      "before_section_sha256": "b67f7de5585c5983ac69bf7ab0be3f43149de1ecfe1bd3d10342c2ae048c410e",
+      "after_section": "## KB-YTO-EBUY-LGFL-008｜后桥最终传动异响时检查驱动轴锁紧件和轴承\n\n- 故障现象：后桥最终传动声音异常。\n- 可能原因：可能是驱动轴锁紧螺钉松动、锁片损坏，也可能是轴承磨损或损坏。\n- 诊断步骤：检查锁紧螺钉与锁片，再检查轴承状态。\n- 维修建议：紧固件按规定重新调整、紧固，损坏的锁片或轴承按查实部位更换。\n- 适用限制：限本册后桥最终传动。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表5；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第94页，印刷第88页，表7-5第3组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-009": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-009",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "制动时拖拉机跑偏",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表6；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-009",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "制动跑偏时比较左右踏板、制动杆件、后轮胎压和摩擦片",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第94页，印刷第88页，表7-6第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限行车制动造成的跑偏。"
+      },
+      "before_section_sha256": "8704425cd54d70a09cf5536606a7b4babee582bbab4a852e2d64d8d1748c6e93",
+      "after_section": "## KB-YTO-EBUY-LGFL-009｜制动跑偏时比较左右踏板、制动杆件、后轮胎压和摩擦片\n\n- 故障现象：制动时拖拉机偏向一侧。\n- 可能原因：左右制动踏板行程不同、单侧制动摩擦片损坏、两后轮胎气压不同，或左右制动杆件调整不一致。\n- 诊断步骤：对比两侧踏板行程、制动杆件调整和后轮胎压，检查单侧摩擦片。\n- 维修建议：行程或杆件不一致时调整，损坏的摩擦片更换，后轮胎按规定气压充气。\n- 适用限制：限行车制动造成的跑偏。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表6；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第94页，印刷第88页，表7-6第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-pedal"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-010": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-010",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "拖拉机起步时有抖动现象",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表6；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-010",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "起步抖动时检查制动踏板行程和回位弹簧",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第94页，印刷第88页，表7-6第3组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限表7-6中由制动器引起的起步抖动。"
+      },
+      "before_section_sha256": "2fe4bec5aa551b4718efb1b76555c5ba0d5538fb79125942ccb47437d1bf33cc",
+      "after_section": "## KB-YTO-EBUY-LGFL-010｜起步抖动时检查制动踏板行程和回位弹簧\n\n- 故障现象：拖拉机起步有抖动，原书在制动器表内列此项。\n- 可能原因：制动踏板行程过小或踏板回位弹簧力太小。\n- 诊断步骤：检查制动踏板行程并核查弹簧回位能力，再区分与主离合器接合有关的另一个起步抖动现象。\n- 维修建议：踏板行程过小则调整。确认踏板回位弹簧力太小时，此行要求更换弹簧。\n- 适用限制：限表7-6中由制动器引起的起步抖动。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表6；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第94页，印刷第88页，表7-6第3组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-011": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-011",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "制动器分离不彻底",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表6；原行号4",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-011",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "制动器分离不彻底并发热时检查驻车制动和踏板回位",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第94页，印刷第88页，表7-6第4组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限表7-6第4组。第3组起步抖动对弹簧列的是更换。"
+      },
+      "before_section_sha256": "2c12cc592ce00dd708389e026752ccad9949e14f1a01b6bf9b3ea6107b6211bd",
+      "after_section": "## KB-YTO-EBUY-LGFL-011｜制动器分离不彻底并发热时检查驻车制动和踏板回位\n\n- 故障现象：制动未完全解除，制动器发热。\n- 可能原因：驻车制动未松开、踏板回位弹簧力太小、制动踏板行程太小。\n- 诊断步骤：确认驻车制动已松开，检查踏板能否回位及踏板行程。\n- 维修建议：松开仍在作用的驻车制动。此行对踏板回位弹簧力太小和踏板行程太小均列为调整。\n- 适用限制：限表7-6第4组。第3组起步抖动对弹簧列的是更换。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表6；原行号4。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第94页，印刷第88页，表7-6第4组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-012": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-012",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "轮胎早期磨损",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表7；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-012",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "轮胎早期磨损时核对前束和充气压力",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第95页，印刷第89页，表7-7第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限行走系轮胎早期磨损。"
+      },
+      "before_section_sha256": "397daaca2b58cd492f08c7ae5776dc9e3184cea4fb87ad711570e5135040b925",
+      "after_section": "## KB-YTO-EBUY-LGFL-012｜轮胎早期磨损时核对前束和充气压力\n\n- 故障现象：轮胎在使用早期就出现异常磨损。\n- 可能原因：前束调整不当或轮胎气压不适当。\n- 诊断步骤：检查前束和胎压，以本机规定工况为准。\n- 维修建议：前束偏离规定时调整，气压不适时按规定充气。\n- 适用限制：限行走系轮胎早期磨损。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表7；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第95页，印刷第89页，表7-7第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-013": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-013",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "前驱动桥噪声大",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表7；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-013",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "前驱动桥噪声大时按前中央传动、差速器与最终传动定位",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第95页，印刷第89页，表7-7第3组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限前驱动桥。"
+      },
+      "before_section_sha256": "c95cd79d9ee17d223372c2dd4ef516abde674b07426de96bfcab12225bded948",
+      "after_section": "## KB-YTO-EBUY-LGFL-013｜前驱动桥噪声大时按前中央传动、差速器与最终传动定位\n\n- 故障现象：前驱动桥噪声明显。\n- 可能原因：前中央传动齿轮接触印痕不佳、中央传动轴承间隙过大或磨损、差速器轴严重磨损或咬死、行星齿轮或垫片磨损、最终传动齿轮副啮合不良。\n- 诊断步骤：检视前中央传动的齿轮印痕、轴承间隙，再核对差速器轴、行星齿轮及垫片，最后区分前桥最终传动啮合问题。\n- 维修建议：印痕或最终传动啮合不符合要求时调整，中央传动轴承按状态调整或更换。查实差速器轴、行星齿轮或垫片磨损时更换。\n- 适用限制：限前驱动桥。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表7；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第95页，印刷第89页，表7-7第3组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-014": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-014",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "分动箱传动轴发热",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表7；原行号4",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-014",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "分动箱传动轴发热时检查轴的直线度和中间支撑轴承座",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第95页，印刷第89页，表7-7第4组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "针对分动箱传动轴与中间支撑。"
+      },
+      "before_section_sha256": "c69ae1d2775ff91d6d805c4daeae5d5ff0a6b260a67bb0588dea096c8ef901f8",
+      "after_section": "## KB-YTO-EBUY-LGFL-014｜分动箱传动轴发热时检查轴的直线度和中间支撑轴承座\n\n- 故障现象：分动箱传动轴发热。\n- 可能原因：传动轴弯曲或严重变形，或中间支撑轴承座松动。\n- 诊断步骤：检查传动轴形状，并查看中间支撑轴承座固定状态。\n- 维修建议：传动轴变形时校正或更换，轴承座松动时拧紧。\n- 适用限制：针对分动箱传动轴与中间支撑。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表7；原行号4。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第95页，印刷第89页，表7-7第4组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-015": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-015",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "农具不能提升",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表9；原行号1",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-015",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "农具不能提升时检查分配器回油阀、吸油管路和升降软轴",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第96页，印刷第90页，表7-9第1组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限本册液压悬挂。"
+      },
+      "before_section_sha256": "84e7613fe2ee06bafd8c3363da408c00e5d4e89aa6c883573d1f2d664606db91",
+      "after_section": "## KB-YTO-EBUY-LGFL-015｜农具不能提升时检查分配器回油阀、吸油管路和升降软轴\n\n- 故障现象：液压悬挂不能提升农具。\n- 可能原因：回油阀卡滞、吸油管路堵塞或进气、油泵失效、液面低，或快速升降软轴失调并固定在下降位置。\n- 诊断步骤：检查升降软轴位置及油面，再核对分配器回油阀、滤油器、吸油管接头密封和泵。\n- 维修建议：回油阀卡滞时清洗回油阀与灵敏度阀。吸油堵塞对应更换滤油器，进气则查连接处漏气。泵失效换泵，油量低补充润滑油，软轴位置不对则重调。\n- 适用限制：限本册液压悬挂。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表9；原行号1。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第96页，印刷第90页，表7-9第1组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-pump",
+            "hydraulic-valve",
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-016": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-016",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "农具提升过程抖动",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表9；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-016",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "农具提升过程抖动、提升缓慢时检查滤油器和吸油管路",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第96页，印刷第90页，表7-9第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限提升过程中抖动的情况。"
+      },
+      "before_section_sha256": "e9e218844684d36130123edec0a667675ef901278fb009a6eff64174fe35553c",
+      "after_section": "## KB-YTO-EBUY-LGFL-016｜农具提升过程抖动、提升缓慢时检查滤油器和吸油管路\n\n- 故障现象：农具正在提升时抖动，并且提升较慢。\n- 可能原因：滤油器堵塞、吸油管路进气、油泵失效或油面过低。\n- 诊断步骤：先分清是提升过程出现抖动还是提升后自行下沉。前者查看滤油器、吸油接头密封和油面，再检查油泵。\n- 维修建议：滤油器堵塞时更换，吸油进气时查接头密封，油泵失效则更换，油面低时补充润滑油。\n- 适用限制：限提升过程中抖动的情况。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表9；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第96页，印刷第90页，表7-9第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "hydraulic-pump",
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-017": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-017",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "农具提升后频繁“抖动”",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表9；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-017",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "悬挂提升后反复抖动、熄火静沉降快时检查五处内漏",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第96页，印刷第90页，表7-9第3组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限已提升后的反复抖动和静沉降。"
+      },
+      "before_section_sha256": "ed5a79c40d8c2d7b436a58dddb85e6194c7a07875d46fb14e6ac56317ab76692",
+      "after_section": "## KB-YTO-EBUY-LGFL-017｜悬挂提升后反复抖动、熄火静沉降快时检查五处内漏\n\n- 故障现象：农具提升后频繁抖动，发动和熄火后静沉降都较快。\n- 可能原因：分配器主阀套O形圈漏油、主阀磨损漏油、单向阀漏油、油缸安全阀漏油或油缸活塞O形圈处漏油。\n- 诊断步骤：核对静沉降表现后，按阀套、主阀、单向阀、安全阀以及活塞密封的位置区分内漏。\n- 维修建议：阀套或活塞O形圈漏油时换相应圈。主阀、单向阀或油缸安全阀查实漏油时修复或更换。\n- 适用限制：限已提升后的反复抖动和静沉降。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表9；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第96页，印刷第90页，表7-9第3组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hydraulic-seal",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-018": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-018",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "轻负荷能提升",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表9；原行号4",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-018",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "轻负荷能提升、重负荷不能提升时区分两只安全阀和进油路",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第96页，印刷第90页，表7-9第4组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限本册液压悬挂，表7-9未给出设定压力。"
+      },
+      "before_section_sha256": "0ac07541fe4a49b970b602de131330eac64473ab128265be623932ee9253d24c",
+      "after_section": "## KB-YTO-EBUY-LGFL-018｜轻负荷能提升、重负荷不能提升时区分两只安全阀和进油路\n\n- 故障现象：轻农具可以提升，换成重负荷后无法提升。\n- 可能原因：系统安全阀失调、进油路吸空或进气、主油缸安全阀失调。\n- 诊断步骤：检查进油路的供油和密封情况，再按本机规定区分系统安全阀与主油缸安全阀。\n- 维修建议：进油路吸空或进气按表检查进油路。确认任一安全阀调整不当时重新调整或更换对应阀。\n- 适用限制：限本册液压悬挂，表7-9未给出设定压力。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表9；原行号4。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第96页，印刷第90页，表7-9第4组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-019": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-019",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "提升处于最高位置时安全阀开启",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表9；原行号5",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-019",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "提升到最高位置安全阀开启时检查提升行程",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第96页，印刷第90页，表7-9第5组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "只适用于最高位置触发安全阀这一组。"
+      },
+      "before_section_sha256": "3be5584d91181d1e6ded777d7045b310d0b312841ce9a3515fe6f4e2f5144a8a",
+      "after_section": "## KB-YTO-EBUY-LGFL-019｜提升到最高位置安全阀开启时检查提升行程\n\n- 故障现象：悬挂处于最高位置时安全阀开启。\n- 可能原因：原组指向提升行程调整不当。\n- 诊断步骤：核对提升器的实际提升行程和最高位置。\n- 维修建议：按本机方法重新调整提升行程。\n- 适用限制：只适用于最高位置触发安全阀这一组。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表9；原行号5。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第96页，印刷第90页，表7-9第5组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-020": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-020",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "农具不能下降",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表9；原行号6",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-020",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "农具不能下降时检查主控制阀、下降速度旋钮和升降拉线",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第96页，印刷第90页，表7-9第6组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限本册快速升降软轴与力调节机构。"
+      },
+      "before_section_sha256": "66a98d538b1eba0a90051957b769bd4cacb6743290583bf3a46d2cb74441c4af",
+      "after_section": "## KB-YTO-EBUY-LGFL-020｜农具不能下降时检查主控制阀、下降速度旋钮和升降拉线\n\n- 故障现象：悬挂农具不能下降。\n- 可能原因：主控制阀卡滞、下降速度控制旋钮关闭、快速升降软轴调整不当使其固定在提升位置（拉线不够长），或力调节传感杆组件失调。\n- 诊断步骤：核查下降控制旋钮和升降拉线位置，再区分主阀卡滞与力调节传感杆失调。\n- 维修建议：主控制阀卡滞则清洗，旋钮关闭则拧开。软轴或力调节传感杆组件失调时，重调相应部位。\n- 适用限制：限本册快速升降软轴与力调节机构。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表9；原行号6。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第96页，印刷第90页，表7-9第6组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-valve",
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-021": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-021",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "起动机不运转",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表10；原行号1",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-021",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "起动机不运转时检查蓄电池、搭铁和启动控制电路",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第96页，印刷第90页，表7-10第1组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "针对起动机完全不运转。"
+      },
+      "before_section_sha256": "f1a8af29cf23ee6c595ceee40a09653b86210ca01c547ee52ca094883e24d13f",
+      "after_section": "## KB-YTO-EBUY-LGFL-021｜起动机不运转时检查蓄电池、搭铁和启动控制电路\n\n- 故障现象：接通起动开关后起动机不转。\n- 可能原因：电池容量低或极板短路、极桩脏、电缆接头松或搭铁处锈蚀、控制电路断路、起动机内部故障。\n- 诊断步骤：先检查电池状态、极桩、电缆和搭铁连接，再查控制电路和起动机。\n- 维修建议：按需要充电或换电池，清洁极桩和锈蚀处并接牢。查修控制线路，确认起动机内部损坏再维护或更换。\n- 适用限制：针对起动机完全不运转。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表10；原行号1。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第96页，印刷第90页，表7-10第1组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-022": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-022",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "起动机转速低",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表10；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-022",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "起动机转速低、启动无力时检查供电、换向器和碳刷",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97页，印刷第91页，表7-10第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限起动电机低速无力。"
+      },
+      "before_section_sha256": "9205092d730f12fc0f3dabe89e825f42e2cb9777882803c518db8476f48ad2b3",
+      "after_section": "## KB-YTO-EBUY-LGFL-022｜起动机转速低、启动无力时检查供电、换向器和碳刷\n\n- 故障现象：起动机能转但转速低，启动无力。\n- 可能原因：电池容量不足、启动电路接触不良、换向器沾油或烧损、碳刷或其弹簧失常、电磁开关主触点烧蚀、轴承严重磨损。\n- 诊断步骤：先核对供电和接触情况，再看换向器表面、碳刷磨损与弹簧压力、电磁开关触点和轴承。\n- 维修建议：按规定充电或检修电路。对应原因清理并磨光换向器、调整或更换碳刷相关件、修磨或更换主触点、换掉严重磨损的轴承。\n- 适用限制：限起动电机低速无力。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表10；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97页，印刷第91页，表7-10第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "brush"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-023": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-023",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "松开启动开关后",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表10；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-023",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "松开启动开关后起动机仍运转，检查电磁开关主触点粘连",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97页，印刷第91页，表7-10第3组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "仅指松开启动开关后电机仍运转。"
+      },
+      "before_section_sha256": "a5dea2cfc6c43265040c0a784cb7c81fe40e13c9cf0eb571ebc3208df7e92707",
+      "after_section": "## KB-YTO-EBUY-LGFL-023｜松开启动开关后起动机仍运转，检查电磁开关主触点粘连\n\n- 故障现象：启动开关已松开，起动电机仍不停转。\n- 可能原因：原表指向启动时间过长造成的电磁开关主触点粘死。\n- 诊断步骤：先按原表迅速切断启动电路，再检查电磁开关主触点。\n- 维修建议：维修电磁开关，损坏时换同型号开关。\n- 适用限制：仅指松开启动开关后电机仍运转。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表10；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97页，印刷第91页，表7-10第3组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-024": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-024",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "打开点火起动开关后蓄电池充电报警灯不亮",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表11；原行号1",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-024",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "打开点火起动开关后充电报警灯不亮，检查励磁线路和灯丝",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97页，印刷第91页，表7-11第1组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "适用于发电机故障表中接通点火后报警灯的状态。"
+      },
+      "before_section_sha256": "16caf392049dd4f4e2f332fe4ff07ff9ba89de965bf35f23f06b5d223433ffa8",
+      "after_section": "## KB-YTO-EBUY-LGFL-024｜打开点火起动开关后充电报警灯不亮，检查励磁线路和灯丝\n\n- 故障现象：打开点火起动开关，蓄电池充电报警灯没有点亮。\n- 可能原因：保险丝断、励磁线路断、报警灯灯丝断、励磁线圈断路，或者电子电压调节器损坏。\n- 诊断步骤：区分点火接通但灯不亮与发动机启动后灯常亮。前一情况检查保险丝、励磁线路及报警灯，再查线圈、调节器。\n- 维修建议：保险丝及线路按表检修。灯丝断换同规格灯泡，损坏的励磁线圈修理或更换，电压调节器换同型号件。\n- 适用限制：适用于发电机故障表中接通点火后报警灯的状态。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表11；原行号1。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97页，印刷第91页，表7-11第1组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "wiring",
+            "alternator"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-025": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-025",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "打开点火起动开关启动发动机后",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表11；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-025",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "发动机启动后充电报警灯常亮、发电机不发电时的检查",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97页，印刷第91页，表7-11第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限发动机启动后充电报警仍常亮。"
+      },
+      "before_section_sha256": "2dcc8423c9bf5724cab1ad86dd5eb760005079d458027f02bab23793bb5cb3ad",
+      "after_section": "## KB-YTO-EBUY-LGFL-025｜发动机启动后充电报警灯常亮、发电机不发电时的检查\n\n- 故障现象：发动机已启动，蓄电池充电报警灯常亮且发电机没有输出。\n- 可能原因：电子电压调节器损坏、发电机励磁线圈短路、整流二极管损坏，以及发电机其他内部故障。\n- 诊断步骤：依次核对调节器、励磁线圈和整流二极管，区分故障部位。\n- 维修建议：电子调节器损坏时换同型号件。对于励磁线圈、二极管及其他发电机故障，按实际损坏情况维修或更换。\n- 适用限制：限发动机启动后充电报警仍常亮。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表11；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97页，印刷第91页，表7-11第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "diode"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-026": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-026",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "发电机充电不足",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表11；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-026",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "发电机充电不足时检查皮带、励磁碳刷、调节器及实装电池",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97页，印刷第91页，表7-11第3组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "先识别实际蓄电池。免维护型不据故障表拆盖补液。"
+      },
+      "before_section_sha256": "0d7428dd677ba966ead7fae2af920fef440adb799c131ef675cb93b0a6fa386b",
+      "after_section": "## KB-YTO-EBUY-LGFL-026｜发电机充电不足时检查皮带、励磁碳刷、调节器及实装电池\n\n- 故障现象：发电机充电不足。\n- 可能原因：发电机皮带松、励磁碳刷接触不良或沾油、电子电压调节器损坏，或蓄电池电解液少、严重硫化。\n- 诊断步骤：检查发电机本体的皮带张紧状态、碳刷接触和调节器，并核对蓄电池的实装类型。第五章把本册蓄电池列作免维护型，要求观察监视口并保持表面和连接洁净。\n- 维修建议：按规定张紧皮带，碳刷按状态维修或更换，调节器损坏时换同型号。原故障表的电解液液面检查限允许维护的电池；免维护电池按外部监视方式检查，严重硫化且容量不能恢复时更换。\n- 适用限制：先识别实际蓄电池。免维护型不据故障表拆盖补液。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表11；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97页，印刷第91页，表7-11第3组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "battery"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-027": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-027",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "拖拉机易烧灯泡",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表11；原行号4",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-027",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "拖拉机频繁烧灯泡时检查电子电压调节器和灯泡质量",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97页，印刷第91页，表7-11第4组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限发电机故障表所列易烧灯泡现象。"
+      },
+      "before_section_sha256": "870b82255cadf26477f64c6fb19d3da95f0eab8f3499ecd376f15a4ab94ca442",
+      "after_section": "## KB-YTO-EBUY-LGFL-027｜拖拉机频繁烧灯泡时检查电子电压调节器和灯泡质量\n\n- 故障现象：拖拉机灯泡容易烧坏。\n- 可能原因：电子电压调节器损坏或失调、灯泡本身质量差。\n- 诊断步骤：先区分充电电压调节问题与所用灯泡的问题。\n- 维修建议：调节器损坏失调时更换同型号电子电压调节器，确认灯泡质量有问题时换合格灯泡。\n- 适用限制：限发电机故障表所列易烧灯泡现象。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表11；原行号4。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97页，印刷第91页，表7-11第4组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-028": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-028",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "发电机有不正常响声",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表11；原行号5",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-028",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "发电机有异常响声时检查安装和轴承",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97页，印刷第91页，表7-11第5组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限发电机发出的异响。"
+      },
+      "before_section_sha256": "6f3b3af444cd0d25cf421e3b14fb8652843a8f5bef6990c5aac1bbe144c1d4c1",
+      "after_section": "## KB-YTO-EBUY-LGFL-028｜发电机有异常响声时检查安装和轴承\n\n- 故障现象：发电机运转时有不正常响声。\n- 可能原因：安装不当、轴承损坏是表中所列原因。\n- 诊断步骤：检查发电机本体安装是否正确，再看轴承有无损坏。\n- 维修建议：按查见的问题修理或更换相应部件。\n- 适用限制：限发电机发出的异响。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表11；原行号5。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97页，印刷第91页，表7-11第5组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-029": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-029",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "容量不足",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表12；原行号1",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-029",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "蓄电池容量不足、发动机启动无力时区分外部放电与内部短路",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第97–98页，印刷第91–92页，表7-12第1组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "实装免维护型按第五章观察监视口和检查外部连接。"
+      },
+      "before_section_sha256": "cede978199747c77d147d5813c506a24e3a8e26dd7ac3091d8fac76b55e9d737",
+      "after_section": "## KB-YTO-EBUY-LGFL-029｜蓄电池容量不足、发动机启动无力时区分外部放电与内部短路\n\n- 故障现象：蓄电池容量小，启动发动机无力。\n- 可能原因：长期亏电或搁置可使极板硫化。极桩接触差、表面污物导通、停车仍有电路接通或短路、金属件搭接两极，或内部极板、隔板损坏也会造成放电。\n- 诊断步骤：检查极桩连接、顶面洁净度、跨极金属物和停车耗电回路，再评估内部短路。此组由印刷第91页连续到第92页。\n- 维修建议：保持电池充足电、接头清洁牢靠，桩头可涂凡士林防锈。清洁外表面时防止水进入电池，修复停车异常回路并移除导电金属物，内部短路按表更换电池。\n- 适用限制：实装免维护型按第五章观察监视口和检查外部连接。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表12；原行号1。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第97–98页，印刷第91–92页，表7-12第1组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-030": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-030",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "充电时蓄电池电解液中有褐色物质",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表12；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-030",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "可观察电解液的蓄电池充电时出现褐色物质并容量不足",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第98页，印刷第92页，表7-12第2组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "症状仅用于允许观察电解液的结构。本册第五章明确免维护型按监视口检查。"
+      },
+      "before_section_sha256": "ac901b055a01fa3faa4851bd663521cec0930486512a670b36673e34d9ec8960",
+      "after_section": "## KB-YTO-EBUY-LGFL-030｜可观察电解液的蓄电池充电时出现褐色物质并容量不足\n\n- 故障现象：充电时电解液出现褐色物质，电池容量同时不足。\n- 可能原因：起动机长时间接通、充电电流过大或持续太久导致极板翘曲和活性物质脱落、蓄电池固定不牢而极板剧烈振动。\n- 诊断步骤：核对起动机接通时长、补充充电工况和蓄电池固定情况。\n- 维修建议：避免长时间大电流放电，按电池规定补充充电，可靠固定电池。\n- 适用限制：症状仅用于允许观察电解液的结构。本册第五章明确免维护型按监视口检查。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表12；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第98页，印刷第92页，表7-12第2组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "starter"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-031": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-031",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "蓄电池外壳破裂",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表12；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-031",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "蓄电池外壳破裂时检查通气、急剧放电和固定减振",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第98页，印刷第92页，表7-12第3组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "破裂电池需按实装类型处置，第五章所述免维护型不据此拆开检查。"
+      },
+      "before_section_sha256": "99afe4de090661766657461f1f5e5efb25d26513678c58a6f325771dc03930a0",
+      "after_section": "## KB-YTO-EBUY-LGFL-031｜蓄电池外壳破裂时检查通气、急剧放电和固定减振\n\n- 故障现象：蓄电池壳体出现破裂。\n- 可能原因：通气孔堵塞使充电时气体难以排出，急剧放电引起温升和膨胀，或电池固定不牢而行驶振动过大。\n- 诊断步骤：核查实装电池允许检查的外部通气处、有关线路是否短路，以及电池在底座上的固定。\n- 维修建议：按实装结构保持通气，查修短路并可靠固定。原表列在电池底部加减振垫。\n- 适用限制：破裂电池需按实装类型处置，第五章所述免维护型不据此拆开检查。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表12；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第98页，印刷第92页，表7-12第3组；PDF物理第64页，印刷第58页，第五章第二节第1项，免维护蓄电池。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-032": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-032",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "水温表总指示低温",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表13；原行号1",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-032",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "水温表始终指示低温时检查总线、传感器断路和仪表",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第98页，印刷第92页，表7-13第1组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "只针对仪表面板上的水温表指示异常。"
+      },
+      "before_section_sha256": "fe7f4db4919cb78fc0f7f5c0f2d3356d52c1dcd598bbf8f2e448ffc7bb249587",
+      "after_section": "## KB-YTO-EBUY-LGFL-032｜水温表始终指示低温时检查总线、传感器断路和仪表\n\n- 故障现象：水温表总是指示低温。\n- 可能原因：表7-13列总线故障、水温传感器内部断路和水温表内部故障。\n- 诊断步骤：分别检查表列总线、传感器电路和仪表，不能仅以仪表读数判断实际冷却液温度。\n- 维修建议：总线故障检修，传感器内部断路更换传感器，仪表内部故障检修或更换。\n- 适用限制：只针对仪表面板上的水温表指示异常。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表13；原行号1。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第98页，印刷第92页，表7-13第1组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-033": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-033",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "水温表总指示高温",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表13；原行号2",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-033",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "水温表始终指示高温时检查线路、传感器短路和仪表",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第98页，印刷第92页，表7-13第2组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "仅针对仪表面板上的水温表指示故障。"
+      },
+      "before_section_sha256": "afda6b2ce0630719a98418fff98ffa660d7e6b843f51f326589b63633086f47b",
+      "after_section": "## KB-YTO-EBUY-LGFL-033｜水温表始终指示高温时检查线路、传感器短路和仪表\n\n- 故障现象：水温表总是指示高温。\n- 可能原因：原表列线路故障、水温传感器内部短路、水温表内部故障。\n- 诊断步骤：核实冷却液实际状态，再检查仪表线路、传感器短路和仪表本身。\n- 维修建议：线路故障检修，传感器内部短路时更换传感器，仪表故障检修或更换。\n- 适用限制：仅针对仪表面板上的水温表指示故障。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表13；原行号2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第98页，印刷第92页，表7-13第2组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "wiring"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGFL-034": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-034",
+        "source_id": "SRC-YTO-EBUY-LGFL",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "燃油表指示不正常",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "故障表13；原行号3",
+        "entry_type": "维护/故障知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGFL-034",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "燃油表指示不正常时检查插接件、油量传感器和燃油表",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md",
+        "locator": "PDF物理第98页，印刷第92页，表7-13第3组",
+        "entry_type": "维护/故障知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "仅针对仪表面板上的燃油表指示。"
+      },
+      "before_section_sha256": "b740cceb421ca5f575cb3680bdbf4de6e22e0812bc1e3e6c586a127238eab3bc",
+      "after_section": "## KB-YTO-EBUY-LGFL-034｜燃油表指示不正常时检查插接件、油量传感器和燃油表\n\n- 故障现象：燃油表指示不正常。\n- 可能原因：表格有三组。第一组一起列线路短路、断路及插接件接触不良，下面两组分别是油量传感器故障与燃油表内部故障。\n- 诊断步骤：先查看线路通断和插接件接触，再区分油量传感器与燃油表自身问题。\n- 维修建议：线路或插接件按表检修。油量传感器和燃油表按查实部位检修或更换。\n- 适用限制：仅针对仪表面板上的燃油表指示。\n- 网页对照：SRC-YTO-EBUY-LGFL，故障表13；原行号3。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第98页，印刷第92页，表7-13第3组。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuel-sensor",
+            "instrument-panel",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-002": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-002",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "一、 每班技术保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：一、 每班技术保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-002",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "每班检查操纵踏板、液面、储气筒和动力输出离合器结合油压",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第56页，印刷第50页，第五章第一节，每班技术保养第3～10项；PDF物理第61页，印刷第55页表5-1a第3～10行 / PDF物理第63页，印刷第57页表5-1b第3～10行",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "气助力、贮液罐和电液动力输出按实装配置选用；每班表列检查油压并不要求所有机器装同一离合器。"
+      },
+      "before_section_sha256": "94079cd58fd745c1ea16df8e450ac7f1293f6780ce430eecc2951b6f9996e3b5",
+      "after_section": "## KB-YTO-EBUY-LGMT-002｜每班检查操纵踏板、液面、储气筒和动力输出离合器结合油压\n\n- 手册事实：每班或工作10小时清除积泥并查外部紧固、前后轮螺母、胎压、油气水泄漏、喇叭灯光仪表。检查散热器（水箱）、燃油箱、转向油箱及离合器助力器贮液罐，按需加注。表5-1a、5-1b第7、8行把离合器踏板和制动踏板行程列作每班检查、调整，第7行还列离合器贮液罐液位。\n- 检查方法：按对应图表润滑，泥泞作业前加脂至干净油脂挤出。在选装气助力机型上放出储气筒冷凝水和污物，查安全阀。选装电液控制动力输出离合器时查结合油压，第五章每班项给出1.6～2.0 MPa。按实装发动机的随车手册另做班次保养。\n- 适用限制：气助力、贮液罐和电液动力输出按实装配置选用；每班表列检查油压并不要求所有机器装同一离合器。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：一、 每班技术保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第56页，印刷第50页，第五章第一节，每班技术保养第3～10项；PDF物理第61页，印刷第55页表5-1a第3～10行 / PDF物理第63页，印刷第57页表5-1b第3～10行。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-clutch"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-004": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-004",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "三、 200小时技术保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：三、 200小时技术保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-004",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "200小时发动机油底壳换油与提升器滤芯周期的区别",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项；PDF物理第61页，印刷第55页表5-1a第19～20行 / PDF物理第63页，印刷第57页表5-1b第19～20行",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "区分发动机润滑油、提升器滤芯与附录二高压滤油器。对照同页分类注意事项和实装标签。"
+      },
+      "before_section_sha256": "938469d2163360b4a20a72e36a2ea038b74305fc7e2c68f4d52e215a706e1722",
+      "after_section": "## KB-YTO-EBUY-LGMT-004｜200小时发动机油底壳换油与提升器滤芯周期的区别\n\n- 手册事实：第五章的200小时项目要求先完成50小时保养，换发动机油底壳润滑油，并另外写明提升器滤芯在240小时更换。两份维护点表的第20行同样列油底壳每200小时换油。\n- 检查方法：第五章通用段写CF-4级柴油机油并禁止混用新旧油、不同牌号机油，同页针对东方红6A3L另列CH-4或相当等级、针对上柴7H列SCF系列专用油。按实装柴油机及随车资料落实油品。提升器滤芯另有独立表行和专项规程，详见同批补正的LGMT-021。\n- 适用限制：区分发动机润滑油、提升器滤芯与附录二高压滤油器。对照同页分类注意事项和实装标签。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：三、 200小时技术保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项；PDF物理第61页，印刷第55页表5-1a第19～20行 / PDF物理第63页，印刷第57页表5-1b第19～20行。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-005": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-005",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "四、 400小时技术保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：四、 400小时技术保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-005",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "400小时检查传动和前桥油位、调整手脚制动器并清洗转向油箱滤清器",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项；PDF物理第61页，印刷第55页表5-1a第22～26行 / PDF物理第63页，印刷第57页表5-1b第22～26行",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "两种发动机配置表的上述底盘点相同。"
+      },
+      "before_section_sha256": "555beba6accc5fb78077795cab7c237a92eb15208c5bff8d90754c29dca6581f",
+      "after_section": "## KB-YTO-EBUY-LGMT-005｜400小时检查传动和前桥油位、调整手脚制动器并清洗转向油箱滤清器\n\n- 手册事实：400小时保养须先完成200小时项目并按对应图表加脂。两表第22～26行列传动系、提升器和后桥最终传动油位1点，前驱动桥中央油位1点、末端油位2点，按需补油。手、脚制动器列2个调整点，转向油箱滤清器列1个清洗保养点。\n- 检查方法：第五章另列检查驻车制动手柄自由行程、按需调整，柴油机按相应发动机手册保养。\n- 适用限制：两种发动机配置表的上述底盘点相同。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：四、 400小时技术保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项；PDF物理第61页，印刷第55页表5-1a第22～26行 / PDF物理第63页，印刷第57页表5-1b第22～26行。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "parking-brake-lever"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-006": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-006",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "严禁使用普通柴油机机油代替",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：注意：",
+        "entry_type": "安全操作",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-006",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "发动机润滑油按东方红6A3L或上柴7H配套说明核对",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项",
+        "entry_type": "安全操作",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "整机型号相同仍可能有两种动力配置，不将通用段或其中一种发动机的等级作为另一种发动机的统一牌号。"
+      },
+      "before_section_sha256": "6a4a195d5915d32168ae0c39657d2f850957bce551dce30dfcb7d55e225efedb",
+      "after_section": "## KB-YTO-EBUY-LGMT-006｜发动机润滑油按东方红6A3L或上柴7H配套说明核对\n\n- 手册事实：第五章通用200小时注意事项列CF-4。同一物理页的400小时分类注意事项规定，东方红6A3L采用CH-4级或相当等级；上柴7H采用上柴SCF系列专用润滑油，并查配套《SC7H系列柴油机使用保养说明书》。\n- 检查方法：确认实装柴油机和随车资料后选油。原书禁止用普通柴油机机油代替，禁止混加新旧油或不同牌号的油。该段还列出前桥与传动系油位、停车制动自由行程和转向油箱滤清器的400小时维护。\n- 适用限制：整机型号相同仍可能有两种动力配置，不将通用段或其中一种发动机的等级作为另一种发动机的统一牌号。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：注意：。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第57页，印刷第51页，第五章第一节，400小时技术保养第2～7项及发动机分类注意事项。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-007": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-007",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "五、 800小时技术保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：五、 800小时技术保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-007",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "800小时保养中的驾驶室滤芯、燃油箱和两套润滑油说明",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第61页，印刷第55页表5-1a第27行 / PDF物理第63页，印刷第57页表5-1b第27行；PDF物理第61页，印刷第55页表5-1a第30～32行 / PDF物理第63页，印刷第57页表5-1b第30～32行；PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "各处所写工时归属于其原章节及油路，不将800小时用作所有液压、传动滤芯的周期。"
+      },
+      "before_section_sha256": "a87f3a26d5bb475da22f9fd463e77368b5833b73f022c2ddbf94fc717ab36b6c",
+      "after_section": "## KB-YTO-EBUY-LGMT-007｜800小时保养中的驾驶室滤芯、燃油箱和两套润滑油说明\n\n- 手册事实：第五章800小时段要求完成400小时内容，更换驾驶室空气滤芯，清洗燃油箱，检查发动机气门间隙、喷油嘴喷油压力、发电机本体和起动机。发动机另按随车规程维护。该段还列更换液压转向与传动系统、提升器油。\n- 检查方法：两种配置表第27、32行也列800小时更换驾驶室滤芯及清洗燃油箱。转向油箱与传动用油在维护点表第30、31行另有500小时项目；附录一另按其指明部位列出专门换油计划。按油箱和部位核对随车资料后执行。\n- 适用限制：各处所写工时归属于其原章节及油路，不将800小时用作所有液压、传动滤芯的周期。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：五、 800小时技术保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第61页，印刷第55页表5-1a第27行 / PDF物理第63页，印刷第57页表5-1b第27行；PDF物理第61页，印刷第55页表5-1a第30～32行 / PDF物理第63页，印刷第57页表5-1b第30～32行；PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "starter"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-008": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-008",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "六、 1600 小时技术保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：六、 1600 小时技术保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-008",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "1600小时保养中的冷却系统、前驱动桥及起动机项目",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项；PDF物理第61页，印刷第55页表5-1a第34～38行 / PDF物理第63–64页，印刷第57–58页表5-1b第34～38行",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "表列其他阶段还出现不同工时。具体部位的周期以本机适用的配套说明核实。"
+      },
+      "before_section_sha256": "d61a4433929a9816c80c05d19ca19753459f02bc8a1e1e745b6a68a0cab254aa",
+      "after_section": "## KB-YTO-EBUY-LGMT-008｜1600小时保养中的冷却系统、前驱动桥及起动机项目\n\n- 手册事实：阶段保养段要求完成800小时项目，清洗保养发动机冷却系统，更换前驱动桥中央传动和最终传动的润滑油，并检查、调整和维护起动机。相应柴油机还须依随车手册做保养。\n- 检查方法：两张保养点表第36～38行还列前桥中央、末端和传动系/提升器/后桥最终传动的1600小时换油项目。冷却系统按是否装防冻液、驾驶室取暖及发动机配置查表5-1a和5-1b第34～35行。\n- 适用限制：表列其他阶段还出现不同工时。具体部位的周期以本机适用的配套说明核实。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：六、 1600 小时技术保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项；PDF物理第61页，印刷第55页表5-1a第34～38行 / PDF物理第63–64页，印刷第57–58页表5-1b第34～38行。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-011": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-011",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "注意：1.本拖拉机传动、液压、转向系统用油使用的是",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：注意：",
+        "entry_type": "安全操作",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-011",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "YTDH传动液压油在60、240、500小时和以后的处理顺序",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱；PDF物理第59页，印刷第53页，第五章第二节第一项，按发动机配置选图、表5-1a或5-1b",
+        "entry_type": "安全操作",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "按附录一标题确认部位。此处60、240小时指传动油处理及液压系统滤芯，不能据此给附录二单独标定的高压滤油器排周期。"
+      },
+      "before_section_sha256": "3d2bf7996b057ddc1378aee068f4f8f31089ee6348a876e31b300290a4601fde",
+      "after_section": "## KB-YTO-EBUY-LGMT-011｜YTDH传动液压油在60、240、500小时和以后的处理顺序\n\n- 手册事实：附录一令变速箱、后桥、最终传动及分动箱首次工作60小时后趁热放出YTDH专用多功能液压传动油，清洁放油螺塞、更换液压系统滤芯，油液透析过滤后回加。累计240小时再次放油过滤并更换滤芯，液量不足补相同油品。\n- 检查方法：达到500小时改换新YTDH油，以后每工作1500小时换一次。手册注明该油由一拖与雪佛龙联合开发，禁止混用其他品牌。附录二右侧车梯后高压滤油器另有首保与更换间隔。\n- 适用限制：按附录一标题确认部位。此处60、240小时指传动油处理及液压系统滤芯，不能据此给附录二单独标定的高压滤油器排周期。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：注意：。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱；PDF物理第59页，印刷第53页，第五章第二节第一项，按发动机配置选图、表5-1a或5-1b。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-012": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-012",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "二、技术维护保养操作",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：二、技术维护保养操作",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-012",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "发动机油底壳、空气滤清器、燃油滤清器及风扇皮带的保养点",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第61页，印刷第55页表5-1a第1～2行 / PDF物理第63页，印刷第57页表5-1b第1～2行；PDF物理第61页，印刷第55页表5-1a第13行 / PDF物理第63页，印刷第57页表5-1b第13行；PDF物理第61页，印刷第55页表5-1a第18行 / PDF物理第63页，印刷第57页表5-1b第18行；PDF物理第61页，印刷第55页表5-1a第20～21行 / PDF物理第63页，印刷第57页表5-1b第20～21行；PDF物理第10页，印刷第4页，第二章表2-2，整机与两种配套柴油机型号行",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "同一整机可以配置东方红6A3L或上柴7H。表2-2按LG1404、LG1504、LG1604分别列对应柴油机。"
+      },
+      "before_section_sha256": "119a578f5fa0d56971a88326ded22e5132cf866826bb8b04270484b81444041d",
+      "after_section": "## KB-YTO-EBUY-LGMT-012｜发动机油底壳、空气滤清器、燃油滤清器及风扇皮带的保养点\n\n- 手册事实：表5-1a对应东方红6A3L，表5-1b对应上柴7H。两表相同行均列发动机油底壳每班查液面、每200小时换润滑油。空气滤清器每班检查、必要时清洗，每200小时保养清洗、需要时更换。柴油滤清器每200小时清洗或更换滤芯，风扇皮带每50小时查张紧度。\n- 检查方法：核对发动机铭牌后选择相应表。此处空气滤清器指发动机进气，驾驶室滤芯为两表第12及27行的另一部件。发动机润滑油等级依相应柴油机注意事项。\n- 适用限制：同一整机可以配置东方红6A3L或上柴7H。表2-2按LG1404、LG1504、LG1604分别列对应柴油机。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：二、技术维护保养操作。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第61页，印刷第55页表5-1a第1～2行 / PDF物理第63页，印刷第57页表5-1b第1～2行；PDF物理第61页，印刷第55页表5-1a第13行 / PDF物理第63页，印刷第57页表5-1b第13行；PDF物理第61页，印刷第55页表5-1a第18行 / PDF物理第63页，印刷第57页表5-1b第18行；PDF物理第61页，印刷第55页表5-1a第20～21行 / PDF物理第63页，印刷第57页表5-1b第20～21行；PDF物理第10页，印刷第4页，第二章表2-2，整机与两种配套柴油机型号行。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-013": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-013",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "注：空调系统的维护与保养见表5-2",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：注：空调系统的维护与保养见表5-2",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-013",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "1600小时冷却系统维护按发动机、驾驶室取暖和防冻液配置区分",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第61页，印刷第55页表5-1a第34～35行 / PDF物理第63页，印刷第57页表5-1b第34～35行；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项；PDF物理第10页，印刷第4页，第二章表2-2，整机与两种配套柴油机型号行",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "本项按两份维护点表原有的空格和互斥备注对照，在实际机型资料确认配置后执行。"
+      },
+      "before_section_sha256": "76a323d32256b875ad694035b1d48623ad9c14ae23c65e3348234dff9a1d7c2a",
+      "after_section": "## KB-YTO-EBUY-LGMT-013｜1600小时冷却系统维护按发动机、驾驶室取暖和防冻液配置区分\n\n- 手册事实：东方红6A3L表5-1a第34行对带驾驶室取暖的发动机冷却系统列1600小时保养、清洗，备注“无35项”。第35行对采用防冻液的发动机冷却系统列1600小时更换防冻液，备注“无34项”。上柴7H表5-1b第34行为空，第35行同样列采用防冻液时1600小时更换。\n- 检查方法：先识别柴油机和实际冷却液、取暖配置。6A3L两行备注互相排除；7H第34行空白，不能据此推导6A3L第34行也适用于7H。第五章阶段保养另有1600小时清洗冷却系统的通项。\n- 适用限制：本项按两份维护点表原有的空格和互斥备注对照，在实际机型资料确认配置后执行。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：注：空调系统的维护与保养见表5-2。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第61页，印刷第55页表5-1a第34～35行 / PDF物理第63页，印刷第57页表5-1b第34～35行；PDF物理第58页，印刷第52页，第五章第一节，1600小时技术保养第2～5项；PDF物理第10页，印刷第4页，第二章表2-2，整机与两种配套柴油机型号行。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-014": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-014",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "⒊ 驾驶室空气滤清器及空调器的保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：⒊ 驾驶室空气滤清器及空调器的保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-014",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "驾驶室空气滤清器的50小时保养、800小时换芯和纸芯清洗次数",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第61页，印刷第55页表5-1a第12行 / PDF物理第63页，印刷第57页表5-1b第12行；PDF物理第61页，印刷第55页表5-1a第27行 / PDF物理第63页，印刷第57页表5-1b第27行；PDF物理第65页，印刷第59页，第五章第二节第3项，驾驶室空气滤清器及空调器",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "仅限驾驶室空气滤清器。本册的发动机进气滤清器和空调蒸发器过滤网另列。"
+      },
+      "before_section_sha256": "5c3fef66c86306fbe1f639dce1d3c9482689a8eb8cafcff5bcbd43e85801a5c9",
+      "after_section": "## KB-YTO-EBUY-LGMT-014｜驾驶室空气滤清器的50小时保养、800小时换芯和纸芯清洗次数\n\n- 手册事实：两表第12行把驾驶室空气滤清器列为每50小时保养清洗、2点；7H表还注明必要时清洗。第27行列每800小时更换滤芯、1点。第3项专项作业说明纸质滤芯经过5次清洗保养后应更换。\n- 检查方法：按图5-3的A处拆罩取出滤芯。原书可选由内向外用不超过0.7 MPa的压缩空气吹净，或在水与无泡洗涤剂中浸15分钟，再用不超过0.27 MPa的水冲洗并晾干。装回前确认滤芯、外罩和固定螺钉。\n- 适用限制：仅限驾驶室空气滤清器。本册的发动机进气滤清器和空调蒸发器过滤网另列。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：⒊ 驾驶室空气滤清器及空调器的保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第61页，印刷第55页表5-1a第12行 / PDF物理第63页，印刷第57页表5-1b第12行；PDF物理第61页，印刷第55页表5-1a第27行 / PDF物理第63页，印刷第57页表5-1b第27行；PDF物理第65页，印刷第59页，第五章第二节第3项，驾驶室空气滤清器及空调器。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "cab",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-021": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-021",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "⒓ 提升器机油滤清器的保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：⒓ 提升器机油滤清器的保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-021",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "提升器机油滤清器的60、200、240和300小时分别来自哪一处",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第61页，印刷第55页表5-1a第19行 / PDF物理第63页，印刷第57页表5-1b第19行；PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第67页，印刷第61页，第五章第二节第12项、图5-9，提升器机油滤清器；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "此处是提升器机油滤清器。附录二右侧车梯后的高压滤油器是另一个定位与周期。数种工时不能合成为一套通用更换计划。"
+      },
+      "before_section_sha256": "187abd8b69e7c6128a75ee357866c9e2d46f832eb73a3a55302eceba3fd599f2",
+      "after_section": "## KB-YTO-EBUY-LGMT-021｜提升器机油滤清器的60、200、240和300小时分别来自哪一处\n\n- 手册事实：维护点表同名第19行均列清洗或更换滤芯，东方红6A3L表为每200小时，上柴7H表为每60小时。第五章200小时段另写240小时更换，专项第12项对大流量罐装旋装滤规定磨合240小时更换、此后每300小时更换。\n- 检查方法：先核对发动机配置和滤清器结构、随车说明或适用维保通告，再定执行周期。对图5-9旋装滤，密封垫涂少量润滑油，手旋到螺纹滤座后用专用扳手旋紧。原网页同段还带前驱动桥油面检查。原书第13项要求拆加油孔油塞A查看液面与孔口是否齐平，换油时末端传动从C放油、中央传动从B放油，按图5-10的A、D位置核对加注液位。\n- 适用限制：此处是提升器机油滤清器。附录二右侧车梯后的高压滤油器是另一个定位与周期。数种工时不能合成为一套通用更换计划。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：⒓ 提升器机油滤清器的保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第61页，印刷第55页表5-1a第19行 / PDF物理第63页，印刷第57页表5-1b第19行；PDF物理第57页，印刷第51页，第五章第一节，200小时技术保养第2～4项及注意事项；PDF物理第67页，印刷第61页，第五章第二节第12项、图5-9，提升器机油滤清器；PDF物理第67页，印刷第61页，第五章第二节第13项、图5-10，前驱动桥油面检查。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-022": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-022",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "⒕液压转向油箱的保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：⒕液压转向油箱的保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-022",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "液压转向油箱液位、滤清器清洗与500或800小时换油记载",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第61页，印刷第55页表5-1a第4行 / PDF物理第63页，印刷第57页表5-1b第4行；PDF物理第61页，印刷第55页表5-1a第26行 / PDF物理第63页，印刷第57页表5-1b第26行；PDF物理第61页，印刷第55页表5-1a第31行 / PDF物理第63页，印刷第57页表5-1b第31行；PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第64页，印刷第58页，第五章第二节第2项，转向油箱油面和油管的检查；PDF物理第68页，印刷第62页，第五章第二节第14～16项、图5-12a、5-12b及图5-13",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "先识别本机转向油箱及滤清器，按随车资料确认两个章节不同的换油周期。"
+      },
+      "before_section_sha256": "fc0b1959cebb4174f087f49fb75899be6aa68f0aabc4a05e0e087d23bd64cb9b",
+      "after_section": "## KB-YTO-EBUY-LGMT-022｜液压转向油箱液位、滤清器清洗与500或800小时换油记载\n\n- 手册事实：两种发动机配置均列每班看转向油箱液面，每400小时清洗保养滤清器，每500小时更换转向油箱润滑油。第五章800小时段另外列有液压转向换油。\n- 检查方法：油尺A查液面，检查转向油缸油管是否绞缠、隆起、开裂，以及接头处是否渗漏。专项第14项要求下按并倾斜取出滤清器，连同罩用煤油清洗。换油时从壶下油管放油，清洁滤清器、装管并按指定油品补足。\n- 适用限制：先识别本机转向油箱及滤清器，按随车资料确认两个章节不同的换油周期。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：⒕液压转向油箱的保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第61页，印刷第55页表5-1a第4行 / PDF物理第63页，印刷第57页表5-1b第4行；PDF物理第61页，印刷第55页表5-1a第26行 / PDF物理第63页，印刷第57页表5-1b第26行；PDF物理第61页，印刷第55页表5-1a第31行 / PDF物理第63页，印刷第57页表5-1b第31行；PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第64页，印刷第58页，第五章第二节第2项，转向油箱油面和油管的检查；PDF物理第68页，印刷第62页，第五章第二节第14～16项、图5-12a、5-12b及图5-13。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGMT-023": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-023",
+        "source_id": "SRC-YTO-EBUY-LGMT",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "⒖ 传动箱和提升器、后桥最终传动的保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "栏目：⒖ 传动箱和提升器、后桥最终传动的保养",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGMT-023",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "传动系、提升器及后桥最终传动油位与两套换油说明",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md",
+        "locator": "PDF物理第61页，印刷第55页表5-1a第22行 / PDF物理第63页，印刷第57页表5-1b第22行；PDF物理第61页，印刷第55页表5-1a第30行 / PDF物理第63页，印刷第57页表5-1b第30行；PDF物理第61页，印刷第55页表5-1a第38行 / PDF物理第64页，印刷第58页表5-1b第38行；PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第68页，印刷第62页，第五章第二节第14～16项、图5-12a、5-12b及图5-13；PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "保留原表、阶段保养及附录各自的说法。避免以一个工时替代涉及不同部位的全部周期。"
+      },
+      "before_section_sha256": "70b8cf21329913031622cf94c5ed5f7c2af6e00daea614ccd8ba0f3f4597eddd",
+      "after_section": "## KB-YTO-EBUY-LGMT-023｜传动系、提升器及后桥最终传动油位与两套换油说明\n\n- 手册事实：两表第22行列每400小时查传动系、提升器和后桥最终传动油面，按需补油。第30行列每500小时换油，第38行另列1600小时换油；第五章阶段保养的800小时段也列传动系及提升器换油。附录一专列变速箱、后桥、最终传动和分动箱，先在60和240小时滤油换滤芯，再于500小时换新油、以后每1500小时换新油。\n- 检查方法：专项第15项在水平地面熄火、将提升臂降到最低后用油尺D读油位，低于下限要补足。放油塞A、B、C分别放油，原书要求趁热排出旧油，从加油塞E加煤油或柴油清洗内部，拧好放油塞再加新油。按部位和实装资料落实原书各段工时。\n- 适用限制：保留原表、阶段保养及附录各自的说法。避免以一个工时替代涉及不同部位的全部周期。\n- 网页对照：SRC-YTO-EBUY-LGMT，栏目：⒖ 传动箱和提升器、后桥最终传动的保养。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第61页，印刷第55页表5-1a第22行 / PDF物理第63页，印刷第57页表5-1b第22行；PDF物理第61页，印刷第55页表5-1a第30行 / PDF物理第63页，印刷第57页表5-1b第30行；PDF物理第61页，印刷第55页表5-1a第38行 / PDF物理第64页，印刷第58页表5-1b第38行；PDF物理第58页，印刷第52页，第五章第一节，800小时技术保养第2～9项；PDF物理第68页，印刷第62页，第五章第二节第14～16项、图5-12a、5-12b及图5-13；PDF物理第100页，印刷第94页，附录一第1～3款，变速箱、后桥、最终传动和分动箱。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    "KB-YTO-EBUY-LGOM-019": {
+      "before_entry": {
+        "entry_id": "KB-YTO-EBUY-LGOM-019",
+        "source_id": "SRC-YTO-EBUY-LGOM",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "保养：1、日常保养",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md",
+        "locator": "栏目：保养：",
+        "entry_type": "操作/维护知识",
+        "status": "已对照网页正文；未厂家复核；未实车验证；未全书审校。",
+        "scope_boundary": "仅LG1404、LG1504、LG1604。页面未标注版次和排放。"
+      },
+      "after_entry": {
+        "entry_id": "KB-YTO-EBUY-LGOM-019",
+        "source_id": "SRC-YTO-LG-201701-OM-CN",
+        "brand": "东方红",
+        "model": "LG1404/LG1504/LG1604",
+        "models": [
+          "LG1404",
+          "LG1504",
+          "LG1604"
+        ],
+        "title": "驾驶室空调保养表如何区分冷媒视液镜、压缩机油、干燥瓶及换件周期",
+        "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md",
+        "locator": "PDF物理第64页，印刷第58页，表5-2，冷媒量至控制盘各行及表下注释；PDF物理第40页，印刷第34页，第四章第三节，驾驶室空调及采暖系统的日常及定期保养",
+        "entry_type": "操作/维护知识",
+        "status": "引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+        "scope_boundary": "限装有本册所述驾驶室空调的机型，表5-2与第四章原文的冷凝器检查/清洗频次分别保留。"
+      },
+      "before_section_sha256": "903e9fb473cc290627bc7e1adca15482cb30e74f69e4f304edda5e85e80efc98",
+      "after_section": "## KB-YTO-EBUY-LGOM-019｜驾驶室空调保养表如何区分冷媒视液镜、压缩机油、干燥瓶及换件周期\n\n- 手册事实：表5-2用※表示检查调整或必要时更换，用＃表示更换。日查冷媒视液镜应无气泡、压缩机油视液镜在1/4～3/4、离合器轴承无异响与线圈吸合、压缩机油封漏油、皮带磨损及松紧、安装件松动、控制盘灯和开关。油封的标准栏只写24小时漏油量，未给合格数值。周查清洁冷凝器、蒸发器过滤网，检查空调压力开关、干燥瓶进出口应无温差、冷凝排水管是否堵塞。月查管路泄漏、管夹和损伤，压缩机无异响，清洗蒸发器，检查电机、配线、接头和膨胀阀。年换栏标有压缩机油、皮带、干燥瓶。阀门和暖水管两行未标周期。\n- 检查方法：第四章日常保养另列冷凝器清洁、看制冷剂气泡、查压缩机与发动机传动皮带。定期查连接、软管、支架、蒸发器风机和接线，按泄漏量补充R134a；正常每年补充一次。按对应项目识别“检查”与“更换”，并按随车空调器说明保养。\n- 适用限制：限装有本册所述驾驶室空调的机型，表5-2与第四章原文的冷凝器检查/清洗频次分别保留。\n- 网页对照：SRC-YTO-EBUY-LGOM，栏目：保养：。\n- 证据：SRC-YTO-LG-201701-OM-CN；PDF物理第64页，印刷第58页，表5-2，冷媒量至控制盘各行及表下注释；PDF物理第40页，印刷第34页，第四章第三节，驾驶室空调及采暖系统的日常及定期保养。\n- 状态：引用选页已核对，已核对原页图像、页脚及表格对应关系。",
+      "before_hierarchy": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ],
+      "after_hierarchy": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser",
+            "ac-pressure-switch",
+            "cab-drain-hose"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    }
+  }
+}

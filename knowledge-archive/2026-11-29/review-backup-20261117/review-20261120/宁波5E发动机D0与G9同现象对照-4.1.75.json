@@ -1,0 +1,345 @@
+{
+  "files": [
+    {
+      "file": "OMSJ34997.pdf",
+      "sha256": "ad74862f82b27292ed2e324f7c5e676032112d23085e33c48a9cdb6dc05b6fbb",
+      "first_physical_page": 137,
+      "source_id": "SRC-JD-5E-D0-OMSJ34997"
+    },
+    {
+      "file": "OMSU55602.pdf",
+      "sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+      "first_physical_page": 143,
+      "source_id": "SRC-JD-5E-OMSU55602-G9-CN"
+    }
+  ],
+  "topic_pairs": 11,
+  "pairs_identical_both_columns": 2,
+  "new_unique_facts_claimed": 0,
+  "scope": "同品牌八个共有机型的两本不同版次有 11 组对应发动机症状。逐册对照物理页和既有编号。版次、处置用语和售后边界可能不同；单凭改写或另一张卡片的编号不增加独立通用故障现象。",
+  "comparisons": [
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-057",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "发动机起动困难或不能起动",
+          "title": "5E发动机起动困难或不能起动",
+          "physical_pages": [
+            137
+          ],
+          "locator": "故障排除表；PDF第137页；印刷300-1",
+          "cause_column_sha256": "15fe5135e1e7861f053a24e0a1dcce28f2493177cc889d1110e5056bdbe567fc",
+          "action_column_sha256": "01a489828e29e9693bf6614f79503eec0cdcd30b73df2c3fa31985dd84d70775"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-009",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "发动机起动困难或不能起动",
+          "title": "发动机难起动时怎样区分转动过慢和低压供油问题",
+          "physical_pages": [
+            143
+          ],
+          "locator": "PDF物理第143页，印刷第115-1页，发动机故障排除／发动机起动困难或不能起动",
+          "cause_column_sha256": "d3fe7a04e17bd5cddd9191e7926d9de632dead2227ffeaf6fa48a2e262690243",
+          "action_column_sha256": "b05a282ae9344e32ab407aaec123eaaed11bbccec3abd9839f4a3b4a382ec1ab"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-058",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "发动机爆震",
+          "title": "5E发动机爆震",
+          "physical_pages": [
+            137
+          ],
+          "locator": "故障排除表；PDF第137页；印刷300-1",
+          "cause_column_sha256": "9108962078d79d9cdc9bccc042c024299eecff5f7250c7b9dd9aa7c5a9d225c3",
+          "action_column_sha256": "345dcf69c7ee5cc8d481c3f63a493cb5a4285484f24766af85a751f612a06bc1"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-010",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "发动机敲缸",
+          "title": "发动机敲缸时原表列哪些机油、冷却与正时因素",
+          "physical_pages": [
+            143
+          ],
+          "locator": "PDF物理第143页，印刷第115-1页，发动机故障排除／发动机敲缸",
+          "cause_column_sha256": "9108962078d79d9cdc9bccc042c024299eecff5f7250c7b9dd9aa7c5a9d225c3",
+          "action_column_sha256": "715a902bbd9a5880f87d4d053e6a37ccaa0fb665ecacb781103c6a711e2d07c0"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-059",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "发动机运转不稳或频繁憋熄",
+          "title": "5E发动机运转不稳或频繁憋熄",
+          "physical_pages": [
+            137
+          ],
+          "locator": "故障排除表；PDF第137页；印刷300-1",
+          "cause_column_sha256": "20a026ddc43f08abcf2acf4e244781759436d13f769697567d55ea6b1d0b84b8",
+          "action_column_sha256": "f7f6adceaae667d4267b2861a3de59686d93a4fbe31308d68f583fcfa110a995"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-011",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "发动机运转不稳或经常憋灭",
+          "title": "发动机运转不稳、频繁憋灭时应查哪些供油条件",
+          "physical_pages": [
+            143
+          ],
+          "locator": "PDF物理第143页，印刷第115-1页，发动机故障排除／发动机运转不稳或经常憋灭",
+          "cause_column_sha256": "fec85aae2a5b2a9ce93ed72ccc1047706ab937ccb8319b1bf0dbeb98bd659b43",
+          "action_column_sha256": "474da7acc00a76d26d6c77836acfb05e5fd486c59024984c7ad88ccec49294f3"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-060",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "低于发动机正常工作温度",
+          "title": "5E显示低于发动机正常工作温度",
+          "physical_pages": [
+            137
+          ],
+          "locator": "故障排除表；PDF第137页；印刷300-1",
+          "cause_column_sha256": "86e18f1e2ed40b0f8286debee3512aede4a52dc97f5af9deec4608ab4f980e16",
+          "action_column_sha256": "0817a6b00f693ac4c6a807aa84d25ac6222c41d24347513a14576abb55f1fb38"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-012",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "低于发动机正常工作温度",
+          "title": "发动机表显低于正常工作温度时核对哪条测量链路",
+          "physical_pages": [
+            143
+          ],
+          "locator": "PDF物理第143页，印刷第115-1页，发动机故障排除／低于发动机正常工作温度",
+          "cause_column_sha256": "86e18f1e2ed40b0f8286debee3512aede4a52dc97f5af9deec4608ab4f980e16",
+          "action_column_sha256": "0817a6b00f693ac4c6a807aa84d25ac6222c41d24347513a14576abb55f1fb38"
+        }
+      ],
+      "identical_printed_cause_and_action": true
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-061",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "功率不足",
+          "title": "5E发动机功率不足",
+          "physical_pages": [
+            137,
+            138
+          ],
+          "locator": "故障排除表；PDF第137、138页；印刷300-1～300-2",
+          "cause_column_sha256": "a3d0f75bf849949e2b4b6e601364c5cd57d8108a6029cfa756f33b667dd181b3",
+          "action_column_sha256": "f8cc1ea09ccdb85d20b628296a03eb820f514eb64226e9e85453bde61d6acaf3"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-013",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "功率不足",
+          "title": "发动机功率不足时怎样区分负载、进气和燃油原因",
+          "physical_pages": [
+            143,
+            144
+          ],
+          "locator": "PDF物理第143、144页，印刷第115-1、115-2页，发动机故障排除／功率不足",
+          "cause_column_sha256": "5c56e50684640d4e3f208724a45ed7358cd0bf085723f30a3f14f6fadfe40f80",
+          "action_column_sha256": "72c67a95521f3e316d73c386e4180026881ac5b83a12ef71aab32d5f67346c56"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-062",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "机油压力低",
+          "title": "5E发动机机油压力低",
+          "physical_pages": [
+            138
+          ],
+          "locator": "故障排除表；PDF第138页；印刷300-2",
+          "cause_column_sha256": "ed68f63349eeef06f499d5e4eb54e37e040810874ce66499698094b3ad357ff4",
+          "action_column_sha256": "54d3028f4691bf68cb4d2a21e726abf07d2f774163c562af25cb2a2b97617488"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-014",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "机油压力低",
+          "title": "发动机机油压力低时手册首先列出哪两项",
+          "physical_pages": [
+            144
+          ],
+          "locator": "PDF物理第144页，印刷第115-2页，发动机故障排除／机油压力低",
+          "cause_column_sha256": "ed68f63349eeef06f499d5e4eb54e37e040810874ce66499698094b3ad357ff4",
+          "action_column_sha256": "54d3028f4691bf68cb4d2a21e726abf07d2f774163c562af25cb2a2b97617488"
+        }
+      ],
+      "identical_printed_cause_and_action": true
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-063",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "机油消耗量高",
+          "title": "5E发动机机油消耗量高",
+          "physical_pages": [
+            138
+          ],
+          "locator": "故障排除表；PDF第138页；印刷300-2",
+          "cause_column_sha256": "1ff9e0ef14ce9f98f91e4c6a67658ac8931cc1194452a2e7e428b59d3bcc6aae",
+          "action_column_sha256": "076629fd2d161106702c4056f708869818ba8d3fdee4bed80b3b3470cca723ae"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-015",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "机油消耗量高",
+          "title": "机油消耗量高时应观察哪些漏油位置和通风部件",
+          "physical_pages": [
+            144
+          ],
+          "locator": "PDF物理第144页，印刷第115-2页，发动机故障排除／机油消耗量高",
+          "cause_column_sha256": "5400b48210999ad189c1184c6fbfd295a22fd08e554dbee2cfc013c5cdef32eb",
+          "action_column_sha256": "fcf97ce679cbc1faecc73b5074f0c09ae845003da69bcb5c4aa25fff42c75b9f"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-064",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "发动机冒黑烟或灰烟",
+          "title": "5E发动机冒黑烟或灰烟",
+          "physical_pages": [
+            138
+          ],
+          "locator": "故障排除表；PDF第138页；印刷300-2",
+          "cause_column_sha256": "64990dd88ec67c8ee9e116fc78fb623975ed447dc436625df719d1abe469c3c7",
+          "action_column_sha256": "31d7cb7736cf849cdd1e0684396fe835bf65f2a0e44e8e7715247c0a740770d1"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-016",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "发动机冒黑烟或灰烟",
+          "title": "发动机冒黑烟或灰烟时如何区分进气、过载和喷油问题",
+          "physical_pages": [
+            144
+          ],
+          "locator": "PDF物理第144页，印刷第115-2页，发动机故障排除／发动机冒黑烟或灰烟",
+          "cause_column_sha256": "7d52bf2f1203215b56ad93ca7493279d8158a6967bdaa3f3dfc782ae691f5b61",
+          "action_column_sha256": "45a0303e8cd789eaa5bec5444f37909dc7e9110bcece370118b28284cb041fe3"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-065",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "发动机冒白烟",
+          "title": "5E发动机冒白烟",
+          "physical_pages": [
+            138,
+            139
+          ],
+          "locator": "故障排除表；PDF第138、139页；印刷300-2～300-3",
+          "cause_column_sha256": "d1e6621ae3b2184d3d3dd557d3749e0c351c645377ed997504339423205fd687",
+          "action_column_sha256": "e52048b87652f280821a94e8b35975e705272ed14aa70ec7e60374c6ad461cba"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-017",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "发动机冒白烟",
+          "title": "冷机冒白烟时怎样区分温度因素和需检修的部件",
+          "physical_pages": [
+            144,
+            145
+          ],
+          "locator": "PDF物理第144、145页，印刷第115-2、115-3页，发动机故障排除／发动机冒白烟",
+          "cause_column_sha256": "3b1ce5a17bf4de28f9dd12aa716215f3f4f0081a17072bd4681997b2e9734bf0",
+          "action_column_sha256": "182550fb76ae67eff97bd7a64ff93fa4e5f8fe9fe3a5ec38b52c42bfa5e80609"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-066",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "发动机过热",
+          "title": "5E发动机过热",
+          "physical_pages": [
+            139
+          ],
+          "locator": "故障排除表；PDF第139页；印刷300-3",
+          "cause_column_sha256": "62259ad36016fa70a51db158a7cb66bb0f8dcc09b19cf917b17cb5d0a64db74c",
+          "action_column_sha256": "7745b668dddb1dd7d59d9baecd1c13283dcf2b64e418c3a551ce3a6cce679c3b"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-018",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "发动机过热",
+          "title": "发动机过热时应核对散热器、液位和风扇皮带哪些项目",
+          "physical_pages": [
+            145
+          ],
+          "locator": "PDF物理第145页，印刷第115-3页，发动机故障排除／发动机过热",
+          "cause_column_sha256": "436462d9df094cc3de94340e0d58f070fd6c35c84b50cfe3e112149ce313fb05",
+          "action_column_sha256": "9a7b7a5dfe2ae17ebaeb05239eb1aeeebe6190dc271c1e5dace01fdf939fbea6"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    },
+    {
+      "editions": [
+        {
+          "id": "KB-JD-5E-D0-067",
+          "source_id": "SRC-JD-5E-D0-OMSJ34997",
+          "phenomenon": "燃油消耗量高",
+          "title": "5E燃油消耗量高",
+          "physical_pages": [
+            139
+          ],
+          "locator": "故障排除表；PDF第139页；印刷300-3",
+          "cause_column_sha256": "171d6f18c26971d978b344e4db9b488253294f6e557f2714d24f35dfe23c7390",
+          "action_column_sha256": "1a8c033f36bf8029c3273565529387d9753a61e99fc7468761ea762e3716fcbd"
+        },
+        {
+          "id": "KB-JD-5E-G9-CH-019",
+          "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+          "phenomenon": "油耗过高",
+          "title": "柴油耗量过高时为何还应查农具调整与配重",
+          "physical_pages": [
+            145
+          ],
+          "locator": "PDF物理第145页，印刷第115-3页，发动机故障排除／油耗过高",
+          "cause_column_sha256": "4005d4ce6bf489a13365730db21369f41224ac8c6d0a9edb8b5235fd1a257cab",
+          "action_column_sha256": "9566c0551e143067a82747b6b829685567d8729495da5e2d302d95c6675a819f"
+        }
+      ],
+      "identical_printed_cause_and_action": false
+    }
+  ]
+}

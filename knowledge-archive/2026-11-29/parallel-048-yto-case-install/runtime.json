@@ -1,0 +1,1046 @@
+{
+  "endpoint": "HTTP POST /api/chat on local wave-5 app",
+  "executedAt": "2026-11-24T03:36:58.869Z",
+  "health": {
+    "status": 200,
+    "version": "4.1.83"
+  },
+  "snapshot": "b5c4799a3b2bdd58e7706b36105b648b94466f2a2763a4e129f7e6aa30a9dcbd",
+  "catalog": {
+    "passed": true,
+    "status": 200,
+    "selected": {
+      "brand": "东方红",
+      "model": "SK604",
+      "component": "hydraulics",
+      "part": "hydraulic-valve",
+      "entries": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "sourceUrl": "https://td.sxwhkj.com/UpStore/ReliableSrc/2020/21b7c09e-882a-4988-b646-3b5f8a898834.pdf"
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "key": "approved",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的①号样机在 467.7 小时时提升器不动，原报告记了什么原因和处置？试验结束后它还能提升多少载荷？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "free-text",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的①号样机提升器不动，试验后加载了多少？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "machine-serial",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的整机编号 41909393，提升器在试验中发生了什么？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "primary",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的 LT19GK0071 中，①号样机提升器故障的原因和处置是什么？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "appraisal",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的 GT201941086 采信的试验里，①号样机提升器实际如何处理？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "same-chain",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "查东方红 SK604 的 GT201941086 与 LT19GK0071，①号样机的提升器不动是什么原因？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "report-only",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "LT19GK0071 的①号样机提升器为什么不动，试验后加载多少？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "pending",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "appraisal-only",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "GT201941086 的①号样机提升器发生过什么？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "pending",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "auto",
+      "expectation": "case",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "auto",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的①号样机在 467.7 小时时提升器不动，原报告记了什么原因和处置？试验结束后它还能提升多少载荷？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。",
+      "answerText": "LT19GK0071 第十表记载，东方红 SK604 ①号样机（整机编号 41909393）累计工作 467.7 h 时，提升器不提升。故障原因栏记为“分配器卡阀”，类别为Ⅱ类，排除方法栏只写“更换”，具体换件和排查步骤均未记载。该机累计完成 750.0 h 使用试验。2019 年 7 月 27 日试验后，在框架上施加 9.93 kN 载荷，提升用时 2.05 s，30 分钟静沉降 16 mm。9.93 kN 是该次试验载荷。报告未给出最大提升载荷或故障当天的复测结果。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "direct_reference",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "document-role",
+      "expectation": "link",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的推广鉴定报告 GT201941086 第十表有分配器卡阀的逐台记录吗？"
+          }
+        ]
+      },
+      "answer": "河南省农业机械试验鉴定站的推广鉴定报告 GT201941086 在第 6 节仅评价主机型 SK604，采信了可靠性检验报告 LT19GK0071。逐台故障原始记录位于 LT19GK0071 第十表。推广鉴定报告记载的是采信关系，见其 PDF 物理第 12 页（印刷第 11 页）。[推广鉴定报告第 6 节](https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf#page=12)",
+      "answerText": "河南省农业机械试验鉴定站的推广鉴定报告 GT201941086 在第 6 节仅评价主机型 SK604，采信了可靠性检验报告 LT19GK0071。逐台故障原始记录位于 LT19GK0071 第十表。推广鉴定报告记载的是采信关系，见其 PDF 物理第 12 页（印刷第 11 页）。[推广鉴定报告第 6 节](https://td.sxwhkj.com/UpStore/SpreadCertRpt/2020/46683be7-2c62-4a39-85b2-cd89075ac0e1.pdf#page=12)\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        }
+      ]
+    },
+    {
+      "key": "same-unit",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK504-2",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK504-2 提升器不提升，①号样机当时采取了什么处置？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红 SK504-2。你描述的是“提升器不提升，①号样机当时采取了什么处置？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红 SK504-2。你描述的是“提升器不提升，①号样机当时采取了什么处置？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 悬挂不提升需要区分供油、控制、负载与机械卡阻（TK-0639，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-0639（原创工程通识概述；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-0639（原创工程通识概述；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-0639",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "三点悬挂与提升／TK-0639",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "other-yto-model",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "LX804",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 LX804 的提升器不提升，能否用 467.7 h 的那行解释？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红 LX804。你描述的是“的提升器不提升，能否用 467.7 h 的那行解释？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红 LX804。你描述的是“的提升器不提升，能否用 467.7 h 的那行解释？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 增压提高进气密度，允许每循环燃烧更多燃料，从而提高平均有效压力（TK-1029，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-1029（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-1029（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-1029",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "平均有效压力与负荷／TK-1029",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "other-yto-model-2",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "ME704",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 ME704 的试验样机提升器不提升，怎样处理？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红 ME704。你描述的是“的试验样机提升器不提升，怎样处理？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红 ME704。你描述的是“的试验样机提升器不提升，怎样处理？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 气蚀试验通过逐步降低入口压力，观察扬程下降或噪声突变来确定气蚀起始点（TK-2256，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-2256（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-2256（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-2256",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "水泵流量与气蚀边界／TK-2256",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "other-brand",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "雷沃",
+        "model": "M1004-B",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "雷沃 M1004-B 的试验样机提升缓慢，报告中是怎么处理的？"
+          }
+        ]
+      },
+      "answer": "你咨询的是雷沃 M1004-B。你描述的是“的试验样机提升缓慢，报告中是怎么处理的？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是雷沃 M1004-B。你描述的是“的试验样机提升缓慢，报告中是怎么处理的？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 气蚀试验通过逐步降低入口压力，观察扬程下降或噪声突变来确定气蚀起始点（TK-2256，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-LV-CN-M1004-B-YC2017-009-S1R3、KB-LV-CN-M1004-B-YC2017-009-S1R2。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次可参考匹配且已核对的资料：KB-LV-CN-M1004-B-YC2017-009-S1R3、KB-LV-CN-M1004-B-YC2017-009-S1R2。文献核对不代表本机已经确诊或实车验证。",
+      "supportLevel": "manual",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-LV-CN-M1004-B-YC2017-009-S1R3",
+          "sourceId": "SRC-LV-CN-M1004-B-YC2017-009",
+          "evidenceLabel": "资料：雷沃 M1004-B 轮式拖拉机可靠性试验报告 （2017）委检字整机类第009号，PDF第12页，印刷第9页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "12",
+            "printed": "9"
+          },
+          "locator": "PDF第12页；印刷第9页；附表6；样机1第3行",
+          "referenceOnly": false
+        },
+        {
+          "entryId": "KB-LV-CN-M1004-B-YC2017-009-S1R2",
+          "sourceId": "SRC-LV-CN-M1004-B-YC2017-009",
+          "evidenceLabel": "资料：雷沃 M1004-B 轮式拖拉机可靠性试验报告 （2017）委检字整机类第009号，PDF第12页，印刷第9页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "12",
+            "printed": "9"
+          },
+          "locator": "PDF第12页；印刷第9页；附表6；样机1第2行",
+          "referenceOnly": false
+        },
+        {
+          "entryId": "TK-2256",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "水泵流量与气蚀边界／TK-2256",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "wrong-brand-exact-model",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "久保田",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "久保田 SK604 的①号样机提升器不动是什么问题？"
+          }
+        ]
+      },
+      "answer": "你咨询的是久保田 SK604。你描述的是“的①号样机提升器不动是什么问题？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是久保田 SK604。你描述的是“的①号样机提升器不动是什么问题？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 它反映触发时刻的转速、负荷、温度等，用于复现工况；若故障间歇出现，快照只对应其中一次触发（TK-3303，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-3303（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-3303（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-3303",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "故障码状态与冻结帧／TK-3303",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "lx-report",
+      "expectation": "report-conflict",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的 2009KSS047 报告中①号提升器故障，原因是什么？"
+          }
+        ]
+      },
+      "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。",
+      "answerText": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\n\n此次没有引用其他报告或样机的故障行。\n\n为了缩小范围，先确认：\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。",
+      "sourceNote": "此次没有引用其他报告或样机的故障行。",
+      "supportLevel": "none",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "insufficient_evidence",
+      "aiAttempts": 0,
+      "citations": []
+    },
+    {
+      "key": "near-report",
+      "expectation": "report-conflict",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的 LT19GK0072 报告中①号提升器故障，原表记录了什么？"
+          }
+        ]
+      },
+      "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。",
+      "answerText": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\n\n此次没有引用其他报告或样机的故障行。\n\n为了缩小范围，先确认：\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。",
+      "sourceNote": "此次没有引用其他报告或样机的故障行。",
+      "supportLevel": "none",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "insufficient_evidence",
+      "aiAttempts": 0,
+      "citations": []
+    },
+    {
+      "key": "unregistered-report",
+      "expectation": "report-conflict",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的报告编号 AB202109999，①号样机提升器故障的原因是什么？"
+          }
+        ]
+      },
+      "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。",
+      "answerText": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\n\n此次没有引用其他报告或样机的故障行。\n\n为了缩小范围，先确认：\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。",
+      "sourceNote": "此次没有引用其他报告或样机的故障行。",
+      "supportLevel": "none",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "insufficient_evidence",
+      "aiAttempts": 0,
+      "citations": []
+    },
+    {
+      "key": "wrong-pair",
+      "expectation": "report-conflict",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的 2009KSS047 和 LT19GK0071 中①号提升器试验查到了什么？"
+          }
+        ]
+      },
+      "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。",
+      "answerText": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\n\n此次没有引用其他报告或样机的故障行。\n\n为了缩小范围，先确认：\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。",
+      "sourceNote": "此次没有引用其他报告或样机的故障行。",
+      "supportLevel": "none",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "insufficient_evidence",
+      "aiAttempts": 0,
+      "citations": []
+    },
+    {
+      "key": "wrong-model-right-report",
+      "expectation": "report-conflict",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "LX804",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 LX804 的 LT19GK0071 可靠性试验报告里，提升器故障是什么原因？"
+          }
+        ]
+      },
+      "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。",
+      "answerText": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\n\n此次没有引用其他报告或样机的故障行。\n\n为了缩小范围，先确认：\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。",
+      "sourceNote": "此次没有引用其他报告或样机的故障行。",
+      "supportLevel": "none",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "insufficient_evidence",
+      "aiAttempts": 0,
+      "citations": []
+    },
+    {
+      "key": "other-sample",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的②号样机在 467.7 小时时提升器不提升，原报告记了什么？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红 SK604。你描述的是“的②号样机在 467.7 小时时提升器不提升，原报告记了什么？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红 SK604。你描述的是“的②号样机在 467.7 小时时提升器不提升，原报告记了什么？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 悬挂不提升需要区分供油、控制、负载与机械卡阻（TK-0639，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-0639（原创工程通识概述；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-0639（原创工程通识概述；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-0639",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "三点悬挂与提升／TK-0639",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "other-serial",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 的整机编号 41909392，提升器是分配器卡阀吗？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红 SK604。你描述的是“的整机编号 41909392，提升器是分配器卡阀吗？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红 SK604。你描述的是“的整机编号 41909392，提升器是分配器卡阀吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 验证可在代表性地块记录作业面积、总时间、转弯次数和停机时间，分析时间构成找出主要损失环节（TK-5580，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-5580（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-5580（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-5580",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "作业效率与地块组织／TK-5580",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "bare-other-serial",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604，41909392 的提升器不提升，当时怎么处理？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红 SK604。你描述的是“，41909392 的提升器不提升，当时怎么处理？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红 SK604。你描述的是“，41909392 的提升器不提升，当时怎么处理？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 增压提高进气密度，允许每循环燃烧更多燃料，从而提高平均有效压力（TK-1029，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-1029（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-1029（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-1029",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "平均有效压力与负荷／TK-1029",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "conflicting-sample-identities",
+      "expectation": "report-conflict",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红 SK604 在 LT19GK0071 中的①号样机，整机号41909392，提升器发生过什么？"
+          }
+        ]
+      },
+      "answer": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。",
+      "answerText": "按所给报告号、机型和样机信息，没有找到可归于本次查询的故障记录。\n\n此次没有引用其他报告或样机的故障行。\n\n为了缩小范围，先确认：\n1. 请核对报告封面编号和完整机型。如询问某台样机，请核对故障表中的样机号或整机编号。",
+      "sourceNote": "此次没有引用其他报告或样机的故障行。",
+      "supportLevel": "none",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "insufficient_evidence",
+      "aiAttempts": 0,
+      "citations": []
+    },
+    {
+      "key": "different-vehicle",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "我这台东方红 SK604 整机编号 41909999，试验报告说我的提升器是卡阀吗？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红 SK604。你描述的是“我这台    整机编号 41909999，试验报告说我的提升器是卡阀吗？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红 SK604。你描述的是“我这台    整机编号 41909999，试验报告说我的提升器是卡阀吗？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 整机匹配试验用于验证标定在实车工况下的喷油量、烟度与排放表现（TK-1976，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-1976（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-1976（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "TK-1976",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "喷射标定与版本适用性／TK-1976",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "only-brand",
+      "expectation": "excluded",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "东方红拖拉机提升器不提升，试验样机后来换了什么？"
+          }
+        ]
+      },
+      "answer": "你咨询的是东方红。你描述的是“提升器不提升，试验样机后来换了什么？”。目前还不能只凭这一现象确定具体故障。",
+      "answerText": "你咨询的是东方红。你描述的是“提升器不提升，试验样机后来换了什么？”。目前还不能只凭这一现象确定具体故障。\n\n通用原理参考（非本机结论，尚需核对）：\n- 提升力试验涉及液压加载和重物悬挂，存在超压和坠落风险（TK-4638，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-4638（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 铭牌上的完整型号是什么？暂时不知道也可以，先描述已有现象。\n2. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。",
+      "sourceNote": "本次参考TK-4638（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。",
+      "supportLevel": "general",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-YTO-LF-MANUAL-013",
+          "sourceId": "SRC-YTO-LF-MANUAL",
+          "evidenceLabel": "手册：东方红LF804S/LF904S/LF954S拖拉机使用保养说明书，PDF第65、66页，印刷第59、60页",
+          "applicability": "pending",
+          "pages": {
+            "pdf": "65、66",
+            "printed": "59、60"
+          },
+          "locator": "- 证据：SRC-YTO-LF-MANUAL；第六章第一节，表6-6，第3项及续表；PDF 第 65、66 页／印刷第 59、60 页。",
+          "referenceOnly": true
+        },
+        {
+          "entryId": "KB-YTO-LX-MANUAL-006",
+          "sourceId": "SRC-YTO-LX-MANUAL",
+          "evidenceLabel": "手册：东方红LX1004/LX1104/LX1204/LX1254/LX1304拖拉机使用保养说明书，PDF第68页，印刷第62页",
+          "applicability": "pending",
+          "pages": {
+            "pdf": "68",
+            "printed": "62"
+          },
+          "locator": "第六章拖拉机底盘常见故障和排除方法，六、液压悬挂系，第1、2项；PDF第68页／印刷第62页",
+          "referenceOnly": true
+        },
+        {
+          "entryId": "KB-YTO-LF-20261013-B2-023",
+          "sourceId": "SRC-YTO-LF-MANUAL",
+          "evidenceLabel": "手册：东方红LF804S/LF904S/LF954S拖拉机使用保养说明书，PDF第34-35页，印刷第28页",
+          "applicability": "pending",
+          "pages": {
+            "pdf": "34-35",
+            "printed": "28"
+          },
+          "locator": "第四章使用／第五章保养对应主题：半分置提升器运输时锁定农具；PDF第34-35页／印刷第28／29页",
+          "referenceOnly": true
+        },
+        {
+          "entryId": "KB-YTO-LF-20261013-B2-050",
+          "sourceId": "SRC-YTO-LF-MANUAL",
+          "evidenceLabel": "手册：东方红LF804S/LF904S/LF954S拖拉机使用保养说明书，PDF第55页，印刷第49页",
+          "applicability": "pending",
+          "pages": {
+            "pdf": "55",
+            "printed": "49"
+          },
+          "locator": "第四章使用／第五章保养对应主题：提升器网式滤芯先清洗再判更换；PDF第55页／印刷第49页",
+          "referenceOnly": true
+        },
+        {
+          "entryId": "TK-4638",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "提升力与测量位置／TK-4638",
+          "referenceOnly": true
+        }
+      ]
+    },
+    {
+      "key": "in-use-vehicle",
+      "expectation": "field",
+      "passed": true,
+      "status": 200,
+      "request": {
+        "machineType": "拖拉机",
+        "brand": "东方红",
+        "model": "SK604",
+        "diagnosisMode": "knowledge_only",
+        "messages": [
+          {
+            "role": "user",
+            "content": "我的东方红 SK604 提升器不提升，是不是要直接更换整个分配器？"
+          }
+        ]
+      },
+      "answer": "LT19GK0071 记录过一台 SK604 试验样机提升器不提升。①号样机 41909393 在 467.7 h 时的原因栏写“分配器卡阀”，处置仅写“更换”，未说明换下什么零件。这个案例只能供核对，仅凭在用车的相同现象无法判定卡阀，也没有直接更换整个分配器的依据。",
+      "answerText": "LT19GK0071 记录过一台 SK604 试验样机提升器不提升。①号样机 41909393 在 467.7 h 时的原因栏写“分配器卡阀”，处置仅写“更换”，未说明换下什么零件。这个案例只能供核对，仅凭在用车的相同现象无法判定卡阀，也没有直接更换整个分配器的依据。\n\nLT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "sourceNote": "LT19GK0071 记录两台东方红 SK604 样机的受托可靠性使用试验。 本事件仅适用于东方红 SK604 ①号试验样机，整机编号 41909393。同型号在用车需要独立诊断。 检验报告 LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。 KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+      "supportLevel": "reference_only",
+      "provider": "knowledge-base",
+      "route": "local",
+      "routeReason": "local_requested",
+      "aiAttempts": 0,
+      "citations": [
+        {
+          "entryId": "KB-TRIAL-YTO-SK604-LT19GK0071-S1R2",
+          "sourceId": "SRC-TRIAL-YTO-SK604-LT19GK0071",
+          "evidenceLabel": "资料：检验报告，PDF第9、8、3、10页，印刷第7、6、1、8页",
+          "applicability": "matched",
+          "pages": {
+            "pdf": "9、8、3、10",
+            "printed": "7、6、1、8"
+          },
+          "locator": "LT19GK0071，PDF物理第9、8、3、10页，印刷第7、6、1、8页。依次见第十表数据第2行、第八表①号试验后行、整机编号及第十一表累计工作时间。",
+          "referenceOnly": false
+        },
+        {
+          "entryId": "TK-4504",
+          "evidenceLabel": "通识（无手册页码）",
+          "locator": "流量分配与优先控制／TK-4504",
+          "referenceOnly": true
+        }
+      ]
+    }
+  ]
+}

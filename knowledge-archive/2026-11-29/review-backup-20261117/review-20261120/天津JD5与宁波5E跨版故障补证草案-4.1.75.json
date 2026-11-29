@@ -1,0 +1,2407 @@
+{
+  "checkout": "7184b40c1f1c8344707ab48225871c78f8e78871",
+  "purpose": "两册同组故障对应一个中文草案。已有5E D0版本知识需先按版本补证。",
+  "archive_titles_searched": 11093,
+  "same_model_including_legacy_single_string": 452,
+  "peer_matching": "按结构化models及旧model精确词界查约翰迪尔；检索逐条正文和标题，保留特征匹配、人工近义检索和其他型号示例。",
+  "model_ids_checked": [
+    "5E-1000",
+    "5E-1004",
+    "5E-1200",
+    "5E-1204",
+    "5E-850",
+    "5E-854",
+    "5E-904",
+    "5E-954",
+    "JD5-1000-2",
+    "JD5-850-1",
+    "JD5-850H-1",
+    "JD5-854-1",
+    "JD5-904-1",
+    "JD5-950-2",
+    "JD5-954-1"
+  ],
+  "manuals": {
+    "omsj18392": {
+      "source_id": "SRC-JD-OMSJ18392-D7-CN",
+      "title": "约翰迪尔 85～100 马力系列轮式拖拉机操作手册，OMSJ18392 D7",
+      "manual_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+      "models": [
+        "JD5-850H-1",
+        "JD5-850-1",
+        "JD5-854-1",
+        "JD5-904-1",
+        "JD5-950-2",
+        "JD5-954-1",
+        "JD5-1000-2"
+      ]
+    },
+    "omsu55602": {
+      "source_id": "SRC-JD-5E-OMSU55602-G9-CN",
+      "title": "约翰迪尔 5E 系列操作手册 OMSU55602 G9 中文版",
+      "manual_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+      "models": [
+        "5E-850",
+        "5E-854",
+        "5E-904",
+        "5E-954",
+        "5E-1000",
+        "5E-1004",
+        "5E-1200",
+        "5E-1204"
+      ]
+    }
+  },
+  "four_wheel_model_evidence": {
+    "omsj18392": {
+      "physical_page": 209,
+      "printed_page": "125-1"
+    },
+    "omsu55602": {
+      "physical_page": 154,
+      "printed_page": "125-1"
+    }
+  },
+  "candidate_groups": 14,
+  "unique_symptom_groups": 22,
+  "new_knowledge_count": 0,
+  "candidates": [
+    {
+      "draft_key": "brakes",
+      "title": "运输中制动拖滞、制动踏板行程异常或下沉各指向什么",
+      "component": "制动系统",
+      "parts": [
+        "制动踏板",
+        "后制动器活塞密封圈"
+      ],
+      "body": "运输时制动发滞，表中列制动器调整失常。踏板缺乏坚实感或行程过大，分别列踏板调整不当。踏板继续下沉时另列后制动器活塞密封圈泄漏。四种情形的处理都交给经销维修，原表未给出自行调节的数值。",
+      "configuration": "共用",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "在运输过程中制动器粘滞",
+          "chapter": "制动系故障排除",
+          "ordered_cause_action_sha256": "6de2e936861c2e8dfb0956d464b12bb654a7f9bee4aa91681ec5bb383c4f907e",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 4,
+              "last_row": 4,
+              "row_count": 1,
+              "physical_pages": [
+                200
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5d5.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 4,
+              "last_row": 4,
+              "row_count": 1,
+              "physical_pages": [
+                147
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d5.html"
+            }
+          ]
+        },
+        {
+          "heading": "踏板下沉",
+          "chapter": "制动系故障排除",
+          "ordered_cause_action_sha256": "9bc665341d4b1dc80c1c99ea67bc8dd7b6c7b36e937ac96579e6c8d82858cc44",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 2,
+              "last_row": 2,
+              "row_count": 1,
+              "physical_pages": [
+                200
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5d5.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 2,
+              "last_row": 2,
+              "row_count": 1,
+              "physical_pages": [
+                147
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d5.html"
+            }
+          ]
+        },
+        {
+          "heading": "踏板无坚实感",
+          "chapter": "制动系故障排除",
+          "ordered_cause_action_sha256": "0acabd81e7e71e181832ef7adedac9f646d6141c8cd789f8c0232b3b54dbdfc0",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 1,
+              "last_row": 1,
+              "row_count": 1,
+              "physical_pages": [
+                200
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5d5.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 1,
+              "last_row": 1,
+              "row_count": 1,
+              "physical_pages": [
+                147
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d5.html"
+            }
+          ]
+        },
+        {
+          "heading": "踏板行程过大",
+          "chapter": "制动系故障排除",
+          "ordered_cause_action_sha256": "0acabd81e7e71e181832ef7adedac9f646d6141c8cd789f8c0232b3b54dbdfc0",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 3,
+              "last_row": 3,
+              "row_count": 1,
+              "physical_pages": [
+                200
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5d5.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5d5",
+              "chapter_sha256": "3c78c94a02065686cc102aee6fd9cfd1d23245a50d18bbb700752c459e1daf72",
+              "first_row": 3,
+              "last_row": 3,
+              "row_count": 1,
+              "physical_pages": [
+                147
+              ],
+              "printed_pages": [
+                "115-5"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5d5.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-073",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E制动踏板无坚实感",
+          "locator": "故障排除表；PDF第140、141页；印刷300-4～300-5",
+          "matched_terms": [
+            "踏板无坚实感"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-D0-074",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E运输过程中制动器拖滞",
+          "locator": "故障排除表；PDF第141页；印刷300-5",
+          "matched_terms": [
+            "制动器拖滞",
+            "踏板下沉"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-017",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "踏板无坚实感：踏板调整不当",
+          "locator": "故障表/制动系统；PDF物理第141页；印刷300-5",
+          "matched_terms": [
+            "踏板无坚实感"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-018",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "踏板下沉：后制动器活塞密封环泄漏",
+          "locator": "故障表/制动系统；PDF物理第141页；印刷300-5",
+          "matched_terms": [
+            "踏板下沉"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-019",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "踏板行程过大：踏板调整不当",
+          "locator": "故障表/制动系统；PDF物理第141页；印刷300-5",
+          "matched_terms": [
+            "踏板行程过大"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-020",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "在运输过程中制动器拖滞：制动器调整不当",
+          "locator": "故障表/制动系统；PDF物理第141页；印刷300-5",
+          "matched_terms": [
+            "制动器拖滞"
+          ]
+        }
+      ],
+      "all_index_title_matches": 43,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-095",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "制动踏板下沉——后制动器活塞密封圈泄漏",
+          "locator": "§115 故障排除，制动系故障排除表；PDF物理第151页；印刷页脚 115-5；踏板下沉——后制动器活塞密封圈泄漏"
+        },
+        {
+          "id": "TF1000-JD6E-047",
+          "source": "SRC-JD-6E-G4-OMTR115296",
+          "title": "制动踏板下沉：后制动器活塞密封圈泄漏",
+          "locator": "故障表/制动系统；PDF物理第181页；印刷300-8"
+        },
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-344",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "踏板下沉—后制动器活塞密封圈泄漏",
+          "locator": "PDF物理第146页；印刷页脚 115-5；制动系故障排除表"
+        },
+        {
+          "id": "KB-JD-6E-G4-OMTR115296-027",
+          "source": "SRC-JD-6E-G4-OMTR115296",
+          "title": "制动踏板下沉",
+          "locator": "故障排除表；PDF第181页；印刷300-8"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "front-oil",
+      "title": "前驱动桥中央传动与最终传动漏油分别核对哪种密封",
+      "component": "前驱动桥",
+      "parts": [
+        "旋转油封",
+        "O形圈",
+        "骨架油封"
+      ],
+      "body": "漏点在中央传动处，原表列旋转油封和 O 形圈这两种可能损坏的零件。漏点在最终传动处，则列骨架油封。维修时先定位漏点，确认损坏的是哪一件，再按原表更换对应密封件。",
+      "configuration": "四驱",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-954-1"
+        ],
+        "omsu55602": [
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1004",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "前驱动桥中央传动及最终传动漏油",
+          "chapter": "前/后桥故障排除",
+          "ordered_cause_action_sha256": "6958c2b130051d1fc87884fb7049166fad29972c96bec67495e421aaecc7e491",
+          "rows_per_edition": 3,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 8,
+              "last_row": 10,
+              "row_count": 3,
+              "physical_pages": [
+                206
+              ],
+              "printed_pages": [
+                "115-11"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f8.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 8,
+              "last_row": 10,
+              "row_count": 3,
+              "physical_pages": [
+                151
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f8.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-096",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E前驱动桥中央及最终传动漏油",
+          "locator": "故障排除表；PDF第145、146页；印刷300-9；400-1（驱动型号范围）",
+          "matched_terms": [
+            "旋转油封"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-053",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "前驱动桥中传动和最终传动漏油：中央传动中的旋转油封损坏",
+          "locator": "故障表/前桥与轮胎；PDF物理第145页；印刷300-9",
+          "matched_terms": [
+            "旋转油封"
+          ]
+        }
+      ],
+      "all_index_title_matches": 1,
+      "other_model_title_examples": [],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "front-noise",
+      "title": "前驱动桥的异响来自中央传动还是最终传动",
+      "component": "前驱动桥",
+      "parts": [
+        "锥齿轮轴承",
+        "差速器",
+        "行星齿轮",
+        "最终传动齿轮副"
+      ],
+      "body": "中央传动噪声增大时，主动圆锥齿轮轴承游隙超大对应重新调整游隙，齿轮啮合不正常对应调整啮合印痕。差速器轴严重磨损、行星齿轮或垫片磨损、差速器轴承磨损或损坏，分别对应更换该件。最终传动异响另查齿轮副啮合及轴承，前者失常需调整，后者损坏需更换。",
+      "configuration": "四驱",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-954-1"
+        ],
+        "omsu55602": [
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1004",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "前驱动桥中央传动噪声增大",
+          "chapter": "前/后桥故障排除",
+          "ordered_cause_action_sha256": "53db91d82762a804fedb75d8f5d2b394c8721b23b5e14c1809d664e278593cdf",
+          "rows_per_edition": 5,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 1,
+              "last_row": 5,
+              "row_count": 5,
+              "physical_pages": [
+                206
+              ],
+              "printed_pages": [
+                "115-11"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f8.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 1,
+              "last_row": 5,
+              "row_count": 5,
+              "physical_pages": [
+                151
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f8.html"
+            }
+          ]
+        },
+        {
+          "heading": "前驱动桥最终传动声音异常",
+          "chapter": "前/后桥故障排除",
+          "ordered_cause_action_sha256": "edbe7dbd8e692a1d7dfd5885f99f27b69b4813abc32d68a6475fd000ac619031",
+          "rows_per_edition": 2,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 6,
+              "last_row": 7,
+              "row_count": 2,
+              "physical_pages": [
+                206
+              ],
+              "printed_pages": [
+                "115-11"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f8.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 6,
+              "last_row": 7,
+              "row_count": 2,
+              "physical_pages": [
+                151
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f8.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "TF1000-JD5E-052",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "前驱动桥最终传动声音异常：最终传动齿轮未啮合",
+          "locator": "故障表/前桥与轮胎；PDF物理第145页；印刷300-9",
+          "matched_terms": [
+            "前驱动桥最终传动声音"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-092",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "前驱动桥最终传动声音异常：轴承磨损或损坏",
+          "locator": "故障表/前桥与轮胎；PDF物理第145页；印刷300-9",
+          "matched_terms": [
+            "前驱动桥最终传动声音"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-126",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "前驱动桥中传动噪声增大：差速器轴磨损严重",
+          "locator": "故障表/前桥与轮胎；PDF物理第145页；印刷300-9",
+          "matched_terms": [
+            "差速器轴磨损"
+          ]
+        },
+        {
+          "id": "KB2000-20261015-JD5E-132",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "前驱动桥中央传动噪声增大：行星齿轮或垫磨损",
+          "locator": "正文主题：前驱动桥中央传动噪声增大：行星齿轮或垫磨损；PDF物理第145页；印刷页码300-9",
+          "matched_terms": [
+            "前驱动桥中央传动噪声"
+          ]
+        },
+        {
+          "id": "KB2000-20261015-JD5E-133",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "前驱动桥中央传动噪声增大：差速器轴承磨损或损坏",
+          "locator": "正文主题：前驱动桥中央传动噪声增大：差速器轴承磨损或损坏；PDF物理第145页；印刷页码300-9",
+          "matched_terms": [
+            "前驱动桥中央传动噪声"
+          ]
+        }
+      ],
+      "all_index_title_matches": 13,
+      "other_model_title_examples": [
+        {
+          "id": "TF1000-JD6B-115",
+          "source": "SRC-JD-6B-L1-OMSU54855",
+          "title": "前桥中间传动有异响：差速器轴磨损",
+          "locator": "故障表/前桥与轮胎；PDF物理第172页；印刷300-9"
+        },
+        {
+          "id": "TF1000-YTOLF-008",
+          "source": "SRC-YTO-LF-MANUAL",
+          "title": "主动圆锥齿轮轴承和差速器轴承过热：轴承预紧力过大",
+          "locator": "故障表/前桥与轮胎；PDF物理第64页；印刷58"
+        },
+        {
+          "id": "TF1000-YTOLF-049",
+          "source": "SRC-YTO-LF-MANUAL",
+          "title": "主动圆锥齿轮轴承和差速器轴承过热：润滑不良",
+          "locator": "故障表/前桥与轮胎；PDF物理第64页；印刷58"
+        },
+        {
+          "id": "TF1000-YTOLF-084",
+          "source": "SRC-YTO-LF-MANUAL",
+          "title": "中央传动噪声增大：差速器轴磨损或咬死",
+          "locator": "故障表/前桥与轮胎；PDF物理第64页；印刷58"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "rear-noise",
+      "title": "后桥最终传动敲击声要区分哪两类损伤",
+      "component": "后驱动桥",
+      "parts": [
+        "最终传动齿轮",
+        "轴承"
+      ],
+      "body": "手册列出两类造成敲击声的损伤。后桥最终传动齿轮的齿面磨损严重，应更换受损齿轮。轴承磨损或损坏，应更换相应轴承。表中没有凭响声就确定更换哪一件的判据。",
+      "configuration": "共用",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "后桥最终传动有敲击声",
+          "chapter": "前/后桥故障排除",
+          "ordered_cause_action_sha256": "e73dfaf58073dabfdb9aa3e0672a02ed9a2ee486de3a56dd49197207a17426e3",
+          "rows_per_edition": 2,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 11,
+              "last_row": 12,
+              "row_count": 2,
+              "physical_pages": [
+                206
+              ],
+              "printed_pages": [
+                "115-11"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f8.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f8",
+              "chapter_sha256": "3a5dc412fd755170935d009a8dbc20da427d3d221d0f58aa2aa33f1ea2b2cb84",
+              "first_row": 11,
+              "last_row": 12,
+              "row_count": 2,
+              "physical_pages": [
+                151
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f8.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "TF1000-JD5E-054",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "后桥最终传动有敲击声：齿轮表面磨损严重",
+          "locator": "故障表/前桥与轮胎；PDF物理第145页；印刷300-9",
+          "matched_terms": [
+            "后桥最终传动有敲击声"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-094",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "后桥最终传动有敲击声：轴承磨损或损坏",
+          "locator": "故障表/前桥与轮胎；PDF物理第145页；印刷300-9",
+          "matched_terms": [
+            "后桥最终传动有敲击声"
+          ]
+        }
+      ],
+      "all_index_title_matches": 2,
+      "other_model_title_examples": [],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "cyl-dir",
+      "title": "分置油缸反向动作怎样区分普通接反和二号阀再生位置",
+      "component": "外部液压",
+      "parts": [
+        "选择控制阀",
+        "液压软管"
+      ],
+      "body": "油缸行程整体与操纵方向相反，手册将软管接错列为原因，需按正确方向调换软管。若特指二号选择控制阀的上行行程相反，还要核对控制杆是否移到再生位置，该行对应的处理同样是调整软管联接方向。两种描述均未给出更换控制阀的依据。",
+      "configuration": "仅装相应分置油缸；二号阀条款仅限装有该选择控制阀",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "2号选择控制阀上行程方向相反",
+          "chapter": "液压油缸故障排除",
+          "ordered_cause_action_sha256": "35eada7248838568141183b42dccc8391cf521da15a693cb5e31e684ac87dd0c",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 6,
+              "last_row": 6,
+              "row_count": 1,
+              "physical_pages": [
+                202
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f3.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 6,
+              "last_row": 6,
+              "row_count": 1,
+              "physical_pages": [
+                148
+              ],
+              "printed_pages": [
+                "115-6"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f3.html"
+            }
+          ]
+        },
+        {
+          "heading": "油缸行程方向相反",
+          "chapter": "液压油缸故障排除",
+          "ordered_cause_action_sha256": "336df9f57197da9c10a0e4306433971cc0cdd415e69ca3efc255be037bd028af",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 1,
+              "last_row": 1,
+              "row_count": 1,
+              "physical_pages": [
+                202
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f3.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 1,
+              "last_row": 1,
+              "row_count": 1,
+              "physical_pages": [
+                148
+              ],
+              "printed_pages": [
+                "115-6"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f3.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-082",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E液压油缸行程方向相反",
+          "locator": "故障排除表；PDF第142页；印刷300-6",
+          "matched_terms": [
+            "油缸行程方向相反",
+            "软管连接不正确"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-D0-085",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E二号选择控制阀行程方向相反",
+          "locator": "故障排除表；PDF第142页；印刷300-6",
+          "matched_terms": [
+            "油缸行程方向相反"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-028",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "油缸行程方向相反：软管连接不正确",
+          "locator": "故障表/液压与三点悬挂；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "油缸行程方向相反",
+            "软管连接不正确"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-031",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "2号选择控制阀行程方向相反：将选择控制阀控制杆移至中立位置",
+          "locator": "故障表/液压与三点悬挂；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "再生位置"
+          ]
+        }
+      ],
+      "all_index_title_matches": 20,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-371",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "油缸行程方向相反—软管连接不正确",
+          "locator": "PDF物理第148页；印刷页脚 115-7；液压油缸故障排除表"
+        },
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-122",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "液压油缸行程方向相反——软管连接不正确",
+          "locator": "§115 故障排除，液压油缸故障排除表；PDF物理第153页；印刷页脚 115-7；油缸行程方向相反——软管连接不正确"
+        },
+        {
+          "id": "KB-JD-JD5-OMSJ16405-E5-CN-322",
+          "source": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "油缸行程方向相反——软管连接不正确",
+          "locator": "§115 故障排除，液压油缸故障排除表；PDF物理第190页；印刷页脚 115-7；油缸行程方向相反——软管连接不正确"
+        },
+        {
+          "id": "TF1000-JD6B-030",
+          "source": "SRC-JD-6B-L1-OMSU54855",
+          "title": "外置液压油缸行程方向相反：软管连接不正确",
+          "locator": "故障表/液压与三点悬挂；PDF物理第169页；印刷300-6"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "cyl-thread",
+      "title": "外置油缸软管接不进接口时，手册要求核对什么",
+      "component": "外部液压",
+      "parts": [
+        "软管外螺纹",
+        "接头"
+      ],
+      "body": "原表把软管外螺纹不匹配列为软管接不上的原因，要求换用符合 ISO 标准的相匹配螺纹。该表没有指定直径或螺距，选件时仍须核对实装接口。",
+      "configuration": "仅装相应分置油缸",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "软管接不上",
+          "chapter": "液压油缸故障排除",
+          "ordered_cause_action_sha256": "e7fca39fc6703a0aa193da3b82a1c4b14a685f116f3a21936ce4b839fea0cd07",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 2,
+              "last_row": 2,
+              "row_count": 1,
+              "physical_pages": [
+                202
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f3.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 2,
+              "last_row": 2,
+              "row_count": 1,
+              "physical_pages": [
+                148
+              ],
+              "printed_pages": [
+                "115-6"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f3.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-083",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E远置油缸软管无法连接",
+          "locator": "故障排除表；PDF第142页；印刷300-6",
+          "matched_terms": [
+            "软管外螺纹"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-029",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "软管未连接：软管外螺纹不正确",
+          "locator": "故障表/液压与三点悬挂；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "软管外螺纹"
+          ]
+        }
+      ],
+      "all_index_title_matches": 11,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-372",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "软管接不上—软管外螺纹接头不正确",
+          "locator": "PDF物理第148页；印刷页脚 115-7；液压油缸故障排除表"
+        },
+        {
+          "id": "KB-JD-8RG4-OMTA30801-G3-CN-505",
+          "source": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "软管接不上—软管外螺纹接头不正确",
+          "locator": "§300A 故障排除 — 程序；PDF物理第365页；印刷页脚 300A-9；软管接不上"
+        },
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-123",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "液压油缸软管接不上——软管外螺纹接头不正确",
+          "locator": "§115 故障排除，液压油缸故障排除表；PDF物理第153页；印刷页脚 115-7；软管接不上——软管外螺纹接头不正确"
+        },
+        {
+          "id": "KB-JD-JD5-OMSJ16405-E5-CN-323",
+          "source": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "软管接不上——软管外螺纹不正确",
+          "locator": "§115 故障排除，液压油缸故障排除表；PDF物理第190页；印刷页脚 115-7；软管接不上——软管外螺纹不正确"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "cyl-load",
+      "title": "分置油缸不能举升负荷时，如何核对负荷、接头和尺寸",
+      "component": "外部液压",
+      "parts": [
+        "油缸",
+        "软管接头"
+      ],
+      "body": "负荷超出能力时先降低负荷。软管没有完全接合时，应正确接好软管。若所用分置油缸的尺寸不适合，则选择适合的油缸规格。这三项是本册针对外接油缸的原因和处置。",
+      "configuration": "仅装相应分置油缸",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "油缸不能提升负荷",
+          "chapter": "液压油缸故障排除",
+          "ordered_cause_action_sha256": "383f9f79890586610baaf9026d6fb2c8f1dcac1c6285761cd899727a20706ef7",
+          "rows_per_edition": 3,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 3,
+              "last_row": 5,
+              "row_count": 3,
+              "physical_pages": [
+                202
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f3.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f3",
+              "chapter_sha256": "f0bb5d650ddef0a2a052a15021a25d8a89370edf898c3449944b64afbb836903",
+              "first_row": 3,
+              "last_row": 5,
+              "row_count": 3,
+              "physical_pages": [
+                148
+              ],
+              "printed_pages": [
+                "115-6"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f3.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-084",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E远置液压油缸不能提升负荷",
+          "locator": "故障排除表；PDF第142页；印刷300-6",
+          "matched_terms": [
+            "油缸不能提升负荷"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-030",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "油缸不能提升负荷：过载",
+          "locator": "故障表/液压与三点悬挂；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "油缸不能提升负荷"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-075",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "油缸不能提升负荷：软管未安装到位",
+          "locator": "故障表/液压与三点悬挂；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "油缸不能提升负荷"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-111",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "油缸不能提升负荷：远置油缸尺寸不正确",
+          "locator": "故障表/液压与三点悬挂；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "油缸不能提升负荷"
+          ]
+        }
+      ],
+      "all_index_title_matches": 26,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-374",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "油缸不能提升负荷—软管未全装上",
+          "locator": "PDF物理第148页；印刷页脚 115-7；液压油缸故障排除表"
+        },
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-375",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "油缸不能提升负荷—分置油缸尺寸不正确",
+          "locator": "PDF物理第148页；印刷页脚 115-7；液压油缸故障排除表"
+        },
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-125",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "液压油缸不能提升负荷——软管未全装上",
+          "locator": "§115 故障排除，液压油缸故障排除表；PDF物理第153页；印刷页脚 115-7；油缸不能提升负荷——软管未全装上"
+        },
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-126",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "液压油缸不能提升负荷——分置油缸尺寸不正确",
+          "locator": "§115 故障排除，液压油缸故障排除表；PDF物理第153页；印刷页脚 115-7；油缸不能提升负荷——分置油缸尺寸不正确"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "power-all",
+      "title": "整车电气同时失效时，蓄电池、熔丝连接环和保险丝分别怎么查",
+      "component": "电气供电",
+      "parts": [
+        "蓄电池接头",
+        "熔丝连接环",
+        "保险丝"
+      ],
+      "body": "熔丝连接环烧断，原表要求联系经销维修。若是电瓶接头接触不良，处理是清洁并固定接头。电瓶硫化或损耗时核查电解液液位和比重，保险丝熔断则更换对应保险丝。",
+      "configuration": "共用；检查电解液仅限可维护电池",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "整个电气系统不工作",
+          "chapter": "电气系统故障排除",
+          "ordered_cause_action_sha256": "5aea376782cc313ab232b107ab8b2b1bd941a6f9f5fc8c88429bf3e2e94a80d0",
+          "rows_per_edition": 4,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 16,
+              "last_row": 19,
+              "row_count": 4,
+              "physical_pages": [
+                203
+              ],
+              "printed_pages": [
+                "115-8"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa82b28189.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 16,
+              "last_row": 19,
+              "row_count": 4,
+              "physical_pages": [
+                149
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa82b28189.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-086",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E电瓶不充电",
+          "locator": "故障排除表；PDF第142页；印刷300-6",
+          "matched_terms": [
+            "电瓶硫化"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-D0-090",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E整个电气系统不工作",
+          "locator": "故障排除表；PDF第143页；印刷300-7",
+          "matched_terms": [
+            "整个电气系统不工作",
+            "熔丝连接环烧断",
+            "电瓶硫化"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-D0-097",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "照明失灵与整个电气系统失效的区分",
+          "locator": "故障排除—电气系统故障排除，“照明系统失灵；其他电气系统功能正常”及“整个电气系统不工作”行；PDF物理第143页，实际印刷300-7",
+          "matched_terms": [
+            "整个电气系统不工作",
+            "熔丝连接环烧断"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-037",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "整个电气系统不工作：熔丝连接环烧断",
+          "locator": "故障表/启动与电气；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "整个电气系统不工作",
+            "熔丝连接环烧断"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-076",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "电瓶不充电：电瓶硫化或用坏",
+          "locator": "故障表/启动与电气；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "电瓶硫化"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-080",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "整个电气系统不工作：电瓶连接失效",
+          "locator": "故障表/启动与电气；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "整个电气系统不工作"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-116",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "整个电气系统不工作：电瓶硫化或用坏",
+          "locator": "故障表/启动与电气；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "整个电气系统不工作",
+            "电瓶硫化"
+          ]
+        }
+      ],
+      "all_index_title_matches": 36,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-392",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "整个电气系统不工作—熔丝连接环烧断",
+          "locator": "PDF物理第149页；印刷页脚 115-8；电气系统故障排除表"
+        },
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-394",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "整个电气系统不工作—电瓶硫化或损耗",
+          "locator": "PDF物理第149页；印刷页脚 115-8；电气系统故障排除表"
+        },
+        {
+          "id": "KB-JD-8RG4-OMTA30801-G3-CN-406",
+          "source": "SRC-JD-8RG4-OMTA30801-G3-CN",
+          "title": "整个电气系统不工作—电瓶硫化或损耗",
+          "locator": "§300A 故障排除 — 程序；PDF物理第358页；印刷页脚 300A-2；整个电气系统不工作"
+        },
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-143",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "整个电气系统不工作——熔丝连接环烧断",
+          "locator": "§115 故障排除，电气系统故障排除表；PDF物理第154页；印刷页脚 115-8；整个电气系统不工作——熔丝连接环烧断"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "charging",
+      "title": "电瓶不充电和运行中充电指示灯亮，对应的检查有何不同",
+      "component": "充电系统",
+      "parts": [
+        "蓄电池",
+        "交流发电机",
+        "传动皮带"
+      ],
+      "body": "电瓶不充电时，接头松动或腐蚀对应清洁紧固，电瓶硫化或损耗对应核查电解液液位和比重，发电机与风扇的传动皮带松弛或损坏则调整张紧或更换。若是发动机运转时亮充电灯，原表还列转速过低需提高转速，以及交流发电机自身故障需经销维修。该行列出的电瓶故障仍要核查液位和比重，皮带打滑则核对张紧度。",
+      "configuration": "共用；检查电解液仅限可维护电池",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "发动机运行时充电系统指示灯亮起",
+          "chapter": "电气系统故障排除",
+          "ordered_cause_action_sha256": "46d2c7c8213483943fda3019f5acf3db77f94ca77287963f5cac74035b7bd56b",
+          "rows_per_edition": 4,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 4,
+              "last_row": 7,
+              "row_count": 4,
+              "physical_pages": [
+                203
+              ],
+              "printed_pages": [
+                "115-8"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa82b28189.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 4,
+              "last_row": 7,
+              "row_count": 4,
+              "physical_pages": [
+                148
+              ],
+              "printed_pages": [
+                "115-6"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa82b28189.html"
+            }
+          ]
+        },
+        {
+          "heading": "电瓶不充电",
+          "chapter": "电气系统故障排除",
+          "ordered_cause_action_sha256": "4869542277c1dcf7eccbeb2c49f393626a9b483e299304353053018991d3fb04",
+          "rows_per_edition": 3,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 1,
+              "last_row": 3,
+              "row_count": 3,
+              "physical_pages": [
+                203
+              ],
+              "printed_pages": [
+                "115-8"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa82b28189.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 1,
+              "last_row": 3,
+              "row_count": 3,
+              "physical_pages": [
+                148
+              ],
+              "printed_pages": [
+                "115-6"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa82b28189.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-086",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E电瓶不充电",
+          "locator": "故障排除表；PDF第142页；印刷300-6",
+          "matched_terms": [
+            "电瓶不充电",
+            "电瓶硫化"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-D0-087",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E运转时充电系统指示灯亮",
+          "locator": "故障排除表；PDF第142页；印刷300-6",
+          "matched_terms": [
+            "充电系统指示灯亮起"
+          ]
+        },
+        {
+          "id": "KB-JD-5E-D0-090",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E整个电气系统不工作",
+          "locator": "故障排除表；PDF第143页；印刷300-7",
+          "matched_terms": [
+            "电瓶硫化"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-032",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "电瓶不充电：连接过松或腐蚀",
+          "locator": "故障表/启动与电气；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "电瓶不充电"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-033",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "发动机运转时充电系统指示灯亮起：发动机转速低",
+          "locator": "故障表/启动与电气；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "充电系统指示灯亮起"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-076",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "电瓶不充电：电瓶硫化或用坏",
+          "locator": "故障表/启动与电气；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "电瓶不充电",
+            "电瓶硫化"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-077",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "发动机运转时充电系统指示灯亮起：电瓶故障",
+          "locator": "故障表/启动与电气；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "充电系统指示灯亮起"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-112",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "电瓶不充电：交流发电机/风扇皮带松弛或故障",
+          "locator": "故障表/启动与电气；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "电瓶不充电"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-113",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "发动机运转时充电系统指示灯亮起：交流发电机故障",
+          "locator": "故障表/启动与电气；PDF物理第142页；印刷300-6",
+          "matched_terms": [
+            "充电系统指示灯亮起"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-116",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "整个电气系统不工作：电瓶硫化或用坏",
+          "locator": "故障表/启动与电气；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "电瓶硫化"
+          ]
+        }
+      ],
+      "all_index_title_matches": 43,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-378",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "电瓶不充电—电瓶硫化或损耗",
+          "locator": "PDF物理第149页；印刷页脚 115-8；电气系统故障排除表"
+        },
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-129",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "电瓶不充电——电瓶硫化或损耗",
+          "locator": "§115 故障排除，电气系统故障排除表；PDF物理第154页；印刷页脚 115-8；电瓶不充电——电瓶硫化或损耗"
+        },
+        {
+          "id": "KB-JD-JD5-OMSJ16405-E5-CN-329",
+          "source": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "电瓶不充电——电瓶硫化或损耗",
+          "locator": "§115 故障排除，电气系统故障排除表；PDF物理第191页；印刷页脚 115-8；电瓶不充电——电瓶硫化或损耗"
+        },
+        {
+          "id": "TF1000-JD6B-073",
+          "source": "SRC-JD-6B-L1-OMSU54855",
+          "title": "电瓶不充电：电瓶硫化或损耗",
+          "locator": "故障表/启动与电气；PDF物理第170页；印刷300-7"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "lights",
+      "title": "其他电器正常时，怎样区分整组照明、工作灯和驾驶室灯失效",
+      "component": "照明系统",
+      "parts": [
+        "保险丝",
+        "工作灯开关",
+        "驾驶室灯门开关"
+      ],
+      "body": "只有照明系统整体失效而其余电器正常时，原表列熔断的保险丝，处理是更换。单独工作灯不亮时还列开关故障和线路接头问题，这两类交经销维修。驾驶室灯不亮时还应区分灯泡或开关、门开关以及线路松动。灯泡损坏可换灯泡，开关、门开关及线路故障由经销维修。驾驶室灯和工作灯两行也都列有保险丝熔断。",
+      "configuration": "按实装灯具；驾驶室灯分支仅限装驾驶室",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "照明系统不工作;其它电气系统功能正常",
+          "chapter": "电气系统故障排除",
+          "ordered_cause_action_sha256": "786e7e51fd3a7475fff1595a0ed07ac647f23bfe68fedd047f334e4bbb476d3b",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 15,
+              "last_row": 15,
+              "row_count": 1,
+              "physical_pages": [
+                203
+              ],
+              "printed_pages": [
+                "115-8"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa82b28189.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa82b28189",
+              "chapter_sha256": "3a620f0f27f83a727ac937245199752610daeb6d37e80e3811f61edd700c2466",
+              "first_row": 15,
+              "last_row": 15,
+              "row_count": 1,
+              "physical_pages": [
+                149
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa82b28189.html"
+            }
+          ]
+        },
+        {
+          "heading": "工作灯不工作",
+          "chapter": "雨刷、工作灯、驾驶室灯故障排除",
+          "ordered_cause_action_sha256": "904a732120bee1ba20905a02a6166a1c6c58ad7cfb5d646c853314ce84e85131",
+          "rows_per_edition": 3,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82aed580",
+              "chapter_sha256": "deb3dfbecf2ed3ff050255c9f3c2d45b2dc85be2a812c3b50b0a61ac8f3ce9c5",
+              "first_row": 6,
+              "last_row": 8,
+              "row_count": 3,
+              "physical_pages": [
+                204
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa82aed580.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa82aed580",
+              "chapter_sha256": "deb3dfbecf2ed3ff050255c9f3c2d45b2dc85be2a812c3b50b0a61ac8f3ce9c5",
+              "first_row": 6,
+              "last_row": 8,
+              "row_count": 3,
+              "physical_pages": [
+                149
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa82aed580.html"
+            }
+          ]
+        },
+        {
+          "heading": "驾驶室灯不工作",
+          "chapter": "雨刷、工作灯、驾驶室灯故障排除",
+          "ordered_cause_action_sha256": "68fd30e497828bcda16177a052998dda4ec42112993a55978f0f5e40d2d2567f",
+          "rows_per_edition": 4,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82aed580",
+              "chapter_sha256": "deb3dfbecf2ed3ff050255c9f3c2d45b2dc85be2a812c3b50b0a61ac8f3ce9c5",
+              "first_row": 9,
+              "last_row": 12,
+              "row_count": 4,
+              "physical_pages": [
+                204
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa82aed580.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa82aed580",
+              "chapter_sha256": "deb3dfbecf2ed3ff050255c9f3c2d45b2dc85be2a812c3b50b0a61ac8f3ce9c5",
+              "first_row": 9,
+              "last_row": 12,
+              "row_count": 4,
+              "physical_pages": [
+                149,
+                150
+              ],
+              "printed_pages": [
+                "115-7",
+                "115-8"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa82aed580.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "TF1000-JD5E-041",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "工作灯失灵：保险丝熔断",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "工作灯失灵"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-042",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "驾驶室灯失灵：保险丝熔断",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "驾驶室灯失灵"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-082",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "工作灯失灵：开关有问题",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "工作灯失灵"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-083",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "驾驶室灯失灵：灯泡或开关损坏",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "驾驶室灯失灵"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-118",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "工作灯失灵：接线有问题或连接部位松动",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "工作灯失灵"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-119",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "驾驶室灯失灵：接线有问题或连接部位松动",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "驾驶室灯失灵"
+          ]
+        }
+      ],
+      "all_index_title_matches": 18,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-JD5-OMSJ16405-E5-CN-358",
+          "source": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "驾驶室灯不工作——门开关损坏",
+          "locator": "§115 故障排除，雨刷、工作灯、驾驶室灯故障排除表；PDF物理第192页；印刷页脚 115-9；驾驶室灯不工作——门开关损坏"
+        },
+        {
+          "id": "KB-JD-1404-OMSU38852-L4-CN-391",
+          "source": "SRC-JD-1404-OMSU38852-L4-CN",
+          "title": "照明系统不工作；其它电气系统功能正常—保险丝熔断",
+          "locator": "PDF物理第149页；印刷页脚 115-8；电气系统故障排除表"
+        },
+        {
+          "id": "KB-JD-904105412041354-OMSJ16422-L4-CN-142",
+          "source": "SRC-JD-904105412041354-OMSJ16422-L4-CN",
+          "title": "照明系统不工作、其它电气系统功能正常——保险丝熔断",
+          "locator": "§115 故障排除，电气系统故障排除表；PDF物理第154页；印刷页脚 115-8；照明系统不工作、其它电气系统功能正常——保险丝熔断"
+        },
+        {
+          "id": "KB-JD-JD5-OMSJ16405-E5-CN-342",
+          "source": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "照明系统不工作；其它电气系统功能正常——保险丝熔断",
+          "locator": "§115 故障排除，电气系统故障排除表；PDF物理第191页；印刷页脚 115-8；照明系统不工作；其它电气系统功能正常——保险丝熔断"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "cabfeed",
+      "title": "驾驶室所有电气开关同时没反应，手册先查哪一处",
+      "component": "驾驶室供电",
+      "parts": [
+        "熔丝连接环"
+      ],
+      "body": "在驾驶室开关全部失效的情况下，两册都把熔丝连接环松脱、损坏或烧断列为共同原因，并要求联系约翰迪尔经销维修。该条针对驾驶室共用供电故障。",
+      "configuration": "仅装驾驶室",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "驾驶室的所有电气开关均不工作",
+          "chapter": "雨刷、工作灯、驾驶室灯故障排除",
+          "ordered_cause_action_sha256": "de31fb61a768cf821f58a26dd40cf77d3811871a93ebddbb28d20b50618ffaa8",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa82aed580",
+              "chapter_sha256": "deb3dfbecf2ed3ff050255c9f3c2d45b2dc85be2a812c3b50b0a61ac8f3ce9c5",
+              "first_row": 1,
+              "last_row": 1,
+              "row_count": 1,
+              "physical_pages": [
+                204
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa82aed580.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa82aed580",
+              "chapter_sha256": "deb3dfbecf2ed3ff050255c9f3c2d45b2dc85be2a812c3b50b0a61ac8f3ce9c5",
+              "first_row": 1,
+              "last_row": 1,
+              "row_count": 1,
+              "physical_pages": [
+                149
+              ],
+              "printed_pages": [
+                "115-7"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa82aed580.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "TF1000-JD5E-039",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "驾驶室的电气开关全部失灵：熔丝连接环松脱、故障或烧断",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第143页；印刷300-7",
+          "matched_terms": [
+            "熔丝连接环松脱"
+          ]
+        }
+      ],
+      "all_index_title_matches": 3,
+      "other_model_title_examples": [
+        {
+          "id": "KB-JD-JD5-OMSJ16405-E5-CN-348",
+          "source": "SRC-JD-JD5-OMSJ16405-E5-CN",
+          "title": "驾驶室的所有电气开关均不工作——熔丝连接环松脱、故障或烧断",
+          "locator": "§115 故障排除，雨刷、工作灯、驾驶室灯故障排除表；PDF物理第192页；印刷页脚 115-9；驾驶室的所有电气开关均不工作——熔丝连接环松脱、故障或烧断"
+        },
+        {
+          "id": "TF1000-JD6E-074",
+          "source": "SRC-JD-6E-G4-OMTR115296",
+          "title": "驾驶室全部电气开关不工作：熔丝连接环松脱、故障或烧断",
+          "locator": "故障表/驾驶室与防翻保护；PDF物理第185页；印刷300-12"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "manual-steer",
+      "title": "没有人力转向时，转向器内哪对零件可能间隙过大",
+      "component": "液压转向",
+      "parts": [
+        "转向器转子",
+        "定子"
+      ],
+      "body": "对于没有人力转向这一特定现象，手册指向转向器的转子与定子间隙过大，确认后将转子与定子更换。表中未给出间隙限值。",
+      "configuration": "共用",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "无人力转向",
+          "chapter": "转向系故障排除",
+          "ordered_cause_action_sha256": "d576f300565c7d27a6758d342582dd3e46ecf1fe779ab91b3b2967cc7a2f1dee",
+          "rows_per_edition": 1,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f7",
+              "chapter_sha256": "86df11a052eb7f1aceb2c99f803200fd7067b082dcfe7c801098e2825a894fe2",
+              "first_row": 10,
+              "last_row": 10,
+              "row_count": 1,
+              "physical_pages": [
+                205
+              ],
+              "printed_pages": [
+                "115-10"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f7.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f7",
+              "chapter_sha256": "86df11a052eb7f1aceb2c99f803200fd7067b082dcfe7c801098e2825a894fe2",
+              "first_row": 10,
+              "last_row": 10,
+              "row_count": 1,
+              "physical_pages": [
+                151
+              ],
+              "printed_pages": [
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f7.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "TF1000-JD5E-050",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "无法手动转向：转子与定子间隙过大",
+          "locator": "故障表/转向系统；PDF物理第145页；印刷300-9",
+          "matched_terms": [
+            "转子与定子间隙",
+            "转子和定子"
+          ]
+        }
+      ],
+      "all_index_title_matches": 7,
+      "other_model_title_examples": [
+        {
+          "id": "KB-WT-TT-20261014-R100-052",
+          "source": "SRC-WT-TRACTOR-MANUAL",
+          "title": "潍泰TT无人力转向：转向器转子与定子间隙过大候选分支",
+          "locator": "表2-8；现象行4，原因(1)对应排除(1)；PDF第43页／印刷第35页"
+        },
+        {
+          "id": "TF1000-JD6B-046",
+          "source": "SRC-JD-6B-L1-OMSU54855",
+          "title": "没有手动转向功能：转子与定子间隙过大",
+          "locator": "故障表/转向系统；PDF物理第171页；印刷300-8"
+        },
+        {
+          "id": "TF1000-JD6E-095",
+          "source": "SRC-JD-6E-G4-OMTR115296",
+          "title": "手动转向失效：转子与定子间隙过大",
+          "locator": "故障表/转向系统；PDF物理第188页；印刷300-15"
+        },
+        {
+          "id": "KB-WT-TT-20261014-R100-053",
+          "source": "SRC-WT-TRACTOR-MANUAL",
+          "title": "潍泰TT无人力转向：油缸终点感弱且人力转向不动作候选分支",
+          "locator": "表2-8；现象行4，原因(2)对应排除(2)；PDF第43页／印刷第35页"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "steer-leak",
+      "title": "转向系统接合处渗油，如何区分螺栓、密封圈和垫圈问题",
+      "component": "液压转向",
+      "parts": [
+        "接合螺栓",
+        "轴颈密封圈",
+        "垫圈"
+      ],
+      "body": "接合部位螺栓松动时，应紧固螺栓。漏点在接合面或轴颈且密封圈损坏，应换密封圈。如果垫圈不平或已损坏，原表要求更换垫圈。",
+      "configuration": "共用",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "漏油",
+          "chapter": "转向系故障排除",
+          "ordered_cause_action_sha256": "f96b41abeae35906a31a513464473c5863721cbd2bbbfdec21accf4555441c3c",
+          "rows_per_edition": 3,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f7",
+              "chapter_sha256": "86df11a052eb7f1aceb2c99f803200fd7067b082dcfe7c801098e2825a894fe2",
+              "first_row": 1,
+              "last_row": 3,
+              "row_count": 3,
+              "physical_pages": [
+                205
+              ],
+              "printed_pages": [
+                "115-10"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f7.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f7",
+              "chapter_sha256": "86df11a052eb7f1aceb2c99f803200fd7067b082dcfe7c801098e2825a894fe2",
+              "first_row": 1,
+              "last_row": 3,
+              "row_count": 3,
+              "physical_pages": [
+                150
+              ],
+              "printed_pages": [
+                "115-8"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f7.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "TF1000-JD5E-123",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "漏油：垫圈不平或损坏",
+          "locator": "故障表/转向系统；PDF物理第144页；印刷300-8",
+          "matched_terms": [
+            "垫圈不平"
+          ]
+        }
+      ],
+      "all_index_title_matches": 1,
+      "other_model_title_examples": [],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    },
+    {
+      "draft_key": "steer-heavy",
+      "title": "转向沉重时如何区分止回阀受阻、系统进气和泄漏",
+      "component": "液压转向",
+      "parts": [
+        "钢球止回阀",
+        "转向油缸"
+      ],
+      "body": "阀体内的钢球止回阀被污物卡住，手册列出的处理是清洗转向器。系统内混有空气，对应排除空气。油缸内部或外部泄漏以及转向系统其他泄漏，对应定位并消除泄漏。两册均把三项作为并列原因。",
+      "configuration": "共用",
+      "scope_by_book": {
+        "omsj18392": [
+          "JD5-850H-1",
+          "JD5-850-1",
+          "JD5-854-1",
+          "JD5-904-1",
+          "JD5-950-2",
+          "JD5-954-1",
+          "JD5-1000-2"
+        ],
+        "omsu55602": [
+          "5E-850",
+          "5E-854",
+          "5E-904",
+          "5E-954",
+          "5E-1000",
+          "5E-1004",
+          "5E-1200",
+          "5E-1204"
+        ]
+      },
+      "source_evidence": [
+        {
+          "heading": "转向沉重",
+          "chapter": "转向系故障排除",
+          "ordered_cause_action_sha256": "e1f78024ba9c8e998953ff33d58c06c2c548b16b76cc98334c628c7255bb6979",
+          "rows_per_edition": 3,
+          "locators": [
+            {
+              "book": "omsj18392",
+              "pdf_sha256": "12f7cb2eabe6ebbdfd2697a2bc956b6f31e36e38066458c84397a800341b28ed",
+              "sources": [
+                "SRC-JD-OMSJ18392-D7-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsj18392/09001faa829de5f7",
+              "chapter_sha256": "86df11a052eb7f1aceb2c99f803200fd7067b082dcfe7c801098e2825a894fe2",
+              "first_row": 4,
+              "last_row": 6,
+              "row_count": 3,
+              "physical_pages": [
+                205
+              ],
+              "printed_pages": [
+                "115-10"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsj18392/omsj18392_09001faa829de5f7.html"
+            },
+            {
+              "book": "omsu55602",
+              "pdf_sha256": "f2f0fd8da97402174a05baec294f293648fdaff39bd731c7266c3ba2d941e299",
+              "sources": [
+                "SRC-JD-5E-OMSU55602-G9-CN"
+              ],
+              "chapter": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu55602/09001faa829de5f7",
+              "chapter_sha256": "86df11a052eb7f1aceb2c99f803200fd7067b082dcfe7c801098e2825a894fe2",
+              "first_row": 4,
+              "last_row": 6,
+              "row_count": 3,
+              "physical_pages": [
+                150,
+                151
+              ],
+              "printed_pages": [
+                "115-8",
+                "115-9"
+              ],
+              "original_cdn": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omsu55602/omsu55602_09001faa829de5f7.html"
+            }
+          ]
+        }
+      ],
+      "peer_matches": [
+        {
+          "id": "KB-JD-5E-D0-094",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "5E转向不灵活",
+          "locator": "故障排除表；PDF第144页；印刷300-8",
+          "matched_terms": [
+            "转向不灵活"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-048",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "转向不灵活：阀座管部位钢球的单向阀被污物堵塞",
+          "locator": "故障表/转向系统；PDF物理第144页；印刷300-8",
+          "matched_terms": [
+            "转向不灵活"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-089",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "转向不灵活：转向系统中有空气",
+          "locator": "故障表/转向系统；PDF物理第144页；印刷300-8",
+          "matched_terms": [
+            "转向不灵活"
+          ]
+        },
+        {
+          "id": "TF1000-JD5E-124",
+          "source": "SRC-JD-5E-D0-OMSJ34997",
+          "title": "转向不灵活：油箱内、外漏油，或者转向系统漏油",
+          "locator": "故障表/转向系统；PDF物理第144页；印刷300-8",
+          "matched_terms": [
+            "转向不灵活"
+          ]
+        }
+      ],
+      "all_index_title_matches": 37,
+      "other_model_title_examples": [
+        {
+          "id": "KB-DONGFENG-DF504-DF554-RU-018",
+          "source": "SRC-DONGFENG-DF504-DF554-RU-MINIAGRO",
+          "title": "转向沉重分机械阻力、胎压与供油检查",
+          "locator": "PDF物理第54、55页；印刷第45、46页；3.16.1.5 转向系统"
+        },
+        {
+          "id": "KB-DONGFENG-DF804-DF904-RU-020",
+          "source": "SRC-DONGFENG-DF804-DF904-RU-AVSPEC",
+          "title": "转向沉重时怎样区分前轮与液压供油问题",
+          "locator": "PDF物理第54、55页，印刷第45、46页，3.16.1.5 转向故障表"
+        },
+        {
+          "id": "KB-ISEKI-TC213F-0002-01-500-EN-020",
+          "source": "SRC-ISEKI-TC213F-0002-01-500-EN",
+          "title": "转向沉重或只能转向一侧",
+          "locator": "PDF物理第70页；印刷第69页；故障排查"
+        },
+        {
+          "id": "KB-ISEKI-TE3210-TE32OM821071000-EN-027",
+          "source": "SRC-ISEKI-TE3210-TE32OM821071000-EN",
+          "title": "转向沉重及方向盘空行程过大",
+          "locator": "PDF物理第32页；印刷第31页；故障排查"
+        }
+      ],
+      "disposition": "核实天津D7与宁波G9来源关联，并核对已登记的5E D0旧号；优先扩展能按版次保留出处的旧记录，不申报新增。",
+      "scope_exclusion": "不外推同名型号的其他版本、排放阶段或配置；四驱前桥限两册125-1页明列的实装四驱型号，驾驶室及外接液压需核实实装。"
+    }
+  ]
+}

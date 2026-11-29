@@ -1,0 +1,1497 @@
+{
+  "entries": [
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-001",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        8
+      ],
+      "normalized_page_text_sha256": [
+        "1848cad4d8c567da01de40b1f0910704f0f10228814806a7c794124fdde874b5"
+      ],
+      "anchor_sha256": [
+        "147a4c874c8762f8a508241d9d324c70965d282f24e6f66e7301a53b3bf2fa8f"
+      ],
+      "part_ids": [
+        "condenser",
+        "cab-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-002",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        11
+      ],
+      "normalized_page_text_sha256": [
+        "02e26d68a9b666aa31745ef6cb7014d0ba42361d4935c7c940c63daa0963b627"
+      ],
+      "anchor_sha256": [
+        "aeace686bed4f4ba543683a681eb5e91bbbf8aaf92c3fda96c1af3c59f126610"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-003",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        12
+      ],
+      "normalized_page_text_sha256": [
+        "ad33a714bd640257c897d17d1ca5e63eb0ede98e4f2e5240ee0d2df151c55d21"
+      ],
+      "anchor_sha256": [
+        "19b0b1dad6ba56dc9aa6277f9fd0a53feafc4d2b422fb6efcc97e3f0ea3e6d5f"
+      ],
+      "part_ids": [
+        "oil-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-004",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        12
+      ],
+      "normalized_page_text_sha256": [
+        "ad33a714bd640257c897d17d1ca5e63eb0ede98e4f2e5240ee0d2df151c55d21"
+      ],
+      "anchor_sha256": [
+        "9979202fc8dcff50cd545ab7767a31a8be7fbc462fb9dc4614f3d659e1d4f3ba"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-005",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        12,
+        13
+      ],
+      "normalized_page_text_sha256": [
+        "ad33a714bd640257c897d17d1ca5e63eb0ede98e4f2e5240ee0d2df151c55d21",
+        "08802c843cb858078dafd773f830a3bb5916f0752166d33728dbf5f9ee13b1ce"
+      ],
+      "anchor_sha256": [
+        "9e66fec5d17a9797930a2465283000036ee6e4c409a1f1d1fb25ff077e9d0b77"
+      ],
+      "part_ids": [
+        "hydraulic-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-006",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        13
+      ],
+      "normalized_page_text_sha256": [
+        "08802c843cb858078dafd773f830a3bb5916f0752166d33728dbf5f9ee13b1ce"
+      ],
+      "anchor_sha256": [
+        "a2517f20cb3fea9ab882ec42d303db22428781eb080bfe07a6d11611a0155e75"
+      ],
+      "part_ids": [
+        "air-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-007",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        13,
+        14
+      ],
+      "normalized_page_text_sha256": [
+        "08802c843cb858078dafd773f830a3bb5916f0752166d33728dbf5f9ee13b1ce",
+        "3fb6c2c93ef4cd9381a18507462f4d2beefced131b1e045ffadc86365157f19e"
+      ],
+      "anchor_sha256": [
+        "6825ad7bcc1cedd2cda6ce1a1c848a95b6cc785b28a04792808884e9b2d278e7"
+      ],
+      "part_ids": [
+        "air-filter",
+        "crankcase-breather"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-008",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        14
+      ],
+      "normalized_page_text_sha256": [
+        "3fb6c2c93ef4cd9381a18507462f4d2beefced131b1e045ffadc86365157f19e"
+      ],
+      "anchor_sha256": [
+        "2db0ff8d486d2eb4f6a63c549fb48be095b1c2bd4c7b1705fa25cdc9a1b13b26"
+      ],
+      "part_ids": [
+        "cab-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-009",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        15
+      ],
+      "normalized_page_text_sha256": [
+        "fc65404e13b766b1a2c1d44fb1a627e7d18b762f4ee9253445e19fa661124b71"
+      ],
+      "anchor_sha256": [
+        "b49f6ac655a1f9179acff7d430d61410c824e9237104f88d4a3118c383de8af0"
+      ],
+      "part_ids": [
+        "fuse",
+        "relay"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-010",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        15,
+        16
+      ],
+      "normalized_page_text_sha256": [
+        "fc65404e13b766b1a2c1d44fb1a627e7d18b762f4ee9253445e19fa661124b71",
+        "5734f4407c1af833aa5199f96f98eb1b1c190ac1ad069559d75c39d408c01e51"
+      ],
+      "anchor_sha256": [
+        "eafc48ac0fefca6161308eb25473148260630122a896d21aaa63da4f8092b089"
+      ],
+      "part_ids": [
+        "battery"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-011",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        16
+      ],
+      "normalized_page_text_sha256": [
+        "5734f4407c1af833aa5199f96f98eb1b1c190ac1ad069559d75c39d408c01e51"
+      ],
+      "anchor_sha256": [
+        "5e0a4b9ae912a7cca8724efa272034783d9a5dce56cd9f4261df65c696de44da"
+      ],
+      "part_ids": [
+        "battery",
+        "wiring"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-012",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        17
+      ],
+      "normalized_page_text_sha256": [
+        "b7ee03957acecb650a91ae4d817e0612fa8a88f8eae4a388047805fe5a9fed88"
+      ],
+      "anchor_sha256": [
+        "abc05dcd5caf8fc73cc9c9e02b66bb5770882bb77dfcbc81b90fe7899755dbcc"
+      ],
+      "part_ids": [
+        "battery",
+        "tyre"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-013",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        17,
+        18
+      ],
+      "normalized_page_text_sha256": [
+        "b7ee03957acecb650a91ae4d817e0612fa8a88f8eae4a388047805fe5a9fed88",
+        "5f28d8d51be3cfa2f1f0b1e3785767290ac4e486b108d7bdf1a4fa2b6cada0cc"
+      ],
+      "anchor_sha256": [
+        "fd4c6a774f5ecf7174b20aac5a6726e24f0ee0eba4cb402ef692c37097ac4121"
+      ],
+      "part_ids": [
+        "instrument-panel"
+      ]
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-014",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "normalized_page_text_sha256": [
+        "e4d903e6dfdab9fd927a6bb409edce0ce08c1c019f5c29cbbb28d5b9e65b6779",
+        "33bb8464c3da9c5f0018e5e294084172707a75f7542a3fb27b99b8e4c2ef9fc7",
+        "6789aa23cd44062019fca6c47d85a365a7be7a7d8c7f54fb6a22945574fd0800",
+        "64ef2abfcd3baf145df82741ce80a010b9758ba1807798c158a349c7c2f48e57"
+      ],
+      "anchor_sha256": [
+        "2b0020d965118b28fc037832eafd71f1dc8268b95126cc8dcdad74694fdcdde5"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-015",
+      "source_id": "SRC-NH-T6000-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "389c53f1cfce667267561b1f1b57fc22b7688d84083580c4e36ce62cd37de1f0",
+      "pages": [
+        47,
+        48,
+        49
+      ],
+      "normalized_page_text_sha256": [
+        "64ef2abfcd3baf145df82741ce80a010b9758ba1807798c158a349c7c2f48e57",
+        "cf0437249237f26ef51f41eae1714c0972aa9b6d2f360d02e32e68c97cc11c59",
+        "1974578b8e0667557ee502fcb9ee7330bfd180fe3d8e6b4c922eaa432214eb50"
+      ],
+      "anchor_sha256": [
+        "90b4a27d2cb8525eee84ab5601e62f492e130ad0aab30e4ba583fcfd9cdd68c4"
+      ],
+      "part_ids": [
+        "instrument-panel"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-001",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        6
+      ],
+      "normalized_page_text_sha256": [
+        "c6717a6843690b7a0ba9b3ac969c22e41f7b1d325444c5b6a5daa793ec13c89d"
+      ],
+      "anchor_sha256": [
+        "dd50254fc675096367b4f2c2a6bd3ed3d80b5ed7b350fcbc10700ca2b5fae628",
+        "91008fbc87a231974ce2b43de8277ffade2c3a629c1ae95319128ff5012127bd",
+        "b544f6bb710fd9a662848f9c4abfb846919a39ff84c067a4f8dec68221356b41"
+      ],
+      "part_ids": [
+        "instrument-panel"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-002",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        6
+      ],
+      "normalized_page_text_sha256": [
+        "c6717a6843690b7a0ba9b3ac969c22e41f7b1d325444c5b6a5daa793ec13c89d"
+      ],
+      "anchor_sha256": [
+        "4ad4bb69436437aafe007208062c941b4f0ba9e385ea86fbcf389d4bb5e5e9a0",
+        "d92410b34a2bc1613a72dea81f982349f2201e87b832c0b711a94ab922b0f868",
+        "541b3ddd77a83052e09f952ad28a70e1e2e82d52432b1379c4fe073d25e10c2a",
+        "b5de1d2c32b392a115b9f02f531472440f4ea19ee2faf1501cfdfa037c37e1c4"
+      ],
+      "part_ids": [
+        "wheel-fastener"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-003",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        7
+      ],
+      "normalized_page_text_sha256": [
+        "0edc61d6d51028c3abdbad574427d9a4079fbda4aae9d68859cdfe96e96ae05f"
+      ],
+      "anchor_sha256": [
+        "c67e673b611927aacbf39401bda71328e7b4d255b6d6769a3669f2f14c406373",
+        "0fdf72d6a4bd2380a3c30e19174b6a813344776aa6c251233fa3e0c4993c9acc",
+        "59cb8962725561532651a17a767bf40fcdf09499364b19ae386d8bab1343f18b"
+      ],
+      "part_ids": [
+        "oil-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-004",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        7,
+        30
+      ],
+      "normalized_page_text_sha256": [
+        "0edc61d6d51028c3abdbad574427d9a4079fbda4aae9d68859cdfe96e96ae05f",
+        "843fa63815dcd4320f13642443c388b7f9f87ffbc46a88202b6a1bca145e22bb"
+      ],
+      "anchor_sha256": [
+        "c6c4250bded7859e39579c1df4cab205027ef9814d9628cb000ea78b83f67f3a",
+        "596273017556ccaff7ecc64db2dff68cba1ab0753f124d17435a5920b6753753",
+        "8a15a65a78ae758ee86cf91ae6a1a62f31c69f5df83f34fecaed756965355398"
+      ],
+      "part_ids": [
+        "air-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-005",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        7
+      ],
+      "normalized_page_text_sha256": [
+        "0edc61d6d51028c3abdbad574427d9a4079fbda4aae9d68859cdfe96e96ae05f"
+      ],
+      "anchor_sha256": [
+        "2fcc8ed869a0e540af442a20a88edd2d994a33315aff4d5beb01b4af6a831f05",
+        "18e78bbe45544c632d804c07814950db6801e69850c458366de3a0f3e174271f"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-006",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        8
+      ],
+      "normalized_page_text_sha256": [
+        "4e75ad35df32084ba56e1f80424220e28ef9524dfee44b5e3f444308493328b6"
+      ],
+      "anchor_sha256": [
+        "c0d676c31f2873101496eb38b3cfe9b77ed8267c2b3ded7a24dc1d985c319b6e",
+        "2fcc8ed869a0e540af442a20a88edd2d994a33315aff4d5beb01b4af6a831f05"
+      ],
+      "part_ids": [
+        "crankcase-breather-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-007",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        8
+      ],
+      "normalized_page_text_sha256": [
+        "4e75ad35df32084ba56e1f80424220e28ef9524dfee44b5e3f444308493328b6"
+      ],
+      "anchor_sha256": [
+        "7f46da90343ee57637c244dbd3bae0952f144c67b15a3d36c348ab60b0a4f9ca",
+        "8ef6e2a82e5979016cafbe166b0efcd3c1db403d24a5b721e20318333fa0beb4",
+        "e56724f5c982263d341c22d16e8998f1b53d5dfc1c280d3dbfd98f3b14cc62fd"
+      ],
+      "part_ids": [
+        "expansion-tank"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-008",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        8
+      ],
+      "normalized_page_text_sha256": [
+        "4e75ad35df32084ba56e1f80424220e28ef9524dfee44b5e3f444308493328b6"
+      ],
+      "anchor_sha256": [
+        "248a66c2b9bb5c9e28c8ee3e656ee0d516e3b2c2c8442b1341df550c6b5c6d8d",
+        "dc9faba4e31d3064e3f84a9b0ce714be5a711e0ac8a6f6702503da9f2ebdef9c",
+        "40faf36f0828f8463596e17a6575d09fff1528bcc99f237ab1f637a6897bb593",
+        "e2401b6d06a410c348a75ef0a8fd6bf66ace531e640dc3ffb6c44f872e431263"
+      ],
+      "part_ids": [
+        "fuel-tank",
+        "fuel-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-009",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        8,
+        9
+      ],
+      "normalized_page_text_sha256": [
+        "4e75ad35df32084ba56e1f80424220e28ef9524dfee44b5e3f444308493328b6",
+        "e792704851f81ea77bf3f158c0431fd94dfb5574b1d88407741bdcc2e762deaf"
+      ],
+      "anchor_sha256": [
+        "b2b95949c06a723836f164fbd2ab7c1e759d8b6ef1c4781539dfb67b4de3c565",
+        "394afdca7a9790b9c1778fe3a6fcfad43ac84bb6f8197f9ff4c2ce34dca62a7c",
+        "d44e51cceb66312f15d44276f7ba86d8d67d97645ce2c275661b9f319ebdc24c"
+      ],
+      "part_ids": [
+        "fuel-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-010",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        9
+      ],
+      "normalized_page_text_sha256": [
+        "e792704851f81ea77bf3f158c0431fd94dfb5574b1d88407741bdcc2e762deaf"
+      ],
+      "anchor_sha256": [
+        "14d19d699b5553db13551b7d9a90a5936a9672f78ceb41ed961d3fac226eebe7",
+        "ccc204dead55f73e169f6632405cc5b07d810458a1ca905ecbb0c161c9f44f6e",
+        "21f079ed10d4ed288a3f8dee563ed209293f75585ff73cd7841e69041dab6bbb"
+      ],
+      "part_ids": [
+        "hydraulic-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-011",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        9,
+        24
+      ],
+      "normalized_page_text_sha256": [
+        "e792704851f81ea77bf3f158c0431fd94dfb5574b1d88407741bdcc2e762deaf",
+        "8350fb9ae20bc791c742a30163e5a199822581628effbec5ad191707aff229b0"
+      ],
+      "anchor_sha256": [
+        "40faf36f0828f8463596e17a6575d09fff1528bcc99f237ab1f637a6897bb593",
+        "34a1c46cf899619318ed0b2796a58ec8e2668b3ac56078da14d6524a156bba5d",
+        "49d691686ead9aa72ceb939b42be583515931bbef74801ef8fa07ad4038f90eb",
+        "50c82e87f5ce3dfbd2787fde19b22cf570b976cd8173ee30a77bb84a838939da",
+        "4048bd1bdbade308cfa54fd9610a4544a4bde1233bb096efe2abea8c1d2ed051"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-012",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        6,
+        10
+      ],
+      "normalized_page_text_sha256": [
+        "c6717a6843690b7a0ba9b3ac969c22e41f7b1d325444c5b6a5daa793ec13c89d",
+        "811ed902ecbd4a399c5bd1ccfc67fc29c30be9d357ef3430b48568d9e19c9596"
+      ],
+      "anchor_sha256": [
+        "0743bd2820ee1a1d796533b068c5d86451a4b536e2d498223d967a67eed0d2b3",
+        "a298dd22df4bff21854c53aa6d22a059496d940a74a799dfa5fec09f5ee05802",
+        "3757afeb8d319c0a9149b82d0db7d829837fdb19302a2fdb4978065a077ffaa0"
+      ],
+      "part_ids": [
+        "front-axle",
+        "axle-final-drive"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-013",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        9,
+        10
+      ],
+      "normalized_page_text_sha256": [
+        "e792704851f81ea77bf3f158c0431fd94dfb5574b1d88407741bdcc2e762deaf",
+        "811ed902ecbd4a399c5bd1ccfc67fc29c30be9d357ef3430b48568d9e19c9596"
+      ],
+      "anchor_sha256": [
+        "6314bffb67a11e999e4418fde329116de1f709392c8fb8bab910e81573f911cc",
+        "13f50ead3f18549970277f9c6dc793b3a048e5f739bdbb69f6783e3b4fc8e708",
+        "299da64361721eabadc94fa35d5d650187f66e3b55fea58d30d5195f1c65cc09"
+      ],
+      "part_ids": [
+        "front-axle",
+        "steering-pins"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-014",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        10,
+        11
+      ],
+      "normalized_page_text_sha256": [
+        "811ed902ecbd4a399c5bd1ccfc67fc29c30be9d357ef3430b48568d9e19c9596",
+        "e0c2c12c2a1310d02fc685f816f4dad0cee192655540a94a5334ef78de562feb"
+      ],
+      "anchor_sha256": [
+        "61982f34e0ba19883491ee7e4b3a8e69297a220cc218d23d62bc4d7005660a15",
+        "af88ba52f5c6c4c10d02f349ab90e3a67dd438df9c0de4758775a79875267667",
+        "75407f46093c3766687647d4bdbcece60d53c0da683fbe457d9e9c6c4b65cde7"
+      ],
+      "part_ids": [
+        "hitch-linkage"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-015",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        11
+      ],
+      "normalized_page_text_sha256": [
+        "e0c2c12c2a1310d02fc685f816f4dad0cee192655540a94a5334ef78de562feb"
+      ],
+      "anchor_sha256": [
+        "2fcc8ed869a0e540af442a20a88edd2d994a33315aff4d5beb01b4af6a831f05",
+        "f850f5920c89210401f8858e8d335e1f51c94b66e745434d065e3c7ebb0278d3"
+      ],
+      "part_ids": [
+        "pto-shaft"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-016",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        11,
+        12
+      ],
+      "normalized_page_text_sha256": [
+        "e0c2c12c2a1310d02fc685f816f4dad0cee192655540a94a5334ef78de562feb",
+        "eed14378b4e62160746028cf53678f243a5019868b5100906a960516be6cb6ae"
+      ],
+      "anchor_sha256": [
+        "867478d08a414b6e896e74465ef5c7baf8ba2df4e12663de16f42a2732406ff4",
+        "e5961a2f5550a41f7ad2386f9a71718865253fe5c54964cfa61a4449b33378d0",
+        "f8e88c589dfb62e6a19195fbd852c5fa802aa2ae0a7d8e2f4570989d8f6dd9ca",
+        "ca4314a055d66c3b48231336b9dd173873686167dd45d7a9689c3727d481f368"
+      ],
+      "part_ids": [
+        "battery"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-017",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        11
+      ],
+      "normalized_page_text_sha256": [
+        "e0c2c12c2a1310d02fc685f816f4dad0cee192655540a94a5334ef78de562feb"
+      ],
+      "anchor_sha256": [
+        "a746a01d987ffddb0ff625026999bea72eb6a517c48039ea2b21a838e52c7bcc",
+        "dfdf42cca82167e6765641a5941acf5aa4f3b1e1d3698fd1d436ea62b0b10615",
+        "e6754513e68f27c21b5cf4e2c90fbd844195f2424d48fb09092d5fc3f808b9cd"
+      ],
+      "part_ids": [
+        "battery",
+        "wiring"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-018",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        12
+      ],
+      "normalized_page_text_sha256": [
+        "eed14378b4e62160746028cf53678f243a5019868b5100906a960516be6cb6ae"
+      ],
+      "anchor_sha256": [
+        "2543794af63b696f785c38ebcc0f807f0ae983eba78274052f91e3580a361878",
+        "f8660c55614577f3199921d9adb3e2b7c0f0853cd6deac09297cdb977d1d4249",
+        "00eafde785990ed50bbc5e43b3b77da57794297f8e147120d039c5d243617e6d"
+      ],
+      "part_ids": [
+        "cab-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-019",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        25
+      ],
+      "normalized_page_text_sha256": [
+        "45748321c03eb0a74b5eba4bcef9af1c155b25fbd40573734a260a8c2305567e"
+      ],
+      "anchor_sha256": [
+        "a2d069384a814d981b878a572c03011abbfbf735bfeac36c8a37039001192c81",
+        "c3e1ff3c82a50baf20a9accf1777065fb0ca7edc626c3a336d7f1e1c8b8e6393",
+        "358cb7efc1a1841695d4cab88b8e44b373909a8b3db7cecc3f058024729108be"
+      ],
+      "part_ids": [
+        "instrument-panel"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-020",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        25,
+        26
+      ],
+      "normalized_page_text_sha256": [
+        "45748321c03eb0a74b5eba4bcef9af1c155b25fbd40573734a260a8c2305567e",
+        "2892369afc123db27b90e3e729b150d6ea2656e4143b8d37cccf4a30a80ac46d"
+      ],
+      "anchor_sha256": [
+        "53e2b6a74bfd889b1e4ada87ec129328fcfcacd3a935500e905c73eb7fb5e476",
+        "98cd38ea16751014368e21b4c6666fe2c4a7395dea9540820038f4c200992469",
+        "6f5a5e302c038e3d57135c7a4f6767e75feb5c932e93cb89d4c2b930c4b50dd3"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-021",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        25,
+        28
+      ],
+      "normalized_page_text_sha256": [
+        "45748321c03eb0a74b5eba4bcef9af1c155b25fbd40573734a260a8c2305567e",
+        "cb40d2212014d82ed81889b75ea4e41cbaf8752424d37526d84e57769fc78855"
+      ],
+      "anchor_sha256": [
+        "84920f7e577ac98f73aa66b060db965f6860cdca921099dc131ce712f5b25c31",
+        "0ecabc0a3c91b02442f461c2a67735bfef50640cb5f111d729b2e8990098ee79",
+        "de8ece66958e0c3c9a913b4e24518d1d0249eb61ff2e08f749898fc51efa122a"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-022",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        25,
+        28
+      ],
+      "normalized_page_text_sha256": [
+        "45748321c03eb0a74b5eba4bcef9af1c155b25fbd40573734a260a8c2305567e",
+        "cb40d2212014d82ed81889b75ea4e41cbaf8752424d37526d84e57769fc78855"
+      ],
+      "anchor_sha256": [
+        "074b2bd16aee35d9ba8ffbe4d53c0d32fb4d5aec39d62da6ab657d55859b815c",
+        "77ee36d7850ce58d61d3796ac5be9348a7547d07c7b4e9a7bab2b71dcda60551"
+      ],
+      "part_ids": [
+        "radiator"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-023",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        26,
+        28,
+        30
+      ],
+      "normalized_page_text_sha256": [
+        "2892369afc123db27b90e3e729b150d6ea2656e4143b8d37cccf4a30a80ac46d",
+        "cb40d2212014d82ed81889b75ea4e41cbaf8752424d37526d84e57769fc78855",
+        "843fa63815dcd4320f13642443c388b7f9f87ffbc46a88202b6a1bca145e22bb"
+      ],
+      "anchor_sha256": [
+        "600e42e048dee3acb6e201434be5e9315405cc110079529605a5a9bb54ce9c66",
+        "2826fb01194b79a9b2a6ed6de7a2a7dc9ee54eac5b7359c21ed4695b8cb6b288",
+        "913e2cc3a1e15e3658fcfc8e905706ba60bbee18db85f4097c069e7b703d32af"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-024",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        26
+      ],
+      "normalized_page_text_sha256": [
+        "2892369afc123db27b90e3e729b150d6ea2656e4143b8d37cccf4a30a80ac46d"
+      ],
+      "anchor_sha256": [
+        "70bcbdac697eca4980db8159ed4f119e287a611281d314b0e51c4ad0294e10cd",
+        "0b6b3ee743655a2f787f6065b41002fa26074a870a26fb08bf41083da2e7a0b8"
+      ],
+      "part_ids": [
+        "fuse"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-025",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        27
+      ],
+      "normalized_page_text_sha256": [
+        "965b0bb34435faabcbd4e830d669bfa514eb4d2659ddf48c369ed72f235285be"
+      ],
+      "anchor_sha256": [
+        "9b0f83e451a4dd6e3788d407994f2627f1d7702f0f906a5e891d8e15aa03f820",
+        "d9a180125cd7a141d63871c7adea79741d8fc285e2380659452a724a086d3870"
+      ],
+      "part_ids": [
+        "fuse",
+        "engine-controller"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-026",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        26,
+        27
+      ],
+      "normalized_page_text_sha256": [
+        "2892369afc123db27b90e3e729b150d6ea2656e4143b8d37cccf4a30a80ac46d",
+        "965b0bb34435faabcbd4e830d669bfa514eb4d2659ddf48c369ed72f235285be"
+      ],
+      "anchor_sha256": [
+        "8ea0186b61dd97fe343a76eb9ac65da79c0b13a538fbc3574170d4def2349af9",
+        "fd54b49d5c72cc8e7e5076afa6d5d63a6a50d08895c4cfcd0af5708ca6ce92a7",
+        "ef473b4458c54821344b0b6ca60a98e9b62efdd8b582f7907ca412cd835ef730"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-027",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        27,
+        28,
+        29
+      ],
+      "normalized_page_text_sha256": [
+        "965b0bb34435faabcbd4e830d669bfa514eb4d2659ddf48c369ed72f235285be",
+        "cb40d2212014d82ed81889b75ea4e41cbaf8752424d37526d84e57769fc78855",
+        "6768674b9f4cabef1fa93f88392bd463760eb4ed0c14e23269474a87dc34364a"
+      ],
+      "anchor_sha256": [
+        "ec724ec18f8f6a21b047b4f9b90743a053df05006e625f1f94f088b2aff080ad",
+        "ab6a52ad52e69ea708d6af7e009bd2d1b6258486816c40edaefb6163a489eca0",
+        "e53940ec7c886f64896c02eee7a1331476a39db4bec67124e2b96d1ff4d30def"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-028",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        28
+      ],
+      "normalized_page_text_sha256": [
+        "cb40d2212014d82ed81889b75ea4e41cbaf8752424d37526d84e57769fc78855"
+      ],
+      "anchor_sha256": [
+        "0146e502d213aff23ac1588a09d3f8ac1650f36860ae1f98097a4645f3e07b40",
+        "9b2e251f6ad6fa3d4a5bc0605f44858564cec7ef71b463ad07b658717166ad0f"
+      ],
+      "part_ids": [
+        "ehr-operator-control"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-029",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        28
+      ],
+      "normalized_page_text_sha256": [
+        "cb40d2212014d82ed81889b75ea4e41cbaf8752424d37526d84e57769fc78855"
+      ],
+      "anchor_sha256": [
+        "a7715deae8ad6bf7cfa07b24373afa9f33f5ae47f36f79e2e2f1d26b80b9d2e3",
+        "a49f9ac2b5545be355db7cfbf398c393077b08953a976258f0ab79fcb1d6e0aa"
+      ],
+      "part_ids": [
+        "fuel-filter",
+        "water-separator"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-030",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        28
+      ],
+      "normalized_page_text_sha256": [
+        "cb40d2212014d82ed81889b75ea4e41cbaf8752424d37526d84e57769fc78855"
+      ],
+      "anchor_sha256": [
+        "bff1808ffba57bf0ed04d799aaff029b1670409a228cc9a6b305aaf54c6f72ca",
+        "3e783f9f5b0bf14fba0b7865a4cd437d812aa761f45865df8bcd7039d0ac3df8"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-031",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        29
+      ],
+      "normalized_page_text_sha256": [
+        "6768674b9f4cabef1fa93f88392bd463760eb4ed0c14e23269474a87dc34364a"
+      ],
+      "anchor_sha256": [
+        "025222c98d00bbff72dcb010bb149abe3fda42390ba62fd9a892951906be01d6",
+        "729bfb3b55a4202a47a2f6e1be5f952e62d94f7640081d585011cd1ba7f79884",
+        "372b011ed9d5aaa1683e4d8da7f4b4d0f4c2f60b7857af2706b3d263007870fc"
+      ],
+      "part_ids": [
+        "battery",
+        "alternator"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-032",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        29
+      ],
+      "normalized_page_text_sha256": [
+        "6768674b9f4cabef1fa93f88392bd463760eb4ed0c14e23269474a87dc34364a"
+      ],
+      "anchor_sha256": [
+        "e14092be1b7ca1d27ee9dd3c1cd2c956734c0bd3114d05750ec50e39ff02a5bc",
+        "540785af56a5a6e06ff3b2969a452be4c63a2df9aa525f10b52f8ae20c2caaf9"
+      ],
+      "part_ids": [
+        "alternator"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-033",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        8,
+        30
+      ],
+      "normalized_page_text_sha256": [
+        "4e75ad35df32084ba56e1f80424220e28ef9524dfee44b5e3f444308493328b6",
+        "843fa63815dcd4320f13642443c388b7f9f87ffbc46a88202b6a1bca145e22bb"
+      ],
+      "anchor_sha256": [
+        "fcaa747b907218a3df69c13d0364d2fd05c60c0412ff70beaa50d696592548bc",
+        "9e4cd47cfdce763210a59dca7526070b99480821ea02861b4fd7120d090779f3",
+        "0b8b49c4857830dd290ee71edfd0b968146809ca40c7760277308d977065ddae"
+      ],
+      "part_ids": [
+        "hydraulic-filter",
+        "gearbox-oil-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-034",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        30
+      ],
+      "normalized_page_text_sha256": [
+        "843fa63815dcd4320f13642443c388b7f9f87ffbc46a88202b6a1bca145e22bb"
+      ],
+      "anchor_sha256": [
+        "1d12bb0c35208e826787c35360f9b616caae36138fbba8f64bb7d51baa717849",
+        "da6a0f75c64062ffa500c8676bb3ee5ad9ce5e19d05daeec4dd54cdf49a5f216"
+      ],
+      "part_ids": [
+        "fuse"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-035",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        30
+      ],
+      "normalized_page_text_sha256": [
+        "843fa63815dcd4320f13642443c388b7f9f87ffbc46a88202b6a1bca145e22bb"
+      ],
+      "anchor_sha256": [
+        "a71fc14094ebb82e1a4b31cbe2f4d4904369a6270a30be41bb5980ea5fb33923",
+        "c542120591690d11e39ddf975abbf9dc0109e2c26bfedb067b86e2ee8a66e9bd"
+      ],
+      "part_ids": [
+        "fuse"
+      ]
+    },
+    {
+      "entry_id": "KB-CASEIH-MAGNUM-CN-2021-SERVICE-036",
+      "source_id": "SRC-CASEIH-MAGNUM-CN-2021-SERVICE-GUIDE",
+      "pdf_sha256": "ebe6f510da6ef76ebf1076b028f7af0e7dd45c3cf5caed34d843e34dd6d06e3d",
+      "pages": [
+        30
+      ],
+      "normalized_page_text_sha256": [
+        "843fa63815dcd4320f13642443c388b7f9f87ffbc46a88202b6a1bca145e22bb"
+      ],
+      "anchor_sha256": [
+        "84904af653660c363d2adbd6a3c861b9a03ffe0cca024e6b32cf8213a6d60416",
+        "f46cfb92d683c4e9496e29375b6eadb72bccf1e73a0fda4232e3b5b9575d866e"
+      ],
+      "part_ids": [
+        "fuel-sensor"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-001",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        186
+      ],
+      "normalized_page_text_sha256": [
+        "f1a26c33be9a517c0b48fa868bee93febd2db5a714e4f5d15c9842405dc59853"
+      ],
+      "anchor_sha256": [
+        "23098981d70b8824714f9dd8f761ed30aa872609ace5edb52c5be919201217dc"
+      ],
+      "part_ids": [
+        "water-separator"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-002",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        187
+      ],
+      "normalized_page_text_sha256": [
+        "06f675f341e4cf1d28fdf8a46079e4e85056452667950574fb6139c62f23555d"
+      ],
+      "anchor_sha256": [
+        "b945d0dc157ffefb115b79620f22496fb6cd4ae04c4bef021b135efc17f9d83b"
+      ],
+      "part_ids": [
+        "gearbox-dipstick"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-003",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        188
+      ],
+      "normalized_page_text_sha256": [
+        "807c62808df47e732d3ca9e9db92cf5d938225e4bb9e801b00ad26a806d90389"
+      ],
+      "anchor_sha256": [
+        "e2731c71cce0670370666a42848e624c2a63b5c7e07d6ae619e635da573b2494"
+      ],
+      "part_ids": [
+        "front-axle",
+        "steering-pins"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-004",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        190
+      ],
+      "normalized_page_text_sha256": [
+        "b5b34b5909ca9cf567feed0dd5521d43644cbd29c307e1604667f0054e778c99"
+      ],
+      "anchor_sha256": [
+        "f4c6a3b56006c37811867a5389829f3087ee4b8e19b2d3bdbebf2af35a0c5df4"
+      ],
+      "part_ids": [
+        "brake-reservoir"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-005",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        196,
+        197
+      ],
+      "normalized_page_text_sha256": [
+        "70247aadc06c7eb9176a0896e6ceddbef522533fcd90cea93e21dac33e758c97",
+        "f137b8b516c68cdfdc64b2dbdb98f35493fbc82a4ed6b81d74627746193c7b1b"
+      ],
+      "anchor_sha256": [
+        "601fe90d5f11628564964180b800bba2e985b7497c667e120ba2f922814b8f1d"
+      ],
+      "part_ids": [
+        "fan-belt"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-006",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        205
+      ],
+      "normalized_page_text_sha256": [
+        "a9082976d75c50a837f5865e47f7f6b2acbe1c42a56a5821562b9f480b36da03"
+      ],
+      "anchor_sha256": [
+        "f77b16114de4159f0da4935fe5ee8a7ec6ba2c404f6725f24b5df558599d659b"
+      ],
+      "part_ids": [
+        "parking-brake-lever"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-007",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        206,
+        207
+      ],
+      "normalized_page_text_sha256": [
+        "36027962a03c12bbbad5dd983cb303c1ba35947d92485a2b2ec63fe5eda1a84a",
+        "0ef62590aa5c7a99b8b0085f86ee65f754eab6ac422774fa5aab5d7bf70815b5"
+      ],
+      "anchor_sha256": [
+        "1e7673a2e3ddfb69e81cc2e39781a63190af56e647ac778d959203f7059a138c"
+      ],
+      "part_ids": [
+        "cab-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-008",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        207,
+        208
+      ],
+      "normalized_page_text_sha256": [
+        "0ef62590aa5c7a99b8b0085f86ee65f754eab6ac422774fa5aab5d7bf70815b5",
+        "6585eaa6ffc4afa223843541344084105aa6cc79dcd45c87a954e0d0a25e37d0"
+      ],
+      "anchor_sha256": [
+        "900ba9d85fe856b13253c033dfd22b00fd25094a13298583e20bcb182e59495d"
+      ],
+      "part_ids": [
+        "front-axle"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-009",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        208,
+        209
+      ],
+      "normalized_page_text_sha256": [
+        "6585eaa6ffc4afa223843541344084105aa6cc79dcd45c87a954e0d0a25e37d0",
+        "17262cda34e96423a049084b3a9222b6376ae0ce597d132f0b65af1cacff6235"
+      ],
+      "anchor_sha256": [
+        "483d188a40a34c015b65d04aaea73bec5dbd0b71e2ebef0351d1589737e8ac54"
+      ],
+      "part_ids": [
+        "hydraulic-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-010",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        211,
+        212,
+        213
+      ],
+      "normalized_page_text_sha256": [
+        "ca9c5ffeaf2bce0fcb7704e480de11cf149f4de11b1d958048fb8df445db7f9d",
+        "d03c709eee1e51fabdafda86869d58551a627b6ade5f256ec054fcc16f728b0e",
+        "dd7ad39ab982550e133005fb1ca7c397f4f81034cb8e55c23c7e8445fda5b00b"
+      ],
+      "anchor_sha256": [
+        "13160be9b2051dccc0827b58ff99c60041aedea139377ebee7d5203a11d1518e"
+      ],
+      "part_ids": [
+        "air-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-011",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        213,
+        214
+      ],
+      "normalized_page_text_sha256": [
+        "dd7ad39ab982550e133005fb1ca7c397f4f81034cb8e55c23c7e8445fda5b00b",
+        "8ca871c3905e7c22b72f77676dafc9c1ee47b74b584beb5a85d8e5e098e1d424"
+      ],
+      "anchor_sha256": [
+        "e36d3676b0ab357e4583b3894dd7376a844843210b385fe7a9c1d7624bee01f3"
+      ],
+      "part_ids": [
+        "brake-pedal"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-012",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        217,
+        218
+      ],
+      "normalized_page_text_sha256": [
+        "f722a1b94ce6caae8c688f59f3b882188f9ff9069c12f25c1428e2c94541d8e4",
+        "c695dca4cf8b45332c9d9eb738f2a19bebfe03150da47bff5729111684c5788f"
+      ],
+      "anchor_sha256": [
+        "a2e98c2fc003e9ab4b8d8aaaf6fee5cafca071d2fca3bf42d5fd0900073e5051"
+      ],
+      "part_ids": [
+        "clutch-pedal"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-013",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        219,
+        220,
+        221
+      ],
+      "normalized_page_text_sha256": [
+        "2b7fa6a2835fa1e5526ed879f9e6dabf740d453fa0d952e57da565fa888f62fb",
+        "e402a1a4b52fdd7b80e4edd4e2f98f4e6a3684c62321904743b9205689a07d09",
+        "a2a818a6c8ae855cfaa8f7c1bd03c56d7fc8fa2e8fa41b63a821532c62466730"
+      ],
+      "anchor_sha256": [
+        "6d6412d2b542869a3d229743fe6b186525781618f18b842ba74733537cac0b5a"
+      ],
+      "part_ids": [
+        "gearbox-dipstick"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-014",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        221,
+        222
+      ],
+      "normalized_page_text_sha256": [
+        "a2a818a6c8ae855cfaa8f7c1bd03c56d7fc8fa2e8fa41b63a821532c62466730",
+        "7abf301a4098d39934dddee594a65bc8caabc4397c4263b276001d7821ca196f"
+      ],
+      "anchor_sha256": [
+        "a60ed97e58a36951934084dbc5098c5b184aa8fe7c222b9ad743da84e9595a6b"
+      ],
+      "part_ids": [
+        "front-axle"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-015",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        223,
+        224
+      ],
+      "normalized_page_text_sha256": [
+        "65518c8aef5b9f06378d98b48d6c7ab402c23b2dc8462c952087841c634dacb3",
+        "ae59ec6d8eb8c9c3416ad8bec8ac70934cea379d48f5d9f5b2589f9637376f10"
+      ],
+      "anchor_sha256": [
+        "b99ffe310fd3d550b69d5e38c9a33efc36487e50a0a9fbd82f8647944e20ecb8"
+      ],
+      "part_ids": [
+        "injector"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-016",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        228,
+        229
+      ],
+      "normalized_page_text_sha256": [
+        "0054744a171ef84c90c25a50ac737de52b6f3324ee36acf233dfac2a9b81c09c",
+        "530fad04992214fbe704f5c2a214edc2d2643b6db43e9153c77052517d73d469"
+      ],
+      "anchor_sha256": [
+        "82ee6922b4fa5da4db3dc77f89fb8d57750231d908bd65f19ae792e2cd08f0bd"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-017",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        233,
+        234
+      ],
+      "normalized_page_text_sha256": [
+        "48d960401f523b4fce45024e61aee70d5daff9ba2d8a419015db0866c933d4cc",
+        "5796b3aef7961634c1dfde9c1effcc18b5a33484ca5bd776f0da0f4ceede86a1"
+      ],
+      "anchor_sha256": [
+        "f1b509671872e4f0dd78c9b0b5764595057c11dad764e464d9f2651dc7447f0f"
+      ],
+      "part_ids": [
+        "shift-fork",
+        "gear-synchronizer"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-018",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        233,
+        234
+      ],
+      "normalized_page_text_sha256": [
+        "48d960401f523b4fce45024e61aee70d5daff9ba2d8a419015db0866c933d4cc",
+        "5796b3aef7961634c1dfde9c1effcc18b5a33484ca5bd776f0da0f4ceede86a1"
+      ],
+      "anchor_sha256": [
+        "605b6650d1e79661fc1f6869b1847505ae5cc1e503b3ae847bec186892dde005"
+      ],
+      "part_ids": []
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-019",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        234
+      ],
+      "normalized_page_text_sha256": [
+        "5796b3aef7961634c1dfde9c1effcc18b5a33484ca5bd776f0da0f4ceede86a1"
+      ],
+      "anchor_sha256": [
+        "6d54ded23db7ad97e3b36c7ad63f20c0bc735e1abd8d64e37dfe84c166102cd9"
+      ],
+      "part_ids": [
+        "pto-clutch",
+        "pto-brake"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-020",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        237
+      ],
+      "normalized_page_text_sha256": [
+        "0b97729752044938cec1e8526dc603cc69d8bf396863528cd457b382abe332ec"
+      ],
+      "anchor_sha256": [
+        "45220b96ba3b15adcf88d5b72a239767a8d6a32242704a32ecac84f220240a6c"
+      ],
+      "part_ids": [
+        "hydraulic-cylinder",
+        "hydraulic-hose"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-021",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        237,
+        238
+      ],
+      "normalized_page_text_sha256": [
+        "0b97729752044938cec1e8526dc603cc69d8bf396863528cd457b382abe332ec",
+        "ba0798425d5375371a5775b9b5c28d9d058375092c616b396e8f9ce64869317d"
+      ],
+      "anchor_sha256": [
+        "9b71d000da7e86953359c25c64cd19f94689f22869d64f5f4dc567ea7043ee98"
+      ],
+      "part_ids": [
+        "cab-filter"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-022",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        238
+      ],
+      "normalized_page_text_sha256": [
+        "ba0798425d5375371a5775b9b5c28d9d058375092c616b396e8f9ce64869317d"
+      ],
+      "anchor_sha256": [
+        "4cae38d74e58db40c74571aaeb9dc74bae8d7efd71e729491cddce326788b466"
+      ],
+      "part_ids": [
+        "alternator"
+      ]
+    },
+    {
+      "entry_id": "KB-DEUTZ-FAHR-FL220-CN3-202206-EN-023",
+      "source_id": "SRC-DEUTZ-FAHR-FL220-CN3-202206-EN",
+      "pdf_sha256": "be7a46bb1562c6b1cc6290ac58a0ca4b6b884ad3ad8bb9bc863fc0e4fd766e23",
+      "pages": [
+        239
+      ],
+      "normalized_page_text_sha256": [
+        "c7ff6c17a37b54b3602024b2b7b99f0d4441d9d3b288694017378cbe18aa4ed0"
+      ],
+      "anchor_sha256": [
+        "e96a080fa7184114b7eaffe5c51b716ecf05cfde7f86a9e87cfb6715ed6d7fd8"
+      ],
+      "part_ids": [
+        "tyre"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-016",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-017",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-018",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-019",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-020",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-021",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-022",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-023",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-024",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-025",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-026",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-027",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-028",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-029",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-030",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-031",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-032",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-033",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-034",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-035",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-036",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-037",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-038",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    },
+    {
+      "entry_id": "KB-NH-T6000-CN-2021-SERVICE-039",
+      "reason": "单码在多套校准程序可重复，保留至按子系统验证检索。"
+    }
+  ]
+}

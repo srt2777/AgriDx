@@ -1,0 +1,172 @@
+[
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "四轮驱动",
+    "query": "四驱传动轴护套工作时发热，手册列出的可能原因是什么？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-017",
+    "page": "表3-6",
+    "answerTerms": [
+      "摩擦",
+      "传动轴"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "挂挡困难与自动跳挡，互锁连杆的影响有何不同，手册里这两种原因怎么区分？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-004",
+    "page": "表3-4",
+    "answerTerms": [
+      "过长",
+      "过短"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354",
+    "identity": "",
+    "query": "提升后农具频繁点头，熄火后仅靠自重也下降很快，原表列了哪些原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-029",
+    "page": "表3-8",
+    "answerTerms": [
+      "单向阀",
+      "密封"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE254",
+    "identity": "",
+    "query": "农具轻载能升，重载时升得慢或不升，手册有哪些可能原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-026",
+    "page": "物理第52页",
+    "answerTerms": [
+      "含气",
+      "油缸密封圈"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE304",
+    "identity": "两轮驱动",
+    "query": "传动轴护套工作时发热，手册列什么原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-017",
+    "expected": "KB-LOVOL-TE-SM034-TS-017",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "雷沃",
+    "model": "TE354H",
+    "identity": "",
+    "query": "农具频繁点头，手册列什么原因？",
+    "prefix": "KB-LOVOL-TE-SM034-TS-",
+    "expected": "KB-LOVOL-TE-SM034-TS-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "发动机发出有节奏的敲击声，手册怎样区分配气和喷油的原因？",
+    "prefix": "KB-DF-G2-DEVONN-FT-",
+    "expected": "KB-DF-G2-DEVONN-FT-001",
+    "page": "第62页",
+    "answerTerms": [
+      "气门间隙",
+      "喷油"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "蓄电池容量明显下降，手册列出的可能原因是什么？",
+    "prefix": "KB-DF-G2-DEVONN-FT-",
+    "expected": "KB-DF-G2-DEVONN-FT-007",
+    "page": "第",
+    "answerTerms": [
+      "极板",
+      "隔板"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "踩下制动踏板后制动无力，手册怎么区分？",
+    "prefix": "KB-DF-G2-DEVONN-FT-",
+    "expected": "KB-DF-G2-DEVONN-FT-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1404-P",
+    "identity": "",
+    "query": "手油门自己回落时，按手册怎么判断摩擦片松紧？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-002",
+    "page": "220-2",
+    "answerTerms": [
+      "锁紧螺母",
+      "转向柱右侧"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1204-P",
+    "identity": "",
+    "query": "燃油箱从哪里排水和沉淀物，多久一次？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-007",
+    "page": "230-5",
+    "answerTerms": [
+      "250小时",
+      "左前角"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1404-L",
+    "identity": "",
+    "query": "请问手册中蓄电池标称电压和冷起动电流分别是多少？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-012",
+    "page": "240-2",
+    "answerTerms": [
+      "12伏",
+      "960安培"
+    ],
+    "eligible": true
+  },
+  {
+    "brand": "约翰迪尔",
+    "model": "6E-1404-P(G4A)",
+    "identity": "",
+    "query": "手油门自己回落时，按手册怎么判断摩擦片松紧？",
+    "prefix": "KB-JD-6E-C2-MA-",
+    "expected": "KB-JD-6E-C2-MA-",
+    "page": "",
+    "answerTerms": [],
+    "eligible": false
+  }
+]

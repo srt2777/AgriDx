@@ -1,0 +1,17 @@
+{
+  "entries_before": 11743,
+  "entries_after": 11743,
+  "added": [],
+  "amended": [],
+  "review_sha256": "d92cc4c69909ccbe8acb37da05b161e43c057c8b6566927622ba4e6578c1ad7e",
+  "checks_sha256": "02515a67212418e0ccc36f726572041971f8da7b4f0b7f08cd7c851813e509e9",
+  "repo": "/Users/zhaichangjie/myself/ChatGPT/AgriDx-300k-work/development-knowledge-wave7-20261124",
+  "head": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+  "write": true,
+  "changed": {
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF254G2至DF404G2-英文车主手册故障表.md": {
+      "before": "7c3da79259af1a7cea5af8e618006ef0988ad58032fe40fd63f24f8ad5d4b2e0",
+      "after": "fdca10c59e84e227c1fb6044686cf9cb976b196278bab717de630353dad3898d"
+    }
+  }
+}

@@ -1,0 +1,853 @@
+[
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785915105612",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "换胎或左右换轮后怎样复查车轮固定螺栓和螺母",
+    "summary": "更换轮胎或将车轮调到另一侧后，先按该轮系规定的扭矩紧固车轮螺栓和车轮固定螺母。工作满 4 小时和 8 小时各检查一次，接下来的 100 个工作小时还要多次复查。整机磨合期间也要按 4、8 和 100 小时的提示反复检查车轮紧固件。换轮或调过轮距，保养表还列出轮盘与车桥、轮盘与轮辋的连接和车轮配重块。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。核对实车轮盘、轮辋、车桥和紧固位置，具体扭矩按本册 220C 节的对应配置查取。",
+    "pages": [
+      {
+        "page": 223,
+        "printed": "210-8",
+        "anchors": [
+          "4 个和8 个工作小时后",
+          "小时期间还要经常检查"
+        ]
+      },
+      {
+        "page": 216,
+        "printed": "210-1",
+        "anchors": [
+          "第一个4、8 和100 个工作小时内",
+          "车轮螺栓和车轮螺母的扭矩"
+        ]
+      },
+      {
+        "page": 227,
+        "printed": "210B-2",
+        "anchors": [
+          "车桥上的轮盘",
+          "车轮配重块"
+        ]
+      }
+    ],
+    "part_ids": [
+      "wheel-fastener",
+      "tyre"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-7M-OMAL249107-100001-CN-040",
+    "reason": "7M 现有 040 已有换轮与调轮距的 4、8 及随后 100 小时复查。6M G4 新版第 216、223、227 页补证磨合、换胎及左右对调的适用场景。7M 和 6R 对应段落只作同一事实的分册证据。相同 G4 机型的旧版 OMAL232272 第 179、185 页列 3、10 小时，须保留原版差异。009 包的按需表同项只补定位。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005410081",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "91f2075e895a8444e1e222d0617f990b483c00d09a1a68f0ed0a2f11a653f13f",
+    "existing_source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+    "existing_title": "换轮或调轮距后的紧固复查时点",
+    "existing_locator": "PDF物理第340页，印刷210B-2，官方章节 0000000005417937",
+    "matched_editions": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。换胎或左右对调后的时间点与磨合期提示见两段。扭矩值按本机轮系另查。",
+        "minimum_machine_serial": "100001",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "procedure": "OULXA64,MP22,1700486234896",
+        "pages": [
+          {
+            "page": 335,
+            "printed": "210-7",
+            "anchors": [
+              "4 个和8 个工作小时后",
+              "小时期间还要经常检查"
+            ]
+          },
+          {
+            "page": 329,
+            "printed": "210-1",
+            "anchors": [
+              "第一个4、8 和100 个工作小时内",
+              "车轮螺栓和车轮螺母的扭矩"
+            ]
+          },
+          {
+            "page": 340,
+            "printed": "210B-2",
+            "anchors": [
+              "车桥上的轮盘",
+              "车轮配重块"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2294",
+        "html_sha256": "e745088273b90f24a54ef151fb88590e78c49ebd1d7c1e47d39a7da16d8804db",
+        "packet": "022",
+        "registry_status": "active",
+        "supporting_procedures": [
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "models": [
+              "7M-2304",
+              "7M-2504"
+            ],
+            "scope": "约翰迪尔天津中国版 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。",
+            "minimum_machine_serial": "100001",
+            "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+            "procedure": "OULXA64,MP04,1700486237479",
+            "pages": [
+              {
+                "page": 329,
+                "printed": "210-1",
+                "anchors": [
+                  "第一个4、8 和100 个工作小时内",
+                  "车轮螺栓和车轮螺母的扭矩"
+                ]
+              }
+            ],
+            "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2289",
+            "html_sha256": "d9df17f856c76280e1ed758a0e9f9c327ed470a74000d7c85e694a7b23b44f36",
+            "packet": "022"
+          },
+          {
+            "book": "omal249107",
+            "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+            "procedure": "OUYC278,1786686285509",
+            "pages": [
+              {
+                "page": 340,
+                "printed": "210B-2",
+                "anchors": [
+                  "车桥上的轮盘",
+                  "车轮配重块"
+                ]
+              }
+            ],
+            "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+            "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005417937",
+            "html_sha256": "2419a636071fecc5e9869f869807a37422e1bfc9adf5131f1b4a272d460cbafa"
+          }
+        ]
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔天津中国版 OML227172 E6，限 6R-2304 和本册配置。本册给出相同的换轮后时间点与磨合期提示。第 268 页换轮或调轮距后三类紧固部位的清单仅适用于配六缸最终阶段 4 级发动机的车辆。扭矩值另按本机轮系查取。",
+        "minimum_machine_serial": null,
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "procedure": "LX25458,ALL,0000AEE",
+        "pages": [
+          {
+            "page": 262,
+            "printed": "210-7",
+            "anchors": [
+              "4 个和8 个工作小时后",
+              "小时期间还要经常检查"
+            ]
+          },
+          {
+            "page": 256,
+            "printed": "210-1",
+            "anchors": [
+              "第一个4、8 和100 个工作小时内",
+              "车轮螺栓和车轮螺母的扭矩"
+            ]
+          },
+          {
+            "page": 268,
+            "printed": "210B-2",
+            "anchors": [
+              "轮辋上的轮盘",
+              "车轮配重块"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf102",
+        "html_sha256": "92f6c727cc0cd2283500df7ce4253ae727b67efdbac30b69213488776ae27326",
+        "packet": "033",
+        "registry_status": "active",
+        "supporting_procedures": [
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "models": [
+              "6R-2304"
+            ],
+            "scope": "约翰迪尔天津中国版 OML227172 E6，限 6R-2304 和本册配置。",
+            "minimum_machine_serial": null,
+            "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+            "procedure": "CO00263,000229A",
+            "pages": [
+              {
+                "page": 256,
+                "printed": "210-1",
+                "anchors": [
+                  "第一个4、8 和100 个工作小时内",
+                  "车轮螺栓和车轮螺母的扭矩"
+                ]
+              }
+            ],
+            "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa8548dd29",
+            "html_sha256": "761d99f7ecd4e92d2edb1ce68b699efab19c7cbdd73bc13c67e91e6bae6fea0e",
+            "packet": "033"
+          },
+          {
+            "book": "oml227172",
+            "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+            "models": [
+              "6R-2304"
+            ],
+            "scope": "约翰迪尔天津中国版 OML227172 E6，限 6R-2304 和本册配置。该表仅适用于配六缸最终阶段 4 级发动机的车辆。",
+            "minimum_machine_serial": null,
+            "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+            "procedure": "XL90995,1668751601857",
+            "pages": [
+              {
+                "page": 268,
+                "printed": "210B-2",
+                "anchors": [
+                  "轮辋上的轮盘",
+                  "车轮配重块"
+                ]
+              }
+            ],
+            "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa85a48418",
+            "html_sha256": "e0cbceae07529f3247868d122b794c65ce336cd53405b56a3eb169ff2b7f4b9a",
+            "packet": "034"
+          }
+        ]
+      }
+    ],
+    "supporting_procedures": [
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。",
+        "minimum_machine_serial": null,
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "procedure": "S4AXW1N,1785897023656",
+        "pages": [
+          {
+            "page": 216,
+            "printed": "210-1",
+            "anchors": [
+              "第一个4、8 和100 个工作小时内",
+              "车轮螺栓和车轮螺母的扭矩"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409861",
+        "html_sha256": "3ff7c63f4a2b30bdda886d89cc5c37a0c14a012ee80434205a734ad759b6eb15",
+        "packet": "008"
+      },
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "models": [
+          "6M-1654(G4)",
+          "6M-1854(G4)",
+          "6M-2104(G4)"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。",
+        "minimum_machine_serial": null,
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "procedure": "CP00834,1787805428057",
+        "pages": [
+          {
+            "page": 227,
+            "printed": "210B-2",
+            "anchors": [
+              "车桥上的轮盘",
+              "车轮配重块"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005426837",
+        "html_sha256": "13ece77f9986015aabe0109fe8b2fe351e2d848689d6e5d88fc4c8e6138d3ab7",
+        "packet": "009"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB2000-20261015-JD6M-110",
+      "KB2000-20261015-JD6M-146"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785897023656",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "翻新发动机的首次换油时间如何随磨合油种类确定",
+    "summary": "翻新发动机使用 John Deere Break-In Plus 磨合油时，通用保养章要求在首个 100 工作小时后第一次更换机油和机油滤清器。机油章给新机或翻新发动机使用该磨合油的首换窗口为 100 至 500 小时。无法取得该油时，手册允许使用符合 API CK-4、API CJ-4、ACEA E9 或 ACEA E6 之一的 SAE 10W-30 柴油机油，此时首换窗口是 100 至 250 小时。磨合结束后按本册规格选用常规机油。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限本册所述新机或翻新后的首次机油和滤清器更换。回答翻新发动机时并列第 210 节的 100 小时节点和第 200C 节按用油区分的窗口。",
+    "pages": [
+      {
+        "page": 216,
+        "printed": "210-1",
+        "anchors": [
+          "在发动机翻新后的磨合期内",
+          "执行首次机油和滤清器更换"
+        ]
+      },
+      {
+        "page": 208,
+        "printed": "200C-1",
+        "anchors": [
+          "100 小时和最多500 小时",
+          "最小100 小时和最大250 小时"
+        ]
+      }
+    ],
+    "part_ids": [
+      "oil-filter"
+    ],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "同名机型旧版 KB2000-20261015-JD6M-164 与其 OMAL232272 第 171 页均采用 100 小时规则。OMAL249104 第 208 页明确区分原厂磨合油和合规替代油的上限，第 216 页保留翻新磨合的首个 100 小时提示。常规油滤保养表见 009 包；其 100 至 500 小时表格不能代替替代磨合油的 250 小时上限。7M 第 321 页把原厂磨合油上限系于 Plus-50 II 换油间隔，6R 第 248 页给出 100 小时；两册第 210 节的同题提示不能证明与 6M 的两种用油窗口完全相同。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409861",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "3ff7c63f4a2b30bdda886d89cc5c37a0c14a012ee80434205a734ad759b6eb15",
+    "supporting_procedures": [
+      {
+        "book": "omal249104",
+        "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+        "procedure": "OULXA64,ALL,LX,ENOIL,BREAKIN",
+        "pages": [
+          {
+            "page": 208,
+            "printed": "200C-1",
+            "anchors": [
+              "100 小时和最多500 小时",
+              "最小100 小时和最大250 小时"
+            ]
+          }
+        ],
+        "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+        "basis": "第 216 页明确转引第 200C 节。其机油章正文和两段时间范围已在原 PDF 第 208 页核对。"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB2000-20261015-JD6M-164",
+      "KB-JD-7M-OMAL249107-100001-CN-047"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785898302161",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "保养后怎样通过“复位保养计数器”清零并重新设置提醒",
+    "summary": "完成保养后，从机器设置进入“维护”，选择“复位保养计数器”，再选“复位”并确认。确认后旧值无法恢复，返回即可。要设下一次提醒，进入同一菜单的“保养间隔”，再确认一次以选中输入框，用编码器旋钮填写下次间隔并确认。平时的服务计数器只显示距上次保养已用的工时。输入间隔后，在到期前的 20 个工作小时内，每次起动都会提示。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限设有编码器旋钮、机器设置下有“维护”和独立“复位保养计数器”选项的显示器。",
+    "pages": [
+      {
+        "page": 217,
+        "printed": "210-2",
+        "anchors": [
+          "在到期日期前20",
+          "使用编码器旋钮设置下一次保养间隔并确认"
+        ]
+      },
+      {
+        "page": 218,
+        "printed": "210-3",
+        "anchors": [
+          "选择“复位”并确认",
+          "无法恢复旧值"
+        ]
+      }
+    ],
+    "part_ids": [],
+    "decision": "new",
+    "existing_id": null,
+    "reason": "旧版 OMAL232272 的 179、180 记录相似的提醒用途，但该版原第 180 页要求按住确认键三秒。新版通过独立“复位”命令确认；同版原有 015–018 属诊断菜单，重置对象不同。7M 配同款界面时操作相同，只保存一份事实。截图中的示例工时不作为保养周期。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409863",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "5891ffc80e97a5f61b1568a5948610376ce771bc075f4b8e2421ffadb1966499",
+    "matched_editions": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。限与图中相同的编码器旋钮和独立复位菜单。",
+        "minimum_machine_serial": "100001",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "procedure": "OULXA64,MP06B,1701951047164",
+        "pages": [
+          {
+            "page": 330,
+            "printed": "210-2",
+            "anchors": [
+              "在到期前20 小时",
+              "使用编码器旋钮设置下一次保养间隔"
+            ]
+          },
+          {
+            "page": 331,
+            "printed": "210-3",
+            "anchors": [
+              "选择“复位”并确认",
+              "无法恢复旧值"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa8610a104",
+        "html_sha256": "d336864085009e517655628e6a8741f74c57c6767bcb977d73d128cc639c4c2f",
+        "packet": "022",
+        "registry_status": "active"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB2000-20261015-JD6M-179",
+      "KB2000-20261015-JD6M-180"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785906845258",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "燃油箱放空或换过燃油滤清器后如何用钥匙开关排气",
+    "summary": "油箱放空或更换燃油滤清器后需要给供油系统排气。图中的 C、D 为初级和次级滤清器，E 为选装辅助滤清器。把钥匙向右转到第一个开关位置，让输油泵先工作约 120 秒。随后起动发动机，以高怠速运行 2 分钟，必要时重复。高压燃油会造成严重伤害，排气时不得拆开或修理喷油泵与喷嘴之间的燃油管、传感器及其他部件。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限随车 OMAL249104 所示燃油系统，E 滤清器仅适用于实际装有辅助滤清器的机器。",
+    "pages": [
+      {
+        "page": 219,
+        "printed": "210-4",
+        "anchors": [
+          "泵运行约120 秒",
+          "并高怠速运转2 分钟"
+        ]
+      }
+    ],
+    "part_ids": [
+      "fuel-filter",
+      "fuel-tank",
+      "ignition-switch"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-062",
+    "reason": "旧卡 062 的换双滤芯恢复步骤已含约 120 秒及高怠速。该版原第 182 页含油箱放空和 C、D 滤清器。新版第 219 页给出 C、D 及选装 E 和不得拆卸的高压部件。二者共用低压排气方法，新增适用条件按册分列。7M 第 332 页未列这两个定时步骤；6R 的带阀配置另有阀位步骤。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409886",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "24db78a59ec40d4073858435e262924f7d92ad30796e1833c2b2a3185ae27e53",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "换燃油滤芯后恢复燃油系统运行",
+    "existing_locator": "操作／保养对应主题：换燃油滤芯后恢复燃油系统运行；PDF第241-242页／印刷第220E-2／220E-3页",
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-028",
+      "KB-JD-7M-OMAL249107-100001-CN-055"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785913099508",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "更换变速箱油滤清器、液压油滤清器前怎样停放机具和控制油温",
+    "summary": "安全停放拖拉机并挂驻车锁，把三点悬挂和已配备的前悬挂完全放下，其他挂接机具降下或断开。关闭发动机和点火开关，拔下钥匙，等变速箱与液压系统的油冷却。避免触碰热油、附件或软管。更换滤清器时油温约为 40 °C，在滤清器壳体下面放接油容器。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。针对本册变速箱与液压系统换滤或换油前的安全准备。约 40 °C 是本段针对换滤清器给出的油温。",
+    "pages": [
+      {
+        "page": 222,
+        "printed": "210-7",
+        "anchors": [
+          "在油温大约为40 °C",
+          "在滤清器壳体下方放置"
+        ]
+      }
+    ],
+    "part_ids": [
+      "gearbox-oil-filter",
+      "hydraulic-filter"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-072",
+    "reason": "旧版 072 已有降下抽油机具、停车拔钥匙及收油。新版补充选装前悬挂必须完全降下、机具可按程序断开、等油降温、约 40 °C 时换滤及在滤壳下方收油。7M 对应页有相同前置步骤，003 已提温油换滤；6R 第 261 页仅指明后悬挂，未采作前悬挂步骤的依据。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005410078",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "77b52d9859447c346341df3a8a4e1a8f442e52253effbae004529e7020bb9587",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "变速箱液压换油前将抽油机具全部降下",
+    "existing_locator": "操作／保养对应主题：变速箱液压换油前将抽油机具全部降下；PDF第247页／印刷第220E-8页",
+    "matched_editions": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。前悬挂仅限选装该装置的车辆；40 °C 对应换滤清器。",
+        "minimum_machine_serial": "100001",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "procedure": "CP00834,1788683835930",
+        "pages": [
+          {
+            "page": 334,
+            "printed": "210-6",
+            "anchors": [
+              "在油温大约为40 °C",
+              "在滤清器壳体下方放置"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/0000000005432663",
+        "html_sha256": "18817fb70c70399dc6825fbfe9f19be3c65b1946e0193d24bba6565a737f36ce",
+        "packet": "022",
+        "registry_status": "active"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-20261013-070",
+      "KB-JD-6M-20261013-071",
+      "KB-JD-7M-OMAL249107-100001-CN-003"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,MP20,1700486235326",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "液压软管多久检查一次，发现哪些损伤应立即更换",
+    "summary": "液压软管每年至少检查一次。沿管身查看有无渗漏、扭结、破口、撕裂或摩擦损伤，并检查鼓包、腐蚀和外层磨破露出织物的部位。只要已磨损或损坏，就立即更换，即使还没到下次年检。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。适用于本册所列拖拉机的液压软管外观检查。",
+    "pages": [
+      {
+        "page": 222,
+        "printed": "210-7",
+        "anchors": [
+          "至少一年一次",
+          "软管如有磨损或损坏，应立即更换"
+        ]
+      }
+    ],
+    "part_ids": [
+      "hydraulic-hose"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-049",
+    "reason": "旧版 049 已载年度检查和立即换件条件。008 包两份厂家 HTML 文件字节相同，分别核对 6M 第 222 页和 7M 第 335 页。033 包的 6R 版本用词稍异，周期和换件判据相同，合用一项。H1 同类旧条 MT-025 自有机型范围。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa860c2292",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "30b9cef09bc38f263a90f7f286b774885046374995f0ebe188dd69a84f1f993a",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "液压软管年度外观检查与立即更换条件",
+    "existing_locator": "操作／保养对应主题：液压软管年度外观检查与立即更换条件；PDF第238页／印刷第220D-3页",
+    "matched_editions": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。",
+        "minimum_machine_serial": "100001",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "procedure": "OULXA64,MP20,1700486235326",
+        "pages": [
+          {
+            "page": 335,
+            "printed": "210-7",
+            "anchors": [
+              "至少一年一次",
+              "软管如有磨损或损坏，应立即更换"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2292",
+        "html_sha256": "30b9cef09bc38f263a90f7f286b774885046374995f0ebe188dd69a84f1f993a",
+        "packet": "008",
+        "registry_status": "active"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔天津中国版 OML227172 E6，限 6R-2304 和本册配置。",
+        "minimum_machine_serial": null,
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "procedure": "210,18,ALL,LX25458,0000AEC",
+        "pages": [
+          {
+            "page": 261,
+            "printed": "210-6",
+            "anchors": [
+              "至少一年一次",
+              "软管如有磨损或损坏，应立即更换"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf100",
+        "html_sha256": "a05c6ec1da9e1342b2c590727d705f8382a33fc54afff800a3468f1a589e60e6",
+        "packet": "033",
+        "registry_status": "active"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB-JD-6M-OMAL235255-H1-MT-025"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "OULXA64,MP23,1700486234710",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "第一次起动或长时间停用后，燃油箱和车身哪些部位要先清理",
+    "summary": "第一次起动前，或拖拉机长时间停放后重新启用时，先从燃油箱排掉水和残留杂质，再清除发动机罩和驾驶室下方积存的杂物与异物。初次起动前和日常保养时，还要按第 210B 节执行每日或每 10 个工作小时的保养项目。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。清除油箱积水和两处杂物的触发条件是初次起动或久置后启用。每日或每 10 小时的项目另见本册 210B 节。",
+    "pages": [
+      {
+        "page": 223,
+        "printed": "210-8",
+        "anchors": [
+          "排空燃油箱中的水和残余物",
+          "清除发动机罩和驾驶室下方的杂物"
+        ]
+      }
+    ],
+    "part_ids": [
+      "fuel-tank"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB2000-20261015-JD6M-184",
+    "reason": "旧版 184 已写相同的两项复用准备。008 包 6M 和 7M 的 HTML 哈希相同；033 包 6R 页脚的结束工序号另列，保养条件及对象相同。补充分册适用证据，保养周期的参见文字不独立计数。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/09001faa860c2295",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "5bf8adec001753e455e6d2bf105743279c134bffefc73ca652f10806e26581e5",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "初次起动和长时间停放后的准备工作",
+    "existing_locator": "正文主题：初次起动和长时间停放后的准备工作；PDF物理第185页；印刷页码210-7",
+    "matched_editions": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。",
+        "minimum_machine_serial": "100001",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "procedure": "OULXA64,MP23,1700486234710",
+        "pages": [
+          {
+            "page": 335,
+            "printed": "210-7",
+            "anchors": [
+              "排空燃油箱中的水和残余物",
+              "清除发动机罩和驾驶室下方的杂物"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2295",
+        "html_sha256": "5bf8adec001753e455e6d2bf105743279c134bffefc73ca652f10806e26581e5",
+        "packet": "008",
+        "registry_status": "active"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔天津中国版 OML227172 E6，限 6R-2304 和本册配置。",
+        "minimum_machine_serial": null,
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "procedure": "LX25458,ALL,0000AEF",
+        "pages": [
+          {
+            "page": 262,
+            "printed": "210-7",
+            "anchors": [
+              "排空燃油箱中的水和残余物",
+              "清除发动机罩和驾驶室下方的杂物"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf103",
+        "html_sha256": "a898ebeaa445e26399ec6f41bb475283f1be4686b8bbff80bc6721615db124ed",
+        "packet": "033",
+        "registry_status": "active"
+      }
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785915105612",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "换轮胎、改轮距或调整转向限位后怎样检查前轮干涉",
+    "summary": "更动车轮或轮胎、轮距或转向限位器后，要检查转向时前轮是否会碰到拖拉机其他部件。具体检查方法见本机手册第 80 节。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。限所引第 210 节列出的车轮变更检查。实际车轮、轮胎尺寸、轮距及转向限位必须匹配本机。",
+    "pages": [
+      {
+        "page": 223,
+        "printed": "210-8",
+        "anchors": [
+          "转向限位器",
+          "防止前轮接触到拖拉机部件"
+        ]
+      }
+    ],
+    "part_ids": [
+      "tyre"
+    ],
+    "decision": "enrich",
+    "existing_id": "KB-JD-6M-20261013-B2-096",
+    "reason": "旧册 B2-096 已有改轮距、轮胎和转向限位后的干涉检查。新版此页可补三种触发条件的直接证据，不重写旧册支承方法。7M 与 6R 的本页另列挡泥板；只关联共通的车轮干涉核查，挡泥板要求保留在各自版本。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005410081",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "91f2075e895a8444e1e222d0617f990b483c00d09a1a68f0ed0a2f11a653f13f",
+    "existing_source_id": "SRC-JD-6M-OMAL232272-03AUG2026",
+    "existing_title": "改轮距或前部附件后停机检验干涉",
+    "existing_locator": "车轮和轮胎：改轮距或前部附件后停机检验干涉；PDF第121页／印刷第80-2页",
+    "matched_editions": [
+      {
+        "book": "omal249107",
+        "source_id": "SRC-JD-7M-OMAL249107-100001-CN",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "scope": "约翰迪尔天津中国版 OMAL249107（15SEP2026），限 7M-2304、7M-2504，整机序列号从 100001 起。共同证据是车轮改动后的转向干涉检查。该版另列改动挡泥板及挡泥板本身的间隙。",
+        "minimum_machine_serial": "100001",
+        "pdf_sha256": "d2b0176b4951762cef04676d313db4d39abbb96b9027131be0e3016a51851edd",
+        "procedure": "OULXA64,MP22,1700486234896",
+        "pages": [
+          {
+            "page": 335,
+            "printed": "210-7",
+            "anchors": [
+              "转向限位器",
+              "必须确保车轮和挡泥板在转向时"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249107/09001faa860c2294",
+        "html_sha256": "e745088273b90f24a54ef151fb88590e78c49ebd1d7c1e47d39a7da16d8804db",
+        "packet": "022",
+        "registry_status": "active"
+      },
+      {
+        "book": "oml227172",
+        "source_id": "SRC-JD-6R2304-OML227172-E6-CN",
+        "models": [
+          "6R-2304"
+        ],
+        "scope": "约翰迪尔天津中国版 OML227172 E6，限 6R-2304 和本册配置。共同证据是车轮改动后的干涉检查。该版另列翼子板及挡泥板本身的干涉。",
+        "minimum_machine_serial": null,
+        "pdf_sha256": "2b3604823f27f55ab77c47a80097aea3c0fe31e765bbeaf93d8b10cfaf27f288",
+        "procedure": "LX25458,ALL,0000AEE",
+        "pages": [
+          {
+            "page": 262,
+            "printed": "210-7",
+            "anchors": [
+              "转向限位器",
+              "必须确保车轮和挡泥板在转向时"
+            ]
+          }
+        ],
+        "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/oml227172/09001faa849cf102",
+        "html_sha256": "92f6c727cc0cd2283500df7ce4253ae727b67efdbac30b69213488776ae27326",
+        "packet": "033",
+        "registry_status": "active"
+      }
+    ],
+    "compared_existing_ids": [
+      "KB2000-20261015-JD6M-100",
+      "KB2000-20261015-JD6M-107"
+    ]
+  },
+  {
+    "book": "omal249104",
+    "procedure": "S4AXW1N,1785897023656",
+    "source_id": "SRC-JD-6M-OMAL249104-100001-CN",
+    "models": [
+      "6M-1654(G4)",
+      "6M-1854(G4)",
+      "6M-2104(G4)"
+    ],
+    "title": "恶劣工况的统一缩短比例和磨合期通用项目清单",
+    "summary": "推荐间隔以一般工况为基础，恶劣环境要求缩短。磨合期执行每日或每 10 工作小时以及首个 100 工作小时后的保养，具体作业按第 210B 节核对。该段没有给出可套到所有项目的统一缩短比例。",
+    "scope": "约翰迪尔天津中国版 OMAL249104（15SEP2026），限 6M-1654(G4)、6M-1854(G4)、6M-2104(G4)，整机序列号从 100001 起。用于排除把章节提示当成具体保养工序或统一数值的问答；第 216 页已明确的轮件与机油事项各有独立审阅。",
+    "pages": [
+      {
+        "page": 216,
+        "printed": "210-1",
+        "anchors": [
+          "必须缩短保养间隔",
+          "100 个工作小时后的保养"
+        ]
+      }
+    ],
+    "part_ids": [],
+    "decision": "hold",
+    "existing_id": null,
+    "reason": "这是条件提醒及跨节索引。具体的轮件复查和机油滤清器首次更换已逐条审阅，第 210B 节实际保养表另在 009 包。此处不新增保养事实，也不能把单个油品或单项工况的折减比例推广到全车。",
+    "minimum_machine_serial": null,
+    "chapter_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104/0000000005409861",
+    "pdf_sha256": "5c44232b52bc86d33b489abcae9e0ec7b6e36fa5fc840c8580ac0bdf4d1c13b0",
+    "html_sha256": "3ff7c63f4a2b30bdda886d89cc5c37a0c14a012ee80434205a734ad759b6eb15"
+  }
+]

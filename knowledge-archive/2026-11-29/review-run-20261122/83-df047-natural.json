@@ -1,0 +1,456 @@
+[
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2的前束怎么量？轮心处量出的前距和后距该差多少，横拉杆哪端要锁紧？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-001",
+    "prefix": "KB-DF-G2-DEVONN-SVC-001",
+    "page": "印刷第35",
+    "answerTerms": [
+      "轮心",
+      "后距比前距大 5～8 mm",
+      "两端螺母"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6的前轮前束也要把后距调到比前距大5～8毫米吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-001",
+    "prefix": "KB-DF-G2-DEVONN-SVC-001",
+    "page": "印刷第35",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2四驱前桥装中央主传动，应该选哪两组垫片？齿侧间隙和差速器轴承预紧力量到多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-002",
+    "prefix": "KB-DF-G2-DEVONN-SVC-002",
+    "page": "印刷第37",
+    "answerTerms": [
+      "垫片15",
+      "垫片11",
+      "0.16～0.32 mm",
+      "100～150 N"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6四驱前桥中央主传动也按0.16～0.32毫米、两端轴承100～150牛装吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-002",
+    "prefix": "KB-DF-G2-DEVONN-SVC-002",
+    "page": "印刷第37",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2四驱前桥中间齿轮和最终传动调整用的是同一组垫片吗？两处的齿侧间隙和印痕怎么验？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-003",
+    "prefix": "KB-DF-G2-DEVONN-SVC-003",
+    "page": "印刷第37",
+    "answerTerms": [
+      "垫片1调整",
+      "垫片13调整",
+      "0.16～0.30 mm",
+      "略偏小端"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6四驱前桥中间齿轮和最终传动都用0.16～0.30毫米、垫片1和13来调吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-003",
+    "prefix": "KB-DF-G2-DEVONN-SVC-003",
+    "page": "印刷第37",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2换装BZZ1-E80转向器后转向轴发卡，装配间隙和轴向窜动各该留多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-004",
+    "prefix": "KB-DF-G2-DEVONN-SVC-004",
+    "page": "印刷第38",
+    "answerTerms": [
+      "同轴",
+      "0.5～1.0 mm",
+      "少量轴向窜动"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6换转向器后发卡，也要按0.5～1.0毫米留转向轴装配间隙吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-004",
+    "prefix": "KB-DF-G2-DEVONN-SVC-004",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2的转向液压管路更换后怎么防污染？BZZ1-E80转向油路滤油器的过滤精度要求是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-005",
+    "prefix": "KB-DF-G2-DEVONN-SVC-005",
+    "page": "印刷第38",
+    "answerTerms": [
+      "清洗全部转向液压管路",
+      "优于 30 μm"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6的转向滤芯只要优于30微米就可从这本DEVONN说明书直接选型吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-005",
+    "prefix": "KB-DF-G2-DEVONN-SVC-005",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2全液压转向油温70度，落在正常工作区间里吗？手册列的整个油温范围是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-006",
+    "prefix": "KB-DF-G2-DEVONN-SVC-006",
+    "page": "印刷第38",
+    "answerTerms": [
+      "30～60 ℃",
+      "−20～80 ℃",
+      "70 ℃ 已高于正常工作区间"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6的转向油温70度，可以直接按DEVONN无后缀版的30～60度判定吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-006",
+    "prefix": "KB-DF-G2-DEVONN-SVC-006",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2着车有助力时方向盘明显发沉、偶尔发卡，正常转动力矩是多少，还能硬扳吗？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-007",
+    "prefix": "KB-DF-G2-DEVONN-SVC-007",
+    "page": "印刷第38",
+    "answerTerms": [
+      "4～5 N·m",
+      "停止强行转动",
+      "排除故障"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6着车时方向盘发卡，能用DEVONN旧款的4～5牛米做操纵力矩检验吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-007",
+    "prefix": "KB-DF-G2-DEVONN-SVC-007",
+    "page": "印刷第38",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2后桥小齿轮轴承换好后，主动锥齿轮的转动力矩要量到多少？两只锁紧螺母最后怎么锁住？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-008",
+    "prefix": "KB-DF-G2-DEVONN-SVC-008",
+    "page": "印刷第41",
+    "answerTerms": [
+      "螺母2",
+      "1.176～1.764 N·m",
+      "止动垫圈3"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6换后桥小齿轮轴承，能照无后缀G2手册的1.176～1.764牛米验收吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-008",
+    "prefix": "KB-DF-G2-DEVONN-SVC-008",
+    "page": "印刷第41",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2后桥大锥齿轮需向右移又要保持轴承预紧，该怎样挪两侧垫片？本册的大锥齿轮轴承预紧力矩是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-009",
+    "prefix": "KB-DF-G2-DEVONN-SVC-009",
+    "page": "印刷第42",
+    "answerTerms": [
+      "垫片7",
+      "向加垫片的一侧移动",
+      "1.2～1.8 N·m"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6的后桥大锥齿轮也向加垫侧移动、轴承预紧也是1.2～1.8牛米吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-009",
+    "prefix": "KB-DF-G2-DEVONN-SVC-009",
+    "page": "印刷第42",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2后桥主传动涂色后，要检查哪只齿轮的接触印痕，是偏大端还是小端？合适的齿侧间隙是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-010",
+    "prefix": "KB-DF-G2-DEVONN-SVC-010",
+    "page": "印刷第42",
+    "answerTerms": [
+      "大锥齿轮凸面或凹面",
+      "略偏齿的小端",
+      "0.15～0.30 mm"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2-6",
+    "identity": "",
+    "query": "东风DF404G2-6后桥主传动也可沿用无后缀G2的接触印痕和0.15～0.30毫米侧隙吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-010",
+    "prefix": "KB-DF-G2-DEVONN-SVC-010",
+    "page": "印刷第42",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2的连杆式双作用离合器放在飞轮上调，三个分离杠杆端头到飞轮端面的高度多少，允许的共面误差多大？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-011",
+    "prefix": "KB-DF-G2-DEVONN-SVC-011",
+    "page": "印刷第34",
+    "answerTerms": [
+      "件3螺栓",
+      "100 mm",
+      "0～0.20 mm",
+      "件4螺母"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6离合器分离杠杆的飞轮端面高度也允许按100毫米、共面误差0.20毫米调吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-011",
+    "prefix": "KB-DF-G2-DEVONN-SVC-011",
+    "page": "印刷第34",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2双作用离合器踏板自由行程要调到多少？拉杆调好后还要查分离轴承的什么间隙？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-012",
+    "prefix": "KB-DF-G2-DEVONN-SVC-012",
+    "page": "印刷第35",
+    "answerTerms": [
+      "件11拉杆",
+      "36±2 mm",
+      "2±0.5 mm",
+      "先后分离"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2-6",
+    "identity": "",
+    "query": "东风DF254G2-6双作用离合器踏板也可用36±2毫米和分离轴承间隙2±0.5毫米直接验收吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-012",
+    "prefix": "KB-DF-G2-DEVONN-SVC-012",
+    "page": "印刷第35",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2",
+    "identity": "",
+    "query": "东风DF304G2的变速箱和液压系统共用油，油尺应该怎么读？整箱容量多少，换油时吸油管端的滤清器怎么办？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-013",
+    "prefix": "KB-DF-G2-DEVONN-SVC-013",
+    "page": "印刷第51",
+    "answerTerms": [
+      "油尺上刻线",
+      "25 L",
+      "箱体后部",
+      "旋装式液压滤清器"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF304G2-6",
+    "identity": "",
+    "query": "东风DF304G2-6的变速箱也一定是25升，且只配同一款旋装式吸油滤清器吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-013",
+    "prefix": "KB-DF-G2-DEVONN-SVC-013",
+    "page": "印刷第51",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2四驱前桥换油，如果只打开桥壳底部够吗？左右轮边齿轮箱和加油螺塞要怎样处理？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-014",
+    "prefix": "KB-DF-G2-DEVONN-SVC-014",
+    "page": "印刷第52",
+    "answerTerms": [
+      "前桥壳底部",
+      "左轮边齿轮箱",
+      "右轮边齿轮箱",
+      "打开加油螺塞"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6四驱前桥能无需核对桥型，就按无后缀G2这三处放油螺塞换油吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-014",
+    "prefix": "KB-DF-G2-DEVONN-SVC-014",
+    "page": "印刷第52",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2",
+    "identity": "",
+    "query": "东风DF354G2前胎侧标28×9-15工业胎，每天检查时规定气压是多少？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [
+      "28×9-15 工业前胎",
+      "400 kPa"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF354G2-6",
+    "identity": "",
+    "query": "东风DF354G2-6配28×9-15工业前胎，能直接照无后缀G2本册充400千帕吗？",
+    "eligible": false,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF254G2",
+    "identity": "",
+    "query": "东风DF254G2装6.00-12前胎，第7.6节列多少千帕？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [
+      "6.00-12 前胎",
+      "220～250 kPa"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  },
+  {
+    "brand": "东风",
+    "model": "DF404G2",
+    "identity": "",
+    "query": "东风DF404G2前轮胎侧写7.5-16，按本册规定胎压在哪个区间？",
+    "eligible": true,
+    "expected": "KB-DF-G2-DEVONN-SVC-015",
+    "prefix": "KB-DF-G2-DEVONN-SVC-015",
+    "page": "印刷第54",
+    "answerTerms": [
+      "7.5-16 前胎",
+      "160～220 kPa"
+    ],
+    "source": "SRC-DF-G2-DEVONN-OM-EN"
+  }
+]

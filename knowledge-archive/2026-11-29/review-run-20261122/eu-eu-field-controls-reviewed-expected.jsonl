@@ -1,0 +1,26 @@
+{"code": "ACU 523955.31", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR-MODE-RATIO", "page": 385, "printed": "130-2", "meaning": "手动模式下发动机负荷过大。把 AutoPowr 改为自动模式，并按原表所列方法提高发动机转速、降低行驶速度或减小负荷。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 581.7", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-AUTOPOWR-MODE-RATIO", "page": 385, "printed": "130-2", "meaning": "AutoPowr 未按指令改变传动比。将操纵装置回到驻车位，观察车辆能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524018.31", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-RIGHT-REVERSER", "page": 386, "printed": "130-3", "meaning": "右侧换向操纵杆位置异常。原表要求回到驻车位，观察车辆能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524019.31", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-RIGHT-REVERSER", "page": 386, "printed": "130-3", "meaning": "仪表提示手柄未处于驻车位，对应右侧换向操纵杆位置异常。原表要求回到驻车位，观察车辆能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "ACU 524224.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-CAB-REAR-PTO-SWITCH", "page": 386, "printed": "130-3", "meaning": "后动力输出轴开关电路故障。原表要求往返操作动力输出轴开关，再重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CAB 523908.2", "entry_id": "KB-JD-8R-EU-D1-DTC-ACU-CAB-REAR-PTO-SWITCH", "page": 390, "printed": "130-7", "meaning": "后动力输出轴开关故障。原表列出往返操作动力输出轴开关或重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1883.1", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-REAR-PTO-SPEED", "page": 391, "printed": "130-8", "meaning": "后动力输出轴转速低于预期。检查发动机转速，并往返操作动力输出轴开关，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 1883.0", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-REAR-PTO-SPEED", "page": 391, "printed": "130-8", "meaning": "后动力输出轴转速过高。原表要求检查发动机转速。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 522384.14", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-REAR-PTO-SPEED", "page": 391, "printed": "130-8", "meaning": "后动力输出轴无法接合。原表要求降低车辆行驶速度。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CCU 523698.9", "entry_id": "KB-JD-8R-EU-D1-DTC-CCU-GREENSTAR-CONNECTION", "page": 391, "printed": "130-8", "meaning": "GreenStar 显示器通信故障。原表要求检查连接。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CLC 2386.6", "entry_id": "KB-JD-8R-EU-D1-DTC-CLC-IMPLEMENT-POWER", "page": 393, "printed": "130-10", "meaning": "机具供电电路电流偏低。原表要求检查机具线束连接或保险丝。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "CLC 2394.5", "entry_id": "KB-JD-8R-EU-D1-DTC-CLC-IMPLEMENT-POWER", "page": 393, "printed": "130-10", "meaning": "机具供电电路电流偏高。原表要求检查机具线束连接。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 92.16", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-REVERSE-LOAD-DOWNSHIFT", "page": 409, "printed": "130-26", "meaning": "倒车负荷过大。原表要求减小发动机负荷或降挡。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "PTP 524277.0", "entry_id": "KB-JD-8R-EU-D1-DTC-PTP-REVERSE-LOAD-DOWNSHIFT", "page": 410, "printed": "130-27", "meaning": "仪表提示发动机超速。原表要求先降低发动机转速，再执行降挡。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523902.7", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER", "page": 411, "printed": "130-28", "meaning": "前桥悬架上升动作停滞。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523903.7", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER", "page": 411, "printed": "130-28", "meaning": "前桥悬架下降动作停滞。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523948.5", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER", "page": 411, "printed": "130-28", "meaning": "前桥悬架上升电路电流偏低。原表要求重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523948.6", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER", "page": 411, "printed": "130-28", "meaning": "前桥悬架上升电路电流偏高。原表要求重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523949.5", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER", "page": 411, "printed": "130-28", "meaning": "前桥悬架下降控制电路电流偏低。原表要求重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SFA 523949.6", "entry_id": "KB-JD-8R-EU-D1-DTC-SFA-RAISE-LOWER", "page": 411, "printed": "130-28", "meaning": "前桥悬架下降控制电路电流偏高。原表要求重新起动发动机，观察能否恢复。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523942.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT", "page": 413, "printed": "130-30", "meaning": "驾驶员离开座位时，第 VI 路选择控制阀仍然开启。回到驾驶座位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523943.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT", "page": 413, "printed": "130-30", "meaning": "驾驶员离开座位时，第 V 路选择控制阀仍然开启。回到驾驶座位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523944.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT", "page": 413, "printed": "130-30", "meaning": "驾驶员离开座位时，第 IV 路选择控制阀仍然开启。回到驾驶座位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523945.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT", "page": 413, "printed": "130-30", "meaning": "驾驶员离开座位时，第 III 路选择控制阀仍然开启。回到驾驶座位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523946.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT", "page": 413, "printed": "130-30", "meaning": "驾驶员离开座位时，第 II 路选择控制阀仍然开启。回到驾驶座位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
+{"code": "SCC 523947.31", "entry_id": "KB-JD-8R-EU-D1-DTC-SCC-SCV-ON-OPERATOR-ABSENT", "page": 413, "printed": "130-30", "meaning": "驾驶员离开座位时，第 I 路选择控制阀仍然开启。回到驾驶座位。", "source_id": "SRC-JD-8R-OMRE314063-D1-EU"}
