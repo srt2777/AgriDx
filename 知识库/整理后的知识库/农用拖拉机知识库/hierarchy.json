@@ -131824,6 +131824,94 @@
           ]
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ACU-523966-31",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-000190-00",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-000627-01",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-001110-31",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-002005-14",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-600006-31",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-HCU-523910-02",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-SCU-523910-02",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
     }
   ]
 }
