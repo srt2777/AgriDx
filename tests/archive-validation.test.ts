@@ -93,3 +93,34 @@ test('a paginated manual can corroborate one same-model web article with both or
   fs.writeFileSync(f.document, document.replace(` [二](${url}#page=3)`, ''));
   assert.throws(archive, /分册章节链接/);
 });
+
+test('a shared electronic-manual fact requires a registered chapter and exact source link for each edition', t => {
+  const f = fixture(t);
+  const locator = '电子手册60E节 提升速率';
+  const firstUrl = 'https://example.invalid/om/first';
+  const secondUrl = 'https://example.invalid/om/second';
+  const firstChapter = firstUrl + '/hitch';
+  const secondChapter = secondUrl + '/raise';
+  const first = { ...f.source, brand: f.entry.brand, url: firstUrl, models: ['MODEL1'],
+    verified_html_chapters: { [locator]: { url: firstChapter, sha256: 'a'.repeat(64) } } };
+  const second = { ...first, source_id: 'SRC-TEST-002', url: secondUrl, models: ['MODEL2'],
+    verified_html_chapters: { [locator]: { url: secondChapter, sha256: 'b'.repeat(64) } } };
+  const view = { source_id: second.source_id, models: second.models, locator, scope_boundary: '仅测试', summary: '电子原册。' };
+  const entry = { ...f.entry, model: 'MODEL1', models: first.models, locator, edition_evidence: [view] };
+  const document = fs.readFileSync(f.document, 'utf8') + `- 原厂章节：[一](${firstChapter})\n- 分册依据：${second.source_id}｜${locator}｜[二](${secondChapter})\n`;
+  const load = () => loadArchive(f.root, { configureModels: false }).chunks;
+  f.write([first, second], [entry]);
+  fs.writeFileSync(f.document, document);
+  const [chunk] = load();
+  assert.equal(chunk.editionEvidence?.[0].sourceId, second.source_id);
+  assert.equal(referenceVerification(chunk.editionEvidence?.[0].status), 'verified');
+
+  fs.writeFileSync(f.document, document.replace(secondChapter, secondUrl + '/another-chapter'));
+  assert.throws(load, /电子手册章节或原文链接未登记/);
+  fs.writeFileSync(f.document, document.replace(firstChapter, firstUrl + '/another-chapter'));
+  assert.throws(load, /电子手册章节或原文链接未登记/);
+
+  fs.writeFileSync(f.document, document);
+  f.write([first, { ...second, verified_html_chapters: { [locator]: { url: firstChapter, sha256: 'b'.repeat(64) } } }], [entry]);
+  assert.throws(load, /电子手册章节登记无效/);
+});

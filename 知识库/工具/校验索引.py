@@ -125,6 +125,9 @@ def require(condition, rule, message, field=''):
 
 
 def check_conditions(record):
+    if 'required_service_option' in record:
+        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift') and check_models(record.get('models')),
+                'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),
                 'scope.condition', '发动机型号须为非空原厂型号', 'engine_model')
@@ -175,7 +178,7 @@ def check_models(models):
 
 EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
                   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
-                  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
+                  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 
 MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
@@ -199,6 +202,12 @@ def manual_numbers(source):
 def edition_model_key(model):
     key = re.sub(r'欧豹|系列|平台|拖拉机|[\s\-_/()（）]', '', model.lower())
     return '3022dc.1' if key == '3022дц.1' else key
+
+
+def check_electronic_citation(source, locator, body):
+    chapter = source['verified_html_chapters'].get(locator, {})
+    links = re.findall(r'\]\(([^)]+)\)', body)
+    require(chapter.get('url') in links, 'entry.evidence', '电子手册章节或原文链接未登记', 'locator')
 
 
 def check_editions(entry, primary, sources, body):
@@ -268,12 +277,14 @@ def check_editions(entry, primary, sources, body):
         match = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页', edition['locator'])
         pages = match[1].split('、') if match else []
         count = source.get('manual_pdf_pages', source.get('pdf_pages'))
-        require(pages and len(pages) == len(match[2].split('、')) and len(set(pages)) == len(pages) and
-                type(count) is int and all(int(page) <= count and source.get('verified_pdf_pages', {}).get(page) for page in pages),
+        require(source.get('verified_html_chapters') or (pages and len(pages) == len(match[2].split('、')) and len(set(pages)) == len(pages) and
+                type(count) is int and all(int(page) <= count and source.get('verified_pdf_pages', {}).get(page) for page in pages)),
                 'entry.evidence', f'分册物理页或印刷页缺失、越界或未登记核对：{sid}', 'edition_evidence')
         prefix = f"- 分册依据：{sid}｜{edition['locator']}"
         citation = next((line for line in citations if line == prefix or line.startswith(prefix + '｜')), None)
         require(citation, 'entry.evidence', f'知识卡缺少对应的分册依据及页码：{sid}', 'edition_evidence')
+        if source.get('verified_html_chapters'):
+            check_electronic_citation(source, edition['locator'], citation)
         links = re.findall(r'\]\(([^)]+)\)', citation)
         root = source['url'].rstrip('/')
         if urlparse(root).path.lower().endswith('.pdf'):
@@ -438,8 +449,20 @@ class ArchiveAudit:
                     'source.file', '本地文件字节数不符', 'bytes')
             checked = {'source_id': source['source_id'], 'path': source['path'], 'sha256_matches': True,
                        'bytes_matches': True, 'actual_bytes': path.stat().st_size}
-            require('storage_type' not in source or source['storage_type'] == 'link_and_source_record',
+            require('storage_type' not in source or source['storage_type'] in ('link_and_source_record', 'link_and_html_source_record'),
                     'source.file', '未知的原件存储模式', 'storage_type')
+            chapters = source.get('verified_html_chapters')
+            if 'verified_html_chapters' in source or source.get('storage_type') == 'link_and_html_source_record':
+                root = source['url'].rstrip('/')
+                require(path.suffix == '.md' and source.get('storage_type') == 'link_and_html_source_record' and
+                        'manual_pdf_pages' not in source and 'pdf_pages' not in source and
+                        url.scheme == 'https' and not url.path.lower().endswith('.pdf') and
+                        isinstance(chapters, dict) and bool(chapters) and
+                        all(locator.strip() and isinstance(chapter, dict) and
+                            isinstance(chapter.get('url'), str) and chapter['url'].startswith(root + '/') and
+                            isinstance(chapter.get('sha256'), str) and re.fullmatch(r'[a-f0-9]{64}', chapter['sha256'])
+                            for locator, chapter in chapters.items()),
+                        'source.file', '电子手册章节登记无效', 'verified_html_chapters')
             if source.get('storage_type') == 'link_and_source_record':
                 require(path.suffix == '.md', 'source.file', '来源记录模式须指向Markdown记录', 'path')
                 for field in ['manual_bytes', 'manual_pdf_pages']:
@@ -534,6 +557,9 @@ class ArchiveAudit:
             body = section.get('body', '')
             require(section.get('heading') == f"{entry['entry_id']}｜{entry['title']}" and bool(body),
                     'entry.section', 'Markdown编号/标题/正文缺失或不一致', 'heading')
+            if source.get('verified_html_chapters'):
+                check_electronic_citation(source, entry['locator'], '\n'.join(
+                    line for line in body.splitlines() if not line.startswith('- 分册')))
             check_editions(entry, source, edition_sources, body)
             check_single_row(entry, next((line for line in body.splitlines() if line.startswith('- 手册要点：')), ''))
             require(bool(re.search(r'(?<![A-Za-z0-9_-])' + re.escape(entry['source_id']) + r'(?![A-Za-z0-9_-])', body)),
