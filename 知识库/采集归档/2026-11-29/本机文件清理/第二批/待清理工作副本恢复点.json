@@ -1,0 +1,137 @@
+[
+  {
+    "local_path": "AgriDx/AgriDx-v4/blue-metal-ui",
+    "commit": "e418bec0ba33265feb280a31989710dc4ca1917b",
+    "public_pull_ref": "refs/pull/175/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/campus-version-20261107",
+    "commit": "4e71b412f0a0ec44fcffbc1db7187901cb313475",
+    "public_pull_ref": "refs/pull/226/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/chat-canvas",
+    "commit": "f9ff5afec65c812228dda096753214dc86e10f79",
+    "public_pull_ref": "refs/pull/178/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/chat-layout",
+    "commit": "549278b995094c0b33e7de1c0e84fd001b1eac11",
+    "public_pull_ref": "refs/pull/177/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/ci-causal-20261107",
+    "commit": "69c8597e1dc44df8258271d5fa661a7e156ecd0e",
+    "public_pull_ref": "refs/pull/228/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/ci-mobile-20261107",
+    "commit": "f0c0effe4019769d2ee795da6b343a1b90578c97",
+    "public_pull_ref": "refs/pull/224/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/classic-analytics-20261104",
+    "commit": "535e9f8ee9e40cfa68b17996d76e0e5564cd6c61",
+    "public_pull_ref": "refs/pull/212/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/classic-workbench-20261104",
+    "commit": "3add1e1832d8be27fd5b0b5f6375d75b207c899a",
+    "public_pull_ref": "refs/pull/197/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/college-mark",
+    "commit": "ed0e79f2a28e60b33585c95f713c108bb7916ad2",
+    "public_pull_ref": "refs/pull/174/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/dep-security-20261106",
+    "commit": "c145a87eeb43d7fb7cff5e92c5cac1009f6a5189",
+    "public_pull_ref": "refs/pull/214/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/graphify-knowledge-20261031",
+    "commit": "e9f695195de0afdfe3fd3b3bd97bcfa839c6b998",
+    "public_pull_ref": "refs/pull/185/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/jev-evidence-review-20261104",
+    "commit": "8fbe69a62f14be870e2b84c88d0f438fc0a659e3",
+    "public_pull_ref": "refs/pull/200/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/knowledge-13000",
+    "commit": "6a24c9231b30078cae8d18ffcf1f92bc4a7ed582",
+    "public_pull_ref": "refs/pull/170/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/knowledge-organize-graph",
+    "commit": "df028e00a951cfb7e68684fad580970783a24ff3",
+    "public_pull_ref": "refs/pull/180/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/knowledge-snapshot-capacity-20261114",
+    "commit": "3923c5d352d2125681ecb970467beac3c2820862",
+    "public_pull_ref": "refs/pull/277/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/light-sidebar",
+    "commit": "b7abad42f85f830b62974b6b0b5313f0b9798b58",
+    "public_pull_ref": "refs/pull/173/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/manual-expansion-20261031",
+    "commit": "5dcbf200bd29d707083acca72b10f5d5439f96b4",
+    "public_pull_ref": "refs/pull/181/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/manual-maintenance-20261031",
+    "commit": "55b188b849fad800aa46de4c3c4bfa16bccb4aa1",
+    "public_pull_ref": "refs/pull/182/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/matte-ui",
+    "commit": "116226eff97720dc2cb0000dd4cbab700ca2d8de",
+    "public_pull_ref": "refs/pull/172/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/new-ui-refresh",
+    "commit": "c351553d48a321303acd9b24498e85d286f99b9f",
+    "public_pull_ref": "refs/pull/162/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/relation-strength",
+    "commit": "523d01ff0d1554ad65e45718c5cc5996e36d07eb",
+    "public_pull_ref": "refs/pull/154/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/research-fault-tree-fuzzy",
+    "commit": "f0941302ef1507a9aedc3f2663ab79d99c3ef5d9",
+    "public_pull_ref": "refs/pull/166/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/research-jev-agent-20261101",
+    "commit": "4867ddb2e52c4d242605a8039c2fe321b2d97a73",
+    "public_pull_ref": "refs/pull/184/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/sijia-brand-20261107",
+    "commit": "fe53bdbe48be567562b9c32cca15132e8b6c66bb",
+    "public_pull_ref": "refs/pull/234/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/ui-footer-label-20261104",
+    "commit": "444dc10e546eacd6e6d3f69a8ccea83ea8d16089",
+    "public_pull_ref": "refs/pull/202/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/ui-versions-20261104",
+    "commit": "61bd80c38bbd920c82e40d19ae13539c6001c0ab",
+    "public_pull_ref": "refs/pull/199/head"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/version-tooling",
+    "commit": "4472edfbd080f770235fdc67771564c576714a14",
+    "public_pull_ref": "refs/pull/153/head"
+  }
+]

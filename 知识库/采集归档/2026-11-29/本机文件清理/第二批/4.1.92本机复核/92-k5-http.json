@@ -1,0 +1,886 @@
+[
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 ACU 523966.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ACU-523966-31",
+    "answer": "ACU 523966.31。扶手控制单元的原表显示项为变速箱失效备用模式。尽快联系约翰迪尔经销商检修；该行未给出进入备用模式的具体根因。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-ACU-523966-31",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-ACU-523966-31｜ACU 523966.31 变速箱失效备用模式",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第304页，印刷第155-2页",
+        "locator": "PDF物理第304页，印刷第155-2页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "ACU 523966.31"
+        ],
+        "pages": {
+          "pdf": "304",
+          "printed": "155-2"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "失效备用模式"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 ACU 523966.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ACU-523966-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 ACU 523966.31 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 ACU 523966.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ACU-523966-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 ACU 523966.31 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 ECU 000190.00 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-000190-00",
+    "answer": "ECU 000190.00。本册将报码列在发动机转速高项下。原表把该现象与降挡关联，并提示将油门回位；仍显示该报码时尽早联系约翰迪尔经销商。原表未给出本报码的转速门槛。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-ECU-000190-00",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-ECU-000190-00｜ECU 000190.00 发动机转速高",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第310页，印刷第155-8页",
+        "locator": "PDF物理第310页，印刷第155-8页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "ECU 000190.00"
+        ],
+        "pages": {
+          "pdf": "310",
+          "printed": "155-8"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "降挡"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 ECU 000190.00 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-000190-00",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 ECU 000190.00 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 ECU 000190.00 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-000190-00",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 ECU 000190.00 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 ECU 000627.01 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-000627-01",
+    "answer": "ECU 000627.01。原表将该报码归于发动机系统，并指向电子喷油器电源。尽早联系约翰迪尔经销商检修。该行未注明插头针位、电压或具体失效的喷油器。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-ECU-000627-01",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-ECU-000627-01｜ECU 000627.01 电子喷油器电源故障",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第310页，印刷第155-8页",
+        "locator": "PDF物理第310页，印刷第155-8页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "ECU 000627.01"
+        ],
+        "pages": {
+          "pdf": "310",
+          "printed": "155-8"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "喷油器电源"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 ECU 000627.01 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-000627-01",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 ECU 000627.01 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 ECU 000627.01 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-000627-01",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 ECU 000627.01 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 ECU 001110.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-001110-31",
+    "answer": "ECU 001110.31。原表将该码列为发动机系统，并记为“发动机保护停止工作”。记录该码和其他同时报码，尽早联系约翰迪尔经销商。该行未说明具体触发原因或能否继续作业。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-ECU-001110-31",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-ECU-001110-31｜ECU 001110.31 发动机保护相关提示",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第311页，印刷第155-9页",
+        "locator": "PDF物理第311页，印刷第155-9页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "ECU 001110.31"
+        ],
+        "pages": {
+          "pdf": "311",
+          "printed": "155-9"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "发动机保护停止工作"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 ECU 001110.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-001110-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 ECU 001110.31 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 ECU 001110.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-001110-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 ECU 001110.31 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 ECU 002005.14 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-002005-14",
+    "answer": "ECU 002005.14。原表将该码列为通信系统错误，列出的清码方法是在设备具备安全运行条件时运行 10 分钟。该行未注明通信中断的对端控制器；若同时出现停机或其他故障提示，先按相应故障处理。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-ECU-002005-14",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-ECU-002005-14｜ECU 002005.14 发动机控制器报告通信错误",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第312页，印刷第155-10页",
+        "locator": "PDF物理第312页，印刷第155-10页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "ECU 002005.14"
+        ],
+        "pages": {
+          "pdf": "312",
+          "printed": "155-10"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "通信系统错误"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 ECU 002005.14 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-002005-14",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 ECU 002005.14 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 ECU 002005.14 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-002005-14",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 ECU 002005.14 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 ECU 600006.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-600006-31",
+    "answer": "ECU 600006.31。原表将该码列为发动机控制器 ECU 的默认诊断码，并要求尽早联系约翰迪尔经销商检修。该行没有指认某一传感器、线路或可直接更换的零件。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-ECU-600006-31",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-ECU-600006-31｜ECU 600006.31 发动机控制器默认诊断码",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第312页，印刷第155-10页",
+        "locator": "PDF物理第312页，印刷第155-10页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "ECU 600006.31"
+        ],
+        "pages": {
+          "pdf": "312",
+          "printed": "155-10"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "默认诊断码"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 ECU 600006.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-600006-31",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 ECU 600006.31 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 ECU 600006.31 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-ECU-600006-31",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 ECU 600006.31 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 HCU 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-HCU-523910-02",
+    "answer": "HCU 523910.02。原表在 HCU 后悬挂架系统表内标为悬挂架控制单元故障。尽快联系约翰迪尔经销商检修。先核对报码前缀 HCU，不能当成 SCU 的选择控制阀故障。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-HCU-523910-02",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-HCU-523910-02｜HCU 523910.02 后悬挂架控制单元故障",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第313页，印刷第155-11页",
+        "locator": "PDF物理第313页，印刷第155-11页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "HCU 523910.02"
+        ],
+        "pages": {
+          "pdf": "313",
+          "printed": "155-11"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "悬挂架控制单元故障"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 HCU 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-HCU-523910-02",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 HCU 523910.02 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 HCU 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-HCU-523910-02",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 HCU 523910.02 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-HCU-523910-02",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 523910.02 的含义是什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 SCU 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-SCU-523910-02",
+    "answer": "SCU 523910.02。原表在 SCU 液压系统表内标为选择控制阀控制单元故障。尽快联系约翰迪尔经销商检修。先核对报码前缀 SCU，不能当成 HCU 后悬挂架故障。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-K5-ROW-SCU-523910-02",
+        "sourceId": "SRC-JD-7M2204-OMRE578526-K5-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M2204-OMRE578526-K5-CN.md",
+        "heading": "KB-JD-7M-K5-ROW-SCU-523910-02｜SCU 523910.02 选择控制阀控制单元故障",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后，PDF第317页，印刷第155-15页",
+        "locator": "PDF物理第317页，印刷第155-15页",
+        "version": "OMRE578526 K5，中文中国机型；页脚032016；原件有PROOF字样",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "完整故障码精确匹配，车型已筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2204 拖拉机操作手册：中国机型，序列号 004001 及以后",
+        "scopeBoundary": "仅中国版 7M-2204，序列号 004001 及以后。源于厂家中国网站公开 K5 文件，纸面带 PROOF 标记。检修时核对随机手册、序列号和实车配置。\n限 7M-2204 中国机型、序列号 004001 起、OMRE578526 K5 中文原册，原件标有 PROOF。核对原厂分册和完整控制器报码。",
+        "models": [
+          "7M-2204"
+        ],
+        "faultCodes": [
+          "SCU 523910.02"
+        ],
+        "pages": {
+          "pdf": "317",
+          "printed": "155-15"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "must": [
+      "选择控制阀控制单元故障"
+    ],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004000，手册里 SCU 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-SCU-523910-02",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 SCU 523910.02 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，手册里 SCU 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-SCU-523910-02",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，手册里 SCU 523910.02 的含义是什么？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 004005，手册里 523910.02 的含义是什么？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-K5-ROW-SCU-523910-02",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，手册里 523910.02 的含义是什么？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+    "expect": false,
+    "refs": [],
+    "must": [],
+    "missing": [],
+    "status": 200,
+    "pass": true
+  }
+]

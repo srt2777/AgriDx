@@ -1,0 +1,22 @@
+[
+  {
+    "local_path": "AgriDx/AgriDx-v2/node_modules",
+    "bytes": 496631808,
+    "kind": "npm ci"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v3/node_modules",
+    "bytes": 486105088,
+    "kind": "npm ci"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/source/node_modules",
+    "bytes": 504156160,
+    "kind": "npm ci"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/source/dist-preview",
+    "bytes": 34443264,
+    "kind": "构建产物"
+  }
+]

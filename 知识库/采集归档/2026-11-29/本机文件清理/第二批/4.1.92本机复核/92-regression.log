@@ -1,0 +1,16 @@
+✔ archive binds provenance only after a source and exact entry section exist (3.62325ms)
+✔ archive rejects duplicate, malformed and unknown source identifiers (1.51175ms)
+✔ archive rejects duplicate or malformed entry IDs and missing sections (1.418917ms)
+✔ reference review statuses preserve uncertainty and do not imply vehicle validation (0.4155ms)
+✔ a paginated manual can corroborate one same-model web article with both original hashes and each reviewed page (2.444416ms)
+✔ a shared electronic-manual fact requires a registered chapter and exact source link for each edition (4.93475ms)
+✔ 7M e19 tow-related fault codes require the original controller, configuration and serial range (2883.866584ms)
+✔ 7M-2204 K5 isolates shared diagnostic-code numbers by controller (2894.311958ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3036.407125

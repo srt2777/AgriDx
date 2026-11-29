@@ -1,0 +1,98 @@
+[
+  {
+    "local_path": "AgriDx-300k-work/development-knowledge-wave10-20261129",
+    "bytes": 411123712,
+    "commit": "4da09a014329d228e755133abaf1c9f662dc8a48",
+    "remote_ref": "refs/heads/codex/development-knowledge-wave10-20261129"
+  },
+  {
+    "local_path": "AgriDx-300k-work/development-knowledge-wave12-20261129",
+    "bytes": 351936512,
+    "commit": "be33e4e63f7555b8ee623632f5618d425d27a640",
+    "remote_ref": "refs/heads/codex/development-knowledge-wave12-20261129"
+  },
+  {
+    "local_path": "AgriDx-300k-work/development-knowledge-wave7-20261124",
+    "bytes": 298438656,
+    "commit": "fdd6c1af7db103b46c68690ff87f46f9fc9c0e2f",
+    "remote_ref": "refs/heads/codex/development-knowledge-wave7-20261124"
+  },
+  {
+    "local_path": "AgriDx-300k-work/development-knowledge-wave8-20261129",
+    "bytes": 410849280,
+    "commit": "2bbcf07423c4b4d2f4cbfd6ca8caeb44c2316b00",
+    "remote_ref": "refs/heads/codex/development-knowledge-wave8-20261129"
+  },
+  {
+    "local_path": "AgriDx-300k-work/development-knowledge-wave8-main-20261129",
+    "bytes": 410849280,
+    "commit": "3596251e3b229e206c4d8471ff8fcb2672f6cdee",
+    "remote_ref": "refs/heads/codex/tractor-knowledge-4.1.86"
+  },
+  {
+    "local_path": "AgriDx-300k-work/development-knowledge-wave9-20261129",
+    "bytes": 411041792,
+    "commit": "8eeb6d84e2305c9035c353de679b87dcd8fc1eec",
+    "remote_ref": "refs/heads/codex/development-knowledge-wave9-20261129"
+  },
+  {
+    "local_path": "AgriDx-300k-work/tractor-knowledge-main-4.1.88-20261129",
+    "bytes": 351850496,
+    "commit": "8fde284a59baa14c1ce622efaef9d4903b376710",
+    "remote_ref": "refs/heads/codex/tractor-knowledge-4.1.88"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/agent-learning-20261111",
+    "bytes": 269295616,
+    "commit": "ca049cf945808bdc72bb029542c7735cfcb662eb",
+    "remote_ref": "refs/heads/codex/agent-learning-20261111"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/cognitive-twin-overheat-20261112",
+    "bytes": 291909632,
+    "commit": "cea9cef198a96b56714a14da33fb9cddd9bb50bf",
+    "remote_ref": "refs/heads/codex/twin-knowledge-20261120"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/contributor-map-20261112",
+    "bytes": 268378112,
+    "commit": "043d1f7449c0ef03d2e0ec4df69897ee96f24f9d",
+    "remote_ref": "ancestor of 623fe7a64214ef2f04431dd6a800af1d54424f63"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/knowledge-terrain",
+    "bytes": 250806272,
+    "commit": "963f77417b9039827cc3f967e6abd2faffe0d986",
+    "remote_ref": "refs/heads/codex/knowledge-terrain"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/production-sync-4.1.14-20261114",
+    "bytes": 385216512,
+    "commit": "7e92036696d89e08f2248f5ed715c8c9d370a59f",
+    "remote_ref": "ancestor of 623fe7a64214ef2f04431dd6a800af1d54424f63"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/production-sync-4.1.15-20261114",
+    "bytes": 282292224,
+    "commit": "a8a94c622e1fd3fbc1d9e06d5a6a695911966d3d",
+    "remote_ref": "ancestor of 623fe7a64214ef2f04431dd6a800af1d54424f63"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/risk-curation-20261101",
+    "bytes": 257318912,
+    "commit": "5e12e6f86aebe6196e8d41c44af79a96111cbd58",
+    "remote_ref": "refs/heads/codex/risk-curation-20261101"
+  },
+  {
+    "local_path": "AgriDx/AgriDx-v4/showroom-tractor-camera-20261112",
+    "bytes": 269201408,
+    "commit": "4e662d36eade72ab73620633e94116256922dcf6",
+    "remote_ref": "ancestor of 623fe7a64214ef2f04431dd6a800af1d54424f63"
+  },
+  {
+    "local_path": "AgriDx-300k-work/development-knowledge-wave11-20261129",
+    "bytes": 352014336,
+    "commit": "b3e1be24e663bda32ea62c6c1f0830dc5e0dfa41",
+    "remote_ref": "refs/heads/codex/development-knowledge-wave11-20261129"
+  }
+]
