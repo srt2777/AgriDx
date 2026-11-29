@@ -445,6 +445,7 @@ export interface ResolvedScope {
   europeanEdition?: boolean;
   japaneseEdition?: boolean;
   incompatibleJapaneseMarket?: boolean;
+  australianEdition?: boolean;
   manualIssues?: string[];
   matchedOnboardManual?: boolean;
   otherMarketEdition?: boolean;
@@ -609,6 +610,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:edition|版)\b/i);
   const otherMarketEdition = /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚)版|国行|美版|非欧(?:洲|盟)?版|(?:并非|不是|不是按|不属于)欧(?:洲|盟)?版|\b(?:North American|US|Chinese)\s+edition/i.test(queryIdentity);
   const nonEnglishManual = /(?:中文|日文|日语|德文|法文|俄文)(?:版|手册|说明书)|\b(?:Chinese|Japanese|German|French|Russian)[ -]language\s+manual\b/i.test(queryIdentity);
+  const australianMarket = /(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版|\bAustralian\s+(?:edition|market)\b/i;
+  const uncertainAustralianMarket = /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是|是否)\s*)?(?:(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版)|\b(?:not|possibly)\s+(?:an?\s+)?Australian\s+(?:edition|market)\b/i;
+  const conflictingAustralianMarket = /(?:中国|国内|欧洲|欧盟|日本|北美|美国|加拿大|俄罗斯|新西兰)(?:版|市场|交付)|国行|美版|日版|欧版|\b(?:Chinese|European|Japanese|North American|New Zealand)\s+(?:edition|market)\b/i;
+  const australianEdition = equipmentMentioned(queryIdentity, australianMarket) &&
+    !uncertainAustralianMarket.test(queryIdentity) && !conflictingAustralianMarket.test(queryIdentity) && !nonEnglishManual;
   const airConditioning = equipmentMentioned(configurationText, /空调(?:系统)?|\bair[ -]condition(?:er|ing)\b/i);
   const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
@@ -631,7 +637,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -643,6 +649,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.requiredManualIssue && (!scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== chunk.requiredManualIssue))) return undefined;
   if (chunk.requiredEngineBrand && chunk.requiredEngineBrand !== scope.engineBrand) return undefined;
   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
+  if (chunk.requiredMarket === 'AU' && !scope.australianEdition) return undefined;
   if (chunk.requiredMarket === 'JP' && (scope.incompatibleJapaneseMarket || !scope.japaneseEdition &&
       !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
   if (chunk.requiredManualNumber && !scope.manualNumbers?.includes(chunk.requiredManualNumber)) return undefined;

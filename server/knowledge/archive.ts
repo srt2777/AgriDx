@@ -409,9 +409,14 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
     }
     if (source.required_manual_issue !== undefined && (!/^[A-Z][0-9]{1,2}$/.test(source.required_manual_issue) || !source.version.includes(source.required_manual_issue))) throw new Error('手册版次与来源不符：' + source.source_id);
-    if (source.required_market !== undefined && (!source.models?.length || !manualNumbersIn(source.version).some(id =>
-        source.required_market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : source.required_market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id)))) {
-      throw new Error('市场限定须登记机型与可识别的手册版号：' + source.source_id);
+    if (source.required_market !== undefined) {
+      const market = source.required_market;
+      const identifiable = market === 'AU' ? /澳大利亚版/.test(source.version) :
+        manualNumbersIn(source.version).some(id =>
+          market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id));
+      if (!source.models?.length || !identifiable) {
+        throw new Error('市场限定须登记机型与可识别的手册版次：' + source.source_id);
+      }
     }
     if (source.require_explicit_brand !== undefined && (typeof source.require_explicit_brand !== 'boolean' ||
       source.require_explicit_brand && !source.brand?.trim())) {
