@@ -776,6 +776,27 @@
             "驾驶室顶灯",
             "顶灯开关"
           ]
+        },
+        {
+          "id": "coolant-temperature-gauge",
+          "name": "水温表",
+          "evidence_terms": [
+            "水温表"
+          ]
+        },
+        {
+          "id": "engine-oil-pressure-gauge",
+          "name": "机油压力表",
+          "evidence_terms": [
+            "机油压力表"
+          ]
+        },
+        {
+          "id": "air-pressure-gauge",
+          "name": "气压表",
+          "evidence_terms": [
+            "气压表"
+          ]
         }
       ]
     },
@@ -131985,6 +132006,133 @@
           "component_id": "hydraulics",
           "part_ids": [
             "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "wiring",
+            "brush"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "relay",
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "wiring",
+            "diode",
+            "brush",
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "brush",
+            "charge-regulator",
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "charge-regulator",
+            "lamp-bulb"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "coolant-temperature-gauge",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "engine-oil-pressure-sensor"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-oil-pressure-gauge",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "air-pressure-gauge"
           ]
         }
       ]

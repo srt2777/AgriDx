@@ -3491,3 +3491,12 @@
 {"entry_id": "KB-YTO-HYD2015-RAISE-BYPASS", "roles": ["symptom", "check"], "role_basis": "人工核对"}
 {"entry_id": "KB-YTO-HYD2015-LOWER-PATH", "roles": ["symptom", "check"], "role_basis": "人工核对"}
 {"entry_id": "KB-YTO-HYD2015-PUMP-IDENTITY", "roles": ["check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-STARTER-WEAK", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-STARTER-RUNS", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-LOW", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
