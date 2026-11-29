@@ -814,7 +814,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       (c.corroboratesWebSource && !asksForWebArticle));
     const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
-    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch + (figureMatch || namedBox ? 30 : 0);
+    // A verbatim manual heading is a document lookup. Keep all identity and
+    // configuration gates above it, even when its words trigger a different symptom group.
+    const exactHeading = applicability === 'matched' && !!c.entryId && indexed.heading.length >= 8 &&
+      normalizedSourceQuery.endsWith(indexed.heading.normalize('NFKC').replace(/\s/g, ''));
+    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch +
+      (figureMatch || namedBox ? 30 : 0) + (exactHeading ? 20 : 0);
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
       score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&
       !NON_DIAGNOSTIC_TYPES.has(c.entryType ?? '')) {
