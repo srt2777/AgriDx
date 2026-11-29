@@ -1,0 +1,232 @@
+{
+  "generated_dirs": 152,
+  "generated_bytes": 14138793984,
+  "duplicate_files": 48078,
+  "duplicate_bytes": 12285258318,
+  "old_worktrees": [
+    {
+      "path": "AgriDx-300k-work/benye-four-models-20261120",
+      "bytes": 291827712,
+      "remote_commit": "bdccbb49691b46f68f4ee5cbf59e7449cca162a4",
+      "remote_ref": "refs/heads/codex/benye-four-models-20261120"
+    },
+    {
+      "path": "AgriDx-300k-work/benye-release-repo",
+      "bytes": 283144192,
+      "remote_commit": "ed7651e96e363f7461786c5f7fdfb51bad037b72",
+      "remote_ref": "refs/pull/296/head"
+    },
+    {
+      "path": "AgriDx-300k-work/changfa-release-repo",
+      "bytes": 283168768,
+      "remote_commit": "52191974101488489288e5e3a674dfcdf672c178",
+      "remote_ref": "refs/pull/297/head"
+    },
+    {
+      "path": "AgriDx-300k-work/china-manual-repo",
+      "bytes": 282415104,
+      "remote_commit": "d1896bce63a8596508f032a1eed9f0c246f0f11b",
+      "remote_ref": "refs/pull/287/head"
+    },
+    {
+      "path": "AgriDx-300k-work/deere-cn-operator-20261120",
+      "bytes": 291184640,
+      "remote_commit": "a272d844b80c789b92275f05c54ce150d62c9206",
+      "remote_ref": "refs/pull/310/head"
+    },
+    {
+      "path": "AgriDx-300k-work/deere3b-repo",
+      "bytes": 282828800,
+      "remote_commit": "418bea8c6e26b1ffb80720892847fb6ccd10eb9a",
+      "remote_ref": "refs/pull/293/head"
+    },
+    {
+      "path": "AgriDx-300k-work/deere6j-release-repo",
+      "bytes": 282554368,
+      "remote_commit": "7cb3154314bb4bd462c5bc6c1d5965eecc8f4263",
+      "remote_ref": "refs/pull/289/head"
+    },
+    {
+      "path": "AgriDx-300k-work/domestic-repo",
+      "bytes": 282361856,
+      "remote_commit": "7ba10320b5f297cbb7daf02c19d627e80885b1d2",
+      "remote_ref": "refs/pull/286/head"
+    },
+    {
+      "path": "AgriDx-300k-work/dongfeng-six-models-20261120",
+      "bytes": 292929536,
+      "remote_commit": "2c5c69be85161dafbeaa18cd97dc40043b12f35d",
+      "remote_ref": "refs/heads/codex/dongfeng-six-models-20261120"
+    },
+    {
+      "path": "AgriDx-300k-work/field-cases-20261120",
+      "bytes": 291893248,
+      "remote_commit": "59da7cc51ad639523c8d3978ddfd32c55b012e5b",
+      "remote_ref": "refs/pull/307/head"
+    },
+    {
+      "path": "AgriDx-300k-work/handbook-answer-20261120",
+      "bytes": 291205120,
+      "remote_commit": "e32d11c33e896b0dfc79e09508bade8d30e8eb28",
+      "remote_ref": "refs/pull/313/head"
+    },
+    {
+      "path": "AgriDx-300k-work/knowledge-id-lookup",
+      "bytes": 283471872,
+      "remote_commit": "dd71829436ed6fa40e14426b36c309294b060b43",
+      "remote_ref": "refs/pull/300/head"
+    },
+    {
+      "path": "AgriDx-300k-work/kubota-release-repo",
+      "bytes": 282501120,
+      "remote_commit": "acaa0b71da37bd04e359fb5f10d4e4b92b00bfe7",
+      "remote_ref": "refs/pull/288/head"
+    },
+    {
+      "path": "AgriDx-300k-work/kubota-repo",
+      "bytes": 281448448,
+      "remote_commit": "76372354d88e5f4337e08414ec1afcbb470db623",
+      "remote_ref": "refs/pull/282/head"
+    },
+    {
+      "path": "AgriDx-300k-work/label-audit",
+      "bytes": 281440256,
+      "remote_commit": "4722637b7bbf3b250cc1d7d0beacfba719cc696d",
+      "remote_ref": "refs/pull/280/head"
+    },
+    {
+      "path": "AgriDx-300k-work/lf1504-electric-20261120",
+      "bytes": 292556800,
+      "remote_commit": "293c8e3e43f33ecd70647fb8693d22af8beba01c",
+      "remote_ref": "refs/heads/codex/lf1504-electric-manual-20261120"
+    },
+    {
+      "path": "AgriDx-300k-work/ln2104-citation-repo",
+      "bytes": 282689536,
+      "remote_commit": "15808f717da170ab56e61d293627879f48e30ce3",
+      "remote_ref": "refs/pull/291/head"
+    },
+    {
+      "path": "AgriDx-300k-work/ln2104-release-repo",
+      "bytes": 282644480,
+      "remote_commit": "22088b300a266adf7b967d8afc5c5bcc87d78daf",
+      "remote_ref": "refs/pull/290/head"
+    },
+    {
+      "path": "AgriDx-300k-work/lovol-cases-repo",
+      "bytes": 282783744,
+      "remote_commit": "4e24ea03234265ea24178971724780c35777c271",
+      "remote_ref": "refs/pull/292/head"
+    },
+    {
+      "path": "AgriDx-300k-work/lovol-dongfeng-jinma-20261120",
+      "bytes": 293478400,
+      "remote_commit": "9d746e55459d5ab86ee56dd724de7ef2b531f2b2",
+      "remote_ref": "refs/heads/codex/lovol-dongfeng-jinma-20261120"
+    },
+    {
+      "path": "AgriDx-300k-work/lovol-second-repo",
+      "bytes": 283049984,
+      "remote_commit": "0c7e2cf941c69a793e47de4cf1952eb3da158275",
+      "remote_ref": "refs/pull/295/head"
+    },
+    {
+      "path": "AgriDx-300k-work/manuals-workshop-next",
+      "bytes": 283467776,
+      "remote_commit": "dd1c62e7e3624b870849733e4a26fefa7601acbf",
+      "remote_ref": "refs/pull/299/head"
+    },
+    {
+      "path": "AgriDx-300k-work/ningbo-maintenance-20261120",
+      "bytes": 292077568,
+      "remote_commit": "f5108ac3260eee04696a35cebb4351cb96eed676",
+      "remote_ref": "refs/pull/312/head"
+    },
+    {
+      "path": "AgriDx-300k-work/ningbo-six-faults-20261120",
+      "bytes": 292626432,
+      "remote_commit": "62adfa0e04e77d0710e59b0218376343fe12a6fa",
+      "remote_ref": "refs/heads/codex/ningbo-six-model-faults-20261120"
+    },
+    {
+      "path": "AgriDx-300k-work/port-repo",
+      "bytes": 281452544,
+      "remote_commit": "dbe79218351bcc4e0eb5a4f1200246b24519ea6a",
+      "remote_ref": "refs/pull/283/head"
+    },
+    {
+      "path": "AgriDx-300k-work/pr306-validation",
+      "bytes": 290791424,
+      "remote_commit": "d5e4da0c2fd7e5545ca35c7a2898078ca3be7bb5",
+      "remote_ref": "refs/pull/306/head"
+    },
+    {
+      "path": "AgriDx-300k-work/prestart-query-20261120",
+      "bytes": 291004416,
+      "remote_commit": "ff516e49f69e8f8f9f077f29aac261558cd34ac3",
+      "remote_ref": "refs/pull/309/head"
+    },
+    {
+      "path": "AgriDx-300k-work/preview-catalog-serialization-20261120",
+      "bytes": 291184640,
+      "remote_commit": "b7735971329b838be6effc6a85a25b4acc572f5f",
+      "remote_ref": "refs/pull/311/head"
+    },
+    {
+      "path": "AgriDx-300k-work/seven-m-serial-20261120",
+      "bytes": 292519936,
+      "remote_commit": "12808697c56e4b68d649714f4e13706be7eb7e52",
+      "remote_ref": "refs/heads/codex/7m-cn-serial-knowledge-20261120"
+    },
+    {
+      "path": "AgriDx-300k-work/tractor-batch-repo",
+      "bytes": 283332608,
+      "remote_commit": "c4d71d6b491776c69dbe10747bd64372ed5a0baa",
+      "remote_ref": "refs/pull/298/head"
+    },
+    {
+      "path": "AgriDx-300k-work/tractor-manual-cohort",
+      "bytes": 285388800,
+      "remote_commit": "e9ad25d97b191ba616cddab94dd0a24073b5fbac",
+      "remote_ref": "refs/pull/301/head"
+    },
+    {
+      "path": "AgriDx-300k-work/tuple-repo",
+      "bytes": 282341376,
+      "remote_commit": "7e0b9f63e23005916ba6e30ad8f16b83729fd3af",
+      "remote_ref": "refs/pull/284/head"
+    },
+    {
+      "path": "AgriDx-300k-work/workshop-cohort",
+      "bytes": 285638656,
+      "remote_commit": "800a6ed23990e09556fd860c5ea85c6583e59202",
+      "remote_ref": "refs/heads/codex/workshop-cohort-20261115"
+    },
+    {
+      "path": "AgriDx-300k-work/wuzheng-md-work",
+      "bytes": 282157056,
+      "remote_commit": "03b27b648059ac863282ec0b92a1d5f5d999bb78",
+      "remote_ref": "ancestor of 050e382894a37ba4bdb97015003a13815574ab28"
+    },
+    {
+      "path": "AgriDx-300k-work/yto-numeric-repo",
+      "bytes": 282902528,
+      "remote_commit": "e5fe29bba8a8a2be4a598c89be0ee9dcf04c4f08",
+      "remote_ref": "refs/pull/294/head"
+    },
+    {
+      "path": "AgriDx-300k-work/yto-shifeng-manuals-20261120",
+      "bytes": 292241408,
+      "remote_commit": "9f0ed880d0def5d5a34e4b9e26264b1ea8d5ee44",
+      "remote_ref": "refs/heads/codex/yto-shifeng-manuals-20261120"
+    }
+  ],
+  "archive_commits": [
+    "164fdbff84f40b9e3a25b88f36a834573de7726a"
+  ],
+  "benchmark_fixtures_removed": [
+    30000,
+    100000,
+    300000
+  ]
+}
