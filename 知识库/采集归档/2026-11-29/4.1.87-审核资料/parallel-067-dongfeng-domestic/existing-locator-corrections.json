@@ -1,0 +1,38 @@
+[
+  {
+    "entry_id": "KB-DONGFENG-DF804-DF904-RU-051",
+    "old_locator": "PDF物理第90页，印刷第81页，表11-2第1、2、10项",
+    "new_locator": "PDF物理第90页，印刷第81页，表11-2第1、2、9项",
+    "body_change": false,
+    "source_page": 90,
+    "printed_page": 81,
+    "verified_location": "https://salehard.avspec.ru/upload/iblock/639/uyn14qprlqn6huw1wiy5vebgh9mnpx17.pdf#page=90"
+  },
+  {
+    "entry_id": "KB-DONGFENG-DF804-DF904-RU-052",
+    "old_locator": "PDF物理第90页，印刷第81页，表11-2第3至5、11项",
+    "new_locator": "PDF物理第90页，印刷第81页，表11-2第3至5、10项",
+    "body_change": false,
+    "source_page": 90,
+    "printed_page": 81,
+    "verified_location": "https://salehard.avspec.ru/upload/iblock/639/uyn14qprlqn6huw1wiy5vebgh9mnpx17.pdf#page=90"
+  },
+  {
+    "entry_id": "KB-DONGFENG-DF804-DF904-RU-053",
+    "old_locator": "PDF物理第90页，印刷第81页，表11-2第12、13项",
+    "new_locator": "PDF物理第90页，印刷第81页，表11-2第11、12项",
+    "body_change": false,
+    "source_page": 90,
+    "printed_page": 81,
+    "verified_location": "https://salehard.avspec.ru/upload/iblock/639/uyn14qprlqn6huw1wiy5vebgh9mnpx17.pdf#page=90"
+  },
+  {
+    "entry_id": "KB-DONGFENG-DF804-DF904-RU-054",
+    "old_locator": "PDF物理第90页，印刷第81页，表11-2第14项",
+    "new_locator": "PDF物理第90页，印刷第81页，表11-2第13项",
+    "body_change": false,
+    "source_page": 90,
+    "printed_page": 81,
+    "verified_location": "https://salehard.avspec.ru/upload/iblock/639/uyn14qprlqn6huw1wiy5vebgh9mnpx17.pdf#page=90"
+  }
+]

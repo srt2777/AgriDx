@@ -1,0 +1,40 @@
+{
+  "source_id": "SRC-DONGFENG-DF804-DF904-RU-AVSPEC",
+  "source_url": "https://salehard.avspec.ru/upload/iblock/639/uyn14qprlqn6huw1wiy5vebgh9mnpx17.pdf",
+  "manual_sha256": "97153a8f827330536d38176d0be883ff8beee7791a9e4fda0a34c93b48ca69a6",
+  "models": [
+    "DF804",
+    "DF904"
+  ],
+  "manual_pages": 97,
+  "same_family_rows_compared": 63,
+  "same_family_source_ids": [
+    "SRC-DONGFENG-DF804-DF904-RU-AVSPEC"
+  ],
+  "rows": 18,
+  "locator_corrections": 4,
+  "unique_source_pages": [
+    40,
+    44,
+    45,
+    48,
+    49,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    90,
+    91,
+    92,
+    94
+  ],
+  "positive_fixtures": 36,
+  "negative_fixtures": 36,
+  "count_as_ingested": 0,
+  "repo_head": "b365aa9c6c8c2136b3027593028addf5e8d92d91",
+  "dedup": "按同型号跨分册核对现有条目、表格、部位、数值和控制条件。压缩同一选件表同一总成的型号/数量，不逐行凑数。DF504/DF554 俄文版章节存在相近文字，前后桥数值和图号不保证同一版，多机型独立证据须另立分册。"
+}

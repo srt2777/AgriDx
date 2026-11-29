@@ -1,0 +1,573 @@
+[
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104前桥主销油杯和十字轴每年分别至少打几次润滑脂？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-01",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-01",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第59页，印刷第53页，第五章第21项、图5-23"
+      ]
+    ],
+    "must": [
+      "每侧两只",
+      "每年至少",
+      "十字轴"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104前桥主销油杯和十字轴每年分别至少打几次润滑脂？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-01",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LF1504前桥主销油杯和十字轴每年分别至少打几次润滑脂？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-01",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104节温器在多少度以上才让冷却液流经水箱？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-02",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-02",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第61页，印刷第55页，第五章第29项冷却系统保养"
+      ]
+    ],
+    "must": [
+      "75",
+      "节温器",
+      "水箱"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104节温器在多少度以上才让冷却液流经水箱？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-02",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LF1504节温器在多少度以上才让冷却液流经水箱？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-02",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红LN2104只有倒挡没有前进挡，跟前进和倒退都没有的检查方向有什么不同？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-03",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-03",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第65、66页，印刷第59、60页，表6-2第1项和跨页第2项"
+      ]
+    ],
+    "must": [
+      "电磁阀",
+      "离合器",
+      "齿轮泵",
+      "换向开关",
+      "管路",
+      "安全停机",
+      "不安排试车、拆检或调压"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红LN2104只有倒挡没有前进挡，跟前进和倒退都没有的检查方向有什么不同？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-03",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红LF1504只有倒挡没有前进挡，跟前进和倒退都没有的检查方向有什么不同？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-03",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104确认是前桥异响，差速器以外还查哪些零件？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-04",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-04",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第67页，印刷第61页，表6-4第3项"
+      ]
+    ],
+    "must": [
+      "印痕",
+      "轴承",
+      "最终传动"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104确认是前桥异响，差速器以外还查哪些零件？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-04",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LF1504确认是前桥异响，差速器以外还查哪些零件？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-04",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104失去动力后，方向盘也完全不能人力转向，手册列了哪些可能原因？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-05",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-05",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第68页，印刷第62页，表6-5第5项"
+      ]
+    ],
+    "must": [
+      "转子",
+      "油缸",
+      "单向阀",
+      "进气",
+      "安全停机",
+      "不安排试车、拆检或调压"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104失去动力后，方向盘也完全不能人力转向，手册列了哪些可能原因？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-05",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LF1504失去动力后，方向盘也完全不能人力转向，手册列了哪些可能原因？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-05",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104蓄电池充不满，原厂手册说如果充电液发褐，可能跟哪些因素有关？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-06",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-06",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第70页，印刷第62页，表6-10第2项"
+      ]
+    ],
+    "must": [
+      "充电",
+      "固定",
+      "起动"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104蓄电池充不满，原厂手册说如果充电液发褐，可能跟哪些因素有关？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-06",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LF1504蓄电池充不满，原厂手册说如果充电液发褐，可能跟哪些因素有关？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-06",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104电瓶外壳裂了，手册有哪些原因，跟托架松动有关系吗？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-07",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-07",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第70页，印刷第62页，表6-10第3项"
+      ]
+    ],
+    "must": [
+      "通气孔",
+      "急剧放电",
+      "减振垫",
+      "安全停机",
+      "不安排试车、拆检或调压"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104电瓶外壳裂了，手册有哪些原因，跟托架松动有关系吗？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-07",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LF1504电瓶外壳裂了，手册有哪些原因，跟托架松动有关系吗？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-07",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红LN2104确认是行驶制动储液罐低液位红灯亮，补完应看哪条刻线，还要检查什么？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-08",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-08",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第55页，印刷第49页，第五章第2项、图5-3"
+      ]
+    ],
+    "must": [
+      "漏",
+      "最高标记线",
+      "低于下限",
+      "安全停机",
+      "不安排试车、拆检或调压"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红LN2104确认是行驶制动储液罐低液位红灯亮，补完应看哪条刻线，还要检查什么？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-08",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "东方红LF1504确认是行驶制动储液罐低液位红灯亮，补完应看哪条刻线，还要检查什么？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-08",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104",
+    "input": {
+      "brand": "东方红",
+      "model": "LN2104",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104动力输出轴壳体上的M14×1.5螺栓手册要用多少牛米？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-09",
+    "evidence": [
+      [
+        "KB-YTO-LN2104-OM2018-D065-09",
+        "SRC-YTO-LN2104-OM2018",
+        "PDF物理第73页，印刷第65页，附录二表7-2 动力输出轴壳体螺栓行"
+      ]
+    ],
+    "must": [
+      "M14×1.5",
+      "220",
+      "动力输出轴壳体",
+      "安全停机",
+      "不安排试车、拆检或调压"
+    ]
+  },
+  {
+    "case": "东方红LN2104错型冲突",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LN2104动力输出轴壳体上的M14×1.5螺栓手册要用多少牛米？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-09",
+    "evidence": []
+  },
+  {
+    "case": "东方红LN2104错型排除",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "LF1504动力输出轴壳体上的M14×1.5螺栓手册要用多少牛米？"
+        }
+      ]
+    },
+    "prefix": "KB-YTO-LN2104-OM2018-D065-09",
+    "evidence": []
+  }
+]

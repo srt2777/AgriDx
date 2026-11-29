@@ -1,0 +1,152 @@
+[
+  {
+    "path": "parallel-065-yto-domestic/README.md",
+    "sha256": "7f573b52b64fd0ee4738b4d39c2cfdb6ab863937b0670a7fa1128be4a7c618fb",
+    "bytes": 2290
+  },
+  {
+    "path": "parallel-065-yto-domestic/ln2104-candidates.json",
+    "sha256": "4fefb0b8890027414985a015692a9c2261eecbf951fa471901941070db20215b",
+    "bytes": 17115
+  },
+  {
+    "path": "parallel-065-yto-domestic/natural-http-final.json",
+    "sha256": "512870386f621937d229e07be07c6d9d464b54fef6de99db766dfdfc13ce2bce",
+    "bytes": 32012
+  },
+  {
+    "path": "parallel-065-yto-domestic/browser-fixtures-27.json",
+    "sha256": "84b2e30b17e7d3df310e4fe5fd25ea664f818c1d89d643ea6426db3896365471",
+    "bytes": 14625
+  },
+  {
+    "path": "parallel-065-yto-domestic/product-verify-final.log",
+    "sha256": "77160311bbf9c37093671c39fbbcdb86ab7161c2c73811b3104ebd07779258cb",
+    "bytes": 204
+  },
+  {
+    "path": "parallel-065-yto-domestic/prepare.py",
+    "sha256": "ac7898f371f646ce9049dc60409bbe0f48f0a312f86c1485009f7c1d75baa48a",
+    "bytes": 13199
+  },
+  {
+    "path": "parallel-065-yto-domestic/install-tail.py",
+    "sha256": "245ea3592d03e32f27cfa7a7f5c9eacb81da1a8921e559137b88f5fa621b9c87",
+    "bytes": 4177
+  },
+  {
+    "path": "parallel-065-yto-domestic/retest-http.mjs",
+    "sha256": "f52243463ee750942dbf0e41ccac615f62ee3740b7c7321e790e288cef15fe9b",
+    "bytes": 2500
+  },
+  {
+    "path": "parallel-066-lovol-domestic/p5000-reviewed-candidates.json",
+    "sha256": "a518b014dded7f8876ebd4cda2593c59930d41a737f65500cef89bf2ba0fd5d3",
+    "bytes": 9129
+  },
+  {
+    "path": "parallel-066-lovol-domestic/ta-maint-reviewed-candidates.json",
+    "sha256": "31df20734e8719f3628772dc9fb14683a3c670771f07481f4d1736908ad8f8b3",
+    "bytes": 13420
+  },
+  {
+    "path": "parallel-066-lovol-domestic/p5000-live-http-natural-text.json",
+    "sha256": "6b2742a435da65da34967aaef8b76a7aa4ff395770a406f7d30a477c9486f087",
+    "bytes": 15898
+  },
+  {
+    "path": "parallel-066-lovol-domestic/p5000-live-http-verification.json",
+    "sha256": "e59afefc546a1484223a57b1497c6fa73b81a270ad350e6ea3da5d71c5c0fafb",
+    "bytes": 15904
+  },
+  {
+    "path": "parallel-066-lovol-domestic/ta-live-http.json",
+    "sha256": "78abe3223e281efaedb20a48152e1cba4d38ed4ebead7da159cb58342779babf",
+    "bytes": 16632
+  },
+  {
+    "path": "parallel-066-lovol-domestic/p5000-product-verify.log",
+    "sha256": "e584a72722e2a7fb0cf258ffaf7fad86d9d72b09487d92ac77ceceaa1dc8e4d8",
+    "bytes": 204
+  },
+  {
+    "path": "parallel-066-lovol-domestic/ta-product-verify.log",
+    "sha256": "ad86f650b54853960b1dfa0524a53d53cac6eff20cdc03a8f96077bac1f7205c",
+    "bytes": 205
+  },
+  {
+    "path": "parallel-066-lovol-domestic/make-p5000.py",
+    "sha256": "c6fe0ed3028875641e056fd250b5398718573d74aa589206e38562132ec23cf0",
+    "bytes": 8378
+  },
+  {
+    "path": "parallel-066-lovol-domestic/make-ta-maint.py",
+    "sha256": "ba1a94db9f1a0fe416a06ec366dc54eb989deaa2cffcbe3b11822fb217eb28c1",
+    "bytes": 8723
+  },
+  {
+    "path": "parallel-066-lovol-domestic/test-p5000-http.py",
+    "sha256": "c163fb33e45531692734abb7023f99635db800370b4a1d55d35a159538b14f4c",
+    "bytes": 2353
+  },
+  {
+    "path": "parallel-066-lovol-domestic/ta-replay.mjs",
+    "sha256": "8b9db3f8d9da9dcd454597ec33135189aaff99dac95d44a53f622d285e5fda26",
+    "bytes": 1703
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/README.md",
+    "sha256": "429f6dc44c7aabe4e166aa655e6ec69ea069d01e2378c93bebf83fa8b9bf87d0",
+    "bytes": 1616
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/candidate-cards.md",
+    "sha256": "c274875254de998c719b1708258a4a1c53f294ea931f0468dbadfa1cd602a284",
+    "bytes": 27183
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/candidates.jsonl",
+    "sha256": "85beaa3516987351b776016450646694066779bf42c17b03bc05906de24d7eaf",
+    "bytes": 51242
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/receipt.json",
+    "sha256": "aa393dde0767d52cff44622cc51357c707a7641267d5051d70042b8edff5d653",
+    "bytes": 1070
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/existing-locator-corrections.json",
+    "sha256": "045aac3c71d6420a08480a796c657976c301a1d2f8b15a46e9b73e4b88c6ac91",
+    "bytes": 1640
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/source-register-locator-correction.json",
+    "sha256": "e3689bfa80cf6ec132e8b73978349ca41ecfb166cf97ecca1d89681a6120755f",
+    "bytes": 754
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/http-replay-final.json",
+    "sha256": "a6a09f95612fdb13d8fd6dff921dc1658f0234cba7aa5ada1ac3393b941ec04f",
+    "bytes": 267582
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/corrected-table-rows-verify.log",
+    "sha256": "3e5290f38a49ab06fbab49dc2f5c4322f4f5e087d80fd73613650b89aad7671b",
+    "bytes": 204
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/product-verify.log",
+    "sha256": "77160311bbf9c37093671c39fbbcdb86ab7161c2c73811b3104ebd07779258cb",
+    "bytes": 204
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/prepare.py",
+    "sha256": "646f9c0acb02cd3355a6a80fd6c6a5dffef776c05a5875ec9d985d356fb93129",
+    "bytes": 29773
+  },
+  {
+    "path": "parallel-067-dongfeng-domestic/replay-http.mjs",
+    "sha256": "04e3e23f39c9c41846d512dafdb98fc3ad0c49aff350265b8a6ecf9755e61db9",
+    "bytes": 5595
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "base_commit": "b365aa9c6c8c2136b3027593028addf5e8d92d91",
+  "source": {
+    "id": "SRC-LOVOL-TA550-854-EN",
+    "title": "LOVOL-TA Series Wheeled Tractor Operation Manual",
+    "sha256": "a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb",
+    "url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf",
+    "pages": 146,
+    "original_bytes": 6218071
+  },
+  "review": {
+    "previousTARecords": 46,
+    "newCandidates": 5,
+    "catalogAdded": 0,
+    "excluded": [
+      "物理第91页两驱有级前轮距正文1350～1650毫米与第92页型号表1400～1700毫米矛盾，且另有无级配置，未采纳前轮距",
+      "物理第106页半分置式提升器滤油器50小时与总表200小时关系可能依零件或配置不同，未泛化",
+      "不转录涉及燃油清洗、喷油泵压力调节、地面举升和拆卸的操作步骤"
+    ]
+  },
+  "candidates": [
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-AIR-DRY",
+      "brand": "雷沃",
+      "model": "TA550 / TA554 / TA600 / TA604 / TA650 / TA654 / TA700 / TA704 / TA750 / TA754 / TA800 / TA804 / TA820 / TA824 / TA850 / TA854",
+      "models": [
+        "TA550",
+        "TA554",
+        "TA600",
+        "TA604",
+        "TA650",
+        "TA654",
+        "TA700",
+        "TA704",
+        "TA750",
+        "TA754",
+        "TA800",
+        "TA804",
+        "TA820",
+        "TA824",
+        "TA850",
+        "TA854"
+      ],
+      "source_id": "SRC-LOVOL-TA550-854-EN",
+      "entry_type": "维护/故障知识",
+      "title": "TA干式双级空气滤清器的保养触发和安全滤芯更换比例",
+      "content": "干式空气滤清器堵塞报警点亮后要保养。积尘多时，手册建议每8小时维护一次。每日或加燃油时检查空滤至发动机进气连接、软管接头和空滤壳端盖是否密封。手册建议主滤芯更换3次时更换1次安全滤芯。提前保养发现安全滤芯清洁时，保持原来的固定状态。清理空滤壳时留装安全滤芯，手册禁止用压缩空气吹空滤壳，也禁止用油或水冲洗滤芯。",
+      "scope_boundary": "只适用英文手册封面列明的雷沃TA机型和实装对应结构。出版年月及中国排放阶段未确认，先核对铭牌、随车手册和实车部件。 仅适用图5-48所示干式双级空滤，滤芯规格以实装铭牌为准。",
+      "locator": "PDF物理第106页（印刷第97页）、PDF物理第107页（印刷第98页），第5.13节，图5-48",
+      "source_url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf#page=107",
+      "status": "原件SHA-256一致，选页表格和插图已经复核。",
+      "component": "engine",
+      "part_ids": [
+        "air-filter"
+      ],
+      "positive_question": "雷沃TA854装干式双级空滤，尘土大时几小时注意保养？主滤芯换几回换一次安全滤芯？",
+      "expected_answer_terms": [
+        "8小时",
+        "3次",
+        "1次"
+      ],
+      "negative_model": "TD904",
+      "near_entries": [],
+      "rendered_evidence": [
+        {
+          "file": "evidence/TA-p106.png",
+          "sha256": "5fd3da512aece176dd4a90193891c81ebc090b436a44cb4ea06fdee047c5b930"
+        },
+        {
+          "file": "evidence/TA-p107.png",
+          "sha256": "dbd3a82899d83aa91770bc55fd3411bf7d09a8da58fbde30a42f9468dba1ca5f"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-AIR-WET",
+      "brand": "雷沃",
+      "model": "TA550 / TA554 / TA600 / TA604 / TA650 / TA654 / TA700 / TA704 / TA750 / TA754 / TA800 / TA804 / TA820 / TA824 / TA850 / TA854",
+      "models": [
+        "TA550",
+        "TA554",
+        "TA600",
+        "TA604",
+        "TA650",
+        "TA654",
+        "TA700",
+        "TA704",
+        "TA750",
+        "TA754",
+        "TA800",
+        "TA804",
+        "TA820",
+        "TA824",
+        "TA850",
+        "TA854"
+      ],
+      "source_id": "SRC-LOVOL-TA550-854-EN",
+      "entry_type": "维护/故障知识",
+      "title": "TA油浴式空气滤清器的按工况保养周期",
+      "content": "油浴式空气滤清器堵塞报警点亮后保养。第5.14节按工况给出空滤日常保养间隔，少尘常规环境为50小时，严重扬尘环境建议15～30小时。每日或加燃油时检查进气软管接头和空滤壳端盖的密封。第5.1节维护表另列油浴式空滤油盆每200小时清洁维护，按轮班和环境做的日常检查同时适用。",
+      "scope_boundary": "只适用英文手册封面列明的雷沃TA机型和实装对应结构。出版年月及中国排放阶段未确认，先核对铭牌、随车手册和实车部件。 仅适用配油浴式空滤的实车。15～30小时是严重扬尘环境建议，200小时对应定期油盆维护。",
+      "locator": "PDF物理第80页（印刷第71页）、PDF物理第107页（印刷第98页），表5-1第21项与第5.14节",
+      "source_url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf#page=107",
+      "status": "原件SHA-256一致，选页表格和插图已经复核。",
+      "component": "engine",
+      "part_ids": [
+        "air-filter"
+      ],
+      "positive_question": "雷沃TA550配油浴式空气滤清器，少尘和严重扬尘环境各多久保养？油盆维护周期呢？",
+      "expected_answer_terms": [
+        "50小时",
+        "15～30小时",
+        "200小时"
+      ],
+      "negative_model": "TX平台",
+      "near_entries": [],
+      "rendered_evidence": [
+        {
+          "file": "evidence/TA-p80.png",
+          "sha256": "4c39da69e3b32fae11b047ac57e7d2fbf81fd4eeea8e103311de3276e9ae49b2"
+        },
+        {
+          "file": "evidence/TA-p107.png",
+          "sha256": "dbd3a82899d83aa91770bc55fd3411bf7d09a8da58fbde30a42f9468dba1ca5f"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-AXLE-OIL",
+      "brand": "雷沃",
+      "model": "TA554 / TA604 / TA654 / TA704 / TA754 / TA804 / TA824 / TA854",
+      "models": [
+        "TA554",
+        "TA604",
+        "TA654",
+        "TA704",
+        "TA754",
+        "TA804",
+        "TA824",
+        "TA854"
+      ],
+      "source_id": "SRC-LOVOL-TA550-854-EN",
+      "entry_type": "维护/故障知识",
+      "title": "TA四驱前驱动桥主传动、左右终传动的油位检查和换油周期",
+      "content": "对应四驱前驱动桥，主传动和左右终传动的油位每400小时检查一次，润滑油每1600小时更换一次。图5-22标注两侧轮边终传动油塞。判定左右轮边油位时以油塞孔位于轮中心对应高度为检油位置，正常油面到达油塞孔，油种和加注量按随车资料确认。",
+      "scope_boundary": "只适用英文手册封面列明的雷沃TA机型和实装对应结构。出版年月及中国排放阶段未确认，先核对铭牌、随车手册和实车部件。 只限八个4WD型号及图示轮边油室，核对油塞位置和各油腔，四驱车的周期与检查位置须符合实车资料。",
+      "locator": "PDF物理第80页（印刷第71页）、PDF物理第91页（印刷第82页），表5-1第29、31、40、41项和第5.7.3.2节图5-22",
+      "source_url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf#page=91",
+      "status": "原件SHA-256一致，选页表格和插图已经复核。",
+      "component": "chassis",
+      "part_ids": [
+        "front-axle"
+      ],
+      "positive_question": "雷沃TA854四驱前驱桥主传动和两边终传动什么时候查油、什么时候换油？轮边油位怎么看？",
+      "expected_answer_terms": [
+        "400小时",
+        "1600小时",
+        "油塞孔"
+      ],
+      "negative_model": "TA850",
+      "near_entries": [
+        "KB-LOVOL-TA-EN-TS-046"
+      ],
+      "rendered_evidence": [
+        {
+          "file": "evidence/TA-p80.png",
+          "sha256": "4c39da69e3b32fae11b047ac57e7d2fbf81fd4eeea8e103311de3276e9ae49b2"
+        },
+        {
+          "file": "evidence/TA-p91.png",
+          "sha256": "8b3a2038fe58a05b2fb4552c8bb980094cd356fc125e4e9d150b508a60e05930"
+        }
+      ],
+      "drive_configuration": "4WD"
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-REAR-TRACK",
+      "brand": "雷沃",
+      "model": "TA550 / TA554 / TA600 / TA604 / TA650 / TA654 / TA700 / TA704 / TA750 / TA754 / TA800 / TA804 / TA820 / TA824 / TA850 / TA854",
+      "models": [
+        "TA550",
+        "TA554",
+        "TA600",
+        "TA604",
+        "TA650",
+        "TA654",
+        "TA700",
+        "TA704",
+        "TA750",
+        "TA754",
+        "TA800",
+        "TA804",
+        "TA820",
+        "TA824",
+        "TA850",
+        "TA854"
+      ],
+      "source_id": "SRC-LOVOL-TA550-854-EN",
+      "entry_type": "维护/故障知识",
+      "title": "TA按后轮胎规格查询有级后轮距",
+      "content": "在第5.9.1.2节图表对应的有级轮距配置下，TA550用12.4-28后轮胎，列出的后轮距为1330、1430、1530、1630、1730、1830毫米，常用1530毫米。TA554、TA600、TA604用14.9-28后轮胎；TA650至TA854各列名型号用14.9-30后轮胎。这两组均列出1430、1530、1630、1730、1830毫米，常用1530毫米。图中通过轮辋、辐板和轮毂安装位置区别有级轮距。手册注明左右轮互换后核对轮胎旋向标记与车辆前进滚动方向一致。",
+      "scope_boundary": "只适用英文手册封面列明的雷沃TA机型和实装对应结构。出版年月及中国排放阶段未确认，先核对铭牌、随车手册和实车部件。 仅限图示有级后轮距及对应的轮辋和轮胎规格。无级轮距、前轮距和其他轮胎用各自资料核对。",
+      "locator": "PDF物理第92页（印刷第83页），第5.9.1.2节图5-24及原页标记Fig.5-2的规格表",
+      "source_url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf#page=92",
+      "status": "原件SHA-256一致，选页表格和插图已经复核。",
+      "component": "chassis",
+      "part_ids": [
+        "tyre",
+        "wheel-rim"
+      ],
+      "positive_question": "雷沃TA550配12.4-28后轮胎，有级后轮距的六档是多少？1530毫米常用吗？",
+      "expected_answer_terms": [
+        "1330",
+        "1830毫米",
+        "常用1530毫米"
+      ],
+      "negative_model": "TD904",
+      "near_entries": [],
+      "rendered_evidence": [
+        {
+          "file": "evidence/TA-p92.png",
+          "sha256": "86d8e1cd62900d2cfec02129855a366bd431bfc08d4da7378fa7fce2e4707bdf"
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-FUSE",
+      "brand": "雷沃",
+      "model": "TA550 / TA554 / TA600 / TA604 / TA650 / TA654 / TA700 / TA704 / TA750 / TA754 / TA800 / TA804 / TA820 / TA824 / TA850 / TA854",
+      "models": [
+        "TA550",
+        "TA554",
+        "TA600",
+        "TA604",
+        "TA650",
+        "TA654",
+        "TA700",
+        "TA704",
+        "TA750",
+        "TA754",
+        "TA800",
+        "TA804",
+        "TA820",
+        "TA824",
+        "TA850",
+        "TA854"
+      ],
+      "source_id": "SRC-LOVOL-TA550-854-EN",
+      "entry_type": "维护/故障知识",
+      "title": "TA平地板9路和非平地板10路保险丝区别",
+      "content": "先核对实车图示及保险丝盒标识。图5-37非平地板为10路：1制动灯和喇叭10A，2转向灯15A，3加热空调、风机和雨刮30A，4近光10A，5远光10A，6仪表与继电器线圈电源15A，7位置灯15A，8顶灯15A，9预热装置20A，10后灯10A。图5-38平地板为9路：1制动灯和喇叭10A，2转向警示灯10A，3雨刮和空调20A，4近光10A，5远光10A，6附件电源20A，7位置灯5A，8灯光继电器15A，9后灯10A。确认保险丝损坏后使用同额定电流的保险丝，手册禁止用铜线代替。",
+      "scope_boundary": "只适用英文手册封面列明的雷沃TA机型和实装对应结构。出版年月及中国排放阶段未确认，先核对铭牌、随车手册和实车部件。 平地板和非平地板各按实车保险丝盒，表5-4印刷的两行行头互换，根据各格的A单位和负载名配对复核。",
+      "locator": "PDF物理第99页（印刷第90页）、PDF物理第100页（印刷第91页），第5.10.6节图5-37、图5-38和表5-3、表5-4",
+      "source_url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf#page=100",
+      "status": "原件SHA-256一致，选页表格和插图已经复核。",
+      "component": "electrical",
+      "part_ids": [
+        "fuse"
+      ],
+      "positive_question": "雷沃TA854平地板保险丝盒位置灯和附件供电是几号几安，有没有与非平地板不一样？",
+      "expected_answer_terms": [
+        "7位置灯5A",
+        "6附件电源20A",
+        "7位置灯15A"
+      ],
+      "negative_model": "TD904",
+      "near_entries": [
+        "KB-LOVOL-TA-EN-TS-044"
+      ],
+      "rendered_evidence": [
+        {
+          "file": "evidence/TA-p99.png",
+          "sha256": "befe792bf8a390f359dbc219e9aabc75b36c8ff851fbeaeb131c36d594d5e4ca"
+        },
+        {
+          "file": "evidence/TA-p100.png",
+          "sha256": "1f42d4eefff5c1ac90a37ae06fbb744984143aad9dab73ac9444515f913db074"
+        }
+      ]
+    }
+  ]
+}

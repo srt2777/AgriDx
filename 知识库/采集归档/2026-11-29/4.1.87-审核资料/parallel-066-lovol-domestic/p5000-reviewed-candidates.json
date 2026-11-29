@@ -1,0 +1,162 @@
+{
+  "base_commit": "b365aa9c6c8c2136b3027593028addf5e8d92d91",
+  "source": {
+    "id": "SRC-LV-P5000-TRAINING",
+    "title": "阿波斯P5000拖拉机交机培训手册",
+    "url": "https://0.att.s105.cn/f/201809/19161645_3081.pdf",
+    "sha256": "5e7b9ae5d2c17247c292714e717d79b9f62adfa9a01409f4670cedd8574ef3a6",
+    "bytes": 3645108,
+    "pdf_pages": 40,
+    "source_class": "厂家交机培训手册",
+    "limits": "图示配置适用，正式版次、子型号与排放档未获确认"
+  },
+  "review": {
+    "same_source_or_edition_count": 63,
+    "source_cards": 2,
+    "candidate_count": 3,
+    "duplicate_or_enrichment_count": 4,
+    "catalog_added": 0
+  },
+  "candidates": [
+    {
+      "entry_id": "KB-LV-P5000-OP-WHEEL-TORQUE",
+      "brand": "雷沃",
+      "model": "P5000",
+      "models": [
+        "P5000"
+      ],
+      "source_id": "SRC-LV-P5000-TRAINING",
+      "entry_type": "操作/维护知识",
+      "title": "P5000前后车轮轮辋、辐板与轮毂螺栓分别用多少紧固扭矩",
+      "content": "每日检查车轮固定螺栓。图示前轮的轮辋与辐板连接螺栓、辐板与轮毂连接螺栓，均为265～311 N·m。图示后轮的轮辋与辐板连接螺栓为265～311 N·m，辐板与轮毂连接螺栓为530～650 N·m。原资料规定按所列扭矩完成初紧，行驶约100米后，再按所列扭矩复紧全部车轮固定螺栓。",
+      "locator": "PDF物理第32页，印刷第32页，紧固车轮固定螺栓与配图",
+      "source_url": "https://0.att.s105.cn/f/201809/19161645_3081.pdf#page=32",
+      "scope_boundary": "仅限《阿波斯P5000拖拉机交机培训手册》图示的原始配置。先核对实车结构、铭牌及随车操作手册。具体操作以随车手册为准。 限图示轮辋、辐板和轮毂连接件。先区分前后轮和两类紧固位置。",
+      "status": "原件校验值一致并已核对选页扫描图文。待条目入库和产品检索验证。",
+      "component": "chassis",
+      "part_ids": [
+        "wheel-rim",
+        "wheel-fastener"
+      ],
+      "lookup_terms": "前轮、后轮、车轮、轮辋、轮毂＋螺栓、辐板、扭矩、力矩＋多少、复紧、拧紧、100米",
+      "positive_question": "阿波斯P5000的后轮辐板接轮毂螺栓要多少扭矩，轮辋螺栓和前轮一样吗？什么时候复紧？",
+      "expected_answer_terms": [
+        "530～650 N·m",
+        "265～311 N·m",
+        "100米"
+      ],
+      "negative_model": "TD904",
+      "negative_question": "阿波斯TD904的后轮辐板接轮毂螺栓要多少扭矩，轮辋螺栓和前轮一样吗？什么时候复紧？",
+      "near_entries": [
+        "KB2000-20261015-LVP5000-055",
+        "KB2000-20261015-LVP5000-056"
+      ],
+      "dedup_pattern": "265.{0,8}311|530.{0,8}650|车轮固定螺栓.{0,15}扭矩",
+      "rendered_evidence": {
+        "file": "evidence/P5000-p32.png",
+        "sha256": "5e8901a68b1e195c838a43cbae3421a15ce0263df0b5019cedc5071fa149a719"
+      }
+    },
+    {
+      "entry_id": "KB-LV-P5000-OP-WHEEL-TREAD",
+      "brand": "雷沃",
+      "model": "P5000",
+      "models": [
+        "P5000"
+      ],
+      "source_id": "SRC-LV-P5000-TRAINING",
+      "entry_type": "操作/维护知识",
+      "title": "P5000四驱轮距改装后核对前轮挡泥板间隙、左右对称和胎纹方向",
+      "content": "同型四驱车通过图示轮辋与辐板安装位置等选项改变轮距。前轮装完后，培训资料要求轮胎与挡泥板留有25毫米间隙，两侧轮胎到整机中心线等距。左右车轮总成互换后，要确认轮胎V字形胎纹指向前进方向。资料建议后轮外侧比前轮外侧略宽，具体轮胎、轮辋与可调轮距组合查随车操作手册的表E16.1。",
+      "locator": "PDF物理第36页，印刷第36页，轮距的调整与轮辋、辐板安装示图",
+      "source_url": "https://0.att.s105.cn/f/201809/19161645_3081.pdf#page=36",
+      "scope_boundary": "仅限《阿波斯P5000拖拉机交机培训手册》图示的原始配置。先核对实车结构、铭牌及随车操作手册。具体操作以随车手册为准。 只限图示阿波斯P5000四驱轮组，25毫米为该培训资料的装配核对值，不延伸到其他车型或防滑链配置。",
+      "status": "原件校验值一致并已核对选页扫描图文。待条目入库和产品检索验证。",
+      "component": "chassis",
+      "part_ids": [
+        "wheel-rim",
+        "tyre"
+      ],
+      "lookup_terms": "轮距、车轮总成、前轮、挡泥板＋间隙、中心线、胎纹、对调、互换＋多少、核对、怎么、什么",
+      "positive_question": "阿波斯P5000改轮距后，前轮和挡泥板留多少间隙？左右对调后V形胎纹朝哪里？",
+      "expected_answer_terms": [
+        "25毫米",
+        "中心线等距",
+        "前进方向"
+      ],
+      "negative_model": "TB平台",
+      "negative_question": "阿波斯TB平台改轮距后，前轮和挡泥板留多少间隙？左右对调后V形胎纹朝哪里？",
+      "near_entries": [
+        "KB2000-20261015-LVP5000-052",
+        "KB2000-20261015-LVP5000-056",
+        "KB2000-20261015-JD6M-098"
+      ],
+      "dedup_pattern": "挡泥板.{0,12}25\\s*(?:毫米|mm)|轮距的调整",
+      "rendered_evidence": {
+        "file": "evidence/P5000-p36.png",
+        "sha256": "e7fc5ec17f30026856456f42351bc0ea2aa44ddb33a2f8972465f6a1f904acca"
+      }
+    },
+    {
+      "entry_id": "KB-LV-P5000-OP-TFT-ALARMS",
+      "brand": "雷沃",
+      "model": "P5000",
+      "models": [
+        "P5000"
+      ],
+      "source_id": "SRC-LV-P5000-TRAINING",
+      "entry_type": "操作/维护知识",
+      "title": "P5000 TFT组合仪表怎样区分机油、齿轮油、制动与燃油系统告警图标",
+      "content": "同款TFT仪表图中，13号是发动机机油压力指示报警灯；14号是齿轮油压力报警，15号是齿轮油温度报警。16号表示发动机空滤报警；17号是制动系统压力报警，18号是制动油报警；19号是燃油滤清报警，20号是油水分离报警；21号是故障报警提示，22号是信息提示。图中编号用于对照插图，不能当作整机的电子故障码。机油及制动报警以随车操作手册确认停机检查要求。",
+      "locator": "PDF物理第8页，印刷第8页，TFT组合仪表指示图示，第13至22号",
+      "source_url": "https://0.att.s105.cn/f/201809/19161645_3081.pdf#page=8",
+      "scope_boundary": "仅限《阿波斯P5000拖拉机交机培训手册》图示的原始配置。先核对实车结构、铭牌及随车操作手册。具体操作以随车手册为准。 须核对TFT屏与图中布置一致；第23、24号的图示引线和文字对应不清，本卡不引用这两项。",
+      "status": "原件校验值一致并已核对选页扫描图文。待条目入库和产品检索验证。",
+      "component": "electrical",
+      "part_ids": [
+        "instrument-panel"
+      ],
+      "lookup_terms": "仪表、TFT、报警灯、指示图标＋机油、齿轮油、制动、空滤、油水分离、燃油滤清＋哪个、区分、表示、意思、编号、几号",
+      "positive_question": "阿波斯P5000的TFT仪表，机油压力、齿轮油温、制动压力、油水分离告警分别是几号图标？",
+      "expected_answer_terms": [
+        "13号",
+        "15号",
+        "17号",
+        "20号"
+      ],
+      "negative_model": "TX平台",
+      "negative_question": "阿波斯TX平台的TFT仪表，机油压力、齿轮油温、制动压力、油水分离告警分别是几号图标？",
+      "near_entries": [
+        "KB2000-20261015-LVP5000-007",
+        "KB2000-20261015-LVP5000-014"
+      ],
+      "dedup_pattern": "齿轮油压力报警.{0,60}齿轮油温度报警|油水分离报警",
+      "rendered_evidence": {
+        "file": "evidence/P5000-p8.png",
+        "sha256": "3b428919f59f214e18b6d1ee6a34669d5a036487205bef6d223f4200303dfde7"
+      }
+    }
+  ],
+  "duplicate_or_enrichment": [
+    {
+      "existing_id": "KB-LV-P5000-TRAINING-007",
+      "page": 28,
+      "decision": "原卡已有膨胀箱液位、检查时机和冷却液清理。若补防冻液期限，应保留“培训资料原页记载2年或1000小时，不能代替实车更换规范”，不计新增。"
+    },
+    {
+      "existing_id": "KB-LOVOL-TD-TL2-SM-02-EN-MT-007",
+      "page": 32,
+      "decision": "绿足、黑充、白更换与已有雷沃TD观测卡相同，另有跨品牌颜色对照不同。只可复核原车标签后考虑追加P5000分册证据，不计新增。"
+    },
+    {
+      "existing_id": "KB2000-20261015-LVTD-025",
+      "page": 23,
+      "decision": "断电并拔发动机ECU接头、转动锁止手柄的保护方法与已有TD卡重合。不能整体继承TD卡的诊断口位置；仅保留背书，不计新增。"
+    },
+    {
+      "existing_id": "KB2000-20261015-LVP5000-037",
+      "page": 27,
+      "decision": "换滤芯后应排气已存在。培训资料所列带压油路操作未与对应发动机维修手册核对，暂不采纳实际拆接步骤，不计新增。"
+    }
+  ]
+}

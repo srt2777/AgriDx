@@ -1,0 +1,264 @@
+{
+  "version": "4.1.86",
+  "results": [
+    {
+      "positive": true,
+      "model": "P5000",
+      "question": "阿波斯P5000的后轮辐板接轮毂螺栓要多少扭矩，轮辋螺栓和前轮一样吗？什么时候复紧？",
+      "httpStatus": 200,
+      "target": "KB-LV-P5000-OP-WHEEL-TORQUE",
+      "terms": {
+        "530～650 N·m": true,
+        "265～311 N·m": true,
+        "100米": true
+      },
+      "targetInSources": true,
+      "targetInKnowledge": true,
+      "route": "local",
+      "reason": "llm_not_configured",
+      "result": "insufficient_evidence",
+      "ids": [
+        "KB-LV-P5000-OP-WHEEL-TORQUE",
+        "KB-LV-P5000-OP-WHEEL-TREAD",
+        "KB-LV-P5000-TRAINING-001",
+        "KB2000-20261015-LVP5000-051",
+        "TK-3303"
+      ],
+      "details": [
+        {
+          "entryId": "KB-LV-P5000-OP-WHEEL-TORQUE",
+          "sourceId": "SRC-LV-P5000-TRAINING",
+          "relevance": {
+            "score": 24,
+            "method": "keyword-weighted-overlap",
+            "calibrated": false,
+            "level": "high"
+          },
+          "coverage": {
+            "symptom": false,
+            "causes": false,
+            "checks": false,
+            "repair": false
+          },
+          "coverageSufficient": false,
+          "modelMatch": "exact",
+          "referenceVerification": "verified",
+          "verificationBasis": "document-review",
+          "sourceIndexed": true,
+          "riskLevel": "unknown",
+          "directEligible": false,
+          "excluded": false,
+          "retrieval": {
+            "tier": "exact",
+            "basis": [
+              "归档品牌与明确型号适用性筛选",
+              "向量语义亦支持（余弦 0.13）"
+            ],
+            "referenceOnly": false,
+            "recall": "keyword+vector"
+          }
+        }
+      ],
+      "answer": "每日检查车轮固定螺栓。图示前轮的轮辋与辐板连接螺栓、辐板与轮毂连接螺栓，均为265～311 N·m。图示后轮的轮辋与辐板连接螺栓为265～311 N·m，辐板与轮毂连接螺栓为530～650 N·m。原资料规定按所列扭矩完成初紧，行驶约100米后，再按所列扭矩复紧全部车轮固定螺栓。当前服务端未配置外部 AI 密钥，本次没有调用外部模型。\n\n限本文件封面型号及原始配置；当前国四机型和改款适用性待厂家核实；完整下载指HTTP长度与MD5一致、可解析至末页；未进行逐页内容审核；交机培训资料仅作入门参考，不能替代产品随附整机使用保养说明书；封面和目录未给出明确版本日期；2018-09是PDF创建/网站存储记录，不等于正式出版版本；扫描图片PDF未完成全书OCR；新增6条仅依据目视核对的选定扫描正文页，未核对正文及目录不作为诊断依据 仅限《阿波斯P5000拖拉机交机培训手册》图示的原始配置。先核对实车结构、铭牌及随车操作手册。具体操作以随车手册为准。 限图示轮辋、辐板和轮毂连接件。先区分前后轮和两类紧固位置。 阿波斯P5000拖拉机交机培训手册 PDF物理第32页，印刷第32页，紧固车轮固定螺栓与配图 KB-LV-P5000-OP-WHEEL-TORQUE"
+    },
+    {
+      "positive": false,
+      "model": "TD904",
+      "question": "雷沃TD904的后轮辐板接轮毂螺栓要多少扭矩，轮辋螺栓和前轮一样吗？什么时候复紧？",
+      "httpStatus": 200,
+      "target": "KB-LV-P5000-OP-WHEEL-TORQUE",
+      "terms": {
+        "530～650 N·m": false,
+        "265～311 N·m": false,
+        "100米": false
+      },
+      "targetInSources": false,
+      "targetInKnowledge": false,
+      "route": "local",
+      "reason": "llm_not_configured",
+      "result": "insufficient_evidence",
+      "ids": [
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-016",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-017",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-018",
+        "KB-LOVOL-TD-TL2-SM-02-EN-SVC-012",
+        "TK-3303"
+      ],
+      "details": [],
+      "answer": "你咨询的是雷沃 TD904。你描述的是“的后轮辐板接轮毂螺栓要多少扭矩，轮辋螺栓和前轮一样吗？什么时候复紧？”。目前还不能只凭这一现象确定具体故障。当前服务端未配置外部 AI 密钥，本次没有调用外部模型。\n\n通用原理参考（非本机结论，尚需核对）：\n- 它反映触发时刻的转速、负荷、温度等，用于复现工况；若故障间歇出现，快照只对应其中一次触发（TK-3303，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次可参考匹配且已核对的资料：KB-LOVOL-TD-TL2-SM-02-EN-SVC-016、KB-LOVOL-TD-TL2-SM-02-EN-SVC-017、KB-LOVOL-TD-TL2-SM-02-EN-SVC-018、KB-LOVOL-TD-TL2-SM-02-EN-SVC-012。文献核对不代表本机已经确诊或实车验证。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+    },
+    {
+      "positive": true,
+      "model": "P5000",
+      "question": "阿波斯P5000改轮距后，前轮和挡泥板留多少间隙？左右对调后V形胎纹朝哪里？",
+      "httpStatus": 200,
+      "target": "KB-LV-P5000-OP-WHEEL-TREAD",
+      "terms": {
+        "25毫米": true,
+        "中心线等距": true,
+        "前进方向": true
+      },
+      "targetInSources": true,
+      "targetInKnowledge": true,
+      "route": "safe",
+      "reason": "high_risk_restricted",
+      "result": "insufficient_evidence",
+      "ids": [
+        "KB-LV-P5000-OP-WHEEL-TREAD",
+        "KB-LV-P5000-TRAINING-001",
+        "KB2000-20261015-LVP5000-052",
+        "KB-LV-P5000-OP-WHEEL-TORQUE",
+        "TK-5595"
+      ],
+      "details": [
+        {
+          "entryId": "KB-LV-P5000-OP-WHEEL-TREAD",
+          "sourceId": "SRC-LV-P5000-TRAINING",
+          "relevance": {
+            "score": 28,
+            "method": "keyword-weighted-overlap",
+            "calibrated": false,
+            "level": "high"
+          },
+          "coverage": {
+            "symptom": false,
+            "causes": false,
+            "checks": false,
+            "repair": false
+          },
+          "coverageSufficient": false,
+          "modelMatch": "exact",
+          "referenceVerification": "verified",
+          "verificationBasis": "document-review",
+          "sourceIndexed": true,
+          "riskLevel": "unknown",
+          "directEligible": false,
+          "excluded": false,
+          "retrieval": {
+            "tier": "exact",
+            "basis": [
+              "归档品牌与明确型号适用性筛选",
+              "向量语义亦支持（余弦 0.16）"
+            ],
+            "referenceOnly": false,
+            "recall": "keyword+vector"
+          }
+        }
+      ],
+      "answer": "同型四驱车通过图示轮辋与辐板安装位置等选项改变轮距。前轮装完后，培训资料要求轮胎与挡泥板留有25毫米间隙，两侧轮胎到整机中心线等距。左右车轮总成互换后，要确认轮胎V字形胎纹指向前进方向。资料建议后轮外侧比前轮外侧略宽，具体轮胎、轮辋与可调轮距组合查随车操作手册的表E16.1。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限本文件封面型号及原始配置；当前国四机型和改款适用性待厂家核实；完整下载指HTTP长度与MD5一致、可解析至末页；未进行逐页内容审核；交机培训资料仅作入门参考，不能替代产品随附整机使用保养说明书；封面和目录未给出明确版本日期；2018-09是PDF创建/网站存储记录，不等于正式出版版本；扫描图片PDF未完成全书OCR；新增6条仅依据目视核对的选定扫描正文页，未核对正文及目录不作为诊断依据 仅限《阿波斯P5000拖拉机交机培训手册》图示的原始配置。先核对实车结构、铭牌及随车操作手册。具体操作以随车手册为准。 只限图示阿波斯P5000四驱轮组，25毫米为该培训资料的装配核对值，不延伸到其他车型或防滑链配置。 阿波斯P5000拖拉机交机培训手册 PDF物理第36页，印刷第36页，轮距的调整与轮辋、辐板安装示图 KB-LV-P5000-OP-WHEEL-TREAD\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+    },
+    {
+      "positive": false,
+      "model": "TB平台",
+      "question": "雷沃TB平台改轮距后，前轮和挡泥板留多少间隙？左右对调后V形胎纹朝哪里？",
+      "httpStatus": 200,
+      "target": "KB-LV-P5000-OP-WHEEL-TREAD",
+      "terms": {
+        "25毫米": false,
+        "中心线等距": false,
+        "前进方向": false
+      },
+      "targetInSources": false,
+      "targetInKnowledge": false,
+      "route": "local",
+      "reason": "llm_not_configured",
+      "result": "insufficient_evidence",
+      "ids": [
+        "KB2000-20261015-LVTB-043",
+        "KB2000-20261015-LVTB-044",
+        "KB-LV-TB-TRAINING-004",
+        "TK-5595"
+      ],
+      "details": [],
+      "answer": "你咨询的是雷沃 TB平台。你描述的是“改轮距后，前轮和挡泥板留多少间隙？左右对调后V形胎纹朝哪里？”。目前还不能只凭这一现象确定具体故障。当前服务端未配置外部 AI 密钥，本次没有调用外部模型。\n\n通用原理参考（非本机结论，尚需核对）：\n- 中耕或行间作业时拖拉机轮距需与作物行距对应，避免压苗（TK-5595，无手册页码）\n\n建议按以下顺序处理：\n1. 先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。\n\n本次参考TK-5595（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+    },
+    {
+      "positive": true,
+      "model": "P5000",
+      "question": "阿波斯P5000的TFT仪表，机油压力、齿轮油温、制动压力、油水分离告警分别是几号图标？",
+      "httpStatus": 200,
+      "target": "KB-LV-P5000-OP-TFT-ALARMS",
+      "terms": {
+        "13号": true,
+        "15号": true,
+        "17号": true,
+        "20号": true
+      },
+      "targetInSources": true,
+      "targetInKnowledge": true,
+      "route": "safe",
+      "reason": "high_risk_restricted",
+      "result": "insufficient_evidence",
+      "ids": [
+        "KB-LV-P5000-OP-TFT-ALARMS",
+        "KB-LV-P5000-TRAINING-001",
+        "KB-LV-P5000-TRAINING-004",
+        "KB-LV-P5000-TRAINING-003",
+        "TK-1686"
+      ],
+      "details": [
+        {
+          "entryId": "KB-LV-P5000-OP-TFT-ALARMS",
+          "sourceId": "SRC-LV-P5000-TRAINING",
+          "relevance": {
+            "score": 31,
+            "method": "keyword-weighted-overlap",
+            "calibrated": false,
+            "level": "high"
+          },
+          "coverage": {
+            "symptom": false,
+            "causes": false,
+            "checks": false,
+            "repair": false
+          },
+          "coverageSufficient": false,
+          "modelMatch": "exact",
+          "referenceVerification": "verified",
+          "verificationBasis": "document-review",
+          "sourceIndexed": true,
+          "riskLevel": "high",
+          "directEligible": false,
+          "excluded": false,
+          "retrieval": {
+            "tier": "exact",
+            "basis": [
+              "归档品牌与明确型号适用性筛选",
+              "向量语义亦支持（余弦 0.20）"
+            ],
+            "referenceOnly": false,
+            "recall": "keyword+vector"
+          }
+        }
+      ],
+      "answer": "同款TFT仪表图中，13号是发动机机油压力指示报警灯；14号是齿轮油压力报警，15号是齿轮油温度报警。16号表示发动机空滤报警；17号是制动系统压力报警，18号是制动油报警；19号是燃油滤清报警，20号是油水分离报警；21号是故障报警提示，22号是信息提示。图中编号用于对照插图，不能当作整机的电子故障码。机油及制动报警以随车操作手册确认停机检查要求。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n限本文件封面型号及原始配置；当前国四机型和改款适用性待厂家核实；完整下载指HTTP长度与MD5一致、可解析至末页；未进行逐页内容审核；交机培训资料仅作入门参考，不能替代产品随附整机使用保养说明书；封面和目录未给出明确版本日期；2018-09是PDF创建/网站存储记录，不等于正式出版版本；扫描图片PDF未完成全书OCR；新增6条仅依据目视核对的选定扫描正文页，未核对正文及目录不作为诊断依据 仅限《阿波斯P5000拖拉机交机培训手册》图示的原始配置。先核对实车结构、铭牌及随车操作手册。具体操作以随车手册为准。 须核对TFT屏与图中布置一致；第23、24号的图示引线和文字对应不清，本卡不引用这两项。 阿波斯P5000拖拉机交机培训手册 PDF物理第8页，印刷第8页，TFT组合仪表指示图示，第13至22号 KB-LV-P5000-OP-TFT-ALARMS\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+    },
+    {
+      "positive": false,
+      "model": "TX平台",
+      "question": "雷沃TX平台的TFT仪表，机油压力、齿轮油温、制动压力、油水分离告警分别是几号图标？",
+      "httpStatus": 200,
+      "target": "KB-LV-P5000-OP-TFT-ALARMS",
+      "terms": {
+        "13号": false,
+        "15号": false,
+        "17号": false,
+        "20号": false
+      },
+      "targetInSources": false,
+      "targetInKnowledge": false,
+      "route": "safe",
+      "reason": "high_risk_insufficient_evidence",
+      "result": "insufficient_evidence",
+      "ids": [
+        "KB-LV-TX-TRAINING-002",
+        "KB-LV-TX-TRAINING-005",
+        "KB2000-20261015-LVTX-015",
+        "KB2000-20261015-LVTX-031",
+        "TK-1686"
+      ],
+      "details": [],
+      "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n建议按以下顺序处理：\n1. 保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。\n\n本次参考TK-1686（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。\n\n为了缩小范围，先确认：\n1. 异常是在什么工况下出现的，同时还有哪些已经观察到的现象？无需新增试车或拆检。"
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-01",
+    "model": "LN2104",
+    "q": "LN2104前桥主销油杯和十字轴每年分别至少打几次润滑脂？",
+    "answer": "原册规定前驱动桥主销油杯每侧两只，每年至少加注两次润滑脂。前桥十字轴每年至少加注两次。中央摆销另按本册60工作小时周期保养。",
+    "scope": "local",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-01",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-01｜前驱动桥主销油杯和前桥十字轴的加脂周期",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第59页，印刷第53页",
+      "locator": "PDF物理第59页，印刷第53页，第五章第21项、图5-23",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.48）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n仅限本册东方红LN2104及与原图匹配的前驱动桥。原文的主销油杯图号指向不一致，按本册第21项确认数量并通过实车辨识油杯。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "59",
+        "printed": "53"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-01",
+    "model": "LF1504",
+    "q": "LN2104前桥主销油杯和十字轴每年分别至少打几次润滑脂？",
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "scope": "clarify",
+    "found": false,
+    "missing": [
+      "每侧两只",
+      "每年至少",
+      "十字轴"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-01",
+    "model": "LF1504",
+    "q": "LF1504前桥主销油杯和十字轴每年分别至少打几次润滑脂？",
+    "answer": "你咨询的是东方红 LF1504。你描述的是“前桥主销油杯和十字轴每年分别至少打几次润滑脂？”。目前还不能只凭这一现象确定具体故障。",
+    "scope": "local",
+    "found": false,
+    "missing": [
+      "每侧两只",
+      "每年至少"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-02",
+    "model": "LN2104",
+    "q": "LN2104节温器在多少度以上才让冷却液流经水箱？",
+    "answer": "原册将达到75℃以上作为节温器允许冷却液流经水箱（散热器）的温度条件。怀疑节温器失灵时，由有经验人员按冷却系统规程进一步检查；单次水温或水箱进水状态不能直接确定失灵。",
+    "scope": "local",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-02",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-02｜节温器开启与水箱冷却液循环及失灵复核",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第61页，印刷第55页",
+      "locator": "PDF物理第61页，印刷第55页，第五章第29项冷却系统保养",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.28）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n仅限本册说明的LN2104冷却系统。75℃是手册关于水箱循环的条件，不能当作水温报警阈值，也不能用来判断其他发动机节温器。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "61",
+        "printed": "55"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-02",
+    "model": "LF1504",
+    "q": "LN2104节温器在多少度以上才让冷却液流经水箱？",
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "scope": "clarify",
+    "found": false,
+    "missing": [
+      "75",
+      "节温器",
+      "水箱"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-02",
+    "model": "LF1504",
+    "q": "LF1504节温器在多少度以上才让冷却液流经水箱？",
+    "answer": "你咨询的是东方红 LF1504。你描述的是“节温器在多少度以上才让冷却液流经水箱？”。目前还不能只凭这一现象确定具体故障。",
+    "scope": "local",
+    "found": false,
+    "missing": [
+      "75"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-03",
+    "model": "LN2104",
+    "q": "东方红LN2104只有倒挡没有前进挡，跟前进和倒退都没有的检查方向有什么不同？",
+    "answer": "仅一个方向无挡时，原表列出该方向电磁阀故障、F挡或R挡离合器打滑。两个方向同时无挡时，原表列出共用的低压齿轮泵、换向开关和线路，以及低压润滑管路故障。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-03",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-03｜只缺前进或倒退一个方向与两个方向全失的排查区别",
+      "entryType": "维护/故障知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第65、66页，印刷第59、60页",
+      "locator": "PDF物理第65、66页，印刷第59、60页，表6-2第1项和跨页第2项",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.15）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n仅限本册LN2104装用表6-2所述前进／倒退电磁阀与离合器的配置。按手册核实实际换向结构，需先依据检测结果确认故障，不能凭单一症状直接换件。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "65、66",
+        "printed": "59、60"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-03",
+    "model": "LF1504",
+    "q": "东方红LN2104只有倒挡没有前进挡，跟前进和倒退都没有的检查方向有什么不同？",
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "scope": "clarify",
+    "found": false,
+    "missing": [
+      "电磁阀",
+      "离合器",
+      "齿轮泵",
+      "换向开关",
+      "管路"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-03",
+    "model": "LF1504",
+    "q": "东方红LF1504只有倒挡没有前进挡，跟前进和倒退都没有的检查方向有什么不同？",
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": false,
+    "missing": [
+      "电磁阀",
+      "离合器",
+      "齿轮泵",
+      "换向开关",
+      "管路"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-04",
+    "model": "LN2104",
+    "q": "LN2104确认是前桥异响，差速器以外还查哪些零件？",
+    "answer": "表6-4还列出前中央传动齿轮啮合印痕不良、中央传动轴承间隙过大或轴承损坏、行星齿轮或垫片磨损，以及前桥最终传动齿轮副啮合不良。",
+    "scope": "local",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-04",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-04｜前驱动桥噪声大时按中央传动、差速器和最终传动分查",
+      "entryType": "维护/故障知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第67页，印刷第61页",
+      "locator": "PDF物理第67页，印刷第61页，表6-4第3项",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.19）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n仅限本册LN2104匹配的前驱动桥及表6-4工况。表6-3的后桥中央传动与前桥故障不得混用。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "67",
+        "printed": "61"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-04",
+    "model": "LF1504",
+    "q": "LN2104确认是前桥异响，差速器以外还查哪些零件？",
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "scope": "clarify",
+    "found": false,
+    "missing": [
+      "印痕",
+      "轴承",
+      "最终传动"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-04",
+    "model": "LF1504",
+    "q": "LF1504确认是前桥异响，差速器以外还查哪些零件？",
+    "answer": "你咨询的是东方红 LF1504。你描述的是“确认是前桥异响，差速器以外还查哪些零件？”。目前还不能只凭这一现象确定具体故障。",
+    "scope": "local",
+    "found": false,
+    "missing": [
+      "印痕",
+      "轴承",
+      "最终传动"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-05",
+    "model": "LN2104",
+    "q": "LN2104失去动力后，方向盘也完全不能人力转向，手册列了哪些可能原因？",
+    "answer": "无人力转向时，原表列出转子与定子间隙过大、转向油缸活塞密封性差、油面不足或管路进气、单向阀损坏，以及油缸安全阀损坏或卡滞。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-05",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-05｜失去液压辅助后也无法人力转向时如何分查油路与内部阀件",
+      "entryType": "维护/故障知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第68页，印刷第62页",
+      "locator": "PDF物理第68页，印刷第62页，表6-5第5项",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.13）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n仅限本册LN2104的全液压转向配置及无人力转向症状。禁止带故障行驶，不依据原表尝试调压。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "68",
+        "printed": "62"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-05",
+    "model": "LF1504",
+    "q": "LN2104失去动力后，方向盘也完全不能人力转向，手册列了哪些可能原因？",
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": false,
+    "missing": [
+      "转子",
+      "油缸",
+      "单向阀",
+      "进气"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-05",
+    "model": "LF1504",
+    "q": "LF1504失去动力后，方向盘也完全不能人力转向，手册列了哪些可能原因？",
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": false,
+    "missing": [
+      "转子",
+      "油缸",
+      "单向阀",
+      "进气"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-06",
+    "model": "LN2104",
+    "q": "LN2104蓄电池充不满，原厂手册说如果充电液发褐，可能跟哪些因素有关？",
+    "answer": "原表把充电液发褐且蓄电池容量不足与长时间接通起动机、充电过流或时间过长、蓄电池固定不牢导致振动分开列出。免维护蓄电池不应为核对颜色而打开。",
+    "scope": "local",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-06",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-06｜蓄电池容量不足伴充电液发褐时，核对过充、长时间起动和固定状态",
+      "entryType": "维护/故障知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第70页，印刷第62页",
+      "locator": "PDF物理第70页，印刷第62页，表6-10第2项",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n原表适用于能按厂家规定观察电解液的构造。本册另称实装蓄电池为免维护型，密封或免维护电池不可开盖核实电解液颜色；以匹配的蓄电池说明为准。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "70",
+        "printed": "62"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-06",
+    "model": "LF1504",
+    "q": "LN2104蓄电池充不满，原厂手册说如果充电液发褐，可能跟哪些因素有关？",
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "scope": "clarify",
+    "found": false,
+    "missing": [
+      "充电",
+      "固定",
+      "起动"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-06",
+    "model": "LF1504",
+    "q": "LF1504蓄电池充不满，原厂手册说如果充电液发褐，可能跟哪些因素有关？",
+    "answer": "你咨询的是东方红 LF1504。你描述的是“蓄电池充不满，原厂手册说如果充电液发褐，可能跟哪些因素有关？”。目前还不能只凭这一现象确定具体故障。",
+    "scope": "local",
+    "found": false,
+    "missing": [
+      "固定",
+      "起动"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-07",
+    "model": "LN2104",
+    "q": "LN2104电瓶外壳裂了，手册有哪些原因，跟托架松动有关系吗？",
+    "answer": "原表列出通气孔堵塞、急剧放电造成温度和压力升高，以及固定不牢导致振动。托架固定及底部减振垫是手册列出的相关核对部位。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-07",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-07｜蓄电池外壳破裂时区分通气堵塞、电路急剧放电与固定失效",
+      "entryType": "维护/故障知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第70页，印刷第62页",
+      "locator": "PDF物理第70页，印刷第62页，表6-10第3项",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n仅作原册故障表线索；不打开、修补或继续使用破损电池，密封电池的通气结构按配套电池规定核查。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "70",
+        "printed": "62"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-07",
+    "model": "LF1504",
+    "q": "LN2104电瓶外壳裂了，手册有哪些原因，跟托架松动有关系吗？",
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "scope": "clarify",
+    "found": false,
+    "missing": [
+      "通气孔",
+      "急剧放电",
+      "减振垫"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-07",
+    "model": "LF1504",
+    "q": "LF1504电瓶外壳裂了，手册有哪些原因，跟托架松动有关系吗？",
+    "answer": "你咨询的是东方红 LF1504。你描述的是“电瓶外壳裂了，手册有哪些原因，跟托架松动有关系吗？”。目前还不能只凭这一现象确定具体故障。",
+    "scope": "local",
+    "found": false,
+    "missing": [
+      "通气孔",
+      "急剧放电",
+      "减振垫"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-08",
+    "model": "LN2104",
+    "q": "东方红LN2104确认是行驶制动储液罐低液位红灯亮，补完应看哪条刻线，还要检查什么？",
+    "answer": "原册图5-3把该行驶制动液位红灯点亮与储液罐液面低于下限对应。本册列明先查明漏油原因，油面恢复后核对罐体的最高标记线。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-08",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-08｜行驶制动储液罐低液位红灯点亮后的排查与复核",
+      "entryType": "维护/故障知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第55页，印刷第49页",
+      "locator": "PDF物理第55页，印刷第49页，第五章第2项、图5-3",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.33）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n只用于已通过仪表图和回路确认的行驶制动液位红灯。不能以此解释其他红色警告灯，也不能用补液代替排漏。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "55",
+        "printed": "49"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-08",
+    "model": "LF1504",
+    "q": "东方红LN2104确认是行驶制动储液罐低液位红灯亮，补完应看哪条刻线，还要检查什么？",
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": false,
+    "missing": [
+      "漏",
+      "最高标记线",
+      "低于下限"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-08",
+    "model": "LF1504",
+    "q": "东方红LF1504确认是行驶制动储液罐低液位红灯亮，补完应看哪条刻线，还要检查什么？",
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": false,
+    "missing": [
+      "漏",
+      "最高标记线",
+      "低于下限"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-09",
+    "model": "LN2104",
+    "q": "LN2104动力输出轴壳体上的M14×1.5螺栓手册要用多少牛米？",
+    "answer": "表7-2列动力输出轴壳体螺栓为M14×1.5，拧紧力矩220 N·m。按动力输出轴壳体安装部位及螺纹实测核对后使用。相邻最终传动壳体连接螺母规格和力矩不同，不能套用。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": true,
+    "missing": [],
+    "details": {
+      "entryId": "KB-YTO-LN2104-OM2018-D065-09",
+      "sourceId": "SRC-YTO-LN2104-OM2018",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md",
+      "heading": "KB-YTO-LN2104-OM2018-D065-09｜动力输出轴壳体螺栓的拧紧力矩",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：东方红 LN2104 轮式拖拉机使用保养说明书，PDF第73页，印刷第65页",
+      "locator": "PDF物理第73页，印刷第65页，附录二表7-2 动力输出轴壳体螺栓行",
+      "version": "前言落款 2018 年 2 月，原件未见独立版次编号",
+      "applicability": "matched",
+      "status": "引用选页已核对，适用部件及周期见对应原页。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.35）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "东方红 LN2104 轮式拖拉机使用保养说明书",
+      "scopeBoundary": "限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n- 仅适用：限该册对应的 LN2104 整机和图示部件。标准 16F/16R 前置同步换向、LR6M3LR22/1550 柴油机；带强压系统、爬行档、拖车制动等选装部件须与实车核对。检测及参数不用于国四和后续其他变型。\n仅限本册附录所列LN2104的原装动力输出轴壳体与相同规格螺栓。动力输出系统必须停机隔离后由合格人员检修。",
+      "models": [
+        "LN2104"
+      ],
+      "pages": {
+        "pdf": "73",
+        "printed": "65"
+      },
+      "usage": "reference-only"
+    },
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-09",
+    "model": "LF1504",
+    "q": "LN2104动力输出轴壳体上的M14×1.5螺栓手册要用多少牛米？",
+    "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": false,
+    "missing": [
+      "M14×1.5",
+      "220",
+      "动力输出轴壳体"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-LN2104-OM2018-D065-09",
+    "model": "LF1504",
+    "q": "LF1504动力输出轴壳体上的M14×1.5螺栓手册要用多少牛米？",
+    "answer": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "scope": "safe",
+    "found": false,
+    "missing": [
+      "M14×1.5",
+      "220",
+      "动力输出轴壳体"
+    ],
+    "pass": true
+  }
+]
