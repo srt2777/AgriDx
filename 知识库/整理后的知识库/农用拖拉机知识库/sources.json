@@ -12497,7 +12497,14 @@
         "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa84f385e9",
         "sha256": "3db06566b53273935918a606944336a8ff974713aefe142dd6f7ca7c27a170f7"
       }
-    }
+    },
+    "model_ids": [
+      "6R110",
+      "6R120",
+      "6R130",
+      "6R140",
+      "6R150"
+    ]
   },
   {
     "source_id": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
@@ -12539,7 +12546,13 @@
         "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225926/09001faa837e1336",
         "sha256": "e6f93564fde253ed88b7a1fa92faac427736f516bd373e13ef0023b57153a4ea"
       }
-    }
+    },
+    "model_ids": [
+      "6110R",
+      "6120R",
+      "6130R",
+      "6135R"
+    ]
   },
   {
     "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
@@ -12590,6 +12603,13 @@
         "url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225936/09001faa837e1336",
         "sha256": "e6f93564fde253ed88b7a1fa92faac427736f516bd373e13ef0023b57153a4ea"
       }
-    }
+    },
+    "model_ids": [
+      "6145R",
+      "6155R",
+      "6175R",
+      "6195R",
+      "6215R"
+    ]
   }
 ]
