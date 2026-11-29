@@ -1,0 +1,86 @@
+[
+  {
+    "publication": "OMAL225936",
+    "section": "300A",
+    "chapter": "Transmission",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225936/09001faa83df75e7",
+    "sha256": "b7f9267875723a085f29922b9f16cd9165954254cbc8090d3dd02ad049e9d41b"
+  },
+  {
+    "publication": "OMAL225936",
+    "section": "50I",
+    "chapter": "DirectDrive — Set the Start-up Gear",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225936/09001faa837e0d2b",
+    "sha256": "13ba729ad6fa0e179bd1fc4e9a0b22cf56efa44b3796b742c1717590a5f8de80"
+  },
+  {
+    "publication": "OMAL234820",
+    "section": "300A",
+    "chapter": "Transmission",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa84e5940f",
+    "sha256": "7bb15da1d51d626e4ac338f725c38f34007308f0d66e9eabc5f6412159258559"
+  },
+  {
+    "publication": "OMAL234820",
+    "section": "50G",
+    "chapter": "AutoQuad™ PLUS Transmission—Start-Up Gear",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa84fbbd55",
+    "sha256": "c5e678cb7592405bf2a2999c374889fbea214eeb95866b2c37a122d10ca24abe"
+  },
+  {
+    "publication": "OMAL225926",
+    "section": "300A",
+    "chapter": "Transmission",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225926/09001faa83df75e7",
+    "sha256": "b7f9267875723a085f29922b9f16cd9165954254cbc8090d3dd02ad049e9d41b"
+  },
+  {
+    "publication": "OMAL234820",
+    "section": "300A",
+    "chapter": "Hydraulic System",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa849cf1ba",
+    "sha256": "d34eaec5edd5e210428f12585a7b6226d1dc97cee547b149ca857e1ec39de977"
+  },
+  {
+    "publication": "OMAL234820",
+    "section": "60E",
+    "chapter": "Rear Hitch—Set the Raise Rate",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa84f385f8",
+    "sha256": "b7f4c33bbbc091697a50fd1f33f25ef9c7e6772f2ef1aea3bed8878bc87b1e77"
+  },
+  {
+    "publication": "OMAL225926",
+    "section": "300A",
+    "chapter": "Hydraulic System",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225926/09001faa837e37d6",
+    "sha256": "e6652a90c3bcb33335c8126929022875246375bb597e0b8f136befd78a4dd8db"
+  },
+  {
+    "publication": "OMAL225926",
+    "section": "60E",
+    "chapter": "Rear Hitch - Set the Raise Rate",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225926/09001faa837e1336",
+    "sha256": "e6f93564fde253ed88b7a1fa92faac427736f516bd373e13ef0023b57153a4ea"
+  },
+  {
+    "publication": "OMAL225936",
+    "section": "300A",
+    "chapter": "Hydraulic System",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225936/09001faa837e37d6",
+    "sha256": "e6652a90c3bcb33335c8126929022875246375bb597e0b8f136befd78a4dd8db"
+  },
+  {
+    "publication": "OMAL225936",
+    "section": "60E",
+    "chapter": "Rear Hitch - Set the Raise Rate",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225936/09001faa837e1336",
+    "sha256": "e6f93564fde253ed88b7a1fa92faac427736f516bd373e13ef0023b57153a4ea"
+  },
+  {
+    "publication": "OMAL234820",
+    "section": "60D",
+    "chapter": "Premium Front Hitch—Set the Raise Rate",
+    "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa84f385e9",
+    "sha256": "3db06566b53273935918a606944336a8ff974713aefe142dd6f7ca7c27a170f7"
+  }
+]

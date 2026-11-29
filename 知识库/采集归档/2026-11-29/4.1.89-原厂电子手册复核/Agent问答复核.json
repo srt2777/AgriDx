@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6145R",
+    "question": "欧版 的 6145R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "两个",
+      "各可设置一个",
+      "CommandCenter"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册50I节 DirectDrive — Set the Start-up Gear，修订标识 OULXA64,000416C-19-20170420"
+      }
+    ],
+    "answer": "先在 CommandCenter 的变速箱高级设置检查当前激活的起步挡。A、B 组各可设置一个，停车时仅在当前挡高于所设挡时自动降到设定挡。BC 组可预设两个，在状态监视器切换。厂方提示行驶中切换可能导致车速升高，应在停稳后核对设定。设置后异常持续时联系授权经销商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6155R",
+    "question": "欧版 的 6155R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "两个",
+      "各可设置一个",
+      "CommandCenter"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册50I节 DirectDrive — Set the Start-up Gear，修订标识 OULXA64,000416C-19-20170420"
+      }
+    ],
+    "answer": "先在 CommandCenter 的变速箱高级设置检查当前激活的起步挡。A、B 组各可设置一个，停车时仅在当前挡高于所设挡时自动降到设定挡。BC 组可预设两个，在状态监视器切换。厂方提示行驶中切换可能导致车速升高，应在停稳后核对设定。设置后异常持续时联系授权经销商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6175R",
+    "question": "欧版 的 6175R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "两个",
+      "各可设置一个",
+      "CommandCenter"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册50I节 DirectDrive — Set the Start-up Gear，修订标识 OULXA64,000416C-19-20170420"
+      }
+    ],
+    "answer": "先在 CommandCenter 的变速箱高级设置检查当前激活的起步挡。A、B 组各可设置一个，停车时仅在当前挡高于所设挡时自动降到设定挡。BC 组可预设两个，在状态监视器切换。厂方提示行驶中切换可能导致车速升高，应在停稳后核对设定。设置后异常持续时联系授权经销商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6195R",
+    "question": "欧版 的 6195R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "两个",
+      "各可设置一个",
+      "CommandCenter"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册50I节 DirectDrive — Set the Start-up Gear，修订标识 OULXA64,000416C-19-20170420"
+      }
+    ],
+    "answer": "先在 CommandCenter 的变速箱高级设置检查当前激活的起步挡。A、B 组各可设置一个，停车时仅在当前挡高于所设挡时自动降到设定挡。BC 组可预设两个，在状态监视器切换。厂方提示行驶中切换可能导致车速升高，应在停稳后核对设定。设置后异常持续时联系授权经销商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6215R",
+    "question": "欧版 的 6215R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "两个",
+      "各可设置一个",
+      "CommandCenter"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册50I节 DirectDrive — Set the Start-up Gear，修订标识 OULXA64,000416C-19-20170420"
+      }
+    ],
+    "answer": "先在 CommandCenter 的变速箱高级设置检查当前激活的起步挡。A、B 组各可设置一个，停车时仅在当前挡高于所设挡时自动降到设定挡。BC 组可预设两个，在状态监视器切换。厂方提示行驶中切换可能导致车速升高，应在停稳后核对设定。设置后异常持续时联系授权经销商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6110R",
+    "question": "OMAL225926 的 6110R 能按 6145R DirectDrive 的 BC 组两个起步挡设置吗？",
+    "status": 200,
+    "refs": [],
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6145R",
+    "question": "欧版 6145R 配的是 AutoQuad PLUS，没有 DirectDrive。BC 组能设几个起步挡？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6145R。你描述的是“欧版   配的是 AutoQuad PLUS，没有 DirectDrive。BC 组能设几个起步挡？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6145R",
+    "question": "中国版 MY18 的 6145R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6145R。你描述的是“中国版 MY18 的   装 DirectDrive，BC 组能留几个起步挡？A、B组呢？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "model": "6145R",
+    "question": " MY18 的 6145R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6145R。你描述的是“MY18 的   装 DirectDrive，BC 组能留几个起步挡？A、B组呢？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 110",
+    "question": "欧版 的 6R 110 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "发动机起动后",
+      "变速箱按钮"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册50G节 AutoQuad™ PLUS Transmission—Start-Up Gear，修订标识 OULXA64,6R,0005D43-19-20210610"
+      }
+    ],
+    "answer": "起步挡过高或过低时，可在仪表通过变速箱按钮进入起步挡页面，选好所需挡位并关闭页面。该选项决定发动机起动后变速箱自动选择的挡位；设定后问题仍持续，联系约翰迪尔经销商或其他服务提供商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 120",
+    "question": "欧版 的 6R 120 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "发动机起动后",
+      "变速箱按钮"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册50G节 AutoQuad™ PLUS Transmission—Start-Up Gear，修订标识 OULXA64,6R,0005D43-19-20210610"
+      }
+    ],
+    "answer": "起步挡过高或过低时，可在仪表通过变速箱按钮进入起步挡页面，选好所需挡位并关闭页面。该选项决定发动机起动后变速箱自动选择的挡位；设定后问题仍持续，联系约翰迪尔经销商或其他服务提供商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 130",
+    "question": "欧版 的 6R 130 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "发动机起动后",
+      "变速箱按钮"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册50G节 AutoQuad™ PLUS Transmission—Start-Up Gear，修订标识 OULXA64,6R,0005D43-19-20210610"
+      }
+    ],
+    "answer": "起步挡过高或过低时，可在仪表通过变速箱按钮进入起步挡页面，选好所需挡位并关闭页面。该选项决定发动机起动后变速箱自动选择的挡位；设定后问题仍持续，联系约翰迪尔经销商或其他服务提供商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 140",
+    "question": "欧版 的 6R 140 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "发动机起动后",
+      "变速箱按钮"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册50G节 AutoQuad™ PLUS Transmission—Start-Up Gear，修订标识 OULXA64,6R,0005D43-19-20210610"
+      }
+    ],
+    "answer": "起步挡过高或过低时，可在仪表通过变速箱按钮进入起步挡页面，选好所需挡位并关闭页面。该选项决定发动机起动后变速箱自动选择的挡位；设定后问题仍持续，联系约翰迪尔经销商或其他服务提供商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 150",
+    "question": "欧版 的 6R 150 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "发动机起动后",
+      "变速箱按钮"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册50G节 AutoQuad™ PLUS Transmission—Start-Up Gear，修订标识 OULXA64,6R,0005D43-19-20210610"
+      }
+    ],
+    "answer": "起步挡过高或过低时，可在仪表通过变速箱按钮进入起步挡页面，选好所需挡位并关闭页面。该选项决定发动机起动后变速箱自动选择的挡位；设定后问题仍持续，联系约翰迪尔经销商或其他服务提供商。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6M-1654(G4)",
+    "question": "国产 6M-1654 可以照 6R 120 的 50G 菜单调起步挡吗？",
+    "status": 200,
+    "refs": [],
+    "answer": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 120",
+    "question": "欧版 6R 120 未装 AutoQuad PLUS，起步挡在发动机起动后怎么设？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 120。你描述的是“欧版   未装 AutoQuad PLUS，起步挡在发动机起动后怎么设？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 120",
+    "question": "中国版 MY22 的 6R 120 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 120。你描述的是“中国版 MY22 的   装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "model": "6R 120",
+    "question": " MY22 的 6R 120 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 120。你描述的是“MY22 的   装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6R 110",
+    "question": "欧版 的 6R 110 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,BB,0005A69-19-20250718，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6R 120",
+    "question": "欧版 的 6R 120 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,BB,0005A69-19-20250718，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6R 130",
+    "question": "欧版 的 6R 130 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,BB,0005A69-19-20250718，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6R 140",
+    "question": "欧版 的 6R 140 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,BB,0005A69-19-20250718，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6R 150",
+    "question": "欧版 的 6R 150 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,BB,0005A69-19-20250718，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6110R",
+    "question": "欧版 的 6110R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6120R",
+    "question": "欧版 的 6120R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6130R",
+    "question": "欧版 的 6130R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6135R",
+    "question": "欧版 的 6135R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6145R",
+    "question": "欧版 的 6145R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6155R",
+    "question": "欧版 的 6155R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6175R",
+    "question": "欧版 的 6175R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6195R",
+    "question": "欧版 的 6195R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6215R",
+    "question": "欧版 的 6215R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "50 km/h",
+      "40 km/h",
+      "踏板联锁"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册300A节 Transmission，修订标识 OULXA64,00040CD-19-20180612，HTML表1第10行"
+      }
+    ],
+    "answer": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离，核对踏板联锁。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6R-2304",
+    "question": "中国版 6R-2304 也有这条 40 km/h 踏板联锁限速吗？",
+    "status": 200,
+    "refs": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6135R",
+    "question": "欧版 6135R 额定 40 km/h，不是 50 km/h 配置，速度过不了 40 查哪里？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6135R。你描述的是“欧版   额定 40 km/h，不是 50 km/h 配置，速度过不了 40 查哪里？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6135R",
+    "question": "中国版 MY18 的 6135R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6135R。你描述的是“中国版 MY18 的   是 50 km/h 配置，速度过不了 40，手册让先查哪里？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "model": "6135R",
+    "question": " MY18 的 6135R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6135R。你描述的是“MY18 的   是 50 km/h 配置，速度过不了 40，手册让先查哪里？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 110",
+    "question": "欧版 6R 110 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60E节 Rear Hitch—Set the Raise Rate，修订标识 OULXA64,0005B6A-19-20230614"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 120",
+    "question": "欧版 6R 120 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60E节 Rear Hitch—Set the Raise Rate，修订标识 OULXA64,0005B6A-19-20230614"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 130",
+    "question": "欧版 6R 130 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60E节 Rear Hitch—Set the Raise Rate，修订标识 OULXA64,0005B6A-19-20230614"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 140",
+    "question": "欧版 6R 140 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60E节 Rear Hitch—Set the Raise Rate，修订标识 OULXA64,0005B6A-19-20230614"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 150",
+    "question": "欧版 6R 150 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60E节 Rear Hitch—Set the Raise Rate，修订标识 OULXA64,0005B6A-19-20230614"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6110R",
+    "question": "欧版 6110R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6120R",
+    "question": "欧版 6120R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6130R",
+    "question": "欧版 6130R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6135R",
+    "question": "欧版 6135R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6145R",
+    "question": "欧版 6145R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6155R",
+    "question": "欧版 6155R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6175R",
+    "question": "欧版 6175R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6195R",
+    "question": "欧版 6195R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6215R",
+    "question": "欧版 6215R 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "expected": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+    "must": [
+      "提升速率显示格",
+      "至少 5 秒",
+      "立即生效"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "locator": "电子手册60E节 Rear Hitch - Set the Raise Rate，修订标识 OULXBER,0002C5A-19-20170320"
+      }
+    ],
+    "answer": "后悬挂提升缓慢时，先核对提升速度（速率）。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 150",
+    "question": "6R 150 的增强型前悬挂也要用后悬挂按钮，同时套用至少 5 秒吗？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 150。你描述的是“的增强型前悬挂也要用后悬挂按钮，同时套用至少 5 秒吗？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 150",
+    "question": "欧版 6R 150 没有后悬挂，前悬挂提升慢，怎么调？最快几秒？",
+    "status": 200,
+    "refs": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 150",
+    "question": "MY22 中国版 6R 150 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "status": 200,
+    "refs": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "model": "6R 150",
+    "question": "MY22  6R 150 后悬挂太慢，怎么调？整程提升最快几秒？",
+    "status": 200,
+    "refs": [],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 110",
+    "question": "欧版 6R 110 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "拖拉机设置",
+      "前悬挂",
+      "关闭页面保存"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60D节 Premium Front Hitch—Set the Raise Rate，修订标识 OULXA64,6R,0005B86-19-20230615"
+      }
+    ],
+    "answer": "原厂液压故障表把提升速度（速率）过低列为悬挂提升慢的一个原因。确认实装为增强型前悬挂后，在菜单打开拖拉机设置，进入前悬挂，选择提升速率显示格，以加减按钮设定，关闭页面保存。60D 给的是前悬挂设置路径。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 120",
+    "question": "欧版 6R 120 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "拖拉机设置",
+      "前悬挂",
+      "关闭页面保存"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60D节 Premium Front Hitch—Set the Raise Rate，修订标识 OULXA64,6R,0005B86-19-20230615"
+      }
+    ],
+    "answer": "原厂液压故障表把提升速度（速率）过低列为悬挂提升慢的一个原因。确认实装为增强型前悬挂后，在菜单打开拖拉机设置，进入前悬挂，选择提升速率显示格，以加减按钮设定，关闭页面保存。60D 给的是前悬挂设置路径。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 130",
+    "question": "欧版 6R 130 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "拖拉机设置",
+      "前悬挂",
+      "关闭页面保存"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60D节 Premium Front Hitch—Set the Raise Rate，修订标识 OULXA64,6R,0005B86-19-20230615"
+      }
+    ],
+    "answer": "原厂液压故障表把提升速度（速率）过低列为悬挂提升慢的一个原因。确认实装为增强型前悬挂后，在菜单打开拖拉机设置，进入前悬挂，选择提升速率显示格，以加减按钮设定，关闭页面保存。60D 给的是前悬挂设置路径。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 140",
+    "question": "欧版 6R 140 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "拖拉机设置",
+      "前悬挂",
+      "关闭页面保存"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60D节 Premium Front Hitch—Set the Raise Rate，修订标识 OULXA64,6R,0005B86-19-20230615"
+      }
+    ],
+    "answer": "原厂液压故障表把提升速度（速率）过低列为悬挂提升慢的一个原因。确认实装为增强型前悬挂后，在菜单打开拖拉机设置，进入前悬挂，选择提升速率显示格，以加减按钮设定，关闭页面保存。60D 给的是前悬挂设置路径。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 150",
+    "question": "欧版 6R 150 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？",
+    "expected": "SRC-JD-6R-OMAL234820",
+    "must": [
+      "拖拉机设置",
+      "前悬挂",
+      "关闭页面保存"
+    ],
+    "status": 200,
+    "refs": [
+      {
+        "sourceId": "SRC-JD-6R-OMAL234820",
+        "locator": "电子手册60D节 Premium Front Hitch—Set the Raise Rate，修订标识 OULXA64,6R,0005B86-19-20230615"
+      }
+    ],
+    "answer": "原厂液压故障表把提升速度（速率）过低列为悬挂提升慢的一个原因。确认实装为增强型前悬挂后，在菜单打开拖拉机设置，进入前悬挂，选择提升速率显示格，以加减按钮设定，关闭页面保存。60D 给的是前悬挂设置路径。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 140",
+    "question": "只配后悬挂的 6R 140 也从前悬挂设置界面调提升速率吗？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 140。你描述的是“只配后悬挂的   也从前悬挂设置界面调提升速率吗？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 140",
+    "question": "欧版 6R 140 只配后悬挂，没有增强型前悬挂，设置入口在哪里，怎么保存？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 140。你描述的是“欧版   只配后悬挂，没有增强型前悬挂，设置入口在哪里，怎么保存？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 140",
+    "question": "MY22 中国版 6R 140 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 140。你描述的是“MY22 中国版   的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  },
+  {
+    "id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "model": "6R 140",
+    "question": "MY22  6R 140 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？",
+    "status": 200,
+    "refs": [],
+    "answer": "你咨询的是约翰迪尔 6R 140。你描述的是“MY22    的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true
+  }
+]
