@@ -21,6 +21,7 @@ export function hasReliableManualEvidence(chunks: readonly KnowledgeChunk[]): bo
 export interface DiagnosticReplyInput {
   query: string;
   currentQuery?: string;
+  reportedQuestion?: string;
   symptomQuery?: string;
   chunks: readonly KnowledgeChunk[];
   scope: RetrievalContext;
@@ -238,6 +239,10 @@ function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: Diagn
   if (unresolved && new Set(unresolved).size === 1 && hasUnconfirmedPublicationDetails(chunk)) {
     return tableLookup || /手册|说明书|原表/.test(input.currentQuery || input.query);
   }
+  const editionQuestion = input.reportedQuestion ?? input.currentQuery ?? input.query;
+  const unresolvedClauses = unresolved?.flatMap(note => note.split('，')).filter(note => UNCERTAIN.test(note));
+  if (tableLookup && chunk.emissionStage && editionQuestion.includes(chunk.emissionStage) &&
+      unresolvedClauses?.length && unresolvedClauses.every(note => /^封面\d{4}-\d{1,2}-\d{1,2}与前言\d{4}-\d{1,2}关系待核实$/.test(note))) return true;
   if (!unresolved?.length || !unresolved.every(s => /^(?:手册编号\/版次\/)?序列号覆盖待核实$/.test(s))) return false;
   return true;
 }
@@ -255,6 +260,7 @@ function editionLimitedFaultReference(chunk: KnowledgeChunk | undefined, input: 
         ![...question.matchAll(/(?=([\p{Script=Han}]{4}))/gu)].some(match => title.includes(match[1]))) return;
     matchedLookup = true;
   }
+  matchedLookup ||= !!faultTableDescription(chunk) && !!diagramReference(input.currentQuery || input.query, [chunk]);
   if (!editionLimitedReference(chunk, input, matchedLookup)) return;
   return faultTableDescription(chunk);
 }
