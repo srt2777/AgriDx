@@ -1,0 +1,196 @@
+{
+  "recovery_archive_commit": "16c9b847e3e985599d99f466089bc6f6322664f4",
+  "removed_worktrees": [
+    {
+      "local_path": "AgriDx/AgriDx-v4/blue-metal-ui",
+      "bytes": 256798720,
+      "commit": "e418bec0ba33265feb280a31989710dc4ca1917b",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/campus-version-20261107",
+      "bytes": 258863104,
+      "commit": "4e71b412f0a0ec44fcffbc1db7187901cb313475",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/chat-canvas",
+      "bytes": 256819200,
+      "commit": "f9ff5afec65c812228dda096753214dc86e10f79",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/chat-layout",
+      "bytes": 256811008,
+      "commit": "549278b995094c0b33e7de1c0e84fd001b1eac11",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/ci-causal-20261107",
+      "bytes": 259436544,
+      "commit": "69c8597e1dc44df8258271d5fa661a7e156ecd0e",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/ci-mobile-20261107",
+      "bytes": 259461120,
+      "commit": "f0c0effe4019769d2ee795da6b343a1b90578c97",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/classic-analytics-20261104",
+      "bytes": 257941504,
+      "commit": "535e9f8ee9e40cfa68b17996d76e0e5564cd6c61",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/classic-workbench-20261104",
+      "bytes": 257667072,
+      "commit": "3add1e1832d8be27fd5b0b5f6375d75b207c899a",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/college-mark",
+      "bytes": 256229376,
+      "commit": "ed0e79f2a28e60b33585c95f713c108bb7916ad2",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/dep-security-20261106",
+      "bytes": 258199552,
+      "commit": "c145a87eeb43d7fb7cff5e92c5cac1009f6a5189",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/graphify-knowledge-20261031",
+      "bytes": 257306624,
+      "commit": "e9f695195de0afdfe3fd3b3bd97bcfa839c6b998",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/jev-evidence-review-20261104",
+      "bytes": 257695744,
+      "commit": "8fbe69a62f14be870e2b84c88d0f438fc0a659e3",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/knowledge-13000",
+      "bytes": 256774144,
+      "commit": "6a24c9231b30078cae8d18ffcf1f92bc4a7ed582",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/knowledge-organize-graph",
+      "bytes": 256864256,
+      "commit": "df028e00a951cfb7e68684fad580970783a24ff3",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/knowledge-snapshot-capacity-20261114",
+      "bytes": 281427968,
+      "commit": "3923c5d352d2125681ecb970467beac3c2820862",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/light-sidebar",
+      "bytes": 256786432,
+      "commit": "b7abad42f85f830b62974b6b0b5313f0b9798b58",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/manual-expansion-20261031",
+      "bytes": 257171456,
+      "commit": "5dcbf200bd29d707083acca72b10f5d5439f96b4",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/manual-maintenance-20261031",
+      "bytes": 257253376,
+      "commit": "55b188b849fad800aa46de4c3c4bfa16bccb4aa1",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/matte-ui",
+      "bytes": 256782336,
+      "commit": "116226eff97720dc2cb0000dd4cbab700ca2d8de",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/new-ui-refresh",
+      "bytes": 252133376,
+      "commit": "c351553d48a321303acd9b24498e85d286f99b9f",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/relation-strength",
+      "bytes": 250433536,
+      "commit": "523d01ff0d1554ad65e45718c5cc5996e36d07eb",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/research-fault-tree-fuzzy",
+      "bytes": 251699200,
+      "commit": "f0941302ef1507a9aedc3f2663ab79d99c3ef5d9",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/research-jev-agent-20261101",
+      "bytes": 257269760,
+      "commit": "4867ddb2e52c4d242605a8039c2fe321b2d97a73",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/sijia-brand-20261107",
+      "bytes": 260730880,
+      "commit": "fe53bdbe48be567562b9c32cca15132e8b6c66bb",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/ui-footer-label-20261104",
+      "bytes": 257073152,
+      "commit": "444dc10e546eacd6e6d3f69a8ccea83ea8d16089",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/ui-versions-20261104",
+      "bytes": 257679360,
+      "commit": "61bd80c38bbd920c82e40d19ae13539c6001c0ab",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    },
+    {
+      "local_path": "AgriDx/AgriDx-v4/version-tooling",
+      "bytes": 250331136,
+      "commit": "4472edfbd080f770235fdc67771564c576714a14",
+      "remote_ref": "parent of 16c9b847e3e985599d99f466089bc6f6322664f4 (refs/heads/archive/tractor-knowledge-20261129)"
+    }
+  ],
+  "removed_review_copies": [
+    {
+      "local_path": "AgriDx-300k-work/review-run-20261122/92-k5-http.json",
+      "remote_path": "知识库/采集归档/2026-11-29/本机文件清理/第二批/4.1.92本机复核/92-k5-http.json",
+      "git_blob": "a7bc70edc5b4845d51196f51c808ca120bf456ab",
+      "bytes": 32956
+    },
+    {
+      "local_path": "AgriDx-300k-work/review-run-20261122/92-browser-local.json",
+      "remote_path": "知识库/采集归档/2026-11-29/本机文件清理/第二批/4.1.92本机复核/92-browser-local.json",
+      "git_blob": "ec570446cef56096fe18792ffd87b106560c95f4",
+      "bytes": 21437
+    },
+    {
+      "local_path": "AgriDx-300k-work/review-run-20261122/92-regression.log",
+      "remote_path": "知识库/采集归档/2026-11-29/本机文件清理/第二批/4.1.92本机复核/92-regression.log",
+      "git_blob": "e47577b8fabb7bfeaf1ba21ab675fffc1b0ee847",
+      "bytes": 921
+    },
+    {
+      "local_path": "AgriDx-300k-work/review-run-20261122/92-index.log",
+      "remote_path": "知识库/采集归档/2026-11-29/本机文件清理/第二批/4.1.92本机复核/92-index.log",
+      "git_blob": "0716e9c8cee1c9d937a81fdf384fb2174646d4ed",
+      "bytes": 19815
+    }
+  ],
+  "folder_allocated_bytes_before": 74341601280,
+  "folder_allocated_bytes_after": 57983148032,
+  "folder_allocated_bytes_reduced": 16358453248
+}
