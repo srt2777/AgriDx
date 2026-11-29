@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+    "input": {
+      "brand": "东方红",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器中位，悬挂机具逐渐下沉，手册图上闭锁油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": true,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-NEUTRAL-HOLD｜悬挂机具在提升分配器中位逐渐下沉时核对闭锁油路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-YTO-HYD2015-LOWER-PATH",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-LOWER-PATH｜悬挂机具在主控制阀下降位仍不下降时核对回油路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.12）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-YTO-HYD2015-RAISE-BYPASS",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-RAISE-BYPASS｜提升分配器已发出提升指令但农具不升时核对回油旁通",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-HYD2015-NEUTRAL-HOLD",
+      "KB-YTO-HYD2015-LOWER-PATH",
+      "KB-YTO-HYD2015-RAISE-BYPASS",
+      "KB-YTO-1604-1804-HYD2015-008",
+      "TK-4071"
+    ],
+    "answer": "图中，泵油在中位经 B、O 回油箱。主控制阀下降口 M 和油缸进油单向阀（图号6）均关闭，农具保持当前位置。",
+    "missing": [],
+    "must": [
+      "下降口 M",
+      "油缸进油单向阀"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+    "input": {
+      "brand": "东方红",
+      "model": "1804",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器中位，悬挂机具逐渐下沉，手册图上闭锁油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-PUMP-IDENTITY",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-PUMP-IDENTITY｜更换液压泵前区分提升泵和低压控制泵的型号",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第13页",
+        "locator": "PDF物理第13页；原件未标印刷页；工作装置主要技术规格，油泵型式两行",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于中国一拖第三装配厂培训教程所列东方红 1604、1804 的原配液压泵，换装件按铭牌确认。",
+        "models": [
+          "1604",
+          "1804"
+        ],
+        "pages": {
+          "pdf": "13"
+        },
+        "roles": [
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-HYD2015-PUMP-IDENTITY",
+      "KB-YTO-1604-1804-HYD2015-005",
+      "KB-YTO-1604-1804-TRANS2015-003",
+      "KB-YTO-1804-IMPLEMENT2015-001",
+      "TK-4071"
+    ],
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n保持与运动、高温和带压部件的安全距离，不要绕过安全联锁；请具备相应资质的维修人员现场核对。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器中位，悬挂机具逐渐下沉，手册图上闭锁油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "KB2000-20261015-YTOLF1504-024",
+      "KB2000-20261015-YTOLF1504-008",
+      "KB2000-20261015-YTOLF1504-068",
+      "KB-YTO-LF1504-008",
+      "TK-4071"
+    ],
+    "answer": "你咨询的是东方红 LF1504。你描述的是“提升分配器中位，悬挂机具逐渐下沉，手册图上闭锁油路怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+    "input": {
+      "brand": "潍柴雷沃",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器中位，悬挂机具逐渐下沉，手册图上闭锁油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "TK-4071"
+    ],
+    "answer": "你咨询的是潍柴雷沃 1604。你描述的是“提升分配器中位，悬挂机具逐渐下沉，手册图上闭锁油路怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-RAISE-BYPASS",
+    "input": {
+      "brand": "东方红",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "主阀已在提升位但农具不升，提升分配器的回油和进缸路径怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": true,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-RAISE-BYPASS",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-RAISE-BYPASS｜提升分配器已发出提升指令但农具不升时核对回油旁通",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-NEUTRAL-HOLD｜悬挂机具在提升分配器中位逐渐下沉时核对闭锁油路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-YTO-HYD2015-LOWER-PATH",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-LOWER-PATH｜悬挂机具在主控制阀下降位仍不下降时核对回油路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-HYD2015-RAISE-BYPASS",
+      "KB-YTO-HYD2015-NEUTRAL-HOLD",
+      "KB-YTO-HYD2015-LOWER-PATH",
+      "KB-YTO-1604-1804-HYD2015-004",
+      "TK-4504"
+    ],
+    "answer": "图中，提升位使灵敏度控制阀 D 腔卸压，回油阀（图号1）切断 B 至 O 的通道。泵油随后打开油缸进油单向阀（图号6）进入提升缸。",
+    "missing": [],
+    "must": [
+      "回油阀",
+      "油缸进油单向阀"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-RAISE-BYPASS",
+    "input": {
+      "brand": "东方红",
+      "model": "1804",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "主阀已在提升位但农具不升，提升分配器的回油和进缸路径怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-PUMP-IDENTITY",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-PUMP-IDENTITY｜更换液压泵前区分提升泵和低压控制泵的型号",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第13页",
+        "locator": "PDF物理第13页；原件未标印刷页；工作装置主要技术规格，油泵型式两行",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于中国一拖第三装配厂培训教程所列东方红 1604、1804 的原配液压泵，换装件按铭牌确认。",
+        "models": [
+          "1604",
+          "1804"
+        ],
+        "pages": {
+          "pdf": "13"
+        },
+        "roles": [
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-1604-1804-HYD2015-004",
+      "KB-YTO-HYD2015-PUMP-IDENTITY",
+      "KB-YTO-1604-1804-HYD2015-005",
+      "KB-YTO-1604-1804-HYD2015-007",
+      "TK-4504"
+    ],
+    "answer": "你咨询的是东方红 1804。你描述的是“主阀已在提升位但农具不升，提升分配器的回油和进缸路径怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-RAISE-BYPASS",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "主阀已在提升位但农具不升，提升分配器的回油和进缸路径怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "KB2000-20261015-YTOLF1504-073",
+      "KB2000-20261015-YTOLF1504-063",
+      "KB2000-20261015-YTOLF1504-064",
+      "KB2000-20261015-YTOLF1504-067",
+      "TK-4504"
+    ],
+    "answer": "你咨询的是东方红 LF1504。你描述的是“主阀已在提升位但农具不升，提升分配器的回油和进缸路径怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-RAISE-BYPASS",
+    "input": {
+      "brand": "潍柴雷沃",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "主阀已在提升位但农具不升，提升分配器的回油和进缸路径怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "TK-4504"
+    ],
+    "answer": "你咨询的是潍柴雷沃 1604。你描述的是“主阀已在提升位但农具不升，提升分配器的回油和进缸路径怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-LOWER-PATH",
+    "input": {
+      "brand": "东方红",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器的主控制阀在下降位，但悬挂机具仍然不下降，手册图上下降油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": true,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-LOWER-PATH",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-LOWER-PATH｜悬挂机具在主控制阀下降位仍不下降时核对回油路径",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-NEUTRAL-HOLD｜悬挂机具在提升分配器中位逐渐下沉时核对闭锁油路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.20）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-YTO-HYD2015-RAISE-BYPASS",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-RAISE-BYPASS｜提升分配器已发出提升指令但农具不升时核对回油旁通",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选",
+            "向量语义亦支持（余弦 0.14）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-HYD2015-LOWER-PATH",
+      "KB-YTO-HYD2015-NEUTRAL-HOLD",
+      "KB-YTO-HYD2015-RAISE-BYPASS",
+      "KB-YTO-1604-1804-HYD2015-004",
+      "TK-1943"
+    ],
+    "answer": "图中，主控制阀下降口 M 打开，机具自重推动油缸回油，经下降速度控制阀（图号5）、油道 E 和 F 流回油箱。",
+    "missing": [],
+    "must": [
+      "下降速度控制阀",
+      "E 和 F"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-LOWER-PATH",
+    "input": {
+      "brand": "东方红",
+      "model": "1804",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器的主控制阀在下降位，但悬挂机具仍然不下降，手册图上下降油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-PUMP-IDENTITY",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-PUMP-IDENTITY｜更换液压泵前区分提升泵和低压控制泵的型号",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第13页",
+        "locator": "PDF物理第13页；原件未标印刷页；工作装置主要技术规格，油泵型式两行",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于中国一拖第三装配厂培训教程所列东方红 1604、1804 的原配液压泵，换装件按铭牌确认。",
+        "models": [
+          "1604",
+          "1804"
+        ],
+        "pages": {
+          "pdf": "13"
+        },
+        "roles": [
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-1604-1804-HYD2015-004",
+      "KB-YTO-HYD2015-PUMP-IDENTITY",
+      "KB-YTO-1604-1804-HYD2015-007",
+      "KB-YTO-1804-IMPLEMENT2015-002",
+      "TK-1943"
+    ],
+    "answer": "你咨询的是东方红 1804。你描述的是“提升分配器的主控制阀在下降位，但悬挂机具仍然不下降，手册图上下降油路怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-LOWER-PATH",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器的主控制阀在下降位，但悬挂机具仍然不下降，手册图上下降油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "KB2000-20261015-YTOLF1504-024",
+      "KB2000-20261015-YTOLF1504-075",
+      "KB-YTO-LF1504-008",
+      "KB2000-20261015-YTOLF1504-059",
+      "TK-1943"
+    ],
+    "answer": "你咨询的是东方红 LF1504。你描述的是“提升分配器的主控制阀在下降位，但悬挂机具仍然不下降，手册图上下降油路怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-LOWER-PATH",
+    "input": {
+      "brand": "潍柴雷沃",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "提升分配器的主控制阀在下降位，但悬挂机具仍然不下降，手册图上下降油路怎么核对？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "TK-1943"
+    ],
+    "answer": "你咨询的是潍柴雷沃 1604。你描述的是“提升分配器的主控制阀在下降位，但悬挂机具仍然不下降，手册图上下降油路怎么核对？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-PUMP-IDENTITY",
+    "input": {
+      "brand": "东方红",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原厂的提升泵和低压控制泵分别是什么型号？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": true,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-PUMP-IDENTITY",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-PUMP-IDENTITY｜更换液压泵前区分提升泵和低压控制泵的型号",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第13页",
+        "locator": "PDF物理第13页；原件未标印刷页；工作装置主要技术规格，油泵型式两行",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.37）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于中国一拖第三装配厂培训教程所列东方红 1604、1804 的原配液压泵，换装件按铭牌确认。",
+        "models": [
+          "1604",
+          "1804"
+        ],
+        "pages": {
+          "pdf": "13"
+        },
+        "roles": [
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-NEUTRAL-HOLD｜悬挂机具在提升分配器中位逐渐下沉时核对闭锁油路",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第21、22页",
+        "locator": "PDF物理第21、22页；原件未标印刷页；提升系统原理图及对应工况说明",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "exact",
+          "basis": [
+            "归档品牌与明确型号适用性筛选"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于该教程图中明确标注的东方红 1604 液压提升分配器。以实装阀体及油路图一致为前提。",
+        "models": [
+          "1604"
+        ],
+        "pages": {
+          "pdf": "21、22"
+        },
+        "roles": [
+          "symptom",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-HYD2015-PUMP-IDENTITY",
+      "KB-YTO-1604-1804-HYD2015-004",
+      "KB-YTO-1604-1804-HYD2015-007",
+      "KB-YTO-HYD2015-NEUTRAL-HOLD",
+      "TK-1029"
+    ],
+    "answer": "表中 1604、1804 均列加强型 CBT-F430-AFXR 为提升泵，CBT-F410-AFXL 为低压控制泵。",
+    "missing": [],
+    "must": [
+      "CBT-F430-AFXR",
+      "CBT-F410-AFXL"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-PUMP-IDENTITY",
+    "input": {
+      "brand": "东方红",
+      "model": "1804",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原厂的提升泵和低压控制泵分别是什么型号？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": true,
+    "references": [
+      {
+        "entryId": "KB-YTO-HYD2015-PUMP-IDENTITY",
+        "sourceId": "SRC-YTO-1604-1804-HYD2015",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md",
+        "heading": "KB-YTO-HYD2015-PUMP-IDENTITY｜更换液压泵前区分提升泵和低压控制泵的型号",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "资料：东方红-1604/1804拖拉机液压系统培训教程，PDF第13页",
+        "locator": "PDF物理第13页；原件未标印刷页；工作装置主要技术规格，油泵型式两行",
+        "version": "原件无版次号；PDF 创建元数据 2015-04-14，附件路径 2015-04-15",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.37）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "东方红-1604/1804拖拉机液压系统培训教程",
+        "scopeBoundary": "中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n- 仅适用：中国一拖第三装配厂本册明确列出的东方红 1604、1804 国内机型及图示总成。涉及湿式动力输出离合器、电液分动箱或特定悬挂阀时确认实车装配。LX、LG、LD、LY 边界及其它不同代型号依各自资料。\n适用于中国一拖第三装配厂培训教程所列东方红 1604、1804 的原配液压泵，换装件按铭牌确认。",
+        "models": [
+          "1604",
+          "1804"
+        ],
+        "pages": {
+          "pdf": "13"
+        },
+        "roles": [
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "allReferences": [
+      "KB-YTO-HYD2015-PUMP-IDENTITY",
+      "KB-YTO-1604-1804-HYD2015-004",
+      "KB-YTO-1604-1804-HYD2015-007",
+      "KB-YTO-1604-1804-TRANS2015-005",
+      "TK-1029"
+    ],
+    "answer": "表中 1604、1804 均列加强型 CBT-F430-AFXR 为提升泵，CBT-F410-AFXL 为低压控制泵。",
+    "missing": [],
+    "must": [
+      "CBT-F430-AFXR",
+      "CBT-F410-AFXL"
+    ],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-PUMP-IDENTITY",
+    "input": {
+      "brand": "东方红",
+      "model": "LF1504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原厂的提升泵和低压控制泵分别是什么型号？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "KB-YTO-LF1504-ELEC-003",
+      "KB-YTO-LF1504-ELEC-014",
+      "KB2000-20261015-YTOLF1504-059",
+      "KB2000-20261015-YTOLF1504-077",
+      "TK-1029"
+    ],
+    "answer": "你咨询的是东方红 LF1504。你描述的是“原厂的提升泵和低压控制泵分别是什么型号？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  },
+  {
+    "id": "KB-YTO-HYD2015-PUMP-IDENTITY",
+    "input": {
+      "brand": "潍柴雷沃",
+      "model": "1604",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "原厂的提升泵和低压控制泵分别是什么型号？"
+        }
+      ]
+    },
+    "status": 200,
+    "expect": false,
+    "references": [],
+    "allReferences": [
+      "TK-1029"
+    ],
+    "answer": "你咨询的是潍柴雷沃 1604。你描述的是“原厂的提升泵和低压控制泵分别是什么型号？”。目前还不能只凭这一现象确定具体故障。\n先记录报警原文、异常发生工况和已经完成的检查结果；只描述已有观察，不必为补充信息再次试车或拆检。",
+    "missing": [],
+    "must": [],
+    "pass": true
+  }
+]
