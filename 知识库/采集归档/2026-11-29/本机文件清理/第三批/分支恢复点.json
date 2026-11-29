@@ -33,5 +33,10 @@
     "path": "AgriDx-300k-work/tractor-knowledge-main-4.1.95-20261129",
     "ref": "release-draft:AgriDx-4.1.95-superseded-integration.bundle",
     "sha": "f0ca078e2ee95c7005459d8dd8031cddfddb4046"
+  },
+  {
+    "path": "AgriDx-300k-work/development-knowledge-wave18-20261129",
+    "ref": "refs/heads/codex/development-knowledge-wave18-20261129",
+    "sha": "52e0548b11f572ce2cc14bfde6c80e2a70487e74"
   }
 ]

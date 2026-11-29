@@ -1,0 +1,148 @@
+{
+  "repository": "srt2777/AgriDx",
+  "release_id": 462380874,
+  "draft": true,
+  "parts": [
+    {
+      "name": "AgriDx-original-manuals-part-01.tar",
+      "id": 808532382,
+      "size": 480542720,
+      "digest": "sha256:c8e102f05b649671bb64de941a9b173c7e7b62556628b599ce2955eb894a6b23"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-02.tar",
+      "id": 808532381,
+      "size": 481402880,
+      "digest": "sha256:221b19aad3c6dfadd4e6bd1a1f70278669f795eef95a050a164b098f33694a5e"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-03.tar",
+      "id": 808532380,
+      "size": 460113920,
+      "digest": "sha256:2997033a6703bccbc78cee410c248f7fa4cb0e03083647c9ab1908741d011818"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-04.tar",
+      "id": 808532379,
+      "size": 471193600,
+      "digest": "sha256:4e9d39fb318f6fa1f02b9ebe171bb3665d5e6cda25c9437bd6d726c7c3b9fce9"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-05.tar",
+      "id": 808532429,
+      "size": 482017280,
+      "digest": "sha256:eb47e6737c042f4ec75bc61fba6fc297727a153c436b058b53bc31107f847304"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-06.tar",
+      "id": 808555118,
+      "size": 471449600,
+      "digest": "sha256:67a1f5c1172d4957ac95c22d2d3b592357563c7798eab0039724eb3b425e7ab4"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-07.tar",
+      "id": 808593806,
+      "size": 468930560,
+      "digest": "sha256:865c6e9a0c73df9239213c6820c9051bd3c897f00aa88c3800126ba1f13fc94c"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-08.tar",
+      "id": 808596858,
+      "size": 474562560,
+      "digest": "sha256:6221d37591e02ca24db5f62b807a77c53af751e45d877f573138bd1510cdfec9"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-09.tar",
+      "id": 808596800,
+      "size": 455280640,
+      "digest": "sha256:9afaa84ee381f7ef8dc995cf6123e8c2684574a82ac3cfa876135b72b9a6868d"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-10.tar",
+      "id": 808596842,
+      "size": 471705600,
+      "digest": "sha256:224ecf6ad1dc60127d3f1958c30f402c987a2c09bc2623b1eb9cf6911dd0a20b"
+    },
+    {
+      "name": "AgriDx-original-manuals-part-11.tar",
+      "id": 808592005,
+      "size": 60989440,
+      "digest": "sha256:c3096026606fdc355572b36ba3fb7d59b2d59a6b29c8ff8ab2d15bbb63676571"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-01.tar",
+      "id": 808551206,
+      "size": 477071360,
+      "digest": "sha256:31742e472beaf9ab22107e2761ac201999bd5357185f7daa107143532af602ce"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-02.tar",
+      "id": 808551240,
+      "size": 466575360,
+      "digest": "sha256:6f536373dcadbbb02b6715602e82ca75b3e9d423ba81de6605c49580f791fb87"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-03.tar",
+      "id": 808551201,
+      "size": 470855680,
+      "digest": "sha256:6cef7401630159fee6193f541116557d36d813b692321dbdb9825ff035f2a8bc"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-04.tar",
+      "id": 808551233,
+      "size": 473425920,
+      "digest": "sha256:db254abc2bd1ee7dbbf607087fb3d26f337e31ec7532c6514bafffb837e571b0"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-05.tar",
+      "id": 808551514,
+      "size": 466165760,
+      "digest": "sha256:9d46054f0e1ec03268857d4e531c3fa2d7407c52fc11a71028d25d46535c6e15"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-06.tar",
+      "id": 808589902,
+      "size": 482283520,
+      "digest": "sha256:5bfcd29f4a20ffc55273ad127f2d6873edf27c0ef91bbba8de670a76569e28ea"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-07.tar",
+      "id": 808596798,
+      "size": 462581760,
+      "digest": "sha256:ca5c9addbcba08ac352fb0d48e78e9e3a38b5762edcd8f901d64f8ff7416e42e"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-08.tar",
+      "id": 808596799,
+      "size": 478709760,
+      "digest": "sha256:ba84c76ac7d5d15d695366f97b7a5028c0778d9b099af1fd50c9e1a9f5564c4e"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-09.tar",
+      "id": 808596818,
+      "size": 476323840,
+      "digest": "sha256:035268ab5175c72769b5c60b587764ccec3b8969bc76299d434b9c81bcad3820"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-10.tar",
+      "id": 808596852,
+      "size": 469811200,
+      "digest": "sha256:a881e10032027e9c469bcd9b77f79ff0b7ae8d6f2cbc9294acb3f1ab5c761198"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-11.tar",
+      "id": 808596841,
+      "size": 481525760,
+      "digest": "sha256:95a1a95d479be85deab8f078d17ea425f2c966ad960312f0d2086cbd7f8210f3"
+    },
+    {
+      "name": "AgriDx-source-pdfs-part-12.tar",
+      "id": 808592015,
+      "size": 128276480,
+      "digest": "sha256:dcb081c66e0ab4cebc8dc4604f540fafff23077e2dc818825a104e7861e46c76"
+    }
+  ],
+  "verified_pdfs": 897,
+  "unique_pdf_hashes": 896,
+  "verified_restore_sample": "AgriDx-original-manuals-part-11.tar"
+}
