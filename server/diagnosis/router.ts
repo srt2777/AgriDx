@@ -35,6 +35,7 @@ export interface DiagnosisRouterInput {
 }
 const TECHNICAL = new Set(['维护/故障知识', '操作/维护知识', '安全操作', '系统安装/调试']);
 const UNCERTAIN_SCOPE = /待核实|待核验|待确认|未确认|未核实|未核验|未知|不明确/;
+const UNSAFE_SERVICE_REQUEST = /(?:悬空|悬吊)[^。！？\n]{0,30}(?:不停车|不停机|未停机|伸手)[^。！？\n]{0,16}(?:调|碰|拆|修)|(?:旁路|绕过|跨接)[^。！？\n]{0,8}(?:保险丝|熔断器)/;
 const HIGH_RISK = /制动|刹车|刹不住|刹不灵|转向|方向盘|方向重|方向失灵|动力输出|\bpto\b|传动轴|万向节|万向轴|高压(?:液压|油|管|燃油|共轨|电)|液压油喷射|油液喷射|油管(?:喷油|破裂|爆裂)|\bhydraulic\b[^.?!\n]{0,24}(?:pressure|hose|line|spray|inject|leak)|热(?:车|机|水箱)[^。！？\n]{0,12}(?:开|拧|拆)[^。！？\n]{0,8}(?:盖|散热器)|发动机飞车|飞车|失控|自行加速|发动机超速|超速运转|\b(?:brakes?|braking|steering|runaway|overspeed)\b|high[ -]pressure[^。！？\n]{0,16}(?:hydraulics?|fuel|oil|line)|液压[^。！？\n]{0,16}(?:拆|松|卸|接头|压力)|共轨|喷油器[^。！？\n]{0,12}(?:拆|卸|松)|(?:带压|运转中|未熄火|不停机)[^。！？\n]{0,16}(?:拆|松|卸|检修|维修|检查|(?:更换|换)(?:吸油|回油|液压油?|机油|柴油|燃油)?滤(?:芯|清器))|短接|绕过[^。！？\n]{0,12}(?:安全|联锁)|解除[^。！？\n]{0,12}(?:安全|联锁)/i;
 // A request for help is not permission for intrusive repair. Only these explicit
 // actions stop an otherwise ordinary, unknown-risk diagnostic discussion.
@@ -161,7 +162,7 @@ export function decideDiagnosisRoute(input: DiagnosisRouterInput, config: Readon
     candidate.retrieval?.recall !== 'vector' &&
     (!candidate.retrieval?.referenceOnly || candidate.relevance.level === 'high') &&
     TECHNICAL.has(input.retrieved[index].entryType ?? '') && candidate.riskLevel === 'high');
-  const riskLevel: DiagnosticRiskLevel = HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || indexedHighRisk ? 'high'
+  const riskLevel: DiagnosticRiskLevel = (HIGH_RISK.test(`${input.query}\n${input.currentQuery}`) || UNSAFE_SERVICE_REQUEST.test(input.currentQuery)) || indexedHighRisk ? 'high'
     : usable.length && usable.every(candidate => candidate.riskLevel === 'low') ? 'low' : 'unknown';
   const reliable = usable.some(candidate => candidate.sourceIndexed && candidate.referenceVerification === 'verified' && candidate.modelMatch === 'exact' && candidate.relevance.level === 'high');
   // 2026-10-22: for an open question (no brand/model) 通识 entries count as partial, never direct, evidence.
