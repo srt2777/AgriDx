@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { evidenceEditions, type KnowledgeChunk } from './types';
+import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, manualNumbersIn } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes, documentedSpnFmiRows } from './fault-codes';
@@ -26,6 +26,7 @@ interface EvidenceScope {
   configuration?: 'CAB' | 'ROPS';
   drive_configuration?: '2WD' | '4WD';
   require_explicit_drive_configuration?: boolean;
+  required_service_option?: KnowledgeChunk['requiredServiceOption'];
   required_attachment?: KnowledgeChunk['requiredAttachment'];
   required_manual_number?: string;
   required_brake_system?: 'air';
@@ -132,6 +133,7 @@ export interface ArchiveSource {
   manual_pdf_pages?: number;
   pdf_pages?: number;
   verified_pdf_pages?: Record<string, string>;
+  verified_html_chapters?: Record<string, { url: string; sha256: string }>;
   path: string;
   url: string;
   version: string;
@@ -148,6 +150,12 @@ export interface ArchiveSource {
   emission_stage?: '国三' | '国四';
   emission_stage_unknown?: boolean;
   require_explicit_brand?: boolean;
+}
+
+function validateElectronicCitation(source: ArchiveSource, locator: string | undefined, text: string, id: string): void {
+  const chapter = locator && source.verified_html_chapters?.[locator];
+  const links = [...text.matchAll(/\]\(([^)]+)\)/g)].map(match => match[1]);
+  if (!chapter || !links.includes(chapter.url)) throw new Error(`电子手册章节或原文链接未登记：${id}/${source.source_id}`);
 }
 
 function requireStrings(value: unknown, fields: string[], label: string): void {
@@ -182,6 +190,9 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
   if (entry.configuration !== undefined && (!['CAB', 'ROPS'].includes(entry.configuration) ||
     (source.configuration !== undefined && entry.configuration !== source.configuration))) {
     throw new Error(`知识条目配置无效或与来源冲突：${id}`);
+  }
+  if (entry.required_service_option !== undefined && (!SERVICE_OPTIONS.includes(entry.required_service_option) || !entry.models?.length)) {
+    throw new Error(`手册配置条件须有明确选装项及精确型号：${id}`);
   }
   if (entry.required_attachment !== undefined && (!['front_loader', 'front_pto', 'front_axle_suspension', 'air_conditioning', 'front_hitch', 'category_iii_drawbar'].includes(entry.required_attachment) || !entry.models?.length)) {
     throw new Error(`知识条目附件须有明确类型和适用机型：${id}`);
@@ -252,6 +263,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     requiredAttachment: entry.required_attachment,
     requiredBrakeSystem: entry.required_brake_system,
     requiredManualNumber: entry.required_manual_number,
+    requiredServiceOption: entry.required_service_option,
     minimumMachineSerial: source.minimum_machine_serial,
     requiredMarket: source.required_market,
     requiredManualIssue: source.required_manual_issue,
@@ -280,7 +292,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
-  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes', 'corroborates_web_source']);
+  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
   heading: string, citations: string[], figureRows: string[]): KnowledgeChunk[] {
@@ -342,13 +354,14 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     const pageList = edition.locator.match(/^PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页$/);
     const pages = pageList?.[1].split('、') ?? [];
     const count = source.manual_pdf_pages ?? source.pdf_pages;
-    if (!pageList || !Number.isInteger(count) || pages.length !== pageList[2].split('、').length || new Set(pages).size !== pages.length ||
-        pages.some(page => Number(page) > count! || !source.verified_pdf_pages?.[page]?.trim())) {
+    if (!source.verified_html_chapters && (!pageList || !Number.isInteger(count) || pages.length !== pageList[2].split('、').length || new Set(pages).size !== pages.length ||
+        pages.some(page => Number(page) > count! || !source.verified_pdf_pages?.[page]?.trim()))) {
       throw new Error(`分册物理页或印刷页缺失、越界或未登记核对：${entry.entry_id}/${edition.source_id}`);
     }
     const prefix = `- 分册依据：${edition.source_id}｜${edition.locator}`;
     const citation = citations.find(line => line === prefix || line.startsWith(prefix + '｜'));
     if (!citation) throw new Error(`知识卡缺少对应的分册依据及准确页码：${entry.entry_id}/${edition.source_id}`);
+    if (source.verified_html_chapters) validateElectronicCitation(source, edition.locator, citation, entry.entry_id);
     const root = source.url.replace(/\/$/, '');
     const pdf = /\.pdf$/i.test(new URL(root).pathname);
     const links = [...citation.matchAll(/\]\(([^)]+)\)/g)].map(match => match[1]);
@@ -358,7 +371,7 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
       throw new Error(`分册章节链接不属于所引手册：${entry.entry_id}/${edition.source_id}`);
     }
     const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
-      model: edition.models.join(' / '), knowledge_path: entry.knowledge_path, entry_type: entry.entry_type, status: '引用选页已核对。' };
+      model: edition.models.join(' / '), knowledge_path: entry.knowledge_path, entry_type: entry.entry_type, status: source.verified_html_chapters ? '已对照网页正文。' : '引用选页已核对。' };
     const text = [`- 手册要点：${edition.summary}`, ...(figures.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
       citation.replace('- 分册依据：', '- 依据 ')].join('\n');
     const view = evidenceChunk(projection, source, heading, text);
@@ -381,6 +394,16 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.models !== undefined && (!Array.isArray(source.models) || !source.models.length ||
       source.models.some((model) => typeof model !== 'string' || !model.trim()))) {
       throw new Error(`知识来源机型列表无效：${source.source_id}`);
+    }
+    if (source.verified_html_chapters !== undefined) {
+      const chapters = source.verified_html_chapters;
+      const root = source.url.replace(/\/$/, '');
+      if (!chapters || typeof chapters !== 'object' || Array.isArray(chapters) || !Object.keys(chapters).length ||
+        source.manual_pdf_pages !== undefined || source.pdf_pages !== undefined || !/^https:\/\//.test(root) || /\.pdf$/i.test(new URL(root).pathname) ||
+        Object.entries(chapters).some(([locator, chapter]) => !locator.trim() || !chapter ||
+          typeof chapter.url !== 'string' || !chapter.url.startsWith(root + '/') || !/^[a-f0-9]{64}$/.test(chapter.sha256))) {
+        throw new Error(`电子手册章节登记无效：${source.source_id}`);
+      }
     }
     if (source.emission_stage !== undefined && !['国三', '国四'].includes(source.emission_stage)) {
       throw new Error(`知识来源排放阶段无效：${source.source_id}`);
@@ -473,6 +496,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     const citations = section.text.split('\n').filter(line => line.startsWith('- 分册依据：'));
     const figures = section.text.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
     const primaryText = citations.length || figures.length ? section.text.split('\n').filter(line => !/^- 分册(?:依据|图表查值|图表边界)：/.test(line)).join('\n').trim() : section.text;
+    if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
     const primary = evidenceChunk(entry, source, section.heading, primaryText, inheritedScope);
     if (entry.edition_evidence !== undefined || citations.length || figures.length) {
       primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures);

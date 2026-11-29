@@ -131685,6 +131685,233 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522197-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522198-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522199-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522200-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-OMAL249107-E19-PTP-522201-31",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ACU-523966-31",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "armrest-controller"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-000190-00",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-000627-01",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-001110-31",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-002005-14",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-ECU-600006-31",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-HCU-523910-02",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-7M-K5-ROW-SCU-523910-02",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "scv-controller"
+          ]
+        }
+      ]
     }
   ]
 }
