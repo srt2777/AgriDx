@@ -768,6 +768,14 @@
           "evidence_terms": [
             "机具线束"
           ]
+        },
+        {
+          "id": "cab-dome-light",
+          "name": "驾驶室顶灯",
+          "evidence_terms": [
+            "驾驶室顶灯",
+            "顶灯开关"
+          ]
         }
       ]
     },
@@ -131053,6 +131061,53 @@
           "component_id": "engine",
           "part_ids": [
             "hand-throttle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-COOLANT-LEVEL",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator-cap",
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-BELT-INTERVAL",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-FUEL-BLEED-TRIGGERS",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "fuel-lift-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LF1504-044A",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "cab-dome-light",
+            "fuse"
           ]
         }
       ]

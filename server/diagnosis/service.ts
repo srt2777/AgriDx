@@ -324,7 +324,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return payload;
     };
     const replyPlan = (route = coordination) => buildDiagnosticReply({
-      query, currentQuery, symptomQuery, chunks: displayed, scope, coordination: route, faultCodeClarification,
+      query, currentQuery, reportedQuestion: history.at(-1)?.content, symptomQuery, chunks: displayed, scope, coordination: route, faultCodeClarification,
       // User observations guide follow-up selection; they are not verified repair evidence.
       progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
       priorReports: memory?.priorReports,
