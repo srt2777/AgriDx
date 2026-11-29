@@ -401,6 +401,16 @@ test('biodiesel blend labels preserve the manual scope after loading Kubota B-se
   assert.equal(resolveScope('生物柴油使用要求与限制：B20与B100功率经济性影响', { ...tractor, brand: '约翰迪尔', model: '8R-2304(G4)' }).identityConflict, false);
 });
 
+test('the Deere M60HD axle designation preserves a named tractor identity', () => {
+  const context = { ...tractor, brand: '约翰迪尔', model: '6R-2304' };
+  const title = '755（M60HD）悬挂前驱桥壳体的换油周期与液位';
+  assert.equal(resolveScope(title, context).identityConflict, false);
+  assert.equal(resolveScope('前桥型号是 M60HD，怎么核对换油周期？', context).identityConflict, false);
+  assert.equal(resolveScope('拖拉机型号 M60HD 怎样保养？', context).identityConflict, true);
+  assert.equal(resolveScope('7M-2304 的 755（M60HD）前桥如何换油？', context).identityConflict, true);
+  expectEntry(retrieve(title, 100, context), 'KB-JD-6R2304-E6-R068-AXLE-755-OIL');
+});
+
 test('metric fastener specifications preserve the tractor identity in a service question', () => {
   const td = { ...tractor, brand: '雷沃', model: 'TD904' };
   for (const query of [

@@ -324,6 +324,11 @@ function modelMentions(text: string): ModelMention[] {
     // Preserve the tractor brand and do not consume a stand-alone or longer model.
     .replace(/(东方红\s*)6A3L(?=\s*(?:(?:或|和|与|、|\/)\s*(?:上柴\s*)?7H\s*)?(?:系列\s*)?(?:柴油机|发动机|配套说明))/gi,
       (_match, brand: string) => brand + '    ')
+    // Deere lists M60HD as a front-axle designation alongside 755.
+    // Outside an axle label it still participates in normal model resolution.
+    .replace(/(?<![a-z0-9_-])M60HD(?=\s*[)）]?\s*(?:悬挂\s*)?前(?:轮驱动|驱动|驱)?(?:车)?桥)/gi, code => ' '.repeat(code.length))
+    .replace(/(前(?:轮驱动|驱动|驱)?(?:车)?桥(?:型号|代号)?\s*[:：]?\s*(?:为|是)?\s*)M60HD(?![a-z0-9_-])/gi,
+      (_match, label: string) => label + '     ')
     // B-series model families overlap biodiesel blends such as B5 and B20.
     // Ignore the code only when nearby text identifies it as a fuel blend.
     // The topic pattern runs first: it strips a whole grade list after a
