@@ -1,0 +1,16 @@
+{
+  "siteVersion": "appgprj_6adf3b38eac48191a7139d92f2e1a357~appgver_6e79d883f8bc8191b53659731af56de0",
+  "sitesCommit": "a3ec2d88a6ffc3ec7055d2c501c919975ca14019",
+  "deployment": "appgdep_6b0bfe8956308191ac99529f4ac23cce",
+  "deployedAt": "2026-11-29T10:29:42.843450+00:00",
+  "productVersion": "4.1.86",
+  "productCommit": "b365aa9c6c8c2136b3027593028addf5e8d92d91",
+  "onlineCatalogTotal": 18622,
+  "onlineTechnical": 10048,
+  "onlineCases": 1306,
+  "onlineFailures": 0,
+  "modelPaths": 23,
+  "componentPaths": 23,
+  "partPaths": 29,
+  "wrongEditionPartPathsExcluded": 16
+}
