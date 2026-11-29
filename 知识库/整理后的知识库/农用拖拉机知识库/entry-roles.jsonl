@@ -3487,3 +3487,7 @@
 {"entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-532", "roles": ["symptom", "cause", "action"], "role_basis": "原文标记"}
 {"entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-533", "roles": ["symptom", "cause", "action"], "role_basis": "原文标记"}
 {"entry_id": "KB-JD-8RG4-OMTA30801-G3-CN-534", "roles": ["symptom", "cause", "action"], "role_basis": "原文标记"}
+{"entry_id": "KB-YTO-HYD2015-NEUTRAL-HOLD", "roles": ["symptom", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-YTO-HYD2015-RAISE-BYPASS", "roles": ["symptom", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-YTO-HYD2015-LOWER-PATH", "roles": ["symptom", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-YTO-HYD2015-PUMP-IDENTITY", "roles": ["check"], "role_basis": "人工核对"}

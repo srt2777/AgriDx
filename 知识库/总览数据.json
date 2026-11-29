@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-29",
-  "repository_version": "4.1.92",
+  "repository_version": "4.1.93",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "0b7ac125e1fd74e569a4b233ae1918003e1c3d6ce70193a96f531c4b9af2e76c",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "6490b17cf08ecf4ccb5bb17fed085e8b3b707f6967fd7dd6852e77ebd9ac0d1e",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "2ae6fc58c258905a5c09adc8e5f20e5340b7287637120d05b9e7096b323dc85a",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "f70fca46ae6b8d5ce29d84a13756d5a4d0b57ff0c3bb98c48d8f25fb61806a7a",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 195,
-    "archived_entries": 11817,
+    "archived_entries": 11821,
     "learning_entries": 6875,
-    "total_library_entries": 18692,
+    "total_library_entries": 18696,
     "knowledge_documents": 250,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18701,
+    "retrieval_chunks": 18705,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -30,7 +30,7 @@
     {
       "label": "东方红",
       "sources": 43,
-      "entries": 1500
+      "entries": 1504
     },
     {
       "label": "ISEKI",
@@ -201,7 +201,7 @@
   "entry_types": {
     "安全操作": 951,
     "操作/维护知识": 4801,
-    "维护/故障知识": 5317,
+    "维护/故障知识": 5321,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -223,7 +223,7 @@
     "整机／维保PDF": 10387,
     "维护网页": 544,
     "报道背景": 2,
-    "交机培训PDF": 255,
+    "交机培训PDF": 259,
     "配套导航PDF": 54,
     "发动机维护PDF": 165,
     "未分类资料": 378,
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2959,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8240,
+    "PDF链接＋来源记录": 8244,
     "网页链接＋来源记录": 535,
     "其他存放方式": 40,
     "视频链接＋来源记录": 32
@@ -360,7 +360,8 @@
     "引用选页已核对。已对照原厂手册正文、图表及印刷页。": 18,
     "引用选页已核对，已复核原厂手册图表、版面和适用部件。": 5,
     "引用选页的原厂 PDF 图表和文字已核对。": 30,
-    "已对照网页正文。": 5
+    "已对照网页正文。": 5,
+    "厂家培训手册证据页的版面及图表已核对。": 4
   },
   "research": {
     "reports": 3,
@@ -8669,7 +8670,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/YTO-1604-1804-HYD2015/来源记录.md",
       "source_url": "https://img.nongji360.com/f/2015/04/15/102227688393.pdf",
-      "entry_count": 15,
+      "entry_count": 19,
       "entry_ids": [
         "KB-YTO-1604-1804-HYD2015-001",
         "KB-YTO-1604-1804-HYD2015-002",
@@ -8685,7 +8686,11 @@
         "KB-YTO-1604-1804-HYD2015-012",
         "KB-YTO-1604-1804-HYD2015-013",
         "KB-YTO-1604-1804-HYD2015-014",
-        "KB-YTO-1604-1804-HYD2015-015"
+        "KB-YTO-1604-1804-HYD2015-015",
+        "KB-YTO-HYD2015-NEUTRAL-HOLD",
+        "KB-YTO-HYD2015-RAISE-BYPASS",
+        "KB-YTO-HYD2015-LOWER-PATH",
+        "KB-YTO-HYD2015-PUMP-IDENTITY"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md"

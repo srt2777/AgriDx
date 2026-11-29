@@ -1535,6 +1535,34 @@
           "evidence_terms": [
             "选择控制阀"
           ]
+        },
+        {
+          "id": "lift-main-control-valve",
+          "name": "主控制阀",
+          "evidence_terms": [
+            "主控制阀"
+          ]
+        },
+        {
+          "id": "lift-return-valve",
+          "name": "回油阀",
+          "evidence_terms": [
+            "回油阀"
+          ]
+        },
+        {
+          "id": "lift-inlet-check-valve",
+          "name": "油缸进油单向阀",
+          "evidence_terms": [
+            "油缸进油单向阀"
+          ]
+        },
+        {
+          "id": "lift-lowering-speed-valve",
+          "name": "下降速度控制阀",
+          "evidence_terms": [
+            "下降速度控制阀"
+          ]
         }
       ]
     },
@@ -131909,6 +131937,54 @@
           "component_id": "hydraulics",
           "part_ids": [
             "scv-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-NEUTRAL-HOLD",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-main-control-valve",
+            "lift-inlet-check-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-RAISE-BYPASS",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-main-control-valve",
+            "lift-return-valve",
+            "lift-inlet-check-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-LOWER-PATH",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-main-control-valve",
+            "lift-lowering-speed-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-HYD2015-PUMP-IDENTITY",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-pump"
           ]
         }
       ]
