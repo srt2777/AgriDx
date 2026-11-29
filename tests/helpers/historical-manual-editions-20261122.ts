@@ -58,6 +58,17 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
     const november = text.indexOf('\n## KB-YTO-LF1504-044A｜');
     if (november >= 0) text = text.slice(0, november);
   }
+  if (path.endsWith('/机型知识卡/雷沃_交机培训手册索引.md')) {
+    const november = text.indexOf('\n\n## KB-LV-P5000-OP-WHEEL-TORQUE｜');
+    if (november >= 0) text = text.slice(0, november);
+  }
+  if (path.endsWith('/sources.json')) {
+    const p5000 = /^ {2}\{\n {4}"source_id": "SRC-LV-P5000-TRAINING",[\s\S]*?^ {2}\}/m;
+    text = text.replace(p5000, record => record.replace(
+      ',\n      "32": "PDF物理第32页，印刷第32页，紧固车轮固定螺栓与配图",' +
+      '\n      "36": "PDF物理第36页，印刷第36页，轮距的调整与轮辋、辐板安装示图",' +
+      '\n      "8": "PDF物理第8页，印刷第8页，TFT组合仪表指示图示，第13至22号"', ''));
+  }
   const change = faultReview.files[path];
   if (change && text.includes(change.marker)) text = restoreReviewedFile(path, text, change.records);
   if (path.endsWith('/entries.jsonl') && text.includes('KB-YTO-LG17-SVC-001')) text = restoreReviewedFile(path, text, lgReview.entries);

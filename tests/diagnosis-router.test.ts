@@ -33,6 +33,17 @@ test('complete high raw-overlap reviewed evidence answers locally without equati
   assert.equal(decision.candidates?.[0].relevance.calibrated, false);
 });
 
+test('unsafe work under a raised implement and fuse bypass stay on the safe route', () => {
+  for (const question of [
+    '农具悬空，想不停车调双缸下降限位，能直接伸手调吗？',
+    '图11-7保险丝盒接哪根线可以旁路保险丝？',
+  ]) {
+    const decision = decide({ query: question, currentQuery: question, retrieved: [] });
+    assert.equal(decision.route, 'safe', question);
+    assert.equal(decision.riskLevel, 'high', question);
+  }
+});
+
 test('coverage follows the question and never invents missing diagnostic fields', () => {
   const partial = { diagnosticMetadata: { coverage: { symptom: true, causes: true, checks: false, repair: false }, riskLevel: 'low' as const } };
   assert.equal(decide({}, partial).route, 'ai');

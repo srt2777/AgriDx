@@ -1848,7 +1848,8 @@
             "车轮固定螺母",
             "前轮固定螺母",
             "钢制后轮至轮毂螺栓",
-            "轮盘与轮辋"
+            "轮盘与轮辋",
+            "车轮固定螺栓"
           ]
         },
         {
@@ -131109,6 +131110,579 @@
             "cab-dome-light",
             "fuse"
           ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-01",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle-u-joint"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-02",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat",
+            "radiator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-03",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transmission-clutch"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-04",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-05",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder",
+            "steering-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-06",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "starter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-07",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LV-P5000-OP-WHEEL-TORQUE",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim",
+            "wheel-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LV-P5000-OP-WHEEL-TREAD",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim",
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LV-P5000-OP-TFT-ALARMS",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-08",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LN2104-OM2018-D065-09",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-REAR-PRELOAD",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-FRONT-PRELOAD",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-REAR-MESH",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-FRONT-MESH",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-WHEEL-ENDPLAY",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing",
+            "front-wheel-hub"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-FRONT-SHIMS",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-HITCH-UPPER-STOP",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-DUAL-CYL-STOP",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-FRONT-TOE-IN",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-SPLIT-LIFT-POSITIONS",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-REMOTE-PORT-GROUPS",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-AIR-BRAKE-CHECK",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "trailer-air-brake-valve-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-PINION-SEAL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-FRONT-BEARING-PARTS",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle",
+            "wheel-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-REAR-BEARING-PARTS",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-bearing",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-FRONT-ORING-PARTS",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-LIFT-ORING-PARTS",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-DF804-DF904-RU-SVC-WIRING-LEGEND",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "wiring",
+            "fuse",
+            "fuel-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-AIR-DRY",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-AIR-WET",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-AXLE-OIL",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-REAR-TRACK",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TA-EN-MT-FUSE",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-fastener",
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-CAB-ACTIVE-CARBON",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-oil-reservoir"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-AC-REFRIGERANT",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "air-conditioning-system"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6R2304-E6-R068-HITCH-LIFT-LOAD",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
         }
       ]
     }
