@@ -25,3 +25,13 @@ test('ZB75c engine evidence requires the Australian manual market and matching e
     assert.deepEqual(search(condition + question).map(row => row.entryId), [], condition);
   }
 });
+
+test('battery heating keeps the selected tractor identity and cites the battery table', () => {
+  loadKnowledgeBase();
+  const scope = { brand: '东风', model: 'ZB75c', machineType: '拖拉机' };
+  const query = '澳大利亚版，蓄电池异常发热，手册列出哪些原因？';
+  const reference = diagramReference(query, retrieve(query, 15, scope));
+  assert.equal(reference?.chunk.entryId, 'KB-DF-ZB75C-AU-BATTERY-HEAT');
+  assert.match(reference.chunk.locator ?? '', /第8\.3\.1\(b\)节/);
+  assert.match(reference.text, /短路.*过充电/);
+});

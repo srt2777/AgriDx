@@ -89,6 +89,8 @@ function brandsIn(text: string): string[] {
     // 《发动机转速低时风扇传动转速急剧上升》was misread as a Shifeng question).
     if (alias === '凯斯') return /凯斯(?!纽荷兰)/.test(lower);
     if (alias === '时风') return /时风(?![扇机])/.test(lower);
+    // “异常发热” describes a symptom and does not name the Changfa brand.
+    if (alias === '常发') return /(?<!异)常发/.test(lower);
     return lower.includes(alias);
   })).map(([brand]) => brand);
 }

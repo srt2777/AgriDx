@@ -855,6 +855,56 @@
           "evidence_terms": [
             "气压表"
           ]
+        },
+        {
+          "id": "starter-solenoid",
+          "name": "起动机电磁开关",
+          "evidence_terms": [
+            "起动机电磁开关",
+            "电磁开关触点"
+          ]
+        },
+        {
+          "id": "alternator-rectifier",
+          "name": "发电机整流器",
+          "evidence_terms": [
+            "整流器"
+          ]
+        },
+        {
+          "id": "alternator-brush",
+          "name": "发电机碳刷与弹簧",
+          "evidence_terms": [
+            "碳刷弹簧",
+            "集电环",
+            "发电机碳刷"
+          ]
+        },
+        {
+          "id": "alternator-winding",
+          "name": "发电机定子与转子绕组",
+          "evidence_terms": [
+            "定子绕组",
+            "转子绕组",
+            "部分绕组",
+            "绕组损伤",
+            "绕组绝缘"
+          ]
+        },
+        {
+          "id": "alternator-drive-belt",
+          "name": "发电机驱动皮带",
+          "evidence_terms": [
+            "发电机皮带",
+            "皮带过松"
+          ]
+        },
+        {
+          "id": "alternator-bearing",
+          "name": "发电机轴承",
+          "evidence_terms": [
+            "发电机轴承"
+          ]
         }
       ]
     },
@@ -1306,6 +1356,20 @@
             "差速器轴磨损",
             "差速器轴、"
           ]
+        },
+        {
+          "id": "clutch-release-bearing",
+          "name": "离合器分离轴承",
+          "evidence_terms": [
+            "分离轴承"
+          ]
+        },
+        {
+          "id": "shift-fork-lock-spring",
+          "name": "拨叉轴锁止弹簧",
+          "evidence_terms": [
+            "拨叉轴锁止弹簧"
+          ]
         }
       ]
     },
@@ -1665,6 +1729,13 @@
             "提升器油缸盖的液压输出",
             "油缸盖液压输出"
           ]
+        },
+        {
+          "id": "hitch-response-control-valve",
+          "name": "悬挂响应控制阀",
+          "evidence_terms": [
+            "响应控制阀"
+          ]
         }
       ]
     },
@@ -1777,6 +1848,21 @@
           "evidence_terms": [
             "转子和万向传动轴",
             "转子与万向传动轴"
+          ]
+        },
+        {
+          "id": "steering-suction-line",
+          "name": "转向泵吸油管",
+          "evidence_terms": [
+            "泵吸油管",
+            "吸油侧"
+          ]
+        },
+        {
+          "id": "steering-check-valve",
+          "name": "转向器单向阀",
+          "evidence_terms": [
+            "钢球单向阀"
           ]
         }
       ]
@@ -132612,6 +132698,317 @@
           "part_ids": [
             "fuel-filter",
             "diesel-governor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-CLUTCH-SLIP",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-spring",
+            "clutch-pedal",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-CLUTCH-DRAG",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-pedal",
+            "clutch-friction",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-CLUTCH-NOISE",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-spring",
+            "clutch-release",
+            "clutch-release-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-BRAKE-WEAK",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-BRAKE-BIAS",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-GEARBOX-NOISE",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-bearing",
+            "gears"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-GEARBOX-JUMP",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "shift-fork",
+            "gears",
+            "shift-fork-lock-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-GEARBOX-HEAT",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-FRONT-WHEEL-WOBBLE",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-bearing"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-pins"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-FRONT-TYRE-WEAR",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-STEERING-HEAVY",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-suction-line"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-STEERING-LEAK",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-joint-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-STEERING-FAIL",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-check-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-HITCH-NO-LIFT",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-pump",
+            "lift-main-control-valve",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-HITCH-NO-LOWER",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-main-control-valve",
+            "hydraulic-valve",
+            "hitch-response-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-BATTERY-WEAK",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "alternator",
+            "charge-regulator",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-BATTERY-HEAT",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "charge-regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-BATTERY-CAPACITY",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ALT-NO-OUTPUT",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "alternator-rectifier",
+            "alternator-brush",
+            "alternator-winding"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ALT-LOW-OUTPUT",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "alternator-drive-belt",
+            "alternator-rectifier",
+            "alternator-brush",
+            "alternator-winding"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ALT-FLUCTUATES",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "wiring",
+            "alternator-drive-belt",
+            "alternator-brush",
+            "alternator-winding"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-ALT-NOISE",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "alternator",
+            "alternator-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-STARTER-NO-CRANK",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "wiring",
+            "fuse",
+            "battery",
+            "ignition-switch",
+            "brush",
+            "starter-solenoid"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-ZB75C-AU-STARTER-RUN-ON",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "starter-solenoid",
+            "ignition-switch"
           ]
         }
       ]
