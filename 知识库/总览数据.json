@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-29",
-  "repository_version": "4.1.86",
+  "repository_version": "4.1.87",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "d39390c8e4c6c44293d8eb8c27d7e347bb6b885662829c145367ba7bd29fe66c",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "60e813389b02aac78f16b9ac1d5cbade092446dbc154d9c7b6651bd966f1b924",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "7db464834fdb2bc1f9cf00cf072c32af6f9fa1de74346a285f2e847674e43f48",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "e00e5b2ba5e568f8a9a45cb3500e8af283e7b2103af8276fef6a0fff9b4c50be",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 192,
-    "archived_entries": 11747,
+    "archived_entries": 11782,
     "learning_entries": 6875,
-    "total_library_entries": 18622,
+    "total_library_entries": 18657,
     "knowledge_documents": 248,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18631,
+    "retrieval_chunks": 18666,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -30,7 +30,7 @@
     {
       "label": "东方红",
       "sources": 43,
-      "entries": 1491
+      "entries": 1500
     },
     {
       "label": "ISEKI",
@@ -55,7 +55,12 @@
     {
       "label": "雷沃",
       "sources": 24,
-      "entries": 496
+      "entries": 504
+    },
+    {
+      "label": "东风",
+      "sources": 8,
+      "entries": 301
     },
     {
       "label": "潍泰",
@@ -66,11 +71,6 @@
       "label": "沃得",
       "sources": 5,
       "entries": 289
-    },
-    {
-      "label": "东风",
-      "sources": 8,
-      "entries": 283
     },
     {
       "label": "中联",
@@ -200,8 +200,8 @@
   ],
   "entry_types": {
     "安全操作": 951,
-    "操作/维护知识": 4755,
-    "维护/故障知识": 5293,
+    "操作/维护知识": 4784,
+    "维护/故障知识": 5299,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -220,10 +220,10 @@
     "培训视频": 9
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10320,
+    "整机／维保PDF": 10352,
     "维护网页": 544,
     "报道背景": 2,
-    "交机培训PDF": 252,
+    "交机培训PDF": 255,
     "配套导航PDF": 54,
     "发动机维护PDF": 165,
     "未分类资料": 378,
@@ -238,9 +238,9 @@
     "视频链接＋来源记录": 9
   },
   "entries_by_storage": {
-    "仓库PDF原件": 2956,
+    "仓库PDF原件": 2959,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8178,
+    "PDF链接＋来源记录": 8210,
     "网页链接＋来源记录": 535,
     "其他存放方式": 35,
     "视频链接＋来源记录": 32
@@ -318,7 +318,7 @@
     "引用选页已核对。已对照原厂章节、PDF正文页脚及封面机型。": 13,
     "引用选页已核对。已对照中国版原厂手册故障三列表、跨页续行和机型。": 19,
     "引用选页已核对。保养表和对应操作章按本版配置使用。": 43,
-    "引用选页已核对，适用部件及周期见对应原页。": 27,
+    "引用选页已核对，适用部件及周期见对应原页。": 36,
     "引用选页已核对。已对照原厂中文手册图表和相应网页工序。": 35,
     "引用选页已核对，已对照原件图、表头、行列和适用配置。": 13,
     "引用选页已核对，已对照原页的现象、原因和处置栏。": 18,
@@ -355,7 +355,10 @@
     "证据页文本及图像已核验。仅限引用选页及对应实装部件。": 24,
     "已核对引用页原文和原厂电子章节。": 1,
     "引用选页已核对。已对照原厂电子章节及纸册图文。": 5,
-    "引用选页已核对，已核对原厂手册表格对应关系。": 1
+    "引用选页已核对，已核对原厂手册表格对应关系。": 1,
+    "引用选页已核对，原件校验值一致，扫描页图文已复核。": 3,
+    "引用选页已核对。已对照原厂手册正文、图表及印刷页。": 18,
+    "引用选页已核对，已复核原厂手册图表、版面和适用部件。": 5
   },
   "research": {
     "reports": 3,
@@ -1477,7 +1480,7 @@
       "storage_group": "仓库PDF原件",
       "source_path": "知识库/原始农机说明书/雷沃/P5000/19161645_3081.pdf",
       "source_url": "https://www.nongjitong.com/company/lovol/tractor_training.html",
-      "entry_count": 63,
+      "entry_count": 66,
       "entry_ids": [
         "KB-LV-P5000-TRAINING-001",
         "KB-LV-P5000-TRAINING-002",
@@ -1541,7 +1544,10 @@
         "KB2000-20261015-LVP5000-053",
         "KB2000-20261015-LVP5000-054",
         "KB2000-20261015-LVP5000-055",
-        "KB2000-20261015-LVP5000-056"
+        "KB2000-20261015-LVP5000-056",
+        "KB-LV-P5000-OP-WHEEL-TORQUE",
+        "KB-LV-P5000-OP-WHEEL-TREAD",
+        "KB-LV-P5000-OP-TFT-ALARMS"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_LVP5000_20261015.md",
@@ -8332,7 +8338,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/YTO-LN2104-OM2018/来源记录.md",
       "source_url": "https://0.att.s105.cn/f/202108/18141658_7762.pdf",
-      "entry_count": 103,
+      "entry_count": 112,
       "entry_ids": [
         "KB-YTO-LN2104-OM2018-001",
         "KB-YTO-LN2104-OM2018-002",
@@ -8436,7 +8442,16 @@
         "KB-YTO-LN2104-OM2018-IM-010",
         "KB-YTO-LN2104-OM2018-IM-011",
         "KB-YTO-LN2104-OM2018-IM-012",
-        "KB-YTO-LN2104-OM2018-IM-013"
+        "KB-YTO-LN2104-OM2018-IM-013",
+        "KB-YTO-LN2104-OM2018-D065-01",
+        "KB-YTO-LN2104-OM2018-D065-02",
+        "KB-YTO-LN2104-OM2018-D065-03",
+        "KB-YTO-LN2104-OM2018-D065-04",
+        "KB-YTO-LN2104-OM2018-D065-05",
+        "KB-YTO-LN2104-OM2018-D065-06",
+        "KB-YTO-LN2104-OM2018-D065-07",
+        "KB-YTO-LN2104-OM2018-D065-08",
+        "KB-YTO-LN2104-OM2018-D065-09"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-LN2104-OM2018_2026-11-14.md"
@@ -14908,7 +14923,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东风/DF804-DF904-RU/来源记录.md",
       "source_url": "https://salehard.avspec.ru/upload/iblock/639/uyn14qprlqn6huw1wiy5vebgh9mnpx17.pdf",
-      "entry_count": 63,
+      "entry_count": 81,
       "entry_ids": [
         "KB-DONGFENG-DF804-DF904-RU-001",
         "KB-DONGFENG-DF804-DF904-RU-002",
@@ -14972,7 +14987,25 @@
         "KB-DONGFENG-DF804-DF904-RU-060",
         "KB-DONGFENG-DF804-DF904-RU-061",
         "KB-DONGFENG-DF804-DF904-RU-062",
-        "KB-DONGFENG-DF804-DF904-RU-063"
+        "KB-DONGFENG-DF804-DF904-RU-063",
+        "KB-DF-DF804-DF904-RU-SVC-REAR-PRELOAD",
+        "KB-DF-DF804-DF904-RU-SVC-FRONT-PRELOAD",
+        "KB-DF-DF804-DF904-RU-SVC-REAR-MESH",
+        "KB-DF-DF804-DF904-RU-SVC-FRONT-MESH",
+        "KB-DF-DF804-DF904-RU-SVC-WHEEL-ENDPLAY",
+        "KB-DF-DF804-DF904-RU-SVC-FRONT-SHIMS",
+        "KB-DF-DF804-DF904-RU-SVC-HITCH-UPPER-STOP",
+        "KB-DF-DF804-DF904-RU-SVC-DUAL-CYL-STOP",
+        "KB-DF-DF804-DF904-RU-SVC-FRONT-TOE-IN",
+        "KB-DF-DF804-DF904-RU-SVC-SPLIT-LIFT-POSITIONS",
+        "KB-DF-DF804-DF904-RU-SVC-REMOTE-PORT-GROUPS",
+        "KB-DF-DF804-DF904-RU-SVC-AIR-BRAKE-CHECK",
+        "KB-DF-DF804-DF904-RU-SVC-PINION-SEAL",
+        "KB-DF-DF804-DF904-RU-SVC-FRONT-BEARING-PARTS",
+        "KB-DF-DF804-DF904-RU-SVC-REAR-BEARING-PARTS",
+        "KB-DF-DF804-DF904-RU-SVC-FRONT-ORING-PARTS",
+        "KB-DF-DF804-DF904-RU-SVC-LIFT-ORING-PARTS",
+        "KB-DF-DF804-DF904-RU-SVC-WIRING-LEGEND"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF804-DF904-俄文整机手册.md"
@@ -15111,7 +15144,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/雷沃/TA550至TA854-英文操作手册/来源记录.md",
       "source_url": "https://truckmanualshub.com/files/a19e0a7d481bc08ef0000d807543d11f3c79e799d8678eb33547f8e1255b9bfb.pdf",
-      "entry_count": 46,
+      "entry_count": 51,
       "entry_ids": [
         "KB-LOVOL-TA-EN-TS-001",
         "KB-LOVOL-TA-EN-TS-002",
@@ -15158,7 +15191,12 @@
         "KB-LOVOL-TA-EN-TS-049",
         "KB-LOVOL-TA-EN-TS-052",
         "KB-LOVOL-TA-EN-TS-053",
-        "KB-LOVOL-TA-EN-TS-054"
+        "KB-LOVOL-TA-EN-TS-054",
+        "KB-LOVOL-TA-EN-MT-AIR-DRY",
+        "KB-LOVOL-TA-EN-MT-AIR-WET",
+        "KB-LOVOL-TA-EN-MT-AXLE-OIL",
+        "KB-LOVOL-TA-EN-MT-REAR-TRACK",
+        "KB-LOVOL-TA-EN-MT-FUSE"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TA550至TA854-英文操作手册故障表.md"
