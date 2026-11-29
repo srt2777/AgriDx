@@ -1,0 +1,108 @@
+{
+  "wave9_revision": "8eeb6d84e2305c9035c353de679b87dcd8fc1eec",
+  "wave9_indexed_tractor_entries_compared": 11782,
+  "wave9_exact_model_matches": [],
+  "source_input_summary": {
+    "previous_lexical_matches": 374,
+    "strict_chapter_matches": 6,
+    "sources": 21,
+    "table_rows": 310,
+    "distinct_row_signatures": 175,
+    "shares_across_sources": 135,
+    "count_admitted": 0
+  },
+  "older_books_byte_identical_chapters": [
+    "09001faa83df75e7",
+    "09001faa837e37d6",
+    "09001faa837e37ee",
+    "09001faa842a806a",
+    "09001faa837e381e",
+    "09001faa837e3836",
+    "09001faa837e384e"
+  ],
+  "editions": {
+    "omal234820": {
+      "manual_id": "OMAL234820",
+      "source_id": "SRC-JD-6R-OMAL234820",
+      "models": [
+        "6R 110",
+        "6R 120",
+        "6R 130",
+        "6R 140",
+        "6R 150"
+      ],
+      "official_toc_url": "https://common-content-api.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/omtoc?manualno=omal234820",
+      "official_alias": "omal234820 - Tractors 6R 110, 6R 120, 6R 130, 6R 140, and 6R 150 (MY22- ) -: (European Edition / Export Edition)",
+      "online_snapshot_publishdate": "2026-08-10T12:24:32+00:00",
+      "foreword": {
+        "publication": "OMAL234820",
+        "section": "",
+        "chapter": "Foreword",
+        "revision": "DX,IFC1-19-20090403",
+        "part_id": "09001faa80019145",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa80019145",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal234820/omal234820_09001faa80019145.html",
+        "raw_html_sha256": "6c8945407802fe2aee8fd819a343278ff318ca0e4a7d5680e29f32567f8655b1",
+        "recovery_snapshot_matched": false
+      },
+      "cover_status": "核对原厂公开电子版标题与前言；对应纸本封面及印刷页脚待核"
+    },
+    "omal225926": {
+      "manual_id": "OMAL225926",
+      "source_id": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+      "models": [
+        "6110R",
+        "6120R",
+        "6130R",
+        "6135R"
+      ],
+      "official_toc_url": "https://common-content-api.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/omtoc?manualno=omal225926",
+      "official_alias": "omal225926 - Tractors 6110R, 6120R, 6130R and 6135R (MY18-) -: (European / Export Edition)",
+      "online_snapshot_publishdate": "2025-05-15T17:48:49+00:00",
+      "foreword": {
+        "publication": "OMAL225926",
+        "section": "",
+        "chapter": "Foreword",
+        "revision": "OULXA64,00031CE-19-20151203",
+        "part_id": "09001faa82fd404e",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225926/09001faa82fd404e",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal225926/omal225926_09001faa82fd404e.html",
+        "raw_html_sha256": "5abcca175156f55d12f079a0837d2401c011083aff51cf8cb0d35bda1d32182f",
+        "recovery_snapshot_matched": false
+      },
+      "cover_status": "核对原厂公开电子版标题与前言；对应纸本封面及印刷页脚待核"
+    },
+    "omal225936": {
+      "manual_id": "OMAL225936",
+      "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+      "models": [
+        "6145R",
+        "6155R",
+        "6175R",
+        "6195R",
+        "6215R"
+      ],
+      "official_toc_url": "https://common-content-api.apps-prod-vpn.us.e06.c01.johndeerecloud.com/content/omtoc?manualno=omal225936",
+      "official_alias": "omal225936 - Tractors 6145R, 6155R, 6175R, 6195R and 6215R (MY18– ) 6-cylinder engines 6068U -: (European Edition)",
+      "online_snapshot_publishdate": "2025-05-15T17:48:52+00:00",
+      "foreword": {
+        "publication": "OMAL225936",
+        "section": "",
+        "chapter": "Foreword",
+        "revision": "OULXA64,00031CE-19-20151203",
+        "part_id": "09001faa82fd404e",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225936/09001faa82fd404e",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal225936/omal225936_09001faa82fd404e.html",
+        "raw_html_sha256": "5abcca175156f55d12f079a0837d2401c011083aff51cf8cb0d35bda1d32182f",
+        "recovery_snapshot_matched": false
+      },
+      "cover_status": "核对原厂公开电子版标题与前言；对应纸本封面及印刷页脚待核"
+    }
+  },
+  "live_manufacturer_html_chapters_verified": 20,
+  "positive_fixtures": 5,
+  "negative_fixtures": 5,
+  "review_candidates": 5,
+  "supplemental_topics": 3,
+  "product_entries_added": 0
+}

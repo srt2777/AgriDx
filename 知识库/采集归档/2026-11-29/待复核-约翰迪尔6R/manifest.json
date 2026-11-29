@@ -1,0 +1,67 @@
+[
+  {
+    "path": "parallel-068-deere-china/README.md",
+    "sha256": "ee467dd3a5bd89db3ca8b996f3398ca3e4ea546fc7b2136e0d0ec8d3773f5d3c",
+    "bytes": 2126
+  },
+  {
+    "path": "parallel-068-deere-china/baseline-and-source-audit.json",
+    "sha256": "845a22e94738e42d3b082321760d415287e652d7a4fd3be5cfc6ba0d49664e82",
+    "bytes": 4813
+  },
+  {
+    "path": "parallel-068-deere-china/candidates.jsonl",
+    "sha256": "a01ede1a5341378a8fd01303753f4a4ff11f8131e5bdfb2b6ad4ad938b57dd2f",
+    "bytes": 34018
+  },
+  {
+    "path": "parallel-068-deere-china/edition-evidence-candidates.jsonl",
+    "sha256": "d456ad6cc3d03571c227bae61a2da58aab893f11d9f4ae1ebd67ce35f1714a1e",
+    "bytes": 10787
+  },
+  {
+    "path": "parallel-068-deere-china/official-html-replay.json",
+    "sha256": "8ed3f8b40058e61c1b89b67d07069dd989798436332d7b8de30245f2f665e3e0",
+    "bytes": 6977
+  },
+  {
+    "path": "parallel-068-deere-china/prepare.py",
+    "sha256": "1bc0b7727869ddb4539a2a034326505d34f3e94d09528100cc4d7a78cf672e3a",
+    "bytes": 18755
+  },
+  {
+    "path": "parallel-069-batch-recovery/README.md",
+    "sha256": "5d86354ba01e88a860710b426c2bcc571e40301c5ff9b4f83ba92726cf0b8ad9",
+    "bytes": 3456
+  },
+  {
+    "path": "parallel-069-batch-recovery/candidates.jsonl",
+    "sha256": "b52a5d928707deb8cd4913d2a6c2f65c7c585c4ee0f3570077630ffad02c9c54",
+    "bytes": 15494
+  },
+  {
+    "path": "parallel-069-batch-recovery/prepare.py",
+    "sha256": "76a1b89d440042fa363c551267faaa0388b2659fafb4e9dfb2a819dcfc83ae78",
+    "bytes": 7632
+  },
+  {
+    "path": "parallel-069-batch-recovery/receipt.json",
+    "sha256": "c30092815f8bdbdf0c11f02ed4abb2bfc9ca528ba2ee93cf2a5186c33a7f5335",
+    "bytes": 4633
+  },
+  {
+    "path": "parallel-069-batch-recovery/selection.json",
+    "sha256": "f888a5734cb2d366066bbfec785dfa38ce8c4fbc6cec05d7e8c2b498dcf8e291",
+    "bytes": 5367
+  },
+  {
+    "path": "parallel-069-batch-recovery/supplemental-evidence.json",
+    "sha256": "198ea1837aebb1f397893b0aebbfa9e2a29973f32311b5a618327c3b23f695c1",
+    "bytes": 6122
+  },
+  {
+    "path": "parallel-069-batch-recovery/supplements.json",
+    "sha256": "6a75a6f268a86d049316b50b4554dbc312c0a9016bf2e0d43f67fbf462930587",
+    "bytes": 1434
+  }
+]

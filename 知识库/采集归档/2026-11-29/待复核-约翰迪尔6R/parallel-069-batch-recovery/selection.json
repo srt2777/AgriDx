@@ -1,0 +1,47 @@
+[
+  {
+    "entry_id": "KB-JD-6R-OMAL225936-DIRECTDRIVE-START-GEAR",
+    "title": "DirectDrive 起步挡偏高或偏低时区分 A、B 与 BC 组",
+    "scope_boundary": "仅 OMAL225936 欧版 MY18−、6068U 六缸范围，实车装有 DirectDrive。OMAL225926 同表提供通用入口，但所核目录无该 DirectDrive 专节。",
+    "body": "先在 CommandCenter 的变速箱高级设置检查当前激活的起步挡。A 和 B 各可设置一个，停车时仅在当前挡高于所设挡时自动降到设定挡。BC 组可预设两个，在状态监视器切换。厂方提示行驶中切换可能导致车速升高，应在停稳后核对设定。设置后异常持续时联系授权经销商。",
+    "refs": [["omal225936", "09001faa83df75e7", 9], ["omal225936", "09001faa837e0d2b", null]],
+    "positive": {"model": "6145R", "question": "欧版 MY18 的 6145R 装 DirectDrive，BC 组能留几个起步挡？A、B组呢？", "must": ["两个", "各可设置一个", "CommandCenter"]},
+    "negative": {"model": "6110R", "question": "OMAL225926 的 6110R 能按 6145R DirectDrive 的 BC 组两个起步挡设置吗？"}
+  },
+  {
+    "entry_id": "KB-JD-6R-OMAL234820-AUTOQUAD-START-GEAR",
+    "title": "AutoQuad PLUS 起步挡选择作用于发动机起动后的初始挡",
+    "scope_boundary": "仅 OMAL234820 欧版或所列出口版 MY22−，实车配装 AutoQuad PLUS 且仪表界面与 50G 节一致。",
+    "body": "起步挡过高或过低时，可在仪表通过变速箱按钮进入起步挡页面，选好所需挡位并关闭页面。该选项决定发动机起动后变速箱自动选择的挡位；设定后问题仍持续，联系约翰迪尔经销商或其他服务提供商。",
+    "refs": [["omal234820", "09001faa84e5940f", 9], ["omal234820", "09001faa84fbbd55", null]],
+    "positive": {"model": "6R 120", "question": "欧版 MY22 的 6R 120 装 AutoQuad PLUS，它的起步挡设置何时起作用？按什么按钮？", "must": ["发动机起动后", "变速箱按钮"]},
+    "negative": {"model": "6M-1654(G4)", "question": "国产 6M-1654 可以照 6R 120 的 50G 菜单调起步挡吗？"}
+  },
+  {
+    "entry_id": "KB-JD-6R-EU-50K-BRAKE-PEDAL-INTERLOCK",
+    "title": "50 km/h 配置达不到 40 km/h 以上时核对制动踏板联锁",
+    "scope_boundary": "仅适用三个原册明确覆盖的市场及车型，且实车为额定 50 km/h 配置。MY18− 与 MY22− 以对应原册和随车资料为准。",
+    "body": "原厂变速箱故障表针对额定 50 km/h 的车辆指出，达不到 40 km/h 以上时，检查左右制动踏板是否分离。停稳后按随车说明将两踏板联锁。40 km/h 是该表故障现象的阈值，运输时仍遵守车辆、农具和道路限速。",
+    "refs": [["omal234820", "09001faa84e5940f", 10], ["omal225926", "09001faa83df75e7", 10], ["omal225936", "09001faa83df75e7", 10]],
+    "positive": {"model": "6135R", "question": "欧版 MY18 的 6135R 是 50 km/h 配置，速度过不了 40，手册让先查哪里？", "must": ["50 km/h", "40 km/h", "踏板联锁"]},
+    "negative": {"model": "6R-2304", "question": "中国版 6R-2304 也有这条 40 km/h 踏板联锁限速吗？"}
+  },
+  {
+    "entry_id": "KB-JD-6R-EU-HITCH-REAR-RAISE-5S",
+    "title": "后悬挂提升慢时核对提升速率设置及完整提升时间",
+    "scope_boundary": "仅适用三个原册明确覆盖的市场及车型，并且实车配备原册所示后悬挂与速率控制界面。前悬挂应按其专节查阅。",
+    "body": "后悬挂提升缓慢时，先核对提升速率。按后悬挂按钮，选择提升速率显示格，用加减按钮调整，修改立即生效。原册要求设为全程提升至少 5 秒。提升前让所有人撤离机具周边和下方。",
+    "refs": [["omal234820", "09001faa849cf1ba", 9], ["omal234820", "09001faa84f385f8", null], ["omal225926", "09001faa837e37d6", 9], ["omal225926", "09001faa837e1336", null], ["omal225936", "09001faa837e37d6", 9], ["omal225936", "09001faa837e1336", null]],
+    "positive": {"model": "6R 150", "question": "MY22 欧版 6R 150 后悬挂太慢，怎么调？整程提升最快几秒？", "must": ["提升速率显示格", "至少 5 秒", "立即生效"]},
+    "negative": {"model": "6R 150", "question": "6R 150 的增强型前悬挂也要用后悬挂按钮，同时套用至少 5 秒吗？"}
+  },
+  {
+    "entry_id": "KB-JD-6R-OMAL234820-HITCH-PREMIUM-FRONT-RAISE",
+    "title": "增强型前悬挂提升慢时从拖拉机设置页调速",
+    "scope_boundary": "仅限 OMAL234820 欧版或所列出口版 MY22−，实车配有 60D 节的 Premium Front Hitch 和相应界面。",
+    "body": "原厂液压故障表把提升速率过低列为悬挂提升慢的一个原因。确认实装为增强型前悬挂后，在菜单打开拖拉机设置，进入前悬挂，选择提升速率显示格，以加减按钮设定，关闭页面保存。60D 给的是前悬挂设置路径。",
+    "refs": [["omal234820", "09001faa849cf1ba", 9], ["omal234820", "09001faa84f385e9", null]],
+    "positive": {"model": "6R 140", "question": "MY22 欧版 6R 140 的增强型前悬挂提升太慢，设置入口在哪里，怎么保存？", "must": ["拖拉机设置", "前悬挂", "关闭页面保存"]},
+    "negative": {"model": "6R 140", "question": "只配后悬挂的 6R 140 也从前悬挂设置界面调提升速率吗？"}
+  }
+]

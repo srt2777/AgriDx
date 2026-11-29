@@ -1,0 +1,122 @@
+[
+  {
+    "subject": "SCV 锁止保持异常时核对时间及操纵杆回中立速度",
+    "wave9": [
+      "约翰迪尔_6M_20261013扩充.md",
+      "约翰迪尔-7M-OMAL249107-100001-CN.md"
+    ],
+    "decision": "现有国内 6M、7M 也记录了本实质事实，保留欧洲电子册证据单独引用。MY18 原文小数逗号，MY22 原文小数点，都是少于 0.8 秒。没有独立新增，也不把外版来源并入国内范围。",
+    "sources": [
+      {
+        "publication": "OMAL234820",
+        "section": "300A",
+        "chapter": "Selective Control Valves (SCVs)",
+        "revision": "LX25458,ALL,0000BA3-19-20250711",
+        "part_id": "09001faa849cf1bb",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa849cf1bb",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal234820/omal234820_09001faa849cf1bb.html",
+        "raw_html_sha256": "32cbaa04ff5b55187853b69ca0703cb625402566616166e0c3b7719e29bb4947",
+        "recovery_snapshot_matched": true,
+        "source_id": "SRC-JD-6R-OMAL234820",
+        "table": 1,
+        "html_table_row": 12,
+        "row_sha256": "3e2be40b70ff1a7a54d9afe46b0bd2ea30501f53629dec5783ab1698c5d8df52"
+      },
+      {
+        "publication": "OMAL225926",
+        "section": "300A",
+        "chapter": "Selective Control Valves (SCVs)",
+        "revision": "OULXA64,00040CF-19-20170322",
+        "part_id": "09001faa837e37ee",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225926/09001faa837e37ee",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal225926/omal225926_09001faa837e37ee.html",
+        "raw_html_sha256": "fdae3a21ee9009147eb84448e7852a598b65efca7c463a7c978864fc27c5d53e",
+        "recovery_snapshot_matched": true,
+        "source_id": "SRC-JD-6110R-6120R-6130R-6135R-OMAL225926",
+        "table": 1,
+        "html_table_row": 12,
+        "row_sha256": "43a10a678613fa2fca90a64289a810233151e84b77257cbf8f63f504806ed24d"
+      },
+      {
+        "publication": "OMAL225936",
+        "section": "300A",
+        "chapter": "Selective Control Valves (SCVs)",
+        "revision": "OULXA64,00040CF-19-20170322",
+        "part_id": "09001faa837e37ee",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal225936/09001faa837e37ee",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal225936/omal225936_09001faa837e37ee.html",
+        "raw_html_sha256": "fdae3a21ee9009147eb84448e7852a598b65efca7c463a7c978864fc27c5d53e",
+        "recovery_snapshot_matched": true,
+        "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936",
+        "table": 1,
+        "html_table_row": 12,
+        "row_sha256": "43a10a678613fa2fca90a64289a810233151e84b77257cbf8f63f504806ed24d"
+      }
+    ]
+  },
+  {
+    "subject": "难起动时核对防盗钥匙",
+    "wave9": [
+      "KB-JD-7M-OMAL249107-100001-CN-020",
+      "KB-JD-6R2304-OML227172-E6-CN-011"
+    ],
+    "decision": "MY22 表含防盗钥匙，MY18 两本故障表无此行。仅登记版次差异，故障表缺行不能证明旧车无防盗系统。",
+    "sources": [
+      {
+        "publication": "OMAL234820",
+        "section": "300A",
+        "chapter": "Engine",
+        "revision": "LX25458,ALL,0000BA4-19-20250711",
+        "part_id": "09001faa849cf1bc",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa849cf1bc",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal234820/omal234820_09001faa849cf1bc.html",
+        "raw_html_sha256": "68aee5ae0d04310ce0f954dc95ad995db067f62dfdc9d1449a4bf48e7dc58e25",
+        "recovery_snapshot_matched": true,
+        "source_id": "SRC-JD-6R-OMAL234820",
+        "table": 1,
+        "html_table_row": 3,
+        "row_sha256": "aadc1215aa137bf337105387bceb8e477d0da2aba262ddc31ee8c30071454039"
+      }
+    ]
+  },
+  {
+    "subject": "起动机不工作时查无咔哒声对应的起动过热保护倒计时和起动控制故障码",
+    "wave9": [
+      "约翰迪尔-7M-OMAL249107-100001-CN.md",
+      "KB-JD-6R2304-OML227172-E6-CN-012"
+    ],
+    "decision": "两项在 MY18 两本电气故障表未列，在现有中国 6R2304 已合并为一个检索回答。仅追加欧版的独立证据，旧册缺行不能证明不具备相关功能。",
+    "sources": [
+      {
+        "publication": "OMAL234820",
+        "section": "300A",
+        "chapter": "Electrical System",
+        "revision": "LX25458,ALL,0000BA5-19-20250711",
+        "part_id": "09001faa849cf1bd",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa849cf1bd",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal234820/omal234820_09001faa849cf1bd.html",
+        "raw_html_sha256": "17a1775559d752395eaa24aa531b2d28ef716f12e37a6a409472020bf821f073",
+        "recovery_snapshot_matched": true,
+        "source_id": "SRC-JD-6R-OMAL234820",
+        "table": 1,
+        "html_table_row": 9,
+        "row_sha256": "0fbfb8240d65b72c98ded2391b3dcc3865cbcdf93ca982de552bfe5aee4ad9a2"
+      },
+      {
+        "publication": "OMAL234820",
+        "section": "300A",
+        "chapter": "Electrical System",
+        "revision": "LX25458,ALL,0000BA5-19-20250711",
+        "part_id": "09001faa849cf1bd",
+        "href": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal234820/09001faa849cf1bd",
+        "raw_html_url": "https://d2at55i8vn7oz8.cloudfront.net/content/manuals/manualbooks/omal234820/omal234820_09001faa849cf1bd.html",
+        "raw_html_sha256": "17a1775559d752395eaa24aa531b2d28ef716f12e37a6a409472020bf821f073",
+        "recovery_snapshot_matched": true,
+        "source_id": "SRC-JD-6R-OMAL234820",
+        "table": 1,
+        "html_table_row": 10,
+        "row_sha256": "0406e49abe521deb63816756558244bc7ee548d4af2c76ce8a75ca632ab0a50b"
+      }
+    ]
+  }
+]
