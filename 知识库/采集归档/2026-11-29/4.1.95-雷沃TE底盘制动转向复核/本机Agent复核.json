@@ -1,0 +1,5884 @@
+[
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里离合器打滑有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列踏板自由行程过小或没有自由行程，也列摩擦片和压盘沾油、摩擦片磨损或烧蚀、弹簧压力不足、从动盘变形及分离杠杆不共面。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP｜离合器打滑时先分辨自由行程不足和摩擦组件异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第47页，印刷第7页",
+        "locator": "PDF物理第47页，印刷第7页，表3-3故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "47",
+          "printed": "7"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "自由行程过小",
+      "摩擦片"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+      "KB-LOVOL-TE-SM034-TS-003",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-PM-008",
+      "KB-LOVOL-TE-SM034-TS-006"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里离合器打滑有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列踏板自由行程过小或没有自由行程，也列摩擦片和压盘沾油、摩擦片磨损或烧蚀、弹簧压力不足、从动盘变形及分离杠杆不共面。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP｜离合器打滑时先分辨自由行程不足和摩擦组件异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第47页，印刷第7页",
+        "locator": "PDF物理第47页，印刷第7页，表3-3故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "47",
+          "printed": "7"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "自由行程过小",
+      "摩擦片"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+      "KB-LOVOL-TE-SM034-TS-003",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-PM-008",
+      "KB-LOVOL-TE-SM034-TS-006"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里离合器打滑有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列踏板自由行程过小或没有自由行程，也列摩擦片和压盘沾油、摩擦片磨损或烧蚀、弹簧压力不足、从动盘变形及分离杠杆不共面。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP｜离合器打滑时先分辨自由行程不足和摩擦组件异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第47页，印刷第7页",
+        "locator": "PDF物理第47页，印刷第7页，表3-3故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "47",
+          "printed": "7"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "自由行程过小",
+      "摩擦片"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+      "KB-LOVOL-TE-SM034-TS-003",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-PM-008",
+      "KB-LOVOL-TE-SM034-TS-006"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里离合器打滑有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+    "status": 200,
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-001",
+      "KB-LOVOL-TA-EN-TS-002",
+      "KB-LOVOL-TA-EN-TS-003",
+      "KB-LOVOL-TA-EN-TS-010",
+      "KB-LOVOL-TA-EN-TS-004"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里离合器打滑有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+    "status": 200,
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-011",
+      "KB-DF-G2-DEVONN-SVC-012",
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-SVC-026",
+      "KB-DF-G2-DEVONN-SVC-006"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册后桥主传动噪声大有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+    "status": 200,
+    "answer": "这本手册的图表记载，后桥该行列主动锥齿轮支承间隙、圆锥齿轮副啮合、差速器轴承及行星齿轮或垫片。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.25）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE｜四驱行走系异响时核对前桥主传动和最终传动",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-6故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "pending",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "机型专用资料可作为通用排查参考，尚未证明适用于当前设备",
+            "具体机型或配置仍待核对",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": true,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有四轮驱动的前桥和传动总成。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "主动锥齿轮",
+      "差速器轴承"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-TS-030"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册后桥主传动噪声大有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+    "status": 200,
+    "answer": "这本手册的图表记载，后桥该行列主动锥齿轮支承间隙、圆锥齿轮副啮合、差速器轴承及行星齿轮或垫片。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.25）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE｜四驱行走系异响时核对前桥主传动和最终传动",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-6故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "pending",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "机型专用资料可作为通用排查参考，尚未证明适用于当前设备",
+            "具体机型或配置仍待核对",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": true,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有四轮驱动的前桥和传动总成。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "主动锥齿轮",
+      "差速器轴承"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-TS-030"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册后桥主传动噪声大有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+    "status": 200,
+    "answer": "这本手册的图表记载，后桥该行列主动锥齿轮支承间隙、圆锥齿轮副啮合、差速器轴承及行星齿轮或垫片。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.25）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE｜四驱行走系异响时核对前桥主传动和最终传动",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-6故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "pending",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "机型专用资料可作为通用排查参考，尚未证明适用于当前设备",
+            "具体机型或配置仍待核对",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": true,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有四轮驱动的前桥和传动总成。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "主动锥齿轮",
+      "差速器轴承"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-TS-030"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册后桥主传动噪声大有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+    "status": 200,
+    "answer": "你咨询的是雷沃 TA854。你描述的是“英文手册后桥主传动噪声大有哪些原因？”。目前还不能只凭这一现象确定具体故障。\n\n手册故障表供核对（雷沃）：主传动齿轮啮合异常、主动螺旋锥齿轮与差速器之间的间隙过小，均在后桥故障表内。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-012",
+      "KB-LOVOL-TA-EN-TS-046",
+      "KB-LOVOL-TA-EN-TS-002",
+      "KB-LOVOL-TA-EN-TS-009"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册后桥主传动噪声大有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+    "status": 200,
+    "answer": "你咨询的是东风 DF354G2。你描述的是“英文手册后桥主传动噪声大有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-010"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册认为制动乏力有哪些可能原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列制动踏板自由行程过大、摩擦片过度磨损或偏磨，以及摩擦片沾油。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：表中列制动踏板自由行程过大、摩擦片过度磨损或偏磨、摩擦片受油污染。自由行程过大在原表重复列出。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "自由行程过大",
+      "摩擦片"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册认为制动乏力有哪些可能原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列制动踏板自由行程过大、摩擦片过度磨损或偏磨，以及摩擦片沾油。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：表中列制动踏板自由行程过大、摩擦片过度磨损或偏磨、摩擦片受油污染。自由行程过大在原表重复列出。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "自由行程过大",
+      "摩擦片"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册认为制动乏力有哪些可能原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列制动踏板自由行程过大、摩擦片过度磨损或偏磨，以及摩擦片沾油。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：表中列制动踏板自由行程过大、摩擦片过度磨损或偏磨、摩擦片受油污染。自由行程过大在原表重复列出。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "自由行程过大",
+      "摩擦片"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册认为制动乏力有哪些可能原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-015",
+      "KB-LOVOL-TA-EN-TS-016",
+      "KB-LOVOL-TA-EN-TS-001",
+      "KB-LOVOL-TA-EN-TS-002",
+      "KB-LOVOL-TA-EN-TS-003"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册认为制动乏力有哪些可能原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-FT-003",
+      "KB-DF-G2-DEVONN-FT-004",
+      "KB-DF-G2-DEVONN-FT-005",
+      "KB-DF-G2-DEVONN-FT-001"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里制动器发热有什么原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列摩擦片不回位、制动踏板不回位以及踏板自由行程过小，摩擦片回位项还指向回位弹簧。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列制动摩擦片不回位、制动踏板不回位、制动踏板自由行程过小；处理栏把摩擦片回位故障对应到回位弹簧检查。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.23）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "回位弹簧",
+      "自由行程过小"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-017",
+      "KB-LOVOL-TE-SM034-TS-030",
+      "KB-LOVOL-TE-SM034-PM-007"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里制动器发热有什么原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列摩擦片不回位、制动踏板不回位以及踏板自由行程过小，摩擦片回位项还指向回位弹簧。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列制动摩擦片不回位、制动踏板不回位、制动踏板自由行程过小；处理栏把摩擦片回位故障对应到回位弹簧检查。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.23）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "回位弹簧",
+      "自由行程过小"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-017",
+      "KB-LOVOL-TE-SM034-TS-030",
+      "KB-LOVOL-TE-SM034-PM-007"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里制动器发热有什么原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列摩擦片不回位、制动踏板不回位以及踏板自由行程过小，摩擦片回位项还指向回位弹簧。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列制动摩擦片不回位、制动踏板不回位、制动踏板自由行程过小；处理栏把摩擦片回位故障对应到回位弹簧检查。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.23）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "回位弹簧",
+      "自由行程过小"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-017",
+      "KB-LOVOL-TE-SM034-TS-030",
+      "KB-LOVOL-TE-SM034-PM-007"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里制动器发热有什么原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-016",
+      "KB-LOVOL-TA-EN-TS-013",
+      "KB-LOVOL-TA-EN-TS-015",
+      "KB-LOVOL-TA-EN-TS-047",
+      "KB-LOVOL-TA-EN-TS-001"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里制动器发热有什么原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-FT-005",
+      "KB-DF-G2-DEVONN-FT-003",
+      "KB-DF-G2-DEVONN-FT-004",
+      "KB-DF-G2-DEVONN-SVC-006",
+      "KB-DF-G2-DEVONN-SVC-018"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "实车四驱，英文手册前桥行走系异响有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+    "status": 200,
+    "answer": "这本手册的图表记载，本行前桥主传动检查齿轮啮合印痕和轴承，差速器检查差速器轴、行星齿轮或垫片，最终传动另查行星齿轮副印痕。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE｜四驱行走系异响时核对前桥主传动和最终传动",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-6故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有四轮驱动的前桥和传动总成。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "齿轮啮合印痕",
+      "差速器轴"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-TS-002"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "实车四驱，英文手册前桥行走系异响有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+    "status": 200,
+    "answer": "这本手册的图表记载，本行前桥主传动检查齿轮啮合印痕和轴承，差速器检查差速器轴、行星齿轮或垫片，最终传动另查行星齿轮副印痕。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE｜四驱行走系异响时核对前桥主传动和最终传动",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-6故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有四轮驱动的前桥和传动总成。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "齿轮啮合印痕",
+      "差速器轴"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-TS-002"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "实车四驱，英文手册前桥行走系异响有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+    "status": 200,
+    "answer": "这本手册的图表记载，本行前桥主传动检查齿轮啮合印痕和轴承，差速器检查差速器轴、行星齿轮或垫片，最终传动另查行星齿轮副印痕。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE｜四驱行走系异响时核对前桥主传动和最终传动",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-6故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有四轮驱动的前桥和传动总成。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "齿轮啮合印痕",
+      "差速器轴"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-TS-002"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "实车四驱，英文手册前桥行走系异响有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+    "status": 200,
+    "answer": "你咨询的是雷沃 TA854。你描述的是“实车 ，英文手册前桥行走系异响有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-046",
+      "KB-LOVOL-TA-EN-TS-009",
+      "KB-LOVOL-TA-EN-TS-012",
+      "KB-LOVOL-TA-EN-TS-002"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "实车四驱，英文手册前桥行走系异响有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+    "status": 200,
+    "answer": "你咨询的是东风 DF354G2。你描述的是“实车 ，英文手册前桥行走系异响有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-FT-001"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "实车两驱，英文手册前桥行走系异响有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+    "status": 200,
+    "answer": "你咨询的是雷沃 TE254。你描述的是“实车 ，英文手册前桥行走系异响有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-TS-002",
+      "KB-LOVOL-TE-SM034-TS-030"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册前桥行走系异响有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+    "status": 200,
+    "answer": "你咨询的是雷沃 TE254。你描述的是“英文手册前桥行走系异响有哪些原因？”。目前还不能只凭这一现象确定具体故障。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE｜四驱行走系异响时核对前桥主传动和最终传动",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-6故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "pending",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "机型专用资料可作为通用排查参考，尚未证明适用于当前设备",
+            "具体机型或配置仍待核对",
+            "向量语义亦支持（余弦 0.14）"
+          ],
+          "referenceOnly": true,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有四轮驱动的前桥和传动总成。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE｜后桥主传动噪声增大时按主传动和差速器核对",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第48页",
+        "locator": "PDF物理第48页，该页未印页码，表3-5故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "48"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": "reference-only",
+    "must": [],
+    "exclude": [
+      "齿轮啮合印痕",
+      "差速器轴"
+    ],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "KB-LOVOL-TE-SM034-TS-007",
+      "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+      "KB-LOVOL-TE-SM034-TS-002"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里液压转向器漏油有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+    "status": 200,
+    "answer": "这本手册的图表记载，表中分成油管接头、阀体与定子或后盖的接合面、轴颈密封以及转向器接头紧固件。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：转向漏油原表列油管接头处胶垫或紧固件松动、阀体或定子或后盖接合面的胶圈损坏、轴颈胶垫损坏、转向器接头紧固螺栓松动。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK｜液压转向器漏油时核对接头、接合面与轴颈",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.23）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "接合面",
+      "轴颈"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里液压转向器漏油有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+    "status": 200,
+    "answer": "这本手册的图表记载，表中分成油管接头、阀体与定子或后盖的接合面、轴颈密封以及转向器接头紧固件。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：转向漏油原表列油管接头处胶垫或紧固件松动、阀体或定子或后盖接合面的胶圈损坏、轴颈胶垫损坏、转向器接头紧固螺栓松动。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK｜液压转向器漏油时核对接头、接合面与轴颈",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.23）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "接合面",
+      "轴颈"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里液压转向器漏油有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+    "status": 200,
+    "answer": "这本手册的图表记载，表中分成油管接头、阀体与定子或后盖的接合面、轴颈密封以及转向器接头紧固件。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：转向漏油原表列油管接头处胶垫或紧固件松动、阀体或定子或后盖接合面的胶圈损坏、轴颈胶垫损坏、转向器接头紧固螺栓松动。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK｜液压转向器漏油时核对接头、接合面与轴颈",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.23）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "接合面",
+      "轴颈"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里液压转向器漏油有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+    "status": 200,
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：管接头胶垫或螺栓松动，阀体与隔板、定子、后盖结合处密封受损，轴颈密封损坏或转向器紧固松动都可能漏油。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-020",
+      "KB-LOVOL-TA-EN-TS-052",
+      "KB-LOVOL-TA-EN-TS-010",
+      "KB-LOVOL-TA-EN-TS-015"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "手册里液压转向器漏油有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+    "status": 200,
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（东风）：转向漏油可来自损伤的 O 形密封圈，也可能因铜接头结合处的螺栓或螺母松动。另一个来源是焊口质量不良。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-FT-006",
+      "KB-DF-G2-DEVONN-FT-003",
+      "KB-DF-G2-DEVONN-FT-004"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里液压转向沉重有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+    "status": 200,
+    "answer": "这本手册的图表记载，供油侧列齿轮泵和油箱滤网，阀件侧列安全阀和钢球单向阀。表里还列油液黏度、吸油管路进气及转向油缸泄漏。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列转向齿轮泵供油不足或内漏、转向油箱滤网堵塞、吸油管路进气、安全阀弹簧或钢球密封异常、油液黏度过大、钢球单向阀失效及转向油缸内外泄漏。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "齿轮泵",
+      "钢球单向阀"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里液压转向沉重有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+    "status": 200,
+    "answer": "这本手册的图表记载，供油侧列齿轮泵和油箱滤网，阀件侧列安全阀和钢球单向阀。表里还列油液黏度、吸油管路进气及转向油缸泄漏。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列转向齿轮泵供油不足或内漏、转向油箱滤网堵塞、吸油管路进气、安全阀弹簧或钢球密封异常、油液黏度过大、钢球单向阀失效及转向油缸内外泄漏。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "齿轮泵",
+      "钢球单向阀"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里液压转向沉重有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+    "status": 200,
+    "answer": "这本手册的图表记载，供油侧列齿轮泵和油箱滤网，阀件侧列安全阀和钢球单向阀。表里还列油液黏度、吸油管路进气及转向油缸泄漏。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列转向齿轮泵供油不足或内漏、转向油箱滤网堵塞、吸油管路进气、安全阀弹簧或钢球密封异常、油液黏度过大、钢球单向阀失效及转向油缸内外泄漏。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "齿轮泵",
+      "钢球单向阀"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里液压转向沉重有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+    "status": 200,
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：齿轮泵供油不足或内泄、储油箱滤网堵塞或油位低、空气进入油路、油液过稠、溢流阀或单向阀密封失效、油缸或管路泄漏均在表内。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-021",
+      "KB-LOVOL-TA-EN-TS-022"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里液压转向沉重有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+    "status": 200,
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "TK-4732"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里转向失灵有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列拉销、联接轴、转子与万向传动轴的装配，次页续列转向油缸活塞及其密封圈。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表的转向失灵一行列拉销断裂或变形、联接轴开口损坏或变形、转子和万向传动轴装反，次页续列转向油缸活塞或活塞密封圈损坏。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE｜转向失灵时核对传动连接与转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页，印刷第11页",
+        "locator": "PDF物理第50页，该页未印页码；PDF物理第51页，印刷第11页，表3-7故障项3及续表",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50",
+          "printed": "11"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK｜液压转向器漏油时核对接头、接合面与轴颈",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "拉销",
+      "转向油缸"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+      "KB-LOVOL-TE-SM034-TS-023",
+      "KB-LOVOL-TE-SM034-TS-015",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里转向失灵有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列拉销、联接轴、转子与万向传动轴的装配，次页续列转向油缸活塞及其密封圈。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表的转向失灵一行列拉销断裂或变形、联接轴开口损坏或变形、转子和万向传动轴装反，次页续列转向油缸活塞或活塞密封圈损坏。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE｜转向失灵时核对传动连接与转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页，印刷第11页",
+        "locator": "PDF物理第50页，该页未印页码；PDF物理第51页，印刷第11页，表3-7故障项3及续表",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50",
+          "printed": "11"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK｜液压转向器漏油时核对接头、接合面与轴颈",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "拉销",
+      "转向油缸"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+      "KB-LOVOL-TE-SM034-TS-023",
+      "KB-LOVOL-TE-SM034-TS-015",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里转向失灵有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列拉销、联接轴、转子与万向传动轴的装配，次页续列转向油缸活塞及其密封圈。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表的转向失灵一行列拉销断裂或变形、联接轴开口损坏或变形、转子和万向传动轴装反，次页续列转向油缸活塞或活塞密封圈损坏。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE｜转向失灵时核对传动连接与转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页，印刷第11页",
+        "locator": "PDF物理第50页，该页未印页码；PDF物理第51页，印刷第11页，表3-7故障项3及续表",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.15）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50",
+          "printed": "11"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK｜液压转向器漏油时核对接头、接合面与轴颈",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "拉销",
+      "转向油缸"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+      "KB-LOVOL-TE-SM034-TS-023",
+      "KB-LOVOL-TE-SM034-TS-015",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里转向失灵有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+    "status": 200,
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-022",
+      "KB-LOVOL-TA-EN-TS-020",
+      "KB-LOVOL-TA-EN-TS-021",
+      "KB-LOVOL-TA-EN-TS-024",
+      "KB-LOVOL-TA-EN-TS-018"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册里转向失灵有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+    "status": 200,
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-SVC-006",
+      "KB-DF-G2-DEVONN-FT-006",
+      "KB-DF-G2-DEVONN-SVC-026",
+      "KB-DF-G2-DEVONN-SVC-004"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册提升器油缸盖液压输出无力有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+    "status": 200,
+    "answer": "这本手册的图表记载，本册列提升油缸进油通路未切断、下降速度控制阀锥面密封不良、提升器仍处于中位三个方向。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列提升油缸的进油通路未切断、下降速度控制阀锥体与阀孔密封不良，以及提升器仍在中位。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT｜提升器油缸盖液压输出无力时核对油路切换",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第52页",
+        "locator": "PDF物理第52页，该页未印页码，表3-8故障项6",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.38）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "52"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "锥面密封",
+      "中位"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+      "KB-LOVOL-TE-SM034-PM-003",
+      "KB-LOVOL-TE-SM034-TS-025",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+      "KB-LOVOL-TE-SM034-TS-029"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册提升器油缸盖液压输出无力有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+    "status": 200,
+    "answer": "这本手册的图表记载，本册列提升油缸进油通路未切断、下降速度控制阀锥面密封不良、提升器仍处于中位三个方向。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列提升油缸的进油通路未切断、下降速度控制阀锥体与阀孔密封不良，以及提升器仍在中位。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT｜提升器油缸盖液压输出无力时核对油路切换",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第52页",
+        "locator": "PDF物理第52页，该页未印页码，表3-8故障项6",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.38）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "52"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "锥面密封",
+      "中位"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+      "KB-LOVOL-TE-SM034-PM-003",
+      "KB-LOVOL-TE-SM034-TS-025",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+      "KB-LOVOL-TE-SM034-TS-029"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册提升器油缸盖液压输出无力有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+    "status": 200,
+    "answer": "这本手册的图表记载，本册列提升油缸进油通路未切断、下降速度控制阀锥面密封不良、提升器仍处于中位三个方向。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列提升油缸的进油通路未切断、下降速度控制阀锥体与阀孔密封不良，以及提升器仍在中位。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT｜提升器油缸盖液压输出无力时核对油路切换",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第52页",
+        "locator": "PDF物理第52页，该页未印页码，表3-8故障项6",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.38）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "52"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY｜液压转向沉重时核对供油、阀件及转向油缸",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第50页",
+        "locator": "PDF物理第50页，该页未印页码，表3-7故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "50"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "锥面密封",
+      "中位"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+      "KB-LOVOL-TE-SM034-PM-003",
+      "KB-LOVOL-TE-SM034-TS-025",
+      "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+      "KB-LOVOL-TE-SM034-TS-029"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册提升器油缸盖液压输出无力有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+    "status": 200,
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表把阀片间及端盖结合处渗漏与密封圈损坏相联系。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-052",
+      "KB-LOVOL-TA-EN-TS-049",
+      "KB-LOVOL-TA-EN-TS-024",
+      "KB-LOVOL-TA-EN-TS-027",
+      "KB-LOVOL-TA-EN-TS-026"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "英文手册提升器油缸盖液压输出无力有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+    "status": 200,
+    "answer": "当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-HY-004",
+      "KB-DF-G2-DEVONN-SVC-024",
+      "KB-DF-G2-DEVONN-SVC-028",
+      "KB-DF-G2-DEVONN-HY-001",
+      "KB-DF-G2-DEVONN-SVC-026"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册气压不足有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列气路漏气、气泵排气阀片或弹簧、活塞环或缸套、安全阀关闭不严及气压报警器故障。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列气路泄漏、气泵进排气阀片中的排气阀片磨损或弹簧损坏、气泵活塞环或缸套过度磨损、气压报警器故障、安全阀不能严密关闭。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "排气阀片",
+      "安全阀"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册气压不足有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列气路漏气、气泵排气阀片或弹簧、活塞环或缸套、安全阀关闭不严及气压报警器故障。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列气路泄漏、气泵进排气阀片中的排气阀片磨损或弹簧损坏、气泵活塞环或缸套过度磨损、气压报警器故障、安全阀不能严密关闭。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "排气阀片",
+      "安全阀"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册气压不足有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列气路漏气、气泵排气阀片或弹簧、活塞环或缸套、安全阀关闭不严及气压报警器故障。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列气路泄漏、气泵进排气阀片中的排气阀片磨损或弹簧损坏、气泵活塞环或缸套过度磨损、气压报警器故障、安全阀不能严密关闭。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.16）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "排气阀片",
+      "安全阀"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册气压不足有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-053",
+      "KB-LOVOL-TA-EN-TS-054",
+      "KB-LOVOL-TA-EN-TS-015",
+      "KB-LOVOL-TA-EN-TS-016",
+      "KB-LOVOL-TA-EN-TS-034"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册气压不足有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-017",
+      "KB-DF-G2-DEVONN-SVC-018",
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-FT-003",
+      "KB-DF-G2-DEVONN-FT-004"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "未装气制动，手册气压不足有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP｜离合器打滑时先分辨自由行程不足和摩擦组件异常",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第47页，印刷第7页",
+        "locator": "PDF物理第47页，印刷第7页，表3-3故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "47",
+          "printed": "7"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不回位有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列灰尘、油或水进入断气制动阀，并把储气筒积油积水列入处理方向。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列灰尘进入断气制动阀，或者机油、水分随气路进入阀内。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.37）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "灰尘",
+      "储气筒"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不回位有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列灰尘、油或水进入断气制动阀，并把储气筒积油积水列入处理方向。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列灰尘进入断气制动阀，或者机油、水分随气路进入阀内。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.37）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "灰尘",
+      "储气筒"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不回位有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表列灰尘、油或水进入断气制动阀，并把储气筒积油积水列入处理方向。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：本行列灰尘进入断气制动阀，或者机油、水分随气路进入阀内。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.37）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.28）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "灰尘",
+      "储气筒"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不回位有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：阀不复位一行列灰尘进入、油或水进入阀内。阀不排气一行列挺杆卡滞或回位弹簧折断、弹力减弱。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-054",
+      "KB-LOVOL-TA-EN-TS-053",
+      "KB-LOVOL-TA-EN-TS-014",
+      "KB-LOVOL-TA-EN-TS-015",
+      "KB-LOVOL-TA-EN-TS-016"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不回位有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-FT-005",
+      "KB-DF-G2-DEVONN-SVC-018",
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-SVC-017",
+      "KB-DF-G2-DEVONN-FT-003"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "未装气制动，手册里断气制动阀不回位有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不排气有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表把检查范围列为挺杆卡滞，以及回位弹簧断裂或弹力减弱。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列断气制动阀的挺杆卡滞、回位弹簧断裂或弹力减弱。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.36）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "挺杆",
+      "回位弹簧"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不排气有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表把检查范围列为挺杆卡滞，以及回位弹簧断裂或弹力减弱。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列断气制动阀的挺杆卡滞、回位弹簧断裂或弹力减弱。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.36）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "挺杆",
+      "回位弹簧"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE354",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不排气有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+    "status": 200,
+    "answer": "这本手册的图表记载，原表把检查范围列为挺杆卡滞，以及回位弹簧断裂或弹力减弱。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：原表列断气制动阀的挺杆卡滞、回位弹簧断裂或弹力减弱。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST｜断气制动阀不排气时核对挺杆和回位弹簧",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项3",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.36）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET｜断气制动阀不回位时核对气路污染",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项2",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.29）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW｜气制动系统气压不足时分辨漏气、气泵和报警",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第53页，印刷第13页",
+        "locator": "PDF物理第53页，印刷第13页，表3-9故障项1",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。 本条只用于实车确认装有气制动系统的配置。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "53",
+          "printed": "13"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": true,
+    "must": [
+      "挺杆",
+      "回位弹簧"
+    ],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TA854",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不排气有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。\n\n手册故障表供核对（雷沃）：阀不复位一行列灰尘进入、油或水进入阀内。阀不排气一行列挺杆卡滞或回位弹簧折断、弹力减弱。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TA-EN-TS-054",
+      "KB-LOVOL-TA-EN-TS-053",
+      "KB-LOVOL-TA-EN-TS-015",
+      "KB-LOVOL-TA-EN-TS-016",
+      "KB-LOVOL-TA-EN-TS-038"
+    ]
+  },
+  {
+    "input": {
+      "brand": "东风",
+      "model": "DF354G2",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "已装气制动，手册里断气制动阀不排气有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-DF-G2-DEVONN-SVC-017",
+      "KB-DF-G2-DEVONN-SVC-018",
+      "KB-DF-G2-DEVONN-SVC-036",
+      "KB-DF-G2-DEVONN-FT-003",
+      "KB-DF-G2-DEVONN-FT-004"
+    ]
+  },
+  {
+    "input": {
+      "brand": "雷沃",
+      "model": "TE254",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "未装气制动，手册里断气制动阀不排气有哪些原因？"
+        }
+      ]
+    },
+    "id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+    "status": 200,
+    "answer": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "references": [
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK｜制动乏力时核对踏板自由行程与摩擦片",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项4",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      },
+      {
+        "entryId": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "sourceId": "SRC-LOVOL-TE-SM-03-4-2015-EN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md",
+        "heading": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT｜制动器发热时检查踏板和摩擦片回位",
+        "entryType": "维护/故障知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual，PDF第49页，印刷第9页",
+        "locator": "PDF物理第49页，印刷第9页，表3-5故障项5",
+        "version": "TE-SM-03.4，2015年11月第一版第一次印刷",
+        "applicability": "matched",
+        "status": "已核对引用页原文和图像。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "LOVOL-TE Series Wheeled Tractor TE254、TE304、TE354 Operation Manual",
+        "scopeBoundary": "限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。\n限雷沃 TE254、TE304、TE354 英文整机手册 TE-SM-03.4，2015年11月第一版。实车年款及中国排放阶段待核实。",
+        "models": [
+          "TE254",
+          "TE304",
+          "TE354"
+        ],
+        "pages": {
+          "pdf": "49",
+          "printed": "9"
+        },
+        "roles": [
+          "symptom",
+          "cause",
+          "check"
+        ],
+        "roleBasis": "人工核对",
+        "usage": "reference-only"
+      }
+    ],
+    "expected": false,
+    "must": [],
+    "exclude": [],
+    "missing": [],
+    "pass": true,
+    "allRefs": [
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "KB-LOVOL-TE-SM034-TS-006",
+      "KB-LOVOL-TE-SM034-TS-013",
+      "KB-LOVOL-TE-SM034-TS-015"
+    ]
+  }
+]

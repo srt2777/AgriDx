@@ -1,0 +1,125 @@
+{
+  "status": "原件哈希已核对，正文还需逐条核验。暂未计入知识条目。",
+  "manual_sha256": "620c4ae8e123a2d0bd94abe015fd90eec222d846f5b04b31d83ff5f62678595b",
+  "pages": 70,
+  "model_on_cover": "ZB 75c",
+  "publisher_on_cover": "Factory Direct Tractors",
+  "brand_attributed_in_foreword": "Dongfeng",
+  "source_url": "https://tractormanualz.com/wp-content/uploads/2019/01/Dongfeng-ZB75c-Operator-Manual.pdf",
+  "original_path": "domestic-priority/manual-batch-audit/bulk-sources/original-pdfs/620c4ae8e123a2d0bd94abe015fd90eec222d846f5b04b31d83ff5f62678595b.pdf",
+  "review_pages": {
+    "1": {
+      "text_sha256": "f02bbc0db487cefdfb7171175392209d5fbde2a322711222f7e9cabcbd4b25e4",
+      "headings": [
+        "Factory Direct Tractors",
+        "Factory Direct Tractors",
+        "Operator’s Manual",
+        "ZB 75c"
+      ]
+    },
+    "2": {
+      "text_sha256": "e4c62ea58e277cc56da2b803dc4d1d31a06ca66e0ddf508867e957b2e91614ed",
+      "headings": [
+        "Factory Direct Tractors"
+      ]
+    },
+    "3": {
+      "text_sha256": "129aa15d3cd84758addfe85d053299d81e09af809be622f15961b97fe861a40c",
+      "headings": [
+        "Factory Direct Tractors",
+        "FOREWORD"
+      ]
+    },
+    "4": {
+      "text_sha256": "e4c62ea58e277cc56da2b803dc4d1d31a06ca66e0ddf508867e957b2e91614ed",
+      "headings": [
+        "Factory Direct Tractors"
+      ]
+    },
+    "53": {
+      "text_sha256": "476eecf23b3477914f0049969416ded95bffa318c0a43530fdef118cebead945",
+      "headings": [
+        "Factory Direct Tractors",
+        "8 Trouble-Shooting Guide",
+        "8.1 Engine",
+        "8.1.1 Diesel engine fails to start",
+        "8.1.2 Oil pressure problems"
+      ]
+    },
+    "54": {
+      "text_sha256": "d1a5da5bfbea5e86778f2298edebd83f7e1544cfab815866c1d5c7ed0b21d2d8",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.1.3 Exhaust smoking"
+      ]
+    },
+    "55": {
+      "text_sha256": "93365b81376ac43f71281ad78b5dbc760241a203ced7f386644cb34203fe48a2",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.1.4 Engine low on power",
+        "8.1.5 Abnormal sound.",
+        "8.1.6 Serious vibration"
+      ]
+    },
+    "56": {
+      "text_sha256": "09a57c3018828534a99f140916dbeb83d6518a96b5b80f1ce6b857e243c7be50",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.1.7 Engine overheating",
+        "8.1.8 Engine using too much oil",
+        "8.1.9 Engine oil level rising",
+        "8.1.10 Runaway engine"
+      ]
+    },
+    "57": {
+      "text_sha256": "ab5da6ad580b0ca45e52c6a1f5c04bcf71a045fe37a83d7592a0135a922d6c4b",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.1.11 Engine hunting",
+        "8.1.12 Engine stalls",
+        "8.2 Chassis",
+        "8.2.1 Clutch"
+      ]
+    },
+    "58": {
+      "text_sha256": "d15dbf973af1825d9b8e01091ab185113868f2eabd0ba7e5f509acbcbdeb5854",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.2.2 Brake",
+        "8.2.3 Gearbox"
+      ]
+    },
+    "59": {
+      "text_sha256": "a893f3ddc3324ddb7a0b1553d6ed6580ac393459d3d3780185e48eca22d3b8c3",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.2.4 Wheel and steering system",
+        "8.2.5 Full hydraulic steering gears"
+      ]
+    },
+    "60": {
+      "text_sha256": "e70cf95e789b051aab5498d28d49a21da230d852767969bc9986d5011835e4b3",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.2.6 Hydraulic system",
+        "8.3 Electrical system",
+        "8.3.1 Battery"
+      ]
+    },
+    "61": {
+      "text_sha256": "cff5c6a728a73d8505adca9a43e105313e029e2652834a9b6209685d540f9dae",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.3.2 Alternator"
+      ]
+    },
+    "62": {
+      "text_sha256": "9a9aea7535361494482e7f69c52425d75739f809ba66f7005a8e961d9e926efe",
+      "headings": [
+        "Factory Direct Tractors",
+        "8.3.3 Starter"
+      ]
+    }
+  }
+}
