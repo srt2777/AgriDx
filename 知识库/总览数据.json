@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-29",
-  "repository_version": "4.1.92",
+  "repository_version": "4.1.96",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "0b7ac125e1fd74e569a4b233ae1918003e1c3d6ce70193a96f531c4b9af2e76c",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "6490b17cf08ecf4ccb5bb17fed085e8b3b707f6967fd7dd6852e77ebd9ac0d1e",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "f500c3b12dbc25f00b81536773130ebf3c7494610931022b803c8b15399fbeba",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "be58cde76331f49985afc6ab399d0765066151bd638c0b63cab8a65a3486ff1b",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 195,
-    "archived_entries": 11817,
+    "sources": 196,
+    "archived_entries": 11858,
     "learning_entries": 6875,
-    "total_library_entries": 18692,
-    "knowledge_documents": 250,
+    "total_library_entries": 18733,
+    "knowledge_documents": 251,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18701,
+    "retrieval_chunks": 18742,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -30,7 +30,7 @@
     {
       "label": "东方红",
       "sources": 43,
-      "entries": 1500
+      "entries": 1504
     },
     {
       "label": "ISEKI",
@@ -55,12 +55,12 @@
     {
       "label": "雷沃",
       "sources": 24,
-      "entries": 504
+      "entries": 525
     },
     {
       "label": "东风",
-      "sources": 8,
-      "entries": 301
+      "sources": 9,
+      "entries": 317
     },
     {
       "label": "潍泰",
@@ -201,7 +201,7 @@
   "entry_types": {
     "安全操作": 951,
     "操作/维护知识": 4801,
-    "维护/故障知识": 5317,
+    "维护/故障知识": 5358,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -215,24 +215,24 @@
     "整机／维保PDF": 100,
     "交机培训PDF": 7,
     "配套导航PDF": 3,
-    "发动机维护PDF": 3,
+    "发动机维护PDF": 4,
     "未分类资料": 42,
     "培训视频": 9
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10387,
+    "整机／维保PDF": 10408,
     "维护网页": 544,
     "报道背景": 2,
-    "交机培训PDF": 255,
+    "交机培训PDF": 259,
     "配套导航PDF": 54,
-    "发动机维护PDF": 165,
+    "发动机维护PDF": 181,
     "未分类资料": 378,
     "培训视频": 32
   },
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 134,
+    "PDF链接＋来源记录": 135,
     "网页链接＋来源记录": 27,
     "其他存放方式": 6,
     "视频链接＋来源记录": 9
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2959,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8240,
+    "PDF链接＋来源记录": 8281,
     "网页链接＋来源记录": 535,
     "其他存放方式": 40,
     "视频链接＋来源记录": 32
@@ -360,7 +360,8 @@
     "引用选页已核对。已对照原厂手册正文、图表及印刷页。": 18,
     "引用选页已核对，已复核原厂手册图表、版面和适用部件。": 5,
     "引用选页的原厂 PDF 图表和文字已核对。": 30,
-    "已对照网页正文。": 5
+    "已对照网页正文。": 5,
+    "已核对引用页原文和图像。": 41
   },
   "research": {
     "reports": 3,
@@ -8669,7 +8670,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/YTO-1604-1804-HYD2015/来源记录.md",
       "source_url": "https://img.nongji360.com/f/2015/04/15/102227688393.pdf",
-      "entry_count": 15,
+      "entry_count": 19,
       "entry_ids": [
         "KB-YTO-1604-1804-HYD2015-001",
         "KB-YTO-1604-1804-HYD2015-002",
@@ -8685,7 +8686,11 @@
         "KB-YTO-1604-1804-HYD2015-012",
         "KB-YTO-1604-1804-HYD2015-013",
         "KB-YTO-1604-1804-HYD2015-014",
-        "KB-YTO-1604-1804-HYD2015-015"
+        "KB-YTO-1604-1804-HYD2015-015",
+        "KB-YTO-HYD2015-NEUTRAL-HOLD",
+        "KB-YTO-HYD2015-RAISE-BYPASS",
+        "KB-YTO-HYD2015-LOWER-PATH",
+        "KB-YTO-HYD2015-PUMP-IDENTITY"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/YTO-1604-1804-HYD2015_2026-11-14.md"
@@ -15247,7 +15252,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/雷沃/TE-SM-03.4-2015-EN/来源记录.md",
       "source_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
-      "entry_count": 34,
+      "entry_count": 55,
       "entry_ids": [
         "KB-LOVOL-TE-SM034-TS-002",
         "KB-LOVOL-TE-SM034-TS-003",
@@ -15282,7 +15287,28 @@
         "KB-LOVOL-TE-SM034-PM-013",
         "KB-LOVOL-TE-SM034-PM-014",
         "KB-LOVOL-TE-SM034-PM-015",
-        "KB-LOVOL-TE-SM034-PM-016"
+        "KB-LOVOL-TE-SM034-PM-016",
+        "KB-LOVOL-TE-SM034-EL-STARTER-WEAK",
+        "KB-LOVOL-TE-SM034-EL-STARTER-RUNS",
+        "KB-LOVOL-TE-SM034-EL-CHARGE-NO-OUTPUT",
+        "KB-LOVOL-TE-SM034-EL-CHARGE-LOW",
+        "KB-LOVOL-TE-SM034-EL-CHARGE-HIGH",
+        "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
+        "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
+        "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
+        "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+        "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+        "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+        "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md"
@@ -16131,6 +16157,42 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔6R-OMAL225936-电子手册.md"
+      ]
+    },
+    {
+      "source_id": "SRC-DONGFENG-ZB75C-AU-201311-EN",
+      "brand": "东风",
+      "model": "ZB75c",
+      "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+      "status": "已核对引用页原文和图像。",
+      "content_group": "发动机维护PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/东风/ZB75c-AU-201311-EN/来源记录.md",
+      "source_url": "https://tractormanualz.com/wp-content/uploads/2019/01/Dongfeng-ZB75c-Operator-Manual.pdf",
+      "entry_count": 16,
+      "entry_ids": [
+        "KB-DF-ZB75C-AU-ENG-NO-START",
+        "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
+        "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-HIGH",
+        "KB-DF-ZB75C-AU-ENG-ROCKER-DRY",
+        "KB-DF-ZB75C-AU-ENG-BLACK-SMOKE",
+        "KB-DF-ZB75C-AU-ENG-WHITE-SMOKE",
+        "KB-DF-ZB75C-AU-ENG-BLUE-SMOKE",
+        "KB-DF-ZB75C-AU-ENG-LOW-POWER",
+        "KB-DF-ZB75C-AU-ENG-KNOCK",
+        "KB-DF-ZB75C-AU-ENG-VIBRATION",
+        "KB-DF-ZB75C-AU-ENG-OVERHEAT",
+        "KB-DF-ZB75C-AU-ENG-OIL-CONSUMPTION",
+        "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
+        "KB-DF-ZB75C-AU-ENG-RUNAWAY",
+        "KB-DF-ZB75C-AU-ENG-HUNTING",
+        "KB-DF-ZB75C-AU-ENG-STALL"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md"
       ]
     }
   ]
