@@ -131056,6 +131056,41 @@
           ]
         }
       ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-COOLANT-LEVEL",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator-cap",
+            "engine-coolant"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-BELT-INTERVAL",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-FUEL-BLEED-TRIGGERS",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter",
+            "fuel-lift-pump"
+          ]
+        }
+      ]
     }
   ]
 }
