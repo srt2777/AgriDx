@@ -1,0 +1,12 @@
+{
+  "sitesCommit": "e7674619402de5204236118349b0cc517c4c6d48",
+  "siteVersion": "appgprj_6adf3b38eac48191a7139d92f2e1a357~appgver_d26efbd2f1f48191aba3b140e08ec4e9",
+  "deployment": "appgdep_6b0bfb3ea69c8191bb40ec29ce3fcb3b",
+  "deployedAt": "2026-11-29T10:15:41.016871+00:00",
+  "productVersion": "4.1.85",
+  "productCommit": "fdd6c1af7db103b46c68690ff87f46f9fc9c0e2f",
+  "onlineCases": 1293,
+  "onlineFailures": 0,
+  "onlineCatalogTotal": 18618,
+  "onlineTechnical": 10044
+}
