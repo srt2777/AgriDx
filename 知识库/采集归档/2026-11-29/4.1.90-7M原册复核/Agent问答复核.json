@@ -1,0 +1,518 @@
+[
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，随车手册 OMAL249107，十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+    "answer": "原册三个十孔前轮车轮固定螺栓示图中的 A 组均为 10 个螺母，规定为 480 N·m。华夫轮辋图 CPA0014206 和 CPA0014207 中的 B 组分别有 8 个或 12 个螺栓，两种 B 组均为 280 ± 15 N·m。圆形轮辐图 CPA0014208 中的 C 组为 12 个螺栓，规定为 310 ± 30 N·m。核对实装轮辋、轮辐和原图标号再选用对应规格。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE｜十孔前轮固定螺母及华夫轮辋、圆形轮辐螺栓的拧紧规格",
+        "entryType": "操作/维护知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第258页，印刷第80A-3页",
+        "locator": "PDF物理第258页，印刷第80A-3页；图CPA0014206、CPA0014207、CPA0014208",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.39）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n仅适用中国产 7M-2304、7M-2504，随车手册 OMAL249107，整机序列号 100001 起。限原册图示前桥和实装配置。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "pages": {
+          "pdf": "258",
+          "printed": "80A-3"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，随车手册 OMAL249107，十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+    "answer": "原册三个十孔前轮车轮固定螺栓示图中的 A 组均为 10 个螺母，规定为 480 N·m。华夫轮辋图 CPA0014206 和 CPA0014207 中的 B 组分别有 8 个或 12 个螺栓，两种 B 组均为 280 ± 15 N·m。圆形轮辐图 CPA0014208 中的 C 组为 12 个螺栓，规定为 310 ± 30 N·m。核对实装轮辋、轮辐和原图标号再选用对应规格。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE｜十孔前轮固定螺母及华夫轮辋、圆形轮辐螺栓的拧紧规格",
+        "entryType": "操作/维护知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第258页，印刷第80A-3页",
+        "locator": "PDF物理第258页，印刷第80A-3页；图CPA0014206、CPA0014207、CPA0014208",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.39）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n仅适用中国产 7M-2304、7M-2504，随车手册 OMAL249107，整机序列号 100001 起。限原册图示前桥和实装配置。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "pages": {
+          "pdf": "258",
+          "printed": "80A-3"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，随车手册 OMAL249107，十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，随车手册 OMAL249107，十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TORQUE",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“十孔前轮的华夫轮辋 B 组和圆形轮辐 C 组的扭矩各是多少？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，随车手册 OMAL249107，三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+    "answer": "三构件式前桥使用标配轮辋时，600/65R28 的位置 1–8 依次对应 1808、1868、1904、1944、1964、1996、2032、2092 mm。420/85R30 的位置 1–8 依次对应 1594、1627、1663、1696、1798、1831、1867、1900 mm，位置 9–16 依次对应 2000、2033、2069、2102、2204、2237、2273、2306 mm。轮胎、轮辋及轮盘位置须与原表匹配，非标轮辋的压装深度可能不同。设置后还要核对翼子板及转向限位器。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK｜三构件式前桥的标配前轮轮距按轮胎和轮辋位置查表",
+        "entryType": "操作/维护知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第258、259、260页，印刷第80A-3、80A-4、80A-5页",
+        "locator": "PDF物理第258、259、260页，印刷第80A-3、80A-4、80A-5页；图CPA0014205、CPA0014209、CPA0014210",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.25）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n仅适用中国产 7M-2304、7M-2504，随车手册 OMAL249107，整机序列号 100001 起。限原册图示前桥和实装配置。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "pages": {
+          "pdf": "258、259、260",
+          "printed": "80A-3、80A-4、80A-5"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，随车手册 OMAL249107，三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+    "answer": "三构件式前桥使用标配轮辋时，600/65R28 的位置 1–8 依次对应 1808、1868、1904、1944、1964、1996、2032、2092 mm。420/85R30 的位置 1–8 依次对应 1594、1627、1663、1696、1798、1831、1867、1900 mm，位置 9–16 依次对应 2000、2033、2069、2102、2204、2237、2273、2306 mm。轮胎、轮辋及轮盘位置须与原表匹配，非标轮辋的压装深度可能不同。设置后还要核对翼子板及转向限位器。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK｜三构件式前桥的标配前轮轮距按轮胎和轮辋位置查表",
+        "entryType": "操作/维护知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第258、259、260页，印刷第80A-3、80A-4、80A-5页",
+        "locator": "PDF物理第258、259、260页，印刷第80A-3、80A-4、80A-5页；图CPA0014205、CPA0014209、CPA0014210",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.25）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n仅适用中国产 7M-2304、7M-2504，随车手册 OMAL249107，整机序列号 100001 起。限原册图示前桥和实装配置。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "pages": {
+          "pdf": "258、259、260",
+          "printed": "80A-3、80A-4、80A-5"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，随车手册 OMAL249107，三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“，随车手册 OMAL249107，三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+    "answer": "你咨询的是约翰迪尔 7M-2204。你描述的是“，三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？”。目前还不能只凭这一现象确定具体故障。匹配资料列出的原因只是排查候选，需要结合检查结果区分，不能直接决定换件。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-FRONT-WHEEL-TRACK",
+    "answer": "你咨询的是约翰迪尔 7M-2304。你描述的是“三构件式前桥用 600/65R28 标配轮辋，位置 1 和 8 轮距分别是多少？”。目前还不能只凭这一现象确定具体故障。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，随车手册 OMAL249107，换胎后核对转向限位器，车轮间隙和螺纹余量分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+    "answer": "变更车轮位置或轮胎规格、添加配重、前悬挂农具或附加设备后，原册要求重新核对转向限位器。参考间隙约为 20 mm，指车轮与附近车体部件之间的距离；螺钉在螺纹孔中至少保留 20 mm，是另一项独立要求。原册列出的安全螺母扭矩为 120 N·m，并要求设置后复查前驱自动接合与分离的关闭角。由专业人员在可控条件下按原册完成检查，避免人员靠近运动部件。图文对安全螺母字母指代不一致，此处不单凭字母确定零件。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE｜前部配置改变后复核转向限位器的车轮间隙和螺纹余量",
+        "entryType": "操作/维护知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第261、262页，印刷第80B-1、80B-2页",
+        "locator": "PDF物理第261、262页，印刷第80B-1、80B-2页；图CPA0014211、CPA0014212、CPA0014388",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.20）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n仅适用中国产 7M-2304、7M-2504，随车手册 OMAL249107，整机序列号 100001 起。限原册图示前桥和实装配置。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "pages": {
+          "pdf": "261、262",
+          "printed": "80B-1、80B-2"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2504",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100106，随车手册 OMAL249107，换胎后核对转向限位器，车轮间隙和螺纹余量分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+    "answer": "变更车轮位置或轮胎规格、添加配重、前悬挂农具或附加设备后，原册要求重新核对转向限位器。参考间隙约为 20 mm，指车轮与附近车体部件之间的距离；螺钉在螺纹孔中至少保留 20 mm，是另一项独立要求。原册列出的安全螺母扭矩为 120 N·m，并要求设置后复查前驱自动接合与分离的关闭角。由专业人员在可控条件下按原册完成检查，避免人员靠近运动部件。图文对安全螺母字母指代不一致，此处不单凭字母确定零件。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "expect": true,
+    "refs": [
+      {
+        "entryId": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+        "sourceId": "SRC-JD-7M-OMAL249107-100001-CN",
+        "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-7M-OMAL249107-100001-CN.md",
+        "heading": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE｜前部配置改变后复核转向限位器的车轮间隙和螺纹余量",
+        "entryType": "操作/维护知识",
+        "evidenceKind": "archive",
+        "evidenceLabel": "手册：约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107，PDF第261、262页，印刷第80B-1、80B-2页",
+        "locator": "PDF物理第261、262页，印刷第80B-1、80B-2页；图CPA0014211、CPA0014212、CPA0014388",
+        "version": "OMAL249107，中文，15SEP2026，序列号100001起。",
+        "applicability": "matched",
+        "status": "引用选页的原厂 PDF 图表和文字已核对。",
+        "retrieval": {
+          "tier": "series",
+          "basis": [
+            "来源明确列出的车型范围覆盖当前选择；未通过前缀推断",
+            "向量语义亦支持（余弦 0.20）"
+          ],
+          "referenceOnly": false,
+          "recall": "keyword+vector"
+        },
+        "referenceVerification": "verified",
+        "sourceIndexed": true,
+        "sourceTitle": "约翰迪尔 7M-2304、7M-2504 国行拖拉机操作手册，OMAL249107",
+        "scopeBoundary": "仅国行 7M-2304、7M-2504 序列号 100001 及以后且实车总成与 OMAL249107 匹配。\n仅适用中国产 7M-2304、7M-2504，随车手册 OMAL249107，整机序列号 100001 起。限原册图示前桥和实装配置。",
+        "models": [
+          "7M-2304",
+          "7M-2504"
+        ],
+        "pages": {
+          "pdf": "261、262",
+          "printed": "80B-1、80B-2"
+        },
+        "usage": "reference-only"
+      }
+    ],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100000，随车手册 OMAL249107，换胎后核对转向限位器，车轮间隙和螺纹余量分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2204",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "整机序列号 100105，换胎后核对转向限位器，车轮间隙和螺纹余量分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  },
+  {
+    "input": {
+      "brand": "约翰迪尔",
+      "model": "7M-2304",
+      "machineType": "拖拉机",
+      "diagnosisMode": "knowledge_only",
+      "messages": [
+        {
+          "role": "user",
+          "content": "换胎后核对转向限位器，车轮间隙和螺纹余量分别是多少？"
+        }
+      ]
+    },
+    "id": "KB-JD-7M-OMAL249107-STEERING-STOP-CLEARANCE",
+    "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "expect": false,
+    "refs": [],
+    "missing": [],
+    "pass": true
+  }
+]
