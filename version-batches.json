@@ -1680,6 +1680,13 @@
       "base": "4.1.93",
       "version": "4.1.94",
       "date": "2026-11-29"
+    },
+    {
+      "id": "lovol-te-chassis-20261129",
+      "kind": "knowledge",
+      "base": "4.1.94",
+      "version": "4.1.95",
+      "date": "2026-11-29"
     }
   ]
 }

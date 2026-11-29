@@ -3500,3 +3500,15 @@
 {"entry_id": "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
 {"entry_id": "KB-LOVOL-TE-SM034-EL-OIL-GAUGE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
 {"entry_id": "KB-LOVOL-TE-SM034-EL-AIR-GAUGE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}
+{"entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST", "roles": ["symptom", "cause", "check"], "role_basis": "人工核对"}

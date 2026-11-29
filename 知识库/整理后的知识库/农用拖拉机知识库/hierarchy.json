@@ -1233,6 +1233,21 @@
           "evidence_terms": [
             "最终传动油封"
           ]
+        },
+        {
+          "id": "front-axle-bevel-drive",
+          "name": "前桥主传动齿轮",
+          "evidence_terms": [
+            "前桥主传动齿轮"
+          ]
+        },
+        {
+          "id": "differential-shaft",
+          "name": "差速器轴",
+          "evidence_terms": [
+            "差速器轴磨损",
+            "差速器轴、"
+          ]
         }
       ]
     },
@@ -1584,6 +1599,14 @@
           "evidence_terms": [
             "下降速度控制阀"
           ]
+        },
+        {
+          "id": "hitch-cylinder-head-output",
+          "name": "提升器油缸盖液压输出口",
+          "evidence_terms": [
+            "提升器油缸盖的液压输出",
+            "油缸盖液压输出"
+          ]
         }
       ]
     },
@@ -1688,6 +1711,14 @@
           "name": "转向流量计传感器",
           "evidence_terms": [
             "转向流量计传感器"
+          ]
+        },
+        {
+          "id": "steering-gerotor",
+          "name": "转向器转子",
+          "evidence_terms": [
+            "转子和万向传动轴",
+            "转子与万向传动轴"
           ]
         }
       ]
@@ -1847,6 +1878,13 @@
           "evidence_terms": [
             "挂车气制动阀拉杆",
             "制动阀拉杆"
+          ]
+        },
+        {
+          "id": "brake-air-receiver",
+          "name": "制动储气筒",
+          "evidence_terms": [
+            "储气筒"
           ]
         }
       ]
@@ -132133,6 +132171,155 @@
           "component_id": "electrical",
           "part_ids": [
             "air-pressure-gauge"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-friction",
+            "clutch-spring",
+            "clutch-pedal",
+            "clutch-release"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-bevel-drive",
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-pedal",
+            "brake-friction"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "brake-friction",
+            "brake-pedal",
+            "brake-return-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "front-axle-bevel-drive",
+            "differential-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-joint-seal",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir",
+            "steering-valve",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder",
+            "steering-gerotor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "lift-lowering-speed-valve",
+            "hitch-cylinder-head-output"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-cutoff-brake-valve",
+            "brake-air-receiver"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-cutoff-brake-valve",
+            "brake-return-spring"
           ]
         }
       ]

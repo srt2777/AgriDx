@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-29",
-  "repository_version": "4.1.94",
+  "repository_version": "4.1.95",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "fe46d9a8ce212b56718845a1e0a140943b277fbff2d607aa635107ad118f76be",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "f1b389fae85eff9f59ea9f15b0985c682911dbc0ad57f5bd1d9436260f62285a",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "99310a49af8dc042a7138025aff162b28f514d35d19dfbedb97014f3eafd93f6",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "14773affaf090f5c12a263919414ec5af788f79f68ccc2131d802b99cbc8bf78",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 195,
-    "archived_entries": 11830,
+    "archived_entries": 11842,
     "learning_entries": 6875,
-    "total_library_entries": 18705,
+    "total_library_entries": 18717,
     "knowledge_documents": 250,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18714,
+    "retrieval_chunks": 18726,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -55,7 +55,7 @@
     {
       "label": "雷沃",
       "sources": 24,
-      "entries": 513
+      "entries": 525
     },
     {
       "label": "东风",
@@ -201,7 +201,7 @@
   "entry_types": {
     "安全操作": 951,
     "操作/维护知识": 4801,
-    "维护/故障知识": 5330,
+    "维护/故障知识": 5342,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -220,7 +220,7 @@
     "培训视频": 9
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10396,
+    "整机／维保PDF": 10408,
     "维护网页": 544,
     "报道背景": 2,
     "交机培训PDF": 259,
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2959,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8253,
+    "PDF链接＋来源记录": 8265,
     "网页链接＋来源记录": 535,
     "其他存放方式": 40,
     "视频链接＋来源记录": 32
@@ -361,7 +361,7 @@
     "引用选页已核对，已复核原厂手册图表、版面和适用部件。": 5,
     "引用选页的原厂 PDF 图表和文字已核对。": 30,
     "已对照网页正文。": 5,
-    "已核对引用页原文和图像。": 13
+    "已核对引用页原文和图像。": 25
   },
   "research": {
     "reports": 3,
@@ -15252,7 +15252,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/雷沃/TE-SM-03.4-2015-EN/来源记录.md",
       "source_url": "https://truckmanualshub.com/files/0862b4aeb2a780e3ec336b6f488fc2d42da3ab62c7f9bf88218c3c644ad29b44.pdf",
-      "entry_count": 43,
+      "entry_count": 55,
       "entry_ids": [
         "KB-LOVOL-TE-SM034-TS-002",
         "KB-LOVOL-TE-SM034-TS-003",
@@ -15296,7 +15296,19 @@
         "KB-LOVOL-TE-SM034-EL-BATTERY-DISCHARGE",
         "KB-LOVOL-TE-SM034-EL-TEMP-GAUGE",
         "KB-LOVOL-TE-SM034-EL-OIL-GAUGE",
-        "KB-LOVOL-TE-SM034-EL-AIR-GAUGE"
+        "KB-LOVOL-TE-SM034-EL-AIR-GAUGE",
+        "KB-LOVOL-TE-SM034-MECH-CLUTCH-SLIP",
+        "KB-LOVOL-TE-SM034-MECH-REAR-MAIN-NOISE",
+        "KB-LOVOL-TE-SM034-MECH-BRAKE-WEAK",
+        "KB-LOVOL-TE-SM034-MECH-BRAKE-HOT",
+        "KB-LOVOL-TE-SM034-MECH-FOUR-WHEEL-DRIVE-NOISE",
+        "KB-LOVOL-TE-SM034-MECH-STEERING-LEAK",
+        "KB-LOVOL-TE-SM034-MECH-STEERING-HEAVY",
+        "KB-LOVOL-TE-SM034-MECH-STEERING-FAILURE",
+        "KB-LOVOL-TE-SM034-MECH-CYLINDER-HEAD-OUTPUT",
+        "KB-LOVOL-TE-SM034-MECH-AIR-PRESSURE-LOW",
+        "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-RESET",
+        "KB-LOVOL-TE-SM034-MECH-AIR-VALVE-EXHAUST"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/雷沃-TE254-TE304-TE354-2015年英文手册故障表.md"
