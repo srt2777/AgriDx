@@ -62,3 +62,34 @@ test('reference review statuses preserve uncertainty and do not imply vehicle va
   assert.equal(referenceVerification('沿用既有原文核对条目'), 'unspecified');
   assert.equal(referenceVerification(), 'unspecified');
 });
+
+test('a paginated manual can corroborate one same-model web article with both original hashes and each reviewed page', t => {
+  const f = fixture(t);
+  const url = 'https://example.invalid/tractor.pdf';
+  const models = ['TESTMODEL'];
+  const html = { ...f.source, brand: f.entry.brand, models, html_sha256: 'a'.repeat(64) };
+  const pdf = { ...f.source, source_id: 'SRC-TEST-PDF', brand: f.entry.brand, models,
+    url, manual_sha256: 'b'.repeat(64), manual_pdf_pages: 3, verified_pdf_pages: { 2: '摘要一', 3: '摘要二' } };
+  const locator = 'PDF物理第2、3页，印刷第1、2页';
+  const view = { source_id: pdf.source_id, models, locator, scope_boundary: '仅测试', summary: '纸本选页。', corroborates_web_source: true };
+  const entry = { ...f.entry, models, edition_evidence: [view] };
+  const document = fs.readFileSync(f.document, 'utf8') + `- 分册依据：${pdf.source_id}｜${locator}｜[一](${url}#page=2) [二](${url}#page=3)\n`;
+  fs.writeFileSync(f.document, document);
+  f.write([html, pdf], [entry]);
+  const archive = () => loadArchive(f.root, { configureModels: false });
+  const { chunks } = archive();
+  assert.equal(chunks.length, 1);
+  assert.equal(chunks[0].sourceId, html.source_id);
+  assert.equal(chunks[0].editionEvidence?.[0].sourceId, pdf.source_id);
+  assert.equal(chunks[0].editionEvidence?.[0].corroboratesWebSource, true);
+  const missingHash = { ...html, html_sha256: '' };
+  const broaderWebSource = { ...html, models: [...models, 'OTHERMODEL'] };
+  const anotherManual = { ...html, url: 'https://example.invalid/another.pdf' };
+  for (const unsupported of [missingHash, broaderWebSource, anotherManual]) {
+    f.write([unsupported, pdf], [entry]);
+    assert.throws(archive, /厂家网页补充纸本证据/);
+  }
+  f.write([html, pdf], [entry]);
+  fs.writeFileSync(f.document, document.replace(` [二](${url}#page=3)`, ''));
+  assert.throws(archive, /分册章节链接/);
+});

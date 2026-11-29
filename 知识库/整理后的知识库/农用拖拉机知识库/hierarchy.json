@@ -1183,6 +1183,27 @@
           "evidence_terms": [
             "AutoPowr 无级变速箱"
           ]
+        },
+        {
+          "id": "rear-axle-housing-fastener",
+          "name": "后桥壳连接螺栓",
+          "evidence_terms": [
+            "后桥壳连接螺栓"
+          ]
+        },
+        {
+          "id": "drive-shaft-bearing",
+          "name": "传动轴轴承",
+          "evidence_terms": [
+            "传动轴轴承"
+          ]
+        },
+        {
+          "id": "final-drive-oil-seal",
+          "name": "最终传动油封",
+          "evidence_terms": [
+            "最终传动油封"
+          ]
         }
       ]
     },
@@ -1762,6 +1783,14 @@
           "evidence_terms": [
             "辅助制动操纵杆"
           ]
+        },
+        {
+          "id": "trailer-air-brake-valve-linkage",
+          "name": "挂车气制动阀拉杆",
+          "evidence_terms": [
+            "挂车气制动阀拉杆",
+            "制动阀拉杆"
+          ]
         }
       ]
     },
@@ -1939,6 +1968,29 @@
           "name": "前桥悬架压力传感器",
           "evidence_terms": [
             "前桥悬架压力传感器"
+          ]
+        },
+        {
+          "id": "front-ballast-weight",
+          "name": "前配重块",
+          "evidence_terms": [
+            "前配重块",
+            "前配重架装12片"
+          ]
+        },
+        {
+          "id": "rear-ballast-weight",
+          "name": "后配重块",
+          "evidence_terms": [
+            "后配重块",
+            "后配重组"
+          ]
+        },
+        {
+          "id": "front-weight-bracket",
+          "name": "前配重架",
+          "evidence_terms": [
+            "前配重架"
           ]
         }
       ]
@@ -7722,7 +7774,10 @@
       "components": [
         {
           "component_id": "cooling",
-          "part_ids": []
+          "part_ids": [
+            "radiator",
+            "engine-coolant"
+          ]
         }
       ]
     },
@@ -7731,7 +7786,15 @@
       "components": [
         {
           "component_id": "chassis",
-          "part_ids": []
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "axle-final-drive"
+          ]
         }
       ]
     },
@@ -7840,7 +7903,16 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter",
+            "hydraulic-cooler"
+          ]
         }
       ]
     },
@@ -7849,7 +7921,15 @@
       "components": [
         {
           "component_id": "transmission",
-          "part_ids": []
+          "part_ids": [
+            "gearbox-oil-filter"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
         }
       ]
     },
@@ -7859,6 +7939,12 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-starting-aid"
+          ]
         }
       ]
     },
@@ -7868,6 +7954,12 @@
         {
           "component_id": "transmission",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
         }
       ]
     },
@@ -7877,6 +7969,12 @@
         {
           "component_id": "hydraulics",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
         }
       ]
     },
@@ -7897,7 +7995,8 @@
         {
           "component_id": "hydraulics",
           "part_ids": [
-            "hydraulic-cooler"
+            "hydraulic-cooler",
+            "selective-control-valve"
           ]
         }
       ]
@@ -7949,7 +8048,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -7958,7 +8059,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hitch-control"
+          ]
         }
       ]
     },
@@ -7967,7 +8070,10 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-hose",
+            "selective-control-valve"
+          ]
         }
       ]
     },
@@ -7977,7 +8083,9 @@
         {
           "component_id": "hydraulics",
           "part_ids": [
-            "hydraulic-cylinder"
+            "hydraulic-cylinder",
+            "hydraulic-hose",
+            "selective-control-valve"
           ]
         }
       ]
@@ -7989,7 +8097,8 @@
           "component_id": "hydraulics",
           "part_ids": [
             "hydraulic-cylinder",
-            "hydraulic-valve"
+            "hydraulic-valve",
+            "selective-control-valve"
           ]
         }
       ]
@@ -8000,7 +8109,8 @@
         {
           "component_id": "hydraulics",
           "part_ids": [
-            "hydraulic-cylinder"
+            "hydraulic-cylinder",
+            "hydraulic-hose"
           ]
         }
       ]
@@ -8010,7 +8120,9 @@
       "components": [
         {
           "component_id": "hydraulics",
-          "part_ids": []
+          "part_ids": [
+            "hydraulic-hose"
+          ]
         }
       ]
     },
@@ -8020,7 +8132,8 @@
         {
           "component_id": "hydraulics",
           "part_ids": [
-            "hydraulic-valve"
+            "hydraulic-valve",
+            "selective-control-valve"
           ]
         }
       ]
@@ -8031,7 +8144,8 @@
         {
           "component_id": "hydraulics",
           "part_ids": [
-            "hydraulic-valve"
+            "hydraulic-valve",
+            "selective-control-valve"
           ]
         }
       ]
@@ -8042,6 +8156,22 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "ignition-switch",
+            "engine-starting-aid"
+          ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank",
+            "fuel-lift-pump",
+            "fuel-filter"
+          ]
         }
       ]
     },
@@ -8060,7 +8190,10 @@
         {
           "component_id": "cooling",
           "part_ids": [
-            "thermostat"
+            "thermostat",
+            "radiator",
+            "fan-belt",
+            "cooling-fan-drive"
           ]
         }
       ]
@@ -8091,6 +8224,13 @@
           "part_ids": [
             "injector"
           ]
+        },
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "engine-valve",
+            "air-filter"
+          ]
         }
       ]
     },
@@ -8102,6 +8242,12 @@
           "part_ids": [
             "air-filter"
           ]
+        },
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injector"
+          ]
         }
       ]
     },
@@ -8111,6 +8257,18 @@
         {
           "component_id": "engine",
           "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "thermostat"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "engine-starting-aid"
+          ]
         }
       ]
     },
@@ -8121,7 +8279,8 @@
           "component_id": "electrical",
           "part_ids": [
             "battery",
-            "wiring"
+            "wiring",
+            "alternator"
           ]
         }
       ]
@@ -8133,7 +8292,9 @@
           "component_id": "electrical",
           "part_ids": [
             "starter",
-            "fuse"
+            "fuse",
+            "battery",
+            "wiring"
           ]
         }
       ]
@@ -8145,7 +8306,8 @@
           "component_id": "electrical",
           "part_ids": [
             "starter",
-            "battery"
+            "battery",
+            "wiring"
           ]
         }
       ]
@@ -8155,7 +8317,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "cab-filter"
+          ]
         }
       ]
     },
@@ -8164,7 +8328,10 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "cab-filter",
+            "air-conditioning-system"
+          ]
         }
       ]
     },
@@ -8173,7 +8340,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "cab-heater-hose"
+          ]
         }
       ]
     },
@@ -8182,7 +8351,9 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "cab-ac-compressor"
+          ]
         }
       ]
     },
@@ -8194,6 +8365,18 @@
           "part_ids": [
             "condenser"
           ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cooler"
+          ]
         }
       ]
     },
@@ -8202,7 +8385,15 @@
       "components": [
         {
           "component_id": "cab",
-          "part_ids": []
+          "part_ids": [
+            "cab-seat-suspension"
+          ]
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
         }
       ]
     },
@@ -57633,7 +57824,18 @@
           "component_id": "engine",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-YTO-LG-201701-OM-CN": [
+          {
+            "component_id": "electrical",
+            "part_ids": [
+              "headlamp",
+              "lamp-bulb"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-YTO-EBUY-LGOM-008",
@@ -57822,7 +58024,21 @@
           "component_id": "hydraulics",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-YTO-LG-201701-OM-CN": [
+          {
+            "component_id": "chassis",
+            "part_ids": [
+              "drawbar"
+            ]
+          },
+          {
+            "component_id": "brakes",
+            "part_ids": []
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-YTO-EBUY-LGOM-023",
@@ -57831,7 +58047,17 @@
           "component_id": "machine",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-YTO-LG-201701-OM-CN": [
+          {
+            "component_id": "hydraulics",
+            "part_ids": [
+              "hydraulic-valve"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-YTO-EBUY-LGOM-024",
@@ -58384,7 +58610,17 @@
           "component_id": "engine",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-YTO-LG-201701-OM-CN": [
+          {
+            "component_id": "transmission",
+            "part_ids": [
+              "clutch-release"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-YTO-EBUY-LGAD-005",
@@ -58420,7 +58656,15 @@
           "component_id": "machine",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-YTO-LG-201701-OM-CN": [
+          {
+            "component_id": "transmission",
+            "part_ids": []
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-YTO-EBUY-LGAD-009",
@@ -58447,7 +58691,18 @@
           "component_id": "brakes",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-YTO-LG-201701-OM-CN": [
+          {
+            "component_id": "brakes",
+            "part_ids": [
+              "brake-pedal",
+              "parking-brake-lever"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-YTO-EBUY-LGAD-012",
@@ -58456,7 +58711,18 @@
           "component_id": "hydraulics",
           "part_ids": []
         }
-      ]
+      ],
+      "edition_components": {
+        "SRC-YTO-LG-201701-OM-CN": [
+          {
+            "component_id": "hydraulics",
+            "part_ids": [
+              "hydraulic-seal",
+              "hydraulic-valve"
+            ]
+          }
+        ]
+      }
     },
     {
       "entry_id": "KB-YTO-EBUY-LGAD-013",
@@ -129863,6 +130129,931 @@
         {
           "component_id": "fuel",
           "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-FAULT-001",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-hose",
+            "selective-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "engine-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-004",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-005",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-006",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "ignition-switch",
+            "implement-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-load-center"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        },
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "cab-controller",
+            "cab-switch-module"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-009",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-010",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "selective-control-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-011",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-012",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse",
+            "relay",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-014",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-015",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay",
+            "diode"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-016",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "lamp-bulb"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-017",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "drawbar-mount-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-filter"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transmission-oil-level-window"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-6M-G4-R057-SVC-019",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft",
+            "pto-clutch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-FUSE-055060",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-001",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-002",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-004",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-reservoir"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        },
+        {
+          "component_id": "brakes",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-005",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-tank"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-006",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-007",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery",
+            "starter",
+            "alternator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-009",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        },
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        },
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-lock"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-012",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-014",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay",
+            "wiring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-015",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-pump",
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-016",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-017",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-018",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-control"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-019",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-020",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "differential-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-021",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "tyre"
+          ]
+        },
+        {
+          "component_id": "steering",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-022",
+      "components": [
+        {
+          "component_id": "steering",
+          "part_ids": [
+            "steering-gear",
+            "steering-cylinder"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-YTO-LG17-SVC-023",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-ballast-weight",
+            "rear-ballast-weight",
+            "front-weight-bracket"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-016",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuse"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-017",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "air-brake-compressor",
+            "air-brake-exhaust-valve"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-018",
+      "components": [
+        {
+          "component_id": "brakes",
+          "part_ids": [
+            "trailer-air-brake-valve-linkage"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-019",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-housing-fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-020",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-021",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-022",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "injection-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-023",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "fuel-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-024",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-025",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-026",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hitch-grease-fitting"
+          ]
+        },
+        {
+          "component_id": "lubrication",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-027",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "front-axle"
+          ]
+        },
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "final-drive-oil-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-028",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": [
+            "hydraulic-seal"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-029",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-030",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "drive-shaft-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-031",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        },
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-032",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "rear-axle-bearing",
+            "gearbox-bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-033",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-034",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-035",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "radiator-cap"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-036",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-037",
+      "components": [
+        {
+          "component_id": "hydraulics",
+          "part_ids": []
+        },
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-038",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "fuel-sensor"
+          ]
+        },
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "temperature-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-DF-G2-DEVONN-SVC-039",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "battery",
+            "ignition-switch"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-WHEEL-TORQUE",
+      "components": [
+        {
+          "component_id": "chassis",
+          "part_ids": [
+            "wheel-rim"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-HEADLAMP-AIM",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "headlamp"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-JD-3B604-I8-ENGINE-IDLE",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "hand-throttle"
+          ]
         }
       ]
     }

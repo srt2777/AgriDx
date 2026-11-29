@@ -25,6 +25,8 @@ interface IndexedChunk {
   haystack: string;
   tableSymptom?: string;
   requiredSubjects?: string[][];
+  figureSubjects?: string[][][];
+  tableBoxes?: string[];
   applicabilityKey: string;
 }
 
@@ -130,12 +132,19 @@ export function deriveDiagnosticMetadata(chunk: KnowledgeChunk): DiagnosticMetad
 function prepareChunk(chunk: KnowledgeChunk): IndexedChunk {
   const heading = headingWithoutId(chunk).toLowerCase();
   const subject = /^- 检索对象：([^\r\n]+)$/m.exec(chunk.text)?.[1];
+  const figures = [...chunk.text.matchAll(/^- 图表(?:查值|边界)：([^｜\r\n]+)｜/gm)]
+    .map(match => match[1].split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, ''))))
+    .filter(groups => groups.length >= 2 && groups.every(group => group.every(term => term.length >= 2)));
+  const boxes = [...chunk.text.matchAll(/^- 查表答疑：([^｜\r\n]+)｜/gm)].flatMap(match =>
+    match[1].toUpperCase().split('、').filter(term => /^PLB-[A-Z](?:-\d+)?$/.test(term)));
   // Precompute lexical text once, keeping citations/identity from inflating symptom scores.
   const body = chunk.entryId ? chunk.text.split('\n')
     .filter((line) => !/^(?:- )?(?:证据|故障证据|来源|来源编号|资料来源|原始|定位|适用|状态|验证状态)[^：:]*[：:]/.test(line))
     .join('\n').replace(/\b(?:SRC|KB|KB2000|TF1000|NH|ZL|LV|DF|HH)-[A-Z0-9-]+\b/g, '') : chunk.text;
   return { chunk: { ...chunk, diagnosticMetadata: deriveDiagnosticMetadata(chunk) },
     heading, haystack: `${heading}\n${body}`.toLowerCase(),
+    figureSubjects: figures.length ? figures : undefined,
+    tableBoxes: boxes.length ? boxes : undefined,
     requiredSubjects: subject?.split('＋').map(group => group.split('、').map(term => term.normalize('NFKC').toLowerCase().replace(/\s/g, '')).filter(Boolean)),
     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
@@ -670,6 +679,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const organization = snapshot.retrievalOrganization;
   const symptomText = queryWithoutIdentity(query);
   const subjectText = symptomText.normalize('NFKC').toLowerCase().replace(/\s/g, '');
+  const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
+  const figureMatches = (view: IndexedChunk) => view.figureSubjects?.some(groups =>
+    groups.every(alternatives => alternatives.some(term => subjectText.includes(term))));
+  const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
+  const asksForPrintedManual = /(?:纸本|纸质|印刷版|PDF(?:版)?)(?:使用保养|使用|维修|操作)?(?:说明书|手册)|(?:说明书|手册)(?:的)?(?:纸本|纸质版|PDF版)/i.test(query);
+  const normalizedSourceQuery = query.normalize('NFKC').toLowerCase().replace(/\s/g, '');
   const symptomPhrases = /手册|原表|原因|为何|为什么|怎么回事/.test(symptomText) ? faultSymptomPhrases(symptomText) : [];
   const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
@@ -741,10 +756,19 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (editions) {
       // Disjoint model ranges give at most one matched view. For an open question,
       // rank only eligible bodies and retain the first edition when scores tie.
-      const eligible = editions.filter(view => referenceVerification(view.chunk.status) !== 'failed' && archiveApplicability(view.chunk, scope));
+      let eligible = editions.filter(view => referenceVerification(view.chunk.status) !== 'failed' && archiveApplicability(view.chunk, scope));
+      if (eligible.some(view => view.chunk.corroboratesWebSource)) {
+        // A plain article-title lookup preserves its original source. A reader can
+        // explicitly choose the independently paginated manual for that same fact.
+        const exactTitle = normalizedSourceQuery.includes(editions[0].heading.normalize('NFKC').replace(/\s/g, ''));
+        if (asksForPrintedManual !== asksForWebArticle || (exactTitle && !asksForPrintedManual && !asksForWebArticle)) {
+          eligible = eligible.filter(view => !!view.chunk.corroboratesWebSource === asksForPrintedManual);
+        }
+      }
       if (!eligible.length) continue;
       indexed = eligible.length === 1 ? eligible[0] : eligible.map(view => ({
-        view, score: scoreChunk(view, qTokens, groups, symptomPhrases),
+        view, score: scoreChunk(view, qTokens, groups, symptomPhrases) +
+          (view.chunk.corroboratesWebSource && !asksForWebArticle && figureMatches(view) ? 30 : 0),
       })).sort((a, b) => b.score - a.score)[0].view;
       selectedEditions.set(position, indexed);
     }
@@ -783,7 +807,14 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
     if (groups.length === 0 || headingSharesTopic(indexed, qTokens)) eligiblePositions.push(position);
     const term = c.learningKind === 'terminology' ? c.heading.split('｜')[1]?.split('（')[0] : undefined;
     const termMatch = term && query.includes(term) ? term.length * 10 : 0;
-    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch;
+    // Within the user's named publication, each figure group identifies a required part, symptom or circuit.
+    // The figure may match even when a different word in the question triggers a generic symptom group.
+    const figureMatch = applicability === 'matched' && figureMatches(indexed) && (
+      (scope.manualNumbers?.length === 1 && c.version?.toUpperCase().includes(scope.manualNumbers[0])) ||
+      (c.corroboratesWebSource && !asksForWebArticle));
+    const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
+      requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
+    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch + (figureMatch || namedBox ? 30 : 0);
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
       score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&
       !NON_DIAGNOSTIC_TYPES.has(c.entryType ?? '')) {

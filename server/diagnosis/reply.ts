@@ -1,7 +1,7 @@
 import type { CoordinationDecision, DiagnosticReply } from '../../shared/diagnosis';
 import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
-import { queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
+import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
 import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
@@ -115,8 +115,14 @@ function maintenanceTableAnswer(question: string, manualFields: { label: string;
 /** Match the subject of a published figure across all eligible editions. Each
  * group names one required feature; alternatives are the terms a reader uses for it. */
 export function diagramReference(question: string, chunks: readonly KnowledgeChunk[]) {
-  if (!/哪|多少|几(?:针|安|组|路|处|只|点|次|圈|槽|分钟)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁控深|怎么(?:安排|处理|插销)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
-      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(question) ||
+  // A parked machine's next scheduled use sets the storage duration. Keep a request to
+  // operate through a fault subject to the usual action exclusions.
+  const storageQuestion = /长期封存|封存处理/.test(question) && /拆下(?:蓄电池|电瓶)/.test(question)
+    ? question.replace(/(?:停到明天|正常停放一晚)继续作业(?=[，,])/, '短期停放') : question;
+  const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
+    .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
+  if (!/哪|多少|几(?:号|个|根|针|安|组|路|处|只|点|次|圈|槽|秒|分钟)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|对(?:应|照)?|操作|看|说|分)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+      /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
   const query = normalize(question);
@@ -125,11 +131,11 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
   const boxIds = (text: string) => [...text.matchAll(/\bPLB-([A-Z])(?:-(\d+))?\b/gi)]
     .map(match => [match[1].toUpperCase(), match[2]] as const);
   const requestedBoxes = boxIds(question);
-  const candidates: { chunk: KnowledgeChunk; text: string; score: number }[] = [];
+  const candidates: { chunk: KnowledgeChunk; text: string; score: number; boundary: boolean }[] = [];
   for (const chunk of chunks) {
     if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
     for (const field of fields(chunk.text)) {
-      if (field.label !== '图表查值') continue;
+      if (field.label !== '图表查值' && field.label !== '图表边界') continue;
       const [terms, answer] = field.text.split('｜');
       if (!answer || assessSuggestedAction(answer).restricted) continue;
       const figureBoxes = boxIds(answer);
@@ -138,12 +144,12 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
         .filter(term => term.length > 1 && query.includes(term)));
       if (groups.some(group => !group.length)) continue;
       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
-      candidates.push({ chunk, text: answer, score });
+      candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界' });
     }
   }
-  candidates.sort((a, b) => b.score - a.score);
+  candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) || b.score - a.score);
   const best = candidates[0];
-  if (best && !candidates.some(other => other.score === best.score &&
+  if (best && !candidates.some(other => other.boundary === best.boundary && other.score === best.score &&
     (other.chunk.entryId !== best.chunk.entryId || other.text !== best.text))) return best;
 }
 
@@ -220,7 +226,14 @@ function editionLimitedReference(chunk: KnowledgeChunk | undefined, input: Diagn
       !hasIndexedReference(chunk) || referenceVerification(chunk.status) !== 'verified' ||
       assessSuggestedAction(input.currentQuery || input.query).restricted) return false;
   const candidate = coordination.candidates?.find(row => row.entryId === chunk.entryId);
-  if (!candidate || candidate.excluded || candidate.relevance.level !== 'high') return false;
+  if (!candidate || candidate.excluded) return false;
+  if (candidate.relevance.level !== 'high') {
+    if (!tableLookup || candidate.relevance.level !== 'medium') return false;
+    // An authored configuration limit may be requested by its part number alone. Match all
+    // groups on that same reviewed card; a medium-relevance positive value remains excluded.
+    const explicitBoundary = diagramReference(input.currentQuery || input.query, [chunk]);
+    if (!explicitBoundary?.boundary || !/不能|不可|未列|未提供|不作|不代表|没有给出|需要对应|数值不同/.test(explicitBoundary.text)) return false;
+  }
   const unresolved = chunk.scopeBoundary?.split(/[；;。\n]/).map(s => s.trim()).filter(s => UNCERTAIN.test(s));
   if (unresolved && new Set(unresolved).size === 1 && hasUnconfirmedPublicationDetails(chunk)) {
     return tableLookup || /手册|说明书|原表/.test(input.currentQuery || input.query);
@@ -389,8 +402,17 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   // A report number identifies a historical event even when the reader has not specified a vehicle.
   const trialDocuments = trialSources ? chunks.filter(chunk => chunk.trialSample && chunk.sourceId && trialSources.includes(chunk.sourceId) &&
     hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified') : [];
+  const namedManuals = manualNumbersIn(question);
+  // A reader can look up a specific manual's table before confirming a cab or driven axle.
+  // Cite its configuration as a condition, and keep the route's safety advice.
+  const configurationReferences = namedManuals.length === 1 && !scope.engineModel && !scope.faultCodes?.length
+    ? chunks.filter(chunk => (chunk.configuration || chunk.driveConfiguration) && hasReliableManualEvidence([chunk]) &&
+      chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]) && coordination.candidates?.some(candidate =>
+        candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'unknown' && candidate.relevance.level === 'high'))
+    : [];
   const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
-    chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+    chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
+      hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
@@ -405,8 +427,11 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     ? reviewedMaintenanceList(specQuestion, reviewedPoint) || maintenanceTableAnswer(specQuestion, reviewedPoint) : undefined;
   const reviewedReference = disagreement || modelRow || codePoint || diagram || maintenanceList;
   const bookOnly = !!diagram && first === diagram.chunk && !exact.includes(first);
+  const figureCondition = bookOnly && configurationReferences.includes(first)
+    ? `这本手册的图表仅用于${first.configuration === 'CAB' ? '驾驶室' : first.configuration === 'ROPS' ? '防翻架' : first.driveConfiguration === '4WD' ? '四轮驱动' : '两轮驱动'}配置，须先核对实车。`
+    : bookOnly && !first.trialSample ? '这本手册的图表记载，' : '';
   if (reviewedReference && coordination.route === 'local') {
-    reply.understanding = (bookOnly && !first.trialSample ? '这本手册的图表记载，' : '') + plain(reviewedReference.text);
+    reply.understanding = figureCondition + plain(reviewedReference.text);
     if (bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
     reply.sourceNote = citation();
     return reply;
@@ -536,7 +561,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     reply.understanding = `${system}。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。`;
     const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
-      reply.understanding = (bookOnly && !first.trialSample ? '这本手册的图表记载，' : '') + plain(readOnlyReference.text) + '\n' + reply.understanding;
+      reply.understanding = figureCondition + plain(readOnlyReference.text) + '\n' + reply.understanding;
       if (publicationValue || editionSchedule || bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }

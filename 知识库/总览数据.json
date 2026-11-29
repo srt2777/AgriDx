@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-11-24",
-  "repository_version": "4.1.84",
+  "repository_version": "4.1.85",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "07ba2fec86053979e99926ec85fae87f9f9c70fb15f35ed86ce18b5ec43ac30e",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "a7a1782a7538d9264e901e2d045d716b88d0ed56f402e7ad35045f5afb4b8258",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "d66fc2eb977cf6f20f05a8dddc68c17c5874c908c281a16833ef3eb8a8d11659",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "4f706f027e39d182379b459ef44c3e08545e4547243e8aa4f9a6073f96a52e47",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 192,
-    "archived_entries": 11672,
+    "archived_entries": 11743,
     "learning_entries": 6875,
-    "total_library_entries": 18547,
+    "total_library_entries": 18618,
     "knowledge_documents": 248,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18556,
+    "retrieval_chunks": 18627,
     "information_or_scope_entries": 696
   },
   "brands": [
     {
       "label": "约翰迪尔",
       "sources": 24,
-      "entries": 4785
+      "entries": 4809
     },
     {
       "label": "东方红",
       "sources": 43,
-      "entries": 1467
+      "entries": 1490
     },
     {
       "label": "ISEKI",
@@ -70,7 +70,7 @@
     {
       "label": "东风",
       "sources": 8,
-      "entries": 259
+      "entries": 283
     },
     {
       "label": "中联",
@@ -200,8 +200,8 @@
   ],
   "entry_types": {
     "安全操作": 951,
-    "操作/维护知识": 4684,
-    "维护/故障知识": 5289,
+    "操作/维护知识": 4752,
+    "维护/故障知识": 5292,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -220,7 +220,7 @@
     "培训视频": 9
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10245,
+    "整机／维保PDF": 10316,
     "维护网页": 544,
     "报道背景": 2,
     "交机培训PDF": 252,
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2956,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8103,
+    "PDF链接＋来源记录": 8174,
     "网页链接＋来源记录": 535,
     "其他存放方式": 35,
     "视频链接＋来源记录": 32
@@ -273,8 +273,9 @@
     "已同时阅读可提取文字和对应PDF图像；仅核对所列证据页，未全书审校、厂家或实车验证。": 7,
     "已核对文本及证据页图像；未全书审校/厂家复核/实车验证": 100,
     "已核对原文及证据页图像；未厂家复核、未全书审校、未实车验证。": 100,
-    "已核对引用页原文文字；未全书审校、厂家复核或实车验证。": 522,
-    "已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。": 134,
+    "已核对引用页原文文字；未全书审校、厂家复核或实车验证。": 518,
+    "已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。": 95,
+    "引用选页已核对。已逐页比对厂家中文正式手册、原厂电子章节及印刷页脚。": 63,
     "证据页150dpi完整渲染目视核对；文本定位已复核；未全书审校/厂家复核/实车验证": 1,
     "已核对引用页原文文字及本条所引表格／配置图像；未全书审校、厂家复核或实车验证。": 144,
     "原文文本及页面图像已核验；仅本条所引页；未全书审校、厂家复核或实车验证": 1024,
@@ -348,7 +349,12 @@
     "证据页文本及图像已核验。": 6,
     "已目视核对引用页原文。逐行核对样机、故障、处置和后续考核。": 12,
     "原件图像目视核验。已核对所列原厂视频的机型字幕、对应时段和原始文件。": 13,
-    "引用选页已核对。已对照本册俄文正文、图表与印刷页脚。": 9
+    "引用选页已核对。已对照本册俄文正文、图表与印刷页脚。": 9,
+    "引用选页已核对。逐行核对纸册与厂家电子章节。": 1,
+    "已核对所列原册页的图文及印刷页码。": 23,
+    "证据页文本及图像已核验。仅限引用选页及对应实装部件。": 24,
+    "已核对引用页原文和原厂电子章节。": 1,
+    "引用选页已核对。已对照原厂电子章节及纸册图文。": 2
   },
   "research": {
     "reports": 3,
@@ -4877,8 +4883,8 @@
       "content_group": "整机／维保PDF",
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/6M_OMAL232272/来源记录.md",
-      "source_url": "https://techpubs.deere.com/zh-CHS/Search/Equipment?st=model&kw=2104",
-      "entry_count": 433,
+      "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal232272",
+      "entry_count": 445,
       "entry_ids": [
         "KB-JD-6M-OMAL232272-001",
         "KB-JD-6M-OMAL232272-002",
@@ -5312,7 +5318,19 @@
         "KB2000-20261015-JD6M-184",
         "KB2000-20261015-JD6M-185",
         "KB2000-20261015-JD6M-186",
-        "KB2000-20261015-JD6M-187"
+        "KB2000-20261015-JD6M-187",
+        "KB-JD-6M-G4-R057-FAULT-001",
+        "KB-JD-6M-G4-R057-SVC-001",
+        "KB-JD-6M-G4-R057-SVC-002",
+        "KB-JD-6M-G4-R057-SVC-003",
+        "KB-JD-6M-G4-R057-SVC-009",
+        "KB-JD-6M-G4-R057-SVC-010",
+        "KB-JD-6M-G4-R057-SVC-011",
+        "KB-JD-6M-G4-R057-SVC-012",
+        "KB-JD-6M-G4-R057-SVC-013",
+        "KB-JD-6M-G4-R057-SVC-014",
+        "KB-JD-6M-G4-R057-SVC-016",
+        "KB-JD-6M-G4-R057-SVC-017"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/增补2000_JD6M_20261015.md",
@@ -8583,7 +8601,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/3B604-OMSU37974-I8-CN/来源记录.md",
       "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omsu37974",
-      "entry_count": 14,
+      "entry_count": 18,
       "entry_ids": [
         "KB-JD-3B604-OMSU37974-I8-CN-001",
         "KB-JD-3B604-OMSU37974-I8-CN-002",
@@ -8598,7 +8616,11 @@
         "KB-JD-3B604-OMSU37974-I8-CN-019",
         "KB-JD-3B604-OMSU37974-I8-CN-020",
         "KB-JD-3B604-OMSU37974-I8-CN-021",
-        "KB-JD-3B604-OMSU37974-I8-CN-022"
+        "KB-JD-3B604-OMSU37974-I8-CN-022",
+        "KB-JD-3B604-I8-FUSE-055060",
+        "KB-JD-3B604-I8-WHEEL-TORQUE",
+        "KB-JD-3B604-I8-HEADLAMP-AIM",
+        "KB-JD-3B604-I8-ENGINE-IDLE"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-3B604-OMSU37974-I8-CN.md"
@@ -15204,7 +15226,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东风/DF254-DF404-G2-DEVONN-EN/来源记录.md",
       "source_url": "https://devonntractors.ca/wp-content/uploads/2019/02/DEVONN-Owners-Manual.pdf",
-      "entry_count": 29,
+      "entry_count": 53,
       "entry_ids": [
         "KB-DF-G2-DEVONN-FT-001",
         "KB-DF-G2-DEVONN-FT-002",
@@ -15234,7 +15256,31 @@
         "KB-DF-G2-DEVONN-SVC-012",
         "KB-DF-G2-DEVONN-SVC-013",
         "KB-DF-G2-DEVONN-SVC-014",
-        "KB-DF-G2-DEVONN-SVC-015"
+        "KB-DF-G2-DEVONN-SVC-015",
+        "KB-DF-G2-DEVONN-SVC-016",
+        "KB-DF-G2-DEVONN-SVC-017",
+        "KB-DF-G2-DEVONN-SVC-018",
+        "KB-DF-G2-DEVONN-SVC-019",
+        "KB-DF-G2-DEVONN-SVC-020",
+        "KB-DF-G2-DEVONN-SVC-021",
+        "KB-DF-G2-DEVONN-SVC-022",
+        "KB-DF-G2-DEVONN-SVC-023",
+        "KB-DF-G2-DEVONN-SVC-024",
+        "KB-DF-G2-DEVONN-SVC-025",
+        "KB-DF-G2-DEVONN-SVC-026",
+        "KB-DF-G2-DEVONN-SVC-027",
+        "KB-DF-G2-DEVONN-SVC-028",
+        "KB-DF-G2-DEVONN-SVC-029",
+        "KB-DF-G2-DEVONN-SVC-030",
+        "KB-DF-G2-DEVONN-SVC-031",
+        "KB-DF-G2-DEVONN-SVC-032",
+        "KB-DF-G2-DEVONN-SVC-033",
+        "KB-DF-G2-DEVONN-SVC-034",
+        "KB-DF-G2-DEVONN-SVC-035",
+        "KB-DF-G2-DEVONN-SVC-036",
+        "KB-DF-G2-DEVONN-SVC-037",
+        "KB-DF-G2-DEVONN-SVC-038",
+        "KB-DF-G2-DEVONN-SVC-039"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-DF254G2至DF404G2-英文车主手册故障表.md"
@@ -15253,7 +15299,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东方红/LG1404-LG1504-LG1604-201701/来源记录.md",
       "source_url": "https://0.att.s105.cn/f/202108/18141844_4276.pdf",
-      "entry_count": 73,
+      "entry_count": 96,
       "entry_ids": [
         "KB-YTO-EBUY-LGFL-001",
         "KB-YTO-EBUY-LGFL-002",
@@ -15327,7 +15373,30 @@
         "KB-YTO-LG17-EL03",
         "KB-YTO-LG17-EL04",
         "KB-YTO-LG17-EL05",
-        "KB-YTO-LG17-EL06"
+        "KB-YTO-LG17-EL06",
+        "KB-YTO-LG17-SVC-001",
+        "KB-YTO-LG17-SVC-002",
+        "KB-YTO-LG17-SVC-003",
+        "KB-YTO-LG17-SVC-004",
+        "KB-YTO-LG17-SVC-005",
+        "KB-YTO-LG17-SVC-006",
+        "KB-YTO-LG17-SVC-007",
+        "KB-YTO-LG17-SVC-008",
+        "KB-YTO-LG17-SVC-009",
+        "KB-YTO-LG17-SVC-010",
+        "KB-YTO-LG17-SVC-011",
+        "KB-YTO-LG17-SVC-012",
+        "KB-YTO-LG17-SVC-013",
+        "KB-YTO-LG17-SVC-014",
+        "KB-YTO-LG17-SVC-015",
+        "KB-YTO-LG17-SVC-016",
+        "KB-YTO-LG17-SVC-017",
+        "KB-YTO-LG17-SVC-018",
+        "KB-YTO-LG17-SVC-019",
+        "KB-YTO-LG17-SVC-020",
+        "KB-YTO-LG17-SVC-021",
+        "KB-YTO-LG17-SVC-022",
+        "KB-YTO-LG17-SVC-023"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红-LG1404-LG1504-LG1604-201701整机说明书.md",
@@ -15349,7 +15418,7 @@
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/约翰迪尔/6M-OMAL249104-100001-CN/来源记录.md",
       "source_url": "https://techinfo-omview.apps-prod-vpn.us.e06.c01.johndeerecloud.com/omview/omal249104",
-      "entry_count": 36,
+      "entry_count": 44,
       "entry_ids": [
         "KB-JD-6M-OMAL249104-100001-CN-015",
         "KB-JD-6M-OMAL249104-100001-CN-017",
@@ -15386,7 +15455,15 @@
         "KB-CNOM-R017-001",
         "KB-CNOM-R017-002",
         "KB-CNOM-R019-005",
-        "KB-CNOM-R019-007"
+        "KB-CNOM-R019-007",
+        "KB-JD-6M-G4-R057-SVC-004",
+        "KB-JD-6M-G4-R057-SVC-005",
+        "KB-JD-6M-G4-R057-SVC-006",
+        "KB-JD-6M-G4-R057-SVC-007",
+        "KB-JD-6M-G4-R057-SVC-008",
+        "KB-JD-6M-G4-R057-SVC-015",
+        "KB-JD-6M-G4-R057-SVC-018",
+        "KB-JD-6M-G4-R057-SVC-019"
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6M-OMAL249104-100001-CN.md",

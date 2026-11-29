@@ -21,7 +21,7 @@ type Entry = {
   models?: string[];
   required_manual_number?: string;
   required_brake_system?: 'air';
-  edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string }[];
+  edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string; corroborates_web_source?: true }[];
   title: string;
   locator: string;
   knowledge_path: string;
@@ -124,7 +124,7 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
     const expected = changedSections.get(sectionKey);
     assert.ok(expected, id + ' 的索引仍指向已移除的正文');
     const primary = entry.edition_evidence
-      ? expected.split('\n').filter(line => !/^- 分册(?:依据|图表查值)：/.test(line)).join('\n').trim()
+      ? expected.split('\n').filter(line => !/^- 分册(?:依据|图表(?:查值|边界))：/.test(line)).join('\n').trim()
       : expected;
     assert.equal(detail.content.replace(/\r\n/g, '\n'), primary, id + ' 的 Agent 正文与手册卡片不一致');
   }
@@ -174,15 +174,16 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
     assert.equal(view.locator, alternative.locator, id);
     assert.ok(view.content.includes(alternative.summary) && view.content.includes(alternative.locator), id);
     for (const line of changedSections.get(sectionKey)?.split('\n') ?? []) {
-      if (!line.startsWith('- 分册图表查值：')) continue;
-      const [sid, terms, answer] = line.slice('- 分册图表查值：'.length).split('｜');
-      const lookup = '- 图表查值：' + terms + '｜' + answer;
+      if (!/^- 分册图表(?:查值|边界)：/.test(line)) continue;
+      const stop = line.indexOf('：');
+      const [sid, terms, answer] = line.slice(stop + 1).split('｜');
+      const lookup = line.slice(0, stop + 1).replace('- 分册', '- ') + terms + '｜' + answer;
       assert.equal(view.content.split('\n').includes(lookup), sid === alternative.source_id, id + ' 图表所属手册不一致');
     }
     const alternativePolicy = serialPolicies.get(alternative.source_id);
     const serial = alternativePolicy?.minimum_machine_serial;
     const query = marketContext(alternativePolicy) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
-      serial && '整机序列号 ' + serial, title].filter(Boolean).join('，');
+      serial && '整机序列号 ' + serial, alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
     for (const model of alternative.models) {
       const hits = await search(query, brand, model);
       assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === alternative.source_id && hit.locator === alternative.locator),

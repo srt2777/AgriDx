@@ -51,9 +51,9 @@ function verifyLibraryRecords() {
           const reference = `- 分册依据：${edition.source_id}｜${edition.locator}`;
           assert.ok(citations.some(line => line === reference || line.startsWith(reference + '｜')), reference);
         }
-        const otherFigures = section.split('\n').filter(line => line.startsWith('- 分册图表查值：'));
+        const otherFigures = section.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
         for (const line of otherFigures) {
-          const [sourceId, , answer] = line.slice('- 分册图表查值：'.length).split('｜');
+          const [sourceId, , answer] = line.replace(/^- 分册图表(?:查值|边界)：/, '').split('｜');
           assert.ok(index.edition_evidence.some((view: {source_id: string; summary: string}) => view.source_id === sourceId && answer && view.summary.includes(answer)), line);
         }
         assert.equal(body, section.split('\n').filter(line => !citations.includes(line) && !otherFigures.includes(line)).join('\n').trim(), entry.entryId);

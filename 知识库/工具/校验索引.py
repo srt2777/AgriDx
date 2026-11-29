@@ -175,7 +175,7 @@ def check_models(models):
 
 EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
                   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
-                  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes'}
+                  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 
 MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
@@ -203,7 +203,7 @@ def edition_model_key(model):
 
 def check_editions(entry, primary, sources, body):
     citations = [line for line in body.splitlines() if line.startswith('- 分册依据：')]
-    figure_rows = [line.removeprefix('- 分册图表查值：') for line in body.splitlines() if line.startswith('- 分册图表查值：')]
+    figure_rows = [line.split('：', 1)[1] for line in body.splitlines() if line.startswith(('- 分册图表查值：', '- 分册图表边界：'))]
     if 'edition_evidence' not in entry and not citations and not figure_rows:
         return
     editions = entry.get('edition_evidence')
@@ -236,7 +236,17 @@ def check_editions(entry, primary, sources, body):
                 'scope.models', f'分册机型须为该册精确机型的非空子集：{sid}', 'edition_evidence')
         model_keys = {edition_model_key(model) for model in models}
         numbers = manual_numbers(source)
-        require(len(model_keys) == len(models) and all(key not in used_models or
+        web_supplement = edition.get('corroborates_web_source') is True
+        if 'corroborates_web_source' in edition:
+            require(web_supplement and len(editions) == 1 and not edition.get('required_manual_number') and
+                    not primary.get('manual_pdf_pages') and not urlparse(primary['url']).path.lower().endswith('.pdf') and
+                    re.fullmatch(r'[a-f0-9]{64}', primary.get('html_sha256', '')) and
+                    re.fullmatch(r'[a-f0-9]{64}', source.get('manual_sha256', '')) and source.get('manual_pdf_pages') and
+                    urlparse(source['url']).path.lower().endswith('.pdf') and model_keys == set(used_models) and
+                    model_keys == {edition_model_key(model) for model in primary.get('models', [])} and
+                    model_keys == {edition_model_key(model) for model in source['models']}, 'entry.evidence',
+                    f'厂家网页补充纸本证据须核实原网页、原PDF及完全相同的机型：{sid}', 'edition_evidence')
+        require(len(model_keys) == len(models) and all(key not in used_models or web_supplement or
                 edition.get('required_manual_number') and used_models[key] and used_models[key].isdisjoint(numbers) for key in model_keys),
                 'scope.models', f'同型号的补充分册须以独立手册编号区分：{sid}', 'edition_evidence')
         for key in model_keys:
@@ -268,7 +278,7 @@ def check_editions(entry, primary, sources, body):
         root = source['url'].rstrip('/')
         if urlparse(root).path.lower().endswith('.pdf'):
             allowed = {f'{root}#page={page}' for page in pages}
-            valid = bool(links) and all(url in allowed for url in links)
+            valid = bool(links) and set(links) <= allowed and (not web_supplement or set(links) == allowed)
         else:
             valid = all(url == root or url.startswith(root + '/') for url in links)
         require(valid, 'entry.evidence', f'分册章节链接不属于所引手册：{sid}', 'edition_evidence')

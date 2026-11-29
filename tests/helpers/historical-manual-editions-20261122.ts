@@ -15,6 +15,11 @@ interface Revision {
 const ledger = JSON.parse(readFileSync(new URL('./historical-manual-editions-20261122.json', import.meta.url), 'utf8')) as {
   files: Record<string, Record<string, Revision>>;
 };
+const faultReview = JSON.parse(readFileSync(new URL('./historical-6m-faults-20261124.json', import.meta.url), 'utf8')) as {
+  files: Record<string, { marker: string; records: Record<string, Revision> }>;
+};
+// Eight existing LG rows gained a precisely scoped citation or a second edition.
+const lgReview = JSON.parse(readFileSync(new URL('./historical-lg-editions-20261124.json', import.meta.url), 'utf8')) as { entries: Record<string, Revision>; hierarchy: Record<string, Revision> };
 const sha = (text: string) => createHash('sha256').update(text).digest('hex');
 
 function restoreRecord(current: string, revision: Revision, id: string): string {
@@ -28,14 +33,11 @@ function restoreRecord(current: string, revision: Revision, id: string): string 
   return original;
 }
 
-/** Read-only historical view for the October proofs. The running archive reads the working files directly. */
-export function beforeNovemberEditionReview(file: string, contents: string): string {
-  const text = contents.replace(/\r\n/g, '\n');
-  const records = ledger.files[file.replaceAll('\\', '/')];
-  if (!records) return text;
+function restoreReviewedFile(file: string, text: string, records: Record<string, Revision>): string {
   let pattern = /^## ([^｜\n]+)｜[\s\S]*?(?=^## |(?![\s\S]))/gm;
   if (file.endsWith('entries.jsonl')) pattern = /^\{[ \t]*"entry_id":[ \t]*"([^"\n]+)"[^\n]*$/gm;
   if (file.endsWith('sources.json')) pattern = /^ {2}\{\n {4}"source_id": "([^"\n]+)",[\s\S]*?^ {2}\}/gm;
+  if (file.endsWith('hierarchy.json')) pattern = /^ {4}\{\n {6}"entry_id": "([^"\n]+)",[\s\S]*?^ {4}\}/gm;
   const seen = new Set<string>();
   const original = text.replace(pattern, (record: string, id: string) => {
     if (!Object.hasOwn(records, id)) return record;
@@ -45,6 +47,18 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
   });
   for (const id of Object.keys(records)) assert.ok(seen.has(id), `Missing reviewed record: ${id}`);
   return original;
+}
+
+/** Restore each later review in reverse order for the read-only October proofs. */
+export function beforeNovemberEditionReview(file: string, contents: string): string {
+  const path = file.replaceAll('\\', '/');
+  let text = contents.replace(/\r\n/g, '\n');
+  const change = faultReview.files[path];
+  if (change && text.includes(change.marker)) text = restoreReviewedFile(path, text, change.records);
+  if (path.endsWith('/entries.jsonl') && text.includes('KB-YTO-LG17-SVC-001')) text = restoreReviewedFile(path, text, lgReview.entries);
+  if (path.endsWith('/hierarchy.json') && text.includes('KB-YTO-LG17-SVC-001')) text = restoreReviewedFile(path, text, lgReview.hierarchy);
+  const previous = ledger.files[path];
+  return previous ? restoreReviewedFile(path, text, previous) : text;
 }
 
 export function readBeforeNovemberEditionReview(file: string): string {

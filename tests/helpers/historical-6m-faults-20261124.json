@@ -1,0 +1,1532 @@
+{
+  "baselineCommit": "b4c48eddf41f87878ca4cda4421f30e38578210e",
+  "files": {
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": {
+      "marker": "KB-JD-6M-G4-R057-",
+      "records": {
+        "KB-JD-6M-20261013-067": {
+          "reviewedSha256": "1dfadbeb81fd750a505025d42d9e7b8a151a03cdf7fadb214a90b09e876c8c33",
+          "originalSha256": "e4edd1afad8308e515bfd6d97fcc4fcd274b14cde2c607499dfcf327d9d5af76",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-067\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"冷却液换后通过温机停机复核液位\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：冷却液换后通过温机停机复核液位；PDF第245页／印刷第220E-6页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-068": {
+          "reviewedSha256": "97708b1108d19d2ddd60df117df622a3f0bebcafbfaa20e37b595ca424b5b764",
+          "originalSha256": "164b498acebe906f294c2109eb4a05856013ca6cacc2b452381ab7bc51b40b5b",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-068\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"前驱最终传动换油的排油和加油位置\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：前驱最终传动换油的排油和加油位置；PDF第245-246页／印刷第220E-6／220E-7页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅对应四轮驱动前桥。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\",\"drive_configuration\":\"4WD\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-069": {
+          "reviewedSha256": "ccdbbf0af0f735ffbaf1328c050eb66a0b397cc92990ae30eca31075e88f32e6",
+          "originalSha256": "06daaa63e15f048ad496b68f7659e99d1a76e255ac80d64e755409d6a7f84dd2",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-069\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"前驱桥桥壳换油区分排放塞与加注塞\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：前驱桥桥壳换油区分排放塞与加注塞；PDF第246页／印刷第220E-7页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅对应四轮驱动前桥。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\",\"drive_configuration\":\"4WD\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-073": {
+          "reviewedSha256": "a215f388047f53beaa40c7b25bd5d3bc1c31759cf906279c55f757b12db2563c",
+          "originalSha256": "c89761c99ae085a916080d7bad277f24c38a3dab637320289c9ad1d7cb397acc",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-073\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"PowrQuad进油滤网检查密封与就位\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"操作／保养对应主题：PowrQuad进油滤网检查密封与就位；PDF第248页／印刷第220E-9页\",\"entry_type\":\"操作/维护知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-079": {
+          "reviewedSha256": "ec03802a8dd7e3f0493ce01834bfa7b6b623de26af5da2be071e13056e4a05d4",
+          "originalSha256": "813f6d90de3d770277e0fdb877cba429ca646a9a5079156d52628b88d97040f5",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-079\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M变速箱油过热\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M变速箱油过热；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-080": {
+          "reviewedSha256": "a734fda024dfbe41a01fb28724d971cc3311d0d852cae99095b1610e87602722",
+          "originalSha256": "97f271a43d1bf6f0e9824ab83f2ce9ae7085d045fe8cc399934a7abc99a6c3f4",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-080\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M变速箱低油压\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M变速箱低油压；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-081": {
+          "reviewedSha256": "f41abcc534dc3ca6258794b26ede9160e8f286118f714aa42b29e729aa8f180b",
+          "originalSha256": "3717208a9905817ce5373ee48421bf08de80e10ce16f4243a9514d1c64c5854b",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-081\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M冷态换挡缓慢并转向迟滞\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M冷态换挡缓慢并转向迟滞；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-082": {
+          "reviewedSha256": "dbe8eeb24df8f3c3d8afbdccad1249fe559391439c098a207cf66eb67fc95992",
+          "originalSha256": "054151f518c0b5ee793f9a45da73cd8fc302aaa17a77da08d57838e096468828",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-082\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M起步挡过高或过低\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M起步挡过高或过低；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-083": {
+          "reviewedSha256": "7250fe3b2383bf4447ea1e6f40b980b136b47b3271d8d76bc809b8a96a273490",
+          "originalSha256": "f5f89b75535af606b54a4a51cec9a7abf24d1e7f020d5c237b1f9d85d0bafa06",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-083\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M整个液压系统不工作\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M整个液压系统不工作；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-084": {
+          "reviewedSha256": "3f6629a8165df159d62b035171589218b0727e630e7561f7cf6250e1f50bf79b",
+          "originalSha256": "9ef07f2b7c955472a2368b8b4525b837e54af4c76ca0ce23219c1c1b4d14dfd1",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-084\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M液压滤清器旁路报警\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M液压滤清器旁路报警；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-085": {
+          "reviewedSha256": "ed6177b1b0da4ce50aaaa8f2f2a7098a336dc95d7bc7222e9387738ad39f0276",
+          "originalSha256": "66c71cf599fa39ddb18eda2d4386d0a9a50dcbe421dfdf7e0a99326189636b15",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-085\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M液压油过热\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M液压油过热；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-086": {
+          "reviewedSha256": "178056860535b0b89a3c5132ce63a373bc51968571abc4345d6c18870e381823",
+          "originalSha256": "6f7a45df375189ad6ba56fd0f7d059fdb956f7281e6a25689060cebd3b74d0df",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-086\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M悬挂架不跟随杆或旋钮\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M悬挂架不跟随杆或旋钮；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-087": {
+          "reviewedSha256": "a6015c8dc9fc9a4ac281444f293c59159603a581643cbac768d9d08771dad19e",
+          "originalSha256": "5e5f3e6a55db66f69568cfad54be79b15fab47116aed8df85169b7c3abe032e9",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-087\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M悬挂带载不能升降\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M悬挂带载不能升降；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-088": {
+          "reviewedSha256": "1feb8a53681cdb5b3c8464dd37273480b27c1675842c99ab1c8140a14301065b",
+          "originalSha256": "129c706fd52fe9c810d69d2ae30a4ce9b5a355e2d70b0aa851368a155285bd13",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-088\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M悬挂升起缓慢\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M悬挂升起缓慢；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-089": {
+          "reviewedSha256": "5450cb9470bb00a123a7e5ef9676de73871439fc7824b3810d78f8908fe1b4da",
+          "originalSha256": "5a6ab4978746bc556b83663c83110113de9101ad5b033202b08a08b5b9ddcf9a",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-089\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M悬挂下降过慢\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M悬挂下降过慢；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-090": {
+          "reviewedSha256": "bd4660f009522bd4388bddd61fda1b6d5d5e6f7528a851917d7c1bb21f2e759f",
+          "originalSha256": "0c6b75a504aa8aab62051cafaadf4b94efea0fd2cf94c0992031269e2e3f3a08",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-090\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M负载控制感应不足\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M负载控制感应不足；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-091": {
+          "reviewedSha256": "e29c3b71d8b3406ff7a3016d42d879eae80ebb945b37d2a77419ee292640882b",
+          "originalSha256": "ae641899ca9a249a3764334f0678c86263fbe7b811ec93a636bb2cc45256590a",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-091\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M连接农具时控制过敏\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M连接农具时控制过敏；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-092": {
+          "reviewedSha256": "c36e5af208b216da80a2d24feba589912a09605f9975b6853cf0734b770ba893",
+          "originalSha256": "cfd2504a0e295aa9df17615d8355fdffe8bf83612b0f21211b0e6ca47c6e18c9",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-092\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M选择控制阀失灵\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M选择控制阀失灵；PDF第252页／印刷第300A-1页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-093": {
+          "reviewedSha256": "ea89422e86573480f5367a4272a38289008d7b1dd2d61dc6dd074085aa2733ec",
+          "originalSha256": "b2e7858a5d130d141e976e2c4d081eb1debacae3e19ca25fd183db82321978e2",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-093\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M外置油缸不能提升负荷\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M外置油缸不能提升负荷；PDF第253页／印刷第300A-2页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-094": {
+          "reviewedSha256": "e00da66350dd649f078f9a3799bf17f35c2a06fd55f42a78624d5077fa65c8e5",
+          "originalSha256": "1cc6fc3fd5ee2a44fc450771906c61bbfe6809996e6849619a3bc693558008a1",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-094\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M外置油缸动作太快或太慢\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M外置油缸动作太快或太慢；PDF第253页／印刷第300A-2页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-095": {
+          "reviewedSha256": "77aa661b709561e0a30ca31ff3ff9fee161f805e6f68e86b47726699d6e9ae67",
+          "originalSha256": "5312710cc9dd8bedfb48e9acdc7addb4b7dd4b646585a4fa3b0e27617134ef16",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-095\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M外置油缸动作方向不正确\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M外置油缸动作方向不正确；PDF第253页／印刷第300A-2页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-096": {
+          "reviewedSha256": "6871d80511b700c130083db3731f79043cc3b3470f6fa489a03ab9d54593acdd",
+          "originalSha256": "3e5830468769c9656741d24723b864c31779f4169400c5e9466861b02431eca2",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-096\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M外置软管无法接入\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M外置软管无法接入；PDF第253页／印刷第300A-2页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-097": {
+          "reviewedSha256": "8f53ae9d1df5b3e32c8364eefe2b0874dabb0cfd7eee3f449d763ea0b7e718c5",
+          "originalSha256": "e290ddb32c0e0bc0fd4b5983c5529502ef218db7f433e76b101bc2d0f7882ea9",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-097\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M选择控制阀锁止提前释放\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M选择控制阀锁止提前释放；PDF第253页／印刷第300A-2页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-098": {
+          "reviewedSha256": "c7e84610ccbed2b225577b6253d6aa78f352248d304b1ca7a58dcc754141fbd3",
+          "originalSha256": "dfada1613311d91dd19fc1865496d3ea655d1fc5f114c49802ffcfd8beb40fc3",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-098\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M选择控制阀控制杆不释放\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M选择控制阀控制杆不释放；PDF第253页／印刷第300A-2页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-099": {
+          "reviewedSha256": "bfdc7a5781486fc4fa027414159fc2d5f133007071d2b1799d28c01a75540834",
+          "originalSha256": "7eb7ac6b163e89983457995166761fbb5379b9b5c513077f803bcd02191bae64",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-099\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M发动机困难起动或不能起动\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M发动机困难起动或不能起动；PDF第253-254页／印刷第300A-2／300A-3页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-100": {
+          "reviewedSha256": "b1879dcf40403de80aa32c73a309d0041b7babdfe8aa332c15108312ef819008",
+          "originalSha256": "98a57308d75b6ced4ae49b79877dbf7ab597821cd5e0918f99fd99e8d0941923",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-100\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M发动机爆震\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M发动机爆震；PDF第254页／印刷第300A-3页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-101": {
+          "reviewedSha256": "7b064665924d9538f30ff405b5fc0b3d6042818f665774c994315d8f2401bba8",
+          "originalSha256": "b45c52ec958b731c77cfbe9fdd7d35ae64f9b5b87daa8ab3cab8a9c6cdf25729",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-101\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M发动机过热\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M发动机过热；PDF第254页／印刷第300A-3页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-102": {
+          "reviewedSha256": "f3796a33177805e2d8c4d0ead955f4ebdad14a1f05614d2297a5fade1052ab36",
+          "originalSha256": "424f914fde044098307bbdd0a6fb47692213d6c683bea171660215485018231f",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-102\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M发动机机油压力低\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M发动机机油压力低；PDF第254页／印刷第300A-3页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-103": {
+          "reviewedSha256": "536b4bd08e026d2ba322648fb92d64a0f30225fb4766bd8e3de2ee74b610729a",
+          "originalSha256": "75b31f9927380985a27e5b98d88074a769a914cb8dc8bfa6d70e58cc8019da12",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-103\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M发动机机油消耗过大\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M发动机机油消耗过大；PDF第254页／印刷第300A-3页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-104": {
+          "reviewedSha256": "19cf4d5e4c552ae79b192b87438b285d046661681fa66f01c53a0f6480f8ce0c",
+          "originalSha256": "86d93cfc06c1a6e48db0384a93843d34414ebb03ef4fb0438abf76d185b0dcfb",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-104\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M燃油消耗过高\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M燃油消耗过高；PDF第254页／印刷第300A-3页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-105": {
+          "reviewedSha256": "92d303e74b0260a6b66b9158b8c1b318759bae1a1a96bba1943e72887dbe0716",
+          "originalSha256": "d75b6ccfbe446416bff153c4fb1900cf7a0e5d60cc00f9dbc9bfee3a06c5209e",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-105\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M发动机黑烟或灰烟\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M发动机黑烟或灰烟；PDF第254-255页／印刷第300A-3／300A-4页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-106": {
+          "reviewedSha256": "8894d404472cc4682e4a71aaecceba91189fdf40ce85acbc636a33f459470937",
+          "originalSha256": "b15338ec5d2a296c3d26efb59689ce44118530e46e2eb7855760cdfa1e7cae38",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-106\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M发动机白烟\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M发动机白烟；PDF第255页／印刷第300A-4页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-107": {
+          "reviewedSha256": "e1561dd28ebca0355e84dc5d2dcd74ecf242f65614df35b2a1b3d86caede0b94",
+          "originalSha256": "77474960a9e1e1d826e821c3417f432cbf80ec9f82ff5c5704122c4814fa31be",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-107\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M电瓶不能充电\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M电瓶不能充电；PDF第255页／印刷第300A-4页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-108": {
+          "reviewedSha256": "b44cf03e7701d0f3e1606ea6fe0760b2f77a032be33c2cf7cc3a49e4df2e0d15",
+          "originalSha256": "584f3bed7088f398f6885408acd794ca8661b0753c3a86e27da8d7cba2b69dec",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-108\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M起动电机失灵\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M起动电机失灵；PDF第255页／印刷第300A-4页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-109": {
+          "reviewedSha256": "f5e415963ab94eaeb74b3579f4df410b663917b558db88c75d711b83241a520d",
+          "originalSha256": "e2f59b2b5b34c7bc067956d0a40ac01b9167d0440b8cc5babbe8eeb2bc0aefd8",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-109\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M起动电机转动缓慢\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M起动电机转动缓慢；PDF第255页／印刷第300A-4页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-110": {
+          "reviewedSha256": "d0d2687420e4bf08691209d5cb924591d488b577455e9797d69f625589c2d15f",
+          "originalSha256": "606467e1479e1b02d2c25e979b75128268f2cbe62680204bd1f7709ed1ae3bc0",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-110\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M驾驶室持续进尘\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M驾驶室持续进尘；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际驾驶室CAB配置。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\",\"configuration\":\"CAB\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-111": {
+          "reviewedSha256": "639fcfc85656c359daa2b2d5c6f25b4ca97d15a3cb845e9def840b15e3a63248",
+          "originalSha256": "5321e910298c423511c9f544c3aeddc75c0946ca286560b5af2fdfd22e4b4e98",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-111\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M空调送风量过小\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M空调送风量过小；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际驾驶室CAB配置。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\",\"configuration\":\"CAB\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-112": {
+          "reviewedSha256": "5b3ce0c160346d509beb115e906030ed18c26b4cb83f68e1242964bf8ee12cbc",
+          "originalSha256": "558370bb78f2971412f7582b0a22cc8158433614b27103e88a40cfa1f3f250d1",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-112\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M加热器不能关闭\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M加热器不能关闭；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际驾驶室CAB配置。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\",\"configuration\":\"CAB\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-113": {
+          "reviewedSha256": "01ca0b578f89d96c0b3ceced44f650be22b384256e62d2f3ed5add6d76f3318d",
+          "originalSha256": "cf411d5e8c00e67fcba43fe3da59f5393895348493d175409db21f4b6b69c2e5",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-113\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M空调不制冷\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M空调不制冷；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际驾驶室CAB配置。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\",\"configuration\":\"CAB\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-114": {
+          "reviewedSha256": "73eb927f064487ddb9b546966374fb97f82fa5bc7de774b87bbd975132f38d78",
+          "originalSha256": "0e024c472e48b41985f837211c3372548ca82f3d91a8f18f092375bce20bcfeb",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-114\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M空调制冷时有时无\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M空调制冷时有时无；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际驾驶室CAB配置。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\",\"configuration\":\"CAB\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-115": {
+          "reviewedSha256": "8e7cbec650f3794cebc80ed4ff2d022da01c7eb3274adf79f0d579eca7da039a",
+          "originalSha256": "3e9125ce4c450d7b9d2d7525c410ea6da4ee341c530dc9930be9cd25349360f2",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-115\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M座椅悬架失灵\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M座椅悬架失灵；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际驾驶室CAB配置。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\",\"configuration\":\"CAB\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-116": {
+          "reviewedSha256": "89d89850aa34bf02700990ae91b3c74766f7ba2e0ea93bf1ee97356eaa223819",
+          "originalSha256": "e8553329dddbceeba4f970bfd6c7238093fd7aacfd0963abaa63d6f5ba461c8d",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-116\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M无线电不工作\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M无线电不工作；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-117": {
+          "reviewedSha256": "d8faa61b9077f7e95fc66542d87362c9f371eca92581e989b4034100f0235e88",
+          "originalSha256": "00a4aa6c955d2fc2b68062bf0906384cbf227e5b9ccf81e0a3e0e79e76ae59ed",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 1,
+              "original": "{\"entry_id\":\"KB-JD-6M-20261013-117\",\"source_id\":\"SRC-JD-6M-OMAL232272-03AUG2026\",\"brand\":\"约翰迪尔\",\"model\":\"6M-1654(G4) / 6M-1854(G4) / 6M-2104(G4)\",\"title\":\"6M拖拉机颠簸或跳动\",\"knowledge_path\":\"知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md\",\"locator\":\"故障诊断表：6M拖拉机颠簸或跳动；PDF第256页／印刷第300A-5页\",\"entry_type\":\"维护/故障知识\",\"scope_boundary\":\"仅本册中国版三个完整G4后缀型号，须核PIN、六缸发动机、变速箱及选装配置；不扩展裸6M或其他版本。仅实际配备原文所指系统、附件及相应机构时使用。\",\"status\":\"已核对引用页原文文字及本条所引表格／配置页图像；未全书审校、厂家复核或实车验证。\"}"
+            }
+          ]
+        }
+      }
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": {
+      "marker": "每表独立编号，跨页续计",
+      "records": {
+        "SRC-JD-6M-OMAL232272-03AUG2026": {
+          "reviewedSha256": "8029303cb1fa9c3b807a78954eaaf684c9388388b44e48fc2ca63afaf63386d9",
+          "originalSha256": "639d14d514e000bb2c1d522a484de56731d30ddee8712994a439b0acc5ceb989",
+          "changes": [
+            {
+              "line": 12,
+              "reviewedLines": 1,
+              "original": "    \"url\": \"https://techpubs.deere.com/zh-CHS/Search/Equipment?st=model&kw=2104\",\n"
+            },
+            {
+              "line": 25,
+              "reviewedLines": 2,
+              "original": "    \"sha256\": \"0d7615a196be4a37fb96582c5e505b7f6548f240d728acd00677ede755b02308\",\n    \"bytes\": 5009,\n"
+            },
+            {
+              "line": 112,
+              "reviewedLines": 1,
+              "original": "      \"231\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实；220B-13 挡泥板尾刹车灯与转向灯灯座旋向不同\",\n"
+            },
+            {
+              "line": 122,
+              "reviewedLines": 5,
+              "original": "      \"244\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n      \"245\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n      \"246\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n      \"247\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n      \"248\": \"；2026-10-13：本批引用主题原文文字核对；未将未审图示或参数纳入事实\",\n"
+            },
+            {
+              "line": 130,
+              "reviewedLines": 5,
+              "original": "      \"252\": \"；2026-10-13：原文文字及本批所引用表格／配置图像核对\",\n      \"253\": \"；2026-10-13：原文文字及本批所引用表格／配置图像核对\",\n      \"254\": \"；2026-10-13：原文文字及本批所引用表格／配置图像核对\",\n      \"255\": \"；2026-10-13：原文文字及本批所引用表格／配置图像核对\",\n      \"256\": \"；2026-10-13：原文文字及本批所引用表格／配置图像核对\",\n"
+            },
+            {
+              "line": 202,
+              "reviewedLines": 10,
+              "original": "      \"234\": \"220C-1 钢制轮盘至铸铁轮毂螺栓紧固扭矩与检查周期\"\n"
+            }
+          ]
+        },
+        "SRC-JD-6M-OMAL249104-100001-CN": {
+          "reviewedSha256": "07d456c443ef2ed88c19e21fa6fa596c4ffa03b4bd1965db381927c55b028047",
+          "originalSha256": "f071db9e8087c8bb15280132d27102fdecad4a61acadcc028e1fbf972fb4873a",
+          "changes": [
+            {
+              "line": 30,
+              "reviewedLines": 2,
+              "original": "    \"sha256\": \"a2b052f5119db08e6ba4bf8d6dc48ad38e53dec41a798d2825cedac2327eafa5\",\n    \"bytes\": 789,\n"
+            },
+            {
+              "line": 49,
+              "reviewedLines": 1,
+              "original": "      \"288\": \"220E-6 哪些保养等提示或作业事件触发，哪些要按一年、两年或三年安排；220E-6 首个 100 小时，四驱前桥和传动液压系统分别要换什么\",\n"
+            },
+            {
+              "line": 62,
+              "reviewedLines": 1,
+              "original": "      \"293\": \"220E-11 前动力输出轴在 750 和 1500 小时分别换油还是换滤清器\",\n"
+            },
+            {
+              "line": 69,
+              "reviewedLines": 1,
+              "original": "      \"287\": \"220E-5 6000 小时表的冷却液脚注怎样随用液品种和检测记录执行；220E-5 冷却液膨胀水箱的 A、B 液位标记怎样读，补液前怎样卸压\",\n"
+            },
+            {
+              "line": 84,
+              "reviewedLines": 3,
+              "original": "      \"266\": \"220B-5 驾驶室角柱显示器、USB 充电器和带加热器的座椅分别查哪只保险丝；220B-5 前风挡雨刷和制动灯的继电器不工作，各查哪只供电保险丝\",\n      \"267\": \"220B-6 前风挡雨刷和制动灯的继电器不工作，各查哪只供电保险丝；220B-6 驾驶室空调控制单元和鼓风机电机驱动装置断电，各有哪些保险丝\",\n      \"268\": \"220B-7 驾驶室三孔电源插座的 ELX 保险丝为什么有 10 A 和 30 A 两种标注；220B-7 拖车制动系统插座和前悬挂三端电源插座断电，怎样在 PLB-M 内区分回路\",\n"
+            },
+            {
+              "line": 88,
+              "reviewedLines": 2,
+              "original": "      \"270\": \"220B-9 起动机不转时，PLB-U 内的起动马达保险丝和两只起动机继电器在哪里\",\n      \"271\": \"220B-10 起动机不转时，PLB-U 内的起动马达保险丝和两只起动机继电器在哪里；220B-10 PLB-U 的两只 125 A 大保险丝给哪里供电，检修时能同时松开吗\",\n"
+            },
+            {
+              "line": 105,
+              "reviewedLines": 12,
+              "original": "      \"261\": \"220A-3 燃油滤清器积水时，排放螺钉松几圈，输油泵要运转多久；220A-3 燃油箱怎样排水和沉积物，排放螺钉用什么工具、怎样复紧\"\n"
+            }
+          ]
+        }
+      }
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/hierarchy.json": {
+      "marker": "KB-JD-6M-G4-R057-",
+      "records": {
+        "KB-JD-6M-20261013-067": {
+          "reviewedSha256": "6194b812b0e9694024dd171c6a0a9a62d6ae5e9d5ba285e5422ec770825a14e9",
+          "originalSha256": "27b25adfebfe680aa0e8f7d56f5abb753d50b30b17be06281a58c6ab558d1800",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 4,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-068": {
+          "reviewedSha256": "1c9d07a075bd8decd2c4824a061337522c66d2e87db3dca10af5bea4c4902723",
+          "originalSha256": "eddbf7867cc0234ece036908399f6c1e473051d91df2ca5430d3d01e41ee00df",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 9,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-079": {
+          "reviewedSha256": "5daad0dc692277de6e831a9fb84ce3333ef3d229d855a762361d25c8540c3108",
+          "originalSha256": "418a4794f4c11a3289eea3d9190340613e72cab4a9ac95eaefb41993b54e4626",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 10,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-080": {
+          "reviewedSha256": "8c889a6cfe28ec4615d87561eb12e97e4a02544f05f51439557f267a7c94b1ff",
+          "originalSha256": "3914446c1262075b56d36ae2bd6e0199a6b57d6bdef51a5af1ffca30f0bba6cb",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 9,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-081": {
+          "reviewedSha256": "a169aa84c979dd6efbe10d2c82300c06222c08c7811ecabd25abc937b980f312",
+          "originalSha256": "e08fa80a6582c18670d226691aa5a4ca32b2c18c8ee6b022ffa134176a4729b0",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 6,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-082": {
+          "reviewedSha256": "f2a47a50f9d8ae75e419312150d547a7d0d8047e6e79a89812d582123f6cef78",
+          "originalSha256": "7d918df59901a5509a0661043bbb41ba9ad1578129951385d3a37eb4eae71887",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 6,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-083": {
+          "reviewedSha256": "a18c29c1a7a32f75925ef79a88ace673875428689908a4924519c8e49865b632",
+          "originalSha256": "c6afa467d8ff69d8e520445668a2eb0d485727e4674ece5eede90383ee37a5b0",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 6,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-085": {
+          "reviewedSha256": "1d9f21caf2d2872a91f72efc486f4fe93f994d10cd21fe1965bbd562137114a0",
+          "originalSha256": "2468631c6a0b725bcf9ea8fc41115ab8b6388fe9bc4d6c335ac38f1fc92408d5",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 2,
+              "original": "            \"hydraulic-cooler\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-090": {
+          "reviewedSha256": "a920f4b81112cdc7a7fe4f2557b436fae47884f3abe4c09771c457b68b432e13",
+          "originalSha256": "2345c64b331d2b9953a11bfc17cc478b4ea9a1823d67e80ebd3d8336d5ad3cb9",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 3,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-091": {
+          "reviewedSha256": "89c71e52427031cc14c6346481569e82843109518d7581e3d2862f8509f69df9",
+          "originalSha256": "87e35972144f2d6c05e60ca9cb67c70baf2d741e33b3caf838e0388dd9112bfe",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 3,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-092": {
+          "reviewedSha256": "b93e4598996cb960cd93871a42c87e63e06019add61e1cf8d00b1e541d814b99",
+          "originalSha256": "6f5f0efe0292ad13a5519da03affacc832009b1d8f6b5d89aec143c416aeed6c",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 4,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-093": {
+          "reviewedSha256": "949e88e6e40539cf94e51852bbca3b93d62986a3e1830f79c55044240fc7a822",
+          "originalSha256": "65337fbab38ee222a07568a91c6a5e975fae2091c7829419893afdd65e751107",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 3,
+              "original": "            \"hydraulic-cylinder\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-094": {
+          "reviewedSha256": "4558088d5278b1aa14c6149952b066db0fd946b2fd10e9f6e4a9b9e7bd4256fd",
+          "originalSha256": "0d38a0e32f7e269ace65d24b0cc5b80ec393b2b5ba9828247699f11c17fdd891",
+          "changes": [
+            {
+              "line": 8,
+              "reviewedLines": 2,
+              "original": "            \"hydraulic-valve\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-095": {
+          "reviewedSha256": "b16dba57238c77683e75518d0e5f45d9d6da863b412845e6b23a532d2ea31418",
+          "originalSha256": "fdbe428041ebca29383e2f2950b6b07278c49213894b94a4b84d9495adba1ef4",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 2,
+              "original": "            \"hydraulic-cylinder\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-096": {
+          "reviewedSha256": "b758b32011fd56440da445faf5176d6eb7aeda9e6de58eb5aa64b2b418154383",
+          "originalSha256": "e7c950f57813df928fd45e3ecc478c9b7033b60e5d4b1afa04ad9c514c7df729",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 3,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-097": {
+          "reviewedSha256": "4522f8715be4639a17ac40c5db5bc74abb7ce1dc43aa0dbedaa23dfd456e9a7b",
+          "originalSha256": "280c60ef25f7a59065d078a32c1d0ab9ea1158b512eed9092d1a07a640b75cf0",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 2,
+              "original": "            \"hydraulic-valve\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-098": {
+          "reviewedSha256": "87e43ccf2b35c7f880fe772481a1d452da2e444226c529af84cf668664c3c1ab",
+          "originalSha256": "9884f5aedd4a59236d43cd0a241c89b3ca6f630afcef562b7b8b48717362f99b",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 2,
+              "original": "            \"hydraulic-valve\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-099": {
+          "reviewedSha256": "a19918f366b06847d6244ef829024d83662030a3fbcca3d4e4e3c33000baf5a3",
+          "originalSha256": "743802a7ceb1a9492afadd47a8d0fee34aca6562e0341fff776c37ef64ada0e8",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 16,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-101": {
+          "reviewedSha256": "906f1f7cf20038dd3c8004880de3d143ea6b5a01fc26877e26e1279b1f7c8884",
+          "originalSha256": "ebbcb9eb5866be856f34ab18091ee8503d29bd9bead5860a783d61c5de63ed90",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 4,
+              "original": "            \"thermostat\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-104": {
+          "reviewedSha256": "6e6f4e47ff06faf55a5a08fec6fa192c66ecbae2b4d87f3d3faf1c0189592a5e",
+          "originalSha256": "c2a3519438f99fd6e7648cd6eeafce0482dfbbff52161808bbfd7aa33c009cb5",
+          "changes": [
+            {
+              "line": 9,
+              "reviewedLines": 7,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-105": {
+          "reviewedSha256": "dc30b1e2088465d587cad4c6ab00fea082ce103d14726fb42cc918e0cfee24b2",
+          "originalSha256": "78756cfb80921cc650cb9154a88a0ed5f66cc15da82f9b7a39925439cc72d202",
+          "changes": [
+            {
+              "line": 9,
+              "reviewedLines": 6,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-106": {
+          "reviewedSha256": "32ee3454937d27fbb76e3b7aa70501597c7a7ae5cd9969724f502e7e33117b56",
+          "originalSha256": "6e862d3c03a6bf15cc2d69ad47b92b48701a76bcf0d9b5520762c5f7cc5a3709",
+          "changes": [
+            {
+              "line": 7,
+              "reviewedLines": 12,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-107": {
+          "reviewedSha256": "548377bf069499644d95f72b684505a97d8df9c32b74965cf9457ab6bf053fda",
+          "originalSha256": "82998084cd84a132baa5ccc6748b0514e5a3915fcf17d5623d77823691725708",
+          "changes": [
+            {
+              "line": 8,
+              "reviewedLines": 2,
+              "original": "            \"wiring\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-108": {
+          "reviewedSha256": "bd448f5125e2216660f838792fd96c55586208dd726ede28aeb12b48a8791f29",
+          "originalSha256": "eabd837c9749b98287d13413bcab362d851cbf1cf4fbb73e5c028a6292968fdd",
+          "changes": [
+            {
+              "line": 8,
+              "reviewedLines": 3,
+              "original": "            \"fuse\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-109": {
+          "reviewedSha256": "ad0dc5a5d3f373d93fd8caf07b4ad8666be44bc674c2cb579e34aaedc42f9ddd",
+          "originalSha256": "5fa117c1d34b840d31b58e5b4c0656c79bf863987e09b5a0d5c7eeb1cfb8ab22",
+          "changes": [
+            {
+              "line": 8,
+              "reviewedLines": 2,
+              "original": "            \"battery\"\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-110": {
+          "reviewedSha256": "256b6fde5c680ac14f40d230b1bf741bf227ae16a449be2471074c51f8d79390",
+          "originalSha256": "8067d067891ab8c81983d7c5e592c43b697039193ae96af3dff78bbdab46f3d7",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 3,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-111": {
+          "reviewedSha256": "ea0d7120587a45a0dbc04858da4828ed302cc5869ffad12e647666004b7ec8bd",
+          "originalSha256": "aaf8cd7f0018f0cfd377f885c0c573ffac5c3679eff720a6f1bda53ae23242ef",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 4,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-112": {
+          "reviewedSha256": "86fd4e7e4dd699476994d44557c116ff972d741192d9a2622366182d9f2ab50b",
+          "originalSha256": "0501eb8dd08f094a592fae3bbbd566e73132af082b9898b78232e3983e0a8249",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 3,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-113": {
+          "reviewedSha256": "24df4d14d02146ef9a37db42b2472ce7cf436e43208affdb7a4bcf79e81723da",
+          "originalSha256": "24bdb94b45a414d31c0aecc25012b2a8e383561ec3eae08a3aec3fe0b3382963",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 3,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-114": {
+          "reviewedSha256": "b51b1092e464220aa7932a48aacdd42f3d22f3195b84f68326685346ed501b8e",
+          "originalSha256": "c0d14f204b7a9cd6255b6ae31bab354b9f3c576c0f75b3f7ff313dd7f727ddb3",
+          "changes": [
+            {
+              "line": 9,
+              "reviewedLines": 12,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-115": {
+          "reviewedSha256": "af3687eaa7a6a96a694048e5d218e401bf6225eba41728b8fba9f42acb2e19cb",
+          "originalSha256": "85b9f9ec4702a7a65ebaf08fa8db7c61ae5c303047f9c9f6e63f368b6e018a4d",
+          "changes": [
+            {
+              "line": 6,
+              "reviewedLines": 9,
+              "original": "          \"part_ids\": []\n"
+            }
+          ]
+        }
+      }
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔_6M_20261013扩充.md": {
+      "marker": "KB-JD-6M-G4-R057-",
+      "records": {
+        "KB-JD-6M-20261013-067": {
+          "reviewedSha256": "b2d10f0a7a897adfadf35751d50ae871edfa45f42cd60d8ebcc48dce1847853a",
+          "originalSha256": "8bd9b4dae67db1ffb2e1916888b76c370fc4cb0906ee60724454c60a56e36c2f",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-068": {
+          "reviewedSha256": "7aac22d0cdfd47a68350a6a5bc259151de295525ccad7754f2c3d9764dc97acb",
+          "originalSha256": "93621e230ae0d02095270f4e176be2a2b8d818eab90f3a9972eca9418c0c3f05",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-069": {
+          "reviewedSha256": "116f991ca33a0deeedb3dc1b4463e73e2f6122eed6e1bb12b3da8b0b30f341a3",
+          "originalSha256": "cf8204e824f468b7a35444eb377240e2bed73cd6ef68cc4afe999decef76929d",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-073": {
+          "reviewedSha256": "f7650b1fe890fd869e7da23066979dbd814e62c6215d74962d0586b2d3311808",
+          "originalSha256": "795d9448cdec2a86219f125be052f398a4df83c722b495d2585f28da3dcf1885",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-079": {
+          "reviewedSha256": "dd31445c3c2d3d9db4912226fe59d0bf4ca8bd3b54a6e5628b214a9daeb1821a",
+          "originalSha256": "87e8ad88d7fa54b0cfe8e8b281b1ce87a051e33b4bf1e83413b374e853b7b7a4",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-080": {
+          "reviewedSha256": "f9f10afe0660e1d38e1ca8ef1d9d81e068badcea06ff17810c575aa97f093db9",
+          "originalSha256": "a64510b032b38a956c47dac21e34e0d13923fcab9e817b2e690a7a3ac0276fe6",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-081": {
+          "reviewedSha256": "46013c84c56367094116fb929a58ce6953b18e89a5fd072746286184dabd51a4",
+          "originalSha256": "ca9953d4a89ee4bd9b81f9758b8e54d7533a774add64596e51c100c3c0d26c02",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-082": {
+          "reviewedSha256": "7564f692823cd6446e802ac2ca5c24885dd62cdb14d20a7a8c5b53af429b36ba",
+          "originalSha256": "8b379af76a0432e27074aff445f6dfcc00217140cc603d9f4985cafe5d1e63ac",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-083": {
+          "reviewedSha256": "5e02476a7712c7a82b2af04cf90222e2059281299f649a4c19268e7f91c3c372",
+          "originalSha256": "b6c4371c7a4609bc298295d53e080945e1896a0656292852aa7d5bd8c14a5ab6",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-084": {
+          "reviewedSha256": "76ab851e3776b3b02e8eacef50346cb3d510b928052149efda3d8587bb630539",
+          "originalSha256": "d113c377b3cbc74e4a2fcc8549a7943c7d5ec47dba6dcc2fbb255f53c510eaf3",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-085": {
+          "reviewedSha256": "314b1d9adde0814b87188113e39bfaa63a99a8827ffb66f5752fb16abf2b1c28",
+          "originalSha256": "20bce0875ba37834e057e2c40babcde9c5218098c43ac77d1b0ad345d876d3bd",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-086": {
+          "reviewedSha256": "94a62643e5b1b7699fdd38e4f76ddbd844df77d9acda6878af68dfe079a0cfd2",
+          "originalSha256": "9e013f5c6bd7763c177b630b63812746d56b7ee74ecbe417e7583ec120bdb420",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-087": {
+          "reviewedSha256": "03da5baf8b558c2190e4db68549648bf321851301dfd20de3651da3a5ec3d431",
+          "originalSha256": "8011467452ed2c137943a97bb4493043ce27b86e5b65409f5aa7ab34d21d2b27",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 7,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-088": {
+          "reviewedSha256": "826c5f67b3c6d2a0dfc27316320a91b791ed1753e520721a6c953df6d8848c9e",
+          "originalSha256": "9e0477e4f6696143ba047b4ac23d26566ad8146cc9220d429bf6fdcd2f7defc7",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-089": {
+          "reviewedSha256": "ecbf914e32f8347ac8d13a7b7631e71318ce8a81882755f7468c8806ddf0e7c0",
+          "originalSha256": "1eaac85cbe02375946f8edb292e3970c458b559e1f4b95d42cb5844e57cef1f2",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-090": {
+          "reviewedSha256": "f548265ecccab29f4f3972b64d75f7a63eb3d55b22802182f3e934be5f05d8fc",
+          "originalSha256": "58bd8b1c7dafe03dbbb9c0ad8e409ab7984a491a1cb8425e46c440bd7f1a7b40",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-091": {
+          "reviewedSha256": "c4e651de6daeb05cc480ae7d00f039e72cbc0cf74c81df02953151b45696d81f",
+          "originalSha256": "62b2579a408cf3dafad60877e1be6a790f7425ed9f924c99d63b0ba5874e8ff4",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-092": {
+          "reviewedSha256": "919274453967b9f7c848ee1ad36f1e103a23f2f133aa6d328fe9137ef953c0b5",
+          "originalSha256": "fa55c3b8f881bccd37b665a1dfddd6de76115817f8d3cf099b11cce861a3b51f",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-093": {
+          "reviewedSha256": "0a9d50da8d7fb8b89fd2ceb1eadb79d4d48c1e82c1183a206aeca2d1e41fcb1d",
+          "originalSha256": "3a424f305aa85953cd84507dc9df0a5e773a39e02eed2058efb203ce8fbb0003",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-094": {
+          "reviewedSha256": "cef2cfb20a11756379add1a8fba013017cebf2009c8b6505979fd0ae6eb73a57",
+          "originalSha256": "d709eac852236e041551f9da4c461d581b0a9e3c4845d01302db71b410b94416",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 12,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-095": {
+          "reviewedSha256": "8bfcf3272cf5cf8a9974dafeae46a6ff0f6a11aec0e5d59bf6a28bd66650a89b",
+          "originalSha256": "053dc9b64067dc7388ab82a8b2aff7e008ead77dda85a2bb8d2c6a2ba4580896",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-096": {
+          "reviewedSha256": "e34d271008495a4ebd9f659e1ce4ce0d43bce4972dc906d9f908a42e173495ee",
+          "originalSha256": "b82adead1d52f825d33a7574f270e26637f973f23e05c6727aaf4d80c9ad4d16",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-097": {
+          "reviewedSha256": "f04f2321cba7d018cf1c6ebd12b20e44a2b270cd23d13e77e981717568ab3bdd",
+          "originalSha256": "f5ff5e9b4d4c6e19484a2a1a0cd84e5bf782ba7bd65f483724b76f2645c71cfe",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-098": {
+          "reviewedSha256": "816a28e1827378a7bde04aba05c62e37f12d4f7a15611034fb164f9480f6c4e1",
+          "originalSha256": "6214b7a8b50be180cafdf6951570bb37f43af930250ad23e42932e1ce0fac623",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-099": {
+          "reviewedSha256": "a14725bb3d3bec9f21d1733e59259545e145e129e04712db7ec5d862dfd180bb",
+          "originalSha256": "c5445696e86499cbd5f00c1074174a1556962efd1e7c333cd60360442da403e7",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-100": {
+          "reviewedSha256": "e1130042883ad8a85db1603567964d260a9d14ae395d9e6fc17784fdd8688e62",
+          "originalSha256": "066f8f05a4e7d8366ccb7efb12271d1b6ba6f9b16ac5719c6dd0fde6ee5571b2",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 7,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-101": {
+          "reviewedSha256": "5c7912845fd6a83558e24ecacd2d14f1eca712074ca4c0613fec48339d29ee64",
+          "originalSha256": "6019daa4d624f824ed120e3f37858b64ed7b1bcf71702d58b5b9c1d3eca1aedd",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-102": {
+          "reviewedSha256": "6ddfe6a7030b384881fa8abf8a3e640b86200444089fa92e9e66278cde8dadae",
+          "originalSha256": "1bbbb85c853c0152ccda6e9941ece75a6b944c6a006fbf9ef6f965f0cb15c354",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 7,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-103": {
+          "reviewedSha256": "8c82b1e9cff0c97701b3daae541273fc5f1b4586ffcb0e3a9663f2621b01df26",
+          "originalSha256": "dc9f3a95f630413054c158906fb3c7f9144a6e9d95eb8a596bc0f8ee3b462d99",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 7,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-104": {
+          "reviewedSha256": "2d4234e92c2e63bbdef4d5066dcb5c9b32662c6a0ae829b7a478ba2c36ebd215",
+          "originalSha256": "224249ca798ba9f3b0dcef1038f0acd70c83bd21099509d52cd7f70fe64df0e9",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-105": {
+          "reviewedSha256": "137fa02751c91356fe266ea56ed476a4e2a412a2cfe3005ce8222f9f8dd8f052",
+          "originalSha256": "3dbac8e133c87dc1485f7e0c2d62e25a5d667256f0c2531da339831ce199f9b3",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-106": {
+          "reviewedSha256": "e71e60260473a71765368ea5d3e19a44ec0fc5b3fa4d6afa53d5d75043bc302f",
+          "originalSha256": "8275f2ffb756649700bc0df47aaf9fd6eaccc0ee13267ffe0e9e03fe18783882",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-107": {
+          "reviewedSha256": "fdf56dc6ef4e5aaf982cc7206d3f80db8cb1bd18c34f0f0ca73520af68b92a94",
+          "originalSha256": "2c69f5807bca730b1394e35a82fd4941c2cb8b45ad65b366720290ec94c965ed",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-108": {
+          "reviewedSha256": "5b5a1196253ac77c45ccb378a0c129d7db44fef4587499caaeaf38dd118f34ff",
+          "originalSha256": "53969a3c15e3b98a2d355707cca814019d57263e43042829c25d06cbeceb0d38",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-109": {
+          "reviewedSha256": "081feeb00caae29209396499c7ebf85bb0a59b41c0a067c522771376c7e22596",
+          "originalSha256": "3b45b12e304e06db6a353fc33faff1a20c4b25d6684145f19551d8becbd3a57e",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-110": {
+          "reviewedSha256": "9e16ad8894e66333a0004f1a8caa94b729c5268dc5059b229f1c08c08bb1e7f9",
+          "originalSha256": "88ad68d541a0db9a4c2185c40fb9b4c6792304dd23a6cede5e3083bc7f2d3f84",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-111": {
+          "reviewedSha256": "0b037e7aa0cb7391bd96d4c7b032aadca782dcbd0bcc64aa5addccfde6ae4d33",
+          "originalSha256": "7488be5262777ed825061bb52c9cf6ada3c478ac01ebfabb7dbb264ea80f0824",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-112": {
+          "reviewedSha256": "260427cef86b1f13939a6505b35d7321dc9d293fdc7d6b477e31f1b1d22e579a",
+          "originalSha256": "8f96e9e2a4bb84b722b76d72b262dfe94d306abe7308c5bdf3acc1a120b3f264",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-113": {
+          "reviewedSha256": "7168ca2d7f7ff3d3f306bd47ebd8a8f531fda9633877b89f465fe403afc83cc2",
+          "originalSha256": "ffb6a71d2be31a11277666c9cd2b182da99057127cfe3303c1e65f5790245bd8",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-114": {
+          "reviewedSha256": "761c980d54e23dbcb6f413278655180b77e1984f9263b433f29df9a6d04e0124",
+          "originalSha256": "d511dcf4021f47384c9552e4b142e5b014dede16e240ccd1b557406dc9270312",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-115": {
+          "reviewedSha256": "0339df43a75d8843f92edbffb0f2b82a44e018fa6537c04811a20099fc50e825",
+          "originalSha256": "c4716debb834b07f7a755fd89b65e8f7e392a28bf9009f776c5120b9d81ddc07",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-116": {
+          "reviewedSha256": "ef792df5b2e5e763acc684ef4c7dba2b4f1c939f9ae6e56826f71e55ccbd5484",
+          "originalSha256": "e69c42c6deae201bf24a7e731a33d006f745f5c887bb9083e2374a8cc37a2135",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-117": {
+          "reviewedSha256": "fbd77e4cded6aed8d05a2113241cb32fb26dfa671a938d257da323e4fd22a4ed",
+          "originalSha256": "8aa6561e580847921fecd694c794f8425d4854ff18a9e1d2c20a4e396e4e0dfb",
+          "changes": [
+            {
+              "line": 11,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-20261013-120": {
+          "reviewedSha256": "5beeefc6f6028da17c3929c3948119dd033d9cbebebc2a61c992ed9d5984f6e9",
+          "originalSha256": "1bac9cfabb8b022c90417871fa2ffa010a125f55f189c9799c4bb72a63a654f5",
+          "changes": [
+            {
+              "line": 10,
+              "reviewedLines": 1,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-FAULT-001": {
+          "reviewedSha256": "f727acd62d7c040c03074078fdfcf2ee944eefac89b56b6e31b8e8eefebd9d83",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 12,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-001": {
+          "reviewedSha256": "c61b7e892d65759668e9cea13122828a0d29f6184f706801552bb2b4faa39d72",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 12,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-002": {
+          "reviewedSha256": "d89d0e5a2f59e8ade31f928ecbb6ec3222456dbb995e67d24e57b1c58efb10c9",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-003": {
+          "reviewedSha256": "dbc61f5e3d27c002cec39897f6ff047f7678b5a5f9331326b6d9c4179e8780cb",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-009": {
+          "reviewedSha256": "7b348b17668386b9e5bcecfd3140e500b3e0256bcfb170792a3aff3bbe26412c",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-010": {
+          "reviewedSha256": "f1ae15890ad472e605978d364f125eacbaa58017bed61dfb05edf000da0da685",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-011": {
+          "reviewedSha256": "646a571f5eafa3699ecb268394122e3ab29627a1bed66c64cb3547d3e536bccf",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-012": {
+          "reviewedSha256": "e9d4099605fb6f2fa963f014f2b71b10c0ef14f31c30fdad7b4f89272beaacd3",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-013": {
+          "reviewedSha256": "d9bbd7a7ac927ba7fde681b9a972a1f8cb9a9b341bdf49b3a7b6cac116812868",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-014": {
+          "reviewedSha256": "c1721fcd2a6b36e9e30b6edd82f08e4667d38d4d10c2e68c8b443a517c5921f7",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 10,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-016": {
+          "reviewedSha256": "c7da07cc2ae8606ff5dfc2eda844f80d8b31037abe679f0c1bea21ce446a58ea",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 9,
+              "original": ""
+            }
+          ]
+        },
+        "KB-JD-6M-G4-R057-SVC-017": {
+          "reviewedSha256": "5367fad0a132afddab65008ac901d3e75b52d6ab5639beeb1e60d31ddd474257",
+          "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changes": [
+            {
+              "line": 1,
+              "reviewedLines": 8,
+              "original": ""
+            }
+          ]
+        }
+      }
+    }
+  }
+}

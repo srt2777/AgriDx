@@ -13,6 +13,8 @@ export interface KnowledgeChunk {
   trialSample?: Readonly<{ number: number; serial: string; event?: Readonly<{ hours: number; fault: string }> }>;
   /** Independently reviewed editions of this fact. Only the chosen view reaches an answer. */
   editionEvidence?: KnowledgeChunk[];
+  /** A verified paper manual supplements an existing manufacturer web article for exactly the same machines. */
+  corroboratesWebSource?: true;
   /** Bound by the archive loader after checking the entry, source and section. */
   indexedReference?: Readonly<{ entryId: string; sourceId: string }>;
   brand?: string;

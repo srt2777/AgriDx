@@ -479,7 +479,7 @@
   "cards": {
     "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGFL.md": {
       "historical": "c4810df00aab6fd48543494fc34277fd5e899c239661d69d60abef1f5a86d0da",
-      "reviewed": "a7506579c7c58f0cb379bc5d97115181175b68e6818b694939227925bdb35e11"
+      "reviewed": "520c752436282864f7fa757537eae09be8d7643e7e4cca17262df9276ece69ad"
     },
     "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGMT.md": {
       "historical": "7804f7fc4ba1b278466939af29fe800cde6044f9d0065db8fe9cf7a2808fc065",
@@ -487,7 +487,11 @@
     },
     "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGOM.md": {
       "historical": "4c8aa9d92b3dc6bee4312a86d6797d34ab02f7839ccfbd399d3cce312977602c",
-      "reviewed": "709204cb732453e61c77e77d3d3cce95d032b75ff946e69011c1375ef9f476ac"
+      "reviewed": "7d090b33d3adc6544937303c8b81916b06d2485336285bf5944282243cd1e6ce"
+    },
+    "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东方红_e购_LGAD.md": {
+      "historical": "011875a04506504a71515895d113bd06f30dd954992b25e5a6564b1b1b7b8d28",
+      "reviewed": "0a36b6c580d73bfbfb444d1636df0d19de91bef2d08473b52d28556cbd274981"
     }
   }
 }

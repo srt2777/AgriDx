@@ -32,6 +32,7 @@ interface EvidenceScope {
 }
 
 interface EditionEvidence extends EvidenceScope {
+  corroborates_web_source?: true;
   models: string[];
   locator: string;
   summary: string;
@@ -126,6 +127,8 @@ export interface ArchiveSource {
   model?: string;
   document_type?: string;
   source_id: string;
+  manual_sha256?: string;
+  html_sha256?: string;
   manual_pdf_pages?: number;
   pdf_pages?: number;
   verified_pdf_pages?: Record<string, string>;
@@ -277,7 +280,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
-  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes']);
+  'required_attachment', 'required_brake_system', 'required_manual_number', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
   heading: string, citations: string[], figureRows: string[]): KnowledgeChunk[] {
@@ -288,14 +291,15 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
   }
   const figures = new Map<string, string[]>();
   for (const line of figureRows) {
-    const [sid, terms, answer, extra] = line.slice('- 分册图表查值：'.length).split('｜');
+    const stop = line.indexOf('：');
+    const [sid, terms, answer, extra] = line.slice(stop + 1).split('｜');
     const edition = editions.find(view => view.source_id === sid);
     if (!edition || !terms || !answer || extra !== undefined || !edition.summary.includes(answer) ||
         terms.split('＋').some(group => group.split('、').some(term => term.trim().length < 2))) {
       throw new Error(`分册图表答复须出自该分册已核正文：${entry.entry_id}/${sid}`);
     }
     const rows = figures.get(sid) ?? [];
-    const lookup = '- 图表查值：' + terms + '｜' + answer;
+    const lookup = line.slice(0, stop + 1).replace('- 分册', '- ') + terms + '｜' + answer;
     if (rows.includes(lookup)) throw new Error(`分册图表查值重复：${entry.entry_id}/${sid}`);
     rows.push(lookup);
     figures.set(sid, rows);
@@ -310,11 +314,25 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
       throw new Error(`分册证据来源、机型或字段无效：${entry.entry_id}/${edition.source_id}`);
     }
     validateEvidenceScope(edition, source, entry.entry_id);
+    const webSupplement = edition.corroborates_web_source === true;
+    if (edition.corroborates_web_source !== undefined) {
+      const primaryKeys = new Set(primaryModels.map(archiveModelKey));
+      const sourceKeys = new Set(source.models?.map(archiveModelKey));
+      const webKeys = new Set(primary.models?.map(archiveModelKey));
+      const hash = /^[a-f0-9]{64}$/;
+      if (!webSupplement || editions.length !== 1 || edition.required_manual_number || primary.manual_pdf_pages ||
+          !hash.test(primary.html_sha256 ?? '') || !hash.test(source.manual_sha256 ?? '') || !source.manual_pdf_pages ||
+          /\.pdf$/i.test(new URL(primary.url).pathname) || !/\.pdf$/i.test(new URL(source.url).pathname) ||
+          edition.models.length !== primaryKeys.size || edition.models.length !== sourceKeys.size || edition.models.length !== webKeys.size ||
+          edition.models.some(model => !primaryKeys.has(archiveModelKey(model)) || !sourceKeys.has(archiveModelKey(model)) || !webKeys.has(archiveModelKey(model)))) {
+        throw new Error(`厂家网页补充纸本证据须核实原网页、原PDF及完全相同的机型：${entry.entry_id}/${edition.source_id}`);
+      }
+    }
     for (const model of edition.models) {
       const key = archiveModelKey(model);
       const previous = modelEditions.get(key);
       const numbers = manualNumbersIn(source.version);
-      if (previous && (!edition.required_manual_number || !previous.size || numbers.some(number => previous.has(number)))) {
+      if (previous && !webSupplement && (!edition.required_manual_number || !previous.size || numbers.some(number => previous.has(number)))) {
         throw new Error(`同型号的补充分册须以独立手册编号区分：${entry.entry_id}/${model}`);
       }
       modelEditions.set(key, new Set([...(previous ?? []), ...numbers]));
@@ -335,14 +353,17 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     const pdf = /\.pdf$/i.test(new URL(root).pathname);
     const links = [...citation.matchAll(/\]\(([^)]+)\)/g)].map(match => match[1]);
     if (links.some(url => pdf ? !pages.some(page => url === root + '#page=' + page)
-      : url !== root && !url.startsWith(root + '/')) || (pdf && !links.length)) {
+      : url !== root && !url.startsWith(root + '/')) || (pdf && !links.length) ||
+        (webSupplement && pages.some(page => !links.includes(root + '#page=' + page)))) {
       throw new Error(`分册章节链接不属于所引手册：${entry.entry_id}/${edition.source_id}`);
     }
     const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
       model: edition.models.join(' / '), knowledge_path: entry.knowledge_path, entry_type: entry.entry_type, status: '引用选页已核对。' };
     const text = [`- 手册要点：${edition.summary}`, ...(figures.get(edition.source_id) ?? []), `- 适用范围：${edition.scope_boundary}`,
       citation.replace('- 分册依据：', '- 依据 ')].join('\n');
-    return evidenceChunk(projection, source, heading, text);
+    const view = evidenceChunk(projection, source, heading, text);
+    if (webSupplement) view.corroboratesWebSource = true;
+    return view;
   });
 }
 
@@ -450,8 +471,8 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
       .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
     const citations = section.text.split('\n').filter(line => line.startsWith('- 分册依据：'));
-    const figures = section.text.split('\n').filter(line => line.startsWith('- 分册图表查值：'));
-    const primaryText = citations.length || figures.length ? section.text.split('\n').filter(line => !/^- 分册(?:依据|图表查值)：/.test(line)).join('\n').trim() : section.text;
+    const figures = section.text.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
+    const primaryText = citations.length || figures.length ? section.text.split('\n').filter(line => !/^- 分册(?:依据|图表查值|图表边界)：/.test(line)).join('\n').trim() : section.text;
     const primary = evidenceChunk(entry, source, section.heading, primaryText, inheritedScope);
     if (entry.edition_evidence !== undefined || citations.length || figures.length) {
       primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures);

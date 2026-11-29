@@ -42,7 +42,7 @@ test('十条同步批次保留4853行索引、65份正文、旧来源和旧导�
   assert.equal(paths.length, base.knowledge_documents);
   assert.equal(hash(paths.map(p => `${p}\0${hash(readHistorical(p))}`).join('\n')), base.knowledge_sha256);
   const sources = JSON.parse(beforeWodeFaultReview(readBeforeNovemberEditionReview(`${index}/sources.json`)));
-  const hierarchy = JSON.parse(fs.readFileSync(`${index}/hierarchy.json`, 'utf8'));
+  const hierarchy = JSON.parse(readBeforeNovemberEditionReview(`${index}/hierarchy.json`));
   assert.equal(hash(JSON.stringify(sources.slice(0, 27).map(before3510))), base.sources_sha256);
   assert.equal(hash(JSON.stringify(hierarchy.entries.slice(0, 4853))), base.hierarchy_sha256);
   assert.equal(hash(JSON.stringify(octoberComponents(hierarchy.components))), base.components_sha256);

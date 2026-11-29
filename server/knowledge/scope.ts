@@ -273,10 +273,20 @@ function withoutFastenerSizes(text: string): string {
   return text.replace(metricThread, (size: string, start: number) => {
     const before = text.slice(0, start);
     const after = text.slice(start + size.length);
-    if (/(?:机型|型号|拖拉机)[ \t:：]*(?:为|是)?[ \t]*$/u.test(before)) return size;
+    if (/(?:机型|型号|拖拉机)[ \t:：]*(?:为|是)?[ \t]*$/u.test(before) ||
+        /^[ \t]*(?:型)?(?:拖拉机|机型|型号)/u.test(after)) return size;
+    const sentenceBefore = before.split(/[。；;！？?!\n]/u).at(-1) ?? '';
+    const sentenceAfter = after.split(/[。；;！？?!\n]/u)[0];
+    const torqueContext = /(?:紧固|拧紧|复紧|上紧|壳体.{0,8}(?:长度|规格))/.test(sentenceBefore) &&
+      /(?:扭矩|力矩|拧多紧)/.test(sentenceAfter) &&
+      (/(?:[两二三四五几多]种)?(?:不同)?长度(?:的)?\s*$/.test(sentenceBefore) ||
+        /[mｍ]\s*[0-9０-９]{1,2}\s*[、和与及]\s*[mｍ]\s*[0-9０-９]{1,2}/iu.test(sentenceBefore + size + sentenceAfter));
     const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
       /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
-    return part ? ' '.repeat(size.length) : size;
+    // A size between a component and its explicit tightening moment is also a fastener.
+    const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
+      /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
+    return part || torqueContext || assemblyTorque ? ' '.repeat(size.length) : size;
   });
 }
 
@@ -447,7 +457,7 @@ function equipmentMentioned(text: string, name: RegExp): boolean {
   if (!name.test(text)) return false;
   const equipment = '(?:' + name.source + ')';
   const absence = new RegExp('(?:没(?:有)?|未|不)(?:安装|装配|配备|配|带|装|选装)?(?:相应|该|任何)?\\s*' + equipment +
-    '|无(?:此|该)?\\s*' + equipment + '|' + equipment + '(?:总成)?(?:已|已经)?(?:拆下|拆除|卸下|卸除|没安装|未安装|没装|未装)' +
+    '|无(?:此|该)?\\s*' + equipment + '|' + equipment + '\\s*(?:总成)?(?:已|已经)?(?:拆下|拆除|卸下|卸除|没(?:有)?安装|未安装|没(?:有)?装|未装)' +
     '|\\b(?:no|without|not equipped with)\\s+(?:a |the )?' + equipment, 'i');
   return !absence.test(text);
 }
@@ -568,15 +578,23 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // Bucket alone can describe a rear excavator. A denial wins over later mentions of the same attachment.
   const loader = /前(?:置)?装载机|前装机|前铲斗|铲斗|\bfront[ -](?:end[ -])?loader\b|\bloader bucket\b/i;
   const absentLoader = /(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|配|带|装|挂|是)?(?:相应|配套|该|任何)?(?:前(?:置)?装载机|前装机|前铲斗|铲斗)|(?:前(?:置)?装载机|前装机|前铲斗|铲斗)(?:已|已经)?(?:拆下|拆除|卸下|卸除|没装|未装)|\b(?:no|without) (?:a |the )?(?:front[ -](?:end[ -])?loader|loader bucket)\b/i;
-  const frontLoader = loader.test(configurationText) && !absentLoader.test(configurationText) &&
-    !/后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
+  // A loader's attachment plug can be referred to without repeating “front”. Require a named connector
+  // or its wire designator, and keep explicit rear equipment and absence ineligible.
+  const loaderConnector = /装载机(?:附件|附属装置)(?:插头|连接器)/.test(configurationText) &&
+    /\bX\d{3}[A-Z]\b|\b\d{4}、\s*\d{4}\b/.test(configurationText);
+  const frontLoader = (loader.test(configurationText) || loaderConnector) && !absentLoader.test(configurationText) &&
+    !/(?:没(?:有)?|未|不)(?:安装|装配|挂接|配备|带|装|挂)?(?:该|任何)?装载机|后(?:置|部)?装载机|后挖|挖掘机|挖斗|反铲|\bbackhoe\b/i.test(configurationText);
   const frontPto = equipmentMentioned(configurationText, /前(?:置)?(?:动力输出轴|\s*PTO)|\bfront[ -]PTO\b/i);
   const frontAxleSuspension = equipmentMentioned(configurationText, /前(?:驱动)?桥悬架|前桥悬挂|\bfront[ -]axle suspension\b/i);
   const frontHitch = equipmentMentioned(configurationText, /前(?:置|部)?(?:三点)?悬挂(?:装置)?|前提升(?:器|装置)|\bfront[ -]hitch\b/i);
   const categoryThreeDrawbar = equipmentMentioned(configurationText, /(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)\s*(?:的)?牵引(?:杆|板)|牵引(?:杆|板)\s*(?:是|为|属|类别)?\s*(?:三类|(?:CAT(?:EGORY)?[ .]*)?(?:III|Ⅲ|3)\s*类?)/i);
   const shanghaiEngine = equipmentMentioned(configurationText, /上柴(?:柴油机|发动机|机型)?/);
-  const ytoEngine = equipmentMentioned(configurationText, /东方红(?:牌)?(?:柴油机|发动机)|(?:发动机|柴油机)(?:品牌)?(?:为|是|用|装|配)?东方红/);
-  const engineBrand = shanghaiEngine === ytoEngine ? undefined : shanghaiEngine ? '上柴' : '东方红';
+  const ytoEngine = equipmentMentioned(configurationText, /(?:东方红(?:牌)?|一拖)(?:柴油机|发动机)|(?:发动机|柴油机)(?:品牌)?(?:为|是|用|装|配)?(?:东方红|一拖)/);
+  // A stated installation takes precedence over the other engine named in a comparison.
+  const installedEngines = new Set([...configurationText.matchAll(/(?:^|[，,。；;？?]|实车|本车|该车|这台|[A-Z0-9])(?:实车|本车|该车|这台)?(?:是|装有|装的?是?|配的?是?|搭载)(上柴|东方红|一拖)(?=柴油机|发动机|机型|机)/gi)]
+    .map(hit => hit[1] === '上柴' ? '上柴' as const : '东方红' as const));
+  const engineBrand = installedEngines.size === 1 ? [...installedEngines][0] :
+    shanghaiEngine === ytoEngine ? undefined : shanghaiEngine ? '上柴' : '东方红';
   const manualIssues = [...queryIdentity.toUpperCase().matchAll(/\bOM[A-Z]+\d+\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
   const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(queryIdentity);
   const japaneseEdition = /日本(?:版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)/i.test(queryIdentity);
