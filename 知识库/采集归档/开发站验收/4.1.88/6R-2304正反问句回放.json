@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "前驱桥的十孔前轮两圈螺栓扭矩各是多少？",
+    "reply": "前轮驱动桥采用图示十螺栓圈时，图 LX315092 的 A 组车轮固定螺栓紧固至 480 N·m，B 组紧固至 265 N·m。先用箭头核对所对应的内外圈。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10｜十孔前轮的内外两组螺栓按图 A、B 区分",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第325页，印刷第220C-1页",
+      "locator": "PDF物理第325页，印刷第220C-1页，用 10 螺栓圈拧紧配备了前轮驱动车桥的车辆前轮螺栓",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.23）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 限图 LX315092 的前轮驱动桥十螺栓圈布局。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "325",
+        "printed": "220C-1"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "480 N·m",
+      "265 N·m"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第325页，印刷第220C-1页，用 10 螺栓圈拧紧配备了前轮驱动车桥的车辆前轮螺栓"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第325页，印刷第220C-1页，用 10 螺栓圈拧紧带法兰轴的后轮车轮螺栓"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第341页，印刷第220E-11页，前轮驱动车桥（750 和 755）— 车桥壳体换油；PDF物理第357页，印刷第500A-2页，容量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第326页，印刷第220C-2页，拧紧拖车悬挂架导轨螺钉"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "前驱桥的十孔前轮两圈螺栓扭矩各是多少？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“前驱桥的十孔前轮两圈螺栓扭矩各是多少？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "十孔华夫后轮，外圈金色和灰色螺栓该拧多少？",
+    "reply": "在这种后轮上，图 LX315167 的 A 组车轮固定螺栓是 600 N·m。B 组金色螺栓为 280 N·m，灰色或蓝灰色螺栓为 265 N·m。先确认实车轮辋形式与螺栓外观。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL｜法兰后轴十孔华夫轮辋的轮栓扭矩按螺栓颜色区分",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第325页，印刷第220C-1页",
+      "locator": "PDF物理第325页，印刷第220C-1页，用 10 螺栓圈拧紧带法兰轴的后轮车轮螺栓",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.39）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 限图 LX315167 的法兰轴、十螺栓圈及华夫轮辋组合。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "325",
+        "printed": "220C-1"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "600 N·m",
+      "280 N·m",
+      "265 N·m"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第325页，印刷第220C-1页，用 10 螺栓圈拧紧带法兰轴的后轮车轮螺栓"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-FRONT-WHEEL-10",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第325页，印刷第220C-1页，用 10 螺栓圈拧紧配备了前轮驱动车桥的车辆前轮螺栓"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-REAR-FLANGE-WHEEL",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "十孔华夫后轮，外圈金色和灰色螺栓该拧多少？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“十孔华夫后轮，外圈金色和灰色螺栓该拧多少？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "原厂拖车悬挂架的导轨螺钉拧到多少？后装的也用这个值吗？",
+    "reply": "图 LX234630 标识导轨与动力输出轴壳体的固定点，灰色或灰蓝色固定螺钉为 475 N·m。改装拖车悬挂架须按相应安装说明查询扭矩。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-TRAILER-RAIL｜原厂拖车悬挂架导轨至 PTO 壳体的紧固扭矩",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第326页，印刷第220C-2页",
+      "locator": "PDF物理第326页，印刷第220C-2页，拧紧拖车悬挂架导轨螺钉",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.33）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 仅原厂安装的拖车悬挂架且固定螺钉为灰色或灰蓝色。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "326",
+        "printed": "220C-2"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "475 N·m",
+      "相应安装说明"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第326页，印刷第220C-2页，拧紧拖车悬挂架导轨螺钉"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第330页，印刷第220D-4页，检查牵引杆的磨损情况"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第341页，印刷第220E-11页，前轮驱动车桥（750 和 755）— 车桥壳体换油；PDF物理第357页，印刷第500A-2页，容量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第335页，印刷第220E-5页，更换冷却液；PDF物理第336页，印刷第220E-6页，更换冷却液"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "原厂拖车悬挂架的导轨螺钉拧到多少？后装的也用这个值吗？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“原厂拖车悬挂架的导轨螺钉拧到多少？后装的也用这个值吗？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "牵引销磨细、销孔磨椭圆，2 类与 3 类的报废尺寸各是多少？",
+    "reply": "拖车悬挂架的牵引销与接收器销孔按类别核对。2 类销标称 31.5 mm，最小直径 29.5 mm，2 类接收器孔标称 33.0 mm，最大允许 35.0 mm。3 类销标称 40.0 mm，最小直径 37.5 mm，3 类接收器孔标称 41.0 mm，最大允许 43.0 mm。顶部和底部接收器孔均沿行驶方向测量椭圆孔径。达到或超过磨损极限的零件更换。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-HITCH-WEAR｜拖车悬挂架销和接收器孔按类别判定磨损极限",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第330页，印刷第220D-4页",
+      "locator": "PDF物理第330页，印刷第220D-4页，检查牵引杆的磨损情况",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.13）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 按图 LX1050828 与 LX1050829 匹配销、接收器孔和实际类别。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "330",
+        "printed": "220D-4"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "29.5 mm",
+      "35.0 mm",
+      "37.5 mm",
+      "43.0 mm",
+      "沿行驶方向"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第330页，印刷第220D-4页，检查牵引杆的磨损情况"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "牵引销磨细、销孔磨椭圆，2 类与 3 类的报废尺寸各是多少？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“牵引销磨细、销孔磨椭圆，2 类与 3 类的报废尺寸各是多少？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-CAB-ACTIVE-CARBON",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "驾驶室加装活性炭滤芯后多久换一次，能吹干净接着用吗？",
+    "reply": "活性炭滤芯每 750 小时或最迟每年更换一次，以先到者为准。活性炭滤芯只能更换，不可清洁后复用。标准滤芯与活性炭滤芯的总成和保养期限应按随机手册分别核对。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-CAB-ACTIVE-CARBON",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-CAB-ACTIVE-CARBON｜驾驶室活性炭滤芯的更换周期与清洁限制",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第335页，印刷第220E-5页",
+      "locator": "PDF物理第335页，印刷第220E-5页，更换驾驶室空气滤清器的活性炭滤清器（如果配备）",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.39）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 只适用于配备或改装活性炭滤芯的驾驶室。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "335",
+        "printed": "220E-5"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "750 小时",
+      "最迟每年",
+      "不可清洁"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-CAB-ACTIVE-CARBON",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第335页，印刷第220E-5页，更换驾驶室空气滤清器的活性炭滤清器（如果配备）"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-CAB-ACTIVE-CARBON",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "驾驶室加装活性炭滤芯后多久换一次，能吹干净接着用吗？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“加装活性炭滤芯后多久换一次，能吹干净接着用吗？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "换防冻液时散热器放液塞和发动机放液螺钉分别拧多少？",
+    "reply": "原册列出的散热器放液塞 C 扭矩为 4～5 N·m，六缸发动机带新 O 形圈的放液螺钉 D 扭矩为 45 N·m。核对前须确认已冷却、无压力。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE｜散热器放液塞与六缸发动机放液螺钉扭矩",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第335页，印刷第220E-5页",
+      "locator": "PDF物理第335页，印刷第220E-5页，更换冷却液；PDF物理第336页，印刷第220E-6页，更换冷却液",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.38）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 限图示六缸发动机冷却系统，冷却并按手册泄压后操作。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "335",
+        "printed": "220E-5"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "4～5 N·m",
+      "45 N·m",
+      "O 形圈"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第335页，印刷第220E-5页，更换冷却液；PDF物理第336页，印刷第220E-6页，更换冷却液"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第357页，印刷第500A-2页，机器技术规格"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "换防冻液时散热器放液塞和发动机放液螺钉分别拧多少？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“换防冻液时散热器放液塞和发动机放液螺钉分别拧多少？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "前桥是 755 的，桥壳多少小时换油，加几升，放油螺钉多少扭矩？",
+    "reply": "桥壳第一次在 100 小时、第二次在 1500 小时换油，此后 1500 小时或 2 年，以先到者为准。使用指定变速箱/液压油，车型页给出的桥壳容量为 10 L；实际以加油孔边缘为准。换密封圈后放油螺钉紧到 90 N·m。该容量对应桥壳。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-AXLE-755-OIL｜755（M60HD）悬挂前驱桥壳体的换油周期与液位",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第341页，印刷第220E-11页",
+      "locator": "PDF物理第341页，印刷第220E-11页，前轮驱动车桥（750 和 755）— 车桥壳体换油；PDF物理第357页，印刷第500A-2页，容量",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.26）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 限实车为 755（M60HD）悬挂前轮驱动车桥壳体。本条以车型页确认桥型。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "341",
+        "printed": "220E-11"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "100 小时",
+      "1500 小时",
+      "2 年",
+      "10 L",
+      "90 N·m"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第341页，印刷第220E-11页，前轮驱动车桥（750 和 755）— 车桥壳体换油；PDF物理第357页，印刷第500A-2页，容量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第340页，印刷第220E-10页，前轮驱动车桥 （750 和 755） — 带制动器的最终传动换油；PDF物理第358页，印刷第500A-3页，容量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第335页，印刷第220E-5页，更换冷却液；PDF物理第336页，印刷第220E-6页，更换冷却液"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第326页，印刷第220C-2页，拧紧拖车悬挂架导轨螺钉"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "前桥是 755 的，桥壳多少小时换油，加几升，放油螺钉多少扭矩？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“前桥是 755 的，桥壳多少小时换油，加几升，放油螺钉多少扭矩？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "前桥 755 带刹车，左右轮边各换多少油，放油孔转到哪看液位？",
+    "reply": "给 755 带制动的前桥最终传动换油时，使轮端放油螺钉 A 到最低处；加油转轮 90°，把油位线 B 转至水平，再加注至螺钉孔口齐平。车型页给出每侧 2.5 L。螺钉换新 O 形圈后为 90 N·m；热油操作注意原厂防烫要求。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL｜755 前桥带制动轮端的换油液位和容量",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第340页，印刷第220E-10页",
+      "locator": "PDF物理第340页，印刷第220E-10页，前轮驱动车桥 （750 和 755） — 带制动器的最终传动换油；PDF物理第358页，印刷第500A-3页，容量",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 仅配备带制动器的 755 前轮驱动车桥最终传动，按图 LX1045674、LX1057419 核对。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "340",
+        "printed": "220E-10"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "90°",
+      "每侧 2.5 L",
+      "90 N·m",
+      "齐平"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第340页，印刷第220E-10页，前轮驱动车桥 （750 和 755） — 带制动器的最终传动换油；PDF物理第358页，印刷第500A-3页，容量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第341页，印刷第220E-11页，前轮驱动车桥（750 和 755）— 车桥壳体换油；PDF物理第357页，印刷第500A-2页，容量"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AXLE-755-BRAKED-FINAL",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "前桥 755 带刹车，左右轮边各换多少油，放油孔转到哪看液位？",
+    "reply": "制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "变速箱油滤和液压滤分别换还是一起换，首换和复查油位怎么安排？",
+    "reply": "首个 100 小时、首个 750 小时各更换一次，之后每 750 小时更换。两只滤清器同时更换，给新滤清器密封环润滑，短时运转并操作若干液压功能后停机，等 10～15 分钟再读油位观察窗，应位于两条标记之间。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER｜传动和液压双滤清器的同步更换时点及油位复查",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第342页，印刷第220E-12页",
+      "locator": "PDF物理第342页，印刷第220E-12页，更换变速箱/液压油滤清器",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.15）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 限实车装有原册图示两只变速箱/液压油滤清器。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "342",
+        "printed": "220E-12"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "100 小时",
+      "首个 750 小时",
+      "同时更换",
+      "10～15 分钟"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第342页，印刷第220E-12页，更换变速箱/液压油滤清器"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第341页，印刷第220E-11页，前轮驱动车桥（750 和 755）— 车桥壳体换油；PDF物理第357页，印刷第500A-2页，容量"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "变速箱油滤和液压滤分别换还是一起换，首换和复查油位怎么安排？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“变速箱油滤和液压滤分别换还是一起换，首换和复查油位怎么安排？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "6R-2304 的液压泵究竟是160还是195升每分钟？",
+    "reply": "原厂技术规格表给出额定转速下的液压泵交付率：MY23.5 之前版本 160 L/min，MY23.5 之后版本 195 L/min。表列泵排量 85 cm³，这个数字的单位和用途不同于每分钟流量。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY｜核对 MY23.5 前后版本的额定液压泵流量",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第357页，印刷第500A-2页",
+      "locator": "PDF物理第357页，印刷第500A-2页，机器技术规格",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.38）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 按出厂版本和液压泵实装配置核对 MY23.5 前后；手册未在该表给出 MY23.5 边界机的可套用 PIN。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "357",
+        "printed": "500A-2"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "160 L/min",
+      "195 L/min",
+      "85 cm³"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第357页，印刷第500A-2页，机器技术规格"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第358页，印刷第500A-3页，抽油量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-TRANS-DUAL-FILTER",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第342页，印刷第220E-12页，更换变速箱/液压油滤清器"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "6R-2304 的液压泵究竟是160还是195升每分钟？",
+    "reply": "本次设备信息还需要确认，先明确咨询对象，再继续之前的故障分析。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "拖拉机接液压农具，平地和坡地有无辅助液压油箱各能借多少油？",
+    "reply": "拖拉机停在水平位置时，原厂最大抽油量为不带辅助箱 32 L、带辅助箱 80 L。坡度不超过 3° 且低于 3 km/h 时，两种配置同为对应的 32 L 和 80 L。坡度不超过 18° 且低于 8 km/h 的表行，两种配置均为 10 L。以上是外取油量，随姿态和辅助液压储油箱配置变化。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW｜平地和缓坡的液压外取油量按辅助油箱分列",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第358页，印刷第500A-3页",
+      "locator": "PDF物理第358页，印刷第500A-3页，抽油量",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.21）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 实车油位观察窗在最高标记，区分是否装辅助液压油箱。不用于判定坡地作业安全。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "358",
+        "printed": "500A-3"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "32 L",
+      "80 L",
+      "18°",
+      "10 L"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第358页，印刷第500A-3页，抽油量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第357页，印刷第500A-2页，机器技术规格"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AUX-HYDRAULIC-DRAW",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "拖拉机接液压农具，平地和坡地有无辅助液压油箱各能借多少油？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“接液压农具，平地和坡地有无辅助液压油箱各能借多少油？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "后动力输出轴换成540E时发动机多少转，和540、1000档有什么差别？",
+    "reply": "原厂表把 PTO 540 与 1000 档的额定发动机转速都列为 1950 r/min，540E 档列为 1721 r/min。PTO 标称转速对应输出轴，以上转速对应发动机。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM｜540、540E、1000 动力输出轴对应的发动机转速",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第357页，印刷第500A-2页",
+      "locator": "PDF物理第357页，印刷第500A-2页，机器技术规格",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.24）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 限实车具备表列相应 PTO 档和输出轴，匹配农具额定转速。数据用于核对仪表和档位。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "357",
+        "printed": "500A-2"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "1950 r/min",
+      "1721 r/min",
+      "输出轴"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第357页，印刷第500A-2页，机器技术规格"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-COOLANT-DRAIN-TORQUE",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第335页，印刷第220E-5页，更换冷却液；PDF物理第336页，印刷第220E-6页，更换冷却液"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-PTO-ENGINE-RPM",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "后动力输出轴换成540E时发动机多少转，和540、1000档有什么差别？",
+    "reply": "动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AC-REFRIGERANT",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "正常原装空调加哪种制冷剂，原厂标注多少克？",
+    "reply": "技术规格表在空调系统列 R-134a，额定充注质量为 1225～1275 g。单位是质量；按实车铭牌以及正规回收和称重设备操作。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-AC-REFRIGERANT",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-AC-REFRIGERANT｜核对原厂车载空调的制冷剂型号与充注质量",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第358页，印刷第500A-3页",
+      "locator": "PDF物理第358页，印刷第500A-3页，容量",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选",
+          "向量语义亦支持（余弦 0.14）"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword+vector"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 仅该版原装 R-134a 系统，先核对实车制冷剂铭牌。冷媒作业应由有相应设备的人员完成。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "358",
+        "printed": "500A-3"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "R-134a",
+      "1225～1275 g"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-AC-REFRIGERANT",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第358页，印刷第500A-3页，容量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第326页，印刷第220C-2页，拧紧拖车悬挂架导轨螺钉"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-HYDRAULIC-PUMP-MY",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第357页，印刷第500A-2页，机器技术规格"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-AC-REFRIGERANT",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "正常原装空调加哪种制冷剂，原厂标注多少克？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“正常原装空调加哪种制冷剂，原厂标注多少克？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-HITCH-LIFT-LOAD",
+    "scope": "correct",
+    "model": "6R-2304",
+    "question": "后悬挂写着能举10吨，接合点后610毫米还能一直举多重？",
+    "reply": "厂表在连接点列最大提升力 10400 kg，仅在一小段行程达到；连接点处全行程持续提升力为 7400 kg，连接点后 610 mm 的持续提升力为 7000 kg。制造公差或具体条件可能使表值偏差 5%。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+    "selected": {
+      "entryId": "KB-JD-6R2304-E6-R068-HITCH-LIFT-LOAD",
+      "sourceId": "SRC-JD-6R2304-OML227172-E6-CN",
+      "source": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/约翰迪尔-6R2304-OML227172-E6-CN.md",
+      "heading": "KB-JD-6R2304-E6-R068-HITCH-LIFT-LOAD｜三点悬挂最大提升力与全升程持续提升力的区别",
+      "entryType": "操作/维护知识",
+      "evidenceKind": "archive",
+      "evidenceLabel": "手册：约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6，PDF第357页，印刷第500A-2页",
+      "locator": "PDF物理第357页，印刷第500A-2页，机器技术规格",
+      "version": "OML227172 E6，中文中国版本，设备目录起始序列号000001。",
+      "applicability": "matched",
+      "status": "引用选页的原厂 PDF 图表和文字已核对。",
+      "retrieval": {
+        "tier": "exact",
+        "basis": [
+          "归档品牌与明确型号适用性筛选"
+        ],
+        "referenceOnly": false,
+        "recall": "keyword"
+      },
+      "referenceVerification": "verified",
+      "sourceIndexed": true,
+      "sourceTitle": "约翰迪尔 6R-2304 型拖拉机操作手册，中国版本 OML227172 E6",
+      "scopeBoundary": "仅约翰迪尔天津 6R-2304 中国版，与 OML227172 E6 所述实车配置相符。\n仅适用约翰迪尔（天津）6R-2304 中国版 OML227172 E6，厂家目录的起始序列号为000001，按整机铭牌、随机手册及实际配置核对。 仅原装后固定式 III 类三点悬挂，测点须与规格相同，实车应用还要核对农具、轴荷和配重条件。",
+      "models": [
+        "6R-2304"
+      ],
+      "pages": {
+        "pdf": "357",
+        "printed": "500A-2"
+      },
+      "usage": "reference-only"
+    },
+    "missing": [],
+    "pass": true,
+    "terms": [
+      "10400 kg",
+      "7400 kg",
+      "7000 kg",
+      "610 mm"
+    ],
+    "refs": [
+      [
+        "KB-JD-6R2304-E6-R068-HITCH-LIFT-LOAD",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第357页，印刷第500A-2页，机器技术规格"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-AXLE-755-OIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第341页，印刷第220E-11页，前轮驱动车桥（750 和 755）— 车桥壳体换油；PDF物理第357页，印刷第500A-2页，容量"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-TRAILER-RAIL",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第326页，印刷第220C-2页，拧紧拖车悬挂架导轨螺钉"
+      ],
+      [
+        "KB-JD-6R2304-E6-R068-HITCH-WEAR",
+        "SRC-JD-6R2304-OML227172-E6-CN",
+        "PDF物理第330页，印刷第220D-4页，检查牵引杆的磨损情况"
+      ]
+    ]
+  },
+  {
+    "id": "KB-JD-6R2304-E6-R068-HITCH-LIFT-LOAD",
+    "scope": "incorrect",
+    "model": "7M-2304",
+    "question": "后悬挂写着能举10吨，接合点后610毫米还能一直举多重？",
+    "reply": "你咨询的是约翰迪尔 7M-2304。你描述的是“后悬挂写着能举10吨，接合点后610毫米还能一直举多重？”。目前还不能只凭这一现象确定具体故障。",
+    "missing": [],
+    "pass": true,
+    "terms": [],
+    "refs": []
+  }
+]

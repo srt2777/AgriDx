@@ -1,0 +1,10 @@
+{
+  "filesMovedToTrash": 56462,
+  "verifiedLocalBytes": 26180017585,
+  "archiveVerifiedAgainst": [
+    "1dbb0c1d0ab706ad3ead271a215d39684fbcd43f",
+    "c7cf661de71909b5d483f8447a8b96e6723dfcbe"
+  ],
+  "method": "按文件内容比对 GitHub Git blob 哈希，移动成功后复查原路径与目标路径。",
+  "scope": "历史审阅包、批次复核记录及内容重复的本机副本。未确认远端备份的原件和在用工作树保留。"
+}
