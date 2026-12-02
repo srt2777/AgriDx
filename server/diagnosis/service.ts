@@ -36,11 +36,9 @@ export type DiagnosticProvider = Pick<LlmRouter, 'hasAnyConfigured' | 'chat'> & 
 export const PLANNER_COMMIT = Symbol('server-only-planner-commit');
 export type DiagnosticResult = ChatResponse & { [PLANNER_COMMIT]?: PlannerCheckpointCommit };
 /**
- * onDelta, when supplied, receives the single-call AI supplement as it
- * streams in (raw model text, before the answer guard runs). It is a
- * provisional preview: the final content in the returned payload has
- * passed the guard and may differ (for example when the guard rejects
- * the generated text and the local fallback is used instead).
+ * Streaming callers receive the accepted AI supplement after the complete
+ * answer passes the source, action and length checks. Local replies use only
+ * the final envelope.
  */
 export type DiagnosticService = (request: DiagnosticRequest, memory?: DiagnosticMemory, signal?: AbortSignal, onDelta?: (text: string) => void) => Promise<DiagnosticResult>;
 export interface DiagnosticDecisionLog {
@@ -403,11 +401,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return localResponse(true, [], 'timeout');
     }
     const externalStart = now();
+    const messages = [systemMessage, ...(memory ? recentMessages(history) : history)];
     try {
       trace.aiAttempts = 1;
+      // A later paragraph can invalidate an earlier one. The provider already
+      // assembles the full reply, so raw chunks need no additional buffer here.
       const outcome = onDelta && llm.chatStream
-        ? await llm.chatStream([systemMessage, ...(memory ? recentMessages(history) : history)], onDelta, { signal })
-        : await llm.chat([systemMessage, ...(memory ? recentMessages(history) : history)]);
+        ? await llm.chatStream(messages, () => {}, { signal })
+        : await llm.chat(messages);
       trace.timings.externalAiMs = now() - externalStart;
       trace.aiAttempts = outcome.attempts ?? 1;
       trace.aiSuccesses = 1;
@@ -436,9 +437,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         startShadow({ messages: [systemMessage, ...(memory ? recentMessages(history) : history)], query: currentQuery, context: scope, memory, signal, allowExternal: coordination.route === 'ai',
           guard: value => filterDiagnosticAnswer(value, promptChunks, { trustedEvidenceIds, model: scope.model }).content || null });
       }
-      return finish({ choices: [{ message: { role: 'assistant', content } }], diagnosticReply,
+      const response = finish({ choices: [{ message: { role: 'assistant', content } }], diagnosticReply,
         model: outcome.result.model, provider: outcome.result.provider, fellBack: outcome.fellBack,
         ...metadata(), answerMode: groundedPrompt ? answerMode : 'general-guidance', coordination, coordinationMessage: ROUTE_MESSAGES[coordination.reason] });
+      if (onDelta && llm.chatStream && !signal?.aborted) onDelta(diagnosticReply.aiSupplement);
+      return response;
     } catch (error) {
       trace.timings.externalAiMs = now() - externalStart;
       if (!(error instanceof ProviderError)) throw error;

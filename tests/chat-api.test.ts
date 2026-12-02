@@ -558,11 +558,9 @@ test('API configuration health and server defaults cannot be bypassed by client 
   assert.equal(spy.mock.callCount(), 0);
 });
 
-function postSse(body: unknown, forwardedFor?: string): Promise<{ status: number; contentType: string; raw: string; firstDataAt: number; endAt: number }> {
+function postSse(body: unknown, forwardedFor?: string): Promise<{ status: number; contentType: string; raw: string }> {
   const payload = JSON.stringify(body);
-  const started = Date.now();
   return new Promise((resolve, reject) => {
-    let firstDataAt = 0;
     const request = http.request({
       hostname: '127.0.0.1',
       port,
@@ -579,7 +577,6 @@ function postSse(body: unknown, forwardedFor?: string): Promise<{ status: number
       let output = '';
       response.setEncoding('utf8');
       response.on('data', (chunk: string) => {
-        if (!firstDataAt) firstDataAt = Date.now();
         output += chunk;
       });
       response.on('error', reject);
@@ -587,8 +584,6 @@ function postSse(body: unknown, forwardedFor?: string): Promise<{ status: number
         status: response.statusCode ?? 0,
         contentType: response.headers['content-type'] ?? '',
         raw: output,
-        firstDataAt: firstDataAt - started,
-        endAt: Date.now() - started,
       }));
     });
     request.on('error', reject);
@@ -603,23 +598,23 @@ function sseEvents(raw: string): { event: string; data: string }[] {
   }));
 }
 
-/** Upstream SSE: first chunk at once, second chunk + DONE after 300 ms, so a buffering server would show no early data. */
+/** A rejected source arrives ahead of a useful observation in the upstream stream. */
 function delayedUpstreamSse(): Response {
   const encoder = new TextEncoder();
   const chunk = (text: string) => `data: ${JSON.stringify({ choices: [{ delta: { content: text } }], model: 'integration-stream-model' })}\n\n`;
   const stream = new ReadableStream({
     start(controller) {
-      controller.enqueue(encoder.encode(chunk('【通用分析（待验证）】先区分')));
+      controller.enqueue(encoder.encode(chunk('参见《不存在的测试手册》。\n\n')));
       setTimeout(() => {
-        controller.enqueue(encoder.encode(chunk('空载与负载时的声音。') + 'data: [DONE]\n\n'));
+        controller.enqueue(encoder.encode(chunk('异响可能与负荷变化有关。') + 'data: [DONE]\n\n'));
         controller.close();
-      }, 300);
+      }, 10);
     },
   });
   return new Response(stream, { headers: { 'Content-Type': 'text/event-stream' } });
 }
 
-test('SSE delivers the first delta well before the full answer completes', async (t) => {
+test('SSE exposes the retained analysis and omits rejected source text from every event', async (t) => {
   process.env.GEMINI_API_KEY = 'integration-sse-secret';
   let sent: (UpstreamRequest & { stream?: boolean }) | undefined;
   const fetch = t.mock.method(globalThis, 'fetch', async (_url: unknown, init: RequestInit) => {
@@ -632,17 +627,14 @@ test('SSE delivers the first delta well before the full answer completes', async
   }, '198.51.100.200');
   assert.equal(response.status, 200);
   assert.match(response.contentType, /text\/event-stream/);
-  assert.ok(response.endAt - response.firstDataAt >= 150,
-    `first delta must arrive well before the response ends (first=${response.firstDataAt}ms end=${response.endAt}ms)`);
   const events = sseEvents(response.raw);
-  assert.deepEqual(events.map(item => item.event), ['delta', 'delta', 'done']);
-  assert.deepEqual(events.slice(0, 2).map(item => JSON.parse(item.data)), [
-    { text: '【通用分析（待验证）】先区分' }, { text: '空载与负载时的声音。' },
-  ]);
-  const done = JSON.parse(events[2].data) as ChatResponse;
+  assert.deepEqual(events.map(item => item.event), ['delta', 'done']);
+  const done = JSON.parse(events[1].data) as ChatResponse;
+  assert.equal(JSON.parse(events[0].data).text, done.diagnosticReply?.aiSupplement);
+  assert.doesNotMatch(response.raw, /不存在的测试手册/);
   assert.equal(done.provider, 'gemini');
   assert.equal(done.model, 'integration-stream-model');
-  assert.equal(done.diagnosticReply?.aiSupplement, '【通用分析（待验证）】先区分空载与负载时的声音。');
+  assert.match(done.diagnosticReply?.aiSupplement ?? '', /异响可能与负荷变化有关/);
   assert.match(done.choices?.[0]?.message.content ?? '', /通用分析/);
   assert.equal(sent?.stream, true);
   assert.equal(fetch.mock.callCount(), 1);

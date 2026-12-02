@@ -54,8 +54,7 @@ export async function requestChat(
 
 /**
  * Streaming variant of requestChat: POSTs with `Accept: text/event-stream`
- * and calls onDelta for each `delta` event (the AI supplement as it is
- * generated, before the answer guard runs — a provisional preview).
+ * and calls onDelta for each `delta` event containing accepted supplement text.
  * The `done` event carries the same envelope parseChatResponse expects;
  * it is authoritative and replaces the preview. If the server answers
  * with plain JSON instead (for example a preview gateway without SSE),

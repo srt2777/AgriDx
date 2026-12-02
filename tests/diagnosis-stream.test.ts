@@ -26,7 +26,7 @@ function request(mode: DiagnosticRequest['diagnosisMode'] = 'auto', question = '
   return { history: [{ role: 'user', content: question }], machineType: '拖拉机', brand: '东方红', model: 'LF904S', diagnosisMode: mode };
 }
 
-test('onDelta receives the supplement chunks and the final answer still passes the guard', async () => {
+test('onDelta receives the accepted supplement after the provider finishes', async () => {
   const deltas: string[] = [];
   let streamCalls = 0;
   let chatCalls = 0;
@@ -37,6 +37,7 @@ test('onDelta receives the supplement chunks and the final answer still passes t
       streamCalls++;
       onDelta('测试模拟回答，');
       onDelta('不用于维修。');
+      assert.deepEqual(deltas, []);
       return { result: { content: '测试模拟回答，不用于维修。', provider: 'deepseek', model: 'stream-stub' }, primary: 'deepseek', fellBack: false, attempts: 1 };
     },
   };
@@ -44,7 +45,7 @@ test('onDelta receives the supplement chunks and the final answer still passes t
     retrieve: () => [fixture], config: { logDecisions: false },
   });
   const response = await diagnose(request('ai_assisted'), undefined, undefined, (text) => { deltas.push(text); });
-  assert.deepEqual(deltas, ['测试模拟回答，', '不用于维修。']);
+  assert.deepEqual(deltas, ['测试模拟回答，不用于维修。']);
   assert.equal(streamCalls, 1);
   assert.equal(chatCalls, 0);
   assert.equal(response.diagnosticReply?.aiSupplement, '测试模拟回答，不用于维修。');
@@ -92,7 +93,7 @@ test('a streaming provider without chatStream falls back to one plain chat call'
   assert.equal(response.diagnosticReply?.aiSupplement, '测试模拟回答，不用于维修。');
 });
 
-test('a failed stream returns the local fallback; streamed preview text is not the answer', async () => {
+test('a failed stream returns the local fallback without exposing partial text', async () => {
   const deltas: string[] = [];
   const provider: DiagnosticProvider = {
     hasAnyConfigured: () => true,
@@ -106,9 +107,40 @@ test('a failed stream returns the local fallback; streamed preview text is not t
     retrieve: () => [fixture], config: { logDecisions: false },
   });
   const response = await diagnose(request('ai_assisted'), undefined, undefined, (text) => { deltas.push(text); });
-  assert.deepEqual(deltas, ['半截预览，']);
+  assert.deepEqual(deltas, []);
   assert.equal(response.provider, 'knowledge-base');
   assert.equal(response.coordination?.reason, 'provider_unavailable');
   assert.equal(response.diagnosticReply?.aiSupplement, undefined);
   assert.doesNotMatch(response.choices[0].message.content, /半截预览/);
+});
+
+test('the stream exposes only the supplement retained by the source and action checks', async () => {
+  const observation = '负荷变化可能导致温升。';
+  const cases = [
+    { rejected: ['根据《测试中', '不存在的手册》可以确认。'], issue: 'unknown_source_title', retained: '' },
+    { rejected: ['根据《测试中', '不存在的手册》可以确认。'], issue: 'unknown_source_title', retained: observation },
+    { rejected: ['建议清除', '故障码。'], issue: 'unsafe_action', retained: '' },
+  ];
+  for (const { rejected, issue, retained } of cases) {
+    const chunks = [...rejected, retained && '\n\n' + retained];
+    const deltas: string[] = [];
+    const diagnose = createDiagnosticService({
+      hasAnyConfigured: () => true,
+      chat: async () => { throw new Error('unexpected plain chat'); },
+      chatStream: async (_messages, emit) => {
+        chunks.forEach(emit);
+        return { result: { content: chunks.join(''), provider: 'deepseek', model: 'stub' }, primary: 'deepseek', fellBack: false };
+      },
+    }, { retrieve: () => [fixture], config: { logDecisions: false } });
+    const response = await diagnose(request('ai_assisted'), undefined, undefined, text => deltas.push(text));
+    assert.ok(response.coordination?.outputIssues?.includes(issue));
+    assert.ok(!deltas.join('').includes(rejected.join('')));
+    if (retained) {
+      assert.deepEqual(deltas, [response.diagnosticReply?.aiSupplement]);
+      assert.ok(deltas[0].includes(retained));
+    } else {
+      assert.deepEqual(deltas, []);
+      assert.equal(response.coordination?.reason, 'output_rejected');
+    }
+  }
 });
