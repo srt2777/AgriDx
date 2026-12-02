@@ -8,6 +8,7 @@ import { pathToFileURL } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { createHash } from 'node:crypto';
 import { once } from 'node:events';
+import { get } from 'node:http';
 import express from 'express';
 import { build } from 'vite';
 import { knowledgeSnapshotPlugin, createKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
@@ -26,37 +27,60 @@ type ExpectedField = { field: string; bytes: Buffer };
 
 /** Compare the complete HTTP entity as it arrives. A mismatch reports its field
  * and byte offset without asking assert to render a multi-megabyte object diff. */
+function catalogComparator(expected: ExpectedField[], label: string) {
+  let index = 0, fieldOffset = 0, offset = 0;
+  function write(value: Uint8Array) {
+    const bytes = Buffer.from(value.buffer, value.byteOffset, value.byteLength);
+    let start = 0;
+    while (start < bytes.length) {
+      const field = expected[index];
+      if (!field) assert.fail(`${label} has trailing bytes at ${offset}`);
+      const count = Math.min(bytes.length - start, field.bytes.length - fieldOffset);
+      const actual = bytes.subarray(start, start + count);
+      const wanted = field.bytes.subarray(fieldOffset, fieldOffset + count);
+      if (!actual.equals(wanted)) {
+        const mismatch = actual.findIndex((byte, i) => byte !== wanted[i]);
+        assert.fail(`${label} differs in ${field.field} at byte ${offset + mismatch}`);
+      }
+      start += count; fieldOffset += count; offset += count;
+      if (fieldOffset === field.bytes.length) { index++; fieldOffset = 0; }
+    }
+  }
+  function finish() {
+    assert.equal(index, expected.length, `${label} ended at byte ${offset} in ${expected[index]?.field}`);
+  }
+  return { write, finish };
+}
+
 async function assertCatalogBody(response: Response, expected: ExpectedField[], label: string) {
   assert.equal(response.status, 200, label);
   assert.match(response.headers.get('content-type') ?? '', /^application\/json\b/, label);
   assert.ok(response.body, label);
+  const compare = catalogComparator(expected, label);
   const reader = response.body.getReader();
-  let index = 0, fieldOffset = 0, offset = 0;
   try {
     for (;;) {
       const { done, value } = await reader.read();
       if (done) break;
-      const bytes = Buffer.from(value.buffer, value.byteOffset, value.byteLength);
-      let start = 0;
-      while (start < bytes.length) {
-        const field = expected[index];
-        if (!field) assert.fail(`${label} has trailing bytes at ${offset}`);
-        const count = Math.min(bytes.length - start, field.bytes.length - fieldOffset);
-        const actual = bytes.subarray(start, start + count);
-        const wanted = field.bytes.subarray(fieldOffset, fieldOffset + count);
-        if (!actual.equals(wanted)) {
-          const mismatch = actual.findIndex((byte, i) => byte !== wanted[i]);
-          assert.fail(`${label} differs in ${field.field} at byte ${offset + mismatch}`);
-        }
-        start += count; fieldOffset += count; offset += count;
-        if (fieldOffset === field.bytes.length) { index++; fieldOffset = 0; }
-      }
+      compare.write(value);
     }
-    assert.equal(index, expected.length, `${label} ended at byte ${offset} in ${expected[index]?.field}`);
+    compare.finish();
   } finally {
     await reader.cancel();
     reader.releaseLock();
   }
+}
+
+/** Read the loopback HTTP entity directly without converting every network
+ * buffer into a Fetch stream chunk. Every byte still crosses the socket. */
+async function assertCatalogHttp(url: string, expected: ExpectedField[]) {
+  const response = await new Promise<import('node:http').IncomingMessage>((resolve, reject) =>
+    get(url, { highWaterMark: 1024 * 1024 }, resolve).once('error', reject));
+  assert.equal(response.statusCode, 200, url);
+  assert.match(response.headers['content-type'] ?? '', /^application\/json\b/, url);
+  const compare = catalogComparator(expected, url);
+  for await (const chunk of response) compare.write(chunk);
+  compare.finish();
 }
 
 /** Durations differ by runtime; every other response field must match the server contract. */
@@ -120,7 +144,10 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       parts.push({ field: '}', bytes: Buffer.from('}') });
       return parts;
     }
-    const app = express(); app.use('/api', createCatalogRoutes(getKnowledgeCatalog));
+    const app = express();
+    // These requests always demand the full entity; they never send conditional headers.
+    app.disable('etag');
+    app.use('/api', createCatalogRoutes(getKnowledgeCatalog));
     const server = app.listen(0, '127.0.0.1'); await once(server, 'listening');
     try {
       const address = server.address(); assert.ok(address && typeof address !== 'string');
@@ -132,7 +159,7 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         const expected = expectedFields(getKnowledgeCatalog(filters));
         await Promise.all([
           previewFetch(url).then((response: Response) => assertCatalogBody(response, expected, 'preview ' + url)),
-          fetch(origin + url).then(response => assertCatalogBody(response, expected, 'server ' + url)),
+          assertCatalogHttp(origin + url, expected),
         ]);
         bytesPerTransport += expected.reduce((size, field) => size + field.bytes.length, 0);
       }
