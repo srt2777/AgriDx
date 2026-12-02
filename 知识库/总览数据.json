@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "snapshot_date_shanghai": "2026-11-29",
+  "snapshot_date_shanghai": "2026-12-02",
   "repository_version": "4.1.96",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "f500c3b12dbc25f00b81536773130ebf3c7494610931022b803c8b15399fbeba",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "be58cde76331f49985afc6ab399d0765066151bd638c0b63cab8a65a3486ff1b",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "9ce8efdfcb0d5975666d7ec7107b6339927cd2eb2630b63d832a177d37ad6441",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "e4cdf8e8410ee6456b2fc2dbee0adaacd68a6962cb8bae81ca1d48a26151a5d6",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
-    "sources": 196,
-    "archived_entries": 11858,
+    "sources": 200,
+    "archived_entries": 11912,
     "learning_entries": 6875,
-    "total_library_entries": 18733,
-    "knowledge_documents": 251,
+    "total_library_entries": 18787,
+    "knowledge_documents": 255,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18742,
+    "retrieval_chunks": 18796,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -39,8 +39,8 @@
     },
     {
       "label": "久保田",
-      "sources": 11,
-      "entries": 795
+      "sources": 15,
+      "entries": 849
     },
     {
       "label": "纽荷兰",
@@ -199,9 +199,9 @@
     }
   ],
   "entry_types": {
-    "安全操作": 951,
-    "操作/维护知识": 4801,
-    "维护/故障知识": 5358,
+    "安全操作": 954,
+    "操作/维护知识": 4814,
+    "维护/故障知识": 5396,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -212,7 +212,7 @@
   "source_purposes": {
     "维护网页": 30,
     "报道背景": 1,
-    "整机／维保PDF": 100,
+    "整机／维保PDF": 104,
     "交机培训PDF": 7,
     "配套导航PDF": 3,
     "发动机维护PDF": 4,
@@ -220,7 +220,7 @@
     "培训视频": 9
   },
   "entries_by_source_purpose": {
-    "整机／维保PDF": 10408,
+    "整机／维保PDF": 10462,
     "维护网页": 544,
     "报道背景": 2,
     "交机培训PDF": 259,
@@ -232,7 +232,7 @@
   "storage": {
     "仓库网页快照": 4,
     "仓库PDF原件": 15,
-    "PDF链接＋来源记录": 135,
+    "PDF链接＋来源记录": 139,
     "网页链接＋来源记录": 27,
     "其他存放方式": 6,
     "视频链接＋来源记录": 9
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2959,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8281,
+    "PDF链接＋来源记录": 8335,
     "网页链接＋来源记录": 535,
     "其他存放方式": 40,
     "视频链接＋来源记录": 32
@@ -361,7 +361,8 @@
     "引用选页已核对，已复核原厂手册图表、版面和适用部件。": 5,
     "引用选页的原厂 PDF 图表和文字已核对。": 30,
     "已对照网页正文。": 5,
-    "已核对引用页原文和图像。": 41
+    "已核对引用页原文和图像。": 41,
+    "证据页文本及图像已核验。选页概述经项目方审阅，未做厂家复核或实车验证。": 54
   },
   "research": {
     "reports": 3,
@@ -16193,6 +16194,140 @@
       ],
       "knowledge_paths": [
         "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md"
+      ]
+    },
+    {
+      "source_id": "SRC-KB-L2502-TC88019739",
+      "brand": "久保田",
+      "model": "L2502、L2502-1",
+      "version": "TC880-1973-9，美国版，©2022为版权年",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限本册美国英文版 L2502、L2502-1 和手册所列配置。按随车手册、铭牌和设备配置核对。中国市场排放阶段未知。",
+      "status": "证据页文本及图像已核验。选页概述经项目方审阅，未做厂家复核或实车验证。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/久保田/KB-L2502-TC88019739/来源记录.md",
+      "source_url": "https://www.gartontractor.com/resources/manuals/kubota-l2502-operator-manual",
+      "entry_count": 8,
+      "entry_ids": [
+        "KB-KB-L2502-TC88019739-001",
+        "KB-KB-L2502-TC88019739-002",
+        "KB-KB-L2502-TC88019739-003",
+        "KB-KB-L2502-TC88019739-004",
+        "KB-KB-L2502-TC88019739-005",
+        "KB-KB-L2502-TC88019739-006",
+        "KB-KB-L2502-TC88019739-007",
+        "KB-KB-L2502-TC88019739-008"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_L2502_TC880-1973-9.md"
+      ]
+    },
+    {
+      "source_id": "SRC-KB-L3302-TC82019737",
+      "brand": "久保田",
+      "model": "L3302、L3302-1、L3902、L3902-1",
+      "version": "TC820-1973-7，美国版，©2021为版权年",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限本册美国英文版 L3302、L3302-1、L3902、L3902-1 和手册所列配置。按随车手册、铭牌和设备配置核对。中国市场排放阶段未知。",
+      "status": "证据页文本及图像已核验。选页概述经项目方审阅，未做厂家复核或实车验证。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/久保田/KB-L3302-TC82019737/来源记录.md",
+      "source_url": "https://www.gartontractor.com/resources/manuals/kubota-l3302-l3902-operator-manual",
+      "entry_count": 11,
+      "entry_ids": [
+        "KB-KB-L3302-TC82019737-001",
+        "KB-KB-L3302-TC82019737-002",
+        "KB-KB-L3302-TC82019737-003",
+        "KB-KB-L3302-TC82019737-004",
+        "KB-KB-L3302-TC82019737-005",
+        "KB-KB-L3302-TC82019737-006",
+        "KB-KB-L3302-TC82019737-007",
+        "KB-KB-L3302-TC82019737-008",
+        "KB-KB-L3302-TC82019737-009",
+        "KB-KB-L3302-TC82019737-010",
+        "KB-KB-L3302-TC82019737-011"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_L3302_TC820-1973-7.md"
+      ]
+    },
+    {
+      "source_id": "SRC-KB-L4802-TC83059736",
+      "brand": "久保田",
+      "model": "L4802",
+      "version": "TC830-5973-6，美国版，©2022为版权年",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限本册美国英文版 L4802 和手册所列配置。按随车手册、铭牌和设备配置核对。中国市场排放阶段未知。",
+      "status": "证据页文本及图像已核验。选页概述经项目方审阅，未做厂家复核或实车验证。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/久保田/KB-L4802-TC83059736/来源记录.md",
+      "source_url": "https://www.gartontractor.com/resources/manuals/kubota-l4802-operator-manual",
+      "entry_count": 12,
+      "entry_ids": [
+        "KB-KB-L4802-TC83059736-001",
+        "KB-KB-L4802-TC83059736-002",
+        "KB-KB-L4802-TC83059736-003",
+        "KB-KB-L4802-TC83059736-004",
+        "KB-KB-L4802-TC83059736-005",
+        "KB-KB-L4802-TC83059736-006",
+        "KB-KB-L4802-TC83059736-007",
+        "KB-KB-L4802-TC83059736-008",
+        "KB-KB-L4802-TC83059736-009",
+        "KB-KB-L4802-TC83059736-010",
+        "KB-KB-L4802-TC83059736-011",
+        "KB-KB-L4802-TC83059736-012"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_L4802_TC830-5973-6.md"
+      ]
+    },
+    {
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "brand": "久保田",
+      "model": "LX3520、LX3520SU、LX4020",
+      "version": "6F170-6313-2，美国版，©2022为版权年",
+      "version_date": null,
+      "pdf_metadata_date": null,
+      "scope_boundary": "限本册美国英文版 LX3520、LX3520SU、LX4020 和手册所列配置。按随车手册、铭牌和设备配置核对。中国市场排放阶段未知。",
+      "status": "证据页文本及图像已核验。选页概述经项目方审阅，未做厂家复核或实车验证。",
+      "content_group": "整机／维保PDF",
+      "storage_group": "PDF链接＋来源记录",
+      "source_path": "知识库/原始农机说明书/久保田/KB-LX3520-6F17063132/来源记录.md",
+      "source_url": "https://www.gartontractor.com/resources/manuals/kubota-lx3520-lx4020-operator-manual",
+      "entry_count": 23,
+      "entry_ids": [
+        "KB-KB-LX3520-6F17063132-001",
+        "KB-KB-LX3520-6F17063132-002",
+        "KB-KB-LX3520-6F17063132-003",
+        "KB-KB-LX3520-6F17063132-004",
+        "KB-KB-LX3520-6F17063132-005",
+        "KB-KB-LX3520-6F17063132-006",
+        "KB-KB-LX3520-6F17063132-007",
+        "KB-KB-LX3520-6F17063132-008",
+        "KB-KB-LX3520-6F17063132-009",
+        "KB-KB-LX3520-6F17063132-010",
+        "KB-KB-LX3520-6F17063132-011",
+        "KB-KB-LX3520-6F17063132-012",
+        "KB-KB-LX3520-6F17063132-013",
+        "KB-KB-LX3520-6F17063132-014",
+        "KB-KB-LX3520-6F17063132-015",
+        "KB-KB-LX3520-6F17063132-016",
+        "KB-KB-LX3520-6F17063132-017",
+        "KB-KB-LX3520-6F17063132-018",
+        "KB-KB-LX3520-6F17063132-019",
+        "KB-KB-LX3520-6F17063132-020",
+        "KB-KB-LX3520-6F17063132-021",
+        "KB-KB-LX3520-6F17063132-022",
+        "KB-KB-LX3520-6F17063132-023"
+      ],
+      "knowledge_paths": [
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/久保田_LX3520_6F170-6313-2.md"
       ]
     }
   ]
