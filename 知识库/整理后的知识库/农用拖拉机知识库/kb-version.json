@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "kb_version": "2026.12.2",
+  "kb_version": "2026.12.3",
   "released": "2026-12-02",
-  "project_version": "4.1.98",
+  "project_version": "4.1.99",
   "counts": {
     "archive": 11936,
     "learning": 6875,
     "sources": 200,
-    "markdown_files": 327
+    "markdown_files": 475
   },
   "content_hash": {
     "entries": "2ff852a5d5f0a03cbc16a33882edadb779b80d7e342e16e305d6f7f740181982",
@@ -19,7 +19,7 @@
     "learning_expansion": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "learning_terminology": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e",
     "terminology_source": "4e46f51952a624aaf64564699e56e31ba8bca070e7ed826d0513192c89dac0bd",
-    "markdown": "4653739d4a5984fe782884657be472a6364b6f8b3bc046e112e2c45dabbf9847",
+    "markdown": "3c99ee32221ae1f4af5c8e3122e97e06a3793a37ca89ec0cf26a0d4d461bfc5e",
     "learning_markdown": "1984a5f0c25b88b85bd5ceef6c9633c942d7776d51e08afaa6579fe293889c4b"
   }
 }

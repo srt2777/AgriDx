@@ -1708,6 +1708,13 @@
       "base": "4.1.97",
       "version": "4.1.98",
       "date": "2026-12-02"
+    },
+    {
+      "id": "kb-20261202-tractor-handbook-consolidation",
+      "kind": "knowledge",
+      "base": "4.1.98",
+      "version": "4.1.99",
+      "date": "2026-12-02"
     }
   ]
 }
