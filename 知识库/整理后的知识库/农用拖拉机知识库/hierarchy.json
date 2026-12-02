@@ -133012,6 +133012,563 @@
           ]
         }
       ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-001",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-002",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-003",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-004",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-005",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-006",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "exhaust-aftertreatment"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-007",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "air-filter",
+            "exhaust-aftertreatment"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L2502-TC88019739-008",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": [
+            "radiator",
+            "fan-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-001",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-003",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-004",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-005",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-006",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-009",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "starter",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-010",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L3302-TC82019737-011",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-001",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-002",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-003",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-004",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "exhaust-aftertreatment"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-005",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-006",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "battery"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-007",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": [
+            "exhaust-aftertreatment"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-009",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-010",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-011",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-L4802-TC83059736-012",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-001",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-002",
+      "components": [
+        {
+          "component_id": "cab",
+          "part_ids": [
+            "condenser"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-003",
+      "components": [
+        {
+          "component_id": "fuel",
+          "part_ids": [
+            "water-separator"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-004",
+      "components": [
+        {
+          "component_id": "lubrication",
+          "part_ids": [
+            "oil-dipstick"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-006",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-007",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-008",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-009",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-010",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-011",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-012",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-013",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-014",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel",
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-015",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-016",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-017",
+      "components": [
+        {
+          "component_id": "pto",
+          "part_ids": [
+            "pto-shaft",
+            "pto-solenoid"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-018",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-019",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "fuel-sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-020",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "instrument-panel"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-021",
+      "components": [
+        {
+          "component_id": "electrical",
+          "part_ids": [
+            "can-bus"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-022",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KB-LX3520-6F17063132-023",
+      "components": [
+        {
+          "component_id": "cooling",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

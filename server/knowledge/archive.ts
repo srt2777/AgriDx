@@ -412,6 +412,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.required_market !== undefined) {
       const market = source.required_market;
       const identifiable = market === 'AU' ? /澳大利亚版/.test(source.version) :
+        market === 'US' ? /美国版/.test(source.version) && /\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) :
         manualNumbersIn(source.version).some(id =>
           market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id));
       if (!source.models?.length || !identifiable) {
