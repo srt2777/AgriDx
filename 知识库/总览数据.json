@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "snapshot_date_shanghai": "2026-12-02",
-  "repository_version": "4.1.96",
+  "repository_version": "4.1.98",
   "scope": "仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索",
   "input_sha256": {
-    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "9ce8efdfcb0d5975666d7ec7107b6339927cd2eb2630b63d832a177d37ad6441",
-    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "e4cdf8e8410ee6456b2fc2dbee0adaacd68a6962cb8bae81ca1d48a26151a5d6",
+    "知识库/整理后的知识库/农用拖拉机知识库/sources.json": "598953793d3b0b895d06ffa226d6dccaaca56d325ccb4f710b3a562584256bfe",
+    "知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl": "2ff852a5d5f0a03cbc16a33882edadb779b80d7e342e16e305d6f7f740181982",
     "docs/tractor-knowledge/index.jsonl": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "docs/tractor-knowledge/expansion-5000/index.jsonl": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "docs/tractor-knowledge/expansion-875/index.jsonl": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e"
   },
   "totals": {
     "sources": 200,
-    "archived_entries": 11912,
+    "archived_entries": 11936,
     "learning_entries": 6875,
-    "total_library_entries": 18787,
-    "knowledge_documents": 255,
+    "total_library_entries": 18811,
+    "knowledge_documents": 256,
     "brand_labels": 35,
     "generic_chunks": 9,
-    "retrieval_chunks": 18796,
+    "retrieval_chunks": 18820,
     "information_or_scope_entries": 696
   },
   "brands": [
@@ -60,7 +60,7 @@
     {
       "label": "东风",
       "sources": 9,
-      "entries": 317
+      "entries": 341
     },
     {
       "label": "潍泰",
@@ -201,7 +201,7 @@
   "entry_types": {
     "安全操作": 954,
     "操作/维护知识": 4814,
-    "维护/故障知识": 5396,
+    "维护/故障知识": 5420,
     "机型资料": 115,
     "资料缺口": 8,
     "资料索引": 530,
@@ -225,7 +225,7 @@
     "报道背景": 2,
     "交机培训PDF": 259,
     "配套导航PDF": 54,
-    "发动机维护PDF": 181,
+    "发动机维护PDF": 205,
     "未分类资料": 378,
     "培训视频": 32
   },
@@ -240,7 +240,7 @@
   "entries_by_storage": {
     "仓库PDF原件": 2959,
     "仓库网页快照": 11,
-    "PDF链接＋来源记录": 8335,
+    "PDF链接＋来源记录": 8359,
     "网页链接＋来源记录": 535,
     "其他存放方式": 40,
     "视频链接＋来源记录": 32
@@ -361,7 +361,7 @@
     "引用选页已核对，已复核原厂手册图表、版面和适用部件。": 5,
     "引用选页的原厂 PDF 图表和文字已核对。": 30,
     "已对照网页正文。": 5,
-    "已核对引用页原文和图像。": 41,
+    "已核对引用页原文和图像。": 65,
     "证据页文本及图像已核验。选页概述经项目方审阅，未做厂家复核或实车验证。": 54
   },
   "research": {
@@ -16167,13 +16167,13 @@
       "version": "ZB75c 澳大利亚版英文手册，前言署 2013 年 11 月，封面无手册编号",
       "version_date": null,
       "pdf_metadata_date": null,
-      "scope_boundary": "限澳大利亚版东风 ZB75c 及此册规格表所列 LR4B3-T67 发动机。先核对实车发动机铭牌和随车手册。",
+      "scope_boundary": "限 2013 年 11 月英文手册所列澳大利亚版东风 ZB75c。维修及零件订购前，按实车序列号、制造日期和配置核对。",
       "status": "已核对引用页原文和图像。",
       "content_group": "发动机维护PDF",
       "storage_group": "PDF链接＋来源记录",
       "source_path": "知识库/原始农机说明书/东风/ZB75c-AU-201311-EN/来源记录.md",
       "source_url": "https://tractormanualz.com/wp-content/uploads/2019/01/Dongfeng-ZB75c-Operator-Manual.pdf",
-      "entry_count": 16,
+      "entry_count": 40,
       "entry_ids": [
         "KB-DF-ZB75C-AU-ENG-NO-START",
         "KB-DF-ZB75C-AU-ENG-OIL-PRESSURE-LOW",
@@ -16190,10 +16190,35 @@
         "KB-DF-ZB75C-AU-ENG-OIL-LEVEL-RISING",
         "KB-DF-ZB75C-AU-ENG-RUNAWAY",
         "KB-DF-ZB75C-AU-ENG-HUNTING",
-        "KB-DF-ZB75C-AU-ENG-STALL"
+        "KB-DF-ZB75C-AU-ENG-STALL",
+        "KB-DF-ZB75C-AU-CLUTCH-SLIP",
+        "KB-DF-ZB75C-AU-CLUTCH-DRAG",
+        "KB-DF-ZB75C-AU-CLUTCH-NOISE",
+        "KB-DF-ZB75C-AU-BRAKE-WEAK",
+        "KB-DF-ZB75C-AU-BRAKE-BIAS",
+        "KB-DF-ZB75C-AU-GEARBOX-NOISE",
+        "KB-DF-ZB75C-AU-GEARBOX-JUMP",
+        "KB-DF-ZB75C-AU-GEARBOX-HEAT",
+        "KB-DF-ZB75C-AU-FRONT-WHEEL-WOBBLE",
+        "KB-DF-ZB75C-AU-FRONT-TYRE-WEAR",
+        "KB-DF-ZB75C-AU-STEERING-HEAVY",
+        "KB-DF-ZB75C-AU-STEERING-LEAK",
+        "KB-DF-ZB75C-AU-STEERING-FAIL",
+        "KB-DF-ZB75C-AU-HITCH-NO-LIFT",
+        "KB-DF-ZB75C-AU-HITCH-NO-LOWER",
+        "KB-DF-ZB75C-AU-BATTERY-WEAK",
+        "KB-DF-ZB75C-AU-BATTERY-HEAT",
+        "KB-DF-ZB75C-AU-BATTERY-CAPACITY",
+        "KB-DF-ZB75C-AU-ALT-NO-OUTPUT",
+        "KB-DF-ZB75C-AU-ALT-LOW-OUTPUT",
+        "KB-DF-ZB75C-AU-ALT-FLUCTUATES",
+        "KB-DF-ZB75C-AU-ALT-NOISE",
+        "KB-DF-ZB75C-AU-STARTER-NO-CRANK",
+        "KB-DF-ZB75C-AU-STARTER-RUN-ON"
       ],
       "knowledge_paths": [
-        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md"
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版发动机故障.md",
+        "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/东风-ZB75c-澳大利亚版底盘与电气故障.md"
       ]
     },
     {
