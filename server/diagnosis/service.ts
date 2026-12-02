@@ -1,3 +1,4 @@
+import { cardLookupReply, relatedCardLinks, type CardArchive } from '../../shared/card-reference';
 import { researchKnowledgeReply } from '../../shared/research-knowledge';
 import { literatureChatReply, type LiteratureSearch } from '../../shared/literature-archive';
 import type { ChatResponse, DiagnosisTrace } from '../../shared/chat';
@@ -36,11 +37,9 @@ export type DiagnosticProvider = Pick<LlmRouter, 'hasAnyConfigured' | 'chat'> & 
 export const PLANNER_COMMIT = Symbol('server-only-planner-commit');
 export type DiagnosticResult = ChatResponse & { [PLANNER_COMMIT]?: PlannerCheckpointCommit };
 /**
- * onDelta, when supplied, receives the single-call AI supplement as it
- * streams in (raw model text, before the answer guard runs). It is a
- * provisional preview: the final content in the returned payload has
- * passed the guard and may differ (for example when the guard rejects
- * the generated text and the local fallback is used instead).
+ * Streaming callers receive the accepted AI supplement after the complete
+ * answer passes the source, action and length checks. Local replies use only
+ * the final envelope.
  */
 export type DiagnosticService = (request: DiagnosticRequest, memory?: DiagnosticMemory, signal?: AbortSignal, onDelta?: (text: string) => void) => Promise<DiagnosticResult>;
 export interface DiagnosticDecisionLog {
@@ -58,6 +57,7 @@ export interface DiagnosticDecisionLog {
 }
 export interface DiagnosticDependencies {
   literatureSearch?: LiteratureSearch;
+  cardArchive?: CardArchive;
   retrieve?: typeof retrieve;
   now?: () => number;
   config?: Partial<DiagnosticRuntimeConfig>;
@@ -100,7 +100,7 @@ export interface ShadowLoopReport {
  */
 const TOOL_LOOP_TOOLS = ['resolve_machine_scope', 'search_knowledge', 'browse_knowledge', 'knowledge_stats', 'calculator', 'get_current_time',
   'get_knowledge_entry', 'get_session_state', 'list_prior_reports', 'explore_relations', 'ask_user_for_info',
-  'fault_chain', 'model_fault_index', 'maintenance_schedule', 'search_literature', 'search_research_knowledge'] as const;
+  'fault_chain', 'model_fault_index', 'maintenance_schedule', 'search_literature', 'search_research_knowledge', 'search_reference_cards'] as const;
 const SHADOW_TOOLS = TOOL_LOOP_TOOLS;
 const SHADOW_TIMEOUT_MS = 8_000;
 const SHADOW_MAX_IN_FLIGHT = 4;
@@ -151,7 +151,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     shadowInFlight++;
     const started = now();
     void (async (): Promise<ShadowLoopReport> => {
-      const result = await runAgent({ provider, registry: buildContextRegistry(input.memory, dependencies.literatureSearch), messages: input.messages, query: input.query, context: input.context,
+      const result = await runAgent({ provider, registry: buildContextRegistry(input.memory, dependencies.literatureSearch, dependencies.cardArchive), messages: input.messages, query: input.query, context: input.context,
         allowedTools: SHADOW_TOOLS, allowExternal: input.allowExternal, timeoutMs: dependencies.shadowTimeoutMs ?? SHADOW_TIMEOUT_MS, signal: input.signal, guard: input.guard });
       return { status: result.status, reason: 'reason' in result ? result.reason : null, provider: provider.name, durationMs: now() - started, toolEvents: result.toolEvents };
     })().catch((error: unknown): ShadowLoopReport => {
@@ -162,7 +162,12 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
     }).finally(() => { shadowInFlight--; });
   };
   return async ({ history, machineType, brand, model, engineModel, faultCodes, diagnosisMode, telemetrySummary }, memory, signal, onDelta) => {
-    const research = researchKnowledgeReply(history.at(-1)!.content);
+    const question = history.at(-1)!.content;
+    if (dependencies.cardArchive) {
+      const cards = await cardLookupReply(question, dependencies.cardArchive, signal);
+      if (cards) return cards;
+    }
+    const research = /KB-[a-z0-9-]+/i.test(question) ? undefined : researchKnowledgeReply(question);
     if (research) { signal?.throwIfAborted(); return research; }
     if (dependencies.literatureSearch) {
       const reference = await literatureChatReply(history.at(-1)!.content, dependencies.literatureSearch, signal);
@@ -249,7 +254,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       ...(chunk.roles ? { roles: [...chunk.roles], roleBasis: chunk.roleBasis } : {}),
       ...(chunk.riskLevel ? { riskLevel: chunk.riskLevel } : {}),
     })), roleFlow: buildRoleFlow(displayed) });
-    const finish = (payload: DiagnosticResult): DiagnosticResult => {
+    const finish = async (payload: DiagnosticResult): Promise<DiagnosticResult> => {
       if (planner) {
         const aiAlreadyAsked = Boolean(payload.diagnosticReply?.aiSupplement && /[？?]|请.{0,12}(?:补充|确认)/.test(payload.diagnosticReply.aiSupplement));
         // Never record a proposal as issued when an existing AI question prevents
@@ -321,6 +326,20 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
           catch { /* Reporting must never surface to the request. */ }
         });
       }
+      // Related cards stay out of the model prompt, diagnostic decisions and planner evidence.
+      const scopedModel = scope.model || currentQuery.match(/(?<![a-z0-9-])(?=[a-z0-9-]*[a-z])(?=[a-z0-9-]*\d)[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-])/i)?.[0];
+      if (dependencies.cardArchive && scopedModel && !signal?.aborted && !stopReason && !clarificationNeeded &&
+          (coordination.route === 'local' || coordination.route === 'ai') && coordination.riskLevel !== 'high') {
+        try {
+          const related = await dependencies.cardArchive.search(currentQuery, signal, { brand: scope.brand, model: scopedModel });
+          if (related.length) {
+            payload.knowledgeSources.push(...related.map(card => card.citation));
+            payload.knowledgeChunks = payload.knowledgeSources.length;
+            payload.choices[0].message.content += relatedCardLinks(payload.knowledgeSources);
+            if (payload.localSummary) payload.localSummary = payload.choices[0].message.content;
+          }
+        } catch { signal?.throwIfAborted(); }
+      }
       return payload;
     };
     const replyPlan = (route = coordination) => buildDiagnosticReply({
@@ -329,7 +348,7 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       progress: [memory?.session.progress, ...history.filter(message => message.role === 'user').map(message => message.content)].filter(Boolean).join('\n'),
       priorReports: memory?.priorReports,
     });
-    const localResponse = (failed = false, outputIssues: string[] = [], failureKind?: string): DiagnosticResult => {
+    const localResponse = (failed = false, outputIssues: string[] = [], failureKind?: string): Promise<DiagnosticResult> => {
       const rejected = outputIssues.length > 0;
       const route = failed || rejected ? { ...coordination, route: 'local' as const,
         reason: rejected ? 'output_rejected' as const : 'provider_unavailable' as const,
@@ -403,11 +422,14 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
       return localResponse(true, [], 'timeout');
     }
     const externalStart = now();
+    const messages = [systemMessage, ...(memory ? recentMessages(history) : history)];
     try {
       trace.aiAttempts = 1;
+      // A later paragraph can invalidate an earlier one. The provider already
+      // assembles the full reply, so raw chunks need no additional buffer here.
       const outcome = onDelta && llm.chatStream
-        ? await llm.chatStream([systemMessage, ...(memory ? recentMessages(history) : history)], onDelta, { signal })
-        : await llm.chat([systemMessage, ...(memory ? recentMessages(history) : history)]);
+        ? await llm.chatStream(messages, () => {}, { signal })
+        : await llm.chat(messages);
       trace.timings.externalAiMs = now() - externalStart;
       trace.aiAttempts = outcome.attempts ?? 1;
       trace.aiSuccesses = 1;
@@ -436,9 +458,11 @@ export function createDiagnosticService(llm: DiagnosticProvider, dependencies: D
         startShadow({ messages: [systemMessage, ...(memory ? recentMessages(history) : history)], query: currentQuery, context: scope, memory, signal, allowExternal: coordination.route === 'ai',
           guard: value => filterDiagnosticAnswer(value, promptChunks, { trustedEvidenceIds, model: scope.model }).content || null });
       }
-      return finish({ choices: [{ message: { role: 'assistant', content } }], diagnosticReply,
+      const response = finish({ choices: [{ message: { role: 'assistant', content } }], diagnosticReply,
         model: outcome.result.model, provider: outcome.result.provider, fellBack: outcome.fellBack,
         ...metadata(), answerMode: groundedPrompt ? answerMode : 'general-guidance', coordination, coordinationMessage: ROUTE_MESSAGES[coordination.reason] });
+      if (onDelta && llm.chatStream && !signal?.aborted) onDelta(diagnosticReply.aiSupplement);
+      return response;
     } catch (error) {
       trace.timings.externalAiMs = now() - externalStart;
       if (!(error instanceof ProviderError)) throw error;

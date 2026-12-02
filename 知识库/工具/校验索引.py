@@ -436,8 +436,13 @@ class ArchiveAudit:
                 patterns = {'EU': r'OM[A-Z]+\d+', 'JP': r'3J\d{3}-\d{4}-\d'}
                 market = source['required_market']
                 pattern = patterns.get(market) if isinstance(market, str) else None
-                identifiable = '澳大利亚版' in source['version'] if market == 'AU' else (
-                    pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source)))
+                if market == 'AU':
+                    identifiable = '澳大利亚版' in source['version']
+                elif market == 'US':
+                    identifiable = ('美国版' in source['version'] and
+                                    re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']))
+                else:
+                    identifiable = pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source))
                 require(identifiable and check_models(source.get('models')),
                         'scope.condition', '市场限定须登记机型及可识别的手册版次', 'required_market')
             if 'minimum_machine_serial' in source:

@@ -125,12 +125,8 @@ export function useChatSession({ handoff, translate: t, focusInput, minLoadingMs
       setMessages((previous) => [...previous, userMessage, loadingMessage]);
       if (text === input) setInput('');
       if (selectedAttachment) setAttachment(undefined);
-      // Stream the answer: each delta turns the loading row into a live
-      // assistant preview (the AI supplement before the answer guard, so
-      // provisional). The `done` envelope below replaces the preview with
-      // the guard-filtered final reply, exactly as the old non-streaming
-      // response did. A plain JSON answer (no SSE) renders the same way,
-      // with no deltas in between.
+      // Show the validated supplement until the final envelope adds the
+      // full diagnosis and its sources. JSON replies skip this preview.
       let streamed = '';
       const reply = await requestChatStream(
         request,

@@ -22,6 +22,8 @@ export function EvidenceReview({ sources, t }: Props) {
       : <ol className="space-y-3">{visible.map(({ source, index, review }) => <li key={`${source.entryId || source.source}-${index}`} className="evidence-review-item rounded-md border border-border p-3">
         <p className="font-medium text-foreground">{index + 1}. {source.heading}</p>
         <p>{source.sourceTitle || source.sourceId || source.source}</p>
+        {source.entryType === '待审知识卡' && source.source.startsWith('https://github.com/srt2777/AgriDx/blob/') &&
+          <a className="underline" href={source.source} target="_blank" rel="noreferrer">{t('打开原卡', 'Open source card')} · {source.entryId}</a>}
         <dl className="my-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
           <div><dt>{t('来源标记', 'Provenance')}</dt><dd className="font-medium text-foreground">{review.provenance === 'verified' ? t('已索引 · 标记已核验', 'Indexed · marked reviewed') : review.provenance === 'general' ? t('通识 · 非具体机型手册', 'General · not a model manual') : review.provenance === 'failed' ? t('核验失败 · 需回查来源', 'Verification failed · inspect source') : t('核验或索引信息不足', 'Review or indexing information missing')}</dd></div>
           <div><dt>{t('适用范围', 'Applicability')}</dt><dd className="font-medium text-foreground">{review.scope === 'matched' ? t('标记匹配 · 仍需核对配置', 'Marked matched · check configuration') : review.scope === 'general' ? t('通用参考 · 非本机适用证明', 'General reference · no model proof') : t('待核对机型与配置', 'Check model and configuration')}</dd></div>

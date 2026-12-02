@@ -1,3 +1,4 @@
+import { tractorCards } from './knowledge/card-archive';
 import { getLiterature } from './knowledge/literature';
 import { getMemoryStore } from './memory/store';
 import fs from 'node:fs';
@@ -31,7 +32,7 @@ export function createServerRuntime(): ServerRuntime {
   return {
     rootDirectory, version, getMemoryStore,
     telemetry: telemetryFromEnvironment(rootDirectory),
-    diagnose: createDiagnosticService(llm, { literatureSearch: getLiterature }),
+    diagnose: createDiagnosticService(llm, { literatureSearch: getLiterature, cardArchive: tractorCards }),
     getKnowledgeStats: stats,
     getLlmStatus: () => llm.getStatus(),
     getCatalog: getKnowledgeCatalog,

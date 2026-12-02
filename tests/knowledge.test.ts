@@ -68,15 +68,22 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
   const entryText = new Map(peekKnowledgeSnapshot()!.chunks.map(chunk => [chunk.entryId, chunk.text]));
   assert.equal(stats().archivedEntries, indexed.length);
   assert.equal(stats().chunks, indexed.length + stats().learningEntries + 9);
+  // Source model ranges repeat across entries. Scope aliases are fixed for this snapshot.
+  const rangeModelsBySource = new Map<string, Set<string>>();
   const entries = indexed.map(({ entry_id, source_id, title, brand, model, models, entry_type, required_manual_number, required_brake_system }) => {
     let exactModel = models?.[0] ?? sourceModels.get(source_id)?.[0] ?? model;
     const range = sourceModels.get(source_id);
     const titleModels = resolveScope(title, {}).models.filter((item) => !['国三', '国四'].includes(item));
-    const rangeModels = new Set(range?.flatMap((item) => resolveScope('', { model: item }).models));
+    let rangeModels = rangeModelsBySource.get(source_id);
+    if (titleModels.length > 1 && range && !rangeModels) {
+      rangeModels = new Set(range.flatMap(item => resolveScope('', { model: item }).models));
+      rangeModelsBySource.set(source_id, rangeModels);
+    }
     // A manual-index title can ask about the whole documented range; repair entries stay exact.
-    if (entry_type === '资料索引' && range && titleModels.length > 1 && titleModels.every((item) => rangeModels.has(item))) {
+    const titleMatchesRange = titleModels.length > 1 && rangeModels && titleModels.every(item => rangeModels.has(item));
+    if (entry_type === '资料索引' && range && titleMatchesRange) {
       exactModel = range.join('/');
-    } else if (titleModels.length > 1 && titleModels.every((item) => rangeModels.has(item))) {
+    } else if (titleMatchesRange) {
       // A repair title naming several models (e.g. 更换初级和次级滤芯（1204、1354型）)
       // must be asked with exactly those models; asking with only the first one
       // reads as an identity conflict and returns nothing.

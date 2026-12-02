@@ -14,10 +14,9 @@ import type { MemoryMessage, SessionDetail } from '../../shared/memory';
  *   event: delta, data: {"text": "..."}   AI supplement chunks, in order
  *   event: done,  data: <the full JSON envelope, identical to the JSON path>
  *   event: error, data: {"error": "...", "code": "..."}  only if the turn fails after streaming started
- * Deltas are the raw AI supplement before the answer guard runs, so they
- * are a provisional preview: the `done` envelope (guard-filtered,
- * rendered, with memory/coordination metadata) is authoritative and the
- * client must replace the preview with it. Clients that do not ask for
+ * The diagnostic service emits the accepted AI supplement after validation.
+ * The client replaces that preview with the rendered answer and metadata
+ * from the authoritative `done` envelope. Clients that do not ask for
  * SSE (including the robot firmware) get exactly today's JSON response.
  */
 export function createChatRoutes(diagnose: DiagnosticService, store = getMemoryStore): Router {

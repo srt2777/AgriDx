@@ -1694,6 +1694,20 @@
       "base": "4.1.95",
       "version": "4.1.96",
       "date": "2026-11-29"
+    },
+    {
+      "id": "kb-20261129-zb75c-chassis",
+      "kind": "knowledge",
+      "base": "4.1.96",
+      "version": "4.1.97",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "dev-agent-integration-20261202",
+      "kind": "feature",
+      "base": "4.1.97",
+      "version": "4.1.98",
+      "date": "2026-12-02"
     }
   ]
 }
