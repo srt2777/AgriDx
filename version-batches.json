@@ -1696,11 +1696,11 @@
       "date": "2026-11-29"
     },
     {
-      "id": "guard-chat-preview-20261202",
-      "kind": "fix",
+      "id": "kb-20261129-zb75c-chassis",
+      "kind": "knowledge",
       "base": "4.1.96",
       "version": "4.1.97",
-      "date": "2026-12-02"
+      "date": "2026-11-29"
     }
   ]
 }
