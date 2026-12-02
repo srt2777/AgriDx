@@ -70,3 +70,9 @@ Node 请求在答复前断开会向影子循环传递 AbortSignal（答复发出
 ### 文献归档与研究知识
 
 宿主 `buildContextRegistry(memory, literatureSearch)` 可注入 Node 分片或浏览器静态分片读取器，暴露只读 `search_literature`；`search_research_knowledge` 和 `get_knowledge_entry` 可获取 RK 正文研究条目。引用保留 DOI/章节/工况/核验状态，元数据不能冒充科学结论，研究结论不能冒充具体机型维修规程。聊天显式文献/研究检索直接由本地引用路径回答，后台 shadow 仍不参与可见答案。数据及计数边界见 `data/research-knowledge/README.md`。
+
+### 第二批拖拉机知识卡
+
+在诊断聊天中输入 `查知识卡：Branson 3120R 空气滤清器` 可检索相关卡片，输入 `KB-BRANSON-20R-180` 可读对应正文。答案附原卡链接、来源编号、定位和适用条件。普通机型问题匹配到相关待审卡时，答复另附参考链接。来源标签显示待核验，诊断依据沿用已审核的知识索引。
+
+正式服务和静态开发版均提供 `search_reference_cards` 只读工具，每次最多返回三条。`get_knowledge_entry` 按编号读取正文，可用来源编号进一步限定。正式服务读取随仓库提供的 Markdown，静态版按需读取同版本的目录和命中分册。语料范围为 52,395 张待审新增卡，139 张取代卡排除，941 个主线既有编号仍从原索引读取。

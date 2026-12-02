@@ -1,6 +1,8 @@
 /// <reference types="node" />
 import { catalogJsonParts } from '../../shared/catalog-json';
 import { relationJsonChunks } from '../../shared/relation-json';
+import { relatedCardLinks } from '../../shared/card-reference';
+import { previewTractorCards } from './reference-cards';
 import { requestLiterature } from '../features/knowledge/literature-api';
 import { createDiagnosticService } from '../../server/diagnosis/service';
 import { previewAiProvider, readPreviewAiStatus } from './ai-gateway';
@@ -21,12 +23,12 @@ let ready = false;
 /** Reuse canonical retrieval, coordination and output checks with a same-origin AI proxy. */
 async function diagnose(request: DiagnosticRequest, memory?: { session: SessionDetail; priorReports: PriorDeviceReport[] }, signal?: AbortSignal): Promise<ChatResponse> {
   const status = await readPreviewAiStatus(signal);
-  const service = createDiagnosticService(previewAiProvider(status, signal), { config: { logDecisions: false }, literatureSearch: (params, signal) => requestLiterature(params, signal ?? new AbortController().signal) });
+  const service = createDiagnosticService(previewAiProvider(status, signal), { config: { logDecisions: false }, cardArchive: previewTractorCards, literatureSearch: (params, signal) => requestLiterature(params, signal ?? new AbortController().signal) });
   const payload = await service(status.enabled ? request : { ...request, diagnosisMode: 'knowledge_only' }, memory, signal);
   signal?.throwIfAborted();
   if (!status.enabled && payload.diagnosticReply) {
     payload.diagnosticReply.understanding += '当前为仅本地检索的开发预览，本次没有调用外部 AI。';
-    const content = renderDiagnosticReply(payload.diagnosticReply);
+    const content = renderDiagnosticReply(payload.diagnosticReply) + relatedCardLinks(payload.knowledgeSources);
     payload.choices[0].message.content = content;
     payload.localSummary = content;
   }
