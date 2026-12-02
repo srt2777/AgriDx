@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { build } from 'vite';
 import { rootDir, runPackageBin } from './lib/process.mjs';
+import { previewCardAssets } from './lib/card-archive.mjs';
 import { knowledgeSnapshotPlugin } from './lib/dev-preview.mjs';
 
 const { version } = JSON.parse(readFileSync(path.join(rootDir, 'package.json'), 'utf8'));
@@ -13,7 +14,7 @@ const release = { version, commit, branch, repository, builtAt: new Date().toISO
 runPackageBin('typescript', 'tsc', ['-b', 'tsconfig.app.json']);
 await build({
   root: rootDir, configFile: path.join(rootDir, 'vite.config.ts'), base: '/',
-  plugins: [knowledgeSnapshotPlugin()],
+  plugins: [knowledgeSnapshotPlugin(), previewCardAssets(rootDir)],
   define: {
     __AGRIDX_DEV_PREVIEW__: 'true',
     __AGRIDX_PREVIEW_RELEASE__: JSON.stringify(release),
