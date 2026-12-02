@@ -1,3 +1,4 @@
+import archiveScopeTokens from './tractor-card-scope-tokens.json';
 import type { ChatKnowledgeSource, ChatResponse } from './chat';
 
 type CardRow = [id: string, title: string, line: number];
@@ -11,6 +12,7 @@ const sourceRoot = 'https://github.com/srt2777/AgriDx/blob/f8598d87145063e3feb9a
 const norm = (value: string) => value.normalize('NFKC').toLowerCase();
 const segmenter = typeof Intl.Segmenter === 'function' ? new Intl.Segmenter('zh', { granularity: 'word' }) : undefined;
 const stopWords = new Set(['查找','查看','请问','一下','如何','这个','什么','怎么','哪些','怎样','拖拉机','知识卡','资料','请','的']);
+const coveredScope = new Set(archiveScopeTokens);
 const exactId = /^KB-[a-z0-9_.-]+$/i;
 const modelWords = (value: string): string[] => norm(value).match(/[a-z0-9]+(?:[.][0-9]+)?/g) ?? [];
 const brandTags: Record<string, string> = { '约翰迪尔':'jd', '久保田':'kubota', '纽荷兰':'new-holland', '福特':'ford', '麦赛福格森':'massey', '道依茨法尔':'deutz', '凯斯':'case' };
@@ -27,6 +29,12 @@ export function createCardArchive(loadCatalog: () => Promise<CardDocument[]>, re
     const query = input.trim();
     if (!query || query.length > 200) return [];
     signal?.throwIfAborted();
+    // Ordinary device chat stays offline for machines outside this batch. Explicit
+    // searches can still find individual variants mentioned only within a heading.
+    if (scope) {
+      const deviceTokens = modelWords(scope.model ?? '').filter(word => /\d/.test(word));
+      if (!deviceTokens.length || deviceTokens.some(word => !coveredScope.has(word))) return [];
+    }
     catalog ??= loadCatalog().catch(error => { catalog = undefined; throw error; });
     const docs = await catalog;
     signal?.throwIfAborted();

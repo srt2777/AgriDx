@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import scopeTokens from '../shared/tractor-card-scope-tokens.json';
 import assert from 'node:assert/strict';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
@@ -14,6 +15,10 @@ const chat = createDiagnosticService({hasAnyConfigured: () => false, chat: async
 
 test('all active candidate IDs have a unique Markdown heading; canonical and retired cards stay in their original paths', async () => {
   const catalog = await buildCardCatalog(process.cwd());
+  const expectedTokens = new Set(catalog.flatMap(doc =>
+    ((doc.title + ' ' + doc.filename.slice(0,-3)).normalize('NFKC').toLowerCase().match(/[a-z0-9]+(?:[.][0-9]+)?/g) ?? [])
+      .filter(token => /\d/.test(token))));
+  assert.deepEqual(scopeTokens, [...expectedTokens].sort());
   const ids = new Set(catalog.flatMap(doc => doc.cards.map(row => row[0])));
   assert.equal(ids.size, 52395);
   assert.ok(ids.has(id));
@@ -53,6 +58,8 @@ test('exact and natural chat requests carry stable, reference-only citations and
 test('missing data yields no fabricated references, a later request may retry, and caller cancellation propagates',async () => {
   let tries=0;
   const archive=createCardArchive(async()=>{ tries++; throw Error('offline'); },async()=>{ throw Error('unexpected read'); });
+  assert.deepEqual(await archive.search('水温过高', undefined, {brand:'东方红', model:'LF1504'}), []);
+  assert.equal(tries, 0);
   assert.equal((await cardLookupReply('查第二批知识卡：空气滤清器',archive))?.knowledgeSources.length,0);
   await cardLookupReply('查第二批知识卡：空气滤清器',archive);
   assert.equal(tries,2);
