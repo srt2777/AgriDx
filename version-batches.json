@@ -1715,6 +1715,13 @@
       "base": "4.1.98",
       "version": "4.1.99",
       "date": "2026-12-02"
+    },
+    {
+      "id": "kb-20261203-tractor-candidate-omal234820",
+      "kind": "knowledge",
+      "base": "4.1.99",
+      "version": "4.1.100",
+      "date": "2026-12-03"
     }
   ]
 }

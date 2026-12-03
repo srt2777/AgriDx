@@ -20,7 +20,9 @@ test('all active candidate IDs have a unique Markdown heading; canonical and ret
       .filter(token => /\d/.test(token))));
   assert.deepEqual(scopeTokens, [...expectedTokens].sort());
   const ids = new Set(catalog.flatMap(doc => doc.cards.map(row => row[0])));
-  assert.equal(ids.size, 52395);
+  assert.equal(ids.size, 52383);
+  assert.ok(!ids.has('KB-JD-6R-719'));
+  assert.ok(ids.has('KB-JD-6R-529'));
   assert.ok(ids.has(id));
   assert.ok(!ids.has('KB-JD-3025D-3035D-3043D-002'));
   assert.ok(!ids.has('KB-JD-8RG4-OMTA30801-G3-CN-100'));

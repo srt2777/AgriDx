@@ -12857,5 +12857,58 @@
       "LX4020HSDC",
       "LX4020HSDCC"
     ]
+  },
+  {
+    "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+    "brand": "约翰迪尔",
+    "model": "6R 110 / 6R 120 / 6R 130 / 6R 140 / 6R 150",
+    "models": [
+      "6R 110",
+      "6R 120",
+      "6R 130",
+      "6R 140",
+      "6R 150"
+    ],
+    "title": "OPERATOR'S MANUAL",
+    "title_status": "已核对",
+    "title_evidence": "约翰迪尔 PDF 物理第1页封面及型号栏",
+    "document_type": "拖拉机整机操作说明书 PDF",
+    "language": "英文",
+    "role": "整机使用与保养说明书",
+    "source_level": "约翰迪尔官方技术出版物目录下载原件",
+    "path": "知识库/原始农机说明书/约翰迪尔/6R-OMAL234820-PDF-07AUG2026/来源记录.md",
+    "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=6R+110",
+    "version": "OMAL234820 07AUG2026，欧洲版／出口版",
+    "version_date": "2026-08-07",
+    "scope_boundary": "限 OMAL234820 07AUG2026 英文欧洲版所列 6R 110、6R 120、6R 130、6R 140、6R 150（MY22 起）及对应实装配置。按随车手册和铭牌核对。",
+    "required_market": "EU",
+    "emission_stage_unknown": true,
+    "status": "证据页文本及图像已核验。核验范围限于所列选页。",
+    "collected_at": "2026-12-03",
+    "storage_type": "link_and_source_record",
+    "sha256": "b53b66711c2d3db06f481bae4de744a17354b3d27a6766de7f11d4002cbf5a55",
+    "bytes": 1942,
+    "manual_sha256": "745f4b09f11ad90509e245404781d1a768e27554814b54444d0efed60298dcf1",
+    "manual_bytes": 41862957,
+    "manual_pdf_pages": 792,
+    "verified_pdf_pages": {
+      "1": "封面，书名、机型、发动机范围、编号、印刷版本、市场和语言。",
+      "46": "印刷第10-2页，MX 小车架车型表。",
+      "56": "印刷第20-7页，下坡行驶发动机安全说明起始。",
+      "57": "印刷第20-8页，下坡行驶发动机安全说明续页及可逆风扇起始。",
+      "58": "印刷第20-9页，可逆风扇操作续页及加注燃油箱段。",
+      "484": "印刷第90E-1页，雨刮及洗涤系统图、开关标识与挡位表。",
+      "513": "印刷第90I-3页，打开后窗及后窗雨刮归位限制。",
+      "552": "印刷第210-2页，保养间隔、发动机配置行与工况条件。",
+      "696": "印刷第220D-1页，机油尺、机油液位表、驱动皮带、粘性风扇、四缸冷却液液位。",
+      "697": "印刷第220D-2页，四缸发动机进气软管与卡箍的图及文字。"
+    },
+    "model_ids": [
+      "6R110",
+      "6R120",
+      "6R130",
+      "6R140",
+      "6R150"
+    ]
   }
 ]
