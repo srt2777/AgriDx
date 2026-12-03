@@ -23,7 +23,10 @@ export async function buildCardCatalog(root, emitDocument) {
       ids.add(id);
       cards.push([id, title, i + 1]);
     }
-    if (!cards.length) throw new Error('Empty card document: ' + filename);
+    if (!cards.length) {
+      if (markdown.includes('\n- 正式索引已接入。')) continue;
+      throw new Error('Empty card document: ' + filename);
+    }
     const header = lines.slice(0, cards[0][2] - 1);
     const title = header.find(line => line.startsWith('# '))?.slice(2) || filename.slice(0, -3);
     const source = header.find(line => /^来源编号[：:]/.test(line))?.match(/SRC-[A-Z\d_.-]+/i)?.[0];

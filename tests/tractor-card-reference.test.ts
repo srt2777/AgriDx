@@ -1,9 +1,11 @@
 import { test } from 'node:test';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
 import scopeTokens from '../shared/tractor-card-scope-tokens.json';
 import assert from 'node:assert/strict';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
-import { buildCardCatalog } from '../scripts/lib/card-archive.mjs';
+import { buildCardCatalog, cardDirectory } from '../scripts/lib/card-archive.mjs';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { tractorCards } from '../server/knowledge/card-archive';
 import { cardLookupReply, createCardArchive } from '../shared/card-reference';
@@ -20,7 +22,10 @@ test('all active candidate IDs have a unique Markdown heading; canonical and ret
       .filter(token => /\d/.test(token))));
   assert.deepEqual(scopeTokens, [...expectedTokens].sort());
   const ids = new Set(catalog.flatMap(doc => doc.cards.map(row => row[0])));
-  assert.equal(ids.size, 52383);
+  const review = await readFile(path.join(cardDirectory, '..', '条目审阅.jsonl'), 'utf8');
+  const expectedIds = new Set(review.trim().split(/\r?\n/).map(line => JSON.parse(line) as { 编号: string; 处置: string })
+    .filter(row => ['待审新增候选', '已审资料归档'].includes(row.处置)).map(row => row.编号));
+  assert.deepEqual(ids, expectedIds);
   assert.ok(!ids.has('KB-JD-6R-719'));
   assert.ok(ids.has('KB-JD-6R-529'));
   assert.ok(ids.has(id));
@@ -70,8 +75,6 @@ test('missing data yields no fabricated references, a later request may retry, a
 
 test('static chat loads the compressed catalog and only the referenced Markdown document',async t => {
   const { gzipSync } = await import('node:zlib');
-  const { readFile } = await import('node:fs/promises');
-  const { cardDirectory } = await import('../scripts/lib/card-archive.mjs');
   const { requestChatStream } = await import('../src/features/chat/api');
   const catalog = (await buildCardCatalog(process.cwd())).filter(doc => doc.filename === 'branson-20r.md');
   const requested: string[] = [];

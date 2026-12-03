@@ -370400,7 +370400,7 @@
       "entry_id": "KB-JD-6145R-6155R-6175R-6195R-6215R-140",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -370499,7 +370499,7 @@
       "entry_id": "KB-JD-6145R-6155R-6175R-6195R-6215R-151",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -370895,7 +370895,7 @@
       "entry_id": "KB-JD-6145R-6155R-6175R-6195R-6215R-195",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -371696,7 +371696,7 @@
       "entry_id": "KB-JD-6145R-6155R-6175R-6195R-6215R-285",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -376799,7 +376799,7 @@
       "entry_id": "KB-JD-6R-118",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -376862,7 +376862,7 @@
       "entry_id": "KB-JD-6R-127",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -376907,7 +376907,7 @@
       "entry_id": "KB-JD-6R-132",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -376934,7 +376934,7 @@
       "entry_id": "KB-JD-6R-135",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -377132,7 +377132,7 @@
       "entry_id": "KB-JD-6R-161",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -385313,7 +385313,7 @@
       "entry_id": "KB-JD-8RT-068",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -385790,7 +385790,7 @@
       "entry_id": "KB-JD-8RT-121",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -386942,7 +386942,7 @@
       "entry_id": "KB-JD-8RT-249",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -388517,7 +388517,7 @@
       "entry_id": "KB-JD-8RX-066",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -389003,7 +389003,7 @@
       "entry_id": "KB-JD-8RX-120",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -392117,7 +392117,7 @@
       "entry_id": "KB-JD-9R-112",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -392135,7 +392135,7 @@
       "entry_id": "KB-JD-9R-114",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -392180,7 +392180,7 @@
       "entry_id": "KB-JD-9R-119",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -392198,7 +392198,7 @@
       "entry_id": "KB-JD-9R-121",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -395789,7 +395789,7 @@
       "entry_id": "KB-JD-9RT-110",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -395834,7 +395834,7 @@
       "entry_id": "KB-JD-9RT-115",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -395852,7 +395852,7 @@
       "entry_id": "KB-JD-9RT-117",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]
@@ -401261,7 +401261,7 @@
       "entry_id": "KB-JD-9RX-107",
       "components": [
         {
-          "component_id": "navigation",
+          "component_id": "machine",
           "part_ids": []
         }
       ]

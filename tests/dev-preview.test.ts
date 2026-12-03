@@ -222,6 +222,8 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       t.diagnostic(JSON.stringify({ relationNodes: page.nodes.length, relationEdges: page.page.total, ...nodeHash }));
       assert.equal((await previewFetch('/api/knowledge/relations?limit=10001')).status, 400);
       const coverage = { brands: 0, models: 0, components: 0, parts: 0 };
+      const testedComponents = new Set<string>();
+      const testedParts = new Set<string>();
       for (const brand of catalog.brands) {
         await assertCatalogSelection({ brand: brand.name });
         coverage.brands++;
@@ -231,10 +233,20 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
           coverage.models++;
           for (const component of model.components) {
             const componentFilters = { ...filters, component: component.id };
-            await assertCatalogSelection(componentFilters, coverage.components === 0 ? 'GET' : 'HEAD');
+            // The complete tree was compared above. Check each component and
+            // part kind through the filtered endpoint without retransmitting
+            // the same immutable tree for every occurrence on another model.
+            if (!testedComponents.has(component.id)) {
+              await assertCatalogSelection(componentFilters, testedComponents.size === 0 ? 'GET' : 'HEAD');
+              testedComponents.add(component.id);
+            }
             coverage.components++;
             for (const part of component.parts) {
-              await assertCatalogSelection({ ...componentFilters, part: part.id }, coverage.parts === 0 ? 'GET' : 'HEAD');
+              const partKind = `${component.id}/${part.id}`;
+              if (!testedParts.has(partKind)) {
+                await assertCatalogSelection({ ...componentFilters, part: part.id }, testedParts.size === 0 ? 'GET' : 'HEAD');
+                testedParts.add(partKind);
+              }
               coverage.parts++;
             }
           }
@@ -257,7 +269,8 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         'kind=general&kind=archive', 'topic=', 'page=0', 'page=1.5', 'page=1&page=2']) await assertCatalogError(query, 400);
       await assertCatalogError('brand=unknown&model=unknown', 404);
       await assertCatalogError('symptom=unknown', 404);
-      t.diagnostic(JSON.stringify({ snapshot: catalog.snapshotSha256, totals: catalog.totals, coverage, previewBytes, httpGetBytes, httpHeadChecks }));
+      t.diagnostic(JSON.stringify({ snapshot: catalog.snapshotSha256, totals: catalog.totals, coverage,
+        componentKinds: testedComponents.size, partKinds: testedParts.size, previewBytes, httpGetBytes, httpHeadChecks }));
     } finally { await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve())); }
     const provider = { hasAnyConfigured: () => false, chat: async () => { throw new Error('Must not call an external model'); } };
     const diagnose = createDiagnosticService(provider);

@@ -12935,7 +12935,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "1023E",
+      "1026R"
+    ]
   },
   {
     "source_id": "SRC-JD-1120-OML29423",
@@ -12962,7 +12966,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "1020",
+      "1120",
+      "1630"
+    ]
   },
   {
     "source_id": "SRC-JD-1640-2040-2040S-OML40926",
@@ -12989,7 +12998,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "1640",
+      "2040",
+      "2040S"
+    ]
   },
   {
     "source_id": "SRC-JD-1830-2030-2130-OML31484",
@@ -13016,7 +13030,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "1830",
+      "2030",
+      "2130"
+    ]
   },
   {
     "source_id": "SRC-JD-2020-OML25199",
@@ -13041,7 +13060,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2020"
+    ]
   },
   {
     "source_id": "SRC-JD-2030-2130-OML30266",
@@ -13067,7 +13089,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2030",
+      "2130"
+    ]
   },
   {
     "source_id": "SRC-JD-2040-2240-OMR71859",
@@ -13093,7 +13119,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2040",
+      "2240"
+    ]
   },
   {
     "source_id": "SRC-JD-2140-OML34755",
@@ -13118,7 +13148,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2140"
+    ]
   },
   {
     "source_id": "SRC-JD-2155-2355-2555-2755-OML60034",
@@ -13146,7 +13179,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2155",
+      "2355",
+      "2555",
+      "2755"
+    ]
   },
   {
     "source_id": "SRC-JD-2305-OMLVU23228",
@@ -13171,7 +13210,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2305"
+    ]
   },
   {
     "source_id": "SRC-JD-2320-OMLVU20931",
@@ -13196,7 +13238,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2320"
+    ]
   },
   {
     "source_id": "SRC-JD-2440-2640-OMR62127",
@@ -13222,7 +13267,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2440",
+      "2640"
+    ]
   },
   {
     "source_id": "SRC-JD-2755-2855N-OML64485",
@@ -13248,7 +13297,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2855N",
+      "2755"
+    ]
   },
   {
     "source_id": "SRC-JD-2755-2855N-UTILITY-OML57754",
@@ -13274,7 +13327,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2855N",
+      "2755"
+    ]
   },
   {
     "source_id": "SRC-JD-2840-OML32582",
@@ -13299,7 +13356,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2840"
+    ]
   },
   {
     "source_id": "SRC-JD-2940-OMRW16857",
@@ -13324,7 +13384,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2940"
+    ]
   },
   {
     "source_id": "SRC-JD-2955-OML64487",
@@ -13349,7 +13412,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2955"
+    ]
   },
   {
     "source_id": "SRC-JD-2955-UTILITY-OML57755",
@@ -13374,7 +13440,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "2955"
+    ]
   },
   {
     "source_id": "SRC-JD-3010-OMR28873R",
@@ -13399,7 +13468,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3010"
+    ]
   },
   {
     "source_id": "SRC-JD-3010-OMR28871",
@@ -13424,7 +13496,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3010"
+    ]
   },
   {
     "source_id": "SRC-JD-3010-OMR32385",
@@ -13449,7 +13524,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3010"
+    ]
   },
   {
     "source_id": "SRC-JD-3010-OMR28874",
@@ -13474,7 +13552,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3010"
+    ]
   },
   {
     "source_id": "SRC-JD-3010-OMR28875",
@@ -13499,7 +13580,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3010"
+    ]
   },
   {
     "source_id": "SRC-JD-3010-OMR30590",
@@ -13524,7 +13608,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3010"
+    ]
   },
   {
     "source_id": "SRC-JD-3020-OMR41753",
@@ -13549,7 +13636,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3020"
+    ]
   },
   {
     "source_id": "SRC-JD-3020-OMR46012",
@@ -13574,7 +13664,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3020"
+    ]
   },
   {
     "source_id": "SRC-JD-3020-OMR34406",
@@ -13599,7 +13692,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3020"
+    ]
   },
   {
     "source_id": "SRC-JD-3020-OMR34407",
@@ -13624,7 +13720,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3020"
+    ]
   },
   {
     "source_id": "SRC-JD-3025E-OMLVU31846",
@@ -13650,7 +13749,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3025E",
+      "3032E-3038E"
+    ]
   },
   {
     "source_id": "SRC-JD-3032E-3038E-OMLVU20279",
@@ -13676,7 +13779,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3032E",
+      "3038E"
+    ]
   },
   {
     "source_id": "SRC-JD-3032E-3038E-OMLVU21971",
@@ -13702,7 +13809,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3032E",
+      "3038E"
+    ]
   },
   {
     "source_id": "SRC-JD-3032E-3038E-OMLVU28546",
@@ -13728,7 +13839,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3032E",
+      "3038E"
+    ]
   },
   {
     "source_id": "SRC-JD-3038E-COMPACT-UTILITY-OMLVU33984",
@@ -13753,7 +13868,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3038E"
+    ]
   },
   {
     "source_id": "SRC-JD-3038E-COMPACT-UTILITY-OMLVU34009",
@@ -13778,7 +13896,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3038E"
+    ]
   },
   {
     "source_id": "SRC-JD-3203-COMPACT-UTILITY-OMLVU17604",
@@ -13803,7 +13924,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English,Spanish, Multilingual"
+    "language": "English,Spanish, Multilingual",
+    "model_ids": [
+      "3203"
+    ]
   },
   {
     "source_id": "SRC-JD-3320-OMLVU23778",
@@ -13830,7 +13954,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3320",
+      "3520",
+      "3720"
+    ]
   },
   {
     "source_id": "SRC-JD-3320-3520-3720-OMLVU23878",
@@ -13857,7 +13986,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3320",
+      "3520",
+      "3720"
+    ]
   },
   {
     "source_id": "SRC-JD-3320-3520-3720-OMLVU26141",
@@ -13884,7 +14018,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3320",
+      "3520",
+      "3720"
+    ]
   },
   {
     "source_id": "SRC-JD-3520-3720-COMPACT-UTILITY-OMLVU20031",
@@ -13910,7 +14049,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "3520",
+      "3720"
+    ]
   },
   {
     "source_id": "SRC-JD-4000-4020-OMR46934",
@@ -13936,7 +14079,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4000",
+      "4020"
+    ]
   },
   {
     "source_id": "SRC-JD-4000-4020-OMR48273",
@@ -13962,7 +14109,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4000",
+      "4020"
+    ]
   },
   {
     "source_id": "SRC-JD-4010-COMPACT-UTILITY-OMLVU13325",
@@ -13987,7 +14138,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English, Spanish, Multilingual"
+    "language": "English, Spanish, Multilingual",
+    "model_ids": [
+      "4010"
+    ]
   },
   {
     "source_id": "SRC-JD-4010-OM-OMR32129",
@@ -14012,7 +14166,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4010"
+    ]
   },
   {
     "source_id": "SRC-JD-4010-OM-OMR30680",
@@ -14037,7 +14194,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4010"
+    ]
   },
   {
     "source_id": "SRC-JD-4020-OMR34410",
@@ -14062,7 +14222,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4020"
+    ]
   },
   {
     "source_id": "SRC-JD-4020-OMR41754",
@@ -14087,7 +14250,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4020"
+    ]
   },
   {
     "source_id": "SRC-JD-4050-4250-4450-OMRW16851",
@@ -14114,7 +14280,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4050",
+      "4250",
+      "4450"
+    ]
   },
   {
     "source_id": "SRC-JD-4055-4255-4455-4755-4955-OMRW25631",
@@ -14143,7 +14314,14 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4055",
+      "4255",
+      "4455",
+      "4755",
+      "4955"
+    ]
   },
   {
     "source_id": "SRC-JD-4055-4255-4455-4755-4955-OMAR110280",
@@ -14172,7 +14350,14 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4055",
+      "4255",
+      "4455",
+      "4755",
+      "4955"
+    ]
   },
   {
     "source_id": "SRC-JD-4055-4255-4455-OMRW25629",
@@ -14199,7 +14384,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4255",
+      "4455",
+      "4055"
+    ]
   },
   {
     "source_id": "SRC-JD-4105-OM-OMLV19957",
@@ -14224,7 +14414,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4105"
+    ]
   },
   {
     "source_id": "SRC-JD-4110-4115-OM-OMLVU13326",
@@ -14250,7 +14443,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English, Spanish, Multilingual"
+    "language": "English, Spanish, Multilingual",
+    "model_ids": [
+      "4110",
+      "4115"
+    ]
   },
   {
     "source_id": "SRC-JD-4120-4320-4520-4720-OM-OMLVU17927",
@@ -14278,7 +14475,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4120",
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4120-4320-4520-4720-OM-OMLVU23477",
@@ -14306,7 +14509,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4120",
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4120-4320-4520-4720-OM-OMLVU20935",
@@ -14334,7 +14543,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4120",
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4120-4320-4520-4720-OM-OMLVU23901",
@@ -14362,7 +14577,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4120",
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4210-4310-4410-OM-OMLVU13193",
@@ -14389,7 +14610,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English, Spanish, Multilingual"
+    "language": "English, Spanish, Multilingual",
+    "model_ids": [
+      "4210",
+      "4310",
+      "4410"
+    ]
   },
   {
     "source_id": "SRC-JD-4230-4430-OM-OML32713",
@@ -14415,7 +14641,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4230",
+      "4430"
+    ]
   },
   {
     "source_id": "SRC-JD-4230-OM-OMR65347",
@@ -14440,7 +14670,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4230"
+    ]
   },
   {
     "source_id": "SRC-JD-4230-ROW-CROP-OM-OMR53779",
@@ -14465,7 +14698,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4230"
+    ]
   },
   {
     "source_id": "SRC-JD-4320-4520-4720-OM-OMLVU19002",
@@ -14492,7 +14728,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4320-4520-4720-OM-OMLVU22975",
@@ -14519,7 +14760,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4320-4520-4720-OM-OMLVU23884",
@@ -14546,7 +14792,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4320-4520-4720-OM-OMLVU26161",
@@ -14573,7 +14824,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4320",
+      "4520",
+      "4720"
+    ]
   },
   {
     "source_id": "SRC-JD-4430-OM-OMR65532",
@@ -14598,7 +14854,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4430"
+    ]
   },
   {
     "source_id": "SRC-JD-4520-OM-OMR46935",
@@ -14623,7 +14882,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4520"
+    ]
   },
   {
     "source_id": "SRC-JD-4555-4755-4955-OMRW25630",
@@ -14650,7 +14912,12 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4555",
+      "4755",
+      "4955"
+    ]
   },
   {
     "source_id": "SRC-JD-4640-AND-4840-OM-OMR65463",
@@ -14676,7 +14943,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4640",
+      "4840"
+    ]
   },
   {
     "source_id": "SRC-JD-4650-4850-ROW-CROP-OM-OMRW16854",
@@ -14702,7 +14973,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4650",
+      "4850"
+    ]
   },
   {
     "source_id": "SRC-JD-4755-4955-OM-OMAR112286",
@@ -14728,7 +15003,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "4755",
+      "4955"
+    ]
   },
   {
     "source_id": "SRC-JD-5020-ROW-CROP-OM-OMR46936",
@@ -14753,7 +15032,10 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "5020"
+    ]
   },
   {
     "source_id": "SRC-JD-5036D-5038D-5039D-5042D-5045D-5050D-5105-5205-5005-OMSJ46857",
@@ -14786,7 +15068,18 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "5005",
+      "5036D",
+      "5038D",
+      "5039D",
+      "5042D",
+      "5045D",
+      "5050D",
+      "5105",
+      "5205"
+    ]
   },
   {
     "source_id": "SRC-JD-5E-OMSJ301048",
@@ -14814,7 +15107,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "5045E",
+      "5055E",
+      "5065E",
+      "5075E"
+    ]
   },
   {
     "source_id": "SRC-JD-5085M-5100M-5100MH-5115M-5115ML-OMSU30108",
@@ -14843,7 +15142,14 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "5085M",
+      "5100M",
+      "5100MH",
+      "5115M",
+      "5115ML"
+    ]
   },
   {
     "source_id": "SRC-JD-6E-OMSU65193",
@@ -14872,7 +15178,14 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "6110E",
+      "6100E",
+      "6125E",
+      "6115E",
+      "6130E"
+    ]
   },
   {
     "source_id": "SRC-JD-6110M-6120M-6130M-6145M-OMAL219620",
@@ -14900,7 +15213,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "6110M",
+      "6120M",
+      "6130M",
+      "6145M"
+    ]
   },
   {
     "source_id": "SRC-JD-6145R-6155R-6175R-6195R-6215R-OMAL225936-PDF-F137886C",
@@ -14929,7 +15248,14 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "6145R",
+      "6155R",
+      "6175R",
+      "6195R",
+      "6215R"
+    ]
   },
   {
     "source_id": "SRC-JD-7R-OMRE579770",
@@ -14959,7 +15285,15 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "7210R",
+      "7230R",
+      "7250R",
+      "7270R",
+      "7290R",
+      "7310R"
+    ]
   },
   {
     "source_id": "SRC-JD-8RT-OMTA28802",
@@ -14987,7 +15321,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "8RT340",
+      "8RT410",
+      "8RT310",
+      "8RT370"
+    ]
   },
   {
     "source_id": "SRC-JD-8RX-OMRE593160",
@@ -15015,7 +15355,13 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "8RX310",
+      "8RX340",
+      "8RX370",
+      "8RX410"
+    ]
   },
   {
     "source_id": "SRC-JD-9R-OMTR138000",
@@ -15049,7 +15395,19 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "9R390",
+      "9R440",
+      "9R490",
+      "9R490SCRAPER",
+      "9R540",
+      "9R540SCRAPER",
+      "9R590",
+      "9R590SCRAPER",
+      "9R640",
+      "9R640SCRAPER"
+    ]
   },
   {
     "source_id": "SRC-JD-9RT-OMTR118847",
@@ -15079,7 +15437,15 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "9RT470",
+      "9RT470SCRAPER",
+      "9RT520",
+      "9RT520SCRAPER",
+      "9RT570",
+      "9RT570SCRAPER"
+    ]
   },
   {
     "source_id": "SRC-JD-9RX-OMTA40195",
@@ -15106,6 +15472,11 @@
     "collected_at": "2026-12-03",
     "title_status": "已核对",
     "title_evidence": "原件封面编号和相同PDF哈希",
-    "language": "English"
+    "language": "English",
+    "model_ids": [
+      "9RX710",
+      "9RX770",
+      "9RX830"
+    ]
   }
 ]
