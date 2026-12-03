@@ -293,10 +293,14 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
     (!filters.topic || (entry.collection === 'learning' && entry.topic === filters.topic)) &&
     (!filters.entryType || (entry.collection === 'archive' && entry.entryType === filters.entryType)) &&
     (!filters.role || (entry.collection === 'archive' && Boolean(entry.roles?.includes(filters.role)))) && terms.every(term => searchable.includes(term));
-  const matches: SearchableLibraryEntry[] = [];
-  for (const row of state.library) {
-    const match = matchesView(row) ? row : row.editions?.find(matchesView);
-    if (match) matches.push(match);
+  const unfiltered = collection === 'all' && !filters.model && !filters.kind && !filters.topic &&
+    !filters.entryType && !filters.role && terms.length === 0;
+  const matches = unfiltered ? state.library : [];
+  if (!unfiltered) {
+    for (const row of state.library) {
+      const match = matchesView(row) ? row : row.editions?.find(matchesView);
+      if (match) matches.push(match);
+    }
   }
   const pageSize = 20;
   const requested = Number(filters.page ?? '1');

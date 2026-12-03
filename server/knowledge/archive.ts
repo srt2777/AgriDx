@@ -455,7 +455,8 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
   }
 
   const sidecar = loadRoleSidecar(INDEX_ROOT);
-  const documents = new Map<string, Map<string, { heading: string; text: string }>>();
+  const realArchiveRoot = fs.realpathSync(archiveRoot);
+  const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
   const entriesText = fs.readFileSync(path.join(INDEX_ROOT, 'entries.jsonl'), 'utf8');
@@ -484,26 +485,27 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
 
     validateEvidenceScope(entry, source, entry.entry_id);
     const file = path.resolve(process.cwd(), entry.knowledge_path);
-    const relative = path.relative(archiveRoot, file);
-    const realRelative = path.relative(fs.realpathSync(archiveRoot), fs.realpathSync(file));
-    if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
-      throw new Error(`知识文档必须位于整理后的知识库内：${entry.entry_id}`);
+    let document = documents.get(file);
+    if (!document) {
+      const relative = path.relative(archiveRoot, file);
+      const realRelative = path.relative(realArchiveRoot, fs.realpathSync(file));
+      if ([relative, realRelative].some((rel) => rel.startsWith(`..${path.sep}`) || rel === '..' || path.isAbsolute(rel)) || !file.endsWith('.md')) {
+        throw new Error(`知识文档必须位于整理后的知识库内：${entry.entry_id}`);
+      }
+      const sections = parseArchiveSections(fs.readFileSync(file, 'utf8'));
+      // Every indexed section of this file uses the same checked path and introduction.
+      const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
+        .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
+      document = { sections, inheritedScope };
+      documents.set(file, document);
     }
-    let sections = documents.get(file);
-    if (!sections) {
-      sections = parseArchiveSections(fs.readFileSync(file, 'utf8'));
-      documents.set(file, sections);
-    }
-    const section = sections.get(entry.entry_id);
+    const section = document.sections.get(entry.entry_id);
     if (!section?.text) throw new Error(`索引对应的知识章节缺失：${entry.entry_id}`);
-    // Inherited market/configuration limits in the manual's introduction apply to every entry.
-    const inheritedScope = sections.get('来源与适用范围')?.text.split('\n')
-      .filter((line) => /^- (仅适用|型号：|适用：|资料性质：|整理日期：)/.test(line)).join('\n');
     const citations = section.text.split('\n').filter(line => line.startsWith('- 分册依据：'));
     const figures = section.text.split('\n').filter(line => /^- 分册图表(?:查值|边界)：/.test(line));
     const primaryText = citations.length || figures.length ? section.text.split('\n').filter(line => !/^- 分册(?:依据|图表查值|图表边界)：/.test(line)).join('\n').trim() : section.text;
     if (source.verified_html_chapters) validateElectronicCitation(source, entry.locator, primaryText, entry.entry_id);
-    const primary = evidenceChunk(entry, source, section.heading, primaryText, inheritedScope);
+    const primary = evidenceChunk(entry, source, section.heading, primaryText, document.inheritedScope);
     if (entry.edition_evidence !== undefined || citations.length || figures.length) {
       primary.editionEvidence = loadEditionEvidence(entry, source, sourceMap, section.heading, citations, figures);
     }
