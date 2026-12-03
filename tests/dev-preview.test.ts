@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { createHash } from 'node:crypto';
 import { once } from 'node:events';
-import { get } from 'node:http';
+import { get, request } from 'node:http';
 import express from 'express';
 import { build } from 'vite';
 import { knowledgeSnapshotPlugin, createKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
@@ -83,6 +83,26 @@ async function assertCatalogHttp(url: string, expected: ExpectedField[]) {
   compare.finish();
 }
 
+/** Express HEAD uses the GET handler and reports the length and digest of the
+ * complete entity. Verify that representation without replicating the shared
+ * brand tree over loopback for every model, component, and part. */
+async function assertCatalogHttpRepresentation(url: string, expected: ExpectedField[]) {
+  const hash = createHash('sha1');
+  let size = 0;
+  for (const field of expected) {
+    hash.update(field.bytes);
+    size += field.bytes.length;
+  }
+  const etag = `"${size.toString(16)}-${hash.digest('base64').slice(0, 27)}"`;
+  const response = await new Promise<import('node:http').IncomingMessage>((resolve, reject) =>
+    request(url, { method: 'HEAD' }, resolve).once('error', reject).end());
+  assert.equal(response.statusCode, 200, url);
+  assert.match(response.headers['content-type'] ?? '', /^application\/json\b/, url);
+  assert.equal(response.headers['content-length'], String(size), url);
+  assert.equal(response.headers.etag, etag, url);
+  for await (const chunk of response) assert.equal(chunk.length, 0, url);
+}
+
 /** Durations differ by runtime; every other response field must match the server contract. */
 function responseWithoutTimings(response: ChatResponse) {
   assert.ok(response.diagnosisTrace, 'preview must retain the diagnosis trace');
@@ -145,23 +165,25 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       return parts;
     }
     const app = express();
-    // These requests always demand the full entity; they never send conditional headers.
-    app.disable('etag');
+    app.set('etag', 'strong');
     app.use('/api', createCatalogRoutes(getKnowledgeCatalog));
     const server = app.listen(0, '127.0.0.1'); await once(server, 'listening');
     try {
       const address = server.address(); assert.ok(address && typeof address !== 'string');
       const origin = `http://127.0.0.1:${address.port}`;
-      let bytesPerTransport = 0;
-      async function assertCatalogSelection(filters: CatalogFilters) {
+      let previewBytes = 0, httpGetBytes = 0, httpHeadChecks = 0;
+      async function assertCatalogSelection(filters: CatalogFilters, method: 'GET' | 'HEAD' = 'GET') {
         const query = new URLSearchParams(Object.entries(filters));
         const url = '/api/knowledge/catalog?' + query;
         const expected = expectedFields(getKnowledgeCatalog(filters));
         await Promise.all([
           previewFetch(url).then((response: Response) => assertCatalogBody(response, expected, 'preview ' + url)),
-          assertCatalogHttp(origin + url, expected),
+          method === 'GET' ? assertCatalogHttp(origin + url, expected) : assertCatalogHttpRepresentation(origin + url, expected),
         ]);
-        bytesPerTransport += expected.reduce((size, field) => size + field.bytes.length, 0);
+        const size = expected.reduce((sum, field) => sum + field.bytes.length, 0);
+        previewBytes += size;
+        if (method === 'GET') httpGetBytes += size;
+        else httpHeadChecks++;
       }
       async function assertCatalogError(query: string, status: number) {
         const url = '/api/knowledge/catalog?' + query;
@@ -205,14 +227,14 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         coverage.brands++;
         for (const model of brand.models) {
           const filters = { brand: brand.name, model: model.name };
-          await assertCatalogSelection(filters);
+          await assertCatalogSelection(filters, coverage.models === 0 ? 'GET' : 'HEAD');
           coverage.models++;
           for (const component of model.components) {
             const componentFilters = { ...filters, component: component.id };
-            await assertCatalogSelection(componentFilters);
+            await assertCatalogSelection(componentFilters, coverage.components === 0 ? 'GET' : 'HEAD');
             coverage.components++;
             for (const part of component.parts) {
-              await assertCatalogSelection({ ...componentFilters, part: part.id });
+              await assertCatalogSelection({ ...componentFilters, part: part.id }, coverage.parts === 0 ? 'GET' : 'HEAD');
               coverage.parts++;
             }
           }
@@ -235,7 +257,7 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
         'kind=general&kind=archive', 'topic=', 'page=0', 'page=1.5', 'page=1&page=2']) await assertCatalogError(query, 400);
       await assertCatalogError('brand=unknown&model=unknown', 404);
       await assertCatalogError('symptom=unknown', 404);
-      t.diagnostic(JSON.stringify({ snapshot: catalog.snapshotSha256, totals: catalog.totals, coverage, bytesPerTransport }));
+      t.diagnostic(JSON.stringify({ snapshot: catalog.snapshotSha256, totals: catalog.totals, coverage, previewBytes, httpGetBytes, httpHeadChecks }));
     } finally { await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve())); }
     const provider = { hasAnyConfigured: () => false, chat: async () => { throw new Error('Must not call an external model'); } };
     const diagnose = createDiagnosticService(provider);

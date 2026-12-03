@@ -3,7 +3,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { gzipSync } from 'node:zlib';
 
-export const cardDirectory = '知识库/改动记录/2026-12-02-拖拉机知识卡第二批/待审知识卡';
+export const cardDirectory = '知识库/整理后的知识库/农用拖拉机知识库/采集记录/20261202_拖拉机手册汇编/第二批待审/待审知识卡';
 export const cardAssetDir = 'assets/tractor-cards-f8598d8';
 
 export async function buildCardCatalog(root, emitDocument) {
