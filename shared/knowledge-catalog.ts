@@ -132,6 +132,8 @@ export interface KnowledgeLibrary {
   entries: LibraryEntry[];
 }
 
+export const MANUAL_COLLECTION_TYPES = ['operator', 'repair', 'operatorMaintenance'] as const;
+
 export interface ManualCollectionStats {
   asOf: string;
   wholeManuals: number;
@@ -139,16 +141,36 @@ export interface ManualCollectionStats {
   completeSplitManuals: number;
   splitPhysicalPages: number;
   reviewedDrafts: number;
+  byType?: Record<typeof MANUAL_COLLECTION_TYPES[number], { manuals: number; physicalPages: number }>;
+  processing?: {
+    preparedPages: number;
+    ocrPages: number;
+    candidateSections: number;
+    distinctTextSegments: number;
+  };
 }
 
 export function isManualCollectionStats(value: unknown): value is ManualCollectionStats {
   if (typeof value !== 'object' || !value) return false;
   const stats = value as Partial<ManualCollectionStats>;
   const count = (n: unknown): n is number => typeof n === 'number' && Number.isSafeInteger(n) && n >= 0;
-  return typeof stats.asOf === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(stats.asOf) &&
+  if (!(typeof stats.asOf === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(stats.asOf) &&
     count(stats.wholeManuals) && count(stats.wholePhysicalPages) && stats.wholePhysicalPages >= stats.wholeManuals &&
     count(stats.completeSplitManuals) && count(stats.splitPhysicalPages) && stats.splitPhysicalPages >= stats.completeSplitManuals &&
-    count(stats.reviewedDrafts);
+    count(stats.reviewedDrafts))) return false;
+  const totalPages = stats.wholePhysicalPages + stats.splitPhysicalPages;
+  const byType = stats.byType;
+  if (byType !== undefined) {
+    if (!byType || typeof byType !== 'object') return false;
+    const types = MANUAL_COLLECTION_TYPES.map(type => byType[type]);
+    if (!types.every(type => type && count(type.manuals) && count(type.physicalPages) && type.physicalPages >= type.manuals)) return false;
+    if (types.reduce((total, type) => total + type.manuals, 0) !== stats.wholeManuals + stats.completeSplitManuals ||
+        types.reduce((total, type) => total + type.physicalPages, 0) !== totalPages) return false;
+  }
+  const progress = stats.processing;
+  return progress === undefined || (!!progress && count(progress.preparedPages) && progress.preparedPages <= totalPages &&
+    count(progress.ocrPages) && progress.ocrPages <= progress.preparedPages && count(progress.candidateSections) &&
+    count(progress.distinctTextSegments) && progress.distinctTextSegments <= progress.candidateSections);
 }
 
 export interface KnowledgeCatalog {

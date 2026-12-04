@@ -2,6 +2,23 @@
 .manual-collection-overview h2 { margin: 0 0 10px; font-size: 18px; font-weight: 650; }
 .manual-collection-overview .manual-collection-stats { margin-block: 0 8px; }
 .manual-collection-overview > p { margin: 0; font-size: 12px; color: var(--muted-foreground); }
+.manual-progress-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 15px; }
+.manual-progress-panels section { padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; }
+.manual-progress-panels h3 { margin: 0; font-size: 16px; font-weight: 650; }
+.manual-progress-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.manual-progress-toggle { display: inline-flex; align-items: center; gap: 4px; }
+.manual-progress-toggle button { padding: 4px 9px; min-height: 30px; border-radius: 5px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; font-size: 13px; }
+.manual-progress-toggle button[aria-pressed='true'] { background: var(--primary); border-color: var(--primary); color: var(--primary-foreground); }
+.manual-type-bars, .manual-progress-stages { list-style: none; margin: 12px 0 0; padding: 0; font-size: 14px; }
+.manual-type-bars li + li { margin-top: 9px; }
+.manual-type-bars li > div:first-child, .manual-progress-stages li { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.manual-progress-panels strong { font-variant-numeric: tabular-nums; text-align: right; }
+.manual-type-track { height: 6px; margin-top: 5px; overflow: hidden; border-radius: 4px; background: var(--muted); }
+.manual-type-track span { display: block; height: 100%; border-radius: inherit; background: var(--primary); }
+.manual-progress-stages li { padding: 5px 0; border-bottom: 1px solid var(--border); }
+.manual-progress-panels .manual-progress-note { margin: 8px 0 0; font-size: 13px; color: var(--muted-foreground); }
+@media (max-width: 680px) { .manual-progress-panels { grid-template-columns: 1fr; } }
+@media (pointer: coarse) { .manual-progress-toggle button { min-height: 44px; } }
 
 .library-organizer {
   display: flex;
