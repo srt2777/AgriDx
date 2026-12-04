@@ -43,6 +43,7 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
       [t('已初筛单句与术语', 'Pages screened for sentences and terms'), pages(live.granular.pages)],
       [t('单句候选', 'Candidate sentences'), `${formatCount(live.granular.sentences)} ${t('句', 'sentences')}`],
       [t('专有名词候选', 'Candidate technical terms'), `${formatCount(live.granular.terms)} ${t('个', 'terms')}`],
+      ...(live.fullySplitPages === undefined ? [] : [[t('已通过全页拆分验收', 'Pages with verified extraction'), pages(live.fullySplitPages)]]),
     ] : []),
     [t('待审核的 Agent 验收条目', 'Agent-checked entries awaiting review'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
   ] : [];

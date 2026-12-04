@@ -5,6 +5,7 @@ from datetime import datetime
 from hashlib import sha256
 from pathlib import Path
 import json
+import re
 import sqlite3
 from zoneinfo import ZoneInfo
 
@@ -15,7 +16,24 @@ COLLECTION_DIR = Path(__file__).resolve().parents[1] / (
 STATES = ('原文已分段', 'OCR已分段待看图', '待识别图文', '文字层待校正')
 
 
-def export_pages(db, verified_blank):
+def read_verified_splits(path):
+    if not path:
+        return {}
+    records = json.loads(path.read_text(encoding='utf-8'))
+    verified = {}
+    for row in records:
+        key = (row['sha256'], row['physical_page'])
+        ids = row['draft_entry_ids']
+        if (not re.fullmatch(r'[a-f0-9]{64}', key[0]) or type(key[1]) is not int or key[1] < 1 or
+                not ids or not all(re.fullmatch(r'KB-[A-Z0-9-]+', item) for item in ids) or
+                len(set(ids)) != len(ids) or row['status'] != '全页正文已拆分，条目待人审' or
+                not re.fullmatch(r'[a-f0-9]{64}', row['original_render_sha256']) or key in verified):
+            raise ValueError(f'整页拆分核对记录无效：{key}')
+        verified[key] = len(ids)
+    return verified
+
+
+def export_pages(db, verified_blank, verified_splits):
     stored_states = db.execute("SELECT value FROM metadata WHERE name='states'").fetchone()
     if not stored_states or tuple(json.loads(stored_states[0])) != STATES:
         raise ValueError('逐页台账的处理状态与导出版本不一致')
@@ -28,6 +46,7 @@ def export_pages(db, verified_blank):
     }
     manuals = []
     exported_blank = 0
+    exported_splits = 0
     for doc_id, sha, page_count, brand, models, manual, edition in db.execute(
         'SELECT doc_id,sha256,original_pages,brand,models,manual_number,edition FROM documents ORDER BY doc_id'
     ):
@@ -43,6 +62,12 @@ def export_pages(db, verified_blank):
             blank = state == 2 and (sha, page) in verified_blank
             exported_blank += blank
             status = [4 if blank else state, formal, draft]
+            split_count = verified_splits.get((sha, page))
+            if split_count is not None:
+                if state >= 2 or draft < split_count:
+                    raise ValueError(f'整页核对记录尚未关联到待审条目：{sha} 第 {page} 页')
+                status.append(True)
+                exported_splits += 1
             if runs and runs[-1][1:] == status:
                 runs[-1][0] = page
             else:
@@ -55,7 +80,9 @@ def export_pages(db, verified_blank):
         if not runs or runs[-1][0] != page_count:
             raise ValueError(f'台账缺少物理页：{sha}')
         manuals.append([sha, brand, models, manual, edition, runs])
-    return manuals, totals, exported_blank
+    if exported_splits != len(verified_splits):
+        raise ValueError('整页核对记录引用了台账中不存在的原件或物理页')
+    return manuals, totals, exported_blank, exported_splits
 
 
 def write_json(path, value, *, indented=False):
@@ -65,7 +92,7 @@ def write_json(path, value, *, indented=False):
     tmp.replace(path)
 
 
-def write_live_feed(directory, counts, index, progress, blank_count, pages):
+def write_live_feed(directory, counts, index, progress, blank_count, split_count, pages):
     asset_data = (json.dumps(index, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
     asset_name = f'assets/manual-page-ledger-{sha256(asset_data).hexdigest()}.json'
     independent = {key: progress['atomicCandidates'][key] for key in ('pages', 'candidates')}
@@ -81,7 +108,7 @@ def write_live_feed(directory, counts, index, progress, blank_count, pages):
     write_json(directory / 'knowledge-progress.json', {
         'schema': 1, 'observedAt': datetime.now(ZoneInfo('Asia/Shanghai')).isoformat(timespec='seconds'),
         'stats': counts, 'indexAsset': asset_name, 'independent': independent, 'granular': granular,
-        'confirmedBlankPages': blank_count,
+        'confirmedBlankPages': blank_count, 'fullySplitPages': split_count,
     })
 
 
@@ -93,6 +120,7 @@ def main():
     parser.add_argument('--output-directory', type=Path)
     parser.add_argument('--live-progress', type=Path, help='本地台账进度 API 的 JSON 快照')
     parser.add_argument('--blank-report', type=Path, help='原件空白页核对记录')
+    parser.add_argument('--split-report', type=Path, help='全页拆分验收记录')
     args = parser.parse_args()
     if args.live_progress and not args.output_directory:
         parser.error('实时进度导出需要独立的输出目录')
@@ -104,7 +132,7 @@ def main():
     summary = json.loads(args.summary.read_text(encoding='utf-8'))
     with sqlite3.connect(f'{args.ledger.resolve().as_uri()}?mode=ro', uri=True) as db:
         db.execute('BEGIN')
-        manuals, totals, exported_blank = export_pages(db, verified_blank)
+        manuals, totals, exported_blank, exported_splits = export_pages(db, verified_blank, read_verified_splits(args.split_report))
 
     pages = sum(manual[-1][-1][0] for manual in manuals)
     if not (summary['complete'] and pages == summary['processedPages'] == summary['totalPages']
@@ -137,7 +165,7 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     if args.live_progress:
         progress = json.loads(args.live_progress.read_text(encoding='utf-8'))
-        write_live_feed(output, counts, index, progress, exported_blank, pages)
+        write_live_feed(output, counts, index, progress, exported_blank, exported_splits, pages)
     else:
         write_json(output / '拖拉机手册逐页进度.json', index)
         write_json(output / '拖拉机手册清点.json', counts, indented=True)

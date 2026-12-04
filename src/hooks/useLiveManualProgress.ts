@@ -12,6 +12,7 @@ export interface ManualProgressFeed {
   independent: { pages: number; candidates: number };
   granular: { pages: number; sentences: number; terms: number };
   confirmedBlankPages: number;
+  fullySplitPages?: number;
 }
 
 const count = (value: unknown): value is number =>
@@ -27,7 +28,9 @@ function isFeed(value: unknown): value is ManualProgressFeed {
   return !!feed.independent && count(feed.independent.pages) && feed.independent.pages <= total &&
     count(feed.independent.candidates) && !!feed.granular && count(feed.granular.pages) &&
     feed.granular.pages <= total && count(feed.granular.sentences) && count(feed.granular.terms) &&
-    count(feed.confirmedBlankPages) && feed.confirmedBlankPages <= feed.stats.processing.pageLedger.pagesAwaitingRecognition;
+    count(feed.confirmedBlankPages) && feed.confirmedBlankPages <= feed.stats.processing.pageLedger.pagesAwaitingRecognition &&
+    (feed.fullySplitPages === undefined ||
+      count(feed.fullySplitPages) && feed.fullySplitPages <= feed.stats.processing.pageLedger.pagesWithDraftCitations);
 }
 
 export function liveManualIndexUrl(feed: ManualProgressFeed | undefined): string | undefined {
