@@ -19,3 +19,9 @@ test('窄屏旧版知识浏览方式换行，避免最后一个入口被挤出�
 test('旧版沿用知识图谱的入口名称和标题', () => {
   assert.equal(classicCopy('知识图谱'), '知识图谱');
 });
+
+test('旧版保留共享点云画布的深色背景', () => {
+  const graph = readFileSync(new URL('../src/pages/KnowledgePage/knowledge-graph-3d.css', import.meta.url), 'utf8');
+  assert.match(graph, /\.point-cloud-stage\s*\{[^}]*background:\s*radial-gradient\(/);
+  assert.match(css, /:where\(:not\(\.point-cloud-stage\),[^}]*background-image:\s*none\s*!important/);
+});
