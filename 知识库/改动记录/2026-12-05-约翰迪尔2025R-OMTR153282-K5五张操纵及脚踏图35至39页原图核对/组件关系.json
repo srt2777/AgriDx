@@ -1,0 +1,272 @@
+[
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-001",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-002",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-003",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-004",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-005",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-006",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-007",
+    "components": [
+      {
+        "component_id": "pto",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P035-008",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P036-001",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P036-002",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P036-003",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-001",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-002",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-003",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-004",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-005",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-006",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-007",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-008",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-009",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P037-010",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P038-001",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P038-002",
+    "components": [
+      {
+        "component_id": "pto",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P038-003",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P038-004",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P039-001",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P039-002",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P039-003",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P039-004",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P039-005",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  }
+]

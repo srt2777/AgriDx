@@ -1,0 +1,46 @@
+[
+  {
+    "physical_page": 3,
+    "section": "Safety Signs",
+    "heading": "CAUTION",
+    "original_rows": 2,
+    "targets": [
+      [
+        "00B-1",
+        30
+      ],
+      [
+        "00B-2",
+        31
+      ]
+    ]
+  },
+  {
+    "physical_page": 4,
+    "section": "Maintenance Intervals",
+    "heading": "Service Interval Charts",
+    "original_rows": 2,
+    "targets": [
+      [
+        "200-1",
+        70
+      ]
+    ]
+  },
+  {
+    "physical_page": 6,
+    "section": "Service Records",
+    "heading": "Change of Ownership",
+    "original_rows": 3,
+    "targets": [
+      [
+        "500-3",
+        131
+      ],
+      [
+        "500-4",
+        132
+      ]
+    ]
+  }
+]
