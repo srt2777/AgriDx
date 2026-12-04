@@ -1834,6 +1834,13 @@
       "base": "4.1.115",
       "version": "4.1.116",
       "date": "2026-12-05"
+    },
+    {
+      "id": "knowledge-edition-scroll-20261205",
+      "kind": "fix",
+      "base": "4.1.116",
+      "version": "4.1.117",
+      "date": "2026-12-05"
     }
   ]
 }
