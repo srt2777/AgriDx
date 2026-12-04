@@ -6,6 +6,7 @@ import KnowledgeGraph from './KnowledgeGraph';
 import EvidenceEntry from './EvidenceEntry';
 import CommonFrameworkBrowser from './CommonFrameworkBrowser';
 import KnowledgeLibraryBrowser from './KnowledgeLibraryBrowser';
+import ManualCollectionProgress from './ManualCollectionProgress';
 import { useLang } from '@/hooks/useLang';
 import { useUiVersion } from '@/hooks/useUiVersion';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
@@ -95,6 +96,8 @@ export default function KnowledgePage() {
           `原件和待入库数量清点于 ${collectionStats.asOf}。原件含齐套分卷 ${formatCount(collectionStats.completeSplitManuals)} 册。正式归档数随站点索引更新。`,
           `Collection and review counts as of ${collectionStats.asOf}, including ${formatCount(collectionStats.completeSplitManuals)} complete multi-volume manuals. Published entries follow the live index.`,
         )}</p>}
+        {collectionStats && !machineView && !literatureView && (collectionStats.byType || collectionStats.processing) &&
+          <ManualCollectionProgress stats={collectionStats} translate={t} formatCount={formatCount} />}
       </section>
       <div className="catalog-stats" aria-live="polite">
         {[

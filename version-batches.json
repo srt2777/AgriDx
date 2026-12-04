@@ -1729,6 +1729,13 @@
       "base": "4.1.100",
       "version": "4.1.101",
       "date": "2026-12-04"
+    },
+    {
+      "id": "manual-progress-view-20261204",
+      "kind": "maintenance",
+      "base": "4.1.101",
+      "version": "4.1.102",
+      "date": "2026-12-04"
     }
   ]
 }
