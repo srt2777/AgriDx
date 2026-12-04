@@ -13,6 +13,7 @@ import { loadKnowledgeBase, stats } from '../../server/knowledge/retriever';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../../server/knowledge/catalog';
 import { getCausalEdges } from '../../server/knowledge/causal';
 import { readCatalogRelations } from '../../server/knowledge/relations';
+import { knowledgePointsJson } from '../../server/knowledge/points';
 import { renderDiagnosticReply } from '../../server/diagnosis/reply';
 import { DiagnosticInputError, parseDiagnosticRequest, type DiagnosticRequest } from '../../server/diagnosis/request';
 import type { ChatResponse } from '../../shared/chat';
@@ -79,6 +80,8 @@ async function dispatchPreviewFetch(input: string, options: RequestInit = {}): P
         knowledge: stats(), llm: { configured: aiStatus.enabled, primary: aiStatus.provider },
         coordination: { defaultMode: aiStatus.enabled ? 'auto' : 'knowledge_only', allowExternalAi: aiStatus.enabled, configValid: true },
       });
+    } else if (url.pathname === '/api/knowledge/graph-points' && method === 'GET') {
+      response = new Response(knowledgePointsJson(), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
     } else if (url.pathname === '/api/knowledge/relations' && method === 'GET') {
       try {
         const chunks = relationJsonChunks(readCatalogRelations(getKnowledgeCatalog(), url.searchParams));

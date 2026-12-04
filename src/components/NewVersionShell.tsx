@@ -56,7 +56,7 @@ export function NewVersionShell() {
 
         <div className="new-version-tools">
           <CommandButton className={PREMIUM_MOTION_ENABLED ? 'glass-press' : undefined} />
-          <VersionSwitch exhibition onChange={() => navigate('/')} />
+          <VersionSwitch exhibition />
           <DemoNote />
           <ThemeSwitch />
           <button type="button" className="new-version-language" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label={t('切换语言', 'Switch language')}>

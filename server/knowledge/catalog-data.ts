@@ -275,7 +275,7 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
   const state = { catalog, chunks: views, links, chunksByModel, commonDefinition, library };
   return (filters = {}) => {
     const selected = selectKnowledgeCatalog(state, filters);
-    return filters.collection || filters.kind || filters.topic || filters.entryType || filters.q || filters.page || filters.role
+    return filters.collection || filters.kind || filters.topic || filters.entryType || filters.entry || filters.q || filters.page || filters.role
       ? { ...selected, library: selectLibrary(state, filters) } : selected;
   };
 }
@@ -288,13 +288,14 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
   const terms = normalizeSearch(query).split(/\s+/).filter(Boolean);
   const matchesView = ({ entry, searchable }: SearchableLibraryEntry) =>
     (collection === 'all' || entry.collection === collection) &&
+    (!filters.entry || entry.entryId === filters.entry) &&
     (!filters.model || (entry.collection === 'archive' && entry.models.includes(filters.model) && entry.brand === canonicalCatalogBrand(filters.brand!))) &&
     (!filters.kind || libraryKind(entry) === filters.kind) &&
     (!filters.topic || (entry.collection === 'learning' && entry.topic === filters.topic)) &&
     (!filters.entryType || (entry.collection === 'archive' && entry.entryType === filters.entryType)) &&
     (!filters.role || (entry.collection === 'archive' && Boolean(entry.roles?.includes(filters.role)))) && terms.every(term => searchable.includes(term));
   const unfiltered = collection === 'all' && !filters.model && !filters.kind && !filters.topic &&
-    !filters.entryType && !filters.role && terms.length === 0;
+    !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
   const matches = unfiltered ? state.library : [];
   if (!unfiltered) {
     for (const row of state.library) {

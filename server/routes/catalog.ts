@@ -9,11 +9,20 @@ import type { ServerRuntime } from '../runtime';
 import { peekKnowledgeSnapshot } from '../knowledge/snapshot';
 import { getCausalEdges } from '../knowledge/causal';
 import { readCatalogRelations } from '../knowledge/relations';
+import { knowledgePointsJson } from '../knowledge/points';
 import { getCommunityReports, pageCommunityReports } from '../knowledge/community-reports';
 
 export function createCatalogRoutes(getCatalog: ServerRuntime['getCatalog']): Router {
   const router = Router();
   const encodedBrandTrees = new WeakMap<KnowledgeCatalog['brands'], Buffer>();
+  router.get('/knowledge/graph-points', (_req, res) => {
+    try {
+      res.set('Cache-Control', 'no-cache').type('application/json').send(knowledgePointsJson());
+    } catch (error) {
+      console.error('[graph-points]', error);
+      res.status(503).json({ error: '知识点云暂时无法读取。', code: 'graph_points_unavailable' });
+    }
+  });
   router.get('/knowledge/literature', async (req, res) => {
     res.set('Cache-Control', 'no-store');
     try { res.json(await getLiterature(new URL(req.originalUrl, 'http://localhost').searchParams)); }

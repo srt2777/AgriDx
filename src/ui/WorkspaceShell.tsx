@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { ChevronRight, History, PanelLeftClose, PanelLeftOpen, Search, X, Globe } from 'lucide-react';
 import { useLang, setLang } from '@/hooks/useLang';
 import { publicAsset } from '@/lib/public-asset';
@@ -23,7 +23,6 @@ function WorkspaceFrame() {
   const lang = useLang();
   const theme = useTheme();
   const { pathname } = useLocation();
-  const navigate = useNavigate();
   const dialog = useRef<HTMLDialogElement>(null);
   const mobileTrigger = useRef<HTMLButtonElement>(null);
   const [collapsed, setCollapsed] = useState(() => {
@@ -67,7 +66,6 @@ function WorkspaceFrame() {
         <NavLink to="/version-history" onClick={() => dialog.current?.close()} className={({ isActive }) => `fluid-row${isActive ? ' is-active' : ''}`}><History size={17} strokeWidth={1.6} /><span>{t('版本历史记录', 'Version history')}</span></NavLink>
       </details>
     </nav>
-    <div className="fluid-sidebar-bottom"><div><VersionSwitch onChange={() => navigate('/')} /></div></div>
   </>;
 
   return <MotionConfig reducedMotion="user"><div className={`classic-version-shell fluid-workspace${collapsed ? ' is-collapsed' : ''}`} data-ui-version="old" data-route={pathname}>
@@ -79,7 +77,7 @@ function WorkspaceFrame() {
         <button type="button" className="fluid-icon fluid-desktop-toggle" onClick={() => setCollapsed(!collapsed)} aria-label={collapsed ? t('展开侧边栏', 'Expand sidebar') : t('收起侧边栏', 'Collapse sidebar')} aria-expanded={!collapsed}><PanelLeftOpen size={18} /></button>
         <button ref={mobileTrigger} type="button" className="fluid-icon fluid-mobile-toggle" onClick={() => dialog.current?.showModal()} aria-label={t('打开导航', 'Open navigation')} aria-haspopup="dialog"><PanelLeftOpen size={18} /></button>
         <span className="fluid-breadcrumb"><span>司稼</span><ChevronRight size={14} /><strong>{title ? t(title.zh, title.en) : t('版本历史记录', 'Version history')}</strong></span>
-        <div className="fluid-tools"><ThemeSwitch /><button type="button" className="fluid-icon fluid-language" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label={t('切换语言', 'Switch language')}><Globe size={16} /><span>{lang === 'zh' ? 'EN' : '中'}</span></button></div>
+        <div className="fluid-tools"><VersionSwitch /><ThemeSwitch /><button type="button" className="fluid-icon fluid-language" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label={t('切换语言', 'Switch language')}><Globe size={16} /><span>{lang === 'zh' ? 'EN' : '中'}</span></button></div>
       </header>
       <main id="main-content" className="fluid-main" tabIndex={-1}><Outlet /></main>
       <SiteStatusBar />
