@@ -1,19 +1,30 @@
 import { useState, type FormEvent } from 'react';
 import ledgerUrl from '../../../知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册逐页进度.json?url';
 
-type PageRun = [lastPage: number, state: 0 | 1 | 2 | 3, formal: number, draft: number];
+type PageRun = [lastPage: number, state: 0 | 1 | 2 | 3 | 4, formal: number, draft: number];
 type Manual = [sha: string, brand: string, models: string, manual: string, edition: string, runs: PageRun[]];
 type Ledger = { schema: 1; asOf: string; manuals: Manual[] };
 
 interface Props {
   translate: (zh: string, en: string) => string;
   formatCount: (count: number) => string;
+  liveIndex?: string;
 }
 
-export default function ManualPageLookup({ translate: t, formatCount }: Props) {
+async function readLedger(url: string): Promise<Ledger> {
+  const response = await fetch(url, { credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(12_000) });
+  if (!response.ok) throw new Error('Ledger asset unavailable');
+  const data = await response.json() as Ledger;
+  if (data.schema !== 1 || !Array.isArray(data.manuals) || !Number.isFinite(Date.parse(data.asOf))) {
+    throw new Error('Unknown ledger format');
+  }
+  return data;
+}
+
+export default function ManualPageLookup({ translate: t, formatCount, liveIndex }: Props) {
   const [identifier, setIdentifier] = useState('');
   const [physicalPage, setPhysicalPage] = useState('1');
-  const [ledger, setLedger] = useState<Ledger>();
+  const [cached, setCached] = useState<{ url: string; ledger: Ledger }>();
   const [result, setResult] = useState('');
   const [choices, setChoices] = useState<Manual[]>([]);
   const [busy, setBusy] = useState(false);
@@ -26,13 +37,17 @@ export default function ManualPageLookup({ translate: t, formatCount }: Props) {
     setBusy(true);
     setResult(t('正在查询物理页。', 'Looking up the page.'));
     try {
-      let data = ledger;
+      const url = liveIndex ?? ledgerUrl;
+      let data = cached?.url === url ? cached.ledger : undefined;
       if (!data) {
-        const response = await fetch(ledgerUrl);
-        if (!response.ok) throw new Error('Ledger asset unavailable');
-        data = await response.json() as Ledger;
-        if (data.schema !== 1 || !Array.isArray(data.manuals)) throw new Error('Unknown ledger format');
-        setLedger(data);
+        try {
+          data = await readLedger(url);
+          setCached({ url, ledger: data });
+        } catch (error) {
+          if (!liveIndex) throw error;
+          data = cached?.url === ledgerUrl ? cached.ledger : await readLedger(ledgerUrl);
+          setCached({ url: ledgerUrl, ledger: data });
+        }
       }
       const isHash = /^[a-f0-9]{8,64}$/.test(query);
       const matches = data.manuals.filter(([sha, , , manual]) =>
@@ -60,6 +75,7 @@ export default function ManualPageLookup({ translate: t, formatCount }: Props) {
         t('OCR 已分段，待看原图', 'OCR segmented, image review pending'),
         t('待识别图文', 'Image and text recognition pending'),
         t('文字层待校正', 'Text layer needs correction'),
+        t('原件已确认空白', 'Source page confirmed blank'),
       ];
       setResult([
         ...[brand, models, manual, edition].filter(Boolean),

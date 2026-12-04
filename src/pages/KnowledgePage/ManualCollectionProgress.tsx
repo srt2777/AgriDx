@@ -1,14 +1,16 @@
 import { useState } from 'react';
 import { MANUAL_COLLECTION_TYPES, type ManualCollectionStats } from '@shared/knowledge-catalog';
+import { liveManualIndexUrl, type ManualProgressFeed } from '@/hooks/useLiveManualProgress';
 import ManualPageLookup from './ManualPageLookup';
 
 interface Props {
   stats: ManualCollectionStats;
+  live?: ManualProgressFeed;
   translate: (zh: string, en: string) => string;
   formatCount: (count: number) => string;
 }
 
-export default function ManualCollectionProgress({ stats, translate: t, formatCount }: Props) {
+export default function ManualCollectionProgress({ stats, live, translate: t, formatCount }: Props) {
   const [unit, setUnit] = useState<'manuals' | 'physicalPages'>('manuals');
   const { byType, processing } = stats;
   const labels = {
@@ -20,11 +22,13 @@ export default function ManualCollectionProgress({ stats, translate: t, formatCo
   const largest = byType ? Math.max(1, ...MANUAL_COLLECTION_TYPES.map(type => byType[type][unit])) : 1;
   const ledger = processing?.pageLedger;
   const pages = (count: number) => `${formatCount(count)} ${t('页', 'pages')}`;
+  const blankPages = live?.confirmedBlankPages ?? 0;
   const stages = processing ? [
     [t('已登记物理页', 'PDF pages recorded'), pages(processing.preparedPages)],
     ...(ledger ? [
       [t('已提取待核正文', 'Pages with text to review'), pages(ledger.pagesWithCandidates)],
-      [t('待识别图文', 'Pages awaiting image and text recognition'), pages(ledger.pagesAwaitingRecognition)],
+      [t('待识别图文', 'Pages awaiting image and text recognition'), pages(ledger.pagesAwaitingRecognition - blankPages)],
+      ...(blankPages ? [[t('已确认空白', 'Confirmed blank pages'), pages(blankPages)]] : []),
       [t('待修正文字层', 'Pages needing text correction'), pages(ledger.pagesAwaitingTextRepair)],
       [t('已有正式知识引用', 'Pages cited by published entries'), pages(ledger.pagesWithFormalCitations)],
       [t('已有待审知识引用', 'Pages cited by draft entries'), pages(ledger.pagesWithDraftCitations)],
@@ -33,6 +37,13 @@ export default function ManualCollectionProgress({ stats, translate: t, formatCo
       [t('候选正文按文字去重', 'Candidate passages after text deduplication'), `${formatCount(processing.distinctTextSegments)} ${t('种', 'unique passages')}`],
     ]),
     [t('扫描页已产出 OCR 文字', 'Scanned pages with OCR output'), pages(processing.ocrPages)],
+    ...(live ? [
+      [t('已初筛独立知识点', 'Pages screened for individual facts'), pages(live.independent.pages)],
+      [t('独立知识点待复核', 'Candidate facts to review'), `${formatCount(live.independent.candidates)} ${t('个', 'candidates')}`],
+      [t('已初筛单句与术语', 'Pages screened for sentences and terms'), pages(live.granular.pages)],
+      [t('单句候选', 'Candidate sentences'), `${formatCount(live.granular.sentences)} ${t('句', 'sentences')}`],
+      [t('专有名词候选', 'Candidate technical terms'), `${formatCount(live.granular.terms)} ${t('个', 'terms')}`],
+    ] : []),
     [t('待审核的 Agent 验收条目', 'Agent-checked entries awaiting review'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
   ] : [];
 
@@ -65,13 +76,13 @@ export default function ManualCollectionProgress({ stats, translate: t, formatCo
         'Each physical page has a record. Source pages, models, and operating conditions are checked individually. A page can have citations from both published and draft entries.',
       )}</p>
       {ledger && <p className="manual-progress-note">
-        {t('台账同步于', 'Ledger synced')} <time dateTime={ledger.observedAt}>
+        {t('进度同步于', 'Progress synced')} <time dateTime={live?.observedAt ?? ledger.observedAt}>
           {new Intl.DateTimeFormat(t('zh-CN', 'en-GB'), {
             dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Shanghai',
-          }).format(new Date(ledger.observedAt))}
+          }).format(new Date(live?.observedAt ?? ledger.observedAt))}
         </time> {t('上海时间', 'Shanghai time')}
       </p>}
     </section>}
-    {ledger && <ManualPageLookup translate={t} formatCount={formatCount} />}
+    {ledger && <ManualPageLookup translate={t} formatCount={formatCount} liveIndex={liveManualIndexUrl(live)} />}
   </div>;
 }

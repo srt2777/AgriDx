@@ -1764,6 +1764,13 @@
       "base": "4.1.105",
       "version": "4.1.106",
       "date": "2026-12-04"
+    },
+    {
+      "id": "maintenance-20261204-live-manual-ledger",
+      "kind": "maintenance",
+      "base": "4.1.106",
+      "version": "4.1.107",
+      "date": "2026-12-04"
     }
   ]
 }

@@ -1,9 +1,12 @@
 """Publish the aggregate and page-level status of a reviewed manual ledger."""
 
 import argparse
+from datetime import datetime
+from hashlib import sha256
 from pathlib import Path
 import json
 import sqlite3
+from zoneinfo import ZoneInfo
 
 
 COLLECTION_DIR = Path(__file__).resolve().parents[1] / (
@@ -12,7 +15,7 @@ COLLECTION_DIR = Path(__file__).resolve().parents[1] / (
 STATES = ('原文已分段', 'OCR已分段待看图', '待识别图文', '文字层待校正')
 
 
-def export_pages(db):
+def export_pages(db, verified_blank):
     stored_states = db.execute("SELECT value FROM metadata WHERE name='states'").fetchone()
     if not stored_states or tuple(json.loads(stored_states[0])) != STATES:
         raise ValueError('逐页台账的处理状态与导出版本不一致')
@@ -24,6 +27,7 @@ def export_pages(db):
         'pagesWithDraftCitations': 0,
     }
     manuals = []
+    exported_blank = 0
     for doc_id, sha, page_count, brand, models, manual, edition in db.execute(
         'SELECT doc_id,sha256,original_pages,brand,models,manual_number,edition FROM documents ORDER BY doc_id'
     ):
@@ -36,7 +40,9 @@ def export_pages(db):
             page, state, formal, draft, candidates = row
             if page != expected or not 0 <= state < len(STATES) or min(formal, draft, candidates) < 0:
                 raise ValueError(f'台账页码或处理状态无效：{sha} 第 {page} 页')
-            status = [state, formal, draft]
+            blank = state == 2 and (sha, page) in verified_blank
+            exported_blank += blank
+            status = [4 if blank else state, formal, draft]
             if runs and runs[-1][1:] == status:
                 runs[-1][0] = page
             else:
@@ -49,7 +55,7 @@ def export_pages(db):
         if not runs or runs[-1][0] != page_count:
             raise ValueError(f'台账缺少物理页：{sha}')
         manuals.append([sha, brand, models, manual, edition, runs])
-    return manuals, totals
+    return manuals, totals, exported_blank
 
 
 def write_json(path, value, *, indented=False):
@@ -59,16 +65,46 @@ def write_json(path, value, *, indented=False):
     tmp.replace(path)
 
 
+def write_live_feed(directory, counts, index, progress, blank_count, pages):
+    asset_data = (json.dumps(index, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
+    asset_name = f'assets/manual-page-ledger-{sha256(asset_data).hexdigest()}.json'
+    independent = {key: progress['atomicCandidates'][key] for key in ('pages', 'candidates')}
+    granular = {key: progress['granularCandidates'][key] for key in ('pages', 'sentences', 'terms')}
+    for group in (independent, granular):
+        if not all(type(value) is int and value >= 0 for value in group.values()) or group['pages'] > pages:
+            raise ValueError('候选队列进度不在已登记范围内')
+    artifact = directory / asset_name
+    artifact.parent.mkdir(parents=True, exist_ok=True)
+    temporary = artifact.with_suffix('.tmp')
+    temporary.write_bytes(asset_data)
+    temporary.replace(artifact)
+    write_json(directory / 'knowledge-progress.json', {
+        'schema': 1, 'observedAt': datetime.now(ZoneInfo('Asia/Shanghai')).isoformat(timespec='seconds'),
+        'stats': counts, 'indexAsset': asset_name, 'independent': independent, 'granular': granular,
+        'confirmedBlankPages': blank_count,
+    })
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('ledger', type=Path)
     parser.add_argument('summary', type=Path)
     parser.add_argument('--ocr-pages', type=int, required=True)
+    parser.add_argument('--output-directory', type=Path)
+    parser.add_argument('--live-progress', type=Path, help='本地台账进度 API 的 JSON 快照')
+    parser.add_argument('--blank-report', type=Path, help='原件空白页核对记录')
     args = parser.parse_args()
+    if args.live_progress and not args.output_directory:
+        parser.error('实时进度导出需要独立的输出目录')
+    verified_blank = set()
+    if args.blank_report:
+        blank_report = json.loads(args.blank_report.read_text(encoding='utf-8'))
+        verified_blank = {(row['sha256'], row['page']) for row in blank_report['pages']
+                          if row['state'] == '确认原件空白'}
     summary = json.loads(args.summary.read_text(encoding='utf-8'))
     with sqlite3.connect(f'{args.ledger.resolve().as_uri()}?mode=ro', uri=True) as db:
         db.execute('BEGIN')
-        manuals, totals = export_pages(db)
+        manuals, totals, exported_blank = export_pages(db, verified_blank)
 
     pages = sum(manual[-1][-1][0] for manual in manuals)
     if not (summary['complete'] and pages == summary['processedPages'] == summary['totalPages']
@@ -96,10 +132,15 @@ def main():
     counts['processing'].update(preparedPages=pages, ocrPages=args.ocr_pages, pageLedger={
         'observedAt': summary['observedAt'], **totals,
     })
-    write_json(COLLECTION_DIR / '拖拉机手册逐页进度.json', {
-        'schema': 1, 'asOf': summary['observedAt'], 'manuals': manuals,
-    })
-    write_json(counts_file, counts, indented=True)
+    index = {'schema': 1, 'asOf': summary['observedAt'], 'manuals': manuals}
+    output = args.output_directory or COLLECTION_DIR
+    output.mkdir(parents=True, exist_ok=True)
+    if args.live_progress:
+        progress = json.loads(args.live_progress.read_text(encoding='utf-8'))
+        write_live_feed(output, counts, index, progress, exported_blank, pages)
+    else:
+        write_json(output / '拖拉机手册逐页进度.json', index)
+        write_json(output / '拖拉机手册清点.json', counts, indented=True)
     print(json.dumps({'pdfFiles': len(manuals), 'physicalPages': pages, **totals}, ensure_ascii=False))
 
 
