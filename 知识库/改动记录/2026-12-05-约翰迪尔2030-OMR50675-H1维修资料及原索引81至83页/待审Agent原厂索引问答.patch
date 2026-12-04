@@ -1,0 +1,53 @@
+diff --git a/server/diagnosis/reply.ts b/server/diagnosis/reply.ts
+--- a/server/diagnosis/reply.ts
++++ b/server/diagnosis/reply.ts
+@@ -446,6 +446,15 @@
+       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
+       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
+     : [];
++  const manualIndexReferences = scope.model && coordination.route === 'local' &&
++    !scope.engineModel && !scope.faultCodes?.length &&
++    /索引|目录|订购号|出版号|(?:技术|维修)手册(?:编号|书号)/.test(question)
++    ? chunks.filter(chunk => chunk.entryType === '资料索引' && chunk.applicability === 'matched' &&
++      hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
++      chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
++      (!namedManuals.length || namedManuals.length === 1 && chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0])) &&
++      coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
++    : [];
+   const documentaryBoundaries = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length
+     ? chunks.filter(chunk => chunk.entryType === '资料核验' && chunk.applicability === 'matched' &&
+       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
+@@ -454,7 +463,7 @@
+     : [];
+   const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
+     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
+-      namedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) ||
++      namedSpecifications.includes(chunk) || manualIndexReferences.includes(chunk) || documentaryBoundaries.includes(chunk) ||
+       hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+   const decal = scope.model && !scope.faultCodes?.length ? safetyDecalReference(question, exact) : undefined;
+   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || decal?.chunk || diagram?.chunk || chunks[0];
+diff --git a/tests/diagnosis-reply.test.ts b/tests/diagnosis-reply.test.ts
+--- a/tests/diagnosis-reply.test.ts
++++ b/tests/diagnosis-reply.test.ts
+@@ -187,3 +187,21 @@
+     chunks: [{ ...chunk, text: '- 前桥换油复查时间：DANA 等 30 分钟。' }] });
+   assert.ok(!wrongAxle.understanding.includes('30 分钟'));
+ });
++
++test('a verified matching index can return a manual number and its cited page', () => {
++  const documentary: KnowledgeChunk = {
++    ...manual, entryType: '资料索引', version: 'OMR50675 H1', scopeBoundary: '约翰迪尔 2030 本册',
++    sourceTitle: 'John Deere 2030 Tractor Operator’s Manual', locator: 'PDF物理第81页',
++    text: '- 图表查值：技术维修手册、维修手册＋订购号、编号、什么｜原厂订购表列 TM-1051B。',
++  };
++  const run = (query: string, modelMatch: 'exact' | 'conflict' = 'exact') => buildDiagnosticReply({
++    query, chunks: [documentary], scope: { brand: '约翰迪尔', model: '2030' },
++    coordination: { ...route, candidates: [{ entryId: 'TEST-001', excluded: false, modelMatch }] as CoordinationDecision['candidates'] },
++  });
++  const result = run('约翰迪尔 2030 原册技术维修手册的订购号是什么？');
++  assert.match(result.understanding, /TM-1051B/);
++  assert.match(result.sourceNote, /PDF物理第81页.*TEST-001/);
++  assert.equal(result.supportLevel, 'reference_only');
++  assert.doesNotMatch(run('约翰迪尔 2030 OML31484 维修手册的订购号是什么？').understanding, /TM-1051B/);
++  assert.doesNotMatch(run('约翰迪尔 2030 原册维修手册的订购号是什么？', 'conflict').understanding, /TM-1051B/);
++});
