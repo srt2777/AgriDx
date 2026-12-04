@@ -16,6 +16,8 @@ import { lazy, Suspense } from 'react';
 import { useKnowledgeSummary } from '@/hooks/useKnowledgeSummary';
 import { ErrorBoundary } from 'react-error-boundary';
 import { catalogDistributions } from '@/features/knowledge/catalog-distributions';
+import collectedManuals from '../../../知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册清点.json';
+import knowledgeVersion from '../../../知识库/整理后的知识库/农用拖拉机知识库/kb-version.json';
 import '@/control-glass.css';
 import './catalog-distributions.css';
 import './knowledge-organize.css';
@@ -23,6 +25,9 @@ import './knowledge-organize.css';
 const LiteratureBrowser = lazy(() => import('./LiteratureBrowser'));
 const CatalogDistributions = lazy(() => import('./CatalogDistributions'));
 const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界']);
+const BUNDLED_COUNTS = typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__
+  ? { manualCollection: collectedManuals, archivedEntries: knowledgeVersion.counts.archive }
+  : undefined;
 
 export default function KnowledgePage() {
   const lang = useLang();
@@ -41,12 +46,12 @@ export default function KnowledgePage() {
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
   const summary = useKnowledgeSummary(catalog?.totals.entries);
   const { literatureCount, researchCount } = summary;
-  const collectionStats = catalog?.manualCollection;
+  const collectionStats = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
   const archiveStats = [
     [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已复核手册（册）', 'Collected manuals')],
     [collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages, t('原件物理页（页）', 'Original PDF pages')],
-    [catalog?.totals.archivedEntries, t('正式归档条目', 'Published archive entries')],
+    [catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries, t('正式归档条目', 'Published archive entries')],
     [collectionStats?.reviewedDrafts, t('本轮待入库知识条', 'This batch awaiting publication')],
   ] as const;
   const brand = catalog?.brands.find(item => item.id === params.get('brand'));
