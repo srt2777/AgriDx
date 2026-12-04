@@ -274,12 +274,15 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
   const engineSpeed = /((?:每分钟|发动机转速|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
   const ptoSpeed = /((?:\bPTO\b|动力输出轴?)(?:转速|[挡档]位)?[ \t]*[:：=]?[ \t]*(?:的[ \t]*)?(?:(?:在|到|为|是)[ \t]*)?)((?:540|750|1000)(?:[ \t]*(?:或|和|与|及|、|\/)[ \t]*(?:540|750|1000))*)(?=[ \t]*(?:[挡档]|转(?!向|动|速|矩|子|轴|换|角)))/gi;
   const hours = /((?:工时|运行时间|使用时间|运行|运转|工作|开机|累计)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*h)(?![a-z0-9])/gi;
+  // A shared hours unit applies to every value in a service schedule list.
+  const listedHours = /(?<![a-z\d.-])\d{1,5}(?:[ \t]*(?:、|或|和|与|及|\/|,|，)[ \t]*\d{1,5})*(?=[ \t]*(?:工作[ \t]*)?小时)/gi;
   // "完成400h技术保养" names a service interval. A standalone 400H can still be a model.
   const serviceHours = /(完成[ \t]*)(\d{3,4}[ \t]*h)(?=[ \t]*(?:技术)?保养)/gi;
   const liters = /((?:油箱容量|容积|容量|加注|补充|消耗|油量)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*[l升])(?![a-z0-9]|降|程|举|高|压|档|挡)/gi;
   const blankValue = (_match: string, label: string, value: string) => label + ' '.repeat(value.length);
   return text.replace(serialNumber, blankValue).replace(ordinal, blankValue)
-    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
+    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue).replace(hours, blankValue)
+    .replace(listedHours, value => ' '.repeat(value.length)).replace(serviceHours, blankValue).replace(liters, blankValue);
 }
 
 // Metric thread sizes overlap tractor model names. Mask a size only where the
@@ -329,9 +332,19 @@ function readInstalledEngines(text: string) {
   return { names, identity };
 }
 
+// An electrical table's F01 is a fuse position. Preserve explicit model names.
+function withoutFusePositionLabels(text: string): string {
+  return text.replace(/(?<![a-z0-9_.-])F\d{1,2}(?![a-z0-9_.-])/gi, (label, index: number) => {
+    const left = text.slice(Math.max(0, index - 60), index).split(/[。；！？\n]/).at(-1) ?? '';
+    const right = text.slice(index + label.length, index + label.length + 24).split(/[。；！？\n]/)[0];
+    if (/(?:芬特|\bfendt|型号|机型)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(left)) return label;
+    return /保险(?:丝|盒)|熔断(?:器|丝)|\bfuses?\b/i.test(left + right) ? ' '.repeat(label.length) : label;
+  });
+}
+
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
-  const identity = withoutFastenerSizes(readTrialReportNumbers(withoutReferences(text), trialReports).clean);
+  const identity = withoutFusePositionLabels(withoutFastenerSizes(readTrialReportNumbers(withoutReferences(text), trialReports).clean));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
