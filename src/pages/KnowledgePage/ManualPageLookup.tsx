@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import ledgerUrl from '../../../知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册逐页进度.json?url';
 
-type PageRun = [lastPage: number, state: 0 | 1 | 2 | 3 | 4, formal: number, draft: number];
+type PageRun = [lastPage: number, state: 0 | 1 | 2 | 3 | 4, formal: number, draft: number, fullySplit?: true];
 type Manual = [sha: string, brand: string, models: string, manual: string, edition: string, runs: PageRun[]];
 type Ledger = { schema: 1; asOf: string; manuals: Manual[] };
 
@@ -69,7 +69,7 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
         setResult(t(`这份原件共 ${formatCount(total)} 页，请输入有效页码。`, `This PDF has ${formatCount(total)} pages. Enter a valid page number.`));
         return;
       }
-      const [, state, formal, draft] = run;
+      const [, state, formal, draft, fullySplit] = run;
       const states = [
         t('原文已分段', 'Text segmented'),
         t('OCR 已分段，待看原图', 'OCR segmented, image review pending'),
@@ -80,7 +80,7 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
       setResult([
         ...[brand, models, manual, edition].filter(Boolean),
         t(`物理第 ${formatCount(page)} / ${formatCount(total)} 页`, `PDF page ${formatCount(page)} / ${formatCount(total)}`),
-        states[state],
+        fullySplit ? t('整页正文已拆分，条目待审核', 'Full page extracted, entries awaiting review') : states[state],
         t(`正式引用 ${formatCount(formal)} 条，待审引用 ${formatCount(draft)} 条`,
           `${formatCount(formal)} published citations, ${formatCount(draft)} draft citations`),
       ].join(' · '));
