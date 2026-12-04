@@ -1,0 +1,614 @@
+[
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P001-01",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P001-02",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P001-03",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P003-01",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P003-02",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P003-03",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P003-04",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P003-05",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P004-01",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P004-02",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P004-03",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P004-04",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P004-05",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P004-06",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P004-07",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P005-01",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P005-02",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P005-03",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P005-04",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P005-05",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P005-06",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P005-07",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-01",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-02",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-03",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-04",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-05",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-06",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-07",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-08",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-09",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-10",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-11",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-12",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-13",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-14",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-15",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-16",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-17",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-18",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-19",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-20",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-21",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-22",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-23",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-24",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-25",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-26",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-27",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-28",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-29",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-30",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-31",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-32",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-33",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-34",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-35",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-36",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-37",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-38",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-39",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-40",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-41",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-42",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-43",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-44",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-45",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P006-46",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  }
+]
