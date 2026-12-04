@@ -1,0 +1,35 @@
+{
+  "source_id": "SRC-JD-3038E-COMPACT-UTILITY-OMLVU33984",
+  "brand": "约翰迪尔",
+  "model": "3038E",
+  "models": [
+    "3038E"
+  ],
+  "title": "3038E Compact Utility Tractors",
+  "document_type": "拖拉机整机使用说明书",
+  "path": "知识库/原始农机说明书/约翰迪尔/20261203-第二批/SRC-JD-3038E-COMPACT-UTILITY-OMLVU33984/来源记录.md",
+  "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=3038E",
+  "version": "OMLVU33984，I8，Europe",
+  "scope_boundary": "3038E。手册 OMLVU33984，Europe。目录或封面登记序列号范围为 HJ200001-。须同时满足条目所列的发动机、市场、配置及附件条件。",
+  "sha256": "fcac202bfaf5ea1cc1a01cbeb115c92fa195a5d54eabd935e025551bef4ebed4",
+  "bytes": 725,
+  "storage_type": "link_and_source_record",
+  "manual_sha256": "07386f8143967c2991769c6c486ba16923cd69f8209bd9371ba9de1367e4b02f",
+  "manual_bytes": 5104834,
+  "manual_pdf_pages": 140,
+  "source_level": "厂家目录公开下载的原件",
+  "collected_at": "2026-12-03",
+  "title_status": "已核对",
+  "title_evidence": "原件封面编号和相同PDF哈希",
+  "language": "English",
+  "model_ids": [
+    "3038E"
+  ],
+  "required_market": "EU",
+  "verified_pdf_pages": {
+    "3": "目录印刷页 i，可见行与目标页逐行核对。",
+    "4": "目录印刷页 ii，可见行与目标页逐行核对。",
+    "5": "目录印刷页 iii，可见行与目标页逐行核对。",
+    "6": "目录印刷页 iv，可见行与目标页逐行核对。"
+  }
+}

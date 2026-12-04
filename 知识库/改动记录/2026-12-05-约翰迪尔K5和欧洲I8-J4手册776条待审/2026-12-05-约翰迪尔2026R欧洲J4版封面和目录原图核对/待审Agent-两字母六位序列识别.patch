@@ -1,0 +1,12 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+index 80a84d2..32a681f 100644
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -502,2 +548,2 @@ function equipmentMentioned(text: string, name: RegExp): boolean {
+-const machineIdentifier = '(?:\\d{5,6}|[A-Z][A-Z0-9]{9}\\d{7})';
++const machineIdentifier = '(?:\\d{5,6}|[A-Z]{2}\\d{6}|[A-Z][A-Z0-9]{9}\\d{7})';
+ const manualSerialPattern = new RegExp('^' + machineIdentifier + '$');
+@@ -510,2 +556,3 @@ function serialIsInEdition(serial: string, minimum: string): boolean {
+   if (serial.length === 17 && serial.slice(0, 10) !== minimum.slice(0, 10)) return false;
++  if (serial.length === 8 && serial.slice(0, 2) !== minimum.slice(0, 2)) return false;
+   return serial >= minimum;
