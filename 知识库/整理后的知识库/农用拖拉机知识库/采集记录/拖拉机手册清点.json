@@ -4,7 +4,7 @@
   "wholePhysicalPages": 642204,
   "completeSplitManuals": 6,
   "splitPhysicalPages": 599,
-  "reviewedDrafts": 134,
+  "reviewedDrafts": 846,
   "byType": {
     "operator": { "manuals": 2243, "physicalPages": 635150 },
     "repair": { "manuals": 24, "physicalPages": 7015 },
@@ -12,7 +12,7 @@
   },
   "processing": {
     "preparedPages": 642803,
-    "ocrPages": 603,
+    "ocrPages": 3713,
     "candidateSections": 380060,
     "distinctTextSegments": 176246
   }
