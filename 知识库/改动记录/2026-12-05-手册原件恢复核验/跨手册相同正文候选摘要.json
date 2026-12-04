@@ -1,0 +1,23 @@
+{
+  "physical_pages_screened": 642803,
+  "source_files": 2291,
+  "exact_native_text_candidate_groups": 42040,
+  "physical_pages_referenced": 147495,
+  "candidate_file_sha256": "6a8b34b1c0a392729edf925dd59cf3b6f261ad43fffde01ca2f278ac6a06a043",
+  "by_brand": {
+    "约翰迪尔": 39794,
+    "TYM": 1157,
+    "Zetor": 123,
+    "久保田": 733,
+    "ISEKI": 19,
+    "纽荷兰": 38,
+    "Farmtrac": 34,
+    "井关": 5,
+    "潍河": 15,
+    "LS Tractor": 13,
+    "东方红": 59,
+    "东风": 26,
+    "井关 / TYM": 24
+  },
+  "status": "仅初筛文本完全相同的跨手册页面，待核对整页图表、版次及适用工况。保留每册物理页。"
+}
