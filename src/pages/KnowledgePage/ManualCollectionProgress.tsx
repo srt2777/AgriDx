@@ -50,6 +50,8 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
       ] : []),
       ...(live.fullySplitPages === undefined ? [] : [[t('已通过全页拆分验收', 'Pages with verified extraction'), pages(live.fullySplitPages)]]),
       ...(live.confirmedDuplicatePages === undefined ? [] : [[t('已确认重复页', 'Confirmed duplicate pages'), pages(live.confirmedDuplicatePages)]]),
+      ...(live.confirmedSharedContentPages === undefined ? [] :
+        [[t('跨手册共用内容已核对', 'Shared pages verified across manuals'), pages(live.confirmedSharedContentPages)]]),
     ] : []),
     [t('待审核的 Agent 验收条目', 'Agent-checked entries awaiting review'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
   ] : [];
