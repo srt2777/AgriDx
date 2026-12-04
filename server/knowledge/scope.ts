@@ -14,6 +14,7 @@ export interface RetrievalContext {
 
 const BRAND_ALIASES: Record<string, string[]> = {
   久保田: ['久保田', 'kubota'],
+  麦赛福格森: ['麦赛福格森', 'massey ferguson', 'massey-ferguson'],
   纽荷兰: ['纽荷兰', 'new holland', 'newholland'],
   凯斯: ['凯斯', 'case ih'],
   道依茨法尔: ['道依茨法尔', 'deutz-fahr', 'deutz fahr'],
@@ -37,6 +38,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
   ISEKI: ['井关', 'iseki'],
   Belarus: ['belarus', 'беларус'],
   Valtra: ['valtra', 'valmet'],
+  Fendt: ['芬特', 'fendt'],
   千寻位置: ['千寻位置', '千耘', 'qianxun', '千寻位置 / 千耘'],
   华测: ['华测', 'chcnav', '华测导航', 'huace'],
 };
@@ -50,8 +52,13 @@ let modelDriveTypes = new Map<string, Set<string>>();
 
 // Manufacturer English catalog (printed p.150) and the 2015 3022ДЦ.1 manual
 // identify the same BF06M1013FC-equipped model. No spelling rule applies to other models.
-const MODEL_ALIASES = new Map([['3022дц.1', '3022dc.1']]);
-const MODEL_CHAR = '[a-z0-9\\p{Script=Cyrillic}]';
+const MODEL_ALIASES = new Map([
+  ['3022дц.1', '3022dc.1'],
+  // The Kubota workshop manual prints a Greek alpha. Accept the ASCII keyboard spelling.
+  ['stα30', 'sta30'],
+  ['stα35', 'sta35'],
+]);
+const MODEL_CHAR = '[a-z0-9α\\p{Script=Cyrillic}]';
 const MODEL_TOKEN_START = `(?<!${MODEL_CHAR})`;
 const MODEL_TOKEN_END = `(?!${MODEL_CHAR}|[.-]${MODEL_CHAR})`;
 const BELARUS_3022_TOKEN = new RegExp(`${MODEL_TOKEN_START}3022(?:\\.[a-z0-9]+|${MODEL_CHAR}+(?:[.-]${MODEL_CHAR}+)*)${MODEL_TOKEN_END}`, 'giu');
@@ -196,7 +203,7 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
   ))];
   const declared = new Set([...chunks.flatMap(declaredModels), ...MODEL_ALIASES.keys(), ...MODEL_ALIASES.values()]);
   indexedModels = [...declared].filter((model) => /^[a-z0-9.]+$/.test(model)).sort((a, b) => b.length - a.length);
-  modelPatterns = [...declared].filter((model) => /^[0-9a-z.\p{Script=Cyrillic}]+$/u.test(model)).map((model) => {
+  modelPatterns = [...declared].filter((model) => /^[0-9a-z.α\p{Script=Cyrillic}]+$/u.test(model)).map((model) => {
     const token = [...model].map(escapeRegex).join('[\\s\\-_/()（）]*');
     return { model, pattern: new RegExp(`${MODEL_TOKEN_START}${token}${MODEL_TOKEN_END}`, 'giu') };
   });
@@ -265,13 +272,14 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
   const serialNumber = /((?:零件号|零件编号|部件号|部件编号|整机号|整机编号|出厂号|出厂编号|车架号|发动机号|序列号|线束编号)[ \t]*[:：=#]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}(?:[a-z0-9]+|[.-][a-z0-9]+)*)(?![a-z0-9]|[.-][a-z0-9])/gi;
   const ordinal = /(第[ \t]*)(\d{3,4})(?=[ \t]*号(?:线|针脚|插针|端子))/g;
   const engineSpeed = /((?:每分钟|发动机转速|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
+  const ptoSpeed = /((?:\bPTO\b|动力输出轴?)(?:转速|[挡档]位)?[ \t]*[:：=]?[ \t]*(?:的[ \t]*)?(?:(?:在|到|为|是)[ \t]*)?)((?:540|750|1000)(?:[ \t]*(?:或|和|与|及|、|\/)[ \t]*(?:540|750|1000))*)(?=[ \t]*(?:[挡档]|转(?!向|动|速|矩|子|轴|换|角)))/gi;
   const hours = /((?:工时|运行时间|使用时间|运行|运转|工作|开机|累计)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*h)(?![a-z0-9])/gi;
   // "完成400h技术保养" names a service interval. A standalone 400H can still be a model.
   const serviceHours = /(完成[ \t]*)(\d{3,4}[ \t]*h)(?=[ \t]*(?:技术)?保养)/gi;
   const liters = /((?:油箱容量|容积|容量|加注|补充|消耗|油量)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*[l升])(?![a-z0-9]|降|程|举|高|压|档|挡)/gi;
   const blankValue = (_match: string, label: string, value: string) => label + ' '.repeat(value.length);
   return text.replace(serialNumber, blankValue).replace(ordinal, blankValue)
-    .replace(engineSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
+    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
 }
 
 // Metric thread sizes overlap tractor model names. Mask a size only where the
@@ -290,7 +298,7 @@ function withoutFastenerSizes(text: string): string {
       (/(?:[两二三四五几多]种)?(?:不同)?长度(?:的)?\s*$/.test(sentenceBefore) ||
         /[mｍ]\s*[0-9０-９]{1,2}\s*[、和与及]\s*[mｍ]\s*[0-9０-９]{1,2}/iu.test(sentenceBefore + size + sentenceAfter));
     const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
-      /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
+      /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
     // A size between a component and its explicit tightening moment is also a fastener.
     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
@@ -478,9 +486,21 @@ function equipmentMentioned(text: string, name: RegExp): boolean {
   return !absence.test(text);
 }
 
+const machineIdentifier = '(?:\\d{5,6}|[A-Z][A-Z0-9]{9}\\d{7})';
+const manualSerialPattern = new RegExp('^' + machineIdentifier + '$');
+export const isManualMinimumSerial = (value: unknown): value is string =>
+  typeof value === 'string' && manualSerialPattern.test(value);
+
+function serialIsInEdition(serial: string, minimum: string): boolean {
+  if (serial.length !== minimum.length) return false;
+  // A full 17-character PIN identifies its family before the production sequence.
+  if (serial.length === 17 && serial.slice(0, 10) !== minimum.slice(0, 10)) return false;
+  return serial >= minimum;
+}
+
 /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
 function explicitMachineSerial(text: string): string | undefined {
-  const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号/g)].filter(label => {
+  const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号|(?<![a-z0-9])PIN(?![a-z0-9])/gi)].filter(label => {
     if (label[0] !== '序列号') return true;
     const before = text.slice(0, label.index).replace(/[\s，,。]*$/, '');
     const model = modelMentions(before).find(mention => mention.end === before.length);
@@ -489,13 +509,16 @@ function explicitMachineSerial(text: string): string | undefined {
   let serial: string | undefined;
   for (const label of labels) {
     const before = text.slice(0, label.index);
-    if (/(?:排除|不适用|假设|如果|手册(?:注明|标注)?|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
+    if (/(?:排除|不适用|假设|如果|手册(?:注明|标注|的|上|封面)?|封面|适用|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
     const suffix = text.slice(label.index + label[0].length);
-    const value = /^\s*[:：=#]?\s*(?:为|是)?\s*(\d{6})(?![a-z\d._-])/i.exec(suffix);
-    if (!value || (serial && serial !== value[1])) return undefined;
+    const pinLabel = /^pin$/i.test(label[0]);
+    const value = new RegExp('^\\s*[:：=#]?\\s*(?:为|是)?\\s*(' + machineIdentifier + ')(?![a-z\\d._-])', 'i').exec(suffix);
+    if (!value || (pinLabel && value[1].length !== 17)) return undefined;
+    const actual = value[1].toUpperCase();
+    if (serial && serial !== actual) return undefined;
     const after = suffix.slice(value[0].length);
-    if (/^\s*(?:起|以上|以下|以前|以后|及以|之前|之后|[~～–—至到]|(?:或|和|与|、|，|,|\/)\s*\d{6}(?![a-z\d]))/.test(after)) return undefined;
-    serial = value[1];
+    if (new RegExp('^\\s*(?:起|以上|以下|以前|以后|及以|之前|之后|范围|and after|or later|[~～–—至到]|(?:或|和|与|、|，|,|/|or)\\s*' + machineIdentifier + '(?![a-z\\d]))', 'i').test(after)) return undefined;
+    serial = actual;
   }
   return serial;
 }
@@ -689,7 +712,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.requiredBrakeSystem === 'air' && !scope.airBrakes) return undefined;
   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
   if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;
-  if (chunk.minimumMachineSerial && scope.machineSerial && scope.machineSerial < chunk.minimumMachineSerial) return undefined;
+  if (chunk.minimumMachineSerial && scope.machineSerial && !serialIsInEdition(scope.machineSerial, chunk.minimumMachineSerial)) return undefined;
   const allowed = archiveModelKeys(chunk);
   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined
     : chunk.model === '国三拖拉机' ? '国三'
