@@ -1,0 +1,78 @@
+[
+  {
+    "physical_page": 1,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "d6530c3cfe341978083aa97d38f1fd3aa14a4c203df08864cd66b6fd84fcf0f9",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-001",
+      "KB-JD-4105-OM-OMLV19126-002"
+    ]
+  },
+  {
+    "physical_page": 2,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "3a0d0d4cb58adc88c4f7b992575e5b77ef7fc535467438bf822767deaf6b8c1a",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-003",
+      "KB-JD-4105-OM-OMLV19126-004",
+      "KB-JD-4105-OM-OMLV19126-005",
+      "KB-JD-4105-OM-OMLV19126-006"
+    ]
+  },
+  {
+    "physical_page": 3,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "985415faf668c78719bba65ba0f7cf9d45e790927ca86fe7965fed112298e219",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-007"
+    ]
+  },
+  {
+    "physical_page": 4,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "208cb7cc99077396b651f8c41c8aaa1d8b8969e8150e67318c76d5245270d964",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-008"
+    ]
+  },
+  {
+    "physical_page": 5,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "2bb0bc203f823a8f5e4089a7f7e058ef82501ee37d09af227f131739119f8d73",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-009",
+      "KB-JD-4105-OM-OMLV19126-010"
+    ]
+  },
+  {
+    "physical_page": 6,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "5a68a7aa08724613e9d53945ec14fae180377954b08ebb3272d6d4225bed8ecf",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-011",
+      "KB-JD-4105-OM-OMLV19126-012",
+      "KB-JD-4105-OM-OMLV19126-013",
+      "KB-JD-4105-OM-OMLV19126-014"
+    ]
+  },
+  {
+    "physical_page": 7,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "f0b54a314e52ff8e0461c31516532edd9e1f1a2bf10d1669a5fe4c8b952a14ee",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-015",
+      "KB-JD-4105-OM-OMLV19126-016",
+      "KB-JD-4105-OM-OMLV19126-017",
+      "KB-JD-4105-OM-OMLV19126-018"
+    ]
+  },
+  {
+    "physical_page": 8,
+    "sha256": "f5cc80cde7ec6634cb5c619ef4cd74d0e6facbc75342690ed8745ee3f4d5b8e6",
+    "render_sha256": "9165635ab5c514323a1fce5f14285b4732c6ab28bc6f5da75bf5a04d69cbeaa2",
+    "reassessed_ids": [
+      "KB-JD-4105-OM-OMLV19126-019",
+      "KB-JD-4105-OM-OMLV19126-021"
+    ]
+  }
+]

@@ -346,9 +346,21 @@ function withoutFusePositionLabels(text: string): string {
   });
 }
 
+function withoutSafetyLabelIds(text: string): string {
+  return text.replace(/(?<![a-z0-9_.-])[a-z]{1,5}\d{5,9}(?![a-z0-9_.-])/gi, (code, index: number) => {
+    const before = text.slice(Math.max(0, index - 45), index);
+    const after = text.slice(index + code.length, index + code.length + 25);
+    if (/(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(before)) return code;
+    const labelBefore = /(?:安全标签|安全标牌|警示标签|\bsafety label)(?:\s*(?:编号|代号))?\s*[:：=#]?\s*$/i.test(before);
+    const labelAfter = /^\s*(?:号|的)?\s*(?:安全标签|安全标牌|警示标签|safety label\b)/i.test(after);
+    return labelBefore || labelAfter ? ' '.repeat(code.length) : code;
+  });
+}
+
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
-  const identity = withoutFusePositionLabels(withoutFastenerSizes(readTrialReportNumbers(withoutReferences(text), trialReports).clean));
+  const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+  const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
@@ -625,6 +637,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜)|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
     // Manual steering becoming unavailable does not identify an autonomous tractor.
     .replace(/无人力转向/g, '人力转向')
+    .replace(/有无(?=人员|人在场|人经过|人靠近)/g, '是否有')
+    .replace(/无(?=人员|人在场|人经过|人靠近)/g, '没有')
     // A named transmission control is not an electric tractor identity.
     .replace(/电动指令变速器/g, '变速器')
     .replace(/(?:起动|启动)电动机/g, '起动机');
