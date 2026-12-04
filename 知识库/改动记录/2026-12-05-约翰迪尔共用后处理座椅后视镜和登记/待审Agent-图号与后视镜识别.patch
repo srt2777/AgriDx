@@ -1,0 +1,9 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -364,0 +365,2 @@
++    // This documented Deere illustration ID remains searchable in the original question.
++    .replace(/\bRG22427A\b(?=\s*(?:图|的?\s*[A-H](?![A-Z0-9])))/gi, code => ' '.repeat(code.length))
+@@ -637 +639,2 @@
+-    .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜)|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
++    .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜|镜(?!头))|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
++    .replace(/((?:后视镜|双镜|镜臂)[^。！？?，,]{0,24})电动(?=调整|调角|伸出|缩回)/g, '$1')

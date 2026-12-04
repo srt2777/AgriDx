@@ -1,0 +1,81 @@
+[
+  {
+    "source_id": "SRC-KUBOTA-M40-3C001-9971-5",
+    "brand": "久保田",
+    "model": "M5040、M6040、M7040",
+    "models": [
+      "M5040",
+      "M6040",
+      "M7040"
+    ],
+    "model_ids": [
+      "M5040",
+      "M6040",
+      "M7040"
+    ],
+    "title": "Kubota M5040、M6040、M7040 Operator’s Manual",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "path": "知识库/原始农机说明书/久保田/M40-3C001-9971-5/来源记录.md",
+    "url": "https://media.kubota.io/uploads/M6040-ROPS-Tractor-Operator-Manual.pdf#page=1",
+    "download_url": "https://media.kubota.io/uploads/M6040-ROPS-Tractor-Operator-Manual.pdf",
+    "version": "3C001-9971-5 英文AC版 English (AC)",
+    "language": "英语",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第1页。原厂封面确认 English (AC)，册号 3C001-9971-5，原印 2006 年，机型 M5040、M6040、M7040。",
+    "scope_boundary": "限久保田 3C001-9971-5（English (AC)）所列 M5040、M6040、M7040。本版内容位于该 PDF 的第 1 至 105 物理页。",
+    "storage_type": "link_and_source_record",
+    "sha256": "8aa755045cec70e1bfa78c8c57a4865649d37d8990b1d31bf8a23ce44b453e5e",
+    "bytes": 451,
+    "manual_sha256": "ad0e51568fbfd4e6a1cb9cab75f88f436db192a5516f798b64c74318e21abc08",
+    "manual_pdf_pages": 142,
+    "manual_bytes": 6203068,
+    "require_explicit_brand": true,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/Kubota-M40-3C001-9971-5.md",
+    "verified_pdf_pages": {
+      "1": "原厂封面确认 English (AC)，册号 3C001-9971-5，原印 2006 年，机型 M5040、M6040、M7040。"
+    },
+    "status": "原件封面与同一文件中独立册的页段已核对。"
+  },
+  {
+    "source_id": "SRC-KUBOTA-M40-3C043-9971-2",
+    "brand": "久保田",
+    "model": "M6040、M7040、M8540、M9540",
+    "models": [
+      "M6040",
+      "M7040",
+      "M8540",
+      "M9540"
+    ],
+    "model_ids": [
+      "M6040",
+      "M7040",
+      "M8540",
+      "M9540"
+    ],
+    "title": "Kubota M6040、M7040、M8540、M9540 Operator’s Manual",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "path": "知识库/原始农机说明书/久保田/M40-3C043-9971-2/来源记录.md",
+    "url": "https://media.kubota.io/uploads/M6040-ROPS-Tractor-Operator-Manual.pdf#page=106",
+    "download_url": "https://media.kubota.io/uploads/M6040-ROPS-Tractor-Operator-Manual.pdf",
+    "version": "3C043-9971-2 澳大利亚版 English (Australia)",
+    "language": "英语",
+    "title_status": "已核对",
+    "title_evidence": "PDF物理第106页。原厂封面确认 English (Australia)，册号 3C043-9971-2，原印 2006 年，机型 M6040、M7040、M8540、M9540。",
+    "scope_boundary": "限久保田 3C043-9971-2（English (Australia)）所列 M6040、M7040、M8540、M9540。本版内容位于该 PDF 的第 106 至 142 物理页。",
+    "storage_type": "link_and_source_record",
+    "sha256": "fef91371269582cd59bdfb1a89477ab11034070bba293a1388660a15c1043f4a",
+    "bytes": 472,
+    "manual_sha256": "ad0e51568fbfd4e6a1cb9cab75f88f436db192a5516f798b64c74318e21abc08",
+    "manual_pdf_pages": 142,
+    "manual_bytes": 6203068,
+    "require_explicit_brand": true,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/Kubota-M40-3C043-9971-2.md",
+    "verified_pdf_pages": {
+      "106": "原厂封面确认 English (Australia)，册号 3C043-9971-2，原印 2006 年，机型 M6040、M7040、M8540、M9540。"
+    },
+    "status": "原件封面与同一文件中独立册的页段已核对。",
+    "required_market": "AU"
+  }
+]

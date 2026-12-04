@@ -1,0 +1,33 @@
+[
+  {
+    "sha256": "ad0e51568fbfd4e6a1cb9cab75f88f436db192a5516f798b64c74318e21abc08",
+    "source_id": "SRC-KUBOTA-M40-3C001-9971-5",
+    "pdf_pages": 142,
+    "first_physical_page": 1,
+    "last_physical_page": 105,
+    "manual_number": "3C001-9971-5",
+    "publication_tag": "English (AC)",
+    "models": [
+      "M5040",
+      "M6040",
+      "M7040"
+    ],
+    "cover_original": "English (AC) Code No. 3C001-9971-5 M6040 M7040 M5040 MODELS OPERATOR'S MANUAL M 5 0 4 0 · M 6 0 4 0 · M 7 0 4 0 © KUBOTA Corporation 2006 PRINTED IN JAPAN READ AND SAVE THIS MANUAL"
+  },
+  {
+    "sha256": "ad0e51568fbfd4e6a1cb9cab75f88f436db192a5516f798b64c74318e21abc08",
+    "source_id": "SRC-KUBOTA-M40-3C043-9971-2",
+    "pdf_pages": 142,
+    "first_physical_page": 106,
+    "last_physical_page": 142,
+    "manual_number": "3C043-9971-2",
+    "publication_tag": "English (Australia)",
+    "models": [
+      "M6040",
+      "M7040",
+      "M8540",
+      "M9540"
+    ],
+    "cover_original": "M6040 M7040 M8540 M9540 MODELS OPERATOR'S MANUAL English (Australia) Code No. 3C043-9971-2 M 6 0 4 0 · M 7 0 4 0 · M 8 5 4 0 · M 9 5 4 0 © KUBOTA Corporation 2006 READ AND SAVE THIS MANUAL PRINTED IN JAPAN"
+  }
+]
