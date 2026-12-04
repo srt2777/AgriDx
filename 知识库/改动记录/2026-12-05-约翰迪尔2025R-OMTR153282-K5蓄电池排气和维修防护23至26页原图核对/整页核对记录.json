@@ -1,0 +1,88 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 23,
+    "printed_page": "00A-12",
+    "original_render_sha256": "810ab340037fb36b4adf030ce9bfcb8909660b390c1eef913b11109796c47341",
+    "review_note": "核对农化品储存和暴露、蓄电池爆炸、配装型式、酸液风险及对应急救位置。不得按设备手册代替当代急救指引。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P023-001",
+      "KB-JD-2025R-OMTR153282-K5-P023-002",
+      "KB-JD-2025R-OMTR153282-K5-P023-003",
+      "KB-JD-2025R-OMTR153282-K5-P023-004",
+      "KB-JD-2025R-OMTR153282-K5-P023-005",
+      "KB-JD-2025R-OMTR153282-K5-P023-006",
+      "KB-JD-2025R-OMTR153282-K5-P023-007",
+      "KB-JD-2025R-OMTR153282-K5-P023-008",
+      "KB-JD-2025R-OMTR153282-K5-P023-009",
+      "KB-JD-2025R-OMTR153282-K5-P023-010",
+      "KB-JD-2025R-OMTR153282-K5-P023-011",
+      "KB-JD-2025R-OMTR153282-K5-P023-012",
+      "KB-JD-2025R-OMTR153282-K5-P023-013",
+      "KB-JD-2025R-OMTR153282-K5-P023-014",
+      "KB-JD-2025R-OMTR153282-K5-P023-015",
+      "KB-JD-2025R-OMTR153282-K5-P023-016",
+      "KB-JD-2025R-OMTR153282-K5-P023-017"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 24,
+    "printed_page": "00A-13",
+    "original_render_sha256": "3e8bfe71f25385f5a22482f6a40a991655423eb40416c0e3dc81eb114d564fdd",
+    "review_note": "核对电解液误服出处、加州铅警告、带压管路热风险、清漆范围及高处电子安装。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P024-001",
+      "KB-JD-2025R-OMTR153282-K5-P024-002",
+      "KB-JD-2025R-OMTR153282-K5-P024-003",
+      "KB-JD-2025R-OMTR153282-K5-P024-004",
+      "KB-JD-2025R-OMTR153282-K5-P024-005",
+      "KB-JD-2025R-OMTR153282-K5-P024-006",
+      "KB-JD-2025R-OMTR153282-K5-P024-007",
+      "KB-JD-2025R-OMTR153282-K5-P024-008",
+      "KB-JD-2025R-OMTR153282-K5-P024-009",
+      "KB-JD-2025R-OMTR153282-K5-P024-010",
+      "KB-JD-2025R-OMTR153282-K5-P024-011",
+      "KB-JD-2025R-OMTR153282-K5-P024-012"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 25,
+    "printed_page": "00A-14",
+    "original_render_sha256": "0e9e26fa462babe15ae53981c63f5750a669d1a4525386e739c041c51bcaeed8",
+    "review_note": "原图核对安全维护、停机卸压、机械承载、电气隔离和热排气。记录两幅后处理警示图的跨页关系。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P025-001",
+      "KB-JD-2025R-OMTR153282-K5-P025-002",
+      "KB-JD-2025R-OMTR153282-K5-P025-003",
+      "KB-JD-2025R-OMTR153282-K5-P025-004",
+      "KB-JD-2025R-OMTR153282-K5-P025-005",
+      "KB-JD-2025R-OMTR153282-K5-P025-006",
+      "KB-JD-2025R-OMTR153282-K5-P025-007",
+      "KB-JD-2025R-OMTR153282-K5-P025-008",
+      "KB-JD-2025R-OMTR153282-K5-P025-009",
+      "KB-JD-2025R-OMTR153282-K5-P025-010"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 26,
+    "printed_page": "00A-15",
+    "original_render_sha256": "511be3ee7b390b8f6928f2cc1826f7fde424d1098b4ed041280ca92dab5ae03a",
+    "review_note": "核对清洁排气过滤器期间的热风险、人员与设备隔离、排气接出和维修禁止的支垫方式。重复停机加油警示已在第 13 页登记。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P026-001",
+      "KB-JD-2025R-OMTR153282-K5-P026-002",
+      "KB-JD-2025R-OMTR153282-K5-P026-003",
+      "KB-JD-2025R-OMTR153282-K5-P026-004",
+      "KB-JD-2025R-OMTR153282-K5-P026-005",
+      "KB-JD-2025R-OMTR153282-K5-P026-006",
+      "KB-JD-2025R-OMTR153282-K5-P026-007",
+      "KB-JD-2025R-OMTR153282-K5-P026-008",
+      "KB-JD-2025R-OMTR153282-K5-P026-009",
+      "KB-JD-2025R-OMTR153282-K5-P026-010",
+      "KB-JD-2025R-OMTR153282-K5-P026-011"
+    ]
+  }
+]
