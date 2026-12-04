@@ -1,0 +1,94 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 49,
+    "printed_page": "20-2",
+    "original_render_sha256": "48a83ae2ccf6c9447e70c565f5bbabd1de68e4f11c7d23f4d5b8164ffeb14b5c",
+    "review_note": "核对续页排气、起动步骤和 LV27291/LVP12112 原图，分开 20 秒、2 分钟及油压/充电警告。低温辅助与起动液通用警告关联。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P049-001",
+      "KB-JD-2025R-OMTR153282-K5-P049-002",
+      "KB-JD-2025R-OMTR153282-K5-P049-003",
+      "KB-JD-2025R-OMTR153282-K5-P049-004",
+      "KB-JD-2025R-OMTR153282-K5-P049-005",
+      "KB-JD-2025R-OMTR153282-K5-P049-006",
+      "KB-JD-2025R-OMTR153282-K5-P049-007",
+      "KB-JD-2025R-OMTR153282-K5-P049-008",
+      "KB-JD-2025R-OMTR153282-K5-P049-009",
+      "KB-JD-2025R-OMTR153282-K5-P049-010",
+      "KB-JD-2025R-OMTR153282-K5-P049-011",
+      "KB-JD-2025R-OMTR153282-K5-P049-012",
+      "KB-JD-2025R-OMTR153282-K5-P049-013",
+      "KB-JD-2025R-OMTR153282-K5-P049-014",
+      "KB-JD-2025R-OMTR153282-K5-P049-015",
+      "KB-JD-2025R-OMTR153282-K5-P049-016",
+      "KB-JD-2025R-OMTR153282-K5-P049-017",
+      "KB-JD-2025R-OMTR153282-K5-P049-018",
+      "KB-JD-2025R-OMTR153282-K5-P049-019",
+      "KB-JD-2025R-OMTR153282-K5-P049-020",
+      "KB-JD-2025R-OMTR153282-K5-P049-021",
+      "KB-JD-2025R-OMTR153282-K5-P049-022"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 50,
+    "printed_page": "20-3",
+    "original_render_sha256": "9ea80cc1d047fa7b2c48962e525f7cefa305158361e31837243ba2e55c3bf82a",
+    "review_note": "逐条核对暖机、低怠速、失速重起、正常停车和紧急停车的动作顺序及工况。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P050-001",
+      "KB-JD-2025R-OMTR153282-K5-P050-002",
+      "KB-JD-2025R-OMTR153282-K5-P050-003",
+      "KB-JD-2025R-OMTR153282-K5-P050-004",
+      "KB-JD-2025R-OMTR153282-K5-P050-005",
+      "KB-JD-2025R-OMTR153282-K5-P050-006",
+      "KB-JD-2025R-OMTR153282-K5-P050-007",
+      "KB-JD-2025R-OMTR153282-K5-P050-008",
+      "KB-JD-2025R-OMTR153282-K5-P050-009",
+      "KB-JD-2025R-OMTR153282-K5-P050-010",
+      "KB-JD-2025R-OMTR153282-K5-P050-011",
+      "KB-JD-2025R-OMTR153282-K5-P050-012",
+      "KB-JD-2025R-OMTR153282-K5-P050-013",
+      "KB-JD-2025R-OMTR153282-K5-P050-014",
+      "KB-JD-2025R-OMTR153282-K5-P050-015"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 51,
+    "printed_page": "30-1",
+    "original_render_sha256": "f492c5bcded7d29f6dc0b86730148bab29160cdb8877e0d003787aaa2b3c5db3",
+    "review_note": "核对加注颈上限、开启油盖步骤和两张原图。通用禁火、冷却、清理燃油与防静电警告使用第 13 至 15 页的已有条目。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P051-001",
+      "KB-JD-2025R-OMTR153282-K5-P051-002",
+      "KB-JD-2025R-OMTR153282-K5-P051-003",
+      "KB-JD-2025R-OMTR153282-K5-P051-004",
+      "KB-JD-2025R-OMTR153282-K5-P051-005",
+      "KB-JD-2025R-OMTR153282-K5-P051-006",
+      "KB-JD-2025R-OMTR153282-K5-P051-007"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 52,
+    "printed_page": "40-1",
+    "original_render_sha256": "2d4386a057e219e16f1c6515bc8c1000902f9a4453ee52eeb7fcf0daf3f5a428",
+    "review_note": "核对 LV27647 灯档、LVAL38263 转向、12 V 插口及前照灯连接器和锁紧螺母。原前照灯段未给紧固扭矩。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P052-001",
+      "KB-JD-2025R-OMTR153282-K5-P052-002",
+      "KB-JD-2025R-OMTR153282-K5-P052-003",
+      "KB-JD-2025R-OMTR153282-K5-P052-004",
+      "KB-JD-2025R-OMTR153282-K5-P052-005",
+      "KB-JD-2025R-OMTR153282-K5-P052-006",
+      "KB-JD-2025R-OMTR153282-K5-P052-007",
+      "KB-JD-2025R-OMTR153282-K5-P052-008",
+      "KB-JD-2025R-OMTR153282-K5-P052-009",
+      "KB-JD-2025R-OMTR153282-K5-P052-010",
+      "KB-JD-2025R-OMTR153282-K5-P052-011",
+      "KB-JD-2025R-OMTR153282-K5-P052-012"
+    ]
+  }
+]

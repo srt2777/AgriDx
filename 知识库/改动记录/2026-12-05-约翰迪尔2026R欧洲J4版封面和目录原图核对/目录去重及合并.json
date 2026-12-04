@@ -1,0 +1,46 @@
+[
+  {
+    "physical_page": 4,
+    "chapter": "Maintenance Intervals",
+    "original_topic": "Service Interval Charts",
+    "original_rows": 2,
+    "references": [
+      [
+        "200-1",
+        83
+      ]
+    ]
+  },
+  {
+    "physical_page": 5,
+    "chapter": "Wheels and Tires Maintenance",
+    "original_topic": "Tire Inflation Pressure Chart",
+    "original_rows": 2,
+    "references": [
+      [
+        "280-1",
+        124
+      ],
+      [
+        "280-2",
+        125
+      ]
+    ]
+  },
+  {
+    "physical_page": 6,
+    "chapter": "Service Records",
+    "original_topic": "Change of Ownership",
+    "original_rows": 3,
+    "references": [
+      [
+        "500-4",
+        150
+      ],
+      [
+        "500-5",
+        151
+      ]
+    ]
+  }
+]
