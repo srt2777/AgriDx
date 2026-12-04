@@ -346,9 +346,21 @@ function withoutFusePositionLabels(text: string): string {
   });
 }
 
+function withoutSafetyLabelIds(text: string): string {
+  return text.replace(/(?<![a-z0-9_.-])[a-z]{1,5}\d{5,9}(?![a-z0-9_.-])/gi, (code, index: number) => {
+    const before = text.slice(Math.max(0, index - 45), index);
+    const after = text.slice(index + code.length, index + code.length + 25);
+    if (/(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(before)) return code;
+    const labelBefore = /(?:安全标签|安全标牌|警示标签|\bsafety label)(?:\s*(?:编号|代号))?\s*[:：=#]?\s*$/i.test(before);
+    const labelAfter = /^\s*(?:号|的)?\s*(?:安全标签|安全标牌|警示标签|safety label\b)/i.test(after);
+    return labelBefore || labelAfter ? ' '.repeat(code.length) : code;
+  });
+}
+
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
-  const identity = withoutFusePositionLabels(withoutFastenerSizes(readTrialReportNumbers(withoutReferences(text), trialReports).clean));
+  const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+  const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,

@@ -362,6 +362,18 @@ test('the Deere M60HD axle designation preserves a named tractor identity', () =
   expectEntry(retrieve(title, 100, context), 'KB-JD-6R2304-E6-R068-AXLE-755-OIL');
 });
 
+test('safety decal identifiers stay searchable within the exact Deere 4105 manual', () => {
+  const context = { ...tractor, brand: '约翰迪尔', model: '4105' };
+  const id = 'KB-JD-4105-OM-OMLV19126-017';
+  for (const query of ['安全标签编号 M159705 写的后动力输出转速是多少？', 'M159705 安全标签规定的动力输出转速是多少？']) {
+    assert.equal(resolveScope(query, context).identityConflict, false, query);
+    const hit = expectEntry(retrieve(query, 20, context), id);
+    assert.equal(hit.sourceId, 'SRC-JD-4105-OM-OMLV19126');
+    assert.ok(!retrieve(query, 20, { ...context, model: '4100' }).some(chunk => chunk.entryId === id));
+  }
+  assert.equal(resolveScope('拖拉机型号 M159705 怎样保养？', context).identityConflict, true);
+});
+
 test('metric fastener specifications preserve the tractor identity in a service question', () => {
   const td = { ...tractor, brand: '雷沃', model: 'TD904' };
   for (const query of [
