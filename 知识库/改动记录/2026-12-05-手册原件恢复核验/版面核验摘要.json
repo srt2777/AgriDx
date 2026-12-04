@@ -1,0 +1,13 @@
+{
+  "pdf_files": 2291,
+  "manuals": 2273,
+  "classified_physical_pages": 642803,
+  "candidate_statements": 4909821,
+  "candidate_page_links": 5522863,
+  "page_states": {
+    "图文待识别或核实空页": 53611,
+    "文字层待校正": 12145,
+    "正文语句待核": 548038,
+    "表格原图待核": 29009
+  }
+}
