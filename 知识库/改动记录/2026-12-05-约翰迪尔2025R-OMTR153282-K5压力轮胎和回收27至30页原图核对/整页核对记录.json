@@ -1,0 +1,82 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 27,
+    "printed_page": "00A-16",
+    "original_render_sha256": "d436958e17f110bc6e623cd196b6667ac8f3b0fac08a7be7110316db20f6cdb1",
+    "review_note": "核对千斤顶支撑限用、防窜车和挂牌图形、故障整车运输、拖行和冷却口盖。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P027-001",
+      "KB-JD-2025R-OMTR153282-K5-P027-002",
+      "KB-JD-2025R-OMTR153282-K5-P027-003",
+      "KB-JD-2025R-OMTR153282-K5-P027-004",
+      "KB-JD-2025R-OMTR153282-K5-P027-005",
+      "KB-JD-2025R-OMTR153282-K5-P027-006",
+      "KB-JD-2025R-OMTR153282-K5-P027-007",
+      "KB-JD-2025R-OMTR153282-K5-P027-008",
+      "KB-JD-2025R-OMTR153282-K5-P027-009",
+      "KB-JD-2025R-OMTR153282-K5-P027-010",
+      "KB-JD-2025R-OMTR153282-K5-P027-011"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 28,
+    "printed_page": "00A-17",
+    "original_render_sha256": "441e645428af3a2ac13c3ca95e9b331976dd2b57522fee5e8faeb0dc623f6e6c",
+    "review_note": "核对蓄能器、轮胎、前驱支撑和车轮紧固图。各通用要求保留实际配装和受训人员边界。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P028-001",
+      "KB-JD-2025R-OMTR153282-K5-P028-002",
+      "KB-JD-2025R-OMTR153282-K5-P028-003",
+      "KB-JD-2025R-OMTR153282-K5-P028-004",
+      "KB-JD-2025R-OMTR153282-K5-P028-005",
+      "KB-JD-2025R-OMTR153282-K5-P028-006",
+      "KB-JD-2025R-OMTR153282-K5-P028-007",
+      "KB-JD-2025R-OMTR153282-K5-P028-008",
+      "KB-JD-2025R-OMTR153282-K5-P028-009",
+      "KB-JD-2025R-OMTR153282-K5-P028-010",
+      "KB-JD-2025R-OMTR153282-K5-P028-011",
+      "KB-JD-2025R-OMTR153282-K5-P028-012",
+      "KB-JD-2025R-OMTR153282-K5-P028-013",
+      "KB-JD-2025R-OMTR153282-K5-P028-014"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 29,
+    "printed_page": "00A-18",
+    "original_render_sha256": "acc7a91d44da6a330875129a824687091c6928f0fbce7636d6094a4fcd17755a",
+    "review_note": "核对液压软管年检、高压共轨、附件存放及退役储能隔离。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P029-001",
+      "KB-JD-2025R-OMTR153282-K5-P029-002",
+      "KB-JD-2025R-OMTR153282-K5-P029-003",
+      "KB-JD-2025R-OMTR153282-K5-P029-004",
+      "KB-JD-2025R-OMTR153282-K5-P029-005",
+      "KB-JD-2025R-OMTR153282-K5-P029-006",
+      "KB-JD-2025R-OMTR153282-K5-P029-007",
+      "KB-JD-2025R-OMTR153282-K5-P029-008",
+      "KB-JD-2025R-OMTR153282-K5-P029-009",
+      "KB-JD-2025R-OMTR153282-K5-P029-010",
+      "KB-JD-2025R-OMTR153282-K5-P029-011"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 30,
+    "printed_page": "00A-19",
+    "original_render_sha256": "0a9d6cdc40e293455d82e24b9a52e18d23e90864e568e5dc79b3471bfc95ce5b",
+    "review_note": "核对原厂回收段续页，分列废液收集，废物处理、制冷剂资质、可回收物料及咨询单位，余为留白。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P030-001",
+      "KB-JD-2025R-OMTR153282-K5-P030-002",
+      "KB-JD-2025R-OMTR153282-K5-P030-003",
+      "KB-JD-2025R-OMTR153282-K5-P030-004",
+      "KB-JD-2025R-OMTR153282-K5-P030-005",
+      "KB-JD-2025R-OMTR153282-K5-P030-006",
+      "KB-JD-2025R-OMTR153282-K5-P030-007",
+      "KB-JD-2025R-OMTR153282-K5-P030-008"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -359,2 +359,15 @@
+
++/** TG is a printed component label on the Fendt GT electrical diagram. */
++function withoutFendtElectricalLabels(text: string): string {
++  if (!/\bF\s*(?:345|360|380)\s*GT\b/i.test(text) ||
++      !/电路图|线路图|电气图|搭铁|下引线|下侧线|圆形元件|\bwiring diagram\b/i.test(text)) return text;
++  return text.replace(/(?<![a-z0-9_.-])TG(?![a-z0-9_.-])/gi, (label, index: number) => {
++    const before = text.slice(0, index);
++    const after = text.slice(index + label.length);
++    if (/(?:久保田|洋马|井关|型号|机型|\bmodel)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(before) ||
++        /^\s*(?:型号|机型|车型|拖拉机|系列|tractors?\b)/i.test(after)) return label;
++    return ' '.repeat(label.length);
++  });
++}
++
+ function modelMentions(text: string): ModelMention[] {
+@@ -362,3 +375,3 @@
+   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+-  const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
++  const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText))));
+   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
