@@ -1,0 +1,10 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -79,2 +79,6 @@
+   if (keepManualNumbers) return clean;
++  // A Deere catalog number can be followed by an issue name that also names
++  // a different tractor, such as K5. Keep both in the publication parser.
++  clean = clean.replace(/\bOM[A-Z]+\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
++    reference => ' '.repeat(reference.length));
+   for (const number of indexedManualNumbers) {
