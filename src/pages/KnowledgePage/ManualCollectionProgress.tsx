@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { MANUAL_COLLECTION_TYPES, type ManualCollectionStats } from '@shared/knowledge-catalog';
+import ManualPageLookup from './ManualPageLookup';
 
 interface Props {
   stats: ManualCollectionStats;
@@ -17,11 +18,21 @@ export default function ManualCollectionProgress({ stats, translate: t, formatCo
   };
   const unitLabel = unit === 'manuals' ? t('册', 'manuals') : t('页', 'pages');
   const largest = byType ? Math.max(1, ...MANUAL_COLLECTION_TYPES.map(type => byType[type][unit])) : 1;
+  const ledger = processing?.pageLedger;
+  const pages = (count: number) => `${formatCount(count)} ${t('页', 'pages')}`;
   const stages = processing ? [
-    [t('页级拆分', 'Page extraction'), `${formatCount(processing.preparedPages)} ${t('页', 'pages')}`],
-    [t('扫描页 OCR', 'Scanned pages processed with OCR'), `${formatCount(processing.ocrPages)} ${t('页', 'pages')}`],
-    [t('候选正文选段', 'Candidate passages'), `${formatCount(processing.candidateSections)} ${t('段', 'passages')}`],
-    [t('候选正文按文字去重', 'Candidate passages after text deduplication'), `${formatCount(processing.distinctTextSegments)} ${t('种', 'unique passages')}`],
+    [t('已登记物理页', 'PDF pages recorded'), pages(processing.preparedPages)],
+    ...(ledger ? [
+      [t('已提取待核正文', 'Pages with text to review'), pages(ledger.pagesWithCandidates)],
+      [t('待识别图文', 'Pages awaiting image and text recognition'), pages(ledger.pagesAwaitingRecognition)],
+      [t('待修正文字层', 'Pages needing text correction'), pages(ledger.pagesAwaitingTextRepair)],
+      [t('已有正式知识引用', 'Pages cited by published entries'), pages(ledger.pagesWithFormalCitations)],
+      [t('已有待审知识引用', 'Pages cited by draft entries'), pages(ledger.pagesWithDraftCitations)],
+    ] : [
+      [t('候选正文选段', 'Candidate passages'), `${formatCount(processing.candidateSections)} ${t('段', 'passages')}`],
+      [t('候选正文按文字去重', 'Candidate passages after text deduplication'), `${formatCount(processing.distinctTextSegments)} ${t('种', 'unique passages')}`],
+    ]),
+    [t('扫描页已产出 OCR 文字', 'Scanned pages with OCR output'), pages(processing.ocrPages)],
     [t('待审核的 Agent 验收条目', 'Agent-checked entries awaiting review'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
   ] : [];
 
@@ -50,9 +61,17 @@ export default function ManualCollectionProgress({ stats, translate: t, formatCo
         {stages.map(([label, value]) => <li key={label}><span>{label}</span><strong>{value}</strong></li>)}
       </ol>
       <p className="manual-progress-note">{t(
-        '仍在核对候选正文的机型、版次和重复事实。',
-        'Model, edition, and duplicate facts in candidate passages are still being checked.',
+        '按物理页登记，逐项核对原页、机型与适用条件。正式知识引用与待审知识引用可对应同一页。',
+        'Each physical page has a record. Source pages, models, and operating conditions are checked individually. A page can have citations from both published and draft entries.',
       )}</p>
+      {ledger && <p className="manual-progress-note">
+        {t('台账同步于', 'Ledger synced')} <time dateTime={ledger.observedAt}>
+          {new Intl.DateTimeFormat(t('zh-CN', 'en-GB'), {
+            dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Shanghai',
+          }).format(new Date(ledger.observedAt))}
+        </time> {t('上海时间', 'Shanghai time')}
+      </p>}
     </section>}
+    {ledger && <ManualPageLookup translate={t} formatCount={formatCount} />}
   </div>;
 }

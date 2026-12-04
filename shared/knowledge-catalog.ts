@@ -147,6 +147,14 @@ export interface ManualCollectionStats {
     ocrPages: number;
     candidateSections: number;
     distinctTextSegments: number;
+    pageLedger?: {
+      observedAt: string;
+      pagesWithCandidates: number;
+      pagesAwaitingRecognition: number;
+      pagesAwaitingTextRepair: number;
+      pagesWithFormalCitations: number;
+      pagesWithDraftCitations: number;
+    };
   };
 }
 
@@ -168,9 +176,17 @@ export function isManualCollectionStats(value: unknown): value is ManualCollecti
         types.reduce((total, type) => total + type.physicalPages, 0) !== totalPages) return false;
   }
   const progress = stats.processing;
-  return progress === undefined || (!!progress && count(progress.preparedPages) && progress.preparedPages <= totalPages &&
+  if (progress === undefined) return true;
+  if (!(progress && count(progress.preparedPages) && progress.preparedPages <= totalPages &&
     count(progress.ocrPages) && progress.ocrPages <= progress.preparedPages && count(progress.candidateSections) &&
-    count(progress.distinctTextSegments) && progress.distinctTextSegments <= progress.candidateSections);
+    count(progress.distinctTextSegments) && progress.distinctTextSegments <= progress.candidateSections)) return false;
+  const ledger = progress.pageLedger;
+  return ledger === undefined || (!!ledger &&
+    typeof ledger.observedAt === 'string' && Number.isFinite(Date.parse(ledger.observedAt)) &&
+    count(ledger.pagesWithCandidates) && count(ledger.pagesAwaitingRecognition) && count(ledger.pagesAwaitingTextRepair) &&
+    ledger.pagesWithCandidates + ledger.pagesAwaitingRecognition + ledger.pagesAwaitingTextRepair <= progress.preparedPages &&
+    count(ledger.pagesWithFormalCitations) && ledger.pagesWithFormalCitations <= progress.preparedPages &&
+    count(ledger.pagesWithDraftCitations) && ledger.pagesWithDraftCitations <= progress.preparedPages);
 }
 
 export interface KnowledgeCatalog {
