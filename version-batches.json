@@ -1722,6 +1722,13 @@
       "base": "4.1.99",
       "version": "4.1.100",
       "date": "2026-12-03"
+    },
+    {
+      "id": "20261204-manual-agent-retrieval",
+      "kind": "fix",
+      "base": "4.1.100",
+      "version": "4.1.101",
+      "date": "2026-12-04"
     }
   ]
 }

@@ -132,6 +132,25 @@ export interface KnowledgeLibrary {
   entries: LibraryEntry[];
 }
 
+export interface ManualCollectionStats {
+  asOf: string;
+  wholeManuals: number;
+  wholePhysicalPages: number;
+  completeSplitManuals: number;
+  splitPhysicalPages: number;
+  reviewedDrafts: number;
+}
+
+export function isManualCollectionStats(value: unknown): value is ManualCollectionStats {
+  if (typeof value !== 'object' || !value) return false;
+  const stats = value as Partial<ManualCollectionStats>;
+  const count = (n: unknown): n is number => typeof n === 'number' && Number.isSafeInteger(n) && n >= 0;
+  return typeof stats.asOf === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(stats.asOf) &&
+    count(stats.wholeManuals) && count(stats.wholePhysicalPages) && stats.wholePhysicalPages >= stats.wholeManuals &&
+    count(stats.completeSplitManuals) && count(stats.splitPhysicalPages) && stats.splitPhysicalPages >= stats.completeSplitManuals &&
+    count(stats.reviewedDrafts);
+}
+
 export interface KnowledgeCatalog {
   totals: {
     entries: number;
@@ -147,6 +166,8 @@ export interface KnowledgeCatalog {
   kbVersion?: string | null;
   /** SHA over hierarchy.json + entries.jsonl + sources.json; moves on any classification/entry change. */
   snapshotSha256?: string | null;
+  /** Collection checkpoint. Counts of live Agent entries are calculated separately above. */
+  manualCollection?: ManualCollectionStats;
   expansion: { targetLabel: '1w+'; countingUnit: 'indexed-entry'; status: 'planned' | 'reached' };
   brands: CatalogBrand[];
   /** Derived from the same snapshot, preserving the original records and meanings. */

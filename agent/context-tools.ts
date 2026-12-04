@@ -24,7 +24,7 @@ export function buildContextRegistry(memory?:{session:SessionDetail;priorReports
     required: ['entryId'], additionalProperties: false,
   }, async ({entryId, sourceId}, context) => {
     if (typeof entryId === 'string' && entryId.startsWith('RK-')) return searchResearchKnowledge(entryId).find(entry => entry.entryId === entryId) ?? { error: 'NOT_FOUND' };
-    const entry = loadKnowledgeSnapshot().chunks.find(item => item.entryId === entryId);
+    const entry = typeof entryId === 'string' ? loadKnowledgeSnapshot().getEntry(entryId) : undefined;
     const chunk = sourceId && entry ? evidenceEditions(entry).find(view => view.sourceId === sourceId) : entry;
     if (!chunk && !entry && cardArchive && /^KB-[a-z0-9_.-]+$/i.test(entryId)) {
       const [card] = await cardArchive.search(entryId, context?.signal);

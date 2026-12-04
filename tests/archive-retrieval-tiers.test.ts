@@ -25,6 +25,32 @@ const archive = (chunks: KnowledgeChunk[]) => chunks.filter(chunk => chunk.sourc
 
 before(() => loadKnowledgeBase());
 
+test('approved manual page text is recognized without inferring inspection or field validation', () => {
+  assert.equal(referenceVerification('项目方审核通过。证据页文本已核验。附件核验仅限所列选页。'), 'verified');
+  assert.equal(referenceVerification('项目方审核通过。证据页文本待核验。'), 'pending');
+  assert.equal(referenceVerification('项目方审核通过。计划证据页文本已核验。'), 'unspecified');
+  assert.equal(referenceVerification('证据页文本已核验。证据与原文不符。'), 'failed');
+});
+
+test('a one-result Agent lookup retains the exact model and original manual entry', async () => {
+  const agent = new ToolExecutor(buildContextRegistry());
+  const result = await agent.execute('search_knowledge', {
+    query: '变速箱里的油位怎么看？油尺在哪里？',
+    context: { brand: '约翰迪尔', model: '4105' },
+    limit: 1,
+  });
+  assert.ok(result.ok, result.content);
+  const [hit] = JSON.parse(result.content).chunks;
+  assert.equal(hit.entryId, 'KB-JD-4105-OM-OMLV19957-136');
+  assert.equal(hit.applicability, 'matched');
+  const detail = await agent.execute('get_knowledge_entry', { entryId: hit.entryId, sourceId: hit.sourceId });
+  assert.ok(detail.ok, detail.content);
+  const entry = JSON.parse(detail.content);
+  assert.equal(entry.locator, hit.locator);
+  assert.deepEqual(entry.models, ['4105']);
+  assert.match(entry.content, /油尺/);
+});
+
 test('LF1504 overheating recalls its cooling safety reference without borrowing another LF manual', () => {
   const found = retrieve('东方红 LF1504 水温过高', 12, lf);
   const cooling = found.find(chunk => chunk.entryId === 'KB2000-20261015-YTOLF1504-010');

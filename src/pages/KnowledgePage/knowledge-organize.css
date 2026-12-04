@@ -1,3 +1,8 @@
+.manual-collection-overview { margin: 0 0 28px; }
+.manual-collection-overview h2 { margin: 0 0 10px; font-size: 18px; font-weight: 650; }
+.manual-collection-overview .manual-collection-stats { margin-block: 0 8px; }
+.manual-collection-overview > p { margin: 0; font-size: 12px; color: var(--muted-foreground); }
+
 .library-organizer {
   display: flex;
   flex-wrap: wrap;

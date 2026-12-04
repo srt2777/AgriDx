@@ -41,6 +41,14 @@ export default function KnowledgePage() {
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
   const summary = useKnowledgeSummary(catalog?.totals.entries);
   const { literatureCount, researchCount } = summary;
+  const collectionStats = catalog?.manualCollection;
+  const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
+  const archiveStats = [
+    [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已复核手册（册）', 'Collected manuals')],
+    [collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages, t('原件物理页（页）', 'Original PDF pages')],
+    [catalog?.totals.archivedEntries, t('正式归档条目', 'Published archive entries')],
+    [collectionStats?.reviewedDrafts, t('本轮待入库知识条', 'This batch awaiting publication')],
+  ] as const;
   const brand = catalog?.brands.find(item => item.id === params.get('brand'));
   const model = brand?.models.find(item => item.id === params.get('model'));
   const component = model?.components.find(item => item.id === params.get('component'));
@@ -72,13 +80,23 @@ export default function KnowledgePage() {
         <div className="knowledge-heading-icon" aria-hidden="true"><Layers size={38} strokeWidth={1.15} /><span>01 — 04</span></div>
       </header></>}
 
-      {!graphView && <><div className="catalog-stats" aria-live="polite">
+      {!graphView && <>
+      <section className="manual-collection-overview" aria-labelledby="manual-collection-heading">
+        <h2 id="manual-collection-heading">{t('拖拉机手册与知识条目', 'Tractor manuals and knowledge')}</h2>
+        <div className="catalog-stats manual-collection-stats" aria-live="polite">
+          {archiveStats.map(([value, label]) => <div key={label}><strong>{value === undefined ? '—' : formatCount(value)}</strong><span>{label}</span></div>)}
+        </div>
+        {collectionStats && <p>{t(
+          `原件和待入库数量清点于 ${collectionStats.asOf}。原件含齐套分卷 ${formatCount(collectionStats.completeSplitManuals)} 册。正式归档数随站点索引更新。`,
+          `Collection and review counts as of ${collectionStats.asOf}, including ${formatCount(collectionStats.completeSplitManuals)} complete multi-volume manuals. Published entries follow the live index.`,
+        )}</p>}
+      </section>
+      <div className="catalog-stats" aria-live="polite">
         {[
           [summary.total, t('归档与学习记录（不含书目）', 'Archive and learning records excluding bibliography')],
           [researchCount, t('正文研究知识（非维修规程）', 'Research notes, not repair procedures')],
           [literatureCount, t('农业文献（未核验全文）', 'Literature metadata, full text unverified')],
           [catalog?.totals.entries, t('归档与学习条目', 'Archive and learning entries')],
-          [catalog?.totals.archivedEntries, t('来源归档', 'Source archive entries')],
           [catalog?.totals.learningEntries, t('通识学习', 'General learning entries')],
           [catalog?.totals.models, t('型号 / 系列目录', 'Model / series directories')],
         ].map(([value, label]) => <div key={String(label)}><strong>{typeof value === 'number' ? value.toLocaleString() : '—'}</strong><span>{label}</span></div>)}

@@ -23,7 +23,7 @@ export function referenceVerification(status?: string): ReferenceVerification {
   if (/待核验|待核对|待核实|待确认|部分核验|部分核对|尚未完成/.test(status)) return 'pending';
   // An affirmative, complete clause is required. "计划已核验" and "已核验？"
   // must not be accepted just because they contain the same substring.
-  const completeVerification = /(?:^|[；;。])\s*(?:原文(?:文本及页面图像|文本|图像)?|证据页(?:文本及图像)?)?已核验\s*(?:$|[；;。])/;
+  const completeVerification = /(?:^|[；;。])\s*(?:原文(?:文本及页面图像|文本|图像)?|证据页(?:文本(?:及图像)?)?)?已核验\s*(?:$|[；;。])/;
   // These are explicit reviews of the cited pages, not claims about the whole
   // manual, the manufacturer, or an actual vehicle. Do not infer review from
   // "沿用既有", a cover-only review, a plan, or a question.
