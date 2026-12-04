@@ -137,6 +137,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
     if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
     for (const field of fields(chunk.text)) {
       if (field.label !== '图表查值' && field.label !== '图表边界') continue;
+      if (chunk.entryType === '资料核验' && field.label !== '图表边界') continue;
       const [terms, answer] = field.text.split('｜');
       if (!answer || assessSuggestedAction(answer).restricted) continue;
       const figureBoxes = boxIds(answer);
@@ -397,7 +398,11 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   const modelRow = scope.model && !scope.faultCodes?.length && !scope.engineModel
     ? modelTableReference(specQuestion, scope.model, exact) : undefined;
   const reportedQuery = exact.length === 1 && exact[0].spnFmiTable ? input.query : question;
-  const requested = scope.model ? requestedFaultCodes(queryWithoutIdentity(reportedQuery), scope.faultCodes ?? []) : [];
+  const fastenerTorque = /螺栓|螺钉|螺母|紧固件/.test(question) && /扭矩|力矩/.test(question);
+  const reportedCodes = scope.model ? requestedFaultCodes(queryWithoutIdentity(reportedQuery), scope.faultCodes ?? []) : [];
+  // An inferred code like "M12 4.8" can be a size and strength class in a torque query.
+  const requested = fastenerTorque ? reportedCodes.filter(code =>
+    code.explicit || !/^M\d{1,2}$/i.test(code.controller ?? '') || !/^\d+\.\d+$/.test(code.number)) : reportedCodes;
   const row = requested.length && exact.length === 1 && exact[0].singleFaultRow &&
     requested.every(item => matchesSingleFaultRow(exact[0].faultCodes ?? [], item)) ? exact[0] : undefined;
   const rowText = row && fields(row.text).find(field => field.label === '手册要点')?.text;
@@ -425,9 +430,16 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
     : [];
+  const documentaryBoundaries = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length
+    ? chunks.filter(chunk => chunk.entryType === '资料核验' && chunk.applicability === 'matched' &&
+      hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
+      chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
+      chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]))
+    : [];
   const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
-      namedSpecifications.includes(chunk) || hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+      namedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) ||
+      hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];

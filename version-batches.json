@@ -1799,6 +1799,13 @@
       "base": "4.1.110",
       "version": "4.1.111",
       "date": "2026-12-04"
+    },
+    {
+      "id": "cite-tractor-manual-table-boundaries-20261204",
+      "kind": "fix",
+      "base": "4.1.111",
+      "version": "4.1.112",
+      "date": "2026-12-04"
     }
   ]
 }

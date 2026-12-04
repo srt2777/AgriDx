@@ -9,7 +9,7 @@ import {
 } from '../server/knowledge/retriever';
 import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
 import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
-import { resolveScope, type RetrievalContext } from '../server/knowledge/scope';
+import { queryWithoutIdentity, resolveScope, type RetrievalContext } from '../server/knowledge/scope';
 import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
 
 const tractor = { machineType: '拖拉机' };
@@ -368,13 +368,19 @@ test('metric fastener specifications preserve the tractor identity in a service 
     '雷沃TD904发动机接变速箱的M12螺栓和变速箱接后桥的M12×1.5锁紧螺母各用多少扭矩？',
     '雷沃TD904转向盘固定螺母也是M16，能直接取发动机至变速箱的数值吗？',
     '雷沃TD904螺栓规格为 Ｍ１２ｘ１．５，其紧固条件是什么？',
+    '雷沃TD904手册的公制 M12 4.8 级普通六角头螺栓，扭矩是多少？',
   ]) {
     assert.deepEqual(resolveScope(query, td).models, ['td904'], query);
     assert.equal(resolveScope(query, td).identityConflict, false, query);
   }
   assert.equal(resolveScope('机型 M12 使用哪个螺栓？', td).identityConflict, true);
+  assert.equal(resolveScope('拖拉机型号 M12 4.8 级螺栓用什么扭矩？', td).identityConflict, true);
   assert.equal(resolveScope('久保田 M704K 的 M12 螺栓', td).identityConflict, true);
   assert.equal(resolveScope('雷沃TA854使用M12螺丝', td).identityConflict, true);
+  for (const [size, grade] of [['M6', '4.8'], ['Ｍ６', '４．８']]) {
+    const question = `约翰迪尔 3025E 的公制 ${size} ${grade} 级普通六角头螺栓扭矩是多少？`;
+    assert.ok(queryWithoutIdentity(question).normalize('NFKC').includes('M6'), question);
+  }
 });
 
 test('indicator diagrams require their documented circuit when the lamp colour and operating condition match', () => {
