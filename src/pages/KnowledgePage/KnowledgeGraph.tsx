@@ -13,7 +13,14 @@ import './knowledge-taxonomy.css';
 
 const KnowledgeGraph3D = lazy(() => import('./KnowledgeGraph3D'));
 
-export default function KnowledgeGraph({ catalog, lang }: { catalog: KnowledgeCatalog; lang: string }) {
+interface KnowledgeGraphProps {
+  catalog: KnowledgeCatalog | null;
+  directoryFailed: boolean;
+  retryDirectory: () => void;
+  lang: string;
+}
+
+export default function KnowledgeGraph({ catalog, directoryFailed, retryDirectory, lang }: KnowledgeGraphProps) {
   const { t } = useUiCopy(lang);
   const [params, setParams] = useSearchParams();
   const collection = params.get('pointsCollection') ?? params.get('graphCollection');
@@ -30,7 +37,11 @@ export default function KnowledgeGraph({ catalog, lang }: { catalog: KnowledgeCa
     </Suspense>
     <details className="taxonomy-accessible-directory" open={directoryOpen} onToggle={event => setDirectoryOpen(event.currentTarget.open)}>
       <summary>{t('目录与关系查询', 'Directory and relationship lookup')}</summary>
-      {directoryOpen && (collection === 'learning' && catalog.organization
+      {directoryOpen && directoryFailed && <p role="alert">
+        {t('暂时无法读取目录。', 'The directory is temporarily unavailable.')} <button type="button" className="catalog-action" onClick={retryDirectory}>{t('重试', 'Retry')}</button>
+      </p>}
+      {directoryOpen && !catalog && !directoryFailed && <p role="status">{t('正在读取目录…', 'Loading the directory…')}</p>}
+      {directoryOpen && catalog && (collection === 'learning' && catalog.organization
         ? <LearningKnowledgeDirectory catalog={catalog} lang={lang} selectedId={selectedId} onSelect={selectNode} />
         : <ArchiveKnowledgeDirectory catalog={catalog} lang={lang} selectedId={selectedId} onSelect={selectNode} />)}
     </details>

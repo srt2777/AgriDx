@@ -134,7 +134,7 @@ export default function KnowledgePage() {
 
       {literatureView && <ErrorBoundary fallback={<p role="alert">文献检索暂时不可用，请刷新重试。</p>}><Suspense fallback={<p role="status">正在加载文献检索…</p>}><LiteratureBrowser /></Suspense></ErrorBoundary>}
 
-      {graphView && !loading && !failed && catalog && <KnowledgeGraph catalog={catalog} lang={lang} />}
+      {graphView && <KnowledgeGraph catalog={catalog} directoryFailed={failed} retryDirectory={retry} lang={lang} />}
 
       {!loading && !failed && !graphView && !literatureView && !machineView && catalog?.library && <KnowledgeLibraryBrowser library={catalog.library} organization={catalog.organization}
         filters={{ kind: params.get('kind') ?? (params.get('collection') === 'archive' ? 'archive' : undefined), topic: params.get('topic') ?? undefined, entryType: params.get('entryType') ?? undefined, entry: params.get('entry') ?? undefined }} lang={lang} onChange={values => {
@@ -181,8 +181,8 @@ export default function KnowledgePage() {
 
       {version === 'new' && machineView && brand && <div className="catalog-model-grid" aria-label={t('型号或系列', 'Models or series')}>{brand.models.map(item => <button type="button" key={item.id} aria-pressed={model?.id === item.id} onClick={() => updateFilter('model', item.id)}><strong>{item.name}</strong><small>{item.scope === 'series' ? t('系列', 'Series') : item.scope === 'pending' ? t('待核实', 'Unconfirmed') : t('具体型号', 'Specific model')}</small></button>)}</div>}
 
-      {loading && <div className="catalog-state" role="status"><Loader2 className="animate-spin" size={24} /><p>{t('读取适用资料与覆盖范围…', 'Loading documents and coverage…')}</p><div className="catalog-skeleton" aria-hidden="true"><span /><span /><span /></div></div>}
-      {!literatureView && failed && <div className="catalog-state" role="alert"><TriangleAlert size={26} /><h2>{t('暂时无法读取知识目录', 'Knowledge catalog is unavailable')}</h2><p>{t('目录未加载，不展示推测的数量或故障策略。请重试。', 'No catalog is loaded, so no estimated counts or strategies are shown. Please retry.')}</p><button onClick={retry} className="catalog-action">{t('重新加载', 'Retry')}</button></div>}
+      {!graphView && loading && <div className="catalog-state" role="status"><Loader2 className="animate-spin" size={24} /><p>{t('读取适用资料与覆盖范围…', 'Loading documents and coverage…')}</p><div className="catalog-skeleton" aria-hidden="true"><span /><span /><span /></div></div>}
+      {!graphView && !literatureView && failed && <div className="catalog-state" role="alert"><TriangleAlert size={26} /><h2>{t('暂时无法读取知识目录', 'Knowledge catalog is unavailable')}</h2><p>{t('目录未加载，不展示推测的数量或故障策略。请重试。', 'No catalog is loaded, so no estimated counts or strategies are shown. Please retry.')}</p><button onClick={retry} className="catalog-action">{t('重新加载', 'Retry')}</button></div>}
 
       {machineView && !loading && !failed && !model && <section className="catalog-onboarding"><div><BookOpen size={30} strokeWidth={1.3} /><h2>{t('先选品牌，再确认完整机型。', 'Choose a brand, then confirm the machine.')}</h2><p>{t('从故障表现向下查部件，也可以从零部件资料向上理解影响。系列资料、型号未确认资料与具体型号分别显示，来源没有明确的关系会保留缺口。', 'Trace symptoms down to components, or explore part evidence to understand higher-level effects. Series, unconfirmed and specific-model documents stay distinct; unsupported relationships remain gaps.')}</p></div><div className="catalog-brand-pills">{catalog?.brands.map(item => <button onClick={() => updateFilter('brand', item.id)} key={item.id} aria-pressed={brand?.id === item.id}>{item.name}<ChevronRight size={15} /></button>)}</div></section>}
 

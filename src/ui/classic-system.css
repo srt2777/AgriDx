@@ -42,8 +42,10 @@
   border-color: var(--radix-sage-6) !important;
   box-shadow: none !important;
   text-shadow: none !important;
+}
+/* The shared point cloud's dark stage provides contrast for its light particles. */
+.fluid-workspace[data-ui-version='old'] :where(:not(.point-cloud-stage), *::before, *::after) {
   background-image: none !important;
-
 }
 .fluid-workspace[data-ui-version='old'] :where(h1, h2, .hero-title, .hero-title span, .catalog-stats strong, .model-page-title) { font-size: 24px !important; line-height: 1.35 !important; letter-spacing: 0 !important; }
 .fluid-workspace[data-ui-version='old'] :where(small, kbd, .section-eyebrow, .fluid-group summary, .fluid-search, .fluid-breadcrumb, .fluid-language, .site-status-bar, .site-status-bar *, [class*='text-xs'], [class*='text-[10px]'], .evidence-entry summary span, .evidence-provenance dt, .catalog-stats span) { font-size: 12px !important; line-height: 1.6 !important; letter-spacing: 0 !important; }

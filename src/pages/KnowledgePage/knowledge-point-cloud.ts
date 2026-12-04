@@ -38,7 +38,9 @@ function hash(value: string) {
 }
 
 export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly KnowledgePointGroup[], animate: () => boolean, mode: 'gpu' | 'canvas') {
-  const renderer = mode === 'gpu' ? new WebGLRenderer({ canvas, alpha: true, antialias: false }) : undefined;
+  const renderer = mode === 'gpu' ? new WebGLRenderer({
+    canvas, alpha: true, antialias: false, failIfMajorPerformanceCaveat: true,
+  }) : undefined;
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
   camera.position.z = 3.1;
