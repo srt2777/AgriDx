@@ -364,14 +364,27 @@ test('the Deere M60HD axle designation preserves a named tractor identity', () =
 
 test('safety decal identifiers stay searchable within the exact Deere 4105 manual', () => {
   const context = { ...tractor, brand: '约翰迪尔', model: '4105' };
-  const id = 'KB-JD-4105-OM-OMLV19126-017';
-  for (const query of ['安全标签编号 M159705 写的后动力输出转速是多少？', 'M159705 安全标签规定的动力输出转速是多少？']) {
+  const probes = [
+    ['安全标签编号 M117557 写的后动力输出转速是多少？', '017', /PDF物理第7页/],
+    ['M159705 安全标签提到需要装火花熄灭器吗？', '016', /PDF物理第7页/],
+  ] as const;
+  for (const [query, number, page] of probes) {
+    const id = 'KB-JD-4105-OM-OMLV19126-' + number;
     assert.equal(resolveScope(query, context).identityConflict, false, query);
-    const hit = expectEntry(retrieve(query, 20, context), id);
+    const hit = expectEntry(retrieve(query, 8, context), id);
     assert.equal(hit.sourceId, 'SRC-JD-4105-OM-OMLV19126');
-    assert.ok(!retrieve(query, 20, { ...context, model: '4100' }).some(chunk => chunk.entryId === id));
+    assert.match(hit.locator ?? '', page);
+    assert.ok(!retrieve(query, 8, { ...context, model: '4100' }).some(chunk => chunk.entryId === id));
   }
   assert.equal(resolveScope('拖拉机型号 M159705 怎样保养？', context).identityConflict, true);
+});
+
+test('a bystander check preserves the scope of an operator-driven tractor', () => {
+  const context = { ...tractor, brand: '约翰迪尔', model: '4105' };
+  const query = '驾驶前查看周围有无人员，安全标签 M117557 规定的动力输出转速是多少？';
+  assert.equal(resolveScope(query, context).electric, false);
+  expectEntry(retrieve(query, 8, context), 'KB-JD-4105-OM-OMLV19126-017');
+  assert.equal(resolveScope('无人驾驶的拖拉机行驶前如何测试？', tractor).electric, true);
 });
 
 test('metric fastener specifications preserve the tractor identity in a service question', () => {

@@ -637,6 +637,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜)|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
     // Manual steering becoming unavailable does not identify an autonomous tractor.
     .replace(/无人力转向/g, '人力转向')
+    .replace(/有无(?=人员|人在场|人经过|人靠近)/g, '是否有')
+    .replace(/无(?=人员|人在场|人经过|人靠近)/g, '没有')
     // A named transmission control is not an electric tractor identity.
     .replace(/电动指令变速器/g, '变速器')
     .replace(/(?:起动|启动)电动机/g, '起动机');
