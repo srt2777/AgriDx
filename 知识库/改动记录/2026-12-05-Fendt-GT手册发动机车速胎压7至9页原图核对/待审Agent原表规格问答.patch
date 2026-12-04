@@ -1,0 +1,65 @@
+diff --git a/server/knowledge/evidence.ts b/server/knowledge/evidence.ts
+--- a/server/knowledge/evidence.ts
++++ b/server/knowledge/evidence.ts
+@@ -10,2 +10,9 @@
+   return ['symptom', 'causes', 'checks', 'repair'];
++}
++
++/** Documentary values may answer a read-only question without establishing a diagnosis. */
++export function isManualValueLookup(question: string): boolean {
++  return /手册|说明书|规格表|参数表|原表/.test(question) &&
++    /多少|多大|多高|多长|什么|哪|范围|数值|上限|下限|是否/.test(question) &&
++    !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
+ }
+diff --git a/server/knowledge/retriever.ts b/server/knowledge/retriever.ts
+--- a/server/knowledge/retriever.ts
++++ b/server/knowledge/retriever.ts
+@@ -15,3 +15,3 @@
+ import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+-import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
++import { hasIndexedReference, isManualValueLookup, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
+ import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
+@@ -738,4 +738,4 @@
+   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
+-  const figureMatches = (view: IndexedChunk) => view.figureSubjects?.some(groups =>
+-    groups.every(alternatives => alternatives.some(term => subjectText.includes(term))));
++  const figureMatches = (view: IndexedChunk, subject = subjectText) => view.figureSubjects?.some(groups =>
++    groups.every(alternatives => alternatives.some(term => subject.includes(term))));
+   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
+@@ -743,2 +743,3 @@
+   const normalizedSourceQuery = query.normalize('NFKC').toLowerCase().replace(/\s/g, '');
++  const manualValueLookup = !!context.model && !context.engineModel && !context.faultCodes?.length && isManualValueLookup(query);
+   const symptomPhrases = /手册|原表|原因|为何|为什么|怎么回事/.test(symptomText) ? faultSymptomPhrases(symptomText) : [];
+@@ -872,3 +873,7 @@
+       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
+-    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch + (figureMatch || namedBox ? 30 : 0);
++    const reviewedSpecification = manualValueLookup && applicability === 'matched' && c.entryType === '机型资料' &&
++      c.requiresExactModel && hasIndexedReference(c) && referenceVerification(c.status) === 'verified' &&
++      figureMatches(indexed, normalizedSourceQuery);
++    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) +
++      termMatch + (figureMatch || namedBox || reviewedSpecification ? 30 : 0);
+     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
+diff --git a/server/diagnosis/reply.ts b/server/diagnosis/reply.ts
+--- a/server/diagnosis/reply.ts
++++ b/server/diagnosis/reply.ts
+@@ -5,3 +5,3 @@
+ import { japaneseCodeScopeHint } from '../knowledge/retriever';
+-import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
++import { hasIndexedReference, isManualValueLookup, referenceVerification } from '../knowledge/evidence';
+ import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
+@@ -448,2 +448,10 @@
+     : [];
++  const publishedSpecifications = scope.model && coordination.route === 'local' && !scope.engineModel && !scope.faultCodes?.length &&
++    isManualValueLookup(question)
++    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiresExactModel && chunk.applicability === 'matched' &&
++      !chunk.retrieval?.referenceOnly && hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
++      chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
++      (!namedManuals.length || namedManuals.length === 1 && manualNumbersIn(chunk.version ?? '').includes(namedManuals[0])) &&
++      coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
++    : [];
+   const documentaryBoundaries = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length
+@@ -456,3 +464,3 @@
+     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
+-      namedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) ||
++      namedSpecifications.includes(chunk) || publishedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) ||
+       hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;

@@ -1,0 +1,62 @@
+[
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 7,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-001",
+    "reused_fact": "发动机型式、缸数、排量和额定转速"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 7,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-002",
+    "reused_fact": "离合器型号"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 8,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-003",
+    "reused_fact": "后动力输出转速和扭矩"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 8,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-004",
+    "reused_fact": "地速动力输出每米转数和扭矩"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 8,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-005",
+    "reused_fact": "175 bar 原厂泵流量"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 8,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-006",
+    "reused_fact": "牵引杆处后提升力"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 8,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-007",
+    "reused_fact": "轴间提升能力"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 9,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-008",
+    "reused_fact": "蓄电池和起动机"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 9,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-009",
+    "reused_fact": "各机型前后制动形式"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 9,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-010",
+    "reused_fact": "前后轮螺母紧固力矩"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 10,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-011",
+    "reused_fact": "发动机机油加注和换油间隔"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 10,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-013",
+    "reused_fact": "变速箱加注量"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 10,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-014",
+    "reused_fact": "后减速器油量和换油期"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 10,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-015",
+    "reused_fact": "GTA 前桥和两侧轮毂的油量"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 10,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-016",
+    "reused_fact": "液压转向共用油与割草机配装量"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 10,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-017",
+    "reused_fact": "制动液等级和年度周期"
+  },
+  {
+    "source_id": "SRC-FENDT-F345-F380-GT-75CD2F874CA9-FR",
+    "physical_page": 10,
+    "formal_entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-018",
+    "reused_fact": "前轮轮毂和 PTO 分离轴承加脂工时"
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-01",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-02",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-03",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-04",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-05",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-06",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-07",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-08",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-09",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-10",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-11",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-12",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-13",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-14",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-15",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-16",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-17",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-18",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-19",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P010-20",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-01",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-02",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-082",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-083",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-085",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-06",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-07",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-086",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-09",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-10",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-11",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-088",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-13",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-084",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-15",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-16",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-17",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-18",
+    "components": [
+      {
+        "component_id": "pto",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-19",
+    "components": [
+      {
+        "component_id": "pto",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-087",
+    "components": [
+      {
+        "component_id": "pto",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-089",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P011-22",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P012-01",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-090",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-091",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-092",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P012-05",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-093",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-094",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-095",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P012-09",
+    "components": [
+      {
+        "component_id": "brakes",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-096",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-097",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-03",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-04",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-05",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-098",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-07",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-08",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-099",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-10",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-11",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-12",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-13",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-100",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P013-15",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  }
+]
