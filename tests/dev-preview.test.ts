@@ -1,10 +1,10 @@
 import { renderDiagnosticReply } from '../server/diagnosis/reply';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { tmpdir } from 'node:os';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { createHash } from 'node:crypto';
 import { once } from 'node:events';
@@ -147,6 +147,22 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       build: { outDir: directory, lib: { entry: path.resolve('src/dev-preview/api.ts'), formats: ['es'], fileName: () => 'api.mjs' } },
     });
     const { previewFetch } = await import(pathToFileURL(path.join(directory, 'api.mjs')).href);
+    assert.ok(statSync(path.join(directory, 'api.mjs')).size < 2_000_000, 'the API module carries code and loads its data separately');
+    let snapshotRequests = 0;
+    const snapshotFetch = t.mock.method(globalThis, 'fetch', async (url: string) => {
+      assert.match(url, /\/knowledge-snapshot(?:-[^/]+)?\.bin$/);
+      if (++snapshotRequests === 1) return new Response(null, { status: 503 });
+      return new Response(readFileSync(fileURLToPath(url)));
+    });
+    const catalogRequest = '/api/knowledge/catalog?page=0';
+    try {
+      await assert.rejects(previewFetch(catalogRequest), /Cannot load the knowledge snapshot/);
+      const responses = await Promise.all([previewFetch(catalogRequest), previewFetch(catalogRequest)]);
+      assert.deepEqual(responses.map(response => response.status), [400, 400]);
+      assert.equal(snapshotRequests, 2, 'concurrent retries share one snapshot load');
+    } finally {
+      snapshotFetch.mock.restore();
+    }
     loadKnowledgeBase();
     loadKnowledgeCatalog();
     const catalog = getKnowledgeCatalog();

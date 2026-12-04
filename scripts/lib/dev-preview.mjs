@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, readdirSync, realpathSync } from 'node:fs';
 import path from 'node:path';
+import { gzipSync } from 'node:zlib';
 import { rootDir } from './process.mjs';
 import { readSemanticReport } from './semantic-report.mjs';
 
@@ -55,12 +56,30 @@ export function knowledgeSnapshotPlugin(snapshot) {
     name: 'agridx-development-knowledge', enforce: 'pre',
     resolveId(id) {
       if (id === '../../scripts/lib/semantic-report.mjs') return semanticModule;
-      if (id === 'node:fs') return fsModule;
+      if (id === 'node:fs' || id === './filesystem.mjs') return fsModule;
       if (id === 'node:path') return path.join(rootDir, 'src/dev-preview/path.mjs');
     },
     load(id) {
       if (id === semanticModule) return `export function readSemanticReport() { return ${JSON.stringify(semantic)}; }`;
-      if (id === fsModule) return `import { createReadOnlyFileSystem } from ${JSON.stringify(path.join(rootDir, 'src/dev-preview/filesystem.mjs').replaceAll('\\', '/'))};\nexport default createReadOnlyFileSystem(${JSON.stringify(snapshot)});`;
+      if (id === fsModule) {
+        const source = gzipSync(JSON.stringify(snapshot));
+        const asset = this.emitFile({ type: 'asset', name: 'knowledge-snapshot.bin', source });
+        const runtime = path.join(rootDir, 'src/dev-preview/filesystem.mjs').replaceAll('\\', '/');
+        return `
+          import { createReadOnlyFileSystem, loadCompressedSnapshot } from ${JSON.stringify(runtime)};
+          let filesystem;
+          export async function prepareKnowledgeSnapshot() {
+            if (!filesystem) {
+              filesystem = createReadOnlyFileSystem(await loadCompressedSnapshot(import.meta.ROLLUP_FILE_URL_${asset}));
+            }
+          }
+          export default {
+            readFileSync: (...args) => filesystem.readFileSync(...args),
+            realpathSync: (...args) => filesystem.realpathSync(...args),
+            readdirSync: (...args) => filesystem.readdirSync(...args),
+          };
+        `;
+      }
     },
     transform(code, id) {
       if (id.startsWith(`${path.join(rootDir, 'server/knowledge').replaceAll('\\', '/')}/`)) {

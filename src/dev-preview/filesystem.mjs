@@ -1,4 +1,16 @@
 import { resolve } from './path.mjs';
+
+// Direct Node imports use the checkout through node:fs. The preview build
+// substitutes this entry point with the compressed browser filesystem.
+export const prepareKnowledgeSnapshot = () => Promise.resolve();
+
+export async function loadCompressedSnapshot(url) {
+  const response = await fetch(url, { signal: AbortSignal.timeout(40_000) });
+  if (!response.ok || !response.body) throw new Error('Cannot load the knowledge snapshot');
+  const decoded = new Response(response.body.pipeThrough(new DecompressionStream('gzip')));
+  return decoded.json();
+}
+
 export function createReadOnlyFileSystem(snapshot) {
   const files = new Map(Object.entries(snapshot));
   const directories = new Map();

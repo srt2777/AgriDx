@@ -1736,6 +1736,13 @@
       "base": "4.1.101",
       "version": "4.1.102",
       "date": "2026-12-04"
+    },
+    {
+      "id": "preview-knowledge-snapshot-compressed-20261204",
+      "kind": "fix",
+      "base": "4.1.102",
+      "version": "4.1.103",
+      "date": "2026-12-04"
     }
   ]
 }
