@@ -3,6 +3,7 @@ import {
   Points, Raycaster, Scene, ShaderMaterial, Vector2, Vector3, WebGLRenderer,
 } from 'three';
 import type { KnowledgePointGroup } from '@shared/knowledge-points';
+import { createCanvasPointPainter } from './knowledge-point-cloud-canvas';
 
 const vertexShader = /* glsl */ `
   attribute vec3 tint;
@@ -36,8 +37,8 @@ function hash(value: string) {
   return result >>> 0;
 }
 
-export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly KnowledgePointGroup[], animate: () => boolean) {
-  const renderer = new WebGLRenderer({ canvas, alpha: true, antialias: false });
+export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: readonly KnowledgePointGroup[], animate: () => boolean, mode: 'gpu' | 'canvas') {
+  const renderer = mode === 'gpu' ? new WebGLRenderer({ canvas, alpha: true, antialias: false }) : undefined;
   const scene = new Scene();
   const camera = new PerspectiveCamera(48, 1, .1, 30);
   camera.position.z = 3.1;
@@ -61,6 +62,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       index += 3;
     }
   }
+  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints);
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(position, 3));
   geometry.setAttribute('tint', new BufferAttribute(tints, 3));
@@ -76,19 +78,29 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   let frame = 0;
   let previous = 0;
   let elapsed = 0;
+  let lastPaint = -Infinity;
+  let dirty = true;
+  let selectedIndex = -1;
   let inView = true;
   const draw = (now: number) => {
     const dt = Math.min((now - previous) / 1000, .036);
     previous = now;
-    if (animate() && inView && !document.hidden) {
+    const moving = animate() && inView && !document.hidden;
+    if (moving) {
       elapsed += dt;
       points.rotation.y += dt * .12;
       material.uniforms.time.value = elapsed;
     }
-    renderer.render(scene, camera);
-    frame = animate() && inView && !document.hidden ? requestAnimationFrame(draw) : 0;
+    if (renderer) renderer.render(scene, camera);
+    else if (dirty || now - lastPaint >= 50) {
+      painter?.paint(camera, points, elapsed, selectedIndex);
+      lastPaint = now;
+      dirty = false;
+    }
+    frame = moving ? requestAnimationFrame(draw) : 0;
   };
   const wake = () => {
+    dirty = true;
     if (frame) return;
     previous = performance.now();
     frame = requestAnimationFrame(draw);
@@ -97,8 +109,9 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
     const { width, height } = event.contentRect;
     if (!width || !height) return;
     const dpr = Math.min(devicePixelRatio, 1.75);
-    renderer.setPixelRatio(dpr);
-    renderer.setSize(width, height, false);
+    renderer?.setPixelRatio(dpr);
+    renderer?.setSize(width, height, false);
+    painter?.resize(width, height, dpr);
     material.uniforms.size.value = Math.max(1.2, Math.min(3.6, width / 140)) * dpr;
     camera.aspect = width / height;
     camera.updateProjectionMatrix();
@@ -115,7 +128,8 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
   return {
     wake,
     highlight(id: string) {
-      const index = id ? ids.indexOf(id) * 3 : -1;
+      selectedIndex = id ? ids.indexOf(id) : -1;
+      const index = selectedIndex * 3;
       const selected = material.uniforms.selectedPosition.value;
       if (index >= 0) selected.fromArray(position, index);
       else selected.set(10, 10, 10);
@@ -149,7 +163,7 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       visibility.disconnect();
       geometry.dispose();
       material.dispose();
-      renderer.dispose();
+      renderer?.dispose();
     },
   };
 }
