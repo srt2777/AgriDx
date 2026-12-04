@@ -1,0 +1,74 @@
+[
+  {
+    "sha256": "006d2d888e43f4b9f2cd057ad72b901451cf5fcdeae13121778f79adf68e4d1e",
+    "physical_page": 103,
+    "printed_page": "250A-2",
+    "original_render_sha256": "4a5a93df928aad492e6c31889f849c52c9ff9716a7a2e34e4b3b1f87fb81569b",
+    "disposition": "整页已完成拆分与检索验收，待人审",
+    "draft_entry_ids": [
+      "KB-JD-OMTR111966-I0-MNT103-001",
+      "KB-JD-OMTR111966-I0-MNT103-002",
+      "KB-JD-OMTR111966-I0-MNT103-003",
+      "KB-JD-OMTR111966-I0-MNT103-004",
+      "KB-JD-OMTR111966-I0-MNT103-005",
+      "KB-JD-OMTR111966-I0-MNT103-006",
+      "KB-JD-OMTR111966-I0-MNT103-007",
+      "KB-JD-OMTR111966-I0-MNT103-008",
+      "KB-JD-OMTR111966-I0-MNT103-009",
+      "KB-JD-OMTR111966-I0-MNT103-010",
+      "KB-JD-OMTR111966-I0-MNT103-011"
+    ],
+    "review_note": "已核对 14 个作业步骤与 3 张图，开盖清洁和避免过满在加注知识条一同保留，避免重复拆成脱离工况的句子。"
+  },
+  {
+    "sha256": "006d2d888e43f4b9f2cd057ad72b901451cf5fcdeae13121778f79adf68e4d1e",
+    "physical_page": 104,
+    "printed_page": "250B-1",
+    "original_render_sha256": "6bfac92e816123e490c1f2465df3271cbf3080c5eebe49ec21fd82fea6bb0ea8",
+    "disposition": "整页已完成拆分与检索验收，待人审",
+    "draft_entry_ids": [
+      "KB-JD-OMTR111966-I0-MNT104-001",
+      "KB-JD-OMTR111966-I0-MNT104-002",
+      "KB-JD-OMTR111966-I0-MNT104-003",
+      "KB-JD-OMTR111966-I0-MNT104-004",
+      "KB-JD-OMTR111966-I0-MNT104-005",
+      "KB-JD-OMTR111966-I0-MNT104-006",
+      "KB-JD-OMTR111966-I0-MNT104-007",
+      "KB-JD-OMTR111966-I0-MNT104-008",
+      "KB-JD-OMTR111966-I0-MNT104-009",
+      "KB-JD-OMTR111966-I0-MNT104-010",
+      "KB-JD-OMTR111966-I0-MNT104-011",
+      "KB-JD-OMTR111966-I0-MNT104-012"
+    ],
+    "review_note": "核对两栏的油位检查与换油、4 张图。前桥油尺 B 高 C 低，区别于同册变速箱油尺的 B 低 C 高。"
+  },
+  {
+    "sha256": "006d2d888e43f4b9f2cd057ad72b901451cf5fcdeae13121778f79adf68e4d1e",
+    "physical_page": 105,
+    "printed_page": "250B-2",
+    "original_render_sha256": "f42510de9cdf3409647bba16ab53d2428e94a1ee5d788e34c9bec4d6ba8564bf",
+    "disposition": "整页已完成拆分与检索验收，待人审",
+    "draft_entry_ids": [
+      "KB-JD-OMTR111966-I0-MNT105-001",
+      "KB-JD-OMTR111966-I0-MNT105-002",
+      "KB-JD-OMTR111966-I0-MNT105-003",
+      "KB-JD-OMTR111966-I0-MNT105-004",
+      "KB-JD-OMTR111966-I0-MNT105-005",
+      "KB-JD-OMTR111966-I0-MNT105-006",
+      "KB-JD-OMTR111966-I0-MNT105-007",
+      "KB-JD-OMTR111966-I0-MNT105-008"
+    ],
+    "review_note": "已核对前桥换油续页、止推螺栓原图、14 N·m 规格和前后两个润滑嘴。换油检查与调整扭矩保留各自安全和测量条件。"
+  },
+  {
+    "sha256": "006d2d888e43f4b9f2cd057ad72b901451cf5fcdeae13121778f79adf68e4d1e",
+    "physical_page": 106,
+    "printed_page": "250C-1",
+    "original_render_sha256": "5be08d285e8e3436c1bb88cf362ad1db827db09fa69806d115cb9e66ce7eb02b",
+    "disposition": "整页已完成拆分与检索验收，待人审",
+    "draft_entry_ids": [
+      "KB-JD-OMTR111966-I0-MNT106-001"
+    ],
+    "review_note": "正文只有后桥所属及保养指向，归为一个结构和保养定位条目。"
+  }
+]
