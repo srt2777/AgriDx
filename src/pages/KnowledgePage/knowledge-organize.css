@@ -17,6 +17,15 @@
 .manual-type-track span { display: block; height: 100%; border-radius: inherit; background: var(--primary); }
 .manual-progress-stages li { padding: 5px 0; border-bottom: 1px solid var(--border); }
 .manual-progress-panels .manual-progress-note { margin: 8px 0 0; font-size: 13px; color: var(--muted-foreground); }
+.manual-page-lookup { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.manual-page-lookup form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin-top: 10px; }
+.manual-page-lookup label { display: grid; gap: 4px; max-width: 100%; font-size: 14px; }
+.manual-page-lookup input, .manual-page-lookup button { min-height: 44px; max-width: 100%; padding: 6px 10px; border: 1px solid var(--border); border-radius: 5px; background: var(--background); color: inherit; font: inherit; }
+.manual-page-lookup input[type='number'] { width: 6.5em; }
+.manual-page-lookup button[type='submit'] { background: var(--primary); color: var(--primary-foreground); }
+.manual-page-lookup p { margin: 8px 0 0; font-size: 14px; }
+.manual-page-lookup ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.manual-page-lookup li + li { margin-top: 6px; }
 @media (max-width: 680px) { .manual-progress-panels { grid-template-columns: 1fr; } }
 @media (pointer: coarse) { .manual-progress-toggle button { min-height: 44px; } }
 
