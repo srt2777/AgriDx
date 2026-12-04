@@ -10,6 +10,7 @@ import ManualCollectionProgress from './ManualCollectionProgress';
 import { useLang } from '@/hooks/useLang';
 import { useUiVersion } from '@/hooks/useUiVersion';
 import { useKnowledgeCatalog } from '@/hooks/useKnowledgeCatalog';
+import { useLiveManualProgress } from '@/hooks/useLiveManualProgress';
 import type { CatalogEntry } from '@shared/knowledge-catalog';
 import { CATALOG_FILTER_KEYS } from '@shared/knowledge-catalog';
 import { LiquidGlass } from '@/components/ui/liquid-glass';
@@ -47,7 +48,9 @@ export default function KnowledgePage() {
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
   const summary = useKnowledgeSummary(catalog?.totals.entries);
   const { literatureCount, researchCount } = summary;
-  const collectionStats = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
+  const bundledCollection = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
+  const liveProgress = useLiveManualProgress(Boolean(BUNDLED_COUNTS) && !graphView && !machineView && !literatureView, bundledCollection);
+  const collectionStats = liveProgress?.stats ?? bundledCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
   const archiveStats = [
     [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已核验手册（册）', 'Verified manuals')],
@@ -101,7 +104,7 @@ export default function KnowledgePage() {
           `Manual and review counts as of ${collectionStats.asOf}, including ${formatCount(collectionStats.completeSplitManuals)} complete multi-volume manuals. The archive total comes from the current published index.`,
         )}</p>}
         {collectionStats && !machineView && !literatureView && (collectionStats.byType || collectionStats.processing) &&
-          <ManualCollectionProgress stats={collectionStats} translate={t} formatCount={formatCount} />}
+          <ManualCollectionProgress stats={collectionStats} live={liveProgress} translate={t} formatCount={formatCount} />}
       </section>
       <div className="catalog-stats" aria-live="polite">
         {[
