@@ -36,6 +36,7 @@ const BRAND_ALIASES: Record<string, string[]> = {
   约翰迪尔: ['约翰迪尔', 'john deere', 'johndeere'],
   ISEKI: ['井关', 'iseki'],
   Belarus: ['belarus', 'беларус'],
+  Valtra: ['valtra', 'valmet'],
   千寻位置: ['千寻位置', '千耘', 'qianxun', '千寻位置 / 千耘'],
   华测: ['华测', 'chcnav', '华测导航', 'huace'],
 };
@@ -95,7 +96,7 @@ function brandsIn(text: string): string[] {
   })).map(([brand]) => brand);
 }
 
-function canonicalBrand(brand: string | undefined): string | undefined {
+export function canonicalBrand(brand: string | undefined): string | undefined {
   if (!brand) return undefined;
   const known = brandsIn(brand);
   return known.length === 1 ? known[0] : brand.toLowerCase();
@@ -137,6 +138,10 @@ function declaredModels(chunk: KnowledgeChunk): string[] {
   const model = chunk.model || '';
   if (model === 'QYBD-2.5SD（QY210 Pro）') return ['qybd2.5sd', 'qy210pro'];
   return model.split(/[/、,，]|-(?=lx)/i).map(normalizeModel);
+}
+
+export function archiveModelKeys(chunk: KnowledgeChunk): string[] {
+  return declaredModels(chunk).map(canonicalModel);
 }
 
 let indexedModels: string[] = [];
@@ -685,7 +690,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   const missingSerial = Boolean(chunk.minimumMachineSerial && !scope.machineSerial);
   if (missingSerial && !chunk.allowReferenceWithoutMachineSerial) return undefined;
   if (chunk.minimumMachineSerial && scope.machineSerial && scope.machineSerial < chunk.minimumMachineSerial) return undefined;
-  const allowed = declaredModels(chunk).map(canonicalModel);
+  const allowed = archiveModelKeys(chunk);
   const emissionStage = chunk.emissionStage ?? (chunk.emissionStageUnknown ? undefined
     : chunk.model === '国三拖拉机' ? '国三'
       : allowed.length > 0 && allowed.every((model) => model.endsWith('g4')) ? '国四' : undefined);

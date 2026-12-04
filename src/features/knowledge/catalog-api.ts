@@ -1,4 +1,4 @@
-import type { KnowledgeCatalog } from '../../../shared/knowledge-catalog';
+import { isManualCollectionStats, type KnowledgeCatalog } from '../../../shared/knowledge-catalog';
 import { isCommonFramework } from '../../../shared/common-knowledge';
 import { isRecord, requestJson } from '../../lib/api-client';
 import { isRiskCoverage, isRoleCoverage } from './catalog-distributions';
@@ -92,6 +92,7 @@ export function parseKnowledgeCatalog(value: unknown): KnowledgeCatalog {
     totals.entries !== Number(totals.archivedEntries) + Number(totals.learningEntries) ||
     (value.kbVersion !== undefined && value.kbVersion !== null && typeof value.kbVersion !== 'string') ||
     (value.snapshotSha256 !== undefined && value.snapshotSha256 !== null && (typeof value.snapshotSha256 !== 'string' || !/^[a-f0-9]{64}$/.test(value.snapshotSha256))) ||
+    (value.manualCollection !== undefined && !isManualCollectionStats(value.manualCollection)) ||
     !Array.isArray(value.brands) || !value.brands.every(isBrand) || !isStrings(value.limitations) ||
     !isRecord(value.expansion) || value.expansion.targetLabel !== '1w+' ||
     value.expansion.countingUnit !== 'indexed-entry' || !['planned', 'reached'].includes(String(value.expansion.status)) ||

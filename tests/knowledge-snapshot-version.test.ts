@@ -11,17 +11,22 @@ import { createCatalogRoutes } from '../server/routes/catalog';
 
 const root = path.resolve('知识库/整理后的知识库/农用拖拉机知识库');
 const versionFile = path.join(root, 'kb-version.json');
+const collectionFile = path.join(root, '采集记录/拖拉机手册清点.json');
 
 test('目录HTTP使用同一快照版次，重复请求不再独立读取元数据', async t => {
   const original = fs.readFileSync;
   let reads = 0;
+  let collectionReads = 0;
   t.mock.method(fs, 'readFileSync', (...args: Parameters<typeof fs.readFileSync>) => {
     if (String(args[0]) === versionFile) reads++;
+    if (String(args[0]) === collectionFile) collectionReads++;
     return original(...args);
   });
   const snapshot = reloadKnowledgeSnapshot();
   assert.equal(snapshot.kbVersion, JSON.parse(original(versionFile, 'utf8')).kb_version);
   assert.equal(reads, 1);
+  assert.equal(collectionReads, 1);
+  const manualCollection = JSON.parse(original(collectionFile, 'utf8'));
   const app = express();
   app.use('/api', createCatalogRoutes(getKnowledgeCatalog));
   const server = app.listen(0, '127.0.0.1');
@@ -36,8 +41,11 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
     const catalog = await response.json();
     assert.equal(catalog.kbVersion, snapshot.kbVersion);
     assert.equal(catalog.totals.entries, snapshot.getCatalog().totals.entries);
+    assert.equal(catalog.totals.archivedEntries, snapshot.archivedEntries);
+    assert.deepEqual(catalog.manualCollection, manualCollection);
   }
   assert.equal(reads, 1);
+  assert.equal(collectionReads, 1);
 });
 
 test('两个目录路由实例尊重各自注入的版本，不读取隐式全局文件', async t => {

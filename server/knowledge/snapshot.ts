@@ -8,7 +8,7 @@ import { loadLearningEntries, learningChunks } from './learning';
 import { buildRetrievalOrganization, linksForSource, type HierarchyRecord, type RetrievalOrganization } from './common';
 import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 import { evidenceEditions, type KnowledgeChunk } from './types';
-import type { CatalogFilters, KnowledgeCatalog } from '../../shared/knowledge-catalog';
+import { isManualCollectionStats, type CatalogFilters, type KnowledgeCatalog, type ManualCollectionStats } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
 import { computeSnapshotSha256FromContents } from './snapshot-sha';
 import type { SemanticRelationsInput } from './relations-semantic';
@@ -23,6 +23,7 @@ export interface KnowledgeSnapshot {
   /** Archived entry id to the exact catalog models it belongs to (chunk.models ?? source model). */
   readonly entryModels: ReadonlyMap<string, readonly string[]>;
   readonly chunks: readonly KnowledgeChunk[];
+  readonly getEntry: (entryId: string) => KnowledgeChunk | undefined;
   readonly fileCount: number;
   readonly archivedEntries: number;
   readonly learningEntries: number;
@@ -43,6 +44,18 @@ function readVersionMetadata(): string | null {
     const value: unknown = JSON.parse(fs.readFileSync(path.join(INDEX_ROOT, 'kb-version.json'), 'utf8')).kb_version;
     return typeof value === 'string' ? value : null;
   } catch { return null; }
+}
+
+function readManualCollection(): ManualCollectionStats | undefined {
+  let value: unknown;
+  try {
+    value = JSON.parse(fs.readFileSync(path.join(INDEX_ROOT, '采集记录/拖拉机手册清点.json'), 'utf8'));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return undefined;
+    throw error;
+  }
+  if (!isManualCollectionStats(value)) throw new Error('拖拉机手册清点数据无效');
+  return value;
 }
 
 /** Hash exactly the archived input community reports are built from: entries plus their hierarchy links. */
@@ -144,15 +157,21 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   for (const chunk of archive.chunks) chunks.push(chunk);
   for (const chunk of learningChunks(learning)) chunks.push(chunk);
   freezeData(chunks);
+  const entriesById = new Map<string, KnowledgeChunk>();
+  for (const chunk of chunks) {
+    if (chunk.entryId && !entriesById.has(chunk.entryId)) entriesById.set(chunk.entryId, chunk);
+  }
   const baseCatalog = freezeData(selectCatalog());
   const kbVersion = readVersionMetadata();
+  const manualCollection = freezeData(readManualCollection());
   // 快照 SHA 用加载时已读入内存的三份索引原文算，不再重读文件。
   const snapshotSha256 = computeSnapshotSha256FromContents({
     'hierarchy.json': hierarchyText,
     'entries.jsonl': archive.indexTexts['entries.jsonl'],
     'sources.json': archive.indexTexts['sources.json'],
   });
-  const catalog = freezeData({ ...baseCatalog, kbVersion, snapshotSha256 });
+  const catalogMetadata = { kbVersion, snapshotSha256, manualCollection };
+  const catalog = freezeData({ ...baseCatalog, ...catalogMetadata });
   const semanticAfter = readSemanticReport(process.cwd());
   const semantic = JSON.stringify(semanticBefore) === JSON.stringify(semanticAfter) ? semanticAfter : { reason: '载入知识快照期间语义审核报告或来源发生变化。' };
   const entryNodes = new Map<string, string[]>();
@@ -181,12 +200,13 @@ export function reloadKnowledgeSnapshot(): KnowledgeSnapshot {
   }
   const next: KnowledgeSnapshot = Object.freeze({
     kbVersion, snapshotSha256, snapshotSha: computeKnowledgeSnapshotSha(archive.chunks, retrievalOrganization), entryModels,
-    chunks, fileCount: fileCount + archive.fileCount + new Set(learning.map(entry => entry.knowledgePath)).size, archivedEntries: archive.chunks.length,
+    chunks, getEntry: (entryId: string) => entriesById.get(entryId),
+    fileCount: fileCount + archive.fileCount + new Set(learning.map(entry => entry.knowledgePath)).size, archivedEntries: archive.chunks.length,
     learningEntries: learning.length,
     retrievalOrganization, manualSourceIds, semantic: { ...semantic, entryNodes },
     getCatalog: (filters: CatalogFilters = {}) => {
       const selected = selectCatalog(filters);
-      return selected === baseCatalog ? catalog : freezeData({ ...selected, kbVersion, snapshotSha256 });
+      return selected === baseCatalog ? catalog : freezeData({ ...selected, ...catalogMetadata });
     },
   });
   // The archive loader's standalone API still configures models by default. Here it

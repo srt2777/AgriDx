@@ -121,7 +121,9 @@ function responseWithoutTimings(response: ChatResponse) {
 test('开发快照只包含已索引资料，路径不会暴露本机文件或原始说明书', () => {
   const snapshot = createKnowledgeSnapshot();
   assert.ok(Object.keys(snapshot).length > 3);
-  assert.ok(Object.keys(snapshot).every((file) => file.endsWith('.md') || /\/(entries.jsonl|entry-roles.jsonl|index.jsonl|sources.json|hierarchy.json|kb-version.json|通用框架.json)$/.test(file)));
+  const collectionsFile = '/知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册清点.json';
+  assert.ok(Object.keys(snapshot).every((file) => file === collectionsFile || file.endsWith('.md') || /\/(entries.jsonl|entry-roles.jsonl|index.jsonl|sources.json|hierarchy.json|kb-version.json|通用框架.json)$/.test(file)));
+  assert.ok(JSON.parse(snapshot[collectionsFile]).wholeManuals > 0);
   assert.match(JSON.parse(snapshot['/知识库/整理后的知识库/农用拖拉机知识库/kb-version.json']).kb_version, /^20\d{2}\.\d{2}\.\d+$/);
   assert.ok(snapshot['/docs/tractor-knowledge/01.md']);
   assert.ok(snapshot['/docs/tractor-knowledge/expansion-5000/60.md']);

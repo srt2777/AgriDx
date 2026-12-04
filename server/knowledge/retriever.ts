@@ -12,7 +12,7 @@ import crypto from 'node:crypto';
 import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from './types';
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
-import { archiveApplicability, archiveModelKey, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
 import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
@@ -43,6 +43,10 @@ let chunks: KnowledgeChunk[] = [];
 let index: IndexedChunk[] = [];
 let editionsByPosition = new Map<number, IndexedChunk[]>();
 let positionsByEntryId = new Map<string, number[]>();
+let positionsByBrand = new Map<string, number[]>();
+let positionsByModel = new Map<string, number[]>();
+let seriesPendingPositions: number[] = [];
+let learningPositions: number[] = [];
 let generation = 0;
 let preparedSnapshot: KnowledgeSnapshot | undefined;
 let manualScopes: KnowledgeChunk[] = [];
@@ -189,14 +193,41 @@ function prepareSnapshot(snapshot: KnowledgeSnapshot): void {
   chunksByFaultNumber = new Map();
   spnFmiTables = [];
   positionsByEntryId = new Map();
+  positionsByBrand = new Map();
+  positionsByModel = new Map();
+  seriesPendingPositions = [];
+  learningPositions = [];
   const displayScopes = new Map<string, KnowledgeChunk>();
   const threeFieldScopes = new Map<string, KnowledgeChunk>();
   const integerScopes = new Map<string, KnowledgeChunk>();
+  const brandKeys = new Map<string, string | undefined>();
+  const brandKey = (brand?: string) => {
+    if (!brand) return undefined;
+    if (!brandKeys.has(brand)) brandKeys.set(brand, canonicalBrand(brand));
+    return brandKeys.get(brand);
+  };
   for (const [position, { chunk }] of nextIndex.entries()) {
     if (chunk.entryId) {
       const positions = positionsByEntryId.get(chunk.entryId) ?? [];
       positions.push(position);
       positionsByEntryId.set(chunk.entryId, positions);
+    }
+    if (chunk.entryType === '通识学习' && chunk.diagnosticEvidence === false) {
+      learningPositions.push(position);
+      continue;
+    }
+    if (!chunk.entryId) continue;
+    const views = editions.get(position)?.map(view => view.chunk) ?? [chunk];
+    if (views.some(view => view.model === '具体系列待核实')) seriesPendingPositions.push(position);
+    const brands = new Set(views.map(view => brandKey(view.brand)));
+    const models = new Set(views.flatMap(archiveModelKeys));
+    for (const [keys, positions] of [[brands, positionsByBrand], [models, positionsByModel]] as const) {
+      for (const key of keys) {
+        if (!key) continue;
+        const matches = positions.get(key) ?? [];
+        matches.push(position);
+        positions.set(key, matches);
+      }
     }
   }
   for (const { chunk, applicabilityKey } of allViews) {
@@ -557,13 +588,19 @@ const SYMPTOM_ALIASES = [
   ['断联', '失联', '通信中断'],
 ] as const;
 
+const SERVICE_ALIASES = [
+  ['手刹', '驻车制动', '停车制动'],
+  ['变速箱油', '变速器油', '传动油', '变速箱里的油', '变速箱的油', '变速器里的油'],
+] as const;
+
 function symptomTokens(query: string): { tokens: Map<string, number>; groups: readonly (readonly string[])[] } {
   const text = queryWithoutIdentity(query).replace(GENERIC_QUERY_WORDS, ' ');
   const tokens = new Map(tokenize(text).map((token) => [token, 1]));
   // “启动前” describes when to do a procedure, not a starting fault.
   const symptomText = text.replace(/(?:启动|起动)(?:之)?前/g, ' ');
   const groups: (readonly string[])[] = [];
-  const coolantService = /防冻液|抗冻液|冷却液/.test(text) && /更换|换一次|必须换|有效期|容量|冰点|多久换|换液/.test(text);
+  const coolantService = /防冻液|抗冻液|冷却液/.test(text) &&
+    /更换|换一次|必须换|有效期|容量|冰点|(?:多久|多长时间|什么时候|几年).{0,3}换|换液/.test(text);
   const aliases = coolantService ? [...SYMPTOM_ALIASES, ['防冻液', '冷却液', '抗冻液']] : SYMPTOM_ALIASES;
   for (const group of aliases) {
     if (!group.some((term) => symptomText.includes(term))) continue;
@@ -574,7 +611,26 @@ function symptomTokens(query: string): { tokens: Map<string, number>; groups: re
       if (!tokens.has(term)) tokens.set(term, 0.65);
     }
   }
+  for (const aliases of SERVICE_ALIASES) {
+    if (!aliases.some(term => text.includes(term))) continue;
+    for (const term of aliases) if (!tokens.has(term)) tokens.set(term, 0.8);
+  }
   return { tokens, groups };
+}
+
+/** Restrict the scan before ranking, then apply the same full applicability checks to each hit. */
+function scopedPositions(scope: ResolvedScope, includeLearning: boolean): Iterable<number> {
+  const models = scope.models.filter(model => model !== '国三' && model !== '国四');
+  if (!scope.brand && models.length === 0) return index.keys();
+  const byBrand = scope.brand ? positionsByBrand.get(scope.brand) ?? [] : undefined;
+  let candidates = byBrand;
+  for (const model of models) {
+    const exact = positionsByModel.get(model) ?? [];
+    if (!candidates || exact.length + seriesPendingPositions.length < candidates.length) {
+      candidates = [...exact, ...seriesPendingPositions];
+    }
+  }
+  return [...new Set([...(candidates ?? []), ...(includeLearning ? learningPositions : [])])].sort((a, b) => a - b);
 }
 
 /**
@@ -746,7 +802,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   // position used by the keyword/vector indexes.
   const positions = requestedIds.size
     ? [...requestedIds].flatMap(id => positionsByEntryId.get(id) ?? []).sort((a, b) => a - b)
-    : index.keys();
+    : scopedPositions(scope, generalAllowed && namedScope);
   for (const position of positions) {
     let indexed = index[position];
     // These entries interpret a particular printed code row. An unrecognized or incomplete
@@ -842,9 +898,11 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       scoredSources.add(c);
     }
   }
-  // 向量召回（第 3 步）：只在已过硬过滤的 eligiblePositions 里补候选；不碰
-  // 显式编号查找，不改关键词命中分数与排序，只把漏掉的候选补进 scored 尾部。
-  if (vectorEnabled && !requestedIds.size && qTokens.size > 0) {
+  // A scoped one-result query with an archived keyword hit cannot gain a result
+  // from the supplemental tier. Avoid building the cold vector index for it.
+  const hasSingleManualHit = namedScope && limit === 1 &&
+    scored.some(chunk => chunk.entryId && chunk.entryType !== '通识学习');
+  if (vectorEnabled && !requestedIds.size && qTokens.size > 0 && !hasSingleManualHit) {
     applyVectorRecall({ query, scope, scored, eligiblePositions, keywordScoreByPosition,
       scoredByPosition, scoredSources, componentSources, selectedEditions });
   }
