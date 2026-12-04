@@ -3139,5 +3139,122 @@
         "part_ids": []
       }
     ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-001",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-002",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-003",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-004",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-005",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-006",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-007",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-008",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-009",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-010",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-011",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-012",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-OMTR111966-I0-TORQSCOPE-013",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
   }
 ]
