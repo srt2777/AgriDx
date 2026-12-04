@@ -1,0 +1,33 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -634,9 +634,10 @@
+   // (KB-JD-8RG4-OMTA30801-G3-CN-274《调整后视镜：电动手动伸缩与加热》was
+   // misread as an electric-tractor question).
+   const queryPowerIdentity = queryIdentity.replace(/电动(?:工具|扳手|螺丝刀)|\belectric\s+(?:tools?|wrenches?|screwdrivers?)\b/gi, ' ')
+-    .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜)|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
++    .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜|小时计|计时表)|\belectric(?:al)?\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b|hour[ -]meters?\b)/gi, '')
+     // Manual steering becoming unavailable does not identify an autonomous tractor.
+     .replace(/无人力转向/g, '人力转向')
++    .replace(/无人看管/g, '没有人员看管')
+     .replace(/有无(?=人员|人在场|人经过|人靠近)/g, '是否有')
+     .replace(/无(?=人员|人在场|人经过|人靠近)/g, '没有')
+     // A named transmission control is not an electric tractor identity.
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -302,11 +302,13 @@
+ });
+
+ test('electrically driven accessories keep the explicitly identified tractor manual in scope', () => {
+-  for (const query of ['电动输油泵供油不足', '电动供油泵接线检查', 'electric fuel lift pump fuel supply']) {
++  for (const query of ['电动输油泵供油不足', '电动供油泵接线检查', 'electric fuel lift pump fuel supply', '电动小时计 EBZ 是什么', 'what is the electrical hour meter EBZ', '发动机运转时不能无人看管']) {
+     assert.equal(resolveScope(query, workmaster).electric, false, query);
+   }
+   assert.equal(resolveScope('电动拖拉机的电动输油泵检查', workmaster).electric, true);
+   assert.equal(resolveScope('electric tractor electric water pump', workmaster).electric, true);
++  assert.equal(resolveScope('electric tractor electrical hour meter', workmaster).electric, true);
++  assert.equal(resolveScope('无人拖拉机是否要求现场人员', workmaster).electric, true);
+ });
+
+ test('finds representative steering, storage and autonomous-operation entries', () => {
