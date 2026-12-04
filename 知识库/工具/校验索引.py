@@ -447,8 +447,11 @@ class ArchiveAudit:
                         'scope.condition', '市场限定须登记机型及可识别的手册版次', 'required_market')
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
-                require(isinstance(serial, str) and bool(re.fullmatch('[0-9]{6}', serial)) and check_models(source.get('models')),
-                        'scope.serial', '整机起始序列号须为六位数字并声明精确机型', 'minimum_machine_serial')
+                serial_format = r'(?:[0-9]{5,6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
+                require(isinstance(serial, str) and bool(re.fullmatch(serial_format, serial)) and
+                        check_models(source.get('models')),
+                        'scope.serial', '起始整机序列号须匹配五位、六位短编号或十七位 PIN，并声明精确机型',
+                        'minimum_machine_serial')
             path = self.resolved(source['path'], '知识库/原始农机说明书')
             require(bool(re.fullmatch(r'[a-f0-9]{64}', source['sha256'])) and self.track(path) == source['sha256'],
                     'source.file', '本地文件SHA256不符', 'sha256')

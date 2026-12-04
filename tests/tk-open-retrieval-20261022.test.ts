@@ -40,7 +40,7 @@ test('brand and model named: compatible archive first, supplemental TK remains r
   assert.ok(found.filter(chunk => !isTk(chunk.entryId)).every(chunk => chunk.brand === '纽荷兰'));
   assert.ok(found.filter(chunk => isTk(chunk.entryId)).every(chunk => chunk.retrieval?.referenceOnly && !chunk.sourceId));
   assert.ok(found.every(chunk => !chunk.generalEvidence));
-  assert.ok(retrieve(query, 6, { machineType: '拖拉机', brand: '纽荷兰', model: 'WORKMASTER25S' })
+  assert.ok(retrieve(query, 6, { machineType: '拖拉机', brand: '纽荷兰', model: 'WORKMASTER25Z' })
     .every(chunk => !chunk.sourceId && chunk.retrieval?.referenceOnly), 'an unknown model gets no manual transplant');
 });
 

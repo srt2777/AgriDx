@@ -391,10 +391,17 @@ test('indicator diagrams require their documented circuit when the lamp colour a
 });
 
 test('does not apply WORKMASTER25 entries to WORKMASTER25S or an unsupported model', () => {
-  for (const model of ['WORKMASTER25S', 'WORKMASTER 25S', 'WORKMASTER35']) {
-    assert.equal(archived(retrieve(startQuery, 100, { ...workmaster, model })).length, 0, model);
-    assert.equal(archived(retrieve(`纽荷兰 ${model} ${startQuery}`, 100)).length, 0, model);
+  for (const model of ['WORKMASTER25S', 'WORKMASTER 25S']) {
+    for (const hits of [
+      archived(retrieve(startQuery, 100, { ...workmaster, model })),
+      archived(retrieve(`纽荷兰 ${model} ${startQuery}`, 100)),
+    ]) {
+      assert.ok(hits.every(chunk => chunk.sourceId === 'SRC-NH-WORKMASTER25S-92157405'), model);
+    }
   }
+  const model = 'WORKMASTER35';
+  assert.equal(archived(retrieve(startQuery, 100, { ...workmaster, model })).length, 0, model);
+  assert.equal(archived(retrieve(`纽荷兰 ${model} ${startQuery}`, 100)).length, 0, model);
 });
 
 test('conflicting query and context identities require confirmation before any retrieval', () => {

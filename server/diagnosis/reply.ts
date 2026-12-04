@@ -98,7 +98,7 @@ function reviewedMaintenanceList(question: string, manualFields: { label: string
 /** These author-reviewed fields describe intervals, table differences and service responsibility.
  * Only attach a factual table answer to a matching manual and a maintenance lookup. */
 function maintenanceTableAnswer(question: string, manualFields: { label: string; text: string }[]) {
-  if (!/保养|工时|维护|周期|手册|日检|小时|每年|每天|几年|多久|到期|几档|用什么脂|哪种脂|送去查|次级滤芯|要查什么|几处|几安|多少安|几分钟|在哪|哪里|哪几个盒|哪一槽|编号|离多远/i.test(question) ||
+  if (!/保养|工时|维护|周期|手册|日检|小时|每年|每天|几年|多久|到期|几档|用什么脂|哪种脂|送去查|次级滤芯|要查什么|几处|几安|多少安|几分钟|几夸脱|到什么位置|在哪|哪里|哪几个盒|哪一槽|编号|离多远/i.test(question) ||
       /怎么拆|怎样拆|如何拆|短接|跨接|跳过|绕过|失灵|失控|不起动|无法启动|不工作|不制冷|漏油|受伤|事故|调压/.test(question)) return;
   const text = question.toUpperCase().replace(/\s/g, '');
   const hours = new Set(text.match(/[0-9]+/g) ?? []);
@@ -122,7 +122,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
     ? question.replace(/(?:停到明天|正常停放一晚)继续作业(?=[，,])/, '短期停放') : question;
   const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
     .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
-  if (!/哪|多少|几(?:号|个|根|针|安|组|路|处|只|点|次|回|圈|槽|秒|分钟|小时)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+  if (!/哪|多少|几(?:号|个|种|根|针|安|组|路|处|只|点|次|回|圈|槽|声|格|齿|秒|分钟|小时|升|毫升|毫米|厘米|牛米)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分|选|变化)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
@@ -416,9 +416,18 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]) && coordination.candidates?.some(candidate =>
         candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'unknown' && candidate.relevance.level === 'high'))
     : [];
+  // A confirmed booklet may answer a documentary specification question. Keep
+  // machine information out of diagnosis and keep any restricted-route advice.
+  const namedSpecifications = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length &&
+    !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(queryWithoutIdentity(question).replace(/维修手册/g, '手册'))
+    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiredManualNumber === namedManuals[0] &&
+      chunk.requiresExactModel && chunk.applicability === 'matched' && !chunk.retrieval?.referenceOnly &&
+      hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
+      coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
+    : [];
   const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
-      hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+      namedSpecifications.includes(chunk) || hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];

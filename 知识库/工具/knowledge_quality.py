@@ -13,7 +13,7 @@ import re
 import tempfile
 
 SCHEMA_VERSION = 1
-RULES_VERSION = '1.2.0'
+RULES_VERSION = '1.2.1'
 STATES = ('verified', 'pending', 'unverified', 'failed', 'unspecified')
 
 # id: category, severity, suggested next action. Keep IDs stable across reports.
@@ -34,6 +34,8 @@ RULES = {
     'source.external': ('source', 'info', '如需重新证明PDF完整性，提供已取得的临时原件；本工具不下载。'),
     'scope.models': ('applicability', 'error', '精确型号必须有原件支持，条目列表须为来源型号的非空无重复子集。'),
     'scope.condition': ('applicability', 'error', '核对配置或排放条件，不跨型号补造适用范围。'),
+    'scope.serial': ('applicability', 'error', '按原始手册登记实际整机起始序列号和精确机型。'),
+    'scope.serial_reference': ('applicability', 'error', '仅在登记起始整机序列号的来源上声明序列号未知时的引用规则。'),
     'entry.id': ('index', 'error', '使用唯一的ASCII大写条目编号，避免复用编号。'),
     'entry.type': ('field_format', 'error', '选择整理规范允许的条目类别。'),
     'entry.roles': ('field_format', 'error', '按原文字段标记或人工核对结果填写roles/role_basis、risk_level/risk_basis；无法确定时省略并留待审核。'),

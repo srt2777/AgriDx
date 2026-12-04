@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
-import { configureIndexedModels, archiveModelKey, manualNumbersIn } from './scope';
+import { configureIndexedModels, archiveModelKey, isManualMinimumSerial, manualNumbersIn } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes, documentedSpnFmiRows } from './fault-codes';
 import { trialSampleFor } from './trial-reports';
@@ -447,7 +447,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       throw new Error(`缺少整机序列号时的资料引用设置无效：${source.source_id}`);
     }
     if (source.minimum_machine_serial !== undefined &&
-        (typeof source.minimum_machine_serial !== 'string' || !/^\d{6}$/.test(source.minimum_machine_serial) || !source.models?.length)) {
+        (!isManualMinimumSerial(source.minimum_machine_serial) || !source.models?.length)) {
       throw new Error(`知识来源整机序列号范围无效：${source.source_id}`);
     }
     if (sourceMap.has(source.source_id)) throw new Error(`来源编号重复：${source.source_id}`);
