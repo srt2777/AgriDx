@@ -10,10 +10,11 @@ export function Layout() {
   const lang = useLang();
   const uiVersion = useUiVersion();
   const location = useLocation();
+  const knowledgeEdition = location.pathname === '/knowledge' ? uiVersion : undefined;
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [location.pathname]);
+  }, [location.pathname, knowledgeEdition]);
 
   useEffect(() => {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
