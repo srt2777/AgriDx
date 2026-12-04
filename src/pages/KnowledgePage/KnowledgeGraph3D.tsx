@@ -118,6 +118,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
 
   const [playing, setPlaying] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   const [graphicsFailed, setGraphicsFailed] = useState(false);
+  const [renderMode, setRenderMode] = useState<'gpu' | 'canvas'>('gpu');
   const canvas = useRef<HTMLCanvasElement>(null);
   const cloud = useRef<ReturnType<typeof createKnowledgePointCloud> | undefined>(undefined);
   const motion = useRef(playing);
@@ -141,29 +142,28 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
     const element = canvas.current;
     if (!groups || !element) return;
     let renderer: ReturnType<typeof createKnowledgePointCloud> | undefined;
-    const handleLoss = (event: Event) => { event.preventDefault(); setGraphicsFailed(true); };
-    const init = () => {
-      renderer?.dispose();
-      try {
-        renderer = createKnowledgePointCloud(element, groups, () => motion.current);
-        renderer.highlight(selection.current);
-        cloud.current = renderer;
-        setGraphicsFailed(false);
-      } catch {
-        cloud.current = undefined;
-        setGraphicsFailed(true);
-      }
+    const switchToCanvas = () => setRenderMode('canvas');
+    const handleLoss = (event: Event) => {
+      event.preventDefault();
+      switchToCanvas();
     };
-    init();
+    try {
+      renderer = createKnowledgePointCloud(element, groups, () => motion.current, renderMode);
+      renderer.highlight(selection.current);
+      cloud.current = renderer;
+      setGraphicsFailed(false);
+    } catch {
+      cloud.current = undefined;
+      if (renderMode === 'gpu') switchToCanvas();
+      else setGraphicsFailed(true);
+    }
     element.addEventListener('webglcontextlost', handleLoss);
-    element.addEventListener('webglcontextrestored', init);
     return () => {
       element.removeEventListener('webglcontextlost', handleLoss);
-      element.removeEventListener('webglcontextrestored', init);
       renderer?.dispose();
       cloud.current = undefined;
     };
-  }, [groups]);
+  }, [groups, renderMode]);
 
   return <section className="point-cloud" aria-labelledby="point-cloud-heading">
     <header className="point-cloud-heading">
@@ -190,7 +190,7 @@ export default function KnowledgeGraph3D({ lang }: { lang: string }) {
       <button type="button" disabled={graphicsFailed} onClick={() => cloud.current?.zoom(1.25)} aria-label={t('缩小点云', 'Zoom out')}>−</button>
     </div>
     <div className="point-cloud-stage">
-      <canvas ref={canvas} role="img" aria-label={t('知识粒子点云，可拖动旋转或点击条目', 'Knowledge particle cloud; drag to rotate or click a point')}
+      <canvas key={renderMode} ref={canvas} role="img" aria-label={t('知识粒子点云，可拖动旋转或点击条目', 'Knowledge particle cloud; drag to rotate or click a point')}
         onPointerDown={event => {
           if (!event.isPrimary || event.button !== 0) return;
           drag.current = { x: event.clientX, y: event.clientY, distance: 0, pointer: event.pointerId };

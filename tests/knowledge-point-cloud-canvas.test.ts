@@ -1,0 +1,29 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { Object3D, PerspectiveCamera } from 'three';
+import { createCanvasPointPainter } from '../src/pages/KnowledgePage/knowledge-point-cloud-canvas';
+
+test('the compatibility renderer paints all visible knowledge points on one canvas', () => {
+  let frame: ImageData | undefined;
+  const context = {
+    createImageData: (width: number, height: number) => ({
+      width, height, data: new Uint8ClampedArray(width * height * 4),
+    }),
+    putImageData: (image: ImageData) => { frame = image; },
+  };
+  const canvas = { width: 0, height: 0, getContext: () => context };
+  const positions = new Float32Array([-.6, 0, 0, 0, 0, 0, .6, 0, 0]);
+  const colors = new Float32Array([1, .4, 0, 1, .4, 0, 0, 1, .5]);
+  const camera = new PerspectiveCamera(48, 1, .1, 30);
+  camera.position.z = 3.1;
+  const painter = createCanvasPointPainter(canvas as unknown as HTMLCanvasElement, positions, colors);
+  painter.resize(100, 100, 1);
+  painter.paint(camera, new Object3D(), 0, -1);
+  assert.ok(frame);
+  const alpha = (column: number) => frame!.data[(50 * frame!.width + column) * 4 + 3];
+  for (const column of [28, 50, 72]) assert.ok(alpha(column), 'point at pixel ' + column);
+  const initialCenter = alpha(50);
+  painter.paint(camera, new Object3D(), 0, 1);
+  assert.ok(alpha(50) > initialCenter);
+  assert.ok(alpha(53), 'the selected point has a wider glow');
+});

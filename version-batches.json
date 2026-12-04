@@ -1806,6 +1806,13 @@
       "base": "4.1.111",
       "version": "4.1.112",
       "date": "2026-12-04"
+    },
+    {
+      "id": "knowledge-graph-compat-canvas-20261205",
+      "kind": "fix",
+      "base": "4.1.112",
+      "version": "4.1.113",
+      "date": "2026-12-05"
     }
   ]
 }
