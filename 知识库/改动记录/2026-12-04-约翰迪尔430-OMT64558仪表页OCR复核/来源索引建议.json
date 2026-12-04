@@ -1,0 +1,23 @@
+{
+  "source_id": "SRC-JD-430-OMT64558",
+  "brand": "约翰迪尔",
+  "model": "430 Utility Tractor",
+  "models": [
+    "430"
+  ],
+  "title": "430 Utility Tractor",
+  "document_type": "拖拉机使用说明书",
+  "version": "OMT64558，目录版次 01MAY58",
+  "language": "英语",
+  "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=430&page=3",
+  "download_url": "https://techpubs.deere.com/api/download/free",
+  "manual_sha256": "0f4bd85a12060805024ec2f893bd0f36bd927ab964592e8404d831e95bb5c61d",
+  "manual_bytes": 7951156,
+  "manual_pdf_pages": 84,
+  "scope_boundary": "仅用于约翰迪尔历史 430 Utility Tractor 的 OMT64558 版使用手册及实装仪表。图中部分装备为选装，All-Fuel 选择件限所列配置。以随车铭牌和配置为准。",
+  "status": "原件与登记指纹相符，物理第 10、11 页已阅读原图。待人审。",
+  "verified_pdf_pages": {
+    "10": "印刷第 8 页，图 66965 仪表面板标号 A 至 L。",
+    "11": "印刷第 9 页，仪表用途与保险丝、起动和燃油选择器正文。"
+  }
+}
