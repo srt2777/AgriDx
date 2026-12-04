@@ -1,0 +1,1 @@
+import{j as o}from"./r3f-Doym5d9L.js";import{M as t,r as a}from"./index-Eu0qFMQN.js";import"./three-9LyDU4Th.js";function e({children:r}){return o.jsx(t,{remarkPlugins:[a],children:r})}export{e as default};
