@@ -1,0 +1,80 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 65,
+    "printed_page": "印刷第63页",
+    "original_render_sha256": "ac6be0c277154c7967fcc1b1ff0fcbca574e0506b0476ddb790477cc25995181",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P065-15"
+    ],
+    "review_note": "目视核对双电池并联图、负极搭铁、封存与冰点、发电机和调节器及七项保护规则。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 66,
+    "printed_page": "印刷第64页",
+    "original_render_sha256": "2d1f00df080ceba2d8f95954ca59ab8c00de7815bb1786f5a8f602223be5a923",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P066-11"
+    ],
+    "review_note": "核对发电机皮带、12 V 起动机及线束图、两套断路器、主断路器复位和燃油切断。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 67,
+    "printed_page": "印刷第65页",
+    "original_render_sha256": "93945978cac515d20f651d09a3e7c25ae3aa31dc488e3fedc2a5d985276cfdba",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P067-08"
+    ],
+    "review_note": "核对前后灯、规制闪光器、无换向离合自由行程与连续PTO踏板位置。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 68,
+    "printed_page": "印刷第66页",
+    "original_render_sha256": "8384a1c2c40e3388bc64148fcaa261bc1db3940516bb43a386e0c6fc96d8decd",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P068-08"
+    ],
+    "review_note": "核对带换向离合尺寸及重调阈值、制动原图及排气条件、轮胎。下部安全宣传图无独立设备事实。"
+  }
+]
