@@ -18,8 +18,10 @@ export function createKnowledgeSnapshot(root = rootDir) {
     snapshot[`/${relative.replace(/\\/g, '/')}`] = readFileSync(file, 'utf8');
   };
   for (const file of [entriesFile, `${index}/entry-roles.jsonl`, `${index}/sources.json`, `${index}/hierarchy.json`, `${index}/通用框架.json`]) add(file);
-  // The optional public release record travels with the same immutable data.
-  if (existsSync(path.join(root, index, 'kb-version.json'))) add(`${index}/kb-version.json`);
+  // Public metadata travels with the same immutable browser snapshot as the catalog.
+  for (const file of ['kb-version.json', '采集记录/拖拉机手册清点.json']) {
+    if (existsSync(path.join(root, index, file))) add(`${index}/${file}`);
+  }
   for (const file of new Set(entries.map((entry) => entry.knowledge_path))) {
     if (!file.startsWith('知识库/整理后的知识库/') || !file.endsWith('.md')) throw new Error(`Unexpected knowledge document: ${file}`);
     add(file);
