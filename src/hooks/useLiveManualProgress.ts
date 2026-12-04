@@ -14,6 +14,7 @@ export interface ManualProgressFeed {
   specifications?: { tablePages: number; valueCells: number; scopedReviewGroups: number };
   confirmedBlankPages: number;
   confirmedDuplicatePages?: number;
+  confirmedSharedContentPages?: number;
   fullySplitPages?: number;
 }
 
@@ -41,6 +42,8 @@ function isFeed(value: unknown): value is ManualProgressFeed {
     count(feed.confirmedBlankPages) && feed.confirmedBlankPages <= ledger.pagesAwaitingRecognition &&
     (feed.confirmedDuplicatePages === undefined ||
       count(feed.confirmedDuplicatePages) && feed.confirmedDuplicatePages <= total - feed.confirmedBlankPages) &&
+    (feed.confirmedSharedContentPages === undefined ||
+      count(feed.confirmedSharedContentPages) && feed.confirmedSharedContentPages <= ledger.pagesWithCandidates) &&
     (feed.fullySplitPages === undefined ||
       count(feed.fullySplitPages) &&
       feed.fullySplitPages <= Math.min(total, ledger.pagesWithDraftCitations + ledger.pagesWithFormalCitations));

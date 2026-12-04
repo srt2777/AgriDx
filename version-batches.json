@@ -1827,6 +1827,13 @@
       "base": "4.1.114",
       "version": "4.1.115",
       "date": "2026-12-05"
+    },
+    {
+      "id": "manual-shared-content-outcomes-20261205",
+      "kind": "maintenance",
+      "base": "4.1.115",
+      "version": "4.1.116",
+      "date": "2026-12-05"
     }
   ]
 }

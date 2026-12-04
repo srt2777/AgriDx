@@ -8,6 +8,7 @@ type Ledger = {
   asOf: string;
   manuals: Manual[];
   duplicatePages?: Record<string, [page: number, original: number][]>;
+  sharedContentPages?: Record<string, [pdfPage: number, printedPage: string][]>;
 };
 
 interface Props {
@@ -79,6 +80,11 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
       const original = Array.isArray(duplicates) ? duplicates.find(pair =>
         Array.isArray(pair) && pair[0] === page && Number.isSafeInteger(pair[1]) && pair[1] > 0 && pair[1] < page
       )?.[1] : undefined;
+      const sharedPages = data.sharedContentPages?.[sha];
+      const sharedPrintedPage = Array.isArray(sharedPages) ? sharedPages.find(pair =>
+        Array.isArray(pair) && pair[0] === page && typeof pair[1] === 'string' &&
+        /^[a-z0-9]{1,12}(?:-[a-z0-9]{1,12})?$/i.test(pair[1])
+      )?.[1] : undefined;
       const states = [
         t('原文已分段', 'Text segmented'),
         t('OCR 已分段，待看原图', 'OCR segmented, image review pending'),
@@ -94,7 +100,11 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
           `Confirmed duplicate of PDF page ${formatCount(original)}. Cite the first occurrence.`,
         ) : fullySplit ? (draft
           ? t('整页拆分已验收，含待审核条目', 'Full page verified, includes entries awaiting review')
-          : t('整页拆分已验收，条目已归档', 'Full page verified, entries archived')) : states[state],
+          : t('整页拆分已验收，条目已归档', 'Full page verified, entries archived'))
+          : sharedPrintedPage ? t(
+            `已核对共用内容，引用本册印刷页 ${sharedPrintedPage}。`,
+            `Shared content verified. Cite printed page ${sharedPrintedPage} of this manual.`,
+          ) : states[state],
         t(`正式引用 ${formatCount(formal)} 条，待审引用 ${formatCount(draft)} 条`,
           `${formatCount(formal)} published citations, ${formatCount(draft)} draft citations`),
       ].join(' · '));
