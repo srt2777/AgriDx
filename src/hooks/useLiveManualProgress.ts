@@ -11,6 +11,7 @@ export interface ManualProgressFeed {
   indexAsset: string;
   independent: { pages: number; candidates: number };
   granular: { pages: number; sentences: number; terms: number };
+  specifications?: { tablePages: number; valueCells: number; scopedReviewGroups: number };
   confirmedBlankPages: number;
   fullySplitPages?: number;
 }
@@ -25,12 +26,19 @@ function isFeed(value: unknown): value is ManualProgressFeed {
       !isManualCollectionStats(feed.stats) || !feed.stats.processing?.pageLedger ||
       typeof feed.indexAsset !== 'string' || !/^assets\/manual-page-ledger-[a-f0-9]{64}\.json$/.test(feed.indexAsset)) return false;
   const total = feed.stats.wholePhysicalPages + feed.stats.splitPhysicalPages;
+  const specifications = feed.specifications;
+  const ledger = feed.stats.processing.pageLedger;
   return !!feed.independent && count(feed.independent.pages) && feed.independent.pages <= total &&
     count(feed.independent.candidates) && !!feed.granular && count(feed.granular.pages) &&
     feed.granular.pages <= total && count(feed.granular.sentences) && count(feed.granular.terms) &&
-    count(feed.confirmedBlankPages) && feed.confirmedBlankPages <= feed.stats.processing.pageLedger.pagesAwaitingRecognition &&
+    (specifications === undefined || !!specifications &&
+      count(specifications.tablePages) && specifications.tablePages <= total &&
+      count(specifications.valueCells) && specifications.tablePages <= specifications.valueCells &&
+      count(specifications.scopedReviewGroups) && specifications.scopedReviewGroups <= specifications.valueCells) &&
+    count(feed.confirmedBlankPages) && feed.confirmedBlankPages <= ledger.pagesAwaitingRecognition &&
     (feed.fullySplitPages === undefined ||
-      count(feed.fullySplitPages) && feed.fullySplitPages <= feed.stats.processing.pageLedger.pagesWithDraftCitations);
+      count(feed.fullySplitPages) &&
+      feed.fullySplitPages <= Math.min(total, ledger.pagesWithDraftCitations + ledger.pagesWithFormalCitations));
 }
 
 export function liveManualIndexUrl(feed: ManualProgressFeed | undefined): string | undefined {
