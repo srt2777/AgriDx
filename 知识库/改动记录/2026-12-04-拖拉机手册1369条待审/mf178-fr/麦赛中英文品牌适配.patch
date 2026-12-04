@@ -1,0 +1,10 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -14,6 +14,7 @@
+
+ const BRAND_ALIASES: Record<string, string[]> = {
+   久保田: ['久保田', 'kubota'],
++  麦赛福格森: ['麦赛福格森', 'massey ferguson', 'massey-ferguson'],
+   纽荷兰: ['纽荷兰', 'new holland', 'newholland'],
+   凯斯: ['凯斯', 'case ih'],
+   道依茨法尔: ['道依茨法尔', 'deutz-fahr', 'deutz fahr'],

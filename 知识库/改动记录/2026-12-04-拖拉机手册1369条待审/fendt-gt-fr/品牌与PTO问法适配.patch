@@ -1,0 +1,26 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -37,6 +37,7 @@
+   ISEKI: ['井关', 'iseki'],
+   Belarus: ['belarus', 'беларус'],
+   Valtra: ['valtra', 'valmet'],
++  Fendt: ['芬特', 'fendt'],
+   千寻位置: ['千寻位置', '千耘', 'qianxun', '千寻位置 / 千耘'],
+   华测: ['华测', 'chcnav', '华测导航', 'huace'],
+ };
+@@ -265,13 +266,14 @@
+   const serialNumber = /((?:零件号|零件编号|部件号|部件编号|整机号|整机编号|出厂号|出厂编号|车架号|发动机号|序列号|线束编号)[ \t]*[:：=#]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}(?:[a-z0-9]+|[.-][a-z0-9]+)*)(?![a-z0-9]|[.-][a-z0-9])/gi;
+   const ordinal = /(第[ \t]*)(\d{3,4})(?=[ \t]*号(?:线|针脚|插针|端子))/g;
+   const engineSpeed = /((?:每分钟|发动机转速|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
++  const ptoSpeed = /((?:\bPTO\b|动力输出轴?)(?:转速|[挡档]位)?[ \t]*[:：=]?[ \t]*(?:的[ \t]*)?(?:(?:在|到|为|是)[ \t]*)?)((?:540|750|1000)(?:[ \t]*(?:或|和|与|及|、|\/)[ \t]*(?:540|750|1000))*)(?=[ \t]*(?:[挡档]|转(?!向|动|速|矩|子|轴|换|角)))/gi;
+   const hours = /((?:工时|运行时间|使用时间|运行|运转|工作|开机|累计)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*h)(?![a-z0-9])/gi;
+   // "完成400h技术保养" names a service interval. A standalone 400H can still be a model.
+   const serviceHours = /(完成[ \t]*)(\d{3,4}[ \t]*h)(?=[ \t]*(?:技术)?保养)/gi;
+   const liters = /((?:油箱容量|容积|容量|加注|补充|消耗|油量)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*[l升])(?![a-z0-9]|降|程|举|高|压|档|挡)/gi;
+   const blankValue = (_match: string, label: string, value: string) => label + ' '.repeat(value.length);
+   return text.replace(serialNumber, blankValue).replace(ordinal, blankValue)
+-    .replace(engineSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
++    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue).replace(hours, blankValue).replace(serviceHours, blankValue).replace(liters, blankValue);
+ }
+
+ // Metric thread sizes overlap tractor model names. Mask a size only where the
