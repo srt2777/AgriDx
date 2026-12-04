@@ -50,10 +50,10 @@ export default function KnowledgePage() {
   const collectionStats = catalog?.manualCollection ?? BUNDLED_COUNTS?.manualCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
   const archiveStats = [
-    [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已复核手册（册）', 'Collected manuals')],
-    [collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages, t('原件物理页（页）', 'Original PDF pages')],
-    [catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries, t('正式归档条目', 'Published archive entries')],
-    [collectionStats?.reviewedDrafts, t('本轮待入库知识条', 'This batch awaiting publication')],
+    [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已核验手册（册）', 'Verified manuals')],
+    [collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages, t('已收集原件（页）', 'Collected PDF pages')],
+    [catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries, t('全库正式归档（条）', 'Published entries across the archive')],
+    [collectionStats?.reviewedDrafts, t('本轮已验证待入库（条）', 'Checked entries awaiting publication in this batch')],
   ] as const;
   const brand = catalog?.brands.find(item => item.id === params.get('brand'));
   const model = brand?.models.find(item => item.id === params.get('model'));
@@ -92,9 +92,13 @@ export default function KnowledgePage() {
         <div className="catalog-stats manual-collection-stats" aria-live="polite">
           {archiveStats.map(([value, label]) => <div key={label}><strong>{value === undefined ? '—' : formatCount(value)}</strong><span>{label}</span></div>)}
         </div>
+        {collectionStats?.processing && <p>{t(
+          '原件先按页拆分，再从正文逐项提取可独立检索的知识。每条核对机型、适用条件和原页，完成去重、Agent 检索验证和审核后发布。',
+          'Original manuals are first split into pages, then into individually searchable facts. Model, applicability, and source pages are checked before deduplication, Agent retrieval tests, review, and publication.',
+        )}</p>}
         {collectionStats && <p>{t(
-          `原件和待入库数量清点于 ${collectionStats.asOf}。原件含齐套分卷 ${formatCount(collectionStats.completeSplitManuals)} 册。正式归档数随站点索引更新。`,
-          `Collection and review counts as of ${collectionStats.asOf}, including ${formatCount(collectionStats.completeSplitManuals)} complete multi-volume manuals. Published entries follow the live index.`,
+          `手册与待入库数据清点于 ${collectionStats.asOf}，含齐套分卷 ${formatCount(collectionStats.completeSplitManuals)} 册。全库正式归档数读取当前发布索引。`,
+          `Manual and review counts as of ${collectionStats.asOf}, including ${formatCount(collectionStats.completeSplitManuals)} complete multi-volume manuals. The archive total comes from the current published index.`,
         )}</p>}
         {collectionStats && !machineView && !literatureView && (collectionStats.byType || collectionStats.processing) &&
           <ManualCollectionProgress stats={collectionStats} translate={t} formatCount={formatCount} />}

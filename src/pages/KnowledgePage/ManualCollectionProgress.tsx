@@ -21,6 +21,7 @@ export default function ManualCollectionProgress({ stats, translate: t, formatCo
     [t('页级拆分', 'Page extraction'), `${formatCount(processing.preparedPages)} ${t('页', 'pages')}`],
     [t('扫描页 OCR', 'Scanned pages processed with OCR'), `${formatCount(processing.ocrPages)} ${t('页', 'pages')}`],
     [t('候选正文选段', 'Candidate passages'), `${formatCount(processing.candidateSections)} ${t('段', 'passages')}`],
+    [t('候选正文按文字去重', 'Candidate passages after text deduplication'), `${formatCount(processing.distinctTextSegments)} ${t('种', 'unique passages')}`],
     [t('待审核的 Agent 验收条目', 'Agent-checked entries awaiting review'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
   ] : [];
 
@@ -49,8 +50,8 @@ export default function ManualCollectionProgress({ stats, translate: t, formatCo
         {stages.map(([label, value]) => <li key={label}><span>{label}</span><strong>{value}</strong></li>)}
       </ol>
       <p className="manual-progress-note">{t(
-        `正文指纹去重后有 ${formatCount(processing.distinctTextSegments)} 种待核对。通过人审的条目才进入正式归档。`,
-        `${formatCount(processing.distinctTextSegments)} distinct text fingerprints await review. Formal archiving follows human approval.`,
+        '仍在核对候选正文的机型、版次和重复事实。',
+        'Model, edition, and duplicate facts in candidate passages are still being checked.',
       )}</p>
     </section>}
   </div>;
