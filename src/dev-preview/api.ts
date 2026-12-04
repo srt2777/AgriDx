@@ -18,7 +18,7 @@ import { DiagnosticInputError, parseDiagnosticRequest, type DiagnosticRequest } 
 import type { ChatResponse } from '../../shared/chat';
 import type { SessionDetail, PriorDeviceReport } from '../../shared/memory';
 import { CATALOG_FILTER_KEYS, validCatalogCondition, type CatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
-import { prepareKnowledgeSnapshot } from 'virtual:agridx-preview-filesystem';
+import { prepareKnowledgeSnapshot } from './filesystem.mjs';
 
 let initialization: Promise<void> | undefined;
 /** Reuse canonical retrieval, coordination and output checks with a same-origin AI proxy. */

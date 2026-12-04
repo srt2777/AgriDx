@@ -56,7 +56,7 @@ export function knowledgeSnapshotPlugin(snapshot) {
     name: 'agridx-development-knowledge', enforce: 'pre',
     resolveId(id) {
       if (id === '../../scripts/lib/semantic-report.mjs') return semanticModule;
-      if (id === 'node:fs' || id === 'virtual:agridx-preview-filesystem') return fsModule;
+      if (id === 'node:fs' || id === './filesystem.mjs') return fsModule;
       if (id === 'node:path') return path.join(rootDir, 'src/dev-preview/path.mjs');
     },
     load(id) {
