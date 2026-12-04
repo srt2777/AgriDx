@@ -3,11 +3,11 @@
   "brand": "约翰迪尔",
   "model": "430 Utility Tractor",
   "models": [
-    "430"
+    "430 Utility Tractor"
   ],
-  "title": "430 Utility Tractor",
+  "title": "OPERATORS MANUAL 430 UTILITY TRACTOR",
   "document_type": "拖拉机使用说明书",
-  "version": "OMT64558，目录版次 01MAY58",
+  "version": "OMT64558 (01MAY58) 英语",
   "language": "英语",
   "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=430&page=3",
   "download_url": "https://techpubs.deere.com/api/download/free",
@@ -19,5 +19,7 @@
   "verified_pdf_pages": {
     "10": "印刷第 8 页，图 66965 仪表面板标号 A 至 L。",
     "11": "印刷第 9 页，仪表用途与保险丝、起动和燃油选择器正文。"
-  }
+  },
+  "title_status": "已核对",
+  "title_evidence": "原厂 PDF 物理第 1 页封面；印有 OMT64558 (01MAY58) English。"
 }
