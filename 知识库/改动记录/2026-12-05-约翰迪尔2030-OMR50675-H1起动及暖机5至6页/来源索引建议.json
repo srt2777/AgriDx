@@ -1,0 +1,39 @@
+{
+  "source_id": "SRC-JD-2030-UTILITY-OMR50675",
+  "brand": "约翰迪尔",
+  "title": "John Deere 2030 Tractor Operator’s Manual",
+  "model": "2030",
+  "models": [
+    "2030"
+  ],
+  "model_ids": [
+    "2030"
+  ],
+  "document_type": "拖拉机使用说明书",
+  "role": "整机操作与保养",
+  "path": "知识库/原始农机说明书/约翰迪尔/2030/OMR50675-H1/来源记录.md",
+  "url": "https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2030",
+  "download_url": "https://techpubs.deere.com/api/download/free",
+  "version": "OMR50675 H1 英文版",
+  "language": "英语",
+  "title_status": "已核对",
+  "title_evidence": "PDF 物理第 1 页，封面出版号 OMR50675 H1。",
+  "scope_boundary": "限约翰迪尔 2030 操作手册 OMR50675 H1 英文版，按图示及本机配置核对。",
+  "storage_type": "link_and_source_record",
+  "sha256": "e4a2840e0fce3462abaeea1b1bd95763113dfbf5974588ebfd03da946024fa58",
+  "bytes": 540,
+  "manual_sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+  "manual_bytes": 23179731,
+  "manual_pdf_pages": 84,
+  "require_explicit_brand": true,
+  "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-原件补核/约翰迪尔2030-OMR50675-H1.md",
+  "verified_pdf_pages": {
+    "1": "目视核对原厂英文封面、出版号、版次、出版者及印制地。",
+    "2": "目视核对前言全文和安全警示图标，保留序列号、订件及保修的不同出处。",
+    "3": "目视核对目录各行、印刷页号 1 与底部 RU 图注。注意图注展示的 Roll-Gard 和顶篷属于图中配置。",
+    "4": "目视逐一核对 A 至 W 数据行与四幅照片。页上未印数字 2，目录以及相邻印刷页确认章节页顺序。",
+    "5": "核对每天首次检查、柴油机起动图和起动顺序、低温、时限及牵引起动限制。",
+    "6": "核对柴油续页、汽油机起动顺序与低温辅助。配 Hi-Lo 或换向机构禁拖起动指向前页。"
+  },
+  "status": "厂商登记原件已恢复，来源版次和所列证据页已逐页核对。"
+}
