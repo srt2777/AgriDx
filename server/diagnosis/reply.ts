@@ -82,6 +82,22 @@ function fields(text: string): { label: string; text: string }[] {
   return out;
 }
 
+function safetyDecalReference(question: string, exact: readonly KnowledgeChunk[]) {
+  if (!/原文|规定|写|提示|提到|是指|含义|什么意思|说明|查阅/.test(question) ||
+      /绕过|跳过|短接|跨接|拆(?:掉|除|下)|停用|解除|失灵|受伤|事故|继续(?:转|开|作业|运行|运转)/.test(question) ||
+      assessSuggestedAction(question).restricted) return;
+  const named = [...question.matchAll(/(?:安全标签|警示标签|安全标牌)\s*(?:编号|代号)?\s*[:：#]?\s*([A-Z]{1,5}\d{5,9})(?![A-Z0-9_.-])|(?<![A-Z0-9_.-])([A-Z]{1,5}\d{5,9})\s*(?:号|的)?\s*(?:安全标签|警示标签|安全标牌)/gi)];
+  const identifiers = new Set(named.map(hit => (hit[1] || hit[2]).toUpperCase()));
+  if (identifiers.size !== 1) return;
+  const code = [...identifiers][0];
+  const matching = exact.filter(chunk => chunk.entryType === '安全操作' && chunk.locator &&
+    /^\s*(?:安全标签|警示标签|安全标牌)\s*([A-Z]{1,5}\d{5,9})(?![A-Z0-9_.-])/i
+      .exec(chunk.heading.split('｜').at(-1) ?? '')?.[1].toUpperCase() === code);
+  if (matching.length !== 1) return;
+  const text = fields(matching[0].text).find(field => field.label === '手册要点')?.text;
+  if (text && !assessSuggestedAction(text).restricted) return { chunk: matching[0], text: '原厂安全标签写明，' + text };
+}
+
 /** Identify questions asking for a schedule, checklist, or service provider. The
  * entire question must be about the subjects actually reviewed for this row. */
 function reviewedMaintenanceList(question: string, manualFields: { label: string; text: string }[]) {
@@ -440,7 +456,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
       namedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) ||
       hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
-  const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || diagram?.chunk || chunks[0];
+  const decal = scope.model && !scope.faultCodes?.length ? safetyDecalReference(question, exact) : undefined;
+  const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || decal?.chunk || diagram?.chunk || chunks[0];
   const manualFields = first && exact.includes(first) && scope.model && first.locator &&
     (first.entryType === '操作/维护知识' || first.entryType === '维护/故障知识') ? fields(first.text) : [];
   const reviewedPoint = first?.entryType === '操作/维护知识' ? manualFields : [];
@@ -452,14 +469,14 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
   };
   const maintenanceList = !scope.engineModel && !scope.faultCodes?.length && !assessSuggestedAction(question).restricted
     ? reviewedMaintenanceList(specQuestion, reviewedPoint) || maintenanceTableAnswer(specQuestion, reviewedPoint) : undefined;
-  const reviewedReference = disagreement || modelRow || codePoint || diagram || maintenanceList;
+  const reviewedReference = disagreement || modelRow || codePoint || decal || diagram || maintenanceList;
   const bookOnly = !!diagram && first === diagram.chunk && !exact.includes(first);
   const figureCondition = bookOnly && configurationReferences.includes(first)
     ? `这本手册的图表仅用于${first.configuration === 'CAB' ? '驾驶室' : first.configuration === 'ROPS' ? '防翻架' : first.driveConfiguration === '4WD' ? '四轮驱动' : '两轮驱动'}配置，须先核对实车。`
     : bookOnly && !first.trialSample ? '这本手册的图表记载，' : '';
   if (reviewedReference && coordination.route === 'local') {
     reply.understanding = figureCondition + plain(reviewedReference.text);
-    if (bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
+    if (bookOnly || decal || first.trialSample) reply.supportLevel = 'reference_only';
     reply.sourceNote = citation();
     return reply;
   }
@@ -589,7 +606,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     const readOnlyReference = publicationValue || editionSchedule || reviewedReference || specification;
     if (readOnlyReference && !assessSuggestedAction(readOnlyReference.text).restricted) {
       reply.understanding = figureCondition + plain(readOnlyReference.text) + '\n' + reply.understanding;
-      if (publicationValue || editionSchedule || bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
+      if (publicationValue || editionSchedule || decal || bookOnly || first.trialSample) reply.supportLevel = 'reference_only';
       reply.sourceNote = editionSchedule ? scheduleCitation() : citation();
     }
     if (!readOnlyReference && tableLookup) {

@@ -13,6 +13,24 @@ const manual: KnowledgeChunk = {
 };
 const plan = (chunks: KnowledgeChunk[] = [], progress = '') => buildDiagnosticReply({ query: '灯光不亮', chunks, scope: { brand: '合成品牌', model: 'M1' }, coordination: route, progress });
 
+test('an exact safety decal lookup cites its original page while keeping the restricted route', () => {
+  const decal: KnowledgeChunk = {
+    ...manual, heading: 'TEST-001｜安全标签 M117557：动力输出说明', entryType: '安全操作',
+    text: '- 手册要点：保持护罩就位，动力输出轴仅以 540 转/分运转。',
+    version: 'OMLVU19126 A9', locator: 'PDF物理第7页，安全标签。', scopeBoundary: '约翰迪尔 4105 北美版。',
+  };
+  const run = (query: string) => buildDiagnosticReply({
+    query, chunks:[decal], scope:{machineType:'拖拉机',brand:'约翰迪尔',model:'4105'},
+    coordination:{...route,route:'safe',reason:'high_risk_restricted'},
+  });
+  const reference = run('安全标签 M117557 规定动力输出轴转速是多少？');
+  assert.match(reference.understanding,/540 转\/分/);
+  assert.match(reference.understanding,/安全停机/);
+  assert.match(reference.sourceNote,/PDF物理第7页.*TEST-001/);
+  assert.doesNotMatch(run('安全标签 M117557 怎么拆掉护罩后继续运行？').understanding,/540/);
+  assert.doesNotMatch(run('安全标签 M159705 规定动力输出轴转速是多少？').understanding,/540/);
+});
+
 test('local reply cites only actual matched reviewed candidates and preserves uncertain status', () => {
   const before = JSON.stringify(manual);
   const reply = plan([manual]);
