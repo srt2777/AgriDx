@@ -127,6 +127,33 @@ test('verified handbook lookups cite the first matching topic and preserve scope
   assert.notEqual(buildDiagnosticReply({ ...input, coordination: { ...route, route: 'safe' } }).understanding, point);
 });
 
+test('a reviewed blank cell or discrepancy can cite its named manual as a documentary boundary', () => {
+  const point = '原表以横线标记，未给该规格的扭矩。';
+  const topic = 'M12＋4.8＋普通六角头＋扭矩';
+  const chunk: KnowledgeChunk = { ...manual, entryType: '资料核验', heading: 'TEST-001｜扭矩表核验',
+    locator: 'PDF物理第133页，印刷第400-7页', version: 'OMTR111966 I0',
+    text: `- 图表边界：${topic}｜${point}` };
+  const scope = { brand: '约翰迪尔', model: '3025E' };
+  const query = '澳大利亚版随车手册 OMTR111966 中，M12 4.8 普通六角头螺栓扭矩是多少？';
+  const input = { query, chunks: [chunk], scope, coordination: route };
+  const reply = buildDiagnosticReply(input);
+  assert.equal(reply.supportLevel, 'reference_only');
+  assert.ok(reply.understanding.includes(point));
+  assert.match(reply.sourceNote, /133页.*400-7页.*TEST-001/);
+  assert.deepEqual(reply.causes, []);
+  for (const [question, candidate] of [
+    [query.replace('OMTR111966', 'OMTR111965'), chunk],
+    [query.replace('M12', 'M20'), chunk],
+    [query + ' 另有 DTC M12 4.8 报警。', chunk],
+    [query, { ...chunk, applicability: 'pending' }],
+    [query, { ...chunk, status: '待核验' }],
+    [query, { ...chunk, text: `- 图表查值：${topic}｜99 N·m` }],
+  ] as const) {
+    const candidateReply = buildDiagnosticReply({ ...input, query: question, chunks: [candidate] });
+    assert.doesNotMatch(candidateReply.understanding, /原表以横线标记|99 N·m/);
+  }
+});
+
 test('front axle maintenance intervals stay scoped to a read-only question and the fitted axle', () => {
   const value = 'DANA 主销正常间隔 50 小时，ZF 一拖为 200 小时。';
   const chunk = { ...manual, entryType: '操作/维护知识', heading: 'TEST-001｜前桥转向主销的加脂间隔',

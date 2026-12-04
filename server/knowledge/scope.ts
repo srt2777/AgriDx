@@ -302,10 +302,14 @@ function withoutFastenerSizes(text: string): string {
         /[mｍ]\s*[0-9０-９]{1,2}\s*[、和与及]\s*[mｍ]\s*[0-9０-９]{1,2}/iu.test(sentenceBefore + size + sentenceAfter));
     const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
       /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
+    // A table query can put the strength class and head shape before the part name.
+    const fastenerClass = /^[ \t]*(?:(?:性能|强度)?等级[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/u;
+    const tableCell = fastenerClass.test(sentenceAfter.normalize('NFKC')) &&
+      /螺栓|螺母|螺钉|紧固件/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36));
     // A size between a component and its explicit tightening moment is also a fastener.
     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
-    return part || torqueContext || assemblyTorque ? ' '.repeat(size.length) : size;
+    return part || tableCell || torqueContext || assemblyTorque ? ' '.repeat(size.length) : size;
   });
 }
 
