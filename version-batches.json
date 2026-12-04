@@ -1820,6 +1820,13 @@
       "base": "4.1.113",
       "version": "4.1.114",
       "date": "2026-12-05"
+    },
+    {
+      "id": "manual-page-duplicate-outcomes-20261205",
+      "kind": "fix",
+      "base": "4.1.114",
+      "version": "4.1.115",
+      "date": "2026-12-05"
     }
   ]
 }

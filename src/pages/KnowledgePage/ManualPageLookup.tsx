@@ -3,7 +3,12 @@ import ledgerUrl from '../../../知识库/整理后的知识库/农用拖拉机�
 
 type PageRun = [lastPage: number, state: 0 | 1 | 2 | 3 | 4, formal: number, draft: number, fullySplit?: true];
 type Manual = [sha: string, brand: string, models: string, manual: string, edition: string, runs: PageRun[]];
-type Ledger = { schema: 1; asOf: string; manuals: Manual[] };
+type Ledger = {
+  schema: 1;
+  asOf: string;
+  manuals: Manual[];
+  duplicatePages?: Record<string, [page: number, original: number][]>;
+};
 
 interface Props {
   translate: (zh: string, en: string) => string;
@@ -61,7 +66,7 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
         setResult(t('编号对应多份原件。选择一个原件前缀后再查询。', 'Multiple PDFs match. Choose a source prefix and search again.'));
         return;
       }
-      const [, brand, models, manual, edition, runs] = matches[0];
+      const [sha, brand, models, manual, edition, runs] = matches[0];
       const total = runs.at(-1)?.[0] ?? 0;
       const page = Number(physicalPage);
       const run = Number.isSafeInteger(page) && page >= 1 ? runs.find(([last]) => last >= page) : undefined;
@@ -70,6 +75,10 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
         return;
       }
       const [, state, formal, draft, fullySplit] = run;
+      const duplicates = data.duplicatePages?.[sha];
+      const original = Array.isArray(duplicates) ? duplicates.find(pair =>
+        Array.isArray(pair) && pair[0] === page && Number.isSafeInteger(pair[1]) && pair[1] > 0 && pair[1] < page
+      )?.[1] : undefined;
       const states = [
         t('原文已分段', 'Text segmented'),
         t('OCR 已分段，待看原图', 'OCR segmented, image review pending'),
@@ -80,7 +89,10 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
       setResult([
         ...[brand, models, manual, edition].filter(Boolean),
         t(`物理第 ${formatCount(page)} / ${formatCount(total)} 页`, `PDF page ${formatCount(page)} / ${formatCount(total)}`),
-        fullySplit ? (draft
+        original !== undefined ? t(
+          `已确认与物理第 ${formatCount(original)} 页重复，引用首现页。`,
+          `Confirmed duplicate of PDF page ${formatCount(original)}. Cite the first occurrence.`,
+        ) : fullySplit ? (draft
           ? t('整页拆分已验收，含待审核条目', 'Full page verified, includes entries awaiting review')
           : t('整页拆分已验收，条目已归档', 'Full page verified, entries archived')) : states[state],
         t(`正式引用 ${formatCount(formal)} 条，待审引用 ${formatCount(draft)} 条`,
