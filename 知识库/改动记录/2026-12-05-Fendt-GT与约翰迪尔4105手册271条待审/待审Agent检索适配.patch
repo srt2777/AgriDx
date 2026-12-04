@@ -31,3 +31,60 @@ diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
  });
 
  test('finds representative steering, storage and autonomous-operation entries', () => {
+diff --git a/server/diagnosis/reply.ts b/server/diagnosis/reply.ts
+--- a/server/diagnosis/reply.ts
++++ b/server/diagnosis/reply.ts
+@@ -452,9 +452,20 @@
+       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
+       chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0]))
+     : [];
++  // A verified wiring legend can answer a read-only lookup even when it is
++  // excluded from diagnostic evidence. Its dedicated figure fields select the row.
++  const wiringLookup = scope.model && !scope.engineModel && !scope.faultCodes?.length &&
++    /电气图|电路图|线路图|图例|符号|代号|缩写|小时计|(?:保险丝|熔断器).*标注/.test(question) &&
++    !/熔断了|烧坏|短路|漏电|失灵|还伴随|还出现|报警|怎么换|怎样换|如何换|接哪|直接(?:装|换|接)/.test(question);
++  const wiringReferences = wiringLookup ? chunks.filter(chunk =>
++    (chunk.entryType === '机型资料' || chunk.entryType === '资料核验') &&
++    chunk.requiresExactModel && chunk.applicability === 'matched' && !chunk.retrieval?.referenceOnly &&
++    hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
++    chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
++    (!namedManuals.length || namedManuals.length === 1 && manualNumbersIn(chunk.version ?? '').includes(namedManuals[0]))) : [];
+   const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
+     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
+-      namedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) ||
++      namedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) || wiringReferences.includes(chunk) ||
+       hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
+   const decal = scope.model && !scope.faultCodes?.length ? safetyDecalReference(question, exact) : undefined;
+   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || decal?.chunk || diagram?.chunk || chunks[0];
+diff --git a/tests/diagnosis-reply.test.ts b/tests/diagnosis-reply.test.ts
+--- a/tests/diagnosis-reply.test.ts
++++ b/tests/diagnosis-reply.test.ts
+@@ -187,3 +187,28 @@
+     chunks: [{ ...chunk, text: '- 前桥换油复查时间：DANA 等 30 分钟。' }] });
+   assert.ok(!wrongAxle.understanding.includes('30 分钟'));
+ });
++
++test('exact wiring-diagram citations answer read-only questions without expanding diagnosis', () => {
++  const point = '本版电气图的 SI II 熔断器组第 2 位标注 16 A。';
++  const chunk: KnowledgeChunk = { ...manual, entryType: '机型资料',
++    heading: 'TEST-001｜原图熔断器标注', scopeBoundary: '限图示 F380GT 法语版。',
++    requiresExactModel: true, locator: 'PDF物理第35页，原件未印页码。',
++    version: '法语操作手册', text: '- 图表查值：保险丝、熔断器＋SI II 第2位、第 II 组第 2 位｜' + point };
++  const input = {
++    query: '电气图 SI II 第2位保险丝标注多少安？', chunks: [chunk],
++    scope: { brand: 'Fendt', model: 'F380GT' }, coordination: route,
++  };
++  const answer = buildDiagnosticReply(input);
++  assert.match(answer.understanding, /16 A/);
++  assert.match(answer.sourceNote, /物理第35页.*TEST-001/);
++  assert.equal(answer.supportLevel, 'reference_only');
++  assert.deepEqual(answer.causes, []);
++  assert.deepEqual(answer.suggestions, []);
++  for (const query of [
++    '电气图 SI I 第2位保险丝标注多少安？',
++    '电气图 SI II 第3位保险丝标注多少安？',
++    '随车手册 OMLVU19126 电气图 SI II 第2位保险丝标注多少安？',
++    '电气图 SI II 第2位保险丝烧坏，能直接换大一号吗？',
++  ]) assert.doesNotMatch(buildDiagnosticReply({ ...input, query }).understanding, /16 A/);
++  assert.doesNotMatch(buildDiagnosticReply({ ...input, chunks: [{ ...chunk, applicability: 'pending' }] }).understanding, /16 A/);
++});
