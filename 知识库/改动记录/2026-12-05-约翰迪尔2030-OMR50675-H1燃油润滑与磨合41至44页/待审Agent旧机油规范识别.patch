@@ -1,0 +1,30 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -360,7 +360,9 @@
+ function modelMentions(text: string): ModelMention[] {
+   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
+   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+-  const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
++  const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)))
++    // A complete military lubricant specification is an oil standard, not a tractor model.
++    .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));
+   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
+     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -751,3 +751,12 @@
+   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
+   assert.match(fault.heading, /起动|启动/);
+ });
++
++test('military lubricant standards remain searchable without becoming tractor identities', () => {
++  const context = { brand: '约翰迪尔', model: '2030', machineType: '拖拉机' };
++  for (const specification of ['MIL-L-2104C', 'MIL-L-46152', 'MIL-L-45199B']) {
++    const question = `约翰迪尔 2030 柴油发动机原册机油是否允许 ${specification}？`;
++    assert.equal(resolveScope(question, context).identityConflict, false, question);
++  }
++  assert.equal(resolveScope('车型 2104C 的柴油机油品是 MIL-L-2104C 吗？', context).identityConflict, true);
++});
