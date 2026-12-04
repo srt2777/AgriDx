@@ -18,8 +18,9 @@ import { DiagnosticInputError, parseDiagnosticRequest, type DiagnosticRequest } 
 import type { ChatResponse } from '../../shared/chat';
 import type { SessionDetail, PriorDeviceReport } from '../../shared/memory';
 import { CATALOG_FILTER_KEYS, validCatalogCondition, type CatalogFilters, type KnowledgeCatalog } from '../../shared/knowledge-catalog';
+import { prepareKnowledgeSnapshot } from 'virtual:agridx-preview-filesystem';
 
-let ready = false;
+let initialization: Promise<void> | undefined;
 /** Reuse canonical retrieval, coordination and output checks with a same-origin AI proxy. */
 async function diagnose(request: DiagnosticRequest, memory?: { session: SessionDetail; priorReports: PriorDeviceReport[] }, signal?: AbortSignal): Promise<ChatResponse> {
   const status = await readPreviewAiStatus(signal);
@@ -36,10 +37,14 @@ async function diagnose(request: DiagnosticRequest, memory?: { session: SessionD
 }
 
 function initialize() {
-  if (ready) return;
-  loadKnowledgeBase();
-  loadKnowledgeCatalog();
-  ready = true;
+  initialization ??= prepareKnowledgeSnapshot().then(() => {
+    loadKnowledgeBase();
+    loadKnowledgeCatalog();
+  }).catch(error => {
+    initialization = undefined;
+    throw error;
+  });
+  return initialization;
 }
 const json = (payload: unknown, status = 200) => Response.json(payload, { status });
 
@@ -59,7 +64,8 @@ function catalogResponse(catalog: KnowledgeCatalog): Response {
 /** Reuse the actual catalog and local RAG without sending preview traffic to production. */
 async function dispatchPreviewFetch(input: string, options: RequestInit = {}): Promise<Response> {
   options.signal?.throwIfAborted();
-  initialize();
+  await initialize();
+  options.signal?.throwIfAborted();
   const url = new URL(input, 'https://dev-preview.invalid');
   const method = options.method?.toUpperCase() ?? 'GET';
   try {

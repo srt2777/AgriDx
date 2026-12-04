@@ -24,7 +24,8 @@ export function useKnowledgeCatalog(query = '') {
     if (cached.catalog) return;
     const controller = new AbortController();
     let active = true;
-    const timeout = window.setTimeout(() => controller.abort(), 12_000);
+    const preview = typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__;
+    const timeout = window.setTimeout(() => controller.abort(), preview ? 45_000 : 12_000);
     const load = async () => {
       try {
         const data = await requestKnowledgeCatalog(query, controller.signal);
