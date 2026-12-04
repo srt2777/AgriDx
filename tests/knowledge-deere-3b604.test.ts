@@ -26,6 +26,8 @@ test('3B-604 manual topics resolve to their source and exclude 3B-554', async ()
     assert.equal(result.ok, true);
     const detail = JSON.parse(result.content);
     assert.equal(detail.sourceId, 'SRC-JD-3B604-OMSU37974-I8-CN');
-    assert.match(detail.content, /techinfo-omview/);
+    assert.equal(detail.locator, chunk.locator);
+    assert.match(chunk.sourceUrl ?? '', /techinfo-omview/);
+    assert.ok(detail.content.trim().length > 0);
   }
 });

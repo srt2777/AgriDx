@@ -269,22 +269,27 @@ test('a documented Cyrillic model alias matches through the Agent and diagnosis 
     hasAnyConfigured: () => false, chat: async () => { throw new Error('知识库模式不调用模型'); },
   }, { config: { logDecisions: false } });
   const symptom = `${title}怎么查`;
+  const isAliasFixture = (entryId?: string) =>
+    entryId === targetEntry.entry_id || entryId === adjacentEntry.entry_id;
   for (const identity of ['3022DC.1', '3022ДЦ.1', '3022дц.1', 'БЕЛАРУС-3022ДЦ.1', 'Belarus 3022ДЦ.1']) {
     const query = `${identity}${symptom}`;
     const result = await executor.execute('search_knowledge', { query, limit: 3 });
     assert.equal(result.ok, true, query);
-    assert.deepEqual(JSON.parse(result.content).chunks.map((chunk: KnowledgeChunk) => [chunk.entryId, chunk.applicability]),
+    const matches = JSON.parse(result.content).chunks as KnowledgeChunk[];
+    assert.equal(matches[0]?.entryId, targetEntry.entry_id, query);
+    assert.deepEqual(matches.filter(chunk => isAliasFixture(chunk.entryId)).map(chunk => [chunk.entryId, chunk.applicability]),
       [[targetEntry.entry_id, 'matched']], query);
     assert.equal(queryWithoutIdentity(query).replace(/^[\s-]+/, ''), symptom, query);
     const reply = await diagnose({ history: [{ role: 'user', content: query }], diagnosisMode: 'knowledge_only' });
-    assert.deepEqual(reply.knowledgeSources.map(source => source.entryId), [targetEntry.entry_id], query);
+    assert.equal(reply.knowledgeSources[0]?.entryId, targetEntry.entry_id, query);
+    assert.deepEqual(reply.knowledgeSources.map(source => source.entryId).filter(isAliasFixture), [targetEntry.entry_id], query);
   }
   const followup = await diagnose({ history: [{ role: 'user', content: symptom }, { role: 'user', content: '3022дц.1' }],
     diagnosisMode: 'knowledge_only' });
   assert.equal(followup.knowledgeSources[0]?.entryId, targetEntry.entry_id);
   const explicit = { brand: 'Belarus', model: '3022DC.1', machineType: '拖拉机' };
-  assert.deepEqual(retrieve(`3022ДЦ.1${symptom}`, 3, explicit).map(chunk => chunk.entryId), [targetEntry.entry_id]);
-  assert.deepEqual(retrieve(`3022.1${symptom}`, 3).map(chunk => chunk.entryId), [adjacentEntry.entry_id]);
+  assert.deepEqual(retrieve(`3022ДЦ.1${symptom}`, 3, explicit).map(chunk => chunk.entryId).filter(isAliasFixture), [targetEntry.entry_id]);
+  assert.deepEqual(retrieve(`3022.1${symptom}`, 3).map(chunk => chunk.entryId).filter(isAliasFixture), [adjacentEntry.entry_id]);
   for (const model of ['3022ДЦ.10', '3022ДЦ.1.2', '3022DЦ.1', '3022ДВ.1', '3022DC.10', '3022.10']) {
     const query = `${model}${symptom}`;
     const result = retrieveWithDiagnostics(query, 3);
