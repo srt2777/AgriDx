@@ -1,0 +1,127 @@
+[
+  {
+    "text_sha256": "c963e1c204a1cceecd28657aed7eef2948a2570d3454f1904771d7cf201373a0",
+    "display_variants": 1,
+    "references": [
+      {
+        "sha256": "006d2d888e43f4b9f2cd057ad72b901451cf5fcdeae13121778f79adf68e4d1e",
+        "physical_page": 2,
+        "publication": "OMTR111966",
+        "models": "3025E, 3038E",
+        "edition": "I0"
+      },
+      {
+        "sha256": "11d5bb22cf47831fd16223bc550db3240afd141bf3150e6db76fdebae18fdc7c",
+        "physical_page": 2,
+        "publication": "OMTR111935",
+        "models": "2032R, 2038R",
+        "edition": "C1"
+      },
+      {
+        "sha256": "129d142febcbaac80041c8b57089f2abbeb381c39bae99ea046a2622daf9b9a1",
+        "physical_page": 2,
+        "publication": "OMTR112025",
+        "models": "4044M, 4066M, 4044R, 4066R",
+        "edition": "I0"
+      },
+      {
+        "sha256": "13dbbd7bfda008ffc7e3243913824f3ef92b1b4008e30a1ce0b4263f989654c8",
+        "physical_page": 2,
+        "publication": "OMTR140005",
+        "models": "2026R",
+        "edition": "J4"
+      },
+      {
+        "sha256": "175016ba10e5ad21f4b31f30f01ace515298107e603c34fcc0b0207f483a243a",
+        "physical_page": 2,
+        "publication": "OMTR135773",
+        "models": "2025R",
+        "edition": "E3"
+      },
+      {
+        "sha256": "25d05c0418ae46673f0cd3b5a510d53ed56405ad2a888efd4ee9ec3eeebad50e",
+        "physical_page": 2,
+        "publication": "OMTR117530",
+        "models": "2025R",
+        "edition": "I0"
+      },
+      {
+        "sha256": "267405d03ae63064c39f8e6c9fbf062780aa04e7d6dabffaef91a85f9379ba81",
+        "physical_page": 2,
+        "publication": "OMTR130417",
+        "models": "3033R, 3046R, 3039R",
+        "edition": "E3"
+      },
+      {
+        "sha256": "28fe7fe38c594568d6f6377aa28e05b62c71a65ba0ce2163762d1e9839e1c716",
+        "physical_page": 2,
+        "publication": "OMTR112002",
+        "models": "4066M, 4066R, 4052M, 4052R",
+        "edition": "I0"
+      },
+      {
+        "sha256": "2dcd76f7ecb0ed2e503583d7ac77c8bf5211589a7347cc4e344e410388de9e01",
+        "physical_page": 2,
+        "publication": "OMTR111932",
+        "models": "2032R, 2038R",
+        "edition": "C1"
+      },
+      {
+        "sha256": "34f71bd7f3ee1f1f948ed6d5258e442b3741abe5966952f838dbd40b32e1f109",
+        "physical_page": 2,
+        "publication": "OMTR139954",
+        "models": "1023E, 1025R",
+        "edition": "J4"
+      },
+      {
+        "sha256": "4187e08ebd62b1b66914ef786f5ba4e5491c7f77e3aed7abc23add0c5df234c3",
+        "physical_page": 2,
+        "publication": "OMTR112402",
+        "models": "2032R, 2038R",
+        "edition": "C1"
+      }
+    ],
+    "render_sha256": [
+      "0946af982ad595313cd7dd8074498f71d155aa623b17b07d2e6a819cb394fff4"
+    ],
+    "dpi": 144
+  },
+  {
+    "text_sha256": "c963e1c204a1cceecd28657aed7eef2948a2570d3454f1904771d7cf201373a0",
+    "display_variants": 1,
+    "references": [
+      {
+        "sha256": "069685c05e3f1d6deb5ca6a843b9231654b06bc8210b24e92b4bc08d6a17190a",
+        "physical_page": 2,
+        "publication": "OMLVU33981",
+        "models": "3025E, 3032E, 3038E",
+        "edition": "G8"
+      },
+      {
+        "sha256": "07386f8143967c2991769c6c486ba16923cd69f8209bd9371ba9de1367e4b02f",
+        "physical_page": 2,
+        "publication": "OMLVU33984",
+        "models": "3038E",
+        "edition": "I8"
+      },
+      {
+        "sha256": "0e5100baf0e41021a5dd934cd9221f41a6b4f9f382e787e1b2a8f63fb72de86d",
+        "physical_page": 2,
+        "publication": "OMLVU34060",
+        "models": "1026R",
+        "edition": "D8"
+      },
+      {
+        "sha256": "0fe647e14c41adb0a43f2a2f0fd1683c1832aceb121873163024f8eed301f10a",
+        "physical_page": 2,
+        "publication": "OML225581",
+        "models": "6105J, 6140J, 6140JH, 6155J, 6155JH",
+        "edition": "A0"
+      }
+    ],
+    "render_sha256": [
+      "cb3106a0922ae7538def07f39492ab2ad518f099778c6831599b1fb50837f00e"
+    ],
+    "dpi": 144
+  }
+]

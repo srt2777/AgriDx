@@ -26,5 +26,5 @@ diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
 +    const question = `约翰迪尔 2030 柴油发动机原册机油是否允许 ${specification}？`;
 +    assert.equal(resolveScope(question, context).identityConflict, false, question);
 +  }
-+  assert.equal(resolveScope('车型 2104C 的柴油机油品是 MIL-L-2104C 吗？', context).identityConflict, true);
++  assert.equal(resolveScope('本机机型是 2040，机油用 MIL-L-2104C 吗？', context).identityConflict, true);
 +});
