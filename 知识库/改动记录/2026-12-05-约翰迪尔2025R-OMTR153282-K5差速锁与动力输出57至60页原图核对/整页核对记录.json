@@ -1,0 +1,78 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 57,
+    "printed_page": "50C-1",
+    "original_render_sha256": "891b7acc414a159e8da14ef997e6b3fb27b758031ba947055631024b1f3053a0",
+    "review_note": "原图 LV26736 核对差速锁动作、驱动轮同速与高速坡地禁止条件。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P057-001",
+      "KB-JD-2025R-OMTR153282-K5-P057-002",
+      "KB-JD-2025R-OMTR153282-K5-P057-003",
+      "KB-JD-2025R-OMTR153282-K5-P057-004",
+      "KB-JD-2025R-OMTR153282-K5-P057-005",
+      "KB-JD-2025R-OMTR153282-K5-P057-006",
+      "KB-JD-2025R-OMTR153282-K5-P057-007",
+      "KB-JD-2025R-OMTR153282-K5-P057-008"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 58,
+    "printed_page": "50D-1",
+    "original_render_sha256": "10284e2e37fe7de060b68fddc2488dff77a6c61a5c274f4468c79c2331fee9c6",
+    "review_note": "核对 PTO 卷入、三个原图和护罩干涉。物理第 16 页的同型式 PTO 通用尺寸表沿用已核对的四行编号。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P058-001",
+      "KB-JD-2025R-OMTR153282-K5-P058-002",
+      "KB-JD-2025R-OMTR153282-K5-P058-003",
+      "KB-JD-2025R-OMTR153282-K5-P058-004",
+      "KB-JD-2025R-OMTR153282-K5-P058-005",
+      "KB-JD-2025R-OMTR153282-K5-P058-006",
+      "KB-JD-2025R-OMTR153282-K5-P058-007"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 59,
+    "printed_page": "50D-2",
+    "original_render_sha256": "de9a321f9b1518a1754bd1c6b9875fc50fbaaea86d68480623b8516a986026e2",
+    "review_note": "核对 LVAL38278 轴长图、修配调量、举升检查和防护要求。PTO 接合条件保留在座、驻车、N 挡及转速。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P059-001",
+      "KB-JD-2025R-OMTR153282-K5-P059-002",
+      "KB-JD-2025R-OMTR153282-K5-P059-003",
+      "KB-JD-2025R-OMTR153282-K5-P059-004",
+      "KB-JD-2025R-OMTR153282-K5-P059-005",
+      "KB-JD-2025R-OMTR153282-K5-P059-006",
+      "KB-JD-2025R-OMTR153282-K5-P059-007",
+      "KB-JD-2025R-OMTR153282-K5-P059-008",
+      "KB-JD-2025R-OMTR153282-K5-P059-009",
+      "KB-JD-2025R-OMTR153282-K5-P059-010",
+      "KB-JD-2025R-OMTR153282-K5-P059-011",
+      "KB-JD-2025R-OMTR153282-K5-P059-012",
+      "KB-JD-2025R-OMTR153282-K5-P059-013",
+      "KB-JD-2025R-OMTR153282-K5-P059-014",
+      "KB-JD-2025R-OMTR153282-K5-P059-015",
+      "KB-JD-2025R-OMTR153282-K5-P059-016"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 60,
+    "printed_page": "50D-3",
+    "original_render_sha256": "ae717a649929dcd60c2895cc064ce7007f72283171bf8e683721693096a7c7fe",
+    "review_note": "核对 LV26738 的 B/C/D 和 LV26740 开关方向、3200 发动机转与两轴速度。离座步骤续到第 61 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P060-001",
+      "KB-JD-2025R-OMTR153282-K5-P060-002",
+      "KB-JD-2025R-OMTR153282-K5-P060-003",
+      "KB-JD-2025R-OMTR153282-K5-P060-004",
+      "KB-JD-2025R-OMTR153282-K5-P060-005",
+      "KB-JD-2025R-OMTR153282-K5-P060-006",
+      "KB-JD-2025R-OMTR153282-K5-P060-007",
+      "KB-JD-2025R-OMTR153282-K5-P060-008",
+      "KB-JD-2025R-OMTR153282-K5-P060-009"
+    ]
+  }
+]
