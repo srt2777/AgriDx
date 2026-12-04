@@ -64,8 +64,8 @@ def export_pages(db, verified_blank, verified_splits):
             status = [4 if blank else state, formal, draft]
             split_count = verified_splits.get((sha, page))
             if split_count is not None:
-                if state >= 2 or draft < split_count:
-                    raise ValueError(f'整页核对记录尚未关联到待审条目：{sha} 第 {page} 页')
+                if state >= 2 or formal + draft < split_count:
+                    raise ValueError(f'整页核对记录缺少关联知识条目：{sha} 第 {page} 页')
                 status.append(True)
                 exported_splits += 1
             if runs and runs[-1][1:] == status:
@@ -92,7 +92,20 @@ def write_json(path, value, *, indented=False):
     tmp.replace(path)
 
 
-def write_live_feed(directory, counts, index, progress, blank_count, split_count, pages):
+def read_specification_progress(path, pages):
+    if not path:
+        return {}
+    report = json.loads(path.read_text(encoding='utf-8'))
+    specification = {key: report[key] for key in ('tablePages', 'valueCells', 'scopedReviewGroups')}
+    if (not all(type(value) is int and value >= 0 for value in specification.values()) or
+            specification['tablePages'] > pages or
+            specification['tablePages'] > specification['valueCells'] or
+            specification['scopedReviewGroups'] > specification['valueCells']):
+        raise ValueError('规格表候选进度不在已登记范围内')
+    return {'specifications': specification}
+
+
+def write_live_feed(directory, counts, index, progress, blank_count, split_count, pages, specifications):
     asset_data = (json.dumps(index, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
     asset_name = f'assets/manual-page-ledger-{sha256(asset_data).hexdigest()}.json'
     independent = {key: progress['atomicCandidates'][key] for key in ('pages', 'candidates')}
@@ -108,7 +121,7 @@ def write_live_feed(directory, counts, index, progress, blank_count, split_count
     write_json(directory / 'knowledge-progress.json', {
         'schema': 1, 'observedAt': datetime.now(ZoneInfo('Asia/Shanghai')).isoformat(timespec='seconds'),
         'stats': counts, 'indexAsset': asset_name, 'independent': independent, 'granular': granular,
-        'confirmedBlankPages': blank_count, 'fullySplitPages': split_count,
+        'confirmedBlankPages': blank_count, 'fullySplitPages': split_count, **specifications,
     })
 
 
@@ -121,6 +134,7 @@ def main():
     parser.add_argument('--live-progress', type=Path, help='本地台账进度 API 的 JSON 快照')
     parser.add_argument('--blank-report', type=Path, help='原件空白页核对记录')
     parser.add_argument('--split-report', type=Path, help='全页拆分验收记录')
+    parser.add_argument('--specification-report', type=Path, help='逐项回读后的规格表候选统计')
     args = parser.parse_args()
     if args.live_progress and not args.output_directory:
         parser.error('实时进度导出需要独立的输出目录')
@@ -165,7 +179,8 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     if args.live_progress:
         progress = json.loads(args.live_progress.read_text(encoding='utf-8'))
-        write_live_feed(output, counts, index, progress, exported_blank, exported_splits, pages)
+        specifications = read_specification_progress(args.specification_report, pages)
+        write_live_feed(output, counts, index, progress, exported_blank, exported_splits, pages, specifications)
     else:
         write_json(output / '拖拉机手册逐页进度.json', index)
         write_json(output / '拖拉机手册清点.json', counts, indented=True)

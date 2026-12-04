@@ -80,7 +80,9 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
       setResult([
         ...[brand, models, manual, edition].filter(Boolean),
         t(`物理第 ${formatCount(page)} / ${formatCount(total)} 页`, `PDF page ${formatCount(page)} / ${formatCount(total)}`),
-        fullySplit ? t('整页正文已拆分，条目待审核', 'Full page extracted, entries awaiting review') : states[state],
+        fullySplit ? (draft
+          ? t('整页拆分已验收，含待审核条目', 'Full page verified, includes entries awaiting review')
+          : t('整页拆分已验收，条目已归档', 'Full page verified, entries archived')) : states[state],
         t(`正式引用 ${formatCount(formal)} 条，待审引用 ${formatCount(draft)} 条`,
           `${formatCount(formal)} published citations, ${formatCount(draft)} draft citations`),
       ].join(' · '));

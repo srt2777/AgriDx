@@ -43,6 +43,11 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
       [t('已初筛单句与术语', 'Pages screened for sentences and terms'), pages(live.granular.pages)],
       [t('单句候选', 'Candidate sentences'), `${formatCount(live.granular.sentences)} ${t('句', 'sentences')}`],
       [t('专有名词候选', 'Candidate technical terms'), `${formatCount(live.granular.terms)} ${t('个', 'terms')}`],
+      ...(live.specifications ? [
+        [t('已定位规格表的页', 'Pages with located specification tables'), pages(live.specifications.tablePages)],
+        [t('规格表候选值与配置', 'Candidate specification cells'), `${formatCount(live.specifications.valueCells)} ${t('项', 'cells')}`],
+        [t('按机型和条件去重的规格待核组', 'Specification groups for review'), `${formatCount(live.specifications.scopedReviewGroups)} ${t('组', 'groups')}`],
+      ] : []),
       ...(live.fullySplitPages === undefined ? [] : [[t('已通过全页拆分验收', 'Pages with verified extraction'), pages(live.fullySplitPages)]]),
     ] : []),
     [t('待审核的 Agent 验收条目', 'Agent-checked entries awaiting review'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
@@ -76,6 +81,10 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
         '按物理页登记，逐项核对原页、机型与适用条件。正式知识引用与待审知识引用可对应同一页。',
         'Each physical page has a record. Source pages, models, and operating conditions are checked individually. A page can have citations from both published and draft entries.',
       )}</p>
+      {live?.specifications && <p className="manual-progress-note">{t(
+        '规格表候选保留原表行列、机型和脚注，按这些条件归并重复项，再与原图核对。',
+        'Specification candidates retain their original rows, model columns, and notes. Matching items are grouped for visual verification.',
+      )}</p>}
       {ledger && <p className="manual-progress-note">
         {t('进度同步于', 'Progress synced')} <time dateTime={live?.observedAt ?? ledger.observedAt}>
           {new Intl.DateTimeFormat(t('zh-CN', 'en-GB'), {
