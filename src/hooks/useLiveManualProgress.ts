@@ -16,6 +16,8 @@ export interface ManualProgressFeed {
   fullySplitPages?: number;
 }
 
+let latestFeed: ManualProgressFeed | undefined;
+
 const count = (value: unknown): value is number =>
   typeof value === 'number' && Number.isSafeInteger(value) && value >= 0;
 
@@ -46,7 +48,7 @@ export function liveManualIndexUrl(feed: ManualProgressFeed | undefined): string
 }
 
 export function useLiveManualProgress(enabled: boolean, baseline: ManualCollectionStats | undefined) {
-  const [feed, setFeed] = useState<ManualProgressFeed>();
+  const [feed, setFeed] = useState(() => latestFeed);
   const baselineTime = baseline?.processing?.pageLedger?.observedAt;
   const baselinePages = baseline && baseline.wholePhysicalPages + baseline.splitPhysicalPages;
   const baselineBooks = baseline && baseline.wholeManuals + baseline.completeSplitManuals;
@@ -71,10 +73,11 @@ export function useLiveManualProgress(enabled: boolean, baseline: ManualCollecti
             next.stats.wholeManuals + next.stats.completeSplitManuals !== baselineBooks) return;
         const incoming = Date.parse(next.observedAt);
         if (baselineTime && incoming < Date.parse(baselineTime)) return;
-        setFeed(previous => {
-          const prior = previous?.observedAt;
-          return prior && Date.parse(prior) >= incoming ? previous : next;
-        });
+        const prior = latestFeed;
+        if (!prior || prior.stats.wholePhysicalPages + prior.stats.splitPhysicalPages !== baselinePages ||
+            prior.stats.wholeManuals + prior.stats.completeSplitManuals !== baselineBooks ||
+            Date.parse(prior.observedAt) < incoming) latestFeed = next;
+        setFeed(latestFeed);
       } catch {
         // Keep the most recent validated counts when the feed is unavailable.
       } finally {

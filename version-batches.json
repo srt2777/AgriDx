@@ -1792,6 +1792,13 @@
       "base": "4.1.109",
       "version": "4.1.110",
       "date": "2026-12-04"
+    },
+    {
+      "id": "sync-knowledge-graph-editions-20261204",
+      "kind": "feature",
+      "base": "4.1.110",
+      "version": "4.1.111",
+      "date": "2026-12-04"
     }
   ]
 }

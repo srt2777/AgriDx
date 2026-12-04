@@ -7,13 +7,13 @@ import DeferredMarkdown from '@/components/DeferredMarkdown';
 import { KnowledgePeek } from '@/components/CardPeek';
 import { useUiVersion } from '@/hooks/useUiVersion';
 
-function LibraryCard({ entry, lang }: { entry: LibraryEntry; lang: string }) {
-  const [open, setOpen] = useState(false);
+export function LibraryCard({ entry, lang, initiallyOpen = false }: { entry: LibraryEntry; lang: string; initiallyOpen?: boolean }) {
+  const [open, setOpen] = useState(initiallyOpen);
   const version = useUiVersion();
   const { t, format, separator } = useUiCopy(lang);
   const terminology = entry.collection === 'learning' && entry.learningKind === 'terminology';
   const category = terminology ? t('术语参考', 'Terminology reference') : entry.collection === 'learning' ? t('通识学习', 'General learning') : t('来源归档', 'Source archive');
-  return <details className="evidence-entry" onToggle={event => setOpen(event.currentTarget.open)}>
+  return <details className="evidence-entry" open={open} onToggle={event => setOpen(event.currentTarget.open)}>
     <summary><BookOpen size={20} strokeWidth={1.4} /><div><h3>{format(entry.title)}</h3>
       <span>{entry.entryId}{separator}{category}{(version === 'new' || format(entry.entryType) !== category) && <>{separator}{format(entry.entryType)}</>}</span>
     </div>{version === 'new' && <KnowledgePeek kind={entry.collection === 'learning' ? 'learning' : 'archive'} caption={entry.entryType} />}<ChevronRight size={18} className="evidence-toggle" /></summary>
@@ -42,7 +42,7 @@ function LibraryCard({ entry, lang }: { entry: LibraryEntry; lang: string }) {
 export default function KnowledgeLibraryBrowser({ library, organization, filters, lang, onChange }: {
   library: KnowledgeLibrary;
   organization?: KnowledgeOrganization;
-  filters: { kind?: string; topic?: string; entryType?: string };
+  filters: { kind?: string; topic?: string; entryType?: string; entry?: string };
   lang: string;
   onChange: (values: { q?: string; page?: string; collection?: string; kind?: string; topic?: string; entryType?: string; role?: string }) => void;
 }) {
@@ -57,6 +57,7 @@ export default function KnowledgeLibraryBrowser({ library, organization, filters
   return <section className="unified-library" aria-labelledby="unified-library-heading">
     <div className="catalog-evidence-heading"><h2 id="unified-library-heading">{t('知识目录', 'Knowledge catalog')}</h2>
       <span>{t(`当前 ${library.total.toLocaleString()} 条 · 第 ${library.page} / ${pages} 页`, `${library.total.toLocaleString()} entries · Page ${library.page} / ${pages}`)}</span></div>
+    {filters.entry && <Link className="catalog-action" to="/knowledge">{t('浏览全部知识', 'Browse all entries')}</Link>}
     {organization && <div className="library-organizer" aria-label={t('按资料分类', 'Browse by collection')}>
       <label><span>{t('资料分类', 'Collection')}</span><select value={filters.kind ?? ''} onChange={event => {
         const kind = event.target.value;
@@ -78,7 +79,7 @@ export default function KnowledgeLibraryBrowser({ library, organization, filters
       <button type="submit" className="catalog-action"><Search size={16} />{t('搜索', 'Search')}</button>
       {library.query && <button type="button" className="catalog-reset" onClick={() => onChange({ q: '' })}>{t('清除', 'Clear')}</button>}
     </form>
-    {library.entries.length ? library.entries.map(entry => <LibraryCard key={entry.entryId} entry={entry} lang={lang} />)
+    {library.entries.length ? library.entries.map(entry => <LibraryCard key={entry.entryId} entry={entry} lang={lang} initiallyOpen={Boolean(filters.entry)} />)
       : <div className="catalog-empty"><BookOpen size={25} /><p>{t('没有找到匹配条目，请更换关键词或资料类型。', 'No matching entries. Try another keyword or collection.')}</p></div>}
     <nav className="library-pagination" aria-label={t('知识目录分页', 'Knowledge library pagination')}>
       <button className="catalog-action" disabled={library.page <= 1} onClick={() => onChange({ page: String(library.page - 1) })}>{t('上一页', 'Previous')}</button>

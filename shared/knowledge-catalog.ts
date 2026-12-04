@@ -229,13 +229,14 @@ export interface CatalogFilters {
   kind?: LibraryKind;
   topic?: string;
   entryType?: string;
+  entry?: string;
   q?: string;
   page?: string;
   /** Library search: only entries tagged with this role. */
   role?: KnowledgeRole;
 }
 
-export const CATALOG_FILTER_KEYS = ['brand', 'model', 'component', 'part', 'symptom', 'configuration', 'driveConfiguration', 'emissionStage', 'collection', 'kind', 'topic', 'entryType', 'q', 'page', 'role'] as const;
+export const CATALOG_FILTER_KEYS = ['brand', 'model', 'component', 'part', 'symptom', 'configuration', 'driveConfiguration', 'emissionStage', 'collection', 'kind', 'topic', 'entryType', 'entry', 'q', 'page', 'role'] as const;
 export function validCatalogCondition(key: typeof CATALOG_FILTER_KEYS[number], value: string): boolean {
   if (key === 'configuration') return ['CAB', 'ROPS'].includes(value);
   if (key === 'driveConfiguration') return ['2WD', '4WD'].includes(value);

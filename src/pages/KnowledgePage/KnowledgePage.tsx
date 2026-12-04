@@ -43,7 +43,7 @@ export default function KnowledgePage() {
   const query = new URLSearchParams();
   CATALOG_FILTER_KEYS.forEach(key => { const value = params.get(key); if (value) query.set(key, value); });
   if (!machineView && !graphView) query.set('collection', params.get('collection') || 'all');
-  else ['collection', 'kind', 'topic', 'entryType', 'q', 'page'].forEach(key => query.delete(key));
+  else ['collection', 'kind', 'topic', 'entryType', 'entry', 'q', 'page'].forEach(key => query.delete(key));
   if (literatureView) { for (const key of [...query.keys()]) query.delete(key); }
   const { catalog, loading, failed, retry } = useKnowledgeCatalog(query.toString());
   const summary = useKnowledgeSummary(catalog?.totals.entries);
@@ -137,9 +137,10 @@ export default function KnowledgePage() {
       {graphView && !loading && !failed && catalog && <KnowledgeGraph catalog={catalog} lang={lang} />}
 
       {!loading && !failed && !graphView && !literatureView && !machineView && catalog?.library && <KnowledgeLibraryBrowser library={catalog.library} organization={catalog.organization}
-        filters={{ kind: params.get('kind') ?? (params.get('collection') === 'archive' ? 'archive' : undefined), topic: params.get('topic') ?? undefined, entryType: params.get('entryType') ?? undefined }} lang={lang} onChange={values => {
+        filters={{ kind: params.get('kind') ?? (params.get('collection') === 'archive' ? 'archive' : undefined), topic: params.get('topic') ?? undefined, entryType: params.get('entryType') ?? undefined, entry: params.get('entry') ?? undefined }} lang={lang} onChange={values => {
         const next = new URLSearchParams(params);
         next.delete('page');
+        next.delete('entry');
         for (const [key, value] of Object.entries(values)) { if (value) next.set(key, value); else next.delete(key); }
         setParams(next);
       }} />}

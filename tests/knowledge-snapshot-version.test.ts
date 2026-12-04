@@ -8,6 +8,7 @@ import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeSnapshot, reloadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { retrieve, stats } from '../server/knowledge/retriever';
 import { createCatalogRoutes } from '../server/routes/catalog';
+import type { KnowledgePoints } from '../shared/knowledge-points';
 
 const root = path.resolve('知识库/整理后的知识库/农用拖拉机知识库');
 const versionFile = path.join(root, 'kb-version.json');
@@ -43,6 +44,29 @@ test('目录HTTP使用同一快照版次，重复请求不再独立读取元数�
     assert.equal(catalog.totals.entries, snapshot.getCatalog().totals.entries);
     assert.equal(catalog.totals.archivedEntries, snapshot.archivedEntries);
     assert.deepEqual(catalog.manualCollection, manualCollection);
+  }
+  const rootUrl = 'http://127.0.0.1:' + address.port + '/api/knowledge';
+  const response = await fetch(rootUrl + '/graph-points');
+  assert.equal(response.status, 200);
+  const graph: KnowledgePoints = await response.json();
+  assert.equal(graph.kbVersion, snapshot.kbVersion);
+  assert.equal(graph.snapshotSha256, snapshot.snapshotSha256);
+  const ids = new Set<string>();
+  for (const collection of ['archive', 'learning'] as const) {
+    const entries = graph.groups.filter(group => group.collection === collection).flatMap(group => group.entries);
+    assert.equal(entries.length, collection === 'archive' ? snapshot.archivedEntries : snapshot.learningEntries);
+    for (const [id, title] of entries) {
+      assert.ok(!ids.has(id), id);
+      assert.equal(snapshot.getEntry(id)?.heading, `${id}｜${title}`);
+      ids.add(id);
+    }
+    const [entry, title] = entries[0];
+    const detail = await fetch(rootUrl + '/catalog?' + new URLSearchParams({ entry }));
+    const { library } = await detail.json();
+    assert.equal(library.total, 1);
+    assert.equal(library.entries[0].entryId, entry);
+    assert.equal(library.entries[0].title, title);
+    assert.equal(library.entries[0].collection, collection);
   }
   assert.equal(reads, 1);
   assert.equal(collectionReads, 1);
