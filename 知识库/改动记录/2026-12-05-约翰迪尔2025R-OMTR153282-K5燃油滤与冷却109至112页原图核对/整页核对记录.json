@@ -1,0 +1,103 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 109,
+    "printed_page": "230-3",
+    "original_render_sha256": "d66d21254bfa119d0ec15052816d6388130f3faea9feeba561054206c73acf93",
+    "review_note": "核对沉淀杯与串联燃油滤芯的两组独立配装、各原图和低压自排气时长。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P109-001",
+      "KB-JD-2025R-OMTR153282-K5-P109-002",
+      "KB-JD-2025R-OMTR153282-K5-P109-003",
+      "KB-JD-2025R-OMTR153282-K5-P109-004",
+      "KB-JD-2025R-OMTR153282-K5-P109-005",
+      "KB-JD-2025R-OMTR153282-K5-P109-006",
+      "KB-JD-2025R-OMTR153282-K5-P109-007",
+      "KB-JD-2025R-OMTR153282-K5-P109-008",
+      "KB-JD-2025R-OMTR153282-K5-P109-009",
+      "KB-JD-2025R-OMTR153282-K5-P109-010",
+      "KB-JD-2025R-OMTR153282-K5-P109-011",
+      "KB-JD-2025R-OMTR153282-K5-P109-012",
+      "KB-JD-2025R-OMTR153282-K5-P109-013",
+      "KB-JD-2025R-OMTR153282-K5-P109-014",
+      "KB-JD-2025R-OMTR153282-K5-P109-015",
+      "KB-JD-2025R-OMTR153282-K5-P109-016",
+      "KB-JD-2025R-OMTR153282-K5-P109-017",
+      "KB-JD-2025R-OMTR153282-K5-P109-018",
+      "KB-JD-2025R-OMTR153282-K5-P109-019"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 110,
+    "printed_page": "230-4",
+    "original_render_sha256": "2d0aafdb976cc98ee2bab3af31050d474d59571c8158f3207b133880d8393c80",
+    "review_note": "区分喷油泵、喷油嘴和油箱服务限制，核对冷热液位标记及加注注意。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P110-001",
+      "KB-JD-2025R-OMTR153282-K5-P110-002",
+      "KB-JD-2025R-OMTR153282-K5-P110-003",
+      "KB-JD-2025R-OMTR153282-K5-P110-004",
+      "KB-JD-2025R-OMTR153282-K5-P110-005",
+      "KB-JD-2025R-OMTR153282-K5-P110-006",
+      "KB-JD-2025R-OMTR153282-K5-P110-007",
+      "KB-JD-2025R-OMTR153282-K5-P110-008",
+      "KB-JD-2025R-OMTR153282-K5-P110-009",
+      "KB-JD-2025R-OMTR153282-K5-P110-010",
+      "KB-JD-2025R-OMTR153282-K5-P110-011",
+      "KB-JD-2025R-OMTR153282-K5-P110-012",
+      "KB-JD-2025R-OMTR153282-K5-P110-013",
+      "KB-JD-2025R-OMTR153282-K5-P110-014"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 111,
+    "printed_page": "230-5",
+    "original_render_sha256": "84aea9ffee364cdd59b8971050bc2cd3a065b0d5b504aecacf90c13f53e8d900",
+    "review_note": "核对散热器及缸体的排液位置和两轮清水冲洗；同页配比告示保留第 110 页主引用。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P111-001",
+      "KB-JD-2025R-OMTR153282-K5-P111-002",
+      "KB-JD-2025R-OMTR153282-K5-P111-003",
+      "KB-JD-2025R-OMTR153282-K5-P111-004",
+      "KB-JD-2025R-OMTR153282-K5-P111-005",
+      "KB-JD-2025R-OMTR153282-K5-P111-006",
+      "KB-JD-2025R-OMTR153282-K5-P111-007",
+      "KB-JD-2025R-OMTR153282-K5-P111-008",
+      "KB-JD-2025R-OMTR153282-K5-P111-009",
+      "KB-JD-2025R-OMTR153282-K5-P111-010"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P110-011",
+      "KB-JD-2025R-OMTR153282-K5-P110-012",
+      "KB-JD-2025R-OMTR153282-K5-P110-013"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 112,
+    "printed_page": "230-6",
+    "original_render_sha256": "dd7242c8be8f0261418316cb4843125d71845ec63db8fb9957c7799d1917f14b",
+    "review_note": "逐张区分 LV26825 上管及 LV26824 下管。核对 210 kPa 吹扫与防护，步骤续第 113 物理页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P112-001",
+      "KB-JD-2025R-OMTR153282-K5-P112-002",
+      "KB-JD-2025R-OMTR153282-K5-P112-003",
+      "KB-JD-2025R-OMTR153282-K5-P112-004",
+      "KB-JD-2025R-OMTR153282-K5-P112-005",
+      "KB-JD-2025R-OMTR153282-K5-P112-006",
+      "KB-JD-2025R-OMTR153282-K5-P112-007",
+      "KB-JD-2025R-OMTR153282-K5-P112-008",
+      "KB-JD-2025R-OMTR153282-K5-P112-009",
+      "KB-JD-2025R-OMTR153282-K5-P112-010",
+      "KB-JD-2025R-OMTR153282-K5-P112-011",
+      "KB-JD-2025R-OMTR153282-K5-P112-012"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P110-011",
+      "KB-JD-2025R-OMTR153282-K5-P110-012",
+      "KB-JD-2025R-OMTR153282-K5-P110-013"
+    ]
+  }
+]

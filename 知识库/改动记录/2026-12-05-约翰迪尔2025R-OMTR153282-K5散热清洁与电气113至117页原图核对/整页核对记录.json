@@ -1,0 +1,119 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 113,
+    "printed_page": "230-7",
+    "original_render_sha256": "99e36bc047eda8ce9216de83e5c832ad81a2de8cf0ffc14a69917d5e19487f1d",
+    "review_note": "确认 LV26826 A–D 及前后翅片表面，承接第 112 页吹扫参数和防护。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P113-001",
+      "KB-JD-2025R-OMTR153282-K5-P113-002",
+      "KB-JD-2025R-OMTR153282-K5-P113-003",
+      "KB-JD-2025R-OMTR153282-K5-P113-004",
+      "KB-JD-2025R-OMTR153282-K5-P113-005",
+      "KB-JD-2025R-OMTR153282-K5-P113-006"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P112-010",
+      "KB-JD-2025R-OMTR153282-K5-P112-011",
+      "KB-JD-2025R-OMTR153282-K5-P112-012"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 114,
+    "printed_page": "240-1",
+    "original_render_sha256": "f1a4c46c2d2ddcb4301e062f88df6225054e18ca1183331499360ab420139cea",
+    "review_note": "核对蓄电池 A–E、拆装可达性、酸液眼部冲洗时间。引用第 23–24 页已记录的一般警示。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P114-001",
+      "KB-JD-2025R-OMTR153282-K5-P114-002",
+      "KB-JD-2025R-OMTR153282-K5-P114-003",
+      "KB-JD-2025R-OMTR153282-K5-P114-004",
+      "KB-JD-2025R-OMTR153282-K5-P114-005",
+      "KB-JD-2025R-OMTR153282-K5-P114-006",
+      "KB-JD-2025R-OMTR153282-K5-P114-007",
+      "KB-JD-2025R-OMTR153282-K5-P114-008",
+      "KB-JD-2025R-OMTR153282-K5-P114-009",
+      "KB-JD-2025R-OMTR153282-K5-P114-010",
+      "KB-JD-2025R-OMTR153282-K5-P114-011"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P023-010",
+      "KB-JD-2025R-OMTR153282-K5-P023-011",
+      "KB-JD-2025R-OMTR153282-K5-P023-013",
+      "KB-JD-2025R-OMTR153282-K5-P024-001",
+      "KB-JD-2025R-OMTR153282-K5-P024-002"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 115,
+    "printed_page": "240-2",
+    "original_render_sha256": "f8276931494ebb526a6daeed0b19351d5b5660587c2e35c35fa75afc47db03db",
+    "review_note": "核对美制外部清洗比例、冻结助起限制及原厂搭铁图与步骤 F 差异。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P115-001",
+      "KB-JD-2025R-OMTR153282-K5-P115-002",
+      "KB-JD-2025R-OMTR153282-K5-P115-003",
+      "KB-JD-2025R-OMTR153282-K5-P115-004",
+      "KB-JD-2025R-OMTR153282-K5-P115-005",
+      "KB-JD-2025R-OMTR153282-K5-P115-006",
+      "KB-JD-2025R-OMTR153282-K5-P115-007",
+      "KB-JD-2025R-OMTR153282-K5-P115-008",
+      "KB-JD-2025R-OMTR153282-K5-P115-009",
+      "KB-JD-2025R-OMTR153282-K5-P115-010",
+      "KB-JD-2025R-OMTR153282-K5-P115-011",
+      "KB-JD-2025R-OMTR153282-K5-P115-012",
+      "KB-JD-2025R-OMTR153282-K5-P115-013",
+      "KB-JD-2025R-OMTR153282-K5-P115-014"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P023-010",
+      "KB-JD-2025R-OMTR153282-K5-P023-011",
+      "KB-JD-2025R-OMTR153282-K5-P023-013",
+      "KB-JD-2025R-OMTR153282-K5-P024-001",
+      "KB-JD-2025R-OMTR153282-K5-P024-002"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 116,
+    "printed_page": "240-3",
+    "original_render_sha256": "fc6e06550af7cb9245b22aac953ffef86a42c71003ca0b09a5a575a93d0a21fa",
+    "review_note": "核对前灯总成、尾灯及独立警告灯的原图。保留尾灯灯泡原厂动词边界。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P116-001",
+      "KB-JD-2025R-OMTR153282-K5-P116-002",
+      "KB-JD-2025R-OMTR153282-K5-P116-003",
+      "KB-JD-2025R-OMTR153282-K5-P116-004",
+      "KB-JD-2025R-OMTR153282-K5-P116-005",
+      "KB-JD-2025R-OMTR153282-K5-P116-006",
+      "KB-JD-2025R-OMTR153282-K5-P116-007",
+      "KB-JD-2025R-OMTR153282-K5-P116-008",
+      "KB-JD-2025R-OMTR153282-K5-P116-009",
+      "KB-JD-2025R-OMTR153282-K5-P116-010",
+      "KB-JD-2025R-OMTR153282-K5-P116-011"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 117,
+    "printed_page": "240-4",
+    "original_render_sha256": "e6e520bcdea36b7fa73da6fce26e127e2fa2f11bfc13764f6bf2911da01ef1f5",
+    "review_note": "核对警告灯泡后续图、负载中心与原厂四种保险丝颜色。下一页含分路和配装规格。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P117-001",
+      "KB-JD-2025R-OMTR153282-K5-P117-002",
+      "KB-JD-2025R-OMTR153282-K5-P117-003",
+      "KB-JD-2025R-OMTR153282-K5-P117-004",
+      "KB-JD-2025R-OMTR153282-K5-P117-005",
+      "KB-JD-2025R-OMTR153282-K5-P117-006",
+      "KB-JD-2025R-OMTR153282-K5-P117-007",
+      "KB-JD-2025R-OMTR153282-K5-P117-008",
+      "KB-JD-2025R-OMTR153282-K5-P117-009",
+      "KB-JD-2025R-OMTR153282-K5-P117-010",
+      "KB-JD-2025R-OMTR153282-K5-P117-011"
+    ]
+  }
+]

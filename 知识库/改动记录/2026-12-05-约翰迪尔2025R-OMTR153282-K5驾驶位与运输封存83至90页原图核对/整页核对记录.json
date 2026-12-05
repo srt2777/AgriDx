@@ -1,0 +1,170 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 83,
+    "printed_page": "80B-1",
+    "original_render_sha256": "7fdcb5d5dca4dd0c94123fe0e2fc856ebc1d4470114529ac9cb03e8e1aa2c1d0",
+    "review_note": "核对整页仅指向对应属具原厂操作手册。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P083-001"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 84,
+    "printed_page": "90-1",
+    "original_render_sha256": "7bdd0112fafba52cf2bbb4eedf517100b885df08277b3e4bd0189e6e8d1cb624",
+    "review_note": "核对踏步、座椅、安全带及防翻架起始图。三点接触与折叠安全带操作保留已有条目。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P084-001",
+      "KB-JD-2025R-OMTR153282-K5-P084-002",
+      "KB-JD-2025R-OMTR153282-K5-P084-003",
+      "KB-JD-2025R-OMTR153282-K5-P084-004",
+      "KB-JD-2025R-OMTR153282-K5-P084-005",
+      "KB-JD-2025R-OMTR153282-K5-P084-006",
+      "KB-JD-2025R-OMTR153282-K5-P084-007",
+      "KB-JD-2025R-OMTR153282-K5-P084-008",
+      "KB-JD-2025R-OMTR153282-K5-P084-009"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P015-012",
+      "KB-JD-2025R-OMTR153282-K5-P016-002",
+      "KB-JD-2025R-OMTR153282-K5-P016-003",
+      "KB-JD-2025R-OMTR153282-K5-P016-019"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 85,
+    "printed_page": "90-2",
+    "original_render_sha256": "04b67b5e298b7e0ccf01d5b3429493eb01473aef66c60c08ce2a9b4d59fb2b68",
+    "review_note": "核对防翻架 A/B/C 双侧销件与升降步骤、车门和前窗的各自卡扣。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P085-001",
+      "KB-JD-2025R-OMTR153282-K5-P085-002",
+      "KB-JD-2025R-OMTR153282-K5-P085-003",
+      "KB-JD-2025R-OMTR153282-K5-P085-004",
+      "KB-JD-2025R-OMTR153282-K5-P085-005",
+      "KB-JD-2025R-OMTR153282-K5-P085-006",
+      "KB-JD-2025R-OMTR153282-K5-P085-007",
+      "KB-JD-2025R-OMTR153282-K5-P085-008",
+      "KB-JD-2025R-OMTR153282-K5-P085-009"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 86,
+    "printed_page": "90-3",
+    "original_render_sha256": "b8c05c92f0bc2d78dc68c539cf4a1f94ca007b709335a7acea11e9d66cf6ed41",
+    "review_note": "核对后窗扣、暖风 A/B/C、前雨刷图及独立清洗液罐 B。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P086-001",
+      "KB-JD-2025R-OMTR153282-K5-P086-002",
+      "KB-JD-2025R-OMTR153282-K5-P086-003",
+      "KB-JD-2025R-OMTR153282-K5-P086-004",
+      "KB-JD-2025R-OMTR153282-K5-P086-005",
+      "KB-JD-2025R-OMTR153282-K5-P086-006",
+      "KB-JD-2025R-OMTR153282-K5-P086-007",
+      "KB-JD-2025R-OMTR153282-K5-P086-008"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 87,
+    "printed_page": "90-4",
+    "original_render_sha256": "5819d55cf4ded2918e9842d142a83b550c97cdb7197d15e0a68ecce6f3b1495a",
+    "review_note": "核对选装后窗雨刷唯一的局部控制图，并与驾驶室总览独立标号交叉核对。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P087-001"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 88,
+    "printed_page": "100-1",
+    "original_render_sha256": "02a11ca7fb6e5336b7e9e40c24270957eb5433fcc34ddd549d0097c3c86fbd59",
+    "review_note": "核对两种道路运输、整机被拖的时速及顺序，以及拖载制动条款的跨页边界。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P088-001",
+      "KB-JD-2025R-OMTR153282-K5-P088-002",
+      "KB-JD-2025R-OMTR153282-K5-P088-003",
+      "KB-JD-2025R-OMTR153282-K5-P088-004",
+      "KB-JD-2025R-OMTR153282-K5-P088-005",
+      "KB-JD-2025R-OMTR153282-K5-P088-006",
+      "KB-JD-2025R-OMTR153282-K5-P088-007",
+      "KB-JD-2025R-OMTR153282-K5-P088-008",
+      "KB-JD-2025R-OMTR153282-K5-P088-009",
+      "KB-JD-2025R-OMTR153282-K5-P088-010",
+      "KB-JD-2025R-OMTR153282-K5-P088-011",
+      "KB-JD-2025R-OMTR153282-K5-P088-012",
+      "KB-JD-2025R-OMTR153282-K5-P088-013",
+      "KB-JD-2025R-OMTR153282-K5-P088-014"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P020-002",
+      "KB-JD-2025R-OMTR153282-K5-P020-008"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 89,
+    "printed_page": "100-2",
+    "original_render_sha256": "c7db2b1239c1b0622f51b13819590cc9b53145a3da44721f20d4bf1296f64503",
+    "review_note": "核对两种拖载制动条件对应的速度和重量比，安全链图与通用条款交叉引用，及封存初检。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P089-002",
+      "KB-JD-2025R-OMTR153282-K5-P089-003",
+      "KB-JD-2025R-OMTR153282-K5-P089-004",
+      "KB-JD-2025R-OMTR153282-K5-P089-005",
+      "KB-JD-2025R-OMTR153282-K5-P089-006",
+      "KB-JD-2025R-OMTR153282-K5-P089-007",
+      "KB-JD-2025R-OMTR153282-K5-P089-008",
+      "KB-JD-2025R-OMTR153282-K5-P089-009",
+      "KB-JD-2025R-OMTR153282-K5-P089-010",
+      "KB-JD-2025R-OMTR153282-K5-P089-011",
+      "KB-JD-2025R-OMTR153282-K5-P089-012",
+      "KB-JD-2025R-OMTR153282-K5-P089-013",
+      "KB-JD-2025R-OMTR153282-K5-P089-014",
+      "KB-JD-2025R-OMTR153282-K5-P089-015",
+      "KB-JD-2025R-OMTR153282-K5-P089-016"
+    ],
+    "canonical_overlaps": [
+      {
+        "physical_page": 89,
+        "printed_page": "100-2",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P089-001",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P020-012",
+        "reason": "同册通用与运输专章的无制动拖挂 32 km/h 及更低限速是同一事实。"
+      }
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P020-004",
+      "KB-JD-2025R-OMTR153282-K5-P020-006",
+      "KB-JD-2025R-OMTR153282-K5-P067-003",
+      "KB-JD-2025R-OMTR153282-K5-P067-004"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 90,
+    "printed_page": "100-3",
+    "original_render_sha256": "e10e9a5f6daed2a70e0a582ab127796d04781d49289d1c63da8fce81d2f08a30",
+    "review_note": "核对已处理与未处理燃油两支流程、长于 60 天的储存要求、90 天电池补电和启封清单。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P090-001",
+      "KB-JD-2025R-OMTR153282-K5-P090-002",
+      "KB-JD-2025R-OMTR153282-K5-P090-003",
+      "KB-JD-2025R-OMTR153282-K5-P090-004",
+      "KB-JD-2025R-OMTR153282-K5-P090-005",
+      "KB-JD-2025R-OMTR153282-K5-P090-006",
+      "KB-JD-2025R-OMTR153282-K5-P090-007",
+      "KB-JD-2025R-OMTR153282-K5-P090-008",
+      "KB-JD-2025R-OMTR153282-K5-P090-009",
+      "KB-JD-2025R-OMTR153282-K5-P090-010",
+      "KB-JD-2025R-OMTR153282-K5-P090-011",
+      "KB-JD-2025R-OMTR153282-K5-P090-012",
+      "KB-JD-2025R-OMTR153282-K5-P090-013",
+      "KB-JD-2025R-OMTR153282-K5-P090-014"
+    ]
+  }
+]

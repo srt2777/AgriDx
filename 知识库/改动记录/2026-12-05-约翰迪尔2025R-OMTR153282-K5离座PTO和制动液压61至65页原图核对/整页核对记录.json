@@ -1,0 +1,83 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 61,
+    "printed_page": "50D-4",
+    "original_render_sha256": "dca45e92252ca366ade9e111781b8891271e8b9d2c07c00c8f08ebbd448ea58d",
+    "review_note": "核对 LV26740 固定式后 PTO 及 RIO 的共享开关，分离模式、联锁、仪表提示。固定式步骤续自第 60 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P061-001",
+      "KB-JD-2025R-OMTR153282-K5-P061-002",
+      "KB-JD-2025R-OMTR153282-K5-P061-003",
+      "KB-JD-2025R-OMTR153282-K5-P061-004",
+      "KB-JD-2025R-OMTR153282-K5-P061-005",
+      "KB-JD-2025R-OMTR153282-K5-P061-006",
+      "KB-JD-2025R-OMTR153282-K5-P061-007",
+      "KB-JD-2025R-OMTR153282-K5-P061-008",
+      "KB-JD-2025R-OMTR153282-K5-P061-009"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 62,
+    "printed_page": "50D-5",
+    "original_render_sha256": "f403f6c35482b942a08cff94d6b7a7973458744a69fa6b6fb419bd75aaf7e6d5",
+    "review_note": "核对 LV26741 选配切高旋钮定位、无割草台最高位及提升拉臂锁定。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P062-001",
+      "KB-JD-2025R-OMTR153282-K5-P062-002"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 63,
+    "printed_page": "60-1",
+    "original_render_sha256": "c0a1461c7cfe9ba781d563911d3cb98e57c9c4bc7e93dec091ac6b9aaf78818a",
+    "review_note": "核对行车制动和驻车制动，区分普通无人看管停车与固定后 PTO 条件，核对倾角杆。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P063-001",
+      "KB-JD-2025R-OMTR153282-K5-P063-002",
+      "KB-JD-2025R-OMTR153282-K5-P063-003",
+      "KB-JD-2025R-OMTR153282-K5-P063-004",
+      "KB-JD-2025R-OMTR153282-K5-P063-005"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 64,
+    "printed_page": "70-1",
+    "original_render_sha256": "9139dcc96677c4a37b306d3f4ada731cd4133645e914d02c43047237c14e7c1c",
+    "review_note": "核对严寒液压和转向响应、滤网和冷油、2 至 3 分钟的暖机限制及选择控制阀操作章节。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P064-001",
+      "KB-JD-2025R-OMTR153282-K5-P064-002",
+      "KB-JD-2025R-OMTR153282-K5-P064-003"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 65,
+    "printed_page": "70A-1",
+    "original_render_sha256": "1158cf6420a7308a7e90d486ec0bc4c3f72c1ced234f4c3cc488979ff6b4421a",
+    "review_note": "核对新机具全行程和传动轴，按三张图拆中拉杆、升降杆、深度止挡和下降阀，机械支撑续至第 66 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P065-001",
+      "KB-JD-2025R-OMTR153282-K5-P065-003",
+      "KB-JD-2025R-OMTR153282-K5-P065-004",
+      "KB-JD-2025R-OMTR153282-K5-P065-005",
+      "KB-JD-2025R-OMTR153282-K5-P065-006",
+      "KB-JD-2025R-OMTR153282-K5-P065-007",
+      "KB-JD-2025R-OMTR153282-K5-P065-008",
+      "KB-JD-2025R-OMTR153282-K5-P065-009"
+    ],
+    "canonical_overlaps": [
+      {
+        "physical_page": 65,
+        "printed_page": "70A-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P065-002",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P148-006",
+        "reason": "同一原册同一三点悬挂有限一类的事实，操作章原页保留作规格表的补充引文。"
+      }
+    ]
+  }
+]
