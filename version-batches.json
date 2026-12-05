@@ -1848,6 +1848,13 @@
       "base": "4.1.117",
       "version": "4.1.118",
       "date": "2026-12-05"
+    },
+    {
+      "id": "knowledge-point-cloud-software-painter-20261205",
+      "kind": "maintenance",
+      "base": "4.1.118",
+      "version": "4.1.119",
+      "date": "2026-12-05"
     }
   ]
 }

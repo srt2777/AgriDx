@@ -64,7 +64,8 @@ export function createKnowledgePointCloud(canvas: HTMLCanvasElement, groups: rea
       index += 3;
     }
   }
-  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints);
+  // In dense software-rendered clouds each unselected point paints one pixel.
+  const painter = renderer ? undefined : createCanvasPointPainter(canvas, position, tints, ids.length > 240_000 ? 0 : 1);
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(position, 3));
   geometry.setAttribute('tint', new BufferAttribute(tints, 3));
