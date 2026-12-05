@@ -1,0 +1,758 @@
+[
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-01",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-02",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-03",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-04",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-05",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-06",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-07",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-08",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P033-09",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-01",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-02",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-03",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-04",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-05",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-06",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-07",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-08",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-09",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-10",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-11",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-12",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-13",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-074",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-15",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-16",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-17",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-18",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-19",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-20",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-21",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-22",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-23",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-24",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-25",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-26",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-27",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-28",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-075",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-30",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-31",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-32",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-33",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-34",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-076",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-077",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-078",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-079",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-39",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-40",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-41",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-42",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-43",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-44",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-45",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-46",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-47",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-48",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-49",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-50",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-51",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-52",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-53",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-54",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-55",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-080",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-57",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-081",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-59",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-60",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-61",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-62",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-63",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-64",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-65",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-66",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-67",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-68",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-69",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-70",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-71",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-72",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-73",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-74",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-FENDT-F345-F380-GT-75CD2F874CA9-FR-OPS-P034-75",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  }
+]
