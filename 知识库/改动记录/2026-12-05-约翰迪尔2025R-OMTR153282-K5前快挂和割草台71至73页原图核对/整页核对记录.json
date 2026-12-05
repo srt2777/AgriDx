@@ -1,0 +1,47 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 71,
+    "printed_page": "70A-7",
+    "original_render_sha256": "d7061665ad6496e04ff9ae6c402824207d6e3cb8ca10b522e4d667fca0ed2a37",
+    "review_note": "核对前装具 A 形架安装与拆卸、LVP18901/LVP18900 图、AutoConnect 前中置 PTO 配装及 LV18140 全部标号。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P071-001",
+      "KB-JD-2025R-OMTR153282-K5-P071-002",
+      "KB-JD-2025R-OMTR153282-K5-P071-003",
+      "KB-JD-2025R-OMTR153282-K5-P071-004",
+      "KB-JD-2025R-OMTR153282-K5-P071-005",
+      "KB-JD-2025R-OMTR153282-K5-P071-006",
+      "KB-JD-2025R-OMTR153282-K5-P071-007",
+      "KB-JD-2025R-OMTR153282-K5-P071-008",
+      "KB-JD-2025R-OMTR153282-K5-P071-009",
+      "KB-JD-2025R-OMTR153282-K5-P071-010"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 72,
+    "printed_page": "70A-8",
+    "original_render_sha256": "cb1d9ee29830b50817b80f9c634132b6b3058abc53e4dd23d87f1f798acdab59",
+    "review_note": "核对前快挂锁销和拆挂，核对拆卸前传动轴、锁环、销及安装组件三图，割草台安装续到第 73 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P072-001",
+      "KB-JD-2025R-OMTR153282-K5-P072-002",
+      "KB-JD-2025R-OMTR153282-K5-P072-003",
+      "KB-JD-2025R-OMTR153282-K5-P072-004",
+      "KB-JD-2025R-OMTR153282-K5-P072-005"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 73,
+    "printed_page": "70A-9",
+    "original_render_sha256": "9d01b876880b1e0dc58e31bf82ed2226804313f1a00551044c6be37ab40ce191",
+    "review_note": "核对前拉杆销和锁销、AutoConnect 套件恢复和前快挂改装装载机互斥。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P073-001",
+      "KB-JD-2025R-OMTR153282-K5-P073-002",
+      "KB-JD-2025R-OMTR153282-K5-P073-003"
+    ]
+  }
+]

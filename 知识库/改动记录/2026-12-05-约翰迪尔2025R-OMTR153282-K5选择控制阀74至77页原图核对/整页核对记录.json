@@ -1,0 +1,107 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 74,
+    "printed_page": "70B-1",
+    "original_render_sha256": "8a9c5caa46efe3eeee58951c3f503764633f765ba6b7e6b6bb71d75fb1e1f59f",
+    "review_note": "核对接拆机具专用卸压步骤、快接颜色和原图。X9811 的年检、损伤、查漏及注射伤通用条目沿用物理第 29 页的独立原文知识。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P074-004",
+      "KB-JD-2025R-OMTR153282-K5-P074-005",
+      "KB-JD-2025R-OMTR153282-K5-P074-006",
+      "KB-JD-2025R-OMTR153282-K5-P074-007",
+      "KB-JD-2025R-OMTR153282-K5-P074-008",
+      "KB-JD-2025R-OMTR153282-K5-P074-009"
+    ],
+    "canonical_overlaps": [
+      {
+        "physical_page": 74,
+        "printed_page": "70B-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-001",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-001",
+        "reason": "同册 X9811 安全条文再次出现。"
+      },
+      {
+        "physical_page": 74,
+        "printed_page": "70B-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-001",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-002",
+        "reason": "同册 X9811 安全条文再次出现。"
+      },
+      {
+        "physical_page": 74,
+        "printed_page": "70B-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-001",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-003",
+        "reason": "同册 X9811 安全条文再次出现。"
+      },
+      {
+        "physical_page": 74,
+        "printed_page": "70B-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-002",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-005",
+        "reason": "同册 X9811 安全条文再次出现。"
+      },
+      {
+        "physical_page": 74,
+        "printed_page": "70B-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-002",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-006",
+        "reason": "同册 X9811 安全条文再次出现。"
+      },
+      {
+        "physical_page": 74,
+        "printed_page": "70B-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-003",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-004",
+        "reason": "同册 X9811 安全条文再次出现。"
+      }
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 75,
+    "printed_page": "70B-2",
+    "original_render_sha256": "28660ca0ed12f8bfb6225c71e8fb57bcb06d33bbe9b098052f0a2bcdc9856fe1",
+    "review_note": "核对双 SCV 手柄四向和最前浮动、锁杆位置、软管快接防污染、两种操作位的后部第三 SCV 原图。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P075-001",
+      "KB-JD-2025R-OMTR153282-K5-P075-002",
+      "KB-JD-2025R-OMTR153282-K5-P075-003",
+      "KB-JD-2025R-OMTR153282-K5-P075-004",
+      "KB-JD-2025R-OMTR153282-K5-P075-005",
+      "KB-JD-2025R-OMTR153282-K5-P075-006",
+      "KB-JD-2025R-OMTR153282-K5-P075-007",
+      "KB-JD-2025R-OMTR153282-K5-P075-008",
+      "KB-JD-2025R-OMTR153282-K5-P075-009",
+      "KB-JD-2025R-OMTR153282-K5-P075-010"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 76,
+    "printed_page": "70B-3",
+    "original_render_sha256": "fc1bdd63aabd54076ff2999c6bb55539bf2fd14353e1b6340777f0a25d2b32f3",
+    "review_note": "核对后部第三 SCV 与选装第三功能开关的区别，驾驶室连续流 I/O 及液压油高温警告。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P076-001",
+      "KB-JD-2025R-OMTR153282-K5-P076-002",
+      "KB-JD-2025R-OMTR153282-K5-P076-003",
+      "KB-JD-2025R-OMTR153282-K5-P076-004",
+      "KB-JD-2025R-OMTR153282-K5-P076-005",
+      "KB-JD-2025R-OMTR153282-K5-P076-006"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 77,
+    "printed_page": "70B-4",
+    "original_render_sha256": "b51649a47ab5deac1eac2498588eef00befea1112ad7d1515e84b9b8a90a12b4",
+    "review_note": "逐图核对有无装载机时第三功能端口，分清控制开关 A/B 及油缸伸出、缩回 C/D。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P077-001",
+      "KB-JD-2025R-OMTR153282-K5-P077-002",
+      "KB-JD-2025R-OMTR153282-K5-P077-003"
+    ]
+  }
+]
