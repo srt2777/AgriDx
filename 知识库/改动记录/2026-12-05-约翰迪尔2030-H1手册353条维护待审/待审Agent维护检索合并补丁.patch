@@ -1,0 +1,32 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -360,11 +360,19 @@
+ function modelMentions(text: string): ModelMention[] {
+   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
+   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
+-  const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
++  const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)))
++    // A complete military lubricant specification is an oil standard, not a tractor model.
++    .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));
+   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
++    // Keep a named handbook illustration number out of machine identity resolution.
++    .replace(/((?:图(?:号)?\s*|\bfig(?:ure)?\.?\s+))([RTX]\s*\d{4,6})(?![a-z0-9])/gi,
++      (_match, label: string, number: string) => label + ' '.repeat(number.length))
+     // The label between a tire size and its ply rating describes the tread pattern.
+     .replace(/(?<![a-z0-9_.-])(\d{1,2}(?:\.\d{1,2})?L?[-‐‑–]\d{1,2}(?:\.\d)?[ \t、，,]+(?:胎型[ \t]*)?)(F-?[123])(?=[ \t]*\d{1,2}[ \t]*(?:PR(?![a-z0-9])|层级|层))/gi,
+       (_match, tyre: string, pattern: string) => tyre + ' '.repeat(pattern.length))
++    // Keep the part number searchable without treating it as another machine.
++    .replace(/(?<![a-z0-9])T\d{4,6}[A-Z](?![a-z0-9])(?=\s*(?:夏季)?冷却液(?:调理|调节)剂|\s+summer\s+coolant\s+conditioner)|((?:冷却液(?:调理|调节)剂|零件号|部件编号)\s*[(（]?\s*[:：]?\s*)(T\d{4,6}[A-Z])(?![a-z0-9])/gi,
++      (match, label?: string) => label ? label + ' '.repeat(match.length - label.length) : ' '.repeat(match.length))
+     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
+       (_match, unit:string, code:string) => unit + ' '.repeat(code.length))
+@@ -639,6 +647,7 @@
+   // misread as an electric-tractor question).
+   const queryPowerIdentity = queryIdentity.replace(/电动(?:工具|扳手|螺丝刀)|\belectric\s+(?:tools?|wrenches?|screwdrivers?)\b/gi, ' ')
+     .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜)|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
++    .replace(/电动(?=(?:燃油|供油|汽油)(?:截止阀|截止件|切断阀))|\belectric(?:al)?\s+(?=(?:fuel\s+)?shut[- ]?off\s+solenoid\b)/gi, '')
+     // Manual steering becoming unavailable does not identify an autonomous tractor.
+     .replace(/无人力转向/g, '人力转向')
+     .replace(/有无(?=人员|人在场|人经过|人靠近)/g, '是否有')
