@@ -1,0 +1,139 @@
+{
+  "books": {
+    "OMAL234828": {
+      "sha256": "34496e56817237e8725aaa2d54b3d7028abe996ab2b98ff7cc1441c9d3988b32",
+      "pdf_physical_pages": 748,
+      "page": 1,
+      "cover_image_sha256": "5fab1301522f9b4de13d575e74bb96d13fa6ab33999181401e15ed2ca1d24d13",
+      "market": "北美",
+      "model_year_or_serial_scope": "MY22 起",
+      "engine_families": [
+        "4045U"
+      ],
+      "models": [
+        "6R 110",
+        "6R 120",
+        "6R 130",
+        "6R 140",
+        "6R 150"
+      ],
+      "edition": "07AUG2026"
+    },
+    "OMAL234820": {
+      "sha256": "745f4b09f11ad90509e245404781d1a768e27554814b54444d0efed60298dcf1",
+      "pdf_physical_pages": 792,
+      "page": 1,
+      "cover_image_sha256": "dc27b17eac2d6ae8e657246f60ac6d0c0f949c30980745b00f2979ab0ed77c09",
+      "market": "欧洲与出口",
+      "model_year_or_serial_scope": "MY22 起",
+      "engine_families": [
+        "4045L",
+        "4045U"
+      ],
+      "models": [
+        "6R 110",
+        "6R 120",
+        "6R 130",
+        "6R 140",
+        "6R 150"
+      ],
+      "edition": "07AUG2026"
+    },
+    "OMAL234790": {
+      "sha256": "5a64b70680204ceebc4fcea50b12c5e9b7533d63aff0cdff70fcc5aee140b775",
+      "pdf_physical_pages": 736,
+      "page": 1,
+      "cover_image_sha256": "506af35ff9f792a05c89a844dc5bc34f39bb90bda750efbbe15a375b80a4a436",
+      "market": "欧洲",
+      "model_year_or_serial_scope": "MY22 起",
+      "engine_families": [
+        "4045U"
+      ],
+      "models": [
+        "6R 110",
+        "6R 120",
+        "6R 130",
+        "6R 140",
+        "6R 150"
+      ],
+      "edition": "07AUG2026"
+    },
+    "OMAL225966": {
+      "sha256": "4b7d2f681df2c58081c51d813bdacfb05b1ed1a15b51e6967a8782b8471fa62c",
+      "pdf_physical_pages": 848,
+      "page": 1,
+      "cover_image_sha256": "cc9a94f09778595269757fa4f635f26c7b0999448ed4a85bce9c5a66303d1a17",
+      "market": "北美",
+      "model_year_or_serial_scope": "MY18–19 至 1RWxxxxxxxx037589；MY20 起从 1L0xxxxxxxx948138",
+      "engine_families": [
+        "6068U"
+      ],
+      "models": [
+        "6145R",
+        "6155R",
+        "6155RH",
+        "6175R",
+        "6195R",
+        "6215R"
+      ],
+      "edition": "L1"
+    },
+    "OMAL225936": {
+      "sha256": "f137886cc2b2c301d03f9335fb51ae2d3c3dbc512501d95d5f606a11a7ae6edd",
+      "pdf_physical_pages": 836,
+      "page": 1,
+      "cover_image_sha256": "f9379fbf906032682e3b6e8f76d5f96eed29b2b48072b984136f5ac4ced4b127",
+      "market": "欧洲",
+      "model_year_or_serial_scope": "MY18 起",
+      "engine_families": [
+        "6068U"
+      ],
+      "models": [
+        "6145R",
+        "6155R",
+        "6175R",
+        "6195R",
+        "6215R"
+      ],
+      "edition": "L1"
+    },
+    "OMAL225969": {
+      "sha256": "6bb4d025ea8a0d13cbe01bb46bc522ea15de66440157d93d0a6ef2a9d91acde7",
+      "pdf_physical_pages": 836,
+      "page": 1,
+      "cover_image_sha256": "f626e1e1f2b212727bafe29868cac51c990e6660a92fd6a6b2eec7677e67ac39",
+      "market": "北美与出口",
+      "model_year_or_serial_scope": "MY18–19 至 1RWxxxxxxxx037589；MY20 起从 1L0xxxxxxxx948138",
+      "engine_families": [
+        "6068U"
+      ],
+      "models": [
+        "6145R",
+        "6155R",
+        "6155RH",
+        "6175R",
+        "6195R",
+        "6215R"
+      ],
+      "edition": "L1"
+    }
+  },
+  "stats": {
+    "OMAL234828": {
+      "exact_candidate_pages": 331,
+      "mapped_existing_entries": 360
+    },
+    "OMAL234790": {
+      "exact_candidate_pages": 369,
+      "mapped_existing_entries": 437
+    },
+    "OMAL225966": {
+      "exact_candidate_pages": 212,
+      "mapped_existing_entries": 178
+    },
+    "OMAL225969": {
+      "exact_candidate_pages": 220,
+      "mapped_existing_entries": 183
+    }
+  }
+}
