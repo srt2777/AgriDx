@@ -1,0 +1,92 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 19,
+    "printed_page": "00A-8",
+    "original_render_sha256": "edcfec7dabd07debcb9f324818228c7fc80d7158108def8f6d04cadbf6adc74f",
+    "review_note": "核对装载机速度和配装边界，分列举升、载人、落物、配重及教学座配置。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P019-001",
+      "KB-JD-2025R-OMTR153282-K5-P019-002",
+      "KB-JD-2025R-OMTR153282-K5-P019-003",
+      "KB-JD-2025R-OMTR153282-K5-P019-004",
+      "KB-JD-2025R-OMTR153282-K5-P019-005",
+      "KB-JD-2025R-OMTR153282-K5-P019-006",
+      "KB-JD-2025R-OMTR153282-K5-P019-007",
+      "KB-JD-2025R-OMTR153282-K5-P019-008",
+      "KB-JD-2025R-OMTR153282-K5-P019-009",
+      "KB-JD-2025R-OMTR153282-K5-P019-010",
+      "KB-JD-2025R-OMTR153282-K5-P019-011"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 20,
+    "printed_page": "00A-9",
+    "original_render_sha256": "1452e5ee9eec265570635ceffb292a25f2e4c6f053f6bcf4554002826848d101",
+    "review_note": "核对灯具与安全链图、运输速度、制动双阈值，确保 1600 kg 例子仍只对应所列通用条件。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P020-001",
+      "KB-JD-2025R-OMTR153282-K5-P020-002",
+      "KB-JD-2025R-OMTR153282-K5-P020-003",
+      "KB-JD-2025R-OMTR153282-K5-P020-004",
+      "KB-JD-2025R-OMTR153282-K5-P020-005",
+      "KB-JD-2025R-OMTR153282-K5-P020-006",
+      "KB-JD-2025R-OMTR153282-K5-P020-007",
+      "KB-JD-2025R-OMTR153282-K5-P020-008",
+      "KB-JD-2025R-OMTR153282-K5-P020-009",
+      "KB-JD-2025R-OMTR153282-K5-P020-010",
+      "KB-JD-2025R-OMTR153282-K5-P020-011",
+      "KB-JD-2025R-OMTR153282-K5-P020-012"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 21,
+    "printed_page": "00A-10",
+    "original_render_sha256": "51e86888a2960f095fdba553c070dd8683147605558c788c298db68257035c21",
+    "review_note": "核对有制动机具运输速度分段、坡地风险和陷车脱困原图。续末段救援挂接点到第 22 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P021-001",
+      "KB-JD-2025R-OMTR153282-K5-P021-002",
+      "KB-JD-2025R-OMTR153282-K5-P021-003",
+      "KB-JD-2025R-OMTR153282-K5-P021-004",
+      "KB-JD-2025R-OMTR153282-K5-P021-005",
+      "KB-JD-2025R-OMTR153282-K5-P021-006",
+      "KB-JD-2025R-OMTR153282-K5-P021-007",
+      "KB-JD-2025R-OMTR153282-K5-P021-008",
+      "KB-JD-2025R-OMTR153282-K5-P021-009",
+      "KB-JD-2025R-OMTR153282-K5-P021-010",
+      "KB-JD-2025R-OMTR153282-K5-P021-011",
+      "KB-JD-2025R-OMTR153282-K5-P021-012",
+      "KB-JD-2025R-OMTR153282-K5-P021-013",
+      "KB-JD-2025R-OMTR153282-K5-P021-014",
+      "KB-JD-2025R-OMTR153282-K5-P021-015",
+      "KB-JD-2025R-OMTR153282-K5-P021-016",
+      "KB-JD-2025R-OMTR153282-K5-P021-017"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 22,
+    "printed_page": "00A-11",
+    "original_render_sha256": "9bed27b488f38f6c1f888ab1935146e5c89cbb676405cd4db7ac1a5a85e3e790",
+    "review_note": "核对牵引前清场、收绳和农化品隔离、警告等级、衣物与清洗措施。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P022-001",
+      "KB-JD-2025R-OMTR153282-K5-P022-002",
+      "KB-JD-2025R-OMTR153282-K5-P022-003",
+      "KB-JD-2025R-OMTR153282-K5-P022-004",
+      "KB-JD-2025R-OMTR153282-K5-P022-005",
+      "KB-JD-2025R-OMTR153282-K5-P022-006",
+      "KB-JD-2025R-OMTR153282-K5-P022-007",
+      "KB-JD-2025R-OMTR153282-K5-P022-008",
+      "KB-JD-2025R-OMTR153282-K5-P022-009",
+      "KB-JD-2025R-OMTR153282-K5-P022-010",
+      "KB-JD-2025R-OMTR153282-K5-P022-011",
+      "KB-JD-2025R-OMTR153282-K5-P022-012",
+      "KB-JD-2025R-OMTR153282-K5-P022-013",
+      "KB-JD-2025R-OMTR153282-K5-P022-014"
+    ]
+  }
+]

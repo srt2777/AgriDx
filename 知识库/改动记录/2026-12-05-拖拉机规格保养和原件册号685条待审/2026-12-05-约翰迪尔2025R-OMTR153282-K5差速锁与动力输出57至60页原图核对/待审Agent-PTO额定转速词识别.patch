@@ -1,0 +1,8 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -275,0 +276 @@
++  const ptoLeadingSpeed = /(?<![a-z0-9_.-])(?:540|750|1000)(?=[ \t]*(?:转(?:\s*\/\s*分)?|rpm)\s*(?:的\s*)?(?:PTO(?![a-z0-9])|动力输出轴?|农?机具))/gi;
+@@ -284 +285,2 @@
+-    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue).replace(hours, blankValue)
++    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue)
++    .replace(ptoLeadingSpeed, speed => ' '.repeat(speed.length)).replace(hours, blankValue)

@@ -1,0 +1,52 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 81,
+    "printed_page": "印刷第79页",
+    "original_render_sha256": "6757845932d230bae3fdfd775dc46ad00e4f6610ff2bdf83730752a30d97b2c3",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-16",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-17",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P081-18"
+    ],
+    "review_note": "核对技术维修手册 TM-1051B、通用服务书系与15个卷或套编号。旧订购单的地址、支付、报价与个人空栏留证但无独立设备事实。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 82,
+    "printed_page": "原件未印页码，目录对应印刷第80页",
+    "original_render_sha256": "9e06306481043d1ee3e6f19d96a61071b42f410851d1907dfbad9df63a785a4f",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P082-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P082-02"
+    ],
+    "review_note": "核对原厂索引前半，A至D各语句按术语及印刷页转印，附专题查页条目。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 83,
+    "printed_page": "印刷第81页",
+    "original_render_sha256": "44a82b3a5e1741295f9db4883a049234c7a6524dde535aa9364a622fa72946b7",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P083-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P083-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P083-03"
+    ],
+    "review_note": "核对原厂索引后半，E至W各语句保留对应印刷页，明确各类相同术语的交叉指向。"
+  }
+]

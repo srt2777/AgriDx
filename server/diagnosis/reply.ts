@@ -3,7 +3,7 @@ import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
-import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+import { matchesManualLookupTerm, hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
@@ -142,6 +142,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
+  const originalQuery = question.normalize('NFKC');
   const query = normalize(question);
   // The same device can receive IGN and BAT through different load centers.
   // A named box or subtable in the question must occur in the selected figure.
@@ -159,7 +160,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       const figureBoxes = boxIds(answer);
       if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
       const groups = terms.split('＋').map(group => group.split('、').map(normalize)
-        .filter(term => term.length > 1 && query.includes(term)));
+        .filter(term => term.length > 1 && matchesManualLookupTerm(originalQuery, query, term)));
       if (groups.some(group => !group.length)) continue;
       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
       candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界' });
@@ -446,6 +447,15 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
     : [];
+  const manualIndexReferences = scope.model && coordination.route === 'local' &&
+    !scope.engineModel && !scope.faultCodes?.length &&
+    /索引|目录|订购号|出版号|(?:技术|维修)手册(?:编号|书号)/.test(question)
+    ? chunks.filter(chunk => chunk.entryType === '资料索引' && chunk.applicability === 'matched' &&
+      hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
+      chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
+      (!namedManuals.length || namedManuals.length === 1 && chunk.version && manualNumbersIn(chunk.version).includes(namedManuals[0])) &&
+      coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
+    : [];
   const documentaryBoundaries = namedManuals.length === 1 && scope.model && !scope.engineModel && !scope.faultCodes?.length
     ? chunks.filter(chunk => chunk.entryType === '资料核验' && chunk.applicability === 'matched' &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
@@ -454,7 +464,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     : [];
   const diagram = (scope.model || trialDocuments.length) && !requested.length ? diagramReference(question,
     chunks.filter(chunk => exact.includes(chunk) || trialDocuments.includes(chunk) || configurationReferences.includes(chunk) ||
-      namedSpecifications.includes(chunk) || documentaryBoundaries.includes(chunk) ||
+      namedSpecifications.includes(chunk) || manualIndexReferences.includes(chunk) || documentaryBoundaries.includes(chunk) ||
       hasUnconfirmedPublicationDetails(chunk) && editionLimitedReference(chunk, input, true))) : undefined;
   const decal = scope.model && !scope.faultCodes?.length ? safetyDecalReference(question, exact) : undefined;
   const first = disagreementSource || modelRow?.chunk || codePoint?.chunk || decal?.chunk || diagram?.chunk || chunks[0];

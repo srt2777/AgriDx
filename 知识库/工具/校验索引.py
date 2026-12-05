@@ -181,7 +181,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 
-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
 
 
 def check_single_row(view, point):
@@ -440,17 +440,18 @@ class ArchiveAudit:
                     identifiable = '澳大利亚版' in source['version']
                 elif market == 'US':
                     identifiable = ('美国版' in source['version'] and
-                                    re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']))
+                                    (re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']) or
+                                     source['brand'] == '久保田' and re.search(r'\b3C\d{3}-\d{4}-\d\b', source['version'])))
                 else:
                     identifiable = pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source))
                 require(identifiable and check_models(source.get('models')),
                         'scope.condition', '市场限定须登记机型及可识别的手册版次', 'required_market')
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
-                serial_format = r'(?:[0-9]{5,6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
+                serial_format = r'(?:[0-9]{5,6}|[A-Z]{2}[0-9]{6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
                 require(isinstance(serial, str) and bool(re.fullmatch(serial_format, serial)) and
                         check_models(source.get('models')),
-                        'scope.serial', '起始整机序列号须匹配五位、六位短编号或十七位 PIN，并声明精确机型',
+                        'scope.serial', '起始整机序列号须匹配五至六位纯数字、两字母六位数字短编号或十七位 PIN，并声明精确机型',
                         'minimum_machine_serial')
             path = self.resolved(source['path'], '知识库/原始农机说明书')
             require(bool(re.fullmatch(r'[a-f0-9]{64}', source['sha256'])) and self.track(path) == source['sha256'],
@@ -549,6 +550,14 @@ class ArchiveAudit:
             if 'required_engine_brand' in entry:
                 require(entry['required_engine_brand'] in ('上柴','东方红') and check_models(entry.get('models')),
                         'scope.condition', '发动机厂家限定须注明精确整机型号', 'required_engine_brand')
+            if 'required_engine_fuel' in entry:
+                require(entry['required_engine_fuel'] in ('diesel', 'gasoline', 'lpg'),
+                        'scope.condition', '发动机燃料限定无效', 'required_engine_fuel')
+            if 'required_manual_issue' in entry:
+                require(re.fullmatch(r'[A-Z]\d{1,2}', entry['required_manual_issue']) and
+                        entry['required_manual_issue'] in re.split(r'[^A-Z0-9]+', source['version'], flags=re.I) and
+                        source.get('required_manual_issue', entry['required_manual_issue']) == entry['required_manual_issue'],
+                        'scope.condition', '条目指定版次须与来源版次一致', 'required_manual_issue')
             if 'required_manual_number' in entry:
                 require(entry['required_manual_number'] in manual_numbers(source),
                         'scope.condition', '手册编号须与来源版本一致', 'required_manual_number')

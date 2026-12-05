@@ -1,0 +1,71 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 31,
+    "printed_page": "00B-1",
+    "original_render_sha256": "87317f8fdff0809c215a1fea7e0f4eac80343840348fd1d1f13485c5a04bfc14",
+    "review_note": "核对开放操作位与驾驶室防压伤标签的原件照片、图号、标签类别和折叠条件。驾驶室系带续下页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P031-001",
+      "KB-JD-2025R-OMTR153282-K5-P031-002",
+      "KB-JD-2025R-OMTR153282-K5-P031-003",
+      "KB-JD-2025R-OMTR153282-K5-P031-004",
+      "KB-JD-2025R-OMTR153282-K5-P031-005",
+      "KB-JD-2025R-OMTR153282-K5-P031-006",
+      "KB-JD-2025R-OMTR153282-K5-P031-007",
+      "KB-JD-2025R-OMTR153282-K5-P031-008"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 32,
+    "printed_page": "00B-2",
+    "original_render_sha256": "abfc5dd9bb024cbdca4373f171832ddd08fdc2b4f14993600e4658959c6833d3",
+    "review_note": "核对台板与驾驶室的操作手册提示牌，以及折叠保护架夹手标牌原位置。已在安全章节登记的操作规则由标签索引衔接。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P032-001",
+      "KB-JD-2025R-OMTR153282-K5-P032-002",
+      "KB-JD-2025R-OMTR153282-K5-P032-003",
+      "KB-JD-2025R-OMTR153282-K5-P032-004",
+      "KB-JD-2025R-OMTR153282-K5-P032-005",
+      "KB-JD-2025R-OMTR153282-K5-P032-006",
+      "KB-JD-2025R-OMTR153282-K5-P032-007",
+      "KB-JD-2025R-OMTR153282-K5-P032-008",
+      "KB-JD-2025R-OMTR153282-K5-P032-009",
+      "KB-JD-2025R-OMTR153282-K5-P032-010"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 33,
+    "printed_page": "00B-3",
+    "original_render_sha256": "1856071c87c2ff1ab6be72bf7554f569bd4caf8db9453f972fdd76776db4a82e",
+    "review_note": "核对遮阳顶的条件重量限制、旋转刀片危险标签、两种操作台位置和 PTO 护罩警告样图。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P033-001",
+      "KB-JD-2025R-OMTR153282-K5-P033-002",
+      "KB-JD-2025R-OMTR153282-K5-P033-003",
+      "KB-JD-2025R-OMTR153282-K5-P033-004",
+      "KB-JD-2025R-OMTR153282-K5-P033-005",
+      "KB-JD-2025R-OMTR153282-K5-P033-006",
+      "KB-JD-2025R-OMTR153282-K5-P033-007",
+      "KB-JD-2025R-OMTR153282-K5-P033-008",
+      "KB-JD-2025R-OMTR153282-K5-P033-009"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 34,
+    "printed_page": "00B-4",
+    "original_render_sha256": "d583f9b0a489f85ffdfac4252e08641e7640d50d8670da555bd76ed92fc79a72",
+    "review_note": "核对后 PTO 罩、选装前挂接架、起动机三个贴标位置，保留保护罩、人员远离和安全起动要求。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P034-001",
+      "KB-JD-2025R-OMTR153282-K5-P034-002",
+      "KB-JD-2025R-OMTR153282-K5-P034-003",
+      "KB-JD-2025R-OMTR153282-K5-P034-004",
+      "KB-JD-2025R-OMTR153282-K5-P034-005",
+      "KB-JD-2025R-OMTR153282-K5-P034-006"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "sha256": "4fc160572d51a5b41abe286fe3ad60275dbdf1aa2ee13933aa5515a0857f2216",
+    "physical_page": 1,
+    "printed_page": "",
+    "original_render_sha256": "6c9ec3143676067596596a79f7f46b56debba291a6c79c0c8ac4e338a7adac36",
+    "review_note": "原厂封面确认 English (U.S.A.)，册号 3C782-9971-2，原印 2008 年，机型 M8540、M9540。",
+    "draft_entry_ids": [
+      "KB-KUBOTA-M40-3C782-9971-2-P001-01",
+      "KB-KUBOTA-M40-3C782-9971-2-P001-02",
+      "KB-KUBOTA-M40-3C782-9971-2-P001-03",
+      "KB-KUBOTA-M40-3C782-9971-2-P001-04",
+      "KB-KUBOTA-M40-3C782-9971-2-P001-05"
+    ]
+  },
+  {
+    "sha256": "4fc160572d51a5b41abe286fe3ad60275dbdf1aa2ee13933aa5515a0857f2216",
+    "physical_page": 134,
+    "printed_page": "",
+    "original_render_sha256": "5b45ed3cdf43862d215b2dd235c69863f408b7d62226a8e2b5437d2341677842",
+    "review_note": "原厂封面确认 English (Australia)，册号 3C793-9971-1，原印 2009 年，机型 M6040、M7040、M8540、M9540。",
+    "draft_entry_ids": [
+      "KB-KUBOTA-M40-3C793-9971-1-P134-01",
+      "KB-KUBOTA-M40-3C793-9971-1-P134-02",
+      "KB-KUBOTA-M40-3C793-9971-1-P134-03",
+      "KB-KUBOTA-M40-3C793-9971-1-P134-04",
+      "KB-KUBOTA-M40-3C793-9971-1-P134-05"
+    ]
+  }
+]

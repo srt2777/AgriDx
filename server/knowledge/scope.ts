@@ -69,13 +69,18 @@ function escapeRegex(text: string): string {
 }
 
 /** References identify documents, not the equipment being diagnosed. Keep scan offsets intact. */
-function withoutReferences(text: string): string {
+function withoutReferences(text: string, keepManualNumbers = false): string {
   let clean = text.replace(/\[[^\]\r\n]*\]\((?:https?:\/\/|\/)[^)\r\n]*\)|https?:\/\/[^\s<>，；。！？、：,;!:]+?\.(?:pdf|md)(?=\.[\u4e00-\u9fff])|https?:\/\/[^\s<>，；。！？、：,;!:]+|\b(?:SRC|KB|NH|ZL|LV|DF|HH)-[A-Z0-9-]+\b|\bTK-\d+\b|(?:\/|知识库\/|server\/)[^\s<>，；。！？、：,;:!]+?\.(?:pdf|md)\b|(?<![a-z0-9])[a-z0-9][a-z0-9_.-]*?\.(?:pdf|md)\b/gi,
     (reference) => ' '.repeat(reference.length));
   // New collection ID prefixes are index references, not machine identities.
   // Only registered complete IDs are removed; similar unknown models remain visible.
   clean = clean.replace(/(?<![a-z0-9_-])[a-z0-9]+(?:-[a-z0-9]+)+(?![a-z0-9_-])/gi,
     (reference) => indexedReferenceIds.has(reference.toUpperCase()) ? ' '.repeat(reference.length) : reference);
+  if (keepManualNumbers) return clean;
+  // A Deere catalog number can be followed by an issue name that also names
+  // a different tractor, such as K5. Keep both in the publication parser.
+  clean = clean.replace(/\bOM[A-Z]+\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
+    reference => ' '.repeat(reference.length));
   for (const number of indexedManualNumbers) {
     clean = clean.replace(new RegExp(`${MODEL_TOKEN_START}${escapeRegex(number)}(?![a-z0-9.\\p{Script=Cyrillic}-])`, 'giu'),
       (reference) => ' '.repeat(reference.length));
@@ -123,7 +128,7 @@ export function archiveModelKey(model: string): string {
 
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
 }
 
 function publicationIdsIn(text: string): string[] {
@@ -273,6 +278,7 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
   const ordinal = /(第[ \t]*)(\d{3,4})(?=[ \t]*号(?:线|针脚|插针|端子))/g;
   const engineSpeed = /((?:每分钟|发动机转速|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
   const ptoSpeed = /((?:\bPTO\b|动力输出轴?)(?:转速|[挡档]位)?[ \t]*[:：=]?[ \t]*(?:的[ \t]*)?(?:(?:在|到|为|是)[ \t]*)?)((?:540|750|1000)(?:[ \t]*(?:或|和|与|及|、|\/)[ \t]*(?:540|750|1000))*)(?=[ \t]*(?:[挡档]|转(?!向|动|速|矩|子|轴|换|角)))/gi;
+  const ptoLeadingSpeed = /(?<![a-z0-9_.-])(?:540|750|1000)(?=[ \t]*(?:转(?:\s*\/\s*分)?|rpm)\s*(?:的\s*)?(?:PTO(?![a-z0-9])|动力输出轴?|农?机具))/gi;
   const hours = /((?:工时|运行时间|使用时间|运行|运转|工作|开机|累计)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*h)(?![a-z0-9])/gi;
   // A shared hours unit applies to every value in a service schedule list.
   const listedHours = /(?<![a-z\d.-])\d{1,5}(?:[ \t]*(?:、|或|和|与|及|\/|,|，)[ \t]*\d{1,5})*(?=[ \t]*(?:工作[ \t]*)?小时)/gi;
@@ -281,7 +287,8 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
   const liters = /((?:油箱容量|容积|容量|加注|补充|消耗|油量)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*[l升])(?![a-z0-9]|降|程|举|高|压|档|挡)/gi;
   const blankValue = (_match: string, label: string, value: string) => label + ' '.repeat(value.length);
   return text.replace(serialNumber, blankValue).replace(ordinal, blankValue)
-    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue).replace(hours, blankValue)
+    .replace(engineSpeed, blankValue).replace(ptoSpeed, blankValue)
+    .replace(ptoLeadingSpeed, speed => ' '.repeat(speed.length)).replace(hours, blankValue)
     .replace(listedHours, value => ' '.repeat(value.length)).replace(serviceHours, blankValue).replace(liters, blankValue);
 }
 
@@ -303,9 +310,10 @@ function withoutFastenerSizes(text: string): string {
     const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
       /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
     // A table query can put the strength class and head shape before the part name.
-    const fastenerClass = /^[ \t]*(?:(?:性能|强度)?等级[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/u;
+    const fastenerClass = /^[ \t]*(?:(?:Class|(?:性能|强度)?等级)[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/iu;
     const tableCell = fastenerClass.test(sentenceAfter.normalize('NFKC')) &&
-      /螺栓|螺母|螺钉|紧固件/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36));
+      (/公制\s*$/.test(sentenceBefore) ||
+        /螺栓|螺母|螺钉|紧固件|紧固扭矩/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36)));
     // A size between a component and its explicit tightening moment is also a fastener.
     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
@@ -362,7 +370,14 @@ function modelMentions(text: string): ModelMention[] {
   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
   const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
-    .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+    // Illustration IDs stay searchable while machine identity ignores a named figure.
+    .replace(/((?:图(?:号)?\s*|\bfig(?:ure)?\.?\s+))([RTX]\s*\d{4,6})(?![a-z0-9])/gi,
+      (_match, label: string, number: string) => label + ' '.repeat(number.length))
+    // This documented Deere illustration ID remains searchable in the original question.
+    .replace(/\bRG22427A\b(?=\s*(?:图|的?\s*[A-H](?![A-Z0-9])))/gi, code => ' '.repeat(code.length))
+    .replace(/\bTS17(?:41|42)\b(?=\s*(?:的?\s*(?:原图|图号|图示|识别标记)|[^。；;！？?!\n]{0,22}(?:螺栓|紧固件|紧固扭矩)))/gi,
+      label => ' '.repeat(label.length))
+    .replace(/\b(?:3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
       (_match, unit:string, code:string) => unit + ' '.repeat(code.length))
     // LG manual table 2-2 and table 5-1a identify 6A3L as an engine family.
@@ -475,6 +490,7 @@ export interface ResolvedScope {
   excludedPowershiftEditions?: ('full' | 'partial')[];
   engineModels?: string[];
   engineBrand?: '上柴' | '东方红';
+  engineFuels?: NonNullable<KnowledgeChunk['requiredEngineFuel']>[];
   cabExcluded?: boolean;
   frontLoader?: boolean;
   frontPto?: boolean;
@@ -515,7 +531,7 @@ function equipmentMentioned(text: string, name: RegExp): boolean {
   return !absence.test(text);
 }
 
-const machineIdentifier = '(?:\\d{5,6}|[A-Z][A-Z0-9]{9}\\d{7})';
+const machineIdentifier = '(?:\\d{5,6}|[A-Z]{2}\\d{6}|[A-Z][A-Z0-9]{9}\\d{7})';
 const manualSerialPattern = new RegExp('^' + machineIdentifier + '$');
 export const isManualMinimumSerial = (value: unknown): value is string =>
   typeof value === 'string' && manualSerialPattern.test(value);
@@ -524,6 +540,7 @@ function serialIsInEdition(serial: string, minimum: string): boolean {
   if (serial.length !== minimum.length) return false;
   // A full 17-character PIN identifies its family before the production sequence.
   if (serial.length === 17 && serial.slice(0, 10) !== minimum.slice(0, 10)) return false;
+  if (serial.length === 8 && serial.slice(0, 2) !== minimum.slice(0, 2)) return false;
   return serial >= minimum;
 }
 
@@ -559,6 +576,7 @@ export function trialScopeForQuery(query: string) {
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
   const { identity: queryIdentity, trial } = trialScopeForQuery(query);
+  const documentQuery = withoutReferences(query, true);
   // The full LR nameplate includes its slash suffix. Keep variants distinct.
   const namedEngines = queryIdentity.match(/\bLR[A-Z0-9-]*\d[A-Z0-9-]*\/\d+\b/gi) ?? [];
   const engineModels = [context.engineModel, ...namedEngines, ...readInstalledEngines(queryIdentity).names].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
@@ -634,9 +652,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   // (KB-JD-8RG4-OMTA30801-G3-CN-274《调整后视镜：电动手动伸缩与加热》was
   // misread as an electric-tractor question).
   const queryPowerIdentity = queryIdentity.replace(/电动(?:工具|扳手|螺丝刀)|\belectric\s+(?:tools?|wrenches?|screwdrivers?)\b/gi, ' ')
-    .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜)|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
+    .replace(/电动(?=(?:供油|输油|燃油|提升|液压|冷却|水|机油|润滑)?泵|风扇|预热装置|雨刷|座椅|车窗|(?:手动)?(?:伸缩|折叠|加热|调节)|后视镜|镜(?!头))|\belectric\s+(?=(?:(?:fuel|lift|feed|hydraulic|coolant|oil|water)\s+){0,2}pumps?\b|fans?\b|wipers?\b|mirrors?\b)/gi, '')
+    .replace(/((?:后视镜|双镜|镜臂)[^。！？?，,]{0,24})电动(?=调整|调角|伸出|缩回)/g, '$1')
     // Manual steering becoming unavailable does not identify an autonomous tractor.
     .replace(/无人力转向/g, '人力转向')
+    .replace(/无人(?=看管|时)/g, '没有人员')
+    .replace(/((?:路径|路线|通道|作业区|工作区|现场|周围|附近|后方)(?:内|中)?)无人(?!驾驶|机)/g, '$1没有人员')
     .replace(/有无(?=人员|人在场|人经过|人靠近)/g, '是否有')
     .replace(/无(?=人员|人在场|人经过|人靠近)/g, '没有')
     // A named transmission control is not an electric tractor identity.
@@ -665,8 +686,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     .map(hit => hit[1] === '上柴' ? '上柴' as const : '东方红' as const));
   const engineBrand = installedEngines.size === 1 ? [...installedEngines][0] :
     shanghaiEngine === ytoEngine ? undefined : shanghaiEngine ? '上柴' : '东方红';
-  const manualIssues = [...queryIdentity.toUpperCase().matchAll(/\bOM[A-Z]+\d+\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
-  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(queryIdentity);
+  const fuelConfigurations = [
+    ['diesel', /柴油(?:发动机|机|版|型|配置)|\bdiesel[ -](?:engine|tractor|version)\b/i],
+    ['gasoline', /汽油(?:发动机|机|版|型|配置)|\bgasoline[ -](?:engine|tractor|version)\b/i],
+    ['lpg', /液化石油气(?:发动机|机|版|型|配置)|\b(?:LP[- ]gas|LPG|propane)[ -](?:engine|tractor|version)\b/i],
+  ] as const;
+  const engineFuels = fuelConfigurations.filter(([, pattern]) => equipmentMentioned(configurationText, pattern)).map(([fuel]) => fuel);
+  const manualIssues = [...documentQuery.toUpperCase().matchAll(/\bOM[A-Z]+\d+[A-Z]?\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
+  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d)/i.test(documentQuery);
   const japaneseEdition = /日本(?:版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)/i.test(queryIdentity);
   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
   const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:edition|版)\b/i);
@@ -704,7 +731,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -715,6 +742,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || (scope.brand && scope.brand !== brand)) return undefined;
   if (chunk.requiredManualIssue && (!scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== chunk.requiredManualIssue))) return undefined;
   if (chunk.requiredEngineBrand && chunk.requiredEngineBrand !== scope.engineBrand) return undefined;
+  if (chunk.requiredEngineFuel && scope.engineFuels?.length && !scope.engineFuels.includes(chunk.requiredEngineFuel)) return undefined;
   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
   if (chunk.requiredMarket === 'AU' && !scope.australianEdition) return undefined;
   if (chunk.requiredMarket === 'US' && !scope.unitedStatesEdition) return undefined;

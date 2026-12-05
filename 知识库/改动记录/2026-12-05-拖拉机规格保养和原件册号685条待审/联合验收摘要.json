@@ -1,0 +1,127 @@
+{
+  "prospective_formal_entries": 44864,
+  "index_errors": 0,
+  "k5": {
+    "entries": 534,
+    "natural": 534,
+    "exact": 534,
+    "wrongModel": 534,
+    "wrongBook": 534,
+    "wrongIssue": 534,
+    "wrongFuel": 0,
+    "wrongConfiguration": 4,
+    "failures": []
+  },
+  "shared_deere": {
+    "entries": 131,
+    "natural": 766,
+    "exact": 766,
+    "wrongModel": 131,
+    "wrongBook": 131,
+    "wrongIssue": 131,
+    "failures": []
+  },
+  "kubota": {
+    "entries": 20,
+    "natural": 65,
+    "exact": 65,
+    "wrongModel": 20,
+    "wrongPublication": 20,
+    "wrongMarket": 15,
+    "failures": []
+  },
+  "table_answers": [
+    {
+      "shortId": "P151-001",
+      "first": "KB-JD-2025R-OMTR153282-K5-P151-001",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第151页，印刷第400-6页，公制扭矩表 M6 4.8级 六角头。 KB-JD-2025R-OMTR153282-K5-P151-001",
+      "physical": "PDF物理第151页，印刷第400-6页，公制扭矩表 M6 4.8级 六角头。"
+    },
+    {
+      "shortId": "P151-047",
+      "first": "KB-JD-2025R-OMTR153282-K5-P151-047",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第151页，印刷第400-6页，公制扭矩表 M18 12.9级 六角头。 KB-JD-2025R-OMTR153282-K5-P151-047",
+      "physical": "PDF物理第151页，印刷第400-6页，公制扭矩表 M18 12.9级 六角头。"
+    },
+    {
+      "shortId": "P151-055",
+      "first": "KB-JD-2025R-OMTR153282-K5-P151-055",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第151页，印刷第400-6页，公制扭矩表 M22 8.8或9.8级 六角头。 KB-JD-2025R-OMTR153282-K5-P151-055",
+      "physical": "PDF物理第151页，印刷第400-6页，公制扭矩表 M22 8.8或9.8级 六角头。"
+    },
+    {
+      "shortId": "P151-091",
+      "first": "KB-JD-2025R-OMTR153282-K5-P151-091",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第151页，印刷第400-6页，公制扭矩表 M12 4.8级 六角头。 KB-JD-2025R-OMTR153282-K5-P151-091",
+      "physical": "PDF物理第151页，印刷第400-6页，公制扭矩表 M12 4.8级 六角头。"
+    },
+    {
+      "shortId": "P150-017",
+      "first": "KB-JD-2025R-OMTR153282-K5-P150-017",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第150页，印刷第400-5页，英制扭矩表 3/8 in SAE 1级 六角头。 KB-JD-2025R-OMTR153282-K5-P150-017",
+      "physical": "PDF物理第150页，印刷第400-5页，英制扭矩表 3/8 in SAE 1级 六角头。"
+    },
+    {
+      "shortId": "P150-073",
+      "first": "KB-JD-2025R-OMTR153282-K5-P150-073",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第150页，印刷第400-5页，英制扭矩表 1 in SAE 1级 六角头。 KB-JD-2025R-OMTR153282-K5-P150-073",
+      "physical": "PDF物理第150页，印刷第400-5页，英制扭矩表 1 in SAE 1级 六角头。"
+    },
+    {
+      "shortId": "P149-031",
+      "first": "KB-JD-2025R-OMTR153282-K5-P149-031",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第149页，印刷第400-4页，轮胎负荷指数原表 LI 120。 KB-JD-2025R-OMTR153282-K5-P149-031",
+      "physical": "PDF物理第149页，印刷第400-4页，轮胎负荷指数原表 LI 120。"
+    },
+    {
+      "shortId": "P091-024",
+      "first": "KB-JD-2025R-OMTR153282-K5-P091-024",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 累计不足400小时的年度机油和机滤更换。 KB-JD-2025R-OMTR153282-K5-P091-024",
+      "physical": "PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 累计不足400小时的年度机油和机滤更换。"
+    },
+    {
+      "shortId": "P091-028",
+      "first": "KB-JD-2025R-OMTR153282-K5-P091-028",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 冷却液缺少年度检查或预混 Cool-Gard II 的换液周期。 KB-JD-2025R-OMTR153282-K5-P091-028",
+      "physical": "PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 冷却液缺少年度检查或预混 Cool-Gard II 的换液周期。"
+    },
+    {
+      "shortId": "P092-001",
+      "first": "KB-JD-2025R-OMTR153282-K5-P092-001",
+      "note": "限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。 John Deere 2025R Compact Utility Tractor Operator’s Manual PDF物理第92页，印刷第200-2页，Maintenance Interval Chart 第 1 表 年度检查且使用预混 Cool-Gard II 的延长换液周期。 KB-JD-2025R-OMTR153282-K5-P092-001",
+      "physical": "PDF物理第92页，印刷第200-2页，Maintenance Interval Chart 第 1 表 年度检查且使用预混 Cool-Gard II 的延长换液周期。"
+    }
+  ],
+  "exact_size_exclusions": [
+    {
+      "question": "公制 M60 4.8级 六角头螺栓扭矩多少？",
+      "wrongId": "P151-001",
+      "excluded": true
+    },
+    {
+      "question": "公制 M6 4.80级 六角头螺栓扭矩多少？",
+      "wrongId": "P151-001",
+      "excluded": true
+    },
+    {
+      "question": "公制 M6 4.8级 法兰头螺栓扭矩多少？",
+      "wrongId": "P151-001",
+      "excluded": true
+    },
+    {
+      "question": "英制 11 英寸 SAE 1级六角头螺栓扭矩多少？",
+      "wrongId": "P150-073",
+      "excluded": true
+    },
+    {
+      "question": "英制 1-3/8 英寸 SAE 1级六角头螺栓扭矩多少？",
+      "wrongId": "P150-017",
+      "excluded": true
+    },
+    {
+      "question": "轮胎负荷指数 LI1200 对应多少公斤？",
+      "wrongId": "P149-031",
+      "excluded": true
+    }
+  ]
+}

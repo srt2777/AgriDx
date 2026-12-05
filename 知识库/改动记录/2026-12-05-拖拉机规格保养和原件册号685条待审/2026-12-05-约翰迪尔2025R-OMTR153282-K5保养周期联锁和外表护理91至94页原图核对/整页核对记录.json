@@ -1,0 +1,93 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 91,
+    "printed_page": "200-1",
+    "original_render_sha256": "5f4ce59c693f0c53ded5b86c7f7179e2078d38b6be4d382a39583cc5b44b8257",
+    "review_note": "逐项核对两张保养时间表和严苛条件下的保养说明。结合下一页核对 2000 小时的冷却液条件。驾驶室行仅适用对应配装。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P091-001",
+      "KB-JD-2025R-OMTR153282-K5-P091-002",
+      "KB-JD-2025R-OMTR153282-K5-P091-003",
+      "KB-JD-2025R-OMTR153282-K5-P091-004",
+      "KB-JD-2025R-OMTR153282-K5-P091-005",
+      "KB-JD-2025R-OMTR153282-K5-P091-006",
+      "KB-JD-2025R-OMTR153282-K5-P091-007",
+      "KB-JD-2025R-OMTR153282-K5-P091-008",
+      "KB-JD-2025R-OMTR153282-K5-P091-009",
+      "KB-JD-2025R-OMTR153282-K5-P091-010",
+      "KB-JD-2025R-OMTR153282-K5-P091-011",
+      "KB-JD-2025R-OMTR153282-K5-P091-012",
+      "KB-JD-2025R-OMTR153282-K5-P091-013",
+      "KB-JD-2025R-OMTR153282-K5-P091-014",
+      "KB-JD-2025R-OMTR153282-K5-P091-015",
+      "KB-JD-2025R-OMTR153282-K5-P091-016",
+      "KB-JD-2025R-OMTR153282-K5-P091-017",
+      "KB-JD-2025R-OMTR153282-K5-P091-018",
+      "KB-JD-2025R-OMTR153282-K5-P091-019",
+      "KB-JD-2025R-OMTR153282-K5-P091-020",
+      "KB-JD-2025R-OMTR153282-K5-P091-021",
+      "KB-JD-2025R-OMTR153282-K5-P091-022",
+      "KB-JD-2025R-OMTR153282-K5-P091-023",
+      "KB-JD-2025R-OMTR153282-K5-P091-024",
+      "KB-JD-2025R-OMTR153282-K5-P091-025",
+      "KB-JD-2025R-OMTR153282-K5-P091-026",
+      "KB-JD-2025R-OMTR153282-K5-P091-027",
+      "KB-JD-2025R-OMTR153282-K5-P091-028",
+      "KB-JD-2025R-OMTR153282-K5-P091-029",
+      "KB-JD-2025R-OMTR153282-K5-P091-030",
+      "KB-JD-2025R-OMTR153282-K5-P091-031"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 92,
+    "printed_page": "200-2",
+    "original_render_sha256": "216947e89e1c73424a5e4cc0a585c9e9cd068df365610738b852d9d8591366a4",
+    "review_note": "核对跨页的冷却液两档周期及 Cool-Gard II 脚注，再核对一氧化碳图、空挡起动和座椅联锁测试。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P092-001",
+      "KB-JD-2025R-OMTR153282-K5-P092-002",
+      "KB-JD-2025R-OMTR153282-K5-P092-003",
+      "KB-JD-2025R-OMTR153282-K5-P092-004",
+      "KB-JD-2025R-OMTR153282-K5-P092-005",
+      "KB-JD-2025R-OMTR153282-K5-P092-006",
+      "KB-JD-2025R-OMTR153282-K5-P092-007"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 93,
+    "printed_page": "200-3",
+    "original_render_sha256": "fc60c746a0a3353603875ebd00d855c79c13924a6f4653a026788acf30f55eff",
+    "review_note": "核对 PTO 选择与 RIO 开关两张图的 A 至 D，以及两种检查的前置条件和预期结果。清洁、冲洗、打蜡条款续到第 94 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P093-001",
+      "KB-JD-2025R-OMTR153282-K5-P093-002",
+      "KB-JD-2025R-OMTR153282-K5-P093-003",
+      "KB-JD-2025R-OMTR153282-K5-P093-004",
+      "KB-JD-2025R-OMTR153282-K5-P093-005",
+      "KB-JD-2025R-OMTR153282-K5-P093-006",
+      "KB-JD-2025R-OMTR153282-K5-P093-007",
+      "KB-JD-2025R-OMTR153282-K5-P093-008",
+      "KB-JD-2025R-OMTR153282-K5-P093-009",
+      "KB-JD-2025R-OMTR153282-K5-P093-010",
+      "KB-JD-2025R-OMTR153282-K5-P093-011",
+      "KB-JD-2025R-OMTR153282-K5-P093-012"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 94,
+    "printed_page": "200-4",
+    "original_render_sha256": "023919639adbb668a6787fe28bb18679015408b09943c36a9984429d0facf623",
+    "review_note": "核对塑料件去蜡续段和金属轻微及深划痕维护方法，区分汽车用抛光剂和动力抛光机的使用边界。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P094-001",
+      "KB-JD-2025R-OMTR153282-K5-P094-002",
+      "KB-JD-2025R-OMTR153282-K5-P094-003",
+      "KB-JD-2025R-OMTR153282-K5-P094-004",
+      "KB-JD-2025R-OMTR153282-K5-P094-005"
+    ]
+  }
+]

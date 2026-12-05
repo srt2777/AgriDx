@@ -187,3 +187,26 @@ test('front axle maintenance intervals stay scoped to a read-only question and t
     chunks: [{ ...chunk, text: '- 前桥换油复查时间：DANA 等 30 分钟。' }] });
   assert.ok(!wrongAxle.understanding.includes('30 分钟'));
 });
+
+test('a verified matching index can return a manual number and its cited page', () => {
+  const documentary: KnowledgeChunk = {
+    ...manual, entryType: '资料索引', version: 'OMR50675 H1', scopeBoundary: '约翰迪尔 2030 本册',
+    sourceTitle: 'John Deere 2030 Tractor Operator’s Manual', locator: 'PDF物理第81页',
+    text: '- 图表查值：技术维修手册、维修手册＋订购号、编号、什么｜原厂订购表列 TM-1051B。',
+  };
+  const run = (query: string, modelMatch: 'exact' | 'conflict' = 'exact') => buildDiagnosticReply({
+    query, chunks: [documentary], scope: { brand: '约翰迪尔', model: '2030' },
+    coordination: { ...route, candidates: [{
+      entryId: 'TEST-001', modelMatch, excluded: modelMatch === 'conflict',
+      relevance: { score: null, method: 'unavailable', calibrated: false, level: 'high' },
+      coverage: {}, coverageSufficient: false, referenceVerification: 'verified', verificationBasis: 'document-review',
+      sourceIndexed: true, riskLevel: 'low', directEligible: false,
+    }] },
+  });
+  const result = run('约翰迪尔 2030 原册技术维修手册的订购号是什么？');
+  assert.match(result.understanding, /TM-1051B/);
+  assert.match(result.sourceNote, /PDF物理第81页.*TEST-001/);
+  assert.equal(result.supportLevel, 'reference_only');
+  assert.doesNotMatch(run('约翰迪尔 2030 OML31484 维修手册的订购号是什么？').understanding, /TM-1051B/);
+  assert.doesNotMatch(run('约翰迪尔 2030 原册维修手册的订购号是什么？', 'conflict').understanding, /TM-1051B/);
+});

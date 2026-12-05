@@ -1862,6 +1862,13 @@
       "base": "4.1.119",
       "version": "4.1.120",
       "date": "2026-12-05"
+    },
+    {
+      "id": "kb-five-owner-approved-manual-batches-20261205",
+      "kind": "knowledge",
+      "base": "4.1.120",
+      "version": "4.1.121",
+      "date": "2026-12-05"
     }
   ]
 }
