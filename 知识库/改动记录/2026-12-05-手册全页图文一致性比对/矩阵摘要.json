@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-12-05T01:44:52+00:00",
+  "ledger_as_of": "2026-12-05T09:42:46+08:00",
+  "pdfs_with_queued_references": 83,
+  "by_brand": {
+    "约翰迪尔": 2780
+  },
+  "exact_groups": 34390,
+  "matched_physical_pages": 104725,
+  "groups_with_fully_split_seed": 105,
+  "groups_with_formally_cited_seed": 2242,
+  "candidates_need_brand_or_model_review": 8724,
+  "pages_with_matching_registered_model": 2780,
+  "candidates_from_fully_split_seed": 188
+}
