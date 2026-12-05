@@ -1,0 +1,990 @@
+{
+  "review": {
+    "pr": 368,
+    "head": "dfbd42f12d2c31449dc9d01e8c8362da9ff13da7",
+    "conclusion": "通过。",
+    "date": "2026-12-05"
+  },
+  "base_required_reviewed_batch": 367,
+  "independent_new": 280,
+  "alternate_citations": 186,
+  "total_formal": 46896,
+  "learning": 6875,
+  "combined": 53771,
+  "deferred_cross_page": 4,
+  "originals": {
+    "SRC-JD-2025R-OMTR153282-K5": {
+      "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+      "physical_pages": 168,
+      "proof": {
+        "129": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P129-001"
+          ],
+          "reused_entries": []
+        },
+        "130": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P130-001",
+            "KB-JD-2025R-OMTR153282-K5-P130-002"
+          ],
+          "reused_entries": []
+        },
+        "131": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P131-001",
+            "KB-JD-2025R-OMTR153282-K5-P131-002",
+            "KB-JD-2025R-OMTR153282-K5-P131-003",
+            "KB-JD-2025R-OMTR153282-K5-P131-004",
+            "KB-JD-2025R-OMTR153282-K5-P131-005",
+            "KB-JD-2025R-OMTR153282-K5-P131-006",
+            "KB-JD-2025R-OMTR153282-K5-P131-007"
+          ],
+          "reused_entries": []
+        },
+        "132": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P132-001",
+            "KB-JD-2025R-OMTR153282-K5-P132-002",
+            "KB-JD-2025R-OMTR153282-K5-P132-003",
+            "KB-JD-2025R-OMTR153282-K5-P132-004",
+            "KB-JD-2025R-OMTR153282-K5-P132-005",
+            "KB-JD-2025R-OMTR153282-K5-P132-006",
+            "KB-JD-2025R-OMTR153282-K5-P132-007",
+            "KB-JD-2025R-OMTR153282-K5-P132-008",
+            "KB-JD-2025R-OMTR153282-K5-P132-009",
+            "KB-JD-2025R-OMTR153282-K5-P132-010",
+            "KB-JD-2025R-OMTR153282-K5-P132-011",
+            "KB-JD-2025R-OMTR153282-K5-P132-012",
+            "KB-JD-2025R-OMTR153282-K5-P132-013"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P028-006",
+            "KB-JD-2025R-OMTR153282-K5-P028-007",
+            "KB-JD-2025R-OMTR153282-K5-P028-008",
+            "KB-JD-2025R-OMTR153282-K5-P028-009"
+          ]
+        },
+        "133": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P133-001",
+            "KB-JD-2025R-OMTR153282-K5-P133-002",
+            "KB-JD-2025R-OMTR153282-K5-P133-003",
+            "KB-JD-2025R-OMTR153282-K5-P133-004",
+            "KB-JD-2025R-OMTR153282-K5-P133-005",
+            "KB-JD-2025R-OMTR153282-K5-P133-006",
+            "KB-JD-2025R-OMTR153282-K5-P133-007",
+            "KB-JD-2025R-OMTR153282-K5-P133-008",
+            "KB-JD-2025R-OMTR153282-K5-P133-009",
+            "KB-JD-2025R-OMTR153282-K5-P133-010",
+            "KB-JD-2025R-OMTR153282-K5-P133-011",
+            "KB-JD-2025R-OMTR153282-K5-P133-012",
+            "KB-JD-2025R-OMTR153282-K5-P133-013"
+          ],
+          "reused_entries": []
+        },
+        "134": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P134-001",
+            "KB-JD-2025R-OMTR153282-K5-P134-002",
+            "KB-JD-2025R-OMTR153282-K5-P134-003",
+            "KB-JD-2025R-OMTR153282-K5-P134-004",
+            "KB-JD-2025R-OMTR153282-K5-P134-005",
+            "KB-JD-2025R-OMTR153282-K5-P134-006",
+            "KB-JD-2025R-OMTR153282-K5-P134-007",
+            "KB-JD-2025R-OMTR153282-K5-P134-008",
+            "KB-JD-2025R-OMTR153282-K5-P134-009",
+            "KB-JD-2025R-OMTR153282-K5-P134-010"
+          ],
+          "reused_entries": []
+        },
+        "135": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P135-001"
+          ],
+          "reused_entries": []
+        },
+        "136": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P136-001",
+            "KB-JD-2025R-OMTR153282-K5-P136-002",
+            "KB-JD-2025R-OMTR153282-K5-P136-003",
+            "KB-JD-2025R-OMTR153282-K5-P136-004",
+            "KB-JD-2025R-OMTR153282-K5-P136-005",
+            "KB-JD-2025R-OMTR153282-K5-P136-006",
+            "KB-JD-2025R-OMTR153282-K5-P136-007",
+            "KB-JD-2025R-OMTR153282-K5-P136-008",
+            "KB-JD-2025R-OMTR153282-K5-P136-009",
+            "KB-JD-2025R-OMTR153282-K5-P136-010",
+            "KB-JD-2025R-OMTR153282-K5-P136-011",
+            "KB-JD-2025R-OMTR153282-K5-P136-012",
+            "KB-JD-2025R-OMTR153282-K5-P136-013",
+            "KB-JD-2025R-OMTR153282-K5-P136-014",
+            "KB-JD-2025R-OMTR153282-K5-P136-015",
+            "KB-JD-2025R-OMTR153282-K5-P136-016"
+          ],
+          "reused_entries": []
+        },
+        "137": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P137-001",
+            "KB-JD-2025R-OMTR153282-K5-P137-002",
+            "KB-JD-2025R-OMTR153282-K5-P137-003",
+            "KB-JD-2025R-OMTR153282-K5-P137-004",
+            "KB-JD-2025R-OMTR153282-K5-P137-005",
+            "KB-JD-2025R-OMTR153282-K5-P137-006",
+            "KB-JD-2025R-OMTR153282-K5-P137-007",
+            "KB-JD-2025R-OMTR153282-K5-P137-008",
+            "KB-JD-2025R-OMTR153282-K5-P137-009",
+            "KB-JD-2025R-OMTR153282-K5-P137-010",
+            "KB-JD-2025R-OMTR153282-K5-P137-011",
+            "KB-JD-2025R-OMTR153282-K5-P137-012",
+            "KB-JD-2025R-OMTR153282-K5-P137-013",
+            "KB-JD-2025R-OMTR153282-K5-P137-014",
+            "KB-JD-2025R-OMTR153282-K5-P137-015",
+            "KB-JD-2025R-OMTR153282-K5-P137-016",
+            "KB-JD-2025R-OMTR153282-K5-P137-017"
+          ],
+          "reused_entries": []
+        },
+        "138": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P138-001",
+            "KB-JD-2025R-OMTR153282-K5-P138-002",
+            "KB-JD-2025R-OMTR153282-K5-P138-003",
+            "KB-JD-2025R-OMTR153282-K5-P138-004",
+            "KB-JD-2025R-OMTR153282-K5-P138-005",
+            "KB-JD-2025R-OMTR153282-K5-P138-006",
+            "KB-JD-2025R-OMTR153282-K5-P138-007",
+            "KB-JD-2025R-OMTR153282-K5-P138-008",
+            "KB-JD-2025R-OMTR153282-K5-P138-009",
+            "KB-JD-2025R-OMTR153282-K5-P138-010",
+            "KB-JD-2025R-OMTR153282-K5-P138-011",
+            "KB-JD-2025R-OMTR153282-K5-P138-012",
+            "KB-JD-2025R-OMTR153282-K5-P138-013",
+            "KB-JD-2025R-OMTR153282-K5-P138-014",
+            "KB-JD-2025R-OMTR153282-K5-P138-015",
+            "KB-JD-2025R-OMTR153282-K5-P138-016",
+            "KB-JD-2025R-OMTR153282-K5-P138-017",
+            "KB-JD-2025R-OMTR153282-K5-P138-018",
+            "KB-JD-2025R-OMTR153282-K5-P138-019"
+          ],
+          "reused_entries": []
+        },
+        "139": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P139-001",
+            "KB-JD-2025R-OMTR153282-K5-P139-002",
+            "KB-JD-2025R-OMTR153282-K5-P139-003",
+            "KB-JD-2025R-OMTR153282-K5-P139-004",
+            "KB-JD-2025R-OMTR153282-K5-P139-005",
+            "KB-JD-2025R-OMTR153282-K5-P139-006",
+            "KB-JD-2025R-OMTR153282-K5-P139-007",
+            "KB-JD-2025R-OMTR153282-K5-P139-008",
+            "KB-JD-2025R-OMTR153282-K5-P139-009",
+            "KB-JD-2025R-OMTR153282-K5-P139-010",
+            "KB-JD-2025R-OMTR153282-K5-P139-011",
+            "KB-JD-2025R-OMTR153282-K5-P139-012",
+            "KB-JD-2025R-OMTR153282-K5-P139-013",
+            "KB-JD-2025R-OMTR153282-K5-P139-014",
+            "KB-JD-2025R-OMTR153282-K5-P139-015",
+            "KB-JD-2025R-OMTR153282-K5-P139-016",
+            "KB-JD-2025R-OMTR153282-K5-P139-017",
+            "KB-JD-2025R-OMTR153282-K5-P139-018",
+            "KB-JD-2025R-OMTR153282-K5-P139-019",
+            "KB-JD-2025R-OMTR153282-K5-P139-020"
+          ],
+          "reused_entries": []
+        },
+        "140": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P140-001",
+            "KB-JD-2025R-OMTR153282-K5-P140-002",
+            "KB-JD-2025R-OMTR153282-K5-P140-003",
+            "KB-JD-2025R-OMTR153282-K5-P140-004",
+            "KB-JD-2025R-OMTR153282-K5-P140-005",
+            "KB-JD-2025R-OMTR153282-K5-P140-006",
+            "KB-JD-2025R-OMTR153282-K5-P140-007",
+            "KB-JD-2025R-OMTR153282-K5-P140-008",
+            "KB-JD-2025R-OMTR153282-K5-P140-009",
+            "KB-JD-2025R-OMTR153282-K5-P140-010",
+            "KB-JD-2025R-OMTR153282-K5-P140-011",
+            "KB-JD-2025R-OMTR153282-K5-P140-012",
+            "KB-JD-2025R-OMTR153282-K5-P140-013",
+            "KB-JD-2025R-OMTR153282-K5-P140-014",
+            "KB-JD-2025R-OMTR153282-K5-P140-015",
+            "KB-JD-2025R-OMTR153282-K5-P140-016"
+          ],
+          "reused_entries": []
+        },
+        "141": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P141-001",
+            "KB-JD-2025R-OMTR153282-K5-P141-002",
+            "KB-JD-2025R-OMTR153282-K5-P141-003",
+            "KB-JD-2025R-OMTR153282-K5-P141-004",
+            "KB-JD-2025R-OMTR153282-K5-P141-005",
+            "KB-JD-2025R-OMTR153282-K5-P141-006",
+            "KB-JD-2025R-OMTR153282-K5-P141-007",
+            "KB-JD-2025R-OMTR153282-K5-P141-008",
+            "KB-JD-2025R-OMTR153282-K5-P141-009",
+            "KB-JD-2025R-OMTR153282-K5-P141-010",
+            "KB-JD-2025R-OMTR153282-K5-P141-011",
+            "KB-JD-2025R-OMTR153282-K5-P141-012",
+            "KB-JD-2025R-OMTR153282-K5-P141-013",
+            "KB-JD-2025R-OMTR153282-K5-P141-014",
+            "KB-JD-2025R-OMTR153282-K5-P141-015",
+            "KB-JD-2025R-OMTR153282-K5-P141-016",
+            "KB-JD-2025R-OMTR153282-K5-P141-017",
+            "KB-JD-2025R-OMTR153282-K5-P141-018",
+            "KB-JD-2025R-OMTR153282-K5-P141-019"
+          ],
+          "reused_entries": []
+        },
+        "142": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P142-001",
+            "KB-JD-2025R-OMTR153282-K5-P142-002",
+            "KB-JD-2025R-OMTR153282-K5-P142-003",
+            "KB-JD-2025R-OMTR153282-K5-P142-004",
+            "KB-JD-2025R-OMTR153282-K5-P142-005",
+            "KB-JD-2025R-OMTR153282-K5-P142-006",
+            "KB-JD-2025R-OMTR153282-K5-P142-007",
+            "KB-JD-2025R-OMTR153282-K5-P142-008",
+            "KB-JD-2025R-OMTR153282-K5-P142-009",
+            "KB-JD-2025R-OMTR153282-K5-P142-010",
+            "KB-JD-2025R-OMTR153282-K5-P142-011",
+            "KB-JD-2025R-OMTR153282-K5-P142-012",
+            "KB-JD-2025R-OMTR153282-K5-P142-013",
+            "KB-JD-2025R-OMTR153282-K5-P142-014",
+            "KB-JD-2025R-OMTR153282-K5-P142-015",
+            "KB-JD-2025R-OMTR153282-K5-P142-016"
+          ],
+          "reused_entries": []
+        },
+        "143": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P143-001",
+            "KB-JD-2025R-OMTR153282-K5-P143-002",
+            "KB-JD-2025R-OMTR153282-K5-P143-003",
+            "KB-JD-2025R-OMTR153282-K5-P143-004",
+            "KB-JD-2025R-OMTR153282-K5-P143-005",
+            "KB-JD-2025R-OMTR153282-K5-P143-006",
+            "KB-JD-2025R-OMTR153282-K5-P143-007",
+            "KB-JD-2025R-OMTR153282-K5-P143-008",
+            "KB-JD-2025R-OMTR153282-K5-P143-009",
+            "KB-JD-2025R-OMTR153282-K5-P143-010",
+            "KB-JD-2025R-OMTR153282-K5-P143-011",
+            "KB-JD-2025R-OMTR153282-K5-P143-012",
+            "KB-JD-2025R-OMTR153282-K5-P143-013",
+            "KB-JD-2025R-OMTR153282-K5-P143-014",
+            "KB-JD-2025R-OMTR153282-K5-P143-015",
+            "KB-JD-2025R-OMTR153282-K5-P143-016",
+            "KB-JD-2025R-OMTR153282-K5-P143-017",
+            "KB-JD-2025R-OMTR153282-K5-P143-018"
+          ],
+          "reused_entries": []
+        },
+        "144": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P144-001",
+            "KB-JD-2025R-OMTR153282-K5-P144-002",
+            "KB-JD-2025R-OMTR153282-K5-P144-003",
+            "KB-JD-2025R-OMTR153282-K5-P144-004",
+            "KB-JD-2025R-OMTR153282-K5-P144-005",
+            "KB-JD-2025R-OMTR153282-K5-P144-006",
+            "KB-JD-2025R-OMTR153282-K5-P144-007"
+          ],
+          "reused_entries": []
+        },
+        "145": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P145-001",
+            "KB-JD-2025R-OMTR153282-K5-P145-002",
+            "KB-JD-2025R-OMTR153282-K5-P145-003",
+            "KB-JD-2025R-OMTR153282-K5-P145-004",
+            "KB-JD-2025R-OMTR153282-K5-P145-005",
+            "KB-JD-2025R-OMTR153282-K5-P145-006",
+            "KB-JD-2025R-OMTR153282-K5-P145-007"
+          ],
+          "reused_entries": []
+        },
+        "153": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P153-001",
+            "KB-JD-2025R-OMTR153282-K5-P153-002",
+            "KB-JD-2025R-OMTR153282-K5-P153-003",
+            "KB-JD-2025R-OMTR153282-K5-P153-004",
+            "KB-JD-2025R-OMTR153282-K5-P153-005",
+            "KB-JD-2025R-OMTR153282-K5-P153-006",
+            "KB-JD-2025R-OMTR153282-K5-P153-007",
+            "KB-JD-2025R-OMTR153282-K5-P153-008",
+            "KB-JD-2025R-OMTR153282-K5-P153-009",
+            "KB-JD-2025R-OMTR153282-K5-P153-010",
+            "KB-JD-2025R-OMTR153282-K5-P153-011",
+            "KB-JD-2025R-OMTR153282-K5-P153-012",
+            "KB-JD-2025R-OMTR153282-K5-P153-013",
+            "KB-JD-2025R-OMTR153282-K5-P153-014",
+            "KB-JD-2025R-OMTR153282-K5-P153-015",
+            "KB-JD-2025R-OMTR153282-K5-P153-016",
+            "KB-JD-2025R-OMTR153282-K5-P153-017",
+            "KB-JD-2025R-OMTR153282-K5-P153-018"
+          ],
+          "reused_entries": []
+        },
+        "154": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P154-001",
+            "KB-JD-2025R-OMTR153282-K5-P154-002",
+            "KB-JD-2025R-OMTR153282-K5-P154-003",
+            "KB-JD-2025R-OMTR153282-K5-P154-004",
+            "KB-JD-2025R-OMTR153282-K5-P154-005",
+            "KB-JD-2025R-OMTR153282-K5-P154-006",
+            "KB-JD-2025R-OMTR153282-K5-P154-007",
+            "KB-JD-2025R-OMTR153282-K5-P154-008",
+            "KB-JD-2025R-OMTR153282-K5-P154-009",
+            "KB-JD-2025R-OMTR153282-K5-P154-010",
+            "KB-JD-2025R-OMTR153282-K5-P154-011",
+            "KB-JD-2025R-OMTR153282-K5-P154-012"
+          ],
+          "reused_entries": []
+        },
+        "155": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P155-001",
+            "KB-JD-2025R-OMTR153282-K5-P155-002",
+            "KB-JD-2025R-OMTR153282-K5-P155-003",
+            "KB-JD-2025R-OMTR153282-K5-P155-004",
+            "KB-JD-2025R-OMTR153282-K5-P155-005",
+            "KB-JD-2025R-OMTR153282-K5-P155-006",
+            "KB-JD-2025R-OMTR153282-K5-P155-007",
+            "KB-JD-2025R-OMTR153282-K5-P155-008",
+            "KB-JD-2025R-OMTR153282-K5-P155-009",
+            "KB-JD-2025R-OMTR153282-K5-P155-010"
+          ],
+          "reused_entries": []
+        },
+        "156": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P156-001",
+            "KB-JD-2025R-OMTR153282-K5-P156-002",
+            "KB-JD-2025R-OMTR153282-K5-P156-003"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P154-007",
+            "KB-JD-2025R-OMTR153282-K5-P154-008",
+            "KB-JD-2025R-OMTR153282-K5-P154-009",
+            "KB-JD-2025R-OMTR153282-K5-P154-010",
+            "KB-JD-2025R-OMTR153282-K5-P154-011",
+            "KB-JD-2025R-OMTR153282-K5-P154-012",
+            "KB-JD-2025R-OMTR153282-K5-P155-001",
+            "KB-JD-2025R-OMTR153282-K5-P155-002",
+            "KB-JD-2025R-OMTR153282-K5-P155-003"
+          ]
+        },
+        "157": {
+          "new_entries": [],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P155-003",
+            "KB-JD-2025R-OMTR153282-K5-P155-004",
+            "KB-JD-2025R-OMTR153282-K5-P155-005",
+            "KB-JD-2025R-OMTR153282-K5-P155-006",
+            "KB-JD-2025R-OMTR153282-K5-P155-007",
+            "KB-JD-2025R-OMTR153282-K5-P155-008",
+            "KB-JD-2025R-OMTR153282-K5-P155-009",
+            "KB-JD-2025R-OMTR153282-K5-P155-010",
+            "KB-JD-2025R-OMTR153282-K5-P156-001",
+            "KB-JD-2025R-OMTR153282-K5-P156-002"
+          ]
+        },
+        "158": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P158-001",
+            "KB-JD-2025R-OMTR153282-K5-P158-002",
+            "KB-JD-2025R-OMTR153282-K5-P158-003",
+            "KB-JD-2025R-OMTR153282-K5-P158-004",
+            "KB-JD-2025R-OMTR153282-K5-P158-005",
+            "KB-JD-2025R-OMTR153282-K5-P158-006",
+            "KB-JD-2025R-OMTR153282-K5-P158-007",
+            "KB-JD-2025R-OMTR153282-K5-P158-008",
+            "KB-JD-2025R-OMTR153282-K5-P158-009"
+          ],
+          "reused_entries": []
+        },
+        "159": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P159-001",
+            "KB-JD-2025R-OMTR153282-K5-P159-002"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P091-001",
+            "KB-JD-2025R-OMTR153282-K5-P091-002",
+            "KB-JD-2025R-OMTR153282-K5-P091-003",
+            "KB-JD-2025R-OMTR153282-K5-P091-004",
+            "KB-JD-2025R-OMTR153282-K5-P091-005",
+            "KB-JD-2025R-OMTR153282-K5-P091-006",
+            "KB-JD-2025R-OMTR153282-K5-P091-007",
+            "KB-JD-2025R-OMTR153282-K5-P091-008",
+            "KB-JD-2025R-OMTR153282-K5-P091-009",
+            "KB-JD-2025R-OMTR153282-K5-P091-010",
+            "KB-JD-2025R-OMTR153282-K5-P091-011",
+            "KB-JD-2025R-OMTR153282-K5-P091-012",
+            "KB-JD-2025R-OMTR153282-K5-P091-013",
+            "KB-JD-2025R-OMTR153282-K5-P091-014",
+            "KB-JD-2025R-OMTR153282-K5-P091-015",
+            "KB-JD-2025R-OMTR153282-K5-P091-016",
+            "KB-JD-2025R-OMTR153282-K5-P091-017"
+          ]
+        },
+        "160": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P160-001"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P091-018",
+            "KB-JD-2025R-OMTR153282-K5-P091-019",
+            "KB-JD-2025R-OMTR153282-K5-P091-020",
+            "KB-JD-2025R-OMTR153282-K5-P091-021",
+            "KB-JD-2025R-OMTR153282-K5-P091-022",
+            "KB-JD-2025R-OMTR153282-K5-P091-023",
+            "KB-JD-2025R-OMTR153282-K5-P091-024",
+            "KB-JD-2025R-OMTR153282-K5-P091-025",
+            "KB-JD-2025R-OMTR153282-K5-P091-026",
+            "KB-JD-2025R-OMTR153282-K5-P091-027"
+          ]
+        },
+        "161": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P161-001",
+            "KB-JD-2025R-OMTR153282-K5-P161-002",
+            "KB-JD-2025R-OMTR153282-K5-P161-003"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P091-027",
+            "KB-JD-2025R-OMTR153282-K5-P091-028",
+            "KB-JD-2025R-OMTR153282-K5-P092-001"
+          ]
+        },
+        "162": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P162-001",
+            "KB-JD-2025R-OMTR153282-K5-P162-002"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P161-003"
+          ]
+        },
+        "163": {
+          "new_entries": [],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P162-001",
+            "KB-JD-2025R-OMTR153282-K5-P162-002"
+          ]
+        },
+        "164": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P164-001",
+            "KB-JD-2025R-OMTR153282-K5-P164-002"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P006-066",
+            "KB-JD-2025R-OMTR153282-K5-P005-053",
+            "KB-JD-2025R-OMTR153282-K5-P006-021",
+            "KB-JD-2025R-OMTR153282-K5-P006-024",
+            "KB-JD-2025R-OMTR153282-K5-P006-022",
+            "KB-JD-2025R-OMTR153282-K5-P006-018",
+            "KB-JD-2025R-OMTR153282-K5-P005-024",
+            "KB-JD-2025R-OMTR153282-K5-P006-014",
+            "KB-JD-2025R-OMTR153282-K5-P004-018",
+            "KB-JD-2025R-OMTR153282-K5-P006-049",
+            "KB-JD-2025R-OMTR153282-K5-P006-048",
+            "KB-JD-2025R-OMTR153282-K5-P005-047",
+            "KB-JD-2025R-OMTR153282-K5-P006-065",
+            "KB-JD-2025R-OMTR153282-K5-P007-019",
+            "KB-JD-2025R-OMTR153282-K5-P006-038",
+            "KB-JD-2025R-OMTR153282-K5-P006-039",
+            "KB-JD-2025R-OMTR153282-K5-P004-038",
+            "KB-JD-2025R-OMTR153282-K5-P006-037",
+            "KB-JD-2025R-OMTR153282-K5-P006-036",
+            "KB-JD-2025R-OMTR153282-K5-P164-002",
+            "KB-JD-2025R-OMTR153282-K5-P007-012",
+            "KB-JD-2025R-OMTR153282-K5-P005-019",
+            "KB-JD-2025R-OMTR153282-K5-P005-020",
+            "KB-JD-2025R-OMTR153282-K5-P005-004",
+            "KB-JD-2025R-OMTR153282-K5-P006-040",
+            "KB-JD-2025R-OMTR153282-K5-P006-041",
+            "KB-JD-2025R-OMTR153282-K5-P006-042",
+            "KB-JD-2025R-OMTR153282-K5-P006-023",
+            "KB-JD-2025R-OMTR153282-K5-P005-067",
+            "KB-JD-2025R-OMTR153282-K5-P005-048",
+            "KB-JD-2025R-OMTR153282-K5-P004-081",
+            "KB-JD-2025R-OMTR153282-K5-P005-035",
+            "KB-JD-2025R-OMTR153282-K5-P005-041",
+            "KB-JD-2025R-OMTR153282-K5-P004-074",
+            "KB-JD-2025R-OMTR153282-K5-P004-069",
+            "KB-JD-2025R-OMTR153282-K5-P004-068",
+            "KB-JD-2025R-OMTR153282-K5-P004-071",
+            "KB-JD-2025R-OMTR153282-K5-P004-070",
+            "KB-JD-2025R-OMTR153282-K5-P006-005",
+            "KB-JD-2025R-OMTR153282-K5-P006-003",
+            "KB-JD-2025R-OMTR153282-K5-P006-006",
+            "KB-JD-2025R-OMTR153282-K5-P006-004",
+            "KB-JD-2025R-OMTR153282-K5-P006-030",
+            "KB-JD-2025R-OMTR153282-K5-P006-031",
+            "KB-JD-2025R-OMTR153282-K5-P006-032",
+            "KB-JD-2025R-OMTR153282-K5-P005-009",
+            "KB-JD-2025R-OMTR153282-K5-P005-081",
+            "KB-JD-2025R-OMTR153282-K5-P005-080",
+            "KB-JD-2025R-OMTR153282-K5-P005-078",
+            "KB-JD-2025R-OMTR153282-K5-P004-072",
+            "KB-JD-2025R-OMTR153282-K5-P005-011",
+            "KB-JD-2025R-OMTR153282-K5-P007-003",
+            "KB-JD-2025R-OMTR153282-K5-P005-058",
+            "KB-JD-2025R-OMTR153282-K5-P005-027",
+            "KB-JD-2025R-OMTR153282-K5-P006-077",
+            "KB-JD-2025R-OMTR153282-K5-P006-017",
+            "KB-JD-2025R-OMTR153282-K5-P006-079",
+            "KB-JD-2025R-OMTR153282-K5-P006-071",
+            "KB-JD-2025R-OMTR153282-K5-P006-013",
+            "KB-JD-2025R-OMTR153282-K5-P006-020",
+            "KB-JD-2025R-OMTR153282-K5-P006-076",
+            "KB-JD-2025R-OMTR153282-K5-P006-070",
+            "KB-JD-2025R-OMTR153282-K5-P004-080",
+            "KB-JD-2025R-OMTR153282-K5-P004-083",
+            "KB-JD-2025R-OMTR153282-K5-P004-084",
+            "KB-JD-2025R-OMTR153282-K5-P004-082",
+            "KB-JD-2025R-OMTR153282-K5-P004-078",
+            "KB-JD-2025R-OMTR153282-K5-P004-044",
+            "KB-JD-2025R-OMTR153282-K5-P005-054",
+            "KB-JD-2025R-OMTR153282-K5-P006-016",
+            "KB-JD-2025R-OMTR153282-K5-P007-001",
+            "KB-JD-2025R-OMTR153282-K5-P005-033",
+            "KB-JD-2025R-OMTR153282-K5-P006-008",
+            "KB-JD-2025R-OMTR153282-K5-P005-034",
+            "KB-JD-2025R-OMTR153282-K5-P005-010",
+            "KB-JD-2025R-OMTR153282-K5-P005-079",
+            "KB-JD-2025R-OMTR153282-K5-P006-026",
+            "KB-JD-2025R-OMTR153282-K5-P004-079",
+            "KB-JD-2025R-OMTR153282-K5-P005-070",
+            "KB-JD-2025R-OMTR153282-K5-P006-029",
+            "KB-JD-2025R-OMTR153282-K5-P004-085",
+            "KB-JD-2025R-OMTR153282-K5-P118-001",
+            "KB-JD-2025R-OMTR153282-K5-P006-043",
+            "KB-JD-2025R-OMTR153282-K5-P006-009"
+          ]
+        },
+        "165": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P165-001"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P007-002",
+            "KB-JD-2025R-OMTR153282-K5-P164-002",
+            "KB-JD-2025R-OMTR153282-K5-P007-012",
+            "KB-JD-2025R-OMTR153282-K5-P005-060",
+            "KB-JD-2025R-OMTR153282-K5-P007-004",
+            "KB-JD-2025R-OMTR153282-K5-P005-018",
+            "KB-JD-2025R-OMTR153282-K5-P005-031",
+            "KB-JD-2025R-OMTR153282-K5-P006-067",
+            "KB-JD-2025R-OMTR153282-K5-P006-056",
+            "KB-JD-2025R-OMTR153282-K5-P006-007",
+            "KB-JD-2025R-OMTR153282-K5-P006-078",
+            "KB-JD-2025R-OMTR153282-K5-P005-023",
+            "KB-JD-2025R-OMTR153282-K5-P007-015",
+            "KB-JD-2025R-OMTR153282-K5-P005-032",
+            "KB-JD-2025R-OMTR153282-K5-P005-028",
+            "KB-JD-2025R-OMTR153282-K5-P005-037",
+            "KB-JD-2025R-OMTR153282-K5-P005-030",
+            "KB-JD-2025R-OMTR153282-K5-P005-029",
+            "KB-JD-2025R-OMTR153282-K5-P005-044",
+            "KB-JD-2025R-OMTR153282-K5-P004-076",
+            "KB-JD-2025R-OMTR153282-K5-P006-064",
+            "KB-JD-2025R-OMTR153282-K5-P005-001",
+            "KB-JD-2025R-OMTR153282-K5-P005-005",
+            "KB-JD-2025R-OMTR153282-K5-P005-051",
+            "KB-JD-2025R-OMTR153282-K5-P005-043",
+            "KB-JD-2025R-OMTR153282-K5-P005-039",
+            "KB-JD-2025R-OMTR153282-K5-P006-001",
+            "KB-JD-2025R-OMTR153282-K5-P006-072",
+            "KB-JD-2025R-OMTR153282-K5-P005-007",
+            "KB-JD-2025R-OMTR153282-K5-P006-051",
+            "KB-JD-2025R-OMTR153282-K5-P005-073",
+            "KB-JD-2025R-OMTR153282-K5-P006-055",
+            "KB-JD-2025R-OMTR153282-K5-P006-011",
+            "KB-JD-2025R-OMTR153282-K5-P006-044",
+            "KB-JD-2025R-OMTR153282-K5-P006-053",
+            "KB-JD-2025R-OMTR153282-K5-P006-054",
+            "KB-JD-2025R-OMTR153282-K5-P005-077",
+            "KB-JD-2025R-OMTR153282-K5-P006-050",
+            "KB-JD-2025R-OMTR153282-K5-P006-008",
+            "KB-JD-2025R-OMTR153282-K5-P006-028",
+            "KB-JD-2025R-OMTR153282-K5-P006-046",
+            "KB-JD-2025R-OMTR153282-K5-P006-015",
+            "KB-JD-2025R-OMTR153282-K5-P006-045",
+            "KB-JD-2025R-OMTR153282-K5-P006-047",
+            "KB-JD-2025R-OMTR153282-K5-P006-002",
+            "KB-JD-2025R-OMTR153282-K5-P005-022",
+            "KB-JD-2025R-OMTR153282-K5-P005-052",
+            "KB-JD-2025R-OMTR153282-K5-P005-050",
+            "KB-JD-2025R-OMTR153282-K5-P005-075",
+            "KB-JD-2025R-OMTR153282-K5-P005-076",
+            "KB-JD-2025R-OMTR153282-K5-P005-003",
+            "KB-JD-2025R-OMTR153282-K5-P005-015",
+            "KB-JD-2025R-OMTR153282-K5-P005-016",
+            "KB-JD-2025R-OMTR153282-K5-P005-069",
+            "KB-JD-2025R-OMTR153282-K5-P005-014",
+            "KB-JD-2025R-OMTR153282-K5-P005-013",
+            "KB-JD-2025R-OMTR153282-K5-P006-027",
+            "KB-JD-2025R-OMTR153282-K5-P005-065",
+            "KB-JD-2025R-OMTR153282-K5-P006-033",
+            "KB-JD-2025R-OMTR153282-K5-P006-034",
+            "KB-JD-2025R-OMTR153282-K5-P005-026",
+            "KB-JD-2025R-OMTR153282-K5-P006-052",
+            "KB-JD-2025R-OMTR153282-K5-P004-018",
+            "KB-JD-2025R-OMTR153282-K5-P005-017",
+            "KB-JD-2025R-OMTR153282-K5-P006-069",
+            "KB-JD-2025R-OMTR153282-K5-P005-057",
+            "KB-JD-2025R-OMTR153282-K5-P004-013",
+            "KB-JD-2025R-OMTR153282-K5-P004-021",
+            "KB-JD-2025R-OMTR153282-K5-P005-012",
+            "KB-JD-2025R-OMTR153282-K5-P004-042",
+            "KB-JD-2025R-OMTR153282-K5-P004-052",
+            "KB-JD-2025R-OMTR153282-K5-P004-033",
+            "KB-JD-2025R-OMTR153282-K5-P004-025",
+            "KB-JD-2025R-OMTR153282-K5-P004-034",
+            "KB-JD-2025R-OMTR153282-K5-P004-055",
+            "KB-JD-2025R-OMTR153282-K5-P005-036",
+            "KB-JD-2025R-OMTR153282-K5-P004-016",
+            "KB-JD-2025R-OMTR153282-K5-P004-027"
+          ]
+        },
+        "166": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P166-001"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P004-014",
+            "KB-JD-2025R-OMTR153282-K5-P006-001",
+            "KB-JD-2025R-OMTR153282-K5-P004-019",
+            "KB-JD-2025R-OMTR153282-K5-P004-022",
+            "KB-JD-2025R-OMTR153282-K5-P004-054",
+            "KB-JD-2025R-OMTR153282-K5-P006-019",
+            "KB-JD-2025R-OMTR153282-K5-P005-056",
+            "KB-JD-2025R-OMTR153282-K5-P005-055",
+            "KB-JD-2025R-OMTR153282-K5-P006-058",
+            "KB-JD-2025R-OMTR153282-K5-P005-042",
+            "KB-JD-2025R-OMTR153282-K5-P005-038",
+            "KB-JD-2025R-OMTR153282-K5-P006-075",
+            "KB-JD-2025R-OMTR153282-K5-P006-035",
+            "KB-JD-2025R-OMTR153282-K5-P007-029",
+            "KB-JD-2025R-OMTR153282-K5-P007-030",
+            "KB-JD-2025R-OMTR153282-K5-P007-020",
+            "KB-JD-2025R-OMTR153282-K5-P007-021",
+            "KB-JD-2025R-OMTR153282-K5-P007-022",
+            "KB-JD-2025R-OMTR153282-K5-P007-023",
+            "KB-JD-2025R-OMTR153282-K5-P007-024",
+            "KB-JD-2025R-OMTR153282-K5-P007-026",
+            "KB-JD-2025R-OMTR153282-K5-P007-027",
+            "KB-JD-2025R-OMTR153282-K5-P007-028",
+            "KB-JD-2025R-OMTR153282-K5-P007-025",
+            "KB-JD-2025R-OMTR153282-K5-P006-010",
+            "KB-JD-2025R-OMTR153282-K5-P006-068",
+            "KB-JD-2025R-OMTR153282-K5-P004-009",
+            "KB-JD-2025R-OMTR153282-K5-P005-043",
+            "KB-JD-2025R-OMTR153282-K5-P006-074",
+            "KB-JD-2025R-OMTR153282-K5-P005-071",
+            "KB-JD-2025R-OMTR153282-K5-P005-068",
+            "KB-JD-2025R-OMTR153282-K5-P005-079",
+            "KB-JD-2025R-OMTR153282-K5-P005-074",
+            "KB-JD-2025R-OMTR153282-K5-P005-080",
+            "KB-JD-2025R-OMTR153282-K5-P004-077",
+            "KB-JD-2025R-OMTR153282-K5-P005-021",
+            "KB-JD-2025R-OMTR153282-K5-P005-046",
+            "KB-JD-2025R-OMTR153282-K5-P005-045",
+            "KB-JD-2025R-OMTR153282-K5-P006-062",
+            "KB-JD-2025R-OMTR153282-K5-P006-061",
+            "KB-JD-2025R-OMTR153282-K5-P006-063",
+            "KB-JD-2025R-OMTR153282-K5-P004-052",
+            "KB-JD-2025R-OMTR153282-K5-P164-002",
+            "KB-JD-2025R-OMTR153282-K5-P007-012",
+            "KB-JD-2025R-OMTR153282-K5-P005-066",
+            "KB-JD-2025R-OMTR153282-K5-P004-033",
+            "KB-JD-2025R-OMTR153282-K5-P005-011",
+            "KB-JD-2025R-OMTR153282-K5-P004-025",
+            "KB-JD-2025R-OMTR153282-K5-P007-010",
+            "KB-JD-2025R-OMTR153282-K5-P007-011",
+            "KB-JD-2025R-OMTR153282-K5-P005-008",
+            "KB-JD-2025R-OMTR153282-K5-P005-064",
+            "KB-JD-2025R-OMTR153282-K5-P005-063",
+            "KB-JD-2025R-OMTR153282-K5-P005-002",
+            "KB-JD-2025R-OMTR153282-K5-P007-016",
+            "KB-JD-2025R-OMTR153282-K5-P006-025",
+            "KB-JD-2025R-OMTR153282-K5-P007-007",
+            "KB-JD-2025R-OMTR153282-K5-P006-059",
+            "KB-JD-2025R-OMTR153282-K5-P006-060",
+            "KB-JD-2025R-OMTR153282-K5-P005-059",
+            "KB-JD-2025R-OMTR153282-K5-P005-061",
+            "KB-JD-2025R-OMTR153282-K5-P005-062"
+          ]
+        },
+        "167": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P167-001",
+            "KB-JD-2025R-OMTR153282-K5-P167-002",
+            "KB-JD-2025R-OMTR153282-K5-P167-003",
+            "KB-JD-2025R-OMTR153282-K5-P167-004",
+            "KB-JD-2025R-OMTR153282-K5-P167-005",
+            "KB-JD-2025R-OMTR153282-K5-P167-006",
+            "KB-JD-2025R-OMTR153282-K5-P167-007",
+            "KB-JD-2025R-OMTR153282-K5-P167-008"
+          ],
+          "reused_entries": []
+        },
+        "168": {
+          "new_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P168-001",
+            "KB-JD-2025R-OMTR153282-K5-P168-002",
+            "KB-JD-2025R-OMTR153282-K5-P168-003",
+            "KB-JD-2025R-OMTR153282-K5-P168-004",
+            "KB-JD-2025R-OMTR153282-K5-P168-005",
+            "KB-JD-2025R-OMTR153282-K5-P168-006"
+          ],
+          "reused_entries": [
+            "KB-JD-2025R-OMTR153282-K5-P167-008"
+          ]
+        }
+      }
+    },
+    "SRC-JD-2025R-OMTR117482-I0-NA": {
+      "sha256": "4b95300eb198de5dfd877dc687eab7a7dec3baa8c47e2bf4cb00940c96ae973e",
+      "physical_pages": 156,
+      "reused_proof": {
+        "42": [
+          "KB-JD-2025R-OMTR153282-K5-P048-001",
+          "KB-JD-2025R-OMTR153282-K5-P048-002",
+          "KB-JD-2025R-OMTR153282-K5-P048-003",
+          "KB-JD-2025R-OMTR153282-K5-P048-004",
+          "KB-JD-2025R-OMTR153282-K5-P048-005",
+          "KB-JD-2025R-OMTR153282-K5-P048-006",
+          "KB-JD-2025R-OMTR153282-K5-P048-007",
+          "KB-JD-2025R-OMTR153282-K5-P048-008",
+          "KB-JD-2025R-OMTR153282-K5-P048-009",
+          "KB-JD-2025R-OMTR153282-K5-P048-010",
+          "KB-JD-2025R-OMTR153282-K5-P048-011",
+          "KB-JD-2025R-OMTR153282-K5-P048-012",
+          "KB-JD-2025R-OMTR153282-K5-P048-013"
+        ],
+        "45": [
+          "KB-JD-2025R-OMTR153282-K5-P051-001",
+          "KB-JD-2025R-OMTR153282-K5-P051-002",
+          "KB-JD-2025R-OMTR153282-K5-P051-003",
+          "KB-JD-2025R-OMTR153282-K5-P051-004",
+          "KB-JD-2025R-OMTR153282-K5-P051-005",
+          "KB-JD-2025R-OMTR153282-K5-P051-006",
+          "KB-JD-2025R-OMTR153282-K5-P051-007"
+        ],
+        "51": [
+          "KB-JD-2025R-OMTR153282-K5-P057-001",
+          "KB-JD-2025R-OMTR153282-K5-P057-002",
+          "KB-JD-2025R-OMTR153282-K5-P057-003",
+          "KB-JD-2025R-OMTR153282-K5-P057-004",
+          "KB-JD-2025R-OMTR153282-K5-P057-005",
+          "KB-JD-2025R-OMTR153282-K5-P057-006",
+          "KB-JD-2025R-OMTR153282-K5-P057-007",
+          "KB-JD-2025R-OMTR153282-K5-P057-008"
+        ],
+        "52": [
+          "KB-JD-2025R-OMTR153282-K5-P058-001",
+          "KB-JD-2025R-OMTR153282-K5-P058-003",
+          "KB-JD-2025R-OMTR153282-K5-P058-004",
+          "KB-JD-2025R-OMTR153282-K5-P058-005",
+          "KB-JD-2025R-OMTR153282-K5-P058-006",
+          "KB-JD-2025R-OMTR153282-K5-P058-007"
+        ],
+        "53": [
+          "KB-JD-2025R-OMTR153282-K5-P059-001",
+          "KB-JD-2025R-OMTR153282-K5-P059-002",
+          "KB-JD-2025R-OMTR153282-K5-P059-003",
+          "KB-JD-2025R-OMTR153282-K5-P059-004",
+          "KB-JD-2025R-OMTR153282-K5-P059-005",
+          "KB-JD-2025R-OMTR153282-K5-P059-006",
+          "KB-JD-2025R-OMTR153282-K5-P059-007",
+          "KB-JD-2025R-OMTR153282-K5-P059-008",
+          "KB-JD-2025R-OMTR153282-K5-P059-009",
+          "KB-JD-2025R-OMTR153282-K5-P059-010",
+          "KB-JD-2025R-OMTR153282-K5-P059-011",
+          "KB-JD-2025R-OMTR153282-K5-P059-012",
+          "KB-JD-2025R-OMTR153282-K5-P059-013",
+          "KB-JD-2025R-OMTR153282-K5-P059-014",
+          "KB-JD-2025R-OMTR153282-K5-P059-015",
+          "KB-JD-2025R-OMTR153282-K5-P059-016"
+        ],
+        "54": [
+          "KB-JD-2025R-OMTR153282-K5-P060-001",
+          "KB-JD-2025R-OMTR153282-K5-P060-002",
+          "KB-JD-2025R-OMTR153282-K5-P060-003",
+          "KB-JD-2025R-OMTR153282-K5-P060-004",
+          "KB-JD-2025R-OMTR153282-K5-P060-005",
+          "KB-JD-2025R-OMTR153282-K5-P060-006",
+          "KB-JD-2025R-OMTR153282-K5-P060-007",
+          "KB-JD-2025R-OMTR153282-K5-P060-008",
+          "KB-JD-2025R-OMTR153282-K5-P060-009"
+        ],
+        "59": [
+          "KB-JD-2025R-OMTR153282-K5-P148-006",
+          "KB-JD-2025R-OMTR153282-K5-P065-001",
+          "KB-JD-2025R-OMTR153282-K5-P065-003",
+          "KB-JD-2025R-OMTR153282-K5-P065-004",
+          "KB-JD-2025R-OMTR153282-K5-P065-005",
+          "KB-JD-2025R-OMTR153282-K5-P065-006",
+          "KB-JD-2025R-OMTR153282-K5-P065-007",
+          "KB-JD-2025R-OMTR153282-K5-P065-008",
+          "KB-JD-2025R-OMTR153282-K5-P065-009"
+        ],
+        "81": [
+          "KB-JD-2025R-OMTR153282-K5-P091-001",
+          "KB-JD-2025R-OMTR153282-K5-P091-002",
+          "KB-JD-2025R-OMTR153282-K5-P091-003",
+          "KB-JD-2025R-OMTR153282-K5-P091-004",
+          "KB-JD-2025R-OMTR153282-K5-P091-005",
+          "KB-JD-2025R-OMTR153282-K5-P091-006",
+          "KB-JD-2025R-OMTR153282-K5-P091-007",
+          "KB-JD-2025R-OMTR153282-K5-P091-008",
+          "KB-JD-2025R-OMTR153282-K5-P091-009",
+          "KB-JD-2025R-OMTR153282-K5-P091-010",
+          "KB-JD-2025R-OMTR153282-K5-P091-011",
+          "KB-JD-2025R-OMTR153282-K5-P091-012",
+          "KB-JD-2025R-OMTR153282-K5-P091-013",
+          "KB-JD-2025R-OMTR153282-K5-P091-014",
+          "KB-JD-2025R-OMTR153282-K5-P091-015",
+          "KB-JD-2025R-OMTR153282-K5-P091-016",
+          "KB-JD-2025R-OMTR153282-K5-P091-017",
+          "KB-JD-2025R-OMTR153282-K5-P091-018",
+          "KB-JD-2025R-OMTR153282-K5-P091-019",
+          "KB-JD-2025R-OMTR153282-K5-P091-020",
+          "KB-JD-2025R-OMTR153282-K5-P091-021",
+          "KB-JD-2025R-OMTR153282-K5-P091-022",
+          "KB-JD-2025R-OMTR153282-K5-P091-023",
+          "KB-JD-2025R-OMTR153282-K5-P091-024",
+          "KB-JD-2025R-OMTR153282-K5-P091-025",
+          "KB-JD-2025R-OMTR153282-K5-P091-026",
+          "KB-JD-2025R-OMTR153282-K5-P091-027",
+          "KB-JD-2025R-OMTR153282-K5-P091-028",
+          "KB-JD-2025R-OMTR153282-K5-P091-029",
+          "KB-JD-2025R-OMTR153282-K5-P091-030",
+          "KB-JD-2025R-OMTR153282-K5-P091-031"
+        ],
+        "82": [
+          "KB-JD-2025R-OMTR153282-K5-P092-001",
+          "KB-JD-2025R-OMTR153282-K5-P092-002",
+          "KB-JD-2025R-OMTR153282-K5-P092-003",
+          "KB-JD-2025R-OMTR153282-K5-P092-004",
+          "KB-JD-2025R-OMTR153282-K5-P092-005",
+          "KB-JD-2025R-OMTR153282-K5-P092-006",
+          "KB-JD-2025R-OMTR153282-K5-P092-007"
+        ],
+        "83": [
+          "KB-JD-2025R-OMTR153282-K5-P093-001",
+          "KB-JD-2025R-OMTR153282-K5-P093-002",
+          "KB-JD-2025R-OMTR153282-K5-P093-003",
+          "KB-JD-2025R-OMTR153282-K5-P093-004",
+          "KB-JD-2025R-OMTR153282-K5-P093-005",
+          "KB-JD-2025R-OMTR153282-K5-P093-006",
+          "KB-JD-2025R-OMTR153282-K5-P093-007",
+          "KB-JD-2025R-OMTR153282-K5-P093-008",
+          "KB-JD-2025R-OMTR153282-K5-P093-009",
+          "KB-JD-2025R-OMTR153282-K5-P093-010",
+          "KB-JD-2025R-OMTR153282-K5-P093-011",
+          "KB-JD-2025R-OMTR153282-K5-P093-012"
+        ],
+        "84": [
+          "KB-JD-2025R-OMTR153282-K5-P094-001",
+          "KB-JD-2025R-OMTR153282-K5-P094-002",
+          "KB-JD-2025R-OMTR153282-K5-P094-003",
+          "KB-JD-2025R-OMTR153282-K5-P094-004",
+          "KB-JD-2025R-OMTR153282-K5-P094-005"
+        ],
+        "55": [
+          "KB-JD-2025R-OMTR153282-K5-P061-001",
+          "KB-JD-2025R-OMTR153282-K5-P061-002",
+          "KB-JD-2025R-OMTR153282-K5-P061-003",
+          "KB-JD-2025R-OMTR153282-K5-P061-004",
+          "KB-JD-2025R-OMTR153282-K5-P061-005",
+          "KB-JD-2025R-OMTR153282-K5-P061-006",
+          "KB-JD-2025R-OMTR153282-K5-P061-007",
+          "KB-JD-2025R-OMTR153282-K5-P061-008",
+          "KB-JD-2025R-OMTR153282-K5-P061-009"
+        ],
+        "56": [
+          "KB-JD-2025R-OMTR153282-K5-P062-001",
+          "KB-JD-2025R-OMTR153282-K5-P062-002"
+        ],
+        "58": [
+          "KB-JD-2025R-OMTR153282-K5-P064-001",
+          "KB-JD-2025R-OMTR153282-K5-P064-002",
+          "KB-JD-2025R-OMTR153282-K5-P064-003"
+        ],
+        "60": [
+          "KB-JD-2025R-OMTR153282-K5-P066-001",
+          "KB-JD-2025R-OMTR153282-K5-P066-002",
+          "KB-JD-2025R-OMTR153282-K5-P066-003",
+          "KB-JD-2025R-OMTR153282-K5-P066-004",
+          "KB-JD-2025R-OMTR153282-K5-P066-005"
+        ],
+        "61": [
+          "KB-JD-2025R-OMTR153282-K5-P067-001",
+          "KB-JD-2025R-OMTR153282-K5-P067-002",
+          "KB-JD-2025R-OMTR153282-K5-P067-003",
+          "KB-JD-2025R-OMTR153282-K5-P067-004",
+          "KB-JD-2025R-OMTR153282-K5-P067-005",
+          "KB-JD-2025R-OMTR153282-K5-P067-006"
+        ],
+        "68": [
+          "KB-JD-2025R-OMTR153282-K5-P078-001",
+          "KB-JD-2025R-OMTR153282-K5-P078-002",
+          "KB-JD-2025R-OMTR153282-K5-P078-003",
+          "KB-JD-2025R-OMTR153282-K5-P078-004",
+          "KB-JD-2025R-OMTR153282-K5-P078-005",
+          "KB-JD-2025R-OMTR153282-K5-P078-006",
+          "KB-JD-2025R-OMTR153282-K5-P078-007",
+          "KB-JD-2025R-OMTR153282-K5-P078-008",
+          "KB-JD-2025R-OMTR153282-K5-P078-009",
+          "KB-JD-2025R-OMTR153282-K5-P078-010",
+          "KB-JD-2025R-OMTR153282-K5-P078-011",
+          "KB-JD-2025R-OMTR153282-K5-P078-012",
+          "KB-JD-2025R-OMTR153282-K5-P078-013",
+          "KB-JD-2025R-OMTR153282-K5-P078-014",
+          "KB-JD-2025R-OMTR153282-K5-P078-015",
+          "KB-JD-2025R-OMTR153282-K5-P078-016",
+          "KB-JD-2025R-OMTR153282-K5-P078-017",
+          "KB-JD-2025R-OMTR153282-K5-P078-018",
+          "KB-JD-2025R-OMTR153282-K5-P078-019",
+          "KB-JD-2025R-OMTR153282-K5-P078-020",
+          "KB-JD-2025R-OMTR153282-K5-P078-021",
+          "KB-JD-2025R-OMTR153282-K5-P078-022",
+          "KB-JD-2025R-OMTR153282-K5-P078-023",
+          "KB-JD-2025R-OMTR153282-K5-P078-024"
+        ],
+        "65": [
+          "KB-JD-2025R-OMTR153282-K5-P075-001",
+          "KB-JD-2025R-OMTR153282-K5-P075-002",
+          "KB-JD-2025R-OMTR153282-K5-P075-003",
+          "KB-JD-2025R-OMTR153282-K5-P075-004",
+          "KB-JD-2025R-OMTR153282-K5-P075-005",
+          "KB-JD-2025R-OMTR153282-K5-P075-006",
+          "KB-JD-2025R-OMTR153282-K5-P075-007",
+          "KB-JD-2025R-OMTR153282-K5-P075-008",
+          "KB-JD-2025R-OMTR153282-K5-P075-009",
+          "KB-JD-2025R-OMTR153282-K5-P075-010"
+        ],
+        "66": [
+          "KB-JD-2025R-OMTR153282-K5-P076-001",
+          "KB-JD-2025R-OMTR153282-K5-P076-002",
+          "KB-JD-2025R-OMTR153282-K5-P076-003",
+          "KB-JD-2025R-OMTR153282-K5-P076-004"
+        ]
+      }
+    }
+  },
+  "rollback": "回退本批归档提交及其发布快照，保留 PR #367。"
+}

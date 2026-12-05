@@ -373,6 +373,13 @@ function modelMentions(text: string): ModelMention[] {
   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
   const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
+    // Printed chapter pages are part of a named handbook lookup.
+    .replace(/(?<![a-z0-9-])(?:Index-\d{1,2}|\d{2,3}[A-Z]?-\d{1,2})(?![a-z0-9-])/gi, (label, offset: number, source: string) => {
+      if (!/手册|说明书|\bmanual\b/i.test(source) || !/索引|目录|页码|印刷|第.{0,10}页|哪页|\bindex\b/i.test(source)) return label;
+      if (/(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(source.slice(0, offset)) ||
+          /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(source.slice(offset + label.length))) return label;
+      return ' '.repeat(label.length);
+    })
     // Illustration numbers remain query terms, without becoming additional machine models.
     .replace(/(?<![a-z0-9-])(?:LVAL|LV)\d{5}(?![a-z0-9-])/gi, (code, offset: number, text: string) =>
       /(?:图(?:号|示|例)?\s*|\bfig(?:ure)?\.?\s+)$/i.test(text.slice(0, offset)) ||
@@ -579,7 +586,14 @@ function explicitMachineSerial(text: string): string | undefined {
 
 export function trialScopeForQuery(query: string) {
   const reports = readTrialReportNumbers(withoutReferences(query), trialReports);
-  return { identity: reports.clean, trial: readTrialScope(reports.clean, reports.allowed, trialReports) };
+  const trial = readTrialScope(reports.clean, reports.allowed, trialReports);
+  const document = withoutReferences(query, true);
+  const machineSerial = publicationIdsIn(document).length ? explicitMachineSerial(document) : undefined;
+  // A matching serial in an identified operation manual concerns that machine.
+  // An explicit report or sample request still takes its existing trial scope.
+  const manualSerial = machineSerial && trial?.serials.length === 1 && trial.serials[0] === machineSerial &&
+    !trial.sourceIds && !trial.sampleNumbers.length && !/试验|样机|报告|鉴定/.test(document);
+  return { identity: reports.clean, trial: manualSerial ? undefined : trial };
 }
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
@@ -739,7 +753,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(publicationIdsIn(documentQuery).length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
