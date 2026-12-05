@@ -1869,6 +1869,13 @@
       "base": "4.1.120",
       "version": "4.1.121",
       "date": "2026-12-05"
+    },
+    {
+      "id": "kb-deere-2025r-k5-maintenance-675-20261205",
+      "kind": "knowledge",
+      "base": "4.1.121",
+      "version": "4.1.122",
+      "date": "2026-12-05"
     }
   ]
 }
