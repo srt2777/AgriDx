@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type Ref } from 'react';
 import { preloadPage } from '@/lib/page-loaders';
 import { publicAsset } from '@/lib/public-asset';
 import { BookOpen, Boxes, Globe, House, MessageSquare, PanelLeftClose, PanelLeftOpen, Wrench, Activity, Tractor, Database, SlidersHorizontal, ListChecks } from 'lucide-react';
@@ -18,7 +18,7 @@ import './new-version-shell.css';
 const NAV_ICONS = { '/': House, '/knowledge': BookOpen, '/chat': MessageSquare, '/models': Wrench, '/fault-detection': Activity, '/workspace/assets': Tractor, '/workspace/data': Database, '/workspace/commands': SlidersHorizontal, '/workspace/records': ListChecks, '/showroom': Boxes } as const;
 
 /** Shared chrome for the modern workspace. */
-export function NewVersionShell() {
+export function NewVersionShell({ mainContentRef }: { mainContentRef?: Ref<HTMLElement> }) {
   const [navigationCollapsed, setNavigationCollapsed] = useState(() => {
     try {
       const saved = localStorage.getItem('agridx-modern-sidebar-collapsed');
@@ -94,7 +94,7 @@ export function NewVersionShell() {
         </aside>
         <div className="new-version-content">
           <nav className="new-version-breadcrumb" aria-label={t('当前位置', 'Breadcrumb')}><ol>{place.breadcrumbs.map((crumb, index) => <li key={crumb.path}>{index === place.breadcrumbs.length - 1 ? <span aria-current="page">{t(crumb.zh, crumb.en)}</span> : <Link to={crumb.path}>{t(crumb.zh, crumb.en)}</Link>}</li>)}</ol></nav>
-          <main id="main-content" className="new-version-main" tabIndex={-1}><Outlet /></main>
+          <main id="main-content" className="new-version-main" tabIndex={-1} ref={mainContentRef}>{!mainContentRef && <Outlet />}</main>
           <SiteStatusBar />
         </div>
       </div>
