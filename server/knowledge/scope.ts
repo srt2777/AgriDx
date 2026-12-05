@@ -259,8 +259,8 @@ function withoutHydraulicTestPortLabels(text: string): string {
 
 const biodieselGrade = 'b(?:100|[1-9]\\d?|0)';
 const biodieselRange = `${biodieselGrade}(?:\\s*(?:至|到|~|～|–|—|-)\\s*${biodieselGrade})?`;
-const gradeAfterFuel = new RegExp(`((?:生物柴油(?:的)?(?:允许范围|掺混比例|等级|标号|可用|可到|使用|上限)?|\\bbiodiesel(?:\\s+blend)?)\\s*(?:为|是|[:：=])?\\s*)(${biodieselRange})(?![a-z0-9_.-])`, 'gi');
-const gradeBeforeFuel = new RegExp(`(?<![a-z0-9_.-])${biodieselRange}(?=\\s*(?:[-－]|以上|以下)?\\s*(?:浓度)?(?:的)?(?:生物柴油|燃油维护周期|biodiesel\\b))`, 'gi');
+const gradeAfterFuel = new RegExp(`((?:生物柴油(?:的)?(?:允许范围|掺混比例|等级|标号|可用|可到|使用|(?:常规)?(?:浓度|掺混比例)?上限)?|\\bbiodiesel(?:\\s+blend)?)\\s*(?:为|是|[:：=])?\\s*)(${biodieselRange})(?![a-z0-9_.-])`, 'gi');
+const gradeBeforeFuel = new RegExp(`(?<![a-z0-9_.-])${biodieselRange}(?=\\s*(?:[-－]|以上|以下|或更低|或更高)?\\s*(?:浓度)?(?:的)?(?:生物柴油|燃油维护周期|biodiesel\\b))`, 'gi');
 const gradeBeforeService = new RegExp(`((?:改用|换用)\\s*(?:高于|低于)\\s*)(${biodieselGrade})(?=\\s*前(?:建议|应|须|需)?(?:先)?更换机油)`, 'gi');
 // Handbook titles put the grades after a topic phrase and a colon, e.g.
 // 《生物柴油使用要求与限制：B20与B100功率经济性影响》— the label and the
@@ -346,11 +346,14 @@ function readInstalledEngines(text: string) {
 
 // An electrical table's F01 is a fuse position. Preserve explicit model names.
 function withoutFusePositionLabels(text: string): string {
-  return text.replace(/(?<![a-z0-9_.-])F\d{1,2}(?![a-z0-9_.-])/gi, (label, index: number) => {
+  return text.replace(/(?<![a-z0-9_.-])(?:[FK]\d{1,2}|[A-E](?:1[0-2]|[1-9]))(?![a-z0-9_.-])/gi, (label, index: number) => {
     const left = text.slice(Math.max(0, index - 60), index).split(/[。；！？\n]/).at(-1) ?? '';
     const right = text.slice(index + label.length, index + label.length + 24).split(/[。；！？\n]/)[0];
     if (/(?:芬特|\bfendt|型号|机型)\s*[:：=]?\s*(?:为|是)?\s*$/i.test(left)) return label;
-    return /保险(?:丝|盒)|熔断(?:器|丝)|\bfuses?\b/i.test(left + right) ? ' '.repeat(label.length) : label;
+    const position = left + right;
+    const context = /^F/i.test(label) ? /保险(?:丝|盒)|熔断(?:器|丝)|\bfuses?\b|负载中心|TR128524/i
+      : /保险盒|负载中心|TR128524|熔断器(?:盒|座)|\bfuse box\b/i;
+    return context.test(position) ? ' '.repeat(label.length) : label;
   });
 }
 
@@ -370,6 +373,11 @@ function modelMentions(text: string): ModelMention[] {
   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
   const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
+    // Illustration numbers remain query terms, without becoming additional machine models.
+    .replace(/(?<![a-z0-9-])(?:LVAL|LV)\d{5}(?![a-z0-9-])/gi, (code, offset: number, text: string) =>
+      /(?:图(?:号|示|例)?\s*|\bfig(?:ure)?\.?\s+)$/i.test(text.slice(0, offset)) ||
+      /^\s*(?:图|的?\s*[A-H](?![a-z0-9]))/i.test(text.slice(offset + code.length))
+        ? ' '.repeat(code.length) : code)
     // Illustration IDs stay searchable while machine identity ignores a named figure.
     .replace(/((?:图(?:号)?\s*|\bfig(?:ure)?\.?\s+))([RTX]\s*\d{4,6})(?![a-z0-9])/gi,
       (_match, label: string, number: string) => label + ' '.repeat(number.length))

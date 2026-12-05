@@ -3,7 +3,7 @@ import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
-import { matchesManualLookupTerm, hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+import { deereFigureNumbers, matchesManualLookupTerm, hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
@@ -138,18 +138,27 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
     ? question.replace(/(?:停到明天|正常停放一晚)继续作业(?=[，,])/, '短期停放') : question;
   const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
     .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
-  if (!/哪|多少|几(?:号|个|种|根|针|安|组|路|处|只|点|次|回|圈|槽|声|格|齿|秒|分钟|小时|升|毫升|毫米|厘米|牛米)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分|选|变化)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+  if (!/哪|多少|几(?:号|个|种|根|针|安|组|路|处|只|点|次|回|圈|槽|声|格|齿|秒|分钟|小时|升|毫升|毫米|厘米|牛米)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|找谁|联系谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分|选|变化)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
   const originalQuery = question.normalize('NFKC');
   const query = normalize(question);
+  // A leading sentence that only establishes the manual is common in natural
+  // questions. Use the rest as a tie-breaker so this context does not select
+  // a cover fact merely because it mentions the edition or market.
+  const contextEnd = originalQuery.indexOf('。');
+  const header = contextEnd < 0 ? '' : originalQuery.slice(0, contextEnd);
+  const subject = manualNumbersIn(header).length && /手册|说明书/.test(header) ?
+    originalQuery.slice(contextEnd + 1).trim() : '';
+  const normalizedSubject = normalize(subject);
   // The same device can receive IGN and BAT through different load centers.
   // A named box or subtable in the question must occur in the selected figure.
   const boxIds = (text: string) => [...text.matchAll(/\bPLB-([A-Z])(?:-(\d+))?\b/gi)]
     .map(match => [match[1].toUpperCase(), match[2]] as const);
   const requestedBoxes = boxIds(question);
-  const candidates: { chunk: KnowledgeChunk; text: string; score: number; boundary: boolean }[] = [];
+  const requestedFigures = deereFigureNumbers(question);
+  const candidates: { chunk: KnowledgeChunk; text: string; score: number; boundary: boolean; subjectMatch: boolean }[] = [];
   for (const chunk of chunks) {
     if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
     for (const field of fields(chunk.text)) {
@@ -157,18 +166,21 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       if (chunk.entryType === '资料核验' && field.label !== '图表边界') continue;
       const [terms, answer] = field.text.split('｜');
       if (!answer || assessSuggestedAction(answer).restricted) continue;
+      if (requestedFigures.some(figure => !deereFigureNumbers(terms + " " + answer).includes(figure))) continue;
       const figureBoxes = boxIds(answer);
       if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
       const groups = terms.split('＋').map(group => group.split('、').map(normalize)
         .filter(term => term.length > 1 && matchesManualLookupTerm(originalQuery, query, term)));
       if (groups.some(group => !group.length)) continue;
       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
-      candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界' });
+      const subjectMatch = Boolean(subject) && groups.every(group =>
+        group.some(term => matchesManualLookupTerm(subject, normalizedSubject, term)));
+      candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界', subjectMatch });
     }
   }
-  candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) || b.score - a.score);
+  candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) || Number(b.subjectMatch) - Number(a.subjectMatch) || b.score - a.score);
   const best = candidates[0];
-  if (best && !candidates.some(other => other.boundary === best.boundary && other.score === best.score &&
+  if (best && !candidates.some(other => other.boundary === best.boundary && other.subjectMatch === best.subjectMatch && other.score === best.score &&
     (other.chunk.entryId !== best.chunk.entryId || other.text !== best.text))) return best;
 }
 

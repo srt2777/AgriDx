@@ -1,8 +1,21 @@
 import type { KnowledgeChunk } from './retriever';
 import type { DiagnosticCoverageKey, ReferenceVerification } from '../../shared/diagnosis';
 
+/** Deere component illustrations carry a distinct family number in the handbook. */
+export function deereFigureNumbers(text: string): string[] {
+  return [...new Set([...text.matchAll(/(?<![a-z0-9-])(?:LVAL|LV)\d{5}(?![a-z0-9-])/gi)]
+    .map(match => match[0].toUpperCase()))];
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  const figureLetter = /^图([a-h])$/i.exec(term);
+  if (figureLetter) {
+    const label = figureLetter[1];
+    return new RegExp(`(?:图\\s*(?:中|的)?\\s*|的\\s*|(?<![a-z0-9])标(?:注|记|为)\\s*)${label}(?![a-z0-9])|(?<![a-z0-9])${label}\\s*(?:位|点|标记)`, 'i').test(query);
+  }
+  const fusePosition = /^([A-E](?:1[0-2]|[1-9]))(?:位|格)$/i.exec(term);
+  if (fusePosition) return new RegExp(`(?<![a-z0-9])${fusePosition[1]}(?![a-z0-9])`, 'i').test(query);
   if (!compactQuery.includes(term)) return false;
   const size = /^(m|li)(\d{1,3})$/i.exec(term);
   if (size) return new RegExp(`(?<![a-z0-9])${size[1]}\\s*${size[2]}(?![\\d.])`, 'i').test(query);

@@ -1,0 +1,89 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 101,
+    "printed_page": "200B-1",
+    "original_render_sha256": "0713fd9da76e1612bca6757820f084be975c222f1388e1a325377195550e703f",
+    "review_note": "逐项核对 12 项按需保养。保留按需条件并与固定时数表独立引用。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P101-001",
+      "KB-JD-2025R-OMTR153282-K5-P101-002",
+      "KB-JD-2025R-OMTR153282-K5-P101-003",
+      "KB-JD-2025R-OMTR153282-K5-P101-004",
+      "KB-JD-2025R-OMTR153282-K5-P101-005",
+      "KB-JD-2025R-OMTR153282-K5-P101-006",
+      "KB-JD-2025R-OMTR153282-K5-P101-007",
+      "KB-JD-2025R-OMTR153282-K5-P101-008",
+      "KB-JD-2025R-OMTR153282-K5-P101-009",
+      "KB-JD-2025R-OMTR153282-K5-P101-010",
+      "KB-JD-2025R-OMTR153282-K5-P101-011",
+      "KB-JD-2025R-OMTR153282-K5-P101-012"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 102,
+    "printed_page": "210-1",
+    "original_render_sha256": "d80eeb0204d8fdc0a53d8b6547d570ae1cab6084b047cdbaed45db94a49017f3",
+    "review_note": "该页只有一个操纵和仪表保养的部件查阅指引。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P102-001"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 103,
+    "printed_page": "220-1",
+    "original_render_sha256": "c24cfb194595230d79fe225a88e6158fa695d0a28941f10f6b039e274f5389d6",
+    "review_note": "核对日常起动清单及油尺操作图。排放服务主体与废气防护沿用本册第 2 页及第 26、49 页既有知识。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P103-001",
+      "KB-JD-2025R-OMTR153282-K5-P103-002",
+      "KB-JD-2025R-OMTR153282-K5-P103-003",
+      "KB-JD-2025R-OMTR153282-K5-P103-004",
+      "KB-JD-2025R-OMTR153282-K5-P103-005",
+      "KB-JD-2025R-OMTR153282-K5-P103-006",
+      "KB-JD-2025R-OMTR153282-K5-P103-007",
+      "KB-JD-2025R-OMTR153282-K5-P103-008",
+      "KB-JD-2025R-OMTR153282-K5-P103-009",
+      "KB-JD-2025R-OMTR153282-K5-P103-010",
+      "KB-JD-2025R-OMTR153282-K5-P103-011",
+      "KB-JD-2025R-OMTR153282-K5-P103-012",
+      "KB-JD-2025R-OMTR153282-K5-P103-013",
+      "KB-JD-2025R-OMTR153282-K5-P103-014"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P002-018",
+      "KB-JD-2025R-OMTR153282-K5-P002-019",
+      "KB-JD-2025R-OMTR153282-K5-P026-008",
+      "KB-JD-2025R-OMTR153282-K5-P049-001",
+      "KB-JD-2025R-OMTR153282-K5-P091-001",
+      "KB-JD-2025R-OMTR153282-K5-P091-002",
+      "KB-JD-2025R-OMTR153282-K5-P091-006"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 104,
+    "printed_page": "220-2",
+    "original_render_sha256": "ba6846d288bad167c37e86d0713e75ca29566e7f7368f40affc86bb49b735110",
+    "review_note": "逐图核对油尺范围 B/C、补油图 D、换油图 A/B/C 和滤芯锁紧量。曲轴箱容量沿用第 147 物理页原表。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P104-001",
+      "KB-JD-2025R-OMTR153282-K5-P104-002",
+      "KB-JD-2025R-OMTR153282-K5-P104-003",
+      "KB-JD-2025R-OMTR153282-K5-P104-004",
+      "KB-JD-2025R-OMTR153282-K5-P104-005",
+      "KB-JD-2025R-OMTR153282-K5-P104-006",
+      "KB-JD-2025R-OMTR153282-K5-P104-007",
+      "KB-JD-2025R-OMTR153282-K5-P104-008",
+      "KB-JD-2025R-OMTR153282-K5-P104-009",
+      "KB-JD-2025R-OMTR153282-K5-P104-010",
+      "KB-JD-2025R-OMTR153282-K5-P104-011",
+      "KB-JD-2025R-OMTR153282-K5-P104-012"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P147-006"
+    ]
+  }
+]

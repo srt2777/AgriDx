@@ -1,0 +1,27 @@
+{
+  "id": "kb-jd2025r-k5-maintenance-review-20261205",
+  "base_commit": "4895ad94fec0e7ad1f82144a2043ac8b2456b2a9",
+  "base_kb_version": "2026.12.8",
+  "source_id": "SRC-JD-2025R-OMTR153282-K5",
+  "manual": "OMTR153282 K5 北美英文版",
+  "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+  "source_physical_pages": 168,
+  "proposed_unique_new_entries": 675,
+  "reviewed_physical_pages": 64,
+  "deduplicated_citations": 9,
+  "previous_citation_links": 48,
+  "document_mapping_fixes": [
+    "KB-JD-2025R-OMTR153282-K5-P064-003",
+    "KB-JD-2025R-OMTR153282-K5-P083-001",
+    "KB-JD-2025R-OMTR153282-K5-P102-001"
+  ],
+  "by_type": {
+    "操作/维护知识": 230,
+    "资料核验": 40,
+    "安全操作": 105,
+    "机型资料": 277,
+    "资料索引": 9,
+    "维护/故障知识": 14
+  },
+  "approved": false
+}

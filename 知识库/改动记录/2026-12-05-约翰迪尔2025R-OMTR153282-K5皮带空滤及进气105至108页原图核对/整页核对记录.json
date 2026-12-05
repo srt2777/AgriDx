@@ -1,0 +1,102 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 105,
+    "printed_page": "220-3",
+    "original_render_sha256": "14968257fd377888c9ce34deaebce3a381026217fe51feb94f589d95bacd2454",
+    "review_note": "分列橡胶排尘阀及发电机皮带原图和问答，对照原表 75 lbf、334 N、9 mm 和 3/8 in。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P105-001",
+      "KB-JD-2025R-OMTR153282-K5-P105-002",
+      "KB-JD-2025R-OMTR153282-K5-P105-003",
+      "KB-JD-2025R-OMTR153282-K5-P105-004",
+      "KB-JD-2025R-OMTR153282-K5-P105-005",
+      "KB-JD-2025R-OMTR153282-K5-P105-006",
+      "KB-JD-2025R-OMTR153282-K5-P105-007",
+      "KB-JD-2025R-OMTR153282-K5-P105-008",
+      "KB-JD-2025R-OMTR153282-K5-P105-009",
+      "KB-JD-2025R-OMTR153282-K5-P105-010",
+      "KB-JD-2025R-OMTR153282-K5-P105-011",
+      "KB-JD-2025R-OMTR153282-K5-P105-012",
+      "KB-JD-2025R-OMTR153282-K5-P105-013",
+      "KB-JD-2025R-OMTR153282-K5-P105-014",
+      "KB-JD-2025R-OMTR153282-K5-P105-015",
+      "KB-JD-2025R-OMTR153282-K5-P105-016",
+      "KB-JD-2025R-OMTR153282-K5-P105-017",
+      "KB-JD-2025R-OMTR153282-K5-P105-018",
+      "KB-JD-2025R-OMTR153282-K5-P105-019",
+      "KB-JD-2025R-OMTR153282-K5-P105-020"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 106,
+    "printed_page": "220-4",
+    "original_render_sha256": "d1467e64290dd6b426a3a4b25abb147ad074600beb24c291c9418309bc85099b",
+    "review_note": "核对皮带更换后续四步，以及前侧格栅和发动机舱清洁。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P106-001",
+      "KB-JD-2025R-OMTR153282-K5-P106-002",
+      "KB-JD-2025R-OMTR153282-K5-P106-003",
+      "KB-JD-2025R-OMTR153282-K5-P106-004",
+      "KB-JD-2025R-OMTR153282-K5-P106-005"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 107,
+    "printed_page": "230-1",
+    "original_render_sha256": "fac5ece209f50657eced2aa6ee13364c508c5423b6da5875cfbebe278953f84d",
+    "review_note": "核对主、副空气滤芯原图、气筒和锁扣，阻力指示器的读数及复位续下页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P107-001",
+      "KB-JD-2025R-OMTR153282-K5-P107-002",
+      "KB-JD-2025R-OMTR153282-K5-P107-003",
+      "KB-JD-2025R-OMTR153282-K5-P107-004",
+      "KB-JD-2025R-OMTR153282-K5-P107-005",
+      "KB-JD-2025R-OMTR153282-K5-P107-006",
+      "KB-JD-2025R-OMTR153282-K5-P107-007",
+      "KB-JD-2025R-OMTR153282-K5-P107-008",
+      "KB-JD-2025R-OMTR153282-K5-P107-009",
+      "KB-JD-2025R-OMTR153282-K5-P107-010",
+      "KB-JD-2025R-OMTR153282-K5-P107-011",
+      "KB-JD-2025R-OMTR153282-K5-P107-012",
+      "KB-JD-2025R-OMTR153282-K5-P107-013",
+      "KB-JD-2025R-OMTR153282-K5-P107-014",
+      "KB-JD-2025R-OMTR153282-K5-P107-015",
+      "KB-JD-2025R-OMTR153282-K5-P107-016"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 108,
+    "printed_page": "230-2",
+    "original_render_sha256": "ff8d1ed8dc5e549cb53133d932b1f4343ad906a08e6192258bd4a4a95fe9119e",
+    "review_note": "核对阻力状态红窗、副页驾驶室与进气软管原图、油水分离器注意事项。驾驶室类别引用本册第 40 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P108-001",
+      "KB-JD-2025R-OMTR153282-K5-P108-002",
+      "KB-JD-2025R-OMTR153282-K5-P108-003",
+      "KB-JD-2025R-OMTR153282-K5-P108-004",
+      "KB-JD-2025R-OMTR153282-K5-P108-006",
+      "KB-JD-2025R-OMTR153282-K5-P108-007",
+      "KB-JD-2025R-OMTR153282-K5-P108-008",
+      "KB-JD-2025R-OMTR153282-K5-P108-009",
+      "KB-JD-2025R-OMTR153282-K5-P108-010",
+      "KB-JD-2025R-OMTR153282-K5-P108-011",
+      "KB-JD-2025R-OMTR153282-K5-P108-012",
+      "KB-JD-2025R-OMTR153282-K5-P108-013",
+      "KB-JD-2025R-OMTR153282-K5-P108-014",
+      "KB-JD-2025R-OMTR153282-K5-P108-015"
+    ],
+    "canonical_overlaps": [
+      {
+        "physical_page": 108,
+        "printed_page": "230-2",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P108-005",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P040-001",
+        "reason": "同一 K5 原册再次确认同一驾驶室第 1 类，保留本页补充引用。"
+      }
+    ]
+  }
+]

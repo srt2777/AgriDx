@@ -1,0 +1,79 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 66,
+    "printed_page": "70A-2",
+    "original_render_sha256": "6007a8c9cf6e09b49f6633fec9bf4c5e11dd26d1a5f0f35c975fbe28e03ae5c1",
+    "review_note": "核对维修支承禁用边界、挂接、前后找平和左右找平步骤。左右找平的紧固续句在第 67 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P066-001",
+      "KB-JD-2025R-OMTR153282-K5-P066-002",
+      "KB-JD-2025R-OMTR153282-K5-P066-003",
+      "KB-JD-2025R-OMTR153282-K5-P066-004",
+      "KB-JD-2025R-OMTR153282-K5-P066-005"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 67,
+    "printed_page": "70A-3",
+    "original_render_sha256": "3be8e39875c1220dc80965fa4e81d4d3d22e6415e989a901bea03ac9029ada48",
+    "review_note": "核对防摆花篮螺栓、后牵引板、选装 iMatch 和接口销套。实车牵引负荷查规格页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P067-001",
+      "KB-JD-2025R-OMTR153282-K5-P067-002",
+      "KB-JD-2025R-OMTR153282-K5-P067-003",
+      "KB-JD-2025R-OMTR153282-K5-P067-004",
+      "KB-JD-2025R-OMTR153282-K5-P067-005",
+      "KB-JD-2025R-OMTR153282-K5-P067-006"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 68,
+    "printed_page": "70A-4",
+    "original_render_sha256": "e9506546c42f81456c335a2f94a7756e9a5c5b4e53236379e933b56cb23d697f",
+    "review_note": "核对 iMatch 调整螺栓扭矩和装具挂接，逐项核对前置 A 形架爆炸图 A 至 I。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P068-001",
+      "KB-JD-2025R-OMTR153282-K5-P068-002",
+      "KB-JD-2025R-OMTR153282-K5-P068-003",
+      "KB-JD-2025R-OMTR153282-K5-P068-004",
+      "KB-JD-2025R-OMTR153282-K5-P068-005",
+      "KB-JD-2025R-OMTR153282-K5-P068-006",
+      "KB-JD-2025R-OMTR153282-K5-P068-007",
+      "KB-JD-2025R-OMTR153282-K5-P068-008",
+      "KB-JD-2025R-OMTR153282-K5-P068-009",
+      "KB-JD-2025R-OMTR153282-K5-P068-010",
+      "KB-JD-2025R-OMTR153282-K5-P068-011",
+      "KB-JD-2025R-OMTR153282-K5-P068-012",
+      "KB-JD-2025R-OMTR153282-K5-P068-013"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 69,
+    "printed_page": "70A-5",
+    "original_render_sha256": "f3b90bf50f477f21128b8ab356c162318b4e3695e03f4458a5dce7ef097e4ec5",
+    "review_note": "核对前悬挂油缸销、铰接销和保持杆三张配装图，并分别记录 SCV 的升降方向和运输锁。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P069-001",
+      "KB-JD-2025R-OMTR153282-K5-P069-002",
+      "KB-JD-2025R-OMTR153282-K5-P069-003",
+      "KB-JD-2025R-OMTR153282-K5-P069-004"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 70,
+    "printed_page": "70A-6",
+    "original_render_sha256": "517bab4efd95b6bf2c278016687264a9408f8275d663405557efb2422181f565",
+    "review_note": "核对前置悬挂同装载机的装配和拆卸、前 PTO 互斥、下降接头和运输阀。解除运输锁的续段在第 71 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P070-001",
+      "KB-JD-2025R-OMTR153282-K5-P070-002",
+      "KB-JD-2025R-OMTR153282-K5-P070-003",
+      "KB-JD-2025R-OMTR153282-K5-P070-004"
+    ]
+  }
+]

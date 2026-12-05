@@ -1,0 +1,38 @@
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F01","position":["E1","E2"],"print_description":"TAIL LIGHTS","amperage":10}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F02","position":["E11","E12"],"print_description":"HEAD LIGHT","amperage":10}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F03","position":["E3","E4"],"print_description":"WORK LIGHT","amperage":20}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F04","position":["D10","D11"],"print_description":"BRAKE LIGHT","amperage":10}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F05","position":["E5","E6"],"print_description":"IGN RUN PWR","amperage":15}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F06","position":["D8","D9"],"print_description":"VBATT","amperage":20}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F07","position":["E9","E10"],"print_description":"LIGHT SWITCH","amperage":30}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F08","position":["E7","E8"],"print_description":"PWR PORT/BATT PWR JNCT BLK","amperage":15}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F11","position":["C8","C9"],"print_description":"ACC PWR JNCT BLK","amperage":10}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F13","position":["B9","B10"],"print_description":"AUX PWR","amperage":30}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F14","position":["B11","B12"],"print_description":"AIR RIDE SEAT","amperage":15}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"F21","position":["C10","C11"],"print_description":"CAB PWR","amperage":30}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","printed_code":"K14","position":["A1","A2","B1","B2"],"print_description":"BRAKE LIGHTS RELAY","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["C1","C2"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["D1","D2"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["A3","A4"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["B3","B4"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["C3","C4"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["D3","D4"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["A5","A6"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["B5","B6"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["C5","C6"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["D5","D6"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["A8","A9"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["A10","A11"],"print_description":"NONE","amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["A7"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["B7"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["C7"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["D7"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["B8"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["A12"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["C12"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LVP15559","table":"TR128524","position":["D12"],"print_description":null,"amperage":null}
+{"printed_page":"240-5","physical_page":118,"figure":"LV30533","position":["A"],"print_description":"Fan Fuse","amperage":10,"configuration":"CAB"}
+{"printed_page":"240-5","physical_page":118,"figure":"LV30533","position":["B"],"print_description":"Rear Wiper Fuse","amperage":7.5,"configuration":"CAB"}
+{"printed_page":"240-5","physical_page":118,"figure":"LV30533","position":["C"],"print_description":"Front Wiper Fuse","amperage":7.5,"configuration":"CAB"}
+{"printed_page":"240-5","physical_page":118,"figure":"LV30533","position":["D"],"print_description":"Work Light Fuse","amperage":5,"configuration":"CAB"}
+{"printed_page":"240-5","physical_page":118,"figure":"LV30533","position":["E"],"print_description":"Beacon Light Fuse","amperage":10,"configuration":"CAB"}

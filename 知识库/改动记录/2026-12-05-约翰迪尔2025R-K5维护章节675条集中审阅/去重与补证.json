@@ -1,0 +1,261 @@
+{
+  "canonical_overlaps": [
+    {
+      "physical_page": 65,
+      "printed_page": "70A-1",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P065-002",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P148-006",
+      "reason": "同一原册同一三点悬挂有限一类的事实，操作章原页保留作规格表的补充引文。"
+    },
+    {
+      "physical_page": 74,
+      "printed_page": "70B-1",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-001",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-001",
+      "reason": "同册 X9811 安全条文再次出现。"
+    },
+    {
+      "physical_page": 74,
+      "printed_page": "70B-1",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-001",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-002",
+      "reason": "同册 X9811 安全条文再次出现。"
+    },
+    {
+      "physical_page": 74,
+      "printed_page": "70B-1",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-001",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-003",
+      "reason": "同册 X9811 安全条文再次出现。"
+    },
+    {
+      "physical_page": 74,
+      "printed_page": "70B-1",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-002",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-005",
+      "reason": "同册 X9811 安全条文再次出现。"
+    },
+    {
+      "physical_page": 74,
+      "printed_page": "70B-1",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-002",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-006",
+      "reason": "同册 X9811 安全条文再次出现。"
+    },
+    {
+      "physical_page": 74,
+      "printed_page": "70B-1",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P074-003",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P029-004",
+      "reason": "同册 X9811 安全条文再次出现。"
+    },
+    {
+      "physical_page": 89,
+      "printed_page": "100-2",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P089-001",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P020-012",
+      "reason": "同册通用与运输专章的无制动拖挂 32 km/h 及更低限速是同一事实。"
+    },
+    {
+      "physical_page": 108,
+      "printed_page": "230-2",
+      "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P108-005",
+      "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P040-001",
+      "reason": "同一 K5 原册再次确认同一驾驶室第 1 类，保留本页补充引用。"
+    }
+  ],
+  "linked_existing": [
+    {
+      "physical_page": 84,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P015-012"
+    },
+    {
+      "physical_page": 84,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P016-002"
+    },
+    {
+      "physical_page": 84,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P016-003"
+    },
+    {
+      "physical_page": 84,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P016-019"
+    },
+    {
+      "physical_page": 88,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P020-002"
+    },
+    {
+      "physical_page": 88,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P020-008"
+    },
+    {
+      "physical_page": 89,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P020-004"
+    },
+    {
+      "physical_page": 89,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P020-006"
+    },
+    {
+      "physical_page": 89,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P067-003"
+    },
+    {
+      "physical_page": 89,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P067-004"
+    },
+    {
+      "physical_page": 103,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P002-018"
+    },
+    {
+      "physical_page": 103,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P002-019"
+    },
+    {
+      "physical_page": 103,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P026-008"
+    },
+    {
+      "physical_page": 103,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P049-001"
+    },
+    {
+      "physical_page": 103,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-001"
+    },
+    {
+      "physical_page": 103,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-002"
+    },
+    {
+      "physical_page": 103,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P091-006"
+    },
+    {
+      "physical_page": 104,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-006"
+    },
+    {
+      "physical_page": 111,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P110-011"
+    },
+    {
+      "physical_page": 111,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P110-012"
+    },
+    {
+      "physical_page": 111,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P110-013"
+    },
+    {
+      "physical_page": 112,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P110-011"
+    },
+    {
+      "physical_page": 112,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P110-012"
+    },
+    {
+      "physical_page": 112,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P110-013"
+    },
+    {
+      "physical_page": 113,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P112-010"
+    },
+    {
+      "physical_page": 113,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P112-011"
+    },
+    {
+      "physical_page": 113,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P112-012"
+    },
+    {
+      "physical_page": 114,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P023-010"
+    },
+    {
+      "physical_page": 114,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P023-011"
+    },
+    {
+      "physical_page": 114,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P023-013"
+    },
+    {
+      "physical_page": 114,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P024-001"
+    },
+    {
+      "physical_page": 114,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P024-002"
+    },
+    {
+      "physical_page": 115,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P023-010"
+    },
+    {
+      "physical_page": 115,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P023-011"
+    },
+    {
+      "physical_page": 115,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P023-013"
+    },
+    {
+      "physical_page": 115,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P024-001"
+    },
+    {
+      "physical_page": 115,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P024-002"
+    },
+    {
+      "physical_page": 121,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P120-008"
+    },
+    {
+      "physical_page": 121,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P120-010"
+    },
+    {
+      "physical_page": 121,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P120-011"
+    },
+    {
+      "physical_page": 123,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P122-006"
+    },
+    {
+      "physical_page": 123,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P122-007"
+    },
+    {
+      "physical_page": 123,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P122-009"
+    },
+    {
+      "physical_page": 123,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P122-010"
+    },
+    {
+      "physical_page": 123,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P122-011"
+    },
+    {
+      "physical_page": 123,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P122-012"
+    },
+    {
+      "physical_page": 125,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P124-001"
+    },
+    {
+      "physical_page": 125,
+      "entry_id": "KB-JD-2025R-OMTR153282-K5-P147-008"
+    }
+  ]
+}

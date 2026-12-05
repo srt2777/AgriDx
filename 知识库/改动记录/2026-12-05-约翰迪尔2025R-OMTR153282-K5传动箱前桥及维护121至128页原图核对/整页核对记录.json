@@ -1,0 +1,154 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 121,
+    "printed_page": "250A-2",
+    "original_render_sha256": "69d31728ca802fdc011c48c5eb39cbf6931fc89fa91235359615e2d38175e23d",
+    "review_note": "核对变速箱和桥滤图、预注液比例及滤芯附加旋紧范围，引用第120页冷却防烫与清洁。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P121-001",
+      "KB-JD-2025R-OMTR153282-K5-P121-002",
+      "KB-JD-2025R-OMTR153282-K5-P121-003",
+      "KB-JD-2025R-OMTR153282-K5-P121-004",
+      "KB-JD-2025R-OMTR153282-K5-P121-005",
+      "KB-JD-2025R-OMTR153282-K5-P121-006",
+      "KB-JD-2025R-OMTR153282-K5-P121-007",
+      "KB-JD-2025R-OMTR153282-K5-P121-008",
+      "KB-JD-2025R-OMTR153282-K5-P121-009",
+      "KB-JD-2025R-OMTR153282-K5-P121-010",
+      "KB-JD-2025R-OMTR153282-K5-P121-011",
+      "KB-JD-2025R-OMTR153282-K5-P121-012",
+      "KB-JD-2025R-OMTR153282-K5-P121-013"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P120-008",
+      "KB-JD-2025R-OMTR153282-K5-P120-010",
+      "KB-JD-2025R-OMTR153282-K5-P120-011"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 122,
+    "printed_page": "250A-3",
+    "original_render_sha256": "7a26265c8f5d006272d904beed526d2eae1e1d35e99ebef0df6e67459a35fd3e",
+    "review_note": "逐图确认吸油口、歧管、滤网与承载支撑条件。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P122-001",
+      "KB-JD-2025R-OMTR153282-K5-P122-002",
+      "KB-JD-2025R-OMTR153282-K5-P122-003",
+      "KB-JD-2025R-OMTR153282-K5-P122-004",
+      "KB-JD-2025R-OMTR153282-K5-P122-005",
+      "KB-JD-2025R-OMTR153282-K5-P122-006",
+      "KB-JD-2025R-OMTR153282-K5-P122-007",
+      "KB-JD-2025R-OMTR153282-K5-P122-008",
+      "KB-JD-2025R-OMTR153282-K5-P122-009",
+      "KB-JD-2025R-OMTR153282-K5-P122-010",
+      "KB-JD-2025R-OMTR153282-K5-P122-011",
+      "KB-JD-2025R-OMTR153282-K5-P122-012",
+      "KB-JD-2025R-OMTR153282-K5-P122-013",
+      "KB-JD-2025R-OMTR153282-K5-P122-014"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 123,
+    "printed_page": "250A-4",
+    "original_render_sha256": "891fa0f39f9190b8f0ed05270562fdcae340740843d28daf61816ff81c5692b0",
+    "review_note": "同页区分滤网总成 A 规格 28 N·m 与吸油管 B 规格 11 N·m。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P123-001",
+      "KB-JD-2025R-OMTR153282-K5-P123-002",
+      "KB-JD-2025R-OMTR153282-K5-P123-003",
+      "KB-JD-2025R-OMTR153282-K5-P123-004",
+      "KB-JD-2025R-OMTR153282-K5-P123-005",
+      "KB-JD-2025R-OMTR153282-K5-P123-006",
+      "KB-JD-2025R-OMTR153282-K5-P123-007",
+      "KB-JD-2025R-OMTR153282-K5-P123-008"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P122-006",
+      "KB-JD-2025R-OMTR153282-K5-P122-007",
+      "KB-JD-2025R-OMTR153282-K5-P122-009",
+      "KB-JD-2025R-OMTR153282-K5-P122-010",
+      "KB-JD-2025R-OMTR153282-K5-P122-011",
+      "KB-JD-2025R-OMTR153282-K5-P122-012"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 124,
+    "printed_page": "250B-1",
+    "original_render_sha256": "ca3e19fe608f2a72e474786e6650d7d7cfb3fdc0d1116d508feddcb55e867365",
+    "review_note": "前桥油尺搭放螺纹的读数、冷热液位、两桥体和差速器独立放油口。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P124-001",
+      "KB-JD-2025R-OMTR153282-K5-P124-002",
+      "KB-JD-2025R-OMTR153282-K5-P124-003",
+      "KB-JD-2025R-OMTR153282-K5-P124-004",
+      "KB-JD-2025R-OMTR153282-K5-P124-005",
+      "KB-JD-2025R-OMTR153282-K5-P124-006",
+      "KB-JD-2025R-OMTR153282-K5-P124-007",
+      "KB-JD-2025R-OMTR153282-K5-P124-008",
+      "KB-JD-2025R-OMTR153282-K5-P124-009",
+      "KB-JD-2025R-OMTR153282-K5-P124-010",
+      "KB-JD-2025R-OMTR153282-K5-P124-011",
+      "KB-JD-2025R-OMTR153282-K5-P124-012",
+      "KB-JD-2025R-OMTR153282-K5-P124-013"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 125,
+    "printed_page": "250B-2",
+    "original_render_sha256": "37ef40a570e26a1da32ee4a8923a27801a3bce197ff0aa83ffd12351057304dc",
+    "review_note": "核对前桥加注续页和两组独立传动轴润滑图，容量复用第147原规格。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P125-001",
+      "KB-JD-2025R-OMTR153282-K5-P125-002",
+      "KB-JD-2025R-OMTR153282-K5-P125-003",
+      "KB-JD-2025R-OMTR153282-K5-P125-004",
+      "KB-JD-2025R-OMTR153282-K5-P125-005",
+      "KB-JD-2025R-OMTR153282-K5-P125-006",
+      "KB-JD-2025R-OMTR153282-K5-P125-007",
+      "KB-JD-2025R-OMTR153282-K5-P125-008",
+      "KB-JD-2025R-OMTR153282-K5-P125-009",
+      "KB-JD-2025R-OMTR153282-K5-P125-010",
+      "KB-JD-2025R-OMTR153282-K5-P125-011"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P124-001",
+      "KB-JD-2025R-OMTR153282-K5-P147-008"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 126,
+    "printed_page": "250C-1",
+    "original_render_sha256": "e794e887b75f53eb9fc3cacf9a89a4b18dbf40988323176d164a6e9e02dad8db",
+    "review_note": "该原页仅将后桥维护指向变速箱维护章节。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P126-001"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 127,
+    "printed_page": "250D-1",
+    "original_render_sha256": "6b49b4297754745deb9cf9b03e2e5607a509f1239871e768e777c838d860e66d",
+    "review_note": "该原页仅指向相应动力输出系统。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P127-001"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 128,
+    "printed_page": "260-1",
+    "original_render_sha256": "69a4a0a8e68fce67b1e6470e7fc443c35c0a339a77ae1db1651d2bc7bb6bec5a",
+    "review_note": "区分转向与制动的经销商维护边界。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P128-001",
+      "KB-JD-2025R-OMTR153282-K5-P128-002"
+    ]
+  }
+]
