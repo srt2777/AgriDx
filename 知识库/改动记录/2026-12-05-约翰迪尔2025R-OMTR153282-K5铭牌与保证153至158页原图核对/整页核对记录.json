@@ -1,0 +1,130 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 153,
+    "printed_page": "400A-1",
+    "original_render_sha256": "86d14c8105c4bd2e63e138c2849f674a5561f6bc72db255116bb03f465e07368",
+    "review_note": "核对单个整机 PIN 的结构、样式代码、示范机型 3046R 与 2025R 原册限制、铭牌原图和登记表。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P153-001",
+      "KB-JD-2025R-OMTR153282-K5-P153-002",
+      "KB-JD-2025R-OMTR153282-K5-P153-003",
+      "KB-JD-2025R-OMTR153282-K5-P153-004",
+      "KB-JD-2025R-OMTR153282-K5-P153-005",
+      "KB-JD-2025R-OMTR153282-K5-P153-006",
+      "KB-JD-2025R-OMTR153282-K5-P153-007",
+      "KB-JD-2025R-OMTR153282-K5-P153-008",
+      "KB-JD-2025R-OMTR153282-K5-P153-009",
+      "KB-JD-2025R-OMTR153282-K5-P153-010",
+      "KB-JD-2025R-OMTR153282-K5-P153-011",
+      "KB-JD-2025R-OMTR153282-K5-P153-012",
+      "KB-JD-2025R-OMTR153282-K5-P153-013",
+      "KB-JD-2025R-OMTR153282-K5-P153-014",
+      "KB-JD-2025R-OMTR153282-K5-P153-015",
+      "KB-JD-2025R-OMTR153282-K5-P153-016",
+      "KB-JD-2025R-OMTR153282-K5-P153-017",
+      "KB-JD-2025R-OMTR153282-K5-P153-018"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 154,
+    "printed_page": "400B-1",
+    "original_render_sha256": "3bdbe3c0d2afd47b6bf79938d1e86343764b939f23626c124e0fdf987cf66d44",
+    "review_note": "核对北美整机保证、美国洋马发动机型号年条件、六行认证功率与转速联合表以及跨页无工时计条件。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P154-001",
+      "KB-JD-2025R-OMTR153282-K5-P154-002",
+      "KB-JD-2025R-OMTR153282-K5-P154-003",
+      "KB-JD-2025R-OMTR153282-K5-P154-004",
+      "KB-JD-2025R-OMTR153282-K5-P154-005",
+      "KB-JD-2025R-OMTR153282-K5-P154-006",
+      "KB-JD-2025R-OMTR153282-K5-P154-007",
+      "KB-JD-2025R-OMTR153282-K5-P154-008",
+      "KB-JD-2025R-OMTR153282-K5-P154-009",
+      "KB-JD-2025R-OMTR153282-K5-P154-010",
+      "KB-JD-2025R-OMTR153282-K5-P154-011",
+      "KB-JD-2025R-OMTR153282-K5-P154-012"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 155,
+    "printed_page": "400B-2",
+    "original_render_sha256": "fbff5d647b3369f7c04eda91232da16f450bd5fc9d40f8a306bb5e43c637d932",
+    "review_note": "核对美国洋马保证转让、维修责任、零件与除外条件，原文同段另见第156至157页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P155-001",
+      "KB-JD-2025R-OMTR153282-K5-P155-002",
+      "KB-JD-2025R-OMTR153282-K5-P155-003",
+      "KB-JD-2025R-OMTR153282-K5-P155-004",
+      "KB-JD-2025R-OMTR153282-K5-P155-005",
+      "KB-JD-2025R-OMTR153282-K5-P155-006",
+      "KB-JD-2025R-OMTR153282-K5-P155-007",
+      "KB-JD-2025R-OMTR153282-K5-P155-008",
+      "KB-JD-2025R-OMTR153282-K5-P155-009",
+      "KB-JD-2025R-OMTR153282-K5-P155-010"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 156,
+    "printed_page": "400B-3",
+    "original_render_sha256": "e54b2d6b8b2a836fc2726d560b0a8a4ec770a54cf925014780457353a96ef733",
+    "review_note": "核对洋马官方联系方式、固定式应急设备的适用范围及第二组型号年。复用相同的六行原表数据。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P156-001",
+      "KB-JD-2025R-OMTR153282-K5-P156-002",
+      "KB-JD-2025R-OMTR153282-K5-P156-003"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P154-007",
+      "KB-JD-2025R-OMTR153282-K5-P154-008",
+      "KB-JD-2025R-OMTR153282-K5-P154-009",
+      "KB-JD-2025R-OMTR153282-K5-P154-010",
+      "KB-JD-2025R-OMTR153282-K5-P154-011",
+      "KB-JD-2025R-OMTR153282-K5-P154-012",
+      "KB-JD-2025R-OMTR153282-K5-P155-001",
+      "KB-JD-2025R-OMTR153282-K5-P155-002",
+      "KB-JD-2025R-OMTR153282-K5-P155-003"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 157,
+    "printed_page": "400B-4",
+    "original_render_sha256": "694cf1bbe039922a836244da36c9261d57fd392a9297f4f609b698a98fe0a488",
+    "review_note": "核对第二组型号年中与第155至156页重复的维护、零件、除外条款和联系通路；固定式应急运行记录跨至第158页。",
+    "draft_entry_ids": [],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P155-003",
+      "KB-JD-2025R-OMTR153282-K5-P155-004",
+      "KB-JD-2025R-OMTR153282-K5-P155-005",
+      "KB-JD-2025R-OMTR153282-K5-P155-006",
+      "KB-JD-2025R-OMTR153282-K5-P155-007",
+      "KB-JD-2025R-OMTR153282-K5-P155-008",
+      "KB-JD-2025R-OMTR153282-K5-P155-009",
+      "KB-JD-2025R-OMTR153282-K5-P155-010",
+      "KB-JD-2025R-OMTR153282-K5-P156-001",
+      "KB-JD-2025R-OMTR153282-K5-P156-002"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 158,
+    "printed_page": "400B-5",
+    "original_render_sha256": "bbb5c1775a19415113ce2ed7005175796e909f763881616c5884e7e89db269a0",
+    "review_note": "核对轮胎保证及北美电池有限保证、条件、除外、州法边界和经销商约束。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P158-001",
+      "KB-JD-2025R-OMTR153282-K5-P158-002",
+      "KB-JD-2025R-OMTR153282-K5-P158-003",
+      "KB-JD-2025R-OMTR153282-K5-P158-004",
+      "KB-JD-2025R-OMTR153282-K5-P158-005",
+      "KB-JD-2025R-OMTR153282-K5-P158-006",
+      "KB-JD-2025R-OMTR153282-K5-P158-007",
+      "KB-JD-2025R-OMTR153282-K5-P158-008",
+      "KB-JD-2025R-OMTR153282-K5-P158-009"
+    ]
+  }
+]

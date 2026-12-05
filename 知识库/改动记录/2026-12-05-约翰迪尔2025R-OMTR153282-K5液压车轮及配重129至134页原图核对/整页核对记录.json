@@ -1,0 +1,108 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 129,
+    "printed_page": "270-1",
+    "original_render_sha256": "19fadf133757e0664df834a0fde2d272388a04ea910c1b43d9ce956694e14e08",
+    "review_note": "该页唯一技术查阅指向为变速箱维护章内的液压油及滤芯。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P129-001"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 130,
+    "printed_page": "270A-1",
+    "original_render_sha256": "4ac65349d3d55cc7b195633fdd10c8398a405c4c5bfdfe689a77b9da61cc6478",
+    "review_note": "核对球铰 A 和原厂注明的 SUPER LUBE 润滑剂。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P130-001",
+      "KB-JD-2025R-OMTR153282-K5-P130-002"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 131,
+    "printed_page": "270B-1",
+    "original_render_sha256": "cd8bc7644c912b76835e9e485032f3210752b2cbc5d610237de27aac0ab91cc8",
+    "review_note": "分列普通及选装第三功能 SCV 两组图、A/B 定位及防尘、清理和漏油服务条件。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P131-001",
+      "KB-JD-2025R-OMTR153282-K5-P131-002",
+      "KB-JD-2025R-OMTR153282-K5-P131-003",
+      "KB-JD-2025R-OMTR153282-K5-P131-004",
+      "KB-JD-2025R-OMTR153282-K5-P131-005",
+      "KB-JD-2025R-OMTR153282-K5-P131-006",
+      "KB-JD-2025R-OMTR153282-K5-P131-007"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 132,
+    "printed_page": "280-1",
+    "original_render_sha256": "ce941a87c31fe38a9cb6d9a720060485ea3aaf47ef74ebfb14b9c1416f832e92",
+    "review_note": "核对前后轮复紧、共同 95 N·m 原表、三行前轮压力和单独站位，重复轮辋警示沿用第28页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P132-001",
+      "KB-JD-2025R-OMTR153282-K5-P132-002",
+      "KB-JD-2025R-OMTR153282-K5-P132-003",
+      "KB-JD-2025R-OMTR153282-K5-P132-004",
+      "KB-JD-2025R-OMTR153282-K5-P132-005",
+      "KB-JD-2025R-OMTR153282-K5-P132-006",
+      "KB-JD-2025R-OMTR153282-K5-P132-007",
+      "KB-JD-2025R-OMTR153282-K5-P132-008",
+      "KB-JD-2025R-OMTR153282-K5-P132-009",
+      "KB-JD-2025R-OMTR153282-K5-P132-010",
+      "KB-JD-2025R-OMTR153282-K5-P132-011",
+      "KB-JD-2025R-OMTR153282-K5-P132-012",
+      "KB-JD-2025R-OMTR153282-K5-P132-013"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P028-006",
+      "KB-JD-2025R-OMTR153282-K5-P028-007",
+      "KB-JD-2025R-OMTR153282-K5-P028-008",
+      "KB-JD-2025R-OMTR153282-K5-P028-009"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 133,
+    "printed_page": "280-2",
+    "original_render_sha256": "bd125b87bc25e4221dea56c89e39fa442db8ea8dda18b1a987a0a0635271f059",
+    "review_note": "核对三行后轮压力、方向性胎、A–D 举升点和两种支架高度。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P133-001",
+      "KB-JD-2025R-OMTR153282-K5-P133-002",
+      "KB-JD-2025R-OMTR153282-K5-P133-003",
+      "KB-JD-2025R-OMTR153282-K5-P133-004",
+      "KB-JD-2025R-OMTR153282-K5-P133-005",
+      "KB-JD-2025R-OMTR153282-K5-P133-006",
+      "KB-JD-2025R-OMTR153282-K5-P133-007",
+      "KB-JD-2025R-OMTR153282-K5-P133-008",
+      "KB-JD-2025R-OMTR153282-K5-P133-009",
+      "KB-JD-2025R-OMTR153282-K5-P133-010",
+      "KB-JD-2025R-OMTR153282-K5-P133-011",
+      "KB-JD-2025R-OMTR153282-K5-P133-012",
+      "KB-JD-2025R-OMTR153282-K5-P133-013"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 134,
+    "printed_page": "280A-1",
+    "original_render_sha256": "d1a86d5770586de188c0b852e43ddbacb7ef137f01797654da48b3fa913968ed",
+    "review_note": "对照配重不足与过量左右两栏，两个原文共同行仅保留一个知识点。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P134-001",
+      "KB-JD-2025R-OMTR153282-K5-P134-002",
+      "KB-JD-2025R-OMTR153282-K5-P134-003",
+      "KB-JD-2025R-OMTR153282-K5-P134-004",
+      "KB-JD-2025R-OMTR153282-K5-P134-005",
+      "KB-JD-2025R-OMTR153282-K5-P134-006",
+      "KB-JD-2025R-OMTR153282-K5-P134-007",
+      "KB-JD-2025R-OMTR153282-K5-P134-008",
+      "KB-JD-2025R-OMTR153282-K5-P134-009",
+      "KB-JD-2025R-OMTR153282-K5-P134-010"
+    ]
+  }
+]

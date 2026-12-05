@@ -1,0 +1,20 @@
+{
+  "base_commit": "4895ad94fec0e7ad1f82144a2043ac8b2456b2a9",
+  "source": "SRC-JD-2025R-OMTR153282-K5",
+  "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+  "physical_pages": 33,
+  "new_independent_entries": 280,
+  "total_actual_QA": 34,
+  "linked_prior_page_references": 281,
+  "alternate_I0_citations": 186,
+  "I0_deferred_cross_page": 4,
+  "entry_types": {
+    "资料索引": 61,
+    "机型资料": 54,
+    "操作/维护知识": 24,
+    "维护/故障知识": 125,
+    "安全操作": 13,
+    "资料核验": 3
+  },
+  "human_approved": false
+}

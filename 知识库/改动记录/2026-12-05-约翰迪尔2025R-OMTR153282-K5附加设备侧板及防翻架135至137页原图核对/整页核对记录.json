@@ -1,0 +1,63 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 135,
+    "printed_page": "280B-1",
+    "original_render_sha256": "f43779835a0a14faca3d6136d13b95ba780072945729aff88d3cc773c8817de4",
+    "review_note": "本页有效内容仅指引附属机具使用说明书。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P135-001"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 136,
+    "printed_page": "290-1",
+    "original_render_sha256": "37b81a3d2915786d59ffe7f93538d1f4d6fde8bafecf746aa8d02fe58dd63c23",
+    "review_note": "核对机罩 A/B、驾驶室前泡棉和手拧螺钉、侧板锁销及车尾方向。原图 C 只保留目视定位。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P136-001",
+      "KB-JD-2025R-OMTR153282-K5-P136-002",
+      "KB-JD-2025R-OMTR153282-K5-P136-003",
+      "KB-JD-2025R-OMTR153282-K5-P136-004",
+      "KB-JD-2025R-OMTR153282-K5-P136-005",
+      "KB-JD-2025R-OMTR153282-K5-P136-006",
+      "KB-JD-2025R-OMTR153282-K5-P136-007",
+      "KB-JD-2025R-OMTR153282-K5-P136-008",
+      "KB-JD-2025R-OMTR153282-K5-P136-009",
+      "KB-JD-2025R-OMTR153282-K5-P136-010",
+      "KB-JD-2025R-OMTR153282-K5-P136-011",
+      "KB-JD-2025R-OMTR153282-K5-P136-012",
+      "KB-JD-2025R-OMTR153282-K5-P136-013",
+      "KB-JD-2025R-OMTR153282-K5-P136-014",
+      "KB-JD-2025R-OMTR153282-K5-P136-015",
+      "KB-JD-2025R-OMTR153282-K5-P136-016"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 137,
+    "printed_page": "290-2",
+    "original_render_sha256": "9a6a8efaba8e068c478beb263142be1fa4ef7cfdeb6b7ae218362cf5cbc9cc3f",
+    "review_note": "核对侧板安装步骤、选装驾驶室的附加动作和 ROPS 安全界限；按图件核对四行扭矩和原印公英制公差。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P137-001",
+      "KB-JD-2025R-OMTR153282-K5-P137-002",
+      "KB-JD-2025R-OMTR153282-K5-P137-003",
+      "KB-JD-2025R-OMTR153282-K5-P137-004",
+      "KB-JD-2025R-OMTR153282-K5-P137-005",
+      "KB-JD-2025R-OMTR153282-K5-P137-006",
+      "KB-JD-2025R-OMTR153282-K5-P137-007",
+      "KB-JD-2025R-OMTR153282-K5-P137-008",
+      "KB-JD-2025R-OMTR153282-K5-P137-009",
+      "KB-JD-2025R-OMTR153282-K5-P137-010",
+      "KB-JD-2025R-OMTR153282-K5-P137-011",
+      "KB-JD-2025R-OMTR153282-K5-P137-012",
+      "KB-JD-2025R-OMTR153282-K5-P137-013",
+      "KB-JD-2025R-OMTR153282-K5-P137-014",
+      "KB-JD-2025R-OMTR153282-K5-P137-015",
+      "KB-JD-2025R-OMTR153282-K5-P137-016",
+      "KB-JD-2025R-OMTR153282-K5-P137-017"
+    ]
+  }
+]
