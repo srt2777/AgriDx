@@ -1,8 +1,6 @@
 --- a/server/knowledge/evidence.ts
 +++ b/server/knowledge/evidence.ts
-@@ -1,4 +1,18 @@
- import type { KnowledgeChunk } from './retriever';
- import type { DiagnosticCoverageKey, ReferenceVerification } from '../../shared/diagnosis';
+@@ -2,0 +3,14 @@
 +
 +/** Distinguish a table's printed lookup value from longer sizes and grades. */
 +export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
@@ -17,86 +15,47 @@
 +  const dimension = /^((?:\d+-)?\d+\/\d+|\d+)(英寸|in|吋|级)$/i.exec(term);
 +  return !dimension || new RegExp(`(?<![\\d./-])${dimension[1]}\\s*${dimension[2]}`, 'i').test(query);
 +}
- 
- /** Shared by retrieval supplementation and routing; labels never invent source coverage. */
 --- a/server/knowledge/fault-codes.ts
 +++ b/server/knowledge/fault-codes.ts
-@@ -221,4 +221,8 @@
-       const wholeCode = explicit || match[0] === standalone;
-       if (!prefix && !wholeCode && !match[3]) continue;
+@@ -222,0 +223,4 @@
 +      // A grade in a fastener table can resemble a controller-qualified DTC.
 +      if (!wholeCode && prefix && /^(?:M\d{1,2}|CLASS)$/.test(prefix) &&
 +          /^(?:4\.8|8\.8|9\.8|10\.9|12\.9)$/.test(match[2] ?? '') &&
 +          /^[^。；;！？?!\n]{0,36}(?:级|螺栓|螺钉|螺母|紧固|扭矩|识别标记)/.test(text.slice(match.index + match[0].length))) continue;
-       found = true;
-       const number = match[3] ? faultCodeKey(match[3]) : match[2];
 --- a/server/knowledge/scope.ts
 +++ b/server/knowledge/scope.ts
-@@ -304,7 +304,8 @@
-       /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
-     // A table query can put the strength class and head shape before the part name.
+@@ -306 +306 @@
 -    const fastenerClass = /^[ \t]*(?:(?:性能|强度)?等级[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/u;
 +    const fastenerClass = /^[ \t]*(?:(?:Class|(?:性能|强度)?等级)[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/iu;
-     const tableCell = fastenerClass.test(sentenceAfter.normalize('NFKC')) &&
+@@ -308 +308,2 @@
 -      /螺栓|螺母|螺钉|紧固件/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36));
 +      (/公制\s*$/.test(sentenceBefore) ||
 +        /螺栓|螺母|螺钉|紧固件|紧固扭矩/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36)));
-     // A size between a component and its explicit tightening moment is also a fastener.
-     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
-@@ -363,4 +364,6 @@
-   const identity = withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText)));
-   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
+@@ -364,0 +366,2 @@
 +    .replace(/\bTS17(?:41|42)\b(?=\s*(?:的?\s*(?:原图|图号|图示|识别标记)|[^。；;！？?!\n]{0,22}(?:螺栓|紧固件|紧固扭矩)))/gi,
 +      label => ' '.repeat(label.length))
-     .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
-     .replace(/(\b(?:ECU|ACU|ARU|VCU\d?)\s*(?:报(?:码|出|了)?|显示)?\s*[:：]?\s*)(P[A-F\d]{4})(?![a-z0-9_.-])/gi,
 --- a/server/knowledge/retriever.ts
 +++ b/server/knowledge/retriever.ts
-@@ -14,5 +14,5 @@
- import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
- import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
+@@ -16 +16 @@
 -import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 +import { matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
- import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
- import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
-@@ -735,8 +735,9 @@
-   const organization = snapshot.retrievalOrganization;
-   const symptomText = queryWithoutIdentity(query);
+@@ -737 +737,2 @@
 -  const subjectText = symptomText.normalize('NFKC').toLowerCase().replace(/\s/g, '');
 +  const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
 +  const subjectText = subjectQuery.replace(/\s/g, '');
-   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
-   const figureMatches = (view: IndexedChunk) => view.figureSubjects?.some(groups =>
+@@ -740 +741 @@
 -    groups.every(alternatives => alternatives.some(term => subjectText.includes(term))));
 +    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subjectText, term))));
-   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
-   const asksForPrintedManual = /(?:纸本|纸质|印刷版|PDF(?:版)?)(?:使用保养|使用|维修|操作)?(?:说明书|手册)|(?:说明书|手册)(?:的)?(?:纸本|纸质版|PDF版)/i.test(query);
-@@ -832,5 +833,5 @@
-     // An alarm colour or start-up condition alone can match unrelated instruments.
-     // On a card with explicit subject groups, require one name from each group.
+@@ -834 +835 @@
 -    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => subjectText.includes(name)))) continue;
 +    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name)))) continue;
-     // A failed review cannot consume a top-k slot or reach either answer path.
-     if (referenceVerification(c.status) === 'failed') continue;
 --- a/server/diagnosis/reply.ts
 +++ b/server/diagnosis/reply.ts
-@@ -4,5 +4,5 @@
- import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
- import { japaneseCodeScopeHint } from '../knowledge/retriever';
+@@ -6 +6 @@
 -import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
 +import { matchesManualLookupTerm, hasIndexedReference, referenceVerification } from '../knowledge/evidence';
- import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
- import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
-@@ -143,4 +143,5 @@
-       assessSuggestedAction(question).restricted) return;
-   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
+@@ -144,0 +145 @@
 +  const originalQuery = question.normalize('NFKC');
-   const query = normalize(question);
-   // The same device can receive IGN and BAT through different load centers.
-@@ -160,5 +161,5 @@
-       if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
-       const groups = terms.split('＋').map(group => group.split('、').map(normalize)
+@@ -162 +163 @@
 -        .filter(term => term.length > 1 && query.includes(term)));
 +        .filter(term => term.length > 1 && matchesManualLookupTerm(originalQuery, query, term)));
-       if (groups.some(group => !group.length)) continue;
-       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
