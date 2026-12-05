@@ -62,7 +62,6 @@
     "review_note": "核对新机具全行程和传动轴，按三张图拆中拉杆、升降杆、深度止挡和下降阀，机械支撑续至第 66 页。",
     "draft_entry_ids": [
       "KB-JD-2025R-OMTR153282-K5-P065-001",
-      "KB-JD-2025R-OMTR153282-K5-P065-002",
       "KB-JD-2025R-OMTR153282-K5-P065-003",
       "KB-JD-2025R-OMTR153282-K5-P065-004",
       "KB-JD-2025R-OMTR153282-K5-P065-005",
@@ -70,6 +69,15 @@
       "KB-JD-2025R-OMTR153282-K5-P065-007",
       "KB-JD-2025R-OMTR153282-K5-P065-008",
       "KB-JD-2025R-OMTR153282-K5-P065-009"
+    ],
+    "canonical_overlaps": [
+      {
+        "physical_page": 65,
+        "printed_page": "70A-1",
+        "duplicate_candidate_id": "KB-JD-2025R-OMTR153282-K5-P065-002",
+        "canonical_entry_id": "KB-JD-2025R-OMTR153282-K5-P148-006",
+        "reason": "同一原册同一三点悬挂有限一类的事实，操作章原页保留作规格表的补充引文。"
+      }
     ]
   }
 ]
