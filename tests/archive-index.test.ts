@@ -44,9 +44,14 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     }
     let exactModel = models?.[0] ?? sourceModels.get(source_id)?.[0] ?? model;
     const minimum = serialLimits.get(source_id);
-    const market = marketContext(sourceById.get(source_id));
+    const source = sourceById.get(source_id);
+    const market = marketContext(source);
+    const manualNumber = required_manual_number ?? record.requiredManualNumber;
+    const issue = record.requiredManualIssue;
+    const attachment = record.requiredAttachment === 'front_hitch' ? '已装前置三点悬挂' : undefined;
     const equipment = [
-      required_manual_number && '随车手册 ' + required_manual_number,
+      manualNumber && '随车手册 ' + [manualNumber, issue].filter(Boolean).join(' '),
+      !manualNumber && issue && '版次 ' + issue, attachment,
       minimum && '整机序列号 ' + minimum, required_brake_system === 'air' && '实车装有气制动',
       equipmentContext(title, record.text)].filter(Boolean).join('，');
     const context = { machineType: '拖拉机', brand, model: exactModel };
