@@ -343,6 +343,12 @@ test('biodiesel blend labels preserve the manual scope after loading Kubota B-se
   expectEntry(retrieve(title, 20, workmaster), 'KB-NH-WM25-20261013-029');
   assert.deepEqual(resolveScope('久保田 B2601 可用 B20 生物柴油吗？', tractor).models, ['b2601']);
   assert.deepEqual(resolveScope('B6至B20生物柴油的保养周期', tractor).models, []);
+  const compactDeere = { ...tractor, brand: '约翰迪尔', model: '2025R' };
+  for (const question of ['生物柴油常规浓度上限为 B20', '低于 0 摄氏度只用 B5 或更低生物柴油比例']) {
+    const scope = resolveScope(question, compactDeere);
+    assert.deepEqual(scope.models, ['2025r']);
+    assert.equal(scope.identityConflict, false);
+  }
   assert.deepEqual(resolveScope('第一路液压输出A1、B1，如何接油管？', tractor).models, []);
   assert.deepEqual(resolveScope('久保田 B5 拖拉机冷车难起动', tractor).models, ['b5']);
   // Handbook title pattern: the grades sit after a topic phrase and a colon

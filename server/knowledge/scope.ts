@@ -259,8 +259,8 @@ function withoutHydraulicTestPortLabels(text: string): string {
 
 const biodieselGrade = 'b(?:100|[1-9]\\d?|0)';
 const biodieselRange = `${biodieselGrade}(?:\\s*(?:至|到|~|～|–|—|-)\\s*${biodieselGrade})?`;
-const gradeAfterFuel = new RegExp(`((?:生物柴油(?:的)?(?:允许范围|掺混比例|等级|标号|可用|可到|使用|上限)?|\\bbiodiesel(?:\\s+blend)?)\\s*(?:为|是|[:：=])?\\s*)(${biodieselRange})(?![a-z0-9_.-])`, 'gi');
-const gradeBeforeFuel = new RegExp(`(?<![a-z0-9_.-])${biodieselRange}(?=\\s*(?:[-－]|以上|以下)?\\s*(?:浓度)?(?:的)?(?:生物柴油|燃油维护周期|biodiesel\\b))`, 'gi');
+const gradeAfterFuel = new RegExp(`((?:生物柴油(?:的)?(?:允许范围|掺混比例|等级|标号|可用|可到|使用|(?:常规)?(?:浓度|掺混比例)?上限)?|\\bbiodiesel(?:\\s+blend)?)\\s*(?:为|是|[:：=])?\\s*)(${biodieselRange})(?![a-z0-9_.-])`, 'gi');
+const gradeBeforeFuel = new RegExp(`(?<![a-z0-9_.-])${biodieselRange}(?=\\s*(?:[-－]|以上|以下|或更低|或更高)?\\s*(?:浓度)?(?:的)?(?:生物柴油|燃油维护周期|biodiesel\\b))`, 'gi');
 const gradeBeforeService = new RegExp(`((?:改用|换用)\\s*(?:高于|低于)\\s*)(${biodieselGrade})(?=\\s*前(?:建议|应|须|需)?(?:先)?更换机油)`, 'gi');
 // Handbook titles put the grades after a topic phrase and a colon, e.g.
 // 《生物柴油使用要求与限制：B20与B100功率经济性影响》— the label and the
