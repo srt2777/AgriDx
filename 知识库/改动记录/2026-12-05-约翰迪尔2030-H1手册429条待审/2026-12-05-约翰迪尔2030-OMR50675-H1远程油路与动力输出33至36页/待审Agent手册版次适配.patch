@@ -1,0 +1,46 @@
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -721,6 +721,13 @@
+   if (chunk.requiredMarket === 'JP' && (scope.incompatibleJapaneseMarket || !scope.japaneseEdition &&
+       !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
+   if (chunk.requiredManualNumber && !scope.manualNumbers?.includes(chunk.requiredManualNumber)) return undefined;
++  // One publication can have revised editions with different table values.
++  if (chunk.requiredManualNumber && scope.manualIssues?.length) {
++    const publication = escapeRegex(chunk.requiredManualNumber);
++    const pattern = new RegExp(`\\b${publication}\\s*[,，(（-]?\\s*(?:ISSUE\\s+|EDITION\\s+|版次\\s*)?([A-Z]\\d{1,2})(?![A-Z0-9])`, 'i');
++    const issue = chunk.version?.match(pattern)?.[1].toUpperCase();
++    if (issue && scope.manualIssues.some(requested => requested !== issue)) return undefined;
++  }
+   if (scope.manualNumbers?.length && !scope.manualNumbers.every(number => publicationIdsIn(chunk.version ?? '').includes(number))) return undefined;
+   // An English export table verifies its publication, not a separately named national edition.
+   if (chunk.spnFmiTable && chunk.scopeBoundary?.includes('英文出口版') && (scope.nonEnglishManual ||
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -9,7 +9,7 @@
+ } from '../server/knowledge/retriever';
+ import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
+ import { generateLocalKnowledgeReply } from '../server/knowledge/fallbackDiagnosis';
+-import { queryWithoutIdentity, resolveScope, type RetrievalContext } from '../server/knowledge/scope';
++import { archiveApplicability, queryWithoutIdentity, resolveScope, type RetrievalContext } from '../server/knowledge/scope';
+ import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
+
+ const tractor = { machineType: '拖拉机' };
+@@ -751,3 +751,16 @@
+   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
+   assert.match(fault.heading, /起动|启动/);
+ });
++
++test('a named revision must agree with the source edition of a publication-scoped fact', () => {
++  const context = { brand: '约翰迪尔', model: '2030', machineType: '拖拉机' };
++  const row: KnowledgeChunk = { source: 'synthetic.md', heading: '后桥轮距', text: '本页轮距表。',
++    brand: '约翰迪尔', model: '2030', models: ['2030'], version: 'OMR50675 H1 英文版',
++    requiredManualNumber: 'OMR50675', applicability: 'matched' };
++  for (const query of ['OMR50675 H1 后桥轮距', 'OMR50675 后桥轮距']) {
++    assert.equal(archiveApplicability(row, resolveScope(query, context)), 'matched', query);
++  }
++  for (const query of ['OMR50675 H2 后桥轮距', 'OMR50675 版次 H2 后桥轮距', 'OML31484 H1 后桥轮距']) {
++    assert.equal(archiveApplicability(row, resolveScope(query, context)), undefined, query);
++  }
++});

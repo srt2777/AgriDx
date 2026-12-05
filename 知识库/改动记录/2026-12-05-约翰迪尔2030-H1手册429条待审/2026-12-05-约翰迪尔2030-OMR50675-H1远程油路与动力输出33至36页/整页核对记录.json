@@ -1,0 +1,85 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 33,
+    "printed_page": "印刷第31页",
+    "original_render_sha256": "01c44fc4ea1e142cb4671971377e71f1d04ff2a62ee05931d5a8082234fd7770",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P033-13"
+    ],
+    "review_note": "核对普通快断软管左右和上下位置、拆管释压、排气、油位、机具安装和可调止挡。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 34,
+    "printed_page": "印刷第32页",
+    "original_render_sha256": "11796dae2a2972fd7e3e5911902da3485033fa8a09620863ff9a1d1c92e22476",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P034-11"
+    ],
+    "review_note": "核对单作用附件供应条件、三点悬挂固定、L/D 例外、2250 psi 待机压力和手柄各位置。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 35,
+    "printed_page": "印刷第33页",
+    "original_render_sha256": "d36aa59d834792323cd71ab40b9b18ee9fd034e2be024a89981fabc6e336548b",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P035-11"
+    ],
+    "review_note": "核对三种牵引杆及适用范围、三点专用牵引杆和普通三点快挂边界、后 PTO 防护图。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 36,
+    "printed_page": "印刷第34页",
+    "original_render_sha256": "59a33bbc9510f52dd34ae8fc7a03bcb55687a7ea4127a78b564eae41fb14e55c",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P036-12"
+    ],
+    "review_note": "核对连续运转与独立 PTO 两种配置、单和双速、中后置选择杆、踏板和两图的独立标记。"
+  }
+]
