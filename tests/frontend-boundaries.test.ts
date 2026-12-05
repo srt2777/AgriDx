@@ -182,7 +182,10 @@ test('旧版独立侧栏，新版大厅与功能路由共用同一外框', () =>
     assert.match(appSource, new RegExp(`path="${route.slice(1)}"`), `missing route ${route}`);
     assert.ok(oldShellSource.includes(route) || workbenchRoutes.some(item => item.path === route), `classic shell does not link ${route}`);
   }
-  assert.match(layoutSource, /<WorkbenchProvider>\{uiVersion === 'new' \? <NewVersionShell \/> : <WorkspaceShell \/>\}<\/WorkbenchProvider>/);
+  assert.match(layoutSource, /<WorkbenchProvider>[\s\S]*\{uiVersion === 'new' \? <NewVersionShell mainContentRef=\{mainContentRef\} \/> : <WorkspaceShell mainContentRef=\{mainContentRef\} \/>\}/);
+  assert.match(layoutSource, /const mainContentRef = knowledgeContent \? attachKnowledge : undefined;/);
+  assert.match(layoutSource, /\{knowledgeContent && createPortal\(outlet, knowledgeContent\)\}/);
+  assert.equal((layoutSource.match(/createPortal\(/g) ?? []).length, 1);
   assert.doesNotMatch(layoutSource, /return <Outlet \/>/);
 
   assert.match(oldShellSource, /data-ui-version="old"/);

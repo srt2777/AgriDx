@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type Ref } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { ChevronRight, History, PanelLeftClose, PanelLeftOpen, Search, X, Globe } from 'lucide-react';
 import { useLang, setLang } from '@/hooks/useLang';
@@ -16,10 +16,7 @@ import { SiteStatusBar } from '@/components/SiteStatusBar';
 
 const destinations = workbenchRoutes;
 
-/** Sidebar frame for the classic interface only. Modern chrome stays unchanged. */
-export function WorkspaceShell() { return <WorkspaceFrame />; }
-
-function WorkspaceFrame() {
+export function WorkspaceShell({ mainContentRef }: { mainContentRef?: Ref<HTMLElement> }) {
   const lang = useLang();
   const theme = useTheme();
   const { pathname } = useLocation();
@@ -79,7 +76,7 @@ function WorkspaceFrame() {
         <span className="fluid-breadcrumb"><span>司稼</span><ChevronRight size={14} /><strong>{title ? t(title.zh, title.en) : t('版本历史记录', 'Version history')}</strong></span>
         <div className="fluid-tools"><VersionSwitch /><ThemeSwitch /><button type="button" className="fluid-icon fluid-language" onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')} aria-label={t('切换语言', 'Switch language')}><Globe size={16} /><span>{lang === 'zh' ? 'EN' : '中'}</span></button></div>
       </header>
-      <main id="main-content" className="fluid-main" tabIndex={-1}><Outlet /></main>
+      <main id="main-content" className="fluid-main" tabIndex={-1} ref={mainContentRef}>{!mainContentRef && <Outlet />}</main>
       <SiteStatusBar />
       <CommandPalette classic />
     </div>
