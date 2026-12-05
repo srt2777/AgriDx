@@ -1,0 +1,26 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -126 +126 @@
+-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
++  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+@@ -365 +365 @@
+-    .replace(/\b(?:3J\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
++    .replace(/\b(?:3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2})\b|(?<![a-z0-9_.-])(?:SPN|FMI)\s*[:：=#]?\s*\d+(?![a-z\d_.-])/gi, code => ' '.repeat(code.length))
+@@ -669 +669 @@
+-  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(queryIdentity);
++  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d)/i.test(queryIdentity);
+--- a/server/knowledge/archive.ts
++++ b/server/knowledge/archive.ts
+@@ -415 +415,2 @@
+-        market === 'US' ? /美国版/.test(source.version) && /\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) :
++        market === 'US' ? /美国版/.test(source.version) && (/\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) ||
++          source.brand === '久保田' && /\b3C\d{3}-\d{4}-\d\b/.test(source.version)) :
+--- a/知识库/工具/校验索引.py
++++ b/知识库/工具/校验索引.py
+@@ -184 +184 @@
+-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
++MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+@@ -443 +443,2 @@
+-                                    re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']))
++                                    (re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']) or
++                                     source['brand'] == '久保田' and re.search(r'\b3C\d{3}-\d{4}-\d\b', source['version'])))

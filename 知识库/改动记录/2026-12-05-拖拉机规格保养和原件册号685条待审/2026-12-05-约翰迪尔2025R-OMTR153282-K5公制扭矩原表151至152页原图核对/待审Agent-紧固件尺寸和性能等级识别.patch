@@ -1,0 +1,61 @@
+--- a/server/knowledge/evidence.ts
++++ b/server/knowledge/evidence.ts
+@@ -2,0 +3,14 @@
++
++/** Distinguish a table's printed lookup value from longer sizes and grades. */
++export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
++  if (!compactQuery.includes(term)) return false;
++  const size = /^(m|li)(\d{1,3})$/i.exec(term);
++  if (size) return new RegExp(`(?<![a-z0-9])${size[1]}\\s*${size[2]}(?![\\d.])`, 'i').test(query);
++  const grade = /^(class)?(4\.8|8\.8|9\.8|10\.9|12\.9)$/i.exec(term);
++  if (grade) {
++    const prefix = grade[1] ? 'class\\s*' : '';
++    return new RegExp(`(?<![\\d.])${prefix}${grade[2].replace('.', '\\.')}(?![\\d.])`, 'i').test(query);
++  }
++  const dimension = /^((?:\d+-)?\d+\/\d+|\d+)(英寸|in|吋|级)$/i.exec(term);
++  return !dimension || new RegExp(`(?<![\\d./-])${dimension[1]}\\s*${dimension[2]}`, 'i').test(query);
++}
+--- a/server/knowledge/fault-codes.ts
++++ b/server/knowledge/fault-codes.ts
+@@ -222,0 +223,4 @@
++      // A grade in a fastener table can resemble a controller-qualified DTC.
++      if (!wholeCode && prefix && /^(?:M\d{1,2}|CLASS)$/.test(prefix) &&
++          /^(?:4\.8|8\.8|9\.8|10\.9|12\.9)$/.test(match[2] ?? '') &&
++          /^[^。；;！？?!\n]{0,36}(?:级|螺栓|螺钉|螺母|紧固|扭矩|识别标记)/.test(text.slice(match.index + match[0].length))) continue;
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -306 +306 @@
+-    const fastenerClass = /^[ \t]*(?:(?:性能|强度)?等级[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/u;
++    const fastenerClass = /^[ \t]*(?:(?:Class|(?:性能|强度)?等级)[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/iu;
+@@ -308 +308,2 @@
+-      /螺栓|螺母|螺钉|紧固件/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36));
++      (/公制\s*$/.test(sentenceBefore) ||
++        /螺栓|螺母|螺钉|紧固件|紧固扭矩/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36)));
+@@ -364,0 +366,2 @@
++    .replace(/\bTS17(?:41|42)\b(?=\s*(?:的?\s*(?:原图|图号|图示|识别标记)|[^。；;！？?!\n]{0,22}(?:螺栓|紧固件|紧固扭矩)))/gi,
++      label => ' '.repeat(label.length))
+--- a/server/knowledge/retriever.ts
++++ b/server/knowledge/retriever.ts
+@@ -16 +16 @@
+-import { mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
++import { matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
+@@ -737 +737,2 @@
+-  const subjectText = symptomText.normalize('NFKC').toLowerCase().replace(/\s/g, '');
++  const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
++  const subjectText = subjectQuery.replace(/\s/g, '');
+@@ -740 +741 @@
+-    groups.every(alternatives => alternatives.some(term => subjectText.includes(term))));
++    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subjectText, term))));
+@@ -834 +835 @@
+-    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => subjectText.includes(name)))) continue;
++    if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name)))) continue;
+--- a/server/diagnosis/reply.ts
++++ b/server/diagnosis/reply.ts
+@@ -6 +6 @@
+-import { hasIndexedReference, referenceVerification } from '../knowledge/evidence';
++import { matchesManualLookupTerm, hasIndexedReference, referenceVerification } from '../knowledge/evidence';
+@@ -144,0 +145 @@
++  const originalQuery = question.normalize('NFKC');
+@@ -162 +163 @@
+-        .filter(term => term.length > 1 && query.includes(term)));
++        .filter(term => term.length > 1 && matchesManualLookupTerm(originalQuery, query, term)));
