@@ -1,6 +1,20 @@
 import type { KnowledgeChunk } from './retriever';
 import type { DiagnosticCoverageKey, ReferenceVerification } from '../../shared/diagnosis';
 
+/** Distinguish a table's printed lookup value from longer sizes and grades. */
+export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  if (!compactQuery.includes(term)) return false;
+  const size = /^(m|li)(\d{1,3})$/i.exec(term);
+  if (size) return new RegExp(`(?<![a-z0-9])${size[1]}\\s*${size[2]}(?![\\d.])`, 'i').test(query);
+  const grade = /^(class)?(4\.8|8\.8|9\.8|10\.9|12\.9)$/i.exec(term);
+  if (grade) {
+    const prefix = grade[1] ? 'class\\s*' : '';
+    return new RegExp(`(?<![\\d.])${prefix}${grade[2].replace('.', '\\.')}(?![\\d.])`, 'i').test(query);
+  }
+  const dimension = /^((?:\d+-)?\d+\/\d+|\d+)(英寸|in|吋|级)$/i.exec(term);
+  return !dimension || new RegExp(`(?<![\\d./-])${dimension[1]}\\s*${dimension[2]}`, 'i').test(query);
+}
+
 /** Shared by retrieval supplementation and routing; labels never invent source coverage. */
 export function requiredDiagnosticCoverage(question: string): DiagnosticCoverageKey[] {
   if (/原因|为什么|为何/.test(question) && !/怎么办|怎么修|维修|处理|排查|检查/.test(question)) return ['symptom', 'causes'];

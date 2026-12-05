@@ -21,6 +21,7 @@ interface EvidenceScope {
   same_row_codes?: string[];
   engine_model?: string;
   required_engine_brand?: '上柴' | '东方红';
+  required_engine_fuel?: KnowledgeChunk['requiredEngineFuel'];
   emission_stage?: '国三' | '国四';
   models?: string[];
   configuration?: 'CAB' | 'ROPS';
@@ -29,6 +30,7 @@ interface EvidenceScope {
   required_service_option?: KnowledgeChunk['requiredServiceOption'];
   required_attachment?: KnowledgeChunk['requiredAttachment'];
   required_manual_number?: string;
+  required_manual_issue?: string;
   required_brake_system?: 'air';
 }
 
@@ -214,6 +216,14 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
   if (entry.emission_stage && source.emission_stage && entry.emission_stage !== source.emission_stage) {
     throw new Error(`知识条目排放阶段与来源冲突：${id}`);
   }
+  if (entry.required_engine_fuel !== undefined && !['diesel', 'gasoline', 'lpg'].includes(entry.required_engine_fuel)) {
+    throw new Error(`发动机燃料限定无效：${id}`);
+  }
+  if (entry.required_manual_issue !== undefined && (!/^[A-Z]\d{1,2}$/.test(entry.required_manual_issue) ||
+      !source.version?.split(/[^A-Z0-9]+/i).includes(entry.required_manual_issue) ||
+      source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
+    throw new Error('条目指定版次与来源不符：' + id);
+  }
   if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
     throw new Error(`分册必须确认的手册编号须与来源版本一致：${id}`);
   }
@@ -256,6 +266,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     requiresExactModel: entry.models !== undefined,
     engineModel: entry.engine_model,
     requiredEngineBrand: entry.required_engine_brand,
+    requiredEngineFuel: entry.required_engine_fuel,
     configuration: entry.configuration ?? source.configuration,
     powershiftEdition: source.powershift_edition,
     driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
@@ -266,7 +277,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     requiredServiceOption: entry.required_service_option,
     minimumMachineSerial: source.minimum_machine_serial,
     requiredMarket: source.required_market,
-    requiredManualIssue: source.required_manual_issue,
+    requiredManualIssue: entry.required_manual_issue ?? source.required_manual_issue,
     allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,
     emissionStage: entry.emission_stage ?? source.emission_stage,
     emissionStageUnknown: source.emission_stage_unknown,
@@ -291,7 +302,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 }
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
-  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
+  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
@@ -412,7 +423,8 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.required_market !== undefined) {
       const market = source.required_market;
       const identifiable = market === 'AU' ? /澳大利亚版/.test(source.version) :
-        market === 'US' ? /美国版/.test(source.version) && /\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) :
+        market === 'US' ? /美国版/.test(source.version) && (/\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) ||
+          source.brand === '久保田' && /\b3C\d{3}-\d{4}-\d\b/.test(source.version)) :
         manualNumbersIn(source.version).some(id =>
           market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id));
       if (!source.models?.length || !identifiable) {

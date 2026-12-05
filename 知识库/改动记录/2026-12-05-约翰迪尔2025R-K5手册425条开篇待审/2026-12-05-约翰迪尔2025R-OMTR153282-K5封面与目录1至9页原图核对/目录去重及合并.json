@@ -1,0 +1,39 @@
+[
+  {
+    "original_topic": "Service Interval Charts",
+    "search_topic": "保养周期表",
+    "duplicate_rows": 2,
+    "printed_references": [
+      "200-1"
+    ],
+    "physical_references": [
+      91
+    ]
+  },
+  {
+    "original_topic": "Emission System Warranty",
+    "search_topic": "排放系统保修",
+    "duplicate_rows": 2,
+    "printed_references": [
+      "400B-1",
+      "400B-3"
+    ],
+    "physical_references": [
+      154,
+      156
+    ]
+  },
+  {
+    "original_topic": "Change of Ownership",
+    "search_topic": "转让所有权记录",
+    "duplicate_rows": 3,
+    "printed_references": [
+      "500-4",
+      "500-5"
+    ],
+    "physical_references": [
+      162,
+      163
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{"physical_page": 91, "original_row": "Test safety interlock systems.", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check engine oil level.", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check transmission oil level.", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check air filter rubber dust valve.", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check air intake and radiator screen.", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check radiator coolant level.", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check/Drain water separator.", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Lubricate grease points. (Wet conditions)", "table_period": "10小时或每日", "original_column": 1, "layout_marker": 77, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Lubricate grease points. (Normal conditions)", "table_period": "每50小时", "original_column": 2, "layout_marker": 98, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check front axle oil level.", "table_period": "每50小时", "original_column": 2, "layout_marker": 98, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check cab mounting bolt torque.", "table_period": "每50小时", "original_column": 2, "layout_marker": 98, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Clean or replace cab air filters.", "table_period": "每50小时", "original_column": 2, "layout_marker": 98, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Lubricate 3 point hitch.", "table_period": "每50小时", "original_column": 2, "layout_marker": 98, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Change transmission oil and filter / clean suction screen.", "table_period": "每200小时", "original_column": 3, "layout_marker": 118, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Inspect alternator belt.", "table_period": "每200小时", "original_column": 3, "layout_marker": 118, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check air filter restriction indicator. (2R only)", "table_period": "每200小时", "original_column": 3, "layout_marker": 118, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check wheel bolt torque.", "table_period": "每200小时", "original_column": 3, "layout_marker": 118, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Change engine oil and filter.", "table_period": "每400小时", "original_column": 4, "layout_marker": 140, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Drain water from fuel tank and replace fuel filter.", "table_period": "每400小时", "original_column": 4, "layout_marker": 140, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Service air filter element and hoses.", "table_period": "每600小时", "original_column": 1, "layout_marker": 70, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Change front axle oil.", "table_period": "每600小时", "original_column": 1, "layout_marker": 70, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check brake adjustment.", "table_period": "每600小时", "original_column": 1, "layout_marker": 70, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check wheel bolt torque.", "table_period": "每年", "original_column": 2, "layout_marker": 87, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Change engine oil and filter if less than 400 hours of operation.", "table_period": "每年", "original_column": 2, "layout_marker": 87, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Drain water from fuel tank and replace fuel filter if less than 400 hours of operation.", "table_period": "每年", "original_column": 2, "layout_marker": 87, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check all hoses and clamps.", "table_period": "每年", "original_column": 2, "layout_marker": 87, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Check engine valve clearance. See your John Deere dealer.", "table_period": "每1000小时", "original_column": 3, "layout_marker": 106, "evidence_next_page": null}
+{"physical_page": 91, "original_row": "Drain, flush, and refill engine cooling system b when coolant is NOT checked annually or NOT", "table_period": "每2000小时或每年", "original_column": 4, "layout_marker": 122, "evidence_next_page": 92}
+{"physical_page": 92, "original_row": "Drain, ful sh, and refill engine cooling system b when coolant is checked annually and serviced with the pre-diluted John Deere Cool-Gard™", "table_period": "每6000小时或六年", "original_column": 5, "layout_marker": 138, "evidence_next_page": null}

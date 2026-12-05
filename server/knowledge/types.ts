@@ -25,6 +25,7 @@ export interface KnowledgeChunk {
   /** Only populated when declared by the source; never inferred from the model name. */
   engineModel?: string;
   requiredEngineBrand?: '上柴' | '东方红';
+  requiredEngineFuel?: 'diesel' | 'gasoline' | 'lpg';
   faultCodes?: string[];
   /** One reviewed table row. Its display variants describe a single condition and action. */
   singleFaultRow?: true;

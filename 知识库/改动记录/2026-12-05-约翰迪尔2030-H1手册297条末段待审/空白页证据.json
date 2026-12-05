@@ -1,0 +1,11 @@
+{
+  "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+  "physical_page": 84,
+  "outcome": "confirmed_blank",
+  "verification": "visual",
+  "rendered_png": "jd2030-h1-84.png",
+  "original_render_sha256": "a614767da5a3da7b5bc935c9a0fbed96d4be44c5b2147bf678a2f49ecec404f9",
+  "ocr_render_sha256": "00744f170c0d38cf87bc16ab9cf9f661b244209fb3b6b3e732d61328d3fe488e",
+  "ocr_words": 0,
+  "reason": "原图只有极淡扫描底色和零星灰点。目视整页无正文、图示、表格和页脚，文字层、OCR、批注、表单与链接均为空。"
+}

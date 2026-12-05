@@ -1,0 +1,398 @@
+[
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-001",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-002",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-003",
+    "components": [
+      {
+        "component_id": "navigation",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-004",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-005",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-006",
+    "components": [
+      {
+        "component_id": "cab",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-007",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-008",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-009",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-010",
+    "components": [
+      {
+        "component_id": "steering",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P010-011",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-001",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-002",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-003",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-004",
+    "components": [
+      {
+        "component_id": "hydraulics",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-005",
+    "components": [
+      {
+        "component_id": "lubrication",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-006",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-007",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-008",
+    "components": [
+      {
+        "component_id": "navigation",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-009",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-010",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-011",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-012",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-013",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-014",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-015",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P011-016",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-001",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-002",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-003",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-004",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-005",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-006",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-007",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-008",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-009",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-010",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-011",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-012",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-013",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-014",
+    "components": [
+      {
+        "component_id": "documents",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-015",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-016",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P012-017",
+    "components": [
+      {
+        "component_id": "machine",
+        "part_ids": []
+      }
+    ]
+  }
+]

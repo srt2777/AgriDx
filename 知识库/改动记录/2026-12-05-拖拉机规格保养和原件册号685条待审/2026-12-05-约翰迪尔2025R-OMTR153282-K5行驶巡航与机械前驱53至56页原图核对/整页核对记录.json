@@ -1,0 +1,70 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 53,
+    "printed_page": "40-2",
+    "original_render_sha256": "0a9ce0d43fba7f6484b8f2add303cbabeaed2447a40e5c95cb8c7841748025a8",
+    "review_note": "核对前照灯更换后通电复查及 LV30421、LV30422 两张选装驾驶室灯图。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P053-001",
+      "KB-JD-2025R-OMTR153282-K5-P053-002",
+      "KB-JD-2025R-OMTR153282-K5-P053-003"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 54,
+    "printed_page": "50-1",
+    "original_render_sha256": "c1f222525ebae34c2137dfeb05b2b72b1e6b927b69a64cac43f90b22f9d1d24b",
+    "review_note": "原图 LVP12114 A 至 E 按正常行驶程序和现场清场、停稳切换范围的警告拆分。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P054-001",
+      "KB-JD-2025R-OMTR153282-K5-P054-002",
+      "KB-JD-2025R-OMTR153282-K5-P054-003",
+      "KB-JD-2025R-OMTR153282-K5-P054-004",
+      "KB-JD-2025R-OMTR153282-K5-P054-005",
+      "KB-JD-2025R-OMTR153282-K5-P054-006",
+      "KB-JD-2025R-OMTR153282-K5-P054-007",
+      "KB-JD-2025R-OMTR153282-K5-P054-008"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 55,
+    "printed_page": "50A-1",
+    "original_render_sha256": "f3c683a75ceb97e661bf2366fcf85fe20e84bf6819c738e2af27ab062bdc6a06",
+    "review_note": "原图 LV26561、LVP12115、LVP12116 与 HST 负荷、L/N/H、巡航强制条件和操作步骤交叉核对。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P055-001",
+      "KB-JD-2025R-OMTR153282-K5-P055-002",
+      "KB-JD-2025R-OMTR153282-K5-P055-003",
+      "KB-JD-2025R-OMTR153282-K5-P055-004",
+      "KB-JD-2025R-OMTR153282-K5-P055-005",
+      "KB-JD-2025R-OMTR153282-K5-P055-006",
+      "KB-JD-2025R-OMTR153282-K5-P055-007",
+      "KB-JD-2025R-OMTR153282-K5-P055-008",
+      "KB-JD-2025R-OMTR153282-K5-P055-009",
+      "KB-JD-2025R-OMTR153282-K5-P055-010",
+      "KB-JD-2025R-OMTR153282-K5-P055-011",
+      "KB-JD-2025R-OMTR153282-K5-P055-012",
+      "KB-JD-2025R-OMTR153282-K5-P055-013"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 56,
+    "printed_page": "50B-1",
+    "original_render_sha256": "8f17f29bd8963b8aeb655d2a50faf2dbe5b835b0d436390c57f3638ece01598d",
+    "review_note": "原图 LVP12117 核对机械前驱手柄方向、轻负荷低附着切换、制动、坡地、转场和装车前胎限制。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P056-001",
+      "KB-JD-2025R-OMTR153282-K5-P056-002",
+      "KB-JD-2025R-OMTR153282-K5-P056-003",
+      "KB-JD-2025R-OMTR153282-K5-P056-004",
+      "KB-JD-2025R-OMTR153282-K5-P056-005",
+      "KB-JD-2025R-OMTR153282-K5-P056-006",
+      "KB-JD-2025R-OMTR153282-K5-P056-007",
+      "KB-JD-2025R-OMTR153282-K5-P056-008"
+    ]
+  }
+]

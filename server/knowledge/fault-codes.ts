@@ -220,6 +220,10 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
       const prefix = match[1]?.toUpperCase();
       const wholeCode = explicit || match[0] === standalone;
       if (!prefix && !wholeCode && !match[3]) continue;
+      // A grade in a fastener table can resemble a controller-qualified DTC.
+      if (!wholeCode && prefix && /^(?:M\d{1,2}|CLASS)$/.test(prefix) &&
+          /^(?:4\.8|8\.8|9\.8|10\.9|12\.9)$/.test(match[2] ?? '') &&
+          /^[^。；;！？?!\n]{0,36}(?:级|螺栓|螺钉|螺母|紧固|扭矩|识别标记)/.test(text.slice(match.index + match[0].length))) continue;
       found = true;
       const number = match[3] ? faultCodeKey(match[3]) : match[2];
       const key = `${prefix ?? ''} ${faultCodeKey(number)}`;

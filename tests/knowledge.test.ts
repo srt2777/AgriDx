@@ -751,3 +751,16 @@ test('8R 启动前的加热器操作按部件检索，起动故障另行匹配',
   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
   assert.match(fault.heading, /起动|启动/);
 });
+
+test('Deere 2030 H1 archive retains the approved book and matching fuel configuration', () => {
+  const machine = { ...tractor, brand: '约翰迪尔', model: '2030' };
+  const id = 'KB-JD-2030-UTILITY-OMR50675-H1-P070-11';
+  const diesel = retrieve(`约翰迪尔 2030 OMR50675 H1 柴油机 查阅 ${id}`, 4, machine)
+    .find(chunk => chunk.entryId === id);
+  assert.equal(diesel?.requiredEngineFuel, 'diesel');
+  assert.match(diesel?.locator ?? '', /PDF物理第70页/);
+  for (const restriction of ['H1 汽油机', 'H2 柴油机']) {
+    assert.ok(!retrieve(`约翰迪尔 2030 OMR50675 ${restriction} 查阅 ${id}`, 4, machine)
+      .some(chunk => chunk.entryId === id));
+  }
+});

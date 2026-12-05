@@ -1,0 +1,77 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 35,
+    "printed_page": "10-1",
+    "original_render_sha256": "a221a2f8f370a395c3a6ff0129b9583f0f6b63b057e4788152cf354b8ec94dd3",
+    "review_note": "前操纵台 LVP15677 的 A 至 H 八个标签逐个核对。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P035-001",
+      "KB-JD-2025R-OMTR153282-K5-P035-002",
+      "KB-JD-2025R-OMTR153282-K5-P035-003",
+      "KB-JD-2025R-OMTR153282-K5-P035-004",
+      "KB-JD-2025R-OMTR153282-K5-P035-005",
+      "KB-JD-2025R-OMTR153282-K5-P035-006",
+      "KB-JD-2025R-OMTR153282-K5-P035-007",
+      "KB-JD-2025R-OMTR153282-K5-P035-008"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 36,
+    "printed_page": "10-2",
+    "original_render_sha256": "eb5909afbc67c8c65811deb46b26e6c251c0a55287393fe47769c3d3180a612a",
+    "review_note": "脚控图 LV28106 的制动、前进、倒车踏板按原图位置和 A 至 C 核对。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P036-001",
+      "KB-JD-2025R-OMTR153282-K5-P036-002",
+      "KB-JD-2025R-OMTR153282-K5-P036-003"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 37,
+    "printed_page": "10-3",
+    "original_render_sha256": "4801ffc34e93d1676c632cfe46b918056cab76fce819379629c153f1dbf64167",
+    "review_note": "右操纵台 LVP18548 的 A 至 I 跟随原图，保留 OOS 题注、驾驶室类似布局和 C 的选装条件。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P037-001",
+      "KB-JD-2025R-OMTR153282-K5-P037-002",
+      "KB-JD-2025R-OMTR153282-K5-P037-003",
+      "KB-JD-2025R-OMTR153282-K5-P037-004",
+      "KB-JD-2025R-OMTR153282-K5-P037-005",
+      "KB-JD-2025R-OMTR153282-K5-P037-006",
+      "KB-JD-2025R-OMTR153282-K5-P037-007",
+      "KB-JD-2025R-OMTR153282-K5-P037-008",
+      "KB-JD-2025R-OMTR153282-K5-P037-009",
+      "KB-JD-2025R-OMTR153282-K5-P037-010"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 38,
+    "printed_page": "10-4",
+    "original_render_sha256": "594004c31d0aa11d8a433a4c548e8ec03c7edf992fcc83cc67f726deea0cf026",
+    "review_note": "左操纵台 LV30671 的 A 至 D 核对，分别记录安全带、PTO 选挡、油量表及行驶范围挡杆。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P038-001",
+      "KB-JD-2025R-OMTR153282-K5-P038-002",
+      "KB-JD-2025R-OMTR153282-K5-P038-003",
+      "KB-JD-2025R-OMTR153282-K5-P038-004"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 39,
+    "printed_page": "10-5",
+    "original_render_sha256": "a368510f4472b527e21c58493145af61f4b8bf36ae8e1f7ed07f247decc41293",
+    "review_note": "座椅周围 LVP12110 的 A 至 D 核对，原题注的 MFWD 由实际右操纵台图补充字母定位。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P039-001",
+      "KB-JD-2025R-OMTR153282-K5-P039-002",
+      "KB-JD-2025R-OMTR153282-K5-P039-003",
+      "KB-JD-2025R-OMTR153282-K5-P039-004",
+      "KB-JD-2025R-OMTR153282-K5-P039-005"
+    ]
+  }
+]

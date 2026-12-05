@@ -1,0 +1,42 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -72 +72 @@
+-function withoutReferences(text: string): string {
++function withoutReferences(text: string, keepManualNumbers = false): string {
+@@ -78,0 +79,5 @@
++  if (keepManualNumbers) return clean;
++  // A Deere catalog number can be followed by an issue name that also names
++  // a different tractor, such as K5. Keep both in the publication parser.
++  clean = clean.replace(/\bOM[A-Z]+\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
++    reference => ' '.repeat(reference.length));
+@@ -561,0 +567 @@
++  const documentQuery = withoutReferences(query, true);
+@@ -668,2 +674,2 @@
+-  const manualIssues = [...queryIdentity.toUpperCase().matchAll(/\bOM[A-Z]+\d+\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
+-  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(queryIdentity);
++  const manualIssues = [...documentQuery.toUpperCase().matchAll(/\bOM[A-Z]+\d+[A-Z]?\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
++  const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(documentQuery);
+@@ -707 +713 @@
+-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
++  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+--- a/server/knowledge/archive.ts
++++ b/server/knowledge/archive.ts
+@@ -31,0 +32 @@
++  required_manual_issue?: string;
+@@ -216,0 +218,5 @@
++  if (entry.required_manual_issue !== undefined && (!/^[A-Z]\d{1,2}$/.test(entry.required_manual_issue) ||
++      !source.version?.split(/[^A-Z0-9]+/i).includes(entry.required_manual_issue) ||
++      source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
++    throw new Error('条目指定版次与来源不符：' + entry.entry_id);
++  }
+@@ -269 +275 @@
+-    requiredManualIssue: source.required_manual_issue,
++    requiredManualIssue: entry.required_manual_issue ?? source.required_manual_issue,
+--- a/知识库/工具/校验索引.py
++++ b/知识库/工具/校验索引.py
+@@ -551,0 +552,5 @@
++            if 'required_manual_issue' in entry:
++                require(re.fullmatch(r'[A-Z]\d{1,2}', entry['required_manual_issue']) and
++                        entry['required_manual_issue'] in re.split(r'[^A-Z0-9]+', source['version'], flags=re.I) and
++                        source.get('required_manual_issue', entry['required_manual_issue']) == entry['required_manual_issue'],
++                        'scope.condition', '条目指定版次须与来源版次一致', 'required_manual_issue')

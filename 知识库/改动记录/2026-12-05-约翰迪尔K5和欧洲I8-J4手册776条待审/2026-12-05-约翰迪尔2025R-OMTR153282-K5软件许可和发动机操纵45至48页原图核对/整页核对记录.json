@@ -1,0 +1,83 @@
+[
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 45,
+    "printed_page": "10-11",
+    "original_render_sha256": "1b6e0a26f5bf381cbb61b503312ea38c0fd6f4f9aee2bbe3e57db9f82b14ceb5",
+    "review_note": "核对许可第 6 条续页、第 7 至 12 条，分别记录保证、责任、维护、期限、贸易控制、索赔和商标所在条。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P045-001",
+      "KB-JD-2025R-OMTR153282-K5-P045-002",
+      "KB-JD-2025R-OMTR153282-K5-P045-003",
+      "KB-JD-2025R-OMTR153282-K5-P045-004",
+      "KB-JD-2025R-OMTR153282-K5-P045-005",
+      "KB-JD-2025R-OMTR153282-K5-P045-006",
+      "KB-JD-2025R-OMTR153282-K5-P045-007",
+      "KB-JD-2025R-OMTR153282-K5-P045-008",
+      "KB-JD-2025R-OMTR153282-K5-P045-009",
+      "KB-JD-2025R-OMTR153282-K5-P045-010",
+      "KB-JD-2025R-OMTR153282-K5-P045-011",
+      "KB-JD-2025R-OMTR153282-K5-P045-012",
+      "KB-JD-2025R-OMTR153282-K5-P045-013"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 46,
+    "printed_page": "10-12",
+    "original_render_sha256": "b9df8e30ef78ae674bebbc6e841e1ae2342bfb41182698c719e16177ad79a464",
+    "review_note": "核对许可第 13 至 21 条两栏，分别记录语言优先例外、条件性仲裁和第三方许可证。源码地址跨页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P046-001",
+      "KB-JD-2025R-OMTR153282-K5-P046-002",
+      "KB-JD-2025R-OMTR153282-K5-P046-003",
+      "KB-JD-2025R-OMTR153282-K5-P046-004",
+      "KB-JD-2025R-OMTR153282-K5-P046-005",
+      "KB-JD-2025R-OMTR153282-K5-P046-006",
+      "KB-JD-2025R-OMTR153282-K5-P046-007",
+      "KB-JD-2025R-OMTR153282-K5-P046-008",
+      "KB-JD-2025R-OMTR153282-K5-P046-009",
+      "KB-JD-2025R-OMTR153282-K5-P046-010",
+      "KB-JD-2025R-OMTR153282-K5-P046-011",
+      "KB-JD-2025R-OMTR153282-K5-P046-012",
+      "KB-JD-2025R-OMTR153282-K5-P046-013",
+      "KB-JD-2025R-OMTR153282-K5-P046-014",
+      "KB-JD-2025R-OMTR153282-K5-P046-015"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 47,
+    "printed_page": "10-13",
+    "original_render_sha256": "9dd0e5bd35d101dca0a56e92123522d477c3bb228a9b0b057fbe972b6259dae8",
+    "review_note": "核对第 21 条续页的地址、请求信字段和要约范围，原页其余留白。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P047-001",
+      "KB-JD-2025R-OMTR153282-K5-P047-002",
+      "KB-JD-2025R-OMTR153282-K5-P047-003"
+    ]
+  },
+  {
+    "sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf",
+    "physical_page": 48,
+    "printed_page": "20-1",
+    "original_render_sha256": "1530a845b6c4d59e1b96ede1e9fa117e11487dbb87896d14812d5a3b6bc10dec",
+    "review_note": "核对三张原厂照片和图号，按起动钥匙、手油门、选装自动油门、燃油截止阀和通风拆项。安全通风说明续至第 49 页。",
+    "draft_entry_ids": [
+      "KB-JD-2025R-OMTR153282-K5-P048-001",
+      "KB-JD-2025R-OMTR153282-K5-P048-002",
+      "KB-JD-2025R-OMTR153282-K5-P048-003",
+      "KB-JD-2025R-OMTR153282-K5-P048-004",
+      "KB-JD-2025R-OMTR153282-K5-P048-005",
+      "KB-JD-2025R-OMTR153282-K5-P048-006",
+      "KB-JD-2025R-OMTR153282-K5-P048-007",
+      "KB-JD-2025R-OMTR153282-K5-P048-008",
+      "KB-JD-2025R-OMTR153282-K5-P048-009",
+      "KB-JD-2025R-OMTR153282-K5-P048-010",
+      "KB-JD-2025R-OMTR153282-K5-P048-011",
+      "KB-JD-2025R-OMTR153282-K5-P048-012",
+      "KB-JD-2025R-OMTR153282-K5-P048-013",
+      "KB-JD-2025R-OMTR153282-K5-P048-014"
+    ]
+  }
+]
