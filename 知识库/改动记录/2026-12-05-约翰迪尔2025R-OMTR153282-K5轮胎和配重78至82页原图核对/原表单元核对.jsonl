@@ -1,0 +1,57 @@
+{"physical_page": 80, "table": "Tire Combinations", "front": "220/55 R12 R3", "rear": "280/70 R16 R3"}
+{"physical_page": 80, "table": "Tire Combinations", "front": "215/65 D12 MIGHTY MOW R3", "rear": "305/70 D16.5 MIGHTY MOW R3"}
+{"physical_page": 80, "table": "Tire Combinations", "front": "215/65 D12 R4", "rear": "305/70 D16.5 R4"}
+{"physical_page": 80, "table": "Front and Rear Tire Capacity", "axle": "前轮", "size": "220/55 R12 R3", "tread": "R3", "kg": "475", "lb": "1047"}
+{"physical_page": 80, "table": "Front and Rear Tire Capacity", "axle": "前轮", "size": "215/65 D12 MIGHTY MOW R3", "tread": "R3", "kg": "450", "lb": "992"}
+{"physical_page": 80, "table": "Front and Rear Tire Capacity", "axle": "前轮", "size": "215/65 D12 R4", "tread": "R4", "kg": "560", "lb": "1234"}
+{"physical_page": 80, "table": "Front and Rear Tire Capacity", "axle": "后轮", "size": "280/70 R16 R3", "tread": "R3", "kg": "1120", "lb": "2469"}
+{"physical_page": 80, "table": "Front and Rear Tire Capacity", "axle": "后轮", "size": "305/70 D16.5 MIGHTY MOW R3", "tread": "R3", "kg": "975", "lb": "2149"}
+{"physical_page": 80, "table": "Front and Rear Tire Capacity", "axle": "后轮", "size": "305/70 D16.5 R4", "tread": "R4", "kg": "1285", "lb": "2832"}
+{"physical_page": 81, "table": "Implement Codes", "code": "12", "use_iMatch": false, "raw_value": "0"}
+{"physical_page": 81, "table": "Implement Codes", "code": "12", "use_iMatch": true, "raw_value": "0"}
+{"physical_page": 81, "table": "Implement Codes", "code": "13", "use_iMatch": false, "raw_value": "0"}
+{"physical_page": 81, "table": "Implement Codes", "code": "13", "use_iMatch": true, "raw_value": "1"}
+{"physical_page": 81, "table": "Implement Codes", "code": "15", "use_iMatch": false, "raw_value": "0"}
+{"physical_page": 81, "table": "Implement Codes", "code": "15", "use_iMatch": true, "raw_value": "1"}
+{"physical_page": 81, "table": "Implement Codes", "code": "16", "use_iMatch": false, "raw_value": "1"}
+{"physical_page": 81, "table": "Implement Codes", "code": "16", "use_iMatch": true, "raw_value": "2"}
+{"physical_page": 81, "table": "Implement Codes", "code": "18", "use_iMatch": false, "raw_value": "1"}
+{"physical_page": 81, "table": "Implement Codes", "code": "18", "use_iMatch": true, "raw_value": "2"}
+{"physical_page": 81, "table": "Implement Codes", "code": "19", "use_iMatch": false, "raw_value": "1"}
+{"physical_page": 81, "table": "Implement Codes", "code": "19", "use_iMatch": true, "raw_value": "3"}
+{"physical_page": 81, "table": "Implement Codes", "code": "21", "use_iMatch": false, "raw_value": "2"}
+{"physical_page": 81, "table": "Implement Codes", "code": "21", "use_iMatch": true, "raw_value": "4"}
+{"physical_page": 81, "table": "Implement Codes", "code": "23", "use_iMatch": false, "raw_value": "3"}
+{"physical_page": 81, "table": "Implement Codes", "code": "23", "use_iMatch": true, "raw_value": "4"}
+{"physical_page": 81, "table": "Implement Codes", "code": "24", "use_iMatch": false, "raw_value": "3"}
+{"physical_page": 81, "table": "Implement Codes", "code": "24", "use_iMatch": true, "raw_value": "5"}
+{"physical_page": 81, "table": "Implement Codes", "code": "25", "use_iMatch": false, "raw_value": "4"}
+{"physical_page": 81, "table": "Implement Codes", "code": "25", "use_iMatch": true, "raw_value": "5"}
+{"physical_page": 81, "table": "Implement Codes", "code": "27", "use_iMatch": false, "raw_value": "4"}
+{"physical_page": 81, "table": "Implement Codes", "code": "27", "use_iMatch": true, "raw_value": "6"}
+{"physical_page": 81, "table": "Implement Codes", "code": "29", "use_iMatch": false, "raw_value": "5"}
+{"physical_page": 81, "table": "Implement Codes", "code": "29", "use_iMatch": true, "raw_value": "7"}
+{"physical_page": 81, "table": "Implement Codes", "code": "30", "use_iMatch": false, "raw_value": "5"}
+{"physical_page": 81, "table": "Implement Codes", "code": "30", "use_iMatch": true, "raw_value": "7"}
+{"physical_page": 81, "table": "Implement Codes", "code": "31", "use_iMatch": false, "raw_value": "6"}
+{"physical_page": 81, "table": "Implement Codes", "code": "31", "use_iMatch": true, "raw_value": "7"}
+{"physical_page": 81, "table": "Implement Codes", "code": "32", "use_iMatch": false, "raw_value": "6"}
+{"physical_page": 81, "table": "Implement Codes", "code": "32", "use_iMatch": true, "raw_value": "Not Recommended"}
+{"physical_page": 81, "table": "Implement Codes", "code": "35", "use_iMatch": false, "raw_value": "7"}
+{"physical_page": 81, "table": "Implement Codes", "code": "35", "use_iMatch": true, "raw_value": "Not Recommended"}
+{"physical_page": 81, "table": "Implement Codes", "code": "37", "use_iMatch": false, "raw_value": "Not Recommended"}
+{"physical_page": 81, "table": "Implement Codes", "code": "37", "use_iMatch": true, "raw_value": "Not Recommended"}
+{"physical_page": 78, "table": "Speed Index", "index": "A6", "kmh": "30", "mph": "19"}
+{"physical_page": 78, "table": "Speed Index", "index": "A8", "kmh": "40", "mph": "25"}
+{"physical_page": 78, "table": "Speed Index", "index": "B", "kmh": "50", "mph": "31"}
+{"physical_page": 78, "table": "Speed Index", "index": "C", "kmh": "60", "mph": "37"}
+{"physical_page": 78, "table": "Speed Index", "index": "D", "kmh": "65", "mph": "40"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "A6", "actual_kmh": 30, "original_percent": "± 0%"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "A6", "actual_kmh": 40, "original_percent": "- 10%"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "A6", "actual_kmh": 50, "original_percent": "—"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "A8", "actual_kmh": 30, "original_percent": "+ 7%"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "A8", "actual_kmh": 40, "original_percent": "± 0%"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "A8", "actual_kmh": 50, "original_percent": "- 9%"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "D", "actual_kmh": 30, "original_percent": "+ 15%"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "D", "actual_kmh": 40, "original_percent": "+ 9.5%"}
+{"physical_page": 78, "table": "Permissible deviation", "index": "D", "actual_kmh": 50, "original_percent": "+ 5%"}
