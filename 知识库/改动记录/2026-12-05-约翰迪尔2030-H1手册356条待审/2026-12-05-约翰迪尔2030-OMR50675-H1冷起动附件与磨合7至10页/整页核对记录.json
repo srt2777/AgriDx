@@ -1,0 +1,89 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 7,
+    "printed_page": "印刷第5页",
+    "original_render_sha256": "2d2246871c44824a05f5256d22bfbaecd46fb97f91c847e2ca77e7c154d85ab2",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-16",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P007-17"
+    ],
+    "review_note": "核对原配低温起动液适配器警示与边界、液压泵截止螺钉、预热电气和满载暖机。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 8,
+    "printed_page": "印刷第6页",
+    "original_render_sha256": "beeaac6a2dc7db4dc40bcd6cdd4c90550852eb46d51214c2e1f27419f6553d03",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P008-13"
+    ],
+    "review_note": "核对初始运行挡位、怠速、转速单位、油门位置照片和停车顺序的首段。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 9,
+    "printed_page": "印刷第7页",
+    "original_render_sha256": "fe5238506cb52aa46571ab84ae75435e1819d96cabe9a6954dd17ae8b7f3b9e9",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P009-12"
+    ],
+    "review_note": "核对停机燃料配置与磨合时限。安全宣传插画没有独立的拖拉机操作事实。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 10,
+    "printed_page": "印刷第8页",
+    "original_render_sha256": "dfcffb6c721fc0ef018b28ecddad22989c454cf45f67fe74a256739bfd2ac044",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P010-09"
+    ],
+    "review_note": "核对三类座椅和三幅图示。豪华座椅载重条件及防翻架与安全带配装分别保留。"
+  }
+]

@@ -1,0 +1,129 @@
+diff --git a/server/knowledge/types.ts b/server/knowledge/types.ts
+--- a/server/knowledge/types.ts
++++ b/server/knowledge/types.ts
+@@ -44,6 +44,7 @@
+   requiredServiceOption?: ServiceOption;
+   requiredAttachment?: 'front_loader' | 'front_pto' | 'front_axle_suspension' | 'air_conditioning' | 'front_hitch' | 'category_iii_drawbar';
+   requiredManualNumber?: string;
++  requiredEngineFuel?: 'diesel' | 'gasoline' | 'lpg';
+   requiredMarket?: 'EU' | 'JP' | 'AU' | 'US';
+   requiredManualIssue?: string;
+   requiredBrakeSystem?: 'air';
+diff --git a/server/knowledge/archive.ts b/server/knowledge/archive.ts
+--- a/server/knowledge/archive.ts
++++ b/server/knowledge/archive.ts
+@@ -21,6 +21,7 @@
+   same_row_codes?: string[];
+   engine_model?: string;
+   required_engine_brand?: '上柴' | '东方红';
++  required_engine_fuel?: KnowledgeChunk['requiredEngineFuel'];
+   emission_stage?: '国三' | '国四';
+   models?: string[];
+   configuration?: 'CAB' | 'ROPS';
+@@ -217,6 +218,9 @@
+   if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
+     throw new Error(`分册必须确认的手册编号须与来源版本一致：${id}`);
+   }
++  if (entry.required_engine_fuel !== undefined && !['diesel', 'gasoline', 'lpg'].includes(entry.required_engine_fuel)) {
++    throw new Error(`不支持的发动机燃料配置：${id}`);
++  }
+ }
+
+ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: string, text: string, inheritedScope?: string): KnowledgeChunk {
+@@ -256,6 +260,7 @@
+     requiresExactModel: entry.models !== undefined,
+     engineModel: entry.engine_model,
+     requiredEngineBrand: entry.required_engine_brand,
++    requiredEngineFuel: entry.required_engine_fuel,
+     configuration: entry.configuration ?? source.configuration,
+     powershiftEdition: source.powershift_edition,
+     driveConfiguration: entry.drive_configuration ?? source.drive_configuration,
+diff --git a/server/knowledge/retriever.ts b/server/knowledge/retriever.ts
+--- a/server/knowledge/retriever.ts
++++ b/server/knowledge/retriever.ts
+@@ -153,7 +153,7 @@
+     tableSymptom: chunk.entryType === '维护/故障知识' && chunk.text.includes('原表可能原因')
+       ? normalizeFaultSymptom(chunk.text.match(/^[-*]\s+故障现象[：:]\s*(.+)$/m)?.[1] ?? '') : undefined,
+     applicabilityKey: JSON.stringify([chunk.sourceId, chunk.brand, chunk.model, chunk.models, chunk.requiresExactModel, chunk.trialSample, chunk.spnFmiTable,
+-      chunk.engineModel, chunk.requiredEngineBrand, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
++      chunk.engineModel, chunk.requiredEngineBrand, chunk.requiredEngineFuel, chunk.configuration, chunk.driveConfiguration, chunk.requiresExplicitDrive, chunk.powershiftEdition, chunk.version, chunk.requiredMarket, chunk.requiredManualIssue, chunk.requiredManualNumber, chunk.requiredServiceOption, chunk.requiredAttachment, chunk.requiredBrakeSystem, chunk.emissionStage, chunk.emissionStageUnknown, chunk.minimumMachineSerial, chunk.allowReferenceWithoutMachineSerial]) };
+ }
+
+ /** Cache stores public static documents only; returned arrays/metadata cannot mutate it. */
+diff --git a/server/knowledge/scope.ts b/server/knowledge/scope.ts
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -169,7 +169,7 @@
+   '千克', '公斤(?:力)?', '千帕', '兆帕', '升[ \\t]*[/／每][ \\t]*分(?:钟)?',
+   '牛[ \\t]*(?:顿|[·⋅•])?[ \\t]*米', '毫安', '伏特',
+ ].join('|');
+-const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+[shval])(?![a-z0-9])`;
++const numericMeasurementUnit = `(?:[ \\t]*(?:${numericMeasurementUnits})|[ \\t]+[shvalw])(?![a-z0-9])`;
+
+ /** Rebuilt on reload so source model lists drive recognition as the archive grows. */
+ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readonly ArchiveSource[] = []): void {
+@@ -271,7 +271,7 @@
+   // Only unambiguous labels qualify single-letter units and numbers used as parts or serial references.
+   const serialNumber = /((?:零件号|零件编号|部件号|部件编号|整机号|整机编号|出厂号|出厂编号|车架号|发动机号|序列号|线束编号)[ \t]*[:：=#]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}(?:[a-z0-9]+|[.-][a-z0-9]+)*)(?![a-z0-9]|[.-][a-z0-9])/gi;
+   const ordinal = /(第[ \t]*)(\d{3,4})(?=[ \t]*号(?:线|针脚|插针|端子))/g;
+-  const engineSpeed = /((?:每分钟|发动机转速|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
++  const engineSpeed = /((?:每分钟|发动机(?:转速)?|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
+   const ptoSpeed = /((?:\bPTO\b|动力输出轴?)(?:转速|[挡档]位)?[ \t]*[:：=]?[ \t]*(?:的[ \t]*)?(?:(?:在|到|为|是)[ \t]*)?)((?:540|750|1000)(?:[ \t]*(?:或|和|与|及|、|\/)[ \t]*(?:540|750|1000))*)(?=[ \t]*(?:[挡档]|转(?!向|动|速|矩|子|轴|换|角)))/gi;
+   const hours = /((?:工时|运行时间|使用时间|运行|运转|工作|开机|累计)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*h)(?![a-z0-9])/gi;
+   // A shared hours unit applies to every value in a service schedule list.
+@@ -475,6 +475,7 @@
+   excludedPowershiftEditions?: ('full' | 'partial')[];
+   engineModels?: string[];
+   engineBrand?: '上柴' | '东方红';
++  engineFuels?: NonNullable<KnowledgeChunk['requiredEngineFuel']>[];
+   cabExcluded?: boolean;
+   frontLoader?: boolean;
+   frontPto?: boolean;
+@@ -665,6 +666,12 @@
+     .map(hit => hit[1] === '上柴' ? '上柴' as const : '东方红' as const));
+   const engineBrand = installedEngines.size === 1 ? [...installedEngines][0] :
+     shanghaiEngine === ytoEngine ? undefined : shanghaiEngine ? '上柴' : '东方红';
++  const fuelConfigurations = [
++    ['diesel', /柴油(?:发动机|机|版|型|配置)|\bdiesel[ -](?:engine|tractor|version)\b/i],
++    ['gasoline', /汽油(?:发动机|机|版|型|配置)|\bgasoline[ -](?:engine|tractor|version)\b/i],
++    ['lpg', /(?:液化石油气|液化气|\bLPG\b|\bLP[ -]gas\b)\s*(?:发动机|版|型|配置|engine\b|tractor\b|version\b)/i],
++  ] as const;
++  const engineFuels = fuelConfigurations.filter(([, pattern]) => equipmentMentioned(configurationText, pattern)).map(([fuel]) => fuel);
+   const manualIssues = [...queryIdentity.toUpperCase().matchAll(/\bOM[A-Z]+\d+\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
+   const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3J\d{3}-\d{4}-\d)/i.test(queryIdentity);
+   const japaneseEdition = /日本(?:版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)/i.test(queryIdentity);
+@@ -704,7 +711,7 @@
+       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
+   ];
+   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
+-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
++  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(queryIdentity), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
+ }
+
+@@ -715,6 +722,7 @@
+   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || (scope.brand && scope.brand !== brand)) return undefined;
+   if (chunk.requiredManualIssue && (!scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== chunk.requiredManualIssue))) return undefined;
+   if (chunk.requiredEngineBrand && chunk.requiredEngineBrand !== scope.engineBrand) return undefined;
++  if (chunk.requiredEngineFuel && scope.engineFuels?.length && !scope.engineFuels.includes(chunk.requiredEngineFuel)) return undefined;
+   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
+   if (chunk.requiredMarket === 'AU' && !scope.australianEdition) return undefined;
+   if (chunk.requiredMarket === 'US' && !scope.unitedStatesEdition) return undefined;
+diff --git a/tests/knowledge.test.ts b/tests/knowledge.test.ts
+--- a/tests/knowledge.test.ts
++++ b/tests/knowledge.test.ts
+@@ -751,3 +751,14 @@
+   const [fault] = retrieve('发动机无法启动，起动机不转', 5, context);
+   assert.match(fault.heading, /起动|启动/);
+ });
++
++test('2030 handbook rating and engine speed do not add a second machine identity', () => {
++  const context = { brand: '约翰迪尔', model: '2030', machineType: '拖拉机' };
++  const scope = resolveScope('约翰迪尔2030，冷却液加热器额定 1000 W、115 V，发动机 2100 转。', context);
++  assert.deepEqual(scope.models, ['2030']);
++  assert.equal(scope.identityConflict, false);
++  const contradictory = resolveScope('机型 1000 的冷却液加热器额定功率是多少？', context);
++  assert.equal(contradictory.identityConflict, true);
++  assert.deepEqual(resolveScope('2030 汽油版', context).engineFuels, ['gasoline']);
++  assert.deepEqual(resolveScope('2030 柴油版', context).engineFuels, ['diesel']);
++});
