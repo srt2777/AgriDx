@@ -1,0 +1,16 @@
+{"physical_page": 97, "figure_or_table": "TS1691 机油黏度 SAE 15W-40", "observed": {"grade": "15W-40", "arrow_min_c": -15, "arrow_max_c": 50}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 97, "figure_or_table": "TS1691 机油黏度 SAE 10W-40", "observed": {"grade": "10W-40", "arrow_min_c": -25, "arrow_max_c": 50}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 97, "figure_or_table": "TS1691 机油黏度 SAE 10W-30", "observed": {"grade": "10W-30", "arrow_min_c": -25, "arrow_max_c": 40}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 97, "figure_or_table": "TS1691 机油黏度 SAE 0W-40", "observed": {"grade": "0W-40", "arrow_min_c": -40, "arrow_max_c": 50}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 97, "figure_or_table": "TS1691 机油黏度 SAE 5W-30", "observed": {"grade": "5W-30", "arrow_min_c": -30, "arrow_max_c": 40}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却系统混配水原厂水质表 Chlorides", "observed": {"parameter": "Chlorides", "comparison": "<", "value": "40", "unit": "mg/L"}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却系统混配水原厂水质表 Sulfates", "observed": {"parameter": "Sulfates", "comparison": "<", "value": "100", "unit": "mg/L"}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却系统混配水原厂水质表 Total dissolved solids", "observed": {"parameter": "Total dissolved solids", "comparison": "<", "value": "340", "unit": "mg/L"}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却系统混配水原厂水质表 Total hardness", "observed": {"parameter": "Total hardness", "comparison": "<", "value": "170", "unit": "mg/L"}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却系统混配水原厂水质表 pH", "observed": {"parameter": "pH", "comparison": "range", "value": "5.5 至 9.0", "unit": ""}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却液抗冻原表 Ethylene Glycol 40%", "observed": {"glycol": "Ethylene Glycol", "concentration_percent": 40, "printed_c": -24, "printed_f": -12}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却液抗冻原表 Ethylene Glycol 50%", "observed": {"glycol": "Ethylene Glycol", "concentration_percent": 50, "printed_c": -37, "printed_f": -34}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却液抗冻原表 Ethylene Glycol 60%", "observed": {"glycol": "Ethylene Glycol", "concentration_percent": 60, "printed_c": -52, "printed_f": -62}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却液抗冻原表 Propylene Glycol 40%", "observed": {"glycol": "Propylene Glycol", "concentration_percent": 40, "printed_c": -21, "printed_f": -6}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却液抗冻原表 Propylene Glycol 50%", "observed": {"glycol": "Propylene Glycol", "concentration_percent": 50, "printed_c": -33, "printed_f": -27}, "verified": "144 dpi 原图目视核对"}
+{"physical_page": 99, "figure_or_table": "冷却液抗冻原表 Propylene Glycol 60%", "observed": {"glycol": "Propylene Glycol", "concentration_percent": 60, "printed_c": -49, "printed_f": -56}, "verified": "144 dpi 原图目视核对"}
