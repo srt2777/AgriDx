@@ -1,0 +1,353 @@
+[
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-001",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-002",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-003",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-004",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-005",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-006",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-007",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-008",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-009",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-010",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-011",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P101-012",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P102-001",
+    "components": [
+      {
+        "component_id": "navigation",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-001",
+    "components": [
+      {
+        "component_id": "electrical",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-002",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-003",
+    "components": [
+      {
+        "component_id": "transmission",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-004",
+    "components": [
+      {
+        "component_id": "cooling",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-005",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-006",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-007",
+    "components": [
+      {
+        "component_id": "fuel",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-008",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-009",
+    "components": [
+      {
+        "component_id": "chassis",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-010",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-011",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-012",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-013",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P103-014",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-001",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-002",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-003",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-004",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-005",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-006",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-007",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-008",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-009",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-010",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-011",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  },
+  {
+    "entry_id": "KB-JD-2025R-OMTR153282-K5-P104-012",
+    "components": [
+      {
+        "component_id": "engine",
+        "part_ids": []
+      }
+    ]
+  }
+]
