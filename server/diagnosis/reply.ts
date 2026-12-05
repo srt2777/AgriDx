@@ -138,7 +138,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
     ? question.replace(/(?:停到明天|正常停放一晚)继续作业(?=[，,])/, '短期停放') : question;
   const actionText = storageQuestion.replace(/液压(?:油)?滤(?:清器|芯)(?:的)?旁路(?:报警|警告|指示灯)/g, '滤清器警告')
     .replace(/不带电气(?:悬架|悬挂)/g, '机械悬架');
-  if (!/哪|多少|几(?:号|个|种|根|针|安|组|路|处|只|点|次|回|圈|槽|声|格|齿|秒|分钟|小时|升|毫升|毫米|厘米|牛米)|有没有规定|多大|多重|多久|何时|什么|为何|由谁|找谁|联系谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分|选|变化)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
+  if (!/哪|多少|几(?:号|个|种|根|针|安|组|路|处|只|点|次|回|圈|槽|声|格|齿|秒|分钟|小时|升|毫升|毫米|厘米|牛米)|有没有规定|(?:高度|尺寸|厚度)范围|多高|多长|多大|多重|多久|何时|什么|为何|由谁|找谁|联系谁|谁(?:检查|控深)|怎么(?:安排|处理|插销|核对|查|对(?:应|照)?|操作|看|说|分|选|变化)|怎样|如何|有何不同|是否|是不是|能否|可以吗|够吗|吗[?？]|还是|区别|区分|对应|同样紧|查表|图上|图中/.test(question) ||
       /短接|跨接|旁路|绕过|屏蔽|带电|不停机|试车|继续(?:开|作业|行驶)|怎么修|如何修|怎样修|接哪根线|接线步骤|还伴随|另外还/.test(actionText) ||
       assessSuggestedAction(question).restricted) return;
   const normalize = (value: string) => value.normalize('NFKC').toUpperCase().replace(/\s/g, '');
@@ -158,6 +158,8 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
     .map(match => [match[1].toUpperCase(), match[2]] as const);
   const requestedBoxes = boxIds(question);
   const requestedFigures = deereFigureNumbers(question);
+  const warrantyQuestion = /保修|保证条款|warranty/i.test(subject || question);
+  const marketOnly = /^(?:加拿大|美国|北美|澳大利亚|澳洲|欧洲|欧盟|日本|中国|CANADA|USA|EU)$/i;
   const candidates: { chunk: KnowledgeChunk; text: string; score: number; boundary: boolean; subjectMatch: boolean }[] = [];
   for (const chunk of chunks) {
     if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
@@ -170,7 +172,8 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       const figureBoxes = boxIds(answer);
       if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
       const groups = terms.split('＋').map(group => group.split('、').map(normalize)
-        .filter(term => term.length > 1 && matchesManualLookupTerm(originalQuery, query, term)));
+        .filter(term => term.length > 1 && !(marketOnly.test(term) && (warrantyQuestion || subject && !normalizedSubject.includes(term))) &&
+          matchesManualLookupTerm(originalQuery, query, term)));
       if (groups.some(group => !group.length)) continue;
       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
       const subjectMatch = Boolean(subject) && groups.every(group =>
@@ -461,7 +464,7 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     : [];
   const manualIndexReferences = scope.model && coordination.route === 'local' &&
     !scope.engineModel && !scope.faultCodes?.length &&
-    /索引|目录|订购号|出版号|(?:技术|维修)手册(?:编号|书号)/.test(question)
+    /索引|目录|订购号|出版号|(?:保修|保证)(?:条款|范围|原表)|保养记录(?:表|单)|(?:过户|转让)(?:记录|登记)(?:表|单)|按需保养(?:清单|记录)|(?:手册|说明书)[^，。！？?]{0,10}哪本|(?:技术|维修)手册(?:编号|书号)|(?:哪本|哪份|哪个)(?:原厂)?(?:使用|操作|维修)?(?:说明书|手册)/.test(question)
     ? chunks.filter(chunk => chunk.entryType === '资料索引' && chunk.applicability === 'matched' &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&

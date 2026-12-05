@@ -1,0 +1,20 @@
+{
+  "sha256": "4b95300eb198de5dfd877dc687eab7a7dec3baa8c47e2bf4cb00940c96ae973e",
+  "source_id": "SRC-JD-2025R-OMTR117482-I0-NA",
+  "manufacturer": "John Deere",
+  "manual_number": "OMTR117482",
+  "edition": "I0",
+  "market": "NA",
+  "models": [
+    "2025R"
+  ],
+  "title": "North American, November 2020",
+  "minimum_machine_serial": "HH100001",
+  "serial_original": "2025R—PIN (HH100001—)",
+  "source_pages": 156,
+  "source_bytes": 6514654,
+  "printed_scope_page": "400A-1",
+  "physical_scope_page": 142,
+  "scope_page_render_sha256": "6cc4df283ebb329444b76ddcb33586e335a0c4feb23c8aa3c7c5ba786db4f61d",
+  "cover_render_sha256": "d8d9c7b689d7d5968c7b35d48b2cb805751ec21365a81667e4a8324b3f574f5a"
+}

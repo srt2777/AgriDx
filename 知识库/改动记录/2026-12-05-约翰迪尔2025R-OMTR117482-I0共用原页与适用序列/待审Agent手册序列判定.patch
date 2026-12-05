@@ -1,0 +1,26 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -571,7 +571,14 @@
+ 
+ export function trialScopeForQuery(query: string) {
+   const reports = readTrialReportNumbers(withoutReferences(query), trialReports);
+-  return { identity: reports.clean, trial: readTrialScope(reports.clean, reports.allowed, trialReports) };
++  const trial = readTrialScope(reports.clean, reports.allowed, trialReports);
++  const document = withoutReferences(query, true);
++  const machineSerial = publicationIdsIn(document).length ? explicitMachineSerial(document) : undefined;
++  // A matching serial in an identified operation manual concerns that machine.
++  // An explicit report or sample request still takes its existing trial scope.
++  const manualSerial = machineSerial && trial?.serials.length === 1 && trial.serials[0] === machineSerial &&
++    !trial.sourceIds && !trial.sampleNumbers.length && !/试验|样机|报告|鉴定/.test(document);
++  return { identity: reports.clean, trial: manualSerial ? undefined : trial };
+ }
+ 
+ export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
+@@ -731,6 +738,6 @@
+       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
+   ];
+   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
+-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
++  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(publicationIdsIn(documentQuery).length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
+ }
