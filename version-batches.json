@@ -2352,6 +2352,13 @@
       "base": "4.1.189",
       "version": "4.1.190",
       "date": "2026-12-08"
+    },
+    {
+      "id": "graph-snapshot-ci-bounded-pagination-20261207",
+      "kind": "maintenance",
+      "base": "4.1.190",
+      "version": "4.1.191",
+      "date": "2026-12-08"
     }
   ]
 }

@@ -5,7 +5,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { buildCausalEdges, causalEdgesForChunks, formatCausalEdgesForPrompt, getCausalEdges } from '../server/knowledge/causal';
-import { buildKnowledgeRelations } from '../server/knowledge/relations';
+import { readCatalogRelations } from '../server/knowledge/relations';
 import { computeSnapshotSha256, computeSnapshotSha256FromContents } from '../server/knowledge/snapshot-sha';
 import { sha256Hex } from '../shared/sha256';
 import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
@@ -14,7 +14,6 @@ import { evidenceEditions } from '../server/knowledge/types';
 import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
 import { graphTaxonomyNodes } from '../src/pages/KnowledgePage/knowledge-taxonomy-data';
 import { parseKnowledgeRelations, relationsMatchCatalog } from '../src/features/knowledge/relations-api';
-import type { KnowledgeCatalog } from '../shared/knowledge-catalog';
 
 const INDEX_ROOT = path.resolve('知识库/整理后的知识库/农用拖拉机知识库');
 const SHA = /^[a-f0-9]{64}$/;
@@ -147,7 +146,23 @@ test('diagnosis expansion only follows retrieved, already hard-filtered chunks',
 
 test('graph sync: nodes derive from the catalog, a classification change switches the whole graph', () => {
   const catalog = getKnowledgeCatalog();
-  const relations = buildKnowledgeRelations(catalog);
+  const nodes = graphTaxonomyNodes(catalog);
+  const nodeIds = new Set(nodes.map(node => node.id));
+  const brand = catalog.brands.find(item => item.models.some(model => model.components.some(component => component.parts.length)));
+  assert.ok(brand);
+  const model = brand.models.find(item => item.components.some(component => component.parts.length))!;
+  const component = model.components.find(item => item.parts.length)!;
+  const componentId = JSON.stringify([brand.id, model.id, component.id]);
+  // Request the membership page containing the changed component. Each page
+  // carries all node IDs, without materializing millions of cross-model edges.
+  const membershipOffset = nodes.filter(node => node.parent).findIndex(node => node.id === componentId);
+  assert.ok(membershipOffset >= 0);
+  const params = new URLSearchParams({ offset: String(Math.max(0, membershipOffset - 1)), limit: '32' });
+  const page = (snapshot: typeof catalog) => {
+    const result = readCatalogRelations(snapshot, params);
+    return { ...result, edges: [...result.edges] };
+  };
+  const relations = page(catalog);
   assert.match(catalog.snapshotSha256 ?? '', SHA);
   assert.equal(relations.snapshotSha256, catalog.snapshotSha256);
   assert.equal(relationsMatchCatalog(relations, catalog), true);
@@ -155,25 +170,23 @@ test('graph sync: nodes derive from the catalog, a classification change switche
   assert.equal(relationsMatchCatalog({ ...relations, snapshotSha256: null }, catalog), false);
   assert.equal(relationsMatchCatalog({ ...relations, kbVersion: '2099.01.1' }, catalog), false);
 
-  const nodes = graphTaxonomyNodes(catalog);
-  const nodeIds = new Set(nodes.map(node => node.id));
   assert.equal(parseKnowledgeRelations(relations, nodeIds), relations);
+  assert.ok(relations.edges.some(edge => edge.type === 'membership' && edge.to === componentId));
 
-  const modified: KnowledgeCatalog = JSON.parse(JSON.stringify(catalog));
-  const brand = modified.brands.find(item => item.models.some(model => model.components.some(component => component.parts.length)));
-  assert.ok(brand);
-  const model = brand.models.find(item => item.components.some(component => component.parts.length))!;
-  const component = model.components.find(item => item.parts.length)!;
-  const removedIds = new Set([JSON.stringify([brand.id, model.id, component.id]),
+  const removedIds = new Set([componentId,
     ...component.parts.map(part => JSON.stringify([brand.id, model.id, component.id, part.id]))]);
-  model.components = model.components.filter(item => item.id !== component.id);
+  const modified = { ...catalog, snapshotSha256: 'c'.repeat(64), brands: catalog.brands.map(item =>
+    item === brand ? { ...brand, models: brand.models.map(candidate => candidate === model ?
+      { ...model, components: model.components.filter(item => item !== component) } : candidate) } : item) };
   const newNodes = graphTaxonomyNodes(modified);
   assert.ok(newNodes.length < nodes.length);
   assert.ok([...removedIds].every(id => !newNodes.some(node => node.id === id)), 'removed classification leaves no stale node');
   assert.ok(newNodes.every(node => nodeIds.has(node.id)), 'switched graph invents no node');
-  assert.throws(() => parseKnowledgeRelations(relations, new Set(newNodes.map(node => node.id))), /Invalid relation node/);
-  const switched = buildKnowledgeRelations({ ...modified, snapshotSha256: 'c'.repeat(64) });
+  const newNodeIds = new Set(newNodes.map(node => node.id));
+  assert.throws(() => parseKnowledgeRelations(relations, newNodeIds), /Invalid relation node/);
+  const switched = page(modified);
   assert.equal(switched.snapshotSha256, 'c'.repeat(64));
-  assert.deepEqual(new Set(switched.nodes), new Set(newNodes.map(node => node.id)));
-  assert.equal(relationsMatchCatalog(switched, { ...modified, snapshotSha256: 'c'.repeat(64) }), true);
+  assert.equal(parseKnowledgeRelations(switched, newNodeIds), switched);
+  assert.ok(switched.edges.every(edge => !removedIds.has(edge.from) && !removedIds.has(edge.to)));
+  assert.equal(relationsMatchCatalog(switched, modified), true);
 });
