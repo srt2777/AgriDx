@@ -18,7 +18,7 @@ function normalizeMasseyCallouts(text: string): string {
 
 /** A named MF figure and its printed callout must be documented together. */
 export function masseyFigureReferenceMatches(question: string, citation: string): boolean {
-  const figure = /\bTL\d{3,4}\b/gi;
+  const figure = /\bTL\d{3,4}(?:\/\d+)?\b/gi;
   const subject = normalizeMasseyCallouts(question);
   const expected = subject.match(figure);
   if (!expected) return true;
