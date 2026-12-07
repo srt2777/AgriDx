@@ -431,14 +431,14 @@ function modelMentions(text: string): ModelMention[] {
       return tool && !namedModel ? ' '.repeat(number.length) : number;
     })
     .replace(/\b(?:M-?F[ \t]*414\/[1-3]|(?:M-?F[ \t]*255B|KM-F1004)\/[12])(?![a-z0-9/-])/gi, match => ' '.repeat(match.length))
-    .replace(/\b(?:M-?F[ \t]*(?:263(?:-(?:2\/[12]|3\/1))?|264(?:-[12]\/[12])?|444)|MS[ \t]*550)(?![a-z0-9/-])/gi,
+    .replace(/\b(?:M-?F[ \t]*(?:263(?:-[235]\/[12])?|264(?:-[128]\/[12])?|444)|MS[ \t]*550)(?![a-z0-9/-])/gi,
       (number, offset: number, query: string) => {
         const frontAxle = /前桥|转向节|衬套|铰刀|\b10[AB]-\d+\b/i.test(query);
         const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
           /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
         return frontAxle && !namedModel ? ' '.repeat(number.length) : number;
       })
-    .replace(/(?<![a-z0-9])(?:(?:898[ \t-]*01[89]|898[ \t-]*020|882[ \t-]*8(?:68|96))[ \t-]*M1|(?:377[ \t-]*12[67]|365[ \t-]*69[01])[ \t-]*X1)(?![a-z0-9])/gi,
+    .replace(/(?<![a-z0-9])(?:(?:898[ \t-]*01[89]|898[ \t-]*020|882[ \t-]*8(?:68|96)|1695[ \t-]*(?:48[6-9]|490))[ \t-]*M1|(?:377[ \t-]*12[67]|365[ \t-]*69[01])[ \t-]*X1)(?![a-z0-9])/gi,
       (number, _offset: number, query: string) => /前桥|横梁|隔管|垫片|\b10[AB]-\d+\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/\b(?:M-F[ \t]*415|MF[ \t]*550|KM-F(?:1004|1104))(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const figureTool = /^MF/i.test(number) && (/\bTL249\b/i.test(query) || /\bTL371\b/i.test(query) && /\bMulti[ \-‐‑–]?Power\b/i.test(query)) && /图注|图内印|图中印|工具|工装/.test(query);
