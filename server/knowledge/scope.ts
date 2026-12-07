@@ -968,6 +968,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
   const premiumFrontHitch = /增强型前(?:部|置)?悬挂|\bPremium Front Hitch\b/i;
   const deniedOption = (option: RegExp) => new RegExp('(?:不是|并非|不属于|未确认|不确定)\\s*(?:' + option.source + ')', 'i').test(configurationText);
+  const deereInstalledAccessory = (option: RegExp) => brand === '约翰迪尔' &&
+    equipmentMentioned(configurationText, option) && !deniedOption(option) &&
+    new RegExp('(?:已确认(?:配备|装有)?|已(?:经)?(?:安装|装有|配备|选装)|实机(?:带有|装有|配有)|\\bequipped with)\\s*(?:' + option.source + ')', 'i').test(configurationText);
   const kubotaMechanical = /机械(?:换挡|换档|传动|变速(?:器|箱)?|档|挡|两驱|四驱)|\bgear[ -](?:drive|transmission)\b/i;
   const kubotaHydrostatic = /静液压(?:变速|传动)|\bHST\b|\bhydrostatic(?: transmission)?\b/i;
   const openPlatform = /(?:有脚踏板的)?踏板平台|脚踏平台|敞开平台|\bopen[ -]platform\b/i;
@@ -1065,6 +1068,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     !uncertainFrontDifferential.test(configurationText) && !standardFrontDifferential.test(configurationText) &&
     !other.test(configurationText) && equipmentMentioned(configurationText, selected) && !deniedOption(selected);
   const optionSignals: [ServiceOption, boolean][] = [
+    ['deere_1_family_beacon', deereInstalledAccessory(/旋转警示灯|旋转警灯|beacon light/i)],
+    ['deere_1_family_cruise', deereInstalledAccessory(/巡航(?:控制)?|cruise control/i)],
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
     ['mf300_dual_clutch', clutchScope(dualClutch, singleClutch)],
     ['mf300_clutch_305', sizedClutch && clutchScope(clutch305, clutch330)],
