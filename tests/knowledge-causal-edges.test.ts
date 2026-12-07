@@ -148,7 +148,8 @@ test('graph sync: nodes derive from the catalog, a classification change switche
   const catalog = getKnowledgeCatalog();
   const nodes = graphTaxonomyNodes(catalog);
   const nodeIds = new Set(nodes.map(node => node.id));
-  const brand = catalog.brands.find(item => item.models.some(model => model.components.some(component => component.parts.length)));
+  const brand = catalog.brands.find(item => nodeIds.has(JSON.stringify([item.id])) &&
+    item.models.some(model => model.components.some(component => component.parts.length)));
   assert.ok(brand);
   const model = brand.models.find(item => item.components.some(component => component.parts.length))!;
   const component = model.components.find(item => item.parts.length)!;
@@ -175,9 +176,10 @@ test('graph sync: nodes derive from the catalog, a classification change switche
 
   const removedIds = new Set([componentId,
     ...component.parts.map(part => JSON.stringify([brand.id, model.id, component.id, part.id]))]);
-  const modified = { ...catalog, snapshotSha256: 'c'.repeat(64), brands: catalog.brands.map(item =>
-    item === brand ? { ...brand, models: brand.models.map(candidate => candidate === model ?
-      { ...model, components: model.components.filter(item => item !== component) } : candidate) } : item) };
+  const modifiedModel = { ...model, components: model.components.filter(item => item !== component) };
+  const modifiedBrand = { ...brand, models: brand.models.map(item => item === model ? modifiedModel : item) };
+  const modified = { ...catalog, snapshotSha256: 'c'.repeat(64),
+    brands: catalog.brands.map(item => item === brand ? modifiedBrand : item) };
   const newNodes = graphTaxonomyNodes(modified);
   assert.ok(newNodes.length < nodes.length);
   assert.ok([...removedIds].every(id => !newNodes.some(node => node.id === id)), 'removed classification leaves no stale node');
