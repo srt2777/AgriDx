@@ -142,6 +142,25 @@ test('a Deere Japan export booklet accepts its printed market name and rejects c
   for (const market of ['中国版', '未确认是日本出口版', 'possibly Export—Japan']) assert.ok(!usesJapan(market), market);
 });
 
+test('MF390 injector pump references follow the engine plate at the cutover', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390', engineModel: 'A4.248S' };
+  const manual = '麦赛福格森 MF390 法语维修手册 1856 559 M1，发动机型号 A4.248S，';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (identity: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: manual + identity + '。标准喷油泵的代码是什么？' }],
+  }))).diagnosticReply;
+  const early = await ask('发动机序列号 U226834S');
+  const late = await ask('发动机序列号 U226835S');
+  assert.match(early.understanding, /38367XS\/8\/2380/);
+  assert.match(late.understanding, /2643C279XS\/6\/2310/);
+  assert.match(early.sourceNote, /MF390.*PDF物理第66页/);
+  assert.match(late.sourceNote, /MF390.*PDF物理第66页/);
+  for (const identity of ['整机序列号 U226835S', '发动机序列号 U226835P', '尚未确认发动机序列号']) {
+    assert.doesNotMatch((await ask(identity)).understanding, /38367XS|2643C279XS/);
+  }
+});
+
 test('North American booklet lookups cite the requested publication and reject conflicting markets', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '5090R' };
   const id = 'KB-JD-OMSU56837-C1-DIR-P003-001';
