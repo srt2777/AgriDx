@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T07:50:37+08:00",
+  "observedAt": "2026-12-08T07:52:30+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 1249,
+    "reviewedDrafts": 1157,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T07:50:37+08:00",
+        "observedAt": "2026-12-08T07:52:30+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
         "pagesWithFormalCitations": 19364,
-        "pagesWithDraftCitations": 64
+        "pagesWithDraftCitations": 55
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-e0df438f388bcc833818a59fbc363cf8678d5d5c8a5a71f0763fa1bf4f3a127f.json",
+  "indexAsset": "assets/manual-page-ledger-3fb8f144bbd3fae4dc774f189ab7b81b30457871e0837b8bf948925838db2b77.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -635,6 +635,14 @@
       "fully_split_pages": 10,
       "formal_source_commit": "6705742e9e20d72f7699d11c5f7cd10a8b7ec56f",
       "at": "2026-12-08T07:50:37+08:00"
+    },
+    "deere-two-i5-directory-92-auto-20261207": {
+      "approved_entries": 92,
+      "alternate_citations": 0,
+      "reference_pages": 9,
+      "fully_split_pages": 9,
+      "formal_source_commit": "5056f902ce100d416a566a01084eb617ea656f57",
+      "at": "2026-12-08T07:52:30+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
