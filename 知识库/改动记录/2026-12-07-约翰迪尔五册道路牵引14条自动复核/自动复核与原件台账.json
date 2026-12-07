@@ -1,0 +1,472 @@
+{
+  "independent_new": 14,
+  "alternate_citations": 121,
+  "reference_pages": 10,
+  "resulting_formal": 62119,
+  "pages": {
+    "SRC-JD-OMSU55509-F0-NA": {
+      "22": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-ROAD-TOW-20261207-001",
+          "KB-JD-ROAD-TOW-20261207-002",
+          "KB-JD-ROAD-TOW-20261207-003",
+          "KB-JD-ROAD-TOW-20261207-004",
+          "KB-JD-2025R-OMTR153282-K5-P020-003",
+          "KB-JD-2025R-OMTR153282-K5-P020-004",
+          "KB-JD-2025R-OMTR153282-K5-P020-005",
+          "KB-JD-2025R-OMTR153282-K5-P020-006",
+          "KB-JD-ROAD-TOW-20261207-009",
+          "KB-JD-ROAD-TOW-20261207-010",
+          "KB-JD-2025R-OMTR153282-K5-P020-008",
+          "KB-JD-ROAD-TOW-20261207-012",
+          "KB-JD-ROAD-TOW-20261207-013",
+          "KB-JD-ROAD-TOW-20261207-014",
+          "KB-JD-ROAD-TOW-20261207-015",
+          "KB-JD-2025R-OMTR153282-K5-P020-010",
+          "KB-JD-2025R-OMTR153282-K5-P020-011",
+          "KB-JD-2025R-OMTR153282-K5-P020-012"
+        ],
+        "fully_split": false
+      },
+      "23": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-2025R-OMTR153282-K5-P021-001",
+          "KB-JD-2025R-OMTR153282-K5-P021-002",
+          "KB-JD-2025R-OMTR153282-K5-P021-003",
+          "KB-JD-2025R-OMTR153282-K5-P021-004",
+          "KB-JD-ROAD-TOW-20261207-023",
+          "KB-JD-ROAD-TOW-20261207-024",
+          "KB-JD-2025R-OMTR153282-K5-P021-007",
+          "KB-JD-2025R-OMTR153282-K5-P021-010",
+          "KB-JD-ROAD-TOW-20261207-027",
+          "KB-JD-ROAD-TOW-20261207-028",
+          "KB-JD-2025R-OMTR153282-K5-P021-012"
+        ],
+        "fully_split": false
+      }
+    },
+    "SRC-JD-OMSU61712-F0-NA": {
+      "24": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-ROAD-TOW-20261207-001",
+          "KB-JD-ROAD-TOW-20261207-002",
+          "KB-JD-ROAD-TOW-20261207-003",
+          "KB-JD-ROAD-TOW-20261207-004",
+          "KB-JD-2025R-OMTR153282-K5-P020-003",
+          "KB-JD-2025R-OMTR153282-K5-P020-004",
+          "KB-JD-2025R-OMTR153282-K5-P020-005",
+          "KB-JD-2025R-OMTR153282-K5-P020-006",
+          "KB-JD-ROAD-TOW-20261207-009",
+          "KB-JD-ROAD-TOW-20261207-010",
+          "KB-JD-2025R-OMTR153282-K5-P020-008",
+          "KB-JD-ROAD-TOW-20261207-012",
+          "KB-JD-ROAD-TOW-20261207-013",
+          "KB-JD-ROAD-TOW-20261207-014",
+          "KB-JD-ROAD-TOW-20261207-015",
+          "KB-JD-2025R-OMTR153282-K5-P020-010",
+          "KB-JD-2025R-OMTR153282-K5-P020-011",
+          "KB-JD-2025R-OMTR153282-K5-P020-012"
+        ],
+        "fully_split": false
+      },
+      "25": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-2025R-OMTR153282-K5-P021-001",
+          "KB-JD-2025R-OMTR153282-K5-P021-002",
+          "KB-JD-2025R-OMTR153282-K5-P021-003",
+          "KB-JD-2025R-OMTR153282-K5-P021-004",
+          "KB-JD-ROAD-TOW-20261207-023",
+          "KB-JD-ROAD-TOW-20261207-024",
+          "KB-JD-2025R-OMTR153282-K5-P021-007",
+          "KB-JD-2025R-OMTR153282-K5-P021-010",
+          "KB-JD-ROAD-TOW-20261207-027",
+          "KB-JD-ROAD-TOW-20261207-028",
+          "KB-JD-2025R-OMTR153282-K5-P021-012"
+        ],
+        "fully_split": false
+      }
+    },
+    "SRC-JD-OMAL229749-J5-EU": {
+      "27": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-ROAD-TOW-20261207-001",
+          "KB-JD-ROAD-TOW-20261207-002",
+          "KB-JD-ROAD-TOW-20261207-003",
+          "KB-JD-ROAD-TOW-20261207-004",
+          "KB-JD-2025R-OMTR153282-K5-P020-003",
+          "KB-JD-2025R-OMTR153282-K5-P020-008",
+          "KB-JD-ROAD-TOW-20261207-012",
+          "KB-JD-ROAD-TOW-20261207-013",
+          "KB-JD-ROAD-TOW-20261207-014",
+          "KB-JD-ROAD-TOW-20261207-015",
+          "KB-JD-2025R-OMTR153282-K5-P020-010",
+          "KB-JD-2025R-OMTR153282-K5-P020-011",
+          "KB-JD-2025R-OMTR153282-K5-P020-012",
+          "KB-JD-2025R-OMTR153282-K5-P021-001",
+          "KB-JD-2025R-OMTR153282-K5-P021-002",
+          "KB-JD-2025R-OMTR153282-K5-P021-003",
+          "KB-JD-2025R-OMTR153282-K5-P021-004"
+        ],
+        "fully_split": false
+      },
+      "28": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-ROAD-TOW-20261207-023",
+          "KB-JD-ROAD-TOW-20261207-024",
+          "KB-JD-2025R-OMTR153282-K5-P021-007",
+          "KB-JD-2025R-OMTR153282-K5-P021-010",
+          "KB-JD-ROAD-TOW-20261207-027",
+          "KB-JD-ROAD-TOW-20261207-028",
+          "KB-JD-2025R-OMTR153282-K5-P021-012"
+        ],
+        "fully_split": false
+      }
+    },
+    "SRC-JD-OMAL225966-L1-NA": {
+      "26": {
+        "entries": [
+          "KB-JD-ROAD-TOW-20261207-001",
+          "KB-JD-ROAD-TOW-20261207-002",
+          "KB-JD-ROAD-TOW-20261207-003",
+          "KB-JD-ROAD-TOW-20261207-004",
+          "KB-JD-ROAD-TOW-20261207-009",
+          "KB-JD-ROAD-TOW-20261207-010",
+          "KB-JD-ROAD-TOW-20261207-012",
+          "KB-JD-ROAD-TOW-20261207-013",
+          "KB-JD-ROAD-TOW-20261207-014",
+          "KB-JD-ROAD-TOW-20261207-015"
+        ],
+        "alternate": [
+          "KB-JD-2025R-OMTR153282-K5-P020-003",
+          "KB-JD-2025R-OMTR153282-K5-P020-004",
+          "KB-JD-2025R-OMTR153282-K5-P020-005",
+          "KB-JD-2025R-OMTR153282-K5-P020-006",
+          "KB-JD-2025R-OMTR153282-K5-P020-008",
+          "KB-JD-2025R-OMTR153282-K5-P020-010",
+          "KB-JD-2025R-OMTR153282-K5-P020-011",
+          "KB-JD-2025R-OMTR153282-K5-P020-012"
+        ],
+        "fully_split": false
+      },
+      "27": {
+        "entries": [
+          "KB-JD-ROAD-TOW-20261207-023",
+          "KB-JD-ROAD-TOW-20261207-024",
+          "KB-JD-ROAD-TOW-20261207-027",
+          "KB-JD-ROAD-TOW-20261207-028"
+        ],
+        "alternate": [
+          "KB-JD-2025R-OMTR153282-K5-P021-001",
+          "KB-JD-2025R-OMTR153282-K5-P021-002",
+          "KB-JD-2025R-OMTR153282-K5-P021-003",
+          "KB-JD-2025R-OMTR153282-K5-P021-004",
+          "KB-JD-2025R-OMTR153282-K5-P021-007",
+          "KB-JD-2025R-OMTR153282-K5-P021-010",
+          "KB-JD-2025R-OMTR153282-K5-P021-012"
+        ],
+        "fully_split": false
+      }
+    },
+    "SRC-JD-OMAL225969-L1-NA": {
+      "26": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-ROAD-TOW-20261207-001",
+          "KB-JD-ROAD-TOW-20261207-002",
+          "KB-JD-ROAD-TOW-20261207-003",
+          "KB-JD-ROAD-TOW-20261207-004",
+          "KB-JD-2025R-OMTR153282-K5-P020-003",
+          "KB-JD-2025R-OMTR153282-K5-P020-008",
+          "KB-JD-ROAD-TOW-20261207-012",
+          "KB-JD-ROAD-TOW-20261207-013",
+          "KB-JD-ROAD-TOW-20261207-014",
+          "KB-JD-ROAD-TOW-20261207-015",
+          "KB-JD-2025R-OMTR153282-K5-P020-010",
+          "KB-JD-2025R-OMTR153282-K5-P020-011",
+          "KB-JD-2025R-OMTR153282-K5-P020-012",
+          "KB-JD-2025R-OMTR153282-K5-P021-001",
+          "KB-JD-2025R-OMTR153282-K5-P021-002",
+          "KB-JD-2025R-OMTR153282-K5-P021-003",
+          "KB-JD-2025R-OMTR153282-K5-P021-004"
+        ],
+        "fully_split": false
+      },
+      "27": {
+        "entries": [],
+        "alternate": [
+          "KB-JD-ROAD-TOW-20261207-023",
+          "KB-JD-ROAD-TOW-20261207-024",
+          "KB-JD-2025R-OMTR153282-K5-P021-007",
+          "KB-JD-2025R-OMTR153282-K5-P021-010",
+          "KB-JD-ROAD-TOW-20261207-027",
+          "KB-JD-ROAD-TOW-20261207-028",
+          "KB-JD-2025R-OMTR153282-K5-P021-012"
+        ],
+        "fully_split": false
+      }
+    }
+  },
+  "sources": {
+    "SRC-JD-OMSU55509-F0-NA": "00d5c566d818f56e76ecaf3689512e9b927196c9f770b0ef554a50009e4bba5d",
+    "SRC-JD-OMSU61712-F0-NA": "3d9983c6e1afb757fa6335a3da4ef3172e3a289abf9f06e529eff207c6dd225e",
+    "SRC-JD-OMAL229749-J5-EU": "3ef9a42eca8157991292aef33443962d61cd0428a96bb137b07df1e23a3d10cb",
+    "SRC-JD-OMAL225966-L1-NA": "4b7d2f681df2c58081c51d813bdacfb05b1ed1a15b51e6967a8782b8471fa62c",
+    "SRC-JD-OMAL225969-L1-NA": "6bb4d025ea8a0d13cbe01bb46bc522ea15de66440157d93d0a6ef2a9d91acde7"
+  },
+  "originals": {
+    "SRC-JD-OMSU55509-F0-NA": {
+      "22": {
+        "page": 22,
+        "native_sha256": "765fa4b7579c52945c63b5e56c8ecd22886b6edf454f9f05d145cb370c128f64",
+        "raster_sha256": "0bc6f189d9cedf83de9d2d50924bf4e9c753ce337c60ba9eadd9a4e041ddfe51"
+      },
+      "23": {
+        "page": 23,
+        "native_sha256": "bf433e393ded7b67d9f6f41a5625c8fa2fb0fb7b1de21a06e980467ceb77bf7c",
+        "raster_sha256": "ec206491b678877eccb4d0322c2f45470503c6757c32ffcefb180b2c7b783a8d"
+      }
+    },
+    "SRC-JD-OMSU61712-F0-NA": {
+      "24": {
+        "page": 24,
+        "native_sha256": "765fa4b7579c52945c63b5e56c8ecd22886b6edf454f9f05d145cb370c128f64",
+        "raster_sha256": "0bc6f189d9cedf83de9d2d50924bf4e9c753ce337c60ba9eadd9a4e041ddfe51"
+      },
+      "25": {
+        "page": 25,
+        "native_sha256": "bf433e393ded7b67d9f6f41a5625c8fa2fb0fb7b1de21a06e980467ceb77bf7c",
+        "raster_sha256": "ec206491b678877eccb4d0322c2f45470503c6757c32ffcefb180b2c7b783a8d"
+      }
+    },
+    "SRC-JD-OMAL229749-J5-EU": {
+      "27": {
+        "page": 27,
+        "native_sha256": "fcfa866d7ea7bf2b41f0659be19d21b04771b0905a5fafe21ceadba39bf95637",
+        "raster_sha256": "aea4f89d6450166bd328c2a0bbf8de045ee4b5291633ebb78d62b921331bcf01"
+      },
+      "28": {
+        "page": 28,
+        "native_sha256": "ec2dda3175fa0b4436d25c85cb77fd64a372272e3d1fee7b345f54f2cb5a8f04",
+        "raster_sha256": "82eb2619438fc300d62aa1021ce8787d51aada5660e0369d1de082998215fc32"
+      }
+    },
+    "SRC-JD-OMAL225966-L1-NA": {
+      "26": {
+        "page": 26,
+        "native_sha256": "765fa4b7579c52945c63b5e56c8ecd22886b6edf454f9f05d145cb370c128f64",
+        "raster_sha256": "0bc6f189d9cedf83de9d2d50924bf4e9c753ce337c60ba9eadd9a4e041ddfe51"
+      },
+      "27": {
+        "page": 27,
+        "native_sha256": "bf433e393ded7b67d9f6f41a5625c8fa2fb0fb7b1de21a06e980467ceb77bf7c",
+        "raster_sha256": "ec206491b678877eccb4d0322c2f45470503c6757c32ffcefb180b2c7b783a8d"
+      }
+    },
+    "SRC-JD-OMAL225969-L1-NA": {
+      "26": {
+        "page": 26,
+        "native_sha256": "db9d32b54b695eb009735036444a0b5d0bc7b729dab64a3da97f7b806e058667",
+        "raster_sha256": "b9fe42741c136fcc882c0bb11b9e5cb055d85438947140666ba1e239ec02b362"
+      },
+      "27": {
+        "page": 27,
+        "native_sha256": "ec2dda3175fa0b4436d25c85cb77fd64a372272e3d1fee7b345f54f2cb5a8f04",
+        "raster_sha256": "f38ab94de1c6a656f2db646e4a705134e961ff242fbd4096353b69bfbcf6d374"
+      }
+    }
+  },
+  "reused_existing": {
+    "KB-JD-2025R-OMTR153282-K5-P020-003": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P020-004": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P020-005": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P020-006": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P020-008": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P020-010": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P020-011": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P020-012": {
+      "physical_page": 20,
+      "printed_page": "00A-9",
+      "render_sha256": "827450679eaa7e77a4e03d5f5a4950b810592ac95dc1054c2d96dda0dd6a2d7c",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P021-001": {
+      "physical_page": 21,
+      "printed_page": "00A-10",
+      "render_sha256": "7e80c924578db59bcc8240a2f5fd8cab0d236541e6f221ab10201917497d3935",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P021-002": {
+      "physical_page": 21,
+      "printed_page": "00A-10",
+      "render_sha256": "7e80c924578db59bcc8240a2f5fd8cab0d236541e6f221ab10201917497d3935",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P021-003": {
+      "physical_page": 21,
+      "printed_page": "00A-10",
+      "render_sha256": "7e80c924578db59bcc8240a2f5fd8cab0d236541e6f221ab10201917497d3935",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P021-004": {
+      "physical_page": 21,
+      "printed_page": "00A-10",
+      "render_sha256": "7e80c924578db59bcc8240a2f5fd8cab0d236541e6f221ab10201917497d3935",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P021-007": {
+      "physical_page": 21,
+      "printed_page": "00A-10",
+      "render_sha256": "7e80c924578db59bcc8240a2f5fd8cab0d236541e6f221ab10201917497d3935",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P021-010": {
+      "physical_page": 21,
+      "printed_page": "00A-10",
+      "render_sha256": "7e80c924578db59bcc8240a2f5fd8cab0d236541e6f221ab10201917497d3935",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    },
+    "KB-JD-2025R-OMTR153282-K5-P021-012": {
+      "physical_page": 21,
+      "printed_page": "00A-10",
+      "render_sha256": "7e80c924578db59bcc8240a2f5fd8cab0d236541e6f221ab10201917497d3935",
+      "original_sha256": "138eafe8670f88e006ca98504bf2754add2cef52c6e2b73ce7f1145a12b19dbf"
+    }
+  },
+  "agent_rechecks": {
+    "views": 135,
+    "checks": 670,
+    "counts": {
+      "natural": 670,
+      "exact": 670,
+      "wrongBook": 670,
+      "wrongModel": 670,
+      "wrongEdition": 670,
+      "wrongMarket": 670
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "book": "OMAL225966",
+      "text": "公路运输无制动农具的最高运输速度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册安全段给无制动器农具的运输速度上限为 32 km/h（20 mph）。如果农具或所在地要求更低，按相应较低限值核对。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL225966 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL225966 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 6145R, 6155R, 6155RH, 6175R, 6195R, 6215R Operator’s Manual, OMAL225966 L1 PDF物理第26页，印刷第05-9页 KB-JD-2025R-OMTR153282-K5-P020-012",
+      "matched": true
+    },
+    {
+      "book": "OMAL225969",
+      "text": "公路运输无制动农具的最高运输速度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册安全段给无制动器农具的运输速度上限为 32 km/h（20 mph）。如果农具或所在地要求更低，按相应较低限值核对。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版／出口版操作手册 OMAL225969 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版／出口版操作手册 OMAL225969 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 6145R, 6155R, 6155RH, 6175R, 6195R, 6215R Operator’s Manual, OMAL225969 L1 PDF物理第26页，印刷第05-9页 KB-JD-2025R-OMTR153282-K5-P020-012",
+      "matched": true
+    },
+    {
+      "book": "OMAL229749",
+      "text": "公路运输无制动农具的最高运输速度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册安全段给无制动器农具的运输速度上限为 32 km/h（20 mph）。如果农具或所在地要求更低，按相应较低限值核对。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M、6210M 的 欧洲版／出口版操作手册 OMAL229749 J5。封面原印 MY20-，列 6068G、6068L、6068U 六缸发动机组，另列 6210M。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M、6210M 的 欧洲版／出口版操作手册 OMAL229749 J5。封面原印 MY20-，列 6068G、6068L、6068U 六缸发动机组，另列 6210M。原厂封面机型年份标注 MY20-。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 6155M, 6155MH, 6175M, 6195M, 6210M Operator’s Manual, OMAL229749 J5 PDF物理第27页，印刷第05-9页 KB-JD-2025R-OMTR153282-K5-P020-012",
+      "matched": true
+    },
+    {
+      "book": "OMSU55509",
+      "text": "牵引农具什么时候需要配备制动器？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册要求在满载农具最大质量大于 1,500 kg（3,307 lb），且大于牵引单元重量 1.5 倍时为农具配制动器。按机具限速和当地规定核对。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 5100ML、5125ML、5115ML 的 北美版操作手册 OMSU55509 F0。封面列北美版，封面标题标 April 2018，三种机型标 FT4。封面原文标注 FT4。 限约翰迪尔 5100ML、5125ML、5115ML 的 北美版操作手册 OMSU55509 F0。封面列北美版，封面标题标 April 2018，三种机型标 FT4。封面原文标注 FT4。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 5100ML, 5125ML, 5115ML Operator’s Manual, OMSU55509 F0 PDF物理第22页，印刷第00A-9页 KB-JD-2025R-OMTR153282-K5-P020-010",
+      "matched": true
+    },
+    {
+      "book": "OMSU61712",
+      "text": "牵引农具什么时候需要配备制动器？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本册要求在满载农具最大质量大于 1,500 kg（3,307 lb），且大于牵引单元重量 1.5 倍时为农具配制动器。按机具限速和当地规定核对。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版操作手册 OMSU61712 F0。封面列北美版，封面标题标 February 2020，五种机型标 FT4。封面原文标注 FT4。 限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版操作手册 OMSU61712 F0。封面列北美版，封面标题标 February 2020，五种机型标 FT4。封面原文标注 FT4。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 5090R, 5100R, 5115R, 5115RH, 5125R Operator’s Manual, OMSU61712 F0 PDF物理第24页，印刷第00A-9页 KB-JD-2025R-OMTR153282-K5-P020-010",
+      "matched": true
+    },
+    {
+      "book": "OMAL225966",
+      "text": "带制动农具制造商未规定运输限速，最高多少公里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，带制动器农具的制造商未指定运输限速时，原册给牵引速度上限 40 km/h（25 mph）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL225966 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版操作手册 OMAL225966 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 6145R, 6155R, 6155RH, 6175R, 6195R, 6215R Operator’s Manual, OMAL225966 L1 PDF物理第27页，印刷第05-10页 KB-JD-2025R-OMTR153282-K5-P021-001",
+      "matched": true
+    },
+    {
+      "book": "OMAL225969",
+      "text": "带制动农具制造商未规定运输限速，最高多少公里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，带制动器农具的制造商未指定运输限速时，原册给牵引速度上限 40 km/h（25 mph）。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版／出口版操作手册 OMAL225969 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 限约翰迪尔 6145R、6155R、6155RH、6175R、6195R、6215R 的 北美版／出口版操作手册 OMAL225969 L1。封面原印 6068U 六缸发动机组，MY18–19 止于 1RW…037589，MY20 起自 1L0…948138。省略部分沿用原厂掩码。原厂封面机型年份标注 MY18-。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 6145R, 6155R, 6155RH, 6175R, 6195R, 6215R Operator’s Manual, OMAL225969 L1 PDF物理第26页，印刷第05-9页 KB-JD-2025R-OMTR153282-K5-P021-001",
+      "matched": true
+    },
+    {
+      "book": "OMSU55509",
+      "text": "农具安全链连接在哪？",
+      "pass": true,
+      "answer": "原厂给出使用相应的转接件，将安全链接到拖拉机牵引杆支架或其他指定锚固部位。",
+      "source": "限约翰迪尔 5100ML、5125ML、5115ML 的 北美版操作手册 OMSU55509 F0。封面列北美版，封面标题标 April 2018，三种机型标 FT4。封面原文标注 FT4。 限约翰迪尔 5100ML、5125ML、5115ML 的 北美版操作手册 OMSU55509 F0。封面列北美版，封面标题标 April 2018，三种机型标 FT4。封面原文标注 FT4。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 5100ML, 5125ML, 5115ML Operator’s Manual, OMSU55509 F0 PDF物理第22页，印刷第00A-9页 KB-JD-2025R-OMTR153282-K5-P020-005",
+      "matched": true
+    },
+    {
+      "book": "OMSU61712",
+      "text": "农具安全链额定强度至少需要多少？",
+      "pass": true,
+      "answer": "原厂按被牵引机器总重量选安全链额定强度，至少等于该总重量。",
+      "source": "限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版操作手册 OMSU61712 F0。封面列北美版，封面标题标 February 2020，五种机型标 FT4。封面原文标注 FT4。 限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版操作手册 OMSU61712 F0。封面列北美版，封面标题标 February 2020，五种机型标 FT4。封面原文标注 FT4。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 5090R, 5100R, 5115R, 5115RH, 5125R Operator’s Manual, OMSU61712 F0 PDF物理第24页，印刷第00A-9页 KB-JD-ROAD-TOW-20261207-009",
+      "matched": true
+    },
+    {
+      "book": "OMAL229749",
+      "text": "坡上作业时，手册写哪些起步、停车和转弯要求？",
+      "pass": true,
+      "answer": "原厂坡地安全段将起步、停车和转弯列为应避开的坡上动作。",
+      "source": "限约翰迪尔 6155M、6155MH、6175M、6195M、6210M 的 欧洲版／出口版操作手册 OMAL229749 J5。封面原印 MY20-，列 6068G、6068L、6068U 六缸发动机组，另列 6210M。原厂封面机型年份标注 MY20-。 限约翰迪尔 6155M、6155MH、6175M、6195M、6210M 的 欧洲版／出口版操作手册 OMAL229749 J5。封面原印 MY20-，列 6068G、6068L、6068U 六缸发动机组，另列 6210M。原厂封面机型年份标注 MY20-。 本条按本册道路与牵引安全段的条件引用，执行时核对当地交通规则和农具标识。 John Deere 6155M, 6155MH, 6175M, 6195M, 6210M Operator’s Manual, OMAL229749 J5 PDF物理第28页，印刷第05-10页 KB-JD-ROAD-TOW-20261207-027",
+      "matched": true
+    }
+  ],
+  "index_errors": 0
+}

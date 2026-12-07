@@ -50,6 +50,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Use a Safety Chain。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Use a Safety Chain。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜安全章的安全链、Use a Safety Chain＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use a Safety Chain」（安全章的安全链）指向印刷第00A-9页（PDF物理第24页）。目录章节 Safety Precautions。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Use a Safety Chain。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜安全章的安全链、Use a Safety Chain＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use a Safety Chain」（安全章的安全链）指向印刷第00A-9页（PDF物理第24页）。目录章节 Safety Precautions。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-028｜OMSU56840 C1 目录：牵引机具运输速度
 
@@ -59,6 +61,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Transport Towed Equipment at Safe Speeds。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Transport Towed Equipment at Safe Speeds。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜牵引机具运输速度、Transport Towed Equipment at Safe Speeds＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Transport Towed Equipment at Safe Speeds」（牵引机具运输速度）指向印刷第00A-9页（PDF物理第24页）。目录章节 Safety Precautions。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Transport Towed Equipment at Safe Speeds。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜牵引机具运输速度、Transport Towed Equipment at Safe Speeds＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Transport Towed Equipment at Safe Speeds」（牵引机具运输速度）指向印刷第00A-9页（PDF物理第24页）。目录章节 Safety Precautions。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-033｜OMSU56840 C1 目录：远离带压管路的加热作业
 
@@ -68,6 +72,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Avoid Heating Near Pressurized Fluid Lines。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Avoid Heating Near Pressurized Fluid Lines。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜远离带压管路的加热作业、Avoid Heating Near Pressurized Fluid Lines＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Heating Near Pressurized Fluid Lines」（远离带压管路的加热作业）指向印刷第00A-13页（PDF物理第28页）。目录章节 Safety Precautions。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Avoid Heating Near Pressurized Fluid Lines。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜远离带压管路的加热作业、Avoid Heating Near Pressurized Fluid Lines＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Heating Near Pressurized Fluid Lines」（远离带压管路的加热作业）指向印刷第00A-13页（PDF物理第28页）。目录章节 Safety Precautions。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-035｜OMSU56840 C1 目录：维护作业安全
 
@@ -77,6 +83,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Practice Safe Maintenance。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Practice Safe Maintenance。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜维护作业安全、Practice Safe Maintenance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Practice Safe Maintenance」（维护作业安全）指向印刷第00A-14页（PDF物理第29页）。目录章节 Safety Precautions。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Practice Safe Maintenance。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜维护作业安全、Practice Safe Maintenance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Practice Safe Maintenance」（维护作业安全）指向印刷第00A-14页（PDF物理第29页）。目录章节 Safety Precautions。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-040｜OMSU56840 C1 目录：防止机器失控滑行
 
@@ -86,6 +94,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Prevent Machine Runaway。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Prevent Machine Runaway。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜防止机器失控滑行、Prevent Machine Runaway＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prevent Machine Runaway」（防止机器失控滑行）指向印刷第00A-16页（PDF物理第31页）。目录章节 Safety Precautions。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Prevent Machine Runaway。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜防止机器失控滑行、Prevent Machine Runaway＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prevent Machine Runaway」（防止机器失控滑行）指向印刷第00A-16页（PDF物理第31页）。目录章节 Safety Precautions。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-044｜OMSU56840 C1 目录：蓄能器系统维护安全
 
@@ -95,6 +105,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Service Accumulator Systems Safely。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Service Accumulator Systems Safely。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜蓄能器系统维护安全、Service Accumulator Systems Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Accumulator Systems Safely」（蓄能器系统维护安全）指向印刷第00A-17页（PDF物理第32页）。目录章节 Safety Precautions。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Service Accumulator Systems Safely。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜蓄能器系统维护安全、Service Accumulator Systems Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Accumulator Systems Safely」（蓄能器系统维护安全）指向印刷第00A-17页（PDF物理第32页）。目录章节 Safety Precautions。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-051｜OMSU56840 C1 目录：正确使用安全带（Safety Signs）
 
@@ -104,6 +116,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Use Seat Belt Properly。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Use Seat Belt Properly。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜正确使用安全带、Use Seat Belt Properly＋目录、索引、页码、在哪、哪一页、哪页＋Safety Signs、00B-2｜原厂目录的「Use Seat Belt Properly」（正确使用安全带）指向印刷第00B-2页（PDF物理第36页）。目录章节 Safety Signs。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Use Seat Belt Properly。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜正确使用安全带、Use Seat Belt Properly＋目录、索引、页码、在哪、哪一页、哪页＋Safety Signs、00B-2｜原厂目录的「Use Seat Belt Properly」（正确使用安全带）指向印刷第00B-2页（PDF物理第36页）。目录章节 Safety Signs。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-052｜OMSU56840 C1 目录：指导用座椅（Safety Signs）
 
@@ -113,6 +127,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Instructional Seat。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Instructional Seat。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜指导用座椅、Instructional Seat＋目录、索引、页码、在哪、哪一页、哪页＋Safety Signs、00B-2｜原厂目录的「Instructional Seat」（指导用座椅）指向印刷第00B-2页（PDF物理第36页）。目录章节 Safety Signs。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Instructional Seat。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜指导用座椅、Instructional Seat＋目录、索引、页码、在哪、哪一页、哪页＋Safety Signs、00B-2｜原厂目录的「Instructional Seat」（指导用座椅）指向印刷第00B-2页（PDF物理第36页）。目录章节 Safety Signs。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-053｜OMSU56840 C1 目录：起动机警示标贴
 
@@ -122,6 +138,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Starter。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Starter。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜起动机警示标贴、Starter＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Starter」（起动机警示标贴）指向印刷第00B-3页（PDF物理第37页）。目录章节 Safety Signs。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Starter。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜起动机警示标贴、Starter＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Starter」（起动机警示标贴）指向印刷第00B-3页（PDF物理第37页）。目录章节 Safety Signs。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-054｜OMSU56840 C1 目录：动力输出防护罩标贴
 
@@ -131,6 +149,8 @@
 - 证据：SRC-JD-OMSU56840-C1-NA。PDF物理第3页，印刷第i页，原厂目录 PTO Shield。
 - 分册依据：SRC-JD-OMSU63188-C1-NA｜PDF物理第3页，印刷第I页｜原厂目录 PTO Shield。
 - 分册图表查值：SRC-JD-OMSU63188-C1-NA｜动力输出防护罩标贴、PTO Shield＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「PTO Shield」（动力输出防护罩标贴）指向印刷第00B-3页（PDF物理第37页）。目录章节 Safety Signs。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 PTO Shield。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜动力输出防护罩标贴、PTO Shield＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「PTO Shield」（动力输出防护罩标贴）指向印刷第00B-3页（PDF物理第37页）。目录章节 Safety Signs。
 
 ## KB-JD-OMSU56840-C1-DIR-P003-055｜OMSU56840 C1 目录：前部控制台操纵件
 
