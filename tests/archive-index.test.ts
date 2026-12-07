@@ -7,7 +7,7 @@ import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retrieve
 import { archiveApplicability, resolveScope } from '../server/knowledge/scope';
 import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { evidenceEditions, type KnowledgeChunk } from '../server/knowledge/types';
-import { marketContext, equipmentContext } from '../scripts/knowledge-review/manual-query-context';
+import { marketContext, equipmentContext, serviceOptionContext } from '../scripts/knowledge-review/manual-query-context';
 
 const attachmentQuestions: Partial<Record<NonNullable<KnowledgeChunk['requiredAttachment']>, string>> = {
   front_hitch: '已装前置三点悬挂',
@@ -56,12 +56,11 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     const manualNumber = required_manual_number ?? record.requiredManualNumber;
     const issue = record.requiredManualIssue;
     const attachment = record.requiredAttachment && attachmentQuestions[record.requiredAttachment];
-    const platform = record.requiredServiceOption === 'open_platform' ? '踏板平台型'
-      : record.requiredServiceOption === 'mf300_cab' ? '驾驶室型' : undefined;
+    const configuration = serviceOptionContext(record.requiredServiceOption);
     const engineSerial = record.requiredEngineSerialRange?.first ?? record.requiredEngineSerialRange?.last;
     const equipment = [
       manualNumber && '随车手册 ' + [manualNumber, issue].filter(Boolean).join(' '),
-      !manualNumber && issue && '版次 ' + issue, attachment, platform,
+      !manualNumber && issue && '版次 ' + issue, attachment, configuration,
       minimum && '整机序列号 ' + minimum, engineSerial && '发动机序列号 ' + engineSerial, required_brake_system === 'air' && '实车装有气制动',
       equipmentContext(title, record.text)].filter(Boolean).join('，');
     const context = { machineType: '拖拉机', brand, model: exactModel };
