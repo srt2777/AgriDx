@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T02:25:17+08:00",
+  "observedAt": "2026-12-08T02:32:23+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 109,
+    "reviewedDrafts": 0,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T02:25:17+08:00",
+        "observedAt": "2026-12-08T02:32:23+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19060,
-        "pagesWithDraftCitations": 6
+        "pagesWithFormalCitations": 19068,
+        "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-af3f13103439f1ec3d898cd9246a6ea0cf6a23e52b5fa9bef869e2ad44b5c257.json",
+  "indexAsset": "assets/manual-page-ledger-d03e4616aadbf90e4bb90dec216629a456756beb93bff99fb93910539743bd79.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -511,6 +511,13 @@
       "confirmed_footer_only_pages": 1,
       "formal_source_commit": "706a4cfded5d05921b3d27291410ed645686f289",
       "at": "2026-12-08T02:25:17+08:00"
+    },
+    "deere-dated-3e-fuels-109-auto-20261207": {
+      "approved_entries": 109,
+      "alternate_citations": 88,
+      "reference_pages": 8,
+      "formal_source_commit": "62b8372e4775ced49c43ad839d7e7ac63c91b4ca",
+      "at": "2026-12-08T02:32:23+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
