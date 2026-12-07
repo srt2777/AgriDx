@@ -63,6 +63,10 @@ export function beforeNovemberEditionReview(file: string, contents: string): str
     if (november >= 0) text = text.slice(0, november);
   }
   if (path.endsWith('/sources.json')) {
+    const kubotaM5 = /^ {2}\{\n {4}"source_id": "SRC-KB-M5-3B79199724",[\s\S]*?^ {2}\}/m;
+    // The December glossary review added one independently verified page to this legacy source.
+    text = text.replace(kubotaM5, record => record.replace(
+      ',\n      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"', ''));
     const p5000 = /^ {2}\{\n {4}"source_id": "SRC-LV-P5000-TRAINING",[\s\S]*?^ {2}\}/m;
     text = text.replace(p5000, record => record.replace(
       ',\n      "32": "PDF物理第32页，印刷第32页，紧固车轮固定螺栓与配图",' +
