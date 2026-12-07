@@ -200,6 +200,9 @@ class IncrementalCache:
                 self.note = '缓存损坏或格式不兼容，已完整重检；缓存不是权威证据。'
 
     def run(self, kind, key, dependency, callback):
+        if not self.path:
+            self.stats[kind + '_checked'] += 1
+            return callback()
         token = fingerprint([self.engine, dependency])
         previous = self.previous.get(key)
         if (isinstance(previous, dict) and previous.get('fingerprint') == token and

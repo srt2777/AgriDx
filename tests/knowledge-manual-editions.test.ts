@@ -110,6 +110,21 @@ test('MF300 reused illustration numbers retain printed panel and subfigure disti
   assert.match((await ask('MF375', zf + '编号 14 是哪一个插图？')).understanding, /右上角的锤击安装小图/);
 });
 
+test('MF300 shuttle shim numbers select the published thickness row', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF355' };
+  const header = '法语维修手册 1856 559 M1。六挡机械换向变速器 7C-08 的输入轴止推垫圈 ';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (part: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + part + ' 厚度是多少？' }],
+  }))).diagnosticReply;
+  const shim = await ask('194 226 M1');
+  assert.match(shim.understanding, /2\.26–2\.33 mm/);
+  assert.match(shim.sourceNote, /PDF物理第152页/);
+  assert.match((await ask('194 227 M1')).understanding, /2\.51–2\.59 mm/);
+  assert.doesNotMatch((await ask('194 229 M1')).sourceNote ?? '', /PDF物理第152页/);
+});
+
 test('asking where the handbook records the PIN does not replace the tractor serial', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '2032R' };
   const question = '北美版 OMTR112402 C1，整机序列号 KL100001。想查手册的 PIN 登记段。';

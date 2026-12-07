@@ -9,6 +9,7 @@ import argparse
 import collections
 import datetime
 import hashlib
+import itertools
 import json
 import os
 from pathlib import Path
@@ -45,7 +46,10 @@ def shingles(text, n=3):
 
 
 def jaccard(a, b):
-    return len(a & b) / len(a | b) if a and b else 0.0
+    if not a or not b:
+        return 0.0
+    shared = len(a & b)
+    return shared / (len(a) + len(b) - shared)
 
 
 def load_entries(repo):
@@ -96,21 +100,23 @@ def fold_templates(entries):
 
 def classify(relations, entries, member_of, threshold):
     shingle = {}
+    normalized = {}
 
     def sh(eid):
         if eid not in shingle:
-            shingle[eid] = shingles(norm(entries[eid]['body']))
+            shingle[eid] = shingles(normalized.get(eid, ''))
         return shingle[eid]
 
     pairs = {}
-    candidates = [(r['left_entry_id'], r['right_entry_id'], r.get('reasons', []), r.get('semantic_similarity'))
-                  for r in relations]
+    candidates = ((r['left_entry_id'], r['right_entry_id'], r.get('reasons', []), r.get('semantic_similarity'))
+                  for r in relations)
     exact = collections.defaultdict(list)
     for eid, e in entries.items():
         if e['body']:
-            exact[norm(e['body'])].append(eid)
-    candidates += [(a, b, [], None) for ids in exact.values() for i, a in enumerate(ids) for b in ids[i + 1:]]
-    for a, b, reasons, cosine in candidates:
+            normalized[eid] = norm(e['body'])
+            exact[normalized[eid]].append(eid)
+    exact_pairs = ((a, b, [], None) for ids in exact.values() for a, b in itertools.combinations(ids, 2))
+    for a, b, reasons, cosine in itertools.chain(candidates, exact_pairs):
         a, b = sorted((a, b))
         if (a, b) in pairs or a not in entries or b not in entries:
             continue

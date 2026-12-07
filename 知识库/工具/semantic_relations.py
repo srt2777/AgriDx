@@ -4,7 +4,9 @@ This module reads no files, loads no model, and never changes source records.
 Similarity is candidate evidence; it is never sufficient to establish a duplicate.
 """
 import hashlib
+from functools import lru_cache
 import re
+import sys
 import unicodedata
 
 
@@ -29,26 +31,26 @@ SYNONYMS = (
 )
 
 
+@lru_cache(maxsize=1)
+def presentation_character_map():
+    protected = '.,+-/%°≤≥<>=~'
+    return {index: None for index in range(sys.maxunicode + 1)
+            if (character := chr(index)) not in protected and
+            (character.isspace() or unicodedata.category(character).startswith(('P', 'S')))}
+
+
+def retain_numeric_separator(match):
+    position, text = match.start(), match.string
+    return match[0] if (position and position + 1 < len(text) and
+                        text[position - 1].isdigit() and text[position + 1].isdigit()) else ''
+
+
 def normalize(value):
     """Normalize presentation while retaining decimal/sign/unit/negative text."""
     text = unicodedata.normalize('NFKC', str(value or '')).lower()
     text = text.replace('–', '-').replace('—', '-').replace('−', '-').replace('～', '~')
-    result = []
-    for position, character in enumerate(text):
-        if character.isspace():
-            continue
-        if character in '.,':
-            # A numeric comma may be a decimal or grouping separator. Preserve
-            # it rather than guessing the locale and collapsing 1,5 into 15.
-            # Sentence punctuation outside numbers is only presentation.
-            if (position and position + 1 < len(text) and
-                    text[position - 1].isdigit() and text[position + 1].isdigit()):
-                result.append(character)
-        elif character in '+-/%°≤≥<>=~':
-            result.append(character)
-        elif not unicodedata.category(character).startswith(('P', 'S')):
-            result.append(character)
-    return ''.join(result)
+    # Numeric commas can be decimal or grouping separators. Leave both intact.
+    return re.sub(r'[.,]', retain_numeric_separator, text).translate(presentation_character_map())
 
 
 def canonical(value):
