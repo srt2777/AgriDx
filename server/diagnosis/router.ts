@@ -90,7 +90,8 @@ function candidateMatch(chunk: KnowledgeChunk, input: DiagnosisRouterInput, reso
     return requests.length === 1 && matchesSingleFaultRow(chunk.faultCodes!, requests[0]);
   })) return 'conflict';
   if (chunk.configuration && !resolved.configurations.includes(chunk.configuration)) return 'unknown';
-  if (chunk.driveConfiguration && !resolved.driveConfigurations.includes(chunk.driveConfiguration)) return 'unknown';
+  if (chunk.driveConfiguration && chunk.requiresExplicitDrive !== false &&
+      !resolved.driveConfigurations.includes(chunk.driveConfiguration)) return 'unknown';
   if (input.scope.engineModel && !chunk.engineModel) return 'unknown';
   if ((input.scope.faultCodes?.length || /故障码.*(?:含义|意思|解释)/.test(input.currentQuery)) && !chunk.faultCodes?.length) return 'unknown';
   if (UNCERTAIN_SCOPE.test(chunk.scopeBoundary ?? '')) return 'unknown';
