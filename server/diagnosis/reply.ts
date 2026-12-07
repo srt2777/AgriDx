@@ -3,7 +3,7 @@ import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
-import { deereFigureNumbers, hasIndexedReference, isManualDirectoryLookup, isManualValueLookup, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
+import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
@@ -160,7 +160,8 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
   const requestedFigures = deereFigureNumbers(question);
   const warrantyQuestion = /保修|保证条款|warranty/i.test(subject || question);
   const marketOnly = /^(?:加拿大|美国|北美|澳大利亚|澳洲|欧洲|欧盟|日本|中国|CANADA|USA|EU)$/i;
-  const candidates: { chunk: KnowledgeChunk; text: string; score: number; boundary: boolean; subjectMatch: boolean }[] = [];
+  const airFilterLookup = isAirFilterManualLookup(question);
+  const candidates: { chunk: KnowledgeChunk; text: string; score: number; boundary: boolean; subjectMatch: boolean; scopedFilter: boolean }[] = [];
   for (const chunk of chunks) {
     if (!chunk.locator || chunk.retrieval?.recall === 'vector') continue;
     for (const field of fields(chunk.text)) {
@@ -178,12 +179,14 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       const score = groups.reduce((sum, group) => sum + Math.max(...group.map(term => term.length)), 0);
       const subjectMatch = Boolean(subject) && groups.every(group =>
         group.some(term => matchesManualLookupTerm(subject, normalizedSubject, term)));
-      candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界', subjectMatch });
+      const scopedFilter = airFilterLookup && chunk.applicability === 'matched' && isAirFilterManualEntry(chunk);
+      candidates.push({ chunk, text: answer, score, boundary: field.label === '图表边界', subjectMatch, scopedFilter });
     }
   }
-  candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) || Number(b.subjectMatch) - Number(a.subjectMatch) || b.score - a.score);
+  candidates.sort((a, b) => Number(b.boundary) - Number(a.boundary) ||
+    Number(b.scopedFilter) - Number(a.scopedFilter) || Number(b.subjectMatch) - Number(a.subjectMatch) || b.score - a.score);
   const best = candidates[0];
-  if (best && !candidates.some(other => other.boundary === best.boundary && other.subjectMatch === best.subjectMatch && other.score === best.score &&
+  if (best && !candidates.some(other => other.boundary === best.boundary && other.scopedFilter === best.scopedFilter && other.subjectMatch === best.subjectMatch && other.score === best.score &&
     (other.chunk.entryId !== best.chunk.entryId || other.text !== best.text))) return best;
 }
 
@@ -479,7 +482,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     (coordination.route === 'local' || coordination.route === 'safe' && namedManuals.length === 1) &&
     !scope.faultCodes?.length &&
     isManualValueLookup(question)
-    ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiresExactModel && chunk.applicability === 'matched' && matchingDocumentEngine(chunk) &&
+    ? chunks.filter(chunk => (chunk.entryType === '机型资料' || isAirFilterManualLookup(question) && isAirFilterManualEntry(chunk)) &&
+      chunk.requiresExactModel && chunk.applicability === 'matched' && matchingDocumentEngine(chunk) &&
       !chunk.retrieval?.referenceOnly && hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
       (!namedManuals.length || namedManuals.length === 1 && manualNumbersIn(chunk.version ?? '').includes(namedManuals[0])) &&

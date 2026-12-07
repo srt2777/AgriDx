@@ -8,6 +8,7 @@ type Ledger = {
   asOf: string;
   manuals: Manual[];
   duplicatePages?: Record<string, [page: number, original: number][]>;
+  footerOnlyPages?: Record<string, number[]>;
   sharedContentPages?: Record<string, [pdfPage: number, printedPage: string][]>;
 };
 
@@ -80,6 +81,8 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
       const original = Array.isArray(duplicates) ? duplicates.find(pair =>
         Array.isArray(pair) && pair[0] === page && Number.isSafeInteger(pair[1]) && pair[1] > 0 && pair[1] < page
       )?.[1] : undefined;
+      const footerOnlyPages = data.footerOnlyPages?.[sha];
+      const footerOnly = state === 2 && formal === 0 && draft === 0 && Array.isArray(footerOnlyPages) && footerOnlyPages.includes(page);
       const sharedPages = data.sharedContentPages?.[sha];
       const sharedPrintedPage = Array.isArray(sharedPages) ? sharedPages.find(pair =>
         Array.isArray(pair) && pair[0] === page && typeof pair[1] === 'string' &&
@@ -98,7 +101,7 @@ export default function ManualPageLookup({ translate: t, formatCount, liveIndex 
         original !== undefined ? t(
           `已确认与物理第 ${formatCount(original)} 页重复，引用首现页。`,
           `Confirmed duplicate of PDF page ${formatCount(original)}. Cite the first occurrence.`,
-        ) : fullySplit ? (draft
+        ) : footerOnly ? t('已核对，仅有页边标记，无正文或图表。', 'Reviewed. Only running marks, with no text or figures.') : fullySplit ? (draft
           ? t('整页拆分已验收，含待审核条目', 'Full page verified, includes entries awaiting review')
           : t('整页拆分已验收，条目已归档', 'Full page verified, entries archived'))
           : sharedPrintedPage ? t(

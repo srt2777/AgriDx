@@ -256,3 +256,25 @@ test('MF300 cooling lookup distinguishes diagram principles, measurement points 
     assert.match(diagnosticReply.sourceNote, source);
   }
 });
+
+test('MF300 dry and oil-bath filters use their own verified values and instructions', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390' };
+  for (const [content, answer, source] of [
+    ['干式空滤主滤芯清洗以后，热风烘干温度最高多少？', /低于 70 °C/, /PDF物理第87页，印刷第5A-04页/],
+    ['干式空滤能用汽油或煤油洗吗？', /禁止.*汽油、煤油/, /PDF物理第88页，印刷第5A-05页/],
+    ['油浴空滤的油碗里应该加什么油，加到哪？', /干净的发动机机油.*标示油位/, /PDF物理第88页，印刷第5A-05页/],
+  ] as const) {
+    const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+      ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+    }));
+    assert.match(diagnosticReply.understanding, answer);
+    assert.match(diagnosticReply.sourceNote, source);
+  }
+  const options = (query: string) => resolveScope(query, machine).serviceOptions;
+  for (const query of ['未确认是否是干式空滤', '干式空滤还是油浴空滤', '实车没有干式空滤']) {
+    assert.ok(!options(query)?.some(value => value === 'mf300_dry_air_filter' || value === 'mf300_oil_bath_air_filter'), query);
+  }
+});

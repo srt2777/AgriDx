@@ -1,6 +1,7 @@
 import type { RetrievalBasis } from '../../shared/diagnosis';
 
-export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab'] as const;
+export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab',
+  'mf300_dry_air_filter', 'mf300_oil_bath_air_filter'] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 
 export type EngineSerialRange = Readonly<{ first?: string; last?: string }>;

@@ -852,8 +852,16 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const openPlatform = /(?:有脚踏板的)?踏板平台|脚踏平台|敞开平台|\bopen[ -]platform\b/i;
   const cabStructure = /(?:带|配有|装有|有)\s*(?:封闭式)?驾驶室|驾驶室(?:型|版|款)|\bcab(?:[ -]equipped|[ -]model)\b/i;
   const uncertainCab = /(?:不确定|不清楚|未确认|待确认|无法确认|未核对|尚未核实)\s*(?:是否|是不是|有无)?\s*(?:是|带|配有|装有|有)?\s*(?:封闭式)?驾驶室/i;
+  const dryAirFilter = /干式(?:的)?(?:空气滤清器|空气滤芯|空滤|滤芯|主滤芯)|\bdry(?:-type)? air filter\b/i;
+  const oilBathAirFilter = /油浴(?:式)?(?:的)?(?:空气滤清器|空气滤芯|空滤|滤芯)|\boil[ -]bath air filter\b/i;
+  const uncertainAirFilter = /(?:未确认|没有确认|未核对|不确定|不清楚|假设|可能|需要确认)\s*(?:是否是|是不是|是否|是)?\s*(?:干式|油浴)|\b(?:possibly|uncertain if|not sure if)\b.{0,25}\b(?:dry|oil[ -]bath) air filter/i;
+  const matchingAirFilter = (selected: RegExp, other: RegExp) => brand === '麦赛福格森' &&
+    !uncertainAirFilter.test(configurationText) && !other.test(configurationText) &&
+    equipmentMentioned(configurationText, selected) && !deniedOption(selected);
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
+    ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
+    ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
       equipmentMentioned(configurationText, cabStructure) && !deniedOption(cabStructure) &&
       !uncertainCab.test(configurationText) && !openPlatform.test(configurationText)],

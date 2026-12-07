@@ -1,0 +1,216 @@
+{
+  "independent_new": 68,
+  "resulting_formal": 60422,
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "originals": {
+    "83": {
+      "physical_page": 83,
+      "printed_page": null,
+      "render_sha256": "9065cacf07203008b6095d58be991810bfc8767f02182933a9cd56df2f7c110f",
+      "edition": "Émission 1"
+    },
+    "84": {
+      "physical_page": 84,
+      "printed_page": "5A-01",
+      "render_sha256": "435027bde4b697e2bffe6915b1267b45b32865b6b4ddb0dea455dc5e946e2dd2",
+      "edition": "Émission 1"
+    },
+    "85": {
+      "physical_page": 85,
+      "printed_page": "5A-02",
+      "render_sha256": "e5174bf9067be7ab271621fc061a2cd3c6a621a66f5907767a0e00576916589d",
+      "edition": "Émission 1"
+    },
+    "86": {
+      "physical_page": 86,
+      "printed_page": "5A-03",
+      "render_sha256": "c99056891c7ee34d3819f81c24ea7292c3cc1160860e1a744fe2bbc487d8c4df",
+      "edition": "Émission 1"
+    },
+    "87": {
+      "physical_page": 87,
+      "printed_page": "5A-04",
+      "render_sha256": "283712eac7a6ef40e4d684463857ca7646e347ec7ee029e078d8c99d8aeb5e09",
+      "edition": "Émission 1"
+    },
+    "88": {
+      "physical_page": 88,
+      "printed_page": "5A-05",
+      "render_sha256": "36e71cd28c466127dcfaab48c3821760463b4775acfeb0eb235961eeda7f0dda",
+      "edition": "Émission 1"
+    },
+    "89": {
+      "physical_page": 89,
+      "printed_page": null,
+      "render_sha256": "bb5143b67b3fbd83c1f91b212a0252fe374aa044d0c3f49d392011e7375f15b1",
+      "edition": "Émission 1",
+      "outcome": "running_footer_only",
+      "evidence": "整页目视核对仅见倒置的 Émission 1 和 Série M-F 300 边缘印记。无正文、图表、印刷页码。"
+    }
+  },
+  "pages": {
+    "83": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P083-001",
+        "KB-MF-300-1856559M1-FR-P083-002"
+      ],
+      "fully_split": true
+    },
+    "84": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P084-001",
+        "KB-MF-300-1856559M1-FR-P084-002",
+        "KB-MF-300-1856559M1-FR-P084-003"
+      ],
+      "fully_split": true
+    },
+    "85": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P085-001",
+        "KB-MF-300-1856559M1-FR-P085-002",
+        "KB-MF-300-1856559M1-FR-P085-003",
+        "KB-MF-300-1856559M1-FR-P085-004",
+        "KB-MF-300-1856559M1-FR-P085-005",
+        "KB-MF-300-1856559M1-FR-P085-006",
+        "KB-MF-300-1856559M1-FR-P085-007",
+        "KB-MF-300-1856559M1-FR-P085-008",
+        "KB-MF-300-1856559M1-FR-P085-009",
+        "KB-MF-300-1856559M1-FR-P085-010",
+        "KB-MF-300-1856559M1-FR-P085-011",
+        "KB-MF-300-1856559M1-FR-P085-012",
+        "KB-MF-300-1856559M1-FR-P085-013",
+        "KB-MF-300-1856559M1-FR-P085-014",
+        "KB-MF-300-1856559M1-FR-P085-015",
+        "KB-MF-300-1856559M1-FR-P085-016",
+        "KB-MF-300-1856559M1-FR-P085-017",
+        "KB-MF-300-1856559M1-FR-P085-018",
+        "KB-MF-300-1856559M1-FR-P085-019"
+      ],
+      "fully_split": true
+    },
+    "86": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P086-001",
+        "KB-MF-300-1856559M1-FR-P086-002",
+        "KB-MF-300-1856559M1-FR-P086-003",
+        "KB-MF-300-1856559M1-FR-P086-004",
+        "KB-MF-300-1856559M1-FR-P086-005",
+        "KB-MF-300-1856559M1-FR-P086-006",
+        "KB-MF-300-1856559M1-FR-P086-007",
+        "KB-MF-300-1856559M1-FR-P086-008",
+        "KB-MF-300-1856559M1-FR-P086-009",
+        "KB-MF-300-1856559M1-FR-P086-010",
+        "KB-MF-300-1856559M1-FR-P086-011",
+        "KB-MF-300-1856559M1-FR-P086-012"
+      ],
+      "fully_split": true
+    },
+    "87": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P087-001",
+        "KB-MF-300-1856559M1-FR-P087-002",
+        "KB-MF-300-1856559M1-FR-P087-003",
+        "KB-MF-300-1856559M1-FR-P087-004",
+        "KB-MF-300-1856559M1-FR-P087-005",
+        "KB-MF-300-1856559M1-FR-P087-006",
+        "KB-MF-300-1856559M1-FR-P087-007",
+        "KB-MF-300-1856559M1-FR-P087-008",
+        "KB-MF-300-1856559M1-FR-P087-009",
+        "KB-MF-300-1856559M1-FR-P087-010",
+        "KB-MF-300-1856559M1-FR-P087-011",
+        "KB-MF-300-1856559M1-FR-P087-012",
+        "KB-MF-300-1856559M1-FR-P087-013",
+        "KB-MF-300-1856559M1-FR-P087-014",
+        "KB-MF-300-1856559M1-FR-P087-015"
+      ],
+      "fully_split": true
+    },
+    "88": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P088-001",
+        "KB-MF-300-1856559M1-FR-P088-002",
+        "KB-MF-300-1856559M1-FR-P088-003",
+        "KB-MF-300-1856559M1-FR-P088-004",
+        "KB-MF-300-1856559M1-FR-P088-005",
+        "KB-MF-300-1856559M1-FR-P088-006",
+        "KB-MF-300-1856559M1-FR-P088-007",
+        "KB-MF-300-1856559M1-FR-P088-008",
+        "KB-MF-300-1856559M1-FR-P088-009",
+        "KB-MF-300-1856559M1-FR-P088-010",
+        "KB-MF-300-1856559M1-FR-P088-011",
+        "KB-MF-300-1856559M1-FR-P088-012",
+        "KB-MF-300-1856559M1-FR-P088-013",
+        "KB-MF-300-1856559M1-FR-P088-014",
+        "KB-MF-300-1856559M1-FR-P088-015",
+        "KB-MF-300-1856559M1-FR-P088-016",
+        "KB-MF-300-1856559M1-FR-P088-017"
+      ],
+      "fully_split": true
+    }
+  },
+  "covered_restatements": {
+    "86": "内安全滤芯不可清洗对应物理第85页同一规则。",
+    "87": "内安全滤芯不可清洗对应物理第85页，损坏滤芯的弃用条件对应物理第86页；六次清洗上限见物理第85页。",
+    "88": "附注c的六次上限见物理第85页；步骤17按前页达到更换条件执行，用前页更换条目。"
+  },
+  "agent_scope_cases": {
+    "rows": 68,
+    "modelTests": 588,
+    "restricted": 471,
+    "counts": {
+      "natural": 588,
+      "exact": 588,
+      "wrongModel": 588,
+      "wrongManual": 588,
+      "wrongDesign": 471,
+      "unknownDesign": 471
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF390",
+      "text": "干式空滤主滤芯清洗最多能洗多少次？",
+      "pass": true,
+      "answer": "干式主滤芯清洗次数上限为 6 次，达到更换条件按 5A-01 办理。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5A节型号。本条按实车装配的干式空滤配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第85页，印刷第5A-02页，干式空气滤清器续段及第87页步骤16。 KB-MF-300-1856559M1-FR-P085-015"
+    },
+    {
+      "model": "MF355",
+      "text": "干式空气滤清器用压缩空气吹灰，最大压力是多少？",
+      "pass": true,
+      "answer": "原步骤 4 印为压缩空气最高 7 bar（100 lbf/in²），按原印配对保留。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5A节型号。本条按实车装配的干式空滤配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第86页，印刷第5A-03页，5A-01 步骤4 Air comprimé。 KB-MF-300-1856559M1-FR-P086-007"
+    },
+    {
+      "model": "MF365",
+      "text": "干式空滤主滤芯清洗以后，热风烘干温度最高多少？",
+      "pass": true,
+      "answer": "原步骤 9 给出在低于 70 °C（原印 160 °F）的暖空气中干燥，再装回使用。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5A节型号。本条按实车装配的干式空滤配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第87页，印刷第5A-04页，5A-01 步骤9首句。 KB-MF-300-1856559M1-FR-P087-005"
+    },
+    {
+      "model": "MF399",
+      "text": "油浴空滤的油碗里应该加什么油，加到哪？",
+      "pass": true,
+      "answer": "原步骤 7 指定给油碗加干净的发动机机油，最高到标示油位。图 TL495 编号 7 指油位。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5A节型号。本条按实车装配的油浴空滤配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第88页，印刷第5A-05页，5A-02 步骤7，图 TL495 编号7。 KB-MF-300-1856559M1-FR-P088-015"
+    },
+    {
+      "model": "MF398",
+      "text": "油浴式空气滤清器保养在维修手册哪页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，油浴式空气滤清器保养操作号是 5A-02，位于印刷第5A-05页（PDF物理第88页）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5A节型号。本条按实车装配的油浴空滤配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第84页，印刷第5A-01页，目录 Filtre à air à bain d’huile 行。 KB-MF-300-1856559M1-FR-P084-003"
+    },
+    {
+      "model": "MF390",
+      "text": "干式空滤能用汽油或煤油洗吗？",
+      "pass": true,
+      "answer": "原附注 f 禁止用汽油、煤油或溶剂清洁干式滤芯。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5A节型号。本条按实车装配的干式空滤配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第88页，印刷第5A-05页，5A-01 附注f。 KB-MF-300-1856559M1-FR-P088-006"
+    }
+  ],
+  "index_errors": 0
+}

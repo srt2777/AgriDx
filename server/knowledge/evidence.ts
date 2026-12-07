@@ -79,8 +79,18 @@ export function isManualValueLookup(question: string): boolean {
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
     /沸点/.test(question) && /为什么|为何|有什么作用|如何影响/.test(question);
-  return (tableValue || beltMeasurement || coolingCapPrinciple) &&
+  return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question)) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
+}
+
+export function isAirFilterManualLookup(question: string): boolean {
+  return /(?:干式|油浴式?)(?:的)?(?:空滤|空气滤清器|滤芯)/.test(question) &&
+    /多少(?:次|度)?|几次|什么油|(?:加|补)到哪|(?:汽油|煤油|溶剂).*洗|(?:压力|温度|次数).*(?:上限|最大|最高)/.test(question);
+}
+
+export function isAirFilterManualEntry(chunk: KnowledgeChunk): boolean {
+  return (chunk.requiredServiceOption === 'mf300_dry_air_filter' || chunk.requiredServiceOption === 'mf300_oil_bath_air_filter') &&
+    (chunk.entryType === '操作/维护知识' || chunk.entryType === '安全操作');
 }
 
 export function isManualDirectoryLookup(question: string): boolean {
