@@ -1,0 +1,1268 @@
+{
+  "sources": [
+    {
+      "publication": "OMTR117530",
+      "edition": "I0",
+      "market": "原印出口版",
+      "minimum_serial": null,
+      "models": [
+        "2025R"
+      ],
+      "sha256": "25d05c0418ae46673f0cd3b5a510d53ed56405ad2a888efd4ee9ec3eeebad50e",
+      "physical_pages": 148,
+      "cover_render_sha256": "5692546a51d68b0b5167b84e0b75b3d5307cd5382066b4764d4e55db10b29eec",
+      "matched_pages": [
+        {
+          "export_pdf_page": 36,
+          "known_k5_page": 38,
+          "printed_page": "10-4",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P038-001",
+            "KB-JD-2025R-OMTR153282-K5-P038-002",
+            "KB-JD-2025R-OMTR153282-K5-P038-003",
+            "KB-JD-2025R-OMTR153282-K5-P038-004"
+          ],
+          "formally_cited_on_k5": 4,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "dceeed758fbe151221571b1c9955383d9bd21fe84a92be5fa796902e81db188f",
+          "native_sha256": "0c4228cb501f953d1d97ba5acdeb7ada1dec353fe4c69003134e822b039a0e0a"
+        },
+        {
+          "export_pdf_page": 47,
+          "known_k5_page": 57,
+          "printed_page": "50C-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P057-001",
+            "KB-JD-2025R-OMTR153282-K5-P057-002",
+            "KB-JD-2025R-OMTR153282-K5-P057-003",
+            "KB-JD-2025R-OMTR153282-K5-P057-004",
+            "KB-JD-2025R-OMTR153282-K5-P057-005",
+            "KB-JD-2025R-OMTR153282-K5-P057-006",
+            "KB-JD-2025R-OMTR153282-K5-P057-007",
+            "KB-JD-2025R-OMTR153282-K5-P057-008"
+          ],
+          "formally_cited_on_k5": 8,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "2ad551e7c49b2d89c254dbe2563be42213d41730369921ef5f6fbe55be26623e",
+          "native_sha256": "66cd1c059463e6b2bae6030b2ce06b945c5322d05dbecb3185d6ab894653a49f"
+        },
+        {
+          "export_pdf_page": 48,
+          "known_k5_page": 58,
+          "printed_page": "50D-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P058-001",
+            "KB-JD-2025R-OMTR153282-K5-P058-002",
+            "KB-JD-2025R-OMTR153282-K5-P058-003",
+            "KB-JD-2025R-OMTR153282-K5-P058-004",
+            "KB-JD-2025R-OMTR153282-K5-P058-005",
+            "KB-JD-2025R-OMTR153282-K5-P058-006",
+            "KB-JD-2025R-OMTR153282-K5-P058-007"
+          ],
+          "formally_cited_on_k5": 7,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "a6a7707203948247bf47f76a38fd1e710e79f34024a8b6917b668cb1cf6deefb",
+          "native_sha256": "29ea56ed5f0a7a226c1a40c62b484955ea21f8bac2175e7a0363cdc6b83ffd39"
+        },
+        {
+          "export_pdf_page": 49,
+          "known_k5_page": 59,
+          "printed_page": "50D-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P059-001",
+            "KB-JD-2025R-OMTR153282-K5-P059-002",
+            "KB-JD-2025R-OMTR153282-K5-P059-003",
+            "KB-JD-2025R-OMTR153282-K5-P059-004",
+            "KB-JD-2025R-OMTR153282-K5-P059-005",
+            "KB-JD-2025R-OMTR153282-K5-P059-006",
+            "KB-JD-2025R-OMTR153282-K5-P059-007",
+            "KB-JD-2025R-OMTR153282-K5-P059-008",
+            "KB-JD-2025R-OMTR153282-K5-P059-009",
+            "KB-JD-2025R-OMTR153282-K5-P059-010",
+            "KB-JD-2025R-OMTR153282-K5-P059-011",
+            "KB-JD-2025R-OMTR153282-K5-P059-012",
+            "KB-JD-2025R-OMTR153282-K5-P059-013",
+            "KB-JD-2025R-OMTR153282-K5-P059-014",
+            "KB-JD-2025R-OMTR153282-K5-P059-015",
+            "KB-JD-2025R-OMTR153282-K5-P059-016"
+          ],
+          "formally_cited_on_k5": 16,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "002912e79c56f9813d940e25e0f970ff7cf9946a8d57e685d62a5ce90521a22b",
+          "native_sha256": "73b569aa8e9dc4d4486811adbc34bc6450e34e95125b741b96290a796239d8c5"
+        },
+        {
+          "export_pdf_page": 50,
+          "known_k5_page": 60,
+          "printed_page": "50D-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P060-001",
+            "KB-JD-2025R-OMTR153282-K5-P060-002",
+            "KB-JD-2025R-OMTR153282-K5-P060-003",
+            "KB-JD-2025R-OMTR153282-K5-P060-004",
+            "KB-JD-2025R-OMTR153282-K5-P060-005",
+            "KB-JD-2025R-OMTR153282-K5-P060-006",
+            "KB-JD-2025R-OMTR153282-K5-P060-007",
+            "KB-JD-2025R-OMTR153282-K5-P060-008",
+            "KB-JD-2025R-OMTR153282-K5-P060-009"
+          ],
+          "formally_cited_on_k5": 9,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "d984dc1eb63a288b7c3651a956333218f1b8695d07858d9ffb1c2d9716cf8e67",
+          "native_sha256": "73611c112ce20098454a0341fc62ac2192d8d79e30a367b5fdf9fc9f01567fcf"
+        },
+        {
+          "export_pdf_page": 51,
+          "known_k5_page": 61,
+          "printed_page": "50D-4",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P061-001",
+            "KB-JD-2025R-OMTR153282-K5-P061-002",
+            "KB-JD-2025R-OMTR153282-K5-P061-003",
+            "KB-JD-2025R-OMTR153282-K5-P061-004",
+            "KB-JD-2025R-OMTR153282-K5-P061-005",
+            "KB-JD-2025R-OMTR153282-K5-P061-006",
+            "KB-JD-2025R-OMTR153282-K5-P061-007",
+            "KB-JD-2025R-OMTR153282-K5-P061-008",
+            "KB-JD-2025R-OMTR153282-K5-P061-009"
+          ],
+          "formally_cited_on_k5": 9,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "1adbd97b2cfa3ea59028d47425fd31bd81971717e1433ee07f0106f88e903d99",
+          "native_sha256": "6a527064b6691fcbde6671cf81714e24803963d86696bed05d4097b62f0b8e8d"
+        },
+        {
+          "export_pdf_page": 52,
+          "known_k5_page": 62,
+          "printed_page": "50D-5",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P062-001",
+            "KB-JD-2025R-OMTR153282-K5-P062-002"
+          ],
+          "formally_cited_on_k5": 2,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "f1474da878e2aadc802e35106603f2d9e469cfc03810b1004d00ac0bac485e59",
+          "native_sha256": "e2a752cd5a951a55cb2c9473d3bc47b459e2fd911781f8ba9f8698775ab2ad05"
+        },
+        {
+          "export_pdf_page": 54,
+          "known_k5_page": 64,
+          "printed_page": "70-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P064-001",
+            "KB-JD-2025R-OMTR153282-K5-P064-002",
+            "KB-JD-2025R-OMTR153282-K5-P064-003"
+          ],
+          "formally_cited_on_k5": 3,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "16cb7ef1b8c8d5cdbd90487e38a79de36551e4ae6b9b5e6ff1cb22ca91b7a872",
+          "native_sha256": "a04487f62d8ffbbef608ed942bac950dd15944379612a72a172716f4fd836772"
+        },
+        {
+          "export_pdf_page": 55,
+          "known_k5_page": 65,
+          "printed_page": "70A-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P065-001",
+            "KB-JD-2025R-OMTR153282-K5-P065-003",
+            "KB-JD-2025R-OMTR153282-K5-P065-004",
+            "KB-JD-2025R-OMTR153282-K5-P065-005",
+            "KB-JD-2025R-OMTR153282-K5-P065-006",
+            "KB-JD-2025R-OMTR153282-K5-P065-007",
+            "KB-JD-2025R-OMTR153282-K5-P065-008",
+            "KB-JD-2025R-OMTR153282-K5-P065-009"
+          ],
+          "formally_cited_on_k5": 8,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "2e8ff2f2d1fbd8ccc6ce318c77daf881950e660ec430ed1fe67fc6589d32e43a",
+          "native_sha256": "75d52713a2779eb57f13b15bac2090c25f0e1f3b569065c8521de73a55842e45"
+        },
+        {
+          "export_pdf_page": 56,
+          "known_k5_page": 66,
+          "printed_page": "70A-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P066-001",
+            "KB-JD-2025R-OMTR153282-K5-P066-002",
+            "KB-JD-2025R-OMTR153282-K5-P066-003",
+            "KB-JD-2025R-OMTR153282-K5-P066-004",
+            "KB-JD-2025R-OMTR153282-K5-P066-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "1b070cd362d8528f95c11e9b571b8602f871e1f6a293b276a68a86dff56c3f14",
+          "native_sha256": "084b1da6cce45bba3632d14bb45a7b47de2dad0c59c5fe709ae55234f03961f8"
+        },
+        {
+          "export_pdf_page": 57,
+          "known_k5_page": 67,
+          "printed_page": "70A-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P067-001",
+            "KB-JD-2025R-OMTR153282-K5-P067-002",
+            "KB-JD-2025R-OMTR153282-K5-P067-003",
+            "KB-JD-2025R-OMTR153282-K5-P067-004",
+            "KB-JD-2025R-OMTR153282-K5-P067-005",
+            "KB-JD-2025R-OMTR153282-K5-P067-006"
+          ],
+          "formally_cited_on_k5": 6,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "5ab42f2bd9889ff251962ad9bb0aacac446311b8aefaf9c09d38b67853db0e5e",
+          "native_sha256": "7f34af619104e66182869f7259071e10dffd2a1a853ee7b2126cf68fa945db0e"
+        },
+        {
+          "export_pdf_page": 62,
+          "known_k5_page": 78,
+          "printed_page": "80-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P078-001",
+            "KB-JD-2025R-OMTR153282-K5-P078-002",
+            "KB-JD-2025R-OMTR153282-K5-P078-003",
+            "KB-JD-2025R-OMTR153282-K5-P078-004",
+            "KB-JD-2025R-OMTR153282-K5-P078-005",
+            "KB-JD-2025R-OMTR153282-K5-P078-006",
+            "KB-JD-2025R-OMTR153282-K5-P078-007",
+            "KB-JD-2025R-OMTR153282-K5-P078-008",
+            "KB-JD-2025R-OMTR153282-K5-P078-009",
+            "KB-JD-2025R-OMTR153282-K5-P078-010",
+            "KB-JD-2025R-OMTR153282-K5-P078-011",
+            "KB-JD-2025R-OMTR153282-K5-P078-012",
+            "KB-JD-2025R-OMTR153282-K5-P078-013",
+            "KB-JD-2025R-OMTR153282-K5-P078-014",
+            "KB-JD-2025R-OMTR153282-K5-P078-015",
+            "KB-JD-2025R-OMTR153282-K5-P078-016",
+            "KB-JD-2025R-OMTR153282-K5-P078-017",
+            "KB-JD-2025R-OMTR153282-K5-P078-018",
+            "KB-JD-2025R-OMTR153282-K5-P078-019",
+            "KB-JD-2025R-OMTR153282-K5-P078-020",
+            "KB-JD-2025R-OMTR153282-K5-P078-021",
+            "KB-JD-2025R-OMTR153282-K5-P078-022",
+            "KB-JD-2025R-OMTR153282-K5-P078-023",
+            "KB-JD-2025R-OMTR153282-K5-P078-024"
+          ],
+          "formally_cited_on_k5": 24,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "0763bc0de08d5734ee9c623589087ed299e4fc322a9d90bc04a90b82e1ab62cc",
+          "native_sha256": "97c0d4f2d4a05ff102a356acfcd7bb4dc29796c555b1171ec01797ce9df7e9dc"
+        },
+        {
+          "export_pdf_page": 67,
+          "known_k5_page": 83,
+          "printed_page": "80B-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P083-001"
+          ],
+          "formally_cited_on_k5": 1,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "889ef7529cb636dcb238c55f69a4f610868f47e9c604eb669a1baddf59cc12ec",
+          "native_sha256": "914b2a603960cdbe44eb63e564b712945ae535743db036f8bf7370a5ee01e816"
+        },
+        {
+          "export_pdf_page": 68,
+          "known_k5_page": 84,
+          "printed_page": "90-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P084-001",
+            "KB-JD-2025R-OMTR153282-K5-P084-002",
+            "KB-JD-2025R-OMTR153282-K5-P084-003",
+            "KB-JD-2025R-OMTR153282-K5-P084-004",
+            "KB-JD-2025R-OMTR153282-K5-P084-005",
+            "KB-JD-2025R-OMTR153282-K5-P084-006",
+            "KB-JD-2025R-OMTR153282-K5-P084-007",
+            "KB-JD-2025R-OMTR153282-K5-P084-008",
+            "KB-JD-2025R-OMTR153282-K5-P084-009"
+          ],
+          "formally_cited_on_k5": 9,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "8ccd765a32d48e321cfec7f4647b069255aaebc847ba8f5d09c53438408bb72c",
+          "native_sha256": "36f678cb649751301dc7cd004722a28663b84e98463a8506c748498eef0c3216"
+        },
+        {
+          "export_pdf_page": 70,
+          "known_k5_page": 88,
+          "printed_page": "100-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P088-001",
+            "KB-JD-2025R-OMTR153282-K5-P088-002",
+            "KB-JD-2025R-OMTR153282-K5-P088-003",
+            "KB-JD-2025R-OMTR153282-K5-P088-004",
+            "KB-JD-2025R-OMTR153282-K5-P088-005",
+            "KB-JD-2025R-OMTR153282-K5-P088-006",
+            "KB-JD-2025R-OMTR153282-K5-P088-007",
+            "KB-JD-2025R-OMTR153282-K5-P088-008",
+            "KB-JD-2025R-OMTR153282-K5-P088-009",
+            "KB-JD-2025R-OMTR153282-K5-P088-010",
+            "KB-JD-2025R-OMTR153282-K5-P088-011",
+            "KB-JD-2025R-OMTR153282-K5-P088-012",
+            "KB-JD-2025R-OMTR153282-K5-P088-013",
+            "KB-JD-2025R-OMTR153282-K5-P088-014"
+          ],
+          "formally_cited_on_k5": 14,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "93b26df2f3cc03a884a01abda017924e5574c4b84e4562b6da8dba94c5977f04",
+          "native_sha256": "564aab188b83bfb4d35942f9ca292198208cdebde992f18fc4d3e4c8caf7c608"
+        },
+        {
+          "export_pdf_page": 71,
+          "known_k5_page": 89,
+          "printed_page": "100-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P089-002",
+            "KB-JD-2025R-OMTR153282-K5-P089-003",
+            "KB-JD-2025R-OMTR153282-K5-P089-004",
+            "KB-JD-2025R-OMTR153282-K5-P089-005",
+            "KB-JD-2025R-OMTR153282-K5-P089-006",
+            "KB-JD-2025R-OMTR153282-K5-P089-007",
+            "KB-JD-2025R-OMTR153282-K5-P089-008",
+            "KB-JD-2025R-OMTR153282-K5-P089-009",
+            "KB-JD-2025R-OMTR153282-K5-P089-010",
+            "KB-JD-2025R-OMTR153282-K5-P089-011",
+            "KB-JD-2025R-OMTR153282-K5-P089-012",
+            "KB-JD-2025R-OMTR153282-K5-P089-013",
+            "KB-JD-2025R-OMTR153282-K5-P089-014",
+            "KB-JD-2025R-OMTR153282-K5-P089-015",
+            "KB-JD-2025R-OMTR153282-K5-P089-016"
+          ],
+          "formally_cited_on_k5": 15,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "429cf02a49576fc629741d53c6bd2fdbd16968f5a469f0161af9a1ef56a0e6a2",
+          "native_sha256": "1545201384f4c29b8367642ece29341206cd2265b9e3979d897f24f65fa2ffda"
+        },
+        {
+          "export_pdf_page": 72,
+          "known_k5_page": 90,
+          "printed_page": "100-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P090-001",
+            "KB-JD-2025R-OMTR153282-K5-P090-002",
+            "KB-JD-2025R-OMTR153282-K5-P090-003",
+            "KB-JD-2025R-OMTR153282-K5-P090-004",
+            "KB-JD-2025R-OMTR153282-K5-P090-005",
+            "KB-JD-2025R-OMTR153282-K5-P090-006",
+            "KB-JD-2025R-OMTR153282-K5-P090-007",
+            "KB-JD-2025R-OMTR153282-K5-P090-008",
+            "KB-JD-2025R-OMTR153282-K5-P090-009",
+            "KB-JD-2025R-OMTR153282-K5-P090-010",
+            "KB-JD-2025R-OMTR153282-K5-P090-011",
+            "KB-JD-2025R-OMTR153282-K5-P090-012",
+            "KB-JD-2025R-OMTR153282-K5-P090-013",
+            "KB-JD-2025R-OMTR153282-K5-P090-014"
+          ],
+          "formally_cited_on_k5": 14,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "98dd3812646f41c574bc8c9b196212c2822146b8eef2c144e251d0d985d9b96d",
+          "native_sha256": "1d3e95f56ab6d0f736cc94a1ba59dd41b21715daeba8dc0912c4787bfd250f61"
+        },
+        {
+          "export_pdf_page": 73,
+          "known_k5_page": 91,
+          "printed_page": "200-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P091-001",
+            "KB-JD-2025R-OMTR153282-K5-P091-002",
+            "KB-JD-2025R-OMTR153282-K5-P091-003",
+            "KB-JD-2025R-OMTR153282-K5-P091-004",
+            "KB-JD-2025R-OMTR153282-K5-P091-005",
+            "KB-JD-2025R-OMTR153282-K5-P091-006",
+            "KB-JD-2025R-OMTR153282-K5-P091-007",
+            "KB-JD-2025R-OMTR153282-K5-P091-008",
+            "KB-JD-2025R-OMTR153282-K5-P091-009",
+            "KB-JD-2025R-OMTR153282-K5-P091-010",
+            "KB-JD-2025R-OMTR153282-K5-P091-011",
+            "KB-JD-2025R-OMTR153282-K5-P091-012",
+            "KB-JD-2025R-OMTR153282-K5-P091-013",
+            "KB-JD-2025R-OMTR153282-K5-P091-014",
+            "KB-JD-2025R-OMTR153282-K5-P091-015",
+            "KB-JD-2025R-OMTR153282-K5-P091-016",
+            "KB-JD-2025R-OMTR153282-K5-P091-017",
+            "KB-JD-2025R-OMTR153282-K5-P091-018",
+            "KB-JD-2025R-OMTR153282-K5-P091-019",
+            "KB-JD-2025R-OMTR153282-K5-P091-020",
+            "KB-JD-2025R-OMTR153282-K5-P091-021",
+            "KB-JD-2025R-OMTR153282-K5-P091-022",
+            "KB-JD-2025R-OMTR153282-K5-P091-023",
+            "KB-JD-2025R-OMTR153282-K5-P091-024",
+            "KB-JD-2025R-OMTR153282-K5-P091-025",
+            "KB-JD-2025R-OMTR153282-K5-P091-026",
+            "KB-JD-2025R-OMTR153282-K5-P091-027",
+            "KB-JD-2025R-OMTR153282-K5-P091-028",
+            "KB-JD-2025R-OMTR153282-K5-P091-029",
+            "KB-JD-2025R-OMTR153282-K5-P091-030",
+            "KB-JD-2025R-OMTR153282-K5-P091-031"
+          ],
+          "formally_cited_on_k5": 31,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "6d810f0408aff2a4ba23f5bbb497514fbc5b12a7d55517b63b76ad6953ef5363",
+          "native_sha256": "75879a953d322ca9bc770dabd714e79d6031426763b5f6fe4ce4d58326d69913"
+        },
+        {
+          "export_pdf_page": 74,
+          "known_k5_page": 92,
+          "printed_page": "200-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P092-001",
+            "KB-JD-2025R-OMTR153282-K5-P092-002",
+            "KB-JD-2025R-OMTR153282-K5-P092-003",
+            "KB-JD-2025R-OMTR153282-K5-P092-004",
+            "KB-JD-2025R-OMTR153282-K5-P092-005",
+            "KB-JD-2025R-OMTR153282-K5-P092-006",
+            "KB-JD-2025R-OMTR153282-K5-P092-007"
+          ],
+          "formally_cited_on_k5": 7,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "fe6f18fe47839fd89d30f091343231be05fa9b343c81cf8bfe8474481c3bc8d3",
+          "native_sha256": "9adf9797b7b3e6b8664031f2722cecc74a5a95dc86fee9692a191e384befb5ec"
+        },
+        {
+          "export_pdf_page": 75,
+          "known_k5_page": 93,
+          "printed_page": "200-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P093-001",
+            "KB-JD-2025R-OMTR153282-K5-P093-002",
+            "KB-JD-2025R-OMTR153282-K5-P093-003",
+            "KB-JD-2025R-OMTR153282-K5-P093-004",
+            "KB-JD-2025R-OMTR153282-K5-P093-005",
+            "KB-JD-2025R-OMTR153282-K5-P093-006",
+            "KB-JD-2025R-OMTR153282-K5-P093-007",
+            "KB-JD-2025R-OMTR153282-K5-P093-008",
+            "KB-JD-2025R-OMTR153282-K5-P093-009",
+            "KB-JD-2025R-OMTR153282-K5-P093-010",
+            "KB-JD-2025R-OMTR153282-K5-P093-011",
+            "KB-JD-2025R-OMTR153282-K5-P093-012"
+          ],
+          "formally_cited_on_k5": 12,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "0d09d7959b15289bb54fc37d555b678c410feb63807775e61df34470572f5558",
+          "native_sha256": "63d74e45d91cbcc8dcca31b7e1d25dd92fb34c76e082c83c0b92b00672aa5f7f"
+        },
+        {
+          "export_pdf_page": 76,
+          "known_k5_page": 94,
+          "printed_page": "200-4",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P094-001",
+            "KB-JD-2025R-OMTR153282-K5-P094-002",
+            "KB-JD-2025R-OMTR153282-K5-P094-003",
+            "KB-JD-2025R-OMTR153282-K5-P094-004",
+            "KB-JD-2025R-OMTR153282-K5-P094-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "37122e0f58d18eba5b0b634e0d25ce51dc225b92d1b257174a0e3b846fd65205",
+          "native_sha256": "1ed248beff17d7adc18c9def5c6cf17a670194b500bc10bb876bafde40f0c87f"
+        },
+        {
+          "export_pdf_page": 77,
+          "known_k5_page": 95,
+          "printed_page": "200A-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P095-001",
+            "KB-JD-2025R-OMTR153282-K5-P095-002",
+            "KB-JD-2025R-OMTR153282-K5-P095-003",
+            "KB-JD-2025R-OMTR153282-K5-P095-004",
+            "KB-JD-2025R-OMTR153282-K5-P095-005",
+            "KB-JD-2025R-OMTR153282-K5-P095-006",
+            "KB-JD-2025R-OMTR153282-K5-P095-007",
+            "KB-JD-2025R-OMTR153282-K5-P095-008",
+            "KB-JD-2025R-OMTR153282-K5-P095-009",
+            "KB-JD-2025R-OMTR153282-K5-P095-010",
+            "KB-JD-2025R-OMTR153282-K5-P095-011",
+            "KB-JD-2025R-OMTR153282-K5-P095-012",
+            "KB-JD-2025R-OMTR153282-K5-P095-013",
+            "KB-JD-2025R-OMTR153282-K5-P095-014",
+            "KB-JD-2025R-OMTR153282-K5-P095-015",
+            "KB-JD-2025R-OMTR153282-K5-P095-016",
+            "KB-JD-2025R-OMTR153282-K5-P095-017",
+            "KB-JD-2025R-OMTR153282-K5-P095-018",
+            "KB-JD-2025R-OMTR153282-K5-P095-019",
+            "KB-JD-2025R-OMTR153282-K5-P095-020"
+          ],
+          "formally_cited_on_k5": 20,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "2e06c5729fc1e008bbe3a7be756196def5ae4087e88e57899269edfb3fd62524",
+          "native_sha256": "25814b8950e12b55fffa4d2a456805cac7450c2aa6c869275a5ae276c3f3b556"
+        },
+        {
+          "export_pdf_page": 81,
+          "known_k5_page": 99,
+          "printed_page": "200A-5",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P099-001",
+            "KB-JD-2025R-OMTR153282-K5-P099-002",
+            "KB-JD-2025R-OMTR153282-K5-P099-003",
+            "KB-JD-2025R-OMTR153282-K5-P099-004",
+            "KB-JD-2025R-OMTR153282-K5-P099-005",
+            "KB-JD-2025R-OMTR153282-K5-P099-006",
+            "KB-JD-2025R-OMTR153282-K5-P099-007",
+            "KB-JD-2025R-OMTR153282-K5-P099-008",
+            "KB-JD-2025R-OMTR153282-K5-P099-009",
+            "KB-JD-2025R-OMTR153282-K5-P099-010",
+            "KB-JD-2025R-OMTR153282-K5-P099-011",
+            "KB-JD-2025R-OMTR153282-K5-P099-012",
+            "KB-JD-2025R-OMTR153282-K5-P099-013",
+            "KB-JD-2025R-OMTR153282-K5-P099-014",
+            "KB-JD-2025R-OMTR153282-K5-P099-015",
+            "KB-JD-2025R-OMTR153282-K5-P099-016",
+            "KB-JD-2025R-OMTR153282-K5-P099-017",
+            "KB-JD-2025R-OMTR153282-K5-P099-018",
+            "KB-JD-2025R-OMTR153282-K5-P099-019",
+            "KB-JD-2025R-OMTR153282-K5-P099-020"
+          ],
+          "formally_cited_on_k5": 20,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "938e853436af535c05f07e7ff99f8026e30ba78d8aed5f3ee61f08a623cf4f2b",
+          "native_sha256": "bf4daafb5eadd2de244af4607bf2b162792873abc415220b952988c72cf49562"
+        },
+        {
+          "export_pdf_page": 83,
+          "known_k5_page": 101,
+          "printed_page": "200B-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P101-001",
+            "KB-JD-2025R-OMTR153282-K5-P101-002",
+            "KB-JD-2025R-OMTR153282-K5-P101-003",
+            "KB-JD-2025R-OMTR153282-K5-P101-004",
+            "KB-JD-2025R-OMTR153282-K5-P101-005",
+            "KB-JD-2025R-OMTR153282-K5-P101-006",
+            "KB-JD-2025R-OMTR153282-K5-P101-007",
+            "KB-JD-2025R-OMTR153282-K5-P101-008",
+            "KB-JD-2025R-OMTR153282-K5-P101-009",
+            "KB-JD-2025R-OMTR153282-K5-P101-010",
+            "KB-JD-2025R-OMTR153282-K5-P101-011",
+            "KB-JD-2025R-OMTR153282-K5-P101-012"
+          ],
+          "formally_cited_on_k5": 12,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "a49fecd78c29437856007b90f8159546030709d3ab4a1a5251634a7cc353894e",
+          "native_sha256": "6c64ad133de15df66e0f09e248872dfa01069eab0c539ac8766db0aad486ee58"
+        },
+        {
+          "export_pdf_page": 86,
+          "known_k5_page": 104,
+          "printed_page": "220-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P104-001",
+            "KB-JD-2025R-OMTR153282-K5-P104-002",
+            "KB-JD-2025R-OMTR153282-K5-P104-003",
+            "KB-JD-2025R-OMTR153282-K5-P104-004",
+            "KB-JD-2025R-OMTR153282-K5-P104-005",
+            "KB-JD-2025R-OMTR153282-K5-P104-006",
+            "KB-JD-2025R-OMTR153282-K5-P104-007",
+            "KB-JD-2025R-OMTR153282-K5-P104-008",
+            "KB-JD-2025R-OMTR153282-K5-P104-009",
+            "KB-JD-2025R-OMTR153282-K5-P104-010",
+            "KB-JD-2025R-OMTR153282-K5-P104-011",
+            "KB-JD-2025R-OMTR153282-K5-P104-012"
+          ],
+          "formally_cited_on_k5": 12,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "16c52507a9a2119b658746f0c79d7358b74d9eaf87f7e9adc3de0a46d4622b8a",
+          "native_sha256": "c6a76e50c9a7f2c8e1c4203be0511c814a9e0633583ea135696ec8eae208f998"
+        },
+        {
+          "export_pdf_page": 87,
+          "known_k5_page": 105,
+          "printed_page": "220-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P105-001",
+            "KB-JD-2025R-OMTR153282-K5-P105-002",
+            "KB-JD-2025R-OMTR153282-K5-P105-003",
+            "KB-JD-2025R-OMTR153282-K5-P105-004",
+            "KB-JD-2025R-OMTR153282-K5-P105-005",
+            "KB-JD-2025R-OMTR153282-K5-P105-006",
+            "KB-JD-2025R-OMTR153282-K5-P105-007",
+            "KB-JD-2025R-OMTR153282-K5-P105-008",
+            "KB-JD-2025R-OMTR153282-K5-P105-009",
+            "KB-JD-2025R-OMTR153282-K5-P105-010",
+            "KB-JD-2025R-OMTR153282-K5-P105-011",
+            "KB-JD-2025R-OMTR153282-K5-P105-012",
+            "KB-JD-2025R-OMTR153282-K5-P105-013",
+            "KB-JD-2025R-OMTR153282-K5-P105-014",
+            "KB-JD-2025R-OMTR153282-K5-P105-015",
+            "KB-JD-2025R-OMTR153282-K5-P105-016",
+            "KB-JD-2025R-OMTR153282-K5-P105-017",
+            "KB-JD-2025R-OMTR153282-K5-P105-018",
+            "KB-JD-2025R-OMTR153282-K5-P105-019",
+            "KB-JD-2025R-OMTR153282-K5-P105-020"
+          ],
+          "formally_cited_on_k5": 20,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "940d0c7134e7af7025c27fc7d87bb32e89d1e84d1bf0cf31af27b31bc71798b4",
+          "native_sha256": "75ac2a06175c806b00154f7df7a6dfcd1afcb09c09b12e0b178307def1e4f647"
+        },
+        {
+          "export_pdf_page": 88,
+          "known_k5_page": 106,
+          "printed_page": "220-4",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P106-001",
+            "KB-JD-2025R-OMTR153282-K5-P106-002",
+            "KB-JD-2025R-OMTR153282-K5-P106-003",
+            "KB-JD-2025R-OMTR153282-K5-P106-004",
+            "KB-JD-2025R-OMTR153282-K5-P106-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "f0e218c658c3761c1ea31e25aec14aa80ead212ef4d9b0bfe0a49c12a2d38ca0",
+          "native_sha256": "7cd725f3da78b39d681fad305ae35bd6519fd125fa72219587326a21de03fc67"
+        }
+      ]
+    },
+    {
+      "publication": "OMTR122882",
+      "edition": "E2",
+      "market": "原印出口版",
+      "minimum_serial": "NP000001",
+      "models": [
+        "2025R"
+      ],
+      "sha256": "5bf64e037f626012ed7b484535cc62f104a8567e12fe00b2c13d8c7245999d80",
+      "physical_pages": 152,
+      "cover_render_sha256": "9920c363ac7fb72af3457dc9161973bbb2646163027cdc78e3eb173c5859e1cb",
+      "matched_pages": [
+        {
+          "export_pdf_page": 34,
+          "known_k5_page": 36,
+          "printed_page": "10-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P036-001",
+            "KB-JD-2025R-OMTR153282-K5-P036-002",
+            "KB-JD-2025R-OMTR153282-K5-P036-003"
+          ],
+          "formally_cited_on_k5": 3,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "bba9aa61d4c38f2076caa3138d9c03372df79f275c4367a1c7978a62aded037e",
+          "native_sha256": "8af298e7bebff78669502f1302c8e6aee88255ee5c5bed94135efe34f5d2bfd7"
+        },
+        {
+          "export_pdf_page": 36,
+          "known_k5_page": 38,
+          "printed_page": "10-4",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P038-001",
+            "KB-JD-2025R-OMTR153282-K5-P038-002",
+            "KB-JD-2025R-OMTR153282-K5-P038-003",
+            "KB-JD-2025R-OMTR153282-K5-P038-004"
+          ],
+          "formally_cited_on_k5": 4,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "dceeed758fbe151221571b1c9955383d9bd21fe84a92be5fa796902e81db188f",
+          "native_sha256": "0c4228cb501f953d1d97ba5acdeb7ada1dec353fe4c69003134e822b039a0e0a"
+        },
+        {
+          "export_pdf_page": 44,
+          "known_k5_page": 54,
+          "printed_page": "50-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P054-001",
+            "KB-JD-2025R-OMTR153282-K5-P054-002",
+            "KB-JD-2025R-OMTR153282-K5-P054-003",
+            "KB-JD-2025R-OMTR153282-K5-P054-004",
+            "KB-JD-2025R-OMTR153282-K5-P054-005",
+            "KB-JD-2025R-OMTR153282-K5-P054-006",
+            "KB-JD-2025R-OMTR153282-K5-P054-007",
+            "KB-JD-2025R-OMTR153282-K5-P054-008"
+          ],
+          "formally_cited_on_k5": 8,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "f2e86542074d32b7f8aebe87c9ba62004444333a99a5bca04fda8cb06003dd07",
+          "native_sha256": "db8217fee1b65f8a9df238698df82c946875a820381cd4a5547cb6794ad1b874"
+        },
+        {
+          "export_pdf_page": 53,
+          "known_k5_page": 63,
+          "printed_page": "60-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P063-001",
+            "KB-JD-2025R-OMTR153282-K5-P063-002",
+            "KB-JD-2025R-OMTR153282-K5-P063-003",
+            "KB-JD-2025R-OMTR153282-K5-P063-004",
+            "KB-JD-2025R-OMTR153282-K5-P063-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "0314e4fa2284bb7a986f7b1c606e5b736175a4d9d1a6745c300c22e0cbf21743",
+          "native_sha256": "783eb448e53cf247780b20b53fba13340032c01b5b83c54ae2d5427b46a6577e"
+        },
+        {
+          "export_pdf_page": 54,
+          "known_k5_page": 64,
+          "printed_page": "70-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P064-001",
+            "KB-JD-2025R-OMTR153282-K5-P064-002",
+            "KB-JD-2025R-OMTR153282-K5-P064-003"
+          ],
+          "formally_cited_on_k5": 3,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "16cb7ef1b8c8d5cdbd90487e38a79de36551e4ae6b9b5e6ff1cb22ca91b7a872",
+          "native_sha256": "a04487f62d8ffbbef608ed942bac950dd15944379612a72a172716f4fd836772"
+        },
+        {
+          "export_pdf_page": 55,
+          "known_k5_page": 65,
+          "printed_page": "70A-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P065-001",
+            "KB-JD-2025R-OMTR153282-K5-P065-003",
+            "KB-JD-2025R-OMTR153282-K5-P065-004",
+            "KB-JD-2025R-OMTR153282-K5-P065-005",
+            "KB-JD-2025R-OMTR153282-K5-P065-006",
+            "KB-JD-2025R-OMTR153282-K5-P065-007",
+            "KB-JD-2025R-OMTR153282-K5-P065-008",
+            "KB-JD-2025R-OMTR153282-K5-P065-009"
+          ],
+          "formally_cited_on_k5": 8,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "2e8ff2f2d1fbd8ccc6ce318c77daf881950e660ec430ed1fe67fc6589d32e43a",
+          "native_sha256": "75d52713a2779eb57f13b15bac2090c25f0e1f3b569065c8521de73a55842e45"
+        },
+        {
+          "export_pdf_page": 56,
+          "known_k5_page": 66,
+          "printed_page": "70A-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P066-001",
+            "KB-JD-2025R-OMTR153282-K5-P066-002",
+            "KB-JD-2025R-OMTR153282-K5-P066-003",
+            "KB-JD-2025R-OMTR153282-K5-P066-004",
+            "KB-JD-2025R-OMTR153282-K5-P066-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "1b070cd362d8528f95c11e9b571b8602f871e1f6a293b276a68a86dff56c3f14",
+          "native_sha256": "084b1da6cce45bba3632d14bb45a7b47de2dad0c59c5fe709ae55234f03961f8"
+        },
+        {
+          "export_pdf_page": 62,
+          "known_k5_page": 72,
+          "printed_page": "70A-8",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P072-001",
+            "KB-JD-2025R-OMTR153282-K5-P072-002",
+            "KB-JD-2025R-OMTR153282-K5-P072-003",
+            "KB-JD-2025R-OMTR153282-K5-P072-004",
+            "KB-JD-2025R-OMTR153282-K5-P072-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "e4a69030a91707a103d74f20961042b49994be60f18984f46dc34e4e640c5176",
+          "native_sha256": "57b472806041dd54e9ed456449f062cba83e0ef1fca6b62fe3a3a562c64f69af"
+        },
+        {
+          "export_pdf_page": 63,
+          "known_k5_page": 73,
+          "printed_page": "70A-9",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P073-001",
+            "KB-JD-2025R-OMTR153282-K5-P073-002",
+            "KB-JD-2025R-OMTR153282-K5-P073-003"
+          ],
+          "formally_cited_on_k5": 3,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "cbe3073aab9a69031e68913b4c4580f2dcda3d21de101c7ac4f1b627e326d77f",
+          "native_sha256": "75fb45a36350db3e45ba5330b42f53e9f066c4d79f09454b26a05e23b79f7cba"
+        },
+        {
+          "export_pdf_page": 66,
+          "known_k5_page": 78,
+          "printed_page": "80-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P078-001",
+            "KB-JD-2025R-OMTR153282-K5-P078-002",
+            "KB-JD-2025R-OMTR153282-K5-P078-003",
+            "KB-JD-2025R-OMTR153282-K5-P078-004",
+            "KB-JD-2025R-OMTR153282-K5-P078-005",
+            "KB-JD-2025R-OMTR153282-K5-P078-006",
+            "KB-JD-2025R-OMTR153282-K5-P078-007",
+            "KB-JD-2025R-OMTR153282-K5-P078-008",
+            "KB-JD-2025R-OMTR153282-K5-P078-009",
+            "KB-JD-2025R-OMTR153282-K5-P078-010",
+            "KB-JD-2025R-OMTR153282-K5-P078-011",
+            "KB-JD-2025R-OMTR153282-K5-P078-012",
+            "KB-JD-2025R-OMTR153282-K5-P078-013",
+            "KB-JD-2025R-OMTR153282-K5-P078-014",
+            "KB-JD-2025R-OMTR153282-K5-P078-015",
+            "KB-JD-2025R-OMTR153282-K5-P078-016",
+            "KB-JD-2025R-OMTR153282-K5-P078-017",
+            "KB-JD-2025R-OMTR153282-K5-P078-018",
+            "KB-JD-2025R-OMTR153282-K5-P078-019",
+            "KB-JD-2025R-OMTR153282-K5-P078-020",
+            "KB-JD-2025R-OMTR153282-K5-P078-021",
+            "KB-JD-2025R-OMTR153282-K5-P078-022",
+            "KB-JD-2025R-OMTR153282-K5-P078-023",
+            "KB-JD-2025R-OMTR153282-K5-P078-024"
+          ],
+          "formally_cited_on_k5": 24,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "0763bc0de08d5734ee9c623589087ed299e4fc322a9d90bc04a90b82e1ab62cc",
+          "native_sha256": "97c0d4f2d4a05ff102a356acfcd7bb4dc29796c555b1171ec01797ce9df7e9dc"
+        },
+        {
+          "export_pdf_page": 71,
+          "known_k5_page": 83,
+          "printed_page": "80B-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P083-001"
+          ],
+          "formally_cited_on_k5": 1,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "889ef7529cb636dcb238c55f69a4f610868f47e9c604eb669a1baddf59cc12ec",
+          "native_sha256": "914b2a603960cdbe44eb63e564b712945ae535743db036f8bf7370a5ee01e816"
+        },
+        {
+          "export_pdf_page": 75,
+          "known_k5_page": 89,
+          "printed_page": "100-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P089-002",
+            "KB-JD-2025R-OMTR153282-K5-P089-003",
+            "KB-JD-2025R-OMTR153282-K5-P089-004",
+            "KB-JD-2025R-OMTR153282-K5-P089-005",
+            "KB-JD-2025R-OMTR153282-K5-P089-006",
+            "KB-JD-2025R-OMTR153282-K5-P089-007",
+            "KB-JD-2025R-OMTR153282-K5-P089-008",
+            "KB-JD-2025R-OMTR153282-K5-P089-009",
+            "KB-JD-2025R-OMTR153282-K5-P089-010",
+            "KB-JD-2025R-OMTR153282-K5-P089-011",
+            "KB-JD-2025R-OMTR153282-K5-P089-012",
+            "KB-JD-2025R-OMTR153282-K5-P089-013",
+            "KB-JD-2025R-OMTR153282-K5-P089-014",
+            "KB-JD-2025R-OMTR153282-K5-P089-015",
+            "KB-JD-2025R-OMTR153282-K5-P089-016"
+          ],
+          "formally_cited_on_k5": 15,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "429cf02a49576fc629741d53c6bd2fdbd16968f5a469f0161af9a1ef56a0e6a2",
+          "native_sha256": "1545201384f4c29b8367642ece29341206cd2265b9e3979d897f24f65fa2ffda"
+        },
+        {
+          "export_pdf_page": 77,
+          "known_k5_page": 91,
+          "printed_page": "200-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P091-001",
+            "KB-JD-2025R-OMTR153282-K5-P091-002",
+            "KB-JD-2025R-OMTR153282-K5-P091-003",
+            "KB-JD-2025R-OMTR153282-K5-P091-004",
+            "KB-JD-2025R-OMTR153282-K5-P091-005",
+            "KB-JD-2025R-OMTR153282-K5-P091-006",
+            "KB-JD-2025R-OMTR153282-K5-P091-007",
+            "KB-JD-2025R-OMTR153282-K5-P091-008",
+            "KB-JD-2025R-OMTR153282-K5-P091-009",
+            "KB-JD-2025R-OMTR153282-K5-P091-010",
+            "KB-JD-2025R-OMTR153282-K5-P091-011",
+            "KB-JD-2025R-OMTR153282-K5-P091-012",
+            "KB-JD-2025R-OMTR153282-K5-P091-013",
+            "KB-JD-2025R-OMTR153282-K5-P091-014",
+            "KB-JD-2025R-OMTR153282-K5-P091-015",
+            "KB-JD-2025R-OMTR153282-K5-P091-016",
+            "KB-JD-2025R-OMTR153282-K5-P091-017",
+            "KB-JD-2025R-OMTR153282-K5-P091-018",
+            "KB-JD-2025R-OMTR153282-K5-P091-019",
+            "KB-JD-2025R-OMTR153282-K5-P091-020",
+            "KB-JD-2025R-OMTR153282-K5-P091-021",
+            "KB-JD-2025R-OMTR153282-K5-P091-022",
+            "KB-JD-2025R-OMTR153282-K5-P091-023",
+            "KB-JD-2025R-OMTR153282-K5-P091-024",
+            "KB-JD-2025R-OMTR153282-K5-P091-025",
+            "KB-JD-2025R-OMTR153282-K5-P091-026",
+            "KB-JD-2025R-OMTR153282-K5-P091-027",
+            "KB-JD-2025R-OMTR153282-K5-P091-028",
+            "KB-JD-2025R-OMTR153282-K5-P091-029",
+            "KB-JD-2025R-OMTR153282-K5-P091-030",
+            "KB-JD-2025R-OMTR153282-K5-P091-031"
+          ],
+          "formally_cited_on_k5": 31,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "6d810f0408aff2a4ba23f5bbb497514fbc5b12a7d55517b63b76ad6953ef5363",
+          "native_sha256": "75879a953d322ca9bc770dabd714e79d6031426763b5f6fe4ce4d58326d69913"
+        },
+        {
+          "export_pdf_page": 78,
+          "known_k5_page": 92,
+          "printed_page": "200-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P092-001",
+            "KB-JD-2025R-OMTR153282-K5-P092-002",
+            "KB-JD-2025R-OMTR153282-K5-P092-003",
+            "KB-JD-2025R-OMTR153282-K5-P092-004",
+            "KB-JD-2025R-OMTR153282-K5-P092-005",
+            "KB-JD-2025R-OMTR153282-K5-P092-006",
+            "KB-JD-2025R-OMTR153282-K5-P092-007"
+          ],
+          "formally_cited_on_k5": 7,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "fe6f18fe47839fd89d30f091343231be05fa9b343c81cf8bfe8474481c3bc8d3",
+          "native_sha256": "9adf9797b7b3e6b8664031f2722cecc74a5a95dc86fee9692a191e384befb5ec"
+        },
+        {
+          "export_pdf_page": 79,
+          "known_k5_page": 93,
+          "printed_page": "200-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P093-001",
+            "KB-JD-2025R-OMTR153282-K5-P093-002",
+            "KB-JD-2025R-OMTR153282-K5-P093-003",
+            "KB-JD-2025R-OMTR153282-K5-P093-004",
+            "KB-JD-2025R-OMTR153282-K5-P093-005",
+            "KB-JD-2025R-OMTR153282-K5-P093-006",
+            "KB-JD-2025R-OMTR153282-K5-P093-007",
+            "KB-JD-2025R-OMTR153282-K5-P093-008",
+            "KB-JD-2025R-OMTR153282-K5-P093-009",
+            "KB-JD-2025R-OMTR153282-K5-P093-010",
+            "KB-JD-2025R-OMTR153282-K5-P093-011",
+            "KB-JD-2025R-OMTR153282-K5-P093-012"
+          ],
+          "formally_cited_on_k5": 12,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "0d09d7959b15289bb54fc37d555b678c410feb63807775e61df34470572f5558",
+          "native_sha256": "63d74e45d91cbcc8dcca31b7e1d25dd92fb34c76e082c83c0b92b00672aa5f7f"
+        },
+        {
+          "export_pdf_page": 81,
+          "known_k5_page": 95,
+          "printed_page": "200A-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P095-001",
+            "KB-JD-2025R-OMTR153282-K5-P095-002",
+            "KB-JD-2025R-OMTR153282-K5-P095-003",
+            "KB-JD-2025R-OMTR153282-K5-P095-004",
+            "KB-JD-2025R-OMTR153282-K5-P095-005",
+            "KB-JD-2025R-OMTR153282-K5-P095-006",
+            "KB-JD-2025R-OMTR153282-K5-P095-007",
+            "KB-JD-2025R-OMTR153282-K5-P095-008",
+            "KB-JD-2025R-OMTR153282-K5-P095-009",
+            "KB-JD-2025R-OMTR153282-K5-P095-010",
+            "KB-JD-2025R-OMTR153282-K5-P095-011",
+            "KB-JD-2025R-OMTR153282-K5-P095-012",
+            "KB-JD-2025R-OMTR153282-K5-P095-013",
+            "KB-JD-2025R-OMTR153282-K5-P095-014",
+            "KB-JD-2025R-OMTR153282-K5-P095-015",
+            "KB-JD-2025R-OMTR153282-K5-P095-016",
+            "KB-JD-2025R-OMTR153282-K5-P095-017",
+            "KB-JD-2025R-OMTR153282-K5-P095-018",
+            "KB-JD-2025R-OMTR153282-K5-P095-019",
+            "KB-JD-2025R-OMTR153282-K5-P095-020"
+          ],
+          "formally_cited_on_k5": 20,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "2e06c5729fc1e008bbe3a7be756196def5ae4087e88e57899269edfb3fd62524",
+          "native_sha256": "25814b8950e12b55fffa4d2a456805cac7450c2aa6c869275a5ae276c3f3b556"
+        },
+        {
+          "export_pdf_page": 87,
+          "known_k5_page": 101,
+          "printed_page": "200B-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P101-001",
+            "KB-JD-2025R-OMTR153282-K5-P101-002",
+            "KB-JD-2025R-OMTR153282-K5-P101-003",
+            "KB-JD-2025R-OMTR153282-K5-P101-004",
+            "KB-JD-2025R-OMTR153282-K5-P101-005",
+            "KB-JD-2025R-OMTR153282-K5-P101-006",
+            "KB-JD-2025R-OMTR153282-K5-P101-007",
+            "KB-JD-2025R-OMTR153282-K5-P101-008",
+            "KB-JD-2025R-OMTR153282-K5-P101-009",
+            "KB-JD-2025R-OMTR153282-K5-P101-010",
+            "KB-JD-2025R-OMTR153282-K5-P101-011",
+            "KB-JD-2025R-OMTR153282-K5-P101-012"
+          ],
+          "formally_cited_on_k5": 12,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "a49fecd78c29437856007b90f8159546030709d3ab4a1a5251634a7cc353894e",
+          "native_sha256": "6c64ad133de15df66e0f09e248872dfa01069eab0c539ac8766db0aad486ee58"
+        },
+        {
+          "export_pdf_page": 90,
+          "known_k5_page": 104,
+          "printed_page": "220-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P104-001",
+            "KB-JD-2025R-OMTR153282-K5-P104-002",
+            "KB-JD-2025R-OMTR153282-K5-P104-003",
+            "KB-JD-2025R-OMTR153282-K5-P104-004",
+            "KB-JD-2025R-OMTR153282-K5-P104-005",
+            "KB-JD-2025R-OMTR153282-K5-P104-006",
+            "KB-JD-2025R-OMTR153282-K5-P104-007",
+            "KB-JD-2025R-OMTR153282-K5-P104-008",
+            "KB-JD-2025R-OMTR153282-K5-P104-009",
+            "KB-JD-2025R-OMTR153282-K5-P104-010",
+            "KB-JD-2025R-OMTR153282-K5-P104-011",
+            "KB-JD-2025R-OMTR153282-K5-P104-012"
+          ],
+          "formally_cited_on_k5": 12,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "16c52507a9a2119b658746f0c79d7358b74d9eaf87f7e9adc3de0a46d4622b8a",
+          "native_sha256": "c6a76e50c9a7f2c8e1c4203be0511c814a9e0633583ea135696ec8eae208f998"
+        },
+        {
+          "export_pdf_page": 91,
+          "known_k5_page": 105,
+          "printed_page": "220-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P105-001",
+            "KB-JD-2025R-OMTR153282-K5-P105-002",
+            "KB-JD-2025R-OMTR153282-K5-P105-003",
+            "KB-JD-2025R-OMTR153282-K5-P105-004",
+            "KB-JD-2025R-OMTR153282-K5-P105-005",
+            "KB-JD-2025R-OMTR153282-K5-P105-006",
+            "KB-JD-2025R-OMTR153282-K5-P105-007",
+            "KB-JD-2025R-OMTR153282-K5-P105-008",
+            "KB-JD-2025R-OMTR153282-K5-P105-009",
+            "KB-JD-2025R-OMTR153282-K5-P105-010",
+            "KB-JD-2025R-OMTR153282-K5-P105-011",
+            "KB-JD-2025R-OMTR153282-K5-P105-012",
+            "KB-JD-2025R-OMTR153282-K5-P105-013",
+            "KB-JD-2025R-OMTR153282-K5-P105-014",
+            "KB-JD-2025R-OMTR153282-K5-P105-015",
+            "KB-JD-2025R-OMTR153282-K5-P105-016",
+            "KB-JD-2025R-OMTR153282-K5-P105-017",
+            "KB-JD-2025R-OMTR153282-K5-P105-018",
+            "KB-JD-2025R-OMTR153282-K5-P105-019",
+            "KB-JD-2025R-OMTR153282-K5-P105-020"
+          ],
+          "formally_cited_on_k5": 20,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "940d0c7134e7af7025c27fc7d87bb32e89d1e84d1bf0cf31af27b31bc71798b4",
+          "native_sha256": "75ac2a06175c806b00154f7df7a6dfcd1afcb09c09b12e0b178307def1e4f647"
+        },
+        {
+          "export_pdf_page": 92,
+          "known_k5_page": 106,
+          "printed_page": "220-4",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P106-001",
+            "KB-JD-2025R-OMTR153282-K5-P106-002",
+            "KB-JD-2025R-OMTR153282-K5-P106-003",
+            "KB-JD-2025R-OMTR153282-K5-P106-004",
+            "KB-JD-2025R-OMTR153282-K5-P106-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "f0e218c658c3761c1ea31e25aec14aa80ead212ef4d9b0bfe0a49c12a2d38ca0",
+          "native_sha256": "7cd725f3da78b39d681fad305ae35bd6519fd125fa72219587326a21de03fc67"
+        },
+        {
+          "export_pdf_page": 93,
+          "known_k5_page": 107,
+          "printed_page": "230-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P107-001",
+            "KB-JD-2025R-OMTR153282-K5-P107-002",
+            "KB-JD-2025R-OMTR153282-K5-P107-003",
+            "KB-JD-2025R-OMTR153282-K5-P107-004",
+            "KB-JD-2025R-OMTR153282-K5-P107-005",
+            "KB-JD-2025R-OMTR153282-K5-P107-006",
+            "KB-JD-2025R-OMTR153282-K5-P107-007",
+            "KB-JD-2025R-OMTR153282-K5-P107-008",
+            "KB-JD-2025R-OMTR153282-K5-P107-009",
+            "KB-JD-2025R-OMTR153282-K5-P107-010",
+            "KB-JD-2025R-OMTR153282-K5-P107-011",
+            "KB-JD-2025R-OMTR153282-K5-P107-012",
+            "KB-JD-2025R-OMTR153282-K5-P107-013",
+            "KB-JD-2025R-OMTR153282-K5-P107-014",
+            "KB-JD-2025R-OMTR153282-K5-P107-015",
+            "KB-JD-2025R-OMTR153282-K5-P107-016"
+          ],
+          "formally_cited_on_k5": 16,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "bee58bc47ebd818c82321aeca9bf3b2edcad0611a005dffcb42e6332756e770c",
+          "native_sha256": "36da72c09c0737774b31737df461671d59fe196e8099a3d8fe5affe7b150625e"
+        }
+      ]
+    },
+    {
+      "publication": "OMTR139957",
+      "edition": "J4",
+      "market": "原印出口版",
+      "minimum_serial": "RS000001",
+      "models": [
+        "2025R"
+      ],
+      "sha256": "8d2c5d5cded5b8939888342df1224ab22324fe26a292d5f8f1d13c984fe4fafc",
+      "physical_pages": 152,
+      "cover_render_sha256": "5425b8228afec7e05fbbdc7f1c2a080bec39134871e398b69e3067274c31b557",
+      "matched_pages": [
+        {
+          "export_pdf_page": 33,
+          "known_k5_page": 35,
+          "printed_page": "10-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P035-001",
+            "KB-JD-2025R-OMTR153282-K5-P035-002",
+            "KB-JD-2025R-OMTR153282-K5-P035-003",
+            "KB-JD-2025R-OMTR153282-K5-P035-004",
+            "KB-JD-2025R-OMTR153282-K5-P035-005",
+            "KB-JD-2025R-OMTR153282-K5-P035-006",
+            "KB-JD-2025R-OMTR153282-K5-P035-007",
+            "KB-JD-2025R-OMTR153282-K5-P035-008"
+          ],
+          "formally_cited_on_k5": 8,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "43e227670d03a649dcff848b4551af276960d5a32a92ba262bf2e7175030dcc6",
+          "native_sha256": "174e3c5c30fd14b7e919c9924afaf6990f532611ae0d647b7db77dc011037904"
+        },
+        {
+          "export_pdf_page": 34,
+          "known_k5_page": 36,
+          "printed_page": "10-2",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P036-001",
+            "KB-JD-2025R-OMTR153282-K5-P036-002",
+            "KB-JD-2025R-OMTR153282-K5-P036-003"
+          ],
+          "formally_cited_on_k5": 3,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "bba9aa61d4c38f2076caa3138d9c03372df79f275c4367a1c7978a62aded037e",
+          "native_sha256": "8af298e7bebff78669502f1302c8e6aee88255ee5c5bed94135efe34f5d2bfd7"
+        },
+        {
+          "export_pdf_page": 35,
+          "known_k5_page": 37,
+          "printed_page": "10-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P037-001",
+            "KB-JD-2025R-OMTR153282-K5-P037-002",
+            "KB-JD-2025R-OMTR153282-K5-P037-003",
+            "KB-JD-2025R-OMTR153282-K5-P037-004",
+            "KB-JD-2025R-OMTR153282-K5-P037-005",
+            "KB-JD-2025R-OMTR153282-K5-P037-006",
+            "KB-JD-2025R-OMTR153282-K5-P037-007",
+            "KB-JD-2025R-OMTR153282-K5-P037-008",
+            "KB-JD-2025R-OMTR153282-K5-P037-009",
+            "KB-JD-2025R-OMTR153282-K5-P037-010"
+          ],
+          "formally_cited_on_k5": 10,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "924c989fa92bc1e7ea9fdbaa1b586e6411a6c26987bb6188c68ce07efad9fb45",
+          "native_sha256": "135c72d85cb15c5c106826823cd36686d173b83595faf33d47a1558206b7c8ed"
+        },
+        {
+          "export_pdf_page": 36,
+          "known_k5_page": 38,
+          "printed_page": "10-4",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P038-001",
+            "KB-JD-2025R-OMTR153282-K5-P038-002",
+            "KB-JD-2025R-OMTR153282-K5-P038-003",
+            "KB-JD-2025R-OMTR153282-K5-P038-004"
+          ],
+          "formally_cited_on_k5": 4,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "dceeed758fbe151221571b1c9955383d9bd21fe84a92be5fa796902e81db188f",
+          "native_sha256": "0c4228cb501f953d1d97ba5acdeb7ada1dec353fe4c69003134e822b039a0e0a"
+        },
+        {
+          "export_pdf_page": 37,
+          "known_k5_page": 39,
+          "printed_page": "10-5",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P039-001",
+            "KB-JD-2025R-OMTR153282-K5-P039-002",
+            "KB-JD-2025R-OMTR153282-K5-P039-003",
+            "KB-JD-2025R-OMTR153282-K5-P039-004",
+            "KB-JD-2025R-OMTR153282-K5-P039-005"
+          ],
+          "formally_cited_on_k5": 5,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "5811ae0750e1fdcbe1c48d331d06f05eb82094c4c97e324ee87e86a2ebf3e903",
+          "native_sha256": "bd5e5e4cc9a75a44dbad36af13c5a80039f84f53e5cdcf5fc9fdd63cdd2d2c72"
+        },
+        {
+          "export_pdf_page": 40,
+          "known_k5_page": 48,
+          "printed_page": "20-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P048-001",
+            "KB-JD-2025R-OMTR153282-K5-P048-002",
+            "KB-JD-2025R-OMTR153282-K5-P048-003",
+            "KB-JD-2025R-OMTR153282-K5-P048-004",
+            "KB-JD-2025R-OMTR153282-K5-P048-005",
+            "KB-JD-2025R-OMTR153282-K5-P048-006",
+            "KB-JD-2025R-OMTR153282-K5-P048-007",
+            "KB-JD-2025R-OMTR153282-K5-P048-008",
+            "KB-JD-2025R-OMTR153282-K5-P048-009",
+            "KB-JD-2025R-OMTR153282-K5-P048-010",
+            "KB-JD-2025R-OMTR153282-K5-P048-011",
+            "KB-JD-2025R-OMTR153282-K5-P048-012",
+            "KB-JD-2025R-OMTR153282-K5-P048-013",
+            "KB-JD-2025R-OMTR153282-K5-P048-014"
+          ],
+          "formally_cited_on_k5": 14,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "39b3248907409a27a91801ffab8f580dc2e1e1fcb8fb71ff18d6c6ddafe86c03",
+          "native_sha256": "927c9bc6c4a9bd06b89b96b93f0afb565945cf03f869924a6d0fc73f9076a7b2"
+        },
+        {
+          "export_pdf_page": 42,
+          "known_k5_page": 50,
+          "printed_page": "20-3",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P050-001",
+            "KB-JD-2025R-OMTR153282-K5-P050-002",
+            "KB-JD-2025R-OMTR153282-K5-P050-003",
+            "KB-JD-2025R-OMTR153282-K5-P050-004",
+            "KB-JD-2025R-OMTR153282-K5-P050-005",
+            "KB-JD-2025R-OMTR153282-K5-P050-006",
+            "KB-JD-2025R-OMTR153282-K5-P050-007",
+            "KB-JD-2025R-OMTR153282-K5-P050-008",
+            "KB-JD-2025R-OMTR153282-K5-P050-009",
+            "KB-JD-2025R-OMTR153282-K5-P050-010",
+            "KB-JD-2025R-OMTR153282-K5-P050-011",
+            "KB-JD-2025R-OMTR153282-K5-P050-012",
+            "KB-JD-2025R-OMTR153282-K5-P050-013",
+            "KB-JD-2025R-OMTR153282-K5-P050-014",
+            "KB-JD-2025R-OMTR153282-K5-P050-015"
+          ],
+          "formally_cited_on_k5": 15,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "39d3c8e02e677d8c111ad7f03cf7122f25c6914ce121437a4ff535114df5af9a",
+          "native_sha256": "e9d5e9ea4974ff9560597201835e18ee5f981641bed80ea1e4b6b6f935e7a80a"
+        },
+        {
+          "export_pdf_page": 43,
+          "known_k5_page": 51,
+          "printed_page": "30-1",
+          "stable_source_ids": [
+            "KB-JD-2025R-OMTR153282-K5-P051-001",
+            "KB-JD-2025R-OMTR153282-K5-P051-002",
+            "KB-JD-2025R-OMTR153282-K5-P051-003",
+            "KB-JD-2025R-OMTR153282-K5-P051-004",
+            "KB-JD-2025R-OMTR153282-K5-P051-005",
+            "KB-JD-2025R-OMTR153282-K5-P051-006",
+            "KB-JD-2025R-OMTR153282-K5-P051-007"
+          ],
+          "formally_cited_on_k5": 7,
+          "stable_identity_refs_skipped": [],
+          "original_raster_sha256": "a5a0476ef18e8a664f8114e59bc736291870853ff696ab076071a0bd065a49af",
+          "native_sha256": "27fa55c50088554d334ece87ff627ccd465cd7873b8344a97ba74818f7da7093"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "publication": "OMTR117530",
+      "exact_pages": 27,
+      "all_evidence_supports": 27,
+      "missing_print_labels": 0,
+      "candidate_unique_references": 298
+    },
+    {
+      "publication": "OMTR122882",
+      "exact_pages": 21,
+      "all_evidence_supports": 21,
+      "missing_print_labels": 0,
+      "candidate_unique_references": 219
+    },
+    {
+      "publication": "OMTR139957",
+      "exact_pages": 8,
+      "all_evidence_supports": 8,
+      "missing_print_labels": 0,
+      "candidate_unique_references": 66
+    }
+  ]
+}
