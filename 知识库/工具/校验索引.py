@@ -135,7 +135,8 @@ def check_conditions(record):
                 'mf300_mkii_12_speed', 'mf300_mkii_12_multi_power',
                 'mf300_rear_axle_standard', 'mf300_rear_axle_heavy', 'mf300_pavt_rear_wheels',
                 'mf300_hydraulic_trailer_brake', 'mf300_concentric_brakes', 'mf300_tangential_brakes',
-                'mf300_single_speed_pto', 'mf300_two_speed_pto',
+                'mf300_single_speed_pto', 'mf300_two_speed_pto', 'mf300_either_speed_pto',
+                'mf300_two_speed_mechanical_pto', 'mf300_two_speed_independent_pto',
                 'mf300_front_wheel_2wd', 'mf300_front_wheel_4wd', 'mf300_pressed_front_wheel_disc',
                 'mf300_flat_front_wheel_disc', 'mf300_standard_rear_wheels') and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
