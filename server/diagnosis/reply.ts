@@ -3,7 +3,7 @@ import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
-import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, masseyFigureReferenceMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
+import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, isMasseyTransmissionLookup, masseyFigureReferenceMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
@@ -487,7 +487,8 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     (coordination.route === 'local' || coordination.route === 'safe' && namedManuals.length === 1) &&
     !scope.faultCodes?.length &&
     isManualValueLookup(question)
-    ? chunks.filter(chunk => (chunk.entryType === '机型资料' || isAirFilterManualLookup(question) && isAirFilterManualEntry(chunk)) &&
+    ? chunks.filter(chunk => (chunk.entryType === '机型资料' || isAirFilterManualLookup(question) && isAirFilterManualEntry(chunk) ||
+      isMasseyTransmissionLookup(question) && chunk.requiredServiceOption === 'mf300_mki_8_speed' && chunk.entryType === '操作/维护知识') &&
       chunk.requiresExactModel && chunk.applicability === 'matched' && matchingDocumentEngine(chunk) &&
       !chunk.retrieval?.referenceOnly && hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&

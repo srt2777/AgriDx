@@ -406,7 +406,8 @@ function modelMentions(text: string): ModelMention[] {
   const namedTools = sourceText.replace(
     /((?:专用工具(?:编号|代号|号)?|工具(?:编号|代号|号)|工装(?:编号|代号|号)|\btool[ \t]*(?:no\.?|number))\s*[:：#]?\s*)((?:M-?F|MS|PD|KM-?F|FT)[ \t]*\d{1,4}[A-Z]?(?:-[A-Z0-9]+)?|\d{1,3})(?![a-z0-9-])/gi,
     (_match, label: string, number: string) => label + ' '.repeat(number.length),
-  );
+  ).replace(/\b(?:M-?F|KM-?F)[ \t]*\d{3,4}[A-Z]?(?![a-z0-9-])(?=\s*(?:专用工具|工具|工装))/gi,
+    number => ' '.repeat(number.length));
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
@@ -872,7 +873,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const alternateSpeed = /(?:八|十六|(?<!\d)(?:8|16))\s*(?:挡|档|速)|\b(?:8|16)[ -]?speed\b/i;
   const uncertainTransmission = /(?:未确认|无法确认|不确定|不清楚|可能|假设)\s*(?:是否是|是不是|是|是否)?\s*(?:十二|12)\s*(?:挡|档|速)/.test(configurationText);
   const nonSynchronized = /非同步|无同步器|\b(?:non[- ]?synchroni[sz]ed|unsynchroni[sz]ed)\b/i;
-  const synchronized = /(?<!非|无)同步|\bZF\b/i;
+  const synchronized = /(?:八|(?<!\d)8)\s*[挡档速]\s*(?:机械)?同步|(?<!非|无|不)同步(?:式|型)?(?:器|变速(?:箱|器)?|传动)|\bZF\b/i;
   const uncertainMkI = /(?:未确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:非同步|无同步器|八挡|8\s*(?:挡|档|速))/.test(configurationText);
   const mkiEightSpeed = brand === '麦赛福格森' && equipmentMentioned(configurationText, eightSpeed) &&
     equipmentMentioned(configurationText, nonSynchronized) && !deniedOption(nonSynchronized) &&
