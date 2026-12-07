@@ -433,6 +433,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
     if (source.required_market !== undefined) {
       const market = source.required_market;
       const identifiable = market === 'AU' ? /澳大利亚版/.test(source.version) :
+        market === 'NA' ? /北美(?:出口)?版/.test(source.version) && manualNumbersIn(source.version).some(id => /^OM[A-Z]+\d+$/.test(id)) :
         market === 'US' ? /美国版/.test(source.version) && (/\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) ||
           source.brand === '久保田' && /\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b/.test(source.version)) :
         manualNumbersIn(source.version).some(id =>

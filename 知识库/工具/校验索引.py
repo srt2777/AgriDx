@@ -452,6 +452,9 @@ class ArchiveAudit:
                 pattern = patterns.get(market) if isinstance(market, str) else None
                 if market == 'AU':
                     identifiable = '澳大利亚版' in source['version']
+                elif market == 'NA':
+                    identifiable = (re.search(r'北美(?:出口)?版', source['version']) and
+                                    any(re.fullmatch(r'OM[A-Z]+[0-9]+', n) for n in manual_numbers(source)))
                 elif market == 'US':
                     identifiable = ('美国版' in source['version'] and
                                     (re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']) or
