@@ -1,0 +1,1322 @@
+{
+  "fuel": {
+    "independent_new": 98,
+    "resulting_formal": 61155,
+    "source_id": "SRC-MF-300-1856559M1-FR",
+    "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "originals": {
+      "90": {
+        "physical_page": 90,
+        "printed_page": "5B-01",
+        "render_sha256": "27bf549fe77f729545ae51843f67d20e2a4ecc3073915f73e96327ef156ea4c8",
+        "edition": "Émission 1"
+      },
+      "91": {
+        "physical_page": 91,
+        "printed_page": "5B-02",
+        "render_sha256": "e84e7f8ecbf061e235481000b908a00895dac6816ea979ef56f798f9b8b79256",
+        "edition": "Émission 1"
+      },
+      "92": {
+        "physical_page": 92,
+        "printed_page": "5B-03",
+        "render_sha256": "c9535aa58ee6228de479975c2815de113198c034385c9c3e897c2664d350cc48",
+        "edition": "Émission 1"
+      },
+      "93": {
+        "physical_page": 93,
+        "printed_page": "5B-04",
+        "render_sha256": "80de0cd7b04bb48f07c802e39475f79176be9452252533873c913d4f0bbbdc92",
+        "edition": "Émission 1"
+      },
+      "94": {
+        "physical_page": 94,
+        "printed_page": "5B-05",
+        "render_sha256": "b15000ae6d2cf051d6a3d2a0595d8b69d64da3a2511ff804e16bd09edb391771",
+        "edition": "Émission 1"
+      },
+      "95": {
+        "physical_page": 95,
+        "printed_page": "5B-06",
+        "render_sha256": "2612f96c9499b8912b94525c7ab1c74b6fd2b58d4580c6ac35eebca8a19b8646",
+        "edition": "Émission 1"
+      },
+      "96": {
+        "physical_page": 96,
+        "printed_page": "5B-07",
+        "render_sha256": "8e670e3c947e8f4dd14cf26d05e5f87a354df7758a64e92d9fd5e64bfc4c6369",
+        "edition": "Émission 1"
+      },
+      "97": {
+        "physical_page": 97,
+        "printed_page": "5B-08",
+        "render_sha256": "87c4b3c03570ad11af4382e288de83c5ed94d488673ca8d6244cec37d3273526",
+        "edition": "Émission 1"
+      }
+    },
+    "pages": {
+      "90": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P090-001",
+          "KB-MF-300-1856559M1-FR-P090-002",
+          "KB-MF-300-1856559M1-FR-P090-003",
+          "KB-MF-300-1856559M1-FR-P090-004",
+          "KB-MF-300-1856559M1-FR-P090-005",
+          "KB-MF-300-1856559M1-FR-P090-006",
+          "KB-MF-300-1856559M1-FR-P090-007",
+          "KB-MF-300-1856559M1-FR-P090-008"
+        ],
+        "fully_split": true
+      },
+      "91": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P091-001",
+          "KB-MF-300-1856559M1-FR-P091-002",
+          "KB-MF-300-1856559M1-FR-P091-003",
+          "KB-MF-300-1856559M1-FR-P091-004",
+          "KB-MF-300-1856559M1-FR-P091-005",
+          "KB-MF-300-1856559M1-FR-P091-006",
+          "KB-MF-300-1856559M1-FR-P091-007",
+          "KB-MF-300-1856559M1-FR-P091-008",
+          "KB-MF-300-1856559M1-FR-P091-009",
+          "KB-MF-300-1856559M1-FR-P091-010",
+          "KB-MF-300-1856559M1-FR-P091-011",
+          "KB-MF-300-1856559M1-FR-P091-012",
+          "KB-MF-300-1856559M1-FR-P091-013",
+          "KB-MF-300-1856559M1-FR-P091-014",
+          "KB-MF-300-1856559M1-FR-P091-015",
+          "KB-MF-300-1856559M1-FR-P091-016",
+          "KB-MF-300-1856559M1-FR-P091-017",
+          "KB-MF-300-1856559M1-FR-P091-018",
+          "KB-MF-300-1856559M1-FR-P091-019"
+        ],
+        "fully_split": true
+      },
+      "92": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P092-001",
+          "KB-MF-300-1856559M1-FR-P092-002",
+          "KB-MF-300-1856559M1-FR-P092-003",
+          "KB-MF-300-1856559M1-FR-P092-004",
+          "KB-MF-300-1856559M1-FR-P092-005",
+          "KB-MF-300-1856559M1-FR-P092-006",
+          "KB-MF-300-1856559M1-FR-P092-007",
+          "KB-MF-300-1856559M1-FR-P092-008",
+          "KB-MF-300-1856559M1-FR-P092-009",
+          "KB-MF-300-1856559M1-FR-P092-010"
+        ],
+        "fully_split": true
+      },
+      "93": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P093-001",
+          "KB-MF-300-1856559M1-FR-P093-002",
+          "KB-MF-300-1856559M1-FR-P093-003",
+          "KB-MF-300-1856559M1-FR-P093-004",
+          "KB-MF-300-1856559M1-FR-P093-005",
+          "KB-MF-300-1856559M1-FR-P093-006",
+          "KB-MF-300-1856559M1-FR-P093-007",
+          "KB-MF-300-1856559M1-FR-P093-008",
+          "KB-MF-300-1856559M1-FR-P093-009",
+          "KB-MF-300-1856559M1-FR-P093-010",
+          "KB-MF-300-1856559M1-FR-P093-011",
+          "KB-MF-300-1856559M1-FR-P093-012",
+          "KB-MF-300-1856559M1-FR-P093-013",
+          "KB-MF-300-1856559M1-FR-P093-014",
+          "KB-MF-300-1856559M1-FR-P093-015"
+        ],
+        "fully_split": true
+      },
+      "94": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P094-001",
+          "KB-MF-300-1856559M1-FR-P094-002",
+          "KB-MF-300-1856559M1-FR-P094-003",
+          "KB-MF-300-1856559M1-FR-P094-004",
+          "KB-MF-300-1856559M1-FR-P094-005",
+          "KB-MF-300-1856559M1-FR-P094-006",
+          "KB-MF-300-1856559M1-FR-P094-007",
+          "KB-MF-300-1856559M1-FR-P094-008"
+        ],
+        "fully_split": true
+      },
+      "95": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P095-001",
+          "KB-MF-300-1856559M1-FR-P095-002",
+          "KB-MF-300-1856559M1-FR-P095-003",
+          "KB-MF-300-1856559M1-FR-P095-004",
+          "KB-MF-300-1856559M1-FR-P095-005",
+          "KB-MF-300-1856559M1-FR-P095-006",
+          "KB-MF-300-1856559M1-FR-P095-007",
+          "KB-MF-300-1856559M1-FR-P095-008",
+          "KB-MF-300-1856559M1-FR-P095-009",
+          "KB-MF-300-1856559M1-FR-P095-010",
+          "KB-MF-300-1856559M1-FR-P095-011",
+          "KB-MF-300-1856559M1-FR-P095-012"
+        ],
+        "fully_split": true
+      },
+      "96": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P096-001",
+          "KB-MF-300-1856559M1-FR-P096-002",
+          "KB-MF-300-1856559M1-FR-P096-003",
+          "KB-MF-300-1856559M1-FR-P096-004",
+          "KB-MF-300-1856559M1-FR-P096-005",
+          "KB-MF-300-1856559M1-FR-P096-006",
+          "KB-MF-300-1856559M1-FR-P096-007",
+          "KB-MF-300-1856559M1-FR-P096-008",
+          "KB-MF-300-1856559M1-FR-P096-009",
+          "KB-MF-300-1856559M1-FR-P096-010",
+          "KB-MF-300-1856559M1-FR-P096-011",
+          "KB-MF-300-1856559M1-FR-P096-012",
+          "KB-MF-300-1856559M1-FR-P096-013",
+          "KB-MF-300-1856559M1-FR-P096-014",
+          "KB-MF-300-1856559M1-FR-P096-015"
+        ],
+        "fully_split": true
+      },
+      "97": {
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P097-001",
+          "KB-MF-300-1856559M1-FR-P097-002",
+          "KB-MF-300-1856559M1-FR-P097-003",
+          "KB-MF-300-1856559M1-FR-P097-004",
+          "KB-MF-300-1856559M1-FR-P097-005",
+          "KB-MF-300-1856559M1-FR-P097-006",
+          "KB-MF-300-1856559M1-FR-P097-007",
+          "KB-MF-300-1856559M1-FR-P097-008",
+          "KB-MF-300-1856559M1-FR-P097-009",
+          "KB-MF-300-1856559M1-FR-P097-010",
+          "KB-MF-300-1856559M1-FR-P097-011"
+        ],
+        "fully_split": true
+      }
+    },
+    "agent_scope_cases": {
+      "rows": 98,
+      "modelTests": 709,
+      "counts": {
+        "natural": 709,
+        "exact": 709,
+        "wrongModel": 709,
+        "wrongManual": 709
+      },
+      "failures": 0
+    },
+    "agent_answers": [
+      {
+        "model": "MF355",
+        "text": "三缸发动机燃油箱拆装在维修手册哪页？",
+        "pass": true,
+        "answer": "这本手册的图表记载，目录的操作号 5B-01 指向印刷第5B-04页，对应 PDF 物理第93页。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+        "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5B节型号及该步骤对应的原印供油布置。仅限三缸发动机布置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第90页，印刷第5B-01页，目录 5B-01 行。 KB-MF-300-1856559M1-FR-P090-002"
+      },
+      {
+        "model": "MF398",
+        "text": "四缸发动机油量传感器拆装在维修手册哪页？",
+        "pass": true,
+        "answer": "这本手册的图表记载，目录的操作号 5B-04 在印刷第5B-06页（PDF物理第95页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+        "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5B节型号及该步骤对应的原印供油布置。仅限四缸及六缸发动机布置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第90页，印刷第5B-01页，目录 5B-04 行。 KB-MF-300-1856559M1-FR-P090-005"
+      },
+      {
+        "model": "MF399",
+        "text": "法语维修手册上写六缸车型有几只燃油滤清器？",
+        "pass": true,
+        "answer": "这本手册的图表记载，原步骤6附注写六缸车型有两只燃油滤清器。",
+        "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5B节型号及该步骤对应的原印供油布置。仅限六缸发动机布置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第97页，印刷第5B-08页，5B-07 步骤6附注。 KB-MF-300-1856559M1-FR-P097-007"
+      },
+      {
+        "model": "MF355",
+        "text": "三缸燃油箱放油，手册要求接油容器多少升？",
+        "pass": true,
+        "answer": "原步骤4经燃油旋塞放空，满箱时原印要求接油容器为 68 L（15 gal，18 US gal）。",
+        "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5B节型号及该步骤对应的原印供油布置。仅限三缸发动机布置。实际燃油系统拆装按实车维修安全条件和完整程序执行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第93页，印刷第5B-04页，5B-01 步骤4、附注，图 TL497 编号4。 KB-MF-300-1856559M1-FR-P093-004"
+      },
+      {
+        "model": "MF365",
+        "text": "维修手册上燃油输送泵是什么结构，在哪侧？",
+        "pass": true,
+        "answer": "这本手册的图表记载，燃油输送泵采用膜片式，由发动机凸轮轴驱动，安装在发动机右侧。",
+        "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5B节型号及该步骤对应的原印供油布置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第91页，印刷第5B-02页，一般说明第4段。 KB-MF-300-1856559M1-FR-P091-006"
+      },
+      {
+        "model": "MF390",
+        "text": "机械熄火拉索拆装在维修手册哪一页？",
+        "pass": true,
+        "answer": "这本手册的图表记载，目录的操作号 5B-06 在印刷第5B-07页（PDF物理第96页）。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+        "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限已登记的 MF300 法语维修手册 1856 559 M1，Émission 1 第5B节型号及该步骤对应的原印供油布置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第90页，印刷第5B-01页，目录 5B-06 行。 KB-MF-300-1856559M1-FR-P090-007"
+      }
+    ]
+  },
+  "references": {
+    "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+    "sha256": "745f4b09f11ad90509e245404781d1a768e27554814b54444d0efed60298dcf1",
+    "pages": [
+      {
+        "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+        "sha256": "745f4b09f11ad90509e245404781d1a768e27554814b54444d0efed60298dcf1",
+        "physical_page": 46,
+        "folio": "10-2",
+        "raster": "1224:1584:0:42b908a5bfe8ffa159b58618c26bed69cf7ecd5939d6aab5a02c42ec7c518daf",
+        "native_sha256": "c83625709ae4b819e1f9fdc39a4203431dd70cb00791c852d0783580a7f8570a",
+        "remaining": 0,
+        "scope_models": [
+          "6R 110",
+          "6R 120",
+          "6R 130",
+          "6R 140",
+          "6R 150"
+        ],
+        "market": "EU",
+        "facts": [
+          {
+            "id": "KB-JD-6R-OMAL234790-P044-01",
+            "models": [
+              "6R 110"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 44,
+            "terms": [
+              [
+                "查值",
+                "MX车架编号、小车架型号、车架代码＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "6R 110 的 4045U、MY22 起原表行为 MX16，轴距 2,580 mm。"
+              ]
+            ],
+            "summary": "6R 110 的 4045U、MY22 起原表行为 MX16，轴距 2,580 mm。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P044-02",
+            "models": [
+              "6R 120"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 44,
+            "terms": [
+              [
+                "查值",
+                "MX车架编号、小车架型号、车架代码＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "6R 120 的 4045U、MY22 起原表行为 MX26，轴距 2,580 mm。"
+              ]
+            ],
+            "summary": "6R 120 的 4045U、MY22 起原表行为 MX26，轴距 2,580 mm。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P044-03",
+            "models": [
+              "6R 130"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 44,
+            "terms": [
+              [
+                "查值",
+                "MX车架编号、小车架型号、车架代码＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "6R 130 的 4045U、MY22 起原表行为 MX36，轴距 2,580 mm。"
+              ]
+            ],
+            "summary": "6R 130 的 4045U、MY22 起原表行为 MX36，轴距 2,580 mm。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P044-04",
+            "models": [
+              "6R 140"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 44,
+            "terms": [
+              [
+                "查值",
+                "MX车架编号、小车架型号、车架代码＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "6R 140 的 4045U、MY22 起原表行为 MX46，轴距 2,580 mm。"
+              ]
+            ],
+            "summary": "6R 140 的 4045U、MY22 起原表行为 MX46，轴距 2,580 mm。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P044-05",
+            "models": [
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 44,
+            "terms": [
+              [
+                "查值",
+                "MX车架编号、小车架型号、车架代码＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "6R 150 的 4045U、MY22 起原表行为 MX56，轴距 2,580 mm。"
+              ]
+            ],
+            "summary": "6R 150 的 4045U、MY22 起原表行为 MX56，轴距 2,580 mm。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P044-06",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 44,
+            "terms": [
+              [
+                "查值",
+                "图A、车架识别图标记A、车架尺寸A＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "LX598174 图的 A 标示前后桥轮心之间的轴距。"
+              ]
+            ],
+            "summary": "LX598174 图的 A 标示前后桥轮心之间的轴距。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P044-07",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 44,
+            "terms": [
+              [
+                "查值",
+                "不同轴距部件、车架版本线束、车架轴距识别＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "原厂说明，MY22 6R 系列采用四个轴距档。轴距差异会影响线束和管路等部件，不能单凭小车架判断发动机尺寸。"
+              ]
+            ],
+            "summary": "原厂说明，MY22 6R 系列采用四个轴距档。轴距差异会影响线束和管路等部件，不能单凭小车架判断发动机尺寸。",
+            "entry_type": "机型资料"
+          }
+        ]
+      },
+      {
+        "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+        "sha256": "745f4b09f11ad90509e245404781d1a768e27554814b54444d0efed60298dcf1",
+        "physical_page": 116,
+        "folio": "30D-10",
+        "raster": "1224:1584:0:4dd899c6b69912e61f33426848184da006a302133b8c92e254e0d583f1b62e33",
+        "native_sha256": "28519a58d657959585a47fd43d67fc2d2b9117ef63e2f4fde6a9ed2d7041e5da",
+        "remaining": 0,
+        "scope_models": [
+          "6R 110",
+          "6R 120",
+          "6R 130",
+          "6R 140",
+          "6R 150"
+        ],
+        "market": "EU",
+        "facts": [
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-01",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "设置管理器在哪、设置管理器入口、Settings Manager＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "触屏打开 Menu，选 Applications，再选 Settings Manager。"
+              ]
+            ],
+            "summary": "触屏打开 Menu，选 Applications，再选 Settings Manager。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-02",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "诊断中心在哪、诊断中心入口、Diagnostics Center＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "选 Menu，打开 System 选项卡，再点 Diagnostics Center 图标。"
+              ]
+            ],
+            "summary": "选 Menu，打开 System 选项卡，再点 Diagnostics Center 图标。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-03",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "何时拔USB、导入完成USB、USB拔除提示、导入设置成功、导入成功的显示屏提示＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "原厂画面的 Data Successfully Imported 确认提示显示导入成功后可移除 USB 驱动器。"
+              ]
+            ],
+            "summary": "原厂画面的 Data Successfully Imported 确认提示显示导入成功后可移除 USB 驱动器。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-04",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "配置详情入口、载入设置层级、Settings Details＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "原厂示例层级为 Settings Manager → Load Settings → Settings Details。"
+              ]
+            ],
+            "summary": "原厂示例层级为 Settings Manager → Load Settings → Settings Details。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-05",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "设置管理器控制阀、选择控制阀关联、SCV设置复选框＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "在拖拉机具备相应配置时，设置管理器可勾选关联 SCV 设置。"
+              ]
+            ],
+            "summary": "在拖拉机具备相应配置时，设置管理器可勾选关联 SCV 设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-06",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "设置管理器前后PTO、动力输出设置复选框＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选前、后动力输出设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选前、后动力输出设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-07",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "设置管理器前后悬挂、悬挂设置复选框＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选前、后悬挂设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选前、后悬挂设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-08",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "可重构控制设置、重新配置操纵控制项＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选关联 Reconfigurable Controls。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选关联 Reconfigurable Controls。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-09",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "设置管理器变速箱、传动设置复选框＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选变速箱设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选变速箱设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-10",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "设置管理器发动机、发动机设置复选框＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选发动机设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选发动机设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-11",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "布局管理器设置复选框、设置管理器布局项＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选布局管理器设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选布局管理器设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-12",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "iTEC设置复选框、设置管理器iTEC＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选 iTEC 设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选 iTEC 设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-13",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "ATTA设置复选框、设置管理器ATTA＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选 ATTA 设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选 ATTA 设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-14",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "Horst喷雾机设置、设置管理器喷雾机＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选 JD Horst 喷雾机设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选 JD Horst 喷雾机设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-15",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "打捆机复选框、设置管理器打捆机＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按实车配置，可勾选 JD 打捆机设置。"
+              ]
+            ],
+            "summary": "按实车配置，可勾选 JD 打捆机设置。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-16",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "配置转移章节、导出自定义拖拉机设置＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "本页说这些拖拉机设置可以转移到其他拖拉机，具体查同节 Export Custom Tractor Settings。"
+              ]
+            ],
+            "summary": "本页说这些拖拉机设置可以转移到其他拖拉机，具体查同节 Export Custom Tractor Settings。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P114-17",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 114,
+            "terms": [
+              [
+                "查值",
+                "设置管理器详细说明、显示屏帮助中心＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "更多设置细节可查显示屏操作手册的 Settings Manager 或显示屏的 Help Center 应用。"
+              ]
+            ],
+            "summary": "更多设置细节可查显示屏操作手册的 Settings Manager 或显示屏的 Help Center 应用。",
+            "entry_type": "机型资料"
+          }
+        ]
+      },
+      {
+        "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+        "sha256": "745f4b09f11ad90509e245404781d1a768e27554814b54444d0efed60298dcf1",
+        "physical_page": 135,
+        "folio": "40A-3",
+        "raster": "1224:1584:0:8d4b2033dd6eac9ca715a6e77c86fda1091128b049779adafc0af4553a96739c",
+        "native_sha256": "94e633608bbd5fd0c759e035e89b5d1d03f1cd7d63f820ee76d6527a9034e614",
+        "remaining": 0,
+        "scope_models": [
+          "6R 110",
+          "6R 120",
+          "6R 130",
+          "6R 140",
+          "6R 150"
+        ],
+        "market": "EU",
+        "facts": [
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-01",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "打开iTEC主页面、iTEC主界面、iTEC入口＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按 iTEC 按钮进入主页面，原册分别画出侧扶手控制台和 CommandARM 的按钮示例。"
+              ]
+            ],
+            "summary": "按 iTEC 按钮进入主页面，原册分别画出侧扶手控制台和 CommandARM 的按钮示例。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-02",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "主页面图A、iTEC主开关＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 主页面 A 为主开/关切换。"
+              ]
+            ],
+            "summary": "iTEC 主页面 A 为主开/关切换。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-03",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "主页面图B、激活序列集＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 主页面 B 是 Active Sequence Set，用于选择或建立序列集。"
+              ]
+            ],
+            "summary": "iTEC 主页面 B 是 Active Sequence Set，用于选择或建立序列集。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-04",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "主页面图C、分配列表＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 主页面 C 列出已分配给 iTEC 按钮的序列。"
+              ]
+            ],
+            "summary": "iTEC 主页面 C 列出已分配给 iTEC 按钮的序列。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-05",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "主页面图D、管理序列＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 主页面 D 用于编辑序列和分配按钮。"
+              ]
+            ],
+            "summary": "iTEC 主页面 D 用于编辑序列和分配按钮。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-06",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "主页面图E、主页面滚动条＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 主页面 E 是可上下滚动的滚动条。"
+              ]
+            ],
+            "summary": "iTEC 主页面 E 是可上下滚动的滚动条。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-07",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "主页面图F、主页面状态区＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 主页面 F 显示运行中各序列步骤的状态。"
+              ]
+            ],
+            "summary": "iTEC 主页面 F 显示运行中各序列步骤的状态。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-08",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "状态区图A、状态区Name＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 状态区图 A 为当前运行序列的名称。"
+              ]
+            ],
+            "summary": "iTEC 状态区图 A 为当前运行序列的名称。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-09",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "状态区图B、状态区Distance＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 状态区图 B 在序列执行时显示累计距离。"
+              ]
+            ],
+            "summary": "iTEC 状态区图 B 在序列执行时显示累计距离。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-10",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "状态区图C、状态区Status＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 状态区图 C 显示当前 iTEC 状态。"
+              ]
+            ],
+            "summary": "iTEC 状态区图 C 显示当前 iTEC 状态。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-11",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Off、状态Off、iTEC关闭＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 Off 时，序列无法执行。"
+              ]
+            ],
+            "summary": "iTEC 显示 Off 时，序列无法执行。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-12",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Ready、状态Ready、iTEC就绪＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 Ready 时，正在等待按下已分配给该序列的 iTEC 按钮。"
+              ]
+            ],
+            "summary": "iTEC 显示 Ready 时，正在等待按下已分配给该序列的 iTEC 按钮。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-13",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Active、状态Active、iTEC激活＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 Active 时，序列正在执行。"
+              ]
+            ],
+            "summary": "iTEC 显示 Active 时，序列正在执行。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-14",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC RPM Limit、iTEC显示RPM Limit、状态RPM Limit、发动机转速限制、RPM Limit＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 RPM Limit 时，发动机转速超出允许范围，原册注此时序列可能暂停或无法启动。"
+              ]
+            ],
+            "summary": "iTEC 显示 RPM Limit 时，发动机转速超出允许范围，原册注此时序列可能暂停或无法启动。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-15",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Park、状态Park、iTEC驻车＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 Park 时，变速箱检测到驻车锁已接合。"
+              ]
+            ],
+            "summary": "iTEC 显示 Park 时，变速箱检测到驻车锁已接合。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-16",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Operator Presence、状态Operator Presence、操作者在场＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示此状态时检测不到驾驶员在座，序列不得执行。原件描述的是在位条件。"
+              ]
+            ],
+            "summary": "iTEC 显示此状态时检测不到驾驶员在座，序列不得执行。原件描述的是在位条件。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-17",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Wheel Speed Low、状态Wheel Speed Low、iTEC轮速低＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 检测到轮速低于 0.5 km/h（0.3 mph）时暂停序列。"
+              ]
+            ],
+            "summary": "iTEC 检测到轮速低于 0.5 km/h（0.3 mph）时暂停序列。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-18",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Complete、状态Complete、iTEC完成＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 Complete 时，序列已成功完成。"
+              ]
+            ],
+            "summary": "iTEC 显示 Complete 时，序列已成功完成。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-19",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Aborted、状态Aborted、iTEC中止＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 Aborted 时，序列受驾驶员操作或已触发的中止条件提前终止。"
+              ]
+            ],
+            "summary": "iTEC 显示 Aborted 时，序列受驾驶员操作或已触发的中止条件提前终止。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-20",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "iTEC Error、状态Error、iTEC错误＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "iTEC 显示 Error 时，至少一个序列步骤未执行。"
+              ]
+            ],
+            "summary": "iTEC 显示 Error 时，至少一个序列步骤未执行。",
+            "entry_type": "机型资料"
+          },
+          {
+            "id": "KB-JD-6R-OMAL234790-P133-21",
+            "models": [
+              "6R 110",
+              "6R 120",
+              "6R 130",
+              "6R 140",
+              "6R 150"
+            ],
+            "source_id": "SRC-JD-6R-OMAL234820-PDF-20260807",
+            "seed": "SRC-JD-6R-OMAL234790-PDF-20260807",
+            "seed_page": 133,
+            "terms": [
+              [
+                "查值",
+                "全部序列入口、All Sequences、iTEC管理序列按钮＋查找、哪里、在哪、什么、含义、规格、哪项、哪个、功能、多少、颜色",
+                "按 iTEC 主页面的 Manage Sequences 进入 All Sequences 页面。"
+              ]
+            ],
+            "summary": "按 iTEC 主页面的 Manage Sequences 进入 All Sequences 页面。",
+            "entry_type": "机型资料"
+          }
+        ]
+      }
+    ],
+    "independent_new": 0,
+    "alternate_citations": 45,
+    "agent_scope_cases": {
+      "rows": 45,
+      "pairs": 205,
+      "counts": {
+        "natural": 205,
+        "exact": 205,
+        "otherEngine": 205,
+        "otherManual": 205,
+        "otherMarket": 205
+      },
+      "failures": 0
+    },
+    "agent_answers": [
+      {
+        "question": "MX车架编号是什么？",
+        "pass": true,
+        "answer": "这本手册的图表记载，6R 110 的 4045U、MY22 起原表行为 MX16，轴距 2,580 mm。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+        "source": "限 OMAL234820 07AUG2026 英文欧洲版所列 6R 110、6R 120、6R 130、6R 140、6R 150（MY22 起）及对应实装配置。按随车手册和铭牌核对。 限欧洲版 OMAL234820 07AUG2026、MY22 起并使用 4045U 的对应精确机型，以实装配置为准。 OPERATOR'S MANUAL PDF物理第46页，印刷第10-2页 KB-JD-6R-OMAL234790-P044-01"
+      },
+      {
+        "question": "导入设置成功的显示屏提示是什么？",
+        "pass": true,
+        "answer": "这本手册的图表记载，原厂画面的 Data Successfully Imported 确认提示显示导入成功后可移除 USB 驱动器。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+        "source": "限 OMAL234820 07AUG2026 英文欧洲版所列 6R 110、6R 120、6R 130、6R 140、6R 150（MY22 起）及对应实装配置。按随车手册和铭牌核对。 限欧洲版 OMAL234820 07AUG2026、MY22 起并使用 4045U 的对应精确机型，以实装配置为准。 OPERATOR'S MANUAL PDF物理第116页，印刷第30D-10页 KB-JD-6R-OMAL234790-P114-03"
+      },
+      {
+        "question": "iTEC 显示 RPM Limit 是什么意思？",
+        "pass": true,
+        "answer": "这本手册的图表记载，iTEC 显示 RPM Limit 时，发动机转速超出允许范围，原册注此时序列可能暂停或无法启动。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+        "source": "限 OMAL234820 07AUG2026 英文欧洲版所列 6R 110、6R 120、6R 130、6R 140、6R 150（MY22 起）及对应实装配置。按随车手册和铭牌核对。 限欧洲版 OMAL234820 07AUG2026、MY22 起并使用 4045U 的对应精确机型，以实装配置为准。 OPERATOR'S MANUAL PDF物理第135页，印刷第40A-3页 KB-JD-6R-OMAL234790-P133-14"
+      }
+    ]
+  },
+  "resulting_formal": 61155,
+  "index_errors": 0
+}
