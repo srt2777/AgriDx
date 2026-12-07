@@ -1,0 +1,88 @@
+[
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 25,
+    "printed_page": "印刷第23页",
+    "original_render_sha256": "e68c514f19ac360d1c39f80b42603e4b00b028445bac84fab7858ebc1d37e9ff",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P025-11"
+    ],
+    "review_note": "核对摇臂轴控制的 L、D、LD，负限位两种 PTO 配装的差异，以及下降节流阀。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 26,
+    "printed_page": "印刷第24页",
+    "original_render_sha256": "1655f383b2cd56884dd64362753f6445cd3bee8cecd9a06fe14c83a458e3ba51",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-12",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-13",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-14",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-15",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-16",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P026-17"
+    ],
+    "review_note": "核对三点分类尺寸表、两种轮距限制、防摆块左右和转向。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 27,
+    "printed_page": "印刷第25页",
+    "original_render_sha256": "8388b1f047f254eefc5228af6eef5c3728fbcafc7e77162bbfe9d877f943919d",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P027-10"
+    ],
+    "review_note": "核对两类防摆位置、停车挂接顺序和下牵引臂、中央拉杆锁止。通用宣传插图无独立部件事实。"
+  },
+  {
+    "sha256": "6ca5f344ab3db9572082cafa8e58c123abe3fa0a952e1a10e55a7e5b7c24b6f7",
+    "physical_page": 28,
+    "printed_page": "印刷第26页",
+    "original_render_sha256": "cf61e982b2f6a420ddcd33ba049a5630cbe5944ab7e9a76d4961c9d841623952",
+    "draft_entry_ids": [
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-01",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-02",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-03",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-04",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-05",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-06",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-07",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-08",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-09",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-10",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-11",
+      "KB-JD-2030-UTILITY-OMR50675-H1-P028-12"
+    ],
+    "review_note": "核对提升两侧调整、四类连杆长度上下限、浮动板和锁止条件。"
+  }
+]
