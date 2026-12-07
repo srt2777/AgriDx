@@ -56,6 +56,20 @@ test('asking where the handbook records the PIN does not replace the tractor ser
   assert.equal(resolveScope(question.replace('PIN 登记段','PIN KL100002'), machine).machineSerial, undefined);
 });
 
+test('repeating a Deere handbook issue keeps it separate from the tractor model', () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '3033R' };
+  const entry = 'KB-JD-OMTR111995-L2-DIR-INFO-P001-001';
+  const question = '澳大利亚版，版次 L2，查阅 ' + entry + '，随车手册 OMTR111995 L2';
+  const scope = resolveScope(question, machine);
+  assert.deepEqual(scope.models, ['3033r']);
+  assert.deepEqual(scope.manualIssues, ['L2', 'L2']);
+  assert.equal(scope.identityConflict, false);
+  assert.equal(scope.australianEdition, true);
+  assert.ok(retrieve(question, 5, machine).some(hit => hit.entryId === entry));
+  assert.ok(retrieve(question.replace('版次 L2', '版次 Z9'), 5, machine).every(hit => hit.entryId !== entry));
+  assert.equal(resolveScope(question + '，拖拉机型号 L2', machine).identityConflict, true);
+});
+
 test('a shared rear lamp question returns the source and turning direction of the actual lamp assembly', async () => {
   const query = '后挡泥板组合灯转向灯座往哪边转才能取下？';
   const context = {brand:'约翰迪尔', model:'6M-1654(G4)'};
