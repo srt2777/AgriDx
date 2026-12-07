@@ -289,5 +289,28 @@
       "pass": true
     }
   ],
-  "index_errors": 0
+  "index_errors": 0,
+  "directory_page_cross_checks": [
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P099-008",
+      "directory_page": 99,
+      "directory_page_value": 8,
+      "physical_page": 107,
+      "printed_page": "6A-09",
+      "edition": "Émission 1",
+      "render_sha256": "d7caa8e4730d3ddd9b0c5eeefc401fc8332f57b72c5cbfd0bce23b52d5ceb493"
+    }
+  ],
+  "conflicting_spec_cross_checks": [
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P100-033",
+      "physical_page": 110,
+      "printed_page": "6A-12",
+      "edition": "Émission 1",
+      "spec_colour": "Rouge",
+      "assembly_colour": "Vert",
+      "meaning": "双级主离合螺旋弹簧色码以零件目录继续核对",
+      "render_sha256": "cd944ec164647f8bb492cc3abf766d0ba286e34c89ce2895d2acd5a7ac04ada7"
+    }
+  ]
 }

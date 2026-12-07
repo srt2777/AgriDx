@@ -858,8 +858,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const matchingAirFilter = (selected: RegExp, other: RegExp) => brand === '麦赛福格森' &&
     !uncertainAirFilter.test(configurationText) && !other.test(configurationText) &&
     equipmentMentioned(configurationText, selected) && !deniedOption(selected);
-  const singleClutch = /单(?:级|片)?离合(?:器)?|\bsingle clutch\b/i;
-  const dualClutch = /双(?:级|片)?离合(?:器)?|\bdual clutch\b/i;
+  const singleClutch = /单(?:级|片)?(?:主)?离合(?:器)?|\bsingle clutch\b/i;
+  const dualClutch = /双(?:级|片)?(?:主)?离合(?:器)?|\bdual clutch\b/i;
   const clutch305 = /(?<!\d)(?:305\s*(?:mm|毫米)|12\s*(?:in\b|英寸|寸))/i;
   const clutch330 = /(?<!\d)(?:330\s*(?:mm|毫米)|13\s*(?:in\b|英寸|寸))/i;
   const uncertainClutch = /(?:未确认|无法确认|不确定|不清楚|可能|假设)\s*(?:是否是|是不是|是|是否)?\s*(?:单双|单级|双级|单离合|双离合|305|330|12\s*(?:英寸|寸)|13\s*(?:英寸|寸))/.test(configurationText);

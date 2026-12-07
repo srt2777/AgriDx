@@ -306,6 +306,7 @@ test('MF300 clutch lookup keeps figure labels and service specifications tied to
     ['双级离合器的主离合螺旋弹簧有几根？', /12 根/, /PDF物理第100页，印刷第6A-02页/],
     ['双级离合器图 TL250 编号10是什么零件？', /碟形弹簧垫圈/, /PDF物理第102页，印刷第6A-04页/],
     ['干式空滤 TL487 编号3是什么部件？', /主滤芯/, /PDF物理第85页，印刷第5A-02页/],
+    ['离合器分离机构拆卸在手册哪页？', /6A-09.*PDF\s*物理第107页/, /PDF物理第99页.*PDF物理第107页/],
   ] as const) {
     const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
       ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
@@ -313,6 +314,12 @@ test('MF300 clutch lookup keeps figure labels and service specifications tied to
     assert.match(diagnosticReply.understanding, answer);
     assert.match(diagnosticReply.sourceNote, source);
   }
+  const { diagnosticReply: conflict } = await diagnose(parseDiagnosticRequest({
+    ...machine, model: 'MF383', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: 'MF383 手册中的双级主离合螺旋弹簧是什么颜色？' }],
+  }));
+  assert.match(conflict.understanding, /红色.*绿色.*零件目录/);
+  assert.match(conflict.sourceNote, /PDF物理第100页.*PDF物理第110页/);
   for (const query of ['单级离合器还是双级离合器', '不确定是否是双级离合器', '实车没有双级离合器', '离合器是305毫米还是330毫米']) {
     assert.ok(!resolveScope(query, machine).serviceOptions?.some(option => option.includes('clutch')), query);
   }
