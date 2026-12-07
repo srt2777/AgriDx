@@ -1,0 +1,11 @@
+{
+  "fixtures": 4,
+  "natural": 4,
+  "exact": 4,
+  "wrongModel": 4,
+  "wrongIssue": 4,
+  "wrongSerial": 4,
+  "missingSerial": 4,
+  "configuration": 0,
+  "failures": []
+}

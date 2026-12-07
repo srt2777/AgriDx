@@ -1,0 +1,10 @@
+{
+  "count": 266,
+  "natural": 266,
+  "exact": 266,
+  "wrongManual": 266,
+  "wrongModel": 266,
+  "wrongDrive": 32,
+  "wrongServiceOption": 35,
+  "failures": []
+}

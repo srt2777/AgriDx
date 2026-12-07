@@ -1,0 +1,99 @@
+--- a/server/knowledge/scope.ts
++++ b/server/knowledge/scope.ts
+@@ -128,7 +128,7 @@
+
+ /** Published manual identifiers are distinct from tractor models and serial numbers. */
+ export function manualNumbersIn(text: string): string[] {
+-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
++  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+ }
+
+ function publicationIdsIn(text: string): string[] {
+@@ -307,8 +307,8 @@
+       /(?:扭矩|力矩|拧多紧)/.test(sentenceAfter) &&
+       (/(?:[两二三四五几多]种)?(?:不同)?长度(?:的)?\s*$/.test(sentenceBefore) ||
+         /[mｍ]\s*[0-9０-９]{1,2}\s*[、和与及]\s*[mｍ]\s*[0-9０-９]{1,2}/iu.test(sentenceBefore + size + sentenceAfter));
+-    const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
+-      /^[ \t]*(?:的)?(?:细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺丝)/u.test(after);
++    const part = /(?:螺栓|螺母|螺钉|螺纹|螺杆|螺柱|螺丝|紧固件)(?:的)?(?:公称直径|规格|尺寸|螺距)?[ \t:：]*(?:也?是|为|用|采用)?[ \t]*$/u.test(before) ||
++      /^[ \t]*(?:的)?(?:ISO[ \t]+)?(?:通用|细牙|粗牙|公制|六角|内六角|外六角|法兰|锁紧|自锁|固定|高强度|紧固|连接|双头|主轴承)*(?:螺栓|螺母|螺钉|螺纹|螺杆|螺柱|螺丝|紧固件)/iu.test(after);
+     // A table query can put the strength class and head shape before the part name.
+     const fastenerClass = /^[ \t]*(?:(?:Class|(?:性能|强度)?等级)[ \t:：]*)?(?:4\.8|8\.8|9\.8|10\.9|12\.9)(?![\d.])/iu;
+     const tableCell = fastenerClass.test(sentenceAfter.normalize('NFKC')) &&
+@@ -741,7 +741,12 @@
+   const e19PowerShift = /\be[ -]?19\b(?:\s*PowerShift)?/i;
+   const premiumFrontHitch = /增强型前(?:部|置)?悬挂|\bPremium Front Hitch\b/i;
+   const deniedOption = (option: RegExp) => new RegExp('(?:不是|并非|不属于|未确认|不确定)\\s*(?:' + option.source + ')', 'i').test(configurationText);
++  const kubotaMechanical = /机械(?:换挡|换档|传动|变速(?:器|箱)?|档|挡|两驱|四驱)|\bgear[ -](?:drive|transmission)\b/i;
++  const kubotaHydrostatic = /静液压(?:变速|传动)|\bHST\b|\bhydrostatic(?: transmission)?\b/i;
++  const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
+   const optionSignals: [ServiceOption, boolean][] = [
++    ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],
++    ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
+     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],
+     ['autoquad_plus', equipmentMentioned(configurationText, autoQuad) && !directDrive.test(configurationText) && !deniedOption(autoQuad)],
+     ['rated_50_kmh', equipmentMentioned(configurationText, /(?:额定|标称|最高车速|是)\s*50\s*(?:km\/h|公里\/小时)|50\s*(?:km\/h|公里\/小时)\s*(?:配置|版)|rated(?: speed)?\s*50\s*km\/h/i) &&
+--- a/server/knowledge/types.ts
++++ b/server/knowledge/types.ts
+@@ -1,6 +1,6 @@
+ import type { RetrievalBasis } from '../../shared/diagnosis';
+
+-export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift'] as const;
++export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst'] as const;
+ export type ServiceOption = typeof SERVICE_OPTIONS[number];
+
+ export interface KnowledgeChunk {
+--- a/server/knowledge/evidence.ts
++++ b/server/knowledge/evidence.ts
+@@ -3,7 +3,7 @@
+
+ /** Deere component illustrations carry a distinct family number in the handbook. */
+ export function deereFigureNumbers(text: string): string[] {
+-  return [...new Set([...text.matchAll(/(?<![a-z0-9-])(?:LVAL|LVP|LV)\d{5}(?![a-z0-9-])/gi)]
++  return [...new Set([...text.matchAll(/(?<![a-z0-9-])(?:(?:LVAL|LVP|LV)\d{5}|R\d{4})(?![a-z0-9-])/gi)]
+     .map(match => match[0].toUpperCase()))];
+ }
+
+--- a/server/diagnosis/router.ts
++++ b/server/diagnosis/router.ts
+@@ -90,7 +90,8 @@
+     return requests.length === 1 && matchesSingleFaultRow(chunk.faultCodes!, requests[0]);
+   })) return 'conflict';
+   if (chunk.configuration && !resolved.configurations.includes(chunk.configuration)) return 'unknown';
+-  if (chunk.driveConfiguration && !resolved.driveConfigurations.includes(chunk.driveConfiguration)) return 'unknown';
++  if (chunk.driveConfiguration && chunk.requiresExplicitDrive !== false &&
++      !resolved.driveConfigurations.includes(chunk.driveConfiguration)) return 'unknown';
+   if (input.scope.engineModel && !chunk.engineModel) return 'unknown';
+   if ((input.scope.faultCodes?.length || /故障码.*(?:含义|意思|解释)/.test(input.currentQuery)) && !chunk.faultCodes?.length) return 'unknown';
+   if (UNCERTAIN_SCOPE.test(chunk.scopeBoundary ?? '')) return 'unknown';
+--- a/server/diagnosis/reply.ts
++++ b/server/diagnosis/reply.ts
+@@ -464,7 +464,7 @@
+     : [];
+   const manualIndexReferences = scope.model && coordination.route === 'local' &&
+     !scope.engineModel && !scope.faultCodes?.length &&
+-    /索引|目录|订购号|出版号|(?:保修|保证)(?:条款|范围|原表)|保养记录(?:表|单)|(?:过户|转让)(?:记录|登记)(?:表|单)|按需保养(?:清单|记录)|(?:手册|说明书)[^，。！？?]{0,10}哪本|(?:技术|维修)手册(?:编号|书号)|(?:哪本|哪份|哪个)(?:原厂)?(?:使用|操作|维修)?(?:说明书|手册)/.test(question)
++    /索引|目录|订购号|出版号|\bR\d{4}\b|(?:保修|保证)(?:条款|范围|原表)|保养记录(?:表|单)|(?:过户|转让)(?:记录|登记)(?:表|单)|按需保养(?:清单|记录)|(?:手册|说明书)[^，。！？?]{0,10}哪本|(?:技术|维修)手册(?:编号|书号)|(?:哪本|哪份|哪个)(?:原厂)?(?:使用|操作|维修)?(?:说明书|手册)/.test(question)
+     ? chunks.filter(chunk => chunk.entryType === '资料索引' && chunk.applicability === 'matched' &&
+       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
+       chunk.scopeBoundary?.trim() && !UNCERTAIN.test(chunk.scopeBoundary) &&
+--- a/知识库/工具/校验索引.py
++++ b/知识库/工具/校验索引.py
+@@ -126,7 +126,7 @@
+
+ def check_conditions(record):
+     if 'required_service_option' in record:
+-        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift') and check_models(record.get('models')),
++        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst') and check_models(record.get('models')),
+                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
+     if 'engine_model' in record:
+         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),
+@@ -181,7 +181,7 @@
+                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
+
+
+-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
++MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+
+
+ def check_single_row(view, point):
