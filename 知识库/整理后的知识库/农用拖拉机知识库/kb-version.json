@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "kb_version": "2026.12.49",
+  "kb_version": "2026.12.50",
   "released": "2026-12-07",
-  "project_version": "4.1.163",
+  "project_version": "4.1.164",
   "counts": {
-    "archive": 62580,
+    "archive": 62668,
     "learning": 6875,
     "sources": 441,
-    "markdown_files": 753
+    "markdown_files": 754
   },
   "content_hash": {
-    "entries": "de57a0375885f3e1fc3dd93757b3cce9e9b830442638efa7590fb5c023075750",
-    "sources": "009e70d4ad1cce19720a7b169ebc1abac821df4f7d067b7fe9a93b15589e3ba4",
-    "hierarchy": "0cb746703e120767858912ebf539c9cf5e52cf006f2b3c96de41e7abe0eed3a7",
+    "entries": "2f0bf9b2fb1877f947e4509ac6ec910bcf753508b70460e3f9c27c24d9684132",
+    "sources": "f2a57242693648f1375af606a8f2ea17e49ed58c633fc4909a7e1eeb01382792",
+    "hierarchy": "b477be5f65f05aed9598abca780a5c7e5100e6ea868b1610b3f8943e10f76ae8",
     "entry_roles": "d721675d47ff0b849249ef18a2075299ca2067d003c182486705166651272328",
     "role_review_queue": "120d3085a8857de57c49f63fd32b899724d45387700b3b38a1e80d26320edc16",
     "learning_index": "1eac29d4f33681de65628b95b992b248f35c62578fb2f9e45ac5b1fdda8b414f",
     "learning_expansion": "f498bd5dce2b3f96730ab5d508936d5852d0173416e2636878e35aabcda3fbfc",
     "learning_terminology": "e722d56d222848de51fe758932a03e7bff4c24093d7c6b3d8de2509c5608d46e",
     "terminology_source": "4e46f51952a624aaf64564699e56e31ba8bca070e7ed826d0513192c89dac0bd",
-    "markdown": "7befa3153d7a1d9324d21e710a90018d57033227ea9a453ed4784850aaf4c999",
+    "markdown": "20494970051afda3aa4efa8ecc879c9eb70c82ba77c998d1fffbc53a6cb6a08a",
     "learning_markdown": "1984a5f0c25b88b85bd5ceef6c9633c942d7776d51e08afaa6579fe293889c4b"
   }
 }

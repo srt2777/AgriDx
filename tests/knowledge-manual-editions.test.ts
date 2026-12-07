@@ -66,6 +66,26 @@ test('MF300 synchronizer tool captions preserve tractor identity and cite the pr
   assert.match(needles.sourceNote, /PDF物理第140页.*P140-002/);
 });
 
+test('MF300 twelve-speed MK II distinguishes bolt counts and a numbered alignment tool', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF360' };
+  const book = '请查维修手册 1856 559 M1。';
+  const option = '十二挡同步MK II变速器';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (text: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: book + text }],
+  }))).diagnosticReply;
+  const bolts = await ask(option + '换挡杆总成有几颗固定螺栓？');
+  assert.match(bolts.understanding, /五颗固定螺栓/);
+  assert.match(bolts.sourceNote ?? '', /PDF物理第160页/);
+  const tool = '图 TL244 上的专用工具 MF414/1 有什么用途？';
+  const alignment = await ask(option + tool);
+  assert.match(alignment.understanding, /定心轴.*对应滑套孔对齐/);
+  assert.match(alignment.sourceNote ?? '', /PDF物理第161页/);
+  const differentOption = await ask('十二挡Multi-Power变速器' + tool);
+  assert.doesNotMatch(differentOption.sourceNote ?? '', /PDF物理第161页/);
+});
+
 test('MF300 six-speed shuttle selects the named torque row and cross-section figure', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
