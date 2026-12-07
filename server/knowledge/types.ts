@@ -5,7 +5,7 @@ export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh',
   'mf300_single_clutch', 'mf300_dual_clutch', 'mf300_clutch_305', 'mf300_clutch_330', 'mf300_12_speed',
   'mf300_single_clutch_305', 'mf300_mki_8_speed', 'mf300_mki_8_speed_dual_clutch',
   'mf300_zf_mki_8_speed', 'mf300_mki_8_speed_either', 'mf300_6_speed_mechanical_shuttle', 'mf300_mkii_12_speed',
-  'mf300_mkii_12_multi_power', 'mf300_rear_axle_standard', 'mf300_rear_axle_heavy'] as const;
+  'mf300_mkii_12_multi_power', 'mf300_rear_axle_standard', 'mf300_rear_axle_heavy', 'mf300_pavt_rear_wheels'] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 
 export type EngineSerialRange = Readonly<{ first?: string; last?: string }>;
