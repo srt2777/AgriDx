@@ -70,6 +70,21 @@ test('repeating a Deere handbook issue keeps it separate from the tractor model'
   assert.equal(resolveScope(question + '，拖拉机型号 L2', machine).identityConflict, true);
 });
 
+test('wiper and blower motor lookups retain the tractor and handbook identity', () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '3033R' };
+  const handbook = '随车手册 OMLVU32595 F8，有驾驶室。';
+  const lookup = [
+    ['雨刮和喷水不动，原厂故障表让查电动机吗？', 'KB-JD-OMLVU32595-F8-TROUBLE-P149-046'],
+    ['空调风量小，原厂故障表让查鼓风机电动机吗？', 'KB-JD-OMLVU32595-F8-TROUBLE-P150-020'],
+  ];
+  for (const [query, id] of lookup) {
+    const question = handbook + query;
+    assert.equal(resolveScope(question, machine).electric, false);
+    assert.ok(retrieve(question, 10, machine).some(hit => hit.entryId === id));
+  }
+  assert.equal(resolveScope('我的电动拖拉机的雨刷电动机故障。', machine).electric, true);
+});
+
 test('a shared rear lamp question returns the source and turning direction of the actual lamp assembly', async () => {
   const query = '后挡泥板组合灯转向灯座往哪边转才能取下？';
   const context = {brand:'约翰迪尔', model:'6M-1654(G4)'};

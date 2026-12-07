@@ -739,7 +739,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     .replace(/无(?=人员|人在场|人经过|人靠近)/g, '没有')
     // A named transmission control is not an electric tractor identity.
     .replace(/电动指令变速器/g, '变速器')
-    .replace(/(?:起动|启动)电动机/g, '起动机');
+    .replace(/(?:起动|启动)电动机/g, '起动机')
+    // A motor referred to by its cab accessory does not identify the tractor's propulsion.
+    .replace(/((?:雨刮|雨刷|鼓风机|送风机|车窗|座椅|后视镜)[^。！？?；;]{0,24})电动机/g, '$1马达');
   const electric = /电动|新能源|无人|electric|autonomous|new-energy/i.test([type, explicitBrand, context.model, queryPowerIdentity].filter(Boolean).join(' ')) ||
     brand === '鸿鹄' || models.includes('t70');
   const ambiguous = queryBrands.length > 1 || contextBrands.length > 1;
