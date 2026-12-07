@@ -740,3 +740,27 @@ test('MF300 brake equipment and fluid lookups apply the original model range', a
   const air = await ask('MF383', '拖车气制动阀最高制动压力在手册写多少？');
   assert.doesNotMatch(air.understanding, /120–150 bar/);
 });
+
+test('MF300 brake serial breakpoint keeps concentric and tangential sources separate', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390' };
+  const options = (text: string) => resolveScope('维修手册1856 559 M1，制动机构，' + text, machine).serviceOptions;
+  assert.ok(options('整机序列号 V39465')?.includes('mf300_concentric_brakes'));
+  assert.ok(options('整机序列号 V39466')?.includes('mf300_tangential_brakes'));
+  for (const text of ['整机序列号 V39466，同心式制动', '同心式还是切向式制动', '不确定制动型式']) {
+    assert.ok(!options(text)?.some(option => option === 'mf300_concentric_brakes' || option === 'mf300_tangential_brakes'));
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (question: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + question }],
+  }))).diagnosticReply;
+  const early = await ask('整机序列号 V39465，手册中图 TL399 编号8有几只固定螺栓？');
+  assert.match(early.understanding, /三只螺栓/);
+  assert.match(early.sourceNote, /PDF物理第216页/);
+  const later = await ask('整机序列号 V39466，手册中图 TL399 编号8有几只固定螺栓？');
+  assert.doesNotMatch(later.understanding, /三只螺栓/);
+  const laterFigure = await ask('切向式制动图 TL1083 的编号9是什么？');
+  assert.match(laterFigure.understanding, /排气接头/);
+});
