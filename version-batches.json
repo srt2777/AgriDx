@@ -2289,6 +2289,13 @@
       "base": "4.1.180",
       "version": "4.1.181",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-pto-shafts-two-speed-103-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.181",
+      "version": "4.1.182",
+      "date": "2026-12-08"
     }
   ]
 }
