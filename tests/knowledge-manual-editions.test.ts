@@ -56,6 +56,26 @@ test('asking where the handbook records the PIN does not replace the tractor ser
   assert.equal(resolveScope(question.replace('PIN 登记段','PIN KL100002'), machine).machineSerial, undefined);
 });
 
+test('2025R I0 quotes the applicable printed fuel and coolant guidance in natural questions', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (serial: string, question: string) => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '约翰迪尔', model: '2025R', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: `北美随车手册 OMTR117482 I0，整机序列号 ${serial}。${question}` }],
+  }))).diagnosticReply;
+
+  for (const [question, value, page] of [
+    ['柴油化验要向谁咨询？', /约翰迪尔经销商/, 86],
+    ['装预热塞的发动机起动时能用乙醚吗？', /不得使用乙醚/, 86],
+    ['Cool-Gard II 浓缩液超过六成会不会凝胶？', /大于 60%.*凝胶化/, 87],
+  ] as const) {
+    const reply = await ask('HH100001', question);
+    assert.match(reply.understanding, value);
+    assert.match(reply.sourceNote, new RegExp(`OMTR117482.*PDF物理第${page}页`));
+    const earlier = await ask('HH100000', question);
+    assert.doesNotMatch(earlier.sourceNote, new RegExp(`OMTR117482.*PDF物理第${page}页`));
+  }
+});
+
 test('repeating a Deere handbook issue keeps it separate from the tractor model', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '3033R' };
   const entry = 'KB-JD-OMTR111995-L2-DIR-INFO-P001-001';
