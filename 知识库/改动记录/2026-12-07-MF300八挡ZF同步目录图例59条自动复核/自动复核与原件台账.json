@@ -1,0 +1,240 @@
+{
+  "independent_new": 59,
+  "resulting_formal": 61718,
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "originals": {
+    "128": {
+      "physical_page": 128,
+      "printed_page": "7B-1",
+      "render_sha256": "2e7a84650fab47a295ac03ea247171e5b888dafe406f68e5a53639f189bebf8d",
+      "edition": "Émission 1"
+    },
+    "129": {
+      "physical_page": 129,
+      "printed_page": "7B-2",
+      "render_sha256": "e210a5ec4d5ef1172463e2f94d1ffaef74b3cf6c6d76056d5a7c211d22a81960",
+      "edition": "Émission 1"
+    },
+    "130": {
+      "physical_page": 130,
+      "printed_page": "7B-3",
+      "render_sha256": "627c5a646995d908fac1b7f788229a70d320b39a29094de545bf15cb7f102028",
+      "edition": "Émission 1"
+    },
+    "132": {
+      "physical_page": 132,
+      "printed_page": "7B-5",
+      "render_sha256": "0ce0c8badca7e336bdd4645e7a160475517f36cfa270560635dbf8e8c38450e6",
+      "edition": "Émission 1"
+    }
+  },
+  "pages": {
+    "128": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P128-001",
+        "KB-MF-300-1856559M1-FR-P128-002",
+        "KB-MF-300-1856559M1-FR-P128-003",
+        "KB-MF-300-1856559M1-FR-P128-004",
+        "KB-MF-300-1856559M1-FR-P128-005",
+        "KB-MF-300-1856559M1-FR-P128-006",
+        "KB-MF-300-1856559M1-FR-P128-007",
+        "KB-MF-300-1856559M1-FR-P128-008",
+        "KB-MF-300-1856559M1-FR-P128-009",
+        "KB-MF-300-1856559M1-FR-P128-010",
+        "KB-MF-300-1856559M1-FR-P128-011",
+        "KB-MF-300-1856559M1-FR-P128-012"
+      ],
+      "fully_split": true
+    },
+    "129": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P129-001",
+        "KB-MF-300-1856559M1-FR-P129-002",
+        "KB-MF-300-1856559M1-FR-P129-003",
+        "KB-MF-300-1856559M1-FR-P129-004",
+        "KB-MF-300-1856559M1-FR-P129-005",
+        "KB-MF-300-1856559M1-FR-P129-006",
+        "KB-MF-300-1856559M1-FR-P129-007",
+        "KB-MF-300-1856559M1-FR-P129-008",
+        "KB-MF-300-1856559M1-FR-P129-009",
+        "KB-MF-300-1856559M1-FR-P129-010",
+        "KB-MF-300-1856559M1-FR-P129-011",
+        "KB-MF-300-1856559M1-FR-P129-012",
+        "KB-MF-300-1856559M1-FR-P129-013",
+        "KB-MF-300-1856559M1-FR-P129-014",
+        "KB-MF-300-1856559M1-FR-P129-015"
+      ],
+      "fully_split": true
+    },
+    "130": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P130-001",
+        "KB-MF-300-1856559M1-FR-P130-002",
+        "KB-MF-300-1856559M1-FR-P130-003",
+        "KB-MF-300-1856559M1-FR-P130-004",
+        "KB-MF-300-1856559M1-FR-P130-005",
+        "KB-MF-300-1856559M1-FR-P130-006",
+        "KB-MF-300-1856559M1-FR-P130-007",
+        "KB-MF-300-1856559M1-FR-P130-008",
+        "KB-MF-300-1856559M1-FR-P130-009",
+        "KB-MF-300-1856559M1-FR-P130-010",
+        "KB-MF-300-1856559M1-FR-P130-011",
+        "KB-MF-300-1856559M1-FR-P130-012",
+        "KB-MF-300-1856559M1-FR-P130-013",
+        "KB-MF-300-1856559M1-FR-P130-014",
+        "KB-MF-300-1856559M1-FR-P130-015",
+        "KB-MF-300-1856559M1-FR-P130-016",
+        "KB-MF-300-1856559M1-FR-P130-017",
+        "KB-MF-300-1856559M1-FR-P130-018"
+      ],
+      "fully_split": true
+    },
+    "132": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P132-001",
+        "KB-MF-300-1856559M1-FR-P132-002",
+        "KB-MF-300-1856559M1-FR-P132-003",
+        "KB-MF-300-1856559M1-FR-P132-004",
+        "KB-MF-300-1856559M1-FR-P132-005",
+        "KB-MF-300-1856559M1-FR-P132-006",
+        "KB-MF-300-1856559M1-FR-P132-007",
+        "KB-MF-300-1856559M1-FR-P132-008",
+        "KB-MF-300-1856559M1-FR-P132-009",
+        "KB-MF-300-1856559M1-FR-P132-010",
+        "KB-MF-300-1856559M1-FR-P132-011",
+        "KB-MF-300-1856559M1-FR-P132-012",
+        "KB-MF-300-1856559M1-FR-P132-013",
+        "KB-MF-300-1856559M1-FR-P132-014"
+      ],
+      "fully_split": false
+    }
+  },
+  "previous_and_duplicate_citations": {
+    "128": [],
+    "129": [
+      "P117-001",
+      "P117-003",
+      "P117-004",
+      "P117-005",
+      "P117-006",
+      "P117-007",
+      "P117-008",
+      "P117-009",
+      "P117-010",
+      "P117-011",
+      "P117-012",
+      "P117-013",
+      "P117-014",
+      "P117-015",
+      "P117-016",
+      "P117-017",
+      "P117-019"
+    ],
+    "130": [],
+    "132": [
+      "P117-011",
+      "P117-013",
+      "P117-014"
+    ]
+  },
+  "shared_scope_tests": {
+    "facts": 17,
+    "applicableModels": 112,
+    "verifiedScopeAndRejection": 560
+  },
+  "agent_scope_cases": {
+    "rows": 59,
+    "modelTests": 413,
+    "restricted": 413,
+    "counts": {
+      "natural": 413,
+      "exact": 413,
+      "wrongModel": 413,
+      "wrongManual": 413,
+      "wrongDesign": 413,
+      "unknownDesign": 413
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "text": "八挡 ZF 同步变速箱手册的同步器空挡调整在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第 7B 节目录中的导杆和拨叉，指向印刷第 7B-5 页，对应 PDF 物理第 132 页，操作号 7B-03。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第128页，印刷第7B-1页，7B-1 Table des Matières 第5行；目标 PDF物理第132页。 KB-MF-300-1856559M1-FR-P128-006"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱同步环与接合套的最小间隙是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，同步环到联接套的最小间隙是 0.8 mm，原括号印 0.030 in。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第129页，印刷第7B-2页，7B-2 Réglages Nécessaires／Jeu。 KB-MF-300-1856559M1-FR-P129-003"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱有几个倒挡？",
+      "pass": true,
+      "answer": "这本手册的图表记载，厂编规格表和本页结构说明均列倒挡 2 个。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第129页，印刷第7B-2页，7B-2 Nombre de vitesses／Marche Arrière 及 Description Générale。 KB-MF-300-1856559M1-FR-P129-001"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡ZF同步变速箱手册列换挡杆盖扭矩多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原件给换挡杆盖与选挡座相连处 50–70 N·m（37–52 lbf·ft）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节非同步 MK I 与第7B节 ZF 同步 MK I 及所列机型。引用时确认对应配置。两处原印均为 Émission 1。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第117页，印刷第7A-2页，7A-2 Couples de Serrage 第1行。另见 PDF物理第119页，印刷第7A-4页，7A-01 步骤12c；PDF物理第120页，印刷第7A-5页，7A-02 步骤11d。另见 ZF 同步型 PDF物理第129页，印刷第7B-2页，Couples de Serrage 第1行。同型 PDF物理第132页，印刷第7B-5页，7B-02 回装11d。 KB-MF-300-1856559M1-FR-P117-011"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡ZF同步变速箱维修手册的变速箱与发动机连接扭矩？",
+      "pass": true,
+      "answer": "这本手册的图表记载，ZF 同步型 7B-2 对变速箱到发动机连接列 100–130 N·m（原印 74–94 lbf·ft）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第129页，印刷第7B-2页，7B-2 Couples de Serrage 第8行。 KB-MF-300-1856559M1-FR-P129-014"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱图 TL243 标号8是哪一件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，ZF 八挡同步变速箱剖视图 TL243 的编号 8 对应导杆锁止机构。原图图例为 Dispositif de verrouillage de tige guide。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第130页，印刷第7B-3页，7B-3 TL243 图例第8行。 KB-MF-300-1856559M1-FR-P130-008"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱 TL243 的 13 号是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，ZF 八挡同步变速箱剖视图 TL243 的编号 13 对应同步机构和滑动接合套。原图图例为 Mécanisme de synchronisation et coupleur coulissant。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第130页，印刷第7B-3页，7B-3 TL243 图例第13行。 KB-MF-300-1856559M1-FR-P130-013"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱图 TL244 编号4是哪一件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，TL244 编号 4 的引线指向紧定位置上的防松铁丝。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第132页，印刷第7B-5页，7B-5 7B-03 工步4及 TL244。 KB-MF-300-1856559M1-FR-P132-004"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱图 TL244 的 MF414/1 是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，MF414/1 对应上方定心轴，原厂图文将拨叉顶部孔与滑动套孔对齐。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第132页，印刷第7B-5页，7B-5 7B-03 回装9e及 TL244。 KB-MF-300-1856559M1-FR-P132-010"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱图 TL244 的 MF414/2 是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，MF414/2 对应把定位件固定到壳体的螺栓。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第132页，印刷第7B-5页，7B-5 7B-03 回装9e及 TL244。 KB-MF-300-1856559M1-FR-P132-011"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡同步变速箱图 TL244 的 MF414/3 是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，MF414/3 为锁住导杆的中位定位销，原厂图文给与壳体固定螺栓配用。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7B节八挡 ZF 同步 MK I及所列机型。此页原印 Émission 1。按实车八挡ZF同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第132页，印刷第7B-5页，7B-5 7B-03 回装9e及 TL244。 KB-MF-300-1856559M1-FR-P132-012"
+    }
+  ],
+  "index_errors": 0
+}

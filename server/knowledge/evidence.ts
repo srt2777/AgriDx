@@ -29,6 +29,8 @@ export function masseyFigureReferenceMatches(question: string, citation: string)
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  const workshopPiece = /^mf414\/([1-3])$/i.exec(term);
+  if (workshopPiece) return new RegExp(`\\bM-?F\\s*414\\s*/\\s*${workshopPiece[1]}(?![a-z0-9/-])`, 'i').test(query);
   const masseyCallout = /^(?:编号|图)(\d{1,2}[a-z]?)$/i.exec(term);
   if (masseyCallout && /\bTL\d{3,4}\b/i.test(query)) {
     const label = masseyCallout[1];
@@ -106,8 +108,10 @@ export function isManualValueLookup(question: string): boolean {
     /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
   const workshopTool = /(?:专用工具|工具编号|工装代号)\s*(?:M-?F\s*\d{3}[A-Z]?|KM-F\d{4})\b/i.test(question) &&
     /什么|用途|用于|哪项|哪种/.test(question);
+  const synchronizedTransmissionValue = /(?:八|8)\s*[挡档速].{0,6}(?<!非|无)同步|\bZF\s+MK\s*I\b/i.test(normalized) &&
+    /(?:同步环|联接套|接合套).*(?:间隙|最小)|(?:倒挡|前进挡).*(?:多少|几个)|(?:多少|几个).{0,5}(?:倒挡|前进挡)|(?:低挡|低范围|行星).*(?:减速比|速比)|变速箱.*发动机.*(?:扭矩|力矩)|\bM-?F\s*414\/[1-3](?![a-z0-9/-])/i.test(normalized);
   return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
-    manualFigure || clutchSpecification || workshopTool || isMasseyTransmissionLookup(question)) &&
+    manualFigure || clutchSpecification || workshopTool || synchronizedTransmissionValue || isMasseyTransmissionLookup(question)) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
 }
 

@@ -410,6 +410,7 @@ function modelMentions(text: string): ModelMention[] {
     number => ' '.repeat(number.length));
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
+    .replace(/\bM-?F[ \t]*414\/[1-3](?![a-z0-9/-])/gi, match => ' '.repeat(match.length))
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
     .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))
     .replace(/((?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:：=#]?\s*(?:为|是)?\s*)([A-Z]\d{6})(?![a-z0-9._-])/gi,
@@ -874,10 +875,14 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const uncertainTransmission = /(?:未确认|无法确认|不确定|不清楚|可能|假设)\s*(?:是否是|是不是|是|是否)?\s*(?:十二|12)\s*(?:挡|档|速)/.test(configurationText);
   const nonSynchronized = /非同步|无同步器|\b(?:non[- ]?synchroni[sz]ed|unsynchroni[sz]ed)\b/i;
   const synchronized = /(?:八|(?<!\d)8)\s*[挡档速]\s*(?:机械)?同步|(?<!非|无|不)同步(?:式|型)?(?:器|变速(?:箱|器)?|传动)|\bZF\b/i;
-  const uncertainMkI = /(?:未确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:非同步|无同步器|八挡|8\s*(?:挡|档|速))/.test(configurationText);
+  const uncertainMkI = /(?:未确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:非同步|无同步器|八挡|8\s*(?:挡|档|速)|同步|ZF)/i.test(configurationText);
   const mkiEightSpeed = brand === '麦赛福格森' && equipmentMentioned(configurationText, eightSpeed) &&
     equipmentMentioned(configurationText, nonSynchronized) && !deniedOption(nonSynchronized) &&
     !uncertainMkI && !twelveSpeed.test(configurationText) && !synchronized.test(configurationText);
+  const zfMkiEightSpeed = brand === '麦赛福格森' &&
+    (equipmentMentioned(configurationText, eightSpeed) || equipmentMentioned(configurationText, /\bZF\s+MK\s*I\b/i)) &&
+    equipmentMentioned(configurationText, synchronized) && !deniedOption(synchronized) &&
+    !uncertainMkI && !twelveSpeed.test(configurationText) && !nonSynchronized.test(configurationText);
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
@@ -887,6 +892,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_single_clutch_305', clutchScope(singleClutch, dualClutch) && clutchScope(clutch305, clutch330)],
     ['mf300_mki_8_speed', mkiEightSpeed],
     ['mf300_mki_8_speed_dual_clutch', mkiEightSpeed && clutchScope(dualClutch, singleClutch)],
+    ['mf300_zf_mki_8_speed', zfMkiEightSpeed],
+    ['mf300_mki_8_speed_either', mkiEightSpeed || zfMkiEightSpeed],
     ['mf300_12_speed', brand === '麦赛福格森' && equipmentMentioned(configurationText, twelveSpeed) &&
       !uncertainTransmission && !alternateSpeed.test(configurationText) && !deniedOption(twelveSpeed)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
