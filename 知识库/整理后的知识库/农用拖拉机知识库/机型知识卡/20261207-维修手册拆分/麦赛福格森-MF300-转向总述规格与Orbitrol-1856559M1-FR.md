@@ -196,7 +196,7 @@
 - 手册要点：原印专用工具表把 M-F454 列为拆装转向缸端盖用工具。
 - 图表查值：M-F454、拆装转向缸端盖＋工具、用途、干什么、用在哪｜原印专用工具表把 M-F454 列为拆装转向缸端盖用工具。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Outils Spéciaux / M-F454。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Outils Spéciaux / M-F454。 同册补证 PDF物理第339页，印刷第11A-22页，Émission 1，11A-12 专用工具 M-F454，TL708。
 
 ## KB-MF-300-1856559M1-FR-P319-010｜转向章专用工具 M-F3001
 
@@ -273,42 +273,42 @@
 - 手册要点：该原印表行给三缸转向缸球头螺母的紧固扭矩为 75–90 N·m（55–66 lbf·ft）。
 - 图表查值：三缸转向缸球头螺母、转向缸球头螺母＋扭矩、力矩、紧固值、多少｜该原印表行给三缸转向缸球头螺母的紧固扭矩为 75–90 N·m（55–66 lbf·ft）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360。 限两驱实装。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de rotule de vérin de direction – tracteurs 3 cylindres，结合11A-08图TL704。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de rotule de vérin de direction – tracteurs 3 cylindres，结合11A-08图TL704。 同册补证 PDF物理第337页，印刷第11A-20页，Émission 1，11A-08 第7a步，三缸两驱球头螺母，TL704。
 
 ## KB-MF-300-1856559M1-FR-P319-021｜四及六缸转向缸球头螺母原印紧固扭矩
 
 - 手册要点：该原印表行给四及六缸转向缸球头螺母的紧固扭矩为 80–140 N·m（60–103 lbf·ft）。
 - 图表查值：四及六缸转向缸球头螺母、转向缸球头螺母＋扭矩、力矩、紧固值、多少｜该原印表行给四及六缸转向缸球头螺母的紧固扭矩为 80–140 N·m（60–103 lbf·ft）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF365、MF375、MF383、MF390、MF398、MF399。 限两驱实装。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de rotule de vérin de direction – tracteurs 4 et 6 cylindres，结合11A-09图TL705。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de rotule de vérin de direction – tracteurs 4 et 6 cylindres，结合11A-09图TL705。 同册补证 PDF物理第337页，印刷第11A-20页，Émission 1，11A-09 第8a步，四及六缸两驱槽形螺母，TL705。
 
 ## KB-MF-300-1856559M1-FR-P319-022｜四及六缸横拉杆与活塞杆螺栓原印紧固扭矩
 
 - 手册要点：该原印表行给四及六缸横拉杆与活塞杆螺栓的紧固扭矩为 29–37 N·m（21–27 lbf·ft）。
 - 图表查值：四及六缸横拉杆与活塞杆螺栓、横拉杆螺栓＋扭矩、力矩、紧固值、多少｜该原印表行给四及六缸横拉杆与活塞杆螺栓的紧固扭矩为 29–37 N·m（21–27 lbf·ft）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF365、MF375、MF383、MF390、MF398、MF399。 限两驱实装。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Boulons barre d’accouplement/tige de piston，结合11A-09图TL705。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Boulons barre d’accouplement/tige de piston，结合11A-09图TL705。 同册补证 PDF物理第337页，印刷第11A-20页，Émission 1，11A-09 第8c步，横拉杆与活塞杆端螺栓，TL705。
 
 ## KB-MF-300-1856559M1-FR-P319-023｜四驱转向缸球头螺母原印紧固扭矩
 
 - 手册要点：该原印表行给四驱转向缸球头螺母的紧固扭矩为 103–115 N·m（76–85 lbf·ft）。
 - 图表查值：四驱转向缸球头螺母、转向缸球头螺母＋扭矩、力矩、紧固值、多少｜该原印表行给四驱转向缸球头螺母的紧固扭矩为 103–115 N·m（76–85 lbf·ft）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF390、MF398、MF399。 限四驱实装。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de rotule de vérin de direction 4RM。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de rotule de vérin de direction 4RM。 同册补证 PDF物理第338页，印刷第11A-21页，Émission 1，11A-10 第7a步，四驱球头螺母，TL706。
 
 ## KB-MF-300-1856559M1-FR-P319-024｜转向缸球头保持环原印紧固扭矩
 
 - 手册要点：该原印表行给转向缸球头保持环的紧固扭矩为 80–90 N·m（59–66 lbf·ft）。
 - 图表查值：转向缸球头保持环＋扭矩、力矩、紧固值、多少｜该原印表行给转向缸球头保持环的紧固扭矩为 80–90 N·m（59–66 lbf·ft）。
-- 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Anneau de retenue de rotule de vérin de direction。
+- 适用范围：限法语原厂 1856 559 M1 的 Émission 1 与 11A-12 所示的四及六缸两驱转向缸，适用 MF365、MF375、MF383、MF390、MF398、MF399。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Anneau de retenue de rotule de vérin de direction。 同册补证 PDF物理第340页，印刷第11A-23页，Émission 1，11A-12 第28步，四及六缸两驱球头固定环。
 
 ## KB-MF-300-1856559M1-FR-P319-025｜转向缸球头夹紧螺栓原印紧固扭矩
 
 - 手册要点：该原印表行给转向缸球头夹紧螺栓的紧固扭矩为 100–130 N·m（74–96 lbf·ft）。
 - 图表查值：转向缸球头夹紧螺栓＋扭矩、力矩、紧固值、多少｜该原印表行给转向缸球头夹紧螺栓的紧固扭矩为 100–130 N·m（74–96 lbf·ft）。
-- 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Boulon de serrage de rotule de vérin de direction。
+- 适用范围：限法语原厂 1856 559 M1 的 Émission 1 与 11A-12 所示的四及六缸两驱转向缸，适用 MF365、MF375、MF383、MF390、MF398、MF399。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Boulon de serrage de rotule de vérin de direction。 同册补证 PDF物理第340页，印刷第11A-23页，Émission 1，11A-12 第29步，四及六缸两驱球头夹紧件。
 
 ## KB-MF-300-1856559M1-FR-P320-001｜TL670 转向回路图编号1
 

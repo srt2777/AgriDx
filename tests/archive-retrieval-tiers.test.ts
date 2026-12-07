@@ -66,6 +66,17 @@ test('requires the correct MF300 steering configuration for parts and pressure e
   assert.equal(lookup('P323-008', '转向泵与油箱一体，11A-01试验压力', { ...context, model: 'MF398' }), undefined);
 });
 
+test('recognizes MF300 steering cylinder shims and tools in the parts context', () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390' };
+  const shim = '1856 559 M1 两驱 11A-09，垫片 1695 041 M1 厚度是多少？';
+  const tool = '1856 559 M1 两驱转向缸 M-F454 双定位轴装在哪？';
+  for (const [question, expected] of [[shim, 'P337-018'], [tool, 'P339-004']]) {
+    assert.equal(resolveScope(question, machine).identityConflict, false);
+    assert.ok(retrieve(question, 12, machine).some(chunk =>
+      chunk.entryId === `KB-MF-300-1856559M1-FR-${expected}` && chunk.applicability === 'matched'));
+  }
+});
+
 test('a one-result Agent lookup retains the exact model and original manual entry', async () => {
   const agent = new ToolExecutor(buildContextRegistry());
   const result = await agent.execute('search_knowledge', {

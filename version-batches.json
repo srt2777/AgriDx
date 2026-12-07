@@ -2457,6 +2457,13 @@
       "base": "4.1.204",
       "version": "4.1.205",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-steering-cylinders-85-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.205",
+      "version": "4.1.206",
+      "date": "2026-12-08"
     }
   ]
 }
