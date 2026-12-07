@@ -384,6 +384,8 @@
 - 图表查值：更换安全标贴、Replace Safety Signs＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace Safety Signs」（更换安全标贴）指向印刷第00B-1页（PDF物理第31页）。目录章节 Safety Signs。
 - 适用范围：限约翰迪尔 3033R、3046R、3039R 的 澳大利亚版英文操作手册 OMTR111995 L2。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR111995-L2-AU。PDF物理第3页，印刷第i页，原厂目录 Replace Safety Signs。
+- 分册依据：SRC-JD-OMTR148229-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Replace Safety Signs。
+- 分册图表查值：SRC-JD-OMTR148229-H5-EU｜更换安全标贴、Replace Safety Signs＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace Safety Signs」（更换安全标贴）指向印刷第00B-1页（PDF物理第31页）。目录章节 Safety Signs。
 
 ## KB-JD-OMTR111995-L2-DIR-P003-051｜OMTR111995 L2 目录：折叠式防翻架标贴
 

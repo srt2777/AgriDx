@@ -260,6 +260,8 @@
 - 图表查值：远离带压管路的加热作业、Avoid Heating Near Pressurized Fluid Lines＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Heating Near Pressurized Fluid Lines」（远离带压管路的加热作业）指向印刷第00A-12页（PDF物理第22页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 澳大利亚版英文操作手册 OMTR111935 C1。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR111935-C1-AU。PDF物理第3页，印刷第i页，原厂目录 Avoid Heating Near Pressurized Fluid Lines。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Avoid Heating Near Pressurized Fluid Lines。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜远离带压管路的加热作业、Avoid Heating Near Pressurized Fluid Lines＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Heating Near Pressurized Fluid Lines」（远离带压管路的加热作业）指向印刷第00A-12页（PDF物理第22页）。目录章节 Safety。
 
 ## KB-JD-OMTR111935-C1-DIR-P003-033｜OMTR111935 C1 目录：焊接或加热前的涂层处理
 
@@ -274,6 +276,8 @@
 - 图表查值：维护作业安全、Practice Safe Maintenance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Practice Safe Maintenance」（维护作业安全）指向印刷第00A-13页（PDF物理第23页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 澳大利亚版英文操作手册 OMTR111935 C1。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR111935-C1-AU。PDF物理第3页，印刷第i页，原厂目录 Practice Safe Maintenance。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Practice Safe Maintenance。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜维护作业安全、Practice Safe Maintenance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Practice Safe Maintenance」（维护作业安全）指向印刷第00A-13页（PDF物理第23页）。目录章节 Safety。
 
 ## KB-JD-OMTR111935-C1-DIR-P003-035｜OMTR111935 C1 目录：防范热排气
 
@@ -309,6 +313,8 @@
 - 图表查值：防止机器失控滑行、Prevent Machine Runaway＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prevent Machine Runaway」（防止机器失控滑行）指向印刷第00A-15页（PDF物理第25页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 澳大利亚版英文操作手册 OMTR111935 C1。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR111935-C1-AU。PDF物理第3页，印刷第i页，原厂目录 Prevent Machine Runaway。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Prevent Machine Runaway。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜防止机器失控滑行、Prevent Machine Runaway＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prevent Machine Runaway」（防止机器失控滑行）指向印刷第00A-15页（PDF物理第25页）。目录章节 Safety。
 
 ## KB-JD-OMTR111935-C1-DIR-P003-040｜OMTR111935 C1 目录：安全停车
 
@@ -337,6 +343,8 @@
 - 图表查值：蓄能器系统维护安全、Service Accumulator Systems Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Accumulator Systems Safely」（蓄能器系统维护安全）指向印刷第00A-16页（PDF物理第26页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 澳大利亚版英文操作手册 OMTR111935 C1。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR111935-C1-AU。PDF物理第3页，印刷第i页，原厂目录 Service Accumulator Systems Safely。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Service Accumulator Systems Safely。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜蓄能器系统维护安全、Service Accumulator Systems Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Accumulator Systems Safely」（蓄能器系统维护安全）指向印刷第00A-16页（PDF物理第26页）。目录章节 Safety。
 
 ## KB-JD-OMTR111935-C1-DIR-P003-044｜OMTR111935 C1 目录：轮胎维护安全
 
@@ -365,6 +373,8 @@
 - 图表查值：防范高压液体、Avoid High-Pressure Fluids＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid High-Pressure Fluids」（防范高压液体）指向印刷第00A-17页（PDF物理第27页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 澳大利亚版英文操作手册 OMTR111935 C1。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR111935-C1-AU。PDF物理第3页，印刷第i页，原厂目录 Avoid High-Pressure Fluids。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Avoid High-Pressure Fluids。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜防范高压液体、Avoid High-Pressure Fluids＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid High-Pressure Fluids」（防范高压液体）指向印刷第00A-17页（PDF物理第27页）。目录章节 Safety。
 
 ## KB-JD-OMTR111935-C1-DIR-P003-048｜OMTR111935 C1 目录：高压燃油系统禁止开启
 

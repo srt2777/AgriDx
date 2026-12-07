@@ -46,6 +46,7 @@ test('streamed windows retain cross-model order, same-name part exclusions and e
     brands: brands.map(([id, models]) => ({ ...counts, id, name: id, models: models.map(model) })),
   };
   const all = buildKnowledgeRelations(catalog);
+  assert.equal([...relationJsonChunks(readCatalogRelations(catalog, new URLSearchParams()))].join(''), JSON.stringify(all));
   const partIds = brands.flatMap(([brand, models]) => models.map(name => ['p', 'q'].map(part => JSON.stringify([brand, name, 'c', part]))));
   const pairs = partIds.flatMap((parts, modelIndex) => parts.flatMap(left =>
     partIds.slice(modelIndex + 1).flat().map(right => [left, right])));

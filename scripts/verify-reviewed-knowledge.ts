@@ -158,9 +158,13 @@ for await (const line of currentIndexLines()) {
     assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === sourceId && hit.locator === locator),
       `${id}: ${brand} ${model} 未检索到正确来源和定位`);
     if (minimumSerial) {
-      const earlier = String(Number(minimumSerial) - 1).padStart(6, '0');
-      const outside = await search(market + edition + `整机序列号 ${earlier}，${title}`, brand, model);
-      assert.ok(outside.every(hit => hit.sourceId !== sourceId), id + '：早于起始序列号');
+      const digitCount = minimumSerial.length === 17 ? 7 : Math.min(6, minimumSerial.length);
+      const productionNumber = Number(minimumSerial.slice(-digitCount));
+      if (productionNumber > 0) {
+        const earlier = minimumSerial.slice(0, -digitCount) + String(productionNumber - 1).padStart(digitCount, '0');
+        const outside = await search(market + edition + `整机序列号 ${earlier}，${title}`, brand, model);
+        assert.ok(outside.every(hit => hit.sourceId !== sourceId), id + '：早于起始序列号');
+      }
       for (const query of [title, `零件号 ${minimumSerial}，${title}`]) {
         const sameSource = (await search(market + edition + query, brand, model)).filter(hit => hit.sourceId === sourceId);
         if (serialPolicy?.allow_reference_without_machine_serial) {

@@ -216,31 +216,30 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       await assertCatalogSelection({});
       assert.ok(isDeepStrictEqual(await (await previewFetch('/api/knowledge/catalog')).json(), catalog),
         'the decoded unfiltered preview must also match the original server object');
-      const [nodeResponse, previewResponse] = await Promise.all([
-        fetch(`${origin}/api/knowledge/relations`), previewFetch('/api/knowledge/relations'),
-      ]);
-      assert.equal(nodeResponse.status, 200); assert.equal(previewResponse.status, 200);
-      async function digest(response: Response) {
-        const hash = createHash('sha256');
-        let bytes = 0;
-        assert.ok(response.body);
-        const reader = response.body.getReader();
-        for (;;) {
-          const chunk = await reader.read();
-          if (chunk.done) break;
-          hash.update(chunk.value);
-          bytes += chunk.value.byteLength;
-        }
-        return { sha256: hash.digest('hex'), bytes };
+      async function assertRelationPage(offset: number, limit: number) {
+        const url = `/api/knowledge/relations?offset=${offset}&limit=${limit}`;
+        const [nodeResponse, previewResponse] = await Promise.all([fetch(origin + url), previewFetch(url)]);
+        assert.equal(nodeResponse.status, 200, url);
+        assert.equal(previewResponse.status, 200, url);
+        const entities = await Promise.all([nodeResponse.text(), previewResponse.text()]);
+        assert.equal(createHash('sha256').update(entities[1]).digest('hex'),
+          createHash('sha256').update(entities[0]).digest('hex'), url);
+        return JSON.parse(entities[0]);
       }
-      const [nodeHash, previewHash] = await Promise.all([digest(nodeResponse), digest(previewResponse)]);
-      assert.deepEqual(previewHash, nodeHash);
-      const [nodePage, previewPage] = await Promise.all([
-        fetch(`${origin}/api/knowledge/relations?offset=42&limit=20`), previewFetch('/api/knowledge/relations?offset=42&limit=20'),
-      ]);
-      const page = await nodePage.json();
-      assert.deepEqual(await previewPage.json(), page);
-      t.diagnostic(JSON.stringify({ relationNodes: page.nodes.length, relationEdges: page.page.total, ...nodeHash }));
+      // Live relation data has millions of derived cross-model edges. Exercise
+      // both transports at the start, across an encoder batch, in the interior,
+      // and at the final boundaries. The synthetic graph test still compares
+      // the complete unpaged encoder and each window to the canonical array.
+      const page = await assertRelationPage(0, 300);
+      assert.ok(page.page.total > 600);
+      for (const offset of [42, Math.floor(page.page.total / 2), page.page.total - 17, page.page.total]) {
+        const window = await assertRelationPage(offset, 300);
+        assert.equal(window.page.total, page.page.total);
+        assert.equal(window.page.offset, offset);
+        assert.equal(window.edges.length, Math.min(300, page.page.total - offset));
+        assert.deepEqual(window.nodes, page.nodes);
+      }
+      t.diagnostic(JSON.stringify({ relationNodes: page.nodes.length, relationEdges: page.page.total, relationWindows: 5 }));
       assert.equal((await previewFetch('/api/knowledge/relations?limit=10001')).status, 400);
       const coverage = { brands: 0, models: 0, components: 0, parts: 0 };
       const testedComponents = new Set<string>();

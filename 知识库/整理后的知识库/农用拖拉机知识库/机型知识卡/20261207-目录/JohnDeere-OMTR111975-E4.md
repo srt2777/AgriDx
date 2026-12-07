@@ -41,6 +41,10 @@
 - 图表查值：整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第7页）。目录章节 General Information。
 - 适用范围：限约翰迪尔 3033R、3046R、3039R 的 欧洲版英文操作手册 OMTR111975 E4。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR111975-E4-EU。PDF物理第3页，印刷第i页，原厂目录 Product View。
+- 分册依据：SRC-JD-OMTR148222-H5-AU｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
+- 分册图表查值：SRC-JD-OMTR148222-H5-AU｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第7页）。目录章节 General Information。
+- 分册依据：SRC-JD-OMTR148229-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
+- 分册图表查值：SRC-JD-OMTR148229-H5-EU｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第7页）。目录章节 General Information。
 
 ## KB-JD-OMTR111975-E4-DIR-P003-002｜OMTR111975 E4 目录：原厂商标
 

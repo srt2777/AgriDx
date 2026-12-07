@@ -50,6 +50,8 @@
 - 证据：SRC-JD-OMSU54538-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Product View。
 - 分册依据：SRC-JD-OMSU63301-I1-NA｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
 - 分册图表查值：SRC-JD-OMSU63301-I1-NA｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。
+- 分册依据：SRC-JD-OMTR138934-I3-NA｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
+- 分册图表查值：SRC-JD-OMTR138934-I3-NA｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。
 
 ## KB-JD-OMSU54538-C1-DIR-P003-002｜OMSU54538 C1 目录：原厂商标
 

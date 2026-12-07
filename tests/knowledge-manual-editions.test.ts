@@ -224,3 +224,18 @@ test('MF399 engine tables require the engine serial and retain the original conf
   assert.match(torque.understanding, /156 N·m.*100 lbf·ft.*不相符/);
   assert.match(torque.sourceNote, /PDF物理第74页，印刷第3A-25页/);
 });
+
+test('Deere single-letter production numbers keep their own family and are not model mentions', () => {
+  const machine = { brand: '约翰迪尔', model: '3046R' };
+  const entryId = 'KB-JD-OMTR148229-H5-DIR-P006-019';
+  const lookup = (market: string, identity: string) => retrieve(
+    `${market}，随车手册 OMTR148229 H5，${identity}。查阅 ${entryId}`, 5, machine,
+  ).some(hit => hit.entryId === entryId && hit.sourceId === 'SRC-JD-OMTR148229-H5-EU' && hit.applicability === 'matched');
+  for (const identity of ['整机序列号 T000001', '整机号 T010000', '拖拉机序列号：T000001']) {
+    assert.ok(lookup('欧洲版', identity), identity);
+  }
+  for (const identity of ['整机序列号 T000000', '整机序列号 R000001', '整机号 RS000001', '零件号 T000001', '发动机序列号 T000001']) {
+    assert.ok(!lookup('欧洲版', identity), identity);
+  }
+  assert.ok(!lookup('未确认是否是欧洲版', '整机序列号 T000001'));
+});

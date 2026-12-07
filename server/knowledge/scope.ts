@@ -411,6 +411,8 @@ function modelMentions(text: string): ModelMention[] {
   const machineText = namedTools
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
     .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))
+    .replace(/((?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:：=#]?\s*(?:为|是)?\s*)([A-Z]\d{6})(?![a-z0-9._-])/gi,
+      (_match, label: string, serial: string) => label + ' '.repeat(serial.length))
     .replace(/\bTL108[01]\b/gi, (number, offset: number, query: string) =>
       /安装(?:点|图)|图号|平面图|示意图|图\s*TL108[01]/i.test(query) &&
       !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
@@ -601,7 +603,7 @@ function equipmentMentioned(text: string, name: RegExp): boolean {
   return !absence.test(text);
 }
 
-const machineIdentifier = '(?:\\d{5,6}|[A-Z]{2}\\d{6}|[A-Z][A-Z0-9]{9}\\d{7})';
+const machineIdentifier = '(?:\\d{5,6}|[A-Z]{1,2}\\d{6}|[A-Z][A-Z0-9]{9}\\d{7})';
 const manualSerialPattern = new RegExp('^' + machineIdentifier + '$');
 export const isManualMinimumSerial = (value: unknown): value is string =>
   typeof value === 'string' && manualSerialPattern.test(value);
@@ -610,7 +612,7 @@ function serialIsInEdition(serial: string, minimum: string): boolean {
   if (serial.length !== minimum.length) return false;
   // A full 17-character PIN identifies its family before the production sequence.
   if (serial.length === 17 && serial.slice(0, 10) !== minimum.slice(0, 10)) return false;
-  if (serial.length === 8 && serial.slice(0, 2) !== minimum.slice(0, 2)) return false;
+  if ((serial.length === 7 || serial.length === 8) && serial.slice(0, -6) !== minimum.slice(0, -6)) return false;
   return serial >= minimum;
 }
 
@@ -818,10 +820,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const japaneseEdition = /日本(?:出口版|版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)|\bExport\s*[—–-]\s*Japan\b/i.test(queryIdentity);
   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:出口版|版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:出口版|版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:not|possibly)\s+(?:an?\s+)?Export\s*[—–-]\s*Japan\b|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
   const europeanEdition = equipmentMentioned(queryIdentity, /欧(?:洲|盟)?版|欧洲(?:市场|机型)|\b(?:EU|European)\s*(?:edition|版)\b/i);
-  const otherMarketEdition = /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚)版|国行|美版|非欧(?:洲|盟)?版|(?:并非|不是|不是按|不属于)欧(?:洲|盟)?版|\b(?:North American|US|Chinese)\s+edition/i.test(queryIdentity);
+  const otherMarketEdition = /(?:中国|国内|北美|美国|加拿大|俄罗斯|日本|澳洲|澳大利亚)版|国行|美版|非欧(?:洲|盟)?版|(?:并非|不是|不是按|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?欧(?:洲|盟)?版|\b(?:North American|US|Chinese)\s+edition/i.test(queryIdentity);
   const nonEnglishManual = /(?:中文|日文|日语|德文|法文|俄文)(?:版|手册|说明书)|\b(?:Chinese|Japanese|German|French|Russian)[ -]language\s+manual\b/i.test(queryIdentity);
   const australianMarket = /(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版|\bAustralian\s+(?:edition|market)\b/i;
-  const uncertainAustralianMarket = /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是|是否)\s*)?(?:(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版)|\b(?:not|possibly)\s+(?:an?\s+)?Australian\s+(?:edition|market)\b/i;
+  const uncertainAustralianMarket = /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?(?:(?:澳大利亚|澳洲)(?:版|市场|规格)|澳版)|\b(?:not|possibly)\s+(?:an?\s+)?Australian\s+(?:edition|market)\b/i;
   const conflictingAustralianMarket = /(?:中国|国内|欧洲|欧盟|日本|北美|美国|加拿大|俄罗斯|新西兰)(?:版|市场|交付)|国行|美版|日版|欧版|\b(?:Chinese|European|Japanese|North American|New Zealand)\s+(?:edition|market)\b/i;
   const australianEdition = equipmentMentioned(queryIdentity, australianMarket) &&
     !uncertainAustralianMarket.test(queryIdentity) && !conflictingAustralianMarket.test(queryIdentity) && !nonEnglishManual;

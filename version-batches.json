@@ -2016,6 +2016,13 @@
       "base": "4.1.141",
       "version": "4.1.142",
       "date": "2026-12-07"
+    },
+    {
+      "id": "deere-3r-5e-printed-editions-740",
+      "kind": "knowledge",
+      "base": "4.1.142",
+      "version": "4.1.143",
+      "date": "2026-12-07"
     }
   ]
 }
