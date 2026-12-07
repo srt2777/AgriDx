@@ -50,6 +50,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_zf_mki_8_speed: '八挡ZF同步变速器',
   mf300_mki_8_speed_either: '八挡非同步变速器',
   mf300_6_speed_mechanical_shuttle: '六挡机械换向变速器',
+  mf300_mkii_12_speed: '十二挡同步MK II变速器',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
