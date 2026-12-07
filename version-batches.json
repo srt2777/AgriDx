@@ -2436,6 +2436,13 @@
       "base": "4.1.201",
       "version": "4.1.202",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-steering-opening-150-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.202",
+      "version": "4.1.203",
+      "date": "2026-12-08"
     }
   ]
 }

@@ -140,7 +140,9 @@ def check_conditions(record):
                 'mf300_independent_pto', 'mf300_single_speed_independent_pto', 'mf300_mechanical_pto_cover',
                 'mf300_front_wheel_2wd', 'mf300_front_wheel_4wd', 'mf300_pressed_front_wheel_disc',
                 'mf300_front_autolock', 'mf300_front_hydralock', 'deere_1_family_beacon', 'deere_1_family_cruise',
-                'mf300_flat_front_wheel_disc', 'mf300_standard_rear_wheels') and check_models(record.get('models')),
+                'mf300_flat_front_wheel_disc', 'mf300_standard_rear_wheels',
+                'mf300_steering_without_auxiliary_hydraulics', 'mf300_steering_with_auxiliary_hydraulics',
+                'mf300_steering_combined_pump_reservoir') and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),

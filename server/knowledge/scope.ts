@@ -1059,11 +1059,24 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const standardRearWheel = /标准(?:式|型)?(?:的)?后(?:车)?轮|普通(?:式|型)?(?:的)?后(?:车)?轮|\bstandard rear wheels?\b/i;
   const pavtRearWheel = /\bPAVT\b/i;
   const uncertainWheel = /(?:不确定|未确认|没确认|无法确认|不清楚|可能|假设)[^，。！？]{0,14}(?:轮盘|前轮|后轮|轮辐盘|两驱|四驱|[24]WD|PAVT)/i;
-  const mfWheelOption = (selected: RegExp, other: RegExp) => brand === '麦赛福格森' &&
-    !uncertainWheel.test(configurationText) && !other.test(configurationText) &&
-    equipmentMentioned(configurationText, selected) && !deniedOption(selected);
+  const mfWheelOption = (selected: RegExp, other: RegExp, text = configurationText) => brand === '麦赛福格森' &&
+    !uncertainWheel.test(text) && !other.test(text) &&
+    equipmentMentioned(text, selected) && !deniedOption(selected);
   const mfTwoWheelDrive = mfWheelOption(twoWheelDrive, fourWheelDrive);
   const mfFourWheelDrive = mfWheelOption(fourWheelDrive, twoWheelDrive);
+  const withoutAuxiliaryHydraulics = /(?:无|没有(?:安装|配备|装|配)?|(?:未|没|不)(?:安装|配备|配有|装有|带有|配|装|带))\s*辅助液压|辅助液压(?:系统)?(?:已|已经)?(?:拆除|拆下)|\b(?:without|no|not equipped with)\s+auxiliary hydraulics?\b/i;
+  const withAuxiliaryHydraulics = /(?:有|带|配|配置|配备|安装)\s*辅助液压|\bwith\s+auxiliary hydraulics?\b/i;
+  // An immediate "no auxiliary hydraulics" qualifies the hydraulic equipment, not the driven axle.
+  const steeringDriveText = configurationText.replaceAll(new RegExp(withoutAuxiliaryHydraulics, 'gi'), ' ');
+  const auxiliaryPresent = withAuxiliaryHydraulics.test(steeringDriveText);
+  const auxiliaryAbsent = withoutAuxiliaryHydraulics.test(configurationText);
+  const auxiliaryUncertain = /(?:不确定|未确认|没确认|无法确认|不清楚|是否|有无|可能|假设|并非|不是|准备|计划|想)[^，,。！？?；;]{0,16}辅助液压|\b(?:unknown|unsure|whether|possibly)\b[^,.!?;]{0,40}\bauxiliary hydraulics?\b/i;
+  const mfAuxiliarySteering = mfWheelOption(fourWheelDrive, twoWheelDrive, steeringDriveText) &&
+    !auxiliaryUncertain.test(configurationText) &&
+    auxiliaryPresent !== auxiliaryAbsent;
+  const combinedSteering = /转向泵\s*(?:与|和|及)\s*(?:储)?油箱\s*(?:一体|组合|集成)|\bcombined steering pump and (?:oil )?reservoir\b/i;
+  const separateSteering = /转向泵\s*(?:与|和|及)\s*(?:储)?油箱\s*(?:分开|分体|分置)|转向(?:泵)?\s*(?:与|和|及)\s*辅助(?:泵|液压)?(?:的)?双泵|\b(?:separate steering pump and (?:oil )?reservoir|dual steering and auxiliary pumps)\b/i;
+  const uncertainCombinedSteering = /(?:不确定|未确认|没确认|无法确认|尚未核实|不清楚|可能|假设|是否|并非|不是)[^，,。！？?；;]{0,22}转向泵\s*(?:与|和|及)\s*(?:储)?油箱|\b(?:unknown|unsure|whether|possibly|not)\b[^,.!?;]{0,35}\bcombined steering pump\b/i;
   const autolock = /\bautolock\b/i;
   const hydralock = /\bhydralock\b|前桥液压差速锁/i;
   const standardFrontDifferential = /普通(?:型|式)?前(?:桥)?差速器|标准(?:型|式)?前(?:桥)?差速器|\bstandard front differential\b/i;
@@ -1101,6 +1114,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_rear_axle_heavy', rearAxleOption(heavyRearAxle, standardRearAxle, /^mf(?:398|399)$/)],
     ['mf300_front_wheel_2wd', mfTwoWheelDrive],
     ['mf300_front_wheel_4wd', mfFourWheelDrive],
+    ['mf300_steering_without_auxiliary_hydraulics', mfAuxiliarySteering && auxiliaryAbsent],
+    ['mf300_steering_with_auxiliary_hydraulics', mfAuxiliarySteering && auxiliaryPresent],
+    ['mf300_steering_combined_pump_reservoir', brand === '麦赛福格森' &&
+      equipmentMentioned(configurationText, combinedSteering) && !deniedOption(combinedSteering) &&
+      !separateSteering.test(configurationText) && !uncertainCombinedSteering.test(configurationText)],
     ['mf300_front_autolock', mfFrontDifferential(autolock, hydralock)],
     ['mf300_front_hydralock', mfFrontDifferential(hydralock, autolock) &&
       (!mfHydralockSerial || mfHydralockSerial >= 'N04464')],
