@@ -1,0 +1,304 @@
+{
+  "independent_new": 62,
+  "resulting_formal": 64695,
+  "originals": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": {
+      "84": {
+        "physical_page": 84,
+        "printed_page": "200-1",
+        "render_sha256": "bfeb4d88d9c38b50417e3e952e11489972b8a21cb7147ee955d75872f0849895"
+      },
+      "85": {
+        "physical_page": 85,
+        "printed_page": "200-2",
+        "render_sha256": "96ea718b6e1e1ffcfa0bfe8bc5e9f7fb453e7d078c26abc75efd9d646117acfc"
+      },
+      "86": {
+        "physical_page": 86,
+        "printed_page": "200-3",
+        "render_sha256": "3866f461bee124306e1fbc40d6e59e8431e670d8af142f42d0b124b37848b6ab"
+      }
+    },
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": {
+      "75": {
+        "physical_page": 75,
+        "printed_page": "200-1",
+        "render_sha256": "debffc074b97eb22377187cc3ad4ed1c4d70f29f8636ced8cb1d2ddd16ce18be"
+      },
+      "76": {
+        "physical_page": 76,
+        "printed_page": "200-2",
+        "render_sha256": "217670bd12a9ee08e3196c425497ce12657b3eacbdf14e5ba086a54ff1e1c017"
+      },
+      "77": {
+        "physical_page": 77,
+        "printed_page": "200-3",
+        "render_sha256": "7478855d2363ec4ea871a96a8b2fe017bb39c56e74bb06290fe4c6f52fb4cb6d"
+      }
+    }
+  },
+  "references": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": {
+      "84": {
+        "primary": [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-001",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-002",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-003",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-004",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-005",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-006",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-007",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-008",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-009",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-010",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-011",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-012",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-013",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-014",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-015",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-016",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-017",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-018",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-019",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-020",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-021",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-022",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-023",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-024",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-025",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-026",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-027"
+        ],
+        "alternate": []
+      },
+      "85": {
+        "primary": [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-001",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-002",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-003",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-004",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-005",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-006",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-007",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-008",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-009",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-010",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-011",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-012",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-013",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-014",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-015",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-016",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-017",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-018",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-019",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-020"
+        ],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-027"
+        ]
+      },
+      "86": {
+        "primary": [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-003",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-004",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-007",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-010",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-011"
+        ],
+        "alternate": []
+      }
+    },
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": {
+      "75": {
+        "primary": [],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-001",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-002",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-003",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-004",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-005",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-006",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-007",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-008",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-009",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-010",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-011",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-012",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-013",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-014",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-015",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-016",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-017",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-018",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-019",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-020",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-021",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-022",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-023",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-024",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-025",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-026",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-027"
+        ]
+      },
+      "76": {
+        "primary": [
+          "KB-JD-OMTR158922-27OCT2026-MAINT-P076-001",
+          "KB-JD-OMTR158922-27OCT2026-MAINT-P076-002",
+          "KB-JD-OMTR158922-27OCT2026-MAINT-P076-003",
+          "KB-JD-OMTR158922-27OCT2026-MAINT-P076-004"
+        ],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P084-027",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-001",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-002",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-003",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-004",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-005",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-006",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-007",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-009",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-010",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-017",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-018",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-019",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-020"
+        ]
+      },
+      "77": {
+        "primary": [],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-011",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-012",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-013",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-014",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-015",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P085-016",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-001",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-002",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-003",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-004",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-005",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-006",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-007",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-008",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-009",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-010",
+          "KB-JD-OMTR158915-27OCT2026-MAINT-P086-011"
+        ]
+      }
+    }
+  },
+  "verified_pages": 6,
+  "shared_references": 57,
+  "completed_pages": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": [
+      "84",
+      "85",
+      "86"
+    ],
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": [
+      "75",
+      "76",
+      "77"
+    ]
+  },
+  "manual_sha256s": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538"
+  },
+  "agent_checks": {
+    "viewRows": 119,
+    "scopes": 296,
+    "results": {
+      "natural": 296,
+      "exact": 296,
+      "otherModel": 296,
+      "earlierSerial": 296,
+      "otherDate": 296,
+      "market": 174,
+      "wrongBookDoesNotQuote": 296
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMTR158915",
+      "text": "检查交流发电机皮带的周期是多久？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第200-1页原厂周期表列每200小时检查交流发电机皮带。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第84页，印刷第200-1页，印刷第200-1页 两册原厂保养周期表 Inspect alternator belt.。 KB-JD-OMTR158915-27OCT2026-MAINT-P084-013"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "检查前桥止推螺栓扭矩的周期是多久？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第200-1页原厂周期表列每600小时检查前桥止推螺栓扭矩。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第75页，印刷第200-1页 KB-JD-OMTR158915-27OCT2026-MAINT-P084-021"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "更换传动油和滤芯是什么周期，多少小时？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第200-1页原厂周期表列每400小时；符合传动系统保养章节所列要求时原书脚注另允许1200小时或3年更换传动油与滤芯。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第84页，印刷第200-1页，印刷第200-1页 两册原厂保养周期表 Change transmission oil and filters.。 KB-JD-OMTR158915-27OCT2026-MAINT-P084-015"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "湿润工况润滑点多久加脂？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第200-1页原厂周期表列湿润工况每10小时湿润工况润滑各油脂点。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第75页，印刷第200-1页 KB-JD-OMTR158915-27OCT2026-MAINT-P084-018"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "后PTO开关联锁原厂试验预期是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，北美册第200-2页后PTO开关检查结果原印 Engine starts but PTO is not engaged，表示发动机起动但动力输出未接合。本条适用于该册规定的试验条件。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第85页，印刷第200-2页，印刷第200-2页 Test the Rear PTO Switch 原厂结果行。 KB-JD-OMTR158915-27OCT2026-MAINT-P085-008"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "后PTO开关联锁原厂试验预期是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，出口册第200-2页后PTO开关检查结果原印 Engine must not start，表示发动机不得起动。本条适用于该册规定的试验条件。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第76页，印刷第200-2页，印刷第200-2页 Test the Rear PTO Switch 原厂结果行。 KB-JD-OMTR158922-27OCT2026-MAINT-P076-001"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "座椅开关联锁试验的结果是什么？几秒停机？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第200-2页座椅开关试验要求驻车制动锁定、静液压踏板不踩下，其原厂结果为操作者轻抬离开座面时发动机须在1秒内停机。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第85页，印刷第200-2页，印刷第200-2页 Test the Seat Switch 结果栏。 KB-JD-OMTR158915-27OCT2026-MAINT-P085-006"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "原书年检并用预混 COOL-GARD II 冷却液是多少小时周期？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第200-2页原表列按年检查并用预混 John Deere COOL-GARD II 时，冷却系统排放、冲洗与加注列于6000小时或6年。脚注b仍要求同时符合这两项维护条件。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第76页，印刷第200-2页 KB-JD-OMTR158915-27OCT2026-MAINT-P085-001"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "塑料表面用什么汽车蜡？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书选明示不含磨料的液体汽车蜡。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第77页，印刷第200-3页 KB-JD-OMTR158915-27OCT2026-MAINT-P086-002"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "塑料表面用什么汽车蜡？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书选明示不含磨料的液体汽车蜡。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 保养项目按原书所列工况和实装配置核对。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第86页，印刷第200-3页，印刷第200-3页 Clean Plastic Surfaces 或 Clean and Repair Metal Surfaces。 KB-JD-OMTR158915-27OCT2026-MAINT-P086-002"
+    }
+  ],
+  "index_errors": 0
+}

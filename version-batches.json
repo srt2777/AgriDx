@@ -2303,6 +2303,13 @@
       "base": "4.1.182",
       "version": "4.1.183",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-dated-3e-intervals-62-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.183",
+      "version": "4.1.184",
+      "date": "2026-12-08"
     }
   ]
 }
