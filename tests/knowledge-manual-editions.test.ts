@@ -324,3 +324,48 @@ test('MF300 clutch lookup keeps figure labels and service specifications tied to
     assert.ok(!resolveScope(query, machine).serviceOptions?.some(option => option.includes('clutch')), query);
   }
 });
+
+test('MF300 clutch figures distinguish neighboring callouts and twelve-speed editions', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF375' };
+  const ask = async (content: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  for (const [question, source, answer] of [
+    ['离合器分离轴承图 TL255 编号3是什么？', /P106-013/, /编号 3 标示.*轴承座/],
+    ['离合器分离轴承图 TL255 编号4是什么？', /P106-014/, /编号 4 标示.*分离轴承/],
+    ['十二挡离合器改型摩擦盘和压盘的匹配起点，维修手册写什么？', /P104-001/, /V23100/],
+  ] as const) {
+    const reply = await ask(question);
+    assert.match(reply.understanding, answer);
+    assert.match(reply.sourceNote, source);
+  }
+  for (const query of ['八挡变速器', '十二挡还是八挡', '未确认是否是十二挡变速器']) {
+    assert.ok(!resolveScope(query, machine).serviceOptions?.includes('mf300_12_speed'), query);
+  }
+});
+
+test('MF300 non-synchronized transmission lookups cite the MK I figures and preserve original conflicts', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF375' };
+  const ask = async (content: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  for (const [question, answer, source] of [
+    ['八挡非同步变速箱在手册中有几个倒挡？', /4 个倒挡.*2 个倒挡/, /PDF物理第117页/],
+    ['八挡非同步变速箱的专用工具 KM-F1004 是什么？', /输入轴密封保护套/, /P117-010/],
+    ['八挡非同步变速箱图 TL228 编号16是什么零件？', /编号 16 标示动力输出前轴承座/, /P118-016/],
+    ['维修手册的八挡非同步变速箱与发动机连接螺栓扭矩多少？', /100–130.*75 N·m/, /PDF物理第117页.*PDF物理第101页/],
+  ] as const) {
+    const reply = await ask(question);
+    assert.match(reply.understanding, answer);
+    assert.match(reply.sourceNote, source);
+  }
+  for (const query of ['八挡同步 ZF 变速器', '未确认是否是八挡非同步变速箱', '八挡非同步还是八挡同步']) {
+    assert.ok(!resolveScope(query, machine).serviceOptions?.includes('mf300_mki_8_speed'), query);
+  }
+});

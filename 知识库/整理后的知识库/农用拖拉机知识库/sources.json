@@ -1814,7 +1814,8 @@
       "166": "2026-10-15两轮自动图文复核；所引条目编号与正文主题见本批知识卡",
       "167": "2026-10-16人工目视核对本批故障表行列；ENGINE TROUBLESHOOTING／Engine overheats；印刷141",
       "168": "2026-10-16人工目视核对本批故障表行列；TROUBLESHOOTING／Engine not overheated, but engine warning indicator on；印刷142",
-      "169": "2026-10-16人工目视核对本批故障表行列；POWER TRAIN TROUBLE SHOOTING；印刷143"
+      "169": "2026-10-16人工目视核对本批故障表行列；POWER TRAIN TROUBLE SHOOTING；印刷143",
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
     },
     "sha256": "4de4da9a6fca0c34314168e02cb7fa1d711a92b0c36fe58e856f7741a20edc74",
     "bytes": 5295,
@@ -12969,7 +12970,8 @@
       "43": "印刷第41页，日检及 CAB 限定",
       "122": "印刷第120页，油水分离器、机油尺及传动油尺",
       "150": "印刷第148页，发动机故障表及未过热告警",
-      "151": "印刷第149页，传动报码"
+      "151": "印刷第149页，传动报码",
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
     },
     "required_market": "US",
     "emission_stage_unknown": true,
@@ -17486,9 +17488,9 @@
       "100": "Émission 1 原印离合器，6A-02。",
       "101": "Émission 1 原印离合器，6A-03。",
       "102": "Émission 1 原印离合器，6A-04。",
-      "103": "目视核对 第6章 A节主摩擦盘改型，MF350、MF355、MF360 小节、第6章 A节单离合器说明，TL251",
-      "104": "目视核对 第6章 A节主摩擦盘改型，MF365、MF375、MF390 小节、第6章 A节主摩擦盘改型，MF398 小节、第6章 A节离合诊断表，分离故障行、第6章 A节离合诊断表，打滑行",
-      "105": "目视核对 第6章 A节踏板自由行程规格与 6A-01 调整、第6章 A节踏板高度，图 TL253",
+      "103": "Émission 2 原印离合器，6A-05。",
+      "104": "Émission 2 原印离合器，6A-06。",
+      "105": "Émission 1 原印离合器，6A-07。",
       "173": "目视核对 第7章 E节 12 速 Multi-Power Mk II 工作压力栏、第7章 E节 12 速 Multi-Power Mk II 规格与工作特性",
       "174": "目视核对 第7章 E节 12 速 Multi-Power Mk II 规格与工作特性",
       "5": "印刷第 1A-2 页，分组规格和图表逐行核对。印刷第 1A-2 页，MF350/355/360 规格表逐行核对。",
@@ -17576,7 +17578,19 @@
       "96": "Émission 1 原印供油系统，5B-07。",
       "97": "Émission 1 原印供油系统，5B-08。",
       "98": "Émission 1 原印离合器，第6章章扉无印刷页码。",
-      "99": "Émission 2 原印离合器，6A-01。"
+      "99": "Émission 2 原印离合器，6A-01。",
+      "106": "Émission 1 原印离合器，6A-08。",
+      "107": "Émission 1 原印离合器，6A-09。",
+      "108": "Émission 1 原印离合器，6A-10。",
+      "109": "Émission 1 原印离合器，6A-11。",
+      "110": "Émission 1 原印离合器，6A-12。",
+      "111": "Émission 1 原印第6A节，印刷第6A-13页。",
+      "112": "Émission 1 原印第6A节，印刷第6A-14页。",
+      "113": "Émission 1 原印第6A节，印刷第6A-15页。",
+      "115": "Émission 1 原印第7章目录，第7章章扉无印刷页码。",
+      "117": "Émission 1 原印第7A节八挡非同步 MK I，印刷第7A-2页。",
+      "116": "Émission 1 原印第7A节八挡非同步 MK I，印刷第7A-1页。",
+      "118": "Émission 1 原印第7A节八挡非同步 MK I，印刷第7A-3页。"
     }
   },
   {
@@ -18784,7 +18798,8 @@
     "require_explicit_brand": true,
     "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/Kubota-M40-3C782-9971-2.md",
     "verified_pdf_pages": {
-      "1": "原厂封面确认 English (U.S.A.)，册号 3C782-9971-2，原印 2008 年，机型 M8540、M9540。"
+      "1": "原厂封面确认 English (U.S.A.)，册号 3C782-9971-2，原印 2008 年，机型 M8540、M9540。",
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
     },
     "status": "原件封面与同一文件中独立册的页段已核对。",
     "required_market": "US"
@@ -22981,5 +22996,276 @@
     "status": "原件封面及已登记目录页核对。",
     "download_url": "https://techpubs.deere.com/api/download/free",
     "required_market": "NA"
+  },
+  {
+    "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+    "brand": "久保田",
+    "model": "M6S-111、M6L-111、M6H-101",
+    "models": [
+      "M6S-111",
+      "M6L-111",
+      "M6H-101"
+    ],
+    "model_ids": [
+      "M6S-111",
+      "M6L-111",
+      "M6H-101"
+    ],
+    "title": "Kubota Tractor Operator’s Manual 3N840-9971-5",
+    "version": "3N840-9971-5 美国版（英文）",
+    "language": "英语",
+    "scope_boundary": "美国英文原印 3N840-9971-5，适用 M6S-111、M6L-111、M6H-101。对应各自实机配装。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。",
+    "title_status": "已核对",
+    "title_evidence": "物理第 1 页原厂封面款次、整机型号和 English (U.S.A.)。",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "status": "封面和缩略语表已核对。",
+    "storage_type": "link_and_source_record",
+    "require_explicit_brand": true,
+    "required_market": "US",
+    "path": "知识库/原始农机说明书/久保田/3N840-9971-5/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-m6s-111-m6l-111-m6h-101-operator-manual",
+    "download_url": "https://www.gartontractor.com/manual-files/5944509106c41b6d11d43355fdaa3342b446aec1aa60198119a2a9a27fb46850/kubota-m6s-111-m6l-111-m6h-101-operator-manual.pdf",
+    "sha256": "aa04c6ae1459d61189a03f460e0ec501ec927c8c6ad5d882e4f1dd6ee810befd",
+    "bytes": 513,
+    "manual_sha256": "5944509106c41b6d11d43355fdaa3342b446aec1aa60198119a2a9a27fb46850",
+    "manual_pdf_pages": 202,
+    "manual_bytes": 4148257,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/久保田美国版缩略语.md",
+    "verified_pdf_pages": {
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
+    }
+  },
+  {
+    "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+    "brand": "久保田",
+    "model": "M4N-071、M5N-091、M5N-111",
+    "models": [
+      "M4N-071",
+      "M5N-091",
+      "M5N-111"
+    ],
+    "model_ids": [
+      "M4N-071",
+      "M5N-091",
+      "M5N-111"
+    ],
+    "title": "Kubota Tractor Operator’s Manual 3B881-9972-6",
+    "version": "3B881-9972-6 美国版（英文）",
+    "language": "英语",
+    "scope_boundary": "美国英文原印 3B881-9972-6，适用 M4N-071、M5N-091、M5N-111。原厂窄体机范围。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。",
+    "title_status": "已核对",
+    "title_evidence": "物理第 1 页原厂封面款次、整机型号和 English (U.S.A.)。",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "status": "封面和缩略语表已核对。",
+    "storage_type": "link_and_source_record",
+    "require_explicit_brand": true,
+    "required_market": "US",
+    "path": "知识库/原始农机说明书/久保田/3B881-9972-6/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-m4n-071-m5n-091-m5n-111-operator-manual",
+    "download_url": "https://www.gartontractor.com/manual-files/7f648ca5c6e07da015d30d154aedf89195e86dcdb60315a00c3ce943b7bf4ecc/kubota-m4n-071-m5n-091-m5n-111-operator-manual.pdf",
+    "sha256": "15f296beb22686d6a4451dbd2cacfa0c1f855b022f2774f3d0aab110489e6fc6",
+    "bytes": 510,
+    "manual_sha256": "7f648ca5c6e07da015d30d154aedf89195e86dcdb60315a00c3ce943b7bf4ecc",
+    "manual_pdf_pages": 177,
+    "manual_bytes": 19067180,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/久保田美国版缩略语.md",
+    "verified_pdf_pages": {
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
+    }
+  },
+  {
+    "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+    "brand": "久保田",
+    "model": "M6-101、M6-111、M6-131、M6-141",
+    "models": [
+      "M6-101",
+      "M6-111",
+      "M6-131",
+      "M6-141"
+    ],
+    "model_ids": [
+      "M6-101",
+      "M6-111",
+      "M6-131",
+      "M6-141"
+    ],
+    "title": "Kubota Tractor Operator’s Manual 3S255-9971-6",
+    "version": "3S255-9971-6 美国版（英文）",
+    "language": "英语",
+    "scope_boundary": "美国英文原印 3S255-9971-6，适用 M6-101、M6-111、M6-131、M6-141。对应各自实机配装。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。",
+    "title_status": "已核对",
+    "title_evidence": "物理第 1 页原厂封面款次、整机型号和 English (U.S.A.)。",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "status": "封面和缩略语表已核对。",
+    "storage_type": "link_and_source_record",
+    "require_explicit_brand": true,
+    "required_market": "US",
+    "path": "知识库/原始农机说明书/久保田/3S255-9971-6/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-m6-101-m6-141-operator-manual",
+    "download_url": "https://www.gartontractor.com/manual-files/b5fd1c5256fe8fff491cc29e9b15836cb6297dd4557810ac5ef7513f40b352c5/kubota-m6-101-m6-141-operator-manual.pdf",
+    "sha256": "2c76bfa4f42d7ce2e0989ba4026f2ad83b10491b82defc7c17fe17d00befe097",
+    "bytes": 509,
+    "manual_sha256": "b5fd1c5256fe8fff491cc29e9b15836cb6297dd4557810ac5ef7513f40b352c5",
+    "manual_pdf_pages": 224,
+    "manual_bytes": 22077314,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/久保田美国版缩略语.md",
+    "verified_pdf_pages": {
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
+    }
+  },
+  {
+    "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+    "brand": "久保田",
+    "model": "M6-101、M6-111、M6-131、M6-141",
+    "models": [
+      "M6-101",
+      "M6-111",
+      "M6-131",
+      "M6-141"
+    ],
+    "model_ids": [
+      "M6-101",
+      "M6-111",
+      "M6-131",
+      "M6-141"
+    ],
+    "title": "Kubota Tractor Operator’s Manual 3S205-9971-9",
+    "version": "3S205-9971-9 美国版（英文）",
+    "language": "英语",
+    "scope_boundary": "美国英文原印 3S205-9971-9，适用 M6-101、M6-111、M6-131、M6-141。对应各自实机配装。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。",
+    "title_status": "已核对",
+    "title_evidence": "物理第 1 页原厂封面款次、整机型号和 English (U.S.A.)。",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "status": "封面和缩略语表已核对。",
+    "storage_type": "link_and_source_record",
+    "require_explicit_brand": true,
+    "required_market": "US",
+    "path": "知识库/原始农机说明书/久保田/3S205-9971-9/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-m6-101-m6-111-m6-131-m6-141-3s205-9971-9-operator-manual",
+    "download_url": "https://www.gartontractor.com/manual-files/c97e05c2e29709840a152f6cdaf7a9071c86915fd29fefc0bb5853835cd20144/kubota-m6-101-m6-111-m6-131-m6-141-3s205-9971-9-operator-manual.pdf",
+    "sha256": "1f6a54b92965ee3c4c096a5fc02e09492e3c7c11bf7cb3baf32b6de0f70edc79",
+    "bytes": 536,
+    "manual_sha256": "c97e05c2e29709840a152f6cdaf7a9071c86915fd29fefc0bb5853835cd20144",
+    "manual_pdf_pages": 209,
+    "manual_bytes": 12190007,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/久保田美国版缩略语.md",
+    "verified_pdf_pages": {
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
+    }
+  },
+  {
+    "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+    "brand": "久保田",
+    "model": "M6060、M7060",
+    "models": [
+      "M6060",
+      "M7060"
+    ],
+    "model_ids": [
+      "M6060",
+      "M7060"
+    ],
+    "title": "Kubota Tractor Operator’s Manual 3C631-9972-4",
+    "version": "3C631-9972-4 美国版（英文）",
+    "language": "英语",
+    "scope_boundary": "美国英文原印 3C631-9972-4，适用 M6060、M7060。驾驶室型。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。",
+    "title_status": "已核对",
+    "title_evidence": "物理第 1 页原厂封面款次、整机型号和 English (U.S.A.)。",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "status": "封面和缩略语表已核对。",
+    "storage_type": "link_and_source_record",
+    "require_explicit_brand": true,
+    "required_market": "US",
+    "path": "知识库/原始农机说明书/久保田/3C631-9972-4/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-m6060-m7060-cab-operator-manual",
+    "download_url": "https://www.gartontractor.com/manual-files/cf3956218d9ad7a18c6a67a65b0e48bb666b79e6558db752b4063b9458f91d8b/kubota-m6060-m7060-cab-operator-manual.pdf",
+    "sha256": "b268f68fbebc5deb656aab47dba675b8b5f0f49580debbba1373a2b565e04ae9",
+    "bytes": 479,
+    "manual_sha256": "cf3956218d9ad7a18c6a67a65b0e48bb666b79e6558db752b4063b9458f91d8b",
+    "manual_pdf_pages": 147,
+    "manual_bytes": 17632855,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/久保田美国版缩略语.md",
+    "verified_pdf_pages": {
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
+    }
+  },
+  {
+    "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+    "brand": "久保田",
+    "model": "L47TL、M62TL",
+    "models": [
+      "L47TL",
+      "M62TL"
+    ],
+    "model_ids": [
+      "L47TL",
+      "M62TL"
+    ],
+    "title": "Kubota Tractor Operator’s Manual 32821-1957-8",
+    "version": "32821-1957-8 美国版（英文）",
+    "language": "英语",
+    "scope_boundary": "美国英文原印 32821-1957-8，适用 L47TL、M62TL。原书列 TL 后缀。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。",
+    "title_status": "已核对",
+    "title_evidence": "物理第 1 页原厂封面款次、整机型号和 English (U.S.A.)。",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "status": "封面和缩略语表已核对。",
+    "storage_type": "link_and_source_record",
+    "require_explicit_brand": true,
+    "required_market": "US",
+    "path": "知识库/原始农机说明书/久保田/32821-1957-8/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-l47-m62-operator-manual",
+    "download_url": "https://www.gartontractor.com/manual-files/d23713cf11751ada463fd21bb0d6568710a1ac3f08b2a61b6ce9a8f59c4f2aa6/kubota-l47-m62-operator-manual.pdf",
+    "sha256": "aac7d4d4285d9fa35968bfbd9d73e16aad136ca3e7e9696442df8ef00a8ba2b6",
+    "bytes": 478,
+    "manual_sha256": "d23713cf11751ada463fd21bb0d6568710a1ac3f08b2a61b6ce9a8f59c4f2aa6",
+    "manual_pdf_pages": 163,
+    "manual_bytes": 17206984,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/久保田美国版缩略语.md",
+    "verified_pdf_pages": {
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
+    }
+  },
+  {
+    "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+    "brand": "久保田",
+    "model": "M5-091、M5-111",
+    "models": [
+      "M5-091",
+      "M5-111"
+    ],
+    "model_ids": [
+      "M5-091",
+      "M5-111"
+    ],
+    "title": "Kubota Tractor Operator’s Manual 3B791-9971-7",
+    "version": "3B791-9971-7 美国版（英文）",
+    "language": "英语",
+    "scope_boundary": "美国英文原印 3B791-9971-7，适用 M5-091、M5-111。驾驶室型。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。",
+    "title_status": "已核对",
+    "title_evidence": "物理第 1 页原厂封面款次、整机型号和 English (U.S.A.)。",
+    "document_type": "拖拉机使用说明书",
+    "role": "整机操作与保养",
+    "status": "封面和缩略语表已核对。",
+    "storage_type": "link_and_source_record",
+    "require_explicit_brand": true,
+    "required_market": "US",
+    "path": "知识库/原始农机说明书/久保田/3B791-9971-7/来源记录.md",
+    "url": "https://www.gartontractor.com/resources/manuals/kubota-m5-091-m5-111-cab-operator-manual-3b791-9971-7",
+    "download_url": "https://www.gartontractor.com/manual-files/fedec7347630d0498dca80f0376e07ff49c7c193b39cd81a8f83df6bfc9dbc4c/kubota-m5-091-m5-111-cab-operator-manual-3b791-9971-7.pdf",
+    "sha256": "4e0573ca5c3dea224fc321bad2b5f4efcbe70b9f4526c1b4d3bdd1325590be49",
+    "bytes": 496,
+    "manual_sha256": "fedec7347630d0498dca80f0376e07ff49c7c193b39cd81a8f83df6bfc9dbc4c",
+    "manual_pdf_pages": 168,
+    "manual_bytes": 10017791,
+    "knowledge_path": "知识库/整理后的知识库/农用拖拉机知识库/机型知识卡/20261205-手册拆分/久保田美国版缩略语.md",
+    "verified_pdf_pages": {
+      "2": "原厂术语表所在原件页，无印刷页码，校对形状、两列位置和原文。"
+    }
   }
 ]

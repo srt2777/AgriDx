@@ -58,8 +58,17 @@ test('catalogue adds learning and archive counts while preserving archive-only h
   assert.equal(catalog.selected, undefined);
   assert.ok(catalog.limitations.some((line) => line.includes('尚未实现')));
   assert.ok(catalog.limitations.some((line) => line.includes('分层计数不可相加')));
-  const directory = JSON.stringify(catalog);
-  assert.ok(archive.every((chunk) => !directory.includes(JSON.stringify(chunk.text).slice(1, -1))),
+  const shortestBody = archive.reduce((minimum, chunk) => Math.min(minimum, chunk.text.length), Infinity);
+  const candidateStrings = new Set<string>();
+  JSON.stringify(catalog, (key, value: unknown) => {
+    if (key.length >= shortestBody) candidateStrings.add(key);
+    if (typeof value === 'string' && value.length >= shortestBody) candidateStrings.add(value);
+    return value;
+  });
+  // An archived Markdown body can only occur inside a JSON string. Search
+  // those strings instead of rescanning the serialized catalog for each fact.
+  const candidates = [...candidateStrings];
+  assert.ok(archive.every(({ text }) => candidates.every(value => !value.includes(text))),
     'directory does not duplicate the fact bodies as the archive grows');
 });
 

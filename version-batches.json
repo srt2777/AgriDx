@@ -2058,6 +2058,27 @@
       "base": "4.1.147",
       "version": "4.1.148",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-clutch-body-98-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.148",
+      "version": "4.1.149",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-clutch-mki-94-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.149",
+      "version": "4.1.150",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "kubota-ten-english-glossary-20261207",
+      "kind": "knowledge",
+      "base": "4.1.150",
+      "version": "4.1.151",
+      "date": "2026-12-07"
     }
   ]
 }

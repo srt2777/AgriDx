@@ -43,6 +43,10 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_dual_clutch: '双级离合器',
   mf300_clutch_305: '305毫米离合器',
   mf300_clutch_330: '330毫米离合器',
+  mf300_12_speed: '十二挡变速器',
+  mf300_single_clutch_305: '305毫米单级离合器',
+  mf300_mki_8_speed: '八挡非同步变速器',
+  mf300_mki_8_speed_dual_clutch: '八挡非同步变速器双级离合器',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
