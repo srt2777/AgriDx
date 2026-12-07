@@ -1,0 +1,627 @@
+{
+  "entries": 47,
+  "resulting_formal": 72917,
+  "pages": {
+    "SRC-JD-OMTR134964-F3-MX": {
+      "97": {
+        "primary": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P01-004",
+          "KB-JD-6E-SCV-P01-005",
+          "KB-JD-6E-SCV-P01-006",
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P01-044"
+        ],
+        "shared": [],
+        "full": true
+      },
+      "98": {
+        "primary": [
+          "KB-JD-6E-SCV-P02-009",
+          "KB-JD-6E-SCV-P02-010",
+          "KB-JD-6E-SCV-P02-011",
+          "KB-JD-6E-SCV-P02-012",
+          "KB-JD-6E-SCV-P02-013",
+          "KB-JD-6E-SCV-P02-014",
+          "KB-JD-6E-SCV-P02-015",
+          "KB-JD-6E-SCV-P02-016",
+          "KB-JD-6E-SCV-P02-017",
+          "KB-JD-6E-SCV-P02-018"
+        ],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P01-044"
+        ],
+        "full": true
+      },
+      "99": {
+        "primary": [
+          "KB-JD-6E-SCV-P03-019",
+          "KB-JD-6E-SCV-P03-020",
+          "KB-JD-6E-SCV-P03-021",
+          "KB-JD-6E-SCV-P03-022",
+          "KB-JD-6E-SCV-P03-045",
+          "KB-JD-6E-SCV-P03-046",
+          "KB-JD-6E-SCV-P03-047"
+        ],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P02-012"
+        ],
+        "full": true
+      },
+      "100": {
+        "primary": [
+          "KB-JD-6E-SCV-P04-023",
+          "KB-JD-6E-SCV-P04-024",
+          "KB-JD-6E-SCV-P04-025",
+          "KB-JD-6E-SCV-P04-026",
+          "KB-JD-6E-SCV-P04-027",
+          "KB-JD-6E-SCV-P04-039",
+          "KB-JD-6E-SCV-P04-040",
+          "KB-JD-6E-SCV-P04-041"
+        ],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P03-019",
+          "KB-JD-6E-SCV-P03-022",
+          "KB-JD-6E-SCV-P03-047"
+        ],
+        "full": false
+      },
+      "101": {
+        "primary": [
+          "KB-JD-6E-SCV-P05-028",
+          "KB-JD-6E-SCV-P05-029",
+          "KB-JD-6E-SCV-P05-030",
+          "KB-JD-6E-SCV-P05-031",
+          "KB-JD-6E-SCV-P05-032",
+          "KB-JD-6E-SCV-P05-033",
+          "KB-JD-6E-SCV-P05-034",
+          "KB-JD-6E-SCV-P05-035"
+        ],
+        "shared": [
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P04-025",
+          "KB-JD-6E-SCV-P04-027"
+        ],
+        "full": true
+      },
+      "102": {
+        "primary": [
+          "KB-JD-6E-SCV-P06-036",
+          "KB-JD-6E-SCV-P06-037",
+          "KB-JD-6E-SCV-P06-038"
+        ],
+        "shared": [
+          "KB-JD-6E-SCV-P05-033",
+          "KB-JD-6E-SCV-P05-034",
+          "KB-JD-6E-SCV-P05-035",
+          "KB-JD-6E-SCV-P04-039",
+          "KB-JD-6E-SCV-P04-040",
+          "KB-JD-6E-SCV-P04-041"
+        ],
+        "full": false
+      }
+    },
+    "SRC-JD-OMTR134974-F3-AR": {
+      "93": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P01-004",
+          "KB-JD-6E-SCV-P01-005",
+          "KB-JD-6E-SCV-P01-006",
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P01-044"
+        ],
+        "full": true
+      },
+      "94": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P02-009",
+          "KB-JD-6E-SCV-P02-010",
+          "KB-JD-6E-SCV-P02-011",
+          "KB-JD-6E-SCV-P02-012",
+          "KB-JD-6E-SCV-P02-013",
+          "KB-JD-6E-SCV-P02-014",
+          "KB-JD-6E-SCV-P02-015",
+          "KB-JD-6E-SCV-P02-016",
+          "KB-JD-6E-SCV-P02-017",
+          "KB-JD-6E-SCV-P02-018",
+          "KB-JD-6E-SCV-P01-044"
+        ],
+        "full": true
+      },
+      "95": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P02-012",
+          "KB-JD-6E-SCV-P03-019",
+          "KB-JD-6E-SCV-P03-020",
+          "KB-JD-6E-SCV-P03-021",
+          "KB-JD-6E-SCV-P03-022",
+          "KB-JD-6E-SCV-P03-045",
+          "KB-JD-6E-SCV-P03-046"
+        ],
+        "full": true
+      },
+      "96": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P03-019",
+          "KB-JD-6E-SCV-P03-020",
+          "KB-JD-6E-SCV-P03-021",
+          "KB-JD-6E-SCV-P03-022",
+          "KB-JD-6E-SCV-P04-023",
+          "KB-JD-6E-SCV-P04-024",
+          "KB-JD-6E-SCV-P04-025",
+          "KB-JD-6E-SCV-P04-026",
+          "KB-JD-6E-SCV-P04-027",
+          "KB-JD-6E-SCV-P04-039",
+          "KB-JD-6E-SCV-P04-040",
+          "KB-JD-6E-SCV-P04-041",
+          "KB-JD-6E-SCV-P03-047"
+        ],
+        "full": false
+      },
+      "97": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P04-025",
+          "KB-JD-6E-SCV-P04-027",
+          "KB-JD-6E-SCV-P05-028",
+          "KB-JD-6E-SCV-P05-029",
+          "KB-JD-6E-SCV-P05-030",
+          "KB-JD-6E-SCV-P05-031",
+          "KB-JD-6E-SCV-P05-032",
+          "KB-JD-6E-SCV-P05-033",
+          "KB-JD-6E-SCV-P05-034",
+          "KB-JD-6E-SCV-P05-035"
+        ],
+        "full": true
+      },
+      "98": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P05-033",
+          "KB-JD-6E-SCV-P05-034",
+          "KB-JD-6E-SCV-P05-035",
+          "KB-JD-6E-SCV-P06-036",
+          "KB-JD-6E-SCV-P06-037",
+          "KB-JD-6E-SCV-P06-038",
+          "KB-JD-6E-SCV-P04-039",
+          "KB-JD-6E-SCV-P04-040",
+          "KB-JD-6E-SCV-P04-041"
+        ],
+        "full": false
+      }
+    },
+    "SRC-JD-OMSU65868-C2-AR": {
+      "90": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P01-004",
+          "KB-JD-6E-SCV-P01-005",
+          "KB-JD-6E-SCV-P01-006",
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P01-044"
+        ],
+        "full": true
+      },
+      "91": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P02-009",
+          "KB-JD-6E-SCV-P02-010",
+          "KB-JD-6E-SCV-P02-011",
+          "KB-JD-6E-SCV-P02-012",
+          "KB-JD-6E-SCV-P02-013",
+          "KB-JD-6E-SCV-P02-014",
+          "KB-JD-6E-SCV-P02-015",
+          "KB-JD-6E-SCV-P02-016",
+          "KB-JD-6E-SCV-P02-017",
+          "KB-JD-6E-SCV-P02-018",
+          "KB-JD-6E-SCV-P01-044"
+        ],
+        "full": true
+      },
+      "92": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P02-012",
+          "KB-JD-6E-SCV-P03-019",
+          "KB-JD-6E-SCV-P03-020",
+          "KB-JD-6E-SCV-P03-021",
+          "KB-JD-6E-SCV-P03-022",
+          "KB-JD-6E-SCV-P03-045",
+          "KB-JD-6E-SCV-P03-046"
+        ],
+        "full": true
+      },
+      "93": {
+        "primary": [
+          "KB-JD-6E-SCV-P04-042",
+          "KB-JD-6E-SCV-P04-043"
+        ],
+        "shared": [
+          "KB-JD-6E-SCV-P01-001",
+          "KB-JD-6E-SCV-P01-002",
+          "KB-JD-6E-SCV-P01-003",
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P03-019",
+          "KB-JD-6E-SCV-P03-020",
+          "KB-JD-6E-SCV-P03-021",
+          "KB-JD-6E-SCV-P03-022",
+          "KB-JD-6E-SCV-P04-023",
+          "KB-JD-6E-SCV-P04-024",
+          "KB-JD-6E-SCV-P04-025",
+          "KB-JD-6E-SCV-P04-026",
+          "KB-JD-6E-SCV-P04-027",
+          "KB-JD-6E-SCV-P04-039",
+          "KB-JD-6E-SCV-P04-040",
+          "KB-JD-6E-SCV-P03-047"
+        ],
+        "full": true
+      },
+      "94": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P01-007",
+          "KB-JD-6E-SCV-P01-008",
+          "KB-JD-6E-SCV-P04-025",
+          "KB-JD-6E-SCV-P04-027",
+          "KB-JD-6E-SCV-P05-028",
+          "KB-JD-6E-SCV-P05-029",
+          "KB-JD-6E-SCV-P05-030",
+          "KB-JD-6E-SCV-P05-031",
+          "KB-JD-6E-SCV-P05-032",
+          "KB-JD-6E-SCV-P05-033",
+          "KB-JD-6E-SCV-P05-034",
+          "KB-JD-6E-SCV-P05-035"
+        ],
+        "full": true
+      },
+      "95": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-SCV-P05-033",
+          "KB-JD-6E-SCV-P05-034",
+          "KB-JD-6E-SCV-P05-035",
+          "KB-JD-6E-SCV-P06-036",
+          "KB-JD-6E-SCV-P06-037",
+          "KB-JD-6E-SCV-P06-038",
+          "KB-JD-6E-SCV-P04-039",
+          "KB-JD-6E-SCV-P04-040",
+          "KB-JD-6E-SCV-P04-042",
+          "KB-JD-6E-SCV-P04-043"
+        ],
+        "full": true
+      }
+    }
+  },
+  "originals": {
+    "SRC-JD-OMTR134964-F3-MX": {
+      "manual": "OMTR134964",
+      "issue": "F3",
+      "sha256": "6118fc63b37b5d52af9c1cc6913ca85f059853790e482fd7dfa9d9b6504b6d30",
+      "pages": {
+        "97": {
+          "folio": "70B-1",
+          "body_sha256": "2c45c2edea4c6e8411d4561a757ff28dedf9d32d0d9975850aa4e69509b643c4",
+          "original_image_sha256": "b416d72981d331acb49bcae74697364ab1e610be0870dd71f9bbc1162b1b7f04",
+          "full": true
+        },
+        "98": {
+          "folio": "70B-2",
+          "body_sha256": "5edae5244d1d27611f2066d2a3acbb2a9b0cf0a7e1e25b141d83a17c72780c66",
+          "original_image_sha256": "c340033533f0f96b2d86495c8457a09f31554d9f368851affb34d52c9b804e08",
+          "full": true
+        },
+        "99": {
+          "folio": "70B-3",
+          "body_sha256": "37225e4afbf3f7f55f44f3c608ffb90ad7982acec02f35095b3d34c86cb2257c",
+          "original_image_sha256": "fdbae5f8f6504e13d0ce836625207a7390389b129af0e1a13621d5695a5bb57f",
+          "full": true
+        },
+        "100": {
+          "folio": "70B-4",
+          "body_sha256": "e3959a0ffd570ac470a81fb18cae44085569cb014751e9c680abb9a96336fcad",
+          "original_image_sha256": "f11f1e7c466425cbbc6159117f59e1a8e4bad1e8069fbb8470a302876e43b659",
+          "full": false,
+          "pending": "APY82693 红黄接口的照片字母与图注不同，等待厂家勘误或适用实机证据。"
+        },
+        "101": {
+          "folio": "70B-5",
+          "body_sha256": "1463d0e5d328672d08e7ef8f3d5cdb73337625e4c1859d2576dcead1cf7e220e",
+          "original_image_sha256": "77d4e879310c0c780b27e12847501e8346ca56ce0978600acf0c9055ff4984cf",
+          "full": true
+        },
+        "102": {
+          "folio": "70B-6",
+          "body_sha256": "2b356c43b8117c0e42e21c3d6885154defb5cd2a6cdcf2e5b982d93b26eade91",
+          "original_image_sha256": "a2181f1b671566fd0c7b6bf45c644d085d10419f0109adc6f1cd89a88b6d809f",
+          "full": false,
+          "pending": "APY82693 红黄接口的照片字母与图注不同，等待厂家勘误或适用实机证据。"
+        }
+      }
+    },
+    "SRC-JD-OMTR134974-F3-AR": {
+      "manual": "OMTR134974",
+      "issue": "F3",
+      "sha256": "1369beaac0a1e5f281cb2ca95a4f095f87e2d88eb5ba119d6f95bd23d4646f09",
+      "pages": {
+        "93": {
+          "folio": "70B-1",
+          "body_sha256": "a562fc3d9c400196fe7b8f1f6e1e2dadea6ec7272db7aca7eb7f05ecee50d88f",
+          "original_image_sha256": "7db6cf2bdc31ec95850de6acebf6895b6ebb8130015ff197f2d3840c4230d4ba",
+          "full": true
+        },
+        "94": {
+          "folio": "70B-2",
+          "body_sha256": "18bcc80a239218b47a8ef96e7c13eca3b16452cad11cf48c6cc2336bcf944c91",
+          "original_image_sha256": "23710170177bea4604b7b0809153e871371e10d92e436ebbce62aa722006477d",
+          "full": true
+        },
+        "95": {
+          "folio": "70B-3",
+          "body_sha256": "2a772c9f9f189f66b12667e3e068523490c9c398ac3b6947ab8e2e78a5259969",
+          "original_image_sha256": "215092c0d5751baca0f0f9e4b7d32a1c77e9897da93ab92214663e6079fd1838",
+          "full": true
+        },
+        "96": {
+          "folio": "70B-4",
+          "body_sha256": "e559d78c37761cb3a146bd4434001dc927166bad21ba2fc6b8b7f44385643b94",
+          "original_image_sha256": "8929a665f6a29593f1e68c2b135deca1f6ded19ba988a67cbd513eda6989b378",
+          "full": false,
+          "pending": "APY82693 红黄接口的照片字母与图注不同，等待厂家勘误或适用实机证据。"
+        },
+        "97": {
+          "folio": "70B-5",
+          "body_sha256": "7899cd53b671e2893739e3c2dbcd712deee110f9159456033ea096764f5492df",
+          "original_image_sha256": "056045304bb73972b91081fc42311f0224e1b90f0269369c9b99f6aaf4a00ea3",
+          "full": true
+        },
+        "98": {
+          "folio": "70B-6",
+          "body_sha256": "56f87bd0c080621b6c93e1eb40e0e6d837bb43cbac84eef94f90f20f6f33ea4f",
+          "original_image_sha256": "155a2716555c8736eb6f8b13d1f0eede0ffb155ac549860ba187900bebaa770e",
+          "full": false,
+          "pending": "APY82693 红黄接口的照片字母与图注不同，等待厂家勘误或适用实机证据。"
+        }
+      }
+    },
+    "SRC-JD-OMSU65868-C2-AR": {
+      "manual": "OMSU65868",
+      "issue": "C2",
+      "sha256": "5952b2031a87de4dbff683e1e64b21a18c24579f85f6afd7807b459e0e82019d",
+      "pages": {
+        "90": {
+          "folio": "70B-1",
+          "body_sha256": "72045efbf2d02eb02085e5ba44c7438135a318a5ada13fba20b242d22d227060",
+          "original_image_sha256": "01186af39f90362ec30e3391c1f662cdd9273199e59a2f70a314128594bf9e06",
+          "full": true
+        },
+        "91": {
+          "folio": "70B-2",
+          "body_sha256": "19bdeaf9a16a45b1bffa036d892421a7fe366d83a9e4689df56cc41c05baa25d",
+          "original_image_sha256": "712b2e331c114c949c1ddaa387c0643f5239f8f7d66d61cae531a39afbc887b6",
+          "full": true
+        },
+        "92": {
+          "folio": "70B-3",
+          "body_sha256": "f2579883dc0b4c564331851cbb28b8011c16a37a7823c4f0dc382e5a3672d15c",
+          "original_image_sha256": "28558ee5893b1170f3be29052953b63b7babd2efe4978cfe7563a51daeddf6f4",
+          "full": true
+        },
+        "93": {
+          "folio": "70B-4",
+          "body_sha256": "ae41d16e2c6d94eff722ca91c8b4f607bc84c6f67fe2c8a926ca9b85595e175a",
+          "original_image_sha256": "5b2a7594995090877de3f1c3da6b20620d283d8e9d1f3a4d551fc29fc69f7fc4",
+          "full": true
+        },
+        "94": {
+          "folio": "70B-5",
+          "body_sha256": "be28b2cb8549de8e5420499084e156a50f53478fe9e3bda6fbd545d386894b5a",
+          "original_image_sha256": "b17ef4b8bcdf88bada14b4a859a56c79a4db9983725c3a7b0d36c1b2a6c134ed",
+          "full": true
+        },
+        "95": {
+          "folio": "70B-6",
+          "body_sha256": "d5f22e044a83a85abfd9ce3b9955c21c9236d12bd023802f3175d8f4eef013ff",
+          "original_image_sha256": "24b048a16936441d28cd0e227e005556f9bf42b56c9f9a5a68eec8f1601a0765",
+          "full": true
+        }
+      }
+    }
+  },
+  "fully_split_pages": 14,
+  "citations": 170,
+  "verification": "自动复核通过",
+  "agent_checks": {
+    "fixtures": 136,
+    "modelTests": 590,
+    "scopeTests": 2360,
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMTR134964",
+      "key": "rear-scv-top",
+      "matched": true,
+      "understanding": "这本手册的图表记载，后置 SCV 双阀与三阀示意将上排快接 A 标作缩回端。该标注适用于后置阀对应图示。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限原册所列阀组、安装位置和原图配置。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第99页，印刷第70B-3页 KB-JD-6E-SCV-P03-020"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "rear-scv-top",
+      "matched": true,
+      "understanding": "这本手册的图表记载，后置 SCV 双阀与三阀示意将上排快接 A 标作缩回端。该标注适用于后置阀对应图示。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限原册所列阀组、安装位置和原图配置。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第95、96页，印刷第70B-3、70B-4页 KB-JD-6E-SCV-P03-020"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "rear-scv-top",
+      "matched": true,
+      "understanding": "这本手册的图表记载，后置 SCV 双阀与三阀示意将上排快接 A 标作缩回端。该标注适用于后置阀对应图示。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限原册所列阀组、安装位置和原图配置。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第92、93页，印刷第70B-3、70B-4页 KB-JD-6E-SCV-P03-020"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "rear-scv-bottom",
+      "matched": true,
+      "understanding": "这本手册的图表记载，后置 SCV 双阀与三阀示意将下排快接 B 标作伸出端。该标注适用于后置阀对应图示。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限原册所列阀组、安装位置和原图配置。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第99页，印刷第70B-3页 KB-JD-6E-SCV-P03-021"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "rear-scv-bottom",
+      "matched": true,
+      "understanding": "这本手册的图表记载，后置 SCV 双阀与三阀示意将下排快接 B 标作伸出端。该标注适用于后置阀对应图示。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限原册所列阀组、安装位置和原图配置。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第95、96页，印刷第70B-3、70B-4页 KB-JD-6E-SCV-P03-021"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "rear-scv-bottom",
+      "matched": true,
+      "understanding": "这本手册的图表记载，后置 SCV 双阀与三阀示意将下排快接 B 标作伸出端。该标注适用于后置阀对应图示。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限原册所列阀组、安装位置和原图配置。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第92、93页，印刷第70B-3、70B-4页 KB-JD-6E-SCV-P03-021"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "middle-scv-row",
+      "matched": true,
+      "understanding": "这本手册的图表记载，中置选择控制阀辨识段写明上排快接用于伸出，下排用于缩回。此条限该册列出的中置阀图示与所配阀组，后置阀按后置章节另行确认。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第102页，印刷第70B-6页 KB-JD-6E-SCV-P06-038"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "middle-scv-row",
+      "matched": true,
+      "understanding": "这本手册的图表记载，中置选择控制阀辨识段写明上排快接用于伸出，下排用于缩回。此条限该册列出的中置阀图示与所配阀组，后置阀按后置章节另行确认。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第98页，印刷第70B-6页 KB-JD-6E-SCV-P06-038"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "middle-scv-row",
+      "matched": true,
+      "understanding": "这本手册的图表记载，中置选择控制阀辨识段写明上排快接用于伸出，下排用于缩回。此条限该册列出的中置阀图示与所配阀组，后置阀按后置章节另行确认。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第95页，印刷第70B-6页 KB-JD-6E-SCV-P06-038"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "middle-scv-blue",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原印双功能中置阀图及图注一致，将 B 号蓝色标作动臂油缸无杆端升起。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第100、102页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-039"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "middle-scv-blue",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原印双功能中置阀图及图注一致，将 B 号蓝色标作动臂油缸无杆端升起。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第96、98页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-039"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "middle-scv-blue",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原印双功能中置阀图及图注一致，将 B 号蓝色标作动臂油缸无杆端升起。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第93、95页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-039"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "middle-scv-black",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原印双功能中置阀图及图注一致，将 C 号黑色标作铲斗油缸有杆端收斗。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第100、102页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-040"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "middle-scv-black",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原印双功能中置阀图及图注一致，将 C 号黑色标作铲斗油缸有杆端收斗。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第96、98页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-040"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "middle-scv-black",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原印双功能中置阀图及图注一致，将 C 号黑色标作铲斗油缸有杆端收斗。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第93、95页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-040"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "middle-scv-map-conflict",
+      "matched": true,
+      "understanding": "这本手册的图表记载，两册 F3 的 APY82693 照片中出现 B、C、D、E，但图注列 B、C、E、F。图注写红色为动臂下降、黄色为铲斗卸料。按实车标识与确认过的厂家资料核实接口，两处字母冲突须核实后处理。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第100、102页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-041"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "middle-scv-map-conflict",
+      "matched": true,
+      "understanding": "这本手册的图表记载，两册 F3 的 APY82693 照片中出现 B、C、D、E，但图注列 B、C、E、F。图注写红色为动臂下降、黄色为铲斗卸料。按实车标识与确认过的厂家资料核实接口，两处字母冲突须核实后处理。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第96、98页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-041"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "middle-scv-red-c2",
+      "matched": true,
+      "understanding": "这本手册的图表记载，OMSU65868 C2 的 CPA0004323 照片和图注均将 E 红色标作动臂油缸有杆端下降。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第93、95页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-042"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "middle-scv-yellow-c2",
+      "matched": true,
+      "understanding": "这本手册的图表记载，OMSU65868 C2 的 CPA0004323 照片与图注均将 F 黄色标作铲斗油缸无杆端卸料。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限原册所列阀组、安装位置和原图配置。 限配有中置选择控制阀的机器。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第93、95页，印刷第70B-4、70B-6页 KB-JD-6E-SCV-P04-043"
+    }
+  ],
+  "index_validation": {
+    "entries": 72917,
+    "errors": 0,
+    "sources": 464
+  }
+}
