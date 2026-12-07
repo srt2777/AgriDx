@@ -434,13 +434,14 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/\b(?:M-?F[ \t]*(?:263(?:-[235]\/[12])?|264(?:-[128]\/[12])?|444|451A|471|195C)|MS[ \t]*550)(?![a-z0-9/-])/gi,
       (number, offset: number, query: string) => {
         const frontAxle = /前(?:驱动)?桥|转向节|衬套|铰刀|\b10[ABC]-\d+\b/i.test(query);
+        const hydralockTool = /^M-?F[ \t]*471$/i.test(number) && /液压差速锁|\bHydralock\b|\bTL999\b|压簧器/i.test(query);
         const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
           /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
-        return frontAxle && !namedModel ? ' '.repeat(number.length) : number;
+        return (frontAxle || hydralockTool) && !namedModel ? ' '.repeat(number.length) : number;
       })
     .replace(/(?<![a-z0-9])(?:(?:898[ \t-]*01[89]|898[ \t-]*020|882[ \t-]*8(?:68|96)|1695[ \t-]*(?:48[6-9]|490))[ \t-]*M1|(?:377[ \t-]*12[67]|365[ \t-]*69[01])[ \t-]*X1)(?![a-z0-9])/gi,
       (number, _offset: number, query: string) => /前桥|横梁|隔管|垫片|\b10[AB]-\d+\b/i.test(query) ? ' '.repeat(number.length) : number)
-    .replace(/(?<![a-z0-9])3426[ \t-]*(?:14[6-9]|150|23[0-4]|30[0-4]|51[1-5]|64[67])[ \t-]*M1(?![a-z0-9])/gi,
+    .replace(/(?<![a-z0-9])(?:3426[ \t-]*(?:14[6-9]|150|23[0-4]|289|29[0-4]|30[0-4]|46[4-8]|51[1-5]|64[67]|968)|3427[ \t-]*28[1-6])[ \t-]*M1(?![a-z0-9])/gi,
       (number, _offset: number, query: string) => /前(?:驱动)?桥|枢轴|轮边|垫片|\b10C-\d+\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/\b(?:M-F[ \t]*415|MF[ \t]*550|KM-F(?:1004|1104))(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const figureTool = /^MF/i.test(number) && (/\bTL249\b/i.test(query) || /\bTL371\b/i.test(query) && /\bMulti[ \-‐‑–]?Power\b/i.test(query)) && /图注|图内印|图中印|工具|工装/.test(query);
@@ -1045,6 +1046,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const hydralock = /\bhydralock\b|前桥液压差速锁/i;
   const standardFrontDifferential = /普通(?:型|式)?前(?:桥)?差速器|标准(?:型|式)?前(?:桥)?差速器|\bstandard front differential\b/i;
   const uncertainFrontDifferential = /(?:不确定|未确认|没确认|无法确认|不清楚|可能|假设)[^，。！？]{0,16}(?:差速器|差速锁|Autolock|Hydralock)/i;
+  const mfHydralockSerial = explicitMachineSerial(documentQuery, 'N\\d{5}');
   const mfFrontDifferential = (selected: RegExp, other: RegExp) => mfFourWheelDrive &&
     !uncertainFrontDifferential.test(configurationText) && !standardFrontDifferential.test(configurationText) &&
     !other.test(configurationText) && equipmentMentioned(configurationText, selected) && !deniedOption(selected);
@@ -1076,7 +1078,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_front_wheel_2wd', mfTwoWheelDrive],
     ['mf300_front_wheel_4wd', mfFourWheelDrive],
     ['mf300_front_autolock', mfFrontDifferential(autolock, hydralock)],
-    ['mf300_front_hydralock', mfFrontDifferential(hydralock, autolock)],
+    ['mf300_front_hydralock', mfFrontDifferential(hydralock, autolock) &&
+      (!mfHydralockSerial || mfHydralockSerial >= 'N04464')],
     ['mf300_pressed_front_wheel_disc', mfTwoWheelDrive && mfWheelOption(pressedFrontWheel, flatFrontWheel)],
     ['mf300_flat_front_wheel_disc', mfTwoWheelDrive && mfWheelOption(flatFrontWheel, pressedFrontWheel)],
     ['mf300_standard_rear_wheels', mfWheelOption(standardRearWheel, pavtRearWheel)],
