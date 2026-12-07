@@ -764,3 +764,22 @@ test('MF300 brake serial breakpoint keeps concentric and tangential sources sepa
   const laterFigure = await ask('切向式制动图 TL1083 的编号9是什么？');
   assert.match(laterFigure.understanding, /排气接头/);
 });
+
+test('MF300 brake adjustment answers also distinguish plate counts and serial-marked figures', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (model: string, question: string) => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + question }],
+  }))).diagnosticReply;
+  const small = await ask('MF350', '8B-08 制动扩张器调节螺母要退几面？');
+  assert.match(small.understanding, /至少退5个螺母平面/);
+  const large = await ask('MF399', '8B-08 制动扩张器调节螺母要退几面？');
+  assert.match(large.understanding, /至少退6个螺母平面/);
+  assert.match(large.sourceNote, /PDF物理第222页/);
+  const matching = await ask('MF390', '整机序列号 V39466，切向式制动图 TL947/1 的编号4是什么？');
+  assert.match(matching.understanding, /制动调节螺母/);
+  const conflicting = await ask('MF390', '整机序列号 V39465，切向式制动图 TL947/1 的编号4是什么？');
+  assert.doesNotMatch(conflicting.understanding, /制动调节螺母/);
+});

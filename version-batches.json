@@ -2261,6 +2261,13 @@
       "base": "4.1.176",
       "version": "4.1.177",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-brake-master-bleeding-trailer-121-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.177",
+      "version": "4.1.178",
+      "date": "2026-12-07"
     }
   ]
 }

@@ -951,8 +951,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfHydraulicTrailerBrake = /(?:液压(?:拖车|挂车)|(?:拖车|挂车)(?:的)?液压)(?:制动|刹车)|(?:拖车|挂车)(?:的)?制动分配阀|\b(?:hydraulic trailer brake|trailer brake valve)\b/i;
   const uncertainMfTrailerBrake = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:拖车|挂车|\btrailer brake)/i;
   const mfBrakeSerial = explicitMachineSerial(documentQuery, 'V\\d{5}');
-  const concentricBrake = /同心式(?:制动)?|\bTL(?:398|399|400|401)\b/i;
-  const tangentialBrake = /切向式(?:制动)?|\bTL(?:1082|1083)\b/i;
+  const concentricBrake = /同心式(?:制动)?|\bTL(?:398|399|400|401|408)\b/i;
+  const tangentialBrake = /切向式(?:制动)?|\bTL(?:1082|1083|947\/1)\b/i;
   const uncertainMfBrakes = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:同心式|切向式|制动型式|刹车型式)/i;
   const mfBrakeOption = (name: RegExp, other: RegExp, serialMatches: boolean) =>
     brand === '麦赛福格森' && !uncertainMfBrakes.test(configurationText) && !other.test(configurationText) &&
