@@ -471,6 +471,11 @@ function modelMentions(text: string): ModelMention[] {
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return tool && !namedModel ? ' '.repeat(number.length) : number;
     })
+    // Printed PTO speed sets and a guidance receiver identify parts, not tractor models.
+    .replace(/\b540\s*[/／]\s*540E\s*[/／]\s*1000\b/gi, (value, _offset: number, query: string) =>
+      /动力输出|\bPTO\b/i.test(query) ? ' '.repeat(value.length) : value)
+    .replace(/\bSF3000\b/gi, (id, _offset: number, query: string) =>
+      /AutoTrac|StarFire|卫星接收机|导航接收机/i.test(query) ? ' '.repeat(id.length) : id)
     .replace(/(?<![a-z0-9])540\s*[/／]\s*1000(?=\s*(?:转|r\s*\/\s*min|rpm))/gi,
       (value, _offset: number, query: string) => /动力输出|\bPTO\b/.test(query) ? ' '.repeat(value.length) : value)
     .replace(/(?<![a-z0-9])(?:1870[ \t-]*01[01][ \t-]*M1|888[ \t-]*738[ \t-]*M2|1671[ \t-]*886[ \t-]*M1|377[ \t-]*913[ \t-]*X1)(?![a-z0-9])/gi,
