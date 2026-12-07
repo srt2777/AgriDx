@@ -15,6 +15,7 @@ sys.path.insert(0, str(TOOLS))
 spec = importlib.util.spec_from_file_location('archive_validator', TOOLS / '校验索引.py')
 validator = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(validator)
+from archive_index import archive_entry_rows, plan_archive_append
 from knowledge_quality import RULES, body_checks, fingerprint, markdown_report, reference_verification, safe_output
 
 
@@ -70,7 +71,7 @@ class QualityTests(unittest.TestCase):
     def test_legacy_cli_without_B_does_not_create_bytecode_or_reports(self):
         tools = self.root / '知识库/工具'
         tools.mkdir()
-        for name in ['校验索引.py', 'knowledge_quality.py']:
+        for name in ['校验索引.py', 'knowledge_quality.py', 'archive_index.py']:
             (tools / name).write_bytes((TOOLS / name).read_bytes())
         before = {str(p): p.read_bytes() for p in self.root.rglob('*') if p.is_file()}
         result = subprocess.run([sys.executable, str(tools / '校验索引.py')], capture_output=True, timeout=15,
@@ -78,6 +79,27 @@ class QualityTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr.decode('utf8'))
         self.assertEqual(json.loads(result.stdout.decode('utf8'))['entries'], 2)
         self.assertEqual(before, {str(p): p.read_bytes() for p in self.root.rglob('*') if p.is_file()})
+
+    def test_shards_keep_all_rows_and_report_physical_provenance(self):
+        base = self.index / 'entries.jsonl'
+        original = base.read_bytes()
+        with self.subTest('bounded append'):
+            added = {**self.entries[0], 'entry_id': 'TEST-NEW'}
+            plan = plan_archive_append(self.index, [added, added], part_limit=len(original) // 2 + 20)
+            self.assertEqual([file.name for file in plan], ['part-000001.jsonl', 'part-000002.jsonl'])
+            self.assertEqual(base.read_bytes(), original)
+        with self.subTest('sharded provenance'):
+            first, second = original.splitlines(keepends=True)
+            base.write_bytes(first)
+            part = self.index / 'entries.d' / 'part-000001.jsonl'
+            part.parent.mkdir()
+            part.write_bytes(second)
+            self.assertEqual(list(archive_entry_rows(self.index)), self.entries)
+            self.assertEqual(self.scan(incremental=True)['summary']['entries'], 2)
+            part.write_bytes(second + first)
+            duplicate = next(f for f in self.scan(incremental=True)['findings'] if f['rule_id'] == 'entry.id')
+            self.assertEqual(duplicate['evidence']['path'], part.relative_to(self.root).as_posix())
+            self.assertEqual(duplicate['evidence']['line'], 2)
 
     def test_cli_help_and_error_are_utf8_under_legacy_pipe_encoding(self):
         environment = {**os.environ, 'PYTHONUTF8': '0', 'PYTHONIOENCODING': 'cp1252'}

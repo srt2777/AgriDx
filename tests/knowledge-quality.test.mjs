@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import { referenceVerification } from '../server/knowledge/evidence.ts';
@@ -16,7 +16,7 @@ test('offline archive validator: malformed data, formats, provenance, incrementa
 });
 
 test('quality classifications match the unchanged runtime parser for every existing and adversarial status', () => {
-  const entries = readFileSync(new URL('../知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', import.meta.url), 'utf8')
+  const entries = readArchiveEntries(fileURLToPath(new URL('../知识库/整理后的知识库/农用拖拉机知识库', import.meta.url)))
     .trim().split(/\r?\n/).map(JSON.parse);
   const statuses = [...new Set(entries.map(x => x.status)), '', '未核验；已核验', '已核验；待核实',
     '计划已核验', '已核验？', '已核验；未厂家复核/实车验证', '部分核验', '证据页已核验',

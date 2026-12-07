@@ -11,7 +11,7 @@ import { once } from 'node:events';
 import { get, request } from 'node:http';
 import express from 'express';
 import { build } from 'vite';
-import { knowledgeSnapshotPlugin, createKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
+import { knowledgeSnapshotPlugin, createKnowledgeSnapshot, partitionKnowledgeSnapshot } from '../scripts/lib/dev-preview.mjs';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeBase } from '../server/knowledge/retriever';
 import { createDiagnosticService } from '../server/diagnosis/service';
@@ -122,7 +122,7 @@ test('开发快照只包含已索引资料，路径不会暴露本机文件或�
   const snapshot = createKnowledgeSnapshot();
   assert.ok(Object.keys(snapshot).length > 3);
   const collectionsFile = '/知识库/整理后的知识库/农用拖拉机知识库/采集记录/拖拉机手册清点.json';
-  assert.ok(Object.keys(snapshot).every((file) => file === collectionsFile || file.endsWith('.md') || /\/(entries.jsonl|entry-roles.jsonl|index.jsonl|sources.json|hierarchy.json|kb-version.json|通用框架.json)$/.test(file)));
+  assert.ok(Object.keys(snapshot).every((file) => file === collectionsFile || file.endsWith('.md') || /\/(entries\.jsonl|entries\.d\/part-\d{6}\.jsonl|entry-roles\.jsonl|index\.jsonl|sources\.json|hierarchy\.json|kb-version\.json|通用框架\.json)$/.test(file)));
   assert.ok(JSON.parse(snapshot[collectionsFile]).wholeManuals > 0);
   assert.match(JSON.parse(snapshot['/知识库/整理后的知识库/农用拖拉机知识库/kb-version.json']).kb_version, /^20\d{2}\.\d{2}\.\d+$/);
   assert.ok(snapshot['/docs/tractor-knowledge/01.md']);
@@ -141,8 +141,11 @@ test('开发快照只包含已索引资料，路径不会暴露本机文件或�
 test('实际浏览器构建保持完整知识目录、诊断来源与型号隔离，且无需生产接口', async (t) => {
   const directory = mkdtempSync(path.join(tmpdir(), 'agridx-preview-'));
   try {
+    const knowledge = createKnowledgeSnapshot();
+    const parts = partitionKnowledgeSnapshot(knowledge);
+    assert.deepEqual(parts.flatMap(part => Object.keys(part)), Object.keys(knowledge));
     await build({
-      configFile: false, logLevel: 'silent', plugins: [knowledgeSnapshotPlugin()],
+      configFile: false, logLevel: 'silent', plugins: [knowledgeSnapshotPlugin(knowledge)],
       define: { __AGRIDX_PREVIEW_RELEASE__: JSON.stringify({ version: 'test', commit: 'test' }) },
       build: { outDir: directory, lib: { entry: path.resolve('src/dev-preview/api.ts'), formats: ['es'], fileName: () => 'api.mjs' } },
     });
@@ -159,7 +162,7 @@ test('实际浏览器构建保持完整知识目录、诊断来源与型号隔�
       await assert.rejects(previewFetch(catalogRequest), /Cannot load the knowledge snapshot/);
       const responses = await Promise.all([previewFetch(catalogRequest), previewFetch(catalogRequest)]);
       assert.deepEqual(responses.map(response => response.status), [400, 400]);
-      assert.equal(snapshotRequests, 2, 'concurrent retries share one snapshot load');
+      assert.equal(snapshotRequests, parts.length + 1, 'concurrent retries share one snapshot load');
     } finally {
       snapshotFetch.mock.restore();
     }

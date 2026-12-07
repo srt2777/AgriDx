@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { isMain, main, rootDir } from './lib/process.mjs';
 
 // 知识库独立版本：YYYY.MM.N，与项目 SemVer 分开。内容哈希变了而 kb_version 未升即报错。
@@ -30,14 +31,16 @@ function markdownFiles(dir, rel) {
 }
 
 export function computeKbState(dir = rootDir) {
-  const content_hash = Object.fromEntries(Object.entries(FILES).map(([key, rel]) => [key, sha(text(dir, rel))]));
+  const entries = readArchiveEntries(path.join(dir, KB_ROOT)).replace(/\r\n/g, '\n');
+  const content_hash = Object.fromEntries(Object.entries(FILES).map(([key, rel]) =>
+    [key, sha(key === 'entries' ? entries : text(dir, rel))]));
   const md = markdownFiles(dir, KB_ROOT).sort();
   content_hash.markdown = sha(md.map(rel => `${rel}\n${sha(text(dir, rel))}`).join('\n'));
   const learningMd = markdownFiles(dir, 'docs/tractor-knowledge').sort();
   content_hash.learning_markdown = sha(learningMd.map(rel => `${rel}\n${sha(text(dir, rel))}`).join('\n'));
   const lineCount = rel => text(dir, rel).split('\n').filter(Boolean).length;
   const counts = {
-    archive: lineCount(FILES.entries),
+    archive: entries.split('\n').filter(Boolean).length,
     learning: lineCount(FILES.learning_index) + lineCount(FILES.learning_expansion) + lineCount(FILES.learning_terminology),
     sources: JSON.parse(text(dir, FILES.sources)).length,
     markdown_files: md.length,

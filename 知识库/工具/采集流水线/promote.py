@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 from common import model_id, normalized, page_text, sha256_file, unique
+from archive_index import append_archive_entries
 
 REPO = Path(__file__).resolve().parents[3]
 INDEX = REPO / '知识库/整理后的知识库/农用拖拉机知识库'
@@ -67,7 +68,6 @@ def promote(staged, html_dir):
     rows = load_rows(staged)
     sources = json.loads((INDEX / 'sources.json').read_text(encoding='utf-8'))
     existing = {source['source_id'] for source in sources}
-    entries_path = INDEX / 'entries.jsonl'
     roles_path = INDEX / 'entry-roles.jsonl'
     hierarchy = json.loads((INDEX / 'hierarchy.json').read_text(encoding='utf-8'))
     known_entries = {item['entry_id'] for item in hierarchy['entries']}
@@ -143,11 +143,7 @@ def promote(staged, html_dir):
                 'components': [{'component_id': name, 'part_ids': []} for name in unique(row['components'])],
             })
     (INDEX / 'sources.json').write_text(json.dumps(sources, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    with entries_path.open('a', encoding='utf-8') as handle:
-        if entries_path.stat().st_size and not entries_path.read_bytes().endswith(b'\n'):
-            handle.write('\n')
-        for entry in new_entries:
-            handle.write(json.dumps(entry, ensure_ascii=False) + '\n')
+    append_archive_entries(INDEX, new_entries)
     with roles_path.open('a', encoding='utf-8') as handle:
         if roles_path.stat().st_size and not roles_path.read_bytes().endswith(b'\n'):
             handle.write('\n')

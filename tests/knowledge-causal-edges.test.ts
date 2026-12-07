@@ -8,6 +8,7 @@ import { buildCausalEdges, causalEdgesForChunks, formatCausalEdgesForPrompt, get
 import { buildKnowledgeRelations } from '../server/knowledge/relations';
 import { computeSnapshotSha256, computeSnapshotSha256FromContents } from '../server/knowledge/snapshot-sha';
 import { sha256Hex } from '../shared/sha256';
+import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { loadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { evidenceEditions } from '../server/knowledge/types';
 import { buildSystemPrompt } from '../server/knowledge/systemPrompt';
@@ -56,7 +57,7 @@ test('shared SHA-256 matches the standard vectors and the disk computation', () 
   const fromDisk = computeSnapshotSha256(INDEX_ROOT);
   const fromMemory = computeSnapshotSha256FromContents({
     'hierarchy.json': readFileSync(path.join(INDEX_ROOT, 'hierarchy.json'), 'utf8'),
-    'entries.jsonl': readFileSync(path.join(INDEX_ROOT, 'entries.jsonl'), 'utf8'),
+    'entries.jsonl': readArchiveEntries(INDEX_ROOT),
     'sources.json': readFileSync(path.join(INDEX_ROOT, 'sources.json'), 'utf8'),
   });
   assert.equal(fromMemory, fromDisk);
@@ -71,8 +72,10 @@ test('snapshot SHA is deterministic and moves on any index-file change', () => {
   const root = mkdtempSync(path.join(tmpdir(), 'causal-sha-'));
   try {
     mkdirSync(root, { recursive: true });
-    for (const name of ['hierarchy.json', 'entries.jsonl', 'sources.json']) {
-      copyFileSync(path.join(INDEX_ROOT, name), path.join(root, name));
+    for (const name of ['hierarchy.json', ...archiveEntryFiles(INDEX_ROOT), 'sources.json']) {
+      const destination = path.join(root, name);
+      mkdirSync(path.dirname(destination), { recursive: true });
+      copyFileSync(path.join(INDEX_ROOT, name), destination);
     }
     const before = computeSnapshotSha256(root);
     assert.equal(before, first);

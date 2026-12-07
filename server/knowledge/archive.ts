@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { readArchiveEntries } from './archive-index.mjs';
 import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn } from './scope';
@@ -484,7 +485,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
-  const entriesText = fs.readFileSync(path.join(INDEX_ROOT, 'entries.jsonl'), 'utf8');
+  const entriesText = readArchiveEntries(INDEX_ROOT);
   const lines = entriesText.split(/\r?\n/).filter((line) => line.trim());
   for (const line of lines) {
     const value: unknown = JSON.parse(line);

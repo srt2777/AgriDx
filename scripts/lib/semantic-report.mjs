@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, realpathSync, existsSync } from 'node:fs';
 import path from 'node:path';
+import { archiveEntryFiles, readArchiveEntries } from '../../server/knowledge/archive-index.mjs';
 
 const digest = data => createHash('sha256').update(data).digest('hex');
 /** Validate audited input files at snapshot construction, without exposing source files to the browser. */
@@ -16,10 +17,11 @@ export function readSemanticReport(root) {
     const normalized = Object.fromEntries(names.map(name => [name, files[name]]));
     if (digest(JSON.stringify(normalized)) !== sha) throw Error('报告快照摘要无效');
     const index = '知识库/整理后的知识库/农用拖拉机知识库';
-    const required = [`${index}/sources.json`, `${index}/entries.jsonl`];
+    const indexPath = path.join(root, index);
+    const required = [`${index}/sources.json`, ...archiveEntryFiles(indexPath).map(name => `${index}/${name}`)];
     const sources = JSON.parse(readFileSync(path.join(root, required[0]), 'utf8'));
     if (!Array.isArray(sources)) throw Error('来源索引格式无效');
-    const entries = readFileSync(path.join(root, required[1]), 'utf8').split(/\r?\n/).filter(Boolean).map(JSON.parse);
+    const entries = readArchiveEntries(indexPath).split(/\r?\n/).filter(Boolean).map(JSON.parse);
     required.push(...sources.map(source => source.path), ...entries.map(entry => entry.knowledge_path));
     if (required.some(name => typeof name !== 'string' || !Object.hasOwn(files, name))) throw Error('报告缺少当前索引或知识正文');
     const actualRoot = realpathSync(path.join(root, '知识库'));

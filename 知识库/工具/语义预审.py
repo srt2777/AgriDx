@@ -19,6 +19,7 @@ import sys
 import unicodedata
 
 sys.dont_write_bytecode = True
+from archive_index import archive_entry_rows
 from knowledge_quality import atomic_write, safe_output
 from knowledge_semantic import scan, validator
 
@@ -48,12 +49,7 @@ def jaccard(a, b):
 
 
 def load_entries(repo):
-    entries = {}
-    with (repo / KB_ROOT / 'entries.jsonl').open(encoding='utf8') as stream:
-        for line in stream:
-            if line.strip():
-                entry = json.loads(line)
-                entries[entry['entry_id']] = entry
+    entries = {entry['entry_id']: entry for entry in archive_entry_rows(repo / KB_ROOT)}
 
     ids_by_path = collections.defaultdict(set)
     for eid, entry in entries.items():

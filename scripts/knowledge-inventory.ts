@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { LEARNING_INDEXES } from '../server/knowledge/learning';
+import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import type { LibraryEntry } from '../shared/knowledge-catalog';
 
 // Export metadata from the same validated snapshot as the application. Bodies remain
@@ -27,7 +28,7 @@ if (args[0] === '--summary') {
     statuses[kind][entry.status] = (statuses[kind][entry.status] ?? 0) + 1;
   }
   const root = '知识库/整理后的知识库/农用拖拉机知识库';
-  const indexes = [`${root}/entries.jsonl`, `${root}/sources.json`, `${root}/hierarchy.json`,
+  const indexes = [...archiveEntryFiles(root).map(file => `${root}/${file}`), `${root}/sources.json`, `${root}/hierarchy.json`,
     `${root}/entry-roles.jsonl`, `${root}/通用框架.json`, ...LEARNING_INDEXES];
   const indexSha256 = Object.fromEntries(indexes.map(file => [file, createHash('sha256').update(readFileSync(file)).digest('hex')]));
   process.stdout.write(`${JSON.stringify({ kbVersion: catalog.kbVersion, totals: catalog.totals,

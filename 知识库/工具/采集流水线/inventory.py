@@ -3,12 +3,16 @@
 import json
 from collections import Counter
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from archive_index import archive_entry_rows
 
 INDEX = Path(__file__).resolve().parents[3] / '知识库/整理后的知识库/农用拖拉机知识库'
 
 
 def main():
-    entries = [json.loads(line) for line in (INDEX / 'entries.jsonl').read_text(encoding='utf-8').splitlines() if line.strip()]
+    entries = list(archive_entry_rows(INDEX))
     sources = json.loads((INDEX / 'sources.json').read_text(encoding='utf-8'))
     learning = 0
     for relative in ('docs/tractor-knowledge/index.jsonl', 'docs/tractor-knowledge/expansion-5000/index.jsonl'):

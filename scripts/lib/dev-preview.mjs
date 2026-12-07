@@ -3,12 +3,11 @@ import path from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { rootDir } from './process.mjs';
 import { readSemanticReport } from './semantic-report.mjs';
+import { archiveEntryFiles } from '../../server/knowledge/archive-index.mjs';
 
 /** Collect indexed Markdown and its indexes; exclude secrets and original manuals. */
 export function createKnowledgeSnapshot(root = rootDir) {
   const index = '知识库/整理后的知识库/农用拖拉机知识库';
-  const entriesFile = `${index}/entries.jsonl`;
-  const entries = readFileSync(path.join(root, entriesFile), 'utf8').split(/\r?\n/).filter((line) => line.trim()).map(JSON.parse);
   const snapshot = {};
   const add = (relative) => {
     const file = realpathSync(path.resolve(root, relative));
@@ -18,12 +17,19 @@ export function createKnowledgeSnapshot(root = rootDir) {
     }
     snapshot[`/${relative.replace(/\\/g, '/')}`] = readFileSync(file, 'utf8');
   };
-  for (const file of [entriesFile, `${index}/entry-roles.jsonl`, `${index}/sources.json`, `${index}/hierarchy.json`, `${index}/通用框架.json`]) add(file);
+  const entryFiles = archiveEntryFiles(path.join(root, index)).map(name => `${index}/${name}`);
+  for (const file of [...entryFiles, `${index}/entry-roles.jsonl`, `${index}/sources.json`, `${index}/hierarchy.json`, `${index}/通用框架.json`]) add(file);
   // Public metadata travels with the same immutable browser snapshot as the catalog.
   for (const file of ['kb-version.json', '采集记录/拖拉机手册清点.json']) {
     if (existsSync(path.join(root, index, file))) add(`${index}/${file}`);
   }
-  for (const file of new Set(entries.map((entry) => entry.knowledge_path))) {
+  const documents = new Set();
+  for (const file of entryFiles) {
+    for (const line of snapshot[`/${file}`].split(/\r?\n/)) {
+      if (line.trim()) documents.add(JSON.parse(line).knowledge_path);
+    }
+  }
+  for (const file of documents) {
     if (!file.startsWith('知识库/整理后的知识库/') || !file.endsWith('.md')) throw new Error(`Unexpected knowledge document: ${file}`);
     add(file);
   }
@@ -45,6 +51,26 @@ export function createKnowledgeSnapshot(root = rootDir) {
   walk('server/knowledge');
   return snapshot;
 }
+
+// Group intact files so a large archive can be published as several Git assets.
+// Every part can be decompressed independently by the browser.
+export function partitionKnowledgeSnapshot(snapshot, byteBudget = 40 * 1024 * 1024) {
+  const parts = [];
+  let part = {};
+  let bytes = 0;
+  for (const [name, contents] of Object.entries(snapshot)) {
+    const size = Buffer.byteLength(name) + Buffer.byteLength(contents);
+    if (bytes && bytes + size > byteBudget) {
+      parts.push(part);
+      part = {};
+      bytes = 0;
+    }
+    part[name] = contents;
+    bytes += size;
+  }
+  parts.push(part);
+  return parts;
+}
 export function knowledgeSnapshotPlugin(snapshot) {
   const before = readSemanticReport(rootDir);
   snapshot ??= createKnowledgeSnapshot();
@@ -62,16 +88,27 @@ export function knowledgeSnapshotPlugin(snapshot) {
     load(id) {
       if (id === semanticModule) return `export function readSemanticReport() { return ${JSON.stringify(semantic)}; }`;
       if (id === fsModule) {
-        const source = gzipSync(JSON.stringify(snapshot));
-        const asset = this.emitFile({ type: 'asset', name: 'knowledge-snapshot.bin', source });
+        const parts = partitionKnowledgeSnapshot(snapshot);
+        const assets = parts.map((part, index) => this.emitFile({
+          type: 'asset', name: parts.length === 1 ? 'knowledge-snapshot.bin' : `knowledge-snapshot-${index + 1}.bin`,
+          source: gzipSync(JSON.stringify(part)),
+        }));
+        const urls = assets.map(asset => `import.meta.ROLLUP_FILE_URL_${asset}`).join(',');
         const runtime = path.join(rootDir, 'src/dev-preview/filesystem.mjs').replaceAll('\\', '/');
         return `
           import { createReadOnlyFileSystem, loadCompressedSnapshot } from ${JSON.stringify(runtime)};
           let filesystem;
+          let preparation;
           export async function prepareKnowledgeSnapshot() {
-            if (!filesystem) {
-              filesystem = createReadOnlyFileSystem(await loadCompressedSnapshot(import.meta.ROLLUP_FILE_URL_${asset}));
+            if (filesystem) return;
+            if (!preparation) {
+              preparation = (async () => {
+                const snapshot = {};
+                for (const url of [${urls}]) Object.assign(snapshot, await loadCompressedSnapshot(url));
+                filesystem = createReadOnlyFileSystem(snapshot);
+              })().finally(() => { preparation = undefined; });
             }
+            await preparation;
           }
           export default {
             readFileSync: (...args) => filesystem.readFileSync(...args),

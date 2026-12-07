@@ -6,7 +6,11 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import sys
 import unicodedata
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from archive_index import archive_entry_rows, plan_archive_append
 
 
 KNOWLEDGE = Path('知识库')
@@ -70,10 +74,9 @@ def card_parts(text):
 
 def prepare(repo, packages):
     sources_path = repo / INDEX / 'sources.json'
-    entries_path = repo / INDEX / 'entries.jsonl'
     hierarchy_path = repo / INDEX / 'hierarchy.json'
     sources = by_key(read_json(sources_path), 'source_id')
-    prior_entries = by_key(read_rows(entries_path), 'entry_id')
+    prior_entries = by_key(archive_entry_rows(repo / INDEX), 'entry_id')
     hierarchy = read_json(hierarchy_path)
     part_terms = {
         component['id']: {part['id']: part['evidence_terms'] for part in component['parts']}
@@ -151,8 +154,7 @@ def prepare(repo, packages):
         raise ValueError('组件未知或零件缺少正文依据:\n' + '\n'.join(unsupported_links))
 
     hierarchy['entries'].extend(new_links)
-    output_files[entries_path] = (entries_path.read_bytes().rstrip(b'\r\n') + b'\n'
-                                  + ''.join(json.dumps(row, ensure_ascii=False) + '\n' for row in new_entries).encode())
+    output_files.update(plan_archive_append(repo / INDEX, new_entries))
     for path, value in [(sources_path, list(sources.values())), (hierarchy_path, hierarchy)]:
         output_files[path] = (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
     return output_files, {

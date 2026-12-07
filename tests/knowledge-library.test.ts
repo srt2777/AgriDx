@@ -2,19 +2,21 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
+import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { getKnowledgeCatalog } from '../server/knowledge/catalog';
 import { loadKnowledgeSnapshot, reloadKnowledgeSnapshot } from '../server/knowledge/snapshot';
 import { LEARNING_INDEXES } from '../server/knowledge/learning';
 import { retrieve, stats } from '../server/knowledge/retriever';
 import { parseKnowledgeCatalog } from '../src/features/knowledge/catalog-api';
 
-const archiveCount = fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', 'utf8').trim().split(/\r?\n/).length;
+const archiveIndex = '知识库/整理后的知识库/农用拖拉机知识库';
+const archiveCount = readArchiveEntries(archiveIndex).trim().split(/\r?\n/).length;
 const learningCount = LEARNING_INDEXES.reduce((count, file) => count + fs.readFileSync(file, 'utf8').trim().split(/\r?\n/).length, 0);
 const totalCount = archiveCount + learningCount;
 
 function verifyLibraryRecords() {
-  const archiveIndex = '知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl';
-  const rows = [archiveIndex, ...LEARNING_INDEXES].flatMap(file => fs.readFileSync(file, 'utf8').trim().split(/\r?\n/).map(line => JSON.parse(line)));
+  const texts = [readArchiveEntries(archiveIndex), ...LEARNING_INDEXES.map(file => fs.readFileSync(file, 'utf8'))];
+  const rows = texts.flatMap(text => text.trim().split(/\r?\n/).map(line => JSON.parse(line)));
   const expected = new Map(rows.map(row => [row.entry_id, row]));
   assert.equal(expected.size, totalCount);
   const ids = new Set<string>();
