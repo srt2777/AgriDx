@@ -131,10 +131,20 @@ export function requiredDiagnosticCoverage(question: string): DiagnosticCoverage
   return ['symptom', 'causes', 'checks', 'repair'];
 }
 
+/** Recognize documentary questions about a named lift mechanism. */
+export function isMasseyLiftMechanismLookup(question: string): boolean {
+  return /手册|说明书|\bTL57[016]\b/i.test(question) && (
+    /Intermix|混合调节/i.test(question) && /最大|最小/.test(question) &&
+      /(?:怎么|如何|怎样).{0,12}(?:限制|保持)|原理|什么作用/.test(question) ||
+    /连续泵送/.test(question) && /选择阀|连杆/.test(question) &&
+      /(?:怎么|如何|怎样)(?:动作|工作)|原理/.test(question)
+  );
+}
+
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|几(?:只|个|种|支|颗|片|面|升|毫升)|多大|多高|多长|多厚|什么|哪|范围|数值|上限|下限|多久|多长时间|是否|能否|能在[^。！？?]{1,28}吗/.test(question);
+    /多少|几(?:只|个|种|支|颗|片|面|升|毫升)|多大|多高|多长|多厚|什么|哪|范围|数值|上限|下限|多久|多长时间|是否|能否|(?:能在|可以用)[^。！？?]{1,28}吗/.test(question);
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
@@ -152,7 +162,8 @@ export function isManualValueLookup(question: string): boolean {
   const synchronizedTransmissionValue = /(?:八|8)\s*[挡档速].{0,6}(?<!非|无)同步|\bZF\s+MK\s*I\b/i.test(normalized) &&
     /(?:同步环|联接套|接合套).*(?:间隙|最小)|(?:倒挡|前进挡).*(?:多少|几个)|(?:多少|几个).{0,5}(?:倒挡|前进挡)|(?:低挡|低范围|行星).*(?:减速比|速比)|变速箱.*发动机.*(?:扭矩|力矩)|滚针.*(?:多少|几根|几支)|(?:多少|几根|几支).{0,5}滚针|\b(?:M-?F\s*414\/[1-3]|(?:M-?F\s*255B|KM-F1004)\/[12])(?![a-z0-9/-])/i.test(normalized);
   return (tableValue || fittingGender || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
-    manualFigure || clutchSpecification || workshopTool || synchronizedTransmissionValue || isMasseyTransmissionLookup(question)) &&
+    manualFigure || clutchSpecification || workshopTool || synchronizedTransmissionValue || isMasseyTransmissionLookup(question) ||
+    isMasseyLiftMechanismLookup(question)) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
 }
 
