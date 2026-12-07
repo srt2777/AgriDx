@@ -783,3 +783,25 @@ test('MF300 brake adjustment answers also distinguish plate counts and serial-ma
   const conflicting = await ask('MF390', '整机序列号 V39465，切向式制动图 TL947/1 的编号4是什么？');
   assert.doesNotMatch(conflicting.understanding, /制动调节螺母/);
 });
+
+test('MF300 differential lookup keeps bevel ratios scoped and shares confirmed brake plate wear evidence', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (model: string, question: string) => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + question }],
+  }))).diagnosticReply;
+  const first = await ask('MF360', '锥齿轮副的减速比是多少？');
+  assert.match(first.understanding, /4\.375:1/);
+  const second = await ask('MF390', '锥齿轮副的减速比是多少？');
+  assert.match(second.understanding, /3\.889:1/);
+  const unlisted = await ask('MF355', '锥齿轮副的减速比是多少？');
+  assert.match(unlisted.understanding, /没有列 MF355/);
+  assert.doesNotMatch(unlisted.understanding, /4\.375:1|3\.889:1/);
+  for (const query of ['同心式制动8B-03钢片单面的磨损更换限值是多少？', '切向式制动8B-14钢片单面的磨损更换限值是多少？']) {
+    const wear = await ask('MF390', query);
+    assert.match(wear.understanding, /0\.13 mm/);
+    assert.match(wear.sourceNote, /PDF物理第217页.*PDF物理第229页/);
+  }
+});
