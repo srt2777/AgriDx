@@ -76,6 +76,9 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_pressed_front_wheel_disc: '两驱前轮冲压轮盘',
   mf300_flat_front_wheel_disc: '两驱前轮平式轮盘',
   mf300_standard_rear_wheels: '标准型后轮',
+  mf300_steering_without_auxiliary_hydraulics: '四驱，没有安装辅助液压',
+  mf300_steering_with_auxiliary_hydraulics: '四驱，装有辅助液压',
+  mf300_steering_combined_pump_reservoir: '转向泵与油箱一体',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
