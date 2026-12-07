@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T05:34:25+08:00",
+  "observedAt": "2026-12-08T05:51:46+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 251,
+    "reviewedDrafts": 0,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T05:34:25+08:00",
+        "observedAt": "2026-12-08T05:51:46+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19247,
-        "pagesWithDraftCitations": 37
+        "pagesWithFormalCitations": 19265,
+        "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-71919059d12034ddcc4ada833dbbec142d47d78b0c496d32c08e320ac4650a6d.json",
+  "indexAsset": "assets/manual-page-ledger-2138216c58f244de23846298b2ab9ec0b526c9df9c980d50e2ef2007bfed73e4.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -595,6 +595,22 @@
       "fully_split_pages": 14,
       "formal_source_commit": "3d060a01e148fa11ffd63006383597b36aece519",
       "at": "2026-12-08T05:34:25+08:00"
+    },
+    "deere-regional-directory-final-204-auto-20261207": {
+      "approved_entries": 204,
+      "alternate_citations": 4,
+      "reference_pages": 31,
+      "fully_split_pages": 31,
+      "formal_source_commit": "8d9baf7d86dd1458a8ff05058796d2c19522b87c",
+      "at": "2026-12-08T05:51:46+08:00"
+    },
+    "deere-6e-hydraulic-valves-47-auto-20261207": {
+      "approved_entries": 47,
+      "alternate_citations": 170,
+      "reference_pages": 18,
+      "fully_split_pages": 14,
+      "formal_source_commit": "8d9baf7d86dd1458a8ff05058796d2c19522b87c",
+      "at": "2026-12-08T05:51:46+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
