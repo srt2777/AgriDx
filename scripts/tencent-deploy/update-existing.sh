@@ -334,13 +334,25 @@ EXPECTED_VERSION=$(as_app "$NODE_BIN" -e '
   process.stdout.write(value);
 ' "$RELEASE/package.json")
 [[ -n "$EXPECTED_VERSION" ]] || fail '源码中没有有效的项目版本号。'
-EXPECTED_ENTRIES=$(as_app "$NODE_BIN" -e '
-  const fs = require("node:fs");
-  const lines = fs.readFileSync(process.argv[1], "utf8").split(/\r?\n/).filter(line => line.trim());
-  lines.forEach(line => JSON.parse(line));
-  if (!lines.length) process.exit(1);
-  process.stdout.write(String(lines.length));
-' "$RELEASE/知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl")
+EXPECTED_ENTRIES=$(as_app "$NODE_BIN" --input-type=module -e '
+  import fs from "node:fs";
+  import path from "node:path";
+  import { pathToFileURL } from "node:url";
+  const release = process.argv[1];
+  const index = path.join(release, "知识库/整理后的知识库/农用拖拉机知识库");
+  const reader = path.join(release, "server/knowledge/archive-index.mjs");
+  const hasReader = fs.existsSync(reader);
+  if (!hasReader && fs.existsSync(path.join(index, "entries.d"))) process.exit(1);
+  const files = hasReader ? (await import(pathToFileURL(reader).href)).archiveEntryFiles(index) : ["entries.jsonl"];
+  let total = 0;
+  for (const file of files) {
+    const lines = fs.readFileSync(path.join(index, file), "utf8").split(/\r?\n/).filter(line => line.trim());
+    for (const line of lines) JSON.parse(line);
+    total += lines.length;
+  }
+  if (!total) process.exit(1);
+  process.stdout.write(String(total));
+' "$RELEASE")
 
 # Existing dotenv files may hold credentials. Copy without reading or logging them.
 # Unit EnvironmentFile paths and contents are not touched or used during staging.
