@@ -32,6 +32,7 @@ interface EvidenceScope {
   required_service_option?: KnowledgeChunk['requiredServiceOption'];
   required_attachment?: KnowledgeChunk['requiredAttachment'];
   required_manual_number?: string;
+  required_market?: KnowledgeChunk['requiredMarket'];
   required_manual_issue?: string;
   required_brake_system?: 'air';
 }
@@ -230,6 +231,10 @@ function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: 
       source.required_manual_issue !== undefined && entry.required_manual_issue !== source.required_manual_issue)) {
     throw new Error('条目指定版次与来源不符：' + id);
   }
+  if (entry.required_market !== undefined && (!['AU', 'EU', 'JP', 'NA', 'US'].includes(entry.required_market) ||
+      !entry.models?.length || !entry.required_manual_number || source.required_market && source.required_market !== entry.required_market)) {
+    throw new Error(`条目市场限定须注明精确机型、手册编号并符合来源范围：${id}`);
+  }
   if (entry.required_manual_number !== undefined && !manualNumbersIn(source.version).includes(entry.required_manual_number)) {
     throw new Error(`分册必须确认的手册编号须与来源版本一致：${id}`);
   }
@@ -283,7 +288,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     requiredManualNumber: entry.required_manual_number,
     requiredServiceOption: entry.required_service_option,
     minimumMachineSerial: source.minimum_machine_serial,
-    requiredMarket: source.required_market,
+    requiredMarket: entry.required_market ?? source.required_market,
     requiredManualIssue: entry.required_manual_issue ?? source.required_manual_issue,
     allowReferenceWithoutMachineSerial: source.allow_reference_without_machine_serial,
     emissionStage: entry.emission_stage ?? source.emission_stage,
@@ -310,7 +315,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
   'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
-  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source']);
+  'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'required_market', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
   heading: string, citations: string[], figureRows: string[]): KnowledgeChunk[] {

@@ -580088,6 +580088,42 @@
           "part_ids": []
         }
       ]
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "components": [
+        {
+          "component_id": "machine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-007",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-008",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-021",
+      "components": [
+        {
+          "component_id": "engine",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }

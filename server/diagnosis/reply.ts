@@ -463,12 +463,14 @@ export function buildDiagnosticReply(input: DiagnosticReplyInput): DiagnosticRep
     : [];
   // A confirmed booklet may answer a documentary specification question. Keep
   // machine information out of diagnosis and keep any restricted-route advice.
+  const glossaryLookup = /缩略语|缩写|术语|简称/.test(question) && /意思|定义|什么/.test(question);
   const namedSpecifications = namedManuals.length === 1 && scope.model && !scope.faultCodes?.length &&
     !/拆|修|换件|调压|加大|校准|试车|继续(?:开|作业|运行|行驶)|漏油|失灵|异响|报警|还伴随|还出现|带压/.test(queryWithoutIdentity(question).replace(/维修手册/g, '手册'))
     ? chunks.filter(chunk => chunk.entryType === '机型资料' && chunk.requiredManualNumber === namedManuals[0] && matchingDocumentEngine(chunk) &&
       chunk.requiresExactModel && chunk.applicability === 'matched' && !chunk.retrieval?.referenceOnly &&
       hasIndexedReference(chunk) && referenceVerification(chunk.status) === 'verified' &&
-      coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded && candidate.modelMatch === 'exact'))
+      coordination.candidates?.some(candidate => candidate.entryId === chunk.entryId && !candidate.excluded &&
+        (candidate.modelMatch === 'exact' || glossaryLookup && /^- 图表查值：[^＋｜\r\n]+＋缩略语、术语、/m.test(chunk.text))))
     : [];
   const documentPageLookup = isManualDirectoryLookup(question) &&
     !/故障|漏油|泄漏|冒烟|烧坏|异响|现在|正在|失灵|损坏|怎么办|继续(?:开|作业|行驶)|怎么拆|如何拆/.test(question);

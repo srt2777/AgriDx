@@ -1,0 +1,1432 @@
+{
+  "independent_new": 4,
+  "resulting_formal": 61491,
+  "added_sources": [
+    "SRC-KB-GLOSSARY-3N840-9971-5",
+    "SRC-KB-GLOSSARY-3B881-9972-6",
+    "SRC-KB-GLOSSARY-3S255-9971-6",
+    "SRC-KB-GLOSSARY-3S205-9971-9",
+    "SRC-KB-GLOSSARY-3C631-9972-4",
+    "SRC-KB-GLOSSARY-32821-1957-8",
+    "SRC-KB-GLOSSARY-3B791-9971-7"
+  ],
+  "additional_exhibits": [
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-001",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-002",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-003",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-005",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-006",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-009",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-010",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-011",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-012",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-013",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-014",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-015",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-016",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-017",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-018",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KB-TD170-1974-2-AU-TERM-019",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-007",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-008",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-021",
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-021",
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-021",
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-021",
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-021",
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "physical_page": 2
+    }
+  ],
+  "verified_originals": [
+    {
+      "source_id": "SRC-KB-LX3520-6F17063132",
+      "manual_number": "6F170-6313-2",
+      "sha256": "47f8f2af1d07fb6abf4ca4fac90e1472e639626cac3337b6969422191287748c",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "d451332832554ac149bb5798d608ff9dac07078a8d1368bcc8741609c4fcc7fc",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KUBOTA-M40-3C782-9971-2",
+      "manual_number": "3C782-9971-2",
+      "sha256": "4fc160572d51a5b41abe286fe3ad60275dbdf1aa2ee13933aa5515a0857f2216",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "9d6fc6966fb1af40779c737fbed1fde90d6c666f2aa950ec0bf19f0d806f9ca3",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-M5-3B79199724",
+      "manual_number": "3B791-9972-4",
+      "sha256": "51450ae8c86cf23faecc1c79ede2035e055cfff862ee719da27e3c11d655c1aa",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "051d7be9fd9f8122561214df4299fb35067d94705ae1f4f38d1dc4da739e23e3",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DEF",
+        "DPF",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SCR",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-GLOSSARY-3N840-9971-5",
+      "manual_number": "3N840-9971-5",
+      "sha256": "5944509106c41b6d11d43355fdaa3342b446aec1aa60198119a2a9a27fb46850",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "bf5f9e526ad5afa18cee65c347042e9d9a33b4aade3f3085698f9ee49bdeabc6",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DEF",
+        "DPF",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SCR",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-GLOSSARY-3B881-9972-6",
+      "manual_number": "3B881-9972-6",
+      "sha256": "7f648ca5c6e07da015d30d154aedf89195e86dcdb60315a00c3ce943b7bf4ecc",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "249c16926fffdf2d926f8db28dbb25d5e68b40f1d629c2a32e76b52c3012202d",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DEF",
+        "DPF",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SCR",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-GLOSSARY-3S255-9971-6",
+      "manual_number": "3S255-9971-6",
+      "sha256": "b5fd1c5256fe8fff491cc29e9b15836cb6297dd4557810ac5ef7513f40b352c5",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "806761af18ff54daa7448be65a1b27f45c891965a48bdb434213144cc93a9c35",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DEF",
+        "DIN",
+        "DPF",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SCR",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-GLOSSARY-3S205-9971-9",
+      "manual_number": "3S205-9971-9",
+      "sha256": "c97e05c2e29709840a152f6cdaf7a9071c86915fd29fefc0bb5853835cd20144",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "7d5f4e250c1b2186a507eae93358f5f8c270dc1558e39fa338b1ec1959a51ba8",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DEF",
+        "DPF",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SCR",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-GLOSSARY-3C631-9972-4",
+      "manual_number": "3C631-9972-4",
+      "sha256": "cf3956218d9ad7a18c6a67a65b0e48bb666b79e6558db752b4063b9458f91d8b",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "8ef6e079bc763c0bff958156ebcc03f0c063804cf7452f9dab1d88ecfe4a632a",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-GLOSSARY-32821-1957-8",
+      "manual_number": "32821-1957-8",
+      "sha256": "d23713cf11751ada463fd21bb0d6568710a1ac3f08b2a61b6ce9a8f59c4f2aa6",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "1870d0f858612194c7f3b6bfc315a9ce2839c1753725a3f82eaa3312fc828652",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    },
+    {
+      "source_id": "SRC-KB-GLOSSARY-3B791-9971-7",
+      "manual_number": "3B791-9971-7",
+      "sha256": "fedec7347630d0498dca80f0376e07ff49c7c193b39cd81a8f83df6bfc9dbc4c",
+      "physical_page": 2,
+      "printed_page": null,
+      "original_render_sha256": "bb69d360e182af50aedf313623dac7371beaa14c0b65fd27ff848f3505c766c1",
+      "terms": [
+        "2WD",
+        "4WD",
+        "API",
+        "ASABE",
+        "ASTM",
+        "DIN",
+        "DEF",
+        "DPF",
+        "DT",
+        "fpm",
+        "GST",
+        "Hi-Lo",
+        "HST",
+        "m/s",
+        "PTO",
+        "RH/LH",
+        "ROPS",
+        "rpm",
+        "r/s",
+        "SAE",
+        "SCR",
+        "SMV"
+      ],
+      "observed": "原厂两列图、PDF 文字坐标和独立分栏一致。表外的安全提示、标识等仍逐页核对。"
+    }
+  ],
+  "new_entries": [
+    "KB-KUBOTA-US-MANUAL-TERM-004",
+    "KB-KUBOTA-US-MANUAL-TERM-007",
+    "KB-KUBOTA-US-MANUAL-TERM-008",
+    "KB-KUBOTA-US-MANUAL-TERM-021"
+  ],
+  "agent_scope": {
+    "probes": 711,
+    "counts": {
+      "natural": 711,
+      "exact": 711,
+      "wrongMarket": 711,
+      "wrongModel": 711,
+      "otherEdition": 264
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "M5-091",
+      "content": "美国版随车手册 3B791-9972-4。缩略语 ASABE 是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本版术语表的 ASABE 指美国农业与生物工程师学会。原印为 American Society of Agricultural and Biological Engineers, USA。",
+      "source": "仅3B791-9972-4美国英语版M5-091/M5-111，包含CAB/ROPS、2WD/4WD及F8/R8、F12/R12、F24/R24条件；每条须核对应实车发动机、变速、附件及PIN。CAB附件仅实际CAB配置使用；不推定中国市场同名型号兼容或中国排放阶段。只核对列明引用页，未全书、厂家或实车验证。 美国英文原印 3B791-9972-4，适用 M5-091、M5-111。原厂对应防翻架版。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。 KUBOTA M5-091/M5-111 Operator’s Manual（English U.S.A.，3B791-9972-4） PDF物理第2页，原件未印页码 KB-KUBOTA-US-MANUAL-TERM-004"
+    },
+    {
+      "model": "M5-111",
+      "content": "美国版随车手册 3B791-9971-7。术语 ROPS 是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本版术语表的 ROPS 指防翻滚保护结构。原印为 Roll-Over Protective Structures。",
+      "source": "美国英文原印 3B791-9971-7，适用 M5-091、M5-111。驾驶室型。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。 Kubota Tractor Operator’s Manual 3B791-9971-7 PDF物理第2页，原件未印页码 KB-KB-TD170-1974-2-AU-TERM-015"
+    },
+    {
+      "model": "M6-131",
+      "content": "美国版随车手册 3S205-9971-9。缩略语 SCR 是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本版术语表的 SCR 指选择性催化还原。原印为 Selective Catalytic Reduction。",
+      "source": "美国英文原印 3S205-9971-9，适用 M6-101、M6-111、M6-131、M6-141。对应各自实机配装。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。 Kubota Tractor Operator’s Manual 3S205-9971-9 PDF物理第2页，原件未印页码 KB-KUBOTA-US-MANUAL-TERM-021"
+    },
+    {
+      "model": "LX3520",
+      "content": "美国版说明书 6F170-6313-2。缩略语 RH/LH 的意思是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，本版术语表的 RH/LH 指面向机器前进方向判定右侧和左侧。",
+      "source": "限本册美国英文版 LX3520、LX3520SU、LX4020 和手册所列配置。按随车手册、铭牌和设备配置核对。中国市场排放阶段未知。 美国英文原印 6F170-6313-2，适用 LX3520、LX3520SU、LX4020。ROPS 与驾驶室以原件配装为准。缩略语表用于阅读手册；实机装配或部件状态按本机页和铭牌核对。 OPERATOR'S MANUAL PDF物理第2页，原件未印页码 KB-KB-TD170-1974-2-AU-TERM-014"
+    },
+    {
+      "model": "L3240",
+      "content": "澳大利亚版说明书 TD170-1974-2。术语 ASAE 的意思是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，标准机构缩略语 ASAE 在此表对应 American Society of Agricultural Engineers, USA，中文为美国农业工程师学会。",
+      "source": "限久保田 TD170-1974-2 澳大利亚英文手册的缩略语。不同版本和配置按本机铭牌及随车手册核对。 KUBOTA Operator’s Manual L3240–L5740 PDF物理第2页，未印页码，缩略语表 ASAE 行。物理第3页为同页重复。 KB-KB-TD170-1974-2-AU-TERM-004"
+    }
+  ],
+  "primary_page_bindings": [
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-004",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-007",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-008",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    },
+    {
+      "entry_id": "KB-KUBOTA-US-MANUAL-TERM-021",
+      "source_id": "SRC-KB-M5-3B79199724",
+      "physical_page": 2
+    }
+  ],
+  "index_errors": 0
+}

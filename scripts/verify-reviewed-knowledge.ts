@@ -22,9 +22,10 @@ type Entry = {
   model: string;
   models?: string[];
   required_manual_number?: string;
+  required_market?: string;
   required_brake_system?: 'air';
   required_service_option?: ServiceOption;
-  edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string; required_service_option?: ServiceOption; corroborates_web_source?: true }[];
+  edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string; required_market?: string; required_service_option?: ServiceOption; corroborates_web_source?: true }[];
   title: string;
   locator: string;
   knowledge_path: string;
@@ -143,7 +144,7 @@ for await (const line of currentIndexLines()) {
   const serialPolicy = serialPolicies.get(sourceId);
   const minimumSerial = serialPolicy?.minimum_machine_serial;
   const edition = entry.required_manual_number ? `随车手册 ${entry.required_manual_number}，` : '';
-  const market = marketContext(serialPolicy);
+  const market = marketContext({ ...serialPolicy, required_market: entry.required_market ?? serialPolicy?.required_market });
   const equipment = equipmentContext(title, detail.content);
   const brakes = entry.required_brake_system === 'air' ? '实车装有气制动，' : '';
   const option = serviceOptionContext(entry.required_service_option);
@@ -200,7 +201,7 @@ for await (const line of currentIndexLines()) {
     }
     const alternativePolicy = serialPolicies.get(alternative.source_id);
     const serial = alternativePolicy?.minimum_machine_serial;
-    const query = marketContext(alternativePolicy) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
+    const query = marketContext({ ...alternativePolicy, required_market: alternative.required_market ?? alternativePolicy?.required_market }) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
       serial && '整机序列号 ' + serial, serviceOptionContext(alternative.required_service_option), alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
     for (const model of alternative.models) {
       const hits = await search(query, brand, model);

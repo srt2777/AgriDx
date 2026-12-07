@@ -52,7 +52,7 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     let exactModel = models?.[0] ?? sourceModels.get(source_id)?.[0] ?? model;
     const minimum = serialLimits.get(source_id);
     const source = sourceById.get(source_id);
-    const market = marketContext(source);
+    const market = marketContext({ ...source, required_market: record.requiredMarket });
     const manualNumber = required_manual_number ?? record.requiredManualNumber;
     const issue = record.requiredManualIssue;
     const attachment = record.requiredAttachment && attachmentQuestions[record.requiredAttachment];
