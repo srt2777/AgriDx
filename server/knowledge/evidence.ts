@@ -12,6 +12,21 @@ export function masseyMountingFigures(text: string): string[] {
     ? [...new Set(text.match(/\bTL108[01]\b/gi)?.map(id => id.toUpperCase()) ?? [])] : [];
 }
 
+/** A named MF figure and its printed callout must be documented together. */
+export function masseyFigureReferenceMatches(question: string, citation: string): boolean {
+  const figure = /\bTL\d{3,4}\b/gi;
+  const subject = question.normalize('NFKC');
+  const expected = subject.match(figure);
+  if (!expected) return true;
+  const documented = citation.normalize('NFKC');
+  const printed = new Set(documented.toUpperCase().match(figure));
+  if (!expected.every(id => printed.has(id.toUpperCase()))) return false;
+  const callouts = (text: string) => [...text.matchAll(/(?:编号|标号|序号)\s*(\d{1,2})(?![\d.])|(?<![\d.])(\d{1,2})\s*号/g)]
+    .map(match => Number(match[1] ?? match[2]));
+  const printedLabels = new Set(callouts(documented));
+  return callouts(subject).every(label => printedLabels.has(label));
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
   const figureLetter = /^图([a-h])$/i.exec(term);
@@ -79,7 +94,7 @@ export function isManualValueLookup(question: string): boolean {
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
     /沸点/.test(question) && /为什么|为何|有什么作用|如何影响/.test(question);
-  const manualFigure = /\bTL\d{3,4}\b/i.test(question) && /图|编号|部件|零件/.test(question);
+  const manualFigure = /\bTL\d{3,4}\b/i.test(question.normalize('NFKC')) && /图|编号|部件|零件/.test(question);
   const clutchSpecification = /离合器?|分离指/.test(question) &&
     /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
   const workshopTool = /(?:专用工具|工具编号|工装代号)\s*MF\s*(?:159A|215|314|407|446)\b/i.test(question) &&

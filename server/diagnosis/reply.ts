@@ -3,7 +3,7 @@ import type { PriorDeviceReport } from '../../shared/memory';
 import type { KnowledgeChunk } from '../knowledge/types';
 import { manualNumbersIn, queryWithoutIdentity, trialScopeForQuery, type RetrievalContext } from '../knowledge/scope';
 import { japaneseCodeScopeHint } from '../knowledge/retriever';
-import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
+import { deereFigureNumbers, hasIndexedReference, isAirFilterManualEntry, isAirFilterManualLookup, isManualDirectoryLookup, isManualValueLookup, masseyFigureReferenceMatches, matchesManualLookupTerm, referenceVerification } from '../knowledge/evidence';
 import { faultCodeKey, integerDisplayCode, matchesSingleFaultRow, requestedFaultCodes, type FaultCodeClarification } from '../knowledge/fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from '../knowledge/fault-symptom';
 import { assessSuggestedAction } from './answerGuard';
@@ -172,6 +172,7 @@ export function diagramReference(question: string, chunks: readonly KnowledgeChu
       const [terms, answer] = field.text.split('｜');
       if (!answer || assessSuggestedAction(answer).restricted) continue;
       if (requestedFigures.some(figure => !deereFigureNumbers(terms + " " + answer).includes(figure))) continue;
+      if (!masseyFigureReferenceMatches(question, `${terms} ${chunk.locator}`)) continue;
       const figureBoxes = boxIds(answer);
       if (requestedBoxes.some(([box, subtable]) => !figureBoxes.some(([id, number]) => id === box && (!subtable || subtable === number)))) continue;
       const groups = terms.split('＋').map(group => group.split('、').map(normalize)

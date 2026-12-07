@@ -867,12 +867,17 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     !uncertainClutch && !other.test(configurationText) && equipmentMentioned(configurationText, selected) &&
     !deniedOption(selected);
   const sizedClutch = /离合|分离指|分离杠杆|\bclutch\b/i.test(configurationText);
+  const twelveSpeed = /(?:十二|(?<!\d)12)\s*(?:挡|档|速)|\b12[ -]?speed\b/i;
+  const alternateSpeed = /(?:八|十六|(?<!\d)(?:8|16))\s*(?:挡|档|速)|\b(?:8|16)[ -]?speed\b/i;
+  const uncertainTransmission = /(?:未确认|无法确认|不确定|不清楚|可能|假设)\s*(?:是否是|是不是|是|是否)?\s*(?:十二|12)\s*(?:挡|档|速)/.test(configurationText);
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
     ['mf300_dual_clutch', clutchScope(dualClutch, singleClutch)],
     ['mf300_clutch_305', sizedClutch && clutchScope(clutch305, clutch330)],
     ['mf300_clutch_330', sizedClutch && clutchScope(clutch330, clutch305)],
+    ['mf300_12_speed', brand === '麦赛福格森' && equipmentMentioned(configurationText, twelveSpeed) &&
+      !uncertainTransmission && !alternateSpeed.test(configurationText) && !deniedOption(twelveSpeed)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
