@@ -2,6 +2,7 @@
 import collections
 import datetime
 import hashlib
+import heapq
 import importlib
 import itertools
 import json
@@ -52,37 +53,39 @@ class SemanticCache(IncrementalCache):
 
 
 def lexical_candidates(features, top_k):
-    """Bound common lexical buckets; exact/case/symptom buckets remain exhaustive."""
+    """Stream candidate scores for each record without storing a second pair matrix."""
     pairs = collections.defaultdict(set)
     buckets = collections.defaultdict(list)
-    postings = collections.defaultdict(set)
-    for identity, f in features.items():
-        for key, value in [('normalized_hash', f.get('normalized_hash') if f.get('normalized') else None), ('case_key', f.get('case_key')),
-                           ('symptom', f.get('symptom'))]:
+    postings = collections.defaultdict(list)
+    for identity, feature in features.items():
+        for key, value in [('normalized_hash', feature.get('normalized_hash') if feature.get('normalized') else None),
+                           ('case_key', feature.get('case_key')), ('symptom', feature.get('symptom'))]:
             if value:
                 buckets[key, value].append(identity)
-        for token in candidate_tokens(f):
-            postings[token].add(identity)
+        for token in candidate_tokens(feature):
+            postings[token].append(identity)
     for (kind, _), ids in buckets.items():
         for pair in itertools.combinations(sorted(ids), 2):
             pairs[pair].add(kind)
-    scores = collections.defaultdict(collections.Counter)
-    # Floating-point sums must follow a fixed order, including across Python
-    # hash seeds and index reorderings, before resolving top-k ties by ID.
-    for token, ids in sorted(postings.items()):
-        # Common boilerplate is not useful retrieval evidence. No pair is inferred
-        # negative from being outside this top-k; reports are review candidates.
-        if not 2 <= len(ids) <= 128:
-            continue
-        weight = 1 / len(ids)
-        for a, b in itertools.combinations(sorted(ids), 2):
-            scores[a][b] += weight
-            scores[b][a] += weight
-    for a, score in scores.items():
-        for b, _ in sorted(score.items(), key=lambda x: (-x[1], x[0]))[:top_k]:
-            pairs[tuple(sorted((a, b)))].add('lexical_top_k')
-    return pairs
 
+    # Traverse terms in the same order for every record. Floating-point additions
+    # and the deterministic score/ID tie-break then match the inverted pair scan.
+    terms_by_entry = collections.defaultdict(list)
+    for token, ids in sorted(postings.items()):
+        if 2 <= len(ids) <= 128:
+            weighted_posting = 1 / len(ids), ids
+            for identity in ids:
+                terms_by_entry[identity].append(weighted_posting)
+    for identity, terms in terms_by_entry.items():
+        scores = collections.defaultdict(float)
+        for weight, ids in terms:
+            for neighbour in ids:
+                scores[neighbour] += weight
+        scores.pop(identity, None)
+        for neighbour in heapq.nsmallest(top_k, scores, key=lambda other: (-scores[other], other)):
+            pair = (identity, neighbour) if identity < neighbour else (neighbour, identity)
+            pairs[pair].add('lexical_top_k')
+    return pairs
 
 def embedding_candidates(vectors, pairs, top_k, threshold):
     if not vectors:
@@ -190,7 +193,7 @@ def scan(repo=validator.REPO, cache_path=None, quality_cache_path=None, full=Fal
         section = audit.document(entry['knowledge_path'])[entry['entry_id']]
         identity = entry['entry_id']
         dependency = fingerprint([entry, source, section['body'],
-                                  audit.files[(repo / source['path']).resolve()]])
+                                  audit.files[(repo / source['path']).resolve()]]) if cache.path else None
         manifest[identity] = dependency
         dependencies[identity] = dependency
         # Section text, not the whole Markdown hash: appending a new card in the
@@ -227,11 +230,13 @@ def scan(repo=validator.REPO, cache_path=None, quality_cache_path=None, full=Fal
                 vectors[identity] = vector
                 encoded_count += 1
             result.update(vector=vector, encoded=True)
-            # run() copies results and records checksums before inference.
-            record = cache.current['feature:' + identity]
-            record['result'] = result
-            record['checksum'] = fingerprint(result)
-        assert_stable(audit)
+            # The persisted cache includes the vector and its final checksum.
+            if cache.path:
+                record = cache.current['feature:' + identity]
+                record['result'] = result
+                record['checksum'] = fingerprint(result)
+        if cache.path:
+            assert_stable(audit)
         if hasattr(embedder, 'assert_unchanged'):
             embedder.assert_unchanged()
         cache.checkpoint(manifest)
@@ -240,8 +245,8 @@ def scan(repo=validator.REPO, cache_path=None, quality_cache_path=None, full=Fal
     relations = []
     for (left, right), generators in sorted(pairs.items()):
         similarity = cosine(vectors.get(left), vectors.get(right))
-        result = cache.run('relations', 'pair:' + fingerprint([left, right]),
-                           [left, right, dependencies[left], dependencies[right], similarity],
+        pair_key = 'pair:' + fingerprint([left, right]) if cache.path else None
+        result = cache.run('relations', pair_key, [left, right, dependencies[left], dependencies[right], similarity],
                            lambda a=left, b=right, v=similarity: classify(features[a], features[b], v))
         relations.append({**result, 'relation_id': 'KR-' + fingerprint([left, right, result['relation']])[:20],
                           'left_entry_id': left, 'right_entry_id': right,

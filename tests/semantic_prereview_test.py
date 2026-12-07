@@ -76,7 +76,13 @@ class PrereviewTest(unittest.TestCase):
 
     def test_committed_review_file_is_valid(self):
         rows = pr.read_review(Path(__file__).resolve().parents[1] / pr.REVIEW_FILE)
-        self.assertTrue(all(r['tier'] in pr.REVIEW_TIERS for r in rows.values()))
+        historical = {'content', 'exact-title-cross-book', 'exact-title-cross-batch-jd5', 'exact-title-new-vs-main',
+                      'near-title-cross-batch-jd5', 'near-title-new-vs-main', 'near-title-within-batch'}
+        for row in rows.values():
+            self.assertIn(row['decision'], pr.DECISIONS)
+            if row['tier'] not in pr.REVIEW_TIERS:
+                self.assertIn(row['tier'], historical)
+                self.assertNotEqual(row['decision'], 'pending')
 
 
 if __name__ == '__main__':
