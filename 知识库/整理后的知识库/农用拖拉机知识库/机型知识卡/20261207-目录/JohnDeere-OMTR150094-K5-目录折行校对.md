@@ -1003,71 +1003,71 @@
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-026｜OMTR150094 K5 目录补证 提高空调和暖风系统效率
 
-- 手册要点：原厂目录的「Optimize Air-Conditioning and Heater Performance」（提高空调和暖风系统效率）指向印刷第90-7页（PDF物理第147页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：提高空调和暖风系统效率、Optimize Air-Conditioning and Heater Performance＋目录、索引、页码、在哪、哪一页｜原厂目录的「Optimize Air-Conditioning and Heater Performance」（提高空调和暖风系统效率）指向印刷第90-7页（PDF物理第147页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Optimize Air-Conditioning and Heater Performance」（提高空调和暖风系统效率）指向印刷第90-7页（PDF物理第147页）。目录章节 Operator's Station Operation.
+- 图表查值：提高空调和暖风系统效率、Optimize Air-Conditioning and Heater Performance＋目录、索引、页码、在哪、哪一页｜原厂目录的「Optimize Air-Conditioning and Heater Performance」（提高空调和暖风系统效率）指向印刷第90-7页（PDF物理第147页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Optimize Air-Conditioning and Heater Performance。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-027｜OMTR150094 K5 目录补证 第 4 类增压驾驶室选装（如配备）
 
-- 手册要点：原厂目录的「Category 4—Pressurized Cab Option (If Equipped)」（第 4 类增压驾驶室选装（如配备））指向印刷第90-7页（PDF物理第147页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：第 4 类增压驾驶室选装（如配备）、Category 4—Pressurized Cab Option (If Equipped)＋目录、索引、页码、在哪、哪一页｜原厂目录的「Category 4—Pressurized Cab Option (If Equipped)」（第 4 类增压驾驶室选装（如配备））指向印刷第90-7页（PDF物理第147页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Category 4—Pressurized Cab Option (If Equipped)」（第 4 类增压驾驶室选装（如配备））指向印刷第90-7页（PDF物理第147页）。目录章节 Operator's Station Operation.
+- 图表查值：第 4 类增压驾驶室选装（如配备）、Category 4—Pressurized Cab Option (If Equipped)＋目录、索引、页码、在哪、哪一页｜原厂目录的「Category 4—Pressurized Cab Option (If Equipped)」（第 4 类增压驾驶室选装（如配备））指向印刷第90-7页（PDF物理第147页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Category 4—Pressurized Cab Option (If Equipped)。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-028｜OMTR150094 K5 目录补证 暖风与通风控制
 
-- 手册要点：原厂目录的「Heat and Air Vent Control」（暖风与通风控制）指向印刷第90-8页（PDF物理第148页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：暖风与通风控制、Heat and Air Vent Control＋目录、索引、页码、在哪、哪一页｜原厂目录的「Heat and Air Vent Control」（暖风与通风控制）指向印刷第90-8页（PDF物理第148页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Heat and Air Vent Control」（暖风与通风控制）指向印刷第90-8页（PDF物理第148页）。目录章节 Operator's Station Operation.
+- 图表查值：暖风与通风控制、Heat and Air Vent Control＋目录、索引、页码、在哪、哪一页｜原厂目录的「Heat and Air Vent Control」（暖风与通风控制）指向印刷第90-8页（PDF物理第148页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Heat and Air Vent Control。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-029｜OMTR150094 K5 目录补证 操作风窗刮水器和洗涤器
 
-- 手册要点：原厂目录的「Operate Windshield Wiper and Washer」（操作风窗刮水器和洗涤器）指向印刷第90-8页（PDF物理第148页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：操作风窗刮水器和洗涤器、Operate Windshield Wiper and Washer＋目录、索引、页码、在哪、哪一页｜原厂目录的「Operate Windshield Wiper and Washer」（操作风窗刮水器和洗涤器）指向印刷第90-8页（PDF物理第148页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Operate Windshield Wiper and Washer」（操作风窗刮水器和洗涤器）指向印刷第90-8页（PDF物理第148页）。目录章节 Operator's Station Operation.
+- 图表查值：操作风窗刮水器和洗涤器、Operate Windshield Wiper and Washer＋目录、索引、页码、在哪、哪一页｜原厂目录的「Operate Windshield Wiper and Washer」（操作风窗刮水器和洗涤器）指向印刷第90-8页（PDF物理第148页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Operate Windshield Wiper and Washer。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-030｜OMTR150094 K5 目录补证 操作后窗刮水器和洗涤器（如配备）
 
-- 手册要点：原厂目录的「Operate Rear Window Wiper and Washer (If Equipped)」（操作后窗刮水器和洗涤器（如配备））指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：操作后窗刮水器和洗涤器（如配备）、Operate Rear Window Wiper and Washer (If Equipped)＋目录、索引、页码、在哪、哪一页｜原厂目录的「Operate Rear Window Wiper and Washer (If Equipped)」（操作后窗刮水器和洗涤器（如配备））指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Operate Rear Window Wiper and Washer (If Equipped)」（操作后窗刮水器和洗涤器（如配备））指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
+- 图表查值：操作后窗刮水器和洗涤器（如配备）、Operate Rear Window Wiper and Washer (If Equipped)＋目录、索引、页码、在哪、哪一页｜原厂目录的「Operate Rear Window Wiper and Washer (If Equipped)」（操作后窗刮水器和洗涤器（如配备））指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Operate Rear Window Wiper and Washer (If Equipped)。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-031｜OMTR150094 K5 目录补证 使用收音机
 
-- 手册要点：原厂目录的「Operate Radio」（使用收音机）指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：使用收音机、Operate Radio＋目录、索引、页码、在哪、哪一页｜原厂目录的「Operate Radio」（使用收音机）指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Operate Radio」（使用收音机）指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
+- 图表查值：使用收音机、Operate Radio＋目录、索引、页码、在哪、哪一页｜原厂目录的「Operate Radio」（使用收音机）指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Operate Radio。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-032｜OMTR150094 K5 目录补证 后窗穿线布置
 
-- 手册要点：原厂目录的「Rear Window Cable Routing」（后窗穿线布置）指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：后窗穿线布置、Rear Window Cable Routing＋目录、索引、页码、在哪、哪一页｜原厂目录的「Rear Window Cable Routing」（后窗穿线布置）指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Rear Window Cable Routing」（后窗穿线布置）指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
+- 图表查值：后窗穿线布置、Rear Window Cable Routing＋目录、索引、页码、在哪、哪一页｜原厂目录的「Rear Window Cable Routing」（后窗穿线布置）指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Rear Window Cable Routing。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-033｜OMTR150094 K5 目录补证 衣帽钩
 
-- 手册要点：原厂目录的「Coat Hook」（衣帽钩）指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：衣帽钩、Coat Hook＋目录、索引、页码、在哪、哪一页｜原厂目录的「Coat Hook」（衣帽钩）指向印刷第90-9页（PDF物理第149页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Coat Hook」（衣帽钩）指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
+- 图表查值：衣帽钩、Coat Hook＋目录、索引、页码、在哪、哪一页｜原厂目录的「Coat Hook」（衣帽钩）指向印刷第90-9页（PDF物理第149页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Coat Hook。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-034｜OMTR150094 K5 目录补证 安装显示器
 
-- 手册要点：原厂目录的「Install Monitor」（安装显示器）指向印刷第90-10页（PDF物理第150页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：安装显示器、Install Monitor＋目录、索引、页码、在哪、哪一页｜原厂目录的「Install Monitor」（安装显示器）指向印刷第90-10页（PDF物理第150页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「Install Monitor」（安装显示器）指向印刷第90-10页（PDF物理第150页）。目录章节 Operator's Station Operation.
+- 图表查值：安装显示器、Install Monitor＋目录、索引、页码、在哪、哪一页｜原厂目录的「Install Monitor」（安装显示器）指向印刷第90-10页（PDF物理第150页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 Install Monitor。
 
 ## KB-JD-OMTR150094-K5-DIRX-P006-035｜OMTR150094 K5 目录补证 通用储物位置
 
-- 手册要点：原厂目录的「General Storage」（通用储物位置）指向印刷第90-10页（PDF物理第150页）。目录章节 HVAC Control Panel Function ..................... 90-6.
-- 图表查值：通用储物位置、General Storage＋目录、索引、页码、在哪、哪一页｜原厂目录的「General Storage」（通用储物位置）指向印刷第90-10页（PDF物理第150页）。目录章节 HVAC Control Panel Function ..................... 90-6.
+- 手册要点：原厂目录的「General Storage」（通用储物位置）指向印刷第90-10页（PDF物理第150页）。目录章节 Operator's Station Operation.
+- 图表查值：通用储物位置、General Storage＋目录、索引、页码、在哪、哪一页｜原厂目录的「General Storage」（通用储物位置）指向印刷第90-10页（PDF物理第150页）。目录章节 Operator's Station Operation.
 - 适用范围：限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR150094-K5-EXPORT。PDF物理第6页，印刷第iii页，原厂目录 General Storage。
 

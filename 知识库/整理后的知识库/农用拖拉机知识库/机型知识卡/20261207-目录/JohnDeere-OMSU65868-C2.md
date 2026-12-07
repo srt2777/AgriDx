@@ -492,22 +492,22 @@
 
 ## KB-JD-OMSU65868-C2-DIR-P006-001｜OMSU65868 C2 目录：检查发动机机油位
 
-- 手册要点：原厂目录的「Check Engine Oil Level」（检查发动机机油位）指向印刷第220-2页（PDF物理第166页）。目录章节 Operation .......................................... 220-1。
-- 图表查值：检查发动机机油位、Check Engine Oil Level＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check Engine Oil Level」（检查发动机机油位）指向印刷第220-2页（PDF物理第166页）。目录章节 Operation .......................................... 220-1。
+- 手册要点：原厂目录的「Check Engine Oil Level」（检查发动机机油位）指向印刷第220-2页（PDF物理第166页）。目录章节 Engine Maintenance。
+- 图表查值：检查发动机机油位、Check Engine Oil Level＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check Engine Oil Level」（检查发动机机油位）指向印刷第220-2页（PDF物理第166页）。目录章节 Engine Maintenance。
 - 适用范围：限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU65868-C2-AR。PDF物理第6页，印刷第iv页，原厂目录 Check Engine Oil Level。
 
 ## KB-JD-OMSU65868-C2-DIR-P006-002｜OMSU65868 C2 目录：更换机油与机油滤清器
 
-- 手册要点：原厂目录的「Change Engine Oil and Filter」（更换机油与机油滤清器）指向印刷第220-3页（PDF物理第167页）。目录章节 Operation .......................................... 220-1。
-- 图表查值：更换机油与机油滤清器、Change Engine Oil and Filter＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change Engine Oil and Filter」（更换机油与机油滤清器）指向印刷第220-3页（PDF物理第167页）。目录章节 Operation .......................................... 220-1。
+- 手册要点：原厂目录的「Change Engine Oil and Filter」（更换机油与机油滤清器）指向印刷第220-3页（PDF物理第167页）。目录章节 Engine Maintenance。
+- 图表查值：更换机油与机油滤清器、Change Engine Oil and Filter＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change Engine Oil and Filter」（更换机油与机油滤清器）指向印刷第220-3页（PDF物理第167页）。目录章节 Engine Maintenance。
 - 适用范围：限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU65868-C2-AR。PDF物理第6页，印刷第iv页，原厂目录 Change Engine Oil and Filter。
 
 ## KB-JD-OMSU65868-C2-DIR-P006-003｜OMSU65868 C2 目录：清理发动机舱
 
-- 手册要点：原厂目录的「Clean Engine Compartment」（清理发动机舱）指向印刷第220-5页（PDF物理第169页）。目录章节 Operation .......................................... 220-1。
-- 图表查值：清理发动机舱、Clean Engine Compartment＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Clean Engine Compartment」（清理发动机舱）指向印刷第220-5页（PDF物理第169页）。目录章节 Operation .......................................... 220-1。
+- 手册要点：原厂目录的「Clean Engine Compartment」（清理发动机舱）指向印刷第220-5页（PDF物理第169页）。目录章节 Engine Maintenance。
+- 图表查值：清理发动机舱、Clean Engine Compartment＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Clean Engine Compartment」（清理发动机舱）指向印刷第220-5页（PDF物理第169页）。目录章节 Engine Maintenance。
 - 适用范围：限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU65868-C2-AR。PDF物理第6页，印刷第iv页，原厂目录 Clean Engine Compartment。
 

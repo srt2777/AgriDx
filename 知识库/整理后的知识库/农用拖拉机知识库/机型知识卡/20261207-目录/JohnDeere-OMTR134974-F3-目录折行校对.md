@@ -1220,50 +1220,50 @@
 
 ## KB-JD-OMTR134974-F3-DIRX-P006-001｜OMTR134974 F3 目录补证 打开发动机罩
 
-- 手册要点：原厂目录的「Open Hood」（打开发动机罩）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
-- 图表查值：打开发动机罩、Open Hood＋目录、索引、页码、在哪、哪一页｜原厂目录的「Open Hood」（打开发动机罩）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
+- 手册要点：原厂目录的「Open Hood」（打开发动机罩）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
+- 图表查值：打开发动机罩、Open Hood＋目录、索引、页码、在哪、哪一页｜原厂目录的「Open Hood」（打开发动机罩）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
 - 适用范围：限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR134974-F3-AR。PDF物理第6页，印刷第iv页，原厂目录 Open Hood。
 
 ## KB-JD-OMTR134974-F3-DIRX-P006-002｜OMTR134974 F3 目录补证 检查发动机怠速转速
 
-- 手册要点：原厂目录的「Check Engine Idle Speeds」（检查发动机怠速转速）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
-- 图表查值：检查发动机怠速转速、Check Engine Idle Speeds＋目录、索引、页码、在哪、哪一页｜原厂目录的「Check Engine Idle Speeds」（检查发动机怠速转速）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
+- 手册要点：原厂目录的「Check Engine Idle Speeds」（检查发动机怠速转速）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
+- 图表查值：检查发动机怠速转速、Check Engine Idle Speeds＋目录、索引、页码、在哪、哪一页｜原厂目录的「Check Engine Idle Speeds」（检查发动机怠速转速）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
 - 适用范围：限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR134974-F3-AR。PDF物理第6页，印刷第iv页，原厂目录 Check Engine Idle Speeds。
 
 ## KB-JD-OMTR134974-F3-DIRX-P006-003｜OMTR134974 F3 目录补证 发动机气门调节
 
-- 手册要点：原厂目录的「Engine Valve Adjustment」（发动机气门调节）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
-- 图表查值：发动机气门调节、Engine Valve Adjustment＋目录、索引、页码、在哪、哪一页｜原厂目录的「Engine Valve Adjustment」（发动机气门调节）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
+- 手册要点：原厂目录的「Engine Valve Adjustment」（发动机气门调节）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
+- 图表查值：发动机气门调节、Engine Valve Adjustment＋目录、索引、页码、在哪、哪一页｜原厂目录的「Engine Valve Adjustment」（发动机气门调节）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
 - 适用范围：限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR134974-F3-AR。PDF物理第6页，印刷第iv页，原厂目录 Engine Valve Adjustment。
 
 ## KB-JD-OMTR134974-F3-DIRX-P006-004｜OMTR134974 F3 目录补证 使用合适的润滑剂
 
-- 手册要点：原厂目录的「Use Correct Lubricant」（使用合适的润滑剂）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
-- 图表查值：使用合适的润滑剂、Use Correct Lubricant＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Correct Lubricant」（使用合适的润滑剂）指向印刷第220-2页（PDF物理第173页）。目录章节 Operation .......................................... 220-1.
+- 手册要点：原厂目录的「Use Correct Lubricant」（使用合适的润滑剂）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
+- 图表查值：使用合适的润滑剂、Use Correct Lubricant＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Correct Lubricant」（使用合适的润滑剂）指向印刷第220-2页（PDF物理第173页）。目录章节 Engine Maintenance.
 - 适用范围：限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR134974-F3-AR。PDF物理第6页，印刷第iv页，原厂目录 Use Correct Lubricant。
 
 ## KB-JD-OMTR134974-F3-DIRX-P006-005｜OMTR134974 F3 目录补证 带装载机车架时的机油滤清器更换
 
-- 手册要点：原厂目录的「Engine Oil Filter Change—If Equipped with Loader Frames」（带装载机车架时的机油滤清器更换）指向印刷第220-4页（PDF物理第175页）。目录章节 Operation .......................................... 220-1.
-- 图表查值：带装载机车架时的机油滤清器更换、Engine Oil Filter Change—If Equipped with Loader Frames＋目录、索引、页码、在哪、哪一页｜原厂目录的「Engine Oil Filter Change—If Equipped with Loader Frames」（带装载机车架时的机油滤清器更换）指向印刷第220-4页（PDF物理第175页）。目录章节 Operation .......................................... 220-1.
+- 手册要点：原厂目录的「Engine Oil Filter Change—If Equipped with Loader Frames」（带装载机车架时的机油滤清器更换）指向印刷第220-4页（PDF物理第175页）。目录章节 Engine Maintenance.
+- 图表查值：带装载机车架时的机油滤清器更换、Engine Oil Filter Change—If Equipped with Loader Frames＋目录、索引、页码、在哪、哪一页｜原厂目录的「Engine Oil Filter Change—If Equipped with Loader Frames」（带装载机车架时的机油滤清器更换）指向印刷第220-4页（PDF物理第175页）。目录章节 Engine Maintenance.
 - 适用范围：限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR134974-F3-AR。PDF物理第6页，印刷第iv页，原厂目录 Engine Oil Filter Change—If Equipped with Loader Frames。
 
 ## KB-JD-OMTR134974-F3-DIRX-P006-006｜OMTR134974 F3 目录补证 润滑发动机罩锁扣
 
-- 手册要点：原厂目录的「Lubricate Hood Latch」（润滑发动机罩锁扣）指向印刷第220-5页（PDF物理第176页）。目录章节 Operation .......................................... 220-1.
-- 图表查值：润滑发动机罩锁扣、Lubricate Hood Latch＋目录、索引、页码、在哪、哪一页｜原厂目录的「Lubricate Hood Latch」（润滑发动机罩锁扣）指向印刷第220-5页（PDF物理第176页）。目录章节 Operation .......................................... 220-1.
+- 手册要点：原厂目录的「Lubricate Hood Latch」（润滑发动机罩锁扣）指向印刷第220-5页（PDF物理第176页）。目录章节 Engine Maintenance.
+- 图表查值：润滑发动机罩锁扣、Lubricate Hood Latch＋目录、索引、页码、在哪、哪一页｜原厂目录的「Lubricate Hood Latch」（润滑发动机罩锁扣）指向印刷第220-5页（PDF物理第176页）。目录章节 Engine Maintenance.
 - 适用范围：限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR134974-F3-AR。PDF物理第6页，印刷第iv页，原厂目录 Lubricate Hood Latch。
 
 ## KB-JD-OMTR134974-F3-DIRX-P006-007｜OMTR134974 F3 目录补证 更换发动机曲轴减振器
 
-- 手册要点：原厂目录的「Replace Engine Crankshaft Vibration Damper」（更换发动机曲轴减振器）指向印刷第220-5页（PDF物理第176页）。目录章节 Operation .......................................... 220-1.
-- 图表查值：更换发动机曲轴减振器、Replace Engine Crankshaft Vibration Damper＋目录、索引、页码、在哪、哪一页｜原厂目录的「Replace Engine Crankshaft Vibration Damper」（更换发动机曲轴减振器）指向印刷第220-5页（PDF物理第176页）。目录章节 Operation .......................................... 220-1.
+- 手册要点：原厂目录的「Replace Engine Crankshaft Vibration Damper」（更换发动机曲轴减振器）指向印刷第220-5页（PDF物理第176页）。目录章节 Engine Maintenance.
+- 图表查值：更换发动机曲轴减振器、Replace Engine Crankshaft Vibration Damper＋目录、索引、页码、在哪、哪一页｜原厂目录的「Replace Engine Crankshaft Vibration Damper」（更换发动机曲轴减振器）指向印刷第220-5页（PDF物理第176页）。目录章节 Engine Maintenance.
 - 适用范围：限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR134974-F3-AR。PDF物理第6页，印刷第iv页，原厂目录 Replace Engine Crankshaft Vibration Damper。
 
