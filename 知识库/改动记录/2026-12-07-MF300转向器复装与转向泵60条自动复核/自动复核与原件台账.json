@@ -1,0 +1,336 @@
+{
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "independent_new": 60,
+  "resulting_formal": 75719,
+  "originals": {
+    "326": {
+      "physical_page": 326,
+      "printed_page": "11A-9",
+      "edition": "Émission 1",
+      "render_sha256": "f02c8d2bd18a6bf014cc14851694dd7b16600943f11cacabc849398cfed404ee"
+    },
+    "327": {
+      "physical_page": 327,
+      "printed_page": "11A-10",
+      "edition": "Émission 1",
+      "render_sha256": "7513c77a3c76294cd63f397d1d2d6b148c29b235c0bc6aeda08788de731785a2"
+    },
+    "328": {
+      "physical_page": 328,
+      "printed_page": "11A-11",
+      "edition": "Émission 1",
+      "render_sha256": "40c2fa1328f94ecd3d2e327d84f97ed2972afee29ec3beef15a371e7b9178c5d"
+    },
+    "329": {
+      "physical_page": 329,
+      "printed_page": "11A-12",
+      "edition": "Émission 1",
+      "render_sha256": "ead7a76d717b7ab8ca44cc15c19256d635ec3202ed0851e64d548e194b93975f"
+    },
+    "330": {
+      "physical_page": 330,
+      "printed_page": "11A-13",
+      "edition": "Émission 1",
+      "render_sha256": "43d00105f6d928fbc3523d01b00f13c8c1df22939ada4cd7642eeb33ffe7e992"
+    },
+    "331": {
+      "physical_page": 331,
+      "printed_page": "11A-14",
+      "edition": "Émission 1",
+      "render_sha256": "b5dc2d02b30253c9a4a093b5586a296c867893aa0c044b68e81f5d829702fd0f"
+    },
+    "332": {
+      "physical_page": 332,
+      "printed_page": "11A-15",
+      "edition": "Émission 1",
+      "render_sha256": "6a8a9539101981c6cff244d8ab3461f4e0dd55fdf8e00393df85acc35deaa170"
+    },
+    "334": {
+      "physical_page": 334,
+      "printed_page": "11A-17",
+      "edition": "Émission 1",
+      "render_sha256": "eff18dbe48159f30759e35d2309e03ad6d92d5ddc0227137480d1738ba63e1d2"
+    },
+    "335": {
+      "physical_page": 335,
+      "printed_page": "11A-18",
+      "edition": "Émission 1",
+      "render_sha256": "6d81e700cd66b1833c505119cd0229a8cddeac539f061cfa71398393fcd8a103"
+    },
+    "336": {
+      "physical_page": 336,
+      "printed_page": "11A-19",
+      "edition": "Émission 1",
+      "render_sha256": "de01b903022f5b2c166b3c57db648d4b03a69c1235e52b1db9a34e1ace5ca730"
+    }
+  },
+  "pages": {
+    "326": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P326-001",
+        "KB-MF-300-1856559M1-FR-P326-002",
+        "KB-MF-300-1856559M1-FR-P326-003",
+        "KB-MF-300-1856559M1-FR-P326-004"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "327": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P327-001",
+        "KB-MF-300-1856559M1-FR-P327-002",
+        "KB-MF-300-1856559M1-FR-P327-003",
+        "KB-MF-300-1856559M1-FR-P327-004"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "328": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P328-001",
+        "KB-MF-300-1856559M1-FR-P328-002"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "329": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P329-001",
+        "KB-MF-300-1856559M1-FR-P329-002",
+        "KB-MF-300-1856559M1-FR-P329-003",
+        "KB-MF-300-1856559M1-FR-P329-004",
+        "KB-MF-300-1856559M1-FR-P329-005",
+        "KB-MF-300-1856559M1-FR-P329-006",
+        "KB-MF-300-1856559M1-FR-P329-007",
+        "KB-MF-300-1856559M1-FR-P329-008",
+        "KB-MF-300-1856559M1-FR-P329-009",
+        "KB-MF-300-1856559M1-FR-P329-010",
+        "KB-MF-300-1856559M1-FR-P329-011"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "330": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P330-001",
+        "KB-MF-300-1856559M1-FR-P330-002",
+        "KB-MF-300-1856559M1-FR-P330-003"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "331": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P331-001",
+        "KB-MF-300-1856559M1-FR-P331-002",
+        "KB-MF-300-1856559M1-FR-P331-003",
+        "KB-MF-300-1856559M1-FR-P331-004"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "332": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P332-001",
+        "KB-MF-300-1856559M1-FR-P332-002",
+        "KB-MF-300-1856559M1-FR-P332-003",
+        "KB-MF-300-1856559M1-FR-P332-004",
+        "KB-MF-300-1856559M1-FR-P332-005",
+        "KB-MF-300-1856559M1-FR-P332-006"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "334": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P334-001",
+        "KB-MF-300-1856559M1-FR-P334-002",
+        "KB-MF-300-1856559M1-FR-P334-003",
+        "KB-MF-300-1856559M1-FR-P334-004",
+        "KB-MF-300-1856559M1-FR-P334-005",
+        "KB-MF-300-1856559M1-FR-P334-006",
+        "KB-MF-300-1856559M1-FR-P334-007",
+        "KB-MF-300-1856559M1-FR-P334-008",
+        "KB-MF-300-1856559M1-FR-P334-009",
+        "KB-MF-300-1856559M1-FR-P334-010",
+        "KB-MF-300-1856559M1-FR-P334-011",
+        "KB-MF-300-1856559M1-FR-P334-012",
+        "KB-MF-300-1856559M1-FR-P334-013",
+        "KB-MF-300-1856559M1-FR-P334-014",
+        "KB-MF-300-1856559M1-FR-P334-015",
+        "KB-MF-300-1856559M1-FR-P334-016",
+        "KB-MF-300-1856559M1-FR-P334-017",
+        "KB-MF-300-1856559M1-FR-P334-018"
+      ],
+      "citations": [],
+      "fully_split": true
+    },
+    "335": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P335-001",
+        "KB-MF-300-1856559M1-FR-P335-002",
+        "KB-MF-300-1856559M1-FR-P335-003",
+        "KB-MF-300-1856559M1-FR-P335-004",
+        "KB-MF-300-1856559M1-FR-P335-005",
+        "KB-MF-300-1856559M1-FR-P335-006",
+        "KB-MF-300-1856559M1-FR-P335-007",
+        "KB-MF-300-1856559M1-FR-P335-008"
+      ],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P319-018",
+        "KB-MF-300-1856559M1-FR-P319-019"
+      ],
+      "fully_split": true
+    },
+    "336": {
+      "entries": [],
+      "citations": [
+        "KB-MF-300-1856559M1-FR-P335-001",
+        "KB-MF-300-1856559M1-FR-P335-002",
+        "KB-MF-300-1856559M1-FR-P335-003",
+        "KB-MF-300-1856559M1-FR-P335-004",
+        "KB-MF-300-1856559M1-FR-P335-005",
+        "KB-MF-300-1856559M1-FR-P335-006",
+        "KB-MF-300-1856559M1-FR-P335-007",
+        "KB-MF-300-1856559M1-FR-P335-008",
+        "KB-MF-300-1856559M1-FR-P319-018",
+        "KB-MF-300-1856559M1-FR-P319-019"
+      ],
+      "fully_split": true
+    }
+  },
+  "alternate_citations": 12,
+  "referenced_prior_ids": [
+    "KB-MF-300-1856559M1-FR-P319-018",
+    "KB-MF-300-1856559M1-FR-P319-019"
+  ],
+  "agent_rechecks": {
+    "rows": 60,
+    "modelTests": 487,
+    "counts": {
+      "exact": 487,
+      "wrongPublication": 487,
+      "wrongModel": 60,
+      "wrongOption": 181,
+      "unknownOption": 181,
+      "uncertainOption": 181,
+      "contradictoryOption": 181,
+      "wrongDrive": 13,
+      "unknownDrive": 13
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF390",
+      "question": "图TL677 的 Orbitrol 内转鼓与套筒的对位记号怎样对齐？",
+      "pass": true,
+      "answer": "把内转鼓小心装入套筒，使两件的对位记号按照 TL677 相互对齐。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第326页，印刷第11A-9页，Émission 1，11A-03 第20步，TL677。 KB-MF-300-1856559M1-FR-P326-001"
+    },
+    {
+      "model": "MF350",
+      "question": "11A-03 转向器针轴承的后止推垫圈倒角朝哪？",
+      "pass": true,
+      "answer": "第25步注明后止推垫圈的倒角须背向针轴承。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第327页，印刷第11A-10页，Émission 1，11A-03 第25步，TL682。 KB-MF-300-1856559M1-FR-P327-004"
+    },
+    {
+      "model": "MF398",
+      "question": "图TL683的 Orbitrol 防尘圈在哪个槽位？",
+      "pass": true,
+      "answer": "第26步把防尘密封圈放入转向器壳体的环槽内，原件见图 TL683。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第328页，印刷第11A-11页，Émission 1，11A-03 第26步，TL683。 KB-MF-300-1856559M1-FR-P328-001"
+    },
+    {
+      "model": "MF365",
+      "question": "Orbitrol 图 TL685 中标号B是什么？",
+      "pass": true,
+      "answer": "图 TL685 把 B 标在 Kin 环。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第329页，印刷第11A-12页，Émission 1，11A-03 第31步，TL685。 KB-MF-300-1856559M1-FR-P329-006"
+    },
+    {
+      "model": "MF375",
+      "question": "Orbitrol 图 TL685 中标号C是什么？",
+      "pass": true,
+      "answer": "图 TL685 中 C 是尼龙定位销。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第329页，印刷第11A-12页，Émission 1，11A-03 第30步，TL685。 KB-MF-300-1856559M1-FR-P329-007"
+    },
+    {
+      "model": "MF399",
+      "question": "11A-03 图TL688 的止回阀球装哪里？",
+      "pass": true,
+      "answer": "第37步把止回阀球放入原工序标注 11 所指的孔，参见图 TL688。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第330页，印刷第11A-13页，Émission 1，11A-03 第37步，TL688。 KB-MF-300-1856559M1-FR-P330-002"
+    },
+    {
+      "model": "MF360",
+      "question": "图TL691的 Orbitrol 控制轴槽和连接法兰什么方向？",
+      "pass": true,
+      "answer": "第41步把控制轴9装入孔内，使轴端槽与连接法兰平行。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第331页，印刷第11A-14页，Émission 1，11A-03 第41步，TL691。 KB-MF-300-1856559M1-FR-P331-003"
+    },
+    {
+      "model": "MF390",
+      "question": "图TL695 Orbitrol 定子和壳体有几个螺钉孔要对齐？",
+      "pass": true,
+      "answer": "第45步旋转定子，直到定子七个安装孔与壳体七个螺钉孔对齐。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第332页，印刷第11A-15页，Émission 1，11A-03 第45步，TL695。 KB-MF-300-1856559M1-FR-P332-003"
+    },
+    {
+      "model": "MF350",
+      "question": "转向泵与油箱一体，图TL698的储油箱通气孔朝哪？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第10步定位储油箱，使其通气件朝上，再紧固油箱固定螺栓。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390。 按原件所示泵与储油箱组合的配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第334页，印刷第11A-17页，Émission 1，11A-04、11A-05 第10步，TL698、TL699。 KB-MF-300-1856559M1-FR-P334-010"
+    },
+    {
+      "model": "MF390",
+      "question": "转向泵与油箱一体，11A-05 转向泵加油用什么油？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第11步用传动油初次补至液位塞，后续第13及17步也以该液位塞为补油位，结束时装回塞子。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390。 按原件所示泵与储油箱组合的配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第334页，印刷第11A-17页，Émission 1，11A-04、11A-05 第11、13、17步，TL698、TL699。 KB-MF-300-1856559M1-FR-P334-011"
+    },
+    {
+      "model": "MF390",
+      "question": "转向泵与油箱一体，四驱查转向油液位时方向盘朝哪边转、转几圈？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第15步对四驱机型要求向右转方向盘一整圈，以读到正确油位。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF390。 按原件所示泵与储油箱组合的配置核对。 限四轮驱动。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第334页，印刷第11A-17页，Émission 1，11A-04、11A-05 第15步，TL698、TL699。 KB-MF-300-1856559M1-FR-P334-015"
+    },
+    {
+      "model": "MF350",
+      "question": "转向泵与油箱一体，三缸转向泵小齿轮 TL701 用什么工具？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7步明确用机械拉拔器移下驱动小齿轮和泵轴键。三缸见 TL701，四缸见 TL703。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390。 按原件所示泵与储油箱组合的配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第335页，印刷第11A-18页，Émission 1，三缸 11A-06 第7步，TL701。 同册四缸 PDF物理第336页，印刷第11A-19页，Émission 1，11A-07 第7步，TL703。 KB-MF-300-1856559M1-FR-P335-007"
+    },
+    {
+      "model": "MF390",
+      "question": "转向泵与油箱一体，四缸转向泵小齿轮 TL703 用什么工具？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7步明确用机械拉拔器移下驱动小齿轮和泵轴键。三缸见 TL701，四缸见 TL703。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1 的 Émission 1 原件及 MF350、MF355、MF360、MF365、MF375、MF383、MF390。 按原件所示泵与储油箱组合的配置核对。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第335页，印刷第11A-18页，Émission 1，三缸 11A-06 第7步，TL701。 同册四缸 PDF物理第336页，印刷第11A-19页，Émission 1，11A-07 第7步，TL703。 KB-MF-300-1856559M1-FR-P335-007"
+    },
+    {
+      "model": "MF398",
+      "question": "转向与辅助双泵，11A-05 转向泵加油用什么油？",
+      "pass": true,
+      "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "本次参考TK-5958（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。"
+    },
+    {
+      "model": "MF383",
+      "question": "转向泵与油箱一体，四驱转向油液位方向盘朝哪边？",
+      "pass": true,
+      "answer": "转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "本次可参考匹配且已核对的资料：KB-MF-300-1856559M1-FR-P029-015。文献核对不代表本机已经确诊或实车验证。"
+    }
+  ],
+  "index_check": {
+    "entries": 75719,
+    "sources": 474,
+    "errors": 0
+  }
+}
