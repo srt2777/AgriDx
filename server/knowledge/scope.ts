@@ -890,6 +890,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     (equipmentMentioned(configurationText, eightSpeed) || equipmentMentioned(configurationText, /\bZF\s+MK\s*I\b/i)) &&
     equipmentMentioned(configurationText, synchronized) && !deniedOption(synchronized) &&
     !uncertainMkI && !twelveSpeed.test(configurationText) && !nonSynchronized.test(configurationText);
+  const sixSpeedShuttle = /(?:(?:六|(?<!\d)6)\s*[挡档速]|(?<!\d)6\s*[×x]\s*6)\s*(?:的|带)?\s*机械(?:换向|梭式换向)|\b6[ -]?speed mechanical shuttle\b/i;
+  const uncertainShuttle = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}机械(?:换向|梭式换向)/i;
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
@@ -901,6 +903,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_mki_8_speed_dual_clutch', mkiEightSpeed && clutchScope(dualClutch, singleClutch)],
     ['mf300_zf_mki_8_speed', zfMkiEightSpeed],
     ['mf300_mki_8_speed_either', mkiEightSpeed || zfMkiEightSpeed],
+    ['mf300_6_speed_mechanical_shuttle', brand === '麦赛福格森' &&
+      equipmentMentioned(configurationText, sixSpeedShuttle) && !uncertainShuttle.test(configurationText) &&
+      !deniedOption(sixSpeedShuttle) && !alternateSpeed.test(configurationText) && !twelveSpeed.test(configurationText)],
     ['mf300_12_speed', brand === '麦赛福格森' && equipmentMentioned(configurationText, twelveSpeed) &&
       !uncertainTransmission && !alternateSpeed.test(configurationText) && !deniedOption(twelveSpeed)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],

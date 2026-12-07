@@ -66,6 +66,30 @@ test('MF300 synchronizer tool captions preserve tractor identity and cite the pr
   assert.match(needles.sourceNote, /PDF物理第140页.*P140-002/);
 });
 
+test('MF300 six-speed shuttle selects the named torque row and cross-section figure', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF350' };
+  const book = '法语维修手册 1856 559 M1。';
+  const option = '六挡机械换向变速器';
+  const ask = async (text: string, model = machine.model) => (await diagnose(parseDiagnosticRequest({
+    ...machine, model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: book + text }],
+  }))).diagnosticReply;
+  const torque = await ask(option + '的选挡拨叉尖头螺钉扭矩是多少？');
+  assert.match(torque.understanding, /34–52 N·m/);
+  assert.doesNotMatch(torque.understanding, /4–61 N·m/);
+  const printed = await ask(option + '的动力输出轴轴承座扭矩是多少？');
+  assert.match(printed.understanding, /4–61 N·m.*40–45 lbf·ft.*下限不等价/);
+  const figure = await ask(option + '剖面图 TL234 编号 4 是什么？');
+  assert.match(figure.understanding, /前后换向接合套/);
+  assert.match(figure.sourceNote, /PDF物理第144页/);
+  for (const [text, model] of [[option + ' TL234 编号 4 是什么？', 'MF350'],
+    ['不确定是' + option + '，剖面图 TL234 编号 4 是什么？', 'MF350'],
+    [option + '剖面图 TL234 编号 4 是什么？', 'MF375']]) {
+    assert.doesNotMatch((await ask(text, model)).sourceNote ?? '', /PDF物理第144页/);
+  }
+});
+
 test('asking where the handbook records the PIN does not replace the tractor serial', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '2032R' };
   const question = '北美版 OMTR112402 C1，整机序列号 KL100001。想查手册的 PIN 登记段。';
