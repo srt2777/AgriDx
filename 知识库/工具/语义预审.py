@@ -48,17 +48,29 @@ def jaccard(a, b):
 
 
 def load_entries(repo):
-    cache, entries = {}, {}
-    for line in (repo / KB_ROOT / 'entries.jsonl').read_text(encoding='utf8').splitlines():
-        if not line.strip():
-            continue
-        e = json.loads(line)
-        path = e['knowledge_path']
-        if path not in cache:
-            cache[path] = (repo / path).read_text(encoding='utf8').replace('\r\n', '\n')
-        m = re.search(r'^##+ ' + re.escape(e['entry_id']) + r'[^\n]*\n(.*?)(?=^##+ |\Z)', cache[path], re.S | re.M)
-        entries[e['entry_id']] = {**e, 'body': m.group(1).strip() if m else ''}
-    return entries
+    entries = {}
+    with (repo / KB_ROOT / 'entries.jsonl').open(encoding='utf8') as stream:
+        for line in stream:
+            if line.strip():
+                entry = json.loads(line)
+                entries[entry['entry_id']] = entry
+
+    ids_by_path = collections.defaultdict(set)
+    for eid, entry in entries.items():
+        ids_by_path[entry['knowledge_path']].add(eid)
+
+    sections = re.compile(r'^##+ ([^\n]*)\n(.*?)(?=^##+ |\Z)', re.S | re.M)
+    bodies = {}
+    for path, ids in ids_by_path.items():
+        lengths = {len(eid) for eid in ids}
+        text = (repo / path).read_text(encoding='utf8')
+        for match in sections.finditer(text):
+            heading, body = match.groups()
+            for length in lengths:
+                eid = heading[:length]
+                if len(eid) == length and eid in ids:
+                    bodies.setdefault(eid, body.strip())
+    return {eid: {**entry, 'body': bodies.get(eid, '')} for eid, entry in entries.items()}
 
 
 def template_key(entry):

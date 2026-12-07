@@ -1,7 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadArchive } from './archive';
-import { sha256Hex } from '../../shared/sha256';
 import { buildKnowledgeCatalog } from './catalog-data';
 import { configureIndexedModels } from './scope';
 import { loadLearningEntries, learningChunks } from './learning';
@@ -10,7 +9,7 @@ import type { CommonFrameworkDefinition } from '../../shared/common-knowledge';
 import { evidenceEditions, type KnowledgeChunk } from './types';
 import { isManualCollectionStats, type CatalogFilters, type KnowledgeCatalog, type ManualCollectionStats } from '../../shared/knowledge-catalog';
 import { readSemanticReport } from '../../scripts/lib/semantic-report.mjs';
-import { computeSnapshotSha256FromContents } from './snapshot-sha';
+import { computeSnapshotSha256FromContents, hashKnowledgeSnapshotInput } from './snapshot-sha';
 import type { SemanticRelationsInput } from './relations-semantic';
 
 export interface KnowledgeSnapshot {
@@ -60,8 +59,6 @@ function readManualCollection(): ManualCollectionStats | undefined {
 
 /** Hash exactly the archived input community reports are built from: entries plus their hierarchy links. */
 function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], organization: RetrievalOrganization): string {
-  // Pure-TS SHA-256 (shared/sha256.ts): the hash must also work inside the
-  // browser bundle, where node:crypto is externalized and unusable.
   const archived = chunks
     .filter((chunk) => chunk.entryId && chunk.diagnosticEvidence !== false)
     .flatMap(evidenceEditions)
@@ -74,7 +71,7 @@ function computeKnowledgeSnapshotSha(chunks: readonly KnowledgeChunk[], organiza
     .sort((a, b) => a[0].localeCompare(b[0]));
   const editions = Object.entries(organization.editionComponents ?? {}).flatMap(([id, sources]) =>
     Object.entries(sources).map(([source, components]) => JSON.stringify([id, source, [...components].sort()]))).sort();
-  return sha256Hex(JSON.stringify(archived) + JSON.stringify(links) + (editions.length ? JSON.stringify(editions) : ''));
+  return hashKnowledgeSnapshotInput(JSON.stringify(archived) + JSON.stringify(links) + (editions.length ? JSON.stringify(editions) : ''));
 }
 
 /** Freeze plain data recursively so response consumers cannot corrupt cached evidence. */

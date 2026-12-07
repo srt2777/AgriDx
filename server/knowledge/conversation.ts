@@ -1,4 +1,4 @@
-import { queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
+import { manualNumbersIn, queryWithoutIdentity, resolveScope, type RetrievalContext } from './scope';
 import { requestedFaultCodes } from './fault-codes';
 
 export interface DiagnosticHistoryMessage {
@@ -282,6 +282,10 @@ export function resolveDiagnosticContext(
     if (explicitScope[field]?.trim()) scope[field] = explicitScope[field]!.trim();
   }
   const currentQuery = users.at(-1)?.content.trim() ?? '';
+  // The current declaration below retains its exact publication and serial. The
+  // stripped duplicate would place the serial next to 手册 and make it look quoted.
+  const currentManualBody = manualNumbersIn(currentDeclaration).length &&
+    /序列号|整机(?:号|编号)|\bPIN\b/i.test(currentDeclaration) ? withoutSelection(currentDeclaration) : undefined;
   return {
     currentQuery,
     topicRoot: symptoms[0] ?? '',
@@ -290,7 +294,8 @@ export function resolveDiagnosticContext(
     query: [
       scope.brand, scope.model, scope.machineType,
       declaredScope.brand, declaredScope.model, declaredScope.machineType,
-      ambiguousIdentity, ...emissions, ...configurations, ...drives, ...symptoms,
+      ambiguousIdentity, ...emissions, ...configurations, ...drives,
+      ...symptoms.filter(symptom => symptom !== currentManualBody),
       // Preserve same-turn conflicts and unknown identities in their original
       // spelling. Retired machines remain excluded; explicit corrections use
       // only the corrected declaration.
