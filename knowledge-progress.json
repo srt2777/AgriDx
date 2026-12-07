@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-07T14:50:16+08:00",
+  "observedAt": "2026-12-07T14:58:11+08:00",
   "stats": {
     "asOf": "2026-12-07",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 1383,
+    "reviewedDrafts": 269,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-07T14:50:16+08:00",
+        "observedAt": "2026-12-07T14:58:11+08:00",
         "pagesWithCandidates": 627320,
         "pagesAwaitingRecognition": 12578,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 18269,
-        "pagesWithDraftCitations": 60
+        "pagesWithFormalCitations": 18319,
+        "pagesWithDraftCitations": 16
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-5c13d8baab678f2575acd03ca5bb881d2d4ec2604d3054b99e07a19a55eca2ea.json",
+  "indexAsset": "assets/manual-page-ledger-ea27f6877585d730447ee347b7901e7dcf070a1f0b2660b991dce5e6c4ba732f.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -127,6 +127,20 @@
       "reference_pages": 60,
       "formal_source_commit": "fb642a0b123c235dc262632cdc0ec36cca94a84c",
       "at": "2026-12-07T14:50:16+08:00"
+    },
+    "mf-cab-engine-225-auto-20261207": {
+      "approved_entries": 225,
+      "alternate_citations": 33,
+      "reference_pages": 10,
+      "formal_source_commit": "7bed635cbf12e8da3277afd9600624ce96d8cec3",
+      "at": "2026-12-07T14:58:11+08:00"
+    },
+    "deere-eight-directory-889-auto-20261207": {
+      "approved_entries": 889,
+      "alternate_citations": 307,
+      "reference_pages": 40,
+      "formal_source_commit": "7bed635cbf12e8da3277afd9600624ce96d8cec3",
+      "at": "2026-12-07T14:58:11+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
