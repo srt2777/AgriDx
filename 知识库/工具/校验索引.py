@@ -181,7 +181,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 
-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
 
 
 def check_single_row(view, point):
@@ -275,9 +275,11 @@ def check_editions(entry, primary, sources, body):
         require('required_manual_number' not in edition or edition['required_manual_number'] in manual_numbers(source),
                 'scope.condition', f'必须确认的手册编号与来源不符：{sid}', 'edition_evidence')
         match = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页', edition['locator'])
-        pages = match[1].split('、') if match else []
+        unprinted = re.fullmatch(r'PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，原件未印页码', edition['locator'])
+        locator = match or unprinted
+        pages = locator[1].split('、') if locator else []
         count = source.get('manual_pdf_pages', source.get('pdf_pages'))
-        require(source.get('verified_html_chapters') or (pages and len(pages) == len(match[2].split('、')) and len(set(pages)) == len(pages) and
+        require(source.get('verified_html_chapters') or (pages and (not match or len(pages) == len(match[2].split('、'))) and len(set(pages)) == len(pages) and
                 type(count) is int and all(int(page) <= count and source.get('verified_pdf_pages', {}).get(page) for page in pages)),
                 'entry.evidence', f'分册物理页或印刷页缺失、越界或未登记核对：{sid}', 'edition_evidence')
         prefix = f"- 分册依据：{sid}｜{edition['locator']}"
@@ -288,7 +290,8 @@ def check_editions(entry, primary, sources, body):
         links = re.findall(r'\]\(([^)]+)\)', citation)
         root = source['url'].rstrip('/')
         if urlparse(root).path.lower().endswith('.pdf'):
-            allowed = {f'{root}#page={page}' for page in pages}
+            pdf_root = urlparse(root)._replace(fragment='').geturl()
+            allowed = {f'{pdf_root}#page={page}' for page in pages}
             valid = bool(links) and set(links) <= allowed and (not web_supplement or set(links) == allowed)
         else:
             valid = all(url == root or url.startswith(root + '/') for url in links)
@@ -441,7 +444,7 @@ class ArchiveAudit:
                 elif market == 'US':
                     identifiable = ('美国版' in source['version'] and
                                     (re.search(r'\b(?:TC|6F)\d{3}-\d{4}-\d\b', source['version']) or
-                                     source['brand'] == '久保田' and re.search(r'\b3C\d{3}-\d{4}-\d\b', source['version'])))
+                                     source['brand'] == '久保田' and re.search(r'\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b', source['version'])))
                 else:
                     identifiable = pattern and any(re.fullmatch(pattern, n) for n in manual_numbers(source))
                 require(identifiable and check_models(source.get('models')),

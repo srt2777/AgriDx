@@ -2,10 +2,10 @@ const dottedCode = '\\d{1,7}\\.\\d{1,2}';
 const printedSpnFmi = /^SPN (\d{1,7}) FMI (\d{1,2})$/;
 export const integerDisplayCode = /^\d{4,5}$/;
 const controller = '[A-Z][A-Z0-9]{1,7}';
-const powertrainCode = 'P[A-F0-9]{4}';
+const vehicleReferenceCode = '(?:P[A-F0-9]{4}|U[0-3][A-F0-9]{3})';
 const displayCode = 'ERROR[-‐‑–]\\s*(?:[0-9]{1,3}|ENG|ECU|ACU|NET)';
 const threeFieldCode = '\\d[ \\t]*[/／][ \\t]*\\d{3}[ \\t]*[/／][ \\t]*\\d{2}';
-const namedCode = `(?:${powertrainCode}|${displayCode})`;
+const namedCode = `(?:${vehicleReferenceCode}|${displayCode})`;
 const partialThreeFieldCode = '(?:\\d[ \\t]*[/／][ \\t]*\\d{1,3}[ \\t]*[/／][ \\t]*\\d{1,2}|\\d{3}[ \\t]*[/／][ \\t]*\\d{2}|\\d[ \\t]*[/／][ \\t]*\\d{3})';
 const compactDotted = /(?<![a-z0-9_.-])([a-z]{2,8})(\d{1,7}\.\d{1,2})(?![a-z0-9_.-])/gi;
 let knownCompactDotted = new Set<string>();
@@ -205,7 +205,7 @@ export function requestedFaultCodes(query: string, reported: readonly string[]):
       const field = match[1].toUpperCase() + ' ' + match[2];
       requests.set(field, {number:field, controller:owner(match.index), explicit:true, incomplete:true});
     }
-    for (const match of text.matchAll(/(?<![a-z0-9_.-])P[A-F0-9]{4}(?![a-z0-9_.-])/gi)) {
+    for (const match of text.matchAll(new RegExp(`(?<![a-z0-9_.-])${vehicleReferenceCode}(?![a-z0-9_.-])`, 'gi'))) {
       const controller = owner(match.index);
       if (!controller) continue;
       const number = faultCodeKey(match[0]);

@@ -13,7 +13,7 @@ import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from '
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
-import { matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
+import { hasIndexedReference, isManualValueLookup, matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
@@ -315,7 +315,7 @@ export function getFaultCodeDiagnostics(query: string, context: RetrievalContext
 /** Explain a missing identity field without returning an inapplicable row's condition or action. */
 export function japaneseCodeScopeHint(query: string, context: RetrievalContext) {
   if (!singleRowViews.length || !context.faultCodes?.length &&
-      !/(?:SPN|FMI)\s*[:：=#]?\s*\d|\bP[A-F0-9]{4}\b|\b3J\d{3}-\d{4}-\d\b|\d{1,7}\.\d{1,2}\b/i.test(query)) return;
+      !/(?:SPN|FMI)\s*[:：=#]?\s*\d|\b(?:P[A-F0-9]{4}|U[0-3][A-F0-9]{3})\b|\b3J\d{3}-\d{4}-\d\b|\d{1,7}\.\d{1,2}\b/i.test(query)) return;
   const scope = resolveScope(query, context);
   if (!scope.tractorArchive || scope.ambiguous || scope.identityConflict || scope.electric) return;
   const views = singleRowViews.filter(view => view.requiredMarket === 'JP' && (!scope.brand || view.brand === scope.brand));
@@ -555,13 +555,14 @@ function tokenize(text: string): string[] {
   const lower = text.toLowerCase();
   // 英文/数字 token
   const enTokens = lower.match(/[a-z0-9]{2,}/g) || [];
+  const shortUnits = lower.match(/(?<![a-z0-9])[mr]\/s(?![a-z0-9])/g) || [];
   // 中文按 2-gram
   const zhBigrams: string[] = [];
   // Do not fabricate bigrams across identity-removal gaps or punctuation.
   for (const run of lower.match(/[\u4e00-\u9fa5]+/g) || []) {
     for (let i = 0; i < run.length - 1; i++) zhBigrams.push(run.slice(i, i + 2));
   }
-  return [...enTokens, ...zhBigrams];
+  return [...enTokens, ...shortUnits, ...zhBigrams];
 }
 
 /** Vocabulary only: these aliases express symptoms, never infer a failed component. */
@@ -737,11 +738,12 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
   const subjectText = subjectQuery.replace(/\s/g, '');
   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
-  const figureMatches = (view: IndexedChunk) => view.figureSubjects?.some(groups =>
-    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subjectText, term))));
+  const figureMatches = (view: IndexedChunk, subject = subjectText) => view.figureSubjects?.some(groups =>
+    groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subject, term))));
   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
   const asksForPrintedManual = /(?:纸本|纸质|印刷版|PDF(?:版)?)(?:使用保养|使用|维修|操作)?(?:说明书|手册)|(?:说明书|手册)(?:的)?(?:纸本|纸质版|PDF版)/i.test(query);
   const normalizedSourceQuery = query.normalize('NFKC').toLowerCase().replace(/\s/g, '');
+  const manualValueLookup = !!context.model && !context.engineModel && !context.faultCodes?.length && isManualValueLookup(query);
   const symptomPhrases = /手册|原表|原因|为何|为什么|怎么回事/.test(symptomText) ? faultSymptomPhrases(symptomText) : [];
   const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
@@ -871,7 +873,11 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       (c.corroboratesWebSource && !asksForWebArticle));
     const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
-    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) + termMatch + (figureMatch || namedBox ? 30 : 0);
+    const reviewedSpecification = manualValueLookup && applicability === 'matched' && c.entryType === '机型资料' &&
+      c.requiresExactModel && hasIndexedReference(c) && referenceVerification(c.status) === 'verified' &&
+      figureMatches(indexed, normalizedSourceQuery);
+    const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) +
+      termMatch + (figureMatch || namedBox || reviewedSpecification ? 30 : 0);
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
       score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&
       !NON_DIAGNOSTIC_TYPES.has(c.entryType ?? '')) {

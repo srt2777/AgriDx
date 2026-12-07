@@ -17,8 +17,19 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   const fusePosition = /^([A-E](?:1[0-2]|[1-9]))(?:位|格)$/i.exec(term);
   if (fusePosition) return new RegExp(`(?<![a-z0-9])${fusePosition[1]}(?![a-z0-9])`, 'i').test(query);
   if (!compactQuery.includes(term)) return false;
+  const affirmativeAttachment = /^(?:使用|采用|加装|安装|装有|已装|带|用)(?:iMatch|快挂)$/i.test(term);
+  const affirmativeBrakes = /^(?:有|带|装有|配有)(?:制动|刹车)$/.test(term);
+  if (affirmativeAttachment || affirmativeBrakes) {
+    for (let i = compactQuery.indexOf(term); i >= 0; i = compactQuery.indexOf(term, i + 1)) {
+      const before = compactQuery.slice(Math.max(0, i - 5), i);
+      if (!/(?:不|未|无|没有|没|无需|不需要|不用|不能|不得)$/.test(before)) return true;
+    }
+    return false;
+  }
   const size = /^(m|li)(\d{1,3})$/i.exec(term);
   if (size) return new RegExp(`(?<![a-z0-9])${size[1]}\\s*${size[2]}(?![\\d.])`, 'i').test(query);
+  const code = /^(代码|编号|农具)(\d{2})$/.exec(term);
+  if (code) return new RegExp(`${code[1]}\\s*${code[2]}(?!\\d)`).test(query);
   const grade = /^(class)?(4\.8|8\.8|9\.8|10\.9|12\.9)$/i.exec(term);
   if (grade) {
     const prefix = grade[1] ? 'class\\s*' : '';
@@ -35,6 +46,13 @@ export function requiredDiagnosticCoverage(question: string): DiagnosticCoverage
   if (/维修|修理|怎么修|处理|怎么办|修复/.test(question)) return ['symptom', 'checks', 'repair'];
   if (/故障现象|症状|有什么表现/.test(question)) return ['symptom'];
   return ['symptom', 'causes', 'checks', 'repair'];
+}
+
+/** Documentary values may answer a read-only question without establishing a diagnosis. */
+export function isManualValueLookup(question: string): boolean {
+  return /手册|说明书|规格表|参数表|原表/.test(question) &&
+    /多少|多大|多高|多长|什么|哪|范围|数值|上限|下限|是否/.test(question) &&
+    !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
 }
 
 /** IDs are exact index keys, not fuzzy search terms. */

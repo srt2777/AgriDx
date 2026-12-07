@@ -363,9 +363,11 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     sourceIds.add(edition.source_id);
     // Enumerate physical and printed pages in matching order. Every page must have a recorded review.
     const pageList = edition.locator.match(/^PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，印刷第([A-Z0-9]+(?:-[A-Z0-9]+)*(?:、[A-Z0-9]+(?:-[A-Z0-9]+)*)*)页$/);
-    const pages = pageList?.[1].split('、') ?? [];
+    const unprinted = edition.locator.match(/^PDF物理第([1-9]\d*(?:、[1-9]\d*)*)页，原件未印页码$/);
+    const pages = (pageList ?? unprinted)?.[1].split('、') ?? [];
     const count = source.manual_pdf_pages ?? source.pdf_pages;
-    if (!source.verified_html_chapters && (!pageList || !Number.isInteger(count) || pages.length !== pageList[2].split('、').length || new Set(pages).size !== pages.length ||
+    if (!source.verified_html_chapters && (!pages.length || !Number.isInteger(count) ||
+        (pageList && pages.length !== pageList[2].split('、').length) || new Set(pages).size !== pages.length ||
         pages.some(page => Number(page) > count! || !source.verified_pdf_pages?.[page]?.trim()))) {
       throw new Error(`分册物理页或印刷页缺失、越界或未登记核对：${entry.entry_id}/${edition.source_id}`);
     }
@@ -374,11 +376,13 @@ function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, source
     if (!citation) throw new Error(`知识卡缺少对应的分册依据及准确页码：${entry.entry_id}/${edition.source_id}`);
     if (source.verified_html_chapters) validateElectronicCitation(source, edition.locator, citation, entry.entry_id);
     const root = source.url.replace(/\/$/, '');
-    const pdf = /\.pdf$/i.test(new URL(root).pathname);
+    const pdfUrl = new URL(root);
+    const pdf = /\.pdf$/i.test(pdfUrl.pathname);
+    pdfUrl.hash = '';
     const links = [...citation.matchAll(/\]\(([^)]+)\)/g)].map(match => match[1]);
-    if (links.some(url => pdf ? !pages.some(page => url === root + '#page=' + page)
+    if (links.some(url => pdf ? !pages.some(page => url === pdfUrl.href + '#page=' + page)
       : url !== root && !url.startsWith(root + '/')) || (pdf && !links.length) ||
-        (webSupplement && pages.some(page => !links.includes(root + '#page=' + page)))) {
+        (webSupplement && pages.some(page => !links.includes(pdfUrl.href + '#page=' + page)))) {
       throw new Error(`分册章节链接不属于所引手册：${entry.entry_id}/${edition.source_id}`);
     }
     const projection: ArchiveEntry = { ...edition, entry_id: entry.entry_id, title: entry.title, brand: source.brand,
@@ -424,7 +428,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
       const market = source.required_market;
       const identifiable = market === 'AU' ? /澳大利亚版/.test(source.version) :
         market === 'US' ? /美国版/.test(source.version) && (/\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) ||
-          source.brand === '久保田' && /\b3C\d{3}-\d{4}-\d\b/.test(source.version)) :
+          source.brand === '久保田' && /\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b/.test(source.version)) :
         manualNumbersIn(source.version).some(id =>
           market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id));
       if (!source.models?.length || !identifiable) {
