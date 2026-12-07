@@ -43,6 +43,10 @@
 - 证据：SRC-JD-OMSU57587-H9-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Trademarks。
 - 分册依据：SRC-JD-OMSU62429-F0-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Trademarks。
 - 分册图表查值：SRC-JD-OMSU62429-F0-EXPORT｜原厂商标、Trademarks＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Trademarks」（原厂商标）指向印刷第00-2页（PDF物理第9页）。目录章节 General Information。
+- 分册依据：SRC-JD-OMTR148033-F5-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Trademarks。
+- 分册图表查值：SRC-JD-OMTR148033-F5-EXPORT｜原厂商标、Trademarks＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Trademarks」（原厂商标）指向印刷第00-2页（PDF物理第9页）。目录章节 General Information。
+- 分册依据：SRC-JD-OMTR153505-K5-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Trademarks。
+- 分册图表查值：SRC-JD-OMTR153505-K5-EXPORT｜原厂商标、Trademarks＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Trademarks」（原厂商标）指向印刷第00-2页（PDF物理第9页）。目录章节 General Information。
 
 ## KB-JD-OMSU57587-H9-DIR-P003-002｜OMSU57587 H9 目录：术语缩写表
 
@@ -59,6 +63,10 @@
 - 证据：SRC-JD-OMSU57587-H9-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Product View。
 - 分册依据：SRC-JD-OMSU62429-F0-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
 - 分册图表查值：SRC-JD-OMSU62429-F0-EXPORT｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。
+- 分册依据：SRC-JD-OMTR148033-F5-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
+- 分册图表查值：SRC-JD-OMTR148033-F5-EXPORT｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。
+- 分册依据：SRC-JD-OMTR153505-K5-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
+- 分册图表查值：SRC-JD-OMTR153505-K5-EXPORT｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。
 
 ## KB-JD-OMSU57587-H9-DIR-P003-004｜OMSU57587 H9 目录：地区代码与国家版本
 
