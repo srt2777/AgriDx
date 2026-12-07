@@ -23,12 +23,14 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
   const ledger = processing?.pageLedger;
   const pages = (count: number) => `${formatCount(count)} ${t('页', 'pages')}`;
   const blankPages = live?.confirmedBlankPages ?? 0;
+  const footerOnlyPages = live?.confirmedFooterOnlyPages ?? 0;
   const stages = processing ? [
     [t('已登记物理页', 'PDF pages recorded'), pages(processing.preparedPages)],
     ...(ledger ? [
       [t('已提取待核正文', 'Pages with text to review'), pages(ledger.pagesWithCandidates)],
-      [t('待识别图文', 'Pages awaiting image and text recognition'), pages(ledger.pagesAwaitingRecognition - blankPages)],
+      [t('待识别图文', 'Pages awaiting image and text recognition'), pages(ledger.pagesAwaitingRecognition - blankPages - footerOnlyPages)],
       ...(blankPages ? [[t('已确认空白', 'Confirmed blank pages'), pages(blankPages)]] : []),
+      ...(footerOnlyPages ? [[t('仅有页边标记', 'Pages with only running marks'), pages(footerOnlyPages)]] : []),
       [t('待修正文字层', 'Pages needing text correction'), pages(ledger.pagesAwaitingTextRepair)],
       [t('已有正式知识引用', 'Pages cited by published entries'), pages(ledger.pagesWithFormalCitations)],
       [t('已有待审知识引用', 'Pages cited by draft entries'), pages(ledger.pagesWithDraftCitations)],
@@ -53,7 +55,7 @@ export default function ManualCollectionProgress({ stats, live, translate: t, fo
       ...(live.confirmedSharedContentPages === undefined ? [] :
         [[t('跨手册共用内容已核对', 'Shared pages verified across manuals'), pages(live.confirmedSharedContentPages)]]),
     ] : []),
-    [t('待审核的 Agent 验收条目', 'Agent-checked entries awaiting review'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
+    [t('通过 Agent 验收待入库', 'Agent-checked entries awaiting archive'), `${formatCount(stats.reviewedDrafts)} ${t('条', 'entries')}`],
   ] : [];
 
   return <div className="manual-progress-panels">

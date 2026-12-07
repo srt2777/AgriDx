@@ -13,6 +13,7 @@ export interface ManualProgressFeed {
   granular: { pages: number; sentences: number; terms: number };
   specifications?: { tablePages: number; valueCells: number; scopedReviewGroups: number };
   confirmedBlankPages: number;
+  confirmedFooterOnlyPages?: number;
   confirmedDuplicatePages?: number;
   confirmedSharedContentPages?: number;
   fullySplitPages?: number;
@@ -40,6 +41,8 @@ function isFeed(value: unknown): value is ManualProgressFeed {
       count(specifications.valueCells) && specifications.tablePages <= specifications.valueCells &&
       count(specifications.scopedReviewGroups) && specifications.scopedReviewGroups <= specifications.valueCells) &&
     count(feed.confirmedBlankPages) && feed.confirmedBlankPages <= ledger.pagesAwaitingRecognition &&
+    (feed.confirmedFooterOnlyPages === undefined ||
+      count(feed.confirmedFooterOnlyPages) && feed.confirmedFooterOnlyPages + feed.confirmedBlankPages <= ledger.pagesAwaitingRecognition) &&
     (feed.confirmedDuplicatePages === undefined ||
       count(feed.confirmedDuplicatePages) && feed.confirmedDuplicatePages <= total - feed.confirmedBlankPages) &&
     (feed.confirmedSharedContentPages === undefined ||
