@@ -2233,6 +2233,13 @@
       "base": "4.1.172",
       "version": "4.1.173",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-rear-axle-opening-45-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.173",
+      "version": "4.1.174",
+      "date": "2026-12-07"
     }
   ]
 }

@@ -52,6 +52,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_6_speed_mechanical_shuttle: '六挡机械换向变速器',
   mf300_mkii_12_speed: '十二挡同步MK II变速器',
   mf300_mkii_12_multi_power: '十二挡Multi-Power变速器',
+  mf300_rear_axle_standard: '普通型后桥',
+  mf300_rear_axle_heavy: '加强型后桥',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
