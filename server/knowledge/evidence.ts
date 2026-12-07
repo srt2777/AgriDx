@@ -12,16 +12,20 @@ export function masseyMountingFigures(text: string): string[] {
     ? [...new Set(text.match(/\bTL108[01]\b/gi)?.map(id => id.toUpperCase()) ?? [])] : [];
 }
 
+function normalizeMasseyCallouts(text: string): string {
+  return text.normalize('NFKC').replace(/[’′]|(?<=\d)撇/g, "'");
+}
+
 /** A named MF figure and its printed callout must be documented together. */
 export function masseyFigureReferenceMatches(question: string, citation: string): boolean {
   const figure = /\bTL\d{3,4}\b/gi;
-  const subject = question.normalize('NFKC');
+  const subject = normalizeMasseyCallouts(question);
   const expected = subject.match(figure);
   if (!expected) return true;
-  const documented = citation.normalize('NFKC');
+  const documented = normalizeMasseyCallouts(citation);
   const printed = new Set(documented.toUpperCase().match(figure));
   if (!expected.every(id => printed.has(id.toUpperCase()))) return false;
-  const callouts = (text: string) => [...text.matchAll(/(?:编号|标号|序号)\s*(\d{1,2}[a-z]?)(?![a-z0-9.])|(?<![a-z0-9.])(\d{1,2}[a-z]?)\s*号/gi)]
+  const callouts = (text: string) => [...text.matchAll(/(?:编号|标号|序号)\s*(\d{1,2}[a-z']?)(?![a-z0-9.'])|(?<![a-z0-9.'])(\d{1,2}[a-z']?)\s*号/gi)]
     .map(match => (match[1] ?? match[2]).replace(/^0+(?=\d)/, '').toUpperCase());
   const printedLabels = new Set(callouts(documented));
   return callouts(subject).every(label => printedLabels.has(label));
@@ -29,12 +33,16 @@ export function masseyFigureReferenceMatches(question: string, citation: string)
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
-  const workshopPiece = /^mf414\/([1-3])$/i.exec(term);
-  if (workshopPiece) return new RegExp(`\\bM-?F\\s*414\\s*/\\s*${workshopPiece[1]}(?![a-z0-9/-])`, 'i').test(query);
-  const masseyCallout = /^(?:编号|图)(\d{1,2}[a-z]?)$/i.exec(term);
+  const workshopPiece = /^(mf414|mf255b|km-f1004)\/([1-3])$/i.exec(term);
+  if (workshopPiece) {
+    const name = workshopPiece[1].toUpperCase().replace(/^MF/, 'M-?F\\s*');
+    return new RegExp(`\\b${name}\\s*/\\s*${workshopPiece[2]}(?![a-z0-9/-])`, 'i').test(query);
+  }
+  const masseyCallout = /^(?:编号|图)(\d{1,2}[a-z']?)$/i.exec(normalizeMasseyCallouts(term));
   if (masseyCallout && /\bTL\d{3,4}\b/i.test(query)) {
     const label = masseyCallout[1];
-    return new RegExp(`(?:编号|标号|序号|图(?:中|上)?)\\s*0?${label}(?![a-z0-9.])|(?<![a-z0-9.])0?${label}\\s*号`, 'i').test(query);
+    return new RegExp(`(?:编号|标号|序号|图(?:中|上)?)\\s*0?${label}(?![a-z0-9.'])|(?<![a-z0-9.'])0?${label}\\s*号`, 'i')
+      .test(normalizeMasseyCallouts(query));
   }
   const figureLetter = /^图([a-h])$/i.exec(term);
   if (figureLetter) {
@@ -109,7 +117,7 @@ export function isManualValueLookup(question: string): boolean {
   const workshopTool = /(?:专用工具|工具编号|工装代号)\s*(?:M-?F\s*\d{3}[A-Z]?|KM-F\d{4})\b/i.test(question) &&
     /什么|用途|用于|哪项|哪种/.test(question);
   const synchronizedTransmissionValue = /(?:八|8)\s*[挡档速].{0,6}(?<!非|无)同步|\bZF\s+MK\s*I\b/i.test(normalized) &&
-    /(?:同步环|联接套|接合套).*(?:间隙|最小)|(?:倒挡|前进挡).*(?:多少|几个)|(?:多少|几个).{0,5}(?:倒挡|前进挡)|(?:低挡|低范围|行星).*(?:减速比|速比)|变速箱.*发动机.*(?:扭矩|力矩)|\bM-?F\s*414\/[1-3](?![a-z0-9/-])/i.test(normalized);
+    /(?:同步环|联接套|接合套).*(?:间隙|最小)|(?:倒挡|前进挡).*(?:多少|几个)|(?:多少|几个).{0,5}(?:倒挡|前进挡)|(?:低挡|低范围|行星).*(?:减速比|速比)|变速箱.*发动机.*(?:扭矩|力矩)|滚针.*(?:多少|几根|几支)|(?:多少|几根|几支).{0,5}滚针|\b(?:M-?F\s*414\/[1-3]|(?:M-?F\s*255B|KM-F1004)\/[12])(?![a-z0-9/-])/i.test(normalized);
   return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
     manualFigure || clutchSpecification || workshopTool || synchronizedTransmissionValue || isMasseyTransmissionLookup(question)) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);

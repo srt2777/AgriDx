@@ -410,7 +410,7 @@ function modelMentions(text: string): ModelMention[] {
     number => ' '.repeat(number.length));
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
-    .replace(/\bM-?F[ \t]*414\/[1-3](?![a-z0-9/-])/gi, match => ' '.repeat(match.length))
+    .replace(/\b(?:M-?F[ \t]*414\/[1-3]|(?:M-?F[ \t]*255B|KM-F1004)\/[12])(?![a-z0-9/-])/gi, match => ' '.repeat(match.length))
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
     .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))
     .replace(/((?:整机序列号|拖拉机序列号|整机编号|整机号)\s*[:：=#]?\s*(?:为|是)?\s*)([A-Z]\d{6})(?![a-z0-9._-])/gi,

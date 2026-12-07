@@ -2100,6 +2100,13 @@
       "base": "4.1.153",
       "version": "4.1.154",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-zf-mki-figures-shared-34-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.154",
+      "version": "4.1.155",
+      "date": "2026-12-07"
     }
   ]
 }
