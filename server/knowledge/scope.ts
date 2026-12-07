@@ -128,7 +128,7 @@ export function archiveModelKey(model: string): string {
 
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
 }
 
 function publicationIdsIn(text: string): string[] {

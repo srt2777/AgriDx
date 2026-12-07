@@ -181,7 +181,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 
-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
 
 
 def check_single_row(view, point):

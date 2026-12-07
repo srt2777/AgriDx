@@ -358,6 +358,12 @@ test('biodiesel blend labels preserve the manual scope after loading Kubota B-se
   assert.equal(resolveScope('生物柴油使用要求与限制：B20与B100功率经济性影响', { ...tractor, brand: '约翰迪尔', model: '8R-2304(G4)' }).identityConflict, false);
 });
 
+test('distinguishes a suffix-bearing Deere manual from its base publication number', () => {
+  const diesel = { ...tractor, brand: '约翰迪尔', model: '3010' };
+  assert.deepEqual(resolveScope('OMR28873R H0 柴油版，座椅靠背', diesel).manualNumbers, ['OMR28873R']);
+  assert.deepEqual(resolveScope('OMR28873 H0，座椅靠背', diesel).manualNumbers, ['OMR28873']);
+});
+
 test('the Deere M60HD axle designation preserves a named tractor identity', () => {
   const context = { ...tractor, brand: '约翰迪尔', model: '6R-2304' };
   const title = '755（M60HD）悬挂前驱桥壳体的换油周期与液位';
