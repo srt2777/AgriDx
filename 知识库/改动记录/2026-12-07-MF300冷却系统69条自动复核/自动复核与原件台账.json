@@ -1,0 +1,233 @@
+{
+  "independent_new": 69,
+  "resulting_formal": 60354,
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "originals": {
+    "76": {
+      "physical_page": 76,
+      "printed_page": null,
+      "render_sha256": "a0c8fb806e6d3159d76656929d61e399d4c19c1d545938d2374bd75199c8d7c5",
+      "edition": "Émission 1",
+      "fully_split": true,
+      "prior_combined_references": []
+    },
+    "77": {
+      "physical_page": 77,
+      "printed_page": "4A-01",
+      "render_sha256": "f2f88725c942486145b27faa8fa9a28f8aca0c5b27a10c49d600db2e1c3bb61c",
+      "edition": "Émission 1",
+      "fully_split": true,
+      "prior_combined_references": []
+    },
+    "78": {
+      "physical_page": 78,
+      "printed_page": "4A-02",
+      "render_sha256": "83761bff5e7510dcdb0e179dcb0bc3364043164933bbd6b0e41c15f21b8b704f",
+      "edition": "Émission 1",
+      "fully_split": true,
+      "prior_combined_references": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ]
+    },
+    "79": {
+      "physical_page": 79,
+      "printed_page": "4A-03",
+      "render_sha256": "3ee14678f8c27a46f2dff4193feb2a07126ee12d615e67a7616cee4efd9cbdea",
+      "edition": "Émission 1",
+      "fully_split": true,
+      "prior_combined_references": [
+        "007"
+      ]
+    },
+    "80": {
+      "physical_page": 80,
+      "printed_page": "4A-04",
+      "render_sha256": "02d3fdfb58eb6954b5fac743505777d59640505a7995df9806ae26b35e36ab94",
+      "edition": "Émission 1",
+      "fully_split": true,
+      "prior_combined_references": [
+        "010"
+      ]
+    },
+    "81": {
+      "physical_page": 81,
+      "printed_page": "4A-05",
+      "render_sha256": "a94f6d4d4a7e4317a9fd370b2043889b9c08e39fa307df701c2c8dae15e201bc",
+      "edition": "Émission 1",
+      "fully_split": true,
+      "prior_combined_references": []
+    },
+    "82": {
+      "physical_page": 82,
+      "printed_page": "4A-06",
+      "render_sha256": "20ab7bd80422b8ac160bfe9f7e826b6cbd6af004ded372e8c99b6dfb0fa73462",
+      "edition": "Émission 1",
+      "fully_split": true,
+      "prior_combined_references": []
+    }
+  },
+  "pages": {
+    "76": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P076-001"
+      ],
+      "fully_split": true
+    },
+    "77": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P077-001",
+        "KB-MF-300-1856559M1-FR-P077-002",
+        "KB-MF-300-1856559M1-FR-P077-003",
+        "KB-MF-300-1856559M1-FR-P077-004",
+        "KB-MF-300-1856559M1-FR-P077-005",
+        "KB-MF-300-1856559M1-FR-P077-006",
+        "KB-MF-300-1856559M1-FR-P077-007"
+      ],
+      "fully_split": true
+    },
+    "78": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P078-001",
+        "KB-MF-300-1856559M1-FR-P078-002",
+        "KB-MF-300-1856559M1-FR-P078-003",
+        "KB-MF-300-1856559M1-FR-P078-004",
+        "KB-MF-300-1856559M1-FR-P078-005",
+        "KB-MF-300-1856559M1-FR-P078-006",
+        "KB-MF-300-1856559M1-FR-P078-007",
+        "KB-MF-300-1856559M1-FR-P078-008",
+        "KB-MF-300-1856559M1-FR-P078-009",
+        "KB-MF-300-1856559M1-FR-P078-010",
+        "KB-MF-300-1856559M1-FR-P078-011",
+        "KB-MF-300-1856559M1-FR-P078-012",
+        "KB-MF-300-1856559M1-FR-P078-013",
+        "KB-MF-300-1856559M1-FR-P078-014",
+        "KB-MF-300-1856559M1-FR-P078-015",
+        "KB-MF-300-1856559M1-FR-P078-016"
+      ],
+      "fully_split": true
+    },
+    "79": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P079-001",
+        "KB-MF-300-1856559M1-FR-P079-002",
+        "KB-MF-300-1856559M1-FR-P079-003",
+        "KB-MF-300-1856559M1-FR-P079-004",
+        "KB-MF-300-1856559M1-FR-P079-005",
+        "KB-MF-300-1856559M1-FR-P079-006",
+        "KB-MF-300-1856559M1-FR-P079-007",
+        "KB-MF-300-1856559M1-FR-P079-008"
+      ],
+      "fully_split": true
+    },
+    "80": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P080-001",
+        "KB-MF-300-1856559M1-FR-P080-002",
+        "KB-MF-300-1856559M1-FR-P080-003",
+        "KB-MF-300-1856559M1-FR-P080-004",
+        "KB-MF-300-1856559M1-FR-P080-005",
+        "KB-MF-300-1856559M1-FR-P080-006",
+        "KB-MF-300-1856559M1-FR-P080-007",
+        "KB-MF-300-1856559M1-FR-P080-008",
+        "KB-MF-300-1856559M1-FR-P080-009",
+        "KB-MF-300-1856559M1-FR-P080-010",
+        "KB-MF-300-1856559M1-FR-P080-011",
+        "KB-MF-300-1856559M1-FR-P080-012",
+        "KB-MF-300-1856559M1-FR-P080-013",
+        "KB-MF-300-1856559M1-FR-P080-014",
+        "KB-MF-300-1856559M1-FR-P080-015",
+        "KB-MF-300-1856559M1-FR-P080-016",
+        "KB-MF-300-1856559M1-FR-P080-017",
+        "KB-MF-300-1856559M1-FR-P080-018",
+        "KB-MF-300-1856559M1-FR-P080-019"
+      ],
+      "fully_split": true
+    },
+    "81": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P081-001",
+        "KB-MF-300-1856559M1-FR-P081-002",
+        "KB-MF-300-1856559M1-FR-P081-003",
+        "KB-MF-300-1856559M1-FR-P081-004",
+        "KB-MF-300-1856559M1-FR-P081-005",
+        "KB-MF-300-1856559M1-FR-P081-006",
+        "KB-MF-300-1856559M1-FR-P081-007",
+        "KB-MF-300-1856559M1-FR-P081-008",
+        "KB-MF-300-1856559M1-FR-P081-009",
+        "KB-MF-300-1856559M1-FR-P081-010",
+        "KB-MF-300-1856559M1-FR-P081-011",
+        "KB-MF-300-1856559M1-FR-P081-012"
+      ],
+      "fully_split": true
+    },
+    "82": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P082-001",
+        "KB-MF-300-1856559M1-FR-P082-002",
+        "KB-MF-300-1856559M1-FR-P082-003",
+        "KB-MF-300-1856559M1-FR-P082-004",
+        "KB-MF-300-1856559M1-FR-P082-005",
+        "KB-MF-300-1856559M1-FR-P082-006"
+      ],
+      "fully_split": true
+    }
+  },
+  "agent_scope_cases": {
+    "rows": 69,
+    "modelTests": 447,
+    "counts": {
+      "natural": 447,
+      "exact": 447,
+      "wrongModel": 447,
+      "wrongManual": 447
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF390",
+      "text": "冷却液压力盖为什么能提高沸点？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原文说明压力敏感的散热器盖使散热器中冷却液升压，从而提高沸点。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1，Émission 1 第4章所列麦赛福格森 300 车型及本页冷却系统结构。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第79页，印刷第4A-03页，一般说明，散热器压力盖。 KB-MF-300-1856559M1-FR-P079-002"
+    },
+    {
+      "model": "MF355",
+      "text": "三缸散热器拆的时候拆蓄电池先断哪根？",
+      "pass": true,
+      "answer": "步骤 6 的括注规定拆蓄电池先断开负极电缆，继续按本机电气隔离规定执行。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1，Émission 1 第4章所列麦赛福格森 300 车型及本页冷却系统结构。仅限三缸发动机散热器布置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第80页，印刷第4A-04页，4A-01 拆卸，步骤6。 KB-MF-300-1856559M1-FR-P080-006"
+    },
+    {
+      "model": "MF399",
+      "text": "MF399 风扇皮带一根磨损可以只换一根吗？",
+      "pass": true,
+      "answer": "原印说明 MF399 风扇皮带成对安装，其中一根磨损时换上一对新皮带。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1，Émission 1 第4章所列麦赛福格森 300 车型及本页冷却系统结构。本条仅适用于 MF399 采用成对风扇皮带的配置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第82页，印刷第4A-06页，4A-03 调整附注。 KB-MF-300-1856559M1-FR-P082-006"
+    },
+    {
+      "model": "MF365",
+      "text": "风扇皮带挠度在哪两个皮带轮之间量？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原印步骤 3 标注曲轴皮带轮与发电机皮带轮之间，图 TL486 的 3 标出按压位置。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1，Émission 1 第4章所列麦赛福格森 300 车型及本页冷却系统结构。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第82页，印刷第4A-06页，4A-03 调整，步骤3，图 TL486 编号3。 KB-MF-300-1856559M1-FR-P082-003"
+    },
+    {
+      "model": "MF398",
+      "text": "四缸发动机冷却水箱的回装步骤在手册哪页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，目录的四缸及六缸散热器拆卸 4A-02 指向印刷第 4A-05 页（PDF物理第81页），正文同页包含回装。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语维修手册 1856 559 M1，Émission 1 第4章所列麦赛福格森 300 车型及本页冷却系统结构。仅限四缸或六缸发动机散热器布置。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第77页，印刷第4A-01页，4A 节目录，操作 4A-02。 KB-MF-300-1856559M1-FR-P077-006"
+    }
+  ],
+  "index_errors": 0
+}

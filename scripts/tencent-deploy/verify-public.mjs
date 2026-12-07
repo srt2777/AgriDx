@@ -1,6 +1,8 @@
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { appendFileSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { readArchiveEntries } from '../../server/knowledge/archive-index.mjs';
 import { setTimeout as delay } from 'node:timers/promises';
 import { isMain } from '../lib/process.mjs';
 
@@ -138,7 +140,7 @@ if (isMain(import.meta.url)) {
       process.exit(0);
     }
     const version = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8')).version;
-    const entries = readFileSync(new URL('../../知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', import.meta.url), 'utf8')
+    const entries = readArchiveEntries(fileURLToPath(new URL('../../知识库/整理后的知识库/农用拖拉机知识库', import.meta.url)))
       .split(/\r?\n/).filter(line => line.trim()).length;
     const isCurrent = () => {
       if (process.env.GITHUB_ACTIONS !== 'true') return true;

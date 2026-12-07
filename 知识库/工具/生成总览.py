@@ -8,6 +8,8 @@ from collections import Counter
 import hashlib
 import json
 from pathlib import Path
+
+from archive_index import archive_entry_files, archive_entry_rows
 import re
 
 REPO = Path(__file__).resolve().parents[2]
@@ -61,9 +63,9 @@ def table(headers, rows):
 
 
 def generate(date, visuals):
-    sources_path, entries_path = INDEX / 'sources.json', INDEX / 'entries.jsonl'
+    sources_path = INDEX / 'sources.json'
     sources = json.loads(sources_path.read_text('utf8'))
-    entries = [json.loads(line) for line in entries_path.read_text('utf8').splitlines() if line.strip()]
+    entries = list(archive_entry_rows(INDEX))
     source_map = {s['source_id']: s for s in sources}
     assert len(source_map) == len(sources)
     assert len({e['entry_id'] for e in entries}) == len(entries)
@@ -112,7 +114,7 @@ def generate(date, visuals):
                'repository_version': json.loads((REPO / 'package.json').read_text('utf8'))['version'],
                'scope': '仅由现有索引派生的统计与导航，不是新增维修事实，不加入检索',
                'input_sha256': {p.relative_to(REPO).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-                                for p in [sources_path, entries_path, *learning_paths]},
+                                for p in [sources_path, *archive_entry_files(INDEX), *learning_paths]},
                'totals': totals, 'brands': [{'label': b, 'sources': source_brands[b], 'entries': n}
                                          for b, n in sorted(by_brand.items(), key=lambda x: (-x[1], x[0]))],
                'entry_types': dict(by_type), 'source_purposes': dict(purposes),

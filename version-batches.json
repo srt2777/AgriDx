@@ -1988,6 +1988,48 @@
       "base": "4.1.137",
       "version": "4.1.138",
       "date": "2026-12-07"
+    },
+    {
+      "id": "tractor-deere-export-navigation-1034-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.138",
+      "version": "4.1.139",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "mf375-398-engine-231",
+      "kind": "knowledge",
+      "base": "4.1.139",
+      "version": "4.1.140",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "archive-partition-growth",
+      "kind": "maintenance",
+      "base": "4.1.140",
+      "version": "4.1.141",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "mf399-engine-94",
+      "kind": "knowledge",
+      "base": "4.1.141",
+      "version": "4.1.142",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "deere-3r-5e-printed-editions-740",
+      "kind": "knowledge",
+      "base": "4.1.142",
+      "version": "4.1.143",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-cooling-system-69-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.143",
+      "version": "4.1.144",
+      "date": "2026-12-07"
     }
   ]
 }

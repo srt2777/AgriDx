@@ -212,21 +212,41 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
     const models: CatalogModel[] = modelNames.sort((a, b) => a.localeCompare(b, 'zh-CN')).map((model) => {
       const modelChunks = byModel.get(model)!;
       const navigation = modelChunks.every((chunk) => /配套|导航|辅助转向/.test(sources.get(chunk.sourceId!)!.document_type));
+      const byComponent = new Map<string, {
+        chunks: KnowledgeChunk[];
+        resolvedIds: Set<string>;
+        byPart: Map<string, KnowledgeChunk[]>;
+      }>();
+      for (const chunk of modelChunks) {
+        for (const link of linksForSource(links.get(chunk.entryId!)!, chunk.sourceId!)) {
+          let component = byComponent.get(link.component_id);
+          if (!component) {
+            component = { chunks: [], resolvedIds: new Set(), byPart: new Map() };
+            byComponent.set(link.component_id, component);
+          }
+          component.chunks.push(chunk);
+          if (link.part_ids.length) component.resolvedIds.add(chunk.entryId!);
+          for (const partId of link.part_ids) {
+            const entries = component.byPart.get(partId) ?? [];
+            entries.push(chunk);
+            component.byPart.set(partId, entries);
+          }
+        }
+      }
       const components: CatalogComponent[] = index.components
         .filter((definition) => navigation
           ? ['navigation', 'documents'].includes(definition.id)
           : definition.id !== 'navigation')
         .map((definition) => {
-          const componentChunks = modelChunks.filter(chunk => includesLink(linksForSource(links.get(chunk.entryId!)!, chunk.sourceId!), definition.id));
-          const componentCounts = counts(componentChunks);
-          const parts: CatalogPart[] = definition.parts.map((part) => {
-            const partChunks = componentChunks.filter(chunk => includesLink(linksForSource(links.get(chunk.entryId!)!, chunk.sourceId!), definition.id, part.id));
-            return { id: part.id, name: part.name, ...counts(partChunks) };
-          }).filter((part) => part.entryCount > 0);
+          const group = byComponent.get(definition.id);
+          const componentCounts = counts(group?.chunks ?? []);
+          const parts: CatalogPart[] = definition.parts.flatMap(part => {
+            const entries = group?.byPart.get(part.id);
+            return entries ? [{ id: part.id, name: part.name, ...counts(entries) }] : [];
+          });
           return {
             id: definition.id, name: definition.name, ...componentCounts, parts,
-            unresolvedPartCount: componentCounts.entryCount - distinctFactCount(componentChunks.filter(chunk =>
-              linksForSource(links.get(chunk.entryId!)!, chunk.sourceId!).some(link => link.component_id === definition.id && link.part_ids.length))),
+            unresolvedPartCount: componentCounts.entryCount - (group?.resolvedIds.size ?? 0),
           };
         });
       return {

@@ -223,6 +223,8 @@
 - 图表查值：避免接触农用化学品、Avoid Contact with Agricultural Chemicals＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Contact with Agricultural Chemicals」（避免接触农用化学品）指向印刷第00A-10页（PDF物理第20页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Avoid Contact with Agricultural Chemicals。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Avoid Contact with Agricultural Chemicals。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜避免接触农用化学品、Avoid Contact with Agricultural Chemicals＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Contact with Agricultural Chemicals」（避免接触农用化学品）指向印刷第00A-10页（PDF物理第20页）。目录章节 Safety。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-027｜OMTR123180 G2 目录：农用化学品安全处理
 
@@ -237,6 +239,8 @@
 - 图表查值：蓄电池的安全操作、Handling Batteries Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Handling Batteries Safely」（蓄电池的安全操作）指向印刷第00A-11页（PDF物理第21页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Handling Batteries Safely。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Handling Batteries Safely。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜蓄电池的安全操作、Handling Batteries Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Handling Batteries Safely」（蓄电池的安全操作）指向印刷第00A-11页（PDF物理第21页）。目录章节 Safety。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-029｜OMTR123180 G2 目录：远离带压管路的加热作业
 
@@ -251,6 +255,8 @@
 - 图表查值：焊接或加热前的涂层处理、Remove Paint Before Welding or Heating＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Remove Paint Before Welding or Heating」（焊接或加热前的涂层处理）指向印刷第00A-12页（PDF物理第22页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Remove Paint Before Welding or Heating。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Remove Paint Before Welding or Heating。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜焊接或加热前的涂层处理、Remove Paint Before Welding or Heating＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Remove Paint Before Welding or Heating」（焊接或加热前的涂层处理）指向印刷第00A-12页（PDF物理第22页）。目录章节 Safety。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-031｜OMTR123180 G2 目录：维护作业安全
 
@@ -300,6 +306,8 @@
 - 图表查值：安全停车、Park Machine Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Park Machine Safely」（安全停车）指向印刷第00A-15页（PDF物理第25页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Park Machine Safely。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Park Machine Safely。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜安全停车、Park Machine Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Park Machine Safely」（安全停车）指向印刷第00A-15页（PDF物理第25页）。目录章节 Safety。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-038｜OMTR123180 G2 目录：拖拉机安全运输
 
@@ -328,6 +336,8 @@
 - 图表查值：轮胎维护安全、Service Tires Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Tires Safely」（轮胎维护安全）指向印刷第00A-16页（PDF物理第26页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Service Tires Safely。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Service Tires Safely。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜轮胎维护安全、Service Tires Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Tires Safely」（轮胎维护安全）指向印刷第00A-16页（PDF物理第26页）。目录章节 Safety。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-042｜OMTR123180 G2 目录：前轮驱动拖拉机维护安全
 
@@ -356,6 +366,8 @@
 - 图表查值：高压燃油系统禁止开启、Do Not Open High-Pressure Fuel System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Do Not Open High-Pressure Fuel System」（高压燃油系统禁止开启）指向印刷第00A-17页（PDF物理第27页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Do Not Open High-Pressure Fuel System。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Do Not Open High-Pressure Fuel System。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜高压燃油系统禁止开启、Do Not Open High-Pressure Fuel System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Do Not Open High-Pressure Fuel System」（高压燃油系统禁止开启）指向印刷第00A-17页（PDF物理第27页）。目录章节 Safety。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-046｜OMTR123180 G2 目录：机具安全存放
 
@@ -370,6 +382,8 @@
 - 图表查值：更换安全标贴、Replace Safety Signs＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace Safety Signs」（更换安全标贴）指向印刷第00B-1页（PDF物理第29页）。目录章节 Safety Signs。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Replace Safety Signs。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Replace Safety Signs。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜更换安全标贴、Replace Safety Signs＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace Safety Signs」（更换安全标贴）指向印刷第00B-1页（PDF物理第29页）。目录章节 Safety Signs。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-048｜OMTR123180 G2 目录：折叠式防翻架标贴
 
@@ -377,6 +391,8 @@
 - 图表查值：折叠式防翻架标贴、Folding ROPS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Folding ROPS」（折叠式防翻架标贴）指向印刷第00B-1页（PDF物理第29页）。目录章节 Safety Signs。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Folding ROPS。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Folding ROPS。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜折叠式防翻架标贴、Folding ROPS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Folding ROPS」（折叠式防翻架标贴）指向印刷第00B-1页（PDF物理第29页）。目录章节 Safety Signs。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-049｜OMTR123180 G2 目录：前部控制台操纵件
 
@@ -412,6 +428,8 @@
 - 图表查值：选装驾驶室操纵件、Cab Controls (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页＋Controls and Instruments、10-5｜原厂目录的「Cab Controls (If Equipped)」（选装驾驶室操纵件）指向印刷第10-5页（PDF物理第37页）。目录章节 Controls and Instruments。
 - 适用范围：限约翰迪尔 2032R、2038R 的 欧洲版英文操作手册 OMTR123180 G2。原厂封面列 NP000001 起。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR123180-G2-EU。PDF物理第3页，印刷第i页，原厂目录 Cab Controls (If Equipped)。
+- 分册依据：SRC-JD-OMTR144311-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Cab Controls (If Equipped)。
+- 分册图表查值：SRC-JD-OMTR144311-H5-EU｜选装驾驶室操纵件、Cab Controls (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页＋Controls and Instruments、10-5｜原厂目录的「Cab Controls (If Equipped)」（选装驾驶室操纵件）指向印刷第10-5页（PDF物理第37页）。目录章节 Controls and Instruments。
 
 ## KB-JD-OMTR123180-G2-DIR-P003-054｜OMTR123180 G2 目录：钥匙开关操作
 

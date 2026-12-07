@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { test } from 'node:test';
+import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { referenceVerification } from '../server/knowledge/evidence';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { archiveApplicability, resolveScope } from '../server/knowledge/scope';
@@ -18,7 +19,7 @@ const attachmentQuestions: Partial<Record<NonNullable<KnowledgeChunk['requiredAt
 // alongside the rest of the suite instead of joining the slowest checks late.
 test('indexes each archived entry exactly once and preserves the 9 existing chunks', () => {
   loadKnowledgeBase();
-  const indexed = fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', 'utf8')
+  const indexed = readArchiveEntries('知识库/整理后的知识库/农用拖拉机知识库')
     .trim().split(/\r?\n/).map((line) => JSON.parse(line) as {
       entry_id: string; source_id: string; title: string; brand: string; model: string; models?: string[]; entry_type: string; required_manual_number?: string; required_brake_system?: 'air';
     });

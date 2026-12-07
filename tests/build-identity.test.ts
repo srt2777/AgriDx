@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -48,7 +49,7 @@ test('实际生产网页携带当前完整提交并接入自动更新，且不�
     for (const marker of ['agridx-preview-filesystem', 'createReadOnlyFileSystem', '农用拖拉机知识库/entries.jsonl']) {
       assert.ok(!allJavascript.includes(marker), `production must not bundle the development snapshot: ${marker}`);
     }
-    const archive = readFileSync(path.join(root, '知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl'), 'utf8')
+    const archive = readArchiveEntries(path.join(root, '知识库/整理后的知识库/农用拖拉机知识库'))
       .split(/\r?\n/).filter(line => line.trim());
     assert.ok(archive.length > 1);
     for (const line of [archive[0], archive[archive.length - 1]]) {

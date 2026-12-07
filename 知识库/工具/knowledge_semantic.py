@@ -136,7 +136,7 @@ def assert_stable(audit, hash_content=False):
             raise ValueError('snapshot.changed：语义扫描内容哈希变化')
 
 
-def provenance(entry, source, section, position, features):
+def provenance(entry, source, section, index_location, features):
     return {'entry_id': entry['entry_id'], 'source_id': entry['source_id'],
             'title': entry['title'], 'scope': features['scope'],
             'verification': validator.reference_verification(entry['status']),
@@ -148,8 +148,8 @@ def provenance(entry, source, section, position, features):
                                for side, record in [('entry', entry), ('source', source)]},
             'evidence': {'path': entry['knowledge_path'], 'line': section['line'] + 1,
                          'locator': entry['locator'],
-                         'index_path': (validator.INDEX_PATH / 'entries.jsonl').as_posix(),
-                         'index_line': position}}
+                         'index_path': index_location[0],
+                         'index_line': index_location[1]}}
 
 
 def scan(repo=validator.REPO, cache_path=None, quality_cache_path=None, full=False,
@@ -199,7 +199,7 @@ def scan(repo=validator.REPO, cache_path=None, quality_cache_path=None, full=Fal
                            lambda e=entry, s=source, c=section: {
                                'feature': extract_features(e, s, c), 'vector': None, 'encoded': False})
         features[identity] = result['feature']
-        metadata[identity] = provenance(entry, source, section, position, result['feature'])
+        metadata[identity] = provenance(entry, source, section, audit.entry_locations[position], result['feature'])
         if result.get('encoded'):
             if result['vector'] is not None:
                 vectors[identity] = result['vector']

@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
+import { readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { test } from 'node:test';
 import { ENTRY_ROLES, entryRoleSchemaError, loadArchive, type ArchiveEntry } from '../server/knowledge/archive';
 
-const entries = fs.readFileSync('知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl', 'utf8')
+const entries = readArchiveEntries('知识库/整理后的知识库/农用拖拉机知识库')
   .trim().split(/\r?\n/).map((line) => JSON.parse(line) as ArchiveEntry);
 const base: ArchiveEntry = {
   entry_id: 'TEST-1', source_id: 'SRC-TEST-1', brand: '测试', model: 'M1', title: '测试', knowledge_path: 'x.md',

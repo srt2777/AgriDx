@@ -7,10 +7,11 @@ import { createInterface } from 'node:readline';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
 import { parseArchiveSections } from '../server/knowledge/archive';
+import { ARCHIVE_ENTRY_INDEX, ARCHIVE_ENTRY_PARTS, archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import { referenceVerification } from '../server/knowledge/evidence';
 import { marketContext, equipmentContext } from './knowledge-review/manual-query-context';
 
-const indexPath = '知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl';
+const indexDirectory = '知识库/整理后的知识库/农用拖拉机知识库';
 
 type Entry = {
   entry_id: string;
@@ -29,18 +30,22 @@ type Entry = {
 
 const baseline = process.argv[2] ?? 'origin/main';
 const baseCommit = execFileSync('git', ['rev-parse', '--verify', '--end-of-options', `${baseline}^{commit}`], { encoding: 'utf8' }).trim();
-const original = spawn('git', ['show', `${baseCommit}:${indexPath}`], { stdio: ['ignore', 'pipe', 'inherit'] });
-const gitClose = once(original, 'close');
+const baseParts = execFileSync('git', ['ls-tree', '-r', '--name-only', '-z', baseCommit, '--', `${indexDirectory}/${ARCHIVE_ENTRY_PARTS}/`], { encoding: 'utf8' })
+  .split('\0').filter(name => /\/part-\d{6}\.jsonl$/.test(name)).sort();
 // Store a fingerprint per row so unchanged records need no Agent query.
 const fingerprint = (line: string) => createHash('sha256').update(line).digest('base64');
 const baselineRows = new Map<string, string>();
-for await (const line of createInterface({ input: original.stdout, crlfDelay: Infinity })) {
-  if (line.trim()) baselineRows.set((JSON.parse(line) as Entry).entry_id, fingerprint(line));
+for (const file of [`${indexDirectory}/${ARCHIVE_ENTRY_INDEX}`, ...baseParts]) {
+  const original = spawn('git', ['show', `${baseCommit}:${file}`], { stdio: ['ignore', 'pipe', 'inherit'] });
+  const gitClose = once(original, 'close');
+  for await (const line of createInterface({ input: original.stdout, crlfDelay: Infinity })) {
+    if (line.trim()) baselineRows.set((JSON.parse(line) as Entry).entry_id, fingerprint(line));
+  }
+  assert.equal((await gitClose)[0], 0, `无法读取基线知识索引 ${file}`);
 }
-assert.equal((await gitClose)[0], 0, '无法读取基线知识索引');
 
 // A technical correction can change only the Markdown body while its index row stays identical.
-const markdown = indexPath.replace('entries.jsonl', '**/*.md');
+const markdown = `${indexDirectory}/**/*.md`;
 const splitPaths = (value: string) => value.split('\0').filter(Boolean);
 const changes = splitPaths(execFileSync('git', ['diff', '--no-renames', '--diff-filter=AMD', '--name-status', '-z',
   baseCommit, '--', markdown], { encoding: 'utf8' }));
@@ -63,7 +68,7 @@ for (let i = 0; i < changes.length; i += 2) {
   }
 }
 
-const sourceRows = JSON.parse(readFileSync(indexPath.replace('entries.jsonl', 'sources.json'), 'utf8')) as
+const sourceRows = JSON.parse(readFileSync(`${indexDirectory}/sources.json`, 'utf8')) as
   { source_id: string; models?: string[]; minimum_machine_serial?: string; required_market?: string; required_manual_issue?: string; allow_reference_without_machine_serial?: boolean }[];
 const serialPolicies = new Map(sourceRows.map(source => [source.source_id, source]));
 
@@ -80,7 +85,12 @@ let modifiedEntries = 0;
 let bodyOnlyEntries = 0;
 let matchedModels = 0;
 let rejectedModels = 0;
-for await (const line of createInterface({ input: createReadStream(indexPath), crlfDelay: Infinity })) {
+async function* currentIndexLines() {
+  for (const file of archiveEntryFiles(indexDirectory)) {
+    yield* createInterface({ input: createReadStream(`${indexDirectory}/${file}`), crlfDelay: Infinity });
+  }
+}
+for await (const line of currentIndexLines()) {
   if (!line.trim()) continue;
   const entry = JSON.parse(line) as Entry;
   const previous = baselineRows.get(entry.entry_id);
@@ -148,9 +158,13 @@ for await (const line of createInterface({ input: createReadStream(indexPath), c
     assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === sourceId && hit.locator === locator),
       `${id}: ${brand} ${model} 未检索到正确来源和定位`);
     if (minimumSerial) {
-      const earlier = String(Number(minimumSerial) - 1).padStart(6, '0');
-      const outside = await search(market + edition + `整机序列号 ${earlier}，${title}`, brand, model);
-      assert.ok(outside.every(hit => hit.sourceId !== sourceId), id + '：早于起始序列号');
+      const digitCount = minimumSerial.length === 17 ? 7 : Math.min(6, minimumSerial.length);
+      const productionNumber = Number(minimumSerial.slice(-digitCount));
+      if (productionNumber > 0) {
+        const earlier = minimumSerial.slice(0, -digitCount) + String(productionNumber - 1).padStart(digitCount, '0');
+        const outside = await search(market + edition + `整机序列号 ${earlier}，${title}`, brand, model);
+        assert.ok(outside.every(hit => hit.sourceId !== sourceId), id + '：早于起始序列号');
+      }
       for (const query of [title, `零件号 ${minimumSerial}，${title}`]) {
         const sameSource = (await search(market + edition + query, brand, model)).filter(hit => hit.sourceId === sourceId);
         if (serialPolicy?.allow_reference_without_machine_serial) {

@@ -22,7 +22,7 @@ export function createReadOnlyFileSystem(snapshot) {
       directories.get(directory).set(segments[index], index < segments.length - 1);
     }
   }
-  const missing = (file) => new Error(`Knowledge snapshot has no file: ${file}`);
+  const missing = (file) => Object.assign(new Error(`Knowledge snapshot has no file: ${file}`), { code: 'ENOENT' });
   return {
     readFileSync(file) {
       const value = files.get(resolve(file));

@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { readArchiveEntries } from './archive-index.mjs';
 import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
 import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn } from './scope';
@@ -437,7 +438,9 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
         market === 'US' ? /美国版/.test(source.version) && (/\b(?:TC|6F)\d{3}-\d{4}-\d\b/.test(source.version) ||
           source.brand === '久保田' && /\b(?:(?:3[BCNS])\d{3}-\d{4}-\d|32821-1957-8)\b/.test(source.version)) :
         manualNumbersIn(source.version).some(id =>
-          market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' && /^3J\d{3}-\d{4}-\d$/.test(id));
+          market === 'EU' ? /^OM[A-Z]+\d+$/.test(id) : market === 'JP' &&
+            (/^3J\d{3}-\d{4}-\d$/.test(id) || source.brand === '约翰迪尔' &&
+              /日本出口版/.test(source.version) && /^OM[A-Z]+\d+$/.test(id)));
       if (!source.models?.length || !identifiable) {
         throw new Error('市场限定须登记机型与可识别的手册版次：' + source.source_id);
       }
@@ -482,7 +485,7 @@ export function loadArchive(archiveRoot = ARCHIVE_ROOT, options: { configureMode
   const documents = new Map<string, { sections: ReturnType<typeof parseArchiveSections>; inheritedScope?: string }>();
   const chunks: KnowledgeChunk[] = [];
   const ids = new Set<string>();
-  const entriesText = fs.readFileSync(path.join(INDEX_ROOT, 'entries.jsonl'), 'utf8');
+  const entriesText = readArchiveEntries(INDEX_ROOT);
   const lines = entriesText.split(/\r?\n/).filter((line) => line.trim());
   for (const line of lines) {
     const value: unknown = JSON.parse(line);

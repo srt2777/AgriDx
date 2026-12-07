@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 from common import model_id, sha256_file, unique
+from archive_index import append_archive_entries
 
 REPO = Path(__file__).resolve().parents[3]
 INDEX = REPO / '知识库/整理后的知识库/农用拖拉机知识库'
@@ -670,7 +671,7 @@ def main():
             if row['roles']:
                 new_roles.append({'entry_id': row['entry_id'], 'roles': row['roles'], 'role_basis': '原文标记'})
     (INDEX / 'sources.json').write_text(json.dumps(sources, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    append_jsonl(INDEX / 'entries.jsonl', new_entries)
+    append_archive_entries(INDEX, new_entries)
     if new_roles:
         append_jsonl(INDEX / 'entry-roles.jsonl', new_roles)
     append_hierarchy(built['wz'] + built['cn3'] + built['scr'])

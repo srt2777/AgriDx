@@ -54,6 +54,11 @@ test('asking where the handbook records the PIN does not replace the tractor ser
   assert.equal(resolveScope(question, machine).machineSerial, 'KL100001');
   assert.equal(resolveScope(question.replace('整机序列号 KL100001。',''), machine).machineSerial, undefined);
   assert.equal(resolveScope(question.replace('PIN 登记段','PIN KL100002'), machine).machineSerial, undefined);
+  const serialHeader = '英文出口手册 OMTR123270 F2，整机序列号 NP000001。';
+  const coverQuestion = '手册封面整机序列号起点是多少？';
+  const exportMachine = { ...machine, model: '3025E' };
+  assert.equal(resolveScope(serialHeader + coverQuestion, exportMachine).machineSerial, 'NP000001');
+  assert.equal(resolveScope(coverQuestion, exportMachine).machineSerial, undefined);
 });
 
 test('2025R I0 quotes the applicable printed fuel and coolant guidance in natural questions', async () => {
@@ -127,6 +132,35 @@ test('MF355 engine specifications use the engine plate with inclusive serial bou
   assert.match(reply.sourceNote ?? '', /PDF物理第53页/);
 });
 
+test('a Deere Japan export booklet accepts its printed market name and rejects conflicting identification', () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '3039R' };
+  const id = 'KB-JD-OMLVU35706-F8-DIR-INFO-P001-003';
+  const request = '原厂手册 OMLVU35706 F8，查阅 ' + id;
+  const usesJapan = (market: string) => retrieve(market + '，' + request, 6, machine)
+    .some(hit => hit.entryId === id && hit.sourceId === 'SRC-JD-OMLVU35706-F8-JP' && hit.applicability === 'matched');
+  for (const market of ['日本出口版', 'Export—Japan']) assert.ok(usesJapan(market), market);
+  for (const market of ['中国版', '未确认是日本出口版', 'possibly Export—Japan']) assert.ok(!usesJapan(market), market);
+});
+
+test('MF390 injector pump references follow the engine plate at the cutover', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390', engineModel: 'A4.248S' };
+  const manual = '麦赛福格森 MF390 法语维修手册 1856 559 M1，发动机型号 A4.248S，';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (identity: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: manual + identity + '。标准喷油泵的代码是什么？' }],
+  }))).diagnosticReply;
+  const early = await ask('发动机序列号 U226834S');
+  const late = await ask('发动机序列号 U226835S');
+  assert.match(early.understanding, /38367XS\/8\/2380/);
+  assert.match(late.understanding, /2643C279XS\/6\/2310/);
+  assert.match(early.sourceNote, /MF390.*PDF物理第66页/);
+  assert.match(late.sourceNote, /MF390.*PDF物理第66页/);
+  for (const identity of ['整机序列号 U226835S', '发动机序列号 U226835P', '尚未确认发动机序列号']) {
+    assert.doesNotMatch((await ask(identity)).understanding, /38367XS|2643C279XS/);
+  }
+});
+
 test('North American booklet lookups cite the requested publication and reject conflicting markets', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '5090R' };
   const id = 'KB-JD-OMSU56837-C1-DIR-P003-001';
@@ -170,4 +204,55 @@ test('European 8R codes require the cited edition and machine serial and expose 
   assert.equal(match(cvt).length,0);
   assert.equal(match(cvt+'，实车未装AutoPowr').length,0);
   assert.ok(match(cvt+'，实车装有AutoPowr')[0]?.text.includes('754.18'));
+});
+
+test('MF399 engine tables require the engine serial and retain the original conflicting torque units', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF399', engineModel: 'A6.3544' };
+  const manual = '麦赛福格森 MF399 法语维修手册 1856 559 M1，发动机型号 A6.3544，';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (text: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: manual + text }],
+  }))).diagnosticReply;
+  for (const [serial, speed] of [['U793030P', /2420 r\/min/], ['U793031P', /2310 r\/min/]] as const) {
+    const reply = await ask('发动机序列号 ' + serial + '。最高空载转速是多少？');
+    assert.match(reply.understanding, speed);
+    assert.match(reply.sourceNote, /PDF物理第72页，印刷第3A-23页/);
+  }
+  const without = await ask('整机序列号 U793031P。最高空载转速是多少？');
+  assert.doesNotMatch(without.understanding, /2420 r\/min|2310 r\/min/);
+  const torque = await ask('冷机缸盖紧固扭矩原表怎么写？');
+  assert.match(torque.understanding, /156 N·m.*100 lbf·ft.*不相符/);
+  assert.match(torque.sourceNote, /PDF物理第74页，印刷第3A-25页/);
+});
+
+test('Deere single-letter production numbers keep their own family and are not model mentions', () => {
+  const machine = { brand: '约翰迪尔', model: '3046R' };
+  const entryId = 'KB-JD-OMTR148229-H5-DIR-P006-019';
+  const lookup = (market: string, identity: string) => retrieve(
+    `${market}，随车手册 OMTR148229 H5，${identity}。查阅 ${entryId}`, 5, machine,
+  ).some(hit => hit.entryId === entryId && hit.sourceId === 'SRC-JD-OMTR148229-H5-EU' && hit.applicability === 'matched');
+  for (const identity of ['整机序列号 T000001', '整机号 T010000', '拖拉机序列号：T000001']) {
+    assert.ok(lookup('欧洲版', identity), identity);
+  }
+  for (const identity of ['整机序列号 T000000', '整机序列号 R000001', '整机号 RS000001', '零件号 T000001', '发动机序列号 T000001']) {
+    assert.ok(!lookup('欧洲版', identity), identity);
+  }
+  assert.ok(!lookup('未确认是否是欧洲版', '整机序列号 T000001'));
+});
+
+test('MF300 cooling lookup distinguishes diagram principles, measurement points and printed directory locations', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  for (const [model, content, answer, source] of [
+    ['MF390', '冷却液压力盖为什么能提高沸点？', /升压.*提高沸点/, /PDF物理第79页，印刷第4A-03页/],
+    ['MF365', '风扇皮带挠度在哪两个皮带轮之间量？', /曲轴皮带轮与发电机皮带轮之间/, /PDF物理第82页，印刷第4A-06页/],
+    ['MF398', '四缸发动机冷却水箱的回装步骤在手册哪页？', /4A-05.*PDF物理第81页/, /PDF物理第77页，印刷第4A-01页/],
+  ] as const) {
+    const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+      machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+    }));
+    assert.match(diagnosticReply.understanding, answer);
+    assert.match(diagnosticReply.sourceNote, source);
+  }
 });

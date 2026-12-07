@@ -17,6 +17,7 @@ from urllib.parse import urlparse
 # The legacy command without -B must also leave the knowledge tree untouched.
 sys.dont_write_bytecode = True
 
+from archive_index import archive_entry_files
 from knowledge_quality import (IncrementalCache, RULES_VERSION, SCHEMA_VERSION, STATES,
                                atomic_write, body_checks, finding, fingerprint,
                                markdown_report, reference_verification, safe_output)
@@ -316,9 +317,11 @@ class ArchiveAudit:
         self.proofs = proofs
         self.files, self.file_stats, self.documents = {}, {}, {}
         self.findings = []
+        self.entry_locations = {}
         self.hash_bytes = 0
         engine = [RULES_VERSION, sys.version, digest(Path(__file__)),
                   digest(Path(__file__).with_name('knowledge_quality.py')),
+                  digest(Path(__file__).with_name('archive_index.py')),
                   shutil.which('pdfinfo')]
         backend = shutil.which('pdfinfo')
         if backend:
@@ -449,6 +452,8 @@ class ArchiveAudit:
             if 'required_market' in source:
                 patterns = {'EU': r'OM[A-Z]+\d+', 'JP': r'3J\d{3}-\d{4}-\d'}
                 market = source['required_market']
+                if market == 'JP' and source['brand'] == '约翰迪尔' and '日本出口版' in source['version']:
+                    patterns['JP'] = r'OM[A-Z]+\d+'
                 pattern = patterns.get(market) if isinstance(market, str) else None
                 if market == 'AU':
                     identifiable = '澳大利亚版' in source['version']
@@ -465,10 +470,10 @@ class ArchiveAudit:
                         'scope.condition', '市场限定须登记机型及可识别的手册版次', 'required_market')
             if 'minimum_machine_serial' in source:
                 serial = source['minimum_machine_serial']
-                serial_format = r'(?:[0-9]{5,6}|[A-Z]{2}[0-9]{6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
+                serial_format = r'(?:[0-9]{5,6}|[A-Z]{1,2}[0-9]{6}|[A-Z][A-Z0-9]{9}[0-9]{7})'
                 require(isinstance(serial, str) and bool(re.fullmatch(serial_format, serial)) and
                         check_models(source.get('models')),
-                        'scope.serial', '起始整机序列号须匹配五至六位纯数字、两字母六位数字短编号或十七位 PIN，并声明精确机型',
+                        'scope.serial', '起始整机序列号须匹配五至六位纯数字、一到两字母加六位数字短编号或十七位 PIN，并声明精确机型',
                         'minimum_machine_serial')
             path = self.resolved(source['path'], '知识库/原始农机说明书')
             require(bool(re.fullmatch(r'[a-f0-9]{64}', source['sha256'])) and self.track(path) == source['sha256'],
@@ -545,9 +550,8 @@ class ArchiveAudit:
             self.documents[path] = sections
         return self.documents[path]
 
-    def entry_checks(self, entry, position, source, source_result, document, edition_sources):
+    def entry_checks(self, entry, location, position, source, source_result, document, edition_sources):
         start = len(self.findings)
-        location = (INDEX_PATH / 'entries.jsonl').as_posix()
         result = {'verification': reference_verification(entry.get('status')), 'body_format': None}
         if not self.record_fields(entry, ENTRY_FIELDS, location, position):
             return {**result, 'findings': self.findings[start:]}
@@ -622,15 +626,22 @@ class ArchiveAudit:
         except (ValueError, OSError) as error:
             self.emit('index.json', str(error), path=self.relative(path))
             sources = []
-        path = self.index / 'entries.jsonl'
+        path = self.index
+        position = 0
         try:
-            self.track(path)
-            for line, text in enumerate(path.read_text('utf8').splitlines(), 1):
-                if text.strip():
-                    try:
-                        entries.append((line, json.loads(text)))
-                    except ValueError as error:
-                        self.emit('index.json', str(error), path=self.relative(path), line=line)
+            for path in archive_entry_files(self.index):
+                self.track(path)
+                location = self.relative(path)
+                with path.open(encoding='utf8') as stream:
+                    for line, text in enumerate(stream, 1):
+                        position += 1
+                        if not text.strip():
+                            continue
+                        try:
+                            entries.append((position, json.loads(text)))
+                            self.entry_locations[position] = (location, line)
+                        except ValueError as error:
+                            self.emit('index.json', str(error), path=location, line=line)
         except (ValueError, OSError) as error:
             self.emit('index.json', str(error), path=self.relative(path))
         self.merge_role_sidecar(entries)
@@ -779,13 +790,14 @@ class ArchiveAudit:
             if identity not in source_map or source_map[identity].get('storage_type') != 'link_and_source_record':
                 self.emit('source.file', '临时PDF没有对应的链接来源', {'source_id': identity}, field='external_pdf')
         for position, entry in entries:
+            location, line = self.entry_locations[position]
             if not isinstance(entry, dict):
-                self.record_fields(entry, ENTRY_FIELDS, (INDEX_PATH / 'entries.jsonl').as_posix(), position)
+                self.record_fields(entry, ENTRY_FIELDS, location, line)
                 continue
             identity = entry.get('entry_id')
             identity = identity if isinstance(identity, str) else None
             if identity in seen_entries:
-                self.emit('entry.id', '条目编号重复', entry, (INDEX_PATH / 'entries.jsonl').as_posix(), position, 'entry_id')
+                self.emit('entry.id', '条目编号重复', entry, location, line, 'entry_id')
             if identity:
                 seen_entries.add(identity)
             source_id = entry.get('source_id')
@@ -795,8 +807,8 @@ class ArchiveAudit:
             edition_sources = {item['source_id']: source_map.get(item['source_id']) for item in entry['edition_evidence']
                                if isinstance(item, dict) and isinstance(item.get('source_id'), str)} if isinstance(entry.get('edition_evidence'), list) else {}
             start = len(self.findings)
-            result = self.cache.run('entries', f'entry:{position}', [entry, dependency, source, source_result, edition_sources],
-                                    lambda: self.entry_checks(entry, position, source, source_result,
+            result = self.cache.run('entries', f'entry:{position}', [entry, location, line, dependency, source, source_result, edition_sources],
+                                    lambda: self.entry_checks(entry, location, line, source, source_result,
                                                              lambda: self.document(entry.get('knowledge_path')), edition_sources))
             self.findings[start:] = result['findings']
             states[result['verification']] += 1

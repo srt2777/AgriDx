@@ -1,8 +1,12 @@
 """采集流水线共用的纯函数。不下载、不改索引。"""
 import hashlib
 import re
+import sys
 from html import unescape
 from pathlib import Path
+
+# The pipeline is also run as a standalone script from its own directory.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 ENTRY_TYPES = {'维护/故障知识', '操作/维护知识', '安全操作', '系统安装/调试',
                '系统适用边界', '资料索引', '资料核验', '机型资料', '资料缺口'}

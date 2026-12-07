@@ -426,6 +426,8 @@
 - 图表查值：折叠式防翻架标贴、Folding ROPS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Folding ROPS」（折叠式防翻架标贴）指向印刷第00B-2页（PDF物理第32页）。目录章节 Safety Signs。
 - 适用范围：限约翰迪尔 3033R、3046R、3039R 的 北美版英文操作手册 OMTR112398 I0。封面未列序列号。 本条用于定位本册正文，实际操作条件按目标页和实车配置确认。
 - 证据：SRC-JD-OMTR112398-I0-NA。PDF物理第3页，印刷第i页，原厂目录 Folding ROPS。
+- 分册依据：SRC-JD-OMTR148229-H5-EU｜PDF物理第3页，印刷第I页｜原厂目录 Folding ROPS。
+- 分册图表查值：SRC-JD-OMTR148229-H5-EU｜折叠式防翻架标贴、Folding ROPS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Folding ROPS」（折叠式防翻架标贴）指向印刷第00B-2页（PDF物理第32页）。目录章节 Safety Signs。
 
 ## KB-JD-OMTR112398-I0-DIR-P003-057｜OMTR112398 I0 目录：顶棚或遮阳篷标贴
 

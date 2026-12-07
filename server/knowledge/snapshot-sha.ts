@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { ARCHIVE_ENTRY_INDEX, readArchiveEntries } from './archive-index.mjs';
 import { sha256Hex } from '../../shared/sha256';
 
 /**
@@ -38,9 +39,9 @@ export function computeSnapshotSha256FromContents(contents: Partial<Record<strin
 
 export function computeSnapshotSha256(indexRoot: string): string | null {
   try {
-    const contents: Record<string, Buffer> = {};
+    const contents: Record<string, Buffer | string> = {};
     for (const name of SNAPSHOT_INDEX_FILES) {
-      contents[name] = fs.readFileSync(path.join(indexRoot, name));
+      contents[name] = name === ARCHIVE_ENTRY_INDEX ? readArchiveEntries(indexRoot) : fs.readFileSync(path.join(indexRoot, name));
     }
     return computeSnapshotSha256FromContents(contents);
   } catch {

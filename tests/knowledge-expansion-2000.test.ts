@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
+import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { loadArchive } from '../server/knowledge/archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
@@ -35,7 +36,7 @@ interface Manifest {
 }
 const digest = (value: string | Uint8Array) => createHash('sha256').update(value).digest('hex');
 const manifest = JSON.parse(fs.readFileSync(`${index}/采集记录/20261015_新增2000条正文知识.json`, 'utf8')) as Manifest;
-const entries = fs.readFileSync(`${index}/entries.jsonl`, 'utf8').trim().split(/\r?\n/).map((s) => JSON.parse(s) as Entry);
+const entries = readArchiveEntries(index).trim().split(/\r?\n/).map((s) => JSON.parse(s) as Entry);
 const sources = new Map((JSON.parse(fs.readFileSync(`${index}/sources.json`, 'utf8')) as Source[]).map((s) => [s.source_id, s]));
 const batchIds = new Set(manifest.entries.map((p) => p.entry_id));
 const batch = entries.filter((e) => batchIds.has(e.entry_id));
@@ -124,7 +125,8 @@ test('every added fact is reachable in its existing model and component without 
 
 test('browser snapshots carry the same 2000 fact bodies as server retrieval and keep scope conflicts excluded', () => {
   const snapshot = createKnowledgeSnapshot();
-  const browserEntries = snapshot[`/${index}/entries.jsonl`].trim().split(/\r?\n/).map((s: string) => JSON.parse(s) as Entry);
+  const browserEntries = archiveEntryFiles(index).flatMap(file => snapshot[`/${index}/${file}`]
+    .split(/\r?\n/).filter((line: string) => line.trim()).map((line: string) => JSON.parse(line) as Entry));
   assert.deepEqual(browserEntries.filter((e: Entry) => batchIds.has(e.entry_id)), batch);
   for (const path of new Set(batch.map((e) => e.knowledge_path))) {
     assert.equal(snapshot[`/${path}`], fs.readFileSync(path, 'utf8'), path);

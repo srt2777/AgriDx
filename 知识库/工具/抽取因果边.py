@@ -24,7 +24,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 INDEX = REPO / "知识库/整理后的知识库/农用拖拉机知识库"
-ENTRIES = INDEX / "entries.jsonl"
+from archive_index import archive_entry_rows
 OUT = INDEX / "causal-edges.json"
 
 CAUSE_LABELS = ["原表可能原因", "故障表可能原因", "可能原因选摘", "可能原因", "离合器打滑的可能原因", "此页列出"]
@@ -312,7 +312,7 @@ def extract(entries):
 
 def main():
     check_only = "--check" in sys.argv
-    entries = [json.loads(line) for line in open(ENTRIES, encoding="utf-8") if line.strip()]
+    entries = list(archive_entry_rows(INDEX))
     edges, skipped = extract(entries)
     print(f"故障条目：{sum(1 for e in entries if e.get('entry_type') == '维护/故障知识')}")
     print(f"抽取边：{len(edges)}（含阈值 {sum(1 for e in edges if e['threshold'])}）")

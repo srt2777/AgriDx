@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 import re
 
+from archive_index import archive_entry_rows
+
 STAGES = {'normal', 'symptom', 'cause', 'check', 'action', 'retest'}
 INFORMATION_TYPES = {'资料索引', '资料核验', '机型资料', '资料缺口', '系统适用边界'}
 
@@ -12,7 +14,7 @@ def validate_common_framework(repo):
     index = repo / '知识库/整理后的知识库/农用拖拉机知识库'
     data = json.loads((index / '通用框架.json').read_text('utf8'))
     hierarchy = json.loads((index / 'hierarchy.json').read_text('utf8'))
-    entries = {e['entry_id']: e for e in map(json.loads, (index / 'entries.jsonl').read_text('utf8').splitlines()) if e}
+    entries = {e['entry_id']: e for e in archive_entry_rows(index)}
     associations = {e['entry_id']: {c['component_id'] for c in e['components']} for e in hierarchy['entries']}
     components = {c['id'] for c in hierarchy['components']}
 
