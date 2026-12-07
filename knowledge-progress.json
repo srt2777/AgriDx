@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-07T14:58:11+08:00",
+  "observedAt": "2026-12-07T15:04:10+08:00",
   "stats": {
     "asOf": "2026-12-07",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 269,
+    "reviewedDrafts": 0,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-07T14:58:11+08:00",
+        "observedAt": "2026-12-07T15:04:10+08:00",
         "pagesWithCandidates": 627320,
         "pagesAwaitingRecognition": 12578,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 18319,
-        "pagesWithDraftCitations": 16
+        "pagesWithFormalCitations": 18340,
+        "pagesWithDraftCitations": 0
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-ea27f6877585d730447ee347b7901e7dcf070a1f0b2660b991dce5e6c4ba732f.json",
+  "indexAsset": "assets/manual-page-ledger-0f7b453f63a13938ea70476ae478bdfb35bca864ecd01b4bf8023baf467bcaf6.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -141,6 +141,13 @@
       "reference_pages": 40,
       "formal_source_commit": "7bed635cbf12e8da3277afd9600624ce96d8cec3",
       "at": "2026-12-07T14:58:11+08:00"
+    },
+    "tractor-deere-mf-specifications-269-auto-20261207": {
+      "approved_entries": 269,
+      "alternate_citations": 110,
+      "reference_pages": 21,
+      "formal_source_commit": "11c397ca8f70e138a1d0f0ab4d511b34459d7a51",
+      "at": "2026-12-07T15:04:10+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
