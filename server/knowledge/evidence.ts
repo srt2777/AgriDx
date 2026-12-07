@@ -7,8 +7,9 @@ export function deereFigureNumbers(text: string): string[] {
     .map(match => match[0].toUpperCase()))];
 }
 
-export function namesMasseyMountingFigure(text: string): boolean {
-  return /\bTL1080\b/i.test(text) && /安装(?:点|图)|(?:图|图号)\s*TL1080|尺寸|螺纹孔/i.test(text);
+export function masseyMountingFigures(text: string): string[] {
+  return /安装(?:点|图)|(?:图|图号)\s*TL108[01]|尺寸|螺纹孔/i.test(text)
+    ? [...new Set(text.match(/\bTL108[01]\b/gi)?.map(id => id.toUpperCase()) ?? [])] : [];
 }
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
@@ -32,6 +33,9 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     return new RegExp(`(?<![a-z0-9.])${packageSize[1].replace('.', '\\.')}\\s*(?:${units[unit]})(?![a-z0-9])`, 'i').test(query);
   }
   if (!compactQuery.includes(term)) return false;
+  if (/^2[ab](?:-0[1-5])?$/i.test(term)) {
+    return new RegExp(`(?<![a-z0-9-])${term}(?![a-z0-9-])`, 'i').test(query);
+  }
   if (/^刚性(?:接合)?$/.test(term)) return /(?<![非不])刚性/.test(query);
   const saeGrade = /^sae([58])$/i.exec(term);
   if (saeGrade) return new RegExp(`\\bsae\\s*(?:grade\\s*)?${saeGrade[1]}(?![\\d.])`, 'i').test(query);
