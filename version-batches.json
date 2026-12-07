@@ -2079,6 +2079,13 @@
       "base": "4.1.150",
       "version": "4.1.151",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-mki-selector-shafts-131-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.151",
+      "version": "4.1.152",
+      "date": "2026-12-07"
     }
   ]
 }

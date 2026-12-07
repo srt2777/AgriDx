@@ -21,14 +21,19 @@ export function masseyFigureReferenceMatches(question: string, citation: string)
   const documented = citation.normalize('NFKC');
   const printed = new Set(documented.toUpperCase().match(figure));
   if (!expected.every(id => printed.has(id.toUpperCase()))) return false;
-  const callouts = (text: string) => [...text.matchAll(/(?:编号|标号|序号)\s*(\d{1,2})(?![\d.])|(?<![\d.])(\d{1,2})\s*号/g)]
-    .map(match => Number(match[1] ?? match[2]));
+  const callouts = (text: string) => [...text.matchAll(/(?:编号|标号|序号)\s*(\d{1,2}[a-z]?)(?![a-z0-9.])|(?<![a-z0-9.])(\d{1,2}[a-z]?)\s*号/gi)]
+    .map(match => (match[1] ?? match[2]).replace(/^0+(?=\d)/, '').toUpperCase());
   const printedLabels = new Set(callouts(documented));
   return callouts(subject).every(label => printedLabels.has(label));
 }
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  const masseyCallout = /^(?:编号|图)(\d{1,2}[a-z]?)$/i.exec(term);
+  if (masseyCallout && /\bTL\d{3,4}\b/i.test(query)) {
+    const label = masseyCallout[1];
+    return new RegExp(`(?:编号|标号|序号|图(?:中|上)?)\\s*0?${label}(?![a-z0-9.])|(?<![a-z0-9.])0?${label}\\s*号`, 'i').test(query);
+  }
   const figureLetter = /^图([a-h])$/i.exec(term);
   if (figureLetter) {
     const label = figureLetter[1];
@@ -94,14 +99,23 @@ export function isManualValueLookup(question: string): boolean {
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
     /沸点/.test(question) && /为什么|为何|有什么作用|如何影响/.test(question);
-  const manualFigure = /\bTL\d{3,4}\b/i.test(question.normalize('NFKC')) && /图|编号|部件|零件/.test(question);
+  const normalized = question.normalize('NFKC');
+  const manualFigure = /\bTL\d{3,4}\b/i.test(normalized) &&
+    /图|编号|标号|序号|部件|零件|(?<![a-z0-9.])\d{1,2}[a-z]?\s*号/i.test(normalized);
   const clutchSpecification = /离合器?|分离指/.test(question) &&
     /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
   const workshopTool = /(?:专用工具|工具编号|工装代号)\s*(?:M-?F\s*\d{3}[A-Z]?|KM-F\d{4})\b/i.test(question) &&
     /什么|用途|用于|哪项|哪种/.test(question);
   return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
-    manualFigure || clutchSpecification || workshopTool) &&
+    manualFigure || clutchSpecification || workshopTool || isMasseyTransmissionLookup(question)) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
+}
+
+export function isMasseyTransmissionLookup(question: string): boolean {
+  return /(?:八|8)\s*[挡档速]\s*(?:非同步|无同步器)/.test(question) &&
+    (/滚针/.test(question) && /几(?:根|支)|多少|数量/.test(question) ||
+      /止推垫圈/.test(question) && /朝哪|朝向|哪一面|哪边|装哪|位置/.test(question) ||
+      /(?:倒挡惰轮|倒挡中间齿轮).*假轴/.test(question) && /尺寸|多长|直径|长度/.test(question));
 }
 
 export function isAirFilterManualLookup(question: string): boolean {

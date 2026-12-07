@@ -369,3 +369,35 @@ test('MF300 non-synchronized transmission lookups cite the MK I figures and pres
     assert.ok(!resolveScope(query, machine).serviceOptions?.includes('mf300_mki_8_speed'), query);
   }
 });
+
+test('MF300 gear and shaft lookups distinguish alphanumeric labels and reducer variants', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF375' };
+  const ask = async (content: string, model = machine.model) => (await diagnose(parseDiagnosticRequest({
+    ...machine, model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  for (const [question, answer, source] of [
+    ['八挡非同步变速箱图 TL239 编号7a是什么？', /向后伸的动力输出轴/, /P125-001/],
+    ['八挡非同步变速箱图 TL239 标号7B是哪一件？', /动力输出恒啮合齿轮/, /P125-002/],
+    ['八挡非同步变速箱 TL239 编号１４Ｃ是哪一件？', /4th（四挡）/, /P125-006/],
+    ['八挡非同步变速箱 TL242 的标号22为什么有两个？', /两个独立的 22 标圈/, /PDF物理第126页/],
+    ['八挡非同步变速箱主输入轴止推垫圈的油槽朝哪边？', /朝向变速箱后方/, /P127-002/],
+  ] as const) {
+    const reply = await ask(question);
+    assert.match(reply.understanding, answer);
+    assert.match(reply.sourceNote, source);
+  }
+  for (const query of ['八挡非同步变速箱 TL239 编号7c是哪个零件？', '八挡同步变速箱图 TL239 编号7a是什么？']) {
+    const reply = await ask(query);
+    assert.doesNotMatch(reply.understanding, /向后伸的动力输出轴|动力输出恒啮合齿轮/);
+    assert.doesNotMatch(reply.sourceNote, /P125-00[12]/);
+  }
+  const ordinary = await ask('八挡非同步普通型行星减速器每组有多少滚针？', 'MF350');
+  assert.match(ordinary.understanding, /27 支滚针/);
+  assert.match(ordinary.sourceNote, /PDF物理第121页/);
+  const reinforced = await ask('八挡非同步加强型行星减速器每组有多少滚针？');
+  assert.match(reinforced.understanding, /16 支滚针/);
+  assert.match(reinforced.sourceNote, /PDF物理第122页/);
+});
