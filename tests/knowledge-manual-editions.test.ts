@@ -406,3 +406,56 @@ test('MF300 gear and shaft lookups distinguish alphanumeric labels and reducer v
   assert.match(reinforced.understanding, /16 支滚针/);
   assert.match(reinforced.sourceNote, /PDF物理第122页/);
 });
+
+test('MF300 inherits shared MK I specifications and keeps ZF-specific figures and tools scoped', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF375' };
+  const ask = async (content: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  for (const [question, answer, source] of [
+    ['八挡同步变速箱有几个倒挡？', /倒挡 2 个/, /P129-001/],
+    ['八挡同步变速箱同步环与接合套的最小间隙是多少？', /0\.8 mm/, /P129-003/],
+    ['八挡ZF同步变速箱手册列换挡杆盖扭矩多少？', /50–70 N·m/, /PDF物理第129页.*P117-011/],
+    ['八挡同步变速箱 TL243 的 13 号是什么？', /同步机构和滑动接合套/, /P130-013/],
+    ['八挡同步变速箱图 TL244 的 MF414/1 是什么？', /拨叉顶部孔与滑动套孔对齐/, /P132-010/],
+    ['八挡同步变速箱图 TL244 的 MF414/2 是什么？', /固定到壳体的螺栓/, /P132-011/],
+    ['八挡同步变速箱图 TL244 的 MF414/3 是什么？', /中位定位销/, /P132-012/],
+  ] as const) {
+    const reply = await ask(question);
+    assert.match(reply.understanding, answer);
+    assert.match(reply.sourceNote, source);
+  }
+  for (const query of ['八挡非同步变速箱图 TL244 编号4是什么？', '八挡同步还是八挡非同步', '未确认是否为八挡ZF同步变速箱']) {
+    assert.ok(!resolveScope(query, machine).serviceOptions?.includes('mf300_zf_mki_8_speed'), query);
+  }
+  const unrecognizedTool = await ask('八挡同步变速箱图 TL244 的 MF414/10 是什么？');
+  assert.doesNotMatch(unrecognizedTool.understanding, /拨叉顶部孔|壳体的螺栓|中位定位销/);
+});
+
+test('MF300 uses configuration-specific TL229 and TL235 annotations while sharing checked reducer facts', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF375' };
+  const ask = async (content: string, model = machine.model) => (await diagnose(parseDiagnosticRequest({
+    ...machine, model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  for (const [question, answer, source] of [
+    ['八挡同步变速箱图 TL229 编号7是什么？', /高低范围选择杆杆身.*弹簧挡圈/, /P131-004/],
+    ['八挡同步变速箱图 TL235 标号14′是什么？', /上部中间插图/, /P135-001/],
+    ['八挡同步变速箱图 TL235 标号14是什么？', /右上角的锤击安装小图/, /P135-002/],
+    ['八挡非同步变速箱 TL235 的两个14标在哪？', /两幅各自标 14/, /P123-019/],
+    ['八挡ZF同步加强型行星减速器每组有多少滚针？', /16 支滚针/, /PDF物理第122页.*PDF物理第134页/],
+    ['八挡同步变速箱图 TL236 编号10是什么？', /平垫密封/, /PDF物理第124页.*PDF物理第136页/],
+  ] as const) {
+    const reply = await ask(question);
+    assert.match(reply.understanding, answer);
+    assert.match(reply.sourceNote, source);
+  }
+  const normal = await ask('八挡ZF同步普通型行星减速器每组有多少滚针？', 'MF350');
+  assert.match(normal.understanding, /27 支滚针/);
+  assert.match(normal.sourceNote, /PDF物理第121页.*PDF物理第133页/);
+});
