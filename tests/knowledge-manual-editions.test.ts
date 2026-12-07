@@ -239,3 +239,20 @@ test('Deere single-letter production numbers keep their own family and are not m
   }
   assert.ok(!lookup('未确认是否是欧洲版', '整机序列号 T000001'));
 });
+
+test('MF300 cooling lookup distinguishes diagram principles, measurement points and printed directory locations', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  for (const [model, content, answer, source] of [
+    ['MF390', '冷却液压力盖为什么能提高沸点？', /升压.*提高沸点/, /PDF物理第79页，印刷第4A-03页/],
+    ['MF365', '风扇皮带挠度在哪两个皮带轮之间量？', /曲轴皮带轮与发电机皮带轮之间/, /PDF物理第82页，印刷第4A-06页/],
+    ['MF398', '四缸发动机冷却水箱的回装步骤在手册哪页？', /4A-05.*PDF物理第81页/, /PDF物理第77页，印刷第4A-01页/],
+  ] as const) {
+    const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+      machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+    }));
+    assert.match(diagnosticReply.understanding, answer);
+    assert.match(diagnosticReply.sourceNote, source);
+  }
+});

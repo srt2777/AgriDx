@@ -2023,6 +2023,13 @@
       "base": "4.1.142",
       "version": "4.1.143",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-cooling-system-69-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.143",
+      "version": "4.1.144",
+      "date": "2026-12-07"
     }
   ]
 }

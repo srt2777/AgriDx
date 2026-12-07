@@ -73,9 +73,18 @@ export function requiredDiagnosticCoverage(question: string): DiagnosticCoverage
 
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
-  return /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|多大|多高|多长|什么|哪|范围|数值|上限|下限|是否/.test(question) &&
+  const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
+    /多少|多大|多高|多长|什么|哪|范围|数值|上限|下限|是否/.test(question);
+  const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
+    /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
+  const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
+    /沸点/.test(question) && /为什么|为何|有什么作用|如何影响/.test(question);
+  return (tableValue || beltMeasurement || coolingCapPrinciple) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
+}
+
+export function isManualDirectoryLookup(question: string): boolean {
+  return /手册|说明书|目录|索引/.test(question) && /哪(?:一)?页|页码|(?:目录|索引).{0,16}(?:在哪|哪里)/.test(question);
 }
 
 /** IDs are exact index keys, not fuzzy search terms. */

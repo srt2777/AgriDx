@@ -13,7 +13,7 @@ import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from '
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
-import { hasIndexedReference, isManualValueLookup, masseyMountingFigures, matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
+import { hasIndexedReference, isManualDirectoryLookup, isManualValueLookup, masseyMountingFigures, matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
@@ -746,6 +746,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const normalizedSourceQuery = query.normalize('NFKC').toLowerCase().replace(/\s/g, '');
   const manualValueLookup = !!context.model && !context.faultCodes?.length &&
     (!context.engineModel || scope.manualNumbers?.length === 1) && isManualValueLookup(query);
+  const manualDirectoryLookup = !!context.model && !context.faultCodes?.length && isManualDirectoryLookup(query);
   const symptomPhrases = /手册|原表|原因|为何|为什么|怎么回事/.test(symptomText) ? faultSymptomPhrases(symptomText) : [];
   const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
@@ -877,12 +878,13 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       (c.corroboratesWebSource && !asksForWebArticle));
     const namedBox = applicability === 'matched' && requestedBoxes.length > 0 && indexed.tableBoxes &&
       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
-    const reviewedSpecification = manualValueLookup && applicability === 'matched' && c.entryType === '机型资料' &&
+    const reviewedDocumentLookup = (manualValueLookup && c.entryType === '机型资料' ||
+      manualDirectoryLookup && c.entryType === '资料索引') && applicability === 'matched' &&
       c.requiresExactModel && hasIndexedReference(c) && referenceVerification(c.status) === 'verified' &&
       (!context.engineModel || c.engineModel?.trim().toUpperCase() === context.engineModel.trim().toUpperCase()) &&
       figureMatches(indexed, normalizedSourceQuery);
     const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) +
-      termMatch + (figureMatch || namedBox || reviewedSpecification ? 30 : 0);
+      termMatch + (figureMatch || namedBox || reviewedDocumentLookup ? 30 : 0);
     if (!learning && c.entryId && applicability && namedScope && !requestedIds.size && componentIds.size &&
       score === 0 && componentsForEvidence(organization, c).some(component => componentIds.has(component)) &&
       !NON_DIAGNOSTIC_TYPES.has(c.entryType ?? '')) {
