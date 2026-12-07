@@ -33,6 +33,7 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     return new RegExp(`(?<![a-z0-9.])${packageSize[1].replace('.', '\\.')}\\s*(?:${units[unit]})(?![a-z0-9])`, 'i').test(query);
   }
   if (!compactQuery.includes(term)) return false;
+  if (term === '油箱') return /(?<!液压|传动|转向|变速|齿轮|机|尿素)(?<!液压的|变速箱|液压储|液压用)油箱/.test(compactQuery);
   if (/^2[ab](?:-0[1-5])?$/i.test(term)) {
     return new RegExp(`(?<![a-z0-9-])${term}(?![a-z0-9-])`, 'i').test(query);
   }

@@ -5,8 +5,14 @@ import { referenceVerification } from '../server/knowledge/evidence';
 import { loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
 import { archiveApplicability, resolveScope } from '../server/knowledge/scope';
 import { peekKnowledgeSnapshot } from '../server/knowledge/snapshot';
-import { evidenceEditions } from '../server/knowledge/types';
+import { evidenceEditions, type KnowledgeChunk } from '../server/knowledge/types';
 import { marketContext, equipmentContext } from '../scripts/knowledge-review/manual-query-context';
+
+const attachmentQuestions: Partial<Record<NonNullable<KnowledgeChunk['requiredAttachment']>, string>> = {
+  front_hitch: '已装前置三点悬挂',
+  front_pto: '已装前置动力输出轴',
+  front_axle_suspension: '已装前桥悬架',
+};
 
 // Keep the exhaustive archive check in its own early test file so it starts
 // alongside the rest of the suite instead of joining the slowest checks late.
@@ -48,7 +54,7 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     const market = marketContext(source);
     const manualNumber = required_manual_number ?? record.requiredManualNumber;
     const issue = record.requiredManualIssue;
-    const attachment = record.requiredAttachment === 'front_hitch' ? '已装前置三点悬挂' : undefined;
+    const attachment = record.requiredAttachment && attachmentQuestions[record.requiredAttachment];
     const platform = record.requiredServiceOption === 'open_platform' ? '踏板平台型'
       : record.requiredServiceOption === 'mf300_cab' ? '驾驶室型' : undefined;
     const engineSerial = record.requiredEngineSerialRange?.first ?? record.requiredEngineSerialRange?.last;
