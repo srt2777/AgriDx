@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { test } from 'node:test';
+import { archiveEntryFiles, readArchiveEntries } from '../server/knowledge/archive-index.mjs';
 import { loadArchive } from '../server/knowledge/archive';
 import { getKnowledgeCatalog, loadKnowledgeCatalog } from '../server/knowledge/catalog';
 import { formatForPrompt, loadKnowledgeBase, retrieve, stats } from '../server/knowledge/retriever';
@@ -24,7 +25,7 @@ interface Component { id: string; name: string; parts: { id: string; evidence_te
 interface ManifestSource {
   source_id: string; original_pdf_path: string; selected_rows: number; pdf_pages: number[]; entry_ids: string[];
 }
-const entries = fs.readFileSync(`${root}/entries.jsonl`, 'utf8').split(/\r?\n/)
+const entries = readArchiveEntries(root).split(/\r?\n/)
   .filter((line) => line.trim()).map((line) => JSON.parse(line) as Entry);
 const batch = entries.filter((entry) => entry.collection_id === collectionId);
 const sources = new Map((JSON.parse(fs.readFileSync(`${root}/sources.json`, 'utf8')) as Source[])
@@ -171,8 +172,8 @@ test('health and the development website snapshot include all 1000 cases and the
   loadKnowledgeBase();
   assert.equal(stats().archivedEntries, entries.length);
   const snapshot = createKnowledgeSnapshot();
-  const snapshotEntries = snapshot[`/${root}/entries.jsonl`].split(/\r?\n/).filter((line: string) => line.trim())
-    .map((line: string) => JSON.parse(line) as Entry);
+  const snapshotEntries = archiveEntryFiles(root).flatMap(file => snapshot[`/${root}/${file}`]
+    .split(/\r?\n/).filter((line: string) => line.trim()).map((line: string) => JSON.parse(line) as Entry));
   assert.equal(snapshotEntries.filter((entry: Entry) => entry.collection_id === collectionId).length, 1000);
   assert.deepEqual(snapshotEntries, entries);
   for (const file of new Set(batch.map((entry) => entry.knowledge_path))) {
