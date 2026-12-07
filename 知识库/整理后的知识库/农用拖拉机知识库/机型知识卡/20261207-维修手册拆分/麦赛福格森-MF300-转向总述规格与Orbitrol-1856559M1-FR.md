@@ -259,14 +259,14 @@
 - 手册要点：该原印表行给转向泵驱动小齿轮螺母的紧固扭矩为 40–45 N·m（30–33 lbf·ft）。
 - 图表查值：转向泵驱动小齿轮螺母＋扭矩、力矩、紧固值、多少｜该原印表行给转向泵驱动小齿轮螺母的紧固扭矩为 40–45 N·m（30–33 lbf·ft）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de pignon de commande de pompe de direction。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Écrou de pignon de commande de pompe de direction。 同册补证 PDF物理第335页，印刷第11A-18页，Émission 1，11A-06 8a 驱动小齿轮锁母 40–45 N·m。 PDF物理第336页，印刷第11A-19页，Émission 1，11A-07 8a 驱动小齿轮锁母 40–45 N·m。
 
 ## KB-MF-300-1856559M1-FR-P319-019｜转向泵与正时齿轮壳螺栓原印紧固扭矩
 
 - 手册要点：该原印表行给转向泵与正时齿轮壳螺栓的紧固扭矩为 31–42 N·m（23–31 lbf·ft）。
 - 图表查值：转向泵与正时齿轮壳螺栓＋扭矩、力矩、紧固值、多少｜该原印表行给转向泵与正时齿轮壳螺栓的紧固扭矩为 31–42 N·m（23–31 lbf·ft）。
 - 适用范围：限 MF300 法语原厂维修手册 1856 559 M1 的对应页发行次 Émission 1，适用 MF350、MF355、MF360、MF365、MF375、MF383、MF390、MF398、MF399。 按对应机型、驱动配置和原表零件行核对。
-- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Boulons pompe/carter de distribution。
+- 证据：SRC-MF-300-1856559M1-FR。PDF物理第319页，印刷第11A-2页，Émission 1，Couples de Serrage / Boulons pompe/carter de distribution。 同册补证 PDF物理第335页，印刷第11A-18页，Émission 1，11A-06 8c 两枚安装螺栓 31–42 N·m。 PDF物理第336页，印刷第11A-19页，Émission 1，11A-07 8c 两枚安装螺栓 31–42 N·m。
 
 ## KB-MF-300-1856559M1-FR-P319-020｜三缸转向缸球头螺母原印紧固扭矩
 
