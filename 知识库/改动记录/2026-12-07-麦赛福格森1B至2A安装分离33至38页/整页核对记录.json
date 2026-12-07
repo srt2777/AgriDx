@@ -1,0 +1,204 @@
+[
+  {
+    "physical_page": 33,
+    "printed_page": "1B-12",
+    "issue": 2,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "original_render_sha256": "4ed20d22832906d5cedf52bde59a9e93bac16321cd7067f9c8dbd8aef58a2948",
+    "draft_entry_ids": [
+      "KB-MF-300-1856559M1-FR-P033-001",
+      "KB-MF-300-1856559M1-FR-P033-002",
+      "KB-MF-300-1856559M1-FR-P033-003",
+      "KB-MF-300-1856559M1-FR-P033-004",
+      "KB-MF-300-1856559M1-FR-P033-005",
+      "KB-MF-300-1856559M1-FR-P033-006",
+      "KB-MF-300-1856559M1-FR-P033-007",
+      "KB-MF-300-1856559M1-FR-P033-008",
+      "KB-MF-300-1856559M1-FR-P033-009",
+      "KB-MF-300-1856559M1-FR-P033-010",
+      "KB-MF-300-1856559M1-FR-P033-011",
+      "KB-MF-300-1856559M1-FR-P033-012",
+      "KB-MF-300-1856559M1-FR-P033-013",
+      "KB-MF-300-1856559M1-FR-P033-014",
+      "KB-MF-300-1856559M1-FR-P033-015",
+      "KB-MF-300-1856559M1-FR-P033-016",
+      "KB-MF-300-1856559M1-FR-P033-017",
+      "KB-MF-300-1856559M1-FR-P033-018",
+      "KB-MF-300-1856559M1-FR-P033-019",
+      "KB-MF-300-1856559M1-FR-P033-020",
+      "KB-MF-300-1856559M1-FR-P033-021",
+      "KB-MF-300-1856559M1-FR-P033-022",
+      "KB-MF-300-1856559M1-FR-P033-023",
+      "KB-MF-300-1856559M1-FR-P033-024",
+      "KB-MF-300-1856559M1-FR-P033-025",
+      "KB-MF-300-1856559M1-FR-P033-026",
+      "KB-MF-300-1856559M1-FR-P033-027",
+      "KB-MF-300-1856559M1-FR-P033-028",
+      "KB-MF-300-1856559M1-FR-P033-029",
+      "KB-MF-300-1856559M1-FR-P033-030",
+      "KB-MF-300-1856559M1-FR-P033-031",
+      "KB-MF-300-1856559M1-FR-P033-032",
+      "KB-MF-300-1856559M1-FR-P033-033",
+      "KB-MF-300-1856559M1-FR-P033-034",
+      "KB-MF-300-1856559M1-FR-P033-035",
+      "KB-MF-300-1856559M1-FR-P033-036"
+    ],
+    "qualifiers_pending": [
+      "图示尺寸 24 在表上写为 25，配对仍待更清晰的原册确认。",
+      "列 17.00 和 21.01 的原印残留字符保留。"
+    ]
+  },
+  {
+    "physical_page": 34,
+    "printed_page": null,
+    "issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "original_render_sha256": "22bdb0a3ae6a17cf9170c7ee855d3f4ba6062a9a3cd884d3f766785e699bdd16",
+    "draft_entry_ids": [
+      "KB-MF-300-1856559M1-FR-P034-001",
+      "KB-MF-300-1856559M1-FR-P034-002"
+    ],
+    "verified_destination_headings": [
+      {
+        "physical_page": 35,
+        "sha256": "351c3209a8568d461bdf47154298f84cde4970baab16fa722956fc7ddcc07d72"
+      },
+      {
+        "physical_page": 36,
+        "sha256": "2bd80a48d0baed4a3b0cd2a30c4290bb8aa675c1257493fbdc8d22abd46bdede"
+      },
+      {
+        "physical_page": 37,
+        "sha256": "7fd93a99a0508ec8d4e1b3e16aa8e63bd05edcbb03f1cf24aaa62603d982c021"
+      },
+      {
+        "physical_page": 38,
+        "sha256": "48a708c1235aafe5bcfe42e4a80c5e8e0ac9d3b0fd0d60bc13432a135ee14d3a"
+      },
+      {
+        "physical_page": 39,
+        "sha256": "0cbbff3dd92d8419962874a70517ef9e3eaa57e2496629b0b9bd54893876a3e4"
+      },
+      {
+        "physical_page": 41,
+        "sha256": "a9fb5aadfdbf6c102e9a4da55f90bc9eb85501183bb3e7779e4d4a8880fd77fc"
+      }
+    ]
+  },
+  {
+    "physical_page": 35,
+    "printed_page": "2A-1",
+    "issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "original_render_sha256": "4c63dc19b96fe816452c044f9e75104c16eb65777b15e8ac53e41152b9019a63",
+    "draft_entry_ids": [
+      "KB-MF-300-1856559M1-FR-P035-001",
+      "KB-MF-300-1856559M1-FR-P035-002",
+      "KB-MF-300-1856559M1-FR-P035-003",
+      "KB-MF-300-1856559M1-FR-P035-004",
+      "KB-MF-300-1856559M1-FR-P035-005",
+      "KB-MF-300-1856559M1-FR-P035-006",
+      "KB-MF-300-1856559M1-FR-P035-007",
+      "KB-MF-300-1856559M1-FR-P035-008",
+      "KB-MF-300-1856559M1-FR-P035-009",
+      "KB-MF-300-1856559M1-FR-P035-010"
+    ]
+  },
+  {
+    "physical_page": 36,
+    "printed_page": "2A-2",
+    "issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "original_render_sha256": "8f07a6e3b62497a18a17230c972e7239d5e983eb21476b4d8caa593ee3f3cbae",
+    "draft_entry_ids": [
+      "KB-MF-300-1856559M1-FR-P036-001",
+      "KB-MF-300-1856559M1-FR-P036-002",
+      "KB-MF-300-1856559M1-FR-P036-003",
+      "KB-MF-300-1856559M1-FR-P036-004",
+      "KB-MF-300-1856559M1-FR-P036-005",
+      "KB-MF-300-1856559M1-FR-P036-006",
+      "KB-MF-300-1856559M1-FR-P036-007",
+      "KB-MF-300-1856559M1-FR-P036-008",
+      "KB-MF-300-1856559M1-FR-P036-009",
+      "KB-MF-300-1856559M1-FR-P036-010",
+      "KB-MF-300-1856559M1-FR-P036-011",
+      "KB-MF-300-1856559M1-FR-P036-012",
+      "KB-MF-300-1856559M1-FR-P036-013",
+      "KB-MF-300-1856559M1-FR-P036-014",
+      "KB-MF-300-1856559M1-FR-P036-015",
+      "KB-MF-300-1856559M1-FR-P036-016",
+      "KB-MF-300-1856559M1-FR-P036-017",
+      "KB-MF-300-1856559M1-FR-P036-018",
+      "KB-MF-300-1856559M1-FR-P036-019"
+    ],
+    "same_fact_prior_ids": [
+      "KB-MF-300-1856559M1-FR-P035-006"
+    ]
+  },
+  {
+    "physical_page": 37,
+    "printed_page": "2A-3",
+    "issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "original_render_sha256": "d376a9afa31d83be19c87f740c1874b6308cd9bb0e41644c2d6551c6e54deda7",
+    "draft_entry_ids": [
+      "KB-MF-300-1856559M1-FR-P037-001",
+      "KB-MF-300-1856559M1-FR-P037-002",
+      "KB-MF-300-1856559M1-FR-P037-003",
+      "KB-MF-300-1856559M1-FR-P037-004",
+      "KB-MF-300-1856559M1-FR-P037-005",
+      "KB-MF-300-1856559M1-FR-P037-006",
+      "KB-MF-300-1856559M1-FR-P037-007",
+      "KB-MF-300-1856559M1-FR-P037-008",
+      "KB-MF-300-1856559M1-FR-P037-009",
+      "KB-MF-300-1856559M1-FR-P037-010",
+      "KB-MF-300-1856559M1-FR-P037-011",
+      "KB-MF-300-1856559M1-FR-P037-012",
+      "KB-MF-300-1856559M1-FR-P037-013",
+      "KB-MF-300-1856559M1-FR-P037-014",
+      "KB-MF-300-1856559M1-FR-P037-015"
+    ],
+    "same_fact_prior_ids": [
+      "KB-MF-300-1856559M1-FR-P035-007"
+    ]
+  },
+  {
+    "physical_page": 38,
+    "printed_page": "2A-4",
+    "issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "original_render_sha256": "f810a4f6828c204a8ea245243c1362a331baa0185e6055fa8a7468676feb8df7",
+    "draft_entry_ids": [
+      "KB-MF-300-1856559M1-FR-P038-001",
+      "KB-MF-300-1856559M1-FR-P038-002",
+      "KB-MF-300-1856559M1-FR-P038-003",
+      "KB-MF-300-1856559M1-FR-P038-004",
+      "KB-MF-300-1856559M1-FR-P038-005",
+      "KB-MF-300-1856559M1-FR-P038-006",
+      "KB-MF-300-1856559M1-FR-P038-007",
+      "KB-MF-300-1856559M1-FR-P038-008",
+      "KB-MF-300-1856559M1-FR-P038-009",
+      "KB-MF-300-1856559M1-FR-P038-010",
+      "KB-MF-300-1856559M1-FR-P038-011",
+      "KB-MF-300-1856559M1-FR-P038-012",
+      "KB-MF-300-1856559M1-FR-P038-013",
+      "KB-MF-300-1856559M1-FR-P038-014",
+      "KB-MF-300-1856559M1-FR-P038-015",
+      "KB-MF-300-1856559M1-FR-P038-016",
+      "KB-MF-300-1856559M1-FR-P038-017",
+      "KB-MF-300-1856559M1-FR-P038-018",
+      "KB-MF-300-1856559M1-FR-P038-019",
+      "KB-MF-300-1856559M1-FR-P038-020",
+      "KB-MF-300-1856559M1-FR-P038-021",
+      "KB-MF-300-1856559M1-FR-P038-022",
+      "KB-MF-300-1856559M1-FR-P038-023",
+      "KB-MF-300-1856559M1-FR-P038-024"
+    ],
+    "qualifiers_pending": [
+      "原件第 6 步未显示完整开头，残句不当作操作规程。"
+    ],
+    "same_fact_prior_ids": [
+      "KB-MF-300-1856559M1-FR-P035-008"
+    ]
+  }
+]
