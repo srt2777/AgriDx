@@ -160,6 +160,21 @@ test('MF300 main shaft shim suffix follows the selected transmission', async () 
   for (const answer of [multi, mechanical]) assert.match(answer.understanding, /4\.14–4\.19 mm/);
 });
 
+test('MF300 transfer-case shim thickness requires four-wheel drive', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF365' };
+  const header = '请查维修手册 1856 559 M1。';
+  const subject = '分动箱的垫片 1693 598 M1 有多厚？';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (drive: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + drive + subject }],
+  }))).diagnosticReply;
+  const matched = await ask('四驱');
+  assert.match(matched.understanding, /0\.10 mm/);
+  assert.match(matched.sourceNote ?? '', /PDF物理第193页.*P193-002/);
+  for (const drive of ['两驱', '']) assert.doesNotMatch((await ask(drive)).sourceNote ?? '', /P193-002/);
+});
+
 test('MF300 six-speed shuttle selects the named torque row and cross-section figure', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });

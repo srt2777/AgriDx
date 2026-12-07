@@ -2219,6 +2219,13 @@
       "base": "4.1.170",
       "version": "4.1.171",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-transfer-figures-64-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.171",
+      "version": "4.1.172",
+      "date": "2026-12-07"
     }
   ]
 }
