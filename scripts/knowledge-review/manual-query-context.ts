@@ -39,6 +39,10 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_cab: '驾驶室型',
   mf300_dry_air_filter: '干式空气滤清器',
   mf300_oil_bath_air_filter: '油浴式空气滤清器',
+  mf300_single_clutch: '单级离合器',
+  mf300_dual_clutch: '双级离合器',
+  mf300_clutch_305: '305毫米离合器',
+  mf300_clutch_330: '330毫米离合器',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

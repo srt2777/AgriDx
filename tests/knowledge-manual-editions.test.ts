@@ -296,3 +296,24 @@ test('MF300 fuel directory lookups cite the physical page and retain the restric
   assert.match(unsafe.understanding, /停止危险作业|安全停机/);
   assert.doesNotMatch(unsafe.understanding, /5B-04/);
 });
+
+test('MF300 clutch lookup keeps figure labels and service specifications tied to the declared configuration', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390' };
+  for (const [content, answer, source] of [
+    ['双级离合器的主离合螺旋弹簧有几根？', /12 根/, /PDF物理第100页，印刷第6A-02页/],
+    ['双级离合器图 TL250 编号10是什么零件？', /碟形弹簧垫圈/, /PDF物理第102页，印刷第6A-04页/],
+    ['干式空滤 TL487 编号3是什么部件？', /主滤芯/, /PDF物理第85页，印刷第5A-02页/],
+  ] as const) {
+    const { diagnosticReply } = await diagnose(parseDiagnosticRequest({
+      ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+    }));
+    assert.match(diagnosticReply.understanding, answer);
+    assert.match(diagnosticReply.sourceNote, source);
+  }
+  for (const query of ['单级离合器还是双级离合器', '不确定是否是双级离合器', '实车没有双级离合器', '离合器是305毫米还是330毫米']) {
+    assert.ok(!resolveScope(query, machine).serviceOptions?.some(option => option.includes('clutch')), query);
+  }
+});
