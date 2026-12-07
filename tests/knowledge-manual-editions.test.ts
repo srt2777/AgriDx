@@ -90,6 +90,26 @@ test('MF300 six-speed shuttle selects the named torque row and cross-section fig
   }
 });
 
+test('MF300 reused illustration numbers retain printed panel and subfigure distinctions', async () => {
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (model: string, text: string) => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '法语维修手册 1856 559 M1。' + text }],
+  }))).diagnosticReply;
+  const shuttle = '六挡机械换向变速器';
+  for (const [text, expected] of [
+    ['图 TL974/1 的编号 11 是什么？', /保持卡簧/],
+    ['图 TL974/2 的编号 11 是什么？', /O形圈/],
+    ['的选挡拨叉厚边朝哪个方向？', /朝变速箱后方/],
+  ] as const) assert.match((await ask('MF350', shuttle + text)).understanding, expected);
+  const unknown = await ask('MF350', shuttle + '图 TL974/10 的编号 11 是什么？');
+  assert.doesNotMatch(unknown.sourceNote ?? '', /PDF物理第145页/);
+  const zf = '八挡ZF同步变速器 TL235';
+  assert.match((await ask('MF375', zf + '主分解图编号 14 指什么？')).understanding, /齿轮左侧的小环件/);
+  assert.match((await ask('MF375', zf + '编号 14 是哪一个插图？')).understanding, /右上角的锤击安装小图/);
+});
+
 test('asking where the handbook records the PIN does not replace the tractor serial', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '2032R' };
   const question = '北美版 OMTR112402 C1，整机序列号 KL100001。想查手册的 PIN 登记段。';
