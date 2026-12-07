@@ -79,6 +79,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_steering_without_auxiliary_hydraulics: '四驱，没有安装辅助液压',
   mf300_steering_with_auxiliary_hydraulics: '四驱，装有辅助液压',
   mf300_steering_combined_pump_reservoir: '转向泵与油箱一体',
+  mf300_steering_sundstrand: '转向泵配备 Sundstrand 泵',
+  mf300_steering_bendix: '转向泵配备 Bendix Hydraquip 泵',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

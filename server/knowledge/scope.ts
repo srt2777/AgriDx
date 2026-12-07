@@ -1078,6 +1078,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const combinedSteering = /转向泵\s*(?:与|和|及)\s*(?:储)?油箱\s*(?:一体|组合|集成)|\bcombined steering pump and (?:oil )?reservoir\b/i;
   const separateSteering = /转向泵\s*(?:与|和|及)\s*(?:储)?油箱\s*(?:分开|分体|分置)|转向(?:泵)?\s*(?:与|和|及)\s*辅助(?:泵|液压)?(?:的)?双泵|\b(?:separate steering pump and (?:oil )?reservoir|dual steering and auxiliary pumps)\b/i;
   const uncertainCombinedSteering = /(?:不确定|未确认|没确认|无法确认|尚未核实|不清楚|可能|假设|是否|并非|不是)[^，,。！？?；;]{0,22}转向泵\s*(?:与|和|及)\s*(?:储)?油箱|\b(?:unknown|unsure|whether|possibly|not)\b[^,.!?;]{0,35}\bcombined steering pump\b/i;
+  const sundstrand = /\bSundstrand\b/i;
+  const bendix = /\b(?:Bendix|Hydraquip)\b/i;
+  const uncertainSteeringPump = /(?:不确定|未确认|没有确认|没确认|无法确认|尚未核实|不清楚|可能|假设|是否|并非|不是)[^，,。！？?；;]{0,24}\b(?:Sundstrand|Bendix|Hydraquip)\b|\b(?:possibly|whether|unsure|unknown|not)\b[^,.!?;]{0,35}\b(?:Sundstrand|Bendix|Hydraquip)\b/i;
+  const steeringPumpMaker = (selected: RegExp, alternative: RegExp) => brand === '麦赛福格森' &&
+    /转向(?:油)?泵|\b11A-1[456]\b|\bTL(?:1149|1151)\b|\bsteering pump\b/i.test(configurationText) &&
+    !separateSteering.test(configurationText) && !uncertainSteeringPump.test(configurationText) &&
+    equipmentMentioned(configurationText, selected) && !deniedOption(selected) && !alternative.test(configurationText);
   const autolock = /\bautolock\b/i;
   const hydralock = /\bhydralock\b|前桥液压差速锁/i;
   const standardFrontDifferential = /普通(?:型|式)?前(?:桥)?差速器|标准(?:型|式)?前(?:桥)?差速器|\bstandard front differential\b/i;
@@ -1120,6 +1127,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_steering_combined_pump_reservoir', brand === '麦赛福格森' &&
       equipmentMentioned(configurationText, combinedSteering) && !deniedOption(combinedSteering) &&
       !separateSteering.test(configurationText) && !uncertainCombinedSteering.test(configurationText)],
+    ['mf300_steering_sundstrand', steeringPumpMaker(sundstrand, bendix)],
+    ['mf300_steering_bendix', steeringPumpMaker(bendix, sundstrand)],
     ['mf300_front_autolock', mfFrontDifferential(autolock, hydralock)],
     ['mf300_front_hydralock', mfFrontDifferential(hydralock, autolock) &&
       (!mfHydralockSerial || mfHydralockSerial >= 'N04464')],
