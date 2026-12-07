@@ -205,3 +205,22 @@ test('European 8R codes require the cited edition and machine serial and expose 
   assert.equal(match(cvt+'，实车未装AutoPowr').length,0);
   assert.ok(match(cvt+'，实车装有AutoPowr')[0]?.text.includes('754.18'));
 });
+
+test('MF399 engine tables require the engine serial and retain the original conflicting torque units', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF399', engineModel: 'A6.3544' };
+  const manual = '麦赛福格森 MF399 法语维修手册 1856 559 M1，发动机型号 A6.3544，';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (text: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: manual + text }],
+  }))).diagnosticReply;
+  for (const [serial, speed] of [['U793030P', /2420 r\/min/], ['U793031P', /2310 r\/min/]] as const) {
+    const reply = await ask('发动机序列号 ' + serial + '。最高空载转速是多少？');
+    assert.match(reply.understanding, speed);
+    assert.match(reply.sourceNote, /PDF物理第72页，印刷第3A-23页/);
+  }
+  const without = await ask('整机序列号 U793031P。最高空载转速是多少？');
+  assert.doesNotMatch(without.understanding, /2420 r\/min|2310 r\/min/);
+  const torque = await ask('冷机缸盖紧固扭矩原表怎么写？');
+  assert.match(torque.understanding, /156 N·m.*100 lbf·ft.*不相符/);
+  assert.match(torque.sourceNote, /PDF物理第74页，印刷第3A-25页/);
+});
