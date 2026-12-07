@@ -2170,6 +2170,20 @@
       "base": "4.1.163",
       "version": "4.1.164",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-mkii-input-and-shafts-59-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.164",
+      "version": "4.1.165",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-mkii-shafts-and-shims-58-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.165",
+      "version": "4.1.166",
+      "date": "2026-12-07"
     }
   ]
 }

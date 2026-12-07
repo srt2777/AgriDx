@@ -86,6 +86,20 @@ test('MF300 twelve-speed MK II distinguishes bolt counts and a numbered alignmen
   assert.doesNotMatch(differentOption.sourceNote ?? '', /PDF物理第161页/);
 });
 
+test('MF300 twelve-speed MK II recognizes the printed shim number as a part', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF355' };
+  const question = '请查维修手册 1856 559 M1。十二挡同步MK II主轴止推垫片 1671 889 M1 厚度是多少？';
+  assert.equal(resolveScope(question, machine).identityConflict, false);
+  assert.equal(resolveScope(question + ' 明确机型是型号 1671 889 M1。', machine).identityConflict, true);
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const answer = (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply;
+  assert.match(answer.understanding, /4\.39–4\.44 mm/);
+  assert.match(answer.sourceNote ?? '', /PDF物理第170页.*P170-022/);
+});
+
 test('MF300 six-speed shuttle selects the named torque row and cross-section figure', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
