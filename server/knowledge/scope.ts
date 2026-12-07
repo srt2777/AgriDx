@@ -324,10 +324,13 @@ function withoutFastenerSizes(text: string): string {
     const tableCell = fastenerClass.test(sentenceAfter.normalize('NFKC')) &&
       (/公制\s*$/.test(sentenceBefore) ||
         /螺栓|螺母|螺钉|紧固件|紧固扭矩/.test(sentenceBefore.slice(-18) + sentenceAfter.slice(0, 36)));
+    const torqueTable = (fastenerClass.test(sentenceAfter.normalize('NFKC')) ||
+      /^[ \t]*(?:SAE[ \t]*[58](?!\d)|软钢)/i.test(sentenceAfter)) &&
+      /扭矩|力矩/.test(sentenceAfter);
     // A size between a component and its explicit tightening moment is also a fastener.
     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
-    return part || tableCell || torqueContext || assemblyTorque ? ' '.repeat(size.length) : size;
+    return part || tableCell || torqueTable || torqueContext || assemblyTorque ? ' '.repeat(size.length) : size;
   });
 }
 
@@ -401,8 +404,11 @@ function modelMentions(text: string): ModelMention[] {
   );
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
-    .replace(/(?<![a-z0-9])(?:189[14]|3405)(?:[ \t-]*\d{3})[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
-    .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length));
+    .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
+    .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))
+    .replace(/\bTL1080\b/gi, (number, offset: number, query: string) =>
+      /安装(?:点|图)|图号|平面图|示意图|图\s*TL1080/i.test(query) &&
+      !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
   const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(machineText))))
     // A complete military lubricant specification is an oil standard, not a tractor model.
     .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));

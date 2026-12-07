@@ -810,3 +810,17 @@ test('French MF catalog keeps tool numbers and package sizes distinct from tract
   assert.match(packageRow.text, /1891 781 M1/);
   assert.equal(resolveScope(book + '我实际用的拖拉机是 MF350。', mf399).identityConflict, true);
 });
+
+test('French MF mounting and torque tables retain the printed configuration', () => {
+  const mf350 = { ...tractor, brand: '麦赛福格森', model: 'MF350' };
+  const book = 'MF350 法语维修手册 1856 559 M1。';
+  const tight = book + 'M12 8.8级非刚性接合的扭矩是多少？';
+  assert.equal(resolveScope(tight, mf350).identityConflict, false);
+  const row = expectEntry(retrieve(tight, 4, mf350), 'KB-MF-300-1856559M1-FR-P028-017');
+  assert.match(row.text, /72–96 N·m/);
+  assert.ok(!retrieve(tight, 4, mf350).some(chunk => chunk.entryId === 'KB-MF-300-1856559M1-FR-P028-018'));
+  const mounting = book + '图 TL1080 尺寸 3 不装间隔件是多少？';
+  const mount = expectEntry(retrieve(mounting, 4, mf350), 'KB-MF-300-1856559M1-FR-P032-005');
+  assert.match(mount.text, /1230\.00 mm/);
+  assert.ok(!retrieve(mounting.replace('MF350', 'MF399'), 4, { ...mf350, model: 'MF399' }).length);
+});

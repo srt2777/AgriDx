@@ -13,7 +13,7 @@ import { evidenceEditions, type KnowledgeChunk, type DiagnosticMetadata } from '
 export type { KnowledgeChunk, DiagnosticMetadata } from './types';
 import { loadKnowledgeSnapshot, peekKnowledgeSnapshot, type KnowledgeSnapshot } from './snapshot';
 import { archiveApplicability, archiveModelKey, archiveModelKeys, canonicalBrand, publicationIdsIn, queryWithoutIdentity, resolveScope, type ResolvedScope, type RetrievalContext } from './scope';
-import { hasIndexedReference, isManualValueLookup, matchesManualLookupTerm, mentionsEntryId, referenceVerification, requiredDiagnosticCoverage } from './evidence';
+import { hasIndexedReference, isManualValueLookup, matchesManualLookupTerm, mentionsEntryId, namesMasseyMountingFigure, referenceVerification, requiredDiagnosticCoverage } from './evidence';
 import { buildVectorIndex, rankVectorCandidates, VECTOR_ONLY_ARCHIVE_LIMIT, VECTOR_ONLY_LEARNING_LIMIT, type VectorIndex } from './vectorRecall';
 import { requestedFaultCodes, documentedSpnFmiRows, faultCodeKey, integerDisplayCode, controllerTableMatches, matchesSingleFaultRow, type FaultCodeQuery, type FaultCodeClarification } from './fault-codes';
 import { faultSymptomPhrases, normalizeFaultSymptom } from './fault-symptom';
@@ -737,6 +737,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const symptomText = queryWithoutIdentity(query);
   const subjectQuery = symptomText.normalize('NFKC').toLowerCase();
   const subjectText = subjectQuery.replace(/\s/g, '');
+  const namesMountingFigure = namesMasseyMountingFigure(query);
   const requestedBoxes = [...symptomText.toUpperCase().matchAll(/\bPLB-[A-Z](?:-\d+)?\b/g)].map(match => match[0]);
   const figureMatches = (view: IndexedChunk, subject = subjectText) => view.figureSubjects?.some(groups =>
     groups.every(alternatives => alternatives.some(term => matchesManualLookupTerm(subjectQuery, subject, term))));
@@ -832,6 +833,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       selectedEditions.set(position, indexed);
     }
     const c = indexed.chunk;
+    if (namesMountingFigure && !requestedIds.size && !/\bTL1080\b/i.test(c.heading + '\n' + c.text)) continue;
     // An alarm colour or start-up condition alone can match unrelated instruments.
     // On a card with explicit subject groups, require one name from each group.
     if (!requestedIds.size && indexed.requiredSubjects?.some(group => !group.some(name => matchesManualLookupTerm(subjectQuery, subjectText, name)))) continue;
