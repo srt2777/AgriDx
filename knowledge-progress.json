@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-07T20:10:51+08:00",
+  "observedAt": "2026-12-07T20:17:42+08:00",
   "stats": {
     "asOf": "2026-12-07",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 460,
+    "reviewedDrafts": 367,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-07T20:10:51+08:00",
+        "observedAt": "2026-12-07T20:17:42+08:00",
         "pagesWithCandidates": 627320,
         "pagesAwaitingRecognition": 12578,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 18836,
-        "pagesWithDraftCitations": 57
+        "pagesWithFormalCitations": 18845,
+        "pagesWithDraftCitations": 48
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-331937c5236910ca43692b6dcce48cbffdfbf8c8ef3ca7d2a41518d2cd654310.json",
+  "indexAsset": "assets/manual-page-ledger-888716af6f300f73b352484183e322c7d2b4db5f55c9db2073d0097ffc40433f.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -278,6 +278,20 @@
       "reference_pages": 7,
       "formal_source_commit": "f17f06ae6b906e8eac3eef6b3549048fa7a9dac5",
       "at": "2026-12-07T20:10:51+08:00"
+    },
+    "mf300-zf-mki-directory-59-auto-20261207": {
+      "approved_entries": 59,
+      "alternate_citations": 20,
+      "reference_pages": 4,
+      "formal_source_commit": "06b2670936a792feae7fd2173381c232f4e3fd92",
+      "at": "2026-12-07T20:17:42+08:00"
+    },
+    "mf300-zf-mki-figures-shared-34-auto-20261207": {
+      "approved_entries": 34,
+      "alternate_citations": 77,
+      "reference_pages": 6,
+      "formal_source_commit": "06b2670936a792feae7fd2173381c232f4e3fd92",
+      "at": "2026-12-07T20:17:42+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
