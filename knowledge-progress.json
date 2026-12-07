@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-07T21:03:09+08:00",
+  "observedAt": "2026-12-07T21:09:44+08:00",
   "stats": {
     "asOf": "2026-12-07",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 158,
+    "reviewedDrafts": 84,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-07T21:03:09+08:00",
+        "observedAt": "2026-12-07T21:09:44+08:00",
         "pagesWithCandidates": 627320,
         "pagesAwaitingRecognition": 12578,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 18913,
-        "pagesWithDraftCitations": 8
+        "pagesWithFormalCitations": 18917,
+        "pagesWithDraftCitations": 4
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-1a3e01004c3879747f907327bca33bed75b7bab672886f3e87177a5fed99be0d.json",
+  "indexAsset": "assets/manual-page-ledger-cdd04dcc124fb0e54badf35b6433c3442c2a54d7638c36abf9048fe99428b951.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -328,6 +328,13 @@
       "reference_pages": 3,
       "formal_source_commit": "d95da9c3f155969abb110816bfd78f44f3d852ce",
       "at": "2026-12-07T21:03:09+08:00"
+    },
+    "mf300-6-speed-shuttle-reducer-74-auto-20261207": {
+      "approved_entries": 74,
+      "alternate_citations": 9,
+      "reference_pages": 4,
+      "formal_source_commit": "59d17e92d07ad8e26c2a5cff0a08da1bb8f5f347",
+      "at": "2026-12-07T21:09:44+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
