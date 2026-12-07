@@ -81,6 +81,11 @@ function withoutReferences(text: string, keepManualNumbers = false): string {
   // a different tractor, such as K5. Keep both in the publication parser.
   clean = clean.replace(/\bOM[A-Z]+\d+[A-Z]?(?:\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?[A-Z]\d{1,2}(?![A-Z0-9]))?(?![A-Z0-9.-])/gi,
     reference => ' '.repeat(reference.length));
+  // A repeated explicit issue label still describes the Deere publication.
+  if (/\bOM[A-Z]+\d+[A-Z]?\b/i.test(text)) {
+    clean = clean.replace(/(?:版次|版本|\bISSUE|\bEDITION)\s*[:：]?\s*[A-Z]\d{1,2}(?![A-Z0-9]|[.-][A-Z0-9])/gi,
+      reference => ' '.repeat(reference.length));
+  }
   if (indexedManualReference) {
     clean = clean.replace(indexedManualReference, (reference) => ' '.repeat(reference.length));
   }
@@ -764,7 +769,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['lpg', /(?:液化石油气|液化气|\bLPG\b|\bLP[ -]gas\b)\s*(?:发动机|版|型|配置|engine\b|tractor\b|version\b)/i],
   ] as const;
   const engineFuels = fuelConfigurations.filter(([, pattern]) => equipmentMentioned(configurationText, pattern)).map(([fuel]) => fuel);
-  const manualIssues = [...documentQuery.toUpperCase().matchAll(/\bOM[A-Z]+\d+[A-Z]?\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
+  const manualIssues = [...documentQuery.toUpperCase().matchAll(/\bOM[A-Z]+\d+[A-Z]?\s*(?:[,，(（-]\s*)?(?:(?:ISSUE|EDITION|版次|版本)\s*[:：]?\s*)?([A-Z]\d{1,2})(?![A-Z0-9])|(?:版次|版本|\bISSUE|\bEDITION)\s*[:：]?\s*([A-Z]\d{1,2})(?![A-Z0-9])|\b([A-Z]\d{1,2})\s*版/g)].map(hit => hit[1] || hit[2] || hit[3]);
   const matchedOnboardManual = /(?:随车|随机|原车)(?:配套|所附|所带)?(?:操作|使用|维修|保养)?(?:手册|说明书)\s*[:：]?\s*(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d)/i.test(documentQuery);
   const japaneseEdition = /日本(?:版|市场|仕向|规格)|日(?:本国内仕様|版|规)|\b(?:JP|Japanese)\s*(?:edition|market|版\b)/i.test(queryIdentity);
   const incompatibleJapaneseMarket = /(?:中国|国内|北美|美国|欧洲|欧盟|加拿大|俄罗斯|澳洲|澳大利亚)(?:版|市场|销售|交付)|国行|美版|欧版|(?:并非|不是|非|不属于)\s*日(?:本)?(?:版|规|市场)|(?:不确定|不清楚|不知(?:道)?|无法确认|没(?:有)?确认|未确认|未核对|还没核对|可能|假设)\s*(?:是(?:否|不是)?)?\s*日(?:本)?(?:版|规|市场)|\b(?:US|EU|Chinese|European|North American)\s+(?:edition|market)|(?:不是|并非|未确认|还没核对)(?:本机)?随车(?:手册|说明书)/i.test(queryIdentity);
