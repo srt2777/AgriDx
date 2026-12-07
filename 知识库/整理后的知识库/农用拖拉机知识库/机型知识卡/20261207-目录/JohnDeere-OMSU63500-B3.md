@@ -2477,3 +2477,24 @@
 - 图表查值：转让所有权记录、Change of Ownership＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change of Ownership」（转让所有权记录）指向印刷第500-11页（PDF物理第323页）。目录章节 Maintenance Records.
 - 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第8页，印刷第vi页，原厂目录 Change of Ownership。
+
+## KB-JD-OMSU63500-B3-DIR-R-P007-001｜OMSU63500 B3 目录：轮胎充气压力
+
+- 手册要点：原厂目录的「Tire Pressuresl」（轮胎充气压力）指向印刷第280-1页（PDF物理第249页）。目录章节 Wheels and Tires Maintenance。
+- 图表查值：轮胎充气压力、Tire Pressuresl＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tire Pressuresl」（轮胎充气压力）指向印刷第280-1页（PDF物理第249页）。目录章节 Wheels and Tires Maintenance。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 Tire Pressuresl。
+
+## KB-JD-OMSU63500-B3-DIR-R-P007-002｜OMSU63500 B3 目录：公制螺栓和螺钉扭矩值
+
+- 手册要点：原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第400-1页（PDF物理第296页）。目录章节 Specifications。
+- 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第400-1页（PDF物理第296页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 Metric Bolt and Screw Torque Values。
+
+## KB-JD-OMSU63500-B3-DIR-R-P007-003｜OMSU63500 B3 目录：发动机规格
+
+- 手册要点：原厂目录的「Engine Specifications」（发动机规格）指向印刷第400-5页（PDF物理第300页）。目录章节 Specifications。
+- 图表查值：发动机规格、Engine Specifications＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Specifications」（发动机规格）指向印刷第400-5页（PDF物理第300页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5075M、5090M、5100M、5115M 的 欧洲出口版操作手册 OMSU63500 B3。5075M 是 Stage V。5090M、5100M、5115M 是 Stage IIIB。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU63500-B3-EU。PDF物理第7页，印刷第v页，原厂目录 Engine Specifications。

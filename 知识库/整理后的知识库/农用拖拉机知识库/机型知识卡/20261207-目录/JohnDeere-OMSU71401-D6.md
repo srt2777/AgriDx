@@ -1357,3 +1357,17 @@
 - 图表查值：设备防盗和安全保管、Keep Machines Secure＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Keep Machines Secure」（设备防盗和安全保管）指向印刷第160-2页（PDF物理第175页）。目录章节 Identification Numbers.
 - 适用范围：限约翰迪尔 3025D、3035D 的 北美版操作手册 OMSU71401 D6。封面没有给出整机序列起点。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU71401-D6-NA。PDF物理第7页，印刷第iv页，原厂目录 Keep Machines Secure。
+
+## KB-JD-OMSU71401-D6-DIR-R-P005-001｜OMSU71401 D6 目录：发动机暖机
+
+- 手册要点：原厂目录的「Warm up the Engine」（发动机暖机）指向印刷第45-4页（PDF物理第55页）。目录章节 Operate the Engine。
+- 图表查值：发动机暖机、Warm up the Engine＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Warm up the Engine」（发动机暖机）指向印刷第45-4页（PDF物理第55页）。目录章节 Operate the Engine。
+- 适用范围：限约翰迪尔 3025D、3035D 的 北美版操作手册 OMSU71401 D6。封面没有给出整机序列起点。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU71401-D6-NA。PDF物理第5页，印刷第ii页，原厂目录 Warm up the Engine。
+
+## KB-JD-OMSU71401-D6-DIR-R-P007-001｜OMSU71401 D6 目录：公制螺栓和螺钉扭矩值
+
+- 手册要点：原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第155-7页（PDF物理第171页）。目录章节 Specification。
+- 图表查值：公制螺栓和螺钉扭矩值、Metric Bolt and Screw Torque Values＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Metric Bolt and Screw Torque Values」（公制螺栓和螺钉扭矩值）指向印刷第155-7页（PDF物理第171页）。目录章节 Specification。
+- 适用范围：限约翰迪尔 3025D、3035D 的 北美版操作手册 OMSU71401 D6。封面没有给出整机序列起点。 按原目录标题、版次及对应实装配置查阅正文。
+- 证据：SRC-JD-OMSU71401-D6-NA。PDF物理第7页，印刷第iv页，原厂目录 Metric Bolt and Screw Torque Values。
