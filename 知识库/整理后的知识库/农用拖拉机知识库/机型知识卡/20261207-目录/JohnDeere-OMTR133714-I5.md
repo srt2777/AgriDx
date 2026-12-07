@@ -2092,3 +2092,248 @@
 - 图表查值：经销商留存联、Copy for Dealer＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Copy for Dealer」（经销商留存联）指向印刷第600-3页（PDF物理第205页）。目录章节 Pre-Delivery Inspection.
 - 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Copy for Dealer。
+
+## KB-JD-OMTR133714-I5-DIR-R-P003-001｜OMTR133714 I5 目录：仪表组的仪表与指示灯
+
+- 手册要点：原厂目录的「Instrument Cluster (Gauges and Indicator Lights)」（仪表组的仪表与指示灯）指向印刷第10-3页（PDF物理第36页）。目录章节 Controls and Instruments。
+- 图表查值：仪表组的仪表与指示灯、Instrument Cluster (Gauges and Indicator Lights)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Instrument Cluster (Gauges and Indicator Lights)」（仪表组的仪表与指示灯）指向印刷第10-3页（PDF物理第36页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Instrument Cluster (Gauges and Indicator Lights)。
+
+## KB-JD-OMTR133714-I5-DIR-R-P003-002｜OMTR133714 I5 目录：发动机起动前的检查
+
+- 手册要点：原厂目录的「Before Start the Engine」（发动机起动前的检查）指向印刷第20-1页（PDF物理第43页）。目录章节 Engine Operation。
+- 图表查值：发动机起动前的检查、Before Start the Engine＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Before Start the Engine」（发动机起动前的检查）指向印刷第20-1页（PDF物理第43页）。目录章节 Engine Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Before Start the Engine。
+
+## KB-JD-OMTR133714-I5-DIR-R-P003-003｜OMTR133714 I5 目录：检查发动机指示灯
+
+- 手册要点：原厂目录的「Check Engine Indicators」（检查发动机指示灯）指向印刷第20-3页（PDF物理第45页）。目录章节 Engine Operation。
+- 图表查值：检查发动机指示灯、Check Engine Indicators＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check Engine Indicators」（检查发动机指示灯）指向印刷第20-3页（PDF物理第45页）。目录章节 Engine Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Check Engine Indicators。
+
+## KB-JD-OMTR133714-I5-DIR-R-P003-004｜OMTR133714 I5 目录：加注燃油箱
+
+- 手册要点：原厂目录的「Fill Fuel Tank」（加注燃油箱）指向印刷第30-1页（PDF物理第49页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Operation。
+- 图表查值：加注燃油箱、Fill Fuel Tank＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Fill Fuel Tank」（加注燃油箱）指向印刷第30-1页（PDF物理第49页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Fill Fuel Tank。
+
+## KB-JD-OMTR133714-I5-DIR-R-P003-005｜OMTR133714 I5 目录：使用作业灯
+
+- 手册要点：原厂目录的「Use Worklight」（使用作业灯）指向印刷第40-4页（PDF物理第53页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用作业灯、Use Worklight＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Worklight」（使用作业灯）指向印刷第40-4页（PDF物理第53页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Use Worklight。
+
+## KB-JD-OMTR133714-I5-DIR-R-P003-006｜OMTR133714 I5 目录：调节作业灯
+
+- 手册要点：原厂目录的「Adjust Work Lights」（调节作业灯）指向印刷第40-4页（PDF物理第53页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：调节作业灯、Adjust Work Lights＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust Work Lights」（调节作业灯）指向印刷第40-4页（PDF物理第53页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Adjust Work Lights。
+
+## KB-JD-OMTR133714-I5-DIR-R-P003-007｜OMTR133714 I5 目录：使用危险警告灯
+
+- 手册要点：原厂目录的「Use Hazard Lights」（使用危险警告灯）指向印刷第40-4页（PDF物理第53页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用危险警告灯、Use Hazard Lights＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Hazard Lights」（使用危险警告灯）指向印刷第40-4页（PDF物理第53页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Use Hazard Lights。
+
+## KB-JD-OMTR133714-I5-DIR-R-P004-001｜OMTR133714 I5 目录：超低速挡操作（如配备）
+
+- 手册要点：原厂目录的「Creeper Operation (If Equipped)」（超低速挡操作（如配备））指向印刷第50A-2页（PDF物理第59页）。目录章节 Transmission Operation。
+- 图表查值：超低速挡操作（如配备）、Creeper Operation (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Creeper Operation (If Equipped)」（超低速挡操作（如配备））指向印刷第50A-2页（PDF物理第59页）。目录章节 Transmission Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Creeper Operation (If Equipped)。
+
+## KB-JD-OMTR133714-I5-DIR-R-P004-002｜OMTR133714 I5 目录：轮胎胎侧标识
+
+- 手册要点：原厂目录的「Tire Sidewall Information」（轮胎胎侧标识）指向印刷第80-1页（PDF物理第84页）。目录章节 Wheels and Tires Operation。
+- 图表查值：轮胎胎侧标识、Tire Sidewall Information＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tire Sidewall Information」（轮胎胎侧标识）指向印刷第80-1页（PDF物理第84页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tire Sidewall Information。
+
+## KB-JD-OMTR133714-I5-DIR-R-P004-003｜OMTR133714 I5 目录：紧固两驱可调前桥的螺钉
+
+- 手册要点：原厂目录的「Tighten Cap Screws—Adjustable Front Axle (2WD)」（紧固两驱可调前桥的螺钉）指向印刷第80-8页（PDF物理第91页）。目录章节 Wheels and Tires Operation。
+- 图表查值：紧固两驱可调前桥的螺钉、Tighten Cap Screws—Adjustable Front Axle (2WD)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tighten Cap Screws—Adjustable Front Axle (2WD)」（紧固两驱可调前桥的螺钉）指向印刷第80-8页（PDF物理第91页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tighten Cap Screws—Adjustable Front Axle (2WD)。
+
+## KB-JD-OMTR133714-I5-DIR-R-P004-004｜OMTR133714 I5 目录：可调前桥轮距设定
+
+- 手册要点：原厂目录的「Tread Settings—Adjustable Front Axle」（可调前桥轮距设定）指向印刷第80-12页（PDF物理第95页）。目录章节 Wheels and Tires Operation。
+- 图表查值：可调前桥轮距设定、Tread Settings—Adjustable Front Axle＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tread Settings—Adjustable Front Axle」（可调前桥轮距设定）指向印刷第80-12页（PDF物理第95页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tread Settings—Adjustable Front Axle。
+
+## KB-JD-OMTR133714-I5-DIR-R-P004-005｜OMTR133714 I5 目录：两驱可调前桥轮距设定
+
+- 手册要点：原厂目录的「Tread Settings—2WD Adjustable Front Axle」（两驱可调前桥轮距设定）指向印刷第80-13页（PDF物理第96页）。目录章节 Wheels and Tires Operation。
+- 图表查值：两驱可调前桥轮距设定、Tread Settings—2WD Adjustable Front Axle＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tread Settings—2WD Adjustable Front Axle」（两驱可调前桥轮距设定）指向印刷第80-13页（PDF物理第96页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tread Settings—2WD Adjustable Front Axle。
+
+## KB-JD-OMTR133714-I5-DIR-R-P004-006｜OMTR133714 I5 目录：计算轮胎组合
+
+- 手册要点：原厂目录的「Calculate Tire Combinations」（计算轮胎组合）指向印刷第80-17页（PDF物理第100页）。目录章节 Wheels and Tires Operation。
+- 图表查值：计算轮胎组合、Calculate Tire Combinations＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Calculate Tire Combinations」（计算轮胎组合）指向印刷第80-17页（PDF物理第100页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Calculate Tire Combinations。
+
+## KB-JD-OMTR133714-I5-DIR-R-P004-007｜OMTR133714 I5 目录：调节 5EL 敞开式驾驶台的机械悬浮座椅
+
+- 手册要点：原厂目录的「Adjusting Seat (Mechanical Suspension— 5EL—OOS)」（调节 5EL 敞开式驾驶台的机械悬浮座椅）指向印刷第90-2页（PDF物理第106页）。目录章节 Operator Station Operation。
+- 图表查值：调节 5EL 敞开式驾驶台的机械悬浮座椅、Adjusting Seat (Mechanical Suspension— 5EL—OOS)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjusting Seat (Mechanical Suspension— 5EL—OOS)」（调节 5EL 敞开式驾驶台的机械悬浮座椅）指向印刷第90-2页（PDF物理第106页）。目录章节 Operator Station Operation。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Adjusting Seat (Mechanical Suspension— 5EL—OOS)。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-001｜OMTR133714 I5 目录：未经排放认证及经 Tier 1 或 Stage I 认证发动机用柴油机油
+
+- 手册要点：原厂目录的「Diesel Engine Oil — Non-Emissions Certified and Certified Tier 1 and Stage I」（未经排放认证及经 Tier 1 或 Stage I 认证发动机用柴油机油）指向印刷第200A-3页（PDF物理第120页）。目录章节 Fuels, Lubricants, and Coolants。
+- 图表查值：未经排放认证及经 Tier 1 或 Stage I 认证发动机用柴油机油、Diesel Engine Oil — Non-Emissions Certified and Certified Tier 1 and Stage I＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Diesel Engine Oil — Non-Emissions Certified and Certified Tier 1 and Stage I」（未经排放认证及经 Tier 1 或 Stage I 认证发动机用柴油机油）指向印刷第200A-3页（PDF物理第120页）。目录章节 Fuels, Lubricants, and Coolants。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Diesel Engine Oil — Non-Emissions Certified and Certified Tier 1 and Stage I。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-002｜OMTR133714 I5 目录：柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机
+
+- 手册要点：原厂目录的「Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III」（柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机）指向印刷第200A-4页（PDF物理第121页）。目录章节 Fuels, Lubricants, and Coolants。
+- 图表查值：柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机、Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III」（柴油发动机磨合机油，适用于未经排放认证及已通过所列 Tier 和 Stage 等级认证的发动机）指向印刷第200A-4页（PDF物理第121页）。目录章节 Fuels, Lubricants, and Coolants。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-003｜OMTR133714 I5 目录：柴油燃料测试
+
+- 手册要点：原厂目录的「Testing Diesel Fuelf」（柴油燃料测试）指向印刷第200A-6页（PDF物理第123页）。目录章节 Fuels, Lubricants, and Coolants。
+- 图表查值：柴油燃料测试、Testing Diesel Fuelf＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Testing Diesel Fuelf」（柴油燃料测试）指向印刷第200A-6页（PDF物理第123页）。目录章节 Fuels, Lubricants, and Coolants。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Testing Diesel Fuelf。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-004｜OMTR133714 I5 目录：检查软管和卡箍
+
+- 手册要点：原厂目录的「Check Hoses and Clamps」（检查软管和卡箍）指向印刷第210-1页（PDF物理第128页）。目录章节 Controls and Instruments Maintenance。
+- 图表查值：检查软管和卡箍、Check Hoses and Clamps＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check Hoses and Clamps」（检查软管和卡箍）指向印刷第210-1页（PDF物理第128页）。目录章节 Controls and Instruments Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Check Hoses and Clamps。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-005｜OMTR133714 I5 目录：发动机冷却系统部件保养
+
+- 手册要点：原厂目录的「Engine Cooling System Components」（发动机冷却系统部件保养）指向印刷第230-1页（PDF物理第133页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Maintenance。
+- 图表查值：发动机冷却系统部件保养、Engine Cooling System Components＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Cooling System Components」（发动机冷却系统部件保养）指向印刷第230-1页（PDF物理第133页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Engine Cooling System Components。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-006｜OMTR133714 I5 目录：清洁滤网、散热器或油冷却器
+
+- 手册要点：原厂目录的「Cleaning Filter Screens, Radiator or Oil Cooler」（清洁滤网、散热器或油冷却器）指向印刷第230-10页（PDF物理第142页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Maintenance。
+- 图表查值：清洁滤网、散热器或油冷却器、Cleaning Filter Screens, Radiator or Oil Cooler＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Cleaning Filter Screens, Radiator or Oil Cooler」（清洁滤网、散热器或油冷却器）指向印刷第230-10页（PDF物理第142页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Cleaning Filter Screens, Radiator or Oil Cooler。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-007｜OMTR133714 I5 目录：检查和更换发电机或风扇皮带
+
+- 手册要点：原厂目录的「Check and Replace Alternator/Fan Belt」（检查和更换发电机或风扇皮带）指向印刷第240-1页（PDF物理第143页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：检查和更换发电机或风扇皮带、Check and Replace Alternator/Fan Belt＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check and Replace Alternator/Fan Belt」（检查和更换发电机或风扇皮带）指向印刷第240-1页（PDF物理第143页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Check and Replace Alternator/Fan Belt。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-008｜OMTR133714 I5 目录：电气系统维修注意事项
+
+- 手册要点：原厂目录的「Observe Electrical System Service Precautions」（电气系统维修注意事项）指向印刷第240-3页（PDF物理第145页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：电气系统维修注意事项、Observe Electrical System Service Precautions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Observe Electrical System Service Precautions」（电气系统维修注意事项）指向印刷第240-3页（PDF物理第145页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Observe Electrical System Service Precautions。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-009｜OMTR133714 I5 目录：查找熔断线位置
+
+- 手册要点：原厂目录的「Locate Fusible Link」（查找熔断线位置）指向印刷第240-6页（PDF物理第148页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：查找熔断线位置、Locate Fusible Link＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Locate Fusible Link」（查找熔断线位置）指向印刷第240-6页（PDF物理第148页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Locate Fusible Link。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-010｜OMTR133714 I5 目录：调节前照灯
+
+- 手册要点：原厂目录的「Headlights Adjust」（调节前照灯）指向印刷第240-9页（PDF物理第151页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：调节前照灯、Headlights Adjust＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Headlights Adjust」（调节前照灯）指向印刷第240-9页（PDF物理第151页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Headlights Adjust。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-011｜OMTR133714 I5 目录：更换前照灯灯泡
+
+- 手册要点：原厂目录的「Headlights — Replacing Bulb」（更换前照灯灯泡）指向印刷第240-9页（PDF物理第151页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：更换前照灯灯泡、Headlights — Replacing Bulb＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Headlights — Replacing Bulb」（更换前照灯灯泡）指向印刷第240-9页（PDF物理第151页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Headlights — Replacing Bulb。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-012｜OMTR133714 I5 目录：更换危险警告灯灯泡
+
+- 手册要点：原厂目录的「Replace Hazard Light Bulbs」（更换危险警告灯灯泡）指向印刷第240-10页（PDF物理第152页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：更换危险警告灯灯泡、Replace Hazard Light Bulbs＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace Hazard Light Bulbs」（更换危险警告灯灯泡）指向印刷第240-10页（PDF物理第152页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Replace Hazard Light Bulbs。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-013｜OMTR133714 I5 目录：更换行星传动壳体内的油
+
+- 手册要点：原厂目录的「Change Planetary Housing Oil」（更换行星传动壳体内的油）指向印刷第250B-3页（PDF物理第158页）。目录章节 MFWD and Front Axle Maintenance。
+- 图表查值：更换行星传动壳体内的油、Change Planetary Housing Oil＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change Planetary Housing Oil」（更换行星传动壳体内的油）指向印刷第250B-3页（PDF物理第158页）。目录章节 MFWD and Front Axle Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Change Planetary Housing Oil。
+
+## KB-JD-OMTR133714-I5-DIR-R-P005-014｜OMTR133714 I5 目录：调节动力输出离合器操作杆
+
+- 手册要点：原厂目录的「Adjust PTO Clutch Actuator Rod」（调节动力输出离合器操作杆）指向印刷第250D-1页（PDF物理第161页）。目录章节 Power Take Off (PTO) Maintenance。
+- 图表查值：调节动力输出离合器操作杆、Adjust PTO Clutch Actuator Rod＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust PTO Clutch Actuator Rod」（调节动力输出离合器操作杆）指向印刷第250D-1页（PDF物理第161页）。目录章节 Power Take Off (PTO) Maintenance。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Adjust PTO Clutch Actuator Rod。
+
+## KB-JD-OMTR133714-I5-DIR-R-P006-001｜OMTR133714 I5 目录：DID 与 RID 模式
+
+- 手册要点：原厂目录的「DID and RID Mode」（DID 与 RID 模式）指向印刷第300A-3页（PDF物理第183页）。目录章节 On-Board Diagnostics。
+- 图表查值：DID 与 RID 模式、DID and RID Mode＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「DID and RID Mode」（DID 与 RID 模式）指向印刷第300A-3页（PDF物理第183页）。目录章节 On-Board Diagnostics。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 DID and RID Mode。
+
+## KB-JD-OMTR133714-I5-DIR-R-P006-002｜OMTR133714 I5 目录：整机燃油系统规格
+
+- 手册要点：原厂目录的「Machine Specifications — Fuel System」（整机燃油系统规格）指向印刷第400-1页（PDF物理第185页）。目录章节 Specifications。
+- 图表查值：整机燃油系统规格、Machine Specifications — Fuel System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Machine Specifications — Fuel System」（整机燃油系统规格）指向印刷第400-1页（PDF物理第185页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Machine Specifications — Fuel System。
+
+## KB-JD-OMTR133714-I5-DIR-R-P006-003｜OMTR133714 I5 目录：整机电气系统规格
+
+- 手册要点：原厂目录的「Machine Specifications — Electrical System」（整机电气系统规格）指向印刷第400-1页（PDF物理第185页）。目录章节 Specifications。
+- 图表查值：整机电气系统规格、Machine Specifications — Electrical System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Machine Specifications — Electrical System」（整机电气系统规格）指向印刷第400-1页（PDF物理第185页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Machine Specifications — Electrical System。
+
+## KB-JD-OMTR133714-I5-DIR-R-P006-004｜OMTR133714 I5 目录：整机液压系统规格
+
+- 手册要点：原厂目录的「Machine Specifications — Hydraulic System」（整机液压系统规格）指向印刷第400-2页（PDF物理第186页）。目录章节 Specifications。
+- 图表查值：整机液压系统规格、Machine Specifications — Hydraulic System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Machine Specifications — Hydraulic System」（整机液压系统规格）指向印刷第400-2页（PDF物理第186页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Machine Specifications — Hydraulic System。
+
+## KB-JD-OMTR133714-I5-DIR-R-P006-005｜OMTR133714 I5 目录：TSS 九个前进挡、三个倒挡的估算车速
+
+- 手册要点：原厂目录的「Estimated Vehicle Speed (TSS), 9 Forward/ 3 Reverse」（TSS 九个前进挡、三个倒挡的估算车速）指向印刷第400-6页（PDF物理第190页）。目录章节 Specifications。
+- 图表查值：TSS 九个前进挡、三个倒挡的估算车速、Estimated Vehicle Speed (TSS), 9 Forward/ 3 Reverse＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Estimated Vehicle Speed (TSS), 9 Forward/ 3 Reverse」（TSS 九个前进挡、三个倒挡的估算车速）指向印刷第400-6页（PDF物理第190页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Estimated Vehicle Speed (TSS), 9 Forward/ 3 Reverse。
+
+## KB-JD-OMTR133714-I5-DIR-R-P006-006｜OMTR133714 I5 目录：整机识别编号
+
+- 手册要点：原厂目录的「Identification Numbers」（整机识别编号）指向印刷第400A-1页（PDF物理第194页）。目录章节 Identifications Numbers。
+- 图表查值：整机识别编号、Identification Numbers＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Identification Numbers」（整机识别编号）指向印刷第400A-1页（PDF物理第194页）。目录章节 Identifications Numbers。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Identification Numbers。
+
+## KB-JD-OMTR133714-I5-DIR-R-P006-007｜OMTR133714 I5 目录：首次 50 小时保养记录
+
+- 手册要点：原厂目录的「First 50 Hour Service Record」（首次 50 小时保养记录）指向印刷第500-1页（PDF物理第199页）。目录章节 Service Records。
+- 图表查值：首次 50 小时保养记录、First 50 Hour Service Record＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「First 50 Hour Service Record」（首次 50 小时保养记录）指向印刷第500-1页（PDF物理第199页）。目录章节 Service Records。
+- 适用范围：限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133714-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 First 50 Hour Service Record。

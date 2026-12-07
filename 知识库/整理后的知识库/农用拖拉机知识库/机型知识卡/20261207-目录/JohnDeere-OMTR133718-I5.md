@@ -2484,3 +2484,402 @@
 - 图表查值：经销商留存联、Copy for Dealer＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Copy for Dealer」（经销商留存联）指向印刷第600-3页（PDF物理第273页）。目录章节 Pre-Delivery Inspection.
 - 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Copy for Dealer。
+
+## KB-JD-OMTR133718-I5-DIR-R-P003-001｜OMTR133718 I5 目录：仪表组的仪表与指示灯
+
+- 手册要点：原厂目录的「Instrument Cluster (Gauges and Indicator Lights)」（仪表组的仪表与指示灯）指向印刷第10-7页（PDF物理第45页）。目录章节 Controls and Instruments。
+- 图表查值：仪表组的仪表与指示灯、Instrument Cluster (Gauges and Indicator Lights)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Instrument Cluster (Gauges and Indicator Lights)」（仪表组的仪表与指示灯）指向印刷第10-7页（PDF物理第45页）。目录章节 Controls and Instruments。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Instrument Cluster (Gauges and Indicator Lights)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P003-002｜OMTR133718 I5 目录：加注燃油箱
+
+- 手册要点：原厂目录的「Fill Fuel Tank」（加注燃油箱）指向印刷第30-1页（PDF物理第63页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Operation。
+- 图表查值：加注燃油箱、Fill Fuel Tank＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Fill Fuel Tank」（加注燃油箱）指向印刷第30-1页（PDF物理第63页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Fill Fuel Tank。
+
+## KB-JD-OMTR133718-I5-DIR-R-P003-003｜OMTR133718 I5 目录：使用驾驶室型作业灯
+
+- 手册要点：原厂目录的「Use Worklights Cab」（使用驾驶室型作业灯）指向印刷第40-3页（PDF物理第66页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用驾驶室型作业灯、Use Worklights Cab＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Worklights Cab」（使用驾驶室型作业灯）指向印刷第40-3页（PDF物理第66页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第3页，印刷第i页，原厂目录 Use Worklights Cab。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-001｜OMTR133718 I5 目录：使用敞开式驾驶台型作业灯
+
+- 手册要点：原厂目录的「Use Worklights OOS」（使用敞开式驾驶台型作业灯）指向印刷第40-3页（PDF物理第66页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用敞开式驾驶台型作业灯、Use Worklights OOS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Worklights OOS」（使用敞开式驾驶台型作业灯）指向印刷第40-3页（PDF物理第66页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Use Worklights OOS。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-002｜OMTR133718 I5 目录：调节敞开式驾驶台型作业灯
+
+- 手册要点：原厂目录的「Adjust Worklights — OOS」（调节敞开式驾驶台型作业灯）指向印刷第40-4页（PDF物理第67页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：调节敞开式驾驶台型作业灯、Adjust Worklights — OOS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust Worklights — OOS」（调节敞开式驾驶台型作业灯）指向印刷第40-4页（PDF物理第67页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Adjust Worklights — OOS。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-003｜OMTR133718 I5 目录：调节驾驶室型作业灯
+
+- 手册要点：原厂目录的「Adjust Worklights — Cab」（调节驾驶室型作业灯）指向印刷第40-4页（PDF物理第67页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：调节驾驶室型作业灯、Adjust Worklights — Cab＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust Worklights — Cab」（调节驾驶室型作业灯）指向印刷第40-4页（PDF物理第67页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Adjust Worklights — Cab。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-004｜OMTR133718 I5 目录：使用警示灯
+
+- 手册要点：原厂目录的「Use Warning Lights」（使用警示灯）指向印刷第40-4页（PDF物理第67页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用警示灯、Use Warning Lights＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Warning Lights」（使用警示灯）指向印刷第40-4页（PDF物理第67页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Use Warning Lights。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-005｜OMTR133718 I5 目录：使用转向灯
+
+- 手册要点：原厂目录的「Use Turn Signals」（使用转向灯）指向印刷第40-5页（PDF物理第68页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用转向灯、Use Turn Signals＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Turn Signals」（使用转向灯）指向印刷第40-5页（PDF物理第68页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Use Turn Signals。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-006｜OMTR133718 I5 目录：使用示廓灯
+
+- 手册要点：原厂目录的「Use Clearance Lights」（使用示廓灯）指向印刷第40-8页（PDF物理第71页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用示廓灯、Use Clearance Lights＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Clearance Lights」（使用示廓灯）指向印刷第40-8页（PDF物理第71页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Use Clearance Lights。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-007｜OMTR133718 I5 目录：操作旋转警示灯（如配备）
+
+- 手册要点：原厂目录的「Operate Beacon Light (If Equipped)」（操作旋转警示灯（如配备））指向印刷第40-8页（PDF物理第71页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：操作旋转警示灯（如配备）、Operate Beacon Light (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operate Beacon Light (If Equipped)」（操作旋转警示灯（如配备））指向印刷第40-8页（PDF物理第71页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Operate Beacon Light (If Equipped)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-008｜OMTR133718 I5 目录：使用顶灯
+
+- 手册要点：原厂目录的「Use Dome Light」（使用顶灯）指向印刷第40-9页（PDF物理第72页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用顶灯、Use Dome Light＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Dome Light」（使用顶灯）指向印刷第40-9页（PDF物理第72页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Use Dome Light。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-009｜OMTR133718 I5 目录：使用操纵件照明灯
+
+- 手册要点：原厂目录的「Use Control Illumination Light」（使用操纵件照明灯）指向印刷第40-9页（PDF物理第72页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：使用操纵件照明灯、Use Control Illumination Light＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Control Illumination Light」（使用操纵件照明灯）指向印刷第40-9页（PDF物理第72页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Use Control Illumination Light。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-010｜OMTR133718 I5 目录：七针连接插座
+
+- 手册要点：原厂目录的「7-Pin Connector Outlet」（七针连接插座）指向印刷第40-9页（PDF物理第72页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：七针连接插座、7-Pin Connector Outlet＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「7-Pin Connector Outlet」（七针连接插座）指向印刷第40-9页（PDF物理第72页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 7-Pin Connector Outlet。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-011｜OMTR133718 I5 目录：附件电源插座
+
+- 手册要点：原厂目录的「Accessory Electrical Outlet」（附件电源插座）指向印刷第40-10页（PDF物理第73页）。目录章节 Electrical and Lighting Operation。
+- 图表查值：附件电源插座、Accessory Electrical Outlet＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Accessory Electrical Outlet」（附件电源插座）指向印刷第40-10页（PDF物理第73页）。目录章节 Electrical and Lighting Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Accessory Electrical Outlet。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-012｜OMTR133718 I5 目录：操作 TSS 变速器
+
+- 手册要点：原厂目录的「Operate Transmission—TSS」（操作 TSS 变速器）指向印刷第50A-1页（PDF物理第75页）。目录章节 Transmission Operation。
+- 图表查值：操作 TSS 变速器、Operate Transmission—TSS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operate Transmission—TSS」（操作 TSS 变速器）指向印刷第50A-1页（PDF物理第75页）。目录章节 Transmission Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Operate Transmission—TSS。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-013｜OMTR133718 I5 目录：超低速挡操作（如配备）
+
+- 手册要点：原厂目录的「Creeper Operation (If Equipped)」（超低速挡操作（如配备））指向印刷第50A-5页（PDF物理第79页）。目录章节 Transmission Operation。
+- 图表查值：超低速挡操作（如配备）、Creeper Operation (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Creeper Operation (If Equipped)」（超低速挡操作（如配备））指向印刷第50A-5页（PDF物理第79页）。目录章节 Transmission Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Creeper Operation (If Equipped)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-014｜OMTR133718 I5 目录：紧固后桥紧固件
+
+- 手册要点：原厂目录的「Tighten Fastener—Rear Axle」（紧固后桥紧固件）指向印刷第80-9页（PDF物理第117页）。目录章节 Wheels and Tires Operation。
+- 图表查值：紧固后桥紧固件、Tighten Fastener—Rear Axle＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tighten Fastener—Rear Axle」（紧固后桥紧固件）指向印刷第80-9页（PDF物理第117页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tighten Fastener—Rear Axle。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-015｜OMTR133718 I5 目录：紧固高地隙型前桥紧固件
+
+- 手册要点：原厂目录的「Tighten Fastener—High Crop Front Axle」（紧固高地隙型前桥紧固件）指向印刷第80-10页（PDF物理第118页）。目录章节 Wheels and Tires Operation。
+- 图表查值：紧固高地隙型前桥紧固件、Tighten Fastener—High Crop Front Axle＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tighten Fastener—High Crop Front Axle」（紧固高地隙型前桥紧固件）指向印刷第80-10页（PDF物理第118页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tighten Fastener—High Crop Front Axle。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-016｜OMTR133718 I5 目录：紧固高地隙型后桥紧固件
+
+- 手册要点：原厂目录的「Tighten Fastener—High Crop Rear Axle」（紧固高地隙型后桥紧固件）指向印刷第80-10页（PDF物理第118页）。目录章节 Wheels and Tires Operation。
+- 图表查值：紧固高地隙型后桥紧固件、Tighten Fastener—High Crop Rear Axle＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tighten Fastener—High Crop Rear Axle」（紧固高地隙型后桥紧固件）指向印刷第80-10页（PDF物理第118页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tighten Fastener—High Crop Rear Axle。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-017｜OMTR133718 I5 目录：两驱可调前桥轮距设定
+
+- 手册要点：原厂目录的「Tread Settings—2WD Adjustable Front Axle」（两驱可调前桥轮距设定）指向印刷第80-14页（PDF物理第122页）。目录章节 Wheels and Tires Operation。
+- 图表查值：两驱可调前桥轮距设定、Tread Settings—2WD Adjustable Front Axle＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Tread Settings—2WD Adjustable Front Axle」（两驱可调前桥轮距设定）指向印刷第80-14页（PDF物理第122页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Tread Settings—2WD Adjustable Front Axle。
+
+## KB-JD-OMTR133718-I5-DIR-R-P004-018｜OMTR133718 I5 目录：计算轮胎组合
+
+- 手册要点：原厂目录的「Calculate Tire Combinations」（计算轮胎组合）指向印刷第80-18页（PDF物理第126页）。目录章节 Wheels and Tires Operation。
+- 图表查值：计算轮胎组合、Calculate Tire Combinations＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Calculate Tire Combinations」（计算轮胎组合）指向印刷第80-18页（PDF物理第126页）。目录章节 Wheels and Tires Operation。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第4页，印刷第ii页，原厂目录 Calculate Tire Combinations。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-001｜OMTR133718 I5 目录：精准农业技术（如配备）
+
+- 手册要点：原厂目录的「Ag Precision Technology (If Equipped)」（精准农业技术（如配备））指向印刷第80B-1页（PDF物理第130页）。目录章节 Additional Equipment。
+- 图表查值：精准农业技术（如配备）、Ag Precision Technology (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Ag Precision Technology (If Equipped)」（精准农业技术（如配备））指向印刷第80B-1页（PDF物理第130页）。目录章节 Additional Equipment。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Ag Precision Technology (If Equipped)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-002｜OMTR133718 I5 目录：调节驾驶室型空气悬浮座椅
+
+- 手册要点：原厂目录的「Adjusting Seat (Air Suspension—Cab)」（调节驾驶室型空气悬浮座椅）指向印刷第90-3页（PDF物理第133页）。目录章节 Operator’s Station。
+- 图表查值：调节驾驶室型空气悬浮座椅、Adjusting Seat (Air Suspension—Cab)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjusting Seat (Air Suspension—Cab)」（调节驾驶室型空气悬浮座椅）指向印刷第90-3页（PDF物理第133页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Adjusting Seat (Air Suspension—Cab)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-003｜OMTR133718 I5 目录：调节驾驶室型机械悬浮座椅
+
+- 手册要点：原厂目录的「Adjusting Seat (Mechanical Suspension— Cab)」（调节驾驶室型机械悬浮座椅）指向印刷第90-3页（PDF物理第133页）。目录章节 Operator’s Station。
+- 图表查值：调节驾驶室型机械悬浮座椅、Adjusting Seat (Mechanical Suspension— Cab)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjusting Seat (Mechanical Suspension— Cab)」（调节驾驶室型机械悬浮座椅）指向印刷第90-3页（PDF物理第133页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Adjusting Seat (Mechanical Suspension— Cab)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-004｜OMTR133718 I5 目录：调节敞开式驾驶台型机械悬浮座椅
+
+- 手册要点：原厂目录的「Adjusting Seat (Mechanical Suspension— OOS)」（调节敞开式驾驶台型机械悬浮座椅）指向印刷第90-4页（PDF物理第134页）。目录章节 Operator’s Station。
+- 图表查值：调节敞开式驾驶台型机械悬浮座椅、Adjusting Seat (Mechanical Suspension— OOS)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjusting Seat (Mechanical Suspension— OOS)」（调节敞开式驾驶台型机械悬浮座椅）指向印刷第90-4页（PDF物理第134页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Adjusting Seat (Mechanical Suspension— OOS)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-005｜OMTR133718 I5 目录：调节 5EL 敞开式驾驶台的机械悬浮座椅
+
+- 手册要点：原厂目录的「Adjusting Seat (Mechanical Suspension— 5EL—OOS)」（调节 5EL 敞开式驾驶台的机械悬浮座椅）指向印刷第90-4页（PDF物理第134页）。目录章节 Operator’s Station。
+- 图表查值：调节 5EL 敞开式驾驶台的机械悬浮座椅、Adjusting Seat (Mechanical Suspension— 5EL—OOS)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjusting Seat (Mechanical Suspension— 5EL—OOS)」（调节 5EL 敞开式驾驶台的机械悬浮座椅）指向印刷第90-4页（PDF物理第134页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Adjusting Seat (Mechanical Suspension— 5EL—OOS)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-006｜OMTR133718 I5 目录：调节敞开式驾驶台型带腰托的机械悬浮座椅
+
+- 手册要点：原厂目录的「Adjusting Seat (Mechanical Suspension with Lumbar Support—OOS)」（调节敞开式驾驶台型带腰托的机械悬浮座椅）指向印刷第90-5页（PDF物理第135页）。目录章节 Operator’s Station。
+- 图表查值：调节敞开式驾驶台型带腰托的机械悬浮座椅、Adjusting Seat (Mechanical Suspension with Lumbar Support—OOS)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjusting Seat (Mechanical Suspension with Lumbar Support—OOS)」（调节敞开式驾驶台型带腰托的机械悬浮座椅）指向印刷第90-5页（PDF物理第135页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Adjusting Seat (Mechanical Suspension with Lumbar Support—OOS)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-007｜OMTR133718 I5 目录：室内后视镜与遮阳板
+
+- 手册要点：原厂目录的「Interior Rearview Mirror and Sun Visor」（室内后视镜与遮阳板）指向印刷第90-8页（PDF物理第138页）。目录章节 Operator’s Station。
+- 图表查值：室内后视镜与遮阳板、Interior Rearview Mirror and Sun Visor＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Interior Rearview Mirror and Sun Visor」（室内后视镜与遮阳板）指向印刷第90-8页（PDF物理第138页）。目录章节 Operator’s Station。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Interior Rearview Mirror and Sun Visor。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-008｜OMTR133718 I5 目录：柴油燃料测试
+
+- 手册要点：原厂目录的「Testing Diesel Fuelf」（柴油燃料测试）指向印刷第200A-7页（PDF物理第161页）。目录章节 Fuels, Lubricants, and Coolants。
+- 图表查值：柴油燃料测试、Testing Diesel Fuelf＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Testing Diesel Fuelf」（柴油燃料测试）指向印刷第200A-7页（PDF物理第161页）。目录章节 Fuels, Lubricants, and Coolants。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Testing Diesel Fuelf。
+
+## KB-JD-OMTR133718-I5-DIR-R-P005-009｜OMTR133718 I5 目录：发动机冷却系统部件保养
+
+- 手册要点：原厂目录的「Engine Cooling System Components」（发动机冷却系统部件保养）指向印刷第230-1页（PDF物理第172页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Maintenance。
+- 图表查值：发动机冷却系统部件保养、Engine Cooling System Components＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Engine Cooling System Components」（发动机冷却系统部件保养）指向印刷第230-1页（PDF物理第172页）。目录章节 Air Intake, Fuel, Coolant, and Exhaust Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第5页，印刷第iii页，原厂目录 Engine Cooling System Components。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-001｜OMTR133718 I5 目录：查找熔断线位置
+
+- 手册要点：原厂目录的「Locate Fusible Link」（查找熔断线位置）指向印刷第240-8页（PDF物理第190页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：查找熔断线位置、Locate Fusible Link＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Locate Fusible Link」（查找熔断线位置）指向印刷第240-8页（PDF物理第190页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Locate Fusible Link。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-002｜OMTR133718 I5 目录：敞开式驾驶台型 TSS 变速器的配电中心保险丝与继电器
+
+- 手册要点：原厂目录的「Load Center Fuses and Relays – OOS (TSS Transmission)」（敞开式驾驶台型 TSS 变速器的配电中心保险丝与继电器）指向印刷第240-8页（PDF物理第190页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：敞开式驾驶台型 TSS 变速器的配电中心保险丝与继电器、Load Center Fuses and Relays – OOS (TSS Transmission)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Load Center Fuses and Relays – OOS (TSS Transmission)」（敞开式驾驶台型 TSS 变速器的配电中心保险丝与继电器）指向印刷第240-8页（PDF物理第190页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Load Center Fuses and Relays – OOS (TSS Transmission)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-003｜OMTR133718 I5 目录：敞开式驾驶台型 PR 变速器的配电中心保险丝与继电器
+
+- 手册要点：原厂目录的「Load Center Fuses and Relays—OOS (PR Transmission)」（敞开式驾驶台型 PR 变速器的配电中心保险丝与继电器）指向印刷第240-9页（PDF物理第191页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：敞开式驾驶台型 PR 变速器的配电中心保险丝与继电器、Load Center Fuses and Relays—OOS (PR Transmission)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Load Center Fuses and Relays—OOS (PR Transmission)」（敞开式驾驶台型 PR 变速器的配电中心保险丝与继电器）指向印刷第240-9页（PDF物理第191页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Load Center Fuses and Relays—OOS (PR Transmission)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-004｜OMTR133718 I5 目录：驾驶室型 TSS 变速器的配电中心保险丝与继电器
+
+- 手册要点：原厂目录的「Load Center Fuses and Relays – Cab (TSS Transmission)」（驾驶室型 TSS 变速器的配电中心保险丝与继电器）指向印刷第240-12页（PDF物理第194页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：驾驶室型 TSS 变速器的配电中心保险丝与继电器、Load Center Fuses and Relays – Cab (TSS Transmission)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Load Center Fuses and Relays – Cab (TSS Transmission)」（驾驶室型 TSS 变速器的配电中心保险丝与继电器）指向印刷第240-12页（PDF物理第194页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Load Center Fuses and Relays – Cab (TSS Transmission)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-005｜OMTR133718 I5 目录：驾驶室型 PR 变速器的配电中心保险丝与继电器
+
+- 手册要点：原厂目录的「Load Center Fuses and Relays—Cab (PR Transmission)」（驾驶室型 PR 变速器的配电中心保险丝与继电器）指向印刷第240-13页（PDF物理第195页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：驾驶室型 PR 变速器的配电中心保险丝与继电器、Load Center Fuses and Relays—Cab (PR Transmission)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Load Center Fuses and Relays—Cab (PR Transmission)」（驾驶室型 PR 变速器的配电中心保险丝与继电器）指向印刷第240-13页（PDF物理第195页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Load Center Fuses and Relays—Cab (PR Transmission)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-006｜OMTR133718 I5 目录：清洁 5EL 敞开式驾驶台右侧继电器
+
+- 手册要点：原厂目录的「Clean Relays Right Hand Side—OOS (5EL)」（清洁 5EL 敞开式驾驶台右侧继电器）指向印刷第240-15页（PDF物理第197页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：清洁 5EL 敞开式驾驶台右侧继电器、Clean Relays Right Hand Side—OOS (5EL)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Clean Relays Right Hand Side—OOS (5EL)」（清洁 5EL 敞开式驾驶台右侧继电器）指向印刷第240-15页（PDF物理第197页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Clean Relays Right Hand Side—OOS (5EL)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-007｜OMTR133718 I5 目录：更换前照灯灯泡
+
+- 手册要点：原厂目录的「Headlights — Replacing Bulb」（更换前照灯灯泡）指向印刷第240-17页（PDF物理第199页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：更换前照灯灯泡、Headlights — Replacing Bulb＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Headlights — Replacing Bulb」（更换前照灯灯泡）指向印刷第240-17页（PDF物理第199页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Headlights — Replacing Bulb。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-008｜OMTR133718 I5 目录：更换 LED 前照灯（如配备）
+
+- 手册要点：原厂目录的「Replace LED Headlight (If Equipped)」（更换 LED 前照灯（如配备））指向印刷第240-18页（PDF物理第200页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：更换 LED 前照灯（如配备）、Replace LED Headlight (If Equipped)＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace LED Headlight (If Equipped)」（更换 LED 前照灯（如配备））指向印刷第240-18页（PDF物理第200页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Replace LED Headlight (If Equipped)。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-009｜OMTR133718 I5 目录：更换敞开式驾驶台与驾驶室型尾灯灯泡
+
+- 手册要点：原厂目录的「Replace Taillight Bulb—OOS and Cab」（更换敞开式驾驶台与驾驶室型尾灯灯泡）指向印刷第240-19页（PDF物理第201页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：更换敞开式驾驶台与驾驶室型尾灯灯泡、Replace Taillight Bulb—OOS and Cab＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace Taillight Bulb—OOS and Cab」（更换敞开式驾驶台与驾驶室型尾灯灯泡）指向印刷第240-19页（PDF物理第201页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Replace Taillight Bulb—OOS and Cab。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-010｜OMTR133718 I5 目录：更换敞开式驾驶台型作业灯灯泡
+
+- 手册要点：原厂目录的「Replace Worklight Bulb—OOS」（更换敞开式驾驶台型作业灯灯泡）指向印刷第240-20页（PDF物理第202页）。目录章节 Electrical and Lighting Maintenance。
+- 图表查值：更换敞开式驾驶台型作业灯灯泡、Replace Worklight Bulb—OOS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Replace Worklight Bulb—OOS」（更换敞开式驾驶台型作业灯灯泡）指向印刷第240-20页（PDF物理第202页）。目录章节 Electrical and Lighting Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Replace Worklight Bulb—OOS。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-011｜OMTR133718 I5 目录：更换 TSS 传动与液压共用油及滤清器
+
+- 手册要点：原厂目录的「Change Transmission-Hydraulic Oil and Filter—TSS Transmission」（更换 TSS 传动与液压共用油及滤清器）指向印刷第250A-1页（PDF物理第207页）。目录章节 Transmission Maintenance。
+- 图表查值：更换 TSS 传动与液压共用油及滤清器、Change Transmission-Hydraulic Oil and Filter—TSS Transmission＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change Transmission-Hydraulic Oil and Filter—TSS Transmission」（更换 TSS 传动与液压共用油及滤清器）指向印刷第250A-1页（PDF物理第207页）。目录章节 Transmission Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Change Transmission-Hydraulic Oil and Filter—TSS Transmission。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-012｜OMTR133718 I5 目录：更换 PR 传动与液压共用油及滤清器
+
+- 手册要点：原厂目录的「Change Transmission-Hydraulic Oil and Filter—PR Transmission」（更换 PR 传动与液压共用油及滤清器）指向印刷第250A-2页（PDF物理第208页）。目录章节 Transmission Maintenance。
+- 图表查值：更换 PR 传动与液压共用油及滤清器、Change Transmission-Hydraulic Oil and Filter—PR Transmission＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change Transmission-Hydraulic Oil and Filter—PR Transmission」（更换 PR 传动与液压共用油及滤清器）指向印刷第250A-2页（PDF物理第208页）。目录章节 Transmission Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Change Transmission-Hydraulic Oil and Filter—PR Transmission。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-013｜OMTR133718 I5 目录：润滑制动活塞
+
+- 手册要点：原厂目录的「Lubricate Brake Piston」（润滑制动活塞）指向印刷第250C-1页（PDF物理第214页）。目录章节 Differential and Rear Axle Maintenance。
+- 图表查值：润滑制动活塞、Lubricate Brake Piston＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Lubricate Brake Piston」（润滑制动活塞）指向印刷第250C-1页（PDF物理第214页）。目录章节 Differential and Rear Axle Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Lubricate Brake Piston。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-014｜OMTR133718 I5 目录：调节 TSS 机型 540E 动力输出的油门限位件
+
+- 手册要点：原厂目录的「Adjust 540E PTO Throttle Limiter —TSS」（调节 TSS 机型 540E 动力输出的油门限位件）指向印刷第250D-1页（PDF物理第215页）。目录章节 Power Take Off (PTO) Maintenance。
+- 图表查值：调节 TSS 机型 540E 动力输出的油门限位件、Adjust 540E PTO Throttle Limiter —TSS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust 540E PTO Throttle Limiter —TSS」（调节 TSS 机型 540E 动力输出的油门限位件）指向印刷第250D-1页（PDF物理第215页）。目录章节 Power Take Off (PTO) Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Adjust 540E PTO Throttle Limiter —TSS。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-015｜OMTR133718 I5 目录：调节 TSS 驾驶室型的 540／540E 动力输出换速杆
+
+- 手册要点：原厂目录的「Adjust 540/540E Speed Shift PTO Lever— TSS Cab」（调节 TSS 驾驶室型的 540／540E 动力输出换速杆）指向印刷第250D-1页（PDF物理第215页）。目录章节 Power Take Off (PTO) Maintenance。
+- 图表查值：调节 TSS 驾驶室型的 540／540E 动力输出换速杆、Adjust 540/540E Speed Shift PTO Lever— TSS Cab＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust 540/540E Speed Shift PTO Lever— TSS Cab」（调节 TSS 驾驶室型的 540／540E 动力输出换速杆）指向印刷第250D-1页（PDF物理第215页）。目录章节 Power Take Off (PTO) Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Adjust 540/540E Speed Shift PTO Lever— TSS Cab。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-016｜OMTR133718 I5 目录：调节 TSS 敞开式驾驶台型的 540／540E 动力输出换速杆
+
+- 手册要点：原厂目录的「Adjust 540/540E Speed Shift PTO Lever— TSS OOS」（调节 TSS 敞开式驾驶台型的 540／540E 动力输出换速杆）指向印刷第250D-2页（PDF物理第216页）。目录章节 Power Take Off (PTO) Maintenance。
+- 图表查值：调节 TSS 敞开式驾驶台型的 540／540E 动力输出换速杆、Adjust 540/540E Speed Shift PTO Lever— TSS OOS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Adjust 540/540E Speed Shift PTO Lever— TSS OOS」（调节 TSS 敞开式驾驶台型的 540／540E 动力输出换速杆）指向印刷第250D-2页（PDF物理第216页）。目录章节 Power Take Off (PTO) Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Adjust 540/540E Speed Shift PTO Lever— TSS OOS。
+
+## KB-JD-OMTR133718-I5-DIR-R-P006-017｜OMTR133718 I5 目录：润滑高地隙两驱型前桥轮毂轴承
+
+- 手册要点：原厂目录的「Lubricate Front Axle Wheel Bearings—High Crop 2WD」（润滑高地隙两驱型前桥轮毂轴承）指向印刷第260-1页（PDF物理第220页）。目录章节 Steering and Brake Maintenance。
+- 图表查值：润滑高地隙两驱型前桥轮毂轴承、Lubricate Front Axle Wheel Bearings—High Crop 2WD＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Lubricate Front Axle Wheel Bearings—High Crop 2WD」（润滑高地隙两驱型前桥轮毂轴承）指向印刷第260-1页（PDF物理第220页）。目录章节 Steering and Brake Maintenance。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第6页，印刷第iv页，原厂目录 Lubricate Front Axle Wheel Bearings—High Crop 2WD。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-001｜OMTR133718 I5 目录：DID 与 RID 模式
+
+- 手册要点：原厂目录的「DID and RID Mode」（DID 与 RID 模式）指向印刷第300A-3页（PDF物理第248页）。目录章节 On-Board Diagnostics。
+- 图表查值：DID 与 RID 模式、DID and RID Mode＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「DID and RID Mode」（DID 与 RID 模式）指向印刷第300A-3页（PDF物理第248页）。目录章节 On-Board Diagnostics。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 DID and RID Mode。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-002｜OMTR133718 I5 目录：整机燃油系统规格
+
+- 手册要点：原厂目录的「Machine Specifications — Fuel System」（整机燃油系统规格）指向印刷第400-1页（PDF物理第250页）。目录章节 Specifications。
+- 图表查值：整机燃油系统规格、Machine Specifications — Fuel System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Machine Specifications — Fuel System」（整机燃油系统规格）指向印刷第400-1页（PDF物理第250页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Machine Specifications — Fuel System。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-003｜OMTR133718 I5 目录：整机电气系统规格
+
+- 手册要点：原厂目录的「Machine Specifications — Electrical System」（整机电气系统规格）指向印刷第400-1页（PDF物理第250页）。目录章节 Specifications。
+- 图表查值：整机电气系统规格、Machine Specifications — Electrical System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Machine Specifications — Electrical System」（整机电气系统规格）指向印刷第400-1页（PDF物理第250页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Machine Specifications — Electrical System。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-004｜OMTR133718 I5 目录：整机液压系统规格
+
+- 手册要点：原厂目录的「Machine Specifications — Hydraulic System」（整机液压系统规格）指向印刷第400-2页（PDF物理第251页）。目录章节 Specifications。
+- 图表查值：整机液压系统规格、Machine Specifications — Hydraulic System＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Machine Specifications — Hydraulic System」（整机液压系统规格）指向印刷第400-2页（PDF物理第251页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Machine Specifications — Hydraulic System。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-005｜OMTR133718 I5 目录：TSS 九个前进挡、三个倒挡的估算车速
+
+- 手册要点：原厂目录的「Estimated Vehicle Speed (TSS), 9 Forward/3 Reverse」（TSS 九个前进挡、三个倒挡的估算车速）指向印刷第400-8页（PDF物理第257页）。目录章节 Specifications。
+- 图表查值：TSS 九个前进挡、三个倒挡的估算车速、Estimated Vehicle Speed (TSS), 9 Forward/3 Reverse＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Estimated Vehicle Speed (TSS), 9 Forward/3 Reverse」（TSS 九个前进挡、三个倒挡的估算车速）指向印刷第400-8页（PDF物理第257页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Estimated Vehicle Speed (TSS), 9 Forward/3 Reverse。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-006｜OMTR133718 I5 目录：配超低速挡的 PR 变速器估算车速
+
+- 手册要点：原厂目录的「Estimated Vehicle Speed, PR with Creeper」（配超低速挡的 PR 变速器估算车速）指向印刷第400-9页（PDF物理第258页）。目录章节 Specifications。
+- 图表查值：配超低速挡的 PR 变速器估算车速、Estimated Vehicle Speed, PR with Creeper＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Estimated Vehicle Speed, PR with Creeper」（配超低速挡的 PR 变速器估算车速）指向印刷第400-9页（PDF物理第258页）。目录章节 Specifications。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Estimated Vehicle Speed, PR with Creeper。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-007｜OMTR133718 I5 目录：序列号
+
+- 手册要点：原厂目录的「Serial Numbers」（序列号）指向印刷第400A-1页（PDF物理第261页）。目录章节 Identifications Numbers。
+- 图表查值：序列号、Serial Numbers＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Serial Numbers」（序列号）指向印刷第400A-1页（PDF物理第261页）。目录章节 Identifications Numbers。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Serial Numbers。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-008｜OMTR133718 I5 目录：喷油泵序列号位置
+
+- 手册要点：原厂目录的「Fuel Injection Pump Serial Number Location」（喷油泵序列号位置）指向印刷第400A-2页（PDF物理第262页）。目录章节 Identifications Numbers。
+- 图表查值：喷油泵序列号位置、Fuel Injection Pump Serial Number Location＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Fuel Injection Pump Serial Number Location」（喷油泵序列号位置）指向印刷第400A-2页（PDF物理第262页）。目录章节 Identifications Numbers。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Fuel Injection Pump Serial Number Location。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-009｜OMTR133718 I5 目录：空调压缩机序列号位置
+
+- 手册要点：原厂目录的「Air Conditioning (A/C) Compressor Serial Number Location」（空调压缩机序列号位置）指向印刷第400A-3页（PDF物理第263页）。目录章节 Identifications Numbers。
+- 图表查值：空调压缩机序列号位置、Air Conditioning (A/C) Compressor Serial Number Location＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Air Conditioning (A/C) Compressor Serial Number Location」（空调压缩机序列号位置）指向印刷第400A-3页（PDF物理第263页）。目录章节 Identifications Numbers。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 Air Conditioning (A/C) Compressor Serial Number Location。
+
+## KB-JD-OMTR133718-I5-DIR-R-P007-010｜OMTR133718 I5 目录：敞开式驾驶台型防翻滚保护结构 ROPS 证书
+
+- 手册要点：原厂目录的「ROPS Certificate - OOS」（敞开式驾驶台型防翻滚保护结构 ROPS 证书）指向印刷第400B-1页（PDF物理第264页）。目录章节 Certification and Warranty。
+- 图表查值：敞开式驾驶台型防翻滚保护结构 ROPS 证书、ROPS Certificate - OOS＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「ROPS Certificate - OOS」（敞开式驾驶台型防翻滚保护结构 ROPS 证书）指向印刷第400B-1页（PDF物理第264页）。目录章节 Certification and Warranty。
+- 适用范围：限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。
+- 证据：SRC-JD-OMTR133718-I5-EXPORT。PDF物理第7页，印刷第v页，原厂目录 ROPS Certificate - OOS。

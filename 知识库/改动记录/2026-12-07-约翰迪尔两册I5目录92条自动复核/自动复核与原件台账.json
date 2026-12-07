@@ -1,0 +1,1532 @@
+{
+  "independent_new": 92,
+  "resulting_formal": 75811,
+  "fully_split_pages": 9,
+  "proof": {
+    "SRC-JD-OMTR133714-I5-EXPORT": {
+      "manual_sha256": "8bd748cd7300b5f4451bf253259f47f7fddc46af7bf98376fed08f5f7ea8e823",
+      "pages": {
+        "3": {
+          "original_rows": 83,
+          "already_archived": 76,
+          "entries": [
+            "KB-JD-OMTR133714-I5-DIR-R-P003-001",
+            "KB-JD-OMTR133714-I5-DIR-R-P003-002",
+            "KB-JD-OMTR133714-I5-DIR-R-P003-003",
+            "KB-JD-OMTR133714-I5-DIR-R-P003-004",
+            "KB-JD-OMTR133714-I5-DIR-R-P003-005",
+            "KB-JD-OMTR133714-I5-DIR-R-P003-006",
+            "KB-JD-OMTR133714-I5-DIR-R-P003-007"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P003-001",
+              "physical_target": 36,
+              "printed_target": "10-3",
+              "title_en": "Instrument Cluster (Gauges and Indicator Lights)",
+              "raw_title": "Instrument Cluster (Gauges and Indicator Lights)",
+              "chapter": "Controls and Instruments",
+              "original_chapter": "Controls and Instruments",
+              "raster": [
+                "15158200e51b8184de834f2740d0f58cb59659eb7eb20e79c41094720c3b5bff",
+                "166a5dec9eed03c2293f400b601370c29306729f6fd670664d4f33b7ed3fae3f",
+                "56bec59043d7fac6a4cdef4834197196de90bbd4c93a93650b3778ab18d058ff"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P003-002",
+              "physical_target": 43,
+              "printed_target": "20-1",
+              "title_en": "Before Start the Engine",
+              "raw_title": "Before Start the Engine",
+              "chapter": "Engine Operation",
+              "original_chapter": "Engine Operation",
+              "raster": [
+                "4954c576667d9702723094814b9afc49b4e70687f62e9683e69b25fac481493d",
+                "4f5a0e3b2d9aa2b5e2e3d2fed574566d4fd0d40db9d422c96352ee281fb81a97"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P003-003",
+              "physical_target": 45,
+              "printed_target": "20-3",
+              "title_en": "Check Engine Indicators",
+              "raw_title": "Check Engine Indicators",
+              "chapter": "Engine Operation",
+              "original_chapter": "Engine Operation",
+              "raster": [
+                "e4d46468fdaefb0093c8357431aa660f4af60b37c9bfa7bd58c5c4834e739fe0",
+                "5bffdf53ce0d873cae666d14ace663c896affc3fd8cf52f221b749e86674c021"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P003-004",
+              "physical_target": 49,
+              "printed_target": "30-1",
+              "title_en": "Fill Fuel Tank",
+              "raw_title": "Operation Fill Fuel Tank",
+              "chapter": "Air Intake, Fuel, Coolant, and Exhaust Operation",
+              "original_chapter": "Air Intake, Fuel, Coolant, and Exhaust Operation",
+              "raster": [
+                "3a8cb8c30939639517317e6764a49fcc38b1e57fb88387ec3e08ec33e00b6f13",
+                "b8267d553a73588d6c43da1341e6b2c632a58921b408bd6e7ee0410bd0a77d78",
+                "7153424ca1731ed3439225a247af58928b665790ad6b8e7c243e71024a662b6c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P003-005",
+              "physical_target": 53,
+              "printed_target": "40-4",
+              "title_en": "Use Worklight",
+              "raw_title": "Use Worklight",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Electrical and Lighting Operation",
+              "raster": [
+                "e2e0a898e2ba68a6ffea242fd1dadb4c5f49b9a1f9c68a097e828fc6e28b362e",
+                "da132bee0dd119d4e93c4636c00c399276fd17aa91834ead7e0586db59eba267"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P003-006",
+              "physical_target": 53,
+              "printed_target": "40-4",
+              "title_en": "Adjust Work Lights",
+              "raw_title": "Adjust Work Lights",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Electrical and Lighting Operation",
+              "raster": [
+                "c411efc367423e17a624b86be580aa697db7079fe974d5b4e88c799ba3b19b14",
+                "da132bee0dd119d4e93c4636c00c399276fd17aa91834ead7e0586db59eba267"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P003-007",
+              "physical_target": 53,
+              "printed_target": "40-4",
+              "title_en": "Use Hazard Lights",
+              "raw_title": "Use Hazard Lights",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Electrical and Lighting Operation",
+              "raster": [
+                "c251bf6ee77b58d8bc12a2b94363bb153ea34b7efa6083abc3653378f7400b47",
+                "da132bee0dd119d4e93c4636c00c399276fd17aa91834ead7e0586db59eba267"
+              ]
+            }
+          ],
+          "fully_split": true
+        },
+        "4": {
+          "original_rows": 93,
+          "already_archived": 86,
+          "entries": [
+            "KB-JD-OMTR133714-I5-DIR-R-P004-001",
+            "KB-JD-OMTR133714-I5-DIR-R-P004-002",
+            "KB-JD-OMTR133714-I5-DIR-R-P004-003",
+            "KB-JD-OMTR133714-I5-DIR-R-P004-004",
+            "KB-JD-OMTR133714-I5-DIR-R-P004-005",
+            "KB-JD-OMTR133714-I5-DIR-R-P004-006",
+            "KB-JD-OMTR133714-I5-DIR-R-P004-007"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P004-001",
+              "physical_target": 59,
+              "printed_target": "50A-2",
+              "title_en": "Creeper Operation (If Equipped)",
+              "raw_title": "Creeper Operation (If Equipped)",
+              "chapter": "Transmission Operation",
+              "original_chapter": "Transmission Operation",
+              "raster": [
+                "691e74d5846c68d45f7bf62216cd271bde63c8963d0b0b587373950a787103ad",
+                "c48c30e1ed29d4ef3433dca761a053e802ba8a9ac334bbc7b6ec95140bfb6d7a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P004-002",
+              "physical_target": 84,
+              "printed_target": "80-1",
+              "title_en": "Tire Sidewall Information",
+              "raw_title": "Tire Sidewall Informationl",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "0c7f73d1f2fa0287d0a12165440b1d1dc5efd2e4a4614a8ac07e91dd309c33cc",
+                "2cf0e2e1371fa40504160756a82aaa1d2f1dd78b6d3adc4781ef9fb46c34690f"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P004-003",
+              "physical_target": 91,
+              "printed_target": "80-8",
+              "title_en": "Tighten Cap Screws—Adjustable Front Axle (2WD)",
+              "raw_title": "Tighten Cap Screws—Adjustable Front Axle (2WD)",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "f5d8c4c2aba1b7fc3503b456e4e115ac5d1ba56d9c52f561ceeae0d932649184",
+                "ed8c0581dfae3aff0f83d5696b71e1fbe27d48f575b1af23abe86ef11cc93df3",
+                "d38b92e3681a8abe2db8ce22a61afe6f38c2119fa87dd78fd653e77052060c81"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P004-004",
+              "physical_target": 95,
+              "printed_target": "80-12",
+              "title_en": "Tread Settings—Adjustable Front Axle",
+              "raw_title": "Tread Settings—Adjustable Front Axle",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "f5fde0bc41706245b3e8e2091dae79d17159ae3b5042f2bc2fa77298c558a6c2",
+                "cd84b8f97d7f5cf3c6382f51f4d92567384e0e338e6acc20957824cd6898fd87"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P004-005",
+              "physical_target": 96,
+              "printed_target": "80-13",
+              "title_en": "Tread Settings—2WD Adjustable Front Axle",
+              "raw_title": "Tread Settings—2WD Adjustable Front Axle",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "6719bcee43cbcaf6a9798492801cb36e2f07e666491308192e24f923a0b66520",
+                "afe493e28a431a931a4f9f80d5d7a7a12a70d89317da33dcdcd97a41c537c7ea"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P004-006",
+              "physical_target": 100,
+              "printed_target": "80-17",
+              "title_en": "Calculate Tire Combinations",
+              "raw_title": "Calculate Tire Combinations",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "8b3ff74c06ca3e4fe191ab09637d4e129cb2c1d6fa53fcae9f37286d4fc1e185",
+                "04428f4d7fc889b7ac10b547a713b548b514d3cad3de8cb3c36003ed09e89225"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P004-007",
+              "physical_target": 106,
+              "printed_target": "90-2",
+              "title_en": "Adjusting Seat (Mechanical Suspension— 5EL—OOS)",
+              "raw_title": "Adjusting Seat (Mechanical Suspension— 5EL—OOS)",
+              "chapter": "Operator Station Operation",
+              "original_chapter": "Operator Station Operation",
+              "raster": [
+                "f6158989b9dd678c046793e08a7666f3e7842d86b6f7c0fbf02210edddb6cfab",
+                "ccc3d83cebdd34294d06ae291858d627957898429dd4ebee71db83ef6b24343c",
+                "5c41da476fb4c1ee7bf27660f8e71239aec115bc141f3087558a4bc3a85a0ab2"
+              ]
+            }
+          ],
+          "fully_split": true
+        },
+        "5": {
+          "original_rows": 83,
+          "already_archived": 69,
+          "entries": [
+            "KB-JD-OMTR133714-I5-DIR-R-P005-001",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-002",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-003",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-004",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-005",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-006",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-007",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-008",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-009",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-010",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-011",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-012",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-013",
+            "KB-JD-OMTR133714-I5-DIR-R-P005-014"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-001",
+              "physical_target": 120,
+              "printed_target": "200A-3",
+              "title_en": "Diesel Engine Oil — Non-Emissions Certified and Certified Tier 1 and Stage I",
+              "raw_title": "Diesel Engine Oil — Non-Emissions Certifiedi and Certified Tier 1 and Stage I",
+              "chapter": "Fuels, Lubricants, and Coolants",
+              "original_chapter": "Fuels, Lubricants, and Coolants",
+              "raster": [
+                "434b10603f1ec7ab6a42d8b7197cb531966bd8a7e701b9ec742794e6917b5d9c",
+                "ea04d5f93a1c30b4323206e29dc6a4d9ae54e94e224101400945251e00206af3",
+                "b32e176cc6fc0e1d543cf66b9e61969252289194f103124c69f350bcf0eb1b5a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-002",
+              "physical_target": 121,
+              "printed_target": "200A-4",
+              "title_en": "Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III",
+              "raw_title": "Diesel Engine Break-In Oil — Non-Emissionsii Certified and Certified Tier 1, Tier 2, Tier 3, Stage I, Stage II, and Stage III",
+              "chapter": "Fuels, Lubricants, and Coolants",
+              "original_chapter": "Fuels, Lubricants, and Coolants",
+              "raster": [
+                "6965f3949b2aa0c221676ca18fe56936dbe8ca4f2b3fef3b6a546c6ce1ed90c5",
+                "2c4ccdc88e2b73e8683d9ad6dcffa09ed941a8f152b2a496a7f083d7e777f3ad",
+                "7e1b97591c1a6f023444a4e90b7cb1beeccfee33c3c48f2c4712ce0e46df5036",
+                "a14dd54ed911f87b8961b8b46085554b71116ea920dc19cb9bcc6c50bfb946b1"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-003",
+              "physical_target": 123,
+              "printed_target": "200A-6",
+              "title_en": "Testing Diesel Fuelf",
+              "raw_title": "Testing Diesel Fuelf",
+              "chapter": "Fuels, Lubricants, and Coolants",
+              "original_chapter": "Fuels, Lubricants, and Coolants",
+              "raster": [
+                "c937e5db56e0e1ebd85c14e870753b3ae3e66afb85dacc053ca98f6af1b9c757",
+                "888cdd2d47eb4a7282b73072d54aed50909cc7a7f2ce017969ae5bd9b1a19c5d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-004",
+              "physical_target": 128,
+              "printed_target": "210-1",
+              "title_en": "Check Hoses and Clamps",
+              "raw_title": "Check Hoses and Clamps",
+              "chapter": "Controls and Instruments Maintenance",
+              "original_chapter": "Controls and Instruments Maintenance",
+              "raster": [
+                "0c06dd38901db139001d95894bb2c4e9744d7497d6a26840042ddde4da631426",
+                "ba5670ad23592818c67481a1d56a2737affa3aaf58c30c9a1accc36b86c9b490"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-005",
+              "physical_target": 133,
+              "printed_target": "230-1",
+              "title_en": "Engine Cooling System Components",
+              "raw_title": "Maintenance Engine Cooling System Components",
+              "chapter": "Air Intake, Fuel, Coolant, and Exhaust Maintenance",
+              "original_chapter": "Air Intake, Fuel, Coolant, and Exhaust Maintenance",
+              "raster": [
+                "ddcff264f137732992fa8a29d81dab80ac3d01daf449751a0829041dd07e63f4",
+                "830fd447201678818624b4a7d0082b0b8e51acbb491693bba02c4e514ed406f1",
+                "7147f09ecf81dd64cf29ce784805470869da23e1f1236dd6164f65495ddbc7fe"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-006",
+              "physical_target": 142,
+              "printed_target": "230-10",
+              "title_en": "Cleaning Filter Screens, Radiator or Oil Cooler",
+              "raw_title": "Cleaning Filter Screens, Radiator or Oil Cooler",
+              "chapter": "Air Intake, Fuel, Coolant, and Exhaust Maintenance",
+              "original_chapter": "Air Intake, Fuel, Coolant, and Exhaust Maintenance",
+              "raster": [
+                "c6c111faf4d5b35ccf4f32b99a6a612dab2edb137ce4934f8dfe4a0ef246f7c3",
+                "08c9abe61dc36509137815b0ce3bdff420709d2e8841f1d9036ba5d1f7defcf0",
+                "3fd58954e3bb776fc7a6b7d41998b861470d24c9bf2e523075e2d3b9ee857999"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-007",
+              "physical_target": 143,
+              "printed_target": "240-1",
+              "title_en": "Check and Replace Alternator/Fan Belt",
+              "raw_title": "Check and Replace Alternator/Fan Belt",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "b8889292d513b47784ee789699abbcbac5fdffc04dffb3583300fe23f43453b5",
+                "f36e24801b720044afc3d09110f679edb6099a5e6adbd929a36536690242cc11"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-008",
+              "physical_target": 145,
+              "printed_target": "240-3",
+              "title_en": "Observe Electrical System Service Precautions",
+              "raw_title": "Observe Electrical System Service Precautions",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "6de18f581ced08884db7b3dccded79479683089c526a241725ebc46052761017",
+                "fb33605a83d8cc97d96366032b2278bd541f40004c675ad68ea6c842d0a8928c",
+                "57176f3188ce5b85c35d5deec3299626998cdceceb5e7e0de1657cd5682d30cc"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-009",
+              "physical_target": 148,
+              "printed_target": "240-6",
+              "title_en": "Locate Fusible Link",
+              "raw_title": "Locate Fusible Link",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "f625ec5d1e9a7fe51ffe2f2e7b91d1cd2e346af5bc33e684b1037f1ca715c9b7",
+                "a5e7aff0df2d17a0ea96c51501704010f2883920176db9524036e66df303957f"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-010",
+              "physical_target": 151,
+              "printed_target": "240-9",
+              "title_en": "Headlights Adjust",
+              "raw_title": "Headlights Adjust",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "231f772ab21f4d894d811ef046e35ae33946cb3d654035e2ce88c95573ed1f11",
+                "02348d01bb6e8875f12df88240a5872fda1ad2445166f560f43ba1e6e5c04536",
+                "1d2c6913d36c5e059587bbffd0bcab739abb4b3691c97ebf147dfd280bce7094"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-011",
+              "physical_target": 151,
+              "printed_target": "240-9",
+              "title_en": "Headlights — Replacing Bulb",
+              "raw_title": "Replacing Bulb",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "c265d994989fada86413e3d6107c1b2d465b551091fe71bd3e663f7a3b89a2a0",
+                "478b68b5371b853cb4583df79d19514658283dbacdc6716f098f43c612eeb945"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-012",
+              "physical_target": 152,
+              "printed_target": "240-10",
+              "title_en": "Replace Hazard Light Bulbs",
+              "raw_title": "Replace Hazard Light Bulbs",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "24adc153722112f33723a2e481a8953dfed93ca67d3e3d497d78c54b9f5527a2",
+                "9d2846a1dc0339f241dc1147fe68e0830befa1e8cfaeecb605107e816ee5084e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-013",
+              "physical_target": 158,
+              "printed_target": "250B-3",
+              "title_en": "Change Planetary Housing Oil",
+              "raw_title": "Change Planetary Housing Oil",
+              "chapter": "MFWD and Front Axle Maintenance",
+              "original_chapter": "MFWD and Front Axle Maintenance",
+              "raster": [
+                "dccf0a3f5043e14821dd5c037e6b02204ee6c3dcfe826f0414f642f9949a4f86",
+                "de6b76f98420e7cc8f61acb9e433d08c93181705319887a8736607e6e8fef948"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P005-014",
+              "physical_target": 161,
+              "printed_target": "250D-1",
+              "title_en": "Adjust PTO Clutch Actuator Rod",
+              "raw_title": "Adjust PTO Clutch Actuator Rod",
+              "chapter": "Power Take Off (PTO) Maintenance",
+              "original_chapter": "Power Take Off (PTO) Maintenance",
+              "raster": [
+                "42f22ec58d38173fb680d0630a0c55d90034017b8afbb329516303e4c39fd3ab",
+                "75b9e7b1d564b8b5224e54ffdc50c92c43e085d625a7b0276683c1287aeefc0b"
+              ]
+            }
+          ],
+          "fully_split": true
+        },
+        "6": {
+          "original_rows": 69,
+          "already_archived": 62,
+          "entries": [
+            "KB-JD-OMTR133714-I5-DIR-R-P006-001",
+            "KB-JD-OMTR133714-I5-DIR-R-P006-002",
+            "KB-JD-OMTR133714-I5-DIR-R-P006-003",
+            "KB-JD-OMTR133714-I5-DIR-R-P006-004",
+            "KB-JD-OMTR133714-I5-DIR-R-P006-005",
+            "KB-JD-OMTR133714-I5-DIR-R-P006-006",
+            "KB-JD-OMTR133714-I5-DIR-R-P006-007"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P006-001",
+              "physical_target": 183,
+              "printed_target": "300A-3",
+              "title_en": "DID and RID Mode",
+              "raw_title": "DID and RID Mode",
+              "chapter": "On-Board Diagnostics",
+              "original_chapter": "On-Board Diagnostics",
+              "raster": [
+                "ada9573647edf8e86b6edac825c44af9b94191ab964e2cfd327235df89fb652a",
+                "ab860170dba2392559b3ea16ef9342aaee3944b032e7aeabf93f2edcbb8f49bb"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P006-002",
+              "physical_target": 185,
+              "printed_target": "400-1",
+              "title_en": "Machine Specifications — Fuel System",
+              "raw_title": "Machine Specifications — Fuel Systemi",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "442842ecd7cefbf69272535799216a0e379206a96b395fb6fb2c26edb3cc7cdd",
+                "123f2ffd34e1a08c08f1d4646ec34529d954bdb06156d70bf30275000682cb02"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P006-003",
+              "physical_target": 185,
+              "printed_target": "400-1",
+              "title_en": "Machine Specifications — Electrical System",
+              "raw_title": "Machine Specifications — Electrical Systemi",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "7bc8297b3a0e294421f9d48c472f752ecf69b41a7ce211f16ce5ea1abc1f5513",
+                "cf1e9596a434c46aabac4f46269702398c624b5b2f1c1c3aacd412c0f0740863"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P006-004",
+              "physical_target": 186,
+              "printed_target": "400-2",
+              "title_en": "Machine Specifications — Hydraulic System",
+              "raw_title": "Machine Specifications — Hydraulic Systemi",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "22e1cf96dd9d3fd0009c790966a64154e7eba9c1f02f479734da07ff41ef35fd",
+                "ec909ec60ddb085cef4fdccefc0352e319ae6023d9ab66d8e5ca536cab78a276"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P006-005",
+              "physical_target": 190,
+              "printed_target": "400-6",
+              "title_en": "Estimated Vehicle Speed (TSS), 9 Forward/ 3 Reverse",
+              "raw_title": "Estimated Vehicle Speed (TSS), 9 Forward/ 3 Reverse",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "cd4825d5f553300b962766650f7b29122d7c6ddf85c720bff8a887412eeaafc2",
+                "b3bf76f99f6f7e861cc0f47fdfa06cf3dcc984cebe9d17ba893b98202998ad49",
+                "5a2afa838a5742a99de60dbc9284a5355dbdfff06520ffcbad5ecab4aa28092c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P006-006",
+              "physical_target": 194,
+              "printed_target": "400A-1",
+              "title_en": "Identification Numbers",
+              "raw_title": "Identification Numbersi",
+              "chapter": "Identifications Numbers",
+              "original_chapter": "Identifications Numbers",
+              "raster": [
+                "1dd1132b55746a3e46d398a2395f2aa64580f864a4730380afc41b9efcf8d843",
+                "1c435cf28ed64204dfce3fbe377111517ee3a88d2e295676e217a3cd780b6538"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133714-I5-DIR-R-P006-007",
+              "physical_target": 199,
+              "printed_target": "500-1",
+              "title_en": "First 50 Hour Service Record",
+              "raw_title": "First 50 Hour Service Record",
+              "chapter": "Service Records",
+              "original_chapter": "Service Records",
+              "raster": [
+                "6890662534b1ec9c8d8a876f94f732b83b71f7da9b406d2f400d80cbd62fc622",
+                "0b7d2b5329fbb9c1b804dd6cd7b4a6734036f39ed7d519c92d9e4d9df6524a0e"
+              ]
+            }
+          ],
+          "fully_split": true
+        }
+      }
+    },
+    "SRC-JD-OMTR133718-I5-EXPORT": {
+      "manual_sha256": "28fa5fbdff67a6f1f77cae954aa67280bf52c01eed5088ca84a64169c0a92e5d",
+      "pages": {
+        "3": {
+          "original_rows": 83,
+          "already_archived": 80,
+          "entries": [
+            "KB-JD-OMTR133718-I5-DIR-R-P003-001",
+            "KB-JD-OMTR133718-I5-DIR-R-P003-002",
+            "KB-JD-OMTR133718-I5-DIR-R-P003-003"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P003-001",
+              "physical_target": 45,
+              "printed_target": "10-7",
+              "title_en": "Instrument Cluster (Gauges and Indicator Lights)",
+              "raw_title": "Instrument Cluster (Gauges and Indicator Lights)",
+              "chapter": "Controls and Instruments",
+              "original_chapter": "Controls and Instruments",
+              "raster": [
+                "15158200e51b8184de834f2740d0f58cb59659eb7eb20e79c41094720c3b5bff",
+                "13dee8f8db0249f99e5b8c18b9bd4cf6a45daa1d9e519290774921b0c6d96ebc",
+                "f5d21d97e8c37bde0e041e22dba2f599b7f77f5e53329db873811f1e38ad89d6"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P003-002",
+              "physical_target": 63,
+              "printed_target": "30-1",
+              "title_en": "Fill Fuel Tank",
+              "raw_title": "Operation Fill Fuel Tank",
+              "chapter": "Air Intake, Fuel, Coolant, and Exhaust Operation",
+              "original_chapter": "Air Intake, Fuel, Coolant, and Exhaust Operation",
+              "raster": [
+                "abdb0da577e81250c89b3b8e224b41a6b0b2fe99c7f19c5d3f55de68e55f1696",
+                "878ca6c84c13643557973100dfea9e7036c2ba5865cfc0e1e9ff31017a991a9b",
+                "693cc79d559212aba337cb92e55ed6350b075a99cbed81480a2de2c704813c89"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P003-003",
+              "physical_target": 66,
+              "printed_target": "40-3",
+              "title_en": "Use Worklights Cab",
+              "raw_title": "Use Worklights Cab",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Electrical and Lighting Operation",
+              "raster": [
+                "b4060e3adfd3f4b724eb8b3109f5f72c44d3d4adc99e0aa8c38adc9a945dd731",
+                "2b1aee0528a5fdd358c04e12939f296d43e0705ed3f1679f7c18a720bf736da0"
+              ]
+            }
+          ],
+          "fully_split": true
+        },
+        "4": {
+          "original_rows": 96,
+          "already_archived": 78,
+          "entries": [
+            "KB-JD-OMTR133718-I5-DIR-R-P004-001",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-002",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-003",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-004",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-005",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-006",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-007",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-008",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-009",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-010",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-011",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-012",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-013",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-014",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-015",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-016",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-017",
+            "KB-JD-OMTR133718-I5-DIR-R-P004-018"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-001",
+              "physical_target": 66,
+              "printed_target": "40-3",
+              "title_en": "Use Worklights OOS",
+              "raw_title": "Use Worklights OOS",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "242b4bd74bd6a788cdbfc5379e860a13bc08af3c0edfb303a216ff64cdf48052",
+                "ab12e6654ae279d498f93f0f4d7b30dcc909909164eea3343014c0dd5c6040b1"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-002",
+              "physical_target": 67,
+              "printed_target": "40-4",
+              "title_en": "Adjust Worklights — OOS",
+              "raw_title": "Adjust Worklights — OOS",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "614ad659f9533ce17432d384f779a7779ca2217d04620366de2c6b0d1894095c",
+                "9162b7fdda0bd87a6422d00f58f0fa6960af77fa7ab0ac687901cd14a56b6e77"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-003",
+              "physical_target": 67,
+              "printed_target": "40-4",
+              "title_en": "Adjust Worklights — Cab",
+              "raw_title": "Adjust Worklights — Cab",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "6d44ca87a5f2cf9b43d7a2e8d91b8e2e2ca7e7949954f56ea8db9518cb5fca8f",
+                "2dd52ca9106dd2e161a3fb48384d16b0f8f5b8ca19184e5bbc4bb62b2b579972"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-004",
+              "physical_target": 67,
+              "printed_target": "40-4",
+              "title_en": "Use Warning Lights",
+              "raw_title": "Use Warning Lights",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "af07854cbb224d200e70260be512af40161cdd9a106a3537b1f30bdca49f40a8",
+                "2dd52ca9106dd2e161a3fb48384d16b0f8f5b8ca19184e5bbc4bb62b2b579972"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-005",
+              "physical_target": 68,
+              "printed_target": "40-5",
+              "title_en": "Use Turn Signals",
+              "raw_title": "Use Turn Signals",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "b0d55edf2f9e4ab5aeabdbeb30f5ef0297b42c6138333a64db8950e3b5102ac9",
+                "1acecb4fcbf2527df53e0ac4a5bf73f42a172aa6f3966ab7e798f5d5cc388e15"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-006",
+              "physical_target": 71,
+              "printed_target": "40-8",
+              "title_en": "Use Clearance Lights",
+              "raw_title": "Use Clearance Lights",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "35ce2b5f2855f626a029e66fe3428ca5fab785552d628085989f5b2cf7e17bc3",
+                "fdc85a1e59593f22993ea2609f0fc35cf14f0b62d7719dcc9ace7981faed30de"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-007",
+              "physical_target": 71,
+              "printed_target": "40-8",
+              "title_en": "Operate Beacon Light (If Equipped)",
+              "raw_title": "Operate Beacon Light (If Equipped)",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "4ebe341db8859744c8ee006a619f3b3e6d0be167889c5b4713012d8e35bef64b",
+                "806bd32e9b737c306efe2f4ea1a7ae734a5cfa3d0a5871d18e3ba2839b9ace34"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-008",
+              "physical_target": 72,
+              "printed_target": "40-9",
+              "title_en": "Use Dome Light",
+              "raw_title": "Use Dome Light",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "14906f314507e2abc68b32fd54ca6b4a98d962c76c33944877c49f15d576fa53",
+                "85329cd3bd0c41301a2fd4ac49118167d3590c2f63f6ec04485afa5177d1af71"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-009",
+              "physical_target": 72,
+              "printed_target": "40-9",
+              "title_en": "Use Control Illumination Light",
+              "raw_title": "Use Control Illumination Light",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "89b7585ecc42005a638a6e2562801d283b64aae2e6d4b97a4f8ccc99ea125e8f",
+                "85329cd3bd0c41301a2fd4ac49118167d3590c2f63f6ec04485afa5177d1af71"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-010",
+              "physical_target": 72,
+              "printed_target": "40-9",
+              "title_en": "7-Pin Connector Outlet",
+              "raw_title": "7-Pin Connector Outlet",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "f23de16192580a2f8bf50c5d1306eefdc3001f3183516feb3ab059e5667e57ba",
+                "d496970a7ef48d8d791586ca7e3e0a6a71024dd57e64a3c71d36af8d0d0817b7"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-011",
+              "physical_target": 73,
+              "printed_target": "40-10",
+              "title_en": "Accessory Electrical Outlet",
+              "raw_title": "Accessory Electrical Outlet",
+              "chapter": "Electrical and Lighting Operation",
+              "original_chapter": "Continued on next page",
+              "raster": [
+                "192aa4ee39cf42e566dd1bbd202ecf973ec3c802955830a5fd18e2fb7bef910d",
+                "68731d4292fac313220463d624fbf67857639647594666beabdb8200857b3e55"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-012",
+              "physical_target": 75,
+              "printed_target": "50A-1",
+              "title_en": "Operate Transmission—TSS",
+              "raw_title": "Operate Transmission—TSS",
+              "chapter": "Transmission Operation",
+              "original_chapter": "Transmission Operation",
+              "raster": [
+                "9456448a87cdf08f0753ec949f88970b0c7f177b8c9c8ebef16f7e02d1184cf6",
+                "909cb00bb09e586c29555130a92fae3da020e5441add2e82c206e23060f95077"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-013",
+              "physical_target": 79,
+              "printed_target": "50A-5",
+              "title_en": "Creeper Operation (If Equipped)",
+              "raw_title": "Creeper Operation (If Equipped)",
+              "chapter": "Transmission Operation",
+              "original_chapter": "Transmission Operation",
+              "raster": [
+                "910fa196fdf55ec218d2cd9994bce1a87ccc69b5f43e0bad9e6d25fee61caa06",
+                "d27381ef66ccc211951c11a7a8b03f09399274bd6ecd9ebcb5c1a20668e0bdad"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-014",
+              "physical_target": 117,
+              "printed_target": "80-9",
+              "title_en": "Tighten Fastener—Rear Axle",
+              "raw_title": "Tighten Fastener—Rear Axle",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "b9bd39640bc493e082970a1fea67fa5b03a02a465b2db8cc5c1e66b525946071",
+                "c4bc662b7695a991b9e4f448517c2d92a6a291cd92114c8d7a0cbe74f9ba5154"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-015",
+              "physical_target": 118,
+              "printed_target": "80-10",
+              "title_en": "Tighten Fastener—High Crop Front Axle",
+              "raw_title": "Tighten Fastener—High Crop Front Axle",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "54b4e6ac6b5e3555585b6b267382fe078b53aae610c91645983197d58d19c82a",
+                "e8796554f0895e39b0d7f144bc9e978773718ea1091c52c98c89f5e4320a7536"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-016",
+              "physical_target": 118,
+              "printed_target": "80-10",
+              "title_en": "Tighten Fastener—High Crop Rear Axle",
+              "raw_title": "Tighten Fastener—High Crop Rear Axle",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "5715ee96f5b1d69ec4b7d48038b4aa1b3ee592cd3cd783a43ec967b89c9ec389",
+                "e8796554f0895e39b0d7f144bc9e978773718ea1091c52c98c89f5e4320a7536"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-017",
+              "physical_target": 122,
+              "printed_target": "80-14",
+              "title_en": "Tread Settings—2WD Adjustable Front Axle",
+              "raw_title": "Tread Settings—2WD Adjustable Front Axle",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "a25dc927d07257d0db55218a7ec7691a793df95912250af50da84af27df6de9d",
+                "f6750e7cfb2eb28e984c01be647b35f6a0c9eb157cb6e8f5e0a2f756c62c463e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P004-018",
+              "physical_target": 126,
+              "printed_target": "80-18",
+              "title_en": "Calculate Tire Combinations",
+              "raw_title": "Calculate Tire Combinations",
+              "chapter": "Wheels and Tires Operation",
+              "original_chapter": "Wheels and Tires Operation",
+              "raster": [
+                "520c107a7ec55ef5a8335db2691892c10d0d7840d93cba1bd6dd7fd5f70a1ba5",
+                "1e2963fbf0e2d93108b863ab33ed73dc8a5d8e9e951cd6034523dd94decea7de"
+              ]
+            }
+          ],
+          "fully_split": true
+        },
+        "5": {
+          "original_rows": 92,
+          "already_archived": 83,
+          "entries": [
+            "KB-JD-OMTR133718-I5-DIR-R-P005-001",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-002",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-003",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-004",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-005",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-006",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-007",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-008",
+            "KB-JD-OMTR133718-I5-DIR-R-P005-009"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-001",
+              "physical_target": 130,
+              "printed_target": "80B-1",
+              "title_en": "Ag Precision Technology (If Equipped)",
+              "raw_title": "Ag Precision Technology (If Equipped)",
+              "chapter": "Additional Equipment",
+              "original_chapter": "Additional Equipment",
+              "raster": [
+                "238b9a48469a1bf9620881fca3c26ff748b04e8ad12e4929333d727954953684",
+                "fc8af0348bace3acda0997b6a6ed8df4aa9ca08d76560af9faaa0b2f4e557542"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-002",
+              "physical_target": 133,
+              "printed_target": "90-3",
+              "title_en": "Adjusting Seat (Air Suspension—Cab)",
+              "raw_title": "Adjusting Seat (Air Suspension—Cab)",
+              "chapter": "Operator’s Station",
+              "original_chapter": "Operator’s Station",
+              "raster": [
+                "6d14827a2e78044d17e18b8a263cd0d91e522ebd3b55ed6e1caaef1205caf445",
+                "d8124625cf7d35d3cd3d28ef1a094f319b93d1b62457aed3d48d95e06880f07d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-003",
+              "physical_target": 133,
+              "printed_target": "90-3",
+              "title_en": "Adjusting Seat (Mechanical Suspension— Cab)",
+              "raw_title": "Adjusting Seat (Mechanical Suspension— Cab)",
+              "chapter": "Operator’s Station",
+              "original_chapter": "Operator’s Station",
+              "raster": [
+                "8fe9c8a030ffeb8398059e16d6a6839a1e82e2febb7b10a8057c671d07411e0b",
+                "5c15f99607a94c204b65d50e8dd2fcf844eb29f3d0a77566e6e27ed7c658e7a5",
+                "d8124625cf7d35d3cd3d28ef1a094f319b93d1b62457aed3d48d95e06880f07d"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-004",
+              "physical_target": 134,
+              "printed_target": "90-4",
+              "title_en": "Adjusting Seat (Mechanical Suspension— OOS)",
+              "raw_title": "Adjusting Seat (Mechanical Suspension— OOS)",
+              "chapter": "Operator’s Station",
+              "original_chapter": "Operator’s Station",
+              "raster": [
+                "db7a41c842d6d96ddf78d619e63313057f78bbc9d8c84e40f3098df8cac13268",
+                "be6927c773ca572fae2f1f4a229f1ba3a5514de5c9e5a72faa1ab4afe9c281ed",
+                "871fd7ade6c2dd6a1d7095aca8f3995141752a087714e0f955ed57084482ffb9"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-005",
+              "physical_target": 134,
+              "printed_target": "90-4",
+              "title_en": "Adjusting Seat (Mechanical Suspension— 5EL—OOS)",
+              "raw_title": "Adjusting Seat (Mechanical Suspension— 5EL—OOS)",
+              "chapter": "Operator’s Station",
+              "original_chapter": "Operator’s Station",
+              "raster": [
+                "890cf83804f399db0581fcb6f32af890c4fccb27ba9379806220cb752ffc6284",
+                "8386c2606cebb6cc90082db506ec1b26fdbd34cd7f340c000bffe905db870698",
+                "871fd7ade6c2dd6a1d7095aca8f3995141752a087714e0f955ed57084482ffb9"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-006",
+              "physical_target": 135,
+              "printed_target": "90-5",
+              "title_en": "Adjusting Seat (Mechanical Suspension with Lumbar Support—OOS)",
+              "raw_title": "Adjusting Seat (Mechanical Suspension with Lumbar Support—OOS)",
+              "chapter": "Operator’s Station",
+              "original_chapter": "Operator’s Station",
+              "raster": [
+                "e3a985c71998684a1d68a0baf8b0a07f2176d71a314f02839adc59d93bff9128",
+                "fb776edd1a1dc022a04901c5fc39f4e97a44c01472115d1e662e289979ea00ed",
+                "6b80467f638f90cd0d1f190141cf8cf992a7b66a0625f29a31933c251a9b5b31"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-007",
+              "physical_target": 138,
+              "printed_target": "90-8",
+              "title_en": "Interior Rearview Mirror and Sun Visor",
+              "raw_title": "Interior Rearview Mirror and Sun Visor",
+              "chapter": "Operator’s Station",
+              "original_chapter": "Operator’s Station",
+              "raster": [
+                "cbc065a1502c6c3e394c0a485ba2966b42cee82f4f587f0aa673ac7f6ae04356",
+                "9aefe3671be899ded2bee022e4c021814917e74ce733b225e8c01e25084f5b0b"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-008",
+              "physical_target": 161,
+              "printed_target": "200A-7",
+              "title_en": "Testing Diesel Fuelf",
+              "raw_title": "Testing Diesel Fuelf",
+              "chapter": "Fuels, Lubricants, and Coolants",
+              "original_chapter": "Fuels, Lubricants, and Coolants",
+              "raster": [
+                "4af61343e9162479ceaeceab9afdc788e9e84a7bdaab6af13d71aefbee36afd7",
+                "df8448790b3623ad70cb4c74be1b86880801b98b6464d5e121116062d817f40a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P005-009",
+              "physical_target": 172,
+              "printed_target": "230-1",
+              "title_en": "Engine Cooling System Components",
+              "raw_title": "Maintenance Engine Cooling System Components",
+              "chapter": "Air Intake, Fuel, Coolant, and Exhaust Maintenance",
+              "original_chapter": "Air Intake, Fuel, Coolant, and Exhaust Maintenance",
+              "raster": [
+                "04f6fd3eee3610351bc8b62088127dd0536eb033fc9a265456944b3378649b08",
+                "9304f276ba16c76efc82160fd0404bcf0ca672b6872961243930be04f6f364d7",
+                "3f7ff255178af563c9136d68da107390155f5f8953048223b14bff37789be466"
+              ]
+            }
+          ],
+          "fully_split": true
+        },
+        "6": {
+          "original_rows": 78,
+          "already_archived": 61,
+          "entries": [
+            "KB-JD-OMTR133718-I5-DIR-R-P006-001",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-002",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-003",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-004",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-005",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-006",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-007",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-008",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-009",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-010",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-011",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-012",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-013",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-014",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-015",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-016",
+            "KB-JD-OMTR133718-I5-DIR-R-P006-017"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-001",
+              "physical_target": 190,
+              "printed_target": "240-8",
+              "title_en": "Locate Fusible Link",
+              "raw_title": "Locate Fusible Link",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "bfc378e4313cd8ab9019b379b1a2ba2120c767b2414fe72c27541309c07a328a",
+                "990da07a049723a172322e1cdf119dc3ddb968d3f38a3d11a4082fc5c5af6d34"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-002",
+              "physical_target": 190,
+              "printed_target": "240-8",
+              "title_en": "Load Center Fuses and Relays – OOS (TSS Transmission)",
+              "raw_title": "Load Center Fuses and Relays – OOS (TSS Transmission)",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "dd7c60c84761e947148320012703a6dfa3c3eada45934ab03d68d5c0b2c72b30",
+                "1e0bd01ffefc3436e12133b821da3e5c3deb70991440e5c0de33592e3c584548",
+                "0efa97cb8bad0fe88d4de63c0b707de0dfb983ba8de53cbabe240f4c3128e62f"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-003",
+              "physical_target": 191,
+              "printed_target": "240-9",
+              "title_en": "Load Center Fuses and Relays—OOS (PR Transmission)",
+              "raw_title": "Load Center Fuses and Relays—OOS (PR Transmission)",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "24ef370884f9197a5a0e60d6d3bd6d4e2f332677fedc924d7d4c670d00888ad3",
+                "98220a26f67243929cc3de6a399706f9cbb6f2dd7b00ca9a73a2e06a0eada3ce",
+                "fedba4e61af68a38c7b53739c8454d461ed97de0a9214ba924e2f2e903ad5337"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-004",
+              "physical_target": 194,
+              "printed_target": "240-12",
+              "title_en": "Load Center Fuses and Relays – Cab (TSS Transmission)",
+              "raw_title": "Load Center Fuses and Relays – Cab (TSS Transmission)",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "4c363effa10e3cbf43d251a7f4256e8a652c316b98856ebcd9084b8cdb1e5a0c",
+                "98220a26f67243929cc3de6a399706f9cbb6f2dd7b00ca9a73a2e06a0eada3ce",
+                "8b66c5bbe98318a421eb895d6ead2ba1fa6bd49bd75c85293d339f079299fb68"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-005",
+              "physical_target": 195,
+              "printed_target": "240-13",
+              "title_en": "Load Center Fuses and Relays—Cab (PR Transmission)",
+              "raw_title": "Load Center Fuses and Relays—Cab (PR Transmission)",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "9dd80241b297e69d93be0d394af0d808bf624e041c1cf25c52e5be92121e8b07",
+                "1994126517bb1e4890117a8c37568d77e805e5ac3f44922eded0b51fb96e7665",
+                "4a464f17acb6edfdc343e064236e4469b95f9ff631384304fe5610bbf4e01eb3"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-006",
+              "physical_target": 197,
+              "printed_target": "240-15",
+              "title_en": "Clean Relays Right Hand Side—OOS (5EL)",
+              "raw_title": "Clean Relays Right Hand Side—OOS (5EL)",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "20081a8dc5a73bdbf09eca5fa3a652621c677459b32b78ff1776f7bbe108069e",
+                "0eb4a0cf99152a4066e9886902b8a9c7be55443355f8a9e56bbd64818965a522"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-007",
+              "physical_target": 199,
+              "printed_target": "240-17",
+              "title_en": "Headlights — Replacing Bulb",
+              "raw_title": "Replacing Bulb",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "35913d15e8145f3f6f5c5b205134a8ec668f3f7a843caed57ef5833f040087ae",
+                "3c55a98590e35d724ff9c7467ba1fb94b0b48dfd5b0f8e67a5db755028b4278e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-008",
+              "physical_target": 200,
+              "printed_target": "240-18",
+              "title_en": "Replace LED Headlight (If Equipped)",
+              "raw_title": "Replace LED Headlight (If Equipped)",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "f910f99e43823dab60825966e6ac7dee4979172d683187c8f84df5d4c1c585d4",
+                "377c2bd952399d53c6e50c0d1a0ca091468835758f544f9800d6e6b9e9d55140"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-009",
+              "physical_target": 201,
+              "printed_target": "240-19",
+              "title_en": "Replace Taillight Bulb—OOS and Cab",
+              "raw_title": "Replace Taillight Bulb—OOS and Cab",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "3129a3cf1e0c23297a5a83758f157cedb260f459173cbc439c1119683ff40aad",
+                "bafd1fa725bb797338b31965727b33b2cab4045becf7c95b73b0a8cd75e02038"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-010",
+              "physical_target": 202,
+              "printed_target": "240-20",
+              "title_en": "Replace Worklight Bulb—OOS",
+              "raw_title": "Replace Worklight Bulb—OOS",
+              "chapter": "Electrical and Lighting Maintenance",
+              "original_chapter": "Electrical and Lighting Maintenance",
+              "raster": [
+                "9674c00c3b93a84d0d4ee9766f2c72d54a9301471e7f937f8c28222537b3e9ad",
+                "0b6204c3968efecbe11bb453510e45449d8b8a8a674050f108e669e623671c9a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-011",
+              "physical_target": 207,
+              "printed_target": "250A-1",
+              "title_en": "Change Transmission-Hydraulic Oil and Filter—TSS Transmission",
+              "raw_title": "Change Transmission-Hydraulic Oil and Filter—TSS Transmission",
+              "chapter": "Transmission Maintenance",
+              "original_chapter": "Transmission Maintenance",
+              "raster": [
+                "d86760a57a9502a7f63b62c6a67b8a43443a18621ef3ea583499cbd99d8fd167",
+                "c5e1172e5d5dbd6b819cc0e2cb8c398d907d974f190299906bc27440838e4ed4",
+                "af8614a0383ca70cedbe7e5102a38e7e94689f26221092465be6e8eac62a776c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-012",
+              "physical_target": 208,
+              "printed_target": "250A-2",
+              "title_en": "Change Transmission-Hydraulic Oil and Filter—PR Transmission",
+              "raw_title": "Change Transmission-Hydraulic Oil and Filter—PR Transmission",
+              "chapter": "Transmission Maintenance",
+              "original_chapter": "Transmission Maintenance",
+              "raster": [
+                "5e961f257849ae66d8a74f16fcb388363644b6c69f6b775240fb8e764e841cea",
+                "8d946353894d2b4a9186e3ef6e00ccf839ea11e461573a7cc604bfc4680b8241",
+                "5147d21960965597fb4c8e4c24bdb24c0b9fc3d6acf6eaacc8d5e97e9456bfb4"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-013",
+              "physical_target": 214,
+              "printed_target": "250C-1",
+              "title_en": "Lubricate Brake Piston",
+              "raw_title": "Lubricate Brake Piston",
+              "chapter": "Differential and Rear Axle Maintenance",
+              "original_chapter": "Differential and Rear Axle Maintenance",
+              "raster": [
+                "1ff128230d235b27c6378b683c8073cb41bb9a250f9bc1c76913876552bafdff",
+                "1c8a8c66bb14766c58a96c35e351412105916ea99dd199bd0c78cf62466a935c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-014",
+              "physical_target": 215,
+              "printed_target": "250D-1",
+              "title_en": "Adjust 540E PTO Throttle Limiter —TSS",
+              "raw_title": "Adjust 540E PTO Throttle Limiter —TSS",
+              "chapter": "Power Take Off (PTO) Maintenance",
+              "original_chapter": "Power Take Off (PTO) Maintenance",
+              "raster": [
+                "77f3d2e819a8a1cf170027f7016c7d6b5b2882933ca685ca3a1da8f20fb4dc5a",
+                "8809970424d549d41a06dfc2d0ff345db6f81142315895d72bc522813ae6679e"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-015",
+              "physical_target": 215,
+              "printed_target": "250D-1",
+              "title_en": "Adjust 540/540E Speed Shift PTO Lever— TSS Cab",
+              "raw_title": "Adjust 540/540E Speed Shift PTO Lever— TSS Cab",
+              "chapter": "Power Take Off (PTO) Maintenance",
+              "original_chapter": "Power Take Off (PTO) Maintenance",
+              "raster": [
+                "ec40fc4e2d5c43efa3c8faff07267cfeabbdd53d81b17b4a42eb37f0cd5144a1",
+                "2942f143bbfdb47d6d6f232968832f94756ca76aa2d77eecd91b985087a7a4f9",
+                "85d679c845a00f277af476fa2e5756afa1b7eb0effa91165c095814678d69fa1"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-016",
+              "physical_target": 216,
+              "printed_target": "250D-2",
+              "title_en": "Adjust 540/540E Speed Shift PTO Lever— TSS OOS",
+              "raw_title": "Adjust 540/540E Speed Shift PTO Lever— TSS OOS",
+              "chapter": "Power Take Off (PTO) Maintenance",
+              "original_chapter": "Power Take Off (PTO) Maintenance",
+              "raster": [
+                "4ffd8be4678b38492c39b901591225944499254c39682c81e785d85b00ae6249",
+                "00dc70bafffd7a62789d613514e7a573e949e939509778e678645322f026e28a",
+                "13cb4c58d4acb728896bb98bd988aee6ae129f9e6eebe43f9120cac96bcd49f1"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P006-017",
+              "physical_target": 220,
+              "printed_target": "260-1",
+              "title_en": "Lubricate Front Axle Wheel Bearings—High Crop 2WD",
+              "raw_title": "Lubricate Front Axle Wheel Bearings—High Crop 2WD",
+              "chapter": "Steering and Brake Maintenance",
+              "original_chapter": "Steering and Brake Maintenance",
+              "raster": [
+                "22d7c63d936445a7e48e60871994af8bebb04d7c908cb55aa6456e75c936549b",
+                "2235aec39434bac786288af4fff8cd9765d4affbef5db878964101e1d9a5eddd",
+                "563c79438ee6918f74a811a48bbb096707f233455072aa607d485d4bc2ef1215"
+              ]
+            }
+          ],
+          "fully_split": true
+        },
+        "7": {
+          "original_rows": 57,
+          "already_archived": 47,
+          "entries": [
+            "KB-JD-OMTR133718-I5-DIR-R-P007-001",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-002",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-003",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-004",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-005",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-006",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-007",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-008",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-009",
+            "KB-JD-OMTR133718-I5-DIR-R-P007-010"
+          ],
+          "anchors": [
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-001",
+              "physical_target": 248,
+              "printed_target": "300A-3",
+              "title_en": "DID and RID Mode",
+              "raw_title": "DID and RID Mode",
+              "chapter": "On-Board Diagnostics",
+              "original_chapter": "On-Board Diagnostics",
+              "raster": [
+                "ab2aafe43dd86774372bc36797c4930925506eb06758e4e545e5a66e4629bdee",
+                "81e273610de3def89eac57ff9cafca3ed86b3c00346700fb0adf63a730ba2a4c"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-002",
+              "physical_target": 250,
+              "printed_target": "400-1",
+              "title_en": "Machine Specifications — Fuel System",
+              "raw_title": "Machine Specifications — Fuel Systemi",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "39abc8efd0c74e50c75713d73117a963bcefeef0bd3e60e62c122282436ad512",
+                "2f70d10154de486daf4b8f868cb4a2e06ca6aa39dcb1a30f249bb09a5cf3cb4a"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-003",
+              "physical_target": 250,
+              "printed_target": "400-1",
+              "title_en": "Machine Specifications — Electrical System",
+              "raw_title": "Machine Specifications — Electrical Systemi",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "fb9f9013e3440be6950b399162903afbd904bac2a95eeb5eff7cfba048561c13",
+                "0303bc0b1f1d2afd59a1db4a56811ef2db056e9bf4568b53e2beb1e05f7618ed"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-004",
+              "physical_target": 251,
+              "printed_target": "400-2",
+              "title_en": "Machine Specifications — Hydraulic System",
+              "raw_title": "Machine Specifications — Hydraulic Systemi",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "24c8e851c9fcea12f3adec1ac0826813d6182fae979df58f7fb23fde030d0a42",
+                "af0ff1051a5e25d6f73d019a678b298adc4ac0ab7ab86a4cd6fcf7e99d830d85"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-005",
+              "physical_target": 257,
+              "printed_target": "400-8",
+              "title_en": "Estimated Vehicle Speed (TSS), 9 Forward/3 Reverse",
+              "raw_title": "Estimated Vehicle Speed (TSS), 9 Forward/3 Reverse",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "e3027c86455db2a2e725849e89173a7362d92f823fd43b27315db064050829cb",
+                "6cd829853db99f0f26b3d66730bdd0906ffe86e0829c8aee8566ca2cb836c449",
+                "3c0cbb7ce4c6c716f19787c721125b339ccfee23e4767a236813d3cc7dd34539"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-006",
+              "physical_target": 258,
+              "printed_target": "400-9",
+              "title_en": "Estimated Vehicle Speed, PR with Creeper",
+              "raw_title": "Estimated Vehicle Speed, PR with Creeperi",
+              "chapter": "Specifications",
+              "original_chapter": "Specifications",
+              "raster": [
+                "ea0b5e8e46bcb065b975d834c4a503edf0ad294ee0ed41daec47b1ff5a1ed2b8",
+                "408f3d2066df5169b45bebb31768c21a3bf90e2b8c6a73c7f428607064735edd"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-007",
+              "physical_target": 261,
+              "printed_target": "400A-1",
+              "title_en": "Serial Numbers",
+              "raw_title": "Serial Numbersi",
+              "chapter": "Identifications Numbers",
+              "original_chapter": "Identifications Numbers",
+              "raster": [
+                "69c7dc48b86bd8f3721025bebad7d6397c8bc180e76396e1a161889bf7342f7c",
+                "2660b8bf91285ef8b033d8a0b509e7113ef51fec567b94b39b58c71922644a44"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-008",
+              "physical_target": 262,
+              "printed_target": "400A-2",
+              "title_en": "Fuel Injection Pump Serial Number Location",
+              "raw_title": "Fuel Injection Pump Serial Number Locationi",
+              "chapter": "Identifications Numbers",
+              "original_chapter": "Identifications Numbers",
+              "raster": [
+                "af4be6acda50f038c618267d4e2b7abe38bad096e113b3e14b944158291e2846",
+                "2d84d063eabdd9f677ea55f81aeff02b1284a4ccaa36133e828e802224268c37"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-009",
+              "physical_target": 263,
+              "printed_target": "400A-3",
+              "title_en": "Air Conditioning (A/C) Compressor Serial Number Location",
+              "raw_title": "Air Conditioning (A/C) Compressor Serial Number Location",
+              "chapter": "Identifications Numbers",
+              "original_chapter": "Identifications Numbers",
+              "raster": [
+                "adff428dbf56439abc2f7391d5e19c5523f760f2d05d000f23111b2d58346d7e",
+                "aa31aac2e1038ed1510ebac28f97ddf0e229d6afc21e581f76aa994e7c3ceb47",
+                "eab50edceb647cf9b891e5a7047e9742652e1bf0ed442da9d7db5812eaf6cd37"
+              ]
+            },
+            {
+              "entry_id": "KB-JD-OMTR133718-I5-DIR-R-P007-010",
+              "physical_target": 264,
+              "printed_target": "400B-1",
+              "title_en": "ROPS Certificate - OOS",
+              "raw_title": "ROPS Certificate - OOSi",
+              "chapter": "Certification and Warranty",
+              "original_chapter": "Certification and Warranty",
+              "raster": [
+                "7606e047743ef2e4dba88b641c6544979fe22c512bd7a4f337501ce86d087e20",
+                "2d8247f9439b6c76fa710884c30379dfefc078a9b8ea24269a201db9840fa0b0"
+              ]
+            }
+          ],
+          "fully_split": true
+        }
+      }
+    }
+  },
+  "agent_checks": {
+    "entries": 92,
+    "tests": 469,
+    "marketCases": 0,
+    "serialCases": 0,
+    "negativeRuntimeScopes": 9,
+    "sameBookExclusions": 0,
+    "counts": {
+      "natural": 469,
+      "exact": 469,
+      "wrongBook": 469,
+      "wrongModel": 469,
+      "wrongEdition": 469,
+      "wrongMarket": 0,
+      "tooEarlySerial": 0
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "5415",
+      "manual": "OMTR133714",
+      "question": "发动机起动前的检查在目录哪一页？",
+      "folio": "20-1",
+      "page": 3,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Before Start the Engine」（发动机起动前的检查）指向印刷第20-1页（PDF物理第43页）。目录章节 Engine Operation。",
+      "source": "限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。 John Deere 5415, 5715 Operator’s Manual, OMTR133714 I5 PDF物理第3页，印刷第i页，原厂目录 Before Start the Engine。 KB-JD-OMTR133714-I5-DIR-R-P003-002"
+    },
+    {
+      "model": "5715",
+      "manual": "OMTR133714",
+      "question": "两驱可调前桥轮距设定在原厂目录哪一页？",
+      "folio": "80-13",
+      "page": 4,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Tread Settings—2WD Adjustable Front Axle」（两驱可调前桥轮距设定）指向印刷第80-13页（PDF物理第96页）。目录章节 Wheels and Tires Operation。",
+      "source": "限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。 John Deere 5415, 5715 Operator’s Manual, OMTR133714 I5 PDF物理第4页，印刷第ii页，原厂目录 Tread Settings—2WD Adjustable Front Axle。 KB-JD-OMTR133714-I5-DIR-R-P004-005"
+    },
+    {
+      "model": "5415",
+      "manual": "OMTR133714",
+      "question": "更换危险警告灯灯泡在原厂目录哪一页？",
+      "folio": "240-10",
+      "page": 5,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Replace Hazard Light Bulbs」（更换危险警告灯灯泡）指向印刷第240-10页（PDF物理第152页）。目录章节 Electrical and Lighting Maintenance。",
+      "source": "限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。 John Deere 5415, 5715 Operator’s Manual, OMTR133714 I5 PDF物理第5页，印刷第iii页，原厂目录 Replace Hazard Light Bulbs。 KB-JD-OMTR133714-I5-DIR-R-P005-012"
+    },
+    {
+      "model": "5715",
+      "manual": "OMTR133714",
+      "question": "首次 50 小时保养记录在原厂目录哪一页？",
+      "folio": "500-1",
+      "page": 6,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「First 50 Hour Service Record」（首次 50 小时保养记录）指向印刷第500-1页（PDF物理第199页）。目录章节 Service Records。",
+      "source": "限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 限约翰迪尔 5415、5715 的 英文出口版操作手册 OMTR133714 I5。5415 自 044000 起，5715 自 042500 起。 按原目录标题及实装配置查找对应正文。 John Deere 5415, 5715 Operator’s Manual, OMTR133714 I5 PDF物理第6页，印刷第iv页，原厂目录 First 50 Hour Service Record。 KB-JD-OMTR133714-I5-DIR-R-P006-007"
+    },
+    {
+      "model": "5076EL",
+      "manual": "OMTR133718",
+      "question": "仪表组的仪表与指示灯在原厂目录哪一页？",
+      "folio": "10-7",
+      "page": 3,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Instrument Cluster (Gauges and Indicator Lights)」（仪表组的仪表与指示灯）指向印刷第10-7页（PDF物理第45页）。目录章节 Controls and Instruments。",
+      "source": "限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。 John Deere 5076E, 5076EL, 5076EH, 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMTR133718 I5 PDF物理第3页，印刷第i页，原厂目录 Instrument Cluster (Gauges and Indicator Lights)。 KB-JD-OMTR133718-I5-DIR-R-P003-001"
+    },
+    {
+      "model": "5090E",
+      "manual": "OMTR133718",
+      "question": "使用敞开式驾驶台型作业灯在原厂目录哪一页？",
+      "folio": "40-3",
+      "page": 4,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Use Worklights OOS」（使用敞开式驾驶台型作业灯）指向印刷第40-3页（PDF物理第66页）。目录章节 Electrical and Lighting Operation。",
+      "source": "限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。 John Deere 5076E, 5076EL, 5076EH, 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMTR133718 I5 PDF物理第4页，印刷第ii页，原厂目录 Use Worklights OOS。 KB-JD-OMTR133718-I5-DIR-R-P004-001"
+    },
+    {
+      "model": "5076E",
+      "manual": "OMTR133718",
+      "question": "室内后视镜与遮阳板在原厂目录哪一页？",
+      "folio": "90-8",
+      "page": 5,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Interior Rearview Mirror and Sun Visor」（室内后视镜与遮阳板）指向印刷第90-8页（PDF物理第138页）。目录章节 Operator’s Station。",
+      "source": "限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。 John Deere 5076E, 5076EL, 5076EH, 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMTR133718 I5 PDF物理第5页，印刷第iii页，原厂目录 Interior Rearview Mirror and Sun Visor。 KB-JD-OMTR133718-I5-DIR-R-P005-007"
+    },
+    {
+      "model": "5076EL",
+      "manual": "OMTR133718",
+      "question": "清洁 5EL 敞开式驾驶台右侧继电器在原厂目录哪一页？",
+      "folio": "240-15",
+      "page": 6,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Clean Relays Right Hand Side—OOS (5EL)」（清洁 5EL 敞开式驾驶台右侧继电器）指向印刷第240-15页（PDF物理第197页）。目录章节 Electrical and Lighting Maintenance。",
+      "source": "限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。 John Deere 5076E, 5076EL, 5076EH, 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMTR133718 I5 PDF物理第6页，印刷第iv页，原厂目录 Clean Relays Right Hand Side—OOS (5EL)。 KB-JD-OMTR133718-I5-DIR-R-P006-006"
+    },
+    {
+      "model": "5090EH",
+      "manual": "OMTR133718",
+      "question": "空调压缩机序列号位置在原厂目录哪一页？",
+      "folio": "400A-3",
+      "page": 7,
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂目录的「Air Conditioning (A/C) Compressor Serial Number Location」（空调压缩机序列号位置）指向印刷第400A-3页（PDF物理第263页）。目录章节 Identifications Numbers。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 限约翰迪尔 5076E、5076EL、5076EH、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR133718 I5。5076E、5076EL、5076EH 自 056500 起。5090E、5090EL、5090EH 自 087000 起。5082E 自 036000 起。 按原目录标题及实装配置查找对应正文。 John Deere 5076E, 5076EL, 5076EH, 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMTR133718 I5 PDF物理第7页，印刷第v页，原厂目录 Air Conditioning (A/C) Compressor Serial Number Location。 KB-JD-OMTR133718-I5-DIR-R-P007-009"
+    }
+  ],
+  "index_check": {
+    "sources": 474,
+    "entries": 75811,
+    "errors": 0
+  },
+  "graph_tests": 5
+}
