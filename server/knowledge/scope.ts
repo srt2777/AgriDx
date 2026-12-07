@@ -128,8 +128,8 @@ export function archiveModelKey(model: string): string {
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
   const normalized = text.normalize('NFKC').toUpperCase()
-    .replace(/\b(\d{4})[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b/g, '$1-$2-$3');
-  return [...new Set(normalized.match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|\d{4}-\d{3}-M\d{1,2}|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+    .replace(/\b(1856)[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b/g, '$1-$2-$3');
+  return [...new Set(normalized.match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|1856-\d{3}-M\d{1,2}|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
 }
 
 export function publicationIdsIn(text: string): string[] {
@@ -209,7 +209,7 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
     ...(chunk.version?.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? []),
   ]))];
   const alternatives = manualReferences.sort((a, b) => b.length - a.length).map(number =>
-    /^\d{4}-\d{3}-M\d{1,2}$/.test(number) ? escapeRegex(number).replace(/-/g, '[ \\t-]+') : escapeRegex(number)
+    /^1856-\d{3}-M\d{1,2}$/.test(number) ? escapeRegex(number).replace(/-/g, '[ \\t-]+') : escapeRegex(number)
   ).join('|');
   indexedManualReference = alternatives ? new RegExp(`${MODEL_TOKEN_START}(?:${alternatives})(?![a-z0-9.\\p{Script=Cyrillic}-])`, 'giu') : undefined;
   const declared = new Set([...chunks.flatMap(declaredModels), ...MODEL_ALIASES.keys(), ...MODEL_ALIASES.values()]);

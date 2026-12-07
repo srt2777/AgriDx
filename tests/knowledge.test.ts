@@ -783,6 +783,7 @@ test('French workshop table uses its printed publication number and correct mode
   const hit = expectEntry(retrieve(lookup, 8, mf398), 'KB-MF-300-1856559M1-FR-P014-016');
   assert.match(hit.text, /6\.5 L/);
   assert.match(hit.locator ?? '', /PDF物理第14页/);
+  assert.deepEqual(resolveScope('MF398 手册里零件号 3405 380 M1 是什么？', mf398).manualNumbers, []);
   assert.ok(!retrieve(lookup.replace('1856 559 M1', '1856 560 M1'), 8, mf398)
     .some(entry => entry.entryId === hit.entryId));
 });
