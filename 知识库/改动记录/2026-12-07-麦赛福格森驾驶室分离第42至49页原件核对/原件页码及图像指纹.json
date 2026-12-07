@@ -1,0 +1,74 @@
+[
+  {
+    "physical": 42,
+    "printed": "2B-2",
+    "page_issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "7ea8a1dd3097eaff1457e5db56bdfc39cba3e1798880a979a484b90addf24a7a",
+    "lines_reviewed": 26,
+    "blank": false
+  },
+  {
+    "physical": 43,
+    "printed": "2B-3",
+    "page_issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "d4e084298a57ff0e504656032f59435ab2ae7700a28d7f980508c35e4c3696b5",
+    "lines_reviewed": 22,
+    "blank": false
+  },
+  {
+    "physical": 44,
+    "printed": "2B-4",
+    "page_issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "0b2612f4af44b18e43912dd6c8207a9757fd4c285b88f3d3d038a41d1f50d089",
+    "lines_reviewed": 29,
+    "blank": false
+  },
+  {
+    "physical": 45,
+    "printed": "2B-5",
+    "page_issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "148736d855046f811ecc489778b6d8f7583da27d8add3e389c694f101ef16993",
+    "lines_reviewed": 27,
+    "blank": false
+  },
+  {
+    "physical": 46,
+    "printed": "2B-6",
+    "page_issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "af93dc17944b8bcee91face70eb3371ae8c369bb75d387408870da7de8f88789",
+    "lines_reviewed": 45,
+    "blank": false
+  },
+  {
+    "physical": 47,
+    "printed": "2B-7",
+    "page_issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "a128344d648be3d1eb4816a492b3955b2b9d10c322c858c6516a67b62c84f322",
+    "lines_reviewed": 6,
+    "blank": false
+  },
+  {
+    "physical": 48,
+    "printed": null,
+    "page_issue": null,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "e8b8ab4c6a8db2e0c4c79ee039136cb01864dd825e402ac8e2b90851764f1413",
+    "lines_reviewed": 1,
+    "blank": true
+  },
+  {
+    "physical": 49,
+    "printed": null,
+    "page_issue": 1,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "raster_sha256": "b93a6e24b97e57bf830173d71a7c0caf98ca9dfcf771cab5d7e746682c5ae8fa",
+    "lines_reviewed": 1,
+    "blank": false
+  }
+]
