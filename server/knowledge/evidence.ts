@@ -16,6 +16,12 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   }
   const fusePosition = /^([A-E](?:1[0-2]|[1-9]))(?:位|格)$/i.exec(term);
   if (fusePosition) return new RegExp(`(?<![a-z0-9])${fusePosition[1]}(?![a-z0-9])`, 'i').test(query);
+  const packageSize = /^(\d+(?:\.\d+)?)(ml|l|g)$/i.exec(term);
+  if (packageSize) {
+    const units = { ml: 'ml|毫升', l: 'l|升', g: 'g|克' };
+    const unit = packageSize[2].toLowerCase() as keyof typeof units;
+    return new RegExp(`(?<![a-z0-9.])${packageSize[1].replace('.', '\\.')}\\s*(?:${units[unit]})(?![a-z0-9])`, 'i').test(query);
+  }
   if (!compactQuery.includes(term)) return false;
   const affirmativeAttachment = /^(?:使用|采用|加装|安装|装有|已装|带|用)(?:iMatch|快挂)$/i.test(term);
   const affirmativeBrakes = /^(?:有|带|装有|配有)(?:制动|刹车)$/.test(term);

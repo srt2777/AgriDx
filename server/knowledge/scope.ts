@@ -232,7 +232,8 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
   shortNumericModelPattern = shortBases.length
     ? new RegExp(`(?:${MODEL_TOKEN_START}${shortWithSuffix}|(?<=${shortIdentity})(?:${shortWithSuffix}|${shortBase}))${MODEL_TOKEN_END}`, 'giu')
     : undefined;
-  modelPatterns = modelPatterns.filter(({ model }) => !/^(?:\d{3}(?:g\d+)?|\d{4})$/.test(model));
+  // MF alone names the manufacturer, even where an imported index lists it as a model.
+  modelPatterns = modelPatterns.filter(({ model }) => model !== 'mf' && !/^(?:\d{3}(?:g\d+)?|\d{4})$/.test(model));
   const modelNames = new Set(indexedModels);
   const faultCodes = chunks.flatMap(chunk => chunk.faultCodes ?? []);
   configureCompactControllerCodes(faultCodes, modelNames);
@@ -393,7 +394,16 @@ function withoutFendtElectricalLabels(text: string): string {
 function modelMentions(text: string): ModelMention[] {
   // Preserve the existing LX2620-LX2620SU grouped alias without merging two identities.
   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
-  const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(sourceText))))
+  // An explicit workshop tool ID is distinct from the MF350 or MF355 tractor.
+  const namedTools = sourceText.replace(
+    /((?:专用工具(?:编号|代号|号)?|工具(?:编号|代号|号)|工装(?:编号|代号|号)|\btool[ \t]*(?:no\.?|number))\s*[:：#]?\s*)((?:MF|MS|PD|KMF|FT)[ \t]*\d{1,4}[A-Z]?(?:-[A-Z0-9]+)?|\d{1,3})(?![a-z0-9-])/gi,
+    (_match, label: string, number: string) => label + ' '.repeat(number.length),
+  );
+  // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
+  const machineText = namedTools
+    .replace(/(?<![a-z0-9])(?:189[14]|3405)(?:[ \t-]*\d{3})[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
+    .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length));
+  const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(machineText))))
     // A complete military lubricant specification is an oil standard, not a tractor model.
     .replace(/\bMIL\p{Pd}L\p{Pd}\d{4,6}[A-Z]?(?![a-z0-9])/giu, match => ' '.repeat(match.length));
   const scanText = readCompactControllerCodes(withoutHydraulicTestPortLabels(readInstalledEngines(identity).identity), true).replace(/-(?=lx\s*\d)/gi, '/')
