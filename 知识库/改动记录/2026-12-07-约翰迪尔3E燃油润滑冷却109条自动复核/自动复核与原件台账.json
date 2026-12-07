@@ -1,0 +1,439 @@
+{
+  "independent_new": 109,
+  "resulting_formal": 65202,
+  "originals": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": {
+      "87": {
+        "physical_page": 87,
+        "printed_page": "200A-1",
+        "render_sha256": "55923485f728f856d7d2e8b83020cfe4d0d08f5044df7d674b8068458dfb8a02"
+      },
+      "88": {
+        "physical_page": 88,
+        "printed_page": "200A-2",
+        "render_sha256": "86c8966a9bf95dd4c10b60a4578628dbd625ae2c6247d5681023c1c41aaab3a0"
+      },
+      "89": {
+        "physical_page": 89,
+        "printed_page": "200A-3",
+        "render_sha256": "721787ee65cd93e00e6980d714336595e0480bac8baff9ebfa092ebe26295ea1"
+      },
+      "90": {
+        "physical_page": 90,
+        "printed_page": "200A-4",
+        "render_sha256": "3f3f3c863d568b6cf51a5d19778b19ccc887768add473a41a3cccb54a698fce7"
+      }
+    },
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": {
+      "78": {
+        "physical_page": 78,
+        "printed_page": "200A-1",
+        "render_sha256": "58eff1d9b3bb3039814704c76f66f6df15db2f71f072dd9c47b7ff3cb7e61a3b"
+      },
+      "79": {
+        "physical_page": 79,
+        "printed_page": "200A-2",
+        "render_sha256": "71a1ce06544df7203f47456e6b150b9a91b30acb1324788d6e9fe10c358d5768"
+      },
+      "80": {
+        "physical_page": 80,
+        "printed_page": "200A-3",
+        "render_sha256": "fb86821decd573b57f521de87f90784d74f9d8977f74536e1d9a1e4b030b3648"
+      },
+      "81": {
+        "physical_page": 81,
+        "printed_page": "200A-4",
+        "render_sha256": "a4298078a48222cde243704297c086e02aa9b684e6e9c5ec2c78ff7f63bb940a"
+      }
+    }
+  },
+  "references": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": {
+      "87": {
+        "primary": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-002",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-003",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-008",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-009",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-010",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-011",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-012",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-013",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-014",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-015",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-016",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-017",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-018",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-025",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-030",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-031",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032"
+        ],
+        "alternate": []
+      },
+      "88": {
+        "primary": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-002",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-003",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-008"
+        ],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-018",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-025",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-032"
+        ]
+      },
+      "90": {
+        "primary": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-003",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-009",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-010",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-014",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-015",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-016",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-017",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-020"
+        ],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-032"
+        ]
+      },
+      "89": {
+        "primary": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-002",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-003",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-008",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-009",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-010",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-011",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-012",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-013",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-014",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-015",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-016",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-017",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-018",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-019",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-020",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-021",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-022",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-023",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-024",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-025",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-026",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-027",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-028",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-029",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-030",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-031",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-032"
+        ],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-008"
+        ]
+      }
+    },
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": {
+      "78": {
+        "primary": [
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P078-001",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P078-002"
+        ],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-002",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-003",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-008",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-009",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-010",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-011",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-012",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-013",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-014",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-015",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-016",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-017",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-018",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-019",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-020",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-021",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-022",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-023",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-024",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-025",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-026",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-028",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-029",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-030"
+        ]
+      },
+      "81": {
+        "primary": [
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-001",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-002",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-003",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-004",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-005",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-006",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-007",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-008",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-009",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-010",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-011",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-012",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-013",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-014",
+          "KB-JD-OMTR158922-27OCT2026-FUELS-P081-015"
+        ],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P087-027",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-018",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-019",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-020"
+        ]
+      },
+      "79": {
+        "primary": [],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-002",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-003",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P088-008",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-008",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-009",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-010",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-011",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-012",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-013",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-014",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-015",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-016",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-017",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-018",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-019",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-020",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-021",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-022",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-023",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-024"
+        ]
+      },
+      "80": {
+        "primary": [],
+        "alternate": [
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-025",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-026",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-027",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-028",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-029",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-030",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-031",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P089-032",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-001",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-002",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-003",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-004",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-005",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-006",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-007",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-008",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-009",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-010",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-011",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-012",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-013",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-014",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-015",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-016",
+          "KB-JD-OMTR158915-27OCT2026-FUELS-P090-017"
+        ]
+      }
+    }
+  },
+  "verified_pages": 8,
+  "shared_references": 88,
+  "completed_pages": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": [
+      "87",
+      "88",
+      "89",
+      "90"
+    ],
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": [
+      "78",
+      "79",
+      "80",
+      "81"
+    ]
+  },
+  "manual_sha256s": {
+    "SRC-JD-OMTR158915-27OCT2026-NA": "9ae6ef8c6eceb23e9abb6fada6fba0af1ae358abe9e9cbea0683071d04325225",
+    "SRC-JD-OMTR158922-27OCT2026-EXPORT": "7a32b5c86dc53f49a43bd0cefc84b39178a294e82973cd9bc11b4797d0081538"
+  },
+  "agent_checks": {
+    "viewRows": 197,
+    "scopes": 458,
+    "results": {
+      "natural": 458,
+      "exact": 458,
+      "otherModel": 458,
+      "earlierSerial": 458,
+      "otherDate": 458,
+      "market": 250,
+      "wrongBookDoesNotQuote": 458
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMTR158915",
+      "text": "原厂手册生物柴油最高掺混多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，北美册按3025E和3032E/3038E分别列出掺混上限，两个段落均为B20，即石油柴油中最多掺20%生物柴油。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3032E, 3038E的原册段落。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第87、88页，印刷第200A-1、200A-2页，200A-1及200A-2 Using Biodiesel Fuel 掺混上限。 KB-JD-OMTR158915-27OCT2026-FUELS-P087-032"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "原厂手册生物柴油最高掺混多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，出口册允许石油柴油中最多混有8%生物柴油，即B8。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限英文出口版OMTR158922，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3038E的原册段落。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第78页，印刷第200A-1页，200A-1 Using Bio-Diesel Fuel 掺混上限。 KB-JD-OMTR158922-27OCT2026-FUELS-P078-002"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "柴油硫含量的上限是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，北美册3032E与3038E段要求只用超低硫柴油ULSD，硫含量最高0.0015%（15 mg/kg）。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3032E, 3038E的原册段落。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第88页，印刷第200A-2页，200A-2 Diesel Fuel (3032E and 3038E) 硫项。 KB-JD-OMTR158915-27OCT2026-FUELS-P088-002"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "柴油硫含量的上限是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，出口册印刷第200A-1页对3038E原印柴油硫含量低于0.5%（5000 mg/kg），此条只代表该出口册版本。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限英文出口版OMTR158922，原印27OCT2026，整机序列号V000001起；本条仅适用3038E的原册段落。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第78页，印刷第200A-1页，200A-1 Diesel Fuel Sulfur content 3038E行。 KB-JD-OMTR158922-27OCT2026-FUELS-P078-001"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "柴油冷滤点应比最低温低多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，燃油要求列CFPP至少比预计最低温低5°C（9°F），或燃油浊点低于最低环境温度。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限英文出口版OMTR158922，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3038E的原册段落。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第78页，印刷第200A-1页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-023"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "油箱加油盖原厂要哪种通气型？",
+      "pass": true,
+      "answer": "这本手册的图表记载，手册说明油箱通过加油盖通气；需替换时原书要求原厂通气型加油盖。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3032E, 3038E的原册段落。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第89页，印刷第200A-3页，Handling and Storing Diesel Fuel 或标注章节 通气加油盖重要提示。 KB-JD-OMTR158915-27OCT2026-FUELS-P089-005"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "柴油浊点是什么意思？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原书定义柴油浊点为蜡开始生成的温度，柴油蜡可堵塞燃油滤芯。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限英文出口版OMTR158922，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3038E的原册段落。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第79页，印刷第200A-2页 KB-JD-OMTR158915-27OCT2026-FUELS-P089-020"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "环境低于0摄氏度时，生物柴油冬季掺混量多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，生物柴油冷季章节列外温低于0°C（32°F）时B5或更低。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3032E, 3038E的原册段落。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第89页，印刷第200A-3页，Biodiesel 低于0°C。 KB-JD-OMTR158915-27OCT2026-FUELS-P089-031"
+    },
+    {
+      "manual": "OMTR158915",
+      "text": "SAE 0W-40发动机机油环境温度范围多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂图TS1691中，SAE 0W-40粘度的预期外温范围为−40至50°C。",
+      "source": "限约翰迪尔北美版 OMTR158915 27OCT2026 原厂操作手册，封面列3025E、3032E、3038E，整机序列号从 V000001 起。 限北美版OMTR158915，原印27OCT2026，整机序列号V000001起；本条仅适用3025E的原册段落。 John Deere 3025E, 3032E, 3038E Operator’s Manual, OMTR158915 27OCT2026 PDF物理第90页，印刷第200A-4页，Engine Oil 图TS1691粘度箭头 0W-40。 KB-JD-OMTR158915-27OCT2026-FUELS-P090-014"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "SAE 0W-40发动机机油环境温度范围多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂图TS1691中，SAE 0W-40粘度的预期外温范围为−40至50°C。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限英文出口版OMTR158922，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3038E的原册段落。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第80页，印刷第200A-3页 KB-JD-OMTR158915-27OCT2026-FUELS-P090-014"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "无毒预混冷却液选什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，出口册列Cool-Gard II PG为首选预混液之一，并用于需要无毒配方时。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限英文出口版OMTR158922，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3038E的原册段落。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第81页，印刷第200A-4页，200A-4 Preferred coolants PG。 KB-JD-OMTR158922-27OCT2026-FUELS-P081-002"
+    },
+    {
+      "manual": "OMTR158922",
+      "text": "二氧化碳原表YD099PNLNV2A的排放测值多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原册发动机家族表的YD099PNLNV2A一行列CO₂测值1048 g/kWh，按实验室代表性发动机测试。车辆发动机家族须独立通过其排放标签核对。",
+      "source": "限约翰迪尔英文出口版 OMTR158922 27OCT2026 原厂操作手册，封面列3025E、3038E，整机序列号从 V000001 起。 限英文出口版OMTR158922，原印27OCT2026，整机序列号V000001起；本条仅适用3025E, 3038E的原册段落。原表所列家族与任何实车是否装用应分别核对。 John Deere 3025E, 3038E Operator’s Manual, OMTR158922 27OCT2026 PDF物理第78页，印刷第200A-1页 KB-JD-OMTR158915-27OCT2026-FUELS-P087-001"
+    }
+  ],
+  "index_errors": 0
+}
