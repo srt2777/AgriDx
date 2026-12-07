@@ -100,6 +100,24 @@ test('MF300 twelve-speed MK II recognizes the printed shim number as a part', as
   assert.match(answer.sourceNote ?? '', /PDF物理第170页.*P170-022/);
 });
 
+test('MF300 twelve-speed Multi-Power cites the actual pressure-test page under its own configuration', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF398' };
+  const header = '请查维修手册 1856 559 M1。';
+  const option = '十二挡Multi-Power变速器';
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const ask = async (text: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: header + text }],
+  }))).diagnosticReply;
+  const directory = await ask(option + '压力试验在哪一页？');
+  assert.match(directory.understanding, /原印指印刷第7E-4页.*正文标题7E-01实际见印刷第7E-6页，PDF物理第177页/);
+  assert.match(directory.sourceNote ?? '', /PDF物理第172页/);
+  assert.ok(resolveScope(option, machine).serviceOptions?.includes('mf300_mkii_12_multi_power'));
+  for (const unspecified of ['十二挡同步MK II变速器', '十二挡变速器，不确定是否是Multi-Power', '十二挡Multi-Power变速器，查7D-03']) {
+    assert.ok(!resolveScope(unspecified, machine).serviceOptions?.includes('mf300_mkii_12_multi_power'), unspecified);
+  }
+});
+
 test('MF300 six-speed shuttle selects the named torque row and cross-section figure', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });
