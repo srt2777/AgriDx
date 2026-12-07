@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-08T07:52:30+08:00",
+  "observedAt": "2026-12-08T07:54:01+08:00",
   "stats": {
     "asOf": "2026-12-08",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 1157,
+    "reviewedDrafts": 1072,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-08T07:52:30+08:00",
+        "observedAt": "2026-12-08T07:54:01+08:00",
         "pagesWithCandidates": 627321,
         "pagesAwaitingRecognition": 12577,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 19364,
-        "pagesWithDraftCitations": 55
+        "pagesWithFormalCitations": 19369,
+        "pagesWithDraftCitations": 50
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-3fb8f144bbd3fae4dc774f189ab7b81b30457871e0837b8bf948925838db2b77.json",
+  "indexAsset": "assets/manual-page-ledger-2d7e473ee69534bbac68e53625c4158907589281cf42e92bad58f084c62e1b3c.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -643,6 +643,14 @@
       "fully_split_pages": 9,
       "formal_source_commit": "5056f902ce100d416a566a01084eb617ea656f57",
       "at": "2026-12-08T07:52:30+08:00"
+    },
+    "mf300-steering-cylinders-85-auto-20261207": {
+      "approved_entries": 85,
+      "alternate_citations": 8,
+      "reference_pages": 5,
+      "fully_split_pages": 5,
+      "formal_source_commit": "bff4396c6ddb999b62f0e329925163ba648b1e48",
+      "at": "2026-12-08T07:54:01+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
