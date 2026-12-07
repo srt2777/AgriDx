@@ -28,6 +28,8 @@ export function equipmentContext(title: string, content: string): string {
 }
 
 const serviceOptions: Record<ServiceOption, string> = {
+  deere_1_family_beacon: '驾驶室已装有旋转警示灯',
+  deere_1_family_cruise: '已装有巡航控制',
   direct_drive: 'Direct Drive',
   autoquad_plus: 'AutoQuad Plus',
   rated_50_kmh: '额定50 km/h',

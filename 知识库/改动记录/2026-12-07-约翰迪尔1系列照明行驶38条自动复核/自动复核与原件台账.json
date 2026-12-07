@@ -1,0 +1,379 @@
+{
+  "entries": 38,
+  "resulting_formal": 70125,
+  "pages": {
+    "SRC-JD-OMTR146366-F6-NA": {
+      "53": {
+        "primary": [
+          "KB-JD-OMTR146366-F6-BODY-P053-008",
+          "KB-JD-OMTR146366-F6-BODY-P053-009",
+          "KB-JD-OMTR146366-F6-BODY-P053-010",
+          "KB-JD-OMTR146366-F6-BODY-P053-011"
+        ],
+        "shared": [
+          "KB-JD-2025R-OMTR153282-K5-P052-001",
+          "KB-JD-2025R-OMTR153282-K5-P052-002",
+          "KB-JD-2025R-OMTR153282-K5-P052-003",
+          "KB-JD-2025R-OMTR153282-K5-P052-004",
+          "KB-JD-2025R-OMTR153282-K5-P052-005",
+          "KB-JD-2025R-OMTR153282-K5-P052-006",
+          "KB-JD-2025R-OMTR153282-K5-P052-007"
+        ],
+        "full": true
+      },
+      "54": {
+        "primary": [
+          "KB-JD-OMTR146366-F6-BODY-P054-001",
+          "KB-JD-OMTR146366-F6-BODY-P054-002",
+          "KB-JD-OMTR146366-F6-BODY-P054-003",
+          "KB-JD-OMTR146366-F6-BODY-P054-004",
+          "KB-JD-OMTR146366-F6-BODY-P054-005",
+          "KB-JD-OMTR146366-F6-BODY-P054-006",
+          "KB-JD-OMTR146366-F6-BODY-P054-007",
+          "KB-JD-OMTR146366-F6-BODY-P054-008"
+        ],
+        "shared": [],
+        "full": true
+      },
+      "55": {
+        "primary": [
+          "KB-JD-OMTR146366-F6-BODY-P055-001",
+          "KB-JD-OMTR146366-F6-BODY-P055-002",
+          "KB-JD-OMTR146366-F6-BODY-P055-003",
+          "KB-JD-OMTR146366-F6-BODY-P055-004",
+          "KB-JD-OMTR146366-F6-BODY-P055-005",
+          "KB-JD-OMTR146366-F6-BODY-P055-006",
+          "KB-JD-OMTR146366-F6-BODY-P055-007",
+          "KB-JD-OMTR146366-F6-BODY-P055-008",
+          "KB-JD-OMTR146366-F6-BODY-P055-009",
+          "KB-JD-OMTR146366-F6-BODY-P055-010",
+          "KB-JD-OMTR146366-F6-BODY-P055-011"
+        ],
+        "shared": [],
+        "full": true
+      },
+      "56": {
+        "primary": [
+          "KB-JD-OMTR146366-F6-BODY-P056-001",
+          "KB-JD-OMTR146366-F6-BODY-P056-002",
+          "KB-JD-OMTR146366-F6-BODY-P056-003",
+          "KB-JD-OMTR146366-F6-BODY-P056-004",
+          "KB-JD-OMTR146366-F6-BODY-P056-005",
+          "KB-JD-OMTR146366-F6-BODY-P056-006",
+          "KB-JD-OMTR146366-F6-BODY-P056-007",
+          "KB-JD-OMTR146366-F6-BODY-P056-008",
+          "KB-JD-OMTR146366-F6-BODY-P056-009",
+          "KB-JD-OMTR146366-F6-BODY-P056-010",
+          "KB-JD-OMTR146366-F6-BODY-P056-011",
+          "KB-JD-OMTR146366-F6-BODY-P056-012",
+          "KB-JD-OMTR146366-F6-BODY-P056-013",
+          "KB-JD-OMTR146366-F6-BODY-P056-014",
+          "KB-JD-OMTR146366-F6-BODY-P056-015"
+        ],
+        "shared": [
+          "KB-JD-OMTR146366-F6-BODY-P055-007"
+        ],
+        "full": true
+      }
+    },
+    "SRC-JD-OMTR146284-F6-NA": {
+      "57": {
+        "primary": [],
+        "shared": [
+          "KB-JD-2025R-OMTR153282-K5-P052-001",
+          "KB-JD-2025R-OMTR153282-K5-P052-002",
+          "KB-JD-2025R-OMTR153282-K5-P052-003",
+          "KB-JD-2025R-OMTR153282-K5-P052-004",
+          "KB-JD-2025R-OMTR153282-K5-P052-005",
+          "KB-JD-2025R-OMTR153282-K5-P052-006",
+          "KB-JD-2025R-OMTR153282-K5-P052-007",
+          "KB-JD-OMTR146366-F6-BODY-P053-008",
+          "KB-JD-OMTR146366-F6-BODY-P053-009",
+          "KB-JD-OMTR146366-F6-BODY-P053-010",
+          "KB-JD-OMTR146366-F6-BODY-P053-011"
+        ],
+        "full": true
+      },
+      "58": {
+        "primary": [],
+        "shared": [
+          "KB-JD-OMTR146366-F6-BODY-P054-001",
+          "KB-JD-OMTR146366-F6-BODY-P054-002",
+          "KB-JD-OMTR146366-F6-BODY-P054-003",
+          "KB-JD-OMTR146366-F6-BODY-P054-004",
+          "KB-JD-OMTR146366-F6-BODY-P054-005",
+          "KB-JD-OMTR146366-F6-BODY-P054-006",
+          "KB-JD-OMTR146366-F6-BODY-P054-007",
+          "KB-JD-OMTR146366-F6-BODY-P054-008"
+        ],
+        "full": true
+      },
+      "59": {
+        "primary": [],
+        "shared": [
+          "KB-JD-OMTR146366-F6-BODY-P055-001",
+          "KB-JD-OMTR146366-F6-BODY-P055-002",
+          "KB-JD-OMTR146366-F6-BODY-P055-003",
+          "KB-JD-OMTR146366-F6-BODY-P055-004",
+          "KB-JD-OMTR146366-F6-BODY-P055-005",
+          "KB-JD-OMTR146366-F6-BODY-P055-006",
+          "KB-JD-OMTR146366-F6-BODY-P055-007",
+          "KB-JD-OMTR146366-F6-BODY-P055-008",
+          "KB-JD-OMTR146366-F6-BODY-P055-009",
+          "KB-JD-OMTR146366-F6-BODY-P055-010",
+          "KB-JD-OMTR146366-F6-BODY-P055-011"
+        ],
+        "full": true
+      },
+      "60": {
+        "primary": [],
+        "shared": [
+          "KB-JD-OMTR146366-F6-BODY-P055-007",
+          "KB-JD-OMTR146366-F6-BODY-P056-001",
+          "KB-JD-OMTR146366-F6-BODY-P056-002",
+          "KB-JD-OMTR146366-F6-BODY-P056-003",
+          "KB-JD-OMTR146366-F6-BODY-P056-004",
+          "KB-JD-OMTR146366-F6-BODY-P056-005",
+          "KB-JD-OMTR146366-F6-BODY-P056-006",
+          "KB-JD-OMTR146366-F6-BODY-P056-007",
+          "KB-JD-OMTR146366-F6-BODY-P056-008",
+          "KB-JD-OMTR146366-F6-BODY-P056-009",
+          "KB-JD-OMTR146366-F6-BODY-P056-010",
+          "KB-JD-OMTR146366-F6-BODY-P056-011",
+          "KB-JD-OMTR146366-F6-BODY-P056-012",
+          "KB-JD-OMTR146366-F6-BODY-P056-013",
+          "KB-JD-OMTR146366-F6-BODY-P056-014",
+          "KB-JD-OMTR146366-F6-BODY-P056-015"
+        ],
+        "full": true
+      }
+    }
+  },
+  "originals": {
+    "OMTR146366": {
+      "sha256": "6e1b2f58bbfa2ac0c1deca43d4fe74c3c91b97cbca13ab937a40e50213ec7ace",
+      "models": [
+        "1R 25"
+      ],
+      "pages": {
+        "40-1": {
+          "physical": 53,
+          "render_sha256": "765d25215b64deb1b6631766230ebc56ce0bab46ae50418744a78faeb848fe71",
+          "native_sha256": "e20399dc6436b1a7e7280629906fd15df64ce5fab19c7c43c74fb805821b68db"
+        },
+        "40-2": {
+          "physical": 54,
+          "render_sha256": "60d97d7f10af5f5266f5a02ebc35de25fe45076ceda4f0752c3401f12d107d64",
+          "native_sha256": "f665fb16f504bc613a51ce713405287521e1a494776514ed65af972d5b6c7ed5"
+        },
+        "50-1": {
+          "physical": 55,
+          "render_sha256": "9f282de18b895edfcc8c9962adaaea853bc6ab77d36eb3263384ac31b5216cc0",
+          "native_sha256": "86c1aedd00537fb1d95e17938b1da1a28c79d738add114c347b421f6a59156c2"
+        },
+        "50A-1": {
+          "physical": 56,
+          "render_sha256": "3511b564b52b10743c46fa9660ac54ec42aa03019e8dd0ff08a0544db8d53579",
+          "native_sha256": "a91fa7d865ddc5cfd358679d86f4a0803faf4fbf97640ac69177cb519f9a0a1f"
+        }
+      },
+      "first": 53
+    },
+    "OMTR146284": {
+      "sha256": "6271cc021cdd7cfe05dea86c2e17b655e400763e1cf780cc65bc04713ebd947c",
+      "models": [
+        "1E 23",
+        "1M 25"
+      ],
+      "pages": {
+        "40-1": {
+          "physical": 57,
+          "render_sha256": "1dd665031d95f6393ee532a4b8c6f67d54e5b8c738803a67a4526587ac889e01",
+          "native_sha256": "e6756f3a403bff0ff33d9a6a5725ba640a74867a2cb48bc9128e6a4eb6a107d8"
+        },
+        "40-2": {
+          "physical": 58,
+          "render_sha256": "d2b5ac8e9c5148439ef003bc4e57a3ba4311c012f059d7b0468e0e99d95d7702",
+          "native_sha256": "bbf0c11220e6b78aa29edda1694336db6022434e17368984379fb9c419f5ef0e"
+        },
+        "50-1": {
+          "physical": 59,
+          "render_sha256": "5f2960e65a4de51cf359aff9b4a2689fc6dad7f9ffecda18994f6a69674abfa4",
+          "native_sha256": "ffc7abed6ea1cba21575333f38152551e1a896ab42b7cc6bb337d7ea54634d68"
+        },
+        "50A-1": {
+          "physical": 60,
+          "render_sha256": "067e7934cc8a7081f7d04e8b7c4355f17a0aca2f22d0b751adcccaa06b61cd39",
+          "native_sha256": "0e5e7839a4a9d79717552567ca020f020964c03c86df15630419051c9bfac70d"
+        }
+      },
+      "first": 57
+    }
+  },
+  "existing_points_reused": 7,
+  "citations": 54,
+  "agent_checks": {
+    "fixtures": 90,
+    "cases": 133,
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "灯光开关图 LV27647 的 C 位有哪些灯？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LV27647 的 C 档为前照灯、尾灯及危险警示灯。",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 按约翰迪尔 1R 25 北美英文手册 OMTR146366 F6，按图示配置及原件工序。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第53页，印刷第40-1页 KB-JD-2025R-OMTR153282-K5-P052-003"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "图 LV27647 的 D 位点亮什么灯？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LV27647 的 D 档为前照灯、工作灯及尾灯。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1E 23、1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第57页，印刷第40-1页 KB-JD-2025R-OMTR153282-K5-P052-004"
+    },
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "图 LVAL38263 转向开关中位是什么？",
+      "matched": true,
+      "answer": "图 LVAL38263 的 A 左侧为左转，B 右侧为右转，C 中位关闭转向信号。按左或右边启动相应转向，把开关移到中位即可关闭。\n转向异常会影响车辆控制。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 按约翰迪尔 1R 25 北美英文手册 OMTR146366 F6，按图示配置及原件工序。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第53页，印刷第40-1页 KB-JD-2025R-OMTR153282-K5-P052-007"
+    },
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "12 V 电源插口用于什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原册写 12 V 电源插口 A 用于连接辅助设备。",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 按约翰迪尔 1R 25 北美英文手册 OMTR146366 F6，按图示配置及原件工序。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第53页，印刷第40-1页，Use Power Port Outlet正文。 KB-JD-OMTR146366-F6-BODY-P053-009"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "图 LV694290 A 位是什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LV694290 的 A 是12 V 附件电源插口。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第57页，印刷第40-1页 KB-JD-OMTR146366-F6-BODY-P053-008"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1E 23",
+      "question": "USB Type C 接口的用途是什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原册说明，图 LVP705693 的 USB Type C 插口可以给移动设备充电或给辅助设备供电。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1E 23、1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第57页，印刷第40-1页 KB-JD-OMTR146366-F6-BODY-P053-011"
+    },
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "LVP705677 图中 A 位是什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LVP705677 的 A 是后风窗玻璃加热开关。",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 按约翰迪尔 1R 25 北美英文手册 OMTR146366 F6，按图示配置及原件工序。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第54页，印刷第40-2页，LVP705677图注A。 KB-JD-OMTR146366-F6-BODY-P054-001"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "图 LV699450 A 位是什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LV699450 的 A 是旋转警示灯开关。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1E 23、1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 限驾驶室型已配旋转警示灯。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第58页，印刷第40-2页 KB-JD-OMTR146366-F6-BODY-P054-007"
+    },
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "LV694291 图上 D 位是什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LV694291 的 D 是前进踏板。",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 按约翰迪尔 1R 25 北美英文手册 OMTR146366 F6，按图示配置及原件工序。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第55页，印刷第50-1页，LV694291图注D。 KB-JD-OMTR146366-F6-BODY-P055-004"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "LV699455 图上 E 位是什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LV699455 的 E 是倒车踏板。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1E 23、1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第59页，印刷第50-1页 KB-JD-OMTR146366-F6-BODY-P055-005"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1E 23",
+      "question": "能否行驶中改变变速范围？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原书要求松开行驶踏板并完全停稳，再改变变速范围，以免损坏传动装置。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1E 23、1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第59、60页，印刷第50-1、50A-1页 KB-JD-OMTR146366-F6-BODY-P055-007"
+    },
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "液压无级传动 L 范围什么任务用？",
+      "matched": true,
+      "answer": "这本手册的图表记载，L 低速范围适合耕硬土、割长草或重载搬运。机器速度较低，牵引能力较大。",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 按约翰迪尔 1R 25 北美英文手册 OMTR146366 F6，按图示配置及原件工序。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第56页，印刷第50A-1页，传动速度范围 L。 KB-JD-OMTR146366-F6-BODY-P056-005"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "液压无级传动范围杆 N 位在什么时候用？",
+      "matched": true,
+      "answer": "这本手册的图表记载，N 为空挡。原书要求起动发动机时范围杆在 N 位。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1E 23、1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第60页，印刷第50A-1页 KB-JD-OMTR146366-F6-BODY-P056-006"
+    },
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "巡航控制只能前进时工作吗？",
+      "matched": true,
+      "answer": "这本手册的图表记载，选装巡航只有机器前进时才能工作。",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 按约翰迪尔 1R 25 北美英文手册 OMTR146366 F6，按图示配置及原件工序。 限已配巡航控制。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第56页，印刷第50A-1页，巡航注记。 KB-JD-OMTR146366-F6-BODY-P056-011"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "图 LV1428468 的 A 位是什么？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原厂图 LV1428468 的 A 是巡航控制杆。",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 按约翰迪尔 1E 23、1M 25 北美英文手册 OMTR146284 F6，按图示配置及原件工序。 限已配巡航控制。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第60页，印刷第50A-1页 KB-JD-OMTR146366-F6-BODY-P056-015"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1E 23",
+      "question": "图 LV694290 A 位是什么？",
+      "matched": true,
+      "negative": true,
+      "answer": "你咨询的是约翰迪尔 1E 23。你描述的是“北美版 英文原厂操作手册              。图 LV694290 A 位是什么？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "本次参考TK-3303（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。"
+    },
+    {
+      "book": "OMTR146366",
+      "model": "1R 25",
+      "question": "图 LV699455 E 位是什么？",
+      "matched": true,
+      "negative": true,
+      "answer": "你咨询的是约翰迪尔 1R 25。你描述的是“北美版 英文原厂操作手册              。图 LV699455 E 位是什么？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "本次参考TK-3303（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "没有安装巡航控制，图 LV1428468 A 位是什么？",
+      "matched": true,
+      "negative": true,
+      "answer": "你咨询的是约翰迪尔 1M 25。你描述的是“北美版 英文原厂操作手册              。没有安装巡航控制，图 LV1428468 A 位是什么？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "本次参考TK-1363（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。"
+    },
+    {
+      "book": "OMTR146284",
+      "model": "1M 25",
+      "question": "驾驶室没有安装旋转警示灯，图 LV699450 A 位是什么？",
+      "matched": true,
+      "negative": true,
+      "answer": "你咨询的是约翰迪尔 1M 25。你描述的是“北美版 英文原厂操作手册              。 没有安装旋转警示灯，图 LV699450 A 位是什么？”。目前还不能只凭这一现象确定具体故障。",
+      "source": "本次参考TK-3303（模型辅助编写和技术审校；本批经自动检查与Codex选项审阅；未逐条完成原厂手册对照或实车验证）通识（无手册页码），只能解释一般原理，不能作为本机参数或维修操作依据。"
+    }
+  ],
+  "review_status": "按2026-12-07授权自动复核通过"
+}
