@@ -1960,6 +1960,13 @@
       "base": "4.1.133",
       "version": "4.1.134",
       "date": "2026-12-07"
+    },
+    {
+      "id": "tractor-deere-mf-fault-checks-and-engine-219-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.134",
+      "version": "4.1.135",
+      "date": "2026-12-07"
     }
   ]
 }
