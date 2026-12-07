@@ -97,7 +97,7 @@ export function isManualValueLookup(question: string): boolean {
   const manualFigure = /\bTL\d{3,4}\b/i.test(question.normalize('NFKC')) && /图|编号|部件|零件/.test(question);
   const clutchSpecification = /离合器?|分离指/.test(question) &&
     /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
-  const workshopTool = /(?:专用工具|工具编号|工装代号)\s*MF\s*(?:159A|215|314|407|446)\b/i.test(question) &&
+  const workshopTool = /(?:专用工具|工具编号|工装代号)\s*(?:M-?F\s*\d{3}[A-Z]?|KM-F\d{4})\b/i.test(question) &&
     /什么|用途|用于|哪项|哪种/.test(question);
   return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
     manualFigure || clutchSpecification || workshopTool) &&
@@ -115,7 +115,7 @@ export function isAirFilterManualEntry(chunk: KnowledgeChunk): boolean {
 }
 
 export function isManualDirectoryLookup(question: string): boolean {
-  return /手册|说明书|目录|索引/.test(question) && /哪(?:一)?页|页码|(?:目录|索引).{0,16}(?:在哪|哪里)/.test(question);
+  return /手册|说明书|目录|索引/.test(question) && /哪(?:一)?(?:页|章|节)|页码|(?:目录|索引).{0,16}(?:在哪|哪里)/.test(question);
 }
 
 /** IDs are exact index keys, not fuzzy search terms. */

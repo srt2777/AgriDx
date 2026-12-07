@@ -404,7 +404,7 @@ function modelMentions(text: string): ModelMention[] {
   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
   // An explicit workshop tool ID is distinct from the MF350 or MF355 tractor.
   const namedTools = sourceText.replace(
-    /((?:专用工具(?:编号|代号|号)?|工具(?:编号|代号|号)|工装(?:编号|代号|号)|\btool[ \t]*(?:no\.?|number))\s*[:：#]?\s*)((?:MF|MS|PD|KMF|FT)[ \t]*\d{1,4}[A-Z]?(?:-[A-Z0-9]+)?|\d{1,3})(?![a-z0-9-])/gi,
+    /((?:专用工具(?:编号|代号|号)?|工具(?:编号|代号|号)|工装(?:编号|代号|号)|\btool[ \t]*(?:no\.?|number))\s*[:：#]?\s*)((?:M-?F|MS|PD|KM-?F|FT)[ \t]*\d{1,4}[A-Z]?(?:-[A-Z0-9]+)?|\d{1,3})(?![a-z0-9-])/gi,
     (_match, label: string, number: string) => label + ' '.repeat(number.length),
   );
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
@@ -858,8 +858,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const matchingAirFilter = (selected: RegExp, other: RegExp) => brand === '麦赛福格森' &&
     !uncertainAirFilter.test(configurationText) && !other.test(configurationText) &&
     equipmentMentioned(configurationText, selected) && !deniedOption(selected);
-  const singleClutch = /单(?:级|片)?(?:主)?离合(?:器)?|\bsingle clutch\b/i;
-  const dualClutch = /双(?:级|片)?(?:主)?离合(?:器)?|\bdual clutch\b/i;
+  const singleClutch = /单(?:级|片)?(?:\s*(?:305|330)\s*(?:mm|毫米))?(?:主)?离合(?:器)?|\bsingle clutch\b/i;
+  const dualClutch = /双(?:级|片)?(?:\s*(?:305|330)\s*(?:mm|毫米))?(?:主)?离合(?:器)?|\bdual clutch\b/i;
   const clutch305 = /(?<!\d)(?:305\s*(?:mm|毫米)|12\s*(?:in\b|英寸|寸))/i;
   const clutch330 = /(?<!\d)(?:330\s*(?:mm|毫米)|13\s*(?:in\b|英寸|寸))/i;
   const uncertainClutch = /(?:未确认|无法确认|不确定|不清楚|可能|假设)\s*(?:是否是|是不是|是|是否)?\s*(?:单双|单级|双级|单离合|双离合|305|330|12\s*(?:英寸|寸)|13\s*(?:英寸|寸))/.test(configurationText);
@@ -868,14 +868,24 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     !deniedOption(selected);
   const sizedClutch = /离合|分离指|分离杠杆|\bclutch\b/i.test(configurationText);
   const twelveSpeed = /(?:十二|(?<!\d)12)\s*(?:挡|档|速)|\b12[ -]?speed\b/i;
+  const eightSpeed = /(?:八|(?<!\d)8)\s*(?:挡|档|速)|\b8[ -]?speed\b/i;
   const alternateSpeed = /(?:八|十六|(?<!\d)(?:8|16))\s*(?:挡|档|速)|\b(?:8|16)[ -]?speed\b/i;
   const uncertainTransmission = /(?:未确认|无法确认|不确定|不清楚|可能|假设)\s*(?:是否是|是不是|是|是否)?\s*(?:十二|12)\s*(?:挡|档|速)/.test(configurationText);
+  const nonSynchronized = /非同步|无同步器|\b(?:non[- ]?synchroni[sz]ed|unsynchroni[sz]ed)\b/i;
+  const synchronized = /(?<!非|无)同步|\bZF\b/i;
+  const uncertainMkI = /(?:未确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:非同步|无同步器|八挡|8\s*(?:挡|档|速))/.test(configurationText);
+  const mkiEightSpeed = brand === '麦赛福格森' && equipmentMentioned(configurationText, eightSpeed) &&
+    equipmentMentioned(configurationText, nonSynchronized) && !deniedOption(nonSynchronized) &&
+    !uncertainMkI && !twelveSpeed.test(configurationText) && !synchronized.test(configurationText);
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
     ['mf300_dual_clutch', clutchScope(dualClutch, singleClutch)],
     ['mf300_clutch_305', sizedClutch && clutchScope(clutch305, clutch330)],
     ['mf300_clutch_330', sizedClutch && clutchScope(clutch330, clutch305)],
+    ['mf300_single_clutch_305', clutchScope(singleClutch, dualClutch) && clutchScope(clutch305, clutch330)],
+    ['mf300_mki_8_speed', mkiEightSpeed],
+    ['mf300_mki_8_speed_dual_clutch', mkiEightSpeed && clutchScope(dualClutch, singleClutch)],
     ['mf300_12_speed', brand === '麦赛福格森' && equipmentMentioned(configurationText, twelveSpeed) &&
       !uncertainTransmission && !alternateSpeed.test(configurationText) && !deniedOption(twelveSpeed)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
