@@ -440,13 +440,15 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/(?<![a-z0-9])(?:1694[ \t-]*259[ \t-]*M1|3405[ \t-]*396[ \t-]*M1|1852[ \t-]*913[ \t-]*M91)(?![a-z0-9])/gi,
       (number, _offset: number, query: string) => /制动|排气|Loctite|差速器|环氧|\b8[BC]-\d+/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/\b(?:MF[ \t]*(?:245D(?:-1)?|555-2A)|FT[ \t]*4062A)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
-      const tool = /差速|锥齿轮|预紧|\b8C-\d+/i.test(query) && /工具|工装|量具|直尺|拉拔器/.test(query);
+      const tool = /差速|锥齿轮|预紧|\b8C-\d+/i.test(query) && /工具|工装|量具|直尺|拉拔器|预紧/.test(query);
       const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return tool && !namedModel ? ' '.repeat(number.length) : number;
     })
     .replace(/(?<![a-z0-9])3405[ \t-]*389[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
       /制动液|刹车油|制动用油|\b8B-2\b|\bPowerpart\b/i.test(query) ? ' '.repeat(number.length) : number)
+    .replace(/(?<![a-z0-9])(?:168[ \t-]*054|521[ \t-]*401|187[ \t-]*689|892[ \t-]*17[0-3]|191[ \t-]*124)[ \t-]*M1(?![a-z0-9])/gi,
+      (number, _offset: number, query: string) => /差速器|预紧|隔垫|\b8C-05\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])(?:882[ \t-]*60[1-9]|894[ \t-]*75[7-9])[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
       /后桥|半环|预紧|\b8A-(?:04|05)\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])(?:189[ \t-]*901[ \t-]*M2|194[ \t-]*22[4-8][ \t-]*M1|1671[ \t-]*(?:888[ \t-]*M[12]|889[ \t-]*M1|(?:890|891)[ \t-]*M2)|(?:1661[ \t-]*951|1667[ \t-]*60[78]|1693[ \t-]*59[89])[ \t-]*M1)(?![a-z0-9])/gi,
@@ -965,6 +967,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfBrakeOption = (name: RegExp, other: RegExp, serialMatches: boolean) =>
     brand === '麦赛福格森' && !uncertainMfBrakes.test(configurationText) && !other.test(configurationText) &&
     !deniedOption(name) && (mfBrakeSerial ? serialMatches : equipmentMentioned(configurationText, name));
+  const singleSpeedPto = /单(?:速|转速)\s*(?:动力输出(?:轴)?|PTO)|\bTL421\b|\bsingle[- ]speed PTO\b/i;
+  const twoSpeedPto = /(?:双|两)(?:速|转速)\s*(?:动力输出(?:轴)?|PTO)|\bTL422\b|\btwo[- ]speed PTO\b/i;
+  const uncertainPtoSpeed = /(?:不确定|未确认|没确认|不清楚|可能|假设)[^，。！？]{0,14}(?:动力输出|PTO|单速|双速|两速)/i;
+  const bevelPtoScope = (selected: RegExp, other: RegExp) => brand === '麦赛福格森' &&
+    !uncertainPtoSpeed.test(configurationText) && !other.test(configurationText) &&
+    equipmentMentioned(configurationText, selected) && !deniedOption(selected);
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
     ['mf300_dual_clutch', clutchScope(dualClutch, singleClutch)],
@@ -997,6 +1005,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !airBrakeMention && !uncertainMfTrailerBrake.test(configurationText) && !deniedOption(mfHydraulicTrailerBrake)],
     ['mf300_concentric_brakes', mfBrakeOption(concentricBrake, tangentialBrake, (mfBrakeSerial ?? '') <= 'V39465')],
     ['mf300_tangential_brakes', mfBrakeOption(tangentialBrake, concentricBrake, (mfBrakeSerial ?? '') >= 'V39466')],
+    ['mf300_single_speed_pto', bevelPtoScope(singleSpeedPto, twoSpeedPto)],
+    ['mf300_two_speed_pto', bevelPtoScope(twoSpeedPto, singleSpeedPto)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&

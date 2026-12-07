@@ -58,6 +58,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_hydraulic_trailer_brake: '装有液压拖车制动分配阀',
   mf300_concentric_brakes: '同心式制动',
   mf300_tangential_brakes: '切向式制动',
+  mf300_single_speed_pto: '单速动力输出轴',
+  mf300_two_speed_pto: '双速动力输出轴',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
