@@ -25,13 +25,15 @@ interface SourceMetadata {
   document_type: string;
 }
 interface SearchableLibraryEntry { entry: LibraryEntry; searchable: string }
+type LibraryRow = SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] };
 interface CatalogState {
   catalog: KnowledgeCatalog;
   chunks: KnowledgeChunk[];
   links: Map<string, HierarchyRecord>;
   chunksByModel: Map<string, Map<string, KnowledgeChunk[]>>;
   commonDefinition: CommonFrameworkDefinition;
-  library: (SearchableLibraryEntry & { editions?: SearchableLibraryEntry[] })[];
+  library: LibraryRow[];
+  libraryById: Map<string, LibraryRow>;
 }
 
 /** Group the existing records exactly once; no facts, causal edges or applicability are inferred. */
@@ -272,15 +274,41 @@ export function buildKnowledgeCatalog(chunks: KnowledgeChunk[], sourceRecords: A
   const editions = new Map(chunks.filter(chunk => chunk.editionEvidence).map(chunk =>
     [chunk.entryId, chunk.editionEvidence!.map(view => searchable(archiveEntry(view)))]));
   const library = combined.map(entry => ({ ...searchable(entry), editions: editions.get(entry.entryId) }));
-  const state = { catalog, chunks: views, links, chunksByModel, commonDefinition, library };
+  const libraryById = new Map(library.map(row => [row.entry.entryId, row]));
+  const state = { catalog, chunks: views, links, chunksByModel, commonDefinition, library, libraryById };
+  const recentModels = new Map<string, KnowledgeCatalog>();
   return (filters = {}) => {
-    const selected = selectKnowledgeCatalog(state, filters);
+    // A new search or page does not change the selected model's navigation.
+    // Reuse it only within this immutable snapshot and bound retained responses.
+    const key = filters.brand && filters.model && !filters.component && !filters.part && !filters.symptom &&
+      !filters.configuration && !filters.driveConfiguration && !filters.emissionStage
+      ? JSON.stringify([canonicalCatalogBrand(filters.brand), filters.model]) : undefined;
+    const selected = (key ? recentModels.get(key) : undefined) ?? selectKnowledgeCatalog(state, filters);
+    if (key) {
+      recentModels.delete(key);
+      recentModels.set(key, selected);
+      if (recentModels.size > 24) recentModels.delete(recentModels.keys().next().value!);
+    }
     return filters.collection || filters.kind || filters.topic || filters.entryType || filters.entry || filters.q || filters.page || filters.role
       ? { ...selected, library: selectLibrary(state, filters) } : selected;
   };
 }
 
 function normalizeSearch(value: string): string { return value.normalize('NFKC').toLocaleLowerCase(); }
+
+function libraryCandidates(state: CatalogState, filters: CatalogFilters): readonly LibraryRow[] {
+  if (filters.entry) {
+    const row = state.libraryById.get(filters.entry);
+    return row ? [row] : [];
+  }
+  if (!filters.model) return state.library;
+  const brand = canonicalCatalogBrand(filters.brand);
+  const views = (brand ? state.chunksByModel.get(brand)?.get(filters.model) : undefined) ?? [];
+  // Model membership includes independently cited editions. Keep index
+  // order and let the normal search select the matching edition's evidence.
+  const ids = new Set(views.map(chunk => chunk.entryId!));
+  return [...ids].map(id => state.libraryById.get(id)!);
+}
 
 function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeLibrary {
   const collection = filters.collection ?? 'all';
@@ -298,7 +326,7 @@ function selectLibrary(state: CatalogState, filters: CatalogFilters): KnowledgeL
     !filters.entryType && !filters.entry && !filters.role && terms.length === 0;
   const matches = unfiltered ? state.library : [];
   if (!unfiltered) {
-    for (const row of state.library) {
+    for (const row of libraryCandidates(state, filters)) {
       const match = matchesView(row) ? row : row.editions?.find(matchesView);
       if (match) matches.push(match);
     }

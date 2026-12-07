@@ -51,10 +51,11 @@ test('indexes each archived entry exactly once and preserves the 9 existing chun
     const attachment = record.requiredAttachment === 'front_hitch' ? '已装前置三点悬挂' : undefined;
     const platform = record.requiredServiceOption === 'open_platform' ? '踏板平台型'
       : record.requiredServiceOption === 'mf300_cab' ? '驾驶室型' : undefined;
+    const engineSerial = record.requiredEngineSerialRange?.first ?? record.requiredEngineSerialRange?.last;
     const equipment = [
       manualNumber && '随车手册 ' + [manualNumber, issue].filter(Boolean).join(' '),
       !manualNumber && issue && '版次 ' + issue, attachment, platform,
-      minimum && '整机序列号 ' + minimum, required_brake_system === 'air' && '实车装有气制动',
+      minimum && '整机序列号 ' + minimum, engineSerial && '发动机序列号 ' + engineSerial, required_brake_system === 'air' && '实车装有气制动',
       equipmentContext(title, record.text)].filter(Boolean).join('，');
     const context = { machineType: '拖拉机', brand, model: exactModel };
     const question = market + ['查阅 ' + entry_id, equipment].filter(Boolean).join('，');

@@ -3,6 +3,8 @@ import type { RetrievalBasis } from '../../shared/diagnosis';
 export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab'] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 
+export type EngineSerialRange = Readonly<{ first?: string; last?: string }>;
+
 export interface KnowledgeChunk {
   /** 通用文档相对 server/knowledge；归档文档相对仓库根目录 */
   source: string;
@@ -24,6 +26,7 @@ export interface KnowledgeChunk {
   model?: string;
   /** Only populated when declared by the source; never inferred from the model name. */
   engineModel?: string;
+  requiredEngineSerialRange?: EngineSerialRange;
   requiredEngineBrand?: '上柴' | '东方红';
   requiredEngineFuel?: 'diesel' | 'gasoline' | 'lpg';
   faultCodes?: string[];
