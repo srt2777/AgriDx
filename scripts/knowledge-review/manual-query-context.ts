@@ -56,6 +56,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_rear_axle_heavy: '加强型后桥',
   mf300_pavt_rear_wheels: '装有PAVT后轮',
   mf300_hydraulic_trailer_brake: '装有液压拖车制动分配阀',
+  mf300_concentric_brakes: '同心式制动',
+  mf300_tangential_brakes: '切向式制动',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {

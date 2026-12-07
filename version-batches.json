@@ -2254,6 +2254,13 @@
       "base": "4.1.175",
       "version": "4.1.176",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-brake-concentric-88-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.176",
+      "version": "4.1.177",
+      "date": "2026-12-07"
     }
   ]
 }

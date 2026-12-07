@@ -431,6 +431,12 @@ function modelMentions(text: string): ModelMention[] {
     .replace(/\bTellus[ \t]*T(?:15|37)\b/gi, (name, offset: number, query: string) =>
       /制动液|刹车油|制动用油|\b8B-2\b/i.test(query) && !/^\s*(?:拖拉机|车型|机型)/.test(query.slice(offset + name.length))
         ? ' '.repeat(name.length) : name)
+    .replace(/\bM-?F[ \t]*(?:3001|467(?:\/[12])?)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
+      const tool = /制动|刹车|\b8B-\d+/i.test(query) && /工具|工装|压力试验|密封保护/.test(query);
+      const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
+        /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
+      return tool && !namedModel ? ' '.repeat(number.length) : number;
+    })
     .replace(/(?<![a-z0-9])3405[ \t-]*389[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
       /制动液|刹车油|制动用油|\b8B-2\b|\bPowerpart\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])(?:882[ \t-]*60[1-9]|894[ \t-]*75[7-9])[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
@@ -658,7 +664,7 @@ function serialIsInEdition(serial: string, minimum: string): boolean {
 }
 
 /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
-function explicitMachineSerial(text: string): string | undefined {
+function explicitMachineSerial(text: string, identifier = machineIdentifier): string | undefined {
   const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号|(?<![a-z0-9])PIN(?![a-z0-9])/gi)].filter(label => {
     // A reference to the PIN field itself is commonly a handbook lookup.
     const suffix = text.slice(label.index + label[0].length);
@@ -677,12 +683,12 @@ function explicitMachineSerial(text: string): string | undefined {
     if (/(?:排除|不适用|假设|如果|手册(?:注明|标注|的|上|封面)?|封面|适用|要求|最低|起始|终止)\s*$/.test(before)) return undefined;
     const suffix = text.slice(label.index + label[0].length);
     const pinLabel = /^pin$/i.test(label[0]);
-    const value = new RegExp('^\\s*[:：=#]?\\s*(?:为|是)?\\s*(' + machineIdentifier + ')(?![a-z\\d._-])', 'i').exec(suffix);
+    const value = new RegExp('^\\s*[:：=#]?\\s*(?:为|是)?\\s*(' + identifier + ')(?![a-z\\d._-])', 'i').exec(suffix);
     if (!value || (pinLabel && value[1].length !== 17)) return undefined;
     const actual = value[1].toUpperCase();
     if (serial && serial !== actual) return undefined;
     const after = suffix.slice(value[0].length);
-    if (new RegExp('^\\s*(?:起|以上|以下|以前|以后|及以|之前|之后|范围|and after|or later|[~～–—至到]|(?:或|和|与|、|，|,|/|or)\\s*' + machineIdentifier + '(?![a-z\\d]))', 'i').test(after)) return undefined;
+    if (new RegExp('^\\s*(?:起|以上|以下|以前|以后|及以|之前|之后|范围|and after|or later|[~～–—至到]|(?:或|和|与|、|，|,|/|or)\\s*' + identifier + '(?![a-z\\d]))', 'i').test(after)) return undefined;
     serial = actual;
   }
   return serial;
@@ -727,12 +733,19 @@ export function trialScopeForQuery(query: string) {
   const reports = readTrialReportNumbers(withoutReferences(query), trialReports);
   const trial = readTrialScope(reports.clean, reports.allowed, trialReports);
   const document = withoutReferences(query, true);
-  const machineSerial = publicationIdsIn(document).length ? explicitMachineSerial(document) : undefined;
+  const publicationIds = publicationIdsIn(document);
+  const mfBrakeBook = /制动|刹车|\b8B-\d+/i.test(document) && (publicationIds.includes('1856-559-M1') ||
+    /麦赛福格森|\bMF(?:350|355|360|365|375|383|390|398|399)\b/i.test(document));
+  const printedBrakeCutoff = mfBrakeBook &&
+    /(?:目录|手册|原书|原印)[^。！？]{0,35}序列号\s*V3946[56]\s*(?:及|起|止|以前|以后|之前|之后)/i.test(document);
+  const machineSerial = (publicationIds.length ? explicitMachineSerial(document) : undefined) ||
+    (mfBrakeBook ? explicitMachineSerial(document, 'V\\d{5}') : undefined);
+
   // A matching serial in an identified operation manual concerns that machine.
   // An explicit report or sample request still takes its existing trial scope.
   const manualSerial = machineSerial && trial?.serials.length === 1 && trial.serials[0] === machineSerial &&
     !trial.sourceIds && !trial.sampleNumbers.length && !/试验|样机|报告|鉴定/.test(document);
-  return { identity: reports.clean, trial: manualSerial ? undefined : trial };
+  return { identity: reports.clean, trial: manualSerial || printedBrakeCutoff && !trial?.sourceIds && !trial?.sampleNumbers.length ? undefined : trial };
 }
 
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
@@ -937,6 +950,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       models.length === 1 && catalogModels.test(archiveModelKey(models[0])));
   const mfHydraulicTrailerBrake = /(?:液压(?:拖车|挂车)|(?:拖车|挂车)(?:的)?液压)(?:制动|刹车)|(?:拖车|挂车)(?:的)?制动分配阀|\b(?:hydraulic trailer brake|trailer brake valve)\b/i;
   const uncertainMfTrailerBrake = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:拖车|挂车|\btrailer brake)/i;
+  const mfBrakeSerial = explicitMachineSerial(documentQuery, 'V\\d{5}');
+  const concentricBrake = /同心式(?:制动)?|\bTL(?:398|399|400|401)\b/i;
+  const tangentialBrake = /切向式(?:制动)?|\bTL(?:1082|1083)\b/i;
+  const uncertainMfBrakes = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:同心式|切向式|制动型式|刹车型式)/i;
+  const mfBrakeOption = (name: RegExp, other: RegExp, serialMatches: boolean) =>
+    brand === '麦赛福格森' && !uncertainMfBrakes.test(configurationText) && !other.test(configurationText) &&
+    !deniedOption(name) && (mfBrakeSerial ? serialMatches : equipmentMentioned(configurationText, name));
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
     ['mf300_dual_clutch', clutchScope(dualClutch, singleClutch)],
@@ -967,6 +987,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|不带|没有|未装|不是|并非|非)[^，。！？]{0,10}\bPAVT\b/i.test(configurationText)],
     ['mf300_hydraulic_trailer_brake', brand === '麦赛福格森' && equipmentMentioned(configurationText, mfHydraulicTrailerBrake) &&
       !airBrakeMention && !uncertainMfTrailerBrake.test(configurationText) && !deniedOption(mfHydraulicTrailerBrake)],
+    ['mf300_concentric_brakes', mfBrakeOption(concentricBrake, tangentialBrake, (mfBrakeSerial ?? '') <= 'V39465')],
+    ['mf300_tangential_brakes', mfBrakeOption(tangentialBrake, concentricBrake, (mfBrakeSerial ?? '') >= 'V39466')],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
