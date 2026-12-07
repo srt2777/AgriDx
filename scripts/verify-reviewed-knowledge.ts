@@ -8,8 +8,9 @@ import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
 import { parseArchiveSections } from '../server/knowledge/archive';
 import { ARCHIVE_ENTRY_INDEX, ARCHIVE_ENTRY_PARTS, archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
+import type { ServiceOption } from '../server/knowledge/types';
 import { referenceVerification } from '../server/knowledge/evidence';
-import { marketContext, equipmentContext } from './knowledge-review/manual-query-context';
+import { marketContext, equipmentContext, serviceOptionContext } from './knowledge-review/manual-query-context';
 
 const indexDirectory = '知识库/整理后的知识库/农用拖拉机知识库';
 
@@ -22,7 +23,8 @@ type Entry = {
   models?: string[];
   required_manual_number?: string;
   required_brake_system?: 'air';
-  edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string; corroborates_web_source?: true }[];
+  required_service_option?: ServiceOption;
+  edition_evidence?: { source_id: string; models: string[]; locator: string; summary: string; required_manual_number?: string; required_service_option?: ServiceOption; corroborates_web_source?: true }[];
   title: string;
   locator: string;
   knowledge_path: string;
@@ -144,7 +146,9 @@ for await (const line of currentIndexLines()) {
   const market = marketContext(serialPolicy);
   const equipment = equipmentContext(title, detail.content);
   const brakes = entry.required_brake_system === 'air' ? '实车装有气制动，' : '';
-  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + brakes + equipment;
+  const option = serviceOptionContext(entry.required_service_option);
+  const prefix = market + edition + (minimumSerial ? `整机序列号 ${minimumSerial}，` : '') + brakes +
+    (option ? option + '，' : '') + equipment;
   for (const model of models) {
     const hits = await search(prefix + title, brand, model);
     if (brakes) {
@@ -197,7 +201,7 @@ for await (const line of currentIndexLines()) {
     const alternativePolicy = serialPolicies.get(alternative.source_id);
     const serial = alternativePolicy?.minimum_machine_serial;
     const query = marketContext(alternativePolicy) + [alternative.required_manual_number && '随车手册 ' + alternative.required_manual_number,
-      serial && '整机序列号 ' + serial, alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
+      serial && '整机序列号 ' + serial, serviceOptionContext(alternative.required_service_option), alternative.corroborates_web_source && '纸本说明书', title].filter(Boolean).join('，');
     for (const model of alternative.models) {
       const hits = await search(query, brand, model);
       assert.ok(hits.some(hit => hit.entryId === id && hit.sourceId === alternative.source_id && hit.locator === alternative.locator),

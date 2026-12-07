@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import type { ServiceOption } from '../../server/knowledge/types';
 import { faultCodeKey, requestedFaultCodes } from '../../server/knowledge/fault-codes';
 
 // A positive retrieval fixture must supply the market and installed configuration printed in the manual.
@@ -23,4 +24,23 @@ export function equipmentContext(title: string, content: string): string {
     }
   }
   return equipment.size ? '实机装有' + [...equipment].join('、') + '，' : '';
+}
+
+const serviceOptions: Record<ServiceOption, string> = {
+  direct_drive: 'Direct Drive',
+  autoquad_plus: 'AutoQuad Plus',
+  rated_50_kmh: '额定50 km/h',
+  rear_hitch: '后部悬挂',
+  premium_front_hitch: '增强型前悬挂',
+  e19_powershift: 'e19 PowerShift',
+  kubota_wsm_gear: '机械变速',
+  kubota_wsm_hst: 'HST',
+  open_platform: '踏板平台型',
+  mf300_cab: '驾驶室型',
+  mf300_dry_air_filter: '干式空气滤清器',
+  mf300_oil_bath_air_filter: '油浴式空气滤清器',
+};
+
+export function serviceOptionContext(option: ServiceOption | undefined): string {
+  return option ? serviceOptions[option] : '';
 }
