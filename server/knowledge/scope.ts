@@ -411,12 +411,13 @@ function modelMentions(text: string): ModelMention[] {
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
     .replace(/\b(?:M-?F[ \t]*414\/[1-3]|(?:M-?F[ \t]*255B|KM-F1004)\/[12])(?![a-z0-9/-])/gi, match => ' '.repeat(match.length))
-    .replace(/\b(?:M-F[ \t]*415|MF[ \t]+550)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
+    .replace(/\b(?:M-F[ \t]*415|MF[ \t]+550|KM-F(?:1004|1104))(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const figureTool = /^MF/i.test(number) && /\bTL249\b/i.test(query) && /图注|工具|工装/.test(query);
       const synchronizerTool = /^M-F/i.test(number) && /同步器/.test(query) && /组装|装配|回装|工具|工装/.test(query);
+      const shuttleTool = /^KM-F/i.test(number) && /\b7C-06\b/i.test(query) && /工具表|油封保护套/.test(query);
       const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
-      return (figureTool || synchronizerTool) && !namedModel ? ' '.repeat(number.length) : number;
+      return (figureTool || synchronizerTool || shuttleTool) && !namedModel ? ' '.repeat(number.length) : number;
     })
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
     .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))

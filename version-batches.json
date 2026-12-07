@@ -2142,6 +2142,13 @@
       "base": "4.1.159",
       "version": "4.1.160",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-6-speed-shuttle-reducer-74-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.160",
+      "version": "4.1.161",
+      "date": "2026-12-07"
     }
   ]
 }
