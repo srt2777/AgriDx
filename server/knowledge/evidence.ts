@@ -174,7 +174,7 @@ export function isAirFilterManualEntry(chunk: KnowledgeChunk): boolean {
 }
 
 export function isManualDirectoryLookup(question: string): boolean {
-  return /手册|说明书|目录|索引/.test(question) && /哪(?:一)?(?:页|章|节)|页码|(?:目录|索引).{0,16}(?:在哪|哪里)/.test(question);
+  return /手册|说明书|目录|索引/.test(question) && /(?:哪(?:一)?|第几)(?:页|章|节)|页码|(?:目录|索引).{0,16}(?:在哪|哪里)/.test(question);
 }
 
 /** IDs are exact index keys, not fuzzy search terms. */
