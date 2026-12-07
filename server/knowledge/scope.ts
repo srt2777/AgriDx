@@ -404,7 +404,7 @@ function modelMentions(text: string): ModelMention[] {
   const sourceText = readTrialReportNumbers(withoutReferences(text), trialReports).clean;
   // An explicit workshop tool ID is distinct from the MF350 or MF355 tractor.
   const namedTools = sourceText.replace(
-    /((?:专用工具(?:编号|代号|号)?|工具(?:编号|代号|号)|工装(?:编号|代号|号)|\btool[ \t]*(?:no\.?|number))\s*[:：#]?\s*)((?:M-?F|MS|PD|KM-?F|FT)[ \t]*\d{1,4}[A-Z]?(?:-[A-Z0-9]+)?|\d{1,3})(?![a-z0-9-])/gi,
+    /((?:专用工具(?:编号|代号|号)?|工具(?:编号|代号|号)|工装(?:编号|代号|号)|\btool[ \t]*(?:no\.?|number))\s*[:：#]?\s*)((?:M-?F|MS|PD|KM-?F|FT)[ \t]*\d{1,4}[A-Z]?(?:-[A-Z0-9]+)?|M-2001|\d{1,3})(?![a-z0-9-])/gi,
     (_match, label: string, number: string) => label + ' '.repeat(number.length),
   ).replace(/\b(?:M-?F|KM-?F)[ \t]*\d{3,4}[A-Z]?(?![a-z0-9-])(?=\s*(?:专用工具|工具|工装))/gi,
     number => ' '.repeat(number.length));
@@ -903,7 +903,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const sixSpeedShuttle = /(?:(?:六|(?<!\d)6)\s*[挡档速]|(?<!\d)6\s*[×x]\s*6)\s*(?:的|带)?\s*机械(?:换向|梭式换向)|\b6[ -]?speed mechanical shuttle\b/i;
   const uncertainShuttle = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}机械(?:换向|梭式换向)/i;
   const mkii = /\bMK[ -]*(?:II|2)\b/i;
-  const multiPower = /\bMulti[ -]?Power\b|多级动力换挡/i;
+  const multiPower = /\bMulti[ \-‐‑–]?Power\b|多级动力换挡/i;
+  const uncertainMultiPower = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|不带|没有|未装|不配)[^，。！？]{0,12}(?:\bMulti[ \-‐‑–]?Power\b|多级动力换挡)/i;
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
@@ -922,6 +923,10 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       equipmentMentioned(configurationText, mkii) && !uncertainTransmission && !alternateSpeed.test(configurationText) &&
       !sixSpeedShuttle.test(configurationText) && !multiPower.test(configurationText) && !deniedOption(mkii) &&
       !/(?:未确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,14}\bMK[ -]*(?:II|2)\b/i.test(configurationText)],
+    ['mf300_mkii_12_multi_power', brand === '麦赛福格森' && equipmentMentioned(configurationText, twelveSpeed) &&
+      equipmentMentioned(configurationText, multiPower) && !uncertainTransmission && !uncertainMultiPower.test(configurationText) &&
+      !alternateSpeed.test(configurationText) && !sixSpeedShuttle.test(configurationText) &&
+      !deniedOption(twelveSpeed) && !deniedOption(multiPower) && !/\b7D-\d+\b/i.test(configurationText)],
     ['mf300_12_speed', brand === '麦赛福格森' && equipmentMentioned(configurationText, twelveSpeed) &&
       !uncertainTransmission && !alternateSpeed.test(configurationText) && !deniedOption(twelveSpeed)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],

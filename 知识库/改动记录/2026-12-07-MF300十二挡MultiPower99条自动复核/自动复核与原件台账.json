@@ -1,0 +1,341 @@
+{
+  "independent_new": 99,
+  "resulting_formal": 62884,
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "originals": {
+    "172": {
+      "physical_page": 172,
+      "printed_page": "7E-1",
+      "render_sha256": "da532c37e8319e2ff38bb3c2ebdaf70e0b95ab160c59ff56392cd447e31b094e",
+      "edition": "Émission 1"
+    },
+    "173": {
+      "physical_page": 173,
+      "printed_page": "7E-2",
+      "render_sha256": "1a944ee3426f1cd0a75188b1cfaf8fbac9f0a91c97fedd9b3d36a8a5058dec5c",
+      "edition": "Émission 1"
+    },
+    "174": {
+      "physical_page": 174,
+      "printed_page": "7E-3",
+      "render_sha256": "3b5d69efed93cfe32123a16d44e4ac0bb0b812cb58f3c2ff8f32471fc128dff6",
+      "edition": "Émission 1"
+    },
+    "175": {
+      "physical_page": 175,
+      "printed_page": "7E-4",
+      "render_sha256": "3ac6c4dcce91ef501ea7fba6d78d6f1165db931908f04a05a11eae4f5442f0c5",
+      "edition": "Émission 1"
+    }
+  },
+  "pages": {
+    "172": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P172-001",
+        "KB-MF-300-1856559M1-FR-P172-002",
+        "KB-MF-300-1856559M1-FR-P172-003",
+        "KB-MF-300-1856559M1-FR-P172-004",
+        "KB-MF-300-1856559M1-FR-P172-005",
+        "KB-MF-300-1856559M1-FR-P172-006",
+        "KB-MF-300-1856559M1-FR-P172-007",
+        "KB-MF-300-1856559M1-FR-P172-008",
+        "KB-MF-300-1856559M1-FR-P172-009",
+        "KB-MF-300-1856559M1-FR-P172-010",
+        "KB-MF-300-1856559M1-FR-P172-011",
+        "KB-MF-300-1856559M1-FR-P172-012",
+        "KB-MF-300-1856559M1-FR-P172-013",
+        "KB-MF-300-1856559M1-FR-P172-014"
+      ],
+      "fully_split": true
+    },
+    "173": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P173-001",
+        "KB-MF-300-1856559M1-FR-P173-002",
+        "KB-MF-300-1856559M1-FR-P173-003",
+        "KB-MF-300-1856559M1-FR-P173-004",
+        "KB-MF-300-1856559M1-FR-P173-005",
+        "KB-MF-300-1856559M1-FR-P173-006",
+        "KB-MF-300-1856559M1-FR-P173-007",
+        "KB-MF-300-1856559M1-FR-P173-008",
+        "KB-MF-300-1856559M1-FR-P173-009",
+        "KB-MF-300-1856559M1-FR-P173-010",
+        "KB-MF-300-1856559M1-FR-P173-011",
+        "KB-MF-300-1856559M1-FR-P173-012",
+        "KB-MF-300-1856559M1-FR-P173-013",
+        "KB-MF-300-1856559M1-FR-P173-014",
+        "KB-MF-300-1856559M1-FR-P173-015",
+        "KB-MF-300-1856559M1-FR-P173-016",
+        "KB-MF-300-1856559M1-FR-P173-017",
+        "KB-MF-300-1856559M1-FR-P173-018",
+        "KB-MF-300-1856559M1-FR-P173-019",
+        "KB-MF-300-1856559M1-FR-P173-020",
+        "KB-MF-300-1856559M1-FR-P173-021",
+        "KB-MF-300-1856559M1-FR-P173-022",
+        "KB-MF-300-1856559M1-FR-P173-023",
+        "KB-MF-300-1856559M1-FR-P173-024",
+        "KB-MF-300-1856559M1-FR-P173-025",
+        "KB-MF-300-1856559M1-FR-P173-026",
+        "KB-MF-300-1856559M1-FR-P173-027",
+        "KB-MF-300-1856559M1-FR-P173-028",
+        "KB-MF-300-1856559M1-FR-P173-029",
+        "KB-MF-300-1856559M1-FR-P173-030",
+        "KB-MF-300-1856559M1-FR-P173-031",
+        "KB-MF-300-1856559M1-FR-P173-032",
+        "KB-MF-300-1856559M1-FR-P173-033",
+        "KB-MF-300-1856559M1-FR-P173-034",
+        "KB-MF-300-1856559M1-FR-P173-035",
+        "KB-MF-300-1856559M1-FR-P173-036",
+        "KB-MF-300-1856559M1-FR-P173-037",
+        "KB-MF-300-1856559M1-FR-P173-038"
+      ],
+      "fully_split": true
+    },
+    "174": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P174-001",
+        "KB-MF-300-1856559M1-FR-P174-002",
+        "KB-MF-300-1856559M1-FR-P174-003",
+        "KB-MF-300-1856559M1-FR-P174-004",
+        "KB-MF-300-1856559M1-FR-P174-005",
+        "KB-MF-300-1856559M1-FR-P174-006",
+        "KB-MF-300-1856559M1-FR-P174-007",
+        "KB-MF-300-1856559M1-FR-P174-008",
+        "KB-MF-300-1856559M1-FR-P174-009",
+        "KB-MF-300-1856559M1-FR-P174-010",
+        "KB-MF-300-1856559M1-FR-P174-011",
+        "KB-MF-300-1856559M1-FR-P174-012",
+        "KB-MF-300-1856559M1-FR-P174-013",
+        "KB-MF-300-1856559M1-FR-P174-014",
+        "KB-MF-300-1856559M1-FR-P174-015",
+        "KB-MF-300-1856559M1-FR-P174-016",
+        "KB-MF-300-1856559M1-FR-P174-017",
+        "KB-MF-300-1856559M1-FR-P174-018",
+        "KB-MF-300-1856559M1-FR-P174-019",
+        "KB-MF-300-1856559M1-FR-P174-020",
+        "KB-MF-300-1856559M1-FR-P174-021",
+        "KB-MF-300-1856559M1-FR-P174-022"
+      ],
+      "fully_split": true
+    },
+    "175": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P175-001",
+        "KB-MF-300-1856559M1-FR-P175-002",
+        "KB-MF-300-1856559M1-FR-P175-003",
+        "KB-MF-300-1856559M1-FR-P175-004",
+        "KB-MF-300-1856559M1-FR-P175-005",
+        "KB-MF-300-1856559M1-FR-P175-006",
+        "KB-MF-300-1856559M1-FR-P175-007",
+        "KB-MF-300-1856559M1-FR-P175-008",
+        "KB-MF-300-1856559M1-FR-P175-009",
+        "KB-MF-300-1856559M1-FR-P175-010",
+        "KB-MF-300-1856559M1-FR-P175-011",
+        "KB-MF-300-1856559M1-FR-P175-012",
+        "KB-MF-300-1856559M1-FR-P175-013",
+        "KB-MF-300-1856559M1-FR-P175-014",
+        "KB-MF-300-1856559M1-FR-P175-015",
+        "KB-MF-300-1856559M1-FR-P175-016",
+        "KB-MF-300-1856559M1-FR-P175-017",
+        "KB-MF-300-1856559M1-FR-P175-018",
+        "KB-MF-300-1856559M1-FR-P175-019",
+        "KB-MF-300-1856559M1-FR-P175-020",
+        "KB-MF-300-1856559M1-FR-P175-021",
+        "KB-MF-300-1856559M1-FR-P175-022",
+        "KB-MF-300-1856559M1-FR-P175-023",
+        "KB-MF-300-1856559M1-FR-P175-024",
+        "KB-MF-300-1856559M1-FR-P175-025"
+      ],
+      "fully_split": true
+    }
+  },
+  "destination_proof": {
+    "173": {
+      "physical": 173,
+      "printed": "7E-2",
+      "sha256": "1a944ee3426f1cd0a75188b1cfaf8fbac9f0a91c97fedd9b3d36a8a5058dec5c"
+    },
+    "174": {
+      "physical": 174,
+      "printed": "7E-3",
+      "sha256": "3b5d69efed93cfe32123a16d44e4ac0bb0b812cb58f3c2ff8f32471fc128dff6"
+    },
+    "175": {
+      "physical": 175,
+      "printed": "7E-4",
+      "sha256": "3ac6c4dcce91ef501ea7fba6d78d6f1165db931908f04a05a11eae4f5442f0c5"
+    },
+    "177": {
+      "physical": 177,
+      "printed": "7E-6",
+      "sha256": "a328f391446c5671198a2db78963decd1a97608e4eef7a6cf07c9a950a4cc7e5"
+    },
+    "178": {
+      "physical": 178,
+      "printed": "7E-7",
+      "sha256": "69e0dc9e6772d6f47ea97208a24bcf8e4c1383f3de0ea46d5ff31827fa3ab6fe"
+    },
+    "179": {
+      "physical": 179,
+      "printed": "7E-8",
+      "sha256": "611d9534a96a267062b3ca0ab8ccdc80926e7a9fa804b1a33404975c5f9d233b"
+    },
+    "180": {
+      "physical": 180,
+      "printed": "7E-9",
+      "sha256": "edd68458968013518fd23dba53782ed41ab878e9e9b4bffe90038872f88e0170"
+    },
+    "181": {
+      "physical": 181,
+      "printed": "7E-10",
+      "sha256": "b75e48aaa55d2f7f0edd77958028747911f9fb91da54fa149a857dbb3685d5da"
+    },
+    "182": {
+      "physical": 182,
+      "printed": "7E-11",
+      "sha256": "8336ac15d96cdb25fcc33b585be9065de01108ca871870d235daf862dd5f7c23"
+    },
+    "184": {
+      "physical": 184,
+      "printed": "7E-13",
+      "sha256": "a6d87e37c743aedf3ce4c5318d3390f818ffbf5dc9df2171dcc199ba4fd512d8"
+    },
+    "185": {
+      "physical": 185,
+      "printed": "7E-14",
+      "sha256": "8d9c589c14f927874ac8c0769641487a03787a395d035d398441876fa526cb52"
+    },
+    "186": {
+      "physical": 186,
+      "printed": "7E-15",
+      "sha256": "2273d753cc4a3e8a3069401d81cc094dbc73eb22bebfd8ebdf0f4fe88bef216a"
+    },
+    "187": {
+      "physical": 187,
+      "printed": "7E-16",
+      "sha256": "5dc0994317ae2cbcb5b0717514a4bfed1bb41f9363a558442d9cc9407658673a"
+    }
+  },
+  "previous_and_duplicate_citations": {
+    "172": [],
+    "173": [],
+    "174": [],
+    "175": []
+  },
+  "agent_rechecks": {
+    "rows": 99,
+    "modelTests": 388,
+    "restricted": 388,
+    "counts": {
+      "natural": 388,
+      "exact": 388,
+      "wrongModel": 388,
+      "wrongManual": 388,
+      "wrongDesign": 388,
+      "unknownDesign": 388
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器压力试验在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，目录第7E-01原印指印刷第7E-4页，该页实际为剖面图 TL372。压力试验正文标题7E-01实际见印刷第7E-6页，PDF物理第177页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第172页，印刷第7E-1页，7E-1 目录7E-01；核对物理第175、177页。 KB-MF-300-1856559M1-FR-P172-003"
+    },
+    {
+      "model": "MF365",
+      "text": "十二挡Multi-Power变速器普通型行星减速器检修在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，目录第7E-06原印指第7E-7页，普通行星减速器检修正文在印刷第7E-9页，PDF物理第180页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。按原厂第7E节普通型行星减速器分组及实物确认。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第172页，印刷第7E-1页，7E-1 目录7E-06；核对物理第180页。 KB-MF-300-1856559M1-FR-P172-008"
+    },
+    {
+      "model": "MF390",
+      "text": "十二挡Multi-Power变速器离合器总成检修在哪一页？",
+      "pass": true,
+      "answer": "这本手册的图表记载，目录第7E-11原印指第7E-13页，离合器总成检修正文在印刷第7E-15页，PDF物理第186页。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第172页，印刷第7E-1页，7E-1 目录7E-11；核对物理第186页。 KB-MF-300-1856559M1-FR-P172-013"
+    },
+    {
+      "model": "MF375",
+      "text": "十二挡Multi-Power变速器输入轴轴向间隙是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-2输入轴轴向间隙原印0.64–1.65 mm（0.025–0.065 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第173页，印刷第7E-2页，7E-2 调整表输入轴间隙行。 KB-MF-300-1856559M1-FR-P173-008"
+    },
+    {
+      "model": "MF365",
+      "text": "十二挡Multi-Power变速器普通型行星减速器适用哪个机型？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-2原厂普通型一行只列 MF365。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。按原厂第7E节普通型行星减速器分组及实物确认。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第173页，印刷第7E-2页，7E-2 规格表普通型行。 KB-MF-300-1856559M1-FR-P173-004"
+    },
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器加强型行星减速器适用哪些机型？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂第7E-2加强型一行列 MF375、MF390、MF398。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。按原厂第7E节加强型行星减速器分组及实物确认。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第173页，印刷第7E-2页，7E-2 规格表加强型行。 KB-MF-300-1856559M1-FR-P173-005"
+    },
+    {
+      "model": "MF390",
+      "text": "十二挡Multi-Power变速器的离合器摩擦片有多少片？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-2 Multi-Power 离合器总成的摩擦片原印数量为三片。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第173页，印刷第7E-2页，7E-2 离合器表摩擦片数量行。 KB-MF-300-1856559M1-FR-P173-012"
+    },
+    {
+      "model": "MF375",
+      "text": "十二挡Multi-Power变速器的离合器摩擦片沟槽深度是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-2列摩擦片沟槽深度0.38–0.63 mm（0.015–0.025 in）。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第173页，印刷第7E-2页，7E-2 离合器表摩擦片沟槽深度行。 KB-MF-300-1856559M1-FR-P173-015"
+    },
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器的离合器工作压力是多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-2规格将 Multi-Power 离合器工作压力列为19–22 bar（275–319 lbf/in²）。原厂压力检测条件另见第7E-01。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第173页，印刷第7E-2页，7E-2 离合器表工作压力行；第177物理页为检测工序。 KB-MF-300-1856559M1-FR-P173-021"
+    },
+    {
+      "model": "MF365",
+      "text": "十二挡Multi-Power变速器高范围接合后中间轴转速升高多少？",
+      "pass": true,
+      "answer": "这本手册的图表记载，第7E-3原文以先前低范围转速为基准，写高范围离合器片接合后中间轴转速立即升高30%。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第174页，印刷第7E-3页，7E-3 高范围次段首句。 KB-MF-300-1856559M1-FR-P174-015"
+    },
+    {
+      "model": "MF390",
+      "text": "十二挡Multi-Power变速器在低范围发动机空转时，有发动机制动吗？",
+      "pass": true,
+      "answer": "第7E-3特性2说明，车轮反推速度高于低范围齿轮组时弹簧接合器脱开，低范围的发动机与车轮连接中断，原厂指出此时没有发动机制动。\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第174页，印刷第7E-3页，7E-3 特性第2项。 KB-MF-300-1856559M1-FR-P174-019"
+    },
+    {
+      "model": "MF398",
+      "text": "十二挡Multi-Power变速器图 TL372 的编号 2 是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂第7E-4剖面图 TL372 的图例第2标 Alimentation hydraulique à l’ensemble embrayage，对应离合器总成的液压供油。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第175页，印刷第7E-4页，7E-4 图TL372编号2。 KB-MF-300-1856559M1-FR-P175-002"
+    },
+    {
+      "model": "MF375",
+      "text": "十二挡Multi-Power变速器图 TL372 的编号 15 是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂第7E-4剖面图 TL372 的图例第15标 Manchon coulissant，对应输出端滑动接合套。 原图中编号8也是滑动接合套，但该引线位在变速箱中段。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第175页，印刷第7E-4页，7E-4 图TL372编号15。 KB-MF-300-1856559M1-FR-P175-015"
+    },
+    {
+      "model": "MF365",
+      "text": "十二挡Multi-Power变速器图 TL372 的编号 18 是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原厂第7E-4剖面图 TL372 的图例第18标 Mécanisme de synchronisation et manchon coulissant，对应同步机构和滑动接合套。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7E节十二挡 Multi-Power 变速器及所列机型。此页原印 Émission 1。按实车十二挡Multi-Power变速器配置引用。机型依据为 PDF物理第173页原厂普通与加强分组行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第175页，印刷第7E-4页，7E-4 图TL372编号18。 KB-MF-300-1856559M1-FR-P175-018"
+    }
+  ],
+  "index_errors": 0
+}
