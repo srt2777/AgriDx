@@ -1,0 +1,596 @@
+{
+  "entries": 40,
+  "resulting_formal": 72666,
+  "pages": {
+    "SRC-JD-OMTR134964-F3-MX": {
+      "93": {
+        "primary": [
+          "KB-JD-6E-DRAWBAR-P07-001",
+          "KB-JD-6E-DRAWBAR-P07-002",
+          "KB-JD-6E-DRAWBAR-P07-003",
+          "KB-JD-6E-DRAWBAR-P07-004",
+          "KB-JD-6E-DRAWBAR-P07-005",
+          "KB-JD-6E-DRAWBAR-P07-006",
+          "KB-JD-6E-DRAWBAR-P07-007",
+          "KB-JD-6E-DRAWBAR-P07-008",
+          "KB-JD-6E-DRAWBAR-P07-009",
+          "KB-JD-6E-DRAWBAR-P07-010",
+          "KB-JD-6E-DRAWBAR-P07-011",
+          "KB-JD-6E-DRAWBAR-P07-012"
+        ],
+        "shared": [],
+        "full": true
+      },
+      "94": {
+        "primary": [
+          "KB-JD-6E-DRAWBAR-P08-013",
+          "KB-JD-6E-DRAWBAR-P08-014",
+          "KB-JD-6E-DRAWBAR-P08-015",
+          "KB-JD-6E-DRAWBAR-P08-016",
+          "KB-JD-6E-DRAWBAR-P08-017",
+          "KB-JD-6E-DRAWBAR-P08-018",
+          "KB-JD-6E-DRAWBAR-P08-019",
+          "KB-JD-6E-DRAWBAR-P08-020"
+        ],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P07-012"
+        ],
+        "full": true
+      },
+      "95": {
+        "primary": [
+          "KB-JD-6E-DRAWBAR-P09-021",
+          "KB-JD-6E-DRAWBAR-P09-022",
+          "KB-JD-6E-DRAWBAR-P09-023",
+          "KB-JD-6E-DRAWBAR-P09-024",
+          "KB-JD-6E-DRAWBAR-P09-025",
+          "KB-JD-6E-DRAWBAR-P09-026",
+          "KB-JD-6E-DRAWBAR-P09-027",
+          "KB-JD-6E-DRAWBAR-P09-028",
+          "KB-JD-6E-DRAWBAR-P09-029",
+          "KB-JD-6E-DRAWBAR-P09-030",
+          "KB-JD-6E-DRAWBAR-P09-031",
+          "KB-JD-6E-DRAWBAR-P09-032",
+          "KB-JD-6E-DRAWBAR-P09-033",
+          "KB-JD-6E-DRAWBAR-P09-034",
+          "KB-JD-6E-DRAWBAR-P09-039",
+          "KB-JD-6E-DRAWBAR-P09-040"
+        ],
+        "shared": [],
+        "full": true
+      },
+      "96": {
+        "primary": [
+          "KB-JD-6E-DRAWBAR-P10-035",
+          "KB-JD-6E-DRAWBAR-P10-036",
+          "KB-JD-6E-DRAWBAR-P10-037",
+          "KB-JD-6E-DRAWBAR-P10-038"
+        ],
+        "shared": [],
+        "full": true
+      }
+    },
+    "SRC-JD-OMTR134974-F3-AR": {
+      "89": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P07-001",
+          "KB-JD-6E-DRAWBAR-P07-002",
+          "KB-JD-6E-DRAWBAR-P07-003",
+          "KB-JD-6E-DRAWBAR-P07-004",
+          "KB-JD-6E-DRAWBAR-P07-005",
+          "KB-JD-6E-DRAWBAR-P07-006",
+          "KB-JD-6E-DRAWBAR-P07-007",
+          "KB-JD-6E-DRAWBAR-P07-008",
+          "KB-JD-6E-DRAWBAR-P07-009",
+          "KB-JD-6E-DRAWBAR-P07-010",
+          "KB-JD-6E-DRAWBAR-P07-011",
+          "KB-JD-6E-DRAWBAR-P07-012"
+        ],
+        "full": true
+      },
+      "90": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P07-012",
+          "KB-JD-6E-DRAWBAR-P08-013",
+          "KB-JD-6E-DRAWBAR-P08-014",
+          "KB-JD-6E-DRAWBAR-P08-015",
+          "KB-JD-6E-DRAWBAR-P08-016",
+          "KB-JD-6E-DRAWBAR-P08-017",
+          "KB-JD-6E-DRAWBAR-P08-018",
+          "KB-JD-6E-DRAWBAR-P08-019",
+          "KB-JD-6E-DRAWBAR-P08-020"
+        ],
+        "full": true
+      },
+      "91": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P09-021",
+          "KB-JD-6E-DRAWBAR-P09-022",
+          "KB-JD-6E-DRAWBAR-P09-023",
+          "KB-JD-6E-DRAWBAR-P09-024",
+          "KB-JD-6E-DRAWBAR-P09-025",
+          "KB-JD-6E-DRAWBAR-P09-026",
+          "KB-JD-6E-DRAWBAR-P09-027",
+          "KB-JD-6E-DRAWBAR-P09-028",
+          "KB-JD-6E-DRAWBAR-P09-029",
+          "KB-JD-6E-DRAWBAR-P09-030",
+          "KB-JD-6E-DRAWBAR-P09-031",
+          "KB-JD-6E-DRAWBAR-P09-032",
+          "KB-JD-6E-DRAWBAR-P09-033",
+          "KB-JD-6E-DRAWBAR-P09-034",
+          "KB-JD-6E-DRAWBAR-P09-039",
+          "KB-JD-6E-DRAWBAR-P09-040"
+        ],
+        "full": true
+      },
+      "92": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P10-035",
+          "KB-JD-6E-DRAWBAR-P10-036",
+          "KB-JD-6E-DRAWBAR-P10-037",
+          "KB-JD-6E-DRAWBAR-P10-038"
+        ],
+        "full": true
+      }
+    },
+    "SRC-JD-OMSU65868-C2-AR": {
+      "87": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P07-003",
+          "KB-JD-6E-DRAWBAR-P07-004",
+          "KB-JD-6E-DRAWBAR-P07-005",
+          "KB-JD-6E-DRAWBAR-P07-006",
+          "KB-JD-6E-DRAWBAR-P07-007",
+          "KB-JD-6E-DRAWBAR-P07-008",
+          "KB-JD-6E-DRAWBAR-P07-009",
+          "KB-JD-6E-DRAWBAR-P07-010",
+          "KB-JD-6E-DRAWBAR-P07-011",
+          "KB-JD-6E-DRAWBAR-P07-012",
+          "KB-JD-6E-DRAWBAR-P08-013",
+          "KB-JD-6E-DRAWBAR-P08-014"
+        ],
+        "full": true
+      },
+      "88": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P08-013",
+          "KB-JD-6E-DRAWBAR-P08-015",
+          "KB-JD-6E-DRAWBAR-P08-016",
+          "KB-JD-6E-DRAWBAR-P08-017",
+          "KB-JD-6E-DRAWBAR-P08-018",
+          "KB-JD-6E-DRAWBAR-P08-019",
+          "KB-JD-6E-DRAWBAR-P08-020",
+          "KB-JD-6E-DRAWBAR-P09-021",
+          "KB-JD-6E-DRAWBAR-P09-022",
+          "KB-JD-6E-DRAWBAR-P09-023",
+          "KB-JD-6E-DRAWBAR-P09-024",
+          "KB-JD-6E-DRAWBAR-P09-025",
+          "KB-JD-6E-DRAWBAR-P09-026",
+          "KB-JD-6E-DRAWBAR-P09-027",
+          "KB-JD-6E-DRAWBAR-P09-029"
+        ],
+        "full": true
+      },
+      "89": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P09-027",
+          "KB-JD-6E-DRAWBAR-P09-028",
+          "KB-JD-6E-DRAWBAR-P09-029",
+          "KB-JD-6E-DRAWBAR-P09-030",
+          "KB-JD-6E-DRAWBAR-P09-031",
+          "KB-JD-6E-DRAWBAR-P09-032",
+          "KB-JD-6E-DRAWBAR-P09-033",
+          "KB-JD-6E-DRAWBAR-P09-034",
+          "KB-JD-6E-DRAWBAR-P10-035",
+          "KB-JD-6E-DRAWBAR-P10-036",
+          "KB-JD-6E-DRAWBAR-P10-037",
+          "KB-JD-6E-DRAWBAR-P10-038",
+          "KB-JD-6E-DRAWBAR-P09-039",
+          "KB-JD-6E-DRAWBAR-P09-040"
+        ],
+        "full": true
+      }
+    },
+    "SRC-JD-6E-OMSU65193": {
+      "91": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P07-001",
+          "KB-JD-6E-DRAWBAR-P07-002"
+        ],
+        "full": false
+      },
+      "92": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P07-003",
+          "KB-JD-6E-DRAWBAR-P07-004",
+          "KB-JD-6E-DRAWBAR-P07-005",
+          "KB-JD-6E-DRAWBAR-P07-006",
+          "KB-JD-6E-DRAWBAR-P07-007",
+          "KB-JD-6E-DRAWBAR-P07-008",
+          "KB-JD-6E-DRAWBAR-P07-009",
+          "KB-JD-6E-DRAWBAR-P07-010",
+          "KB-JD-6E-DRAWBAR-P07-011",
+          "KB-JD-6E-DRAWBAR-P07-012",
+          "KB-JD-6E-DRAWBAR-P08-013",
+          "KB-JD-6E-DRAWBAR-P08-014"
+        ],
+        "full": true
+      },
+      "93": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P08-013",
+          "KB-JD-6E-DRAWBAR-P08-015",
+          "KB-JD-6E-DRAWBAR-P08-016",
+          "KB-JD-6E-DRAWBAR-P08-017",
+          "KB-JD-6E-DRAWBAR-P08-018",
+          "KB-JD-6E-DRAWBAR-P08-019",
+          "KB-JD-6E-DRAWBAR-P08-020",
+          "KB-JD-6E-DRAWBAR-P09-021",
+          "KB-JD-6E-DRAWBAR-P09-022",
+          "KB-JD-6E-DRAWBAR-P09-023",
+          "KB-JD-6E-DRAWBAR-P09-024",
+          "KB-JD-6E-DRAWBAR-P09-025",
+          "KB-JD-6E-DRAWBAR-P09-026",
+          "KB-JD-6E-DRAWBAR-P09-027",
+          "KB-JD-6E-DRAWBAR-P09-029"
+        ],
+        "full": true
+      },
+      "94": {
+        "primary": [],
+        "shared": [
+          "KB-JD-6E-DRAWBAR-P09-027",
+          "KB-JD-6E-DRAWBAR-P09-028",
+          "KB-JD-6E-DRAWBAR-P09-029",
+          "KB-JD-6E-DRAWBAR-P09-030",
+          "KB-JD-6E-DRAWBAR-P09-031",
+          "KB-JD-6E-DRAWBAR-P09-032",
+          "KB-JD-6E-DRAWBAR-P09-033",
+          "KB-JD-6E-DRAWBAR-P09-034",
+          "KB-JD-6E-DRAWBAR-P10-035",
+          "KB-JD-6E-DRAWBAR-P10-036",
+          "KB-JD-6E-DRAWBAR-P10-037",
+          "KB-JD-6E-DRAWBAR-P10-038",
+          "KB-JD-6E-DRAWBAR-P09-039",
+          "KB-JD-6E-DRAWBAR-P09-040"
+        ],
+        "full": true
+      }
+    }
+  },
+  "originals": {
+    "SRC-JD-OMTR134964-F3-MX": {
+      "manual": "OMTR134964",
+      "issue": "F3",
+      "sha256": "6118fc63b37b5d52af9c1cc6913ca85f059853790e482fd7dfa9d9b6504b6d30",
+      "pages": {
+        "93": {
+          "folio": "70A-7",
+          "body_sha256": "d4384022cfbacb4ffd3a4ab242987d67bd93c8e4e3b0baadec4b7d4a6f7369de",
+          "inspected_raster_sha256": "1588197f2e22a487cfc0b2c14c1a9c6dd2efab761d7552ac10a65f725e8e34fc",
+          "full": true
+        },
+        "94": {
+          "folio": "70A-8",
+          "body_sha256": "e30095a087078463f4637531b3705f8b60e7bc93cd2d51fa3292d1a454ff6b79",
+          "inspected_raster_sha256": "ed197f5e3824efc5a196bc077d2401513a1460864fec2c80b322c8e047f31ed3",
+          "full": true
+        },
+        "95": {
+          "folio": "70A-9",
+          "body_sha256": "6af0292d7085d818cd348242743d1f6ed6557f0128f6e501e62f3e0b65e1539b",
+          "inspected_raster_sha256": "e16cafec28b0e8f83fa7d941a3d72b92ffebce7f39f4d004dc576f26a0f07839",
+          "full": true
+        },
+        "96": {
+          "folio": "70A-10",
+          "body_sha256": "7e867cb8effcb21edc38a9959f29cb967f0ff68325e3d21c97c4ec329ea7f46e",
+          "inspected_raster_sha256": "e8196006bb1b2c04db6f083c7bfdb8da786fc1ec5b26eba40604c27028742a97",
+          "full": true
+        }
+      },
+      "lateral_drawbar_figure": "APY82687",
+      "retaining_pin": "A",
+      "spacer": "B"
+    },
+    "SRC-JD-OMTR134974-F3-AR": {
+      "manual": "OMTR134974",
+      "issue": "F3",
+      "sha256": "1369beaac0a1e5f281cb2ca95a4f095f87e2d88eb5ba119d6f95bd23d4646f09",
+      "pages": {
+        "89": {
+          "folio": "70A-7",
+          "body_sha256": "3ac1172f9828a8ed2e572c708934c4fb5c33228d7c29b310dd7743cd571202f0",
+          "inspected_raster_sha256": "b0d0087daa8c4e6832f9256a366e28edca47daa0d18c4b8aeddf61ab5be8aa08",
+          "full": true
+        },
+        "90": {
+          "folio": "70A-8",
+          "body_sha256": "bdd65bb24b2656bccad3cb04f07a96e6e38ecf90d0124dd32961a7c6b100ab04",
+          "inspected_raster_sha256": "b97252d320a1c28b809ec34b38a859b5cd9e877b97f8434ac985a55044b3a728",
+          "full": true
+        },
+        "91": {
+          "folio": "70A-9",
+          "body_sha256": "d2a3968c99b3b623046c74572f769909e2d1467963cdc2fab44d19acc08e04ae",
+          "inspected_raster_sha256": "cc46cae5cf071f88906b928f4d36c5da60d0acc228490ce5ccb5a11386d95d3b",
+          "full": true
+        },
+        "92": {
+          "folio": "70A-10",
+          "body_sha256": "c54f292362f667fbcdef3501400c5446a07368fca0c4a5b4b14289a5b3afe62e",
+          "inspected_raster_sha256": "894ca56da2990f397bbc08cbddd2493911f2b7be7b13e4d9c92c19ffcc9a3584",
+          "full": true
+        }
+      },
+      "lateral_drawbar_figure": "APY82687",
+      "retaining_pin": "A",
+      "spacer": "B"
+    },
+    "SRC-JD-OMSU65868-C2-AR": {
+      "manual": "OMSU65868",
+      "issue": "C2",
+      "sha256": "5952b2031a87de4dbff683e1e64b21a18c24579f85f6afd7807b459e0e82019d",
+      "pages": {
+        "87": {
+          "folio": "70A-7",
+          "body_sha256": "e4966a766bd48d7fac5bae30cb8dbae45543524c8aa7a1893992f668e420b5a6",
+          "inspected_raster_sha256": "a6bda6502c9c35475b4bbfa0fb4c5b2faba41a386eab566320c8248478c50788",
+          "full": true
+        },
+        "88": {
+          "folio": "70A-8",
+          "body_sha256": "fe7fc08c7f6f1de2a6a2ad63104345465bdbd42ece22f028767a5d8740665588",
+          "inspected_raster_sha256": "9a5fb3da7927d853cac5a860443d9ca168c733509ebc8a2e57cb86a0d9c06176",
+          "full": true
+        },
+        "89": {
+          "folio": "70A-9",
+          "body_sha256": "78388d9604f621d26a4ce8069e976e0f9d0fa2f4410eb8984cf39eeba6e7f5f9",
+          "inspected_raster_sha256": "53f574f28ef77b34b0dd5efe9c8086a3cd39a6d978b7a1445992a9718c0d3f57",
+          "full": true
+        }
+      },
+      "lateral_drawbar_figure": "APY11609",
+      "retaining_pin": "B",
+      "spacer": "A"
+    },
+    "SRC-JD-6E-OMSU65193": {
+      "manual": "OMSU65193",
+      "issue": "L3",
+      "sha256": "e30b72da23fc1a88d0988dbf24673e243389629b5182407686f6057effbc59d2",
+      "pages": {
+        "91": {
+          "folio": "70A-6",
+          "body_sha256": "4a284712a3eba256b3dc0bbc5e3bde659a74ba3ddf8f3c004cd6e741b3cf05fe",
+          "inspected_raster_sha256": "37868328896e73b1e0a59ef182000974e55849e5ab619dcae17507bc64c536d0",
+          "full": false
+        },
+        "92": {
+          "folio": "70A-7",
+          "body_sha256": "e4966a766bd48d7fac5bae30cb8dbae45543524c8aa7a1893992f668e420b5a6",
+          "inspected_raster_sha256": "b0c6726c3f1fdcac3d6528e76150ee9511c524ae15ba48fc6df95d918521e25e",
+          "full": true
+        },
+        "93": {
+          "folio": "70A-8",
+          "body_sha256": "fe7fc08c7f6f1de2a6a2ad63104345465bdbd42ece22f028767a5d8740665588",
+          "inspected_raster_sha256": "4ed4f98aae98db9fd8e614689a8dff0af4b409aab528ea8f3df69134d8f4c429",
+          "full": true
+        },
+        "94": {
+          "folio": "70A-9",
+          "body_sha256": "78388d9604f621d26a4ce8069e976e0f9d0fa2f4410eb8984cf39eeba6e7f5f9",
+          "inspected_raster_sha256": "84c2dd3c207851046ba65402ce1dc9bc2e2d17a47fc9e8bae4ebccc5cdd9e250",
+          "full": true
+        }
+      },
+      "lateral_drawbar_figure": "APY11609",
+      "retaining_pin": "B",
+      "spacer": "A"
+    }
+  },
+  "fully_split_pages": 14,
+  "citations": 126,
+  "historical_summaries": [
+    "KB-JD-6E-133",
+    "KB-JD-6E-134",
+    "KB-JD-6E-135",
+    "KB-JD-6E-136",
+    "KB-JD-6E-137",
+    "KB-JD-6E-138",
+    "KB-JD-6E-139"
+  ],
+  "verification": "自动复核通过",
+  "index_validation": {
+    "entries": 72666,
+    "errors": 0,
+    "sources": 464
+  },
+  "agent_checks": {
+    "fixtures": 158,
+    "modelTests": 710,
+    "scopeTests": 2640,
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMTR134964",
+      "key": "level-ball-height",
+      "matched": true,
+      "understanding": "为了留下最大的上下行程，调整左右提升杆，让悬挂全降时下拉杆球节约离地 178 mm（7 in）。两侧可按轮胎尺寸和农具高度调整。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 对照原件图示部件和实装配置。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第94页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P08-016"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "level-ball-height",
+      "matched": true,
+      "understanding": "为了留下最大的上下行程，调整左右提升杆，让悬挂全降时下拉杆球节约离地 178 mm（7 in）。两侧可按轮胎尺寸和农具高度调整。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 对照原件图示部件和实装配置。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第90页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P08-016"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "level-ball-height",
+      "matched": true,
+      "understanding": "为了留下最大的上下行程，调整左右提升杆，让悬挂全降时下拉杆球节约离地 178 mm（7 in）。两侧可按轮胎尺寸和农具高度调整。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 对照原件图示部件和实装配置。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第88页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P08-016"
+    },
+    {
+      "manual": "OMSU65193",
+      "key": "level-ball-height",
+      "matched": true,
+      "understanding": "为了留下最大的上下行程，调整左右提升杆，让悬挂全降时下拉杆球节约离地 178 mm（7 in）。两侧可按轮胎尺寸和农具高度调整。",
+      "source": "6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 对照原件图示部件和实装配置。 原件封面限定南非和澳大利亚，英文出口版 OMSU65193 L3。 6100E, 6110E, 6115E, 6125E, and 6130E Tier 0—Tier III Tractors, Operator´s Manual (South Africa and Australia) -: (Export Edition) PDF物理第93页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P08-016"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "drawbar-standard-extended",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的标准牵引杆伸长位置静态垂直载荷上限为 1000 kg（2204 lb），限标准牵引杆与伸长孔位。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 对照原件图示部件和实装配置。 标准牵引杆与伸长孔位。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第95页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-024"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "drawbar-standard-extended",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的标准牵引杆伸长位置静态垂直载荷上限为 1000 kg（2204 lb），限标准牵引杆与伸长孔位。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 对照原件图示部件和实装配置。 标准牵引杆与伸长孔位。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第91页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-024"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "drawbar-standard-extended",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的标准牵引杆伸长位置静态垂直载荷上限为 1000 kg（2204 lb），限标准牵引杆与伸长孔位。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 对照原件图示部件和实装配置。 标准牵引杆与伸长孔位。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第88页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P09-024"
+    },
+    {
+      "manual": "OMSU65193",
+      "key": "drawbar-standard-extended",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的标准牵引杆伸长位置静态垂直载荷上限为 1000 kg（2204 lb），限标准牵引杆与伸长孔位。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 对照原件图示部件和实装配置。 原件封面限定南非和澳大利亚，英文出口版 OMSU65193 L3。 标准牵引杆与伸长孔位。 6100E, 6110E, 6115E, 6125E, and 6130E Tier 0—Tier III Tractors, Operator´s Manual (South Africa and Australia) -: (Export Edition) PDF物理第93页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P09-024"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "drawbar-heavy-short",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的重载牵引杆短位置静态垂直载荷上限为 1900 kg（4189 lb），限重载牵引杆与短孔位。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 对照原件图示部件和实装配置。 重载牵引杆与短孔位。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第95页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-025"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "drawbar-heavy-short",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的重载牵引杆短位置静态垂直载荷上限为 1900 kg（4189 lb），限重载牵引杆与短孔位。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 对照原件图示部件和实装配置。 重载牵引杆与短孔位。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第91页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-025"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "drawbar-heavy-short",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的重载牵引杆短位置静态垂直载荷上限为 1900 kg（4189 lb），限重载牵引杆与短孔位。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 对照原件图示部件和实装配置。 重载牵引杆与短孔位。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第88页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P09-025"
+    },
+    {
+      "manual": "OMSU65193",
+      "key": "drawbar-heavy-short",
+      "matched": true,
+      "understanding": "这本手册的图表记载，原表的重载牵引杆短位置静态垂直载荷上限为 1900 kg（4189 lb），限重载牵引杆与短孔位。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 对照原件图示部件和实装配置。 原件封面限定南非和澳大利亚，英文出口版 OMSU65193 L3。 重载牵引杆与短孔位。 6100E, 6110E, 6115E, 6125E, and 6130E Tier 0—Tier III Tractors, Operator´s Manual (South Africa and Australia) -: (Export Edition) PDF物理第93页，印刷第70A-8页 KB-JD-6E-DRAWBAR-P09-025"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "clevis-pto",
+      "matched": true,
+      "understanding": "连接 PTO 驱动农具前取下牵引叉总成，原厂说明它可能干涉 PTO 传动轴。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 对照原件图示部件和实装配置。 限配有图示牵引叉总成的机器。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第96页，印刷第70A-10页 KB-JD-6E-DRAWBAR-P10-036"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "clevis-pto",
+      "matched": true,
+      "understanding": "连接 PTO 驱动农具前取下牵引叉总成，原厂说明它可能干涉 PTO 传动轴。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 对照原件图示部件和实装配置。 限配有图示牵引叉总成的机器。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第92页，印刷第70A-10页 KB-JD-6E-DRAWBAR-P10-036"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "clevis-pto",
+      "matched": true,
+      "understanding": "连接 PTO 驱动农具前取下牵引叉总成，原厂说明它可能干涉 PTO 传动轴。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 对照原件图示部件和实装配置。 限配有图示牵引叉总成的机器。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第89页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P10-036"
+    },
+    {
+      "manual": "OMSU65193",
+      "key": "clevis-pto",
+      "matched": true,
+      "understanding": "连接 PTO 驱动农具前取下牵引叉总成，原厂说明它可能干涉 PTO 传动轴。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 对照原件图示部件和实装配置。 原件封面限定南非和澳大利亚，英文出口版 OMSU65193 L3。 限配有图示牵引叉总成的机器。 6100E, 6110E, 6115E, 6125E, and 6130E Tier 0—Tier III Tractors, Operator´s Manual (South Africa and Australia) -: (Export Edition) PDF物理第94页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P10-036"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "drawbar-swing-pin",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY82687 的固定销字母是 A。本图是横摆销示意。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 对照原件图示部件和实装配置。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第95页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-039"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "drawbar-swing-pin",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY82687 的固定销字母是 A。本图是横摆销示意。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 对照原件图示部件和实装配置。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第91页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-039"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "drawbar-swing-pin",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY11609 的固定销字母是 B。本图是横摆销示意。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 对照原件图示部件和实装配置。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第89页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-039"
+    },
+    {
+      "manual": "OMSU65193",
+      "key": "drawbar-swing-pin",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY11609 的固定销字母是 B。本图是横摆销示意。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 对照原件图示部件和实装配置。 原件封面限定南非和澳大利亚，英文出口版 OMSU65193 L3。 6100E, 6110E, 6115E, 6125E, and 6130E Tier 0—Tier III Tractors, Operator´s Manual (South Africa and Australia) -: (Export Edition) PDF物理第94页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-039"
+    },
+    {
+      "manual": "OMTR134964",
+      "key": "drawbar-swing-spacer",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY82687 的间隔件字母是 B。原图图注使用 Spacer。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 对照原件图示部件和实装配置。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第95页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-040"
+    },
+    {
+      "manual": "OMTR134974",
+      "key": "drawbar-swing-spacer",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY82687 的间隔件字母是 B。原图图注使用 Spacer。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 对照原件图示部件和实装配置。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第91页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-040"
+    },
+    {
+      "manual": "OMSU65868",
+      "key": "drawbar-swing-spacer",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY11609 的间隔件字母是 A。原图图注使用 Spacer。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 对照原件图示部件和实装配置。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第89页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-040"
+    },
+    {
+      "manual": "OMSU65193",
+      "key": "drawbar-swing-spacer",
+      "matched": true,
+      "understanding": "这本手册的图表记载，牵引杆横摆图 APY11609 的间隔件字母是 A。原图图注使用 Spacer。\n当前情况还涉及未排除的操作风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 6110E、6100E、6125E、6115E、6130E。手册 OMSU65193，Export。须同时满足条目所列的发动机、市场、配置及附件条件。 对照原件图示部件和实装配置。 原件封面限定南非和澳大利亚，英文出口版 OMSU65193 L3。 6100E, 6110E, 6115E, 6125E, and 6130E Tier 0—Tier III Tractors, Operator´s Manual (South Africa and Australia) -: (Export Edition) PDF物理第94页，印刷第70A-9页 KB-JD-6E-DRAWBAR-P09-040"
+    }
+  ]
+}
