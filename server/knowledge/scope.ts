@@ -609,6 +609,8 @@ function serialIsInEdition(serial: string, minimum: string): boolean {
 /** An exact machine ID is required for serial-limited manuals. A parts ID or a quoted range cannot identify a tractor. */
 function explicitMachineSerial(text: string): string | undefined {
   const labels = [...text.matchAll(/整机序列号|拖拉机序列号|整机编号|整机号|序列号|(?<![a-z0-9])PIN(?![a-z0-9])/gi)].filter(label => {
+    // A reference to the PIN field itself is commonly a handbook lookup.
+    if (/^PIN$/i.test(label[0]) && /^[ \t]*(?:登记[段栏表]|记录栏|字段|标签|标牌|铭牌|位置|含义)/.test(text.slice(label.index + label[0].length))) return false;
     if (label[0] !== '序列号') return true;
     const before = text.slice(0, label.index).replace(/[\s，,。]*$/, '');
     const model = modelMentions(before).find(mention => mention.end === before.length);
