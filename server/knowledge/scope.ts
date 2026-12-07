@@ -294,7 +294,7 @@ function withoutNumericMeasurementsOrSerials(text: string): string {
   const engineSpeed = /((?:每分钟|发动机(?:转速)?|主轴转速|PTO转速)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4})(?=[ \t]*转(?!向|动|速|矩|子|轴|换|角))/gi;
   const ptoSpeed = /((?:\bPTO\b|动力输出轴?)(?:转速|[挡档]位)?[ \t]*[:：=]?[ \t]*(?:的[ \t]*)?(?:(?:在|到|为|是)[ \t]*)?)((?:540|750|1000)(?:[ \t]*(?:或|和|与|及|、|\/)[ \t]*(?:540|750|1000))*)(?=[ \t]*(?:[挡档]|转(?!向|动|速|矩|子|轴|换|角)))/gi;
   const ptoLeadingSpeed = /(?<![a-z0-9_.-])(?:540|750|1000)(?=[ \t]*(?:转(?:\s*\/\s*分)?|rpm)\s*(?:的\s*)?(?:PTO(?![a-z0-9])|动力输出轴?|农?机具))/gi;
-  const ptoAxleSpeed = /(?<![a-z0-9_.-])(?:(?:100|540|750|1000)[ \t]*(?:还是|或|和|与|及|、|\/)\s*)*(?:100|540|750|1000)(?=[ \t]*(?:rpm\b|r\s*\/\s*min\b|转(?!向|动|矩|子|换|角)))/gi;
+  const ptoAxleSpeed = /(?<![a-z0-9_.-])(?:(?:100|540|750|1000|1200)[ \t]*(?:还是|或|和|与|及|、|\/)\s*)*(?:100|540|750|1000|1200)(?=[ \t]*(?:rpm\b|r\s*\/\s*min\b|转(?!向|动|矩|子|换|角)))/gi;
   const hours = /((?:工时|运行时间|使用时间|运行|运转|工作|开机|累计)[ \t]*[:：=]?[ \t]*(?:为|是)?[ \t]*)(\d{3,4}[ \t]*h)(?![a-z0-9])/gi;
   // A shared hours unit applies to every value in a service schedule list.
   const listedHours = /(?<![a-z\d.-])\d{1,5}(?:[ \t]*(?:、|或|和|与|及|\/|,|，)[ \t]*\d{1,5})*(?=[ \t]*(?:工作[ \t]*)?小时)/gi;
@@ -343,7 +343,10 @@ function withoutFastenerSizes(text: string): string {
     // A size between a component and its explicit tightening moment is also a fastener.
     const assemblyTorque = /(?:半轴壳|后桥壳|差速器齿轮|主传动轴承座|后桥(?:的)?两处$)/.test(sentenceBefore) &&
       /(?:紧固(?:力矩|扭矩)|拧[多少几\d.]*牛米|拧多紧)/.test(sentenceAfter);
-    return part || tableCell || torqueTable || torqueContext || assemblyTorque ? ' '.repeat(size.length) : size;
+    // An independently printed pressure-test fitting uses the same notation as a short tractor model.
+    const testFitting = /压力试验|测压|压力测试|9C-01/i.test(sentenceBefore + sentenceAfter) &&
+      /快接|公头|母头|[阳阴]接头|\bquick coupling\b/i.test(sentenceBefore + sentenceAfter);
+    return part || tableCell || torqueTable || torqueContext || assemblyTorque || testFitting ? ' '.repeat(size.length) : size;
   });
 }
 
@@ -440,7 +443,7 @@ function modelMentions(text: string): ModelMention[] {
       /制动液|刹车油|制动用油|\b8B-2\b/i.test(query) && !/^\s*(?:拖拉机|车型|机型)/.test(query.slice(offset + name.length))
         ? ' '.repeat(name.length) : name)
     .replace(/\bM-?F[ \t]*(?:3001|467(?:\/[12])?)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
-      const tool = /制动|刹车|\b8B-\d+/i.test(query) && /工具|工装|压力试验|密封保护|护具|护套|\bTL1084\b|\b8B-(?:12|13)\b/i.test(query);
+      const tool = /制动|刹车|独立动力输出|\bIPTO\b|\b(?:8B|9C)-\d+/i.test(query) && /工具|工装|压力试验|密封保护|护具|护套|\bTL1084\b|\b8B-(?:12|13)\b/i.test(query);
       const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return tool && !namedModel ? ' '.repeat(number.length) : number;
@@ -453,7 +456,7 @@ function modelMentions(text: string): ModelMention[] {
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return tool && !namedModel ? ' '.repeat(number.length) : number;
     })
-    .replace(/\b(?:M-?F[ \t]*(?:168|195(?:C|-5[AB](?:\/[12])?|-6[AB](?:\/1)?)?|364)|MS[ \t]*550)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
+    .replace(/\b(?:M-?F[ \t]*(?:168|195(?:C|-5[AB](?:\/[12])?|-6[AB](?:\/1)?|-6\/4)?|364)|MS[ \t]*550)(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const tool = /动力输出|\bPTO\b|\bTL50[678]\b|\b9[AB]-\d+/i.test(query) && /工具|工装|油封|唇封|护套|滚针轴承|拉拔器/.test(query);
       const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
@@ -461,6 +464,8 @@ function modelMentions(text: string): ModelMention[] {
     })
     .replace(/(?<![a-z0-9])540\s*[/／]\s*1000(?=\s*(?:转|r\s*\/\s*min|rpm))/gi,
       (value, _offset: number, query: string) => /动力输出|\bPTO\b/.test(query) ? ' '.repeat(value.length) : value)
+    .replace(/(?<![a-z0-9])(?:1870[ \t-]*01[01][ \t-]*M1|888[ \t-]*738[ \t-]*M2|1671[ \t-]*886[ \t-]*M1|377[ \t-]*913[ \t-]*X1)(?![a-z0-9])/gi,
+      (number, _offset: number, query: string) => /独立动力输出|\b(?:IPTO|9C-\d+)\b|隔垫|肩螺栓/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])3405[ \t-]*389[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
       /制动液|刹车油|制动用油|\b8B-2\b|\bPowerpart\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])(?:168[ \t-]*054|521[ \t-]*401|187[ \t-]*689|892[ \t-]*17[0-3]|191[ \t-]*124)[ \t-]*M1(?![a-z0-9])/gi,
@@ -988,7 +993,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfBrakeOption = (name: RegExp, other: RegExp, serialMatches: boolean) =>
     brand === '麦赛福格森' && !uncertainMfBrakes.test(configurationText) && !other.test(configurationText) &&
     !deniedOption(name) && (mfBrakeSerial ? serialMatches : equipmentMentioned(configurationText, name));
-  const singleSpeedPto = /单(?:速|转速)\s*(?:机械式?\s*)?(?:动力输出(?:轴)?|PTO)|\b(?:TL421|TL505|9A-\d+)\b|\bsingle[- ]speed PTO\b/i;
+  const singleSpeedPto = /单(?:速|转速)\s*(?:(?:机械|独立)式?\s*)?(?:动力输出(?:轴)?|PTO)|\b(?:TL421|TL505|9A-\d+)\b|\bsingle[- ]speed PTO\b/i;
   const twoSpeedPto = /(?:双|两)(?:速|转速)\s*(?:(?:机械|独立)式?\s*)?(?:动力输出(?:轴)?|PTO)|\b(?:TL422|TL511|TL512|TL513|TL514|TL515|TL516|TL517|TL518|TL520|9B-\d+)\b|\btwo[- ]speed PTO\b/i;
   const uncertainPtoSpeed = /(?:不确定|未确认|没确认|不清楚|可能|假设)[^，。！？]{0,14}(?:动力输出|PTO|单速|双速|两速)/i;
   const mfPtoScope = (selected: RegExp, other: RegExp) => brand === '麦赛福格森' &&
@@ -997,11 +1002,17 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const mfSingleSpeedPto = mfPtoScope(singleSpeedPto, twoSpeedPto);
   const mfTwoSpeedPto = mfPtoScope(twoSpeedPto, singleSpeedPto);
   const mechanicalPto = /机械式?\s*(?:动力输出|PTO)|\bTL511\b|\b9B-06\b/i;
-  const independentPto = /(?<!非)独立式?\s*(?:动力输出|PTO)|\bIPTO\b|\bTL520\b|\b9B-07\b|\b9C-\d+\b/i;
+  const independentPto = /(?<!非)独立式?\s*(?:动力输出|PTO)|\bIPTO\b|\bTL52[0-8]\b|\b9B-07\b|\b9C-\d+\b/i;
   const uncertainPtoMechanism = /(?:不确定|未确认|没确认|不清楚|可能|假设)[^，。！？]{0,14}(?:机械式?|独立式?|IPTO|传动形式)/i;
   const mfTwoSpeedMechanism = (selected: RegExp, other: RegExp) => mfTwoSpeedPto &&
     !uncertainPtoMechanism.test(configurationText) && !other.test(configurationText) &&
     equipmentMentioned(configurationText, selected) && !deniedOption(selected);
+  const mfIndependentPto = brand === '麦赛福格森' && !uncertainPtoMechanism.test(configurationText) &&
+    !mechanicalPto.test(configurationText) && equipmentMentioned(configurationText, independentPto) &&
+    !deniedOption(independentPto);
+  const mfMechanicalCover = !independentPto.test(configurationText) && (mfSingleSpeedPto ||
+    mfTwoSpeedMechanism(mechanicalPto, independentPto) ||
+    brand === '麦赛福格森' && /\bTL510\b/i.test(configurationText) && !uncertainPtoMechanism.test(configurationText));
   const twoWheelDrive = /\b2wd\b|两驱|二驱|两轮驱动|二轮驱动/i;
   const fourWheelDrive = /\b4wd\b|四驱|四轮驱动/i;
   const pressedFrontWheel = /冲压(?:式|成形)?(?:的)?(?:车轮)?轮盘|冲压轮辐盘|\bpressed (?:wheel )?disc\b/i;
@@ -1057,6 +1068,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       brand === '麦赛福格森' && /\bTL506\b/i.test(configurationText) && !uncertainPtoSpeed.test(configurationText)],
     ['mf300_two_speed_mechanical_pto', mfTwoSpeedMechanism(mechanicalPto, independentPto)],
     ['mf300_two_speed_independent_pto', mfTwoSpeedMechanism(independentPto, mechanicalPto)],
+    ['mf300_independent_pto', mfIndependentPto],
+    ['mf300_single_speed_independent_pto', mfIndependentPto && mfSingleSpeedPto],
+    ['mf300_mechanical_pto_cover', mfMechanicalCover],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
