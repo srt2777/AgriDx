@@ -139,6 +139,9 @@ export function isManualValueLookup(question: string): boolean {
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
     /沸点/.test(question) && /为什么|为何|有什么作用|如何影响/.test(question);
+  const fittingGender = /手册|说明书|原书/.test(question) &&
+    /压力试验|测压|压力测试/.test(question) &&
+    /(?:阳接头(?:还是|或)阴接头|阴接头(?:还是|或)阳接头|公头(?:还是|或)母头|母头(?:还是|或)公头)/.test(question);
   const normalized = question.normalize('NFKC');
   const manualFigure = /\bTL\d{3,4}\b/i.test(normalized) &&
     /图|编号|标号|序号|部件|零件|(?<![a-z0-9.])\d{1,2}[a-z]?\s*号|(?:两个|两处|重复)\s*\d{1,2}[a-z]?(?![a-z0-9.])/i.test(normalized);
@@ -148,7 +151,7 @@ export function isManualValueLookup(question: string): boolean {
     /什么|用途|用于|哪项|哪种/.test(question);
   const synchronizedTransmissionValue = /(?:八|8)\s*[挡档速].{0,6}(?<!非|无)同步|\bZF\s+MK\s*I\b/i.test(normalized) &&
     /(?:同步环|联接套|接合套).*(?:间隙|最小)|(?:倒挡|前进挡).*(?:多少|几个)|(?:多少|几个).{0,5}(?:倒挡|前进挡)|(?:低挡|低范围|行星).*(?:减速比|速比)|变速箱.*发动机.*(?:扭矩|力矩)|滚针.*(?:多少|几根|几支)|(?:多少|几根|几支).{0,5}滚针|\b(?:M-?F\s*414\/[1-3]|(?:M-?F\s*255B|KM-F1004)\/[12])(?![a-z0-9/-])/i.test(normalized);
-  return (tableValue || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
+  return (tableValue || fittingGender || beltMeasurement || coolingCapPrinciple || isAirFilterManualLookup(question) ||
     manualFigure || clutchSpecification || workshopTool || synchronizedTransmissionValue || isMasseyTransmissionLookup(question)) &&
     !/故障|报码|报警|异常|失灵|漏油|异响|还伴随|另外还|继续(?:开|作业|行驶)|(?:怎么|如何|怎样)(?:修|拆|换|调|接)|调整到|带压|短接|试车/.test(question);
 }
