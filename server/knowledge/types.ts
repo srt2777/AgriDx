@@ -11,6 +11,7 @@ export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh',
   'mf300_two_speed_mechanical_pto', 'mf300_two_speed_independent_pto',
   'mf300_independent_pto', 'mf300_single_speed_independent_pto', 'mf300_mechanical_pto_cover',
   'mf300_front_wheel_2wd', 'mf300_front_wheel_4wd', 'mf300_pressed_front_wheel_disc',
+  'mf300_front_autolock', 'mf300_front_hydralock',
   'mf300_flat_front_wheel_disc', 'mf300_standard_rear_wheels'] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 
