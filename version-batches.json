@@ -1974,6 +1974,13 @@
       "base": "4.1.135",
       "version": "4.1.136",
       "date": "2026-12-07"
+    },
+    {
+      "id": "tractor-deere-mf-body-specs-169-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.136",
+      "version": "4.1.137",
+      "date": "2026-12-07"
     }
   ]
 }

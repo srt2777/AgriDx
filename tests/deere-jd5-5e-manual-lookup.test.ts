@@ -34,3 +34,23 @@ test('迪尔两册按完整机型读取保养冲突和技术规格，保留表�
   const unsafe = await ask('5E-954','怎么带着负荷拆传动轴？动力输出轴最大输出功率是多少？');
   assert.ok(!unsafe.diagnosticReply!.understanding.includes('≥59.5 kW'));
 });
+
+test('5090R 的油箱容量按随车手册和油箱用途引用', async () => {
+  loadKnowledgeBase();
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local'); } });
+  const ask = async (manual: string, question: string) => (await diagnose(parseDiagnosticRequest({
+    diagnosisMode: 'knowledge_only', machineType: '拖拉机', brand: '约翰迪尔', model: '5090R',
+    messages: [{ role: 'user', content: manual + '。' + question }],
+  }))).diagnosticReply!;
+  const northAmerica = '北美版，随车手册 OMSU53448 D8';
+  const europe = '欧洲版，随车手册 OMSU56559 C1';
+  const domestic = await ask(northAmerica, '油箱能装多少升？');
+  assert.match(domestic.understanding, /143\.9 L/);
+  assert.match(domestic.sourceNote, /OMSU53448.*PDF物理第266页/);
+  const exportEdition = await ask(europe, '油箱有多少升？');
+  assert.match(exportEdition.understanding, /178 L/);
+  assert.match(exportEdition.sourceNote, /OMSU56559.*PDF物理第305页/);
+  for (const question of ['液压油箱能装多少升？', '机油箱有多少升？', '尿素油箱的容量是多少？']) {
+    assert.doesNotMatch((await ask(northAmerica, question)).understanding, /143\.9 L/);
+  }
+});
