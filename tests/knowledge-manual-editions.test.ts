@@ -645,3 +645,25 @@ test('MF300 uses configuration-specific TL229 and TL235 annotations while sharin
   assert.match(normal.understanding, /27 支滚针/);
   assert.match(normal.sourceNote, /PDF物理第121页.*PDF物理第133页/);
 });
+
+test('MF300 four-wheel-drive service lookups preserve the exact component and printed values', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (question: string, model = 'MF398') => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + question }],
+  }))).diagnosticReply;
+  const clearance = await ask('7F-02 四驱分动箱的唇形密封到轴承间距是多少？');
+  assert.match(clearance.understanding, /0\.25–0\.50 mm.*0\.10–0\.20 in/);
+  assert.match(clearance.sourceNote, /PDF物理第196页.*步骤27/);
+  const installed = await ask('7F-06 四驱传动轴油封能在变速箱仍装车时更换吗？');
+  assert.match(installed.understanding, /变速箱仍安装于拖拉机时/);
+  assert.match(installed.sourceNote, /PDF物理第197页/);
+  const sixCylinder = await ask('7F-03 四驱六缸传动轴护罩 TL387 的卡箍尺寸A是多少？', 'MF399');
+  assert.match(sixCylinder.understanding, /90 mm/);
+  const otherModel = await ask('7F-03 四驱传动轴护罩 TL387 的卡箍尺寸A是多少？', 'MF365');
+  assert.doesNotMatch(otherModel.understanding, /90 mm/);
+  const unknownDrive = await ask('7F-06 传动轴油封能在变速箱仍装车时更换吗？');
+  assert.doesNotMatch(unknownDrive.understanding, /变速箱仍安装于拖拉机时/);
+});
