@@ -1925,6 +1925,13 @@
       "base": "4.1.128",
       "version": "4.1.129",
       "date": "2026-12-07"
+    },
+    {
+      "id": "deere-directory-six-1351-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.129",
+      "version": "4.1.130",
+      "date": "2026-12-07"
     }
   ]
 }

@@ -48,6 +48,14 @@ test('an explicit booklet and tractor serial survive construction of the Agent q
   assert.doesNotMatch(other.sourceNote ?? '',/OMTR122882.*PDF物理第34页/);
 });
 
+test('asking where the handbook records the PIN does not replace the tractor serial', () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '2032R' };
+  const question = '北美版 OMTR112402 C1，整机序列号 KL100001。想查手册的 PIN 登记段。';
+  assert.equal(resolveScope(question, machine).machineSerial, 'KL100001');
+  assert.equal(resolveScope(question.replace('整机序列号 KL100001。',''), machine).machineSerial, undefined);
+  assert.equal(resolveScope(question.replace('PIN 登记段','PIN KL100002'), machine).machineSerial, undefined);
+});
+
 test('a shared rear lamp question returns the source and turning direction of the actual lamp assembly', async () => {
   const query = '后挡泥板组合灯转向灯座往哪边转才能取下？';
   const context = {brand:'约翰迪尔', model:'6M-1654(G4)'};
