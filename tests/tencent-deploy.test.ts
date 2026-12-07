@@ -10,6 +10,7 @@ import {
 import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
+import { archiveEntryFiles } from '../server/knowledge/archive-index.mjs';
 import { LEARNING_INDEXES } from '../server/knowledge/learning';
 import { fileURLToPath } from 'node:url';
 
@@ -181,8 +182,17 @@ if (name === 'id') {
     fs.writeFileSync(path.join(release, 'package.json'), JSON.stringify({ version: '3.1.0' }));
     const archive = path.join(release, '知识库', '整理后的知识库', '农用拖拉机知识库');
     fs.mkdirSync(archive, { recursive: true });
-    const entries = process.env.AGRIDX_FIXTURE_EXPANDED === '1' ? 1213 : 212;
-    fs.writeFileSync(path.join(archive, 'entries.jsonl'), Array.from({ length: entries }, (_, i) => JSON.stringify({ id: i })).join('\\n'));
+    const makeEntries = (begin, end) => Array.from({ length: end - begin }, (_, i) => JSON.stringify({ id: begin + i })).join('\\n');
+    fs.writeFileSync(path.join(archive, 'entries.jsonl'), makeEntries(0, 212));
+    if (process.env.AGRIDX_FIXTURE_EXPANDED === '1') {
+      const parts = path.join(archive, 'entries.d');
+      fs.mkdirSync(parts);
+      fs.writeFileSync(path.join(parts, 'part-000001.jsonl'), makeEntries(212, 712));
+      fs.writeFileSync(path.join(parts, 'part-000002.jsonl'), makeEntries(712, 1213));
+      const reader = path.join(release, 'server', 'knowledge', 'archive-index.mjs');
+      fs.mkdirSync(path.dirname(reader), { recursive: true });
+      fs.copyFileSync(${JSON.stringify(fileURLToPath(new URL('../server/knowledge/archive-index.mjs', import.meta.url)))}, reader);
+    }
     fs.writeFileSync(path.join(release, 'server.ts'), '// fixture application');
     fs.writeFileSync(path.join(release, 'public', 'models', 'tractor-detailed-v1.glb'), 'fixture model');
   } else if (args[0] === '-C' && args[2] === 'checkout') {
@@ -452,16 +462,16 @@ test('腾讯正式启动命令从 current 软链接工作目录启动真实 Type
   }
   assert.ok(status, `真实入口未开始监听：${output}`);
   assert.equal(status.version, JSON.parse(readFileSync(path.join(projectRoot, 'package.json'), 'utf8')).version);
-  const archivedEntries = readFileSync(path.join(projectRoot,
-    '知识库/整理后的知识库/农用拖拉机知识库/entries.jsonl'), 'utf8')
-    .trim().split(/\r?\n/).length;
+  const index = path.join(projectRoot, '知识库/整理后的知识库/农用拖拉机知识库');
+  const archivedEntries = archiveEntryFiles(index).reduce((total, file) =>
+    total + readFileSync(path.join(index, file), 'utf8').split(/\r?\n/).filter(line => line.trim()).length, 0);
   const learningEntries = LEARNING_INDEXES
     .reduce((total, file) => total + readFileSync(path.join(projectRoot, file), 'utf8').trim().split(/\r?\n/).length, 0);
   assert.deepEqual(status.knowledge, { chunks: archivedEntries + learningEntries + 9, archivedEntries, learningEntries, totalEntries: archivedEntries + learningEntries });
 });
 
 
-test('腾讯旧212条版本可更新到1213条，暂存和正式服务数量一致且主题初始化脚本经过Nginx核对', { skip: unixOnly }, t => {
+test('腾讯旧212条版本可更新到分片的1213条，暂存和正式服务数量一致且主题初始化脚本经过Nginx核对', { skip: unixOnly }, t => {
   const context = fixture(t, { expandedArchive: true });
   const result = context.execute();
   assert.equal(result.status, 0, result.stderr || result.error?.message);
