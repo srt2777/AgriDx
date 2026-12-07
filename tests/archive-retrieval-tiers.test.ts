@@ -49,6 +49,23 @@ test('approved manual page text is recognized without inferring inspection or fi
   assert.equal(referenceVerification('证据页文本已核验。证据与原文不符。'), 'failed');
 });
 
+test('requires the correct MF300 steering configuration for parts and pressure evidence', () => {
+  const context = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390' };
+  const snapshot = loadKnowledgeSnapshot();
+  const lookup = (id: string, query: string, machine = context) =>
+    archiveApplicability(snapshot.getEntry(`KB-MF-300-1856559M1-FR-${id}`)!, resolveScope(query, machine));
+  assert.equal(lookup('P319-003', '四驱没有安装辅助液压，转向器型号'), 'matched');
+  assert.equal(lookup('P319-004', '四驱装有辅助液压，转向器型号'), 'matched');
+  assert.equal(lookup('P319-004', '四驱未安装辅助液压，转向器型号'), undefined);
+  assert.equal(lookup('P319-004', '四驱不确定是否装有辅助液压，转向器型号'), undefined);
+  assert.equal(lookup('P319-004', '四驱配备辅助液压，这台又没有辅助液压，转向器型号'), undefined);
+  assert.equal(lookup('P319-004', '四驱配备辅助液压，转向器型号', { ...context, model: 'MF383' }), undefined);
+  assert.equal(lookup('P323-008', '转向泵与油箱一体，11A-01四缸转向试验压力'), 'matched');
+  assert.equal(lookup('P323-008', '转向与辅助双泵，11A-01四缸转向试验压力'), undefined);
+  assert.equal(lookup('P323-008', '尚未核实转向泵与油箱一体，11A-01四缸转向试验压力'), undefined);
+  assert.equal(lookup('P323-008', '转向泵与油箱一体，11A-01试验压力', { ...context, model: 'MF398' }), undefined);
+});
+
 test('a one-result Agent lookup retains the exact model and original manual entry', async () => {
   const agent = new ToolExecutor(buildContextRegistry());
   const result = await agent.execute('search_knowledge', {
