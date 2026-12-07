@@ -48,6 +48,8 @@
 - 图表查值：前部控制台操纵件、Front Console Controls＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front Console Controls」（前部控制台操纵件）指向印刷第10-1页（PDF物理第42页）。目录章节 Controls and Instruments。
 - 适用范围：限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版英文操作手册 OMSU63188 C1。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU63188-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Front Console Controls。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Front Console Controls。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜前部控制台操纵件、Front Console Controls＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Front Console Controls」（前部控制台操纵件）指向印刷第10-1页（PDF物理第42页）。目录章节 Controls and Instruments。
 
 ## KB-JD-OMSU63188-C1-DIR-P003-056｜OMSU63188 C1 目录：脚踏操纵件
 
@@ -55,6 +57,8 @@
 - 图表查值：脚踏操纵件、Foot Operated Controls＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Foot Operated Controls」（脚踏操纵件）指向印刷第10-2页（PDF物理第43页）。目录章节 Controls and Instruments。
 - 适用范围：限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版英文操作手册 OMSU63188 C1。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU63188-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Foot Operated Controls。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Foot Operated Controls。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜脚踏操纵件、Foot Operated Controls＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Foot Operated Controls」（脚踏操纵件）指向印刷第10-2页（PDF物理第43页）。目录章节 Controls and Instruments。
 
 ## KB-JD-OMSU63188-C1-DIR-P003-057｜OMSU63188 C1 目录：钥匙开关操作
 
@@ -62,6 +66,8 @@
 - 图表查值：钥匙开关操作、Operate Key Switch＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operate Key Switch」（钥匙开关操作）指向印刷第20-3页（PDF物理第56页）。目录章节 Engine Operation。
 - 适用范围：限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版英文操作手册 OMSU63188 C1。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU63188-C1-NA。PDF物理第3页，印刷第i页，原厂目录 Operate Key Switch。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第3页，印刷第I页｜原厂目录 Operate Key Switch。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜钥匙开关操作、Operate Key Switch＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operate Key Switch」（钥匙开关操作）指向印刷第20-3页（PDF物理第56页）。目录章节 Engine Operation。
 
 ## KB-JD-OMSU63188-C1-DIR-P004-001｜OMSU63188 C1 目录：发动机停机
 
@@ -69,6 +75,8 @@
 - 图表查值：发动机停机、Stop Engine＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Stop Engine」（发动机停机）指向印刷第20-7页（PDF物理第60页）。目录章节 Engine Operation。
 - 适用范围：限约翰迪尔 5090R、5100R、5115R、5115RH、5125R 的 北美版英文操作手册 OMSU63188 C1。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU63188-C1-NA。PDF物理第4页，印刷第ii页，原厂目录 Stop Engine。
+- 分册依据：SRC-JD-OMSU61712-F0-NA｜PDF物理第4页，印刷第II页｜原厂目录 Stop Engine。
+- 分册图表查值：SRC-JD-OMSU61712-F0-NA｜发动机停机、Stop Engine＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Stop Engine」（发动机停机）指向印刷第20-7页（PDF物理第60页）。目录章节 Engine Operation。
 
 ## KB-JD-OMSU63188-C1-DIR-P005-001｜OMSU63188 C1 目录：指导用座椅（Operator’s Station Operation）
 

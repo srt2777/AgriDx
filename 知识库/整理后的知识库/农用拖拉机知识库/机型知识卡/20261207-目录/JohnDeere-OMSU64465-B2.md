@@ -405,6 +405,8 @@
 - 图表查值：替代润滑油与合成润滑油、Alternative and Synthetic Lubricants＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Alternative and Synthetic Lubricants」（替代润滑油与合成润滑油）指向印刷第200A-1页（PDF物理第140页）。目录章节 Fuels, Lubricants, and Coolants。
 - 适用范围：限约翰迪尔 5100ML、5115ML、5125ML 的 北美版英文操作手册 OMSU64465 B2。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU64465-B2-NA。PDF物理第5页，印刷第iii页，原厂目录 Alternative and Synthetic Lubricants。
+- 分册依据：SRC-JD-OMSU55509-F0-NA｜PDF物理第5页，印刷第III页｜原厂目录 Alternative and Synthetic Lubricants。
+- 分册图表查值：SRC-JD-OMSU55509-F0-NA｜替代润滑油与合成润滑油、Alternative and Synthetic Lubricants＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Alternative and Synthetic Lubricants」（替代润滑油与合成润滑油）指向印刷第200A-1页（PDF物理第140页）。目录章节 Fuels, Lubricants, and Coolants。
 
 ## KB-JD-OMSU64465-B2-DIR-P005-003｜OMSU64465 B2 目录：温暖气候下操作
 
@@ -412,6 +414,8 @@
 - 图表查值：温暖气候下操作、Operating in Warm Temperature Climates＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operating in Warm Temperature Climates」（温暖气候下操作）指向印刷第200A-2页（PDF物理第141页）。目录章节 Fuels, Lubricants, and Coolants。
 - 适用范围：限约翰迪尔 5100ML、5115ML、5125ML 的 北美版英文操作手册 OMSU64465 B2。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU64465-B2-NA。PDF物理第5页，印刷第iii页，原厂目录 Operating in Warm Temperature Climates。
+- 分册依据：SRC-JD-OMSU55509-F0-NA｜PDF物理第5页，印刷第III页｜原厂目录 Operating in Warm Temperature Climates。
+- 分册图表查值：SRC-JD-OMSU55509-F0-NA｜温暖气候下操作、Operating in Warm Temperature Climates＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operating in Warm Temperature Climates」（温暖气候下操作）指向印刷第200A-2页（PDF物理第141页）。目录章节 Fuels, Lubricants, and Coolants。
 
 ## KB-JD-OMSU64465-B2-DIR-P005-004｜OMSU64465 B2 目录：柴油的处理与存放
 
@@ -419,6 +423,8 @@
 - 图表查值：柴油的处理与存放、Handling and Storing Diesel Fuel＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Handling and Storing Diesel Fuel」（柴油的处理与存放）指向印刷第200A-8页（PDF物理第147页）。目录章节 Fuels, Lubricants, and Coolants。
 - 适用范围：限约翰迪尔 5100ML、5115ML、5125ML 的 北美版英文操作手册 OMSU64465 B2。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU64465-B2-NA。PDF物理第5页，印刷第iii页，原厂目录 Handling and Storing Diesel Fuel。
+- 分册依据：SRC-JD-OMSU55509-F0-NA｜PDF物理第5页，印刷第III页｜原厂目录 Handling and Storing Diesel Fuel。
+- 分册图表查值：SRC-JD-OMSU55509-F0-NA｜柴油的处理与存放、Handling and Storing Diesel Fuel＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Handling and Storing Diesel Fuel」（柴油的处理与存放）指向印刷第200A-8页（PDF物理第147页）。目录章节 Fuels, Lubricants, and Coolants。
 
 ## KB-JD-OMSU64465-B2-DIR-P005-005｜OMSU64465 B2 目录：柴油检验
 
@@ -426,6 +432,8 @@
 - 图表查值：柴油检验、Testing Diesel Fuel＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Testing Diesel Fuel」（柴油检验）指向印刷第200A-9页（PDF物理第148页）。目录章节 Fuels, Lubricants, and Coolants。
 - 适用范围：限约翰迪尔 5100ML、5115ML、5125ML 的 北美版英文操作手册 OMSU64465 B2。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU64465-B2-NA。PDF物理第5页，印刷第iii页，原厂目录 Testing Diesel Fuel。
+- 分册依据：SRC-JD-OMSU55509-F0-NA｜PDF物理第5页，印刷第III页｜原厂目录 Testing Diesel Fuel。
+- 分册图表查值：SRC-JD-OMSU55509-F0-NA｜柴油检验、Testing Diesel Fuel＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Testing Diesel Fuel」（柴油检验）指向印刷第200A-9页（PDF物理第148页）。目录章节 Fuels, Lubricants, and Coolants。
 
 ## KB-JD-OMSU64465-B2-DIR-P005-006｜OMSU64465 B2 目录：检查发动机机油位
 
@@ -433,6 +441,8 @@
 - 图表查值：检查发动机机油位、Check Engine Oil Level＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check Engine Oil Level」（检查发动机机油位）指向印刷第220-1页（PDF物理第156页）。目录章节 Engine Maintenance。
 - 适用范围：限约翰迪尔 5100ML、5115ML、5125ML 的 北美版英文操作手册 OMSU64465 B2。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU64465-B2-NA。PDF物理第5页，印刷第iii页，原厂目录 Check Engine Oil Level。
+- 分册依据：SRC-JD-OMSU55509-F0-NA｜PDF物理第5页，印刷第III页｜原厂目录 Check Engine Oil Level。
+- 分册图表查值：SRC-JD-OMSU55509-F0-NA｜检查发动机机油位、Check Engine Oil Level＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Check Engine Oil Level」（检查发动机机油位）指向印刷第220-1页（PDF物理第156页）。目录章节 Engine Maintenance。
 
 ## KB-JD-OMSU64465-B2-DIR-P005-007｜OMSU64465 B2 目录：更换机油与机油滤清器
 
@@ -440,6 +450,8 @@
 - 图表查值：更换机油与机油滤清器、Change Engine Oil and Filter＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change Engine Oil and Filter」（更换机油与机油滤清器）指向印刷第220-2页（PDF物理第157页）。目录章节 Engine Maintenance。
 - 适用范围：限约翰迪尔 5100ML、5115ML、5125ML 的 北美版英文操作手册 OMSU64465 B2。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU64465-B2-NA。PDF物理第5页，印刷第iii页，原厂目录 Change Engine Oil and Filter。
+- 分册依据：SRC-JD-OMSU55509-F0-NA｜PDF物理第5页，印刷第III页｜原厂目录 Change Engine Oil and Filter。
+- 分册图表查值：SRC-JD-OMSU55509-F0-NA｜更换机油与机油滤清器、Change Engine Oil and Filter＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Change Engine Oil and Filter」（更换机油与机油滤清器）指向印刷第220-2页（PDF物理第157页）。目录章节 Engine Maintenance。
 
 ## KB-JD-OMSU64465-B2-DIR-P005-008｜OMSU64465 B2 目录：排放相关必需信息
 
@@ -447,6 +459,8 @@
 - 图表查值：排放相关必需信息、Required Emission-Related Information＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Required Emission-Related Information」（排放相关必需信息）指向印刷第230-1页（PDF物理第161页）。目录章节 Air, Fuel, Coolant, and Exhaust Maintenance。
 - 适用范围：限约翰迪尔 5100ML、5115ML、5125ML 的 北美版英文操作手册 OMSU64465 B2。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMSU64465-B2-NA。PDF物理第5页，印刷第iii页，原厂目录 Required Emission-Related Information。
+- 分册依据：SRC-JD-OMSU55509-F0-NA｜PDF物理第5页，印刷第III页｜原厂目录 Required Emission-Related Information。
+- 分册图表查值：SRC-JD-OMSU55509-F0-NA｜排放相关必需信息、Required Emission-Related Information＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Required Emission-Related Information」（排放相关必需信息）指向印刷第230-1页（PDF物理第161页）。目录章节 Air, Fuel, Coolant, and Exhaust Maintenance。
 
 ## KB-JD-OMSU64465-B2-DIR-P006-001｜OMSU64465 B2 目录：检查冷却液液位
 
