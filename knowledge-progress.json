@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "observedAt": "2026-12-07T21:34:38+08:00",
+  "observedAt": "2026-12-07T21:45:15+08:00",
   "stats": {
     "asOf": "2026-12-07",
     "wholeManuals": 2267,
     "wholePhysicalPages": 642204,
     "completeSplitManuals": 6,
     "splitPhysicalPages": 599,
-    "reviewedDrafts": 147,
+    "reviewedDrafts": 59,
     "byType": {
       "operator": {
         "manuals": 2243,
@@ -28,16 +28,16 @@
       "candidateSections": 380060,
       "distinctTextSegments": 176246,
       "pageLedger": {
-        "observedAt": "2026-12-07T21:34:38+08:00",
+        "observedAt": "2026-12-07T21:45:15+08:00",
         "pagesWithCandidates": 627320,
         "pagesAwaitingRecognition": 12578,
         "pagesAwaitingTextRepair": 2905,
-        "pagesWithFormalCitations": 18925,
-        "pagesWithDraftCitations": 8
+        "pagesWithFormalCitations": 18929,
+        "pagesWithDraftCitations": 4
       }
     }
   },
-  "indexAsset": "assets/manual-page-ledger-3c286d19262b79c95b2ebeeb7094e4aa3682482cb5901c786d4a0efb7e4d6a38.json",
+  "indexAsset": "assets/manual-page-ledger-8f11099b0bd022ac34ed94c5dafe71d5052a00d40fb310f12c1d47ae43955851.json",
   "independent": {
     "pages": 642803,
     "candidates": 212124
@@ -349,6 +349,13 @@
       "reference_pages": 4,
       "formal_source_commit": "f9164166d828ba416edd44916edf208d76484dec",
       "at": "2026-12-07T21:34:38+08:00"
+    },
+    "mf300-mkii-controls-reducers-88-auto-20261207": {
+      "approved_entries": 88,
+      "alternate_citations": 6,
+      "reference_pages": 4,
+      "formal_source_commit": "ffd22b4df0b68d767573b851ee810b08af74f1ff",
+      "at": "2026-12-07T21:45:15+08:00"
     }
   },
   "reviewedManualCandidateBatches": {
