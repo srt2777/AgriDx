@@ -31,22 +31,37 @@ export function masseyFigureReferenceMatches(question: string, citation: string)
   return callouts(subject).every(label => printedLabels.has(label));
 }
 
+/** PTO operation numbers have a leading zero; they are distinct from the printed page. */
+export function masseyPtoProcedureMatches(question: string, citation: string): boolean {
+  const operation = /\b9[ABC]-0[1-9](?![0-9-])/gi;
+  const expected = question.normalize('NFKC').match(operation);
+  if (!expected) return true;
+  const documented = new Set(citation.normalize('NFKC').toUpperCase().match(operation));
+  return expected.every(id => documented.has(id.toUpperCase()));
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
-  const axleHardware = /^(?:(882)\s*(60[1-9])|(894)\s*(75[7-9]))\s*M1$/i.exec(term);
+  const axleHardware = /^(882\s*60[1-9]|894\s*75[7-9]|168\s*054|521\s*401|187\s*689|892\s*17[0-3]|191\s*124)\s*M1$/i.exec(term);
   if (axleHardware) {
-    const [, first, second, third, fourth] = axleHardware;
-    return new RegExp(`(?<![a-z0-9])${first ?? third}[ \\t-]*${second ?? fourth}[ \\t-]*M1(?![a-z0-9])`, 'i').test(query);
+    const part = axleHardware[1].replace(/\s/g, '');
+    return new RegExp(`(?<![a-z0-9])${part.slice(0, 3)}[ \\t-]*${part.slice(3)}[ \\t-]*M1(?![a-z0-9])`, 'i').test(query);
   }
   const preloadRange = /^实测间隙(\d+\.\d+)–(\d+\.\d+)(毫米|英寸)$/.exec(term);
   if (preloadRange) {
     const units = preloadRange[3] === '毫米' ? 'mm|毫米' : 'in|英寸|吋';
     const measurements = new Set([...query.matchAll(new RegExp(
-      `(?:实测(?:间隙)?|间隙)(?:为|是|[:：=])?\\s*(\\d+(?:[.,]\\d+)?)\\s*(?:${units})(?![a-z0-9])`, 'gi'))]
+      `(?:实测(?:间隙)?|间隙|测得|尺寸\\s*B(?:实测|测得)?)(?:为|是|[:：=])?\\s*(\\d+(?:[.,]\\d+)?)\\s*(?:${units})(?![a-z0-9])`, 'gi'))]
       .map(match => Number(match[1].replace(',', '.'))));
     if (measurements.size !== 1) return false;
     const [value] = measurements;
     return value >= Number(preloadRange[1]) && value <= Number(preloadRange[2]);
+  }
+  const temperature = /^(\d+)(°[CF]|摄氏度|华氏度)$/i.exec(term);
+  if (temperature) {
+    const celsius = /°C|摄氏度/i.test(temperature[2]);
+    const units = celsius ? '°C|摄氏度' : '°F|华氏度';
+    return new RegExp(`(?<![\\d.])${temperature[1]}\\s*(?:${units})`, 'i').test(query);
   }
   const workshopPiece = /^(mf414|mf255b|km-f1004)\/([1-3])$/i.exec(term);
   if (workshopPiece) {
@@ -119,7 +134,7 @@ export function requiredDiagnosticCoverage(question: string): DiagnosticCoverage
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|几(?:只|个|种|支|颗|片|面)|多大|多高|多长|多厚|什么|哪|范围|数值|上限|下限|是否|能否|能在[^。！？?]{1,28}吗/.test(question);
+    /多少|几(?:只|个|种|支|颗|片|面)|多大|多高|多长|多厚|什么|哪|范围|数值|上限|下限|多久|多长时间|是否|能否|能在[^。！？?]{1,28}吗/.test(question);
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
