@@ -39,6 +39,18 @@ function expectEntry(chunks: KnowledgeChunk[], entryId: string): KnowledgeChunk 
   return chunk;
 }
 
+test('MF300 installation dimensions and platform procedures stay within their exact figures and configurations', () => {
+  const scope = (model: string) => ({ ...tractor, brand: '麦赛福格森', model });
+  const manual = '麦赛福格森法语维修手册 1856 559 M1。';
+  const dimensionId = 'KB-MF-300-1856559M1-FR-P033-007';
+  const procedureId = 'KB-MF-300-1856559M1-FR-P039-017';
+  const dimension = expectEntry(retrieve(`${manual}MF399 图 TL1081 的尺寸 4 是多少？`, 8, scope('MF399')), dimensionId);
+  assert.match(dimension.text, /2412\.00 mm/);
+  assert.ok(!retrieve(`${manual}MF399 图 TL1080 的尺寸 4 是多少？`, 8, scope('MF399')).some(chunk => chunk.entryId === dimensionId));
+  expectEntry(retrieve(`${manual}MF398 踏板平台型。查阅 ${procedureId}`, 8, scope('MF398')), procedureId);
+  assert.ok(!retrieve(`${manual}MF398 驾驶室型。查阅 ${procedureId}`, 8, scope('MF398')).some(chunk => chunk.entryId === procedureId));
+});
+
 function expectIdentityConflict(query: string, context: RetrievalContext) {
   const { message, retrieved } = buildSystemPrompt({ query, ...context });
   assert.equal(retrieved.length, 0, query);

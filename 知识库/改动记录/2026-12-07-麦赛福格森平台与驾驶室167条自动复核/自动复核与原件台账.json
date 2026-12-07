@@ -1,0 +1,384 @@
+{
+  "independent_new": 167,
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "intended_series_total": 52613,
+  "pages": [
+    {
+      "physical_page": 33,
+      "printed_page": "1B-12",
+      "issue": 2,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "4ed20d22832906d5cedf52bde59a9e93bac16321cd7067f9c8dbd8aef58a2948",
+      "qualifiers_pending": [
+        "图示尺寸 24 在表上写为 25，配对仍待更清晰的原册确认。",
+        "列 17.00 和 21.01 的原印残留字符保留。"
+      ],
+      "fully_split": false,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P033-001",
+        "KB-MF-300-1856559M1-FR-P033-002",
+        "KB-MF-300-1856559M1-FR-P033-003",
+        "KB-MF-300-1856559M1-FR-P033-004",
+        "KB-MF-300-1856559M1-FR-P033-005",
+        "KB-MF-300-1856559M1-FR-P033-006",
+        "KB-MF-300-1856559M1-FR-P033-007",
+        "KB-MF-300-1856559M1-FR-P033-008",
+        "KB-MF-300-1856559M1-FR-P033-009",
+        "KB-MF-300-1856559M1-FR-P033-010",
+        "KB-MF-300-1856559M1-FR-P033-011",
+        "KB-MF-300-1856559M1-FR-P033-012",
+        "KB-MF-300-1856559M1-FR-P033-013",
+        "KB-MF-300-1856559M1-FR-P033-014",
+        "KB-MF-300-1856559M1-FR-P033-015",
+        "KB-MF-300-1856559M1-FR-P033-016",
+        "KB-MF-300-1856559M1-FR-P033-017",
+        "KB-MF-300-1856559M1-FR-P033-018",
+        "KB-MF-300-1856559M1-FR-P033-019",
+        "KB-MF-300-1856559M1-FR-P033-020",
+        "KB-MF-300-1856559M1-FR-P033-021",
+        "KB-MF-300-1856559M1-FR-P033-022",
+        "KB-MF-300-1856559M1-FR-P033-023",
+        "KB-MF-300-1856559M1-FR-P033-024",
+        "KB-MF-300-1856559M1-FR-P033-025",
+        "KB-MF-300-1856559M1-FR-P033-026",
+        "KB-MF-300-1856559M1-FR-P033-027",
+        "KB-MF-300-1856559M1-FR-P033-028",
+        "KB-MF-300-1856559M1-FR-P033-029",
+        "KB-MF-300-1856559M1-FR-P033-030",
+        "KB-MF-300-1856559M1-FR-P033-031",
+        "KB-MF-300-1856559M1-FR-P033-032",
+        "KB-MF-300-1856559M1-FR-P033-033",
+        "KB-MF-300-1856559M1-FR-P033-034",
+        "KB-MF-300-1856559M1-FR-P033-035",
+        "KB-MF-300-1856559M1-FR-P033-036"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "printed_page": null,
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "22bdb0a3ae6a17cf9170c7ee855d3f4ba6062a9a3cd884d3f766785e699bdd16",
+      "verified_destination_headings": [
+        {
+          "physical_page": 35,
+          "sha256": "351c3209a8568d461bdf47154298f84cde4970baab16fa722956fc7ddcc07d72"
+        },
+        {
+          "physical_page": 36,
+          "sha256": "2bd80a48d0baed4a3b0cd2a30c4290bb8aa675c1257493fbdc8d22abd46bdede"
+        },
+        {
+          "physical_page": 37,
+          "sha256": "7fd93a99a0508ec8d4e1b3e16aa8e63bd05edcbb03f1cf24aaa62603d982c021"
+        },
+        {
+          "physical_page": 38,
+          "sha256": "48a708c1235aafe5bcfe42e4a80c5e8e0ac9d3b0fd0d60bc13432a135ee14d3a"
+        },
+        {
+          "physical_page": 39,
+          "sha256": "cc8da5f7c5235947413a6d2a67bdc85dc620287ecd1c7ce532637240bca2e1c0"
+        },
+        {
+          "physical_page": 41,
+          "sha256": "edaea88b5b905d3fb75c014ec87c73d733818515dca2e71930f0304694cc6085"
+        }
+      ],
+      "fully_split": true,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P034-001",
+        "KB-MF-300-1856559M1-FR-P034-002"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "printed_page": "2A-1",
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "4c63dc19b96fe816452c044f9e75104c16eb65777b15e8ac53e41152b9019a63",
+      "fully_split": true,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P035-001",
+        "KB-MF-300-1856559M1-FR-P035-002",
+        "KB-MF-300-1856559M1-FR-P035-003",
+        "KB-MF-300-1856559M1-FR-P035-004",
+        "KB-MF-300-1856559M1-FR-P035-005",
+        "KB-MF-300-1856559M1-FR-P035-006",
+        "KB-MF-300-1856559M1-FR-P035-007",
+        "KB-MF-300-1856559M1-FR-P035-008",
+        "KB-MF-300-1856559M1-FR-P035-009",
+        "KB-MF-300-1856559M1-FR-P035-010"
+      ]
+    },
+    {
+      "physical_page": 36,
+      "printed_page": "2A-2",
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "8f07a6e3b62497a18a17230c972e7239d5e983eb21476b4d8caa593ee3f3cbae",
+      "same_fact_prior_ids": [
+        "KB-MF-300-1856559M1-FR-P035-006"
+      ],
+      "fully_split": true,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P036-001",
+        "KB-MF-300-1856559M1-FR-P036-002",
+        "KB-MF-300-1856559M1-FR-P036-003",
+        "KB-MF-300-1856559M1-FR-P036-004",
+        "KB-MF-300-1856559M1-FR-P036-005",
+        "KB-MF-300-1856559M1-FR-P036-006",
+        "KB-MF-300-1856559M1-FR-P036-007",
+        "KB-MF-300-1856559M1-FR-P036-008",
+        "KB-MF-300-1856559M1-FR-P036-009",
+        "KB-MF-300-1856559M1-FR-P036-010",
+        "KB-MF-300-1856559M1-FR-P036-011",
+        "KB-MF-300-1856559M1-FR-P036-012",
+        "KB-MF-300-1856559M1-FR-P036-013",
+        "KB-MF-300-1856559M1-FR-P036-014",
+        "KB-MF-300-1856559M1-FR-P036-015",
+        "KB-MF-300-1856559M1-FR-P036-016",
+        "KB-MF-300-1856559M1-FR-P036-017",
+        "KB-MF-300-1856559M1-FR-P036-018",
+        "KB-MF-300-1856559M1-FR-P036-019"
+      ]
+    },
+    {
+      "physical_page": 37,
+      "printed_page": "2A-3",
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "d376a9afa31d83be19c87f740c1874b6308cd9bb0e41644c2d6551c6e54deda7",
+      "same_fact_prior_ids": [
+        "KB-MF-300-1856559M1-FR-P035-007"
+      ],
+      "fully_split": true,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P037-001",
+        "KB-MF-300-1856559M1-FR-P037-002",
+        "KB-MF-300-1856559M1-FR-P037-003",
+        "KB-MF-300-1856559M1-FR-P037-004",
+        "KB-MF-300-1856559M1-FR-P037-005",
+        "KB-MF-300-1856559M1-FR-P037-006",
+        "KB-MF-300-1856559M1-FR-P037-007",
+        "KB-MF-300-1856559M1-FR-P037-008",
+        "KB-MF-300-1856559M1-FR-P037-009",
+        "KB-MF-300-1856559M1-FR-P037-010",
+        "KB-MF-300-1856559M1-FR-P037-011",
+        "KB-MF-300-1856559M1-FR-P037-012",
+        "KB-MF-300-1856559M1-FR-P037-013",
+        "KB-MF-300-1856559M1-FR-P037-014",
+        "KB-MF-300-1856559M1-FR-P037-015"
+      ]
+    },
+    {
+      "physical_page": 38,
+      "printed_page": "2A-4",
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "f810a4f6828c204a8ea245243c1362a331baa0185e6055fa8a7468676feb8df7",
+      "qualifiers_pending": [
+        "原件第 6 步未显示完整开头，残句不当作操作规程。"
+      ],
+      "same_fact_prior_ids": [
+        "KB-MF-300-1856559M1-FR-P035-008"
+      ],
+      "fully_split": false,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P038-001",
+        "KB-MF-300-1856559M1-FR-P038-002",
+        "KB-MF-300-1856559M1-FR-P038-003",
+        "KB-MF-300-1856559M1-FR-P038-004",
+        "KB-MF-300-1856559M1-FR-P038-005",
+        "KB-MF-300-1856559M1-FR-P038-006",
+        "KB-MF-300-1856559M1-FR-P038-007",
+        "KB-MF-300-1856559M1-FR-P038-008",
+        "KB-MF-300-1856559M1-FR-P038-009",
+        "KB-MF-300-1856559M1-FR-P038-010",
+        "KB-MF-300-1856559M1-FR-P038-011",
+        "KB-MF-300-1856559M1-FR-P038-012",
+        "KB-MF-300-1856559M1-FR-P038-013",
+        "KB-MF-300-1856559M1-FR-P038-014",
+        "KB-MF-300-1856559M1-FR-P038-015",
+        "KB-MF-300-1856559M1-FR-P038-016",
+        "KB-MF-300-1856559M1-FR-P038-017",
+        "KB-MF-300-1856559M1-FR-P038-018",
+        "KB-MF-300-1856559M1-FR-P038-019",
+        "KB-MF-300-1856559M1-FR-P038-020",
+        "KB-MF-300-1856559M1-FR-P038-021",
+        "KB-MF-300-1856559M1-FR-P038-022",
+        "KB-MF-300-1856559M1-FR-P038-023",
+        "KB-MF-300-1856559M1-FR-P038-024"
+      ]
+    },
+    {
+      "physical_page": 39,
+      "printed_page": "2A-5",
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "7f72716faa780953646b5e3e8a1d58c8defad0cc3b014ee57c39eb946891d993",
+      "fully_split": true,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P039-001",
+        "KB-MF-300-1856559M1-FR-P039-002",
+        "KB-MF-300-1856559M1-FR-P039-003",
+        "KB-MF-300-1856559M1-FR-P039-004",
+        "KB-MF-300-1856559M1-FR-P039-005",
+        "KB-MF-300-1856559M1-FR-P039-006",
+        "KB-MF-300-1856559M1-FR-P039-007",
+        "KB-MF-300-1856559M1-FR-P039-008",
+        "KB-MF-300-1856559M1-FR-P039-009",
+        "KB-MF-300-1856559M1-FR-P039-010",
+        "KB-MF-300-1856559M1-FR-P039-011",
+        "KB-MF-300-1856559M1-FR-P039-012",
+        "KB-MF-300-1856559M1-FR-P039-013",
+        "KB-MF-300-1856559M1-FR-P039-014",
+        "KB-MF-300-1856559M1-FR-P039-015",
+        "KB-MF-300-1856559M1-FR-P039-016",
+        "KB-MF-300-1856559M1-FR-P039-017",
+        "KB-MF-300-1856559M1-FR-P039-018",
+        "KB-MF-300-1856559M1-FR-P039-019",
+        "KB-MF-300-1856559M1-FR-P039-020"
+      ]
+    },
+    {
+      "physical_page": 40,
+      "printed_page": "2A-6",
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "00715772f6fc283c3bbaa01f81c3309d3b904e6f9a51988f677c6af37d327415",
+      "same_fact_prior_ids": [
+        "KB-MF-300-1856559M1-FR-P035-005",
+        "KB-MF-300-1856559M1-FR-P035-009"
+      ],
+      "fully_split": true,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P040-001",
+        "KB-MF-300-1856559M1-FR-P040-002",
+        "KB-MF-300-1856559M1-FR-P040-003",
+        "KB-MF-300-1856559M1-FR-P040-004",
+        "KB-MF-300-1856559M1-FR-P040-005",
+        "KB-MF-300-1856559M1-FR-P040-006",
+        "KB-MF-300-1856559M1-FR-P040-007",
+        "KB-MF-300-1856559M1-FR-P040-008",
+        "KB-MF-300-1856559M1-FR-P040-009",
+        "KB-MF-300-1856559M1-FR-P040-010",
+        "KB-MF-300-1856559M1-FR-P040-011",
+        "KB-MF-300-1856559M1-FR-P040-012",
+        "KB-MF-300-1856559M1-FR-P040-013",
+        "KB-MF-300-1856559M1-FR-P040-014",
+        "KB-MF-300-1856559M1-FR-P040-015",
+        "KB-MF-300-1856559M1-FR-P040-016",
+        "KB-MF-300-1856559M1-FR-P040-017",
+        "KB-MF-300-1856559M1-FR-P040-018",
+        "KB-MF-300-1856559M1-FR-P040-019",
+        "KB-MF-300-1856559M1-FR-P040-020",
+        "KB-MF-300-1856559M1-FR-P040-021",
+        "KB-MF-300-1856559M1-FR-P040-022",
+        "KB-MF-300-1856559M1-FR-P040-023",
+        "KB-MF-300-1856559M1-FR-P040-024",
+        "KB-MF-300-1856559M1-FR-P040-025",
+        "KB-MF-300-1856559M1-FR-P040-026",
+        "KB-MF-300-1856559M1-FR-P040-027",
+        "KB-MF-300-1856559M1-FR-P040-028",
+        "KB-MF-300-1856559M1-FR-P040-029",
+        "KB-MF-300-1856559M1-FR-P040-030",
+        "KB-MF-300-1856559M1-FR-P040-031",
+        "KB-MF-300-1856559M1-FR-P040-032",
+        "KB-MF-300-1856559M1-FR-P040-033",
+        "KB-MF-300-1856559M1-FR-P040-034",
+        "KB-MF-300-1856559M1-FR-P040-035",
+        "KB-MF-300-1856559M1-FR-P040-036"
+      ]
+    },
+    {
+      "physical_page": 41,
+      "printed_page": "2B-1",
+      "issue": 1,
+      "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+      "original_render_sha256": "826b88ad4af612b1a6229de903c5552174079487699b3b959a046ed6f4d17c9c",
+      "verified_destination_headings": [
+        {
+          "physical_page": 42,
+          "sha256": "b3cfd8b497bea9f0c80fc5791c93a2e29477518f7c2867b9f5b0cdd92f33182d"
+        },
+        {
+          "physical_page": 43,
+          "sha256": "18080e59e02fdd89fc8ac58a93067761352371145d549dbb4066185b5b200312"
+        },
+        {
+          "physical_page": 44,
+          "sha256": "70406b8d84e3a2b0808be1f5ac3d3a3cc96ea92802d4729f8c331679154f53fe"
+        },
+        {
+          "physical_page": 45,
+          "sha256": "5750c445baaed4da0f0ad05edfe4fca5f985e1c621142c4873231943a1fe1275"
+        },
+        {
+          "physical_page": 46,
+          "sha256": "7750da40fb753756c6ef000d8eb5e41fb914fd7ebda55f7eda9f39707c305c8f"
+        }
+      ],
+      "same_fact_prior_ids": [
+        "KB-MF-300-1856559M1-FR-P035-005",
+        "KB-MF-300-1856559M1-FR-P035-006",
+        "KB-MF-300-1856559M1-FR-P035-007",
+        "KB-MF-300-1856559M1-FR-P035-008",
+        "KB-MF-300-1856559M1-FR-P035-009",
+        "KB-MF-300-1856559M1-FR-P035-010"
+      ],
+      "fully_split": true,
+      "entry_ids": [
+        "KB-MF-300-1856559M1-FR-P041-001",
+        "KB-MF-300-1856559M1-FR-P041-002",
+        "KB-MF-300-1856559M1-FR-P041-003",
+        "KB-MF-300-1856559M1-FR-P041-004",
+        "KB-MF-300-1856559M1-FR-P041-005"
+      ]
+    }
+  ],
+  "shared_references": 11,
+  "agent_checks": {
+    "rows": 167,
+    "counts": {
+      "natural": 167,
+      "exact": 167,
+      "wrongModel": 167,
+      "wrongBook": 167,
+      "wrongPlatform": 117,
+      "wrongDrive": 6
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF399",
+      "ask": "图 TL1081 的尺寸 4 是多少？",
+      "matched": true,
+      "answer": "这本手册的图表记载，图 TL1081 的尺寸 4（MF399 专列）表列 2412.00 mm。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限 MF365 至 MF399 的法语维修手册 1856 559 M1 安装图 TL1081。适用安装面、间隔件和机型按原图各行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第33页，印刷第1B-12页，Émission 2。 KB-MF-300-1856559M1-FR-P033-007"
+    },
+    {
+      "model": "MF398",
+      "ask": "TL1081 安装图的 B 点几孔和螺纹深度？",
+      "matched": true,
+      "answer": "这本手册的图表记载，原图 B 安装孔组为 8 个 3/4 in–10 UNC 孔，螺纹深 32 mm。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限 MF365 至 MF399 的法语维修手册 1856 559 M1 安装图 TL1081。适用安装面、间隔件和机型按原图各行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第33页，印刷第1B-12页，Émission 2。 KB-MF-300-1856559M1-FR-P033-031"
+    },
+    {
+      "model": "MF365",
+      "ask": "图 TL1081 的尺寸 4 有间隔件是多少？",
+      "matched": true,
+      "answer": "这本手册的图表记载，图 TL1081 的尺寸 4（有间隔件）表列 2155.00 mm。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限 MF365 至 MF399 的法语维修手册 1856 559 M1 安装图 TL1081。适用安装面、间隔件和机型按原图各行。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第33页，印刷第1B-12页，Émission 2。 KB-MF-300-1856559M1-FR-P033-005"
+    },
+    {
+      "model": "MF365",
+      "ask": "目录 2B-04 哪一页？",
+      "matched": true,
+      "answer": "这本手册的图表记载，驾驶室型变速箱与过渡件分离是 2B-04，PDF 第 45 页，印刷 2B-5。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限 MF300 法语维修手册 1856 559 M1。限第 2B 节带驾驶室车型，按该章单独操作。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第41页，印刷第2B-1页，Émission 1。 KB-MF-300-1856559M1-FR-P041-004"
+    }
+  ]
+}

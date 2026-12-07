@@ -406,8 +406,8 @@ function modelMentions(text: string): ModelMention[] {
   const machineText = namedTools
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
     .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))
-    .replace(/\bTL1080\b/gi, (number, offset: number, query: string) =>
-      /安装(?:点|图)|图号|平面图|示意图|图\s*TL1080/i.test(query) &&
+    .replace(/\bTL108[01]\b/gi, (number, offset: number, query: string) =>
+      /安装(?:点|图)|图号|平面图|示意图|图\s*TL108[01]/i.test(query) &&
       !/(?:型号|机型|model)\s*[:：]?\s*$/i.test(query.slice(0, offset)) ? ' '.repeat(number.length) : number);
   const identity = withoutFendtElectricalLabels(withoutFusePositionLabels(withoutSafetyLabelIds(withoutFastenerSizes(machineText))))
     // A complete military lubricant specification is an oil standard, not a tractor model.
@@ -793,8 +793,11 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const deniedOption = (option: RegExp) => new RegExp('(?:不是|并非|不属于|未确认|不确定)\\s*(?:' + option.source + ')', 'i').test(configurationText);
   const kubotaMechanical = /机械(?:换挡|换档|传动|变速(?:器|箱)?|档|挡|两驱|四驱)|\bgear[ -](?:drive|transmission)\b/i;
   const kubotaHydrostatic = /静液压(?:变速|传动)|\bHST\b|\bhydrostatic(?: transmission)?\b/i;
+  const openPlatform = /(?:有脚踏板的)?踏板平台|脚踏平台|敞开平台|\bopen[ -]platform\b/i;
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
+    ['open_platform', brand === '麦赛福格森' && !configurations.includes('CAB') &&
+      (cabExcluded || equipmentMentioned(configurationText, openPlatform) && !deniedOption(openPlatform))],
     ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],
     ['kubota_wsm_hst', l2501 && equipmentMentioned(configurationText, kubotaHydrostatic) && !deniedOption(kubotaHydrostatic) && !kubotaMechanical.test(configurationText)],
     ['direct_drive', equipmentMentioned(configurationText, directDrive) && !autoQuad.test(configurationText) && !deniedOption(directDrive)],

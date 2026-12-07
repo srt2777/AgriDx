@@ -1,6 +1,6 @@
 import type { RetrievalBasis } from '../../shared/diagnosis';
 
-export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst'] as const;
+export const SERVICE_OPTIONS = ['direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform'] as const;
 export type ServiceOption = typeof SERVICE_OPTIONS[number];
 
 export interface KnowledgeChunk {
