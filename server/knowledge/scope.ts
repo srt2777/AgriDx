@@ -410,10 +410,10 @@ function modelMentions(text: string): ModelMention[] {
     number => ' '.repeat(number.length));
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
-    .replace(/\bM-?F[ \t]*(?:295B|366|265A|267A|267-[12])(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
+    .replace(/\bM-?F[ \t]*(?:295B|366|265A|267A|367A|267-[12])(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const before = query.slice(0, offset);
       const after = query.slice(offset + number.length);
-      const tool = /后桥|轮(?:毂|轴|螺柱)|(?:轴承|减速器)预紧|\b8A-\d+/i.test(query) &&
+      const tool = /后桥|后轮|\bPAVT\b|轮(?:毂|轴|螺柱)|(?:轴承|减速器)预紧|\b8A-\d+/i.test(query) &&
         /工具|工装|量具|套筒|\btool/i.test(query);
       const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(before) ||
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(after);
@@ -428,6 +428,8 @@ function modelMentions(text: string): ModelMention[] {
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return (figureTool || synchronizerTool || shuttleTool) && !namedModel ? ' '.repeat(number.length) : number;
     })
+    .replace(/(?<![a-z0-9])(?:882[ \t-]*60[1-9]|894[ \t-]*75[7-9])[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
+      /后桥|半环|预紧|\b8A-(?:04|05)\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])(?:189[ \t-]*901[ \t-]*M2|194[ \t-]*22[4-8][ \t-]*M1|1671[ \t-]*(?:888[ \t-]*M[12]|889[ \t-]*M1|(?:890|891)[ \t-]*M2)|(?:1661[ \t-]*951|1667[ \t-]*60[78]|1693[ \t-]*59[89])[ \t-]*M1)(?![a-z0-9])/gi,
       (number, offset: number, query: string) => {
         const shuttleShim = /输入轴(?:的)?止推垫圈/.test(query) && /\b7C-08\b|六挡机械换向/i.test(query);
@@ -953,6 +955,9 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !uncertainTransmission && !alternateSpeed.test(configurationText) && !deniedOption(twelveSpeed)],
     ['mf300_rear_axle_standard', rearAxleOption(standardRearAxle, heavyRearAxle, /^mf(?:350|355|360|365|375|383)$/)],
     ['mf300_rear_axle_heavy', rearAxleOption(heavyRearAxle, standardRearAxle, /^mf(?:398|399)$/)],
+    ['mf300_pavt_rear_wheels', brand === '麦赛福格森' &&
+      equipmentMentioned(configurationText, /\bPAVT\b/i) &&
+      !/(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|不带|没有|未装|不是|并非|非)[^，。！？]{0,10}\bPAVT\b/i.test(configurationText)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&

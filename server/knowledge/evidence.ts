@@ -33,6 +33,21 @@ export function masseyFigureReferenceMatches(question: string, citation: string)
 
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
+  const axleHardware = /^(?:(882)\s*(60[1-9])|(894)\s*(75[7-9]))\s*M1$/i.exec(term);
+  if (axleHardware) {
+    const [, first, second, third, fourth] = axleHardware;
+    return new RegExp(`(?<![a-z0-9])${first ?? third}[ \\t-]*${second ?? fourth}[ \\t-]*M1(?![a-z0-9])`, 'i').test(query);
+  }
+  const preloadRange = /^实测间隙(\d+\.\d+)–(\d+\.\d+)(毫米|英寸)$/.exec(term);
+  if (preloadRange) {
+    const units = preloadRange[3] === '毫米' ? 'mm|毫米' : 'in|英寸|吋';
+    const measurements = new Set([...query.matchAll(new RegExp(
+      `(?:实测(?:间隙)?|间隙)(?:为|是|[:：=])?\\s*(\\d+(?:[.,]\\d+)?)\\s*(?:${units})(?![a-z0-9])`, 'gi'))]
+      .map(match => Number(match[1].replace(',', '.'))));
+    if (measurements.size !== 1) return false;
+    const [value] = measurements;
+    return value >= Number(preloadRange[1]) && value <= Number(preloadRange[2]);
+  }
   const workshopPiece = /^(mf414|mf255b|km-f1004)\/([1-3])$/i.exec(term);
   if (workshopPiece) {
     const name = workshopPiece[1].toUpperCase().replace(/^MF/, 'M-?F\\s*');

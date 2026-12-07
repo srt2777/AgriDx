@@ -696,3 +696,25 @@ test('MF300 rear axle lookups distinguish the two MF390 assemblies', async () =>
   const model = resolveScope('后桥专用工具查找，型号 M-F 265A 拖拉机', machine);
   assert.equal(model.identityConflict, true);
 });
+
+test('MF300 rear axle preload uses the measured gap and preserves uncovered printed ranges', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (question: string) => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390', diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + question }],
+  }))).diagnosticReply;
+  for (const [gap, result] of [['0.55 mm', /0\.64 mm/], ['0.021 in', /0\.025 in/], ['1.05 mm', /未列 1\.01–1\.09 mm/]] as const) {
+    const reply = await ask(`8A-05 后桥预紧间隙实测 ${gap}，垫片应选多厚？`);
+    assert.match(reply.understanding, result);
+    assert.match(reply.sourceNote, /PDF物理第208页/);
+  }
+  for (const [axle, needles] of [['普通型后桥', /58 支.*29 支/], ['加强型后桥', /44 支.*22 支/]] as const) {
+    const reply = await ask(`实车${axle}，8A-03 每个行星轮的滚针有几支？`);
+    assert.match(reply.understanding, needles);
+    assert.match(reply.sourceNote, /PDF物理第205页/);
+  }
+  const wrongWheel = await ask('不是PAVT后轮，M-F 295B 螺柱套筒装几根螺柱？');
+  assert.doesNotMatch(wrongWheel.understanding, /两根车轮螺柱/);
+});

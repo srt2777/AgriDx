@@ -54,6 +54,7 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_mkii_12_multi_power: '十二挡Multi-Power变速器',
   mf300_rear_axle_standard: '普通型后桥',
   mf300_rear_axle_heavy: '加强型后桥',
+  mf300_pavt_rear_wheels: '装有PAVT后轮',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
