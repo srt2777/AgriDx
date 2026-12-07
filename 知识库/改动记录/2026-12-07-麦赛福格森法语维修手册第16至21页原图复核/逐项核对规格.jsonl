@@ -1,0 +1,46 @@
+{"page":"16","component":"chassis","condition":"365-375-383-390","subject":"TL230 图 A 四款标准排气口总高度","terms":"标准排气口总高度、排气管高度、图A","fact":"按 TL230 图条件，MF365、MF375、MF383、MF390 标准排气口处总高度为 2,496 mm。"}
+{"page":"16","component":"chassis","condition":"398","subject":"TL230 图 A 的 MF398 标准排气口总高度","terms":"标准排气口总高度、排气管高度、图A","fact":"MF398 标准配置排气口处总高度为 2,545 mm。"}
+{"page":"16","component":"chassis","condition":"365-375-383-390-398","subject":"TL230 图 A 四缸组 Hiline 排气口总高度","terms":"Hiline排气口总高度、Hiline排气管高度","fact":"四缸组 Hiline 配置排气口总高度为 2,630 mm。"}
+{"page":"16","component":"steering","condition":"365-375-383-390-398","subject":"TL230 图 B 四缸组方向盘最高位置总高度","terms":"方向盘最高高度、方向盘总高度、图B","fact":"四缸组方向盘在高倾斜位置时总高度为 1,791 mm。"}
+{"page":"16","component":"cab","condition":"365-375-383-390-398-ROPS","subject":"四缸组两立柱防翻架总高度","terms":"两柱防翻架高度、两立柱防翻架、图C","fact":"四缸组两立柱防翻架顶部高度 2,524 mm。"}
+{"page":"16","component":"cab","condition":"365-375-383-390-398-ROPS","subject":"四缸组四立柱防翻架总高度","terms":"四柱防翻架高度、四立柱防翻架、图C","fact":"四缸组四立柱防翻架顶部高度 2,588 mm。"}
+{"page":"16","component":"cab","condition":"365-375-383-390-398-CAB","subject":"四缸组标准驾驶室车顶总高度","terms":"标准驾驶室车顶高度、标准驾驶室总高度","fact":"四缸组标准配置的驾驶室车顶总高度 2,494 mm。"}
+{"page":"16","component":"cab","condition":"365-375-383-390-398-CAB","subject":"四缸组 Hiline 驾驶室车顶总高度","terms":"Hiline车顶高度、Hiline驾驶室总高度","fact":"四缸组 Hiline 驾驶室车顶总高度 2,610 mm。"}
+{"page":"16","component":"chassis","condition":"398","subject":"TL230 图 D 的 MF398 最小轮距总宽度","terms":"整机宽度、最小轮距总宽、图D","fact":"MF398 的轮距设为最小时，原表整机总宽度 1,973 mm。"}
+{"page":"16","component":"chassis","condition":"365","subject":"TL230 图 E 的 MF365 有间隔件车长","terms":"带间隔件总长、有间隔件车长、图E","fact":"MF365 装 entretoise 间隔件时整机总长 3,397 mm。"}
+{"page":"16","component":"chassis","condition":"375","subject":"TL230 图 E 的 MF375 有间隔件车长","terms":"带间隔件总长、有间隔件车长、图E","fact":"MF375 装 entretoise 间隔件时整机总长 3,710 mm。"}
+{"page":"16","component":"chassis","condition":"383-390-398","subject":"TL230 图 E 的三款有间隔件机型车长","terms":"有间隔件总长、有间隔件车长、图E","fact":"MF383、MF390、MF398 装 entretoise 间隔件时整机总长 3,761 mm。"}
+{"page":"16","component":"chassis","condition":"375","subject":"TL230 图 E 的 MF375 无间隔件车长","terms":"无间隔件总长、无间隔件车长、图E","fact":"MF375 无 entretoise 间隔件时整机总长 3,560 mm。"}
+{"page":"16","component":"chassis","condition":"383-390-398","subject":"TL230 图 E 的三款无间隔件机型车长","terms":"无间隔件总长、无间隔件车长、图E","fact":"MF383、MF390、MF398 无 entretoise 间隔件时整机总长 3,611 mm。"}
+{"page":"16","component":"chassis","condition":"365-375-383-390-398-2WD","subject":"TL230 图 F 四缸组两驱有间隔件轴距","terms":"两驱有间隔件轴距、带间隔件轴距、图F","fact":"两驱四缸组有间隔件时轴距为 2,286 mm。"}
+{"page":"16","component":"chassis","condition":"365-375-383-390-398-2WD","subject":"TL230 图 F 四缸组两驱无间隔件轴距","terms":"两驱无间隔件轴距、无间隔件轴距、图F","fact":"两驱四缸组无间隔件时轴距为 2,136 mm。"}
+{"page":"16","component":"chassis","condition":"365-375-383-390-398-4WD","subject":"TL230 图 F 四缸组四驱轴距","terms":"四驱轴距、图F四驱轴距","fact":"四驱四缸组轴距为 2,350 mm。"}
+{"page":"16","component":"transmission","condition":"365-375-383-390-398","subject":"TL230 图 G 四缸组变速箱下方离地间隙","terms":"变速箱下方离地、变速箱下间隙、图G","fact":"原表图 G 的变速箱下方离地间隙是 504 mm。"}
+{"page":"16","component":"transmission","condition":"365-375-383-390-398-4WD","subject":"TL230 图 H 四缸组四驱分动箱下方离地间隙","terms":"分动箱下方离地、四驱分动箱离地、图H","fact":"原表图 H 的四驱分动箱下方离地间隙 485 mm。"}
+{"page":"16","component":"chassis","condition":"365-375-383-390-398","subject":"TL230 图 I 四缸组牵引杆支架下方离地间隙","terms":"牵引杆支架离地、牵引支架间隙、图I","fact":"原表图 I 的牵引杆支架下方离地间隙 389 mm。"}
+{"page":"16","component":"chassis","condition":"365-375-383-390-398-2WD","subject":"TL230 图 J 四缸组两驱前桥下方离地间隙","terms":"两驱前桥下方离地、前桥下边离地、图J","fact":"原表图 J 的两驱前桥下方离地间隙 705 mm。"}
+{"page":"16","component":"chassis","condition":"365-375-383-390-398-4WD","subject":"TL230 图 K 四缸组前桥差速器下方离地间隙","terms":"前桥差速器下面离地、差速器下方离地、图K","fact":"原表图 K 的前桥差速器下方离地间隙 405 mm。"}
+{"page":"17","component":"engine","condition":"399","subject":"MF399 发动机型号","terms":"发动机型号、发动机机型、A6.354","fact":"MF399 规格表列 Perkins A6.354 柴油机。"}
+{"page":"17","component":"engine","condition":"399","subject":"MF399 汽缸数量","terms":"几个汽缸、气缸数、汽缸数量","fact":"MF399 的气缸数为 6。"}
+{"page":"17","component":"engine","condition":"399","subject":"MF399 发动机排量","terms":"发动机排量、气缸排量","fact":"MF399 规格表列排量 5.80 L（354 in³）。"}
+{"page":"18","component":"transmission","condition":"399","subject":"MF399 后桥总减速比","terms":"后桥减速比、后桥终传动比","fact":"MF399 原表列终传动用锥齿轮副与轮毂行星减速，总传动比 4.8∶1。"}
+{"page":"18","component":"steering","condition":"399","subject":"MF399 原厂转向泵型式","terms":"转向泵型式、助力转向泵配置","fact":"MF399 原表列安装在发动机上的串联式辅助泵，带分流器。"}
+{"page":"18","component":"chassis","condition":"399-4WD","subject":"MF399 四驱前桥静载原印值","terms":"四驱前桥静载、四驱前轴静载","fact":"四驱前桥的公斤栏原印 4,909 kg。该页前后桥磅栏均印 10,825 lb，引用公斤栏须核对原册规格。"}
+{"page":"18","component":"chassis","condition":"399","subject":"MF399 后桥静载原印值","terms":"后桥静载、后轴最大静载","fact":"MF399 后桥的公斤栏原印 4,904 kg。同页四驱前桥公斤栏与后桥不同。"}
+{"page":"18","component":"chassis","condition":"399","subject":"MF399 PAVT 后轮轮距调整范围形式","terms":"PAVT后轮轮距、PAVT调距档域","fact":"原表把 PAVT 后轮的轮距形式列为 Gamme double，即双范围。这一行未列具体毫米上下限。"}
+{"page":"19","component":"electrical","condition":"399","subject":"MF399 蓄电池数量与冷起动栏值","terms":"几块蓄电池、冷起动电流、蓄电池配置","fact":"MF399 原表列两块电池及冷起动栏值 420 A。该行未交代 420 A 是单只还是两只合计。"}
+{"page":"19","component":"electrical","condition":"399","subject":"MF399 后位置灯灯泡功率","terms":"后位置灯功率、后示宽灯功率","fact":"本页 Feux de position AR 作为后位置灯单列，规格为 5 W。"}
+{"page":"19","component":"hydraulics","condition":"399","subject":"MF399 联合泵压力","terms":"联合泵压力、双泵合流压力","fact":"MF399 联合泵表列 175 bar（2,500 lbf/in²）。"}
+{"page":"19","component":"hydraulics","condition":"399","subject":"MF399 高承载二类挂钩配置","terms":"高承载挂钩、二类挂钩选项","fact":"MF399 三点悬挂下拉杆列 2 类高承载挂钩。"}
+{"page":"19","component":"hydraulics","condition":"399","subject":"MF399 高承载二类固定球头配置","terms":"高承载球头、二类固定球头选项","fact":"MF399 三点悬挂下拉杆列 2 类高承载固定球头。"}
+{"page":"19","component":"hydraulics","condition":"399","subject":"MF399 高承载挂钩或固定球头配双缸提升力","terms":"固定球头双助力缸、挂钩双助力缸提升力","fact":"原表条件为下拉杆水平，采用高承载挂钩或固定球头并配两个助力缸，提升能力 3,678 kg。"}
+{"page":"20","component":"lubrication","condition":"399","subject":"MF399 发动机机油容量","terms":"发动机机油容量、机油多少升","fact":"MF399 发动机机油容量表列 15.4 L。"}
+{"page":"20","component":"steering","condition":"399-2WD","subject":"MF399 两驱有间隔件配置转向半径","terms":"两驱有间隔件转向半径、两驱带间隔件转弯半径","fact":"有间隔件的两驱 MF399，规格列转向半径 8,429 mm。"}
+{"page":"20","component":"steering","condition":"399-4WD","subject":"MF399 四驱转向半径","terms":"四驱转向半径、四驱转弯半径","fact":"四驱 MF399 的转向半径原表列 9,409 mm。"}
+{"page":"20","component":"documents","condition":"399","subject":"MF399 21 花键动力输出轴原印转速疑点","terms":"21花键转速、千转花键原印值、PTO花键转速","fact":"MF399 动力输出转速行列 1,000 r/min，后面的 21 花键行括号却原印 100 tr/min。该处保留原印差异，适用轴和转速按原厂资料及实车确认。"}
+{"page":"21","component":"chassis","condition":"399","subject":"TL230 图 A 的 MF399 标准排气口总高度","terms":"标准排气口总高度、排气管高度、图A","fact":"MF399 标准配置排气口处总高度为 2,585 mm。"}
+{"page":"21","component":"steering","condition":"399","subject":"TL230 图 B 的 MF399 方向盘最高位置高度","terms":"方向盘最高高度、方向盘总高度、图B","fact":"MF399 方向盘在高倾斜位置时总高度 1,862 mm。"}
+{"page":"21","component":"cab","condition":"399-CAB","subject":"MF399 标准驾驶室车顶总高度","terms":"标准驾驶室车顶高度、标准驾驶室总高度","fact":"MF399 标准驾驶室车顶总高度 2,565 mm。"}
+{"page":"21","component":"chassis","condition":"399","subject":"TL230 图 E 的 MF399 有间隔件车长","terms":"带间隔件车长、带间隔件总长、图E","fact":"MF399 装 entretoise 间隔件时整机总长 4,051 mm。"}
+{"page":"21","component":"chassis","condition":"399-2WD","subject":"TL230 图 F 的 MF399 两驱带间隔件轴距","terms":"两驱带间隔件轴距、带间隔件轴距、图F","fact":"MF399 两驱带间隔件轴距为 2,576 mm。"}
+{"page":"21","component":"chassis","condition":"399-4WD","subject":"TL230 图 F 的 MF399 四驱轴距","terms":"四驱轴距、图F四驱轴距","fact":"MF399 四驱轴距为 3,080 mm。"}

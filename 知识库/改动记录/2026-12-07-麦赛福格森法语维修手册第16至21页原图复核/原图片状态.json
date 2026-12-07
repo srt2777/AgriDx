@@ -1,0 +1,56 @@
+[
+  {
+    "physical_page": 16,
+    "printed_page": "1A-13",
+    "revision": 2,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "render_sha256": "eca67c825b3f406150143320d7ad9f79af3182d89eff492418aafd63526de384",
+    "independent_fact_candidates": 22,
+    "alternate_citation_candidates": 3
+  },
+  {
+    "physical_page": 17,
+    "printed_page": "1A-14",
+    "revision": 2,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "render_sha256": "8b2e522adf68fc6f97443a131878ca24e5bb8ddd7814ca69cea7c59e12879cd0",
+    "independent_fact_candidates": 3,
+    "alternate_citation_candidates": 24
+  },
+  {
+    "physical_page": 18,
+    "printed_page": "1A-15",
+    "revision": 2,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "render_sha256": "0876c1ef13c194355c794c4ed5c3d0f2db347ce453b310c2f1b1b0d845dae4ad",
+    "independent_fact_candidates": 5,
+    "alternate_citation_candidates": 21
+  },
+  {
+    "physical_page": 19,
+    "printed_page": "1A-16",
+    "revision": 2,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "render_sha256": "1f76e87b1389e8179ed2e46611dea4b40da3befd9054811fed3d31d9119d193b",
+    "independent_fact_candidates": 6,
+    "alternate_citation_candidates": 34
+  },
+  {
+    "physical_page": 20,
+    "printed_page": "1A-17",
+    "revision": 2,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "render_sha256": "eda3038be790ea64c3ac3d846bb4c94cae762160cab7f2684685fdcb621d6d45",
+    "independent_fact_candidates": 4,
+    "alternate_citation_candidates": 15
+  },
+  {
+    "physical_page": 21,
+    "printed_page": "1A-18",
+    "revision": 2,
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "render_sha256": "579df3aaaa7d659497fc0372ec79dead87ae4e634678451927294939fc9af8ce",
+    "independent_fact_candidates": 6,
+    "alternate_citation_candidates": 11
+  }
+]
