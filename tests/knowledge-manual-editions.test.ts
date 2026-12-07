@@ -667,3 +667,32 @@ test('MF300 four-wheel-drive service lookups preserve the exact component and pr
   const unknownDrive = await ask('7F-06 传动轴油封能在变速箱仍装车时更换吗？');
   assert.doesNotMatch(unknownDrive.understanding, /变速箱仍安装于拖拉机时/);
 });
+
+test('MF300 rear axle lookups distinguish the two MF390 assemblies', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF390' };
+  assert.ok(resolveScope('普通型后桥', machine).serviceOptions?.includes('mf300_rear_axle_standard'));
+  assert.ok(resolveScope('加强型后桥', machine).serviceOptions?.includes('mf300_rear_axle_heavy'));
+  for (const text of ['不确定后桥配置', '普通型后桥还是加强型后桥', '后桥行星减速比']) {
+    const scope = resolveScope(text, machine);
+    assert.ok(!scope.serviceOptions?.some(option => option.startsWith('mf300_rear_axle_')), text);
+  }
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (question: string) => (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + question }],
+  }))).diagnosticReply;
+  const standard = await ask('普通型后桥的行星减速器壳体螺栓扭矩是多少？');
+  assert.match(standard.understanding, /68–74 N·m/);
+  assert.match(standard.sourceNote, /PDF物理第202页/);
+  const heavy = await ask('加强型后桥的行星减速器壳体螺栓扭矩是多少？');
+  assert.match(heavy.understanding, /90–120 N·m/);
+  assert.match(heavy.sourceNote, /PDF物理第202页/);
+  const unknown = await ask('后桥的行星减速器壳体螺栓扭矩是多少？');
+  assert.doesNotMatch(unknown.understanding, /68–74 N·m|90–120 N·m/);
+  const tool = resolveScope('麦赛福格森 MF390 后桥工具 M-F 265A 是什么？', machine);
+  assert.equal(tool.identityConflict, false);
+  const model = resolveScope('后桥专用工具查找，型号 M-F 265A 拖拉机', machine);
+  assert.equal(model.identityConflict, true);
+});

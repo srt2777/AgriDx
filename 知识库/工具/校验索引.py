@@ -132,7 +132,8 @@ def check_conditions(record):
                 'mf300_single_clutch', 'mf300_dual_clutch', 'mf300_clutch_305', 'mf300_clutch_330', 'mf300_12_speed',
                 'mf300_single_clutch_305', 'mf300_mki_8_speed', 'mf300_mki_8_speed_dual_clutch',
                 'mf300_zf_mki_8_speed', 'mf300_mki_8_speed_either', 'mf300_6_speed_mechanical_shuttle',
-                'mf300_mkii_12_speed', 'mf300_mkii_12_multi_power') and check_models(record.get('models')),
+                'mf300_mkii_12_speed', 'mf300_mkii_12_multi_power',
+                'mf300_rear_axle_standard', 'mf300_rear_axle_heavy') and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),

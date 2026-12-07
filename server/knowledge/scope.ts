@@ -410,6 +410,15 @@ function modelMentions(text: string): ModelMention[] {
     number => ' '.repeat(number.length));
   // Historical MF catalog numbers and packaged products are searchable without becoming machine identities.
   const machineText = namedTools
+    .replace(/\bM-?F[ \t]*(?:295B|366|265A|267A|267-[12])(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
+      const before = query.slice(0, offset);
+      const after = query.slice(offset + number.length);
+      const tool = /后桥|轮(?:毂|轴|螺柱)|(?:轴承|减速器)预紧|\b8A-\d+/i.test(query) &&
+        /工具|工装|量具|套筒|\btool/i.test(query);
+      const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(before) ||
+        /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(after);
+      return tool && !namedModel ? ' '.repeat(number.length) : number;
+    })
     .replace(/\b(?:M-?F[ \t]*414\/[1-3]|(?:M-?F[ \t]*255B|KM-F1004)\/[12])(?![a-z0-9/-])/gi, match => ' '.repeat(match.length))
     .replace(/\b(?:M-F[ \t]*415|MF[ \t]*550|KM-F(?:1004|1104))(?![a-z0-9/-])/gi, (number, offset: number, query: string) => {
       const figureTool = /^MF/i.test(number) && (/\bTL249\b/i.test(query) || /\bTL371\b/i.test(query) && /\bMulti[ \-‐‑–]?Power\b/i.test(query)) && /图注|图内印|图中印|工具|工装/.test(query);
@@ -912,6 +921,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const multiPower = /\bMulti[ \-‐‑–]?Power\b|多级动力换挡/i;
   const uncertainMultiPower = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|不带|没有|未装|不配)[^，。！？]{0,12}(?:\bMulti[ \-‐‑–]?Power\b|多级动力换挡)/i;
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
+  const standardRearAxle = /普通(?:型)?后桥|标准(?:型)?后桥|后桥(?:是|为)(?:普通|标准)(?:型)?|\bstandard[ -]rear[ -]axle\b/i;
+  const heavyRearAxle = /加(?:强|重)(?:型)?后桥|重载(?:型)?后桥|后桥(?:是|为)(?:加强|加重|重载)(?:型)?|\bheavy[ -]duty[ -]rear[ -]axle\b/i;
+  const uncertainRearAxle = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,14}(?:后桥|\brear[ -]axle\b)/i;
+  const rearAxleOption = (option: RegExp, other: RegExp, catalogModels: RegExp) =>
+    brand === '麦赛福格森' && !uncertainRearAxle.test(configurationText) && !other.test(configurationText) &&
+    !deniedOption(option) && (equipmentMentioned(configurationText, option) ||
+      models.length === 1 && catalogModels.test(archiveModelKey(models[0])));
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
     ['mf300_dual_clutch', clutchScope(dualClutch, singleClutch)],
@@ -935,6 +951,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !deniedOption(twelveSpeed) && !deniedOption(multiPower) && !/\b7D-\d+\b/i.test(configurationText)],
     ['mf300_12_speed', brand === '麦赛福格森' && equipmentMentioned(configurationText, twelveSpeed) &&
       !uncertainTransmission && !alternateSpeed.test(configurationText) && !deniedOption(twelveSpeed)],
+    ['mf300_rear_axle_standard', rearAxleOption(standardRearAxle, heavyRearAxle, /^mf(?:350|355|360|365|375|383)$/)],
+    ['mf300_rear_axle_heavy', rearAxleOption(heavyRearAxle, standardRearAxle, /^mf(?:398|399)$/)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
