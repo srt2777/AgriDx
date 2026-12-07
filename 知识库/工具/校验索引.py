@@ -131,6 +131,15 @@ def check_conditions(record):
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),
                 'scope.condition', '发动机型号须为非空原厂型号', 'engine_model')
+    if 'required_engine_serial_range' in record:
+        bounds = record['required_engine_serial_range']
+        valid = (isinstance(bounds, dict) and bool(bounds) and set(bounds) <= {'first', 'last'} and
+                 all(isinstance(value, str) and re.fullmatch(r'[A-Z][0-9]{6}[A-Z]', value) for value in bounds.values()))
+        if valid and 'first' in bounds and 'last' in bounds:
+            first, last = bounds['first'], bounds['last']
+            valid = first[0] == last[0] and first[-1] == last[-1] and first <= last
+        require(valid and record.get('engine_model') and check_models(record.get('models')) and record.get('required_manual_number'),
+                'scope.condition', '发动机序列号范围须有明确发动机、整机型号和分册', 'required_engine_serial_range')
     if 'emission_stage_unknown' in record:
         require(isinstance(record['emission_stage_unknown'], bool) and
                 not (record['emission_stage_unknown'] and record.get('emission_stage') is not None),
@@ -177,7 +186,7 @@ def check_models(models):
 
 
 EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
-                  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'emission_stage',
+                  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'emission_stage',
                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 

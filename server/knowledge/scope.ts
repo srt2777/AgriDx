@@ -1,6 +1,6 @@
 import { configureCompactControllerCodes, displayFaultCodePattern, readCompactControllerCodes, threeFieldFaultCodePattern } from './fault-codes';
 import type { KnowledgeChunk } from './retriever';
-import type { ServiceOption } from './types';
+import type { EngineSerialRange, ServiceOption } from './types';
 import type { ArchiveSource } from './archive';
 import { indexTrialReports, matchesTrialScope, readTrialReportNumbers, readTrialScope, type TrialScope } from './trial-reports';
 
@@ -556,6 +556,7 @@ export interface ResolvedScope {
   driveConfigurations: ('2WD' | '4WD')[];
   excludedPowershiftEditions?: ('full' | 'partial')[];
   engineModels?: string[];
+  engineSerial?: string;
   engineBrand?: '上柴' | '东方红';
   engineFuels?: NonNullable<KnowledgeChunk['requiredEngineFuel']>[];
   cabExcluded?: boolean;
@@ -636,6 +637,41 @@ function explicitMachineSerial(text: string): string | undefined {
     serial = actual;
   }
   return serial;
+}
+
+const engineSerialFormat = /^[A-Z]\d{6}[A-Z]$/;
+const engineSerialFamily = (serial: string) => serial[0] + serial.at(-1);
+
+export function isEngineSerialRange(value: unknown): value is EngineSerialRange {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
+  const range = value as EngineSerialRange;
+  const serials = Object.values(range);
+  if (Object.keys(range).some(key => key !== 'first' && key !== 'last') || !serials.length ||
+      serials.some(serial => typeof serial !== 'string' || !engineSerialFormat.test(serial))) return false;
+  return !range.first || !range.last ||
+    engineSerialFamily(range.first) === engineSerialFamily(range.last) && range.first <= range.last;
+}
+
+function readEngineSerial(text: string): string | undefined {
+  let serial: string | undefined;
+  for (const label of text.matchAll(/(?:发动机|柴油机)(?:出厂)?(?:序列号|编号)|\bengine serial(?:\s*(?:number|no\.?))?/gi)) {
+    const before = text.slice(0, label.index);
+    const after = text.slice(label.index + label[0].length);
+    if (/(?:假设|如果|手册(?:注明|标注|列为)?|原文(?:注明|列为)?|据手册|范围|低于|截至|至|从|自)\s*$/i.test(before)) return undefined;
+    const value = /^\s*[:：=#]?\s*(?:为|是)?\s*([A-Z]\d{6}[A-Z])(?![a-z\d._-])/i.exec(after);
+    if (!value || /^\s*(?:起|以上|以下|以前|以后|及以|之前|之后|范围|and after|or later|through\b|to\b|[-~～–—至到]|(?:或|和|与|、|，|,|\/|or)\s*[A-Z]\d{6}[A-Z](?![a-z\d]))/i.test(after.slice(value[0].length))) {
+      return undefined;
+    }
+    const candidate = value[1].toUpperCase();
+    if (serial && serial !== candidate) return undefined;
+    serial = candidate;
+  }
+  return serial;
+}
+
+function engineSerialMatches(serial: string | undefined, range: EngineSerialRange): boolean {
+  if (!serial || engineSerialFamily(serial) !== engineSerialFamily((range.first ?? range.last)!)) return false;
+  return (!range.first || serial >= range.first) && (!range.last || serial <= range.last);
 }
 
 export function trialScopeForQuery(query: string) {
@@ -821,7 +857,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(publicationIdsIn(documentQuery).length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(publicationIdsIn(documentQuery).length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -855,6 +891,7 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (scope.electric && brand !== '鸿鹄' && brand !== '千寻位置') return undefined;
   const engine = chunk.engineModel?.toUpperCase();
   if (engine && scope.engineModels?.some(model => model !== engine)) return undefined;
+  if (chunk.requiredEngineSerialRange && !engineSerialMatches(scope.engineSerial, chunk.requiredEngineSerialRange)) return undefined;
   if (chunk.configuration && scope.configurations.some((configuration) => configuration !== chunk.configuration)) return undefined;
   if (chunk.powershiftEdition && scope.excludedPowershiftEditions?.includes(chunk.powershiftEdition)) return undefined;
   if (chunk.driveConfiguration && scope.driveConfigurations.some((configuration) => configuration !== chunk.driveConfiguration)) return undefined;

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { evidenceEditions, SERVICE_OPTIONS, type KnowledgeChunk } from './types';
-import { configureIndexedModels, archiveModelKey, isManualMinimumSerial, manualNumbersIn } from './scope';
+import { configureIndexedModels, archiveModelKey, isEngineSerialRange, isManualMinimumSerial, manualNumbersIn } from './scope';
 import { isArchiveId } from './evidence';
 import { documentedFaultCodes, documentedSpnFmiRows } from './fault-codes';
 import { trialSampleFor } from './trial-reports';
@@ -20,6 +20,7 @@ interface EvidenceScope {
   source_id: string;
   same_row_codes?: string[];
   engine_model?: string;
+  required_engine_serial_range?: KnowledgeChunk['requiredEngineSerialRange'];
   required_engine_brand?: '上柴' | '东方红';
   required_engine_fuel?: KnowledgeChunk['requiredEngineFuel'];
   emission_stage?: '国三' | '国四';
@@ -181,6 +182,10 @@ export function parseArchiveSections(text: string) {
 function validateEvidenceScope(entry: EvidenceScope, source: ArchiveSource, id: string): void {
   if (entry.required_engine_brand !== undefined && (!['上柴', '东方红'].includes(entry.required_engine_brand) || !entry.models?.length)) throw new Error('发动机厂家限定须注明精确整机型号：' + id);
   if (entry.engine_model !== undefined && (typeof entry.engine_model !== 'string' || !entry.engine_model.trim())) throw new Error(`知识条目发动机型号无效：${id}`);
+  if (entry.required_engine_serial_range !== undefined && (!isEngineSerialRange(entry.required_engine_serial_range) ||
+      !entry.engine_model || !entry.models?.length || !entry.required_manual_number)) {
+    throw new Error(`发动机序列号范围须有明确发动机、整机型号和分册：${id}`);
+  }
   if (entry.emission_stage !== undefined && !['国三', '国四'].includes(entry.emission_stage)) {
     throw new Error(`知识条目排放阶段无效：${id}`);
   }
@@ -265,6 +270,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
     models: entry.models ? [...entry.models] : source.models ? [...source.models] : undefined,
     requiresExactModel: entry.models !== undefined,
     engineModel: entry.engine_model,
+    requiredEngineSerialRange: entry.required_engine_serial_range ? Object.freeze({ ...entry.required_engine_serial_range }) : undefined,
     requiredEngineBrand: entry.required_engine_brand,
     requiredEngineFuel: entry.required_engine_fuel,
     configuration: entry.configuration ?? source.configuration,
@@ -302,7 +308,7 @@ function evidenceChunk(entry: ArchiveEntry, source: ArchiveSource, heading: stri
 }
 
 const EDITION_FIELDS = new Set(['source_id', 'models', 'locator', 'summary', 'scope_boundary', 'configuration',
-  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
+  'drive_configuration', 'require_explicit_drive_configuration', 'engine_model', 'required_engine_serial_range', 'required_engine_brand', 'required_engine_fuel', 'emission_stage',
   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source']);
 
 function loadEditionEvidence(entry: ArchiveEntry, primary: ArchiveSource, sources: Map<string, ArchiveSource>,
