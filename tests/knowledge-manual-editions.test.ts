@@ -107,6 +107,19 @@ test('MF355 engine specifications use the engine plate with inclusive serial bou
   assert.match(reply.sourceNote ?? '', /PDF物理第53页/);
 });
 
+test('North American booklet lookups cite the requested publication and reject conflicting markets', () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '5090R' };
+  const id = 'KB-JD-OMSU56837-C1-DIR-P003-001';
+  const publication = '随车手册 OMSU56840 C1。目录里的整机外观图在哪一页？';
+  const results = (query: string) => retrieve(query, 10, machine);
+  for (const region of ['', '北美版，', '加拿大版，']) {
+    assert.ok(results(region + publication).some(hit => hit.entryId === id && hit.sourceId === 'SRC-JD-OMSU56840-C1-NA'));
+  }
+  for (const region of ['中国版，', '欧洲版，', '澳大利亚版，', '不确定是否是北美版，']) {
+    assert.ok(results(region + publication).every(hit => hit.entryId !== id), region);
+  }
+});
+
 test('a shared rear lamp question returns the source and turning direction of the actual lamp assembly', async () => {
   const query = '后挡泥板组合灯转向灯座往哪边转才能取下？';
   const context = {brand:'约翰迪尔', model:'6M-1654(G4)'};
