@@ -4746,215 +4746,297 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第34页，印刷第00B-4页，PP71895,0001537 驾驶位起动标牌。
 
-## KB-JD-2025R-OMTR153282-K5-P035-001｜2025R K5 前操纵台图的A标转向灯开关
+## KB-JD-2025R-OMTR153282-K5-P035-001｜2025R 前操纵台图的A标转向灯开关
 
 - 手册要点：前操纵台图 LVP15677 的 A 指向方向盘左侧的小型转向灯开关。
 - 图表查值：前操纵台、LVP15677＋A位、转向灯开关、转向信号｜前操纵台图 LVP15677 的 A 指向方向盘左侧的小型转向灯开关。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 A。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋A位、转向灯开关、转向信号｜前操纵台图 LVP15677 的 A 指向方向盘左侧的小型转向灯开关。
 
-## KB-JD-2025R-OMTR153282-K5-P035-002｜2025R K5 前操纵台图的B标方向盘倾斜调节杆
+## KB-JD-2025R-OMTR153282-K5-P035-002｜2025R 前操纵台图的B标方向盘倾斜调节杆
 
 - 手册要点：本图的 B 为转向柱区域的方向盘倾斜调节杆。
 - 图表查值：前操纵台、LVP15677＋B位、方向盘倾斜杆、方向盘角度｜本图的 B 为转向柱区域的方向盘倾斜调节杆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 B。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋B位、方向盘倾斜杆、方向盘角度｜本图的 B 为转向柱区域的方向盘倾斜调节杆。
 
-## KB-JD-2025R-OMTR153282-K5-P035-003｜2025R K5 前操纵台图的C标灯光和警示闪灯开关
+## KB-JD-2025R-OMTR153282-K5-P035-003｜2025R 前操纵台图的C标灯光和警示闪灯开关
 
 - 手册要点：本图的 C 为转向柱左下方的灯光控制与警示闪灯组合开关。
 - 图表查值：前操纵台、LVP15677＋C位、灯光开关、警示闪灯｜本图的 C 为转向柱左下方的灯光控制与警示闪灯组合开关。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 C。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋C位、灯光开关、警示闪灯｜本图的 C 为转向柱左下方的灯光控制与警示闪灯组合开关。
 
-## KB-JD-2025R-OMTR153282-K5-P035-004｜2025R K5 前操纵台图的D标巡航控制杆
+## KB-JD-2025R-OMTR153282-K5-P035-004｜2025R 前操纵台图的D标巡航控制杆
 
 - 手册要点：图示前操纵台右下部的 D 为巡航控制杆。
 - 图表查值：前操纵台、LVP15677＋D位、巡航控制杆、定速巡航｜图示前操纵台右下部的 D 为巡航控制杆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 D。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋D位、巡航控制杆、定速巡航｜图示前操纵台右下部的 D 为巡航控制杆。
 
-## KB-JD-2025R-OMTR153282-K5-P035-005｜2025R K5 前操纵台图的E标钥匙开关
+## KB-JD-2025R-OMTR153282-K5-P035-005｜2025R 前操纵台图的E标钥匙开关
 
 - 手册要点：本图的 E 指向方向盘下方右侧的钥匙开关。
 - 图表查值：前操纵台、LVP15677＋E位、钥匙开关、点火开关｜本图的 E 指向方向盘下方右侧的钥匙开关。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 E。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋E位、钥匙开关、点火开关｜本图的 E 指向方向盘下方右侧的钥匙开关。
 
-## KB-JD-2025R-OMTR153282-K5-P035-006｜2025R K5 前操纵台图的F标手油门
+## KB-JD-2025R-OMTR153282-K5-P035-006｜2025R 前操纵台图的F标手油门
 
 - 手册要点：本图的 F 是前操纵台右外侧的手油门控制杆。
 - 图表查值：前操纵台、LVP15677＋F位、手油门、手动油门｜本图的 F 是前操纵台右外侧的手油门控制杆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 F。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋F位、手油门、手动油门｜本图的 F 是前操纵台右外侧的手油门控制杆。
 
-## KB-JD-2025R-OMTR153282-K5-P035-007｜2025R K5 前操纵台图的G标PTO及倒车机具选项开关
+## KB-JD-2025R-OMTR153282-K5-P035-007｜2025R 前操纵台图的G标PTO及倒车机具选项开关
 
 - 手册要点：图中 G 为 PTO 和 Reverse Implement Option（RIO）组合开关，位于前操纵台右侧。
 - 图表查值：前操纵台、LVP15677＋G位、PTO、RIO、倒车机具选项｜图中 G 为 PTO 和 Reverse Implement Option（RIO）组合开关，位于前操纵台右侧。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 G。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋G位、PTO、RIO、倒车机具选项｜图中 G 为 PTO 和 Reverse Implement Option（RIO）组合开关，位于前操纵台右侧。
 
-## KB-JD-2025R-OMTR153282-K5-P035-008｜2025R K5 前操纵台图的H标仪表组合
+## KB-JD-2025R-OMTR153282-K5-P035-008｜2025R 前操纵台图的H标仪表组合
 
 - 手册要点：图 LVP15677 的 H 指向驾驶位置前方的组合仪表显示。
 - 图表查值：前操纵台、LVP15677＋H位、组合仪表、仪表显示｜图 LVP15677 的 H 指向驾驶位置前方的组合仪表显示。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第35页，印刷第10-1页，LVP15677 前台 H。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第33页，印刷第10-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜前操纵台、LVP15677＋H位、组合仪表、仪表显示｜图 LVP15677 的 H 指向驾驶位置前方的组合仪表显示。
 
-## KB-JD-2025R-OMTR153282-K5-P036-001｜2025R K5 脚控图的A标制动踏板在方向盘左侧
+## KB-JD-2025R-OMTR153282-K5-P036-001｜2025R 脚控图的A标制动踏板在方向盘左侧
 
 - 手册要点：图 LV28106 的 A 指向驾驶位置左侧的制动踏板。
 - 图表查值：脚控图、LV28106＋A位、制动踏板、刹车踏板｜图 LV28106 的 A 指向驾驶位置左侧的制动踏板。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第36页，印刷第10-2页，LV28106 脚控 A。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第34页，印刷第10-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜脚控图、LV28106＋A位、制动踏板、刹车踏板｜图 LV28106 的 A 指向驾驶位置左侧的制动踏板。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第34页，印刷第10-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜脚控图、LV28106＋A位、制动踏板、刹车踏板｜图 LV28106 的 A 指向驾驶位置左侧的制动踏板。
 
-## KB-JD-2025R-OMTR153282-K5-P036-002｜2025R K5 脚控图的B标前进踏板
+## KB-JD-2025R-OMTR153282-K5-P036-002｜2025R 脚控图的B标前进踏板
 
 - 手册要点：图中 B 是右侧两个行驶踏板靠方向盘的一只，对应前进踏板。
 - 图表查值：脚控图、LV28106＋B位、前进踏板｜图中 B 是右侧两个行驶踏板靠方向盘的一只，对应前进踏板。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第36页，印刷第10-2页，LV28106 脚控 B。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第34页，印刷第10-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜脚控图、LV28106＋B位、前进踏板｜图中 B 是右侧两个行驶踏板靠方向盘的一只，对应前进踏板。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第34页，印刷第10-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜脚控图、LV28106＋B位、前进踏板｜图中 B 是右侧两个行驶踏板靠方向盘的一只，对应前进踏板。
 
-## KB-JD-2025R-OMTR153282-K5-P036-003｜2025R K5 脚控图的C标倒车踏板
+## KB-JD-2025R-OMTR153282-K5-P036-003｜2025R 脚控图的C标倒车踏板
 
 - 手册要点：图中 C 指向右侧两个行驶踏板的外侧踏板，对应倒车踏板。
 - 图表查值：脚控图、LV28106＋C位、倒车踏板、后退踏板｜图中 C 指向右侧两个行驶踏板的外侧踏板，对应倒车踏板。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第36页，印刷第10-2页，LV28106 脚控 C。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第34页，印刷第10-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜脚控图、LV28106＋C位、倒车踏板、后退踏板｜图中 C 指向右侧两个行驶踏板的外侧踏板，对应倒车踏板。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第34页，印刷第10-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜脚控图、LV28106＋C位、倒车踏板、后退踏板｜图中 C 指向右侧两个行驶踏板的外侧踏板，对应倒车踏板。
 
-## KB-JD-2025R-OMTR153282-K5-P037-001｜2025R K5 右操纵台原图采用哪种驾驶配置
+## KB-JD-2025R-OMTR153282-K5-P037-001｜2025R 右操纵台原图采用哪种驾驶配置
 
 - 手册要点：图 LVP18548 的题注说明图片展示开放操作位（OOS），驾驶室版布置类似。带「如配备」的插座仍要按实际配装核对。
 - 图表查值：右操纵台、LVP18548、开放操作位、OOS、驾驶室相似｜图 LVP18548 的题注说明图片展示开放操作位（OOS），驾驶室版布置类似。带「如配备」的插座仍要按实际配装核对。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右操纵台图的适用范围。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548、开放操作位、OOS、驾驶室相似｜图 LVP18548 的题注说明图片展示开放操作位（OOS），驾驶室版布置类似。带「如配备」的插座仍要按实际配装核对。
 
-## KB-JD-2025R-OMTR153282-K5-P037-002｜2025R K5 右操纵台图的A标选择控制阀操纵杆
+## KB-JD-2025R-OMTR153282-K5-P037-002｜2025R 右操纵台图的A标选择控制阀操纵杆
 
 - 手册要点：图中 A 是右操纵台前部的选择控制阀（SCV）操纵杆，锁止件有独立标签 F。
 - 图表查值：右操纵台、LVP18548＋A位、SCV操纵杆、选择控制阀操纵杆｜图中 A 是右操纵台前部的选择控制阀（SCV）操纵杆，锁止件有独立标签 F。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 A。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋A位、SCV操纵杆、选择控制阀操纵杆｜图中 A 是右操纵台前部的选择控制阀（SCV）操纵杆，锁止件有独立标签 F。
 
-## KB-JD-2025R-OMTR153282-K5-P037-003｜2025R K5 右操纵台图的B标悬挂提升轴控制杆
+## KB-JD-2025R-OMTR153282-K5-P037-003｜2025R 右操纵台图的B标悬挂提升轴控制杆
 
 - 手册要点：图 LVP18548 的 B 表示 rockshaft control lever，即悬挂提升轴控制杆。
 - 图表查值：右操纵台、LVP18548＋B位、悬挂提升控制杆、rockshaft control lever｜图 LVP18548 的 B 表示 rockshaft control lever，即悬挂提升轴控制杆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 B。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋B位、悬挂提升控制杆、rockshaft control lever｜图 LVP18548 的 B 表示 rockshaft control lever，即悬挂提升轴控制杆。
 
-## KB-JD-2025R-OMTR153282-K5-P037-004｜2025R K5 右操纵台图的C标选装12伏电源插座
+## KB-JD-2025R-OMTR153282-K5-P037-004｜2025R 右操纵台图的C标选装12伏电源插座
 
 - 手册要点：图中 C 为 12 V 电源插座，手册图例注明仅配装后才有。
 - 图表查值：右操纵台、LVP18548＋C位、12伏插座、12 V插座｜图中 C 为 12 V 电源插座，手册图例注明仅配装后才有。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 C。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋C位、12伏插座、12 V插座｜图中 C 为 12 V 电源插座，手册图例注明仅配装后才有。
 
-## KB-JD-2025R-OMTR153282-K5-P037-005｜2025R K5 右操纵台图的D标座椅安全带
+## KB-JD-2025R-OMTR153282-K5-P037-005｜2025R 右操纵台图的D标座椅安全带
 
 - 手册要点：右侧操纵台图的 D 指向横过驾驶座的安全带织带。
 - 图表查值：右操纵台、LVP18548＋D位、座椅安全带、织带｜右侧操纵台图的 D 指向横过驾驶座的安全带织带。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 D。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋D位、座椅安全带、织带｜右侧操纵台图的 D 指向横过驾驶座的安全带织带。
 
-## KB-JD-2025R-OMTR153282-K5-P037-006｜2025R K5 右操纵台图的E标悬挂深度限位件
+## KB-JD-2025R-OMTR153282-K5-P037-006｜2025R 右操纵台图的E标悬挂深度限位件
 
 - 手册要点：本图的 E 是悬挂提升轴深度限位装置，原文 Rockshaft Depth Stop。
 - 图表查值：右操纵台、LVP18548＋E位、悬挂深度限位、Rockshaft Depth Stop｜本图的 E 是悬挂提升轴深度限位装置，原文 Rockshaft Depth Stop。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 E。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋E位、悬挂深度限位、Rockshaft Depth Stop｜本图的 E 是悬挂提升轴深度限位装置，原文 Rockshaft Depth Stop。
 
-## KB-JD-2025R-OMTR153282-K5-P037-007｜2025R K5 右操纵台图的F标选择控制阀杆锁止件
+## KB-JD-2025R-OMTR153282-K5-P037-007｜2025R 右操纵台图的F标选择控制阀杆锁止件
 
 - 手册要点：图 LVP18548 的 F 表示 SCV 杆的锁止件，靠近 A 标注的选择控制阀操纵杆。
 - 图表查值：右操纵台、LVP18548＋F位、SCV锁止、选择控制阀杆锁｜图 LVP18548 的 F 表示 SCV 杆的锁止件，靠近 A 标注的选择控制阀操纵杆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 F。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋F位、SCV锁止、选择控制阀杆锁｜图 LVP18548 的 F 表示 SCV 杆的锁止件，靠近 A 标注的选择控制阀操纵杆。
 
-## KB-JD-2025R-OMTR153282-K5-P037-008｜2025R K5 右操纵台图的G标机械前轮驱动控制杆
+## KB-JD-2025R-OMTR153282-K5-P037-008｜2025R 右操纵台图的G标机械前轮驱动控制杆
 
 - 手册要点：图中 G 表示 MFWD 机械前轮驱动控制杆，图示位于脚踏台附近。
 - 图表查值：右操纵台、LVP18548＋G位、机械前驱、MFWD控制杆｜图中 G 表示 MFWD 机械前轮驱动控制杆，图示位于脚踏台附近。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 G。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋G位、机械前驱、MFWD控制杆｜图中 G 表示 MFWD 机械前轮驱动控制杆，图示位于脚踏台附近。
 
-## KB-JD-2025R-OMTR153282-K5-P037-009｜2025R K5 右操纵台图的H标驻车制动杆
+## KB-JD-2025R-OMTR153282-K5-P037-009｜2025R 右操纵台图的H标驻车制动杆
 
 - 手册要点：原图的 H 指向脚踏台附近的驻车制动操纵杆。
 - 图表查值：右操纵台、LVP18548＋H位、驻车制动杆、停车制动杆｜原图的 H 指向脚踏台附近的驻车制动操纵杆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 H。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋H位、驻车制动杆、停车制动杆｜原图的 H 指向脚踏台附近的驻车制动操纵杆。
 
-## KB-JD-2025R-OMTR153282-K5-P037-010｜2025R K5 右操纵台图的I标USB C插座
+## KB-JD-2025R-OMTR153282-K5-P037-010｜2025R 右操纵台图的I标USB C插座
 
 - 手册要点：本图 I 指向右侧操纵台的 USB C 插座，与 C 的 12 V 插座分别标注。
 - 图表查值：右操纵台、LVP18548＋I位、USB C插座、USB-C｜本图 I 指向右侧操纵台的 USB C 插座，与 C 的 12 V 插座分别标注。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第37页，印刷第10-3页，LVP18548 右台 I。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第35页，印刷第10-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜右操纵台、LVP18548＋I位、USB C插座、USB-C｜本图 I 指向右侧操纵台的 USB C 插座，与 C 的 12 V 插座分别标注。
 
-## KB-JD-2025R-OMTR153282-K5-P038-001｜2025R K5 左操纵台图的A标安全带
+## KB-JD-2025R-OMTR153282-K5-P038-001｜2025R 左操纵台图的A标安全带
 
 - 手册要点：左侧操纵台图的 A 指向驾驶座左侧的安全带部件。
 - 图表查值：左操纵台、LV30671＋A位、安全带｜左侧操纵台图的 A 指向驾驶座左侧的安全带部件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第38页，印刷第10-4页，LV30671 左台 A。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜左操纵台、LV30671＋A位、安全带｜左侧操纵台图的 A 指向驾驶座左侧的安全带部件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜左操纵台、LV30671＋A位、安全带｜左侧操纵台图的 A 指向驾驶座左侧的安全带部件。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜左操纵台、LV30671＋A位、安全带｜左侧操纵台图的 A 指向驾驶座左侧的安全带部件。
 
-## KB-JD-2025R-OMTR153282-K5-P038-002｜2025R K5 左操纵台图的B标动力输出换挡杆
+## KB-JD-2025R-OMTR153282-K5-P038-002｜2025R 左操纵台图的B标动力输出换挡杆
 
 - 手册要点：图 LV30671 的 B 为 PTO 机械换挡选择杆，在驾驶座左侧。前操纵台上的 PTO/RIO 电气开关另见图 LVP15677。
 - 图表查值：左操纵台、LV30671＋B位、动力输出选挡、PTO换挡杆｜图 LV30671 的 B 为 PTO 机械换挡选择杆，在驾驶座左侧。前操纵台上的 PTO/RIO 电气开关另见图 LVP15677。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第38页，印刷第10-4页，LV30671 左台 B。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜左操纵台、LV30671＋B位、动力输出选挡、PTO换挡杆｜图 LV30671 的 B 为 PTO 机械换挡选择杆，在驾驶座左侧。前操纵台上的 PTO/RIO 电气开关另见图 LVP15677。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜左操纵台、LV30671＋B位、动力输出选挡、PTO换挡杆｜图 LV30671 的 B 为 PTO 机械换挡选择杆，在驾驶座左侧。前操纵台上的 PTO/RIO 电气开关另见图 LVP15677。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜左操纵台、LV30671＋B位、动力输出选挡、PTO换挡杆｜图 LV30671 的 B 为 PTO 机械换挡选择杆，在驾驶座左侧。前操纵台上的 PTO/RIO 电气开关另见图 LVP15677。
 
-## KB-JD-2025R-OMTR153282-K5-P038-003｜2025R K5 左操纵台图的C标燃油油量表
+## KB-JD-2025R-OMTR153282-K5-P038-003｜2025R 左操纵台图的C标燃油油量表
 
 - 手册要点：图 LV30671 的 C 为左操纵台的油量表，位于把手前方附近。
 - 图表查值：左操纵台、LV30671＋C位、油量表、燃油表｜图 LV30671 的 C 为左操纵台的油量表，位于把手前方附近。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第38页，印刷第10-4页，LV30671 左台 C。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜左操纵台、LV30671＋C位、油量表、燃油表｜图 LV30671 的 C 为左操纵台的油量表，位于把手前方附近。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜左操纵台、LV30671＋C位、油量表、燃油表｜图 LV30671 的 C 为左操纵台的油量表，位于把手前方附近。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜左操纵台、LV30671＋C位、油量表、燃油表｜图 LV30671 的 C 为左操纵台的油量表，位于把手前方附近。
 
-## KB-JD-2025R-OMTR153282-K5-P038-004｜2025R K5 左操纵台图的D标行驶范围换挡杆
+## KB-JD-2025R-OMTR153282-K5-P038-004｜2025R 左操纵台图的D标行驶范围换挡杆
 
 - 手册要点：图中 D 表示左侧行驶范围换挡杆。该杆与左操纵台 B 位的 PTO 选挡杆分开。
 - 图表查值：左操纵台、LV30671＋D位、行驶范围换挡、范围选择杆｜图中 D 表示左侧行驶范围换挡杆。该杆与左操纵台 B 位的 PTO 选挡杆分开。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第38页，印刷第10-4页，LV30671 左台 D。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜左操纵台、LV30671＋D位、行驶范围换挡、范围选择杆｜图中 D 表示左侧行驶范围换挡杆。该杆与左操纵台 B 位的 PTO 选挡杆分开。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜左操纵台、LV30671＋D位、行驶范围换挡、范围选择杆｜图中 D 表示左侧行驶范围换挡杆。该杆与左操纵台 B 位的 PTO 选挡杆分开。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第36页，印刷第10-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜左操纵台、LV30671＋D位、行驶范围换挡、范围选择杆｜图中 D 表示左侧行驶范围换挡杆。该杆与左操纵台 B 位的 PTO 选挡杆分开。
 
-## KB-JD-2025R-OMTR153282-K5-P039-001｜2025R K5 座椅下图的A标座椅调节杆
+## KB-JD-2025R-OMTR153282-K5-P039-001｜2025R 座椅下图的A标座椅调节杆
 
 - 手册要点：图 LVP12110 的 A 为座椅下部前侧的座椅调节杆。
 - 图表查值：座椅下图、LVP12110＋A位、座椅调节杆｜图 LVP12110 的 A 为座椅下部前侧的座椅调节杆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第39页，印刷第10-5页，LVP12110 座椅下 A。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第37页，印刷第10-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜座椅下图、LVP12110＋A位、座椅调节杆｜图 LVP12110 的 A 为座椅下部前侧的座椅调节杆。
 
-## KB-JD-2025R-OMTR153282-K5-P039-002｜2025R K5 座椅下图的B标割草机高度控制
+## KB-JD-2025R-OMTR153282-K5-P039-002｜2025R 座椅下图的B标割草机高度控制
 
 - 手册要点：图中 B 是座位下右侧的割草高度控制旋钮。
 - 图表查值：座椅下图、LVP12110＋B位、割草高度、割草机高度控制｜图中 B 是座位下右侧的割草高度控制旋钮。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第39页，印刷第10-5页，LVP12110 座椅下 B。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第37页，印刷第10-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜座椅下图、LVP12110＋B位、割草高度、割草机高度控制｜图中 B 是座位下右侧的割草高度控制旋钮。
 
-## KB-JD-2025R-OMTR153282-K5-P039-003｜2025R K5 座椅下图的C标差速锁踏板
+## KB-JD-2025R-OMTR153282-K5-P039-003｜2025R 座椅下图的C标差速锁踏板
 
 - 手册要点：本图 C 是脚踏台侧边的差速锁踏板。
 - 图表查值：座椅下图、LVP12110＋C位、差速锁踏板｜本图 C 是脚踏台侧边的差速锁踏板。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第39页，印刷第10-5页，LVP12110 座椅下 C。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第37页，印刷第10-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜座椅下图、LVP12110＋C位、差速锁踏板｜本图 C 是脚踏台侧边的差速锁踏板。
 
-## KB-JD-2025R-OMTR153282-K5-P039-004｜2025R K5 座椅下图的D标机具下降速率阀
+## KB-JD-2025R-OMTR153282-K5-P039-004｜2025R 座椅下图的D标机具下降速率阀
 
 - 手册要点：图中 D 为座椅下方突出、带齿旋钮外形的下降速率调节阀。
 - 图表查值：座椅下图、LVP12110＋D位、下降速率阀、下降速度阀｜图中 D 为座椅下方突出、带齿旋钮外形的下降速率调节阀。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第39页，印刷第10-5页，LVP12110 座椅下 D。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第37页，印刷第10-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜座椅下图、LVP12110＋D位、下降速率阀、下降速度阀｜图中 D 为座椅下方突出、带齿旋钮外形的下降速率调节阀。
 
-## KB-JD-2025R-OMTR153282-K5-P039-005｜2025R K5 机械前驱杆标在哪张操纵图
+## KB-JD-2025R-OMTR153282-K5-P039-005｜2025R 机械前驱杆标在哪张操纵图
 
 - 手册要点：本页标题包含 MFWD，图例 A 至 D 分别是座椅、割草高度、差速锁及下降速率。机械前驱杆另由印刷 10-3 页、PDF 物理第 37 页的 LVP18548 图 G 明确标示。
 - 图表边界：座椅下图、LVP12110＋MFWD、机械前驱标签、机械前驱杆｜本页标题包含 MFWD，图例 A 至 D 分别是座椅、割草高度、差速锁及下降速率。机械前驱杆另由印刷 10-3 页、PDF 物理第 37 页的 LVP18548 图 G 明确标示。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第39页，印刷第10-5页，LVP12110 与 LVP18548 的MFWD图标。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第37页，印刷第10-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR139957-J4-EXPORT｜座椅下图、LVP12110＋MFWD、机械前驱标签、机械前驱杆｜本页标题包含 MFWD，图例 A 至 D 分别是座椅、割草高度、差速锁及下降速率。机械前驱杆另由印刷 10-3 页、PDF 物理第 37 页的 LVP18548 图 G 明确标示。
 
 ## KB-JD-2025R-OMTR153282-K5-P040-001｜2025R K5 本图驾驶室按原厂属于哪一类
 
@@ -5825,6 +5907,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LVAL38261 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜点火开关、钥匙开关、LVAL38261＋A位、OFF、关断、熄火｜图 LVAL38261 的 A 是关闭位。原册说明该位置关闭受钥匙开关控制的电源和发动机。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜点火开关、钥匙开关、LVAL38261＋A位、OFF、关断、熄火｜图 LVAL38261 的 A 是关闭位。原册说明该位置关闭受钥匙开关控制的电源和发动机。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-002｜2025R 钥匙转到运行B位最初亮哪些灯
 
@@ -5834,6 +5918,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LVAL38261 B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜点火开关、钥匙开关、LVAL38261＋B位、RUN、机油压力灯、充电灯｜图 LVAL38261 的 B 是运行位，初次接通时机油压力灯和蓄电池充电灯点亮。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜点火开关、钥匙开关、LVAL38261＋B位、RUN、机油压力灯、充电灯｜图 LVAL38261 的 B 是运行位，初次接通时机油压力灯和蓄电池充电灯点亮。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-003｜2025R 钥匙运行位置何时给预热塞通电
 
@@ -5843,6 +5929,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LVAL38261 B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜钥匙开关、LVAL38261＋B位、预热、预热塞、Glow Plug｜转到 B 运行位时，若发动机需要预热，预热塞会通电。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜钥匙开关、LVAL38261＋B位、预热、预热塞、Glow Plug｜转到 B 运行位时，若发动机需要预热，预热塞会通电。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-004｜2025R 发动机启动后何时松开起动位钥匙
 
@@ -5852,6 +5940,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LVAL38261 C。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜钥匙开关、LVAL38261＋C位、START、起动后松手、回B位｜C 是起动位。发动机启动后松开钥匙，钥匙返回 B 运行位。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜钥匙开关、LVAL38261＋C位、START、起动后松手、回B位｜C 是起动位。发动机启动后松开钥匙，钥匙返回 B 运行位。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-005｜2025R 钥匙起动后机油压力灯和充电灯的正常状态
 
@@ -5861,6 +5951,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LVAL38261 C。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜钥匙开关、LVAL38261＋启动后灯灭、机油压力灯、充电灯｜原册称，发动机启动且钥匙回 B 运行位后，机油压力灯和蓄电池充电灯熄灭。运行中若仍有警示，应按仪表警告核查。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜钥匙开关、LVAL38261＋启动后灯灭、机油压力灯、充电灯｜原册称，发动机启动且钥匙回 B 运行位后，机油压力灯和蓄电池充电灯熄灭。运行中若仍有警示，应按仪表警告核查。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-006｜2025R 手油门配合哪个仪表设发动机转速
 
@@ -5870,6 +5962,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LV26560 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜手油门、LV26560＋转速表、发动机转速、A位｜图 LV26560 的 A 是手油门。设定发动机转速时配合转速表观察。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜手油门、LV26560＋转速表、发动机转速、A位｜图 LV26560 的 A 是手油门。设定发动机转速时配合转速表观察。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-007｜2025R 手油门往前还是往后能提高转速
 
@@ -5879,6 +5973,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LV26560 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜手油门、LV26560＋往前推、提高转速、加转速｜把手油门 A 推向整机前方会提高发动机转速。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜手油门、LV26560＋往前推、提高转速、加转速｜把手油门 A 推向整机前方会提高发动机转速。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-008｜2025R 手油门往后拉是不是降低转速
 
@@ -5888,6 +5984,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LV26560 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜手油门、LV26560＋向后拉、降低转速、减转速｜把手油门 A 拉向整机后方会降低发动机转速。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜手油门、LV26560＋向后拉、降低转速、减转速｜把手油门 A 拉向整机后方会降低发动机转速。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-009｜2025R 选装自动油门通过哪些踏板调节速度
 
@@ -5897,6 +5995,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，Operate Auto-Throttle If Equipped。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜自动油门、Auto-Throttle＋前进踏板、后退踏板、油门套件｜配有自动油门时，前进及倒车踏板可调节发动机和整机速度。原厂注明安装对应套件后该功能一直启用。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜自动油门、Auto-Throttle＋前进踏板、后退踏板、油门套件｜配有自动油门时，前进及倒车踏板可调节发动机和整机速度。原厂注明安装对应套件后该功能一直启用。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-010｜2025R 为何原厂不建议配合PTO使用自动油门
 
@@ -5906,6 +6006,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，Operate Auto-Throttle If Equipped。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜自动油门、PTO＋恒定转速、动力输出、作业性能｜原册说明，启用自动油门时无法维持恒定 PTO 转速，会降低机具作业性能，因此在 PTO 作业中不建议用自动油门。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜自动油门、PTO＋恒定转速、动力输出、作业性能｜原册说明，启用自动油门时无法维持恒定 PTO 转速，会降低机具作业性能，因此在 PTO 作业中不建议用自动油门。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-011｜2025R 发动机维护机器运输或存放前要关什么燃油阀
 
@@ -5915,6 +6017,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LV27644 A 燃油截止阀。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜燃油截止阀、LV27644＋运输、长期存放、发动机保养、关闭｜发动机维护、整机运输或存放时，关闭图 LV27644 中的燃油截止阀 A。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜燃油截止阀、LV27644＋运输、长期存放、发动机保养、关闭｜发动机维护、整机运输或存放时，关闭图 LV27644 中的燃油截止阀 A。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-012｜2025R 燃油截止阀扳到竖直O位是开还是关
 
@@ -5924,6 +6028,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LV27644 B 燃油截止阀。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜燃油截止阀、LV27644＋竖直、O位、打开｜图 LV27644 的 B 是标 O 的竖直位置。将燃油截止阀拨杆指针对准该位置即打开。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜燃油截止阀、LV27644＋竖直、O位、打开｜图 LV27644 的 B 是标 O 的竖直位置。将燃油截止阀拨杆指针对准该位置即打开。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-013｜2025R 燃油截止阀扳到水平C位是开还是关
 
@@ -5933,6 +6039,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，LV27644 C 燃油截止阀。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜燃油截止阀、LV27644＋水平、C位、关闭｜图 LV27644 的 C 是标 C 的水平位置。将燃油截止阀拨杆指针对准该位置即关闭。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜燃油截止阀、LV27644＋水平、C位、关闭｜图 LV27644 的 C 是标 C 的水平位置。将燃油截止阀拨杆指针对准该位置即关闭。
 
 ## KB-JD-2025R-OMTR153282-K5-P048-014｜2025R 起动发动机前怎样避免废气一氧化碳积聚
 
@@ -5942,6 +6050,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第48页，印刷第20-1页，Start the Engine 一氧化碳警告，续物理第49页。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第42、43页，印刷第20-1、20-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜一氧化碳、发动机废气、发动机尾气＋室外起动、通风、废气引出、引出废气、延长管｜发动机废气含一氧化碳。原厂要求先将机器移到室外再运行。确有室内运行条件时，须有足够通风，接延长管将发动机废气引出，并让室外新风进入作业区。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第40页，印刷第20-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜一氧化碳、发动机尾气＋室外起动、室内通风、废气引出｜原厂提示发动机废气含一氧化碳，可致重伤或死亡，优先在室外运行；只能在具备足够通风并按原厂说明导出废气的室内条件下运行。导出说明续至第 49 物理页。
 
 ## KB-JD-2025R-OMTR153282-K5-P049-001｜2025R K5 必须在室内起动时如何把发动机排气导出
 
@@ -6097,110 +6207,140 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第49页，印刷第20-2页，Warm and Idle the Engine 低温油液预热。
 
-## KB-JD-2025R-OMTR153282-K5-P050-001｜2025R K5 2025R暖机时声音大伴蓝白排气正常吗
+## KB-JD-2025R-OMTR153282-K5-P050-001｜2025R 2025R暖机时声音大伴蓝白排气正常吗
 
 - 手册要点：原册说明暖机时发动机声音略大和蓝白排气可为正常现象，烟量受气温影响。持续异常烟气应参考原厂故障章节。
 - 图表查值：暖机、蓝白排气、声音＋气温、冷起动｜原册说明暖机时发动机声音略大和蓝白排气可为正常现象，烟量受气温影响。持续异常烟气应参考原厂故障章节。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Warm and Idle the Engine 暖机烟与声音。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜暖机、蓝白排气、声音＋气温、冷起动｜原册说明暖机时发动机声音略大和蓝白排气可为正常现象，烟量受气温影响。持续异常烟气应参考原厂故障章节。
 
-## KB-JD-2025R-OMTR153282-K5-P050-002｜2025R K5 原厂暖机步骤是否要锁驻车制动
+## KB-JD-2025R-OMTR153282-K5-P050-002｜2025R 原厂暖机步骤是否要锁驻车制动
 
 - 手册要点：暖机流程第一项要求锁定驻车制动。
 - 图表查值：暖机、驻车制动＋锁定、停车制动｜暖机流程第一项要求锁定驻车制动。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Warming the Engine 驻车制动。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜暖机、驻车制动＋锁定、停车制动｜暖机流程第一项要求锁定驻车制动。
 
-## KB-JD-2025R-OMTR153282-K5-P050-003｜2025R K5 按暖机流程半油门空载运行几分钟
+## KB-JD-2025R-OMTR153282-K5-P050-003｜2025R 按暖机流程半油门空载运行几分钟
 
 - 手册要点：暖机流程把油门设到 1/2，空载运行 5 分钟。该流程与第 49 页完成正常起动后的 1 分钟预运行各有原书位置。
 - 图表查值：暖机、五分钟、半油门＋空载、预热时长｜暖机流程把油门设到 1/2，空载运行 5 分钟。该流程与第 49 页完成正常起动后的 1 分钟预运行各有原书位置。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Warming the Engine 暖机转速位置和时长。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜暖机、五分钟、半油门＋空载、预热时长｜暖机流程把油门设到 1/2，空载运行 5 分钟。该流程与第 49 页完成正常起动后的 1 分钟预运行各有原书位置。
 
-## KB-JD-2025R-OMTR153282-K5-P050-004｜2025R K5 低怠速的原厂转速是多少
+## KB-JD-2025R-OMTR153282-K5-P050-004｜2025R 低怠速的原厂转速是多少
 
 - 手册要点：向后调整油门杆，把发动机置于低怠速 1575 ± 25 r/min。
 - 图表查值：低怠速、空转转速、1575＋范围、每分钟转数｜向后调整油门杆，把发动机置于低怠速 1575 ± 25 r/min。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Idling the Engine 低怠速。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜低怠速、空转转速、1575＋范围、每分钟转数｜向后调整油门杆，把发动机置于低怠速 1575 ± 25 r/min。
 
-## KB-JD-2025R-OMTR153282-K5-P050-005｜2025R K5 常规失速熄火原册为何要求及时重新起动
+## KB-JD-2025R-OMTR153282-K5-P050-005｜2025R 常规失速熄火原册为何要求及时重新起动
 
 - 手册要点：原册在普通失速重起节指出，应在具备安全重起条件时及时重新起动以防异常积热。按同节先切断已启用的 PTO、释放行驶踏板、置 N 挡。发现故障警告需先按故障处置。
 - 图表查值：失速熄火、重起、熄火重启＋积热、PTO、N挡｜原册在普通失速重起节指出，应在具备安全重起条件时及时重新起动以防异常积热。按同节先切断已启用的 PTO、释放行驶踏板、置 N 挡。发现故障警告需先按故障处置。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，To Start a Stalled Engine 意外熄火重起。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜失速熄火、重起、熄火重启＋积热、PTO、N挡｜原册在普通失速重起节指出，应在具备安全重起条件时及时重新起动以防异常积热。按同节先切断已启用的 PTO、释放行驶踏板、置 N 挡。发现故障警告需先按故障处置。
 
-## KB-JD-2025R-OMTR153282-K5-P050-006｜2025R K5 失速重新起动后应低怠速多久再继续
+## KB-JD-2025R-OMTR153282-K5-P050-006｜2025R 失速重新起动后应低怠速多久再继续
 
 - 手册要点：本册失速重起流程要求重新启动后低怠速 2 分钟，再停机或者恢复常规作业。
 - 图表查值：熄火后重新起动、低怠速＋两分钟、恢复作业｜本册失速重起流程要求重新启动后低怠速 2 分钟，再停机或者恢复常规作业。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，To Start a Stalled Engine 低怠速恢复。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜熄火后重新起动、低怠速＋两分钟、恢复作业｜本册失速重起流程要求重新启动后低怠速 2 分钟，再停机或者恢复常规作业。
 
-## KB-JD-2025R-OMTR153282-K5-P050-007｜2025R K5 正常停机应选什么地面
+## KB-JD-2025R-OMTR153282-K5-P050-007｜2025R 正常停机应选什么地面
 
 - 手册要点：正常停机步骤 1 要将车辆停在坚实、水平的地面。
 - 图表查值：正常停机、停车位置＋硬地、平地｜正常停机步骤 1 要将车辆停在坚实、水平的地面。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 步骤1。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜正常停机、停车位置＋硬地、平地｜正常停机步骤 1 要将车辆停在坚实、水平的地面。
 
-## KB-JD-2025R-OMTR153282-K5-P050-008｜2025R K5 正常停车如何释放前进或倒车踏板
+## KB-JD-2025R-OMTR153282-K5-P050-008｜2025R 正常停车如何释放前进或倒车踏板
 
 - 手册要点：平稳解除前进或倒车行驶踏板的踩力，使车辆停车。
 - 图表查值：正常停机、前进踏板、倒车踏板＋平稳释放、停车｜平稳解除前进或倒车行驶踏板的踩力，使车辆停车。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 步骤2。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜正常停机、前进踏板、倒车踏板＋平稳释放、停车｜平稳解除前进或倒车行驶踏板的踩力，使车辆停车。
 
-## KB-JD-2025R-OMTR153282-K5-P050-009｜2025R K5 正常停机前要断开PTO吗
+## KB-JD-2025R-OMTR153282-K5-P050-009｜2025R 正常停机前要断开PTO吗
 
 - 手册要点：正常停机步骤 3 断开 PTO，再按步骤清场、降机具。
 - 图表查值：正常停机、动力输出＋断开PTO、停止机具｜正常停机步骤 3 断开 PTO，再按步骤清场、降机具。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 步骤3。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜正常停机、动力输出＋断开PTO、停止机具｜正常停机步骤 3 断开 PTO，再按步骤清场、降机具。
 
-## KB-JD-2025R-OMTR153282-K5-P050-010｜2025R K5 停机前降低机具先确认什么
+## KB-JD-2025R-OMTR153282-K5-P050-010｜2025R 停机前降低机具先确认什么
 
 - 手册要点：降低机具前先确认周围没有旁人，再将机具降至地面。
 - 图表查值：正常停机、机具落地＋旁人、人员清场｜降低机具前先确认周围没有旁人，再将机具降至地面。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 步骤4。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜正常停机、机具落地＋旁人、人员清场｜降低机具前先确认周围没有旁人，再将机具降至地面。
 
-## KB-JD-2025R-OMTR153282-K5-P050-011｜2025R K5 高负荷或长时间作业后熄火前低怠速多久
+## KB-JD-2025R-OMTR153282-K5-P050-011｜2025R 高负荷或长时间作业后熄火前低怠速多久
 
 - 手册要点：原册提醒高负荷或长时作业后直接停机会积热。正常停机步骤 5 将手油门置低怠速并运行 2 分钟。
 - 图表查值：高负荷作业、停机冷却、低怠速＋两分钟、积热｜原册提醒高负荷或长时作业后直接停机会积热。正常停机步骤 5 将手油门置低怠速并运行 2 分钟。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 步骤5。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜高负荷作业、停机冷却、低怠速＋两分钟、积热｜原册提醒高负荷或长时作业后直接停机会积热。正常停机步骤 5 将手油门置低怠速并运行 2 分钟。
 
-## KB-JD-2025R-OMTR153282-K5-P050-012｜2025R K5 无人看管前行驶范围杆应留在N挡吗
+## KB-JD-2025R-OMTR153282-K5-P050-012｜2025R 无人看管前行驶范围杆应留在N挡吗
 
 - 手册要点：原厂警告在离开而无人看管前，应施加驻车制动，并把行驶范围挡杆放到 N 空挡之外的位置。
 - 图表查值：无人看管、停车离开＋范围挡、非空挡、驻车制动｜原厂警告在离开而无人看管前，应施加驻车制动，并把行驶范围挡杆放到 N 空挡之外的位置。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 无人停车警告。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜无人看管、停车离开＋范围挡、非空挡、驻车制动｜原厂警告在离开而无人看管前，应施加驻车制动，并把行驶范围挡杆放到 N 空挡之外的位置。
 
-## KB-JD-2025R-OMTR153282-K5-P050-013｜2025R K5 正常停机驻车制动钥匙顺序是什么
+## KB-JD-2025R-OMTR153282-K5-P050-013｜2025R 正常停机驻车制动钥匙顺序是什么
 
 - 手册要点：完成低怠速后施加驻车制动，钥匙置 OFF，再拔出钥匙。
 - 图表查值：正常停机、停车制动、钥匙＋OFF、拔钥匙、顺序｜完成低怠速后施加驻车制动，钥匙置 OFF，再拔出钥匙。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 步骤6至8。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜正常停机、停车制动、钥匙＋OFF、拔钥匙、顺序｜完成低怠速后施加驻车制动，钥匙置 OFF，再拔出钥匙。
 
-## KB-JD-2025R-OMTR153282-K5-P050-014｜2025R K5 停机后要等什么全停才能离开驾驶位
+## KB-JD-2025R-OMTR153282-K5-P050-014｜2025R 停机后要等什么全停才能离开驾驶位
 
 - 手册要点：正常停机最后一步等待发动机和所有运动部件完全停止，再离开操作台。
 - 图表查值：驾驶位、正常停机＋运动部件、完全停止、离开｜正常停机最后一步等待发动机和所有运动部件完全停止，再离开操作台。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Stop Engine Normal Stop 步骤9。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜驾驶位、正常停机＋运动部件、完全停止、离开｜正常停机最后一步等待发动机和所有运动部件完全停止，再离开操作台。
 
-## KB-JD-2025R-OMTR153282-K5-P050-015｜2025R K5 紧急停车时踏板钥匙及驻车制动先后是什么
+## KB-JD-2025R-OMTR153282-K5-P050-015｜2025R 紧急停车时踏板钥匙及驻车制动先后是什么
 
 - 手册要点：先从行驶踏板移开脚，再踩制动踏板，钥匙转到 OFF。直到所有运动部件停止前保持制动踏板踩下，随后施加驻车制动。
 - 图表查值：紧急停车、急停、熄火＋行驶踏板、制动踏板、OFF、驻车制动｜先从行驶踏板移开脚，再踩制动踏板，钥匙转到 OFF。直到所有运动部件停止前保持制动踏板踩下，随后施加驻车制动。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第50页，印刷第20-3页，Emergency Stopping 紧急停机顺序。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第42页，印刷第20-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜紧急停车、急停、熄火＋行驶踏板、制动踏板、OFF、驻车制动｜先从行驶踏板移开脚，再踩制动踏板，钥匙转到 OFF。直到所有运动部件停止前保持制动踏板踩下，随后施加驻车制动。
 
 ## KB-JD-2025R-OMTR153282-K5-P051-001｜2025R 加油取下油箱盖前要清哪里
 
@@ -6210,6 +6350,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第51页，印刷第30-1页，Fill the Fuel Tank 加油净化表面。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第45页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜加油、油箱盖、加注口＋清洁、杂物、尘土｜安全停车并等发动机冷却，清理油箱加注口和油箱盖附近的杂物，防止污染燃油。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第43页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜加油、油箱盖、加注口＋清洁、杂物、尘土｜安全停车并等发动机冷却，清理油箱加注口和油箱盖附近的杂物，防止污染燃油。
 
 ## KB-JD-2025R-OMTR153282-K5-P051-002｜2025R 加油需要清洁新鲜稳定的燃油吗
 
@@ -6219,6 +6361,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第51页，印刷第30-1页，Fill the Fuel Tank 燃油要求。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第45页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜加油、燃油品质＋新鲜、稳定、污泥、含水｜原册要求使用清洁、新鲜、经过稳定处理的燃油，泥土和水进入燃油会损坏发动机。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第43页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜加油、燃油品质＋新鲜、稳定、污泥、含水｜原册要求使用清洁、新鲜、经过稳定处理的燃油，泥土和水进入燃油会损坏发动机。
 
 ## KB-JD-2025R-OMTR153282-K5-P051-003｜2025R 寒冷季节为何每天作业结束再给油箱加油
 
@@ -6228,6 +6372,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第51页，印刷第30-1页，Fill the Fuel Tank 每日结束加满的原因。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第45页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜日终加油、低温、油箱＋冷凝、结冰、防水｜原厂建议每天作业结束时加油，以减少油箱内冷凝和寒冷时结冰，液面上限仍是加油颈下缘。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第43页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜日终加油、低温、油箱＋冷凝、结冰、防水｜原厂建议每天作业结束时加油，以减少油箱内冷凝和寒冷时结冰，液面上限仍是加油颈下缘。
 
 ## KB-JD-2025R-OMTR153282-K5-P051-004｜2025R 油箱加油漏斗和滤网应是什么材质
 
@@ -6237,6 +6383,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第51页，印刷第30-1页，Fill the Fuel Tank 加油漏斗。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第45页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜燃油漏斗、加油过滤、滤网＋非金属、塑料网｜原册要求给油箱或容器加油时用非金属漏斗，并配塑料网滤筛。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第43页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜燃油漏斗、加油过滤、滤网＋非金属、塑料网｜原册要求给油箱或容器加油时用非金属漏斗，并配塑料网滤筛。
 
 ## KB-JD-2025R-OMTR153282-K5-P051-005｜2025R 拧下油箱盖时怎样释放油箱积压
 
@@ -6246,6 +6394,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第51页，印刷第30-1页，LV26732 油箱盖泄压。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第45页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26732、油箱盖、汽压＋慢慢打开、泄压｜图 LV26732 的 A 是油箱盖。慢慢拧开油箱盖，以释放油箱内可能积聚的压力。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第43页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜LV26732、油箱盖、汽压＋慢慢打开、泄压｜图 LV26732 的 A 是油箱盖。慢慢拧开油箱盖，以释放油箱内可能积聚的压力。
 
 ## KB-JD-2025R-OMTR153282-K5-P051-006｜2025R 油箱可以加到加油颈顶部吗
 
@@ -6255,6 +6405,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第51页，印刷第30-1页，Fill the Fuel Tank 油位加注上限。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第45页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜油箱、加油上限、加注颈＋下缘、溢出、装回盖｜原册要求加到加油颈下缘为止，以免过量。加注后装回油箱盖。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第43页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜油箱、加油上限、加注颈＋下缘、溢出、装回盖｜原册要求加到加油颈下缘为止，以免过量。加注后装回油箱盖。
 
 ## KB-JD-2025R-OMTR153282-K5-P051-007｜2025R 图LV27001的燃油表表示精确油量还是估计值
 
@@ -6264,6 +6416,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第51页，印刷第30-1页，LV27001 油量表 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第45页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV27001、油量表、油表＋A位、近似、估计值｜图 LV27001 的 A 是燃油量表，显示油箱大致剩余油量。
+- 分册依据：SRC-JD-2025R-OMTR139957-J4-EXPORT｜PDF物理第43页，印刷第30-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR139957-J4-EXPORT｜LV27001、油量表、油表＋A位、近似、估计值｜图 LV27001 的 A 是燃油量表，显示油箱大致剩余油量。
 
 ## KB-JD-2025R-OMTR153282-K5-P052-001｜2025R K5 灯光开关A位控制哪些灯
 
@@ -6370,61 +6524,76 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第53页，印刷第40-2页，LV30422 警示旋转灯（配装时）。
 
-## KB-JD-2025R-OMTR153282-K5-P054-001｜2025R K5 整机起步时LVP12114图上的A先怎么操作
+## KB-JD-2025R-OMTR153282-K5-P054-001｜2025R 整机起步时LVP12114图上的A先怎么操作
 
 - 手册要点：图 LVP12114 的 A 为驻车制动手柄。先确认周边条件并起动，然后按行驶程序将驻车制动解锁。
 - 图表查值：LVP12114、起步、驻车制动＋A位、解锁｜图 LVP12114 的 A 为驻车制动手柄。先确认周边条件并起动，然后按行驶程序将驻车制动解锁。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，LVP12114 图例 A 及步骤2。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LVP12114、起步、驻车制动＋A位、解锁｜图 LVP12114 的 A 为驻车制动手柄。先确认周边条件并起动，然后按行驶程序将驻车制动解锁。
 
-## KB-JD-2025R-OMTR153282-K5-P054-002｜2025R K5 行驶图的B是什么以及有哪些速度范围
+## KB-JD-2025R-OMTR153282-K5-P054-002｜2025R 行驶图的B是什么以及有哪些速度范围
 
 - 手册要点：图 LVP12114 的 B 为范围挡杆，行驶选择低速 L 或高速 H。换范围前先把整机停稳。
 - 图表查值：LVP12114、起步、范围挡＋B位、L、H｜图 LVP12114 的 B 为范围挡杆，行驶选择低速 L 或高速 H。换范围前先把整机停稳。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，LVP12114 图例 B 及步骤3。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
 
-## KB-JD-2025R-OMTR153282-K5-P054-003｜2025R K5 2025R行驶图C控制什么
+## KB-JD-2025R-OMTR153282-K5-P054-003｜2025R 2025R行驶图C控制什么
 
 - 手册要点：图 LVP12114 的 C 是油门杆，按行驶作业所需设置相应发动机转速。
 - 图表查值：LVP12114、行走、油门杆＋C位、作业转速｜图 LVP12114 的 C 是油门杆，按行驶作业所需设置相应发动机转速。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，LVP12114 图例 C 及步骤4。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LVP12114、行走、油门杆＋C位、作业转速｜图 LVP12114 的 C 是油门杆，按行驶作业所需设置相应发动机转速。
 
-## KB-JD-2025R-OMTR153282-K5-P054-004｜2025R K5 2025R如何用图上的D踏板前进
+## KB-JD-2025R-OMTR153282-K5-P054-004｜2025R 2025R如何用图上的D踏板前进
 
 - 手册要点：图 LVP12114 的 D 是前进行驶踏板。确认安全后平缓踩下使整机向前行驶。
 - 图表查值：LVP12114、前进踏板＋D位、平缓下踩｜图 LVP12114 的 D 是前进行驶踏板。确认安全后平缓踩下使整机向前行驶。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，LVP12114 图例 D 及步骤5。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LVP12114、前进踏板＋D位、平缓下踩｜图 LVP12114 的 D 是前进行驶踏板。确认安全后平缓踩下使整机向前行驶。
 
-## KB-JD-2025R-OMTR153282-K5-P054-005｜2025R K5 2025R如何用图上的E踏板倒车
+## KB-JD-2025R-OMTR153282-K5-P054-005｜2025R 2025R如何用图上的E踏板倒车
 
 - 手册要点：图 LVP12114 的 E 是倒车行驶踏板。确认安全后平缓踩下使整机后退。
 - 图表查值：LVP12114、倒车踏板、反向＋E位、平缓下踩｜图 LVP12114 的 E 是倒车行驶踏板。确认安全后平缓踩下使整机后退。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，LVP12114 图例 E 及步骤5。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LVP12114、倒车踏板、反向＋E位、平缓下踩｜图 LVP12114 的 E 是倒车行驶踏板。确认安全后平缓踩下使整机后退。
 
-## KB-JD-2025R-OMTR153282-K5-P054-006｜2025R K5 拖拉机起步前周边要查什么
+## KB-JD-2025R-OMTR153282-K5-P054-006｜2025R 拖拉机起步前周边要查什么
 
 - 手册要点：行驶前按照原册检查整机周围是否有人和障碍物，确认行驶环境安全。
 - 图表查值：拖拉机起步、周围检查＋人员、障碍物｜行驶前按照原册检查整机周围是否有人和障碍物，确认行驶环境安全。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，Drive Machine 作业区警告。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜拖拉机起步、周围检查＋人员、障碍物｜行驶前按照原册检查整机周围是否有人和障碍物，确认行驶环境安全。
 
-## KB-JD-2025R-OMTR153282-K5-P054-007｜2025R K5 2025R运动中能直接从L切H吗
+## KB-JD-2025R-OMTR153282-K5-P054-007｜2025R 2025R运动中能直接从L切H吗
 
 - 手册要点：原册要求换行驶范围前把整机完全停稳，以免损伤传动系统。
 - 图表查值：行驶换范围、L挡、H挡＋必须停稳、换挡、变速箱｜原册要求换行驶范围前把整机完全停稳，以免损伤传动系统。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，Drive Machine 范围移位重要说明。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜行驶换范围、L挡、H挡＋必须停稳、换挡、变速箱｜原册要求换行驶范围前把整机完全停稳，以免损伤传动系统。
 
-## KB-JD-2025R-OMTR153282-K5-P054-008｜2025R K5 行驶中准备停车顺序是先关钥匙还是先停住
+## KB-JD-2025R-OMTR153282-K5-P054-008｜2025R 行驶中准备停车顺序是先关钥匙还是先停住
 
 - 手册要点：释放行驶踏板使整机停下；车辆完全停止后，才按正常停机流程将点火钥匙拨到 OFF。
 - 图表查值：行驶停车、踏板、钥匙OFF＋完全停止、顺序｜释放行驶踏板使整机停下；车辆完全停止后，才按正常停机流程将点火钥匙拨到 OFF。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第54页，印刷第50-1页，Drive Machine 步骤6至7。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第44页，印刷第50-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜行驶停车、踏板、钥匙OFF＋完全停止、顺序｜释放行驶踏板使整机停下；车辆完全停止后，才按正常停机流程将点火钥匙拨到 OFF。
 
 ## KB-JD-2025R-OMTR153282-K5-P055-001｜2025R K5 静液压传动时为什么要按负荷提高发动机转速
 
@@ -6581,6 +6750,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，Use Differential Lock 结构作用。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜后桥差速锁、牵引辅助＋后轮打滑、左右同速｜后轮开始打滑时可在允许条件下用差速锁，将左右后半轴连锁，使左右后轮同速转动以提高作业牵引。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜后桥差速锁、牵引辅助＋后轮打滑、左右同速｜后轮开始打滑时可在允许条件下用差速锁，将左右后半轴连锁，使左右后轮同速转动以提高作业牵引。
 
 ## KB-JD-2025R-OMTR153282-K5-P057-002｜2025R 高速或坡地能否接合差速锁再转弯
 
@@ -6590,6 +6761,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，Use Differential Lock 高速坡地警告。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜后桥差速锁、高速、坡地＋转向失控、禁用｜原册警告，高速接合差速锁可能失去转向控制。高速或坡地行驶时不要接合，也不要在差速锁接合状态转弯。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜后桥差速锁、高速、坡地＋转向失控、禁用｜原册警告，高速接合差速锁可能失去转向控制。高速或坡地行驶时不要接合，也不要在差速锁接合状态转弯。
 
 ## KB-JD-2025R-OMTR153282-K5-P057-003｜2025R 接合或脱开差速锁之前怎样避免伤传动桥
 
@@ -6599,6 +6772,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，Use Differential Lock 接合和脱开前轮速。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜差速锁、轮速一致、路面＋减速、接合、解除、混凝土｜按原册先减速，使两个驱动轮转速一致，然后接合或解除差速锁。在沥青和混凝土上解除差速锁。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜差速锁、轮速一致、路面＋减速、接合、解除、混凝土｜按原册先减速，使两个驱动轮转速一致，然后接合或解除差速锁。在沥青和混凝土上解除差速锁。
 
 ## KB-JD-2025R-OMTR153282-K5-P057-004｜2025R 接合差速锁会让转弯半径变大吗
 
@@ -6608,6 +6783,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，Use Differential Lock 转向半径。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜差速锁、转弯半径、操纵＋增大、锁止｜手册指出差速锁接合时转弯半径增大。按本节高速和坡地的转向限制操作。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜差速锁、转弯半径、操纵＋增大、锁止｜手册指出差速锁接合时转弯半径增大。按本节高速和坡地的转向限制操作。
 
 ## KB-JD-2025R-OMTR153282-K5-P057-005｜2025R 差速锁踏板是哪一个以及怎样接合
 
@@ -6617,6 +6794,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，LV26736 踏板 A 接合。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26736、差速锁踏板＋A位、停车降速、踩下｜图 LV26736 的 A 是差速锁踏板。先按原厂要求停车或在符合条件时降速，再踩下 A 踏板接合。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26736、差速锁踏板＋A位、停车降速、踩下｜图 LV26736 的 A 是差速锁踏板。先按原厂要求停车或在符合条件时降速，再踩下 A 踏板接合。
 
 ## KB-JD-2025R-OMTR153282-K5-P057-006｜2025R 后轮反复打滑又恢复时踏板怎样维持差速锁
 
@@ -6626,6 +6805,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，Engage Differential Lock 反复打滑。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜后轮打滑、恢复附着、差速锁＋反复、保持踩下｜在原册允许接合的低速、必要工况，后轮反复得失附着时持续踩下踏板可以保持差速锁接合。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜后轮打滑、恢复附着、差速锁＋反复、保持踩下｜在原册允许接合的低速、必要工况，后轮反复得失附着时持续踩下踏板可以保持差速锁接合。
 
 ## KB-JD-2025R-OMTR153282-K5-P057-007｜2025R 松开差速锁踏板后何时自行解除
 
@@ -6635,6 +6816,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，Disengage Differential Lock 自动退出。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜差速锁、松开踏板、脱开＋后轮附着、自动解除｜按原厂先松开差速锁踏板。打滑还在时可能继续接合，当左右轮附着趋于一致后自动解除。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜差速锁、松开踏板、脱开＋后轮附着、自动解除｜按原厂先松开差速锁踏板。打滑还在时可能继续接合，当左右轮附着趋于一致后自动解除。
 
 ## KB-JD-2025R-OMTR153282-K5-P057-008｜2025R 松差速锁踏板仍没解除原册下一步是什么
 
@@ -6644,6 +6827,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第57页，印刷第50C-1页，Disengage Differential Lock 制动协助。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第51页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜差速锁不解除、刹车、制动踏板＋平衡附着、松开｜原书写明，移开差速锁踏板后仍未解除时，踩制动踏板以平衡附着，再释放制动。仍需按整机现场条件确认差速锁已解除。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第47页，印刷第50C-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜差速锁不解除、刹车、制动踏板＋平衡附着、松开｜原书写明，移开差速锁踏板后仍未解除时，踩制动踏板以平衡附着，再释放制动。仍需按整机现场条件确认差速锁已解除。
 
 ## KB-JD-2025R-OMTR153282-K5-P058-001｜2025R 原厂传动轴缠绕示意图是什么危险
 
@@ -6653,6 +6838,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第58页，印刷第50D-1页，TS1644 传动轴缠绕警示。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第52页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜TS1644、PTO、传动轴卷入＋缠绕、重伤、衣物｜图 TS1644 所示旋转传动轴缠绕可造成重伤或死亡。人员、手脚和衣物远离，按图护罩说明核实。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第48页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜TS1644、PTO、传动轴卷入＋缠绕、重伤、衣物｜图 TS1644 所示旋转传动轴缠绕可造成重伤或死亡。人员、手脚和衣物远离，按图护罩说明核实。
 
 ## KB-JD-2025R-OMTR153282-K5-P058-002｜2025R PTO主护罩如何覆盖花键端和适配件
 
@@ -6662,6 +6849,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第58页，印刷第50D-1页，H96219 主安全罩与花键图。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第52、15页，印刷第50D-1、00A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜H96219、动力输出、PTO主护罩＋花键端、覆盖、适配器｜图 H96219 要求 PTO 主护罩覆盖花键轴端和加装的适配器。各型主护罩覆盖尺寸在本页表中，本册物理第 15 页也印有同一通用表。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第48页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜H96219、动力输出、PTO主护罩＋花键端、覆盖、适配器｜图 H96219 和原厂表说明主护罩覆盖花键轴端及增设适配件，旋转轴和适配件均保持护罩。尺寸表和型式适用边界见本册物理第 16 页的同一通用表。
 
 ## KB-JD-2025R-OMTR153282-K5-P058-003｜2025R PTO轴上的旋转护罩检查什么
 
@@ -6671,6 +6860,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第58页，印刷第50D-1页，DX,PTO 旋转护罩。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第52页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO防护罩、传动轴护套＋自由旋转、保持安装｜原厂要求保留拖拉机主护罩和传动轴护罩，装用的 PTO 轴有充分防护，并核实旋转护罩能够自由转动。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第48页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO防护罩、传动轴护套＋自由旋转、保持安装｜原厂要求保留拖拉机主护罩和传动轴护罩，装用的 PTO 轴有充分防护，并核实旋转护罩能够自由转动。
 
 ## KB-JD-2025R-OMTR153282-K5-P058-004｜2025R 1000转PTO能否经转接器超速带540转机具
 
@@ -6680,6 +6871,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第58页，印刷第50D-1页，DX,PTO 转换适配器转速禁忌。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第52页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO适配件、转接、1000转、540转＋超速、禁止｜原册禁止用适配件使 1000 r/min 拖拉机轴以高于 540 r/min 的速度驱动额定 540 r/min 的机具。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第48页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO适配件、转接、1000转、540转＋超速、禁止｜原册禁止用适配件使 1000 r/min 拖拉机轴以高于 540 r/min 的速度驱动额定 540 r/min 的机具。
 
 ## KB-JD-2025R-OMTR153282-K5-P058-005｜2025R 抬升PTO机具时什么情况要先脱开传动轴
 
@@ -6689,6 +6882,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第58页，印刷第50D-1页，DX,PTO 抬升机具与护罩干涉。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第52页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜举升机具、护罩干涉、PTO轴＋额外抬升、先脱开｜原厂要求停止可能损伤主护罩或机具输入轴护罩的抬升。确需额外举升时，先依该册对应安全流程脱开 PTO 传动轴。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第48页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜举升机具、护罩干涉、PTO轴＋额外抬升、先脱开｜原厂要求停止可能损伤主护罩或机具输入轴护罩的抬升。确需额外举升时，先依该册对应安全流程脱开 PTO 传动轴。
 
 ## KB-JD-2025R-OMTR153282-K5-P058-006｜2025R 通用PTO表为何不同护罩会限制传动轴角度
 
@@ -6698,6 +6893,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第58页，印刷第50D-1页，DX,PTO 通用Type3/4角度范围。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第52页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO倾角、传动轴角度、Type3、Type4＋护罩、联接轨｜原册注明，主护罩和机具轴护罩的形状尺寸可减小传动轴允许倾角。通用 Type 3/4 的倾角和转角也会受护罩和联接轨型式限制，按实际配装核实。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第48页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO倾角、传动轴角度、Type3、Type4＋护罩、联接轨｜原册注明，主护罩和机具轴护罩的形状尺寸可减小传动轴允许倾角。通用 Type 3/4 的倾角和转角也会受护罩和联接轨型式限制，按实际配装核实。
 
 ## KB-JD-2025R-OMTR153282-K5-P058-007｜2025R 连接清理或调节PTO传动轴之前要满足什么
 
@@ -6707,6 +6904,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第58页，印刷第50D-1页，LVAL38277 PTO 安全检查条件。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第52页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LVAL38277、PTO停止、连接机具＋关闭发动机、护罩、完全停转｜图 LVAL38277 前后的安全说明要求先关闭发动机，确认传动轴完全停止后才可接近、清理、连接或调节。护罩保持在位，工作服合身。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第48页，印刷第50D-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LVAL38277、PTO停止、连接机具＋关闭发动机、护罩、完全停转｜图 LVAL38277 前后的安全说明要求先关闭发动机，确认传动轴完全停止后才可接近、清理、连接或调节。护罩保持在位，工作服合身。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-001｜2025R PTO轴为什么要检查最短位置
 
@@ -6716,6 +6915,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Check PTO Driveshaft Length 干涉理由。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO轴长度、传动轴缩短＋触碰传动装置、机具举升｜原厂说明，在某些机具应用里标准长度的 PTO 轴会触碰传动装置。装机前核查传动轴收缩及举升行程，避免顶碰。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO轴长度、传动轴缩短＋触碰传动装置、机具举升｜原厂说明，在某些机具应用里标准长度的 PTO 轴会触碰传动装置。装机前核查传动轴收缩及举升行程，避免顶碰。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-002｜2025R 检查PTO轴长度起初轴的两端怎样装
 
@@ -6725,6 +6926,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Check PTO Driveshaft 步骤1至3。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜检查PTO轴长度、连接顺序＋机具端、拖拉机端、先停机｜安全停车后先将轴装在机具上，将机具挂接到拖拉机。此时暂不把传动轴接到拖拉机端。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜检查PTO轴长度、连接顺序＋机具端、拖拉机端、先停机｜安全停车后先将轴装在机具上，将机具挂接到拖拉机。此时暂不把传动轴接到拖拉机端。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-003｜2025R PTO轴长度图的A是哪个零件
 
@@ -6734,6 +6937,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，LVAL38278 A 外管护罩。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LVAL38278、PTO轴图＋A位、外管护罩｜图 LVAL38278 的 A 是外管护罩，检查最短长度时看它与钟形护罩 B 的关系。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LVAL38278、PTO轴图＋A位、外管护罩｜图 LVAL38278 的 A 是外管护罩，检查最短长度时看它与钟形护罩 B 的关系。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-004｜2025R PTO轴长度图的B是哪个护罩
 
@@ -6743,6 +6948,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，LVAL38278 B 钟形护罩。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LVAL38278、PTO轴图＋B位、钟形护罩、护罩钟｜图 LVAL38278 的 B 是传动轴端的钟形护罩。原册把外管护罩与该护罩接触作为一项到达最短行程的参考。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LVAL38278、PTO轴图＋B位、钟形护罩、护罩钟｜图 LVAL38278 的 B 是传动轴端的钟形护罩。原册把外管护罩与该护罩接触作为一项到达最短行程的参考。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-005｜2025R 传动轴图里的C和D分别是什么端部
 
@@ -6752,6 +6959,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，LVAL38278 C 与 D。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LVAL38278、PTO轴图＋C位、D位、轴端、护罩管｜图 LVAL38278 的 C 为传动轴两端，D 为护罩管两端。修配时按图和厂商条件区分这两类端部。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LVAL38278、PTO轴图＋C位、D位、轴端、护罩管｜图 LVAL38278 的 C 为传动轴两端，D 为护罩管两端。修配时按图和厂商条件区分这两类端部。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-006｜2025R 外管护罩没碰到钟形罩时轴管标记画在哪儿
 
@@ -6761,6 +6970,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Check PTO Driveshaft 步骤4 标记最短位置。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO轴、缩短长度、护罩标记＋外管末端、内管、钟形罩｜按原厂在停机、轴未接到拖拉机的检查准备下，用手将轴缩至最短。外管护罩 A 没碰到钟形罩 B 时，把 A 的末端位置标在内管上。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO轴、缩短长度、护罩标记＋外管末端、内管、钟形罩｜按原厂在停机、轴未接到拖拉机的检查准备下，用手将轴缩至最短。外管护罩 A 没碰到钟形罩 B 时，把 A 的末端位置标在内管上。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-007｜2025R 安装PTO轴到拖拉机后需调哪个拉杆
 
@@ -6770,6 +6981,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Check PTO Driveshaft 步骤5 调平。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO轴、三点悬挂、上拉杆＋降低、机具调平｜按原厂第 5 步接好轴端并调三点悬挂上拉杆，使机具放低至作业位置时保持水平。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO轴、三点悬挂、上拉杆＋降低、机具调平｜按原厂第 5 步接好轴端并调三点悬挂上拉杆，使机具放低至作业位置时保持水平。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-008｜2025R 举升检验PTO轴收缩时观察员站哪及何时停举升
 
@@ -6779,6 +6992,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Check PTO Driveshaft 步骤6至7 举升验证。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO举升检查、低怠速、观察员＋安全距离、达到标线、停止举升｜发动机保持低怠速，观察员与机具保持安全距离。外管护罩到达内管标记或碰到钟形护罩时停止举升。按当页完整防护步骤检查。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO举升检查、低怠速、观察员＋安全距离、达到标线、停止举升｜发动机保持低怠速，观察员与机具保持安全距离。外管护罩到达内管标记或碰到钟形护罩时停止举升。按当页完整防护步骤检查。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-009｜2025R 什么迹象说明PTO轴还要由维修人员缩短
 
@@ -6788,6 +7003,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Check PTO Driveshaft 需缩短的判断。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO轴、长度、缩短判定＋未到全高、已经最短｜若机具还未举到全高而轴先缩到最短，原厂认为轴需要缩短。原书允许联系约翰迪尔经销商协助，装好后仍复验全行程和安全护罩。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO轴、长度、缩短判定＋未到全高、已经最短｜若机具还未举到全高而轴先缩到最短，原厂认为轴需要缩短。原书允许联系约翰迪尔经销商协助，装好后仍复验全行程和安全护罩。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-010｜2025R 指定传动轴缩短章节给出的初次尺寸
 
@@ -6797,6 +7014,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Shortening the PTO Driveshaft 专用原图数据。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LVAL38278、PTO轴缩短、修配＋25毫米、1英寸、护罩管｜原册按 LVAL38278 的 C 轴端和 D 护罩管端给出 25 mm（1 in）初次调整量。只限实际匹配本机、机具和轴的该修配流程，由具备条件的维修人员复核，之后复测长度和护罩。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LVAL38278、PTO轴缩短、修配＋25毫米、1英寸、护罩管｜原册按 LVAL38278 的 C 轴端和 D 护罩管端给出 25 mm（1 in）初次调整量。只限实际匹配本机、机具和轴的该修配流程，由具备条件的维修人员复核，之后复测长度和护罩。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-011｜2025R 发动机刚启动PTO就接合原册要求怎样处理
 
@@ -6806,6 +7025,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Operate Rear and Mid PTO 起动异常。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO启动异常、联锁、刚起动就转＋联系经销商、维修｜若 PTO 在发动机起动时即接合，原厂要求联系约翰迪尔经销商检修。避免继续用未确认联锁正常的设备。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO启动异常、联锁、刚起动就转＋联系经销商、维修｜若 PTO 在发动机起动时即接合，原厂要求联系约翰迪尔经销商检修。避免继续用未确认联锁正常的设备。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-012｜2025R 后置机具PTO要选多少转额定值
 
@@ -6815,6 +7036,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Operate Rear and Mid PTO 工具额定值。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜后置机具、后PTO＋540转、额定值｜原厂要求使用额定 540 r/min 的后置机具。此额定值与转速表上的发动机转速限制分开。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜后置机具、后PTO＋540转、额定值｜原厂要求使用额定 540 r/min 的后置机具。此额定值与转速表上的发动机转速限制分开。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-013｜2025R 开中置或后PTO时发动机转速表不能超过哪条线
 
@@ -6824,6 +7047,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Operate Rear and Mid PTO 发动机转速限制。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜中置PTO、后PTO、转速表＋3200、发动机标线｜原册要求中置或后 PTO 作业时，不超过转速表上 3200 r/min 的发动机转速标线。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜中置PTO、后PTO、转速表＋3200、发动机标线｜原册要求中置或后 PTO 作业时，不超过转速表上 3200 r/min 的发动机转速标线。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-014｜2025R 中置PTO是否要求操作员始终在座椅上
 
@@ -6833,6 +7058,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Operate Rear and Mid PTO 座位联锁。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜中置PTO、中动力输出、座椅联锁＋操作员在座｜原册说明中置 PTO 仅在操作员在位时运行。不得用后 PTO 的离座程序替代这一限制。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜中置PTO、中动力输出、座椅联锁＋操作员在座｜原册说明中置 PTO 仅在操作员在位时运行。不得用后 PTO 的离座程序替代这一限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-015｜2025R 接合中置或后PTO前发动机调到多少转及怎样停车准备
 
@@ -6842,6 +7069,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Operate Rear and Mid PTO 接合前转速及停车。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜接合PTO、驻车制动、N挡＋1500转以下、在座｜原厂要求驾驶员坐在座位、锁驻车制动、范围挡杆置 N，发动机起动后将发动机转速设在 1500 r/min 或以下，再按后续程序接合。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜接合PTO、驻车制动、N挡＋1500转以下、在座｜原厂要求驾驶员坐在座位、锁驻车制动、范围挡杆置 N，发动机起动后将发动机转速设在 1500 r/min 或以下，再按后续程序接合。
 
 ## KB-JD-2025R-OMTR153282-K5-P059-016｜2025R 发动机启动时PTO开关已开何时会实际接合
 
@@ -6851,6 +7080,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第59页，印刷第50D-2页，Operate Rear and Mid PTO 起动后开关复位。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第53页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO开关、联锁、启动时已开＋开关循环、先关后打开｜原厂说明，开关原先处于接合位置时发动机仍可起动，PTO 要在开关先关后重新打开并满足联锁条件后才接合。若起动即接合须维修。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第49页，印刷第50D-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO开关、联锁、启动时已开＋开关循环、先关后打开｜原厂说明，开关原先处于接合位置时发动机仍可起动，PTO 要在开关先关后重新打开并满足联锁条件后才接合。若起动即接合须维修。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-001｜2025R 图LV26738的PTO选挡B对应前中后哪个输出
 
@@ -6860,6 +7091,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，LV26738 PTO 选挡 B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26738、PTO选挡＋B位、仅中置｜图 LV26738 中 A 为 PTO 选挡杆。B 位是仅中置 PTO，限中置已配装及操作员在位条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26738、PTO选挡＋B位、仅中置｜图 LV26738 中 A 为 PTO 选挡杆。B 位是仅中置 PTO，限中置已配装及操作员在位条件。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-002｜2025R 图LV26738的PTO选挡C会接哪两个输出
 
@@ -6869,6 +7102,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，LV26738 PTO 选挡 C。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26738、PTO选挡＋C位、中置和后输出｜图 LV26738 中 C 位选择中置及后 PTO 两路。按实际配装和在座安全流程使用。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26738、PTO选挡＋C位、中置和后输出｜图 LV26738 中 C 位选择中置及后 PTO 两路。按实际配装和在座安全流程使用。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-003｜2025R 图LV26738要只用后PTO拨到哪个位置
 
@@ -6878,6 +7113,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，LV26738 PTO 选挡 D。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26738、PTO选挡＋D位、只有后动力输出｜图 LV26738 中 D 位对应仅后 PTO，适用本页后 PTO 作业方式及后续安全联锁要求。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26738、PTO选挡＋D位、只有后动力输出｜图 LV26738 中 D 位对应仅后 PTO，适用本页后 PTO 作业方式及后续安全联锁要求。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-004｜2025R 图LV26740中PTO接合开关向前还是向后
 
@@ -6887,6 +7124,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，LV26740 开关 A 接合。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26740、PTO接合开关＋A位、向前、油门｜按有人在座的原厂程序，选好 PTO 类型及满足现场条件后，开关 A 向前按接合。再按所配机具设定油门。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26740、PTO接合开关＋A位、向前、油门｜按有人在座的原厂程序，选好 PTO 类型及满足现场条件后，开关 A 向前按接合。再按所配机具设定油门。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-005｜2025R 发动机3200转时中置和后PTO各是多少转
 
@@ -6896,6 +7135,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，Operate Rear and Mid PTO 3200 对应轴速。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜转速、2025R、3200转＋中置2100、后置540｜原厂在发动机 3200 r/min 时给出中置 PTO 2100 r/min、后 PTO 540 r/min。三项分别是发动机及两个轴的转速。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜转速、2025R、3200转＋中置2100、后置540｜原厂在发动机 3200 r/min 时给出中置 PTO 2100 r/min、后 PTO 540 r/min。三项分别是发动机及两个轴的转速。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-006｜2025R PTO作业发动机过热时会不会自动切断PTO
 
@@ -6905,6 +7146,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，Operate Rear and Mid PTO 过热保护。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO过热停、发动机过热、自动切断＋驻车、关闭发动机、冷却｜手册注明 PTO 作业中的发动机过热会触发 PTO 自动切断。按同页先关闭 PTO 开关，施加驻车制动并关闭发动机，等待冷却后再检查。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO过热停、发动机过热、自动切断＋驻车、关闭发动机、冷却｜手册注明 PTO 作业中的发动机过热会触发 PTO 自动切断。按同页先关闭 PTO 开关，施加驻车制动并关闭发动机，等待冷却后再检查。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-007｜2025R 发动机过热触发PTO停转后冷却后查哪些部位
 
@@ -6914,6 +7157,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，Operate Rear and Mid PTO 冷却后检查。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜过热、PTO、降温＋冷却液、散热器、前格栅｜按原厂等发动机充分冷却后查冷却液液位，必要时按原书补充，并清理散热器鳍片和前格栅杂物；仍无法接合 PTO 时联系授权维修。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜过热、PTO、降温＋冷却液、散热器、前格栅｜按原厂等发动机充分冷却后查冷却液液位，必要时按原书补充，并清理散热器鳍片和前格栅杂物；仍无法接合 PTO 时联系授权维修。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-008｜2025R 正常脱开PTO时油门和PTO开关的顺序是什么
 
@@ -6923,6 +7168,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，Disengaging the PTO 正常退出。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO脱开、低怠速＋后推、OFF、停转｜原厂先把发动机调至低怠速，再将 PTO 开关向后推到脱开或 OFF。接近轴前仍须依安全段确认完全停转。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO脱开、低怠速＋后推、OFF、停转｜原厂先把发动机调至低怠速，再将 PTO 开关向后推到脱开或 OFF。接近轴前仍须依安全段确认完全停转。
 
 ## KB-JD-2025R-OMTR153282-K5-P060-009｜2025R 离座运行时这版原册只列哪种PTO以及哪里查完步骤
 
@@ -6932,6 +7179,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第60页，印刷第50D-3页，Operate Rear PTO Operator off Seat 原书页段与选挡。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第54页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜离座作业、仅后PTO、D位、联锁＋物理第 55 页、续页｜原厂离座段专指仅后 PTO 的 D 位置，并从驾驶员在座、驻车、空挡及降转速开始。完整的离座与联锁条件续在物理第 55 页，引用时一并查阅。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第50页，印刷第50D-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜离座作业、仅后PTO、D位、联锁＋物理第61页、续页｜原厂离座段专指仅后 PTO 的 D 位置，并从驾驶员在座、驻车、空挡及降转速开始。完整的离座与联锁条件续在物理第 61 页，引用时一并查阅。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-001｜2025R 安全联锁系统测试的保养间隔
 
@@ -6942,6 +7191,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 安全联锁系统测试。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜interlock、安全联锁、联锁检查、互锁＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「安全联锁系统测试」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜interlock、安全联锁、联锁检查、互锁＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「安全联锁系统测试」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜interlock、安全联锁、联锁检查、互锁＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「安全联锁系统测试」列为10小时或每日。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-002｜2025R 检查发动机机油液位的保养间隔
 
@@ -6952,6 +7205,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查发动机机油液位。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜机油位、发动机机油液位、油尺＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查发动机机油液位」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机油位、发动机机油液位、油尺＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查发动机机油液位」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机油位、发动机机油液位、油尺＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查发动机机油液位」列为10小时或每日。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-003｜2025R 检查传动油液位的保养间隔
 
@@ -6962,6 +7219,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查传动油液位。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜变速箱油位、传动油位、液压传动油位、传动油液位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查传动油液位」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜变速箱油位、传动油位、液压传动油位、传动油液位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查传动油液位」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜变速箱油位、传动油位、液压传动油位、传动油液位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查传动油液位」列为10小时或每日。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-004｜2025R 检查空气滤清器橡胶排尘阀的保养间隔
 
@@ -6972,6 +7233,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查空气滤清器橡胶排尘阀。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜空滤排尘阀、橡胶排尘阀、空气滤清器排灰＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查空气滤清器橡胶排尘阀」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜空滤排尘阀、橡胶排尘阀、空气滤清器排灰＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查空气滤清器橡胶排尘阀」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜空滤排尘阀、橡胶排尘阀、空气滤清器排灰＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查空气滤清器橡胶排尘阀」列为10小时或每日。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-005｜2025R 检查进气口和散热器防护网的保养间隔
 
@@ -6982,6 +7247,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查进气口和散热器防护网。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜散热器防护网、进气口、散热器网罩、水箱筛网＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查进气口和散热器防护网」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜散热器防护网、进气口、散热器网罩、水箱筛网＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查进气口和散热器防护网」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜散热器防护网、进气口、散热器网罩、水箱筛网＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查进气口和散热器防护网」列为10小时或每日。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-006｜2025R 检查散热器冷却液液位的保养间隔
 
@@ -6992,6 +7261,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查散热器冷却液液位。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜冷却液液位、散热器冷却液、水箱液位、防冻液液位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查散热器冷却液液位」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液液位、散热器冷却液、水箱液位、防冻液液位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查散热器冷却液液位」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜冷却液液位、散热器冷却液、水箱液位、防冻液液位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查散热器冷却液液位」列为10小时或每日。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-007｜2025R 检查或排放油水分离器的保养间隔
 
@@ -7002,6 +7275,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查或排放油水分离器。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜油水分离器、油水分离放水、燃油分水器＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查或排放油水分离器」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜油水分离器、油水分离放水、燃油分水器＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查或排放油水分离器」列为10小时或每日。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜油水分离器、油水分离放水、燃油分水器＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「检查或排放油水分离器」列为10小时或每日。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-008｜2025R 潮湿工况给注脂点润滑的保养间隔
 
@@ -7012,6 +7289,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 潮湿工况给注脂点润滑。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜注脂点、打黄油、润滑点＋潮湿、湿地、湿作业＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「潮湿工况给注脂点润滑」列为10小时或每日。此行限潮湿工况。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜注脂点、打黄油、润滑点＋潮湿、湿地、湿作业＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「潮湿工况给注脂点润滑」列为10小时或每日。此行限潮湿工况。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜注脂点、打黄油、润滑点＋潮湿、湿地、湿作业＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每天、每日、10小时｜原厂保养时间表把「潮湿工况给注脂点润滑」列为10小时或每日。此行限潮湿工况。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-009｜2025R 正常工况给注脂点润滑的保养间隔
 
@@ -7022,6 +7303,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 正常工况给注脂点润滑。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜注脂点、打黄油、润滑点＋正常、常规、非潮湿＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「正常工况给注脂点润滑」列为每50小时。此行限原书所列正常工况。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜注脂点、打黄油、润滑点＋正常、常规、非潮湿＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「正常工况给注脂点润滑」列为每50小时。此行限原书所列正常工况。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜注脂点、打黄油、润滑点＋正常、常规、非潮湿＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「正常工况给注脂点润滑」列为每50小时。此行限原书所列正常工况。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-010｜2025R 检查前桥油位的保养间隔
 
@@ -7032,6 +7317,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查前桥油位。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜前桥油位、前桥液位、前轴油位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「检查前桥油位」列为每50小时。检查液位和换油各有单独周期。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜前桥油位、前桥液位、前轴油位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「检查前桥油位」列为每50小时。检查液位和换油各有单独周期。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜前桥油位、前桥液位、前轴油位＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「检查前桥油位」列为每50小时。检查液位和换油各有单独周期。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-011｜2025R 检查驾驶室安装螺栓扭矩的保养间隔
 
@@ -7042,6 +7331,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查驾驶室安装螺栓扭矩。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜驾驶室安装螺栓、驾驶室固定螺栓、驾驶室地脚螺栓＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「检查驾驶室安装螺栓扭矩」列为每50小时。限驾驶室配置。此表列检查周期，具体扭矩查对应安装位置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜驾驶室安装螺栓、驾驶室固定螺栓、驾驶室地脚螺栓＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「检查驾驶室安装螺栓扭矩」列为每50小时。限驾驶室配置。此表列检查周期，具体扭矩查对应安装位置。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜驾驶室安装螺栓、驾驶室固定螺栓、驾驶室地脚螺栓＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「检查驾驶室安装螺栓扭矩」列为每50小时。限驾驶室配置。此表列检查周期，具体扭矩查对应安装位置。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-012｜2025R 清洁或更换驾驶室空气滤清器的保养间隔
 
@@ -7052,6 +7345,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 清洁或更换驾驶室空气滤清器。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜驾驶室空气滤清器、驾驶室空滤、驾驶室滤芯、驾驶室空气滤芯＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「清洁或更换驾驶室空气滤清器」列为每50小时。限驾驶室配置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜驾驶室空气滤清器、驾驶室空滤、驾驶室滤芯、驾驶室空气滤芯＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「清洁或更换驾驶室空气滤清器」列为每50小时。限驾驶室配置。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜驾驶室空气滤清器、驾驶室空滤、驾驶室滤芯、驾驶室空气滤芯＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「清洁或更换驾驶室空气滤清器」列为每50小时。限驾驶室配置。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-013｜2025R 三点悬挂润滑的保养间隔
 
@@ -7062,6 +7359,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 三点悬挂润滑。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜三点悬挂润滑、三点悬挂打黄油、三点连接润滑＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「三点悬挂润滑」列为每50小时。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜三点悬挂润滑、三点悬挂打黄油、三点连接润滑＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「三点悬挂润滑」列为每50小时。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜三点悬挂润滑、三点悬挂打黄油、三点连接润滑＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每50小时、50小时、50工时｜原厂保养时间表把「三点悬挂润滑」列为每50小时。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-014｜2025R 更换传动油和滤芯及清洁吸油滤网的保养间隔
 
@@ -7072,6 +7373,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 更换传动油和滤芯及清洁吸油滤网。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜换传动油、换变速箱油、传动滤芯、吸油滤网＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「更换传动油和滤芯及清洁吸油滤网」列为每200小时。同一周期内原厂表配列换传动油和滤芯、清洁吸油滤网。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换传动油、换变速箱油、传动滤芯、吸油滤网＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「更换传动油和滤芯及清洁吸油滤网」列为每200小时。同一周期内原厂表配列换传动油和滤芯、清洁吸油滤网。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换传动油、换变速箱油、传动滤芯、吸油滤网＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「更换传动油和滤芯及清洁吸油滤网」列为每200小时。同一周期内原厂表配列换传动油和滤芯、清洁吸油滤网。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-015｜2025R 检查交流发电机皮带的保养间隔
 
@@ -7082,6 +7387,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查交流发电机皮带。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜发电机皮带、交流发电机驱动带、发电机传动皮带＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「检查交流发电机皮带」列为每200小时。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带、交流发电机驱动带、发电机传动皮带＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「检查交流发电机皮带」列为每200小时。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带、交流发电机驱动带、发电机传动皮带＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「检查交流发电机皮带」列为每200小时。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-016｜2025R 2R 检查空气滤清器阻塞指示器的保养间隔
 
@@ -7092,6 +7401,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 2R 检查空气滤清器阻塞指示器。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜空滤阻塞指示器、空气滤清器阻塞指示器、空气滤清器限制指示器＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「2R 检查空气滤清器阻塞指示器」列为每200小时。原表注仅适用 2R 系列，在该册 2025R 的对应配置内核用。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜空滤阻塞指示器、空气滤清器阻塞指示器、空气滤清器限制指示器＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「2R 检查空气滤清器阻塞指示器」列为每200小时。原表注仅适用 2R 系列，在该册 2025R 的对应配置内核用。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜空滤阻塞指示器、空气滤清器阻塞指示器、空气滤清器限制指示器＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「2R 检查空气滤清器阻塞指示器」列为每200小时。原表注仅适用 2R 系列，在该册 2025R 的对应配置内核用。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-017｜2025R 检查车轮螺栓扭矩的保养间隔
 
@@ -7102,6 +7415,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 检查车轮螺栓扭矩。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜车轮螺栓扭矩、轮胎固定螺栓、轮螺栓扭矩＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「检查车轮螺栓扭矩」列为每200小时。表列周期。按车轮和部件位置另查实际扭矩。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜车轮螺栓扭矩、轮胎固定螺栓、轮螺栓扭矩＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「检查车轮螺栓扭矩」列为每200小时。表列周期。按车轮和部件位置另查实际扭矩。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜车轮螺栓扭矩、轮胎固定螺栓、轮螺栓扭矩＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每200小时、200小时、200工时｜原厂保养时间表把「检查车轮螺栓扭矩」列为每200小时。表列周期。按车轮和部件位置另查实际扭矩。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-018｜2025R 到工时更换发动机机油和滤芯的保养间隔
 
@@ -7112,6 +7429,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 到工时更换发动机机油和滤芯。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜换机油、发动机机滤、发动机机油和滤芯、机油和滤芯＋到工时、每400小时、400小时一次、按工时、多少小时、几小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每400小时、400小时、400工时｜原厂保养时间表把「到工时更换发动机机油和滤芯」列为每400小时。另一年度行规定年度运行不足 400 小时时仍每年进行。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换机油、发动机机滤、发动机机油和滤芯、机油和滤芯＋到工时、每400小时、400小时一次、按工时、多少小时、几小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每400小时、400小时、400工时｜原厂保养时间表把「到工时更换发动机机油和滤芯」列为每400小时。另一年度行规定年度运行不足 400 小时时仍每年进行。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换机油、发动机机滤、发动机机油和滤芯、机油和滤芯＋到工时、每400小时、400小时一次、按工时、多少小时、几小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每400小时、400小时、400工时｜原厂保养时间表把「到工时更换发动机机油和滤芯」列为每400小时。另一年度行规定年度运行不足 400 小时时仍每年进行。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-019｜2025R 到工时给燃油箱排水并换燃油滤芯的保养间隔
 
@@ -7122,6 +7443,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 1 表 到工时给燃油箱排水并换燃油滤芯。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜燃油箱排水、换燃油滤芯、换柴油滤芯＋到工时、每400小时、400小时一次、按工时、多少小时、几小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每400小时、400小时、400工时｜原厂保养时间表把「到工时给燃油箱排水并换燃油滤芯」列为每400小时。另一年度行规定年度运行不足 400 小时时仍每年进行。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜燃油箱排水、换燃油滤芯、换柴油滤芯＋到工时、每400小时、400小时一次、按工时、多少小时、几小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每400小时、400小时、400工时｜原厂保养时间表把「到工时给燃油箱排水并换燃油滤芯」列为每400小时。另一年度行规定年度运行不足 400 小时时仍每年进行。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜燃油箱排水、换燃油滤芯、换柴油滤芯＋到工时、每400小时、400小时一次、按工时、多少小时、几小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每400小时、400小时、400工时｜原厂保养时间表把「到工时给燃油箱排水并换燃油滤芯」列为每400小时。另一年度行规定年度运行不足 400 小时时仍每年进行。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-020｜2025R 维护空气滤芯和软管的保养间隔
 
@@ -7132,6 +7457,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 维护空气滤芯和软管。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜空气滤芯和软管、空滤和软管、进气滤芯维护＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「维护空气滤芯和软管」列为每600小时。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜空气滤芯和软管、空滤和软管、进气滤芯维护＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「维护空气滤芯和软管」列为每600小时。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜空气滤芯和软管、空滤和软管、进气滤芯维护＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「维护空气滤芯和软管」列为每600小时。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-021｜2025R 更换前桥油的保养间隔
 
@@ -7142,6 +7471,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 更换前桥油。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜换前桥油、更换前轴油、前桥换油周期＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「更换前桥油」列为每600小时。查油位和换油各有独立周期。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换前桥油、更换前轴油、前桥换油周期＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「更换前桥油」列为每600小时。查油位和换油各有独立周期。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换前桥油、更换前轴油、前桥换油周期＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「更换前桥油」列为每600小时。查油位和换油各有独立周期。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-022｜2025R 检查制动调节状态的保养间隔
 
@@ -7152,6 +7485,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 检查制动调节状态。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜制动调节、刹车调节、检查制动调整＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「检查制动调节状态」列为每600小时。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜制动调节、刹车调节、检查制动调整＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「检查制动调节状态」列为每600小时。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜制动调节、刹车调节、检查制动调整＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每600小时、600小时、600工时｜原厂保养时间表把「检查制动调节状态」列为每600小时。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-023｜2025R 年度检查车轮螺栓扭矩的保养间隔
 
@@ -7162,6 +7499,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 年度检查车轮螺栓扭矩。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜车轮螺栓扭矩、轮胎固定螺栓、轮螺栓扭矩＋每年、年度、一年＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「年度检查车轮螺栓扭矩」列为每年。该项同时见 200 小时周期行。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜车轮螺栓扭矩、轮胎固定螺栓、轮螺栓扭矩＋每年、年度、一年＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「年度检查车轮螺栓扭矩」列为每年。该项同时见 200 小时周期行。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜车轮螺栓扭矩、轮胎固定螺栓、轮螺栓扭矩＋每年、年度、一年＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「年度检查车轮螺栓扭矩」列为每年。该项同时见 200 小时周期行。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-024｜2025R 累计不足400小时的年度机油和机滤更换的保养间隔
 
@@ -7172,6 +7513,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 累计不足400小时的年度机油和机滤更换。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜换机油、机油和机滤、机油和滤芯、机油和机滤更换＋不足、未满、没到、不到、没跑满、没有跑满、低于、少于、年度不足＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「累计不足400小时的年度机油和机滤更换」列为每年。限年度运行不足 400 小时的情况。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换机油、机油和机滤、机油和滤芯、机油和机滤更换＋不足、未满、没到、不到、没跑满、没有跑满、低于、少于、年度不足＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「累计不足400小时的年度机油和机滤更换」列为每年。限年度运行不足 400 小时的情况。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换机油、机油和机滤、机油和滤芯、机油和机滤更换＋不足、未满、没到、不到、没跑满、没有跑满、低于、少于、年度不足＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「累计不足400小时的年度机油和机滤更换」列为每年。限年度运行不足 400 小时的情况。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-025｜2025R 累计不足400小时的年度燃油箱排水和燃油滤芯更换的保养间隔
 
@@ -7182,6 +7527,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 累计不足400小时的年度燃油箱排水和燃油滤芯更换。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜燃油箱排水、换燃油滤芯、换柴油滤芯＋不足、未满、没到、不到、没跑满、没有跑满、低于、少于、年度不足＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「累计不足400小时的年度燃油箱排水和燃油滤芯更换」列为每年。限年度运行不足 400 小时的情况。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜燃油箱排水、换燃油滤芯、换柴油滤芯＋不足、未满、没到、不到、没跑满、没有跑满、低于、少于、年度不足＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「累计不足400小时的年度燃油箱排水和燃油滤芯更换」列为每年。限年度运行不足 400 小时的情况。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜燃油箱排水、换燃油滤芯、换柴油滤芯＋不足、未满、没到、不到、没跑满、没有跑满、低于、少于、年度不足＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「累计不足400小时的年度燃油箱排水和燃油滤芯更换」列为每年。限年度运行不足 400 小时的情况。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-026｜2025R 检查所有软管和卡箍的保养间隔
 
@@ -7192,6 +7541,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 检查所有软管和卡箍。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜检查软管、软管卡箍、软管和卡箍、管箍、软管夹＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「检查所有软管和卡箍」列为每年。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜检查软管、软管卡箍、软管和卡箍、管箍、软管夹＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「检查所有软管和卡箍」列为每年。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜检查软管、软管卡箍、软管和卡箍、管箍、软管夹＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每年、年度、一年｜原厂保养时间表把「检查所有软管和卡箍」列为每年。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-027｜2025R 检查发动机气门间隙的周期与服务方的保养间隔
 
@@ -7202,6 +7555,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 检查发动机气门间隙的周期与服务方。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜气门间隙、阀间隙、气门调整周期＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每1000小时、1000小时、1000工时｜原厂保养时间表把「检查发动机气门间隙的周期与服务方」列为每1000小时。原厂表要求联系约翰迪尔经销商。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜气门间隙、阀间隙、气门调整周期＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每1000小时、1000小时、1000工时｜原厂保养时间表把「检查发动机气门间隙的周期与服务方」列为每1000小时。原厂表要求联系约翰迪尔经销商。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜气门间隙、阀间隙、气门调整周期＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、每1000小时、1000小时、1000工时｜原厂保养时间表把「检查发动机气门间隙的周期与服务方」列为每1000小时。原厂表要求联系约翰迪尔经销商。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-028｜2025R 冷却液缺少年度检查或预混 Cool-Gard II 的换液周期的保养间隔
 
@@ -7212,6 +7569,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Maintenance Interval Chart 第 2 表 冷却液缺少年度检查或预混 Cool-Gard II 的换液周期。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜换冷却液、更换冷却液、冷却液更换、冷却系统冲洗、换防冻液、换液周期＋未用、没有用、没用、不用、未检查、未逐年检查、没有检查、缺少、2000小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、2000小时、2000工时、每年｜原厂保养时间表把「冷却液缺少年度检查或预混 Cool-Gard II 的换液周期」列为每2000小时或每年。原表跨页正文把未逐年检查或未用约翰迪尔预混 Cool-Gard II 列于此栏。脚注 a 同时列两项均不符合的情况。原厂脚注 b 指明联系经销商。PDF 物理第 91 至 92 页。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换冷却液、更换冷却液、冷却液更换、冷却系统冲洗、换防冻液、换液周期＋未用、没有用、没用、不用、未检查、未逐年检查、没有检查、缺少、2000小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、2000小时、2000工时、每年｜原厂保养时间表把「冷却液缺少年度检查或预混 Cool-Gard II 的换液周期」列为每2000小时或每年。原表跨页正文把未逐年检查或未用约翰迪尔预混 Cool-Gard II 列于此栏。脚注 a 同时列两项均不符合的情况。原厂脚注 b 指明联系经销商。PDF 物理第 91 至 92 页。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换冷却液、更换冷却液、冷却液更换、冷却系统冲洗、换防冻液、换液周期＋未用、没有用、没用、不用、未检查、未逐年检查、没有检查、缺少、2000小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、2000小时、2000工时、每年｜原厂保养时间表把「冷却液缺少年度检查或预混 Cool-Gard II 的换液周期」列为每2000小时或每年。原表跨页正文把未逐年检查或未用约翰迪尔预混 Cool-Gard II 列于此栏。脚注 a 同时列两项均不符合的情况。原厂脚注 b 指明联系经销商。PDF 物理第 91 至 92 页。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-029｜2025R 极端热尘和严苛环境下加密保养
 
@@ -7221,6 +7582,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Service Your Machine UP00731,0000223。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜极端环境、严苛工况、高温粉尘、重尘＋保养、堵塞、间隔｜原厂指出极端高温、大量粉尘及其他严苛工况会使发动机部件积污或堵塞，应缩短正常保养间隔。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜极端环境、严苛工况、高温粉尘、重尘＋保养、堵塞、间隔｜原厂指出极端高温、大量粉尘及其他严苛工况会使发动机部件积污或堵塞，应缩短正常保养间隔。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜极端环境、严苛工况、高温粉尘、重尘＋保养、堵塞、间隔｜原厂指出极端高温、大量粉尘及其他严苛工况会使发动机部件积污或堵塞，应缩短正常保养间隔。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-030｜2025R 发动机长期低速或频繁短程时机油劣化
 
@@ -7230,6 +7595,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Service Your Machine UP00731,0000223。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜机油劣化、发动机机油＋低速、短时、短程、保养｜持续以低发动机转速操作，或经常短时运行，可能使机油劣化。按原厂要求加密保养。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机油劣化、发动机机油＋低速、短时、短程、保养｜持续以低发动机转速操作，或经常短时运行，可能使机油劣化。按原厂要求加密保养。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机油劣化、发动机机油＋低速、短时、短程、保养｜持续以低发动机转速操作，或经常短时运行，可能使机油劣化。按原厂要求加密保养。
 
 ## KB-JD-2025R-OMTR153282-K5-P091-031｜2025R 例行保养前先安全停车
 
@@ -7239,6 +7608,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第91页，印刷第200-1页，Service Your Machine UP00731,0000223。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第81页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜保养、维护＋安全停车、停车程序｜原厂保养表前要求车辆处于安全停车状态。操作前按该册停车程序确认。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第73页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜保养、维护＋安全停车、停车程序｜原厂保养表前要求车辆处于安全停车状态。操作前按该册停车程序确认。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第77页，印刷第200-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜保养、维护＋安全停车、停车程序｜原厂保养表前要求车辆处于安全停车状态。操作前按该册停车程序确认。
 
 ## KB-JD-2025R-OMTR153282-K5-P092-001｜2025R 年度检查且使用预混 Cool-Gard II 的延长换液周期的保养间隔
 
@@ -7249,6 +7622,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第92页，印刷第200-2页，Maintenance Interval Chart 第 1 表 年度检查且使用预混 Cool-Gard II 的延长换液周期。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第82页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜换冷却液、更换冷却液、冷却液更换、冷却系统冲洗、换防冻液、换液周期＋每年检查并、逐年检查并、年度检查且、并使用、并用了、并用预混、且使用、且用、六年、6000小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、6000小时、6000工时、六年、6年｜原厂保养时间表把「年度检查且使用预混 Cool-Gard II 的延长换液周期」列为每6000小时或六年。原厂脚注 c 要求冷却液逐年检查，并使用约翰迪尔预混 COOL-GARD II，才可采用延长周期。原厂脚注 b 指明联系经销商。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第74页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换冷却液、更换冷却液、冷却液更换、冷却系统冲洗、换防冻液、换液周期＋每年检查并、逐年检查并、年度检查且、并使用、并用了、并用预混、且使用、且用、六年、6000小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、6000小时、6000工时、六年、6年｜原厂保养时间表把「年度检查且使用预混 Cool-Gard II 的延长换液周期」列为每6000小时或六年。原厂脚注 c 要求冷却液逐年检查，并使用约翰迪尔预混 COOL-GARD II，才可采用延长周期。原厂脚注 b 指明联系经销商。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第78页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换冷却液、更换冷却液、冷却液更换、冷却系统冲洗、换防冻液、换液周期＋每年检查并、逐年检查并、年度检查且、并使用、并用了、并用预混、且使用、且用、六年、6000小时＋周期、间隔、保养、多久、什么时候、多少小时、几小时、查表、6000小时、6000工时、六年、6年｜原厂保养时间表把「年度检查且使用预混 Cool-Gard II 的延长换液周期」列为每6000小时或六年。原厂脚注 c 要求冷却液逐年检查，并使用约翰迪尔预混 COOL-GARD II，才可采用延长周期。原厂脚注 b 指明联系经销商。
 
 ## KB-JD-2025R-OMTR153282-K5-P092-002｜2025R 联锁测试前的一氧化碳防护
 
@@ -7258,6 +7635,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第92页，印刷第200-2页，LVAL38264 联锁测试排气示意。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第82页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜排气、一氧化碳、LVAL38264＋联锁、通风、发动机、废气｜原厂 LVAL38264 图表示测试发动机的废气危险。运行优先移到室外。封闭区域需先确保充分通风、引排废气并送入新鲜空气。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第74页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜排气、一氧化碳、LVAL38264＋联锁、通风、发动机、废气｜原厂 LVAL38264 图表示测试发动机的废气危险。运行优先移到室外。封闭区域需先确保充分通风、引排废气并送入新鲜空气。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第78页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜排气、一氧化碳、LVAL38264＋联锁、通风、发动机、废气｜原厂 LVAL38264 图表示测试发动机的废气危险。运行优先移到室外。封闭区域需先确保充分通风、引排废气并送入新鲜空气。
 
 ## KB-JD-2025R-OMTR153282-K5-P092-003｜2025R 每次使用前检查安全联锁
 
@@ -7267,6 +7648,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第92页，印刷第200-2页，Test Safety Systems 原厂联锁检查前提。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第82页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜安全联锁、互锁、安全系统＋每次使用、旁观者、测试前、空地｜原册要求每次使用前检查所装安全系统。操作人应先读操作说明并熟悉本机；原厂测试应在开阔空地并使旁观者远离。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第74页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全联锁、互锁、安全系统＋每次使用、旁观者、测试前、空地｜原册要求每次使用前检查所装安全系统。操作人应先读操作说明并熟悉本机；原厂测试应在开阔空地并使旁观者远离。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第78页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜安全联锁、互锁、安全系统＋每次使用、旁观者、测试前、空地｜原册要求每次使用前检查所装安全系统。操作人应先读操作说明并熟悉本机；原厂测试应在开阔空地并使旁观者远离。
 
 ## KB-JD-2025R-OMTR153282-K5-P092-004｜2025R 安全联锁检查异常时的停用条件
 
@@ -7276,6 +7661,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第92页，印刷第200-2页，Test Safety Systems 原厂联锁异常结果。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第82页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜安全联锁、互锁、安全系统＋故障、异常、停用、经销商｜按原厂规定的检查步骤出现故障或异常结果，应停用机器并联系授权经销商检修。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第74页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全联锁、互锁、安全系统＋故障、异常、停用、经销商｜按原厂规定的检查步骤出现故障或异常结果，应停用机器并联系授权经销商检修。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第78页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜安全联锁、互锁、安全系统＋故障、异常、停用、经销商｜按原厂规定的检查步骤出现故障或异常结果，应停用机器并联系授权经销商检修。
 
 ## KB-JD-2025R-OMTR153282-K5-P092-005｜2025R 空挡起动联锁的测试条件与预期结果
 
@@ -7285,6 +7674,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第92页，印刷第200-2页，Test the Neutral Start Switch。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第82页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜空挡起动、空挡启动、Neutral Start＋测试、联锁、起动、H挡、L挡｜原厂要求操作员就座、脱开 PTO，静液压范围手柄置 H 或 L，再将钥匙转至 START。正常合格的测试结果是发动机无法起动。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第74页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜空挡起动、空挡启动、Neutral Start＋测试、联锁、起动、H挡、L挡｜原厂要求操作员就座、脱开 PTO，静液压范围手柄置 H 或 L，再将钥匙转至 START。正常合格的测试结果是发动机无法起动。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第78页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜空挡起动、空挡启动、Neutral Start＋测试、联锁、起动、H挡、L挡｜原厂要求操作员就座、脱开 PTO，静液压范围手柄置 H 或 L，再将钥匙转至 START。正常合格的测试结果是发动机无法起动。
 
 ## KB-JD-2025R-OMTR153282-K5-P092-006｜2025R 座椅开关联锁的测试条件与停机结果
 
@@ -7294,6 +7687,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第92页，印刷第200-2页，Test the Seat Switch。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第82页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜座椅开关、座椅联锁＋测试、抬离、停机、驻车制动｜操作员入座，不下压静液压行驶踏板，锁定驻车制动，再起动并接合 PTO。按原厂测试轻微抬离座位并保持在机器上，正常结果为发动机停机。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第74页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜座椅开关、座椅联锁＋测试、抬离、停机、驻车制动｜操作员入座，不下压静液压行驶踏板，锁定驻车制动，再起动并接合 PTO。按原厂测试轻微抬离座位并保持在机器上，正常结果为发动机停机。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第78页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜座椅开关、座椅联锁＋测试、抬离、停机、驻车制动｜操作员入座，不下压静液压行驶踏板，锁定驻车制动，再起动并接合 PTO。按原厂测试轻微抬离座位并保持在机器上，正常结果为发动机停机。
 
 ## KB-JD-2025R-OMTR153282-K5-P092-007｜2025R RIO 倒车测试前的人员与刀片警示
 
@@ -7303,6 +7700,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第92页，印刷第200-2页，Test Reverse Implement Option 原厂开头。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第82页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO、倒车机具、倒车选项＋警示、刀片、儿童、旁观者｜原厂提醒旋转刀片、碾压及对儿童和旁观者的风险。倒车前检查周围、后方和下方，确认安全并让旁人离开。具体 RIO 两组测试在第 83 物理页。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第74页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO、倒车机具、倒车选项＋警示、刀片、儿童、旁观者｜原厂提醒旋转刀片、碾压及对儿童和旁观者的风险。倒车前检查周围、后方和下方，确认安全并让旁人离开。具体 RIO 两组测试在下一页。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第78页，印刷第200-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜RIO、倒车机具、倒车选项＋警示、刀片、儿童、旁观者｜原厂提醒旋转刀片、碾压及对儿童和旁观者的风险。倒车前检查周围、后方和下方，确认安全并让旁人离开。具体 RIO 两组测试在下一页。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-001｜2025R PTO 选择手柄的 A 标号
 
@@ -7312,6 +7713,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，LV30724 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV30724、PTO选择手柄、PTO选择杆＋A标号、手柄、识别图｜LV30724 图的 A 是 PTO 选择手柄。B、C 是原图上对应的功能方向。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV30724、PTO选择手柄、PTO选择杆＋A标号、手柄、识别图｜LV30724 图的 A 是 PTO 选择手柄。B、C 是原图上对应的功能方向。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV30724、PTO选择手柄、PTO选择杆＋A标号、手柄、识别图｜LV30724 图的 A 是 PTO 选择手柄。B、C 是原图上对应的功能方向。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-002｜2025R RIO 原图 B 对应中置与后置 PTO
 
@@ -7321,6 +7726,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，LV30724 B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO图、LV30724、PTO选择＋B标号、中置与后置、中后置｜LV30724 中 B 是同时按中置与后置选择的 PTO 档。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO图、LV30724、PTO选择＋B标号、中置与后置、中后置｜LV30724 中 B 是同时按中置与后置选择的 PTO 档。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜RIO图、LV30724、PTO选择＋B标号、中置与后置、中后置｜LV30724 中 B 是同时按中置与后置选择的 PTO 档。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-003｜2025R RIO 原图 C 对应仅中置 PTO
 
@@ -7330,6 +7739,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，LV30724 C。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO图、LV30724、PTO选择＋C标号、仅中置、MID PTO｜LV30724 中 C 为仅中置 PTO 档。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO图、LV30724、PTO选择＋C标号、仅中置、MID PTO｜LV30724 中 C 为仅中置 PTO 档。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜RIO图、LV30724、PTO选择＋C标号、仅中置、MID PTO｜LV30724 中 C 为仅中置 PTO 档。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-004｜2025R RIO 原图 D 对应 PTO 与 RIO 共用开关
 
@@ -7339,6 +7752,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，LV26811 D。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO图、LV26811、PTO/RIO＋D标号、共用开关｜LV26811 原图 D 指示操作位的 PTO/RIO 共用开关。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO图、LV26811、PTO/RIO＋D标号、共用开关｜LV26811 原图 D 指示操作位的 PTO/RIO 共用开关。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜RIO图、LV26811、PTO/RIO＋D标号、共用开关｜LV26811 原图 D 指示操作位的 PTO/RIO 共用开关。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-005｜2025R RIO 第一项联锁测试的条件和停止结果
 
@@ -7348,6 +7765,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，RIO Test 1。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO、倒车机具＋第一项、测试1、停机结果、1600rpm｜原厂检查在安全停车后起动，发动机 1600 rpm 或更低。PTO 选择中置与后置或仅中置，接合 PTO，在后方和下方无人、通道清楚后按第一项原厂测试操作。应同时停止机具和发动机；否则停用机器。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO、倒车机具＋第一项、测试1、停机结果、1600rpm｜原厂检查在安全停车后起动，发动机 1600 rpm 或更低。PTO 选择中置与后置或仅中置，接合 PTO，在后方和下方无人、通道清楚后按第一项原厂测试操作。应同时停止机具和发动机；否则停用机器。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜RIO、倒车机具＋第一项、测试1、停机结果、1600rpm｜原厂检查在安全停车后起动，发动机 1600 rpm 或更低。PTO 选择中置与后置或仅中置，接合 PTO，在后方和下方无人、通道清楚后按第一项原厂测试操作。应同时停止机具和发动机；否则停用机器。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-006｜2025R RIO 第二项联锁测试的条件和合格结果
 
@@ -7357,6 +7778,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，RIO Test 2。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO、倒车机具＋第二项、测试2、瞬时位、开始后行｜原厂检查在安全停车后起动，发动机 1600 rpm 或更低，选择中置与后置或仅中置并接合 PTO。确认后方下方无人且路径通畅，按开关的 RIO 瞬时位后踩反向行驶踏板。合格结果为机具保持工作且拖拉机开始后行。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO、倒车机具＋第二项、测试2、瞬时位、开始后行｜原厂检查在安全停车后起动，发动机 1600 rpm 或更低，选择中置与后置或仅中置并接合 PTO。确认后方下方无人且路径通畅，按开关的 RIO 瞬时位后踩反向行驶踏板。合格结果为机具保持工作且拖拉机开始后行。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜RIO、倒车机具＋第二项、测试2、瞬时位、开始后行｜原厂检查在安全停车后起动，发动机 1600 rpm 或更低，选择中置与后置或仅中置并接合 PTO。确认后方下方无人且路径通畅，按开关的 RIO 瞬时位后踩反向行驶踏板。合格结果为机具保持工作且拖拉机开始后行。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-007｜2025R 擦拭塑料件前先用水冲掉尘土
 
@@ -7366,6 +7791,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，Avoid Damage to Plastic and Painted Surfaces。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜塑料件、塑料表面、机罩＋干擦、冲洗、划痕｜原厂要求先清水冲洗机身再擦塑料件。带灰尘干擦会留下细痕。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜塑料件、塑料表面、机罩＋干擦、冲洗、划痕｜原厂要求先清水冲洗机身再擦塑料件。带灰尘干擦会留下细痕。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜塑料件、塑料表面、机罩＋干擦、冲洗、划痕｜原厂要求先清水冲洗机身再擦塑料件。带灰尘干擦会留下细痕。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-008｜2025R 驱虫气雾损伤整机塑料和漆面
 
@@ -7375,6 +7804,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，Avoid Damage to Plastic and Painted Surfaces。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜驱虫剂、驱虫喷雾＋塑料、漆面、损伤｜原厂指明驱虫喷雾能损伤塑料和油漆表面。使用驱虫喷雾时应远离机器。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜驱虫剂、驱虫喷雾＋塑料、漆面、损伤｜原厂指明驱虫喷雾能损伤塑料和油漆表面。使用驱虫喷雾时应远离机器。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜驱虫剂、驱虫喷雾＋塑料、漆面、损伤｜原厂指明驱虫喷雾能损伤塑料和油漆表面。使用驱虫喷雾时应远离机器。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-009｜2025R 溢出燃油应及时从外表面擦净
 
@@ -7384,6 +7817,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，Avoid Damage to Plastic and Painted Surfaces。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜燃油、柴油＋洒出、溢出、擦净、表面、漆面｜原厂提示燃油会损伤机身表面，及时擦净溢出的燃油。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜燃油、柴油＋洒出、溢出、擦净、表面、漆面｜原厂提示燃油会损伤机身表面，及时擦净溢出的燃油。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜燃油、柴油＋洒出、溢出、擦净、表面、漆面｜原厂提示燃油会损伤机身表面，及时擦净溢出的燃油。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-010｜2025R 长时间日晒损伤机罩表面
 
@@ -7393,6 +7830,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，Avoid Damage to Plastic and Painted Surfaces。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜机罩、外盖＋日晒、暴晒、阳光｜原厂提示长时间暴晒会损伤机罩表面。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机罩、外盖＋日晒、暴晒、阳光｜原厂提示长时间暴晒会损伤机罩表面。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机罩、外盖＋日晒、暴晒、阳光｜原厂提示长时间暴晒会损伤机罩表面。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-011｜2025R 塑料外表清洗用清水温和皂液和软布
 
@@ -7402,6 +7843,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，Clean Plastic Surfaces 清洗及用布。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜塑料表面、机罩、塑料件＋软布、清洁皂、皂液、水斑｜先用清水冲去磨蚀性尘土，再用清水和温和液体汽车清洁皂清洗。用柔软洁净的布擦拭并彻底擦干，避免水斑。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜塑料表面、机罩、塑料件＋软布、清洁皂、皂液、水斑｜先用清水冲去磨蚀性尘土，再用清水和温和液体汽车清洁皂清洗。用柔软洁净的布擦拭并彻底擦干，避免水斑。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜塑料表面、机罩、塑料件＋软布、清洁皂、皂液、水斑｜先用清水冲去磨蚀性尘土，再用清水和温和液体汽车清洁皂清洗。用柔软洁净的布擦拭并彻底擦干，避免水斑。
 
 ## KB-JD-2025R-OMTR153282-K5-P093-012｜2025R 塑料表面只选不含研磨剂的液体车蜡
 
@@ -7411,6 +7856,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第93页，印刷第200-3页，Clean Plastic Surfaces 外表面打蜡。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第83页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜塑料表面、塑料件＋车蜡、研磨剂、打蜡、抛光剂｜原厂清洗章节建议对塑料表面使用明确标示不含研磨剂的液体汽车蜡。研磨抛光剂会损伤塑料。手工收光步骤续在物理第 84 页。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第75页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜塑料表面、塑料件＋车蜡、研磨剂、打蜡、抛光剂｜原厂清洗章节建议对塑料表面使用明确标示不含研磨剂的液体汽车蜡。研磨抛光剂会损伤塑料。手工收光步骤续在物理第 94 页。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第79页，印刷第200-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜塑料表面、塑料件＋车蜡、研磨剂、打蜡、抛光剂｜原厂清洗章节建议对塑料表面使用明确标示不含研磨剂的液体汽车蜡。研磨抛光剂会损伤塑料。手工收光步骤续在物理第 94 页。
 
 ## KB-JD-2025R-OMTR153282-K5-P094-001｜2025R 塑料表面打蜡后用软布手工收光
 
@@ -7420,6 +7869,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第94页，印刷第200-4页，Clean Plastic Surfaces 塑料收光续段。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第84页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜塑料表面、塑料件＋收光、去蜡、动力抛光机、软布｜原厂物理第 83 页的塑料打蜡续到此页，应以洁净软布手工擦净，避免使用动力抛光机去蜡。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第76页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜塑料表面、塑料件＋收光、去蜡、动力抛光机、软布｜原厂物理第 93 页的塑料打蜡续到此页，应以洁净软布手工擦净，避免使用动力抛光机去蜡。
 
 ## KB-JD-2025R-OMTR153282-K5-P094-002｜2025R 喷漆金属表面日常清洁并定期用汽车蜡
 
@@ -7429,6 +7880,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第94页，印刷第200-4页，Clean and Repair Metal Surfaces Clean。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第84页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜喷漆金属、金属表面、金属漆面＋车蜡、定期、清洁｜原厂说明漆面金属采用汽车外表维护方式，定期用优质汽车蜡维持漆面的外观。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第76页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜喷漆金属、金属表面、金属漆面＋车蜡、定期、清洁｜原厂说明漆面金属采用汽车外表维护方式，定期用优质汽车蜡维持漆面的外观。
 
 ## KB-JD-2025R-OMTR153282-K5-P094-003｜2025R 金属表层轻微划痕先清洁再轻度抛光
 
@@ -7438,6 +7891,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第94页，印刷第200-4页，Repair Minor Scratches Surface Scratch。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第84页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜轻微划痕、表面浅痕、浅划痕＋喷漆、漆面、抛光、上蜡｜原厂将范围限定在表层浅痕。清洁后使用汽车用抛光剂去除表面浅痕，再给对应表面上蜡。原厂另列的擦车研磨膏不适用漆面。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第76页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜轻微划痕、表面浅痕、浅划痕＋喷漆、漆面、抛光、上蜡｜原厂将范围限定在表层浅痕。清洁后使用汽车用抛光剂去除表面浅痕，再给对应表面上蜡。原厂另列的擦车研磨膏不适用漆面。
 
 ## KB-JD-2025R-OMTR153282-K5-P094-004｜2025R 金属深划痕有底漆或裸金属时选原厂配色修补漆
 
@@ -7447,6 +7902,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第94页，印刷第200-4页，Repair Deep Scratches Bare Metal or Primer Showing。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第84页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜深划痕、深刮痕、裸金属、露底漆＋修补漆、配色、清洁｜针对露底漆或裸金属的深划痕，原册图文要求清洁后按经销商提供的配色及干燥说明使用修补漆。清理剂查其标签及安全使用条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第76页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜深划痕、深刮痕、裸金属、露底漆＋修补漆、配色、清洁｜针对露底漆或裸金属的深划痕，原册图文要求清洁后按经销商提供的配色及干燥说明使用修补漆。清理剂查其标签及安全使用条件。
 
 ## KB-JD-2025R-OMTR153282-K5-P094-005｜2025R 金属深划痕补漆干燥后的抛光与上蜡
 
@@ -7456,6 +7913,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第94页，印刷第200-4页，Repair Deep Scratches 修补后的保护。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第84页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜深划痕、深刮痕、补漆＋干燥、抛光、上蜡｜原厂要求修补漆干燥后用汽车用抛光剂平顺局部，再给相应整面上蜡。深划痕补漆后同样避免动力抛光机。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第76页，印刷第200-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜深划痕、深刮痕、补漆＋干燥、抛光、上蜡｜原厂要求修补漆干燥后用汽车用抛光剂平顺局部，再给相应整面上蜡。深划痕补漆后同样避免动力抛光机。
 
 ## KB-JD-2025R-OMTR153282-K5-P146-001｜2025R K5 发动机制造商
 
@@ -10624,6 +11083,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，LV26740 后 PTO 固定作业面板。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜固定式后PTO、离座PTO、静止PTO＋SEAt、StAt Pto Act、2秒、显示｜本页续物理第 54 页的原厂固定作业程序。符合停车、驻车和 N 挡等前置条件后，按原厂图 LV26740 的 A，将开关向前接合并保持至少 2 秒。原厂显示 SEAt，按原厂步骤离座并松开开关后，显示 StAt Pto Act。仅适用原厂允许的固定式后 PTO 作业。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜固定式后PTO、离座PTO、静止PTO＋SEAt、StAt Pto Act、2秒、显示｜本页续物理第 60 页的原厂固定作业程序。符合停车、驻车和 N 挡等前置条件后，按原厂图 LV26740 的 A，将开关向前接合并保持至少 2 秒。原厂显示 SEAt，按原厂步骤离座并松开开关后，显示 StAt Pto Act。仅适用原厂允许的固定式后 PTO 作业。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-002｜2025R 固定式后 PTO 的 APPLY Pb 和 ShiFt to nEut 含义
 
@@ -10633,6 +11094,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，LV26740 驻车制动及 N 挡联锁。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表边界：SRC-JD-2025R-OMTR117482-I0-NA｜固定式后PTO、离座PTO、PTO＋APPLY Pb、ShiFt to nEut、驻车、空挡｜固定式后 PTO 离座程序检测驻车制动及范围挡 N。不满足相应前置条件时，仪表会要求 APPLY Pb（施加驻车）和／或 ShiFt to nEut（范围档移至 N）。应按原厂专门程序核对。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜固定式后PTO、离座PTO、PTO＋APPLY Pb、ShiFt to nEut、驻车、空挡｜固定式后 PTO 离座程序检测驻车制动及范围挡 N。不满足相应前置条件时，仪表会要求 APPLY Pb（施加驻车）和／或 ShiFt to nEut（范围档移至 N）。应按原厂专门程序核对。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-003｜2025R 固定式后 PTO 离座后再入座再离座会脱开
 
@@ -10642,6 +11105,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，LV26740 固定后 PTO 离座的二次动作。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜固定式后PTO、离座PTO、PTO＋再次离座、再入座、out oF SEAt｜按原册固定式后 PTO 模式离座后，入座使座椅开关重新接合，随后再次离座，PTO 自动脱开并显示 out oF SEAt。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜固定式后PTO、离座PTO、PTO＋再次离座、再入座、out oF SEAt｜按原册固定式后 PTO 模式离座后，入座使座椅开关重新接合，随后再次离座，PTO 自动脱开并显示 out oF SEAt。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-004｜2025R PTO 脱开前低怠速和开关后拨
 
@@ -10651,6 +11116,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，Disengaging the PTO JC48530,000047E。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜PTO、动力输出轴＋脱开、关闭PTO、低怠速｜原厂先将发动机转速调至低怠速，再把 PTO 开关向后拨到脱开／关闭位置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PTO、动力输出轴＋脱开、关闭PTO、低怠速｜原厂先将发动机转速调至低怠速，再把 PTO 开关向后拨到脱开／关闭位置。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-005｜2025R RIO 倒车选项的原厂使用范围
 
@@ -10660,6 +11127,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，Operate Reverse Implement Option 操作范围。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO、倒车机具、倒车选项＋使用范围、接合时倒车、割草机｜原厂提示一般应避免割草机接合时倒车。倒车选项限操作其他机具或操作员判断必须让已接合割草机重新就位的情况。倒车前要查清周边并远离人员。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO、倒车机具、倒车选项＋使用范围、接合时倒车、割草机｜原厂提示一般应避免割草机接合时倒车。倒车选项限操作其他机具或操作员判断必须让已接合割草机重新就位的情况。倒车前要查清周边并远离人员。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-006｜2025R RIO 操作前停止前进并检查后方
 
@@ -10669,6 +11138,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，Operate Reverse Implement Option 步骤1和2。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO、倒车机具＋停止前进、后方、旁人、重新定位｜为重新定位带机具的拖拉机，先停止前进，再看后方确认无旁人。须遵守手册所列使用范围和旋转刀具警示。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO、倒车机具＋停止前进、后方、旁人、重新定位｜为重新定位带机具的拖拉机，先停止前进，再看后方确认无旁人。须遵守手册所列使用范围和旋转刀具警示。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-007｜2025R RIO 瞬时接合方向和 rIo Act 显示
 
@@ -10678,6 +11149,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，LV26740 RIO 瞬时位。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO、PTO/RIO、倒车机具＋瞬时位、rIo Act、反向踏板｜原厂允许的倒车定位情景下，先把 PTO/RIO 开关 A 按到超过 PTO 接合位的 RIO 瞬时位。踩反向踏板并松开 RIO 开关时仪表显示 rIo Act。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO、PTO/RIO、倒车机具＋瞬时位、rIo Act、反向踏板｜原厂允许的倒车定位情景下，先把 PTO/RIO 开关 A 按到超过 PTO 接合位的 RIO 瞬时位。踩反向踏板并松开 RIO 开关时仪表显示 rIo Act。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-008｜2025R RIO 何时结束和原厂重新启用条件
 
@@ -10687,6 +11160,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，Operate Reverse Implement Option 停止及再次启用。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜RIO、倒车机具＋停止、前行、停机、重新启用、踏板｜原厂指出 RIO 保持至拖拉机停止或检测到前行。若机具在重新定位中停止，先将开关复位至关闭，再从确认后方人员的步骤开始。跳过 RIO 接合按倒车踏板会显示 rIo 并使发动机停止。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜RIO、倒车机具＋停止、前行、停机、重新启用、踏板｜原厂指出 RIO 保持至拖拉机停止或检测到前行。若机具在重新定位中停止，先将开关复位至关闭，再从确认后方人员的步骤开始。跳过 RIO 接合按倒车踏板会显示 rIo 并使发动机停止。
 
 ## KB-JD-2025R-OMTR153282-K5-P061-009｜2025R 发动机运转且中置 PTO 接合时离座的结果
 
@@ -10696,6 +11171,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第61页，印刷第50D-4页，Operate Reverse Implement Option 中置 PTO 互锁。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第55页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜中置PTO、中置动力输出＋离座、安全联锁、停止机具｜发动机正在运行且中置 PTO 已接合时，操作员离座会触发安全联锁，停止发动机和所有机具。此项与符合原厂程序的固定式后 PTO 工况分别判断。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第51页，印刷第50D-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜中置PTO、中置动力输出＋离座、安全联锁、停止机具｜发动机正在运行且中置 PTO 已接合时，操作员离座会触发安全联锁，停止发动机和所有机具。此项与符合原厂程序的固定式后 PTO 工况分别判断。
 
 ## KB-JD-2025R-OMTR153282-K5-P062-001｜2025R 选配割草台的切高旋钮 A 和提升臂功能
 
@@ -10705,6 +11182,7 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第62页，印刷第50D-5页，LV26741 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第56页，印刷第50D-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜割草高度、切高旋钮、割草台、LV26741＋图A、提升臂、锁住、切割｜LV26741 中 A 为割草高度调节旋钮，可选定切割高度并在抬起位置锁住割草台提升拉臂。实际割草台对应调整方法查其专用操作手册。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第52页，印刷第50D-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
 
 ## KB-JD-2025R-OMTR153282-K5-P062-002｜2025R 未装割草台时把提升拉臂锁在最高
 
@@ -10714,41 +11192,52 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第62页，印刷第50D-5页，LV26741 无割草机运行。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第56页，印刷第50D-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜割草台、割草机＋未装、没有安装、无割草机＋提升拉臂、最高位、锁住｜原厂要求无割草机运行时，首先把割草台提升拉臂完全抬起，再把切高旋钮调至最高位，保持拉臂锁在该位置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第52页，印刷第50D-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
 
-## KB-JD-2025R-OMTR153282-K5-P063-001｜2025R K5 行车制动踏板 A 的位置与用途
+## KB-JD-2025R-OMTR153282-K5-P063-001｜2025R 行车制动踏板 A 的位置与用途
 
 - 手册要点：原厂 LV26742 图 A 是制动踏板。下压此踏板施加行车制动。
 - 图表查值：行车制动、制动踏板、刹车踏板、LV26742＋位置、下压、踏板｜原厂 LV26742 图 A 是制动踏板。下压此踏板施加行车制动。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第63页，印刷第60-1页，LV26742 A。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第53页，印刷第60-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜行车制动、制动踏板、刹车踏板、LV26742＋位置、下压、踏板｜原厂 LV26742 图 A 是制动踏板。下压此踏板施加行车制动。
 
-## KB-JD-2025R-OMTR153282-K5-P063-002｜2025R K5 驻车制动手柄 A 上拉至锁定
+## KB-JD-2025R-OMTR153282-K5-P063-002｜2025R 驻车制动手柄 A 上拉至锁定
 
 - 手册要点：仪表板标贴说明驻车操作。原厂图 LVP15604 的 A 为驻车制动手柄。向上拉到锁定位置，确认已锁住。
 - 图表查值：驻车制动、驻车手柄、停车制动、LVP15604＋锁定、向上、上拉｜仪表板标贴说明驻车操作。原厂图 LVP15604 的 A 为驻车制动手柄。向上拉到锁定位置，确认已锁住。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第63页，印刷第60-1页，LVP15604 A 锁定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第53页，印刷第60-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜驻车制动、驻车手柄、停车制动、LVP15604＋锁定、向上、上拉｜仪表板标贴说明驻车操作。原厂图 LVP15604 的 A 为驻车制动手柄。向上拉到锁定位置，确认已锁住。
 
-## KB-JD-2025R-OMTR153282-K5-P063-003｜2025R K5 驻车制动解锁先稍抬手柄再按锁
+## KB-JD-2025R-OMTR153282-K5-P063-003｜2025R 驻车制动解锁先稍抬手柄再按锁
 
 - 手册要点：原厂要求略抬起驻车手柄 A，再按入驻车制动锁释放驻车制动。仅在准备安全行驶或相应原厂步骤允许时解锁。
 - 图表查值：驻车制动、驻车手柄、停车制动＋解锁、释放、稍抬｜原厂要求略抬起驻车手柄 A，再按入驻车制动锁释放驻车制动。仅在准备安全行驶或相应原厂步骤允许时解锁。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第63页，印刷第60-1页，LVP15604 A 解锁。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第53页，印刷第60-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜驻车制动、驻车手柄、停车制动＋解锁、释放、稍抬｜原厂要求略抬起驻车手柄 A，再按入驻车制动锁释放驻车制动。仅在准备安全行驶或相应原厂步骤允许时解锁。
 
-## KB-JD-2025R-OMTR153282-K5-P063-004｜2025R K5 拖拉机无人看管停车的驻车及范围档条件
+## KB-JD-2025R-OMTR153282-K5-P063-004｜2025R 拖拉机无人看管停车的驻车及范围档条件
 
 - 手册要点：按原厂普通无人看管停车方式，锁定驻车制动，并将变速范围手柄移到 N 以外位置。发动机固定式后 PTO 的专门条件见物理第 60 至 61 页。变速机构自身不能代替驻车制动。
 - 图表查值：无人看管、离车、离开拖拉机＋驻车、停车、范围档｜按原厂普通无人看管停车方式，锁定驻车制动，并将变速范围手柄移到 N 以外位置。发动机固定式后 PTO 的专门条件见物理第 60 至 61 页。变速机构自身不能代替驻车制动。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第63页，印刷第60-1页，Operate Park Brake 无人看管。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第53页，印刷第60-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜无人看管、离车、离开拖拉机＋驻车、停车、范围档｜按原厂普通无人看管停车方式，锁定驻车制动，并将变速范围手柄移到 N 以外位置。发动机固定式后 PTO 的专门条件见物理第 60 至 61 页。变速机构自身不能代替驻车制动。
 
-## KB-JD-2025R-OMTR153282-K5-P063-005｜2025R K5 方向盘倾角调节只在停稳时进行
+## KB-JD-2025R-OMTR153282-K5-P063-005｜2025R 方向盘倾角调节只在停稳时进行
 
 - 手册要点：原厂禁止行驶中调节方向盘。停稳后将 LV26745 中 A 的倾角释放手柄上拉，调到合适位置，松开手柄使方向盘重新锁定，确认锁定后再行驶。
 - 图表查值：方向盘、转向柱、LV26745＋倾角、调节、停车、锁定｜原厂禁止行驶中调节方向盘。停稳后将 LV26745 中 A 的倾角释放手柄上拉，调到合适位置，松开手柄使方向盘重新锁定，确认锁定后再行驶。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第63页，印刷第60-1页，LV26745 A 倾斜方向盘。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第53页，印刷第60-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜方向盘、转向柱、LV26745＋倾角、调节、停车、锁定｜原厂禁止行驶中调节方向盘。停稳后将 LV26745 中 A 的倾角释放手柄上拉，调到合适位置，松开手柄使方向盘重新锁定，确认锁定后再行驶。
 
 ## KB-JD-2025R-OMTR153282-K5-P064-001｜2025R 冷起动后液压和转向响应慢的原厂解释
 
@@ -10758,6 +11247,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第64页，印刷第70-1页，UP00731,000021B 冷态液压流动。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第58页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜液压、转向＋低温、冷起动、冷车、响应慢｜原厂解释低温油液过液压滤网或滤清器较困难。起动早期的液压动作和转向可能慢，油温回升后恢复正常。若预热后仍异常，按对应系统核查。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第54页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜液压、转向＋低温、冷起动、冷车、响应慢｜原厂解释低温油液过液压滤网或滤清器较困难。起动早期的液压动作和转向可能慢，油温回升后恢复正常。若预热后仍异常，按对应系统核查。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第54页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜液压、转向＋低温、冷起动、冷车、响应慢｜原厂解释低温油液过液压滤网或滤清器较困难。起动早期的液压动作和转向可能慢，油温回升后恢复正常。若预热后仍异常，按对应系统核查。
 
 ## KB-JD-2025R-OMTR153282-K5-P064-002｜2025R 液压低温暖机的低怠速与 2 至 3 分钟限制
 
@@ -10767,6 +11260,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第64页，印刷第70-1页，UP00731,000021B 液压暖机。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第58页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜液压、液压油＋暖机、预热、低怠速、2至3分钟｜原厂指定从发动机低怠速开始，按该册暖机步骤将方向盘转至左或右限位。整段暖机不得超过原厂所列 2 至 3 分钟，以免损坏液压泵或溢流阀。此为该册特定冷车流程。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第54页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜液压、液压油＋暖机、预热、低怠速、2至3分钟｜原厂指定从发动机低怠速开始，按该册暖机步骤将方向盘转至左或右限位。整段暖机不得超过原厂所列 2 至 3 分钟，以免损坏液压泵或溢流阀。此为该册特定冷车流程。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第54页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜液压、液压油＋暖机、预热、低怠速、2至3分钟｜原厂指定从发动机低怠速开始，按该册暖机步骤将方向盘转至左或右限位。整段暖机不得超过原厂所列 2 至 3 分钟，以免损坏液压泵或溢流阀。此为该册特定冷车流程。
 
 ## KB-JD-2025R-OMTR153282-K5-P064-003｜2025R 液压部件操作说明分章及 SCV 入口
 
@@ -10776,6 +11273,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第64页，印刷第70-1页，UP00731,00002DC 分部件查阅。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第58页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜液压、选择控制阀、SCV＋章节、查阅、入口、哪里｜原厂要求查对应液压部件章节。选择控制阀 SCV 的操作见本手册 Selective Control Valve Operation 章节。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第54页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜液压、选择控制阀、SCV＋章节、查阅、入口、哪里｜原厂要求查对应液压部件章节。选择控制阀 SCV 的操作见本手册 Selective Control Valve Operation 章节。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第54页，印刷第70-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜液压、选择控制阀、SCV＋章节、查阅、入口、哪里｜原厂要求查对应液压部件章节。选择控制阀 SCV 的操作见本手册 Selective Control Valve Operation 章节。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-001｜2025R 新装农具时检查三点悬挂全行程干涉
 
@@ -10785,6 +11286,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，RD47322,0000B0C。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜三点悬挂、新装农具、机具＋全行程、软管干涉、短传动轴、升程止挡｜每次换装机具后，检查三点悬挂的全部行程，查看软管和机具零件的间隙，必要时调深度止挡。某些短传动轴机具要设升程止挡，查原厂经销商建议。过大工作角度会损伤传动轴。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜三点悬挂、新装农具、机具＋全行程、软管干涉、短传动轴、升程止挡｜每次换装机具后，检查三点悬挂的全部行程，查看软管和机具零件的间隙，必要时调深度止挡。某些短传动轴机具要设升程止挡，查原厂经销商建议。过大工作角度会损伤传动轴。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜三点悬挂、新装农具、机具＋全行程、软管干涉、短传动轴、升程止挡｜每次换装机具后，检查三点悬挂的全部行程，查看软管和机具零件的间隙，必要时调深度止挡。某些短传动轴机具要设升程止挡，查原厂经销商建议。过大工作角度会损伤传动轴。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-003｜2025R 闲置三点悬挂的中拉杆存放钩
 
@@ -10794,6 +11299,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，LV27292 A和B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜中拉杆、上拉杆、LV27292＋存放钩、闲置、收存｜LV27292 中 A 为中拉杆，B 为存放钩。悬挂不用时应把中拉杆 A 放入钩 B。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜中拉杆、上拉杆、LV27292＋存放钩、闲置、收存｜LV27292 中 A 为中拉杆，B 为存放钩。悬挂不用时应把中拉杆 A 放入钩 B。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜中拉杆、上拉杆、LV27292＋存放钩、闲置、收存｜LV27292 中 A 为中拉杆，B 为存放钩。悬挂不用时应把中拉杆 A 放入钩 B。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-004｜2025R 三点悬挂提升和下降的操纵杆方向
 
@@ -10803,6 +11312,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，LV26746 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜三点悬挂、LV26746、升降操纵杆＋向前、向后、下降、提升｜LV26746 图 A 是升降操纵杆。向前推为下降机具，向后拉为提升机具。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜三点悬挂、LV26746、升降操纵杆＋向前、向后、下降、提升｜LV26746 图 A 是升降操纵杆。向前推为下降机具，向后拉为提升机具。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜三点悬挂、LV26746、升降操纵杆＋向前、向后、下降、提升｜LV26746 图 A 是升降操纵杆。向前推为下降机具，向后拉为提升机具。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-005｜2025R 深度止挡 B 的设定和重复定位
 
@@ -10812,6 +11325,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，LV26746 B 和深度限位。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜深度止挡、深度限位、LV26746＋重复定位、锁住、机具深度｜先解锁深度止挡 B，沿操纵台完全前移。操作机具数分钟确定作业深度，再把止挡滑到贴住升降操纵杆处并锁住。以后将操纵杆推到止挡处，原厂说明机具重复至同一位置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜深度止挡、深度限位、LV26746＋重复定位、锁住、机具深度｜先解锁深度止挡 B，沿操纵台完全前移。操作机具数分钟确定作业深度，再把止挡滑到贴住升降操纵杆处并锁住。以后将操纵杆推到止挡处，原厂说明机具重复至同一位置。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜深度止挡、深度限位、LV26746＋重复定位、锁住、机具深度｜先解锁深度止挡 B，沿操纵台完全前移。操作机具数分钟确定作业深度，再把止挡滑到贴住升降操纵杆处并锁住。以后将操纵杆推到止挡处，原厂说明机具重复至同一位置。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-006｜2025R 升降操纵杆下的刻度只供相对参考
 
@@ -10821,6 +11338,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，UP00731,00000B9 原厂参考刻度。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表边界：SRC-JD-2025R-OMTR117482-I0-NA｜升降操纵杆、深度止挡＋刻度、深度、相对参考｜原厂说明升降操纵杆下方的标签刻度用于相对参考。实际作业深度应在相应场地用机具实际确定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜升降操纵杆、深度止挡＋刻度、深度、相对参考｜原厂说明升降操纵杆下方的标签刻度用于相对参考。实际作业深度应在相应场地用机具实际确定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR122882-E2-EXPORT｜升降操纵杆、深度止挡＋刻度、深度、相对参考｜原厂说明升降操纵杆下方的标签刻度用于相对参考。实际作业深度应在相应场地用机具实际确定。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-007｜2025R 三点悬挂下降速度旋钮的快慢转向
 
@@ -10830,6 +11351,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，LV26913 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜下降速率、下降速度、LV26913＋时针、调节、旋钮｜LV26913 图 A 是下降速率旋钮。逆时针转动使下降更快，顺时针转动使其更慢。该阀亦能液压锁定悬挂位置，检修支承边界见下一物理页。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜下降速率、下降速度、LV26913＋时针、调节、旋钮｜LV26913 图 A 是下降速率旋钮。逆时针转动使下降更快，顺时针转动使其更慢。该阀亦能液压锁定悬挂位置，检修支承边界见下一物理页。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜下降速率、下降速度、LV26913＋时针、调节、旋钮｜LV26913 图 A 是下降速率旋钮。逆时针转动使下降更快，顺时针转动使其更慢。该阀亦能液压锁定悬挂位置，检修支承边界见下一物理页。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-008｜2025R 三点悬挂机具完全下放至少 2 秒
 
@@ -10839,6 +11364,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，Operate Rate-of-Drop 安全限制。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜三点悬挂、机具下降、下降速度＋至少2秒、过快、安全限制｜原厂警示下降过快会伤人或损坏机具，原厂完全下降的过程至少要 2 秒。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜三点悬挂、机具下降、下降速度＋至少2秒、过快、安全限制｜原厂警示下降过快会伤人或损坏机具，原厂完全下降的过程至少要 2 秒。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜三点悬挂、机具下降、下降速度＋至少2秒、过快、安全限制｜原厂警示下降过快会伤人或损坏机具，原厂完全下降的过程至少要 2 秒。
 
 ## KB-JD-2025R-OMTR153282-K5-P065-009｜2025R 下降速率阀关闭时避免提升三点悬挂
 
@@ -10848,6 +11377,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第65页，印刷第70A-1页，Operate Rate-of-Drop 阀关闭限制。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第59页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜下降速率阀、下降速度阀＋关闭、提升、液压油过热｜原厂要求下降速率阀关闭时不要提升悬挂。这样可避免液压油过热或损坏机器。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜下降速率阀、下降速度阀＋关闭、提升、液压油过热｜原厂要求下降速率阀关闭时不要提升悬挂。这样可避免液压油过热或损坏机器。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第55页，印刷第70A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜下降速率阀、下降速度阀＋关闭、提升、液压油过热｜原厂要求下降速率阀关闭时不要提升悬挂。这样可避免液压油过热或损坏机器。
 
 ## KB-JD-2025R-OMTR153282-K5-P066-001｜2025R 三点悬挂降速锁阀不能支承举升机具检修
 
@@ -10857,6 +11390,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第66页，印刷第70A-2页，UP00731,00000D9 降速锁阀的维修边界。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第60页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜降速锁阀、下降速度阀、悬挂液压锁＋检修、维修支承、突然下落｜原厂提醒液压压力丧失可能使举升机具突然下落。检修前应将机具降到可靠支承物上，或从机器拆下。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜降速锁阀、下降速度阀、悬挂液压锁＋检修、维修支承、突然下落｜原厂提醒液压压力丧失可能使举升机具突然下落。检修前应将机具降到可靠支承物上，或从机器拆下。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜降速锁阀、下降速度阀、悬挂液压锁＋检修、维修支承、突然下落｜原厂提醒液压压力丧失可能使举升机具突然下落。检修前应将机具降到可靠支承物上，或从机器拆下。
 
 ## KB-JD-2025R-OMTR153282-K5-P066-002｜2025R 三点悬挂降速旋钮锁住和解锁方向
 
@@ -10866,6 +11403,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第66页，印刷第70A-2页，UP00731,00000D9 三点悬挂锁定和解锁。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第60页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜降速旋钮、下降速率旋钮、三点悬挂＋锁定、解锁、顺时针、逆时针｜顺时针转动下降速率旋钮至拧紧为锁定，逆时针转为解锁。原厂另有限制阀关闭时避免提升和液压锁不能用作维修支撑。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜降速旋钮、下降速率旋钮、三点悬挂＋锁定、解锁、顺时针、逆时针｜顺时针转动下降速率旋钮至拧紧为锁定，逆时针转为解锁。原厂另有限制阀关闭时避免提升和液压锁不能用作维修支撑。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜降速旋钮、下降速率旋钮、三点悬挂＋锁定、解锁、顺时针、逆时针｜顺时针转动下降速率旋钮至拧紧为锁定，逆时针转为解锁。原厂另有限制阀关闭时避免提升和液压锁不能用作维修支撑。
 
 ## KB-JD-2025R-OMTR153282-K5-P066-003｜2025R LV26749 的下拉杆和中拉杆装具定位
 
@@ -10875,6 +11416,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第66页，印刷第70A-2页，LV26749 A和B 下拉杆连接。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第60页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26749、下拉杆、中拉杆＋对齐、快锁销、连接机具｜图 LV26749 的 A 是下拉杆，B 是中拉杆。在确认人员远离后缓慢倒至下拉杆对齐机具提升支架，安全停车，再连接下拉杆并用快锁销固定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26749、下拉杆、中拉杆＋对齐、快锁销、连接机具｜图 LV26749 的 A 是下拉杆，B 是中拉杆。在确认人员远离后缓慢倒至下拉杆对齐机具提升支架，安全停车，再连接下拉杆并用快锁销固定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV26749、下拉杆、中拉杆＋对齐、快锁销、连接机具｜图 LV26749 的 A 是下拉杆，B 是中拉杆。在确认人员远离后缓慢倒至下拉杆对齐机具提升支架，安全停车，再连接下拉杆并用快锁销固定。
 
 ## KB-JD-2025R-OMTR153282-K5-P066-004｜2025R 三点悬挂机具前后找平调中拉杆长度
 
@@ -10884,6 +11429,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第66页，印刷第70A-2页，LV26748 B和C 前后找平。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第60页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜前后找平、纵向调平、中拉杆、LV26748＋长度、锁紧螺母、止挡｜安全停车、机具降到地面卸掉中拉杆受力。松开 LV26748 的锁紧螺母 B，转动中拉杆体 C 调长度，再紧固锁母。原厂警示中拉杆体勿转过止挡，以免损伤螺纹。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜前后找平、纵向调平、中拉杆、LV26748＋长度、锁紧螺母、止挡｜安全停车、机具降到地面卸掉中拉杆受力。松开 LV26748 的锁紧螺母 B，转动中拉杆体 C 调长度，再紧固锁母。原厂警示中拉杆体勿转过止挡，以免损伤螺纹。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜前后找平、纵向调平、中拉杆、LV26748＋长度、锁紧螺母、止挡｜安全停车、机具降到地面卸掉中拉杆受力。松开 LV26748 的锁紧螺母 B，转动中拉杆体 C 调长度，再紧固锁母。原厂警示中拉杆体勿转过止挡，以免损伤螺纹。
 
 ## KB-JD-2025R-OMTR153282-K5-P066-005｜2025R 三点悬挂机具左右找平调升降拉杆
 
@@ -10893,6 +11442,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第66页，印刷第70A-2页，LV26750 A和B 侧向找平前置条件。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第60页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜左右找平、横向调平、升降拉杆、LV26750＋地面、锁紧螺母、调平｜将后挂装具降到地面并安全停车。松开 LV26750 的锁紧螺母 B，转升降拉杆体 A 以升降下拉杆，直至机具左右水平。后续锁母步骤见物理第 61 页续句。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜左右找平、横向调平、升降拉杆、LV26750＋地面、锁紧螺母、调平｜将后挂装具降到地面并安全停车。松开 LV26750 的锁紧螺母 B，转升降拉杆体 A 以升降下拉杆，直至机具左右水平。后续锁母步骤见物理第 67 页续句。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第56页，印刷第70A-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜左右找平、横向调平、升降拉杆、LV26750＋地面、锁紧螺母、调平｜将后挂装具降到地面并安全停车。松开 LV26750 的锁紧螺母 B，转升降拉杆体 A 以升降下拉杆，直至机具左右水平。后续锁母步骤见物理第 67 页续句。
 
 ## KB-JD-2025R-OMTR153282-K5-P067-001｜2025R 机具左右找平后重新紧固锁母 B
 
@@ -10902,6 +11455,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第67页，印刷第70A-3页，LV26750 B 找平续句。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第61页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜左右找平、横向调平、LV26750＋紧固锁母、锁紧螺母、调完｜本页首句承上页 LV26750 的左右找平步骤，调整完成后紧固锁紧螺母 B。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第57页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜左右找平、横向调平、LV26750＋紧固锁母、锁紧螺母、调完｜本页首句承上页 LV26750 的左右找平步骤，调整完成后紧固锁紧螺母 B。
 
 ## KB-JD-2025R-OMTR153282-K5-P067-002｜2025R 三点悬挂机具防摆用花篮螺栓调长度
 
@@ -10911,6 +11466,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第67页，印刷第70A-3页，LV26801 防摆连杆。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第61页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26801、防摆连杆、横摆、花篮螺栓＋锁定环、长度、调节｜后挂机具落地并安全停车后，按原图移除锁定环 A，转花篮螺栓 B 调连杆长度，然后复装锁定环。原厂说明应查机具手册允许的横摆。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第57页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26801、防摆连杆、横摆、花篮螺栓＋锁定环、长度、调节｜后挂机具落地并安全停车后，按原图移除锁定环 A，转花篮螺栓 B 调连杆长度，然后复装锁定环。原厂说明应查机具手册允许的横摆。
 
 ## KB-JD-2025R-OMTR153282-K5-P067-003｜2025R 后牵引板 A 的单一固定牵引位 B
 
@@ -10920,6 +11477,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第67页，印刷第70A-3页，LV26747 A和B 后牵引板。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第61页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜LV26747、后牵引板、牵引连接板＋固定位置、安装位、牵引｜图 LV26747 的后牵引连接板 A 只有一个固定牵引安装位置 B。原厂要求牵引负荷接该后牵引板，以免向后翻覆。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第57页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV26747、后牵引板、牵引连接板＋固定位置、安装位、牵引｜图 LV26747 的后牵引连接板 A 只有一个固定牵引安装位置 B。原厂要求牵引负荷接该后牵引板，以免向后翻覆。
 
 ## KB-JD-2025R-OMTR153282-K5-P067-004｜2025R 安全链与后牵引板额定载荷的原厂限制
 
@@ -10929,6 +11488,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第67页，印刷第70A-3页，Max Hitch Loads 牵引链与致险载荷。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第61页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜安全链、单轴拖车、后牵引板＋拖曳、竖向、地面、静载荷｜原厂禁止用安全链来承担拖曳负荷。重载单轴拖车的应力会随速度及不平地面增大。位置 B 的最大竖向静载荷查原厂规格页，整机实际牵引仍需核对配置与限制。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第57页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全链、单轴拖车、后牵引板＋拖曳、竖向、地面、静载荷｜原厂禁止用安全链来承担拖曳负荷。重载单轴拖车的应力会随速度及不平地面增大。位置 B 的最大竖向静载荷查原厂规格页，整机实际牵引仍需核对配置与限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P067-005｜2025R 选装 iMatch 快挂的 ASABE 一类适配条件
 
@@ -10938,6 +11499,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第67页，印刷第70A-3页，iMatch 选装适配。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第61页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜iMatch、快挂、快速挂接＋ASABE、一类、类别、适配｜原厂限定为按 ASABE Cat I 快挂标准设计的一类机具。实际机具需核对支架和销的接口。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第57页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜iMatch、快挂、快速挂接＋ASABE、一类、类别、适配｜原厂限定为按 ASABE Cat I 快挂标准设计的一类机具。实际机具需核对支架和销的接口。
 
 ## KB-JD-2025R-OMTR153282-K5-P067-006｜2025R iMatch 快挂安装前拆三根钻孔销与两个衬套
 
@@ -10947,6 +11510,8 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第67页，印刷第70A-3页，LVAL38290 A和B 安装前拆卸。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第61页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜iMatch、LVAL38290、快挂＋钻孔销、衬套、三根、两个｜物理第 61 页图 LVAL38290 的 A 为钻孔销（3 根），B 为衬套（2 个）。原厂安装前先从快挂拆下它们、将三点下拉杆完全落下并安全停车。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第57页，印刷第70A-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜iMatch、LVAL38290、快挂＋钻孔销、衬套、三根、两个｜物理第 67 页图 LVAL38290 的 A 为钻孔销（3 根），B 为衬套（2 个）。原厂安装前先从快挂拆下它们、将三点下拉杆完全落下并安全停车。
 
 ## KB-JD-2025R-OMTR153282-K5-P068-001｜2025R K5 iMatch 中拉杆钩 C 可改变高度
 
@@ -11165,61 +11730,77 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第71页，印刷第70A-7页，Installing mid mount mower with front hitch。
 
-## KB-JD-2025R-OMTR153282-K5-P072-001｜2025R K5 前快挂装具前开锁销并完全放下
+## KB-JD-2025R-OMTR153282-K5-P072-001｜2025R 前快挂装具前开锁销并完全放下
 
 - 手册要点：原厂图 LV27456 的 A 是锁销。先置开位并完全放下快挂，安全靠近并抬起快挂对准上钩，确认锁销已经接合。
 - 图表查值：前快挂、前快速挂接、LV27456＋上钩、接合、开位、安装｜原厂图 LV27456 的 A 是锁销。先置开位并完全放下快挂，安全靠近并抬起快挂对准上钩，确认锁销已经接合。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第72页，印刷第70A-8页，LV27456 前快挂连接。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第62页，印刷第70A-8页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜前快挂、前快速挂接、LV27456＋上钩、接合、开位、安装｜原厂图 LV27456 的 A 是锁销。先置开位并完全放下快挂，安全靠近并抬起快挂对准上钩，确认锁销已经接合。
 
-## KB-JD-2025R-OMTR153282-K5-P072-002｜2025R K5 前快挂拆装具的开放和降低次序
+## KB-JD-2025R-OMTR153282-K5-P072-002｜2025R 前快挂拆装具的开放和降低次序
 
 - 手册要点：原厂拆机具时置锁销 A 于开位，完全放下快挂后安全开离机具。
 - 图表查值：前快挂、前快速挂接、LV27456＋拆机具、开放、放下、离开｜原厂拆机具时置锁销 A 于开位，完全放下快挂后安全开离机具。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第72页，印刷第70A-8页，LV27456 前快挂拆下机具。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第62页，印刷第70A-8页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜前快挂、前快速挂接、LV27456＋拆机具、开放、放下、离开｜原厂拆机具时置锁销 A 于开位，完全放下快挂后安全开离机具。
 
-## KB-JD-2025R-OMTR153282-K5-P072-003｜2025R K5 改装中置割草台前拆前快挂与前 PTO 轴
+## KB-JD-2025R-OMTR153282-K5-P072-003｜2025R 改装中置割草台前拆前快挂与前 PTO 轴
 
 - 手册要点：原厂前快挂兼容章节中，已装前 PTO 传动轴 LV27370 A 时按规定先拆。打开 LV27369 的锁销 A，再拆前快挂 B。
 - 图表查值：中置割草台、前快挂、LV27369、LV27370＋传动轴、先拆、快挂｜原厂前快挂兼容章节中，已装前 PTO 传动轴 LV27370 A 时按规定先拆。打开 LV27369 的锁销 A，再拆前快挂 B。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第72页，印刷第70A-8页，LV27370 A 与 LV27369 A B。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第62页，印刷第70A-8页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜中置割草台、前快挂、LV27369、LV27370＋传动轴、先拆、快挂｜原厂前快挂兼容章节中，已装前 PTO 传动轴 LV27370 A 时按规定先拆。打开 LV27369 的锁销 A，再拆前快挂 B。
 
-## KB-JD-2025R-OMTR153282-K5-P072-004｜2025R K5 前快挂安装组件 C 拆卸先取锁环和前销
+## KB-JD-2025R-OMTR153282-K5-P072-004｜2025R 前快挂安装组件 C 拆卸先取锁环和前销
 
 - 手册要点：原厂图 LV27475 的 A 为锁环、B 为前悬挂销、C 为安装组件。按原厂先拆 A 和 B，随后拆 C。
 - 图表查值：LV27475、前快挂、安装组件＋锁环、前销、拆卸｜原厂图 LV27475 的 A 为锁环、B 为前悬挂销、C 为安装组件。按原厂先拆 A 和 B，随后拆 C。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第72页，印刷第70A-8页，LV27475 A B C 前快挂支架。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第62页，印刷第70A-8页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV27475、前快挂、安装组件＋锁环、前销、拆卸｜原厂图 LV27475 的 A 为锁环、B 为前悬挂销、C 为安装组件。按原厂先拆 A 和 B，随后拆 C。
 
-## KB-JD-2025R-OMTR153282-K5-P072-005｜2025R K5 前快挂改中置割草台时前拉杆 A 对应安装支架
+## KB-JD-2025R-OMTR153282-K5-P072-005｜2025R 前快挂改中置割草台时前拉杆 A 对应安装支架
 
 - 手册要点：物理第 72 页图 LV27460 的 A 是前拉杆，按原图装到支架。销 B 和锁销 C 的操作在物理第 73 页续段。
 - 图表查值：LV27460、中置割草台、前快挂＋前拉杆、安装支架、A标号｜物理第 72 页图 LV27460 的 A 是前拉杆，按原图装到支架。销 B 和锁销 C 的操作在物理第 73 页续段。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第72页，印刷第70A-8页，LV27460 A 中置割草台前拉杆。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第62页，印刷第70A-8页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV27460、中置割草台、前快挂＋前拉杆、安装支架、A标号｜物理第 72 页图 LV27460 的 A 是前拉杆，按原图装到支架。销 B 和锁销 C 的操作在物理第 73 页续段。
 
-## KB-JD-2025R-OMTR153282-K5-P073-001｜2025R K5 中置割草台前拉杆装好后用前销 B 和锁销 C
+## KB-JD-2025R-OMTR153282-K5-P073-001｜2025R 中置割草台前拉杆装好后用前销 B 和锁销 C
 
 - 手册要点：前拉杆安置在原厂规定的支架后，安装前悬挂销 B，再用锁销 C 固定。图 LV27460 位于上一物理页。
 - 图表查值：LV27460、中置割草台、前快挂＋前销、锁销、B标号、C标号｜前拉杆安置在原厂规定的支架后，安装前悬挂销 B，再用锁销 C 固定。图 LV27460 位于上一物理页。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第73页，印刷第70A-9页，LV27460 B C 割草台支架续段。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第63页，印刷第70A-9页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV27460、中置割草台、前快挂＋前销、锁销、B标号、C标号｜前拉杆安置在原厂规定的支架后，安装前悬挂销 B，再用锁销 C 固定。图 LV27460 位于上一物理页。
 
-## KB-JD-2025R-OMTR153282-K5-P073-002｜2025R K5 使用中置割草台时恢复拆过的 AutoConnect 套件
+## KB-JD-2025R-OMTR153282-K5-P073-002｜2025R 使用中置割草台时恢复拆过的 AutoConnect 套件
 
 - 手册要点：按前快挂更换配置章节装好前拉杆及销后，曾拆下 AutoConnect 套件的机器按原厂恢复，再装中置割草台。
 - 图表查值：AutoConnect、中置割草台、前快挂＋恢复、以前拆下、套件｜按前快挂更换配置章节装好前拉杆及销后，曾拆下 AutoConnect 套件的机器按原厂恢复，再装中置割草台。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第73页，印刷第70A-9页，Front Quick Hitch Compatibility 恢复割草台。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第63页，印刷第70A-9页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜AutoConnect、中置割草台、前快挂＋恢复、以前拆下、套件｜按前快挂更换配置章节装好前拉杆及销后，曾拆下 AutoConnect 套件的机器按原厂恢复，再装中置割草台。
 
-## KB-JD-2025R-OMTR153282-K5-P073-003｜2025R K5 前快速挂接改配装载机前应拆其挂接支架
+## KB-JD-2025R-OMTR153282-K5-P073-003｜2025R 前快速挂接改配装载机前应拆其挂接支架
 
 - 手册要点：按原厂规格从前快挂改装装载机时，已装 PTO 传动轴要先拆，再拆快挂和快挂安装支架，最后按装载机说明装机。
 - 图表查值：前快挂、前快速挂接＋装载机、安装支架、前PTO｜按原厂规格从前快挂改装装载机时，已装 PTO 传动轴要先拆，再拆快挂和快挂安装支架，最后按装载机说明装机。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第73页，印刷第70A-9页，Compatibility—Quick Hitch and Loader。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第63页，印刷第70A-9页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜前快挂、前快速挂接＋装载机、安装支架、前PTO｜按原厂规格从前快挂改装装载机时，已装 PTO 传动轴要先拆，再拆快挂和快挂安装支架，最后按装载机说明装机。
 
 ## KB-JD-2025R-OMTR153282-K5-P074-004｜2025R K5 接拆机具液压软管前先停车并移动 SCV 卸压
 
@@ -11436,6 +12017,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Speed Index row A6。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、胎侧速度、轮胎速度＋A6指数、A6级、指数A6、胎侧A6、A6档｜原厂表列速度指数 A6 为 30 km/h（19 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、胎侧速度、轮胎速度＋A6指数、A6级、指数A6、胎侧A6、A6档｜原厂表列速度指数 A6 为 30 km/h（19 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、胎侧速度、轮胎速度＋A6指数、A6级、指数A6、胎侧A6、A6档｜原厂表列速度指数 A6 为 30 km/h（19 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-002｜2025R 轮胎速度指数 A8 的原厂速度对照
 
@@ -11445,6 +12030,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Speed Index row A8。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、胎侧速度、轮胎速度＋A8指数、A8级、指数A8、胎侧A8、A8档｜原厂表列速度指数 A8 为 40 km/h（25 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、胎侧速度、轮胎速度＋A8指数、A8级、指数A8、胎侧A8、A8档｜原厂表列速度指数 A8 为 40 km/h（25 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、胎侧速度、轮胎速度＋A8指数、A8级、指数A8、胎侧A8、A8档｜原厂表列速度指数 A8 为 40 km/h（25 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-003｜2025R 轮胎速度指数 B 的原厂速度对照
 
@@ -11454,6 +12043,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Speed Index row B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、胎侧速度、轮胎速度＋B指数、B级、指数B、胎侧B、B档｜原厂表列速度指数 B 为 50 km/h（31 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、胎侧速度、轮胎速度＋B指数、B级、指数B、胎侧B、B档｜原厂表列速度指数 B 为 50 km/h（31 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、胎侧速度、轮胎速度＋B指数、B级、指数B、胎侧B、B档｜原厂表列速度指数 B 为 50 km/h（31 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-004｜2025R 轮胎速度指数 C 的原厂速度对照
 
@@ -11463,6 +12056,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Speed Index row C。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、胎侧速度、轮胎速度＋C指数、C级、指数C、胎侧C、C档｜原厂表列速度指数 C 为 60 km/h（37 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、胎侧速度、轮胎速度＋C指数、C级、指数C、胎侧C、C档｜原厂表列速度指数 C 为 60 km/h（37 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、胎侧速度、轮胎速度＋C指数、C级、指数C、胎侧C、C档｜原厂表列速度指数 C 为 60 km/h（37 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-005｜2025R 轮胎速度指数 D 的原厂速度对照
 
@@ -11472,6 +12069,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Speed Index row D。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、胎侧速度、轮胎速度＋D指数、D级、指数D、胎侧D、D档｜原厂表列速度指数 D 为 65 km/h（40 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、胎侧速度、轮胎速度＋D指数、D级、指数D、胎侧D、D档｜原厂表列速度指数 D 为 65 km/h（40 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、胎侧速度、轮胎速度＋D指数、D级、指数D、胎侧D、D档｜原厂表列速度指数 D 为 65 km/h（40 mph）。这对应胎侧载荷指数的额定条件，实车须遵守设备速度、桥荷及轮胎厂限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-006｜2025R 轮胎速度指数 A6 在 30 公里每小时的原表负荷修正
 
@@ -11482,6 +12083,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation A6 at 30 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋30km/h、30公里每小时、30公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 ± 0%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋30km/h、30公里每小时、30公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 ± 0%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋30km/h、30公里每小时、30公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 ± 0%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-007｜2025R 轮胎速度指数 A6 在 40 公里每小时的原表负荷修正
 
@@ -11492,6 +12097,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation A6 at 40 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋40km/h、40公里每小时、40公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 - 10%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋40km/h、40公里每小时、40公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 - 10%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋40km/h、40公里每小时、40公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 - 10%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-008｜2025R 轮胎速度指数 A6 在 50 公里每小时的原表负荷修正
 
@@ -11502,6 +12111,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation A6 at 50 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表边界：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋50km/h、50公里每小时、50公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 50 km/h 的原始修正栏。原表该格为破折号，不为该速度提供载荷修正值。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋50km/h、50公里每小时、50公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 50 km/h 的原始修正栏。原表该格为破折号，不为该速度提供载荷修正值。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A6、A6的、A6在、A6级、A6指数＋50km/h、50公里每小时、50公里时速｜速度指数 A6 对应名义 30 km/h（19 mph），查 50 km/h 的原始修正栏。原表该格为破折号，不为该速度提供载荷修正值。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-009｜2025R 轮胎速度指数 A8 在 30 公里每小时的原表负荷修正
 
@@ -11512,6 +12125,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation A8 at 30 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋30km/h、30公里每小时、30公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 7%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋30km/h、30公里每小时、30公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 7%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋30km/h、30公里每小时、30公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 7%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-010｜2025R 轮胎速度指数 A8 在 40 公里每小时的原表负荷修正
 
@@ -11522,6 +12139,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation A8 at 40 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋40km/h、40公里每小时、40公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 ± 0%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋40km/h、40公里每小时、40公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 ± 0%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋40km/h、40公里每小时、40公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 ± 0%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-011｜2025R 轮胎速度指数 A8 在 50 公里每小时的原表负荷修正
 
@@ -11532,6 +12153,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation A8 at 50 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋50km/h、50公里每小时、50公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 50 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 - 9%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋50km/h、50公里每小时、50公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 50 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 - 9%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数A8、A8的、A8在、A8级、A8指数＋50km/h、50公里每小时、50公里时速｜速度指数 A8 对应名义 40 km/h（25 mph），查 50 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 - 9%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-012｜2025R 轮胎速度指数 D 在 30 公里每小时的原表负荷修正
 
@@ -11542,6 +12167,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation D at 30 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋30km/h、30公里每小时、30公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 15%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋30km/h、30公里每小时、30公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 15%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋30km/h、30公里每小时、30公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 30 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 15%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-013｜2025R 轮胎速度指数 D 在 40 公里每小时的原表负荷修正
 
@@ -11552,6 +12181,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation D at 40 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋40km/h、40公里每小时、40公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 9.5%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋40km/h、40公里每小时、40公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 9.5%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋40km/h、40公里每小时、40公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 40 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 9.5%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-014｜2025R 轮胎速度指数 D 在 50 公里每小时的原表负荷修正
 
@@ -11562,6 +12195,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Permissible load deviation D at 50 km/h。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋50km/h、50公里每小时、50公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 50 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 5%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋50km/h、50公里每小时、50公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 50 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 5%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜速度指数、载荷修正、胎载修正、负荷修正＋指数D、D的、D在、D级、D指数＋50km/h、50公里每小时、50公里时速｜速度指数 D 对应名义 65 km/h（40 mph），查 50 km/h 的原始修正栏。此速度条件下，手册通用修正表印为 + 5%。只有实际轮胎厂家和车辆已批准该速度与负荷时才核用，按实物标识和原厂规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-015｜2025R 轮胎胎侧图 A 是以毫米表示的胎宽
 
@@ -11571,6 +12208,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，LX299192 胎侧 A。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜胎侧图、LX299192、540/65R38＋胎宽、毫米、A标号｜原厂胎侧举例图中 A 表示 Tire Width，单位是毫米。540/65R38 中 540 为胎宽。这里只说明原图示例读法，装车尺寸查原厂配套表。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜胎侧图、LX299192、540/65R38＋胎宽、毫米、A标号｜原厂胎侧举例图中 A 表示 Tire Width，单位是毫米。540/65R38 中 540 为胎宽。这里只说明原图示例读法，装车尺寸查原厂配套表。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜胎侧图、LX299192、540/65R38＋胎宽、毫米、A标号｜原厂胎侧举例图中 A 表示 Tire Width，单位是毫米。540/65R38 中 540 为胎宽。这里只说明原图示例读法，装车尺寸查原厂配套表。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-016｜2025R 轮胎胎侧图 B 是胎高和胎宽的比例
 
@@ -11580,6 +12221,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，LX299192 胎侧 B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜胎侧图、LX299192、540/65R38＋胎高、扁平比、B标号｜胎侧图 B 的 Tire Section 表示胎高相对胎宽的比例，540/65R38 的 65 是示例比例。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜胎侧图、LX299192、540/65R38＋胎高、扁平比、B标号｜胎侧图 B 的 Tire Section 表示胎高相对胎宽的比例，540/65R38 的 65 是示例比例。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜胎侧图、LX299192、540/65R38＋胎高、扁平比、B标号｜胎侧图 B 的 Tire Section 表示胎高相对胎宽的比例，540/65R38 的 65 是示例比例。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-017｜2025R 轮胎胎侧 R 和横杠的结构类型
 
@@ -11589,6 +12234,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，LX299192 胎侧 C。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜胎侧图、LX299192、18.4-38＋子午线、斜交胎、C标号｜原厂图 C 为轮胎结构。R 为子午线，横杠标记如 18.4-38 表斜交胎。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜胎侧图、LX299192、18.4-38＋子午线、斜交胎、C标号｜原厂图 C 为轮胎结构。R 为子午线，横杠标记如 18.4-38 表斜交胎。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜胎侧图、LX299192、18.4-38＋子午线、斜交胎、C标号｜原厂图 C 为轮胎结构。R 为子午线，横杠标记如 18.4-38 表斜交胎。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-018｜2025R 轮胎胎侧图 D 是英寸轮辋直径
 
@@ -11598,6 +12247,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，LX299192 胎侧 D。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜胎侧图、LX299192、540/65R38＋轮辋直径、英寸、D标号｜原厂胎侧图 D 指轮辋直径，单位为英寸。示例 540/65R38 的 38 是轮辋直径。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜胎侧图、LX299192、540/65R38＋轮辋直径、英寸、D标号｜原厂胎侧图 D 指轮辋直径，单位为英寸。示例 540/65R38 的 38 是轮辋直径。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜胎侧图、LX299192、540/65R38＋轮辋直径、英寸、D标号｜原厂胎侧图 D 指轮辋直径，单位为英寸。示例 540/65R38 的 38 是轮辋直径。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-019｜2025R 胎侧图 E 负荷指数对应速度条件
 
@@ -11607,6 +12260,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，LX299192 胎侧 E。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜胎侧图、LX299192、负荷指数、LI＋对应、速度、E标号｜负荷指数 LI 是规定速度条件下每条轮胎容许承载量的标号，对应胎侧 F 速度指数。认读时同时保留 LI 和速度两项。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜胎侧图、LX299192、负荷指数、LI＋对应、速度、E标号｜负荷指数 LI 是规定速度条件下每条轮胎容许承载量的标号，对应胎侧 F 速度指数。认读时同时保留 LI 和速度两项。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜胎侧图、LX299192、负荷指数、LI＋对应、速度、E标号｜负荷指数 LI 是规定速度条件下每条轮胎容许承载量的标号，对应胎侧 F 速度指数。认读时同时保留 LI 和速度两项。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-020｜2025R 胎侧图 F 是对应该负荷指数的速度指数
 
@@ -11616,6 +12273,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，LX299192 胎侧 F。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜胎侧图、LX299192、速度指数＋容许地速、F标号、对应负荷｜原厂把 F 定义为胎侧 E 项负荷指数适用的最高容许地速标号。整车最高允许速度仍需核对适用标准及实机规定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜胎侧图、LX299192、速度指数＋容许地速、F标号、对应负荷｜原厂把 F 定义为胎侧 E 项负荷指数适用的最高容许地速标号。整车最高允许速度仍需核对适用标准及实机规定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜胎侧图、LX299192、速度指数＋容许地速、F标号、对应负荷｜原厂把 F 定义为胎侧 E 项负荷指数适用的最高容许地速标号。整车最高允许速度仍需核对适用标准及实机规定。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-021｜2025R 胎侧图 G 是轮胎厂批准的第二组速度和负荷
 
@@ -11625,6 +12286,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，LX299192 胎侧 G。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜胎侧图、LX299192、负荷指数＋第二组、替代速度、G标号｜轮胎厂家对同一轮胎批准另一地速时，胎侧另列 G，对应另一组负荷指数和速度指数。不要把第一组负荷跨到替代速度。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜胎侧图、LX299192、负荷指数＋第二组、替代速度、G标号｜轮胎厂家对同一轮胎批准另一地速时，胎侧另列 G，对应另一组负荷指数和速度指数。不要把第一组负荷跨到替代速度。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜胎侧图、LX299192、负荷指数＋第二组、替代速度、G标号｜轮胎厂家对同一轮胎批准另一地速时，胎侧另列 G，对应另一组负荷指数和速度指数。不要把第一组负荷跨到替代速度。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-022｜2025R 540/65R38 示例 147A8 的速度和胎载
 
@@ -11634,6 +12299,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Example Tire 540/65R38 147A8。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表边界：SRC-JD-2025R-OMTR117482-I0-NA｜540/65R38、147A8＋例子、示例、胎载、速度｜原厂用 540/65R38 147A8 说明胎侧读法。示例 147 配 A8 时，在 40 km/h 对应每条 3075 kg（6780 lb）。实机胎型查整机规格。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜540/65R38、147A8＋例子、示例、胎载、速度｜原厂用 540/65R38 147A8 说明胎侧读法。示例 147 配 A8 时，在 40 km/h 对应每条 3075 kg（6780 lb）。实机胎型查整机规格。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR122882-E2-EXPORT｜540/65R38、147A8＋例子、示例、胎载、速度｜原厂用 540/65R38 147A8 说明胎侧读法。示例 147 配 A8 时，在 40 km/h 对应每条 3075 kg（6780 lb）。实机胎型查整机规格。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-023｜2025R 540/65R38 示例 144/B 的替代速度和胎载
 
@@ -11643,6 +12312,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Example Tire 540/65R38 144/B。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表边界：SRC-JD-2025R-OMTR117482-I0-NA｜540/65R38、144/B＋替代、胎载、速度、例子｜原厂同页的 540/65R38 替代标注 144/B 为 50 km/h、每条 2800 kg（6175 lb）。仅是读法例子，实机胎型查配置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜540/65R38、144/B＋替代、胎载、速度、例子｜原厂同页的 540/65R38 替代标注 144/B 为 50 km/h、每条 2800 kg（6175 lb）。仅是读法例子，实机胎型查配置。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR122882-E2-EXPORT｜540/65R38、144/B＋替代、胎载、速度、例子｜原厂同页的 540/65R38 替代标注 144/B 为 50 km/h、每条 2800 kg（6175 lb）。仅是读法例子，实机胎型查配置。
 
 ## KB-JD-2025R-OMTR153282-K5-P078-024｜2025R 轮胎承载与车桥上限须同时遵守
 
@@ -11652,6 +12325,10 @@
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第78页，印刷第80-1页，Tire Labeling 轮胎和车桥上限。
 - 分册依据：SRC-JD-2025R-OMTR117482-I0-NA｜PDF物理第68页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R&page=1)
 - 分册图表查值：SRC-JD-2025R-OMTR117482-I0-NA｜车桥上限、桥荷、轮胎承载＋同时、额定、40公里、上限｜原厂规定轮胎负荷和车桥额定负荷都不得超过。原厂此处所列轮胎负荷以地速 40 km/h（25 mph）说明，实机使用须按原册及实际轮胎厂批准条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第62页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜车桥上限、桥荷、轮胎承载＋同时、额定、40公里、上限｜原厂规定轮胎负荷和车桥额定负荷都不得超过。原厂此处所列轮胎负荷以地速 40 km/h（25 mph）说明，实机使用须按原册及实际轮胎厂批准条件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第66页，印刷第80-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜车桥上限、桥荷、轮胎承载＋同时、额定、40公里、上限｜原厂规定轮胎负荷和车桥额定负荷都不得超过。原厂此处所列轮胎负荷以地速 40 km/h（25 mph）说明，实机使用须按原册及实际轮胎厂批准条件。
 
 ## KB-JD-2025R-OMTR153282-K5-P079-001｜2025R K5 胎压选择图用侧视轮胎与胎面宽度说明尺寸
 
@@ -12138,75 +12815,97 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第82页，印刷第80A-2页，LV26804 A Quik-Tatch 容量。
 
-## KB-JD-2025R-OMTR153282-K5-P083-001｜2025R K5 选装属具的操作步骤查该属具说明书
+## KB-JD-2025R-OMTR153282-K5-P083-001｜2025R 选装属具的操作步骤查该属具说明书
 
 - 手册要点：这页只有一项资料指引。操作附属设备或机具时，查阅对应设备或机具的原厂操作说明书。
 - 图表查值：选装属具、附属设备、附件操作＋说明书、操作步骤、查哪里｜这页只有一项资料指引。操作附属设备或机具时，查阅对应设备或机具的原厂操作说明书。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第83页，印刷第80B-1页，UP00731,0000206 附属设备。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第67页，印刷第80B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜选装属具、附属设备、附件操作＋说明书、操作步骤、查哪里｜这页只有一项资料指引。操作附属设备或机具时，查阅对应设备或机具的原厂操作说明书。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第71页，印刷第80B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜选装属具、附属设备、附件操作＋说明书、操作步骤、查哪里｜这页只有一项资料指引。操作附属设备或机具时，查阅对应设备或机具的原厂操作说明书。
 
-## KB-JD-2025R-OMTR153282-K5-P084-001｜2025R K5 驾驶位出入踏步 A 在车辆左侧
+## KB-JD-2025R-OMTR153282-K5-P084-001｜2025R 驾驶位出入踏步 A 在车辆左侧
 
 - 手册要点：图 LV26805 的 A 是车辆左侧的上下车踏步。上下车的姿势和三点接触另见第 16 物理页。
 - 图表查值：上下车踏步、LV26805＋左侧、哪边、踏步A、位置｜图 LV26805 的 A 是车辆左侧的上下车踏步。上下车的姿势和三点接触另见第 16 物理页。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，LV26805 踏步 A。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜上下车踏步、LV26805＋左侧、哪边、踏步A、位置｜图 LV26805 的 A 是车辆左侧的上下车踏步。上下车的姿势和三点接触另见第 16 物理页。
 
-## KB-JD-2025R-OMTR153282-K5-P084-002｜2025R K5 座椅前后位置通过向侧面拉调节杆释放
+## KB-JD-2025R-OMTR153282-K5-P084-002｜2025R 座椅前后位置通过向侧面拉调节杆释放
 
 - 手册要点：先坐到座椅上，再向侧面拉座椅下的调节杆 A，以解除座椅前后滑动位置的锁定。
 - 图表查值：座椅前后、LV26806＋解锁、拉哪、向侧面｜先坐到座椅上，再向侧面拉座椅下的调节杆 A，以解除座椅前后滑动位置的锁定。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，LV26806 座椅解锁。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜座椅前后、LV26806＋解锁、拉哪、向侧面｜先坐到座椅上，再向侧面拉座椅下的调节杆 A，以解除座椅前后滑动位置的锁定。
 
-## KB-JD-2025R-OMTR153282-K5-P084-003｜2025R K5 座椅前后调到容易够到各操纵件
+## KB-JD-2025R-OMTR153282-K5-P084-003｜2025R 座椅前后调到容易够到各操纵件
 
 - 手册要点：把已解锁的座椅向前或向后滑到便于触及所有操纵件的位置；原厂没有在本段指定统一的滑动距离。
 - 图表查值：座椅前后、LV26806＋够到、操纵件、位置要求｜把已解锁的座椅向前或向后滑到便于触及所有操纵件的位置；原厂没有在本段指定统一的滑动距离。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，LV26806 座椅位置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜座椅前后、LV26806＋够到、操纵件、位置要求｜把已解锁的座椅向前或向后滑到便于触及所有操纵件的位置；原厂没有在本段指定统一的滑动距离。
 
-## KB-JD-2025R-OMTR153282-K5-P084-004｜2025R K5 座椅移到合适位置后松开调节杆锁定
+## KB-JD-2025R-OMTR153282-K5-P084-004｜2025R 座椅移到合适位置后松开调节杆锁定
 
 - 手册要点：座椅前后位置调好后，松开调节杆 A，使座椅锁在所选位置。
 - 图表查值：座椅前后、LV26806＋锁定、松开杆、调好｜座椅前后位置调好后，松开调节杆 A，使座椅锁在所选位置。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，LV26806 座椅锁定。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜座椅前后、LV26806＋锁定、松开杆、调好｜座椅前后位置调好后，松开调节杆 A，使座椅锁在所选位置。
 
-## KB-JD-2025R-OMTR153282-K5-P084-005｜2025R K5 安全带 A 从座椅一侧拉出插到对侧扣座 B
+## KB-JD-2025R-OMTR153282-K5-P084-005｜2025R 安全带 A 从座椅一侧拉出插到对侧扣座 B
 
 - 手册要点：图 LV26807 中 A 是自回卷安全带，B 是位于座椅对侧的扣座；扣合时拉出 A 并插入 B。
 - 图表查值：安全带、LV26807＋怎么扣、扣座B、对侧｜图 LV26807 中 A 是自回卷安全带，B 是位于座椅对侧的扣座；扣合时拉出 A 并插入 B。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，LV26807 安全带 A/B。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全带、LV26807＋怎么扣、扣座B、对侧｜图 LV26807 中 A 是自回卷安全带，B 是位于座椅对侧的扣座；扣合时拉出 A 并插入 B。
 
-## KB-JD-2025R-OMTR153282-K5-P084-006｜2025R K5 座椅安全带会自回卷并随乘坐者调整
+## KB-JD-2025R-OMTR153282-K5-P084-006｜2025R 座椅安全带会自回卷并随乘坐者调整
 
 - 手册要点：本原厂图的 A 是自回卷式安全带，说明文字记载其自动调整到适应操作者的长度。
 - 图表查值：安全带、LV26807＋自回卷、自动调整｜本原厂图的 A 是自回卷式安全带，说明文字记载其自动调整到适应操作者的长度。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，LV26807 安全带回卷。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全带、LV26807＋自回卷、自动调整｜本原厂图的 A 是自回卷式安全带，说明文字记载其自动调整到适应操作者的长度。
 
-## KB-JD-2025R-OMTR153282-K5-P084-007｜2025R K5 松开安全带时按扣具 C 的释放件
+## KB-JD-2025R-OMTR153282-K5-P084-007｜2025R 松开安全带时按扣具 C 的释放件
 
 - 手册要点：图 LV26807 的 C 是安全带扣释放件。解带时按压扣具上的 C。
 - 图表查值：安全带、LV26807＋怎么松、解开、释放件C｜图 LV26807 的 C 是安全带扣释放件。解带时按压扣具上的 C。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，LV26807 安全带释放。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全带、LV26807＋怎么松、解开、释放件C｜图 LV26807 的 C 是安全带扣释放件。解带时按压扣具上的 C。
 
-## KB-JD-2025R-OMTR153282-K5-P084-008｜2025R K5 固定式防翻保护结构下也须佩戴安全带
+## KB-JD-2025R-OMTR153282-K5-P084-008｜2025R 固定式防翻保护结构下也须佩戴安全带
 
 - 手册要点：驾驶配有固定式防翻保护结构的机器须一直使用安全带；可折叠式防翻保护架直立时的要求见原册通用安全段。
 - 图表查值：固定式、不可折叠＋防翻架、ROPS＋安全带｜驾驶配有固定式防翻保护结构的机器须一直使用安全带；可折叠式防翻保护架直立时的要求见原册通用安全段。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，UP00731,000007D 防翻与安全带。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜固定式、不可折叠＋防翻架、ROPS＋安全带｜驾驶配有固定式防翻保护结构的机器须一直使用安全带；可折叠式防翻保护架直立时的要求见原册通用安全段。
 
-## KB-JD-2025R-OMTR153282-K5-P084-009｜2025R K5 机器倾翻时不得跳离驾驶位
+## KB-JD-2025R-OMTR153282-K5-P084-009｜2025R 机器倾翻时不得跳离驾驶位
 
 - 手册要点：原厂安全带说明警告，机器发生倾翻时不得跳离机器。
 - 图表查值：侧翻、倾翻、翻车＋跳车、跳离｜原厂安全带说明警告，机器发生倾翻时不得跳离机器。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第84页，印刷第90-1页，UP00731,000007D 倾翻。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第68页，印刷第90-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜侧翻、倾翻、翻车＋跳车、跳离｜原厂安全带说明警告，机器发生倾翻时不得跳离机器。
 
 ## KB-JD-2025R-OMTR153282-K5-P085-001｜2025R K5 折叠防翻架前取下横梁两侧 A 和 B 两种销
 
@@ -12334,446 +13033,640 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第87页，印刷第90-4页，LV30537 选装后雨刷启停 A。
 
-## KB-JD-2025R-OMTR153282-K5-P088-001｜2025R K5 拖拉机上下载运拖车时特别谨慎
+## KB-JD-2025R-OMTR153282-K5-P088-001｜2025R 拖拉机上下载运拖车时特别谨慎
 
 - 手册要点：原厂要求机器上下推车或卡车时特别小心，运输优先用适合机器重量的重型拖车，并核对运输车辆及当地法规要求。
 - 图表查值：装卸拖车、运输拖板、平板运输＋谨慎、重型拖车｜原厂要求机器上下推车或卡车时特别小心，运输优先用适合机器重量的重型拖车，并核对运输车辆及当地法规要求。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，KN52281,1003ECB 拖板装卸。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜装卸拖车、运输拖板、平板运输＋谨慎、重型拖车｜原厂要求机器上下推车或卡车时特别小心，运输优先用适合机器重量的重型拖车，并核对运输车辆及当地法规要求。
 
-## KB-JD-2025R-OMTR153282-K5-P088-002｜2025R K5 平板运输时车罩开启方向朝拖车尾部
+## KB-JD-2025R-OMTR153282-K5-P088-002｜2025R 平板运输时车罩开启方向朝拖车尾部
 
 - 手册要点：上拖车时安排拖拉机朝向，使机器罩盖从拖车尾侧开启，以减少迎风掀开罩盖的风险。
 - 图表查值：平板运输、拖车装载＋方向、车罩朝向、拖车尾｜上拖车时安排拖拉机朝向，使机器罩盖从拖车尾侧开启，以减少迎风掀开罩盖的风险。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，KN52281,1003ECB 拖车方向。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜平板运输、拖车装载＋方向、车罩朝向、拖车尾｜上拖车时安排拖拉机朝向，使机器罩盖从拖车尾侧开启，以减少迎风掀开罩盖的风险。
 
-## KB-JD-2025R-OMTR153282-K5-P088-003｜2025R K5 拖车运输前用机罩锁扣或无锁时用绑带约束
+## KB-JD-2025R-OMTR153282-K5-P088-003｜2025R 拖车运输前用机罩锁扣或无锁时用绑带约束
 
 - 手册要点：高速拖车运输可能掀起甚至吹脱机罩。装运前先用原有机罩锁或扣锁紧；未设置锁扣时用绑带固定机罩。
 - 图表查值：拖车运输、平板运输＋机罩、发动机罩、绑带｜高速拖车运输可能掀起甚至吹脱机罩。装运前先用原有机罩锁或扣锁紧；未设置锁扣时用绑带固定机罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，KN52281,1003ECB 机罩锁固。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖车运输、平板运输＋机罩、发动机罩、绑带｜高速拖车运输可能掀起甚至吹脱机罩。装运前先用原有机罩锁或扣锁紧；未设置锁扣时用绑带固定机罩。
 
-## KB-JD-2025R-OMTR153282-K5-P088-004｜2025R K5 登上载运拖车后把附件降到台面再安全停车
+## KB-JD-2025R-OMTR153282-K5-P088-004｜2025R 登上载运拖车后把附件降到台面再安全停车
 
 - 手册要点：原书所列序列为将附件降放拖车台面，锁驻车制动，停机并拔钥匙；若配燃油关断阀，再关闭该阀。
 - 图表查值：拖车运输、拖车台面、平板运输＋附件降放、驻车、熄火、关油｜原书所列序列为将附件降放拖车台面，锁驻车制动，停机并拔钥匙；若配燃油关断阀，再关闭该阀。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，KN52281,1003ECB 拖车停车和附件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖车运输、拖车台面、平板运输＋附件降放、驻车、熄火、关油｜原书所列序列为将附件降放拖车台面，锁驻车制动，停机并拔钥匙；若配燃油关断阀，再关闭该阀。
 
-## KB-JD-2025R-OMTR153282-K5-P088-005｜2025R K5 由拖车载运时移除或遮盖所载拖拉机的 SMV 标牌
+## KB-JD-2025R-OMTR153282-K5-P088-005｜2025R 由拖车载运时移除或遮盖所载拖拉机的 SMV 标牌
 
 - 手册要点：拖拉机由拖车载运时，原书要求遮住或取下所载车辆的慢速车辆 SMV 标志。拖车继续按法规配示警牌与灯。拖拉机自己在道路上运行适用另一项显示要求。
 - 图表查值：由拖车运输、平板载运＋慢速标志、SMV、遮盖｜拖拉机由拖车载运时，原书要求遮住或取下所载车辆的慢速车辆 SMV 标志。拖车继续按法规配示警牌与灯。拖拉机自己在道路上运行适用另一项显示要求。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，KN52281,1003ECB 遮盖慢速标牌。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜由拖车运输、平板载运＋慢速标志、SMV、遮盖｜拖拉机由拖车载运时，原书要求遮住或取下所载车辆的慢速车辆 SMV 标志。拖车继续按法规配示警牌与灯。拖拉机自己在道路上运行适用另一项显示要求。
 
-## KB-JD-2025R-OMTR153282-K5-P088-006｜2025R K5 载运拖拉机的前后绑缚件都向下并向外
+## KB-JD-2025R-OMTR153282-K5-P088-006｜2025R 载运拖拉机的前后绑缚件都向下并向外
 
 - 手册要点：用重型绑带、链条或钢缆把拖拉机固定于拖车，前后系固件的方向都要由机器向下并向外。
 - 图表查值：拖车运输、平板运输＋系固、绑带方向、链条方向、向外｜用重型绑带、链条或钢缆把拖拉机固定于拖车，前后系固件的方向都要由机器向下并向外。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，KN52281,1003ECB 系固方向。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖车运输、平板运输＋系固、绑带方向、链条方向、向外｜用重型绑带、链条或钢缆把拖拉机固定于拖车，前后系固件的方向都要由机器向下并向外。
 
-## KB-JD-2025R-OMTR153282-K5-P088-007｜2025R K5 自行公路行驶时慢速标牌和警示灯须清楚可见
+## KB-JD-2025R-OMTR153282-K5-P088-007｜2025R 自行公路行驶时慢速标牌和警示灯须清楚可见
 
 - 手册要点：保持慢速车辆标志及警示灯清洁可见。被后挂或拖载机具遮挡时，按法规在机具上增设对应 SMV 标牌和警示灯。
 - 图表查值：公路行驶、自己上路＋慢速标志、SMV、挡住、警示灯｜保持慢速车辆标志及警示灯清洁可见。被后挂或拖载机具遮挡时，按法规在机具上增设对应 SMV 标牌和警示灯。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，JZ81662,0000FC8 公路慢速牌与警示灯。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜公路行驶、自己上路＋慢速标志、SMV、挡住、警示灯｜保持慢速车辆标志及警示灯清洁可见。被后挂或拖载机具遮挡时，按法规在机具上增设对应 SMV 标牌和警示灯。
 
-## KB-JD-2025R-OMTR153282-K5-P088-008｜2025R K5 公路行驶用警示灯和前照灯并遵照当地法规
+## KB-JD-2025R-OMTR153282-K5-P088-008｜2025R 公路行驶用警示灯和前照灯并遵照当地法规
 
 - 手册要点：原书推荐使用警示灯和转向信号；行驶时打开警示灯和前照灯，法规禁止的情况服从法规。加装灯光套件可查原厂经销商。
 - 图表查值：道路运输、公路行驶＋前照灯、转向灯、按法规｜原书推荐使用警示灯和转向信号；行驶时打开警示灯和前照灯，法规禁止的情况服从法规。加装灯光套件可查原厂经销商。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，JZ81662,0000FC8 公路灯光。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜道路运输、公路行驶＋前照灯、转向灯、按法规｜原书推荐使用警示灯和转向信号；行驶时打开警示灯和前照灯，法规禁止的情况服从法规。加装灯光套件可查原厂经销商。
 
-## KB-JD-2025R-OMTR153282-K5-P088-009｜2025R K5 后挂重机具时坡地颠簸和急弯应降速
+## KB-JD-2025R-OMTR153282-K5-P088-009｜2025R 后挂重机具时坡地颠簸和急弯应降速
 
 - 手册要点：保持能控制车辆的速度；山坡、不平地面和急转弯应减速，后挂重型机具时尤其如此。牵引速度还要查机具原厂说明书。
 - 图表查值：公路行驶、道路运输＋坡道、颠簸、急转、后挂重｜保持能控制车辆的速度；山坡、不平地面和急转弯应减速，后挂重型机具时尤其如此。牵引速度还要查机具原厂说明书。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，JZ81662,0000FC8 公路速度条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜公路行驶、道路运输＋坡道、颠簸、急转、后挂重｜保持能控制车辆的速度；山坡、不平地面和急转弯应减速，后挂重型机具时尤其如此。牵引速度还要查机具原厂说明书。
 
-## KB-JD-2025R-OMTR153282-K5-P088-010｜2025R K5 公路运输可按原厂允许位置调整后轮距求稳
+## KB-JD-2025R-OMTR153282-K5-P088-010｜2025R 公路运输可按原厂允许位置调整后轮距求稳
 
 - 手册要点：公路运输安全段提出，调整两后轮的轮距位置以获得稳定性。允许的胎轮配装与轮距值仍依该原厂对应规格及实车。
 - 图表查值：公路运输、道路运输＋后轮距、稳定性｜公路运输安全段提出，调整两后轮的轮距位置以获得稳定性。允许的胎轮配装与轮距值仍依该原厂对应规格及实车。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，JZ81662,0000FC8 调整后轮距。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜公路运输、道路运输＋后轮距、稳定性｜公路运输安全段提出，调整两后轮的轮距位置以获得稳定性。允许的胎轮配装与轮距值仍依该原厂对应规格及实车。
 
-## KB-JD-2025R-OMTR153282-K5-P088-011｜2025R K5 公路行驶时为减少轮胎磨损按原书退出 MFWD
+## KB-JD-2025R-OMTR153282-K5-P088-011｜2025R 公路行驶时为减少轮胎磨损按原书退出 MFWD
 
 - 手册要点：此节要求装有机械前驱的拖拉机在道路运输时退出 MFWD，以减少轮胎磨损。
 - 图表查值：公路运输、公路行驶＋MFWD、机械前驱、磨胎｜此节要求装有机械前驱的拖拉机在道路运输时退出 MFWD，以减少轮胎磨损。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，JZ81662,0000FC8 道路 MFWD。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜公路运输、公路行驶＋MFWD、机械前驱、磨胎｜此节要求装有机械前驱的拖拉机在道路运输时退出 MFWD，以减少轮胎磨损。
 
-## KB-JD-2025R-OMTR153282-K5-P088-012｜2025R K5 推动或拖移拖拉机整机限短距离且最高 10 km/h
+## KB-JD-2025R-OMTR153282-K5-P088-012｜2025R 推动或拖移拖拉机整机限短距离且最高 10 km/h
 
 - 手册要点：拖拉机本身被牵引时，原厂最高速度为 10 km/h（6 mph），推移或拖移只限短距离；在可行条件下由人员操作被拖车辆的转向和制动。
 - 图表查值：拖拉机被拖、被牵引、推车拖车、拖移整机＋时速、上限、速度、距离｜拖拉机本身被牵引时，原厂最高速度为 10 km/h（6 mph），推移或拖移只限短距离；在可行条件下由人员操作被拖车辆的转向和制动。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，UP00731,00002BB 被拖整机速度。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖拉机被拖、被牵引、推车拖车、拖移整机＋时速、上限、速度、距离｜拖拉机本身被牵引时，原厂最高速度为 10 km/h（6 mph），推移或拖移只限短距离；在可行条件下由人员操作被拖车辆的转向和制动。
 
-## KB-JD-2025R-OMTR153282-K5-P088-013｜2025R K5 被拖移整机原厂要求退出 PTO、差速锁及机械前驱
+## KB-JD-2025R-OMTR153282-K5-P088-013｜2025R 被拖移整机原厂要求退出 PTO、差速锁及机械前驱
 
 - 手册要点：原厂推拖整机步骤依次为 PTO 开关置退出位、退出差速锁、解除驻车制动、范围换挡杆置 N 空挡、退出 MFWD。实施须按原厂安全拖移方案确保车辆受控。
 - 图表查值：拖移整机、被拖、拖拉机被拖＋挡位、预置、差速锁、机械前驱、PTO｜原厂推拖整机步骤依次为 PTO 开关置退出位、退出差速锁、解除驻车制动、范围换挡杆置 N 空挡、退出 MFWD。实施须按原厂安全拖移方案确保车辆受控。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，UP00731,00002BB 被拖整机预置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖移整机、被拖、拖拉机被拖＋挡位、预置、差速锁、机械前驱、PTO｜原厂推拖整机步骤依次为 PTO 开关置退出位、退出差速锁、解除驻车制动、范围换挡杆置 N 空挡、退出 MFWD。实施须按原厂安全拖移方案确保车辆受控。
 
-## KB-JD-2025R-OMTR153282-K5-P088-014｜2025R K5 拖载制动距离随车速载重及坡道条件增大
+## KB-JD-2025R-OMTR153282-K5-P088-014｜2025R 拖载制动距离随车速载重及坡道条件增大
 
 - 手册要点：运输章节要求按设备和所载荷物的合重评估牵引制动能力；较高速度、较大被牵引载荷和坡道都会增加停车距离，过重或过快可能失控。
 - 图表查值：拖载、拖挂、牵引载荷＋停车距离、制动距离、坡度｜运输章节要求按设备和所载荷物的合重评估牵引制动能力；较高速度、较大被牵引载荷和坡道都会增加停车距离，过重或过快可能失控。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第88页，印刷第100-1页，KN52281,1003ECD 拖载停车距离。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第70页，印刷第100-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖载、拖挂、牵引载荷＋停车距离、制动距离、坡度｜运输章节要求按设备和所载荷物的合重评估牵引制动能力；较高速度、较大被牵引载荷和坡道都会增加停车距离，过重或过快可能失控。
 
-## KB-JD-2025R-OMTR153282-K5-P089-002｜2025R K5 无制动被牵引设备不得超过拖拉机重的 1.5 倍
+## KB-JD-2025R-OMTR153282-K5-P089-002｜2025R 无制动被牵引设备不得超过拖拉机重的 1.5 倍
 
 - 手册要点：原厂对无制动拖挂设备的载重比上限为拖拉机重量的 1.5 倍，按设备及装载的总重核对，并同时符合速度限制。
 - 图表查值：无制动、没有制动、无刹车＋牵引、拖挂、被拖设备＋重量、倍数、载荷｜原厂对无制动拖挂设备的载重比上限为拖拉机重量的 1.5 倍，按设备及装载的总重核对，并同时符合速度限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003ECD 无制动牵引重量。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜无制动、没有制动、无刹车＋牵引、拖挂、被拖设备＋重量、倍数、载荷｜原厂对无制动拖挂设备的载重比上限为拖拉机重量的 1.5 倍，按设备及装载的总重核对，并同时符合速度限制。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜无制动、没有制动、无刹车＋牵引、拖挂、被拖设备＋重量、倍数、载荷｜原厂对无制动拖挂设备的载重比上限为拖拉机重量的 1.5 倍，按设备及装载的总重核对，并同时符合速度限制。
 
-## KB-JD-2025R-OMTR153282-K5-P089-003｜2025R K5 有制动被牵引设备推荐道路最高 40 km/h
+## KB-JD-2025R-OMTR153282-K5-P089-003｜2025R 有制动被牵引设备推荐道路最高 40 km/h
 
 - 手册要点：牵引有制动设备时，原书推荐最高 40 km/h（25 mph），并遵从更低的当地上限。同册第 21 物理页另要求厂家指定的机具限速。载荷仍需满足对应重量比和整机额定。
 - 图表查值：有制动、带制动、装有制动、配有制动、有刹车＋牵引、拖挂、被拖设备＋最高速度、限速、时速｜牵引有制动设备时，原书推荐最高 40 km/h（25 mph），并遵从更低的当地上限。同册第 21 物理页另要求厂家指定的机具限速。载荷仍需满足对应重量比和整机额定。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003ECD 有制动牵引速度及道路限值。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜有制动、带制动、装有制动、配有制动、有刹车＋牵引、拖挂、被拖设备＋最高速度、限速、时速｜牵引有制动设备时，原书推荐最高 40 km/h（25 mph），并遵从更低的当地上限。同册第 21 物理页另要求厂家指定的机具限速。载荷仍需满足对应重量比和整机额定。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜有制动、带制动、装有制动、配有制动、有刹车＋牵引、拖挂、被拖设备＋最高速度、限速、时速｜牵引有制动设备时，原书推荐最高 40 km/h（25 mph），并遵从更低的当地上限。同册第 21 物理页另要求厂家指定的机具限速。载荷仍需满足对应重量比和整机额定。
 
-## KB-JD-2025R-OMTR153282-K5-P089-004｜2025R K5 有制动被牵引设备不得超过拖拉机重的 4.5 倍
+## KB-JD-2025R-OMTR153282-K5-P089-004｜2025R 有制动被牵引设备不得超过拖拉机重的 4.5 倍
 
 - 手册要点：原厂对有制动拖挂设备的重量比上限为机器重量的 4.5 倍，按设备与装载总重核对，并符合速度、坡度、地面条件。
 - 图表查值：有制动、带制动、装有制动、配有制动、有刹车＋牵引、拖挂、被拖设备＋重量、倍数、载荷｜原厂对有制动拖挂设备的重量比上限为机器重量的 4.5 倍，按设备与装载总重核对，并符合速度、坡度、地面条件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003ECD 有制动牵引重量。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜有制动、带制动、装有制动、配有制动、有刹车＋牵引、拖挂、被拖设备＋重量、倍数、载荷｜原厂对有制动拖挂设备的重量比上限为机器重量的 4.5 倍，按设备与装载总重核对，并符合速度、坡度、地面条件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜有制动、带制动、装有制动、配有制动、有刹车＋牵引、拖挂、被拖设备＋重量、倍数、载荷｜原厂对有制动拖挂设备的重量比上限为机器重量的 4.5 倍，按设备与装载总重核对，并符合速度、坡度、地面条件。
 
-## KB-JD-2025R-OMTR153282-K5-P089-005｜2025R K5 拖载接近或超过重量限制先校核减载与牵引机能力
+## KB-JD-2025R-OMTR153282-K5-P089-005｜2025R 拖载接近或超过重量限制先校核减载与牵引机能力
 
 - 手册要点：原书要求不得超出对应重量比；可在原厂配重上限内配重、减轻载荷或改用具备足够牵引和制动能力的设备，并在差路面、转弯及坡地加倍谨慎。
 - 图表查值：拖挂、拖载、牵引载荷＋超重、减载、较重牵引机｜原书要求不得超出对应重量比；可在原厂配重上限内配重、减轻载荷或改用具备足够牵引和制动能力的设备，并在差路面、转弯及坡地加倍谨慎。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003ECD 超重处置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖挂、拖载、牵引载荷＋超重、减载、较重牵引机｜原书要求不得超出对应重量比；可在原厂配重上限内配重、减轻载荷或改用具备足够牵引和制动能力的设备，并在差路面、转弯及坡地加倍谨慎。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜拖挂、拖载、牵引载荷＋超重、减载、较重牵引机｜原书要求不得超出对应重量比；可在原厂配重上限内配重、减轻载荷或改用具备足够牵引和制动能力的设备，并在差路面、转弯及坡地加倍谨慎。
 
-## KB-JD-2025R-OMTR153282-K5-P089-006｜2025R K5 拖载下坡之前预选无需依靠脚制动控速的低挡
+## KB-JD-2025R-OMTR153282-K5-P089-006｜2025R 拖载下坡之前预选无需依靠脚制动控速的低挡
 
 - 手册要点：拖载下坡之前选择足够低的挡位，使拖拉机与安装机具可以控制行驶速度，无需以脚制动持续制动来控制坡道车速。
 - 图表查值：拖载下坡、牵引下坡＋低挡、预选、下坡前｜拖载下坡之前选择足够低的挡位，使拖拉机与安装机具可以控制行驶速度，无需以脚制动持续制动来控制坡道车速。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003ECD 拖载下坡预选挡。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜拖载下坡、牵引下坡＋低挡、预选、下坡前｜拖载下坡之前选择足够低的挡位，使拖拉机与安装机具可以控制行驶速度，无需以脚制动持续制动来控制坡道车速。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜拖载下坡、牵引下坡＋低挡、预选、下坡前｜拖载下坡之前选择足够低的挡位，使拖拉机与安装机具可以控制行驶速度，无需以脚制动持续制动来控制坡道车速。
 
-## KB-JD-2025R-OMTR153282-K5-P089-007｜2025R K5 拖载防脱链绕后牵引连接板 A 且闲置收存
+## KB-JD-2025R-OMTR153282-K5-P089-007｜2025R 拖载防脱链绕后牵引连接板 A 且闲置收存
 
 - 手册要点：原厂图 LV26747 的 A 是后牵引连接板，图示防脱安全链绕 A 固定；不用时取下收存。原厂另列下拉杆横梁连接工况，按所用牵引方案核对锚点。
 - 图表查值：安全链、防脱链、LV26747＋绕板、连接板A、闲置、收存｜原厂图 LV26747 的 A 是后牵引连接板，图示防脱安全链绕 A 固定；不用时取下收存。原厂另列下拉杆横梁连接工况，按所用牵引方案核对锚点。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，LV26747 安全链绕板与闲置收存。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全链、防脱链、LV26747＋绕板、连接板A、闲置、收存｜原厂图 LV26747 的 A 是后牵引连接板，图示防脱安全链绕 A 固定；不用时取下收存。原厂另列下拉杆横梁连接工况，按所用牵引方案核对锚点。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜安全链、防脱链、LV26747＋绕板、连接板A、闲置、收存｜原厂图 LV26747 的 A 是后牵引连接板，图示防脱安全链绕 A 固定；不用时取下收存。原厂另列下拉杆横梁连接工况，按所用牵引方案核对锚点。
 
-## KB-JD-2025R-OMTR153282-K5-P089-008｜2025R K5 拖载防脱链额定强度要核到超过载荷总重
+## KB-JD-2025R-OMTR153282-K5-P089-008｜2025R 拖载防脱链额定强度要核到超过载荷总重
 
 - 手册要点：牵引操作段明确要求防脱链额定强度大于被拖载荷总重量；第20页通用安全段表述为至少等于。选链时以当前牵引专章更严的原文为准。
 - 图表查值：安全链、防脱链＋额定强度、高于总重、牵引专章｜牵引操作段明确要求防脱链额定强度大于被拖载荷总重量；第20页通用安全段表述为至少等于。选链时以当前牵引专章更严的原文为准。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，UP00731,00000C8 安全链额定要求。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全链、防脱链＋额定强度、高于总重、牵引专章｜牵引操作段明确要求防脱链额定强度大于被拖载荷总重量；第20页通用安全段表述为至少等于。选链时以当前牵引专章更严的原文为准。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜安全链、防脱链＋额定强度、高于总重、牵引专章｜牵引操作段明确要求防脱链额定强度大于被拖载荷总重量；第20页通用安全段表述为至少等于。选链时以当前牵引专章更严的原文为准。
 
-## KB-JD-2025R-OMTR153282-K5-P089-009｜2025R K5 防脱链链节或接头断裂拉长损坏时应处理
+## KB-JD-2025R-OMTR153282-K5-P089-009｜2025R 防脱链链节或接头断裂拉长损坏时应处理
 
 - 手册要点：原书要求对任一链节或配件断裂、拉伸变形或损坏的防脱链维修或更换；使用时满足制造商额定与完好条件。
 - 图表查值：安全链、防脱链＋拉长、链节断裂、配件损坏｜原书要求对任一链节或配件断裂、拉伸变形或损坏的防脱链维修或更换；使用时满足制造商额定与完好条件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，UP00731,00000C8 安全链损坏判据。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜安全链、防脱链＋拉长、链节断裂、配件损坏｜原书要求对任一链节或配件断裂、拉伸变形或损坏的防脱链维修或更换；使用时满足制造商额定与完好条件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜安全链、防脱链＋拉长、链节断裂、配件损坏｜原书要求对任一链节或配件断裂、拉伸变形或损坏的防脱链维修或更换；使用时满足制造商额定与完好条件。
 
-## KB-JD-2025R-OMTR153282-K5-P089-010｜2025R K5 燃油在箱内且蒸气可接触火源时禁止存入建筑
+## KB-JD-2025R-OMTR153282-K5-P089-010｜2025R 燃油在箱内且蒸气可接触火源时禁止存入建筑
 
 - 手册要点：燃油蒸气可燃且可爆，燃油在箱内而可能有蒸气接触明火或火花的建筑，禁止存入车辆。
 - 图表查值：储存、存放、封存＋燃油蒸气、明火、火花｜燃油蒸气可燃且可爆，燃油在箱内而可能有蒸气接触明火或火花的建筑，禁止存入车辆。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003F62 储存燃油蒸气。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜储存、存放、封存＋燃油蒸气、明火、火花｜燃油蒸气可燃且可爆，燃油在箱内而可能有蒸气接触明火或火花的建筑，禁止存入车辆。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜储存、存放、封存＋燃油蒸气、明火、火花｜燃油蒸气可燃且可爆，燃油在箱内而可能有蒸气接触明火或火花的建筑，禁止存入车辆。
 
-## KB-JD-2025R-OMTR153282-K5-P089-011｜2025R K5 入库时仅短时运行并在封闭存放前等发动机冷却
+## KB-JD-2025R-OMTR153282-K5-P089-011｜2025R 入库时仅短时运行并在封闭存放前等发动机冷却
 
 - 手册要点：原书强调废气含一氧化碳，发动机只运转至完成出入库所需；进封闭处存放前，应让发动机冷却。
 - 图表查值：封闭入库、存放、储存＋一氧化碳、冷却、短时运行｜原书强调废气含一氧化碳，发动机只运转至完成出入库所需；进封闭处存放前，应让发动机冷却。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003F62 储存一氧化碳与发动机冷却。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封闭入库、存放、储存＋一氧化碳、冷却、短时运行｜原书强调废气含一氧化碳，发动机只运转至完成出入库所需；进封闭处存放前，应让发动机冷却。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜封闭入库、存放、储存＋一氧化碳、冷却、短时运行｜原书强调废气含一氧化碳，发动机只运转至完成出入库所需；进封闭处存放前，应让发动机冷却。
 
-## KB-JD-2025R-OMTR153282-K5-P089-012｜2025R K5 停放准备要先处理磨损件和松动紧固件
+## KB-JD-2025R-OMTR153282-K5-P089-012｜2025R 停放准备要先处理磨损件和松动紧固件
 
 - 手册要点：入库存放前修理磨损或损坏零件，必要时更换，并按原厂要求紧固松动紧固件。
 - 图表查值：入库准备、封存准备＋磨损件、紧固件、松动｜入库存放前修理磨损或损坏零件，必要时更换，并按原厂要求紧固松动紧固件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003F63 储存磨损件与五金。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜入库准备、封存准备＋磨损件、紧固件、松动｜入库存放前修理磨损或损坏零件，必要时更换，并按原厂要求紧固松动紧固件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜入库准备、封存准备＋磨损件、紧固件、松动｜入库存放前修理磨损或损坏零件，必要时更换，并按原厂要求紧固松动紧固件。
 
-## KB-JD-2025R-OMTR153282-K5-P089-013｜2025R K5 封存前修补金属划伤并清洗及打蜡
+## KB-JD-2025R-OMTR153282-K5-P089-013｜2025R 封存前修补金属划伤并清洗及打蜡
 
 - 手册要点：备存时修补划伤或缺损的金属面，清洗机器，并给金属及塑料表面打蜡。
 - 图表查值：入库准备、封存准备＋车身、金属划伤、打蜡｜备存时修补划伤或缺损的金属面，清洗机器，并给金属及塑料表面打蜡。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003F63 储存车身防锈。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜入库准备、封存准备＋车身、金属划伤、打蜡｜备存时修补划伤或缺损的金属面，清洗机器，并给金属及塑料表面打蜡。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜入库准备、封存准备＋车身、金属划伤、打蜡｜备存时修补划伤或缺损的金属面，清洗机器，并给金属及塑料表面打蜡。
 
-## KB-JD-2025R-OMTR153282-K5-P089-014｜2025R K5 清洗后按原厂备存段让皮带滑轮干燥五分钟
+## KB-JD-2025R-OMTR153282-K5-P089-014｜2025R 清洗后按原厂备存段让皮带滑轮干燥五分钟
 
 - 手册要点：原厂要求为干燥皮带和滑轮安全运行机器 5 分钟。避免接触转动件，并遵守存放场所通风条件。
 - 图表查值：储存、存放、封存＋皮带、滑轮＋干燥、五分钟、几分钟｜原厂要求为干燥皮带和滑轮安全运行机器 5 分钟。避免接触转动件，并遵守存放场所通风条件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003F63 储存皮带和滑轮干燥。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜储存、存放、封存＋皮带、滑轮＋干燥、五分钟、几分钟｜原厂要求为干燥皮带和滑轮安全运行机器 5 分钟。避免接触转动件，并遵守存放场所通风条件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜储存、存放、封存＋皮带、滑轮＋干燥、五分钟、几分钟｜原厂要求为干燥皮带和滑轮安全运行机器 5 分钟。避免接触转动件，并遵守存放场所通风条件。
 
-## KB-JD-2025R-OMTR153282-K5-P089-015｜2025R K5 备存时在枢轴和磨损点涂薄机油并润滑油脂点
+## KB-JD-2025R-OMTR153282-K5-P089-015｜2025R 备存时在枢轴和磨损点涂薄机油并润滑油脂点
 
 - 手册要点：原书为防锈要求给枢轴与磨损点涂一薄层发动机油，并给原有油脂润滑点润滑。
 - 图表查值：入库准备、封存准备＋枢轴、磨损点、润滑脂｜原书为防锈要求给枢轴与磨损点涂一薄层发动机油，并给原有油脂润滑点润滑。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003F63 储存润滑防锈。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜入库准备、封存准备＋枢轴、磨损点、润滑脂｜原书为防锈要求给枢轴与磨损点涂一薄层发动机油，并给原有油脂润滑点润滑。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜入库准备、封存准备＋枢轴、磨损点、润滑脂｜原书为防锈要求给枢轴与磨损点涂一薄层发动机油，并给原有油脂润滑点润滑。
 
-## KB-JD-2025R-OMTR153282-K5-P089-016｜2025R K5 封存入库前应检查胎压
+## KB-JD-2025R-OMTR153282-K5-P089-016｜2025R 封存入库前应检查胎压
 
 - 手册要点：原厂入库准备清单末项为检查轮胎气压。允许的指定压力要查整机轮胎表及实际胎型。
 - 图表查值：入库前、封存准备＋胎压、轮胎气压｜原厂入库准备清单末项为检查轮胎气压。允许的指定压力要查整机轮胎表及实际胎型。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第89页，印刷第100-2页，KN52281,1003F63 备存轮胎压力。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第71页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜入库前、封存准备＋胎压、轮胎气压｜原厂入库准备清单末项为检查轮胎气压。允许的指定压力要查整机轮胎表及实际胎型。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第75页，印刷第100-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜入库前、封存准备＋胎压、轮胎气压｜原厂入库准备清单末项为检查轮胎气压。允许的指定压力要查整机轮胎表及实际胎型。
 
-## KB-JD-2025R-OMTR153282-K5-P090-001｜2025R K5 已使用稳定处理燃油时封存前用同类处理燃油加满油箱
+## KB-JD-2025R-OMTR153282-K5-P090-001｜2025R 已使用稳定处理燃油时封存前用同类处理燃油加满油箱
 
 - 手册要点：若机器此前一直采用经稳定剂处理的燃油，就补充这类处理燃油至油箱满。原厂解释，加满可减少箱内空气，减缓燃油劣化。
 - 图表查值：封存、存放＋已用稳定剂、已稳定燃油＋油箱、补满｜若机器此前一直采用经稳定剂处理的燃油，就补充这类处理燃油至油箱满。原厂解释，加满可减少箱内空气，减缓燃油劣化。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 已稳定燃油。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、存放＋已用稳定剂、已稳定燃油＋油箱、补满｜若机器此前一直采用经稳定剂处理的燃油，就补充这类处理燃油至油箱满。原厂解释，加满可减少箱内空气，减缓燃油劣化。
 
-## KB-JD-2025R-OMTR153282-K5-P090-002｜2025R K5 未使用稳定燃油时原厂封存流程先在通风处安全停车
+## KB-JD-2025R-OMTR153282-K5-P090-002｜2025R 未使用稳定燃油时原厂封存流程先在通风处安全停车
 
 - 手册要点：原厂在未使用稳定燃油的流程中要求先在通风处安全停车，季节封存前尽量少留未处理燃油，按手册安全操作让原有燃油耗尽后将钥匙置 OFF，再进入新燃油处理步骤。
 - 图表查值：封存、存放＋未用稳定剂、未稳定燃油＋原有燃油、先做、通风｜原厂在未使用稳定燃油的流程中要求先在通风处安全停车，季节封存前尽量少留未处理燃油，按手册安全操作让原有燃油耗尽后将钥匙置 OFF，再进入新燃油处理步骤。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 未稳定燃油停车和开关。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、存放＋未用稳定剂、未稳定燃油＋原有燃油、先做、通风｜原厂在未使用稳定燃油的流程中要求先在通风处安全停车，季节封存前尽量少留未处理燃油，按手册安全操作让原有燃油耗尽后将钥匙置 OFF，再进入新燃油处理步骤。
 
-## KB-JD-2025R-OMTR153282-K5-P090-003｜2025R K5 新燃油和稳定剂在单独容器按产品说明混配
+## KB-JD-2025R-OMTR153282-K5-P090-003｜2025R 新燃油和稳定剂在单独容器按产品说明混配
 
 - 手册要点：原厂要求使用新鲜燃油，在单独容器中按稳定剂说明混配，随后把处理后的燃油加至满箱。陈旧燃油可能形成沉积并堵塞喷油元件。
 - 图表查值：封存、存放＋燃油稳定剂、燃油调理剂＋混合、混配｜原厂要求使用新鲜燃油，在单独容器中按稳定剂说明混配，随后把处理后的燃油加至满箱。陈旧燃油可能形成沉积并堵塞喷油元件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 稳定燃油混配。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、存放＋燃油稳定剂、燃油调理剂＋混合、混配｜原厂要求使用新鲜燃油，在单独容器中按稳定剂说明混配，随后把处理后的燃油加至满箱。陈旧燃油可能形成沉积并堵塞喷油元件。
 
-## KB-JD-2025R-OMTR153282-K5-P090-004｜2025R K5 补入稳定处理燃油后短时运行让混合油循环
+## KB-JD-2025R-OMTR153282-K5-P090-004｜2025R 补入稳定处理燃油后短时运行让混合油循环
 
 - 手册要点：加注经稳定剂处理的燃油后，原书要求在通风安全工况让发动机运转数分钟，使处理燃油循环过整个燃油系统，然后把钥匙转至 OFF。
 - 图表查值：封存、存放＋稳定燃油、混合油＋循环、运转几分钟｜加注经稳定剂处理的燃油后，原书要求在通风安全工况让发动机运转数分钟，使处理燃油循环过整个燃油系统，然后把钥匙转至 OFF。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 稳定燃油循环。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、存放＋稳定燃油、混合油＋循环、运转几分钟｜加注经稳定剂处理的燃油后，原书要求在通风安全工况让发动机运转数分钟，使处理燃油循环过整个燃油系统，然后把钥匙转至 OFF。
 
-## KB-JD-2025R-OMTR153282-K5-P090-005｜2025R K5 车辆超过 60 天不用时按发动机封存程序
+## KB-JD-2025R-OMTR153282-K5-P090-005｜2025R 车辆超过 60 天不用时按发动机封存程序
 
 - 手册要点：本原厂发动机储存段规定，预期车辆停用超过 60 天时，按这个发动机封存程序处理。
 - 图表查值：发动机封存、发动机储存＋多久、期限、六十天、60天｜本原厂发动机储存段规定，预期车辆停用超过 60 天时，按这个发动机封存程序处理。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 超 60 天发动机储存。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发动机封存、发动机储存＋多久、期限、六十天、60天｜本原厂发动机储存段规定，预期车辆停用超过 60 天时，按这个发动机封存程序处理。
 
-## KB-JD-2025R-OMTR153282-K5-P090-006｜2025R K5 发动机封存准备中的机油和滤芯在发动机仍暖时更换
+## KB-JD-2025R-OMTR153282-K5-P090-006｜2025R 发动机封存准备中的机油和滤芯在发动机仍暖时更换
 
 - 手册要点：原厂封存程序第一项是在发动机温热时更换机油及滤芯。维修仍需按停车、作业防护及温度条件核对。
 - 图表查值：封存、储存＋机油、滤芯＋暖机、温热、换油｜原厂封存程序第一项是在发动机温热时更换机油及滤芯。维修仍需按停车、作业防护及温度条件核对。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 封存暖机换油。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、储存＋机油、滤芯＋暖机、温热、换油｜原厂封存程序第一项是在发动机温热时更换机油及滤芯。维修仍需按停车、作业防护及温度条件核对。
 
-## KB-JD-2025R-OMTR153282-K5-P090-007｜2025R K5 封存时清理进气网和动力舱并按需保养空滤
+## KB-JD-2025R-OMTR153282-K5-P090-007｜2025R 封存时清理进气网和动力舱并按需保养空滤
 
 - 手册要点：原厂发动机封存程序要求按需保养空滤，清除进气滤网杂物，清洁发动机和发动机舱。
 - 图表查值：封存、储存＋空滤、空气滤清器、进气滤网、动力舱｜原厂发动机封存程序要求按需保养空滤，清除进气滤网杂物，清洁发动机和发动机舱。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 封存进气和动力舱。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、储存＋空滤、空气滤清器、进气滤网、动力舱｜原厂发动机封存程序要求按需保养空滤，清除进气滤网杂物，清洁发动机和发动机舱。
 
-## KB-JD-2025R-OMTR153282-K5-P090-008｜2025R K5 长期封存时原厂要求拆电瓶并清洁电瓶和接线柱
+## KB-JD-2025R-OMTR153282-K5-P090-008｜2025R 长期封存时原厂要求拆电瓶并清洁电瓶和接线柱
 
 - 手册要点：原厂发动机封存程序列明拆下蓄电池并清洁电池及其接线柱。若有燃油关断阀，再按对应原厂要求关闭。
 - 图表查值：封存、储存＋拆电瓶、拆蓄电池、接线柱｜原厂发动机封存程序列明拆下蓄电池并清洁电池及其接线柱。若有燃油关断阀，再按对应原厂要求关闭。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 封存拆电池与接线柱。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、储存＋拆电瓶、拆蓄电池、接线柱｜原厂发动机封存程序列明拆下蓄电池并清洁电池及其接线柱。若有燃油关断阀，再按对应原厂要求关闭。
 
-## KB-JD-2025R-OMTR153282-K5-P090-009｜2025R K5 封存蓄电池要求凉爽干燥防冻并每 90 天补电
+## KB-JD-2025R-OMTR153282-K5-P090-009｜2025R 封存蓄电池要求凉爽干燥防冻并每 90 天补电
 
 - 手册要点：拆下电池按原厂规程充电，存放在凉爽干燥处防冻。存放中每 90 天补充充电一次。
 - 图表查值：封存、储存＋蓄电池、电瓶＋间隔、多久、九十天、90天｜拆下电池按原厂规程充电，存放在凉爽干燥处防冻。存放中每 90 天补充充电一次。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 电池封存充电间隔。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜封存、储存＋蓄电池、电瓶＋间隔、多久、九十天、90天｜拆下电池按原厂规程充电，存放在凉爽干燥处防冻。存放中每 90 天补充充电一次。
 
-## KB-JD-2025R-OMTR153282-K5-P090-010｜2025R K5 长期存放车辆宜干燥有遮护，露天加防水罩
+## KB-JD-2025R-OMTR153282-K5-P090-010｜2025R 长期存放车辆宜干燥有遮护，露天加防水罩
 
 - 手册要点：原厂要求车辆存入干燥且有保护的地方。若必须在室外存放，给车辆加防水罩。
 - 图表查值：车辆封存、长期储存＋储存地点、防水罩、露天｜原厂要求车辆存入干燥且有保护的地方。若必须在室外存放，给车辆加防水罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，UP00731,00001A5 封存地点与外罩。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜车辆封存、长期储存＋储存地点、防水罩、露天｜原厂要求车辆存入干燥且有保护的地方。若必须在室外存放，给车辆加防水罩。
 
-## KB-JD-2025R-OMTR153282-K5-P090-011｜2025R K5 结束封存时查机油液位与胎压并润滑油脂点
+## KB-JD-2025R-OMTR153282-K5-P090-011｜2025R 结束封存时查机油液位与胎压并润滑油脂点
 
 - 手册要点：原厂启封清单依次含查胎压、查发动机油位，以及按原厂润滑所有润滑脂点。
 - 图表查值：启封、结束封存、出库使用＋查机油、油位、胎压、润滑｜原厂启封清单依次含查胎压、查发动机油位，以及按原厂润滑所有润滑脂点。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，KN52281,1003F65 启封油位胎压与油脂。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜启封、结束封存、出库使用＋查机油、油位、胎压、润滑｜原厂启封清单依次含查胎压、查发动机油位，以及按原厂润滑所有润滑脂点。
 
-## KB-JD-2025R-OMTR153282-K5-P090-012｜2025R K5 启封时按需补电再装电池并开放配装的燃油阀
+## KB-JD-2025R-OMTR153282-K5-P090-012｜2025R 启封时按需补电再装电池并开放配装的燃油阀
 
 - 手册要点：启封清单要求按需给蓄电池充电、装回蓄电池，并在配备燃油关断阀时打开阀。
 - 图表查值：启封、结束封存、出库使用＋装回电池、蓄电池、燃油阀｜启封清单要求按需给蓄电池充电、装回蓄电池，并在配备燃油关断阀时打开阀。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，KN52281,1003F65 启封电池和燃油阀。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜启封、结束封存、出库使用＋装回电池、蓄电池、燃油阀｜启封清单要求按需给蓄电池充电、装回蓄电池，并在配备燃油关断阀时打开阀。
 
-## KB-JD-2025R-OMTR153282-K5-P090-013｜2025R K5 启封时发动机运行五分钟且不带附件运行
+## KB-JD-2025R-OMTR153282-K5-P090-013｜2025R 启封时发动机运行五分钟且不带附件运行
 
 - 手册要点：原厂要求启动后运行 5 分钟，期间不得运行附件，使发动机机油分布到对应部位。试运行须遵守原厂安全防护。
 - 图表查值：启封、结束封存、出库使用＋几分钟、五分钟、无附件、机油循环｜原厂要求启动后运行 5 分钟，期间不得运行附件，使发动机机油分布到对应部位。试运行须遵守原厂安全防护。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，KN52281,1003F65 启封发动机五分钟无附件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜启封、结束封存、出库使用＋几分钟、五分钟、无附件、机油循环｜原厂要求启动后运行 5 分钟，期间不得运行附件，使发动机机油分布到对应部位。试运行须遵守原厂安全防护。
 
-## KB-JD-2025R-OMTR153282-K5-P090-014｜2025R K5 启封需确认护罩护板或导流防护件齐备就位
+## KB-JD-2025R-OMTR153282-K5-P090-014｜2025R 启封需确认护罩护板或导流防护件齐备就位
 
 - 手册要点：原厂启封清单要求确认所有原机护罩及护板或导流防护件在位。
 - 图表查值：启封、结束封存、出库使用＋护罩、护板、防护件｜原厂启封清单要求确认所有原机护罩及护板或导流防护件在位。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第90页，印刷第100-3页，KN52281,1003F65 启封防护件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第72页，印刷第100-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜启封、结束封存、出库使用＋护罩、护板、防护件｜原厂启封清单要求确认所有原机护罩及护板或导流防护件在位。
 
-## KB-JD-2025R-OMTR153282-K5-P095-001｜2025R K5 柴油推荐原印规格 ISO EN 590 或 ASTM D975
+## KB-JD-2025R-OMTR153282-K5-P095-001｜2025R 柴油推荐原印规格 ISO EN 590 或 ASTM D975
 
 - 手册要点：本册柴油段将符合原印 ISO EN 590 或 ASTM D975 规格的柴油列为推荐。还要符合发动机所在地区燃油与排放要求。
 - 图表查值：柴油、燃油＋ISO EN 590、ASTM D975、规格标准｜本册柴油段将符合原印 ISO EN 590 或 ASTM D975 规格的柴油列为推荐。还要符合发动机所在地区燃油与排放要求。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Diesel Fuel 柴油标准。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油、燃油＋ISO EN 590、ASTM D975、规格标准｜本册柴油段将符合原印 ISO EN 590 或 ASTM D975 规格的柴油列为推荐。还要符合发动机所在地区燃油与排放要求。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油、燃油＋ISO EN 590、ASTM D975、规格标准｜本册柴油段将符合原印 ISO EN 590 或 ASTM D975 规格的柴油列为推荐。还要符合发动机所在地区燃油与排放要求。
 
-## KB-JD-2025R-OMTR153282-K5-P095-002｜2025R K5 柴油不符合列明燃油要求时原厂提示保修可能失效
+## KB-JD-2025R-OMTR153282-K5-P095-002｜2025R 柴油不符合列明燃油要求时原厂提示保修可能失效
 
 - 手册要点：原厂说明不符合列明的燃油要求会影响发动机表现、排放与保修，查本机销售市场原厂要求和当地供油规格。
 - 图表边界：柴油、燃油＋保修、排放、性能｜原厂说明不符合列明的燃油要求会影响发动机表现、排放与保修，查本机销售市场原厂要求和当地供油规格。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Diesel Fuel 燃油适用与保修。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油、燃油＋保修、排放、性能｜原厂说明不符合列明的燃油要求会影响发动机表现、排放与保修，查本机销售市场原厂要求和当地供油规格。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油、燃油＋保修、排放、性能｜原厂说明不符合列明的燃油要求会影响发动机表现、排放与保修，查本机销售市场原厂要求和当地供油规格。
 
-## KB-JD-2025R-OMTR153282-K5-P095-003｜2025R K5 柴油十六烷值原厂下限为 45
+## KB-JD-2025R-OMTR153282-K5-P095-003｜2025R 柴油十六烷值原厂下限为 45
 
 - 手册要点：原厂将柴油十六烷值最低要求列为 45。低温和高海拔另有优选条件。
 - 图表查值：十六烷值、cetane＋下限、最低、基本要求｜原厂将柴油十六烷值最低要求列为 45。低温和高海拔另有优选条件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Required fuel properties 十六烷值下限。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜十六烷值、cetane＋下限、最低、基本要求｜原厂将柴油十六烷值最低要求列为 45。低温和高海拔另有优选条件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜十六烷值、cetane＋下限、最低、基本要求｜原厂将柴油十六烷值最低要求列为 45。低温和高海拔另有优选条件。
 
-## KB-JD-2025R-OMTR153282-K5-P095-004｜2025R K5 低于负20摄氏度或海拔超过1500米时十六烷值优选大于50
+## KB-JD-2025R-OMTR153282-K5-P095-004｜2025R 低于负20摄氏度或海拔超过1500米时十六烷值优选大于50
 
 - 手册要点：原厂优选十六烷值大于 50 的柴油，特别是在环境温度低于 −20 °C（−4 °F）或海拔超过 1500 m（5000 ft）的情况下。
 - 图表查值：十六烷值、cetane＋高海拔、严寒、优选、1500米｜原厂优选十六烷值大于 50 的柴油，特别是在环境温度低于 −20 °C（−4 °F）或海拔超过 1500 m（5000 ft）的情况下。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Required fuel properties 严寒高海拔优选。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜十六烷值、cetane＋高海拔、严寒、优选、1500米｜原厂优选十六烷值大于 50 的柴油，特别是在环境温度低于 −20 °C（−4 °F）或海拔超过 1500 m（5000 ft）的情况下。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜十六烷值、cetane＋高海拔、严寒、优选、1500米｜原厂优选十六烷值大于 50 的柴油，特别是在环境温度低于 −20 °C（−4 °F）或海拔超过 1500 m（5000 ft）的情况下。
 
-## KB-JD-2025R-OMTR153282-K5-P095-005｜2025R K5 柴油冷滤点约束为至少比预计最低温低 5 摄氏度
+## KB-JD-2025R-OMTR153282-K5-P095-005｜2025R 柴油冷滤点约束为至少比预计最低温低 5 摄氏度
 
 - 手册要点：原书要求冷滤堵塞点 CFPP 至少比预计最低温度低 5 °C（温差 9 °F），或柴油浊点低于最低环境温度。
 - 图表查值：冷滤点、冷滤堵塞点、CFPP＋低几度、预计最低温、冬季选择｜原书要求冷滤堵塞点 CFPP 至少比预计最低温度低 5 °C（温差 9 °F），或柴油浊点低于最低环境温度。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Required fuel properties 冷滤点条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷滤点、冷滤堵塞点、CFPP＋低几度、预计最低温、冬季选择｜原书要求冷滤堵塞点 CFPP 至少比预计最低温度低 5 °C（温差 9 °F），或柴油浊点低于最低环境温度。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜冷滤点、冷滤堵塞点、CFPP＋低几度、预计最低温、冬季选择｜原书要求冷滤堵塞点 CFPP 至少比预计最低温度低 5 °C（温差 9 °F），或柴油浊点低于最低环境温度。
 
-## KB-JD-2025R-OMTR153282-K5-P095-006｜2025R K5 柴油浊点应低于最低环境温度
+## KB-JD-2025R-OMTR153282-K5-P095-006｜2025R 柴油浊点应低于最低环境温度
 
 - 手册要点：原书另一种低温选油判据以柴油浊点低于最低环境温度表示。CFPP 判据另列。
 - 图表查值：柴油浊点、cloud point＋选用、环境最低温、判据｜原书另一种低温选油判据以柴油浊点低于最低环境温度表示。CFPP 判据另列。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Required fuel properties 浊点条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油浊点、cloud point＋选用、环境最低温、判据｜原书另一种低温选油判据以柴油浊点低于最低环境温度表示。CFPP 判据另列。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油浊点、cloud point＋选用、环境最低温、判据｜原书另一种低温选油判据以柴油浊点低于最低环境温度表示。CFPP 判据另列。
 
-## KB-JD-2025R-OMTR153282-K5-P095-007｜2025R K5 柴油润滑性也按 ISO EN 590 或 ASTM D975
+## KB-JD-2025R-OMTR153282-K5-P095-007｜2025R 柴油润滑性也按 ISO EN 590 或 ASTM D975
 
 - 手册要点：原厂要求柴油润滑性符合原印 ISO EN 590 或 ASTM D975。
 - 图表查值：柴油润滑性、柴油润滑度＋ISO EN 590、ASTM D975、符合什么｜原厂要求柴油润滑性符合原印 ISO EN 590 或 ASTM D975。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Required fuel properties 润滑性。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油润滑性、柴油润滑度＋ISO EN 590、ASTM D975、符合什么｜原厂要求柴油润滑性符合原印 ISO EN 590 或 ASTM D975。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油润滑性、柴油润滑度＋ISO EN 590、ASTM D975、符合什么｜原厂要求柴油润滑性符合原印 ISO EN 590 或 ASTM D975。
 
-## KB-JD-2025R-OMTR153282-K5-P095-008｜2025R K5 柴油润滑性低或不明时原厂列专用调理剂建议
+## KB-JD-2025R-OMTR153282-K5-P095-008｜2025R 柴油润滑性低或不明时原厂列专用调理剂建议
 
 - 手册要点：原书对低润滑性或润滑性不明燃油建议按规定浓度使用 John Deere PREMIUM DIESEL FUEL CONDITIONER。浓度按产品说明，误用燃油添加剂有损伤喷油设备的风险。
 - 图表查值：柴油润滑性、燃油润滑性＋较低、不明、调理剂、添加剂｜原书对低润滑性或润滑性不明燃油建议按规定浓度使用 John Deere PREMIUM DIESEL FUEL CONDITIONER。浓度按产品说明，误用燃油添加剂有损伤喷油设备的风险。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Required fuel properties 低润滑性调理剂。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油润滑性、燃油润滑性＋较低、不明、调理剂、添加剂｜原书对低润滑性或润滑性不明燃油建议按规定浓度使用 John Deere PREMIUM DIESEL FUEL CONDITIONER。浓度按产品说明，误用燃油添加剂有损伤喷油设备的风险。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油润滑性、燃油润滑性＋较低、不明、调理剂、添加剂｜原书对低润滑性或润滑性不明燃油建议按规定浓度使用 John Deere PREMIUM DIESEL FUEL CONDITIONER。浓度按产品说明，误用燃油添加剂有损伤喷油设备的风险。
 
-## KB-JD-2025R-OMTR153282-K5-P095-009｜2025R K5 原书通用柴油段的 0.5% 与 ULSD 15mg/kg 应和本机排放要求同看
+## KB-JD-2025R-OMTR153282-K5-P095-009｜2025R 原书通用柴油段的 0.5% 与 ULSD 15mg/kg 应和本机排放要求同看
 
 - 手册要点：原书一般柴油段写低于 0.5%（5000 ppm），并明确认可最高 0.0015%（15 mg/kg）的超低硫柴油；质量和硫含量还必须遵守使用地排放要求。一般段数值不能当作本机允许高硫燃料的许可。
 - 图表边界：柴油硫含量、硫量、ULSD、超低硫＋0.5%、5000、15mg/kg、上限、标准｜原书一般柴油段写低于 0.5%（5000 ppm），并明确认可最高 0.0015%（15 mg/kg）的超低硫柴油；质量和硫含量还必须遵守使用地排放要求。一般段数值不能当作本机允许高硫燃料的许可。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Sulfur Content 补充原印硫指标。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油硫含量、硫量、ULSD、超低硫＋0.5%、5000、15mg/kg、上限、标准｜原书一般柴油段写低于 0.5%（5000 ppm），并明确认可最高 0.0015%（15 mg/kg）的超低硫柴油；质量和硫含量还必须遵守使用地排放要求。一般段数值不能当作本机允许高硫燃料的许可。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油硫含量、硫量、ULSD、超低硫＋0.5%、5000、15mg/kg、上限、标准｜原书一般柴油段写低于 0.5%（5000 ppm），并明确认可最高 0.0015%（15 mg/kg）的超低硫柴油；质量和硫含量还必须遵守使用地排放要求。一般段数值不能当作本机允许高硫燃料的许可。
 
-## KB-JD-2025R-OMTR153282-K5-P095-010｜2025R K5 柴油中不得混入发动机机油或其他润滑油
+## KB-JD-2025R-OMTR153282-K5-P095-010｜2025R 柴油中不得混入发动机机油或其他润滑油
 
 - 手册要点：原厂柴油段明确禁止混合发动机机油或任何其他润滑油。
 - 图表查值：柴油、燃油＋混机油、掺机油、混润滑油｜原厂柴油段明确禁止混合发动机机油或任何其他润滑油。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Sulfur Content 禁混润滑油。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油、燃油＋混机油、掺机油、混润滑油｜原厂柴油段明确禁止混合发动机机油或任何其他润滑油。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油、燃油＋混机油、掺机油、混润滑油｜原厂柴油段明确禁止混合发动机机油或任何其他润滑油。
 
-## KB-JD-2025R-OMTR153282-K5-P095-011｜2025R K5 生物柴油须符合原书列出的质量标准
+## KB-JD-2025R-OMTR153282-K5-P095-011｜2025R 生物柴油须符合原书列出的质量标准
 
 - 手册要点：本节只允许满足最新版 ASTM D6751、ASTM D7467、EN14214 或等同规格的生物柴油。低温比例和处理条件另列。
 - 图表查值：生物柴油、biodiesel＋质量标准、ASTM D6751、ASTM D7467、EN14214｜本节只允许满足最新版 ASTM D6751、ASTM D7467、EN14214 或等同规格的生物柴油。低温比例和处理条件另列。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Using Biodiesel Fuel 生物柴油质量。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜生物柴油、biodiesel＋质量标准、ASTM D6751、ASTM D7467、EN14214｜本节只允许满足最新版 ASTM D6751、ASTM D7467、EN14214 或等同规格的生物柴油。低温比例和处理条件另列。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜生物柴油、biodiesel＋质量标准、ASTM D6751、ASTM D7467、EN14214｜本节只允许满足最新版 ASTM D6751、ASTM D7467、EN14214 或等同规格的生物柴油。低温比例和处理条件另列。
 
-## KB-JD-2025R-OMTR153282-K5-P095-012｜2025R K5 生物柴油常规浓度上限为 B20
+## KB-JD-2025R-OMTR153282-K5-P095-012｜2025R 生物柴油常规浓度上限为 B20
 
 - 手册要点：原书给出石油柴油中的生物柴油常规最高混合比例 B20（20%）。低温段对 0 °C 以下、−10 °C 以下分别另有限制。
 - 图表查值：生物柴油、biodiesel、B20＋常规、最高比例、百分比｜原书给出石油柴油中的生物柴油常规最高混合比例 B20（20%）。低温段对 0 °C 以下、−10 °C 以下分别另有限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，Using Biodiesel Fuel 常规最大混合比例。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜生物柴油、biodiesel、B20＋常规、最高比例、百分比｜原书给出石油柴油中的生物柴油常规最高混合比例 B20（20%）。低温段对 0 °C 以下、−10 °C 以下分别另有限制。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜生物柴油、biodiesel、B20＋常规、最高比例、百分比｜原书给出石油柴油中的生物柴油常规最高混合比例 B20（20%）。低温段对 0 °C 以下、−10 °C 以下分别另有限制。
 
-## KB-JD-2025R-OMTR153282-K5-P095-013｜2025R K5 柴油不可储存在镀锌容器
+## KB-JD-2025R-OMTR153282-K5-P095-013｜2025R 柴油不可储存在镀锌容器
 
 - 手册要点：原厂解释，柴油与镀锌表面反应产生锌屑，有水时可形成锌凝胶。凝胶和碎片可堵燃油滤清器并损伤喷油器、燃油泵。
 - 图表查值：柴油储存、储油容器、镀锌容器＋锌、凝胶、能否、滤清器｜原厂解释，柴油与镀锌表面反应产生锌屑，有水时可形成锌凝胶。凝胶和碎片可堵燃油滤清器并损伤喷油器、燃油泵。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000131 镀锌燃油容器风险。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
 
-## KB-JD-2025R-OMTR153282-K5-P095-014｜2025R K5 寒冷时原厂建议在每天作业结束后把燃油箱加满
+## KB-JD-2025R-OMTR153282-K5-P095-014｜2025R 寒冷时原厂建议在每天作业结束后把燃油箱加满
 
 - 手册要点：原厂将低温日终加满油箱用于减少凝结水和结冰；加油应在停发动机及远离火源的条件下进行。
 - 图表查值：寒冷、低温＋每日、日终、收工＋油箱、防结露｜原厂将低温日终加满油箱用于减少凝结水和结冰；加油应在停发动机及远离火源的条件下进行。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000131 低温日终满箱。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜寒冷、低温＋每日、日终、收工＋油箱、防结露｜原厂将低温日终加满油箱用于减少凝结水和结冰；加油应在停发动机及远离火源的条件下进行。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜寒冷、低温＋每日、日终、收工＋油箱、防结露｜原厂将低温日终加满油箱用于减少凝结水和结冰；加油应在停发动机及远离火源的条件下进行。
 
-## KB-JD-2025R-OMTR153282-K5-P095-015｜2025R K5 燃油长存或周转慢时咨询供应方选稳定处理剂
+## KB-JD-2025R-OMTR153282-K5-P095-015｜2025R 燃油长存或周转慢时咨询供应方选稳定处理剂
 
 - 手册要点：原书建议燃油长期存储或周转缓慢时，根据供应方建议使用燃油调理剂以稳定燃油和抑制结露。原段续到 PDF 物理第 96 页。
 - 图表查值：燃油储存、慢周转、库存柴油＋调理剂、稳定、防结露｜原书建议燃油长期存储或周转缓慢时，根据供应方建议使用燃油调理剂以稳定燃油和抑制结露。原段续到 PDF 物理第 96 页。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000158 慢周转燃油防结露。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜燃油储存、慢周转、库存柴油＋调理剂、稳定、防结露｜原书建议燃油长期存储或周转缓慢时，根据供应方建议使用燃油调理剂以稳定燃油和抑制结露。原段续到 PDF 物理第 96 页。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜燃油储存、慢周转、库存柴油＋调理剂、稳定、防结露｜原书建议燃油长期存储或周转缓慢时，根据供应方建议使用燃油调理剂以稳定燃油和抑制结露。原段续到 PDF 物理第 96 页。
 
-## KB-JD-2025R-OMTR153282-K5-P095-016｜2025R K5 外部柴油储罐尽量维持在实际允许的高液位
+## KB-JD-2025R-OMTR153282-K5-P095-016｜2025R 外部柴油储罐尽量维持在实际允许的高液位
 
 - 手册要点：原厂的储油罐条款要求在实际可行且安全允许的范围内保持储罐尽量满以减小结露。
 - 图表查值：柴油储罐、储油罐＋尽量满、液位、结露｜原厂的储油罐条款要求在实际可行且安全允许的范围内保持储罐尽量满以减小结露。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000158 储罐尽量满。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油储罐、储油罐＋尽量满、液位、结露｜原厂的储油罐条款要求在实际可行且安全允许的范围内保持储罐尽量满以减小结露。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油储罐、储油罐＋尽量满、液位、结露｜原厂的储油罐条款要求在实际可行且安全允许的范围内保持储罐尽量满以减小结露。
 
-## KB-JD-2025R-OMTR153282-K5-P095-017｜2025R K5 油箱盖和罩应正确装好并定期监测燃油含水
+## KB-JD-2025R-OMTR153282-K5-P095-017｜2025R 油箱盖和罩应正确装好并定期监测燃油含水
 
 - 手册要点：按原厂储存条款正确安装所有燃油箱盖和罩壳，防潮气进入，并定期核查燃油水分含量。
 - 图表查值：柴油储罐、燃油储存＋箱盖、含水、水分｜按原厂储存条款正确安装所有燃油箱盖和罩壳，防潮气进入，并定期核查燃油水分含量。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000158 储罐盖和水分。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜柴油储罐、燃油储存＋箱盖、含水、水分｜按原厂储存条款正确安装所有燃油箱盖和罩壳，防潮气进入，并定期核查燃油水分含量。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜柴油储罐、燃油储存＋箱盖、含水、水分｜按原厂储存条款正确安装所有燃油箱盖和罩壳，防潮气进入，并定期核查燃油水分含量。
 
-## KB-JD-2025R-OMTR153282-K5-P095-018｜2025R K5 使用生物柴油时燃油滤清器可能需更频繁更换
+## KB-JD-2025R-OMTR153282-K5-P095-018｜2025R 使用生物柴油时燃油滤清器可能需更频繁更换
 
 - 手册要点：原厂指出生物柴油可能引起燃油滤清器较早堵塞，应更频繁核对或更换滤芯；本段未列统一缩短后的工时。
 - 图表查值：生物柴油、biodiesel＋滤芯、燃油滤清器、提前堵、更换频率｜原厂指出生物柴油可能引起燃油滤清器较早堵塞，应更频繁核对或更换滤芯；本段未列统一缩短后的工时。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000158 生物柴油提前堵滤。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜生物柴油、biodiesel＋滤芯、燃油滤清器、提前堵、更换频率｜原厂指出生物柴油可能引起燃油滤清器较早堵塞，应更频繁核对或更换滤芯；本段未列统一缩短后的工时。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜生物柴油、biodiesel＋滤芯、燃油滤清器、提前堵、更换频率｜原厂指出生物柴油可能引起燃油滤清器较早堵塞，应更频繁核对或更换滤芯；本段未列统一缩短后的工时。
 
-## KB-JD-2025R-OMTR153282-K5-P095-019｜2025R K5 燃油稀释可引起发动机机油液位上升
+## KB-JD-2025R-OMTR153282-K5-P095-019｜2025R 燃油稀释可引起发动机机油液位上升
 
 - 手册要点：原书在燃油存储说明中要求日常起动前检查机油位，并将油位上升列为燃油稀释机油的线索；本条不由单一现象确认故障。
 - 图表查值：机油位上升、机油液位升高＋燃油、柴油、稀释｜原书在燃油存储说明中要求日常起动前检查机油位，并将油位上升列为燃油稀释机油的线索；本条不由单一现象确认故障。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000158 柴油稀释导致机油液位升高。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机油位上升、机油液位升高＋燃油、柴油、稀释｜原书在燃油存储说明中要求日常起动前检查机油位，并将油位上升列为燃油稀释机油的线索；本条不由单一现象确认故障。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机油位上升、机油液位升高＋燃油、柴油、稀释｜原书在燃油存储说明中要求日常起动前检查机油位，并将油位上升列为燃油稀释机油的线索；本条不由单一现象确认故障。
 
-## KB-JD-2025R-OMTR153282-K5-P095-020｜2025R K5 油箱借加油口盖泄压，更换时用约翰迪尔原件
+## KB-JD-2025R-OMTR153282-K5-P095-020｜2025R 油箱借加油口盖泄压，更换时用约翰迪尔原件
 
 - 手册要点：本原册指出燃油箱通过加注口盖泄压，需要换盖时使用约翰迪尔原厂替换盖。
 - 图表查值：燃油箱盖、柴油箱盖＋泄压、替换盖、原厂盖｜本原册指出燃油箱通过加注口盖泄压，需要换盖时使用约翰迪尔原厂替换盖。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第95页，印刷第200A-1页，UP00731,0000158 燃油箱盖泄压功能。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第77页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜燃油箱盖、柴油箱盖＋泄压、替换盖、原厂盖｜本原册指出燃油箱通过加注口盖泄压，需要换盖时使用约翰迪尔原厂替换盖。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第81页，印刷第200A-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜燃油箱盖、柴油箱盖＋泄压、替换盖、原厂盖｜本原册指出燃油箱通过加注口盖泄压，需要换盖时使用约翰迪尔原厂替换盖。
 
 ## KB-JD-2025R-OMTR153282-K5-P096-001｜2025R K5 柴油化验可查十六烷指数含水和低温适用指标
 
@@ -13125,145 +14018,185 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第98页，印刷第200A-4页，DX,COOL9 添加剂耗减及补充。
 
-## KB-JD-2025R-OMTR153282-K5-P099-001｜2025R K5 本册拒绝汽车型冷却液，普通补充添加剂不能把它变成适用液
+## KB-JD-2025R-OMTR153282-K5-P099-001｜2025R 本册拒绝汽车型冷却液，普通补充添加剂不能把它变成适用液
 
 - 手册要点：重负荷柴油机的原厂段禁止汽车型防冻液，原因是添加剂配方不足；额外高浓度添加剂还会析出。原册涉及 D3306 的另一段另作冲突记录。
 - 图表查值：汽车型冷却液、汽车防冻液＋能否、添加剂析出、重负荷｜重负荷柴油机的原厂段禁止汽车型防冻液，原因是添加剂配方不足；额外高浓度添加剂还会析出。原册涉及 D3306 的另一段另作冲突记录。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，DX,COOL17 普通汽车冷却液禁用依据。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜汽车型冷却液、汽车防冻液＋能否、添加剂析出、重负荷｜重负荷柴油机的原厂段禁止汽车型防冻液，原因是添加剂配方不足；额外高浓度添加剂还会析出。原册涉及 D3306 的另一段另作冲突记录。
 
-## KB-JD-2025R-OMTR153282-K5-P099-002｜2025R K5 冷却液至少每 12 个月检测，过热或过多泄漏后也要检
+## KB-JD-2025R-OMTR153282-K5-P099-002｜2025R 冷却液至少每 12 个月检测，过热或过多泄漏后也要检
 
 - 手册要点：原书要求冷却液测试间隔不超过 12 个月；泄漏或过热造成过量冷却液损失时，也应检测。此为检测周期。
 - 图表查值：检测冷却液、冷却液检查＋间隔、12个月、泄漏、过热｜原书要求冷却液测试间隔不超过 12 个月；泄漏或过热造成过量冷却液损失时，也应检测。此为检测周期。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，DX,COOL9 冷却液检测最慢 12 个月。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜检测冷却液、冷却液检查＋间隔、12个月、泄漏、过热｜原书要求冷却液测试间隔不超过 12 个月；泄漏或过热造成过量冷却液损失时，也应检测。此为检测周期。
 
-## KB-JD-2025R-OMTR153282-K5-P099-003｜2025R K5 原厂经销商试纸用于核对冷却液冰点与添加剂
+## KB-JD-2025R-OMTR153282-K5-P099-003｜2025R 原厂经销商试纸用于核对冷却液冰点与添加剂
 
 - 手册要点：原书给出约翰迪尔经销商提供试纸，可用试纸检测冰点和抑制剂含量。
 - 图表查值：冷却液试纸、防冻液试纸＋冰点、添加剂、经销商｜原书给出约翰迪尔经销商提供试纸，可用试纸检测冰点和抑制剂含量。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，DX,COOL9 试纸读数与取得。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液试纸、防冻液试纸＋冰点、添加剂、经销商｜原书给出约翰迪尔经销商提供试纸，可用试纸检测冰点和抑制剂含量。
 
-## KB-JD-2025R-OMTR153282-K5-P099-004｜2025R K5 仅当适配 Cool-Gard II 试纸图表指示时补相配 Extender
+## KB-JD-2025R-OMTR153282-K5-P099-004｜2025R 仅当适配 Cool-Gard II 试纸图表指示时补相配 Extender
 
 - 手册要点：原书在该系列的要求是每年用适配试纸测。试纸表指示需补充时，按其说明加原厂匹配 Extender 至规定浓度，不能过量。系统日常补加用规定的预混液。
 - 图表查值：Cool-Gard II、冷却液＋试纸、Extender、补充、添加剂｜原书在该系列的要求是每年用适配试纸测。试纸表指示需补充时，按其说明加原厂匹配 Extender 至规定浓度，不能过量。系统日常补加用规定的预混液。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，DX,COOL9 Cool-Gard II 检测后补充。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜Cool-Gard II、冷却液＋试纸、Extender、补充、添加剂｜原书在该系列的要求是每年用适配试纸测。试纸表指示需补充时，按其说明加原厂匹配 Extender 至规定浓度，不能过量。系统日常补加用规定的预混液。
 
-## KB-JD-2025R-OMTR153282-K5-P099-005｜2025R K5 原书后页的 SCA 图是含亚硝酸盐介质的通用检测参考
+## KB-JD-2025R-OMTR153282-K5-P099-005｜2025R 原书后页的 SCA 图是含亚硝酸盐介质的通用检测参考
 
 - 手册要点：通用文字建议对这类介质用试纸结果与 SCA 图判断抑制剂是否需补充，按规定剂量。原册第 98 物理页另明确禁用含亚硝酸盐液，不能把该通用检测篇当作本机可用的证据。
 - 图表边界：SCA、含亚硝酸盐＋试纸、补充、通用检测｜通用文字建议对这类介质用试纸结果与 SCA 图判断抑制剂是否需补充，按规定剂量。原册第 98 物理页另明确禁用含亚硝酸盐液，不能把该通用检测篇当作本机可用的证据。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，DX,COOL9 含亚硝酸盐介质通用检测。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表边界：SRC-JD-2025R-OMTR117530-I0-EXPORT｜SCA、含亚硝酸盐＋试纸、补充、通用检测｜通用文字建议对这类介质用试纸结果与 SCA 图判断抑制剂是否需补充，按规定剂量。原册第 98 物理页另明确禁用含亚硝酸盐液，不能把该通用检测篇当作本机可用的证据。
 
-## KB-JD-2025R-OMTR153282-K5-P099-006｜2025R K5 冷却液深度化验覆盖冰点 pH 添加剂与腐蚀金属
+## KB-JD-2025R-OMTR153282-K5-P099-006｜2025R 冷却液深度化验覆盖冰点 pH 添加剂与腐蚀金属
 
 - 手册要点：列冷却液冰点、防冻浓度、pH、碱度、亚硝酸盐、钼酸盐、硅酸盐、腐蚀金属及外观。需要相应检测时可咨询约翰迪尔经销商。
 - 图表查值：冷却液化验、防冻液化验＋项目、冰点、腐蚀金属、钼酸盐｜列冷却液冰点、防冻浓度、pH、碱度、亚硝酸盐、钼酸盐、硅酸盐、腐蚀金属及外观。需要相应检测时可咨询约翰迪尔经销商。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，DX,COOL9 冷却液化验项目。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液化验、防冻液化验＋项目、冰点、腐蚀金属、钼酸盐｜列冷却液冰点、防冻浓度、pH、碱度、亚硝酸盐、钼酸盐、硅酸盐、腐蚀金属及外观。需要相应检测时可咨询约翰迪尔经销商。
 
-## KB-JD-2025R-OMTR153282-K5-P099-007｜2025R K5 变速驱动桥出厂预加 J20D 低黏度传动液
+## KB-JD-2025R-OMTR153282-K5-P099-007｜2025R 变速驱动桥出厂预加 J20D 低黏度传动液
 
 - 手册要点：变速和液压油段说明 transaxle 出厂加注约翰迪尔 Hy-Gard J20D，禁止混油。
 - 图表查值：J20D、低黏度Hy-Gard＋变速驱动桥、出厂、原厂加注、混油｜变速和液压油段说明 transaxle 出厂加注约翰迪尔 Hy-Gard J20D，禁止混油。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，LVAL38329 工厂加注 J20D。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜J20D、低黏度Hy-Gard＋变速驱动桥、出厂、原厂加注、混油｜变速和液压油段说明 transaxle 出厂加注约翰迪尔 Hy-Gard J20D，禁止混油。
 
-## KB-JD-2025R-OMTR153282-K5-P099-008｜2025R K5 变速液压油图 J20C 上限 50 摄氏度，下界在负20与负10之间
+## KB-JD-2025R-OMTR153282-K5-P099-008｜2025R 变速液压油图 J20C 上限 50 摄氏度，下界在负20与负10之间
 
 - 手册要点：图 LVAL38329 的 J20C 润滑油条上限对齐 50 °C（122 °F），低温端位于 −20 和 −10 °C 标线之间。另读原文低温选择。
 - 图表查值：J20C、标准Hy-Gard＋变速箱、变速液压油、变速驱动桥＋温区、温度范围｜图 LVAL38329 的 J20C 润滑油条上限对齐 50 °C（122 °F），低温端位于 −20 和 −10 °C 标线之间。另读原文低温选择。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，LVAL38329 变速液压 J20C 可视温区。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜J20C、标准Hy-Gard＋变速箱、变速液压油、变速驱动桥＋温区、温度范围｜图 LVAL38329 的 J20C 润滑油条上限对齐 50 °C（122 °F），低温端位于 −20 和 −10 °C 标线之间。另读原文低温选择。
 
-## KB-JD-2025R-OMTR153282-K5-P099-009｜2025R K5 变速液压油图 J20D 绘示从负40到40摄氏度
+## KB-JD-2025R-OMTR153282-K5-P099-009｜2025R 变速液压油图 J20D 绘示从负40到40摄氏度
 
 - 手册要点：图 LVAL38329 的 Low Viscosity Hy-Gard J20D 范围由 −40 °C（−40 °F）至 40 °C（104 °F）。依据换油期间气温选油。
 - 图表查值：J20D、低黏度Hy-Gard＋变速箱、变速液压油、变速驱动桥＋温区、温度范围｜图 LVAL38329 的 Low Viscosity Hy-Gard J20D 范围由 −40 °C（−40 °F）至 40 °C（104 °F）。依据换油期间气温选油。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，LVAL38329 变速液压 J20D 可视温区。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜J20D、低黏度Hy-Gard＋变速箱、变速液压油、变速驱动桥＋温区、温度范围｜图 LVAL38329 的 Low Viscosity Hy-Gard J20D 范围由 −40 °C（−40 °F）至 40 °C（104 °F）。依据换油期间气温选油。
 
-## KB-JD-2025R-OMTR153282-K5-P099-010｜2025R K5 冷却系统混配水的 氯化物 指标为低于 40 mg/L
+## KB-JD-2025R-OMTR153282-K5-P099-010｜2025R 冷却系统混配水的 氯化物 指标为低于 40 mg/L
 
 - 手册要点：原厂水质表对冷却系统混配水的 氯化物 指标写低于 40 mg/L。适用浓缩冷却液配水。
 - 图表查值：冷却液用水、混配水、冷却系统水质＋氯化物、Chlorides＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 氯化物 指标写低于 40 mg/L。适用浓缩冷却液配水。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却系统混配水原厂水质表 Chlorides。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液用水、混配水、冷却系统水质＋氯化物、Chlorides＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 氯化物 指标写低于 40 mg/L。适用浓缩冷却液配水。
 
-## KB-JD-2025R-OMTR153282-K5-P099-011｜2025R K5 冷却系统混配水的 硫酸盐 指标为低于 100 mg/L
+## KB-JD-2025R-OMTR153282-K5-P099-011｜2025R 冷却系统混配水的 硫酸盐 指标为低于 100 mg/L
 
 - 手册要点：原厂水质表对冷却系统混配水的 硫酸盐 指标写低于 100 mg/L。适用浓缩冷却液配水。
 - 图表查值：冷却液用水、混配水、冷却系统水质＋硫酸盐、Sulfates＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 硫酸盐 指标写低于 100 mg/L。适用浓缩冷却液配水。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却系统混配水原厂水质表 Sulfates。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液用水、混配水、冷却系统水质＋硫酸盐、Sulfates＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 硫酸盐 指标写低于 100 mg/L。适用浓缩冷却液配水。
 
-## KB-JD-2025R-OMTR153282-K5-P099-012｜2025R K5 冷却系统混配水的 总溶解固体 指标为低于 340 mg/L
+## KB-JD-2025R-OMTR153282-K5-P099-012｜2025R 冷却系统混配水的 总溶解固体 指标为低于 340 mg/L
 
 - 手册要点：原厂水质表对冷却系统混配水的 总溶解固体 指标写低于 340 mg/L。适用浓缩冷却液配水。
 - 图表查值：冷却液用水、混配水、冷却系统水质＋总溶解固体、Total dissolved solids＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 总溶解固体 指标写低于 340 mg/L。适用浓缩冷却液配水。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却系统混配水原厂水质表 Total dissolved solids。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液用水、混配水、冷却系统水质＋总溶解固体、Total dissolved solids＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 总溶解固体 指标写低于 340 mg/L。适用浓缩冷却液配水。
 
-## KB-JD-2025R-OMTR153282-K5-P099-013｜2025R K5 冷却系统混配水的 总硬度 指标为低于 170 mg/L
+## KB-JD-2025R-OMTR153282-K5-P099-013｜2025R 冷却系统混配水的 总硬度 指标为低于 170 mg/L
 
 - 手册要点：原厂水质表对冷却系统混配水的 总硬度 指标写低于 170 mg/L。适用浓缩冷却液配水。
 - 图表查值：冷却液用水、混配水、冷却系统水质＋总硬度、Total hardness＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 总硬度 指标写低于 170 mg/L。适用浓缩冷却液配水。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却系统混配水原厂水质表 Total hardness。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液用水、混配水、冷却系统水质＋总硬度、Total hardness＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 总硬度 指标写低于 170 mg/L。适用浓缩冷却液配水。
 
-## KB-JD-2025R-OMTR153282-K5-P099-014｜2025R K5 冷却系统混配水 pH 指标为5.5 至 9.0
+## KB-JD-2025R-OMTR153282-K5-P099-014｜2025R 冷却系统混配水 pH 指标为5.5 至 9.0
 
 - 手册要点：原厂水质表对冷却系统混配水的 pH 指标写5.5 至 9.0。适用浓缩冷却液配水。
 - 图表查值：冷却液用水、混配水、冷却系统水质＋pH、pH＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 pH 指标写5.5 至 9.0。适用浓缩冷却液配水。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却系统混配水原厂水质表 pH。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜冷却液用水、混配水、冷却系统水质＋pH、pH＋指标、限值、范围、多少｜原厂水质表对冷却系统混配水的 pH 指标写5.5 至 9.0。适用浓缩冷却液配水。
 
-## KB-JD-2025R-OMTR153282-K5-P099-015｜2025R K5 乙二醇 40% 的防冻临界温度为 -24 摄氏度
+## KB-JD-2025R-OMTR153282-K5-P099-015｜2025R 乙二醇 40% 的防冻临界温度为 -24 摄氏度
 
 - 手册要点：原厂发动机冷却液抗冻表：乙二醇 40% 对应 -24 °C（-12 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 图表查值：乙二醇、Ethylene Glycol＋40%、百分之四十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：乙二醇 40% 对应 -24 °C（-12 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却液抗冻原表 Ethylene Glycol 40%。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜乙二醇、Ethylene Glycol＋40%、百分之四十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：乙二醇 40% 对应 -24 °C（-12 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 
-## KB-JD-2025R-OMTR153282-K5-P099-016｜2025R K5 乙二醇 50% 的防冻临界温度为 -37 摄氏度
+## KB-JD-2025R-OMTR153282-K5-P099-016｜2025R 乙二醇 50% 的防冻临界温度为 -37 摄氏度
 
 - 手册要点：原厂发动机冷却液抗冻表：乙二醇 50% 对应 -37 °C（-34 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 图表查值：乙二醇、Ethylene Glycol＋50%、百分之五十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：乙二醇 50% 对应 -37 °C（-34 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却液抗冻原表 Ethylene Glycol 50%。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜乙二醇、Ethylene Glycol＋50%、百分之五十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：乙二醇 50% 对应 -37 °C（-34 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 
-## KB-JD-2025R-OMTR153282-K5-P099-017｜2025R K5 乙二醇 60% 的防冻临界温度为 -52 摄氏度
+## KB-JD-2025R-OMTR153282-K5-P099-017｜2025R 乙二醇 60% 的防冻临界温度为 -52 摄氏度
 
 - 手册要点：原厂发动机冷却液抗冻表：乙二醇 60% 对应 -52 °C（-62 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 图表查值：乙二醇、Ethylene Glycol＋60%、百分之六十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：乙二醇 60% 对应 -52 °C（-62 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却液抗冻原表 Ethylene Glycol 60%。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜乙二醇、Ethylene Glycol＋60%、百分之六十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：乙二醇 60% 对应 -52 °C（-62 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 
-## KB-JD-2025R-OMTR153282-K5-P099-018｜2025R K5 丙二醇 40% 的防冻临界温度为 -21 摄氏度
+## KB-JD-2025R-OMTR153282-K5-P099-018｜2025R 丙二醇 40% 的防冻临界温度为 -21 摄氏度
 
 - 手册要点：原厂发动机冷却液抗冻表：丙二醇 40% 对应 -21 °C（-6 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 图表查值：丙二醇、Propylene Glycol＋40%、百分之四十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：丙二醇 40% 对应 -21 °C（-6 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却液抗冻原表 Propylene Glycol 40%。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜丙二醇、Propylene Glycol＋40%、百分之四十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：丙二醇 40% 对应 -21 °C（-6 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 
-## KB-JD-2025R-OMTR153282-K5-P099-019｜2025R K5 丙二醇 50% 的防冻临界温度为 -33 摄氏度
+## KB-JD-2025R-OMTR153282-K5-P099-019｜2025R 丙二醇 50% 的防冻临界温度为 -33 摄氏度
 
 - 手册要点：原厂发动机冷却液抗冻表：丙二醇 50% 对应 -33 °C（-27 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 图表查值：丙二醇、Propylene Glycol＋50%、百分之五十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：丙二醇 50% 对应 -33 °C（-27 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却液抗冻原表 Propylene Glycol 50%。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜丙二醇、Propylene Glycol＋50%、百分之五十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：丙二醇 50% 对应 -33 °C（-27 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 
-## KB-JD-2025R-OMTR153282-K5-P099-020｜2025R K5 丙二醇 60% 的防冻临界温度为 -49 摄氏度
+## KB-JD-2025R-OMTR153282-K5-P099-020｜2025R 丙二醇 60% 的防冻临界温度为 -49 摄氏度
 
 - 手册要点：原厂发动机冷却液抗冻表：丙二醇 60% 对应 -49 °C（-56 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 图表查值：丙二醇、Propylene Glycol＋60%、百分之六十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：丙二醇 60% 对应 -49 °C（-56 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第99页，印刷第200A-5页，冷却液抗冻原表 Propylene Glycol 60%。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第81页，印刷第200A-5页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜丙二醇、Propylene Glycol＋60%、百分之六十＋冰点、防冻、抗冻、临界温度｜原厂发动机冷却液抗冻表：丙二醇 60% 对应 -49 °C（-56 °F）。此为抗冻临界温度，不能改变原厂用液和浓度限制。
 
 ## KB-JD-2025R-OMTR153282-K5-P100-001｜2025R K5 低于负18摄氏度时原书指出使用低黏度 J20D
 
@@ -13335,89 +14268,137 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第100页，印刷第200A-6页，JZ81662,0000FD4 其他润滑剂。
 
-## KB-JD-2025R-OMTR153282-K5-P101-001｜2025R K5 交流发电机皮带列入按需维护项目
+## KB-JD-2025R-OMTR153282-K5-P101-001｜2025R 交流发电机皮带列入按需维护项目
 
 - 手册要点：按需维护清单列出更换交流发电机皮带。适用规格、拆装条件和原厂步骤见该部件的维修段。
 - 图表查值：按需、需要时＋发电机皮带、交流发电机｜按需维护清单列出更换交流发电机皮带。适用规格、拆装条件和原厂步骤见该部件的维修段。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 交流发电机皮带。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋发电机皮带、交流发电机｜按需维护清单列出更换交流发电机皮带。适用规格、拆装条件和原厂步骤见该部件的维修段。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋发电机皮带、交流发电机｜按需维护清单列出更换交流发电机皮带。适用规格、拆装条件和原厂步骤见该部件的维修段。
 
-## KB-JD-2025R-OMTR153282-K5-P101-002｜2025R K5 空滤滤芯列为按需更换
+## KB-JD-2025R-OMTR153282-K5-P101-002｜2025R 空滤滤芯列为按需更换
 
 - 手册要点：原厂按需表中有更换空气滤芯；是否需要更换以对应保养章节的检查结果和条件为准。
 - 图表查值：按需、需要时＋空气滤芯、空滤｜原厂按需表中有更换空气滤芯；是否需要更换以对应保养章节的检查结果和条件为准。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 空气滤芯。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋空气滤芯、空滤｜原厂按需表中有更换空气滤芯；是否需要更换以对应保养章节的检查结果和条件为准。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋空气滤芯、空滤｜原厂按需表中有更换空气滤芯；是否需要更换以对应保养章节的检查结果和条件为准。
 
-## KB-JD-2025R-OMTR153282-K5-P101-003｜2025R K5 灯泡属于按需更换件
+## KB-JD-2025R-OMTR153282-K5-P101-003｜2025R 灯泡属于按需更换件
 
 - 手册要点：原厂按需清单列灯泡。灯泡和灯组的实际型号及更换要求看已装灯具的相应原厂资料。
 - 图表查值：按需、需要时＋灯泡｜原厂按需清单列灯泡。灯泡和灯组的实际型号及更换要求看已装灯具的相应原厂资料。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 灯泡。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋灯泡｜原厂按需清单列灯泡。灯泡和灯组的实际型号及更换要求看已装灯具的相应原厂资料。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋灯泡｜原厂按需清单列灯泡。灯泡和灯组的实际型号及更换要求看已装灯具的相应原厂资料。
 
-## KB-JD-2025R-OMTR153282-K5-P101-004｜2025R K5 熔断器列为按需更换
+## KB-JD-2025R-OMTR153282-K5-P101-004｜2025R 熔断器列为按需更换
 
 - 手册要点：原厂按需清单列换熔断器。熔断原因与额定值仍按对应回路核对。
 - 图表查值：按需、需要时＋熔断器、保险丝｜原厂按需清单列换熔断器。熔断原因与额定值仍按对应回路核对。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 熔断器。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋熔断器、保险丝｜原厂按需清单列换熔断器。熔断原因与额定值仍按对应回路核对。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋熔断器、保险丝｜原厂按需清单列换熔断器。熔断原因与额定值仍按对应回路核对。
 
-## KB-JD-2025R-OMTR153282-K5-P101-005｜2025R K5 蓄电池的清洁及更换在按需清单中
+## KB-JD-2025R-OMTR153282-K5-P101-005｜2025R 蓄电池的清洁及更换在按需清单中
 
 - 手册要点：原厂将清洁与更换蓄电池列为按需保养项，使用本机正确电池规格和保养程序。
 - 图表查值：按需、需要时＋蓄电池、电瓶｜原厂将清洁与更换蓄电池列为按需保养项，使用本机正确电池规格和保养程序。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 蓄电池。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋蓄电池、电瓶｜原厂将清洁与更换蓄电池列为按需保养项，使用本机正确电池规格和保养程序。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋蓄电池、电瓶｜原厂将清洁与更换蓄电池列为按需保养项，使用本机正确电池规格和保养程序。
 
-## KB-JD-2025R-OMTR153282-K5-P101-006｜2025R K5 散热器软管和卡箍列为按需更换
+## KB-JD-2025R-OMTR153282-K5-P101-006｜2025R 散热器软管和卡箍列为按需更换
 
 - 手册要点：按需清单列更换散热器软管与卡箍；实际更换依冷却系统原厂安全保养程序。
 - 图表查值：按需、需要时＋散热器软管、散热器卡箍｜按需清单列更换散热器软管与卡箍；实际更换依冷却系统原厂安全保养程序。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 散热器软管与卡箍。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋散热器软管、散热器卡箍｜按需清单列更换散热器软管与卡箍；实际更换依冷却系统原厂安全保养程序。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋散热器软管、散热器卡箍｜按需清单列更换散热器软管与卡箍；实际更换依冷却系统原厂安全保养程序。
 
-## KB-JD-2025R-OMTR153282-K5-P101-007｜2025R K5 胎压同时列入按需检查清单
+## KB-JD-2025R-OMTR153282-K5-P101-007｜2025R 胎压同时列入按需检查清单
 
 - 手册要点：原厂按需保养清单要求根据实况检查轮胎充气压力。胎型和工况的压力值见原厂轮胎章。
 - 图表查值：按需、需要时＋胎压、轮胎充气压力｜原厂按需保养清单要求根据实况检查轮胎充气压力。胎型和工况的压力值见原厂轮胎章。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 按需查胎压。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋胎压、轮胎充气压力｜原厂按需保养清单要求根据实况检查轮胎充气压力。胎型和工况的压力值见原厂轮胎章。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋胎压、轮胎充气压力｜原厂按需保养清单要求根据实况检查轮胎充气压力。胎型和工况的压力值见原厂轮胎章。
 
-## KB-JD-2025R-OMTR153282-K5-P101-008｜2025R K5 按需保养包括清洁燃油箱溢流收集槽
+## KB-JD-2025R-OMTR153282-K5-P101-008｜2025R 按需保养包括清洁燃油箱溢流收集槽
 
 - 手册要点：原厂按需清单列清洁燃油箱防过量加注的收集槽。按燃油系统原厂步骤核对溢流部位。
 - 图表查值：按需、需要时＋燃油箱、溢流、overflow、overfill｜原厂按需清单列清洁燃油箱防过量加注的收集槽。按燃油系统原厂步骤核对溢流部位。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 燃油溢流收集槽。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋燃油箱、溢流、overflow、overfill｜原厂按需清单列清洁燃油箱防过量加注的收集槽。按燃油系统原厂步骤核对溢流部位。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋燃油箱、溢流、overflow、overfill｜原厂按需清单列清洁燃油箱防过量加注的收集槽。按燃油系统原厂步骤核对溢流部位。
 
-## KB-JD-2025R-OMTR153282-K5-P101-009｜2025R K5 燃油沉淀杯水分和沉渣按需排除
+## KB-JD-2025R-OMTR153282-K5-P101-009｜2025R 燃油沉淀杯水分和沉渣按需排除
 
 - 手册要点：原厂按需表要求排放沉淀杯里水和沉渣，并保养油水分离器。具体操作按该部件的原厂章节。
 - 图表查值：按需、需要时＋沉淀杯、油水分离器、排水、沉渣｜原厂按需表要求排放沉淀杯里水和沉渣，并保养油水分离器。具体操作按该部件的原厂章节。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 沉淀杯和油水分离器。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋沉淀杯、油水分离器、排水、沉渣｜原厂按需表要求排放沉淀杯里水和沉渣，并保养油水分离器。具体操作按该部件的原厂章节。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋沉淀杯、油水分离器、排水、沉渣｜原厂按需表要求排放沉淀杯里水和沉渣，并保养油水分离器。具体操作按该部件的原厂章节。
 
-## KB-JD-2025R-OMTR153282-K5-P101-010｜2025R K5 按需要检查和清理前格栅及侧筛网
+## KB-JD-2025R-OMTR153282-K5-P101-010｜2025R 按需要检查和清理前格栅及侧筛网
 
 - 手册要点：原厂在按需清单列出检查并清洁前格栅与侧面筛网。
 - 图表查值：按需、需要时＋前格栅、侧筛网、侧网｜原厂在按需清单列出检查并清洁前格栅与侧面筛网。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 前格栅侧网。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋前格栅、侧筛网、侧网｜原厂在按需清单列出检查并清洁前格栅与侧面筛网。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋前格栅、侧筛网、侧网｜原厂在按需清单列出检查并清洁前格栅与侧面筛网。
 
-## KB-JD-2025R-OMTR153282-K5-P101-011｜2025R K5 检查和清理散热器冷却筛网列入按需维护
+## KB-JD-2025R-OMTR153282-K5-P101-011｜2025R 检查和清理散热器冷却筛网列入按需维护
 
 - 手册要点：原厂按需清单列检查、清理散热器冷却筛网。按对应部位要求清洁。
 - 图表查值：按需、需要时＋散热器冷却筛网、散热网｜原厂按需清单列检查、清理散热器冷却筛网。按对应部位要求清洁。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 散热器筛网。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋散热器冷却筛网、散热网｜原厂按需清单列检查、清理散热器冷却筛网。按对应部位要求清洁。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋散热器冷却筛网、散热网｜原厂按需清单列检查、清理散热器冷却筛网。按对应部位要求清洁。
 
-## KB-JD-2025R-OMTR153282-K5-P101-012｜2025R K5 按需清除发动机舱中的碎屑杂物
+## KB-JD-2025R-OMTR153282-K5-P101-012｜2025R 按需清除发动机舱中的碎屑杂物
 
 - 手册要点：原厂保养清单要求按需要从发动机舱清理杂物。
 - 图表查值：按需、需要时＋发动机舱、动力舱、碎屑｜原厂保养清单要求按需要从发动机舱清理杂物。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第101页，印刷第200B-1页，UP00731,000007B 动力舱异物。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第83页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜按需、需要时＋发动机舱、动力舱、碎屑｜原厂保养清单要求按需要从发动机舱清理杂物。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第87页，印刷第200B-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜按需、需要时＋发动机舱、动力舱、碎屑｜原厂保养清单要求按需要从发动机舱清理杂物。
 
 ## KB-JD-2025R-OMTR153282-K5-P102-001｜2025R K5 操纵件和仪表的保养要查维修章节的具体部件
 
@@ -13524,376 +14505,552 @@
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第103页，印刷第220-1页，LV26812 取油尺再次插入。
 
-## KB-JD-2025R-OMTR153282-K5-P104-001｜2025R K5 原图油位准许范围为油尺 B 与 C 之间
+## KB-JD-2025R-OMTR153282-K5-P104-001｜2025R 原图油位准许范围为油尺 B 与 C 之间
 
 - 手册要点：油尺图 LVAL38308 的 B、C 两点构成范围。若读数超出原书所述上部 B 标线，应按原厂步骤降到适当油位。
 - 图表查值：油尺、LVAL38308、机油位＋B和C、B与C、允许范围、上下刻线｜油尺图 LVAL38308 的 B、C 两点构成范围。若读数超出原书所述上部 B 标线，应按原厂步骤降到适当油位。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，LVAL38308 油尺 B/C 范围。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜油尺、LVAL38308、机油位＋B和C、B与C、允许范围、上下刻线｜油尺图 LVAL38308 的 B、C 两点构成范围。若读数超出原书所述上部 B 标线，应按原厂步骤降到适当油位。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜油尺、LVAL38308、机油位＋B和C、B与C、允许范围、上下刻线｜油尺图 LVAL38308 的 B、C 两点构成范围。若读数超出原书所述上部 B 标线，应按原厂步骤降到适当油位。
 
-## KB-JD-2025R-OMTR153282-K5-P104-002｜2025R K5 油位补充图 D 为掀发动机罩拆右护板后可见的加注盖
+## KB-JD-2025R-OMTR153282-K5-P104-002｜2025R 油位补充图 D 为掀发动机罩拆右护板后可见的加注盖
 
 - 手册要点：原厂低油位步骤先抬发动机罩、拆右侧护板，图 LV26813 的 D 是其后可接触的机油加注盖。停机后按原厂防护要求操作。
 - 图表查值：机油加注盖、加油盖、LV26813＋图D、D位、右侧护板、在哪里｜原厂低油位步骤先抬发动机罩、拆右侧护板，图 LV26813 的 D 是其后可接触的机油加注盖。停机后按原厂防护要求操作。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，LV26813 机油加注盖 D 位置。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机油加注盖、加油盖、LV26813＋图D、D位、右侧护板、在哪里｜原厂低油位步骤先抬发动机罩、拆右侧护板，图 LV26813 的 D 是其后可接触的机油加注盖。停机后按原厂防护要求操作。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机油加注盖、加油盖、LV26813＋图D、D位、右侧护板、在哪里｜原厂低油位步骤先抬发动机罩、拆右侧护板，图 LV26813 的 D 是其后可接触的机油加注盖。停机后按原厂防护要求操作。
 
-## KB-JD-2025R-OMTR153282-K5-P104-003｜2025R K5 补机油以插尺复核到工作刻线范围为准
+## KB-JD-2025R-OMTR153282-K5-P104-003｜2025R 补机油以插尺复核到工作刻线范围为准
 
 - 手册要点：停机后用规定机油补至油尺工作范围，避免过量，装回油尺及右护板并合上发动机罩。
 - 图表查值：补机油、加机油＋油尺、加多少、工作范围、复核｜停机后用规定机油补至油尺工作范围，避免过量，装回油尺及右护板并合上发动机罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，UP00731,000007E 补油至刻度。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜补机油、加机油＋油尺、加多少、工作范围、复核｜停机后用规定机油补至油尺工作范围，避免过量，装回油尺及右护板并合上发动机罩。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜补机油、加机油＋油尺、加多少、工作范围、复核｜停机后用规定机油补至油尺工作范围，避免过量，装回油尺及右护板并合上发动机罩。
 
-## KB-JD-2025R-OMTR153282-K5-P104-004｜2025R K5 换机油图 A 是发动机底部放油塞
+## KB-JD-2025R-OMTR153282-K5-P104-004｜2025R 换机油图 A 是发动机底部放油塞
 
 - 手册要点：图 LV26814 的 A 指发动机下部的放油塞，原厂换油时从此处放油，放油容器置于塞下。
 - 图表查值：换机油、LV26814＋图A、放油塞、A位、底部｜图 LV26814 的 A 指发动机下部的放油塞，原厂换油时从此处放油，放油容器置于塞下。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，LV26814 放油塞 A。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换机油、LV26814＋图A、放油塞、A位、底部｜图 LV26814 的 A 指发动机下部的放油塞，原厂换油时从此处放油，放油容器置于塞下。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换机油、LV26814＋图A、放油塞、A位、底部｜图 LV26814 的 A 指发动机下部的放油塞，原厂换油时从此处放油，放油容器置于塞下。
 
-## KB-JD-2025R-OMTR153282-K5-P104-005｜2025R K5 换机油图 B 标记机油滤清器
+## KB-JD-2025R-OMTR153282-K5-P104-005｜2025R 换机油图 B 标记机油滤清器
 
 - 手册要点：图 LV26814 的 B 为机油滤清器，原厂更换前先清理滤清器周边。
 - 图表查值：换机油、LV26814＋图B、机滤B、标记滤清器、B位｜图 LV26814 的 B 为机油滤清器，原厂更换前先清理滤清器周边。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，LV26814 机滤 B。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换机油、LV26814＋图B、机滤B、标记滤清器、B位｜图 LV26814 的 B 为机油滤清器，原厂更换前先清理滤清器周边。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换机油、LV26814＋图B、机滤B、标记滤清器、B位｜图 LV26814 的 B 为机油滤清器，原厂更换前先清理滤清器周边。
 
-## KB-JD-2025R-OMTR153282-K5-P104-006｜2025R K5 换机油图 C 为机油加注盖
+## KB-JD-2025R-OMTR153282-K5-P104-006｜2025R 换机油图 C 为机油加注盖
 
 - 手册要点：本图 C 是换机油步骤引用的机油加注盖。上一张补油图 LV26813 用 D 标注相同类别的部件。
 - 图表查值：换机油、LV26814＋图C、加注盖、C位、盖子｜本图 C 是换机油步骤引用的机油加注盖。上一张补油图 LV26813 用 D 标注相同类别的部件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，LV26814 加注盖 C。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换机油、LV26814＋图C、加注盖、C位、盖子｜本图 C 是换机油步骤引用的机油加注盖。上一张补油图 LV26813 用 D 标注相同类别的部件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换机油、LV26814＋图C、加注盖、C位、盖子｜本图 C 是换机油步骤引用的机油加注盖。上一张补油图 LV26813 用 D 标注相同类别的部件。
 
-## KB-JD-2025R-OMTR153282-K5-P104-007｜2025R K5 原厂更换机油先暖油，随后安全停车放油
+## KB-JD-2025R-OMTR153282-K5-P104-007｜2025R 原厂更换机油先暖油，随后安全停车放油
 
 - 手册要点：换机油流程先短时运行使油温升，再安全停车。按相应高温防护条件安放接油容器并进行放油。
 - 图表查值：换机油、更换机油＋暖油、暖机、先做什么｜换机油流程先短时运行使油温升，再安全停车。按相应高温防护条件安放接油容器并进行放油。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，UP00731,000007F 先暖油再安全停车。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜换机油、更换机油＋暖油、暖机、先做什么｜换机油流程先短时运行使油温升，再安全停车。按相应高温防护条件安放接油容器并进行放油。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜换机油、更换机油＋暖油、暖机、先做什么｜换机油流程先短时运行使油温升，再安全停车。按相应高温防护条件安放接油容器并进行放油。
 
-## KB-JD-2025R-OMTR153282-K5-P104-008｜2025R K5 停机后清洁周围并逆时针旋出旧机滤
+## KB-JD-2025R-OMTR153282-K5-P104-008｜2025R 停机后清洁周围并逆时针旋出旧机滤
 
 - 手册要点：原厂先擦净机滤周边，再逆时针旋转取下旧滤清器；实际更换依停机和高温防护规程。
 - 图表查值：机油滤清器、机滤＋拆卸方向、逆时针、旋出｜原厂先擦净机滤周边，再逆时针旋转取下旧滤清器；实际更换依停机和高温防护规程。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，UP00731,000007F 滤芯旋出方向。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机油滤清器、机滤＋拆卸方向、逆时针、旋出｜原厂先擦净机滤周边，再逆时针旋转取下旧滤清器；实际更换依停机和高温防护规程。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机油滤清器、机滤＋拆卸方向、逆时针、旋出｜原厂先擦净机滤周边，再逆时针旋转取下旧滤清器；实际更换依停机和高温防护规程。
 
-## KB-JD-2025R-OMTR153282-K5-P104-009｜2025R K5 新机滤密封垫薄涂洁净机油
+## KB-JD-2025R-OMTR153282-K5-P104-009｜2025R 新机滤密封垫薄涂洁净机油
 
 - 手册要点：原厂安装新机油滤清器前，在新滤芯密封垫上薄涂一层清洁机油。
 - 图表查值：机油滤清器、机滤＋新密封垫、垫圈、预润滑、薄涂｜原厂安装新机油滤清器前，在新滤芯密封垫上薄涂一层清洁机油。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，UP00731,000007F 新滤清器垫圈预润滑。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机油滤清器、机滤＋新密封垫、垫圈、预润滑、薄涂｜原厂安装新机油滤清器前，在新滤芯密封垫上薄涂一层清洁机油。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机油滤清器、机滤＋新密封垫、垫圈、预润滑、薄涂｜原厂安装新机油滤清器前，在新滤芯密封垫上薄涂一层清洁机油。
 
-## KB-JD-2025R-OMTR153282-K5-P104-010｜2025R K5 机滤密封垫贴合后按原书再顺转半圈
+## KB-JD-2025R-OMTR153282-K5-P104-010｜2025R 机滤密封垫贴合后按原书再顺转半圈
 
 - 手册要点：原厂新机滤顺时针转到密封垫与底座贴合，再额外拧半圈。核对本册实际滤芯规格和原厂条件。
 - 图表查值：机油滤清器、机滤＋半圈、几圈、拧多少、贴合、拧紧｜原厂新机滤顺时针转到密封垫与底座贴合，再额外拧半圈。核对本册实际滤芯规格和原厂条件。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，UP00731,000007F 机滤接触后再转半圈。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜机油滤清器、机滤＋半圈、几圈、拧多少、贴合、拧紧｜原厂新机滤顺时针转到密封垫与底座贴合，再额外拧半圈。核对本册实际滤芯规格和原厂条件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜机油滤清器、机滤＋半圈、几圈、拧多少、贴合、拧紧｜原厂新机滤顺时针转到密封垫与底座贴合，再额外拧半圈。核对本册实际滤芯规格和原厂条件。
 
-## KB-JD-2025R-OMTR153282-K5-P104-011｜2025R K5 原厂要求装回机油放油塞时不要过紧
+## KB-JD-2025R-OMTR153282-K5-P104-011｜2025R 原厂要求装回机油放油塞时不要过紧
 
 - 手册要点：换机油段要求装回排油塞且勿过度拧紧。此段未给该塞的专用扭矩，具体扭矩查适用零件与原厂技术资料。
 - 图表查值：发动机放油塞、机油排油塞＋过紧、扭矩、装回｜换机油段要求装回排油塞且勿过度拧紧。此段未给该塞的专用扭矩，具体扭矩查适用零件与原厂技术资料。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，UP00731,000007F 发动机放油塞紧固边界。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发动机放油塞、机油排油塞＋过紧、扭矩、装回｜换机油段要求装回排油塞且勿过度拧紧。此段未给该塞的专用扭矩，具体扭矩查适用零件与原厂技术资料。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发动机放油塞、机油排油塞＋过紧、扭矩、装回｜换机油段要求装回排油塞且勿过度拧紧。此段未给该塞的专用扭矩，具体扭矩查适用零件与原厂技术资料。
 
-## KB-JD-2025R-OMTR153282-K5-P104-012｜2025R K5 加注盖装回后原厂要求怠速查漏和停机复检
+## KB-JD-2025R-OMTR153282-K5-P104-012｜2025R 加注盖装回后原厂要求怠速查漏和停机复检
 
 - 手册要点：更换机油结束先装回机油加注盖，再按手册在安全、通风条件下怠速查看是否漏油。停机处理泄漏并复核机油液位，按需补油。
 - 图表查值：更换机油、换机滤＋查漏、怠速、复检｜更换机油结束先装回机油加注盖，再按手册在安全、通风条件下怠速查看是否漏油。停机处理泄漏并复核机油液位，按需补油。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第104页，印刷第220-2页，UP00731,000007F 更换机油后怠速查漏。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第86页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜更换机油、换机滤＋查漏、怠速、复检｜更换机油结束先装回机油加注盖，再按手册在安全、通风条件下怠速查看是否漏油。停机处理泄漏并复核机油液位，按需补油。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第90页，印刷第220-2页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜更换机油、换机滤＋查漏、怠速、复检｜更换机油结束先装回机油加注盖，再按手册在安全、通风条件下怠速查看是否漏油。停机处理泄漏并复核机油液位，按需补油。
 
-## KB-JD-2025R-OMTR153282-K5-P105-001｜2025R K5 空滤排尘阀图 A 指向橡胶排尘阀
+## KB-JD-2025R-OMTR153282-K5-P105-001｜2025R 空滤排尘阀图 A 指向橡胶排尘阀
 
 - 手册要点：原图 A 是空滤筒的橡胶排尘阀。
 - 图表查值：排尘阀、卸尘阀＋LVAL38312、图A｜原图 A 是空滤筒的橡胶排尘阀。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，LVAL38312 图 A。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜排尘阀、卸尘阀＋LVAL38312、图A｜原图 A 是空滤筒的橡胶排尘阀。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜排尘阀、卸尘阀＋LVAL38312、图A｜原图 A 是空滤筒的橡胶排尘阀。
 
-## KB-JD-2025R-OMTR153282-K5-P105-002｜2025R K5 发动机运转前必须装好空滤芯和排尘阀
+## KB-JD-2025R-OMTR153282-K5-P105-002｜2025R 发动机运转前必须装好空滤芯和排尘阀
 
 - 手册要点：运行发动机前应确认空气滤芯以及橡胶排尘阀均已装上。
 - 图表查值：起动前、运行前＋排尘阀、空气滤芯＋安装、装好｜运行发动机前应确认空气滤芯以及橡胶排尘阀均已装上。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，KN52281,1003F0E 发动机起动装配条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜起动前、运行前＋排尘阀、空气滤芯＋安装、装好｜运行发动机前应确认空气滤芯以及橡胶排尘阀均已装上。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜起动前、运行前＋排尘阀、空气滤芯＋安装、装好｜运行发动机前应确认空气滤芯以及橡胶排尘阀均已装上。
 
-## KB-JD-2025R-OMTR153282-K5-P105-003｜2025R K5 检查空滤排尘阀应安全停车并等发动机冷却
+## KB-JD-2025R-OMTR153282-K5-P105-003｜2025R 检查空滤排尘阀应安全停车并等发动机冷却
 
 - 手册要点：清理排尘阀前先安全停车，等发动机冷却，再打开机舱。
 - 图表查值：排尘阀、卸尘阀＋清洁准备、冷却｜清理排尘阀前先安全停车，等发动机冷却，再打开机舱。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，KN52281,1003F0E 清洁准备。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜排尘阀、卸尘阀＋清洁准备、冷却｜清理排尘阀前先安全停车，等发动机冷却，再打开机舱。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜排尘阀、卸尘阀＋清洁准备、冷却｜清理排尘阀前先安全停车，等发动机冷却，再打开机舱。
 
-## KB-JD-2025R-OMTR153282-K5-P105-004｜2025R K5 挤压橡胶排尘阀可排出积尘
+## KB-JD-2025R-OMTR153282-K5-P105-004｜2025R 挤压橡胶排尘阀可排出积尘
 
 - 手册要点：原厂清洁动作是挤压图 A 橡胶排尘阀。
 - 图表查值：排尘阀、卸尘阀＋挤压、积尘、怎么清理｜原厂清洁动作是挤压图 A 橡胶排尘阀。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，KN52281,1003F0E 步骤 4。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜排尘阀、卸尘阀＋挤压、积尘、怎么清理｜原厂清洁动作是挤压图 A 橡胶排尘阀。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜排尘阀、卸尘阀＋挤压、积尘、怎么清理｜原厂清洁动作是挤压图 A 橡胶排尘阀。
 
-## KB-JD-2025R-OMTR153282-K5-P105-005｜2025R K5 橡胶排尘阀损坏应更换
+## KB-JD-2025R-OMTR153282-K5-P105-005｜2025R 橡胶排尘阀损坏应更换
 
 - 手册要点：清理检查时发现排尘阀损坏，原厂要求更换该阀。
 - 图表查值：排尘阀、卸尘阀＋破损、损坏、更换｜清理检查时发现排尘阀损坏，原厂要求更换该阀。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，KN52281,1003F0E 步骤 4。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜排尘阀、卸尘阀＋破损、损坏、更换｜清理检查时发现排尘阀损坏，原厂要求更换该阀。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜排尘阀、卸尘阀＋破损、损坏、更换｜清理检查时发现排尘阀损坏，原厂要求更换该阀。
 
-## KB-JD-2025R-OMTR153282-K5-P105-006｜2025R K5 维护发电机皮带前等发动机和转动件停止
+## KB-JD-2025R-OMTR153282-K5-P105-006｜2025R 维护发电机皮带前等发动机和转动件停止
 
 - 手册要点：原厂警告手指、松衣或长发可能被卷入。离开操纵位去调整或维修前，等发动机和全部运动件停止。
 - 图表查值：发电机皮带＋卷入、转动、停止｜原厂警告手指、松衣或长发可能被卷入。离开操纵位去调整或维修前，等发动机和全部运动件停止。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带维修警示。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带＋卷入、转动、停止｜原厂警告手指、松衣或长发可能被卷入。离开操纵位去调整或维修前，等发动机和全部运动件停止。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带＋卷入、转动、停止｜原厂警告手指、松衣或长发可能被卷入。离开操纵位去调整或维修前，等发动机和全部运动件停止。
 
-## KB-JD-2025R-OMTR153282-K5-P105-007｜2025R K5 测发电机皮带张力用皮带张力计
+## KB-JD-2025R-OMTR153282-K5-P105-007｜2025R 测发电机皮带张力用皮带张力计
 
 - 手册要点：按手册用约翰迪尔的皮带张力计或同等仪表。
 - 图表查值：发电机皮带、皮带张力＋工具、张力计｜按手册用约翰迪尔的皮带张力计或同等仪表。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带专用工具。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带、皮带张力＋工具、张力计｜按手册用约翰迪尔的皮带张力计或同等仪表。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带、皮带张力＋工具、张力计｜按手册用约翰迪尔的皮带张力计或同等仪表。
 
-## KB-JD-2025R-OMTR153282-K5-P105-008｜2025R K5 检查发电机皮带张力由左侧打开检查
+## KB-JD-2025R-OMTR153282-K5-P105-008｜2025R 检查发电机皮带张力由左侧打开检查
 
 - 手册要点：安全停车并等发动机冷却，抬发动机罩，取下左侧护板。
 - 图表查值：发电机皮带＋检查准备、护板、左侧｜安全停车并等发动机冷却，抬发动机罩，取下左侧护板。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带检查步骤 1 至 3。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带＋检查准备、护板、左侧｜安全停车并等发动机冷却，抬发动机罩，取下左侧护板。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带＋检查准备、护板、左侧｜安全停车并等发动机冷却，抬发动机罩，取下左侧护板。
 
-## KB-JD-2025R-OMTR153282-K5-P105-009｜2025R K5 发电机皮带张力图 A 是两皮带轮间测点
+## KB-JD-2025R-OMTR153282-K5-P105-009｜2025R 发电机皮带张力图 A 是两皮带轮间测点
 
 - 手册要点：在两个皮带轮中间的 A 位置施力测皮带向内挠度。
 - 图表查值：LV27655＋图A、测点、中间｜在两个皮带轮中间的 A 位置施力测皮带向内挠度。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，LV27655 图 A。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV27655＋图A、测点、中间｜在两个皮带轮中间的 A 位置施力测皮带向内挠度。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV27655＋图A、测点、中间｜在两个皮带轮中间的 A 位置施力测皮带向内挠度。
 
-## KB-JD-2025R-OMTR153282-K5-P105-010｜2025R K5 发电机皮带张力图 B 是调节螺栓
+## KB-JD-2025R-OMTR153282-K5-P105-010｜2025R 发电机皮带张力图 B 是调节螺栓
 
 - 手册要点：张力图 B 是调节螺栓。
 - 图表查值：LV27655＋图B、调节螺栓｜张力图 B 是调节螺栓。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，LV27655 图 B。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV27655＋图B、调节螺栓｜张力图 B 是调节螺栓。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV27655＋图B、调节螺栓｜张力图 B 是调节螺栓。
 
-## KB-JD-2025R-OMTR153282-K5-P105-011｜2025R K5 发电机皮带张力图 C 是枢轴螺栓
+## KB-JD-2025R-OMTR153282-K5-P105-011｜2025R 发电机皮带张力图 C 是枢轴螺栓
 
 - 手册要点：张力图 C 是枢轴螺栓。
 - 图表查值：LV27655＋图C、枢轴螺栓｜张力图 C 是枢轴螺栓。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，LV27655 图 C。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜LV27655＋图C、枢轴螺栓｜张力图 C 是枢轴螺栓。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV27655＋图C、枢轴螺栓｜张力图 C 是枢轴螺栓。
 
-## KB-JD-2025R-OMTR153282-K5-P105-012｜2025R K5 发电机皮带在334 N试力下向内挠9 mm
+## KB-JD-2025R-OMTR153282-K5-P105-012｜2025R 发电机皮带在334 N试力下向内挠9 mm
 
 - 手册要点：皮带在两轮中部向内受力 334 N（75 lbf）时，挠度应是 9 mm（3/8 in）。334 N 是检查时施力。
 - 图表查值：发电机皮带、皮带张力＋挠度、多少、试力、334 N、9 mm｜皮带在两轮中部向内受力 334 N（75 lbf）时，挠度应是 9 mm（3/8 in）。334 N 是检查时施力。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带张力规格表测力和挠度。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带、皮带张力＋挠度、多少、试力、334 N、9 mm｜皮带在两轮中部向内受力 334 N（75 lbf）时，挠度应是 9 mm（3/8 in）。334 N 是检查时施力。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带、皮带张力＋挠度、多少、试力、334 N、9 mm｜皮带在两轮中部向内受力 334 N（75 lbf）时，挠度应是 9 mm（3/8 in）。334 N 是检查时施力。
 
-## KB-JD-2025R-OMTR153282-K5-P105-013｜2025R K5 调整发电机皮带先松调节和枢轴螺栓
+## KB-JD-2025R-OMTR153282-K5-P105-013｜2025R 调整发电机皮带先松调节和枢轴螺栓
 
 - 手册要点：松开 LV27655 图的调节螺栓 B 和枢轴螺栓 C，再调整发电机位置。
 - 图表查值：发电机皮带＋调整、调节＋先松、螺栓｜松开 LV27655 图的调节螺栓 B 和枢轴螺栓 C，再调整发电机位置。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带调整步骤 1。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带＋调整、调节＋先松、螺栓｜松开 LV27655 图的调节螺栓 B 和枢轴螺栓 C，再调整发电机位置。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带＋调整、调节＋先松、螺栓｜松开 LV27655 图的调节螺栓 B 和枢轴螺栓 C，再调整发电机位置。
 
-## KB-JD-2025R-OMTR153282-K5-P105-014｜2025R K5 向外推发电机壳体可使发电机皮带张紧
+## KB-JD-2025R-OMTR153282-K5-P105-014｜2025R 向外推发电机壳体可使发电机皮带张紧
 
 - 手册要点：原厂调整段要求向外推发电机壳体，直到皮带张力符合规格。
 - 图表查值：发电机皮带＋调整、张紧＋向外、方向｜原厂调整段要求向外推发电机壳体，直到皮带张力符合规格。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带调整步骤 2。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带＋调整、张紧＋向外、方向｜原厂调整段要求向外推发电机壳体，直到皮带张力符合规格。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带＋调整、张紧＋向外、方向｜原厂调整段要求向外推发电机壳体，直到皮带张力符合规格。
 
-## KB-JD-2025R-OMTR153282-K5-P105-015｜2025R K5 调整发电机皮带后紧螺栓并复查张力
+## KB-JD-2025R-OMTR153282-K5-P105-015｜2025R 调整发电机皮带后紧螺栓并复查张力
 
 - 手册要点：按原厂顺序紧好 B 和 C，再复核张力，最后装回左护板并合发动机罩。
 - 图表查值：发电机皮带＋调整后、复查＋螺栓、护板｜按原厂顺序紧好 B 和 C，再复核张力，最后装回左护板并合发动机罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带调整步骤 3 至 6。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带＋调整后、复查＋螺栓、护板｜按原厂顺序紧好 B 和 C，再复核张力，最后装回左护板并合发动机罩。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带＋调整后、复查＋螺栓、护板｜按原厂顺序紧好 B 和 C，再复核张力，最后装回左护板并合发动机罩。
 
-## KB-JD-2025R-OMTR153282-K5-P105-016｜2025R K5 发电机皮带过度磨损损坏或拉伸应换
+## KB-JD-2025R-OMTR153282-K5-P105-016｜2025R 发电机皮带过度磨损损坏或拉伸应换
 
 - 手册要点：原厂列出三类更换指征：过度磨损、损坏或过度拉伸。
 - 图表查值：发电机皮带＋何时换、磨损、拉伸｜原厂列出三类更换指征：过度磨损、损坏或过度拉伸。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带更换触发条件。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带＋何时换、磨损、拉伸｜原厂列出三类更换指征：过度磨损、损坏或过度拉伸。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带＋何时换、磨损、拉伸｜原厂列出三类更换指征：过度磨损、损坏或过度拉伸。
 
-## KB-JD-2025R-OMTR153282-K5-P105-017｜2025R K5 更换发电机皮带的停车及拆侧板准备
+## KB-JD-2025R-OMTR153282-K5-P105-017｜2025R 更换发电机皮带的停车及拆侧板准备
 
 - 手册要点：先安全停车和等发动机冷却，然后抬机罩、拆左护板，松开 B 和 C。
 - 图表查值：发电机皮带＋更换准备、冷却、左侧护板｜先安全停车和等发动机冷却，然后抬机罩、拆左护板，松开 B 和 C。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带更换步骤 1 至 4。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带＋更换准备、冷却、左侧护板｜先安全停车和等发动机冷却，然后抬机罩、拆左护板，松开 B 和 C。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带＋更换准备、冷却、左侧护板｜先安全停车和等发动机冷却，然后抬机罩、拆左护板，松开 B 和 C。
 
-## KB-JD-2025R-OMTR153282-K5-P105-018｜2025R K5 拆旧皮带前向内推发电机壳体
+## KB-JD-2025R-OMTR153282-K5-P105-018｜2025R 拆旧皮带前向内推发电机壳体
 
 - 手册要点：原书更换段要求向内推壳体，使旧皮带便于摘下。
 - 图表查值：发电机皮带、旧皮带＋拆、放松＋向内、方向｜原书更换段要求向内推壳体，使旧皮带便于摘下。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带更换步骤 5。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
 
-## KB-JD-2025R-OMTR153282-K5-P105-019｜2025R K5 旧发电机皮带脱离三只皮带轮后绕过风扇取出
+## KB-JD-2025R-OMTR153282-K5-P105-019｜2025R 旧发电机皮带脱离三只皮带轮后绕过风扇取出
 
 - 手册要点：旧带先从发电机、风扇和曲轴皮带轮摘下来，再跨过风扇取下。
 - 图表查值：发电机皮带、旧皮带＋拆卸＋曲轴、风扇、三个带轮｜旧带先从发电机、风扇和曲轴皮带轮摘下来，再跨过风扇取下。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带更换步骤 6 至 7。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带、旧皮带＋拆卸＋曲轴、风扇、三个带轮｜旧带先从发电机、风扇和曲轴皮带轮摘下来，再跨过风扇取下。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带、旧皮带＋拆卸＋曲轴、风扇、三个带轮｜旧带先从发电机、风扇和曲轴皮带轮摘下来，再跨过风扇取下。
 
-## KB-JD-2025R-OMTR153282-K5-P105-020｜2025R K5 新发电机皮带绕过风扇套轮后向外张紧
+## KB-JD-2025R-OMTR153282-K5-P105-020｜2025R 新发电机皮带绕过风扇套轮后向外张紧
 
 - 手册要点：先把新带跨过风扇装到各皮带轮，再向外推发电机壳体至合适张力。
 - 图表查值：新皮带、发电机皮带＋装新、安装＋风扇、向外｜先把新带跨过风扇装到各皮带轮，再向外推发电机壳体至合适张力。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第105页，印刷第220-3页，交流发电机皮带更换步骤 8 至 9。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第87页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜新皮带、发电机皮带＋装新、安装＋风扇、向外｜先把新带跨过风扇装到各皮带轮，再向外推发电机壳体至合适张力。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第91页，印刷第220-3页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜新皮带、发电机皮带＋装新、安装＋风扇、向外｜先把新带跨过风扇装到各皮带轮，再向外推发电机壳体至合适张力。
 
-## KB-JD-2025R-OMTR153282-K5-P106-001｜2025R K5 换发电机皮带后重新测张力再复装左护板
+## KB-JD-2025R-OMTR153282-K5-P106-001｜2025R 换发电机皮带后重新测张力再复装左护板
 
 - 手册要点：安装和初调后锁紧 B 与 C，检查张力并视结果修正，再装回左护板、落下发动机罩。
 - 图表查值：发电机皮带、换皮带＋换后、收尾、复核＋左护板｜安装和初调后锁紧 B 与 C，检查张力并视结果修正，再装回左护板、落下发动机罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第106页，印刷第220-4页，UP00731,0000080 更换带收尾。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第88页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发电机皮带、换皮带＋换后、收尾、复核＋左护板｜安装和初调后锁紧 B 与 C，检查张力并视结果修正，再装回左护板、落下发动机罩。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第92页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发电机皮带、换皮带＋换后、收尾、复核＋左护板｜安装和初调后锁紧 B 与 C，检查张力并视结果修正，再装回左护板、落下发动机罩。
 
-## KB-JD-2025R-OMTR153282-K5-P106-002｜2025R K5 前格栅和侧筛堵塞会引起散热和进气不足
+## KB-JD-2025R-OMTR153282-K5-P106-002｜2025R 前格栅和侧筛堵塞会引起散热和进气不足
 
 - 手册要点：原书要求保持前格栅与侧筛畅通，防止发动机过热并保证进气。
 - 图表查值：散热、进气＋前格栅、侧网、筛网＋堵塞、过热｜原书要求保持前格栅与侧筛畅通，防止发动机过热并保证进气。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第106页，印刷第220-4页，UP00731,00000BF 网罩维护说明。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第88页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜散热、进气＋前格栅、侧网、筛网＋堵塞、过热｜原书要求保持前格栅与侧筛畅通，防止发动机过热并保证进气。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第92页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜散热、进气＋前格栅、侧网、筛网＋堵塞、过热｜原书要求保持前格栅与侧筛畅通，防止发动机过热并保证进气。
 
-## KB-JD-2025R-OMTR153282-K5-P106-003｜2025R K5 格栅检查要查泥土草屑和其他杂物
+## KB-JD-2025R-OMTR153282-K5-P106-003｜2025R 格栅检查要查泥土草屑和其他杂物
 
 - 手册要点：安全停车后检查前格栅和两侧筛网有无泥土、草屑与杂物。
 - 图表查值：格栅、侧筛、筛网＋泥土、草屑、杂物｜安全停车后检查前格栅和两侧筛网有无泥土、草屑与杂物。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第106页，印刷第220-4页，UP00731,00000BF 步骤 2。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第88页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜格栅、侧筛、筛网＋泥土、草屑、杂物｜安全停车后检查前格栅和两侧筛网有无泥土、草屑与杂物。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第92页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜格栅、侧筛、筛网＋泥土、草屑、杂物｜安全停车后检查前格栅和两侧筛网有无泥土、草屑与杂物。
 
-## KB-JD-2025R-OMTR153282-K5-P106-004｜2025R K5 前格栅和侧筛用刷子或布清洁
+## KB-JD-2025R-OMTR153282-K5-P106-004｜2025R 前格栅和侧筛用刷子或布清洁
 
 - 手册要点：抬起发动机罩，用刷子或布清洁筛网，然后落下发动机罩。
 - 图表查值：格栅、侧筛、筛网＋清洁工具、刷子、布｜抬起发动机罩，用刷子或布清洁筛网，然后落下发动机罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第106页，印刷第220-4页，UP00731,00000BF 步骤 3 至 4。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第88页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第92页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
 
-## KB-JD-2025R-OMTR153282-K5-P106-005｜2025R K5 安全停车后清理机舱内全部积尘和杂物
+## KB-JD-2025R-OMTR153282-K5-P106-005｜2025R 安全停车后清理机舱内全部积尘和杂物
 
 - 手册要点：原厂要求把发动机舱内部的污物和杂物全部清理掉，操作前先安全停车。
 - 图表查值：发动机舱、机舱＋清理、污物、杂物｜原厂要求把发动机舱内部的污物和杂物全部清理掉，操作前先安全停车。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第106页，印刷第220-4页，UP00731,00002A1 发动机舱清整。
+- 分册依据：SRC-JD-2025R-OMTR117530-I0-EXPORT｜PDF物理第88页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR117530-I0-EXPORT｜发动机舱、机舱＋清理、污物、杂物｜原厂要求把发动机舱内部的污物和杂物全部清理掉，操作前先安全停车。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第92页，印刷第220-4页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜发动机舱、机舱＋清理、污物、杂物｜原厂要求把发动机舱内部的污物和杂物全部清理掉，操作前先安全停车。
 
-## KB-JD-2025R-OMTR153282-K5-P107-001｜2025R K5 换空滤时发动机及周围热部件先冷却
+## KB-JD-2025R-OMTR153282-K5-P107-001｜2025R 换空滤时发动机及周围热部件先冷却
 
 - 手册要点：发动机运行后的机件与液体可能灼伤，应先停机并等待发动机冷却再接近保养。
 - 图表查值：空滤、空气滤芯＋更换、保养＋烫伤、冷却｜发动机运行后的机件与液体可能灼伤，应先停机并等待发动机冷却再接近保养。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 检修冷热警示。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜空滤、空气滤芯＋更换、保养＋烫伤、冷却｜发动机运行后的机件与液体可能灼伤，应先停机并等待发动机冷却再接近保养。
 
-## KB-JD-2025R-OMTR153282-K5-P107-002｜2025R K5 损坏的发动机空滤会让杂质进入发动机
+## KB-JD-2025R-OMTR153282-K5-P107-002｜2025R 损坏的发动机空滤会让杂质进入发动机
 
 - 手册要点：原厂指出发动机的过滤元件若受损，灰尘和杂物可穿过滤芯进入发动机。
 - 图表查值：空滤、空气滤芯＋损坏、灰尘进入｜原厂指出发动机的过滤元件若受损，灰尘和杂物可穿过滤芯进入发动机。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 滤芯损坏警示。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜空滤、空气滤芯＋损坏、灰尘进入｜原厂指出发动机的过滤元件若受损，灰尘和杂物可穿过滤芯进入发动机。
 
-## KB-JD-2025R-OMTR153282-K5-P107-003｜2025R K5 主空滤图 A 是筒盖锁扣
+## KB-JD-2025R-OMTR153282-K5-P107-003｜2025R 主空滤图 A 是筒盖锁扣
 
 - 手册要点：主空气滤清器的 A 是滤筒盖锁扣。
 - 图表查值：LV30028＋图A、锁扣｜主空气滤清器的 A 是滤筒盖锁扣。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，LV30028 图 A。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV30028＋图A、锁扣｜主空气滤清器的 A 是滤筒盖锁扣。
 
-## KB-JD-2025R-OMTR153282-K5-P107-004｜2025R K5 主空滤图 B 是滤筒盖
+## KB-JD-2025R-OMTR153282-K5-P107-004｜2025R 主空滤图 B 是滤筒盖
 
 - 手册要点：原图 B 标识空气滤筒端盖。
 - 图表查值：LV30028＋图B、筒盖｜原图 B 标识空气滤筒端盖。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，LV30028 图 B。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV30028＋图B、筒盖｜原图 B 标识空气滤筒端盖。
 
-## KB-JD-2025R-OMTR153282-K5-P107-005｜2025R K5 主空滤图 C 是主滤芯
+## KB-JD-2025R-OMTR153282-K5-P107-005｜2025R 主空滤图 C 是主滤芯
 
 - 手册要点：原图 C 标识从滤筒取下的主空气滤芯。
 - 图表查值：LV30029＋图C｜原图 C 标识从滤筒取下的主空气滤芯。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，LV30029 图 C。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV30029＋图C｜原图 C 标识从滤筒取下的主空气滤芯。
 
-## KB-JD-2025R-OMTR153282-K5-P107-006｜2025R K5 换主空气滤芯先冷机并拆侧板
+## KB-JD-2025R-OMTR153282-K5-P107-006｜2025R 换主空气滤芯先冷机并拆侧板
 
 - 手册要点：安全停车，待发动机冷却，抬机罩并取下侧板。
 - 图表查值：主空滤、主滤芯＋更换准备、侧板｜安全停车，待发动机冷却，抬机罩并取下侧板。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 主滤维护步骤 1 至 4。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜主空滤、主滤芯＋更换准备、侧板｜安全停车，待发动机冷却，抬机罩并取下侧板。
 
-## KB-JD-2025R-OMTR153282-K5-P107-007｜2025R K5 取主空滤筒盖时先拉锁扣再旋转解锁
+## KB-JD-2025R-OMTR153282-K5-P107-007｜2025R 取主空滤筒盖时先拉锁扣再旋转解锁
 
 - 手册要点：先外拉盖的锁扣 A，再转动筒盖 B 到解锁位取下。
 - 图表查值：主空滤、主滤芯＋筒盖＋怎么拆、解锁｜先外拉盖的锁扣 A，再转动筒盖 B 到解锁位取下。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 主滤维护步骤 5 至 6。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜主空滤、主滤芯＋筒盖＋怎么拆、解锁｜先外拉盖的锁扣 A，再转动筒盖 B 到解锁位取下。
 
-## KB-JD-2025R-OMTR153282-K5-P107-008｜2025R K5 换主滤芯时清洁滤筒并避免碰伤副滤芯
+## KB-JD-2025R-OMTR153282-K5-P107-008｜2025R 换主滤芯时清洁滤筒并避免碰伤副滤芯
 
 - 手册要点：抽出并弃置旧主滤芯，清除滤筒内的污物，操作时勿伤副滤芯，随后装入主滤芯。
 - 图表查值：主空滤、主滤芯＋换新、清理滤筒、副滤芯｜抽出并弃置旧主滤芯，清除滤筒内的污物，操作时勿伤副滤芯，随后装入主滤芯。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 主滤维护步骤 7。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜主空滤、主滤芯＋换新、清理滤筒、副滤芯｜抽出并弃置旧主滤芯，清除滤筒内的污物，操作时勿伤副滤芯，随后装入主滤芯。
 
-## KB-JD-2025R-OMTR153282-K5-P107-009｜2025R K5 主空滤筒盖复装时橡胶排尘阀朝下
+## KB-JD-2025R-OMTR153282-K5-P107-009｜2025R 主空滤筒盖复装时橡胶排尘阀朝下
 
 - 手册要点：排尘阀朝下装盖，再把盖转至锁定位置并推入锁扣。
 - 图表查值：主空滤、主滤芯＋筒盖、排尘阀＋朝下、方向、复装｜排尘阀朝下装盖，再把盖转至锁定位置并推入锁扣。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 主滤维护步骤 8 至 10。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜主空滤、主滤芯＋筒盖、排尘阀＋朝下、方向、复装｜排尘阀朝下装盖，再把盖转至锁定位置并推入锁扣。
 
-## KB-JD-2025R-OMTR153282-K5-P107-010｜2025R K5 换主空滤完成后恢复侧板和机罩
+## KB-JD-2025R-OMTR153282-K5-P107-010｜2025R 换主空滤完成后恢复侧板和机罩
 
 - 手册要点：锁好主空气滤清器的筒盖以后，装回侧板并落下发动机罩。
 - 图表查值：主空滤、主滤芯＋复位、换完＋侧板、机罩｜锁好主空气滤清器的筒盖以后，装回侧板并落下发动机罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 主滤维护步骤 11 至 12。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜主空滤、主滤芯＋复位、换完＋侧板、机罩｜锁好主空气滤清器的筒盖以后，装回侧板并落下发动机罩。
 
-## KB-JD-2025R-OMTR153282-K5-P107-011｜2025R K5 副空滤留在滤筒内目视检查
+## KB-JD-2025R-OMTR153282-K5-P107-011｜2025R 副空滤留在滤筒内目视检查
 
 - 手册要点：副空气滤芯按原书留在滤筒内目视，不作为常规更换件，也不可清洗。
 - 图表查值：副空滤、副滤芯、安全滤芯＋拆下、清洁、多久换、目视｜副空气滤芯按原书留在滤筒内目视，不作为常规更换件，也不可清洗。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 副滤维护说明。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜副空滤、副滤芯、安全滤芯＋拆下、清洁、多久换、目视｜副空气滤芯按原书留在滤筒内目视，不作为常规更换件，也不可清洗。
 
-## KB-JD-2025R-OMTR153282-K5-P107-012｜2025R K5 更换副空气滤芯应同时装新主滤芯
+## KB-JD-2025R-OMTR153282-K5-P107-012｜2025R 更换副空气滤芯应同时装新主滤芯
 
 - 手册要点：更换副滤芯时立即装入新的主、副滤芯，以防尘土进入进气系统。
 - 图表查值：副空滤、副滤芯、安全滤芯＋更换、同时更换主滤｜更换副滤芯时立即装入新的主、副滤芯，以防尘土进入进气系统。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 副滤更换条件。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜副空滤、副滤芯、安全滤芯＋更换、同时更换主滤｜更换副滤芯时立即装入新的主、副滤芯，以防尘土进入进气系统。
 
-## KB-JD-2025R-OMTR153282-K5-P107-013｜2025R K5 副空滤图 A 是副滤芯
+## KB-JD-2025R-OMTR153282-K5-P107-013｜2025R 副空滤图 A 是副滤芯
 
 - 手册要点：图 LV30030 单独把副空气滤芯标为 A。
 - 图表查值：LV30030＋图A｜图 LV30030 单独把副空气滤芯标为 A。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，LV30030 图 A。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜LV30030＋图A｜图 LV30030 单独把副空气滤芯标为 A。
 
-## KB-JD-2025R-OMTR153282-K5-P107-014｜2025R K5 更换副滤芯需取下筒盖和处置旧主滤
+## KB-JD-2025R-OMTR153282-K5-P107-014｜2025R 更换副滤芯需取下筒盖和处置旧主滤
 
 - 手册要点：先取下空气滤筒盖，移出并弃置旧主滤芯，再移出并弃置旧副滤芯。
 - 图表查值：副空滤、副滤芯＋拆卸顺序、旧主滤、弃置｜先取下空气滤筒盖，移出并弃置旧主滤芯，再移出并弃置旧副滤芯。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 副滤步骤 1 至 3。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜副空滤、副滤芯＋拆卸顺序、旧主滤、弃置｜先取下空气滤筒盖，移出并弃置旧主滤芯，再移出并弃置旧副滤芯。
 
-## KB-JD-2025R-OMTR153282-K5-P107-015｜2025R K5 副空滤更换顺序由内向外装双芯和筒盖
+## KB-JD-2025R-OMTR153282-K5-P107-015｜2025R 副空滤更换顺序由内向外装双芯和筒盖
 
 - 手册要点：先装新副滤芯再放入新主滤芯，筒盖排尘阀朝下并旋紧扣好，接着复装侧板和机罩。
 - 图表查值：副空滤、副滤芯＋装新、装配顺序、筒盖｜先装新副滤芯再放入新主滤芯，筒盖排尘阀朝下并旋紧扣好，接着复装侧板和机罩。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，DN39857,00006AB 副滤步骤 3 至 10。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜副空滤、副滤芯＋装新、装配顺序、筒盖｜先装新副滤芯再放入新主滤芯，筒盖排尘阀朝下并旋紧扣好，接着复装侧板和机罩。
 
-## KB-JD-2025R-OMTR153282-K5-P107-016｜2025R K5 查空滤阻力指示器须先停机并抬罩
+## KB-JD-2025R-OMTR153282-K5-P107-016｜2025R 查空滤阻力指示器须先停机并抬罩
 
 - 手册要点：原书开始步骤为安全停车并抬发动机罩；读数和复位方法续见 PDF 第 108 物理页。
 - 图表查值：空滤阻力、进气阻力＋查看、检查准备、抬罩｜原书开始步骤为安全停车并抬发动机罩；读数和复位方法续见 PDF 第 108 物理页。
 - 适用范围：限约翰迪尔 2025R 北美型、从 RS000001 起、英文 OMTR153282 K5。按实机销售市场、配装及序列号核对。
 - 证据：SRC-JD-2025R-OMTR153282-K5。PDF物理第107页，印刷第230-1页，进气阻力指示器检查步骤 1 至 2。
+- 分册依据：SRC-JD-2025R-OMTR122882-E2-EXPORT｜PDF物理第93页，印刷第230-1页｜[原册检索](https://techpubs.deere.com/en-US/Search/Equipment?st=model&kw=2025R)
+- 分册图表查值：SRC-JD-2025R-OMTR122882-E2-EXPORT｜空滤阻力、进气阻力＋查看、检查准备、抬罩｜原书开始步骤为安全停车并抬发动机罩；读数和复位方法续见 PDF 第 108 物理页。
 
 ## KB-JD-2025R-OMTR153282-K5-P108-001｜2025R K5 进气阻力指示器图 A 是状态窗
 

@@ -3,6 +3,7 @@ import { before, test } from 'node:test';
 import { buildContextRegistry } from '../agent/context-tools';
 import { ToolExecutor } from '../agent/tools';
 import { loadKnowledgeBase, retrieve } from '../server/knowledge/retriever';
+import { resolveDiagnosticContext } from '../server/knowledge/conversation';
 import { resolveScope } from '../server/knowledge/scope';
 import { createDiagnosticService } from '../server/diagnosis/service';
 import { parseDiagnosticRequest } from '../server/diagnosis/request';
@@ -30,6 +31,21 @@ test('repeated declarations of the same machine serial are usable, conflicting o
     '整机号 100001，假设整机号 100001', '零件号 100001', '整机号不清楚，整机号 100001']) {
     assert.equal(serial(question), undefined, question);
   }
+});
+
+test('an explicit booklet and tractor serial survive construction of the Agent query', async () => {
+  const machine = {machineType:'拖拉机', brand:'约翰迪尔', model:'2025R'};
+  const text = '2025R 英文出口操作手册 OMTR122882 E2，整机序列号 NP000001。脚控图 LV28106 的 A 位是什么踏板？';
+  const prepared = resolveDiagnosticContext([{role:'user',content:text}],machine);
+  assert.equal(resolveScope(prepared.query, machine).machineSerial,'NP000001');
+  const diagnose = createDiagnosticService({hasAnyConfigured:()=>false,chat:async()=>{throw Error('local lookup');}});
+  const answer = async (content:string) => (await diagnose(parseDiagnosticRequest({...machine,diagnosisMode:'knowledge_only',
+    messages:[{role:'user',content}]}))).diagnosticReply;
+  const right = await answer(text);
+  assert.match(right.understanding,/制动踏板/);
+  assert.match(right.sourceNote ?? '',/OMTR122882.*PDF物理第34页/);
+  const other = await answer(text.replace('NP000001','NP000000'));
+  assert.doesNotMatch(other.sourceNote ?? '',/OMTR122882.*PDF物理第34页/);
 });
 
 test('a shared rear lamp question returns the source and turning direction of the actual lamp assembly', async () => {
