@@ -7,6 +7,10 @@ export function deereFigureNumbers(text: string): string[] {
     .map(match => match[0].toUpperCase()))];
 }
 
+export function namesMasseyMountingFigure(text: string): boolean {
+  return /\bTL1080\b/i.test(text) && /安装(?:点|图)|(?:图|图号)\s*TL1080|尺寸|螺纹孔/i.test(text);
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
   const figureLetter = /^图([a-h])$/i.exec(term);
@@ -16,6 +20,11 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
   }
   const fusePosition = /^([A-E](?:1[0-2]|[1-9]))(?:位|格)$/i.exec(term);
   if (fusePosition) return new RegExp(`(?<![a-z0-9])${fusePosition[1]}(?![a-z0-9])`, 'i').test(query);
+  const mountingPosition = /^安装图位([1-9]|1\d|2[0-6])$/.exec(term);
+  if (mountingPosition) {
+    const number = mountingPosition[1];
+    return new RegExp(`(?:尺寸|标注|图中|编号|第)\\s*${number}(?![\\d.])|(?<![\\d.])${number}\\s*(?:号|位)`).test(query);
+  }
   const packageSize = /^(\d+(?:\.\d+)?)(ml|l|g)$/i.exec(term);
   if (packageSize) {
     const units = { ml: 'ml|毫升', l: 'l|升', g: 'g|克' };
@@ -23,7 +32,10 @@ export function matchesManualLookupTerm(query: string, compactQuery: string, ter
     return new RegExp(`(?<![a-z0-9.])${packageSize[1].replace('.', '\\.')}\\s*(?:${units[unit]})(?![a-z0-9])`, 'i').test(query);
   }
   if (!compactQuery.includes(term)) return false;
-  const affirmativeAttachment = /^(?:使用|采用|加装|安装|装有|已装|带|用)(?:iMatch|快挂)$/i.test(term);
+  if (/^刚性(?:接合)?$/.test(term)) return /(?<![非不])刚性/.test(query);
+  const saeGrade = /^sae([58])$/i.exec(term);
+  if (saeGrade) return new RegExp(`\\bsae\\s*(?:grade\\s*)?${saeGrade[1]}(?![\\d.])`, 'i').test(query);
+  const affirmativeAttachment = /^(?:(?:使用|采用|加装|安装|装有|已装|带|用)(?:iMatch|快挂)|(?:有|带|装|安装)(?:间隔件|隔套|垫块))$/i.test(term);
   const affirmativeBrakes = /^(?:有|带|装有|配有)(?:制动|刹车)$/.test(term);
   if (affirmativeAttachment || affirmativeBrakes) {
     for (let i = compactQuery.indexOf(term); i >= 0; i = compactQuery.indexOf(term, i + 1)) {
