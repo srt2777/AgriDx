@@ -1,0 +1,3941 @@
+{
+  "entries": 47,
+  "resulting_formal": 69389,
+  "source_counts": {
+    "OMTR117482": 2,
+    "OMTR146366": 3,
+    "OMTR146284": 3,
+    "OMTR146372": 2,
+    "OMTR146363": 2,
+    "OMTR154036": 2,
+    "OMTR144558": 2,
+    "OMTR112287": 2,
+    "OMTR114542": 5,
+    "OMTR154039": 2,
+    "OMTR154040": 2,
+    "OMSU60197": 7,
+    "OMTR124423": 7,
+    "OMTR129310": 8
+  },
+  "sources": {
+    "SRC-JD-2025R-OMTR117482-I0-NA": {
+      "manual": "OMTR117482",
+      "manual_sha256": "4b95300eb198de5dfd877dc687eab7a7dec3baa8c47e2bf4cb00940c96ae973e",
+      "pages": {
+        "4": {
+          "primary": [
+            "KB-JD-OMTR117482-I0-DIRV-P004-001"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR117482-I0-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "4": {
+          "visible_linked_pointers": 82,
+          "printed_number_marks": 82,
+          "validated_pointers": 82,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Tire Labeling, Ascertain the Load Capacity of Tires",
+              "native_text": "Wheels and Tires Operation Tire Labeling, Ascertain the Load Capacity of Tires",
+              "printed_page": "80-1",
+              "target_physical_page": 68,
+              "locator_rect": [
+                526.0540161132812,
+                144.34002685546875,
+                546.0089721679688,
+                154.3179931640625
+              ],
+              "number_image_sha256": "8fb3d1a38c5c4a3d48037347135a867e11b6ebb6d81bf9a4183d39b832a28924"
+            },
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 86,
+              "locator_rect": [
+                513.864990234375,
+                680.5980224609375,
+                546.0089721679688,
+                690.52001953125
+              ],
+              "number_image_sha256": "0c5675abe3cd0ca813d8815272f4172de0e01ec8ba39d284e4227f274d2bb72a"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 30,
+          "printed_number_marks": 30,
+          "validated_pointers": 30,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "How to Calculate Permissible Mass",
+              "native_text": "How to Calculate Permissible Massi",
+              "printed_page": "400-4",
+              "target_physical_page": 138,
+              "locator_rect": [
+                250.5260009765625,
+                181.13397216796875,
+                275.9809875488281,
+                191.11199951171875
+              ],
+              "number_image_sha256": "7d5e74fae0ea1f57a288eaac56cbd5578b36f3aebb417dc65d466585e9664505"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 142,
+              "locator_rect": [
+                243.89300537109375,
+                233.97198486328125,
+                275.9809875488281,
+                243.95001220703125
+              ],
+              "number_image_sha256": "8aed39095a7dae8f3809e0377c205e36c5d0de1f0e9a76612b5cfc79dbf8c07e"
+            },
+            {
+              "previous_title": "John Deere, California and U.S. EPA Emission Control System Warranty (Non- Road Diesel)",
+              "native_text": "Road Diesel)",
+              "printed_page": "400B-1",
+              "target_physical_page": 143,
+              "locator_rect": [
+                243.89300537109375,
+                306.7650146484375,
+                275.9809875488281,
+                316.7430114746094
+              ],
+              "number_image_sha256": "e6d84e568f56de411b16cbc4bec44c8708125fbf5d025a1f5c993a680d4dec56"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 4,
+          "topic": "Service Interval Charts",
+          "target_page": 81,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "a48932d583990ae7b91f9ebf5029892470ec31cff81f440d67c37968a813a7f2",
+            "ee60b07464f5e276d6c81cc551e85b406b475577813833e316e55feb247a41d9"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  557.9719848632812,
+                  401.89599609375,
+                  567.9500122070312
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                557.9719848632812,
+                546.0089721679688,
+                567.9500122070312
+              ],
+              "original_pixel_sha256": "c066b16d9100f69209e962cb1d10102c38b61989b60f43903882a1581833687c"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  567.9500122070312,
+                  401.89599609375,
+                  577.927978515625
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                567.9500122070312,
+                546.0089721679688,
+                577.927978515625
+              ],
+              "original_pixel_sha256": "9b2eec33e8149b5233f0b2b38d4f289c6df9f7fe6e8094395b58748aa590506d"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 149,
+          "target_printed": "500-4",
+          "rendered_title_and_number": [
+            "53ee5a48d457a46f6a656bd6268aa12413a03fe501df7987070a59e9d2a4d5f1",
+            "21ecc109e7d4bd45311b4aa52abb91957c12ff62410c619b79e526980001e7f4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  459.2130126953125,
+                  127.44599914550781,
+                  469.1910095214844
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                459.2130126953125,
+                275.9809875488281,
+                469.1910095214844
+              ],
+              "original_pixel_sha256": "94b134064f9e005730baf2a91b6686adfe3691dbedcbe63f99eb95108f603115"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  469.1910095214844,
+                  127.44599914550781,
+                  479.16900634765625
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                469.1910095214844,
+                275.9809875488281,
+                479.16900634765625
+              ],
+              "original_pixel_sha256": "172fd99be0112d89d6e1dfe26a95e5aca17171207a51d063dd617ed8099b9099"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR146366-F6-NA": {
+      "manual": "OMTR146366",
+      "manual_sha256": "6e1b2f58bbfa2ac0c1deca43d4fe74c3c91b97cbca13ab937a40e50213ec7ace",
+      "pages": {
+        "4": {
+          "primary": [
+            "KB-JD-OMTR146366-F6-DIRV-P004-001",
+            "KB-JD-OMTR146366-F6-DIRV-P004-002"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR146366-F6-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "4": {
+          "visible_linked_pointers": 82,
+          "printed_number_marks": 82,
+          "validated_pointers": 82,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Tire Labeling, Ascertain the Load Capacity of Tires",
+              "native_text": "Wheels and Tires Operation Tire Labeling, Ascertain the Load Capacity of Tires",
+              "printed_page": "80-1",
+              "target_physical_page": 81,
+              "locator_rect": [
+                526.0540161132812,
+                164.239013671875,
+                546.0089721679688,
+                174.21697998046875
+              ],
+              "number_image_sha256": "d1780b7bddb7349fd5aeef522aa62512da18b89ccb149a45e0754ff9315dded5"
+            },
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 99,
+              "locator_rect": [
+                513.864990234375,
+                700.4976196289062,
+                546.0089721679688,
+                710.4755859375
+              ],
+              "number_image_sha256": "0c5675abe3cd0ca813d8815272f4172de0e01ec8ba39d284e4227f274d2bb72a"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 32,
+          "printed_number_marks": 32,
+          "validated_pointers": 32,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "How to Calculate Permissible Mass",
+              "native_text": "How to Calculate Permissible Massi",
+              "printed_page": "400-5",
+              "target_physical_page": 156,
+              "locator_rect": [
+                250.5260009765625,
+                191.11199951171875,
+                275.9809875488281,
+                201.09002685546875
+              ],
+              "number_image_sha256": "c0a8174695e042a96f10ac3b9e9f171818d048c145a051b52b610f4d785d8bc0"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 159,
+              "locator_rect": [
+                243.89300537109375,
+                243.95001220703125,
+                275.9809875488281,
+                253.927978515625
+              ],
+              "number_image_sha256": "8aed39095a7dae8f3809e0377c205e36c5d0de1f0e9a76612b5cfc79dbf8c07e"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 4,
+          "topic": "Service Interval Charts",
+          "target_page": 94,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "a48932d583990ae7b91f9ebf5029892470ec31cff81f440d67c37968a813a7f2",
+            "ee60b07464f5e276d6c81cc551e85b406b475577813833e316e55feb247a41d9"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  577.927978515625,
+                  401.89599609375,
+                  587.906005859375
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                577.927978515625,
+                546.0089721679688,
+                587.906005859375
+              ],
+              "original_pixel_sha256": "44e9873026bf6029bc4fceb0b01c63ddf8bc4b26863aa13f55951560110cd02e"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  587.906005859375,
+                  401.89599609375,
+                  597.8270263671875
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                587.906005859375,
+                546.0089721679688,
+                597.8270263671875
+              ],
+              "original_pixel_sha256": "9b2eec33e8149b5233f0b2b38d4f289c6df9f7fe6e8094395b58748aa590506d"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "topic": "USB Type C Port",
+          "target_page": 53,
+          "target_printed": "40-1",
+          "rendered_title_and_number": [
+            "105430408d87a7029449794951a61b5ed61856143856a826ddb4add1305ebc10",
+            "c1b34eea073eed2c13c05459893557b2b4d91ab14b01e6d77924a28cdfff3bc8"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "USB Type C Port",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  91.50201416015625,
+                  110.60800170898438,
+                  101.47998046875
+                ]
+              ],
+              "number_rect": [
+                256.0820007324219,
+                91.50201416015625,
+                275.9809875488281,
+                101.47998046875
+              ],
+              "original_pixel_sha256": "00f4727ae06279dc366ebb18df4cd36c6e803dbe769bc14c2c9b896b9a04d75a"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 166,
+          "target_printed": "500-4",
+          "rendered_title_and_number": [
+            "53ee5a48d457a46f6a656bd6268aa12413a03fe501df7987070a59e9d2a4d5f1",
+            "21ecc109e7d4bd45311b4aa52abb91957c12ff62410c619b79e526980001e7f4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  459.2130126953125,
+                  127.44599914550781,
+                  469.1910095214844
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                459.2130126953125,
+                275.9809875488281,
+                469.1910095214844
+              ],
+              "original_pixel_sha256": "94b134064f9e005730baf2a91b6686adfe3691dbedcbe63f99eb95108f603115"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  469.1910095214844,
+                  127.44599914550781,
+                  479.16900634765625
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                469.1910095214844,
+                275.9809875488281,
+                479.16900634765625
+              ],
+              "original_pixel_sha256": "1f4096da1e4f1326843dc3f19a87a8cf55cf64edafd2798b7e3cf0ef184c6e19"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR146284-F6-NA": {
+      "manual": "OMTR146284",
+      "manual_sha256": "6271cc021cdd7cfe05dea86c2e17b655e400763e1cf780cc65bc04713ebd947c",
+      "pages": {
+        "4": {
+          "primary": [
+            "KB-JD-OMTR146284-F6-DIRV-P004-001",
+            "KB-JD-OMTR146284-F6-DIRV-P004-002"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR146284-F6-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "4": {
+          "visible_linked_pointers": 82,
+          "printed_number_marks": 82,
+          "validated_pointers": 82,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Tire Labeling, Ascertain the Load Capacity of Tires",
+              "native_text": "Wheels and Tires Operation Tire Labeling, Ascertain the Load Capacity of Tires",
+              "printed_page": "80-1",
+              "target_physical_page": 83,
+              "locator_rect": [
+                526.0540161132812,
+                112.47900390625,
+                546.0089721679688,
+                122.4000244140625
+              ],
+              "number_image_sha256": "8fb3d1a38c5c4a3d48037347135a867e11b6ebb6d81bf9a4183d39b832a28924"
+            },
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 101,
+              "locator_rect": [
+                513.864990234375,
+                648.6799926757812,
+                546.0089721679688,
+                658.6580200195312
+              ],
+              "number_image_sha256": "232613949900ee8c52cb23b42e2e0d6edfaa682e5fae2bf362c95534ef48756f"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 30,
+          "printed_number_marks": 30,
+          "validated_pointers": 30,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "How to Calculate Permissible Mass",
+              "native_text": "How to Calculate Permissible Massi",
+              "printed_page": "400-5",
+              "target_physical_page": 159,
+              "locator_rect": [
+                250.5260009765625,
+                171.2130126953125,
+                275.9809875488281,
+                181.13397216796875
+              ],
+              "number_image_sha256": "2a4f632b5d0e88b40c8b0032fce3edf4a197b95ce2e0ba9c682c03981908e3ef"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 162,
+              "locator_rect": [
+                243.89300537109375,
+                224.04998779296875,
+                275.9809875488281,
+                233.97198486328125
+              ],
+              "number_image_sha256": "8aed39095a7dae8f3809e0377c205e36c5d0de1f0e9a76612b5cfc79dbf8c07e"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 4,
+          "topic": "Service Interval Charts",
+          "target_page": 96,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "a48932d583990ae7b91f9ebf5029892470ec31cff81f440d67c37968a813a7f2",
+            "ee60b07464f5e276d6c81cc551e85b406b475577813833e316e55feb247a41d9"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  526.1099853515625,
+                  401.89599609375,
+                  536.0880126953125
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                526.1099853515625,
+                546.0089721679688,
+                536.0880126953125
+              ],
+              "original_pixel_sha256": "70c47c5e31ec32151c6a7a352853c1e293492b74395ef3fa3cda6c24c0d3d63b"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  536.0880126953125,
+                  401.89599609375,
+                  546.009033203125
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                536.0880126953125,
+                546.0089721679688,
+                546.009033203125
+              ],
+              "original_pixel_sha256": "cb70e1e3f6d3d9d19678c526e1333f3b89a0bb7e02ec9b177e5d9204e5e918a5"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "topic": "USB Type C Port",
+          "target_page": 57,
+          "target_printed": "40-1",
+          "rendered_title_and_number": [
+            "105430408d87a7029449794951a61b5ed61856143856a826ddb4add1305ebc10",
+            "c1b34eea073eed2c13c05459893557b2b4d91ab14b01e6d77924a28cdfff3bc8"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "USB Type C Port",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  91.50201416015625,
+                  110.60800170898438,
+                  101.47998046875
+                ]
+              ],
+              "number_rect": [
+                256.0820007324219,
+                91.50201416015625,
+                275.9809875488281,
+                101.47998046875
+              ],
+              "original_pixel_sha256": "00f4727ae06279dc366ebb18df4cd36c6e803dbe769bc14c2c9b896b9a04d75a"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 169,
+          "target_printed": "500-4",
+          "rendered_title_and_number": [
+            "e55fe2f178e5eed437e29a47807002c024b2ccb9d7bc7e6db187fdfc4682d9ca",
+            "0432f2b1370e047ffe47f2a01e060cfc8a498bce266907d2efcb4e7044726dfc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  439.31298828125,
+                  127.44599914550781,
+                  449.2909851074219
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                439.31298828125,
+                275.9809875488281,
+                449.2909851074219
+              ],
+              "original_pixel_sha256": "fec1743abf5fd1dd78a3fa8824df22fd841aeb3a5b0b00004295fee80e514201"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  449.2909851074219,
+                  127.44599914550781,
+                  459.2130126953125
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                449.2909851074219,
+                275.9809875488281,
+                459.2130126953125
+              ],
+              "original_pixel_sha256": "2163abbc03dfefdf4042b9673500e639e6589410acd16122833557ff05f40d9d"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR146372-20JUL2026-EXPORT": {
+      "manual": "OMTR146372",
+      "manual_sha256": "74133f36d6046118204ead0a06af66152939c5e207395e63578e53ffed6f697d",
+      "pages": {
+        "4": {
+          "primary": [
+            "KB-JD-OMTR146372-20JUL2026-DIRV-P004-001"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR146372-20JUL2026-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "4": {
+          "visible_linked_pointers": 80,
+          "printed_number_marks": 80,
+          "validated_pointers": 80,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Tire Labeling, Ascertain the Load Capacity of Tires",
+              "native_text": "Wheels and Tires Operation Tire Labeling, Ascertain the Load Capacity of Tires",
+              "printed_page": "80-1",
+              "target_physical_page": 68,
+              "locator_rect": [
+                256.0820007324219,
+                654.7459716796875,
+                275.9809875488281,
+                664.7239990234375
+              ],
+              "number_image_sha256": "3dc832a934ac6db57ba1a7fb1e78b8c3a96d2e3912fc2ae6235a07257f907890"
+            },
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 85,
+              "locator_rect": [
+                513.864990234375,
+                515.1119995117188,
+                546.0089721679688,
+                525.0899658203125
+              ],
+              "number_image_sha256": "57dd68cea1041f2df4c1824f99f181aa3a91165d9b7033fb12be57793ec7bee9"
+            },
+            {
+              "previous_title": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+              "native_text": "II Coolant Extender",
+              "printed_page": "200A-4",
+              "target_physical_page": 87,
+              "locator_rect": [
+                513.864990234375,
+                604.7999877929688,
+                546.0089721679688,
+                614.7210083007812
+              ],
+              "number_image_sha256": "6c36835f54a22cd23f9ac80089cc416d2773d02d77cb7e16d20b1d96f4ce1590"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 14,
+          "printed_number_marks": 14,
+          "validated_pointers": 14,
+          "reused_geometric_anchors": [],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 4,
+          "topic": "Service Interval Charts",
+          "target_page": 80,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "8564b0de9fba42755f2c811d510c66e1a8b6a8d8042dbb50c29185c92c35cb07",
+            "afedab820f7de20bfef1f16883831f8ace849e226d1fee4abd12f92c56af029d"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  392.5419921875,
+                  401.89599609375,
+                  402.4630126953125
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                392.5419921875,
+                546.0089721679688,
+                402.4630126953125
+              ],
+              "original_pixel_sha256": "f0b6308e573aba130364e33f7e393c37d682bede679fa9d6ac944a2465137347"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  402.4630126953125,
+                  401.89599609375,
+                  412.4410095214844
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                402.4630126953125,
+                546.0089721679688,
+                412.4410095214844
+              ],
+              "original_pixel_sha256": "6cd33ae86bc5c3f746e3cecbdeb110fc6aa36c4d5ae49e28f1b935647a3362c9"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 146,
+          "target_printed": "500-4",
+          "rendered_title_and_number": [
+            "66b170c03223cd554fcf2cb834922a21d96d8c79ac78d5c0afebaa624ea1d2fe",
+            "21ecc109e7d4bd45311b4aa52abb91957c12ff62410c619b79e526980001e7f4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  235.04901123046875,
+                  127.44599914550781,
+                  244.969970703125
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                235.04901123046875,
+                275.9809875488281,
+                244.969970703125
+              ],
+              "original_pixel_sha256": "fec1743abf5fd1dd78a3fa8824df22fd841aeb3a5b0b00004295fee80e514201"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  244.969970703125,
+                  127.44599914550781,
+                  254.947998046875
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                244.969970703125,
+                275.9809875488281,
+                254.947998046875
+              ],
+              "original_pixel_sha256": "2163abbc03dfefdf4042b9673500e639e6589410acd16122833557ff05f40d9d"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR146363-20JUL2026-EXPORT": {
+      "manual": "OMTR146363",
+      "manual_sha256": "07faefcf7fe5c5add231544872c9a8f1b4337d3864cbb16db127a9622b46994c",
+      "pages": {
+        "4": {
+          "primary": [
+            "KB-JD-OMTR146363-20JUL2026-DIRV-P004-001"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR146363-20JUL2026-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "4": {
+          "visible_linked_pointers": 79,
+          "printed_number_marks": 79,
+          "validated_pointers": 79,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Tire Labeling, Ascertain the Load Capacity of Tires",
+              "native_text": "Wheels and Tires Operation Tire Labeling, Ascertain the Load Capacity of Tires",
+              "printed_page": "80-1",
+              "target_physical_page": 70,
+              "locator_rect": [
+                256.0820007324219,
+                634.8469848632812,
+                275.9809875488281,
+                644.7689819335938
+              ],
+              "number_image_sha256": "d6181ed65e43cdc094906d9c22307c8302a6d4ab71f8ed7ffa4d53906130bff4"
+            },
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 88,
+              "locator_rect": [
+                513.864990234375,
+                505.1340026855469,
+                546.0089721679688,
+                515.1119995117188
+              ],
+              "number_image_sha256": "0c5675abe3cd0ca813d8815272f4172de0e01ec8ba39d284e4227f274d2bb72a"
+            },
+            {
+              "previous_title": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+              "native_text": "II Coolant Extender",
+              "printed_page": "200A-4",
+              "target_physical_page": 90,
+              "locator_rect": [
+                513.864990234375,
+                594.822021484375,
+                546.0089721679688,
+                604.7999877929688
+              ],
+              "number_image_sha256": "a0a789f358722f2dad46af93d93202fdfa65eafca76f7c981ab74099bb5f457d"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 14,
+          "printed_number_marks": 14,
+          "validated_pointers": 14,
+          "reused_geometric_anchors": [],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 4,
+          "topic": "Service Interval Charts",
+          "target_page": 83,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "5355f25bb5bf26e34afe1ca3e179a144193f7ffd56c64d0a7e776f121aa11b07",
+            "57fa4612186b363f2da3e0c9d55f9bc1e2c9a6de74889802e87b08569d5f9be7"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  382.5639953613281,
+                  401.89599609375,
+                  392.5419921875
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                382.5639953613281,
+                546.0089721679688,
+                392.5419921875
+              ],
+              "original_pixel_sha256": "f0b6308e573aba130364e33f7e393c37d682bede679fa9d6ac944a2465137347"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  392.5419921875,
+                  401.89599609375,
+                  402.4630126953125
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                392.5419921875,
+                546.0089721679688,
+                402.4630126953125
+              ],
+              "original_pixel_sha256": "74b8eccd9d42c3eb51acc178d1e04e645d6fb4702717999cb6e9657e2f2c2cf7"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 151,
+          "target_printed": "500-4",
+          "rendered_title_and_number": [
+            "66b170c03223cd554fcf2cb834922a21d96d8c79ac78d5c0afebaa624ea1d2fe",
+            "21ecc109e7d4bd45311b4aa52abb91957c12ff62410c619b79e526980001e7f4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  235.04901123046875,
+                  127.44599914550781,
+                  244.969970703125
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                235.04901123046875,
+                275.9809875488281,
+                244.969970703125
+              ],
+              "original_pixel_sha256": "fec1743abf5fd1dd78a3fa8824df22fd841aeb3a5b0b00004295fee80e514201"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  244.969970703125,
+                  127.44599914550781,
+                  254.947998046875
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                244.969970703125,
+                275.9809875488281,
+                254.947998046875
+              ],
+              "original_pixel_sha256": "2163abbc03dfefdf4042b9673500e639e6589410acd16122833557ff05f40d9d"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR154036-01OCT2026-NA": {
+      "manual": "OMTR154036",
+      "manual_sha256": "065c71b4a91daeaa207640e9fca1e35f80df24b0c00ae47a5c298a5ddf623a24",
+      "pages": {
+        "6": {
+          "primary": [
+            "KB-JD-OMTR154036-01OCT2026-DIRV-P006-001"
+          ],
+          "alternate": []
+        },
+        "7": {
+          "primary": [
+            "KB-JD-OMTR154036-01OCT2026-DIRV-P007-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "6": {
+          "visible_linked_pointers": 85,
+          "printed_number_marks": 85,
+          "validated_pointers": 85,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 125,
+              "locator_rect": [
+                243.89300537109375,
+                387.4960021972656,
+                275.9809875488281,
+                397.4739990234375
+              ],
+              "number_image_sha256": "8dbf160f523df2a1c9b5cb0f88a618a72eb84746348028e2c43a74b96c2aacd4"
+            },
+            {
+              "previous_title": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+              "native_text": "II Coolant Extender",
+              "printed_page": "200A-4",
+              "target_physical_page": 127,
+              "locator_rect": [
+                243.89300537109375,
+                467.20599365234375,
+                275.9809875488281,
+                477.1839904785156
+              ],
+              "number_image_sha256": "b4489b72fd420721d2a4d91cf17eaa0ba623622b02f00a03ad46ed4de3b8f1ed"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "7": {
+          "visible_linked_pointers": 74,
+          "printed_number_marks": 74,
+          "validated_pointers": 74,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Check Tire Pressure",
+              "native_text": "Check Tire Pressurel",
+              "printed_page": "280-1",
+              "target_physical_page": 176,
+              "locator_rect": [
+                286.5260009765625,
+                155.3389892578125,
+                311.9809875488281,
+                165.3170166015625
+              ],
+              "number_image_sha256": "22433076a867aba7956111aa57900b68014fa92f518f90e45f42bdded4ef96a0"
+            },
+            {
+              "previous_title": "Machine Weight—Heavy Duty Models",
+              "native_text": "Machine Weight—Heavy Duty Modelsi",
+              "printed_page": "400-6",
+              "target_physical_page": 198,
+              "locator_rect": [
+                286.5260009765625,
+                721.4739990234375,
+                311.9809875488281,
+                731.3953247070312
+              ],
+              "number_image_sha256": "116ddc486d76e66773e27b50295bbb80157b207e0c484ba6055f75d9af4aaaf8"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 203,
+              "locator_rect": [
+                549.864990234375,
+                194.1729736328125,
+                582.0089721679688,
+                204.093994140625
+              ],
+              "number_image_sha256": "101cc3504515192d18b263fe90e5399834c2b8c47e661a7ca1c27b23d622a76c"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 6,
+          "topic": "Service Interval Charts",
+          "target_page": 120,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "04c3dc2270cdc5f36cf4812642f22f56f6020939e8db881c5c3d72c95871b961",
+            "8195150f5a71ac1c3d09d0223bd3a77815662e277ee69e61077a9e7a05d5beba"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  244.969970703125,
+                  131.8679962158203,
+                  254.947998046875
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                244.969970703125,
+                275.9809875488281,
+                254.947998046875
+              ],
+              "original_pixel_sha256": "f8e2dc0a4864e770db248fc54c0027341e9bd1da0f2302c34e650950ecb0b906"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  254.947998046875,
+                  131.8679962158203,
+                  264.926025390625
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                254.947998046875,
+                275.9809875488281,
+                264.926025390625
+              ],
+              "original_pixel_sha256": "35df5ce12e62ea33fa829dab6b433faddfa3ea727c699035163e9dd2d1303112"
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "topic": "Change of Ownership",
+          "target_page": 214,
+          "target_printed": "500-5",
+          "rendered_title_and_number": [
+            "acaba77fe58cc1222a622a1777a681ee10baf68037b219d30a527806840706d6",
+            "5c9ae55b9f823e2e49a825071ad366ea0355d1a6e9081ec8e7aafb7c98a8ef41"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  336.0190124511719,
+                  429.3349914550781,
+                  433.4739990234375,
+                  439.31298828125
+                ]
+              ],
+              "number_rect": [
+                556.4979858398438,
+                429.3349914550781,
+                582.0089721679688,
+                439.31298828125
+              ],
+              "original_pixel_sha256": "6e14a46a3744511fcd8bb3b23bfc3e637fb05709266262a319efd56896d8bdd7"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  336.0190124511719,
+                  439.31298828125,
+                  433.4739990234375,
+                  449.2909851074219
+                ]
+              ],
+              "number_rect": [
+                556.4979858398438,
+                439.31298828125,
+                582.0089721679688,
+                449.2909851074219
+              ],
+              "original_pixel_sha256": "9795ab1e22b728c1a61fbd01e0c149cc95e1b0bf30ac8471d93fa2cd6bf38299"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR144558-J5-NA": {
+      "manual": "OMTR144558",
+      "manual_sha256": "7cce00824dddafb6ca49bbddc80668ea549b443783b1ce227f7f63520bbf68c3",
+      "pages": {
+        "6": {
+          "primary": [
+            "KB-JD-OMTR144558-J5-DIRV-P006-001"
+          ],
+          "alternate": []
+        },
+        "7": {
+          "primary": [
+            "KB-JD-OMTR144558-J5-DIRV-P007-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "6": {
+          "visible_linked_pointers": 84,
+          "printed_number_marks": 84,
+          "validated_pointers": 84,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 123,
+              "locator_rect": [
+                243.89300537109375,
+                387.4960021972656,
+                275.9809875488281,
+                397.4739990234375
+              ],
+              "number_image_sha256": "8dbf160f523df2a1c9b5cb0f88a618a72eb84746348028e2c43a74b96c2aacd4"
+            },
+            {
+              "previous_title": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+              "native_text": "II Coolant Extender",
+              "printed_page": "200A-4",
+              "target_physical_page": 125,
+              "locator_rect": [
+                243.89300537109375,
+                477.1839904785156,
+                275.9809875488281,
+                487.1059875488281
+              ],
+              "number_image_sha256": "d803f3389d7b8a98e904b1d1f3e11e5eb5c1e20f15a2c7cbcaeb5c26a9d35c2d"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "7": {
+          "visible_linked_pointers": 73,
+          "printed_number_marks": 73,
+          "validated_pointers": 73,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Check Tire Pressure",
+              "native_text": "Check Tire Pressurel",
+              "printed_page": "280-1",
+              "target_physical_page": 173,
+              "locator_rect": [
+                286.5260009765625,
+                155.3389892578125,
+                311.9809875488281,
+                165.3170166015625
+              ],
+              "number_image_sha256": "22433076a867aba7956111aa57900b68014fa92f518f90e45f42bdded4ef96a0"
+            },
+            {
+              "previous_title": "Machine Weight—Heavy Duty Models",
+              "native_text": "Machine Weight—Heavy Duty Modelsi",
+              "printed_page": "400-5",
+              "target_physical_page": 194,
+              "locator_rect": [
+                286.5260009765625,
+                721.4739990234375,
+                311.9809875488281,
+                731.3953247070312
+              ],
+              "number_image_sha256": "2a4f632b5d0e88b40c8b0032fce3edf4a197b95ce2e0ba9c682c03981908e3ef"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 199,
+              "locator_rect": [
+                549.864990234375,
+                194.1729736328125,
+                582.0089721679688,
+                204.093994140625
+              ],
+              "number_image_sha256": "101cc3504515192d18b263fe90e5399834c2b8c47e661a7ca1c27b23d622a76c"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 6,
+          "topic": "Service Interval Charts",
+          "target_page": 118,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "04c3dc2270cdc5f36cf4812642f22f56f6020939e8db881c5c3d72c95871b961",
+            "8195150f5a71ac1c3d09d0223bd3a77815662e277ee69e61077a9e7a05d5beba"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  244.969970703125,
+                  131.8679962158203,
+                  254.947998046875
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                244.969970703125,
+                275.9809875488281,
+                254.947998046875
+              ],
+              "original_pixel_sha256": "f8e2dc0a4864e770db248fc54c0027341e9bd1da0f2302c34e650950ecb0b906"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  254.947998046875,
+                  131.8679962158203,
+                  264.926025390625
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                254.947998046875,
+                275.9809875488281,
+                264.926025390625
+              ],
+              "original_pixel_sha256": "35df5ce12e62ea33fa829dab6b433faddfa3ea727c699035163e9dd2d1303112"
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "topic": "Change of Ownership",
+          "target_page": 208,
+          "target_printed": "500-5",
+          "rendered_title_and_number": [
+            "acaba77fe58cc1222a622a1777a681ee10baf68037b219d30a527806840706d6",
+            "5c9ae55b9f823e2e49a825071ad366ea0355d1a6e9081ec8e7aafb7c98a8ef41"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  336.0190124511719,
+                  419.35699462890625,
+                  433.4739990234375,
+                  429.3349914550781
+                ]
+              ],
+              "number_rect": [
+                556.4979858398438,
+                419.35699462890625,
+                582.0089721679688,
+                429.3349914550781
+              ],
+              "original_pixel_sha256": "5f50f717730cc9ff440fd4e76f3695f298749092aa43f4eae26ae86a119257c1"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  336.0190124511719,
+                  429.3349914550781,
+                  433.4739990234375,
+                  439.31298828125
+                ]
+              ],
+              "number_rect": [
+                556.4979858398438,
+                429.3349914550781,
+                582.0089721679688,
+                439.31298828125
+              ],
+              "original_pixel_sha256": "d7d1ef0e18a6da1819633077d3618e17b992bcb2c41a4807d5578dc8032c8e1e"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR112287-I0-NA": {
+      "manual": "OMTR112287",
+      "manual_sha256": "8b1b95c311b3e8befe5e3d00997ed5cdba077d4c76b6e5c757ad8ba111e134e8",
+      "pages": {
+        "5": {
+          "primary": [
+            "KB-JD-OMTR112287-I0-DIRV-P005-001"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR112287-I0-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "5": {
+          "visible_linked_pointers": 82,
+          "printed_number_marks": 82,
+          "validated_pointers": 82,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 117,
+              "locator_rect": [
+                279.89300537109375,
+                306.7650146484375,
+                311.9809875488281,
+                316.7430114746094
+              ],
+              "number_image_sha256": "559f6b79d558b7e22fbef99bb973ba64f42e597cd9b95dba55eb77330fe71c8c"
+            },
+            {
+              "previous_title": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+              "native_text": "II Coolant Extender",
+              "printed_page": "200A-5",
+              "target_physical_page": 120,
+              "locator_rect": [
+                279.89300537109375,
+                396.4540100097656,
+                311.9809875488281,
+                406.375
+              ],
+              "number_image_sha256": "f4d1ba0d1b5c6f13757093d9cdcf111986c52ce4009cd58f26e86fda670cbf6b"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 70,
+          "printed_number_marks": 70,
+          "validated_pointers": 70,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Check Tire Pressure",
+              "native_text": "Check Tire Pressurel",
+              "printed_page": "280-1",
+              "target_physical_page": 165,
+              "locator_rect": [
+                250.5260009765625,
+                91.50201416015625,
+                275.9809875488281,
+                101.47998046875
+              ],
+              "number_image_sha256": "5fa3922387fd1e621d538c69d591a353c97aa877c99a4cd81c62221d9d465a80"
+            },
+            {
+              "previous_title": "Machine Weight—Heavy Duty Models",
+              "native_text": "Machine Weight—Heavy Duty Modelsi",
+              "printed_page": "400-5",
+              "target_physical_page": 186,
+              "locator_rect": [
+                250.5260009765625,
+                657.6380004882812,
+                275.9809875488281,
+                667.5590209960938
+              ],
+              "number_image_sha256": "2a4f632b5d0e88b40c8b0032fce3edf4a197b95ce2e0ba9c682c03981908e3ef"
+            },
+            {
+              "previous_title": "3-Point Hitch Specification",
+              "native_text": "3-Point Hitch Specificationi",
+              "printed_page": "400-5",
+              "target_physical_page": 186,
+              "locator_rect": [
+                250.5260009765625,
+                667.5590209960938,
+                275.9809875488281,
+                677.5369873046875
+              ],
+              "number_image_sha256": "c0a8174695e042a96f10ac3b9e9f171818d048c145a051b52b610f4d785d8bc0"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 191,
+              "locator_rect": [
+                513.864990234375,
+                134.36199951171875,
+                546.0089721679688,
+                144.34002685546875
+              ],
+              "number_image_sha256": "101cc3504515192d18b263fe90e5399834c2b8c47e661a7ca1c27b23d622a76c"
+            },
+            {
+              "previous_title": "John Deere, California and U.S. EPA Emission Control System Warranty (Non- Road Diesel)",
+              "native_text": "Road Diesel)",
+              "printed_page": "400B-1",
+              "target_physical_page": 193,
+              "locator_rect": [
+                513.864990234375,
+                207.156005859375,
+                546.0089721679688,
+                217.0770263671875
+              ],
+              "number_image_sha256": "8dc7b57d0aef7a3a2f139c33f18d388b3d266b86db7e07940fbfe3126c411c79"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 5,
+          "topic": "Service Interval Charts",
+          "target_page": 112,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "fdf11f2b1861e82402d92ff6e997cde1b4c3658f9ed76070dd42150ed915a5d5",
+            "3032f49326e2d24bea5a9442e037d5dc79dd732e888375a9122f9ca4c1ab83c4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  65.9906005859375,
+                  144.34002685546875,
+                  167.8679962158203,
+                  154.3179931640625
+                ]
+              ],
+              "number_rect": [
+                286.5260009765625,
+                144.34002685546875,
+                311.9809875488281,
+                154.3179931640625
+              ],
+              "original_pixel_sha256": "f8e2dc0a4864e770db248fc54c0027341e9bd1da0f2302c34e650950ecb0b906"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  65.9906005859375,
+                  154.3179931640625,
+                  167.8679962158203,
+                  164.239013671875
+                ]
+              ],
+              "number_rect": [
+                286.5260009765625,
+                154.3179931640625,
+                311.9809875488281,
+                164.239013671875
+              ],
+              "original_pixel_sha256": "35df5ce12e62ea33fa829dab6b433faddfa3ea727c699035163e9dd2d1303112"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 200,
+          "target_printed": "500-5",
+          "rendered_title_and_number": [
+            "41b5f6707f0d9d37befd4bdcb7157aa73c47539ed9320479d205590ebdc82db2",
+            "65d6792e42eb1b4c6277a3d625740bba516fd275ef94cad9e44d1556646c582b"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  379.5589904785156,
+                  397.4739990234375,
+                  389.4800109863281
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                379.5589904785156,
+                546.0089721679688,
+                389.4800109863281
+              ],
+              "original_pixel_sha256": "23de6bf9f0b07c0e7b3d0f325c200470f53b110d6e658a476eca96a48c483e51"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  389.4800109863281,
+                  397.4739990234375,
+                  399.4580078125
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                389.4800109863281,
+                546.0089721679688,
+                399.4580078125
+              ],
+              "original_pixel_sha256": "3af15a4278fac5eb9d07afdf5c5f3b822ea89bc578dc1c286e31ecf51a9221d9"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR114542-K9-NA": {
+      "manual": "OMTR114542",
+      "manual_sha256": "80a7a6d8716a67089708750ab16984e43a36efc6629b2ef8e6a5f90f7c0c571b",
+      "pages": {
+        "3": {
+          "primary": [
+            "KB-JD-OMTR114542-K9-DIRV-P003-001",
+            "KB-JD-OMTR114542-K9-DIRV-P003-002"
+          ],
+          "alternate": []
+        },
+        "4": {
+          "primary": [
+            "KB-JD-OMTR114542-K9-DIRV-P004-001",
+            "KB-JD-OMTR114542-K9-DIRV-P004-002"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR114542-K9-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "3": {
+          "visible_linked_pointers": 86,
+          "printed_number_marks": 86,
+          "validated_pointers": 86,
+          "reused_geometric_anchors": [],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "4": {
+          "visible_linked_pointers": 80,
+          "printed_number_marks": 80,
+          "validated_pointers": 80,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Using Mechanical Front Wheel Drive (MFWD)",
+              "native_text": "MFWD and Front Axle Operation Using Mechanical Front Wheel Drive (MFWD)",
+              "printed_page": "50B-1",
+              "target_physical_page": 67,
+              "locator_rect": [
+                250.12899780273438,
+                367.8240051269531,
+                276.7179870605469,
+                377.802001953125
+              ],
+              "number_image_sha256": "6d1a6ac5050e085344cd4df6a512bcfe3b3cc42c1d2d45019071e202e5aff79f"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 62,
+          "printed_number_marks": 62,
+          "validated_pointers": 62,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Engine Specifications",
+              "native_text": "Engine Specificationsi",
+              "printed_page": "400-1",
+              "target_physical_page": 176,
+              "locator_rect": [
+                251.26300048828125,
+                367.8240051269531,
+                276.7179870605469,
+                377.802001953125
+              ],
+              "number_image_sha256": "5a9084e45bd682370d2b9281cc0d88388cc8b09f14f5d0969ed956444cb47fcc"
+            },
+            {
+              "previous_title": "How to Calculate Permissible Mass",
+              "native_text": "How to Calculate Permissible Massi",
+              "printed_page": "400-7",
+              "target_physical_page": 182,
+              "locator_rect": [
+                251.26300048828125,
+                587.0549926757812,
+                276.7179870605469,
+                596.9760131835938
+              ],
+              "number_image_sha256": "ca7780b4943bdd39aeeca9ce511e87b8ac1f770db9cae2c4e3f36d1ea8499a19"
+            },
+            {
+              "previous_title": "John Deere, California and U.S. EPA Emission Control System Warranty (Non- Road Diesel)",
+              "native_text": "Road Diesel)",
+              "printed_page": "400B-1",
+              "target_physical_page": 187,
+              "locator_rect": [
+                244.572998046875,
+                712.6298828125,
+                276.7179870605469,
+                722.60791015625
+              ],
+              "number_image_sha256": "1ee3c4c42ef8546fc42b63b27176906e56c06e820af3d57aefb6ce725ceab95a"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 3,
+          "topic": "DANGER",
+          "target_page": 31,
+          "target_printed": "00B-1",
+          "rendered_title_and_number": [
+            "873d5b70ce430c72c89a8ef80cb2f9fe96d71e20a33654ec53e09e8af7f52d98",
+            "6bed499d05f9dd47c11338f83a68e62448adae00c489eb01e3028c8fe78aa5c4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "DANGER",
+              "title_rects": [
+                [
+                  335.2820129394531,
+                  221.27197265625,
+                  377.9150085449219,
+                  231.25
+                ]
+              ],
+              "number_rect": [
+                555.8740234375,
+                221.27197265625,
+                582.4630126953125,
+                231.25
+              ],
+              "original_pixel_sha256": "066abe3d2abf0842427e591a13b511f74c550a20a6d556988bbd0bb47b8139f3"
+            },
+            {
+              "original": "DANGER",
+              "title_rects": [
+                [
+                  335.2820129394531,
+                  231.25,
+                  377.9150085449219,
+                  241.22802734375
+                ]
+              ],
+              "number_rect": [
+                555.8740234375,
+                231.25,
+                582.4630126953125,
+                241.22802734375
+              ],
+              "original_pixel_sha256": "3dafb8a491c8de17d092591f7efc63f495ee5edccce058fb056cc60d3ddeb99e"
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "topic": "WARNING",
+          "target_page": 33,
+          "target_printed": "00B-3",
+          "rendered_title_and_number": [
+            "a5567a51dc3b31c839c94399ecab95fccd8bf2b483c15b056a0663cb84b0287c",
+            "ea6517e95c6103bae5efb8f1d6136a8c667f8d7a3808e4a122d6be4a3d39d088"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "WARNING",
+              "title_rects": [
+                [
+                  335.2820129394531,
+                  271.10601806640625,
+                  383.1310119628906,
+                  281.0270080566406
+                ]
+              ],
+              "number_rect": [
+                555.8740234375,
+                271.10601806640625,
+                582.4630126953125,
+                281.0270080566406
+              ],
+              "original_pixel_sha256": "ef6453393e07ead287f295823d9d28384c1c9ff5c461b84a27b210e76b900659"
+            },
+            {
+              "original": "WARNING",
+              "title_rects": [
+                [
+                  335.2820129394531,
+                  281.0270080566406,
+                  383.1310119628906,
+                  291.0050048828125
+                ]
+              ],
+              "number_rect": [
+                555.8740234375,
+                281.0270080566406,
+                582.4630126953125,
+                291.0050048828125
+              ],
+              "original_pixel_sha256": "1c322bc5986d9fec594cd68aad944d907fbf3bb825b9326c6592089305105522"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "topic": "Service Interval Charts",
+          "target_page": 109,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "cec4c3b7e570fffc160bcfeb7686d668bb6c0e0dabcc38f46ae76c75a6e74797",
+            "a7757bb990df793803b43d2e64207823fadd5a5ca50cd29336f945f67cc9f65e"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.6990051269531,
+                  717.6755981445312,
+                  402.57598876953125,
+                  727.596923828125
+                ]
+              ],
+              "number_rect": [
+                522.4249877929688,
+                717.6755981445312,
+                547.93701171875,
+                727.596923828125
+              ],
+              "original_pixel_sha256": "eb288ef6826702b38f61962d2d6d7dfe3228e478accd0b37ce94d3514626422a"
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "topic": "Service Interval Charts",
+          "target_page": 110,
+          "target_printed": "200-2",
+          "rendered_title_and_number": [
+            "e298f67e0787d030c44726278522efde7a88ba38df762d1a2a21c0506efa645c",
+            "a3dc92a93404dd8f4301fd56ece2768d381ee67380d6ca3dc9af11c7bb38e761"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  300.6990051269531,
+                  727.596923828125,
+                  402.57598876953125,
+                  737.5748291015625
+                ]
+              ],
+              "number_rect": [
+                522.4249877929688,
+                727.596923828125,
+                547.93701171875,
+                737.5748291015625
+              ],
+              "original_pixel_sha256": "16df95d953079b636f5a47c6c3ea3ee94b93f8102460e661538907d0bd165618"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 194,
+          "target_printed": "500-5",
+          "rendered_title_and_number": [
+            "fe23ebcc103893027859025c04df66616b0b1eb9a2aca9e0f6f6113bc4c35941",
+            "538d02a3f15f9cb69a76f79c0b2bd286680772604c7a226c8eb38ddfab11a02b"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.6990051269531,
+                  241.22802734375,
+                  398.21099853515625,
+                  251.1500244140625
+                ]
+              ],
+              "number_rect": [
+                522.4249877929688,
+                241.22802734375,
+                547.93701171875,
+                251.1500244140625
+              ],
+              "original_pixel_sha256": "edfadb6782bd25eb01a48a6354c61791ebf0451147e856380e4c588b1bdb0ce8"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.6990051269531,
+                  251.1500244140625,
+                  398.21099853515625,
+                  261.12799072265625
+                ]
+              ],
+              "number_rect": [
+                522.4249877929688,
+                251.1500244140625,
+                547.93701171875,
+                261.12799072265625
+              ],
+              "original_pixel_sha256": "410a96347a79c16e1e530b569db930d0d9fc54af87a862fec156d435487cd4ca"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR154039-01OCT2026-AU": {
+      "manual": "OMTR154039",
+      "manual_sha256": "0ab8d2cff595d4676c2a5fbb45d6dc4a499df915f18bf69c70c51d8a55cd3ea8",
+      "pages": {
+        "5": {
+          "primary": [
+            "KB-JD-OMTR154039-01OCT2026-DIRV-P005-001"
+          ],
+          "alternate": []
+        },
+        "6": {
+          "primary": [
+            "KB-JD-OMTR154039-01OCT2026-DIRV-P006-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "5": {
+          "visible_linked_pointers": 81,
+          "printed_number_marks": 81,
+          "validated_pointers": 81,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Placing Front Hitch Lift Arms in Storage Position—Category 1 and 1N—If Equipped",
+              "native_text": "Equipped",
+              "printed_page": "100-4",
+              "target_physical_page": 116,
+              "locator_rect": [
+                286.5260009765625,
+                131.35699462890625,
+                311.9809875488281,
+                141.27899169921875
+              ],
+              "number_image_sha256": "3d80ed7b34f7b462193f64ad83f5a4762b61a12b291b572cff164d7c117ea39a"
+            },
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 122,
+              "locator_rect": [
+                279.89300537109375,
+                336.64300537109375,
+                311.9809875488281,
+                346.6199951171875
+              ],
+              "number_image_sha256": "559f6b79d558b7e22fbef99bb973ba64f42e597cd9b95dba55eb77330fe71c8c"
+            },
+            {
+              "previous_title": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+              "native_text": "II Coolant Extender",
+              "printed_page": "200A-5",
+              "target_physical_page": 125,
+              "locator_rect": [
+                279.89300537109375,
+                426.33099365234375,
+                311.9809875488281,
+                436.3089904785156
+              ],
+              "number_image_sha256": "f4d1ba0d1b5c6f13757093d9cdcf111986c52ce4009cd58f26e86fda670cbf6b"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 64,
+          "printed_number_marks": 64,
+          "validated_pointers": 64,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Check Tire Pressure",
+              "native_text": "Check Tire Pressurel",
+              "printed_page": "280-1",
+              "target_physical_page": 168,
+              "locator_rect": [
+                250.5260009765625,
+                122.4000244140625,
+                275.9809875488281,
+                132.37799072265625
+              ],
+              "number_image_sha256": "ae71a4690697c396ae23f556b58ad978c19ea0e3027df03b7d93ed867f1afaf4"
+            },
+            {
+              "previous_title": "How to Calculate Permissible Mass",
+              "native_text": "How to Calculate Permissible Massi",
+              "printed_page": "400-6",
+              "target_physical_page": 190,
+              "locator_rect": [
+                250.5260009765625,
+                708.4913330078125,
+                275.9809875488281,
+                718.41259765625
+              ],
+              "number_image_sha256": "116ddc486d76e66773e27b50295bbb80157b207e0c484ba6055f75d9af4aaaf8"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 194,
+              "locator_rect": [
+                513.864990234375,
+                102.5009765625,
+                546.0089721679688,
+                112.47900390625
+              ],
+              "number_image_sha256": "101cc3504515192d18b263fe90e5399834c2b8c47e661a7ca1c27b23d622a76c"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 5,
+          "topic": "Service Interval Charts",
+          "target_page": 117,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "fdf11f2b1861e82402d92ff6e997cde1b4c3658f9ed76070dd42150ed915a5d5",
+            "3032f49326e2d24bea5a9442e037d5dc79dd732e888375a9122f9ca4c1ab83c4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  65.9906005859375,
+                  174.21697998046875,
+                  167.8679962158203,
+                  184.19500732421875
+                ]
+              ],
+              "number_rect": [
+                286.5260009765625,
+                174.21697998046875,
+                311.9809875488281,
+                184.19500732421875
+              ],
+              "original_pixel_sha256": "f8e2dc0a4864e770db248fc54c0027341e9bd1da0f2302c34e650950ecb0b906"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  65.9906005859375,
+                  184.19500732421875,
+                  167.8679962158203,
+                  194.1729736328125
+                ]
+              ],
+              "number_rect": [
+                286.5260009765625,
+                184.19500732421875,
+                311.9809875488281,
+                194.1729736328125
+              ],
+              "original_pixel_sha256": "35df5ce12e62ea33fa829dab6b433faddfa3ea727c699035163e9dd2d1303112"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 200,
+          "target_printed": "500-4",
+          "rendered_title_and_number": [
+            "1933ea5a8043c7ee3f314c485006276b485bcaa7ac8a1c1cfc85c953c115269f",
+            "b91712b0a680739c0623f220e8b12172a0e0a7a6354014de47e1f5722d8f8347"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  277.90899658203125,
+                  397.4739990234375,
+                  287.8869934082031
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                277.90899658203125,
+                546.0089721679688,
+                287.8869934082031
+              ],
+              "original_pixel_sha256": "8cd4326184cc9b87e6034af48c53e6ed37699002b22f9b7a12db43c91f16dcc0"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  287.8869934082031,
+                  397.4739990234375,
+                  297.864990234375
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                287.8869934082031,
+                546.0089721679688,
+                297.864990234375
+              ],
+              "original_pixel_sha256": "61bdb5167346b0aeb367e0b60f873f576deaeca5eec6af51ab52a61560a2485e"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR154040-01OCT2026-EXPORT": {
+      "manual": "OMTR154040",
+      "manual_sha256": "7db3521ad29c60bdabcb1941d7f9f73e8bb063cfde5fbe687e38e5e9535cd595",
+      "pages": {
+        "5": {
+          "primary": [],
+          "alternate": [
+            "KB-JD-OMTR154039-01OCT2026-DIRV-P005-001"
+          ]
+        },
+        "6": {
+          "primary": [],
+          "alternate": [
+            "KB-JD-OMTR154039-01OCT2026-DIRV-P006-001"
+          ]
+        }
+      },
+      "full": {
+        "5": {
+          "visible_linked_pointers": 81,
+          "printed_number_marks": 81,
+          "validated_pointers": 81,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Placing Front Hitch Lift Arms in Storage Position—Category 1 and 1N—If Equipped",
+              "native_text": "Equipped",
+              "printed_page": "100-4",
+              "target_physical_page": 116,
+              "locator_rect": [
+                286.5260009765625,
+                131.35699462890625,
+                311.9809875488281,
+                141.27899169921875
+              ],
+              "number_image_sha256": "3d80ed7b34f7b462193f64ad83f5a4762b61a12b291b572cff164d7c117ea39a"
+            },
+            {
+              "previous_title": "Testing Diesel Fuel",
+              "native_text": "Testing Diesel Fuelf",
+              "printed_page": "200A-2",
+              "target_physical_page": 122,
+              "locator_rect": [
+                279.89300537109375,
+                336.64300537109375,
+                311.9809875488281,
+                346.6199951171875
+              ],
+              "number_image_sha256": "559f6b79d558b7e22fbef99bb973ba64f42e597cd9b95dba55eb77330fe71c8c"
+            },
+            {
+              "previous_title": "Additional Information About Diesel Engine Coolants and John Deere COOL-GARD™ II Coolant Extender",
+              "native_text": "II Coolant Extender",
+              "printed_page": "200A-5",
+              "target_physical_page": 125,
+              "locator_rect": [
+                279.89300537109375,
+                426.33099365234375,
+                311.9809875488281,
+                436.3089904785156
+              ],
+              "number_image_sha256": "f4d1ba0d1b5c6f13757093d9cdcf111986c52ce4009cd58f26e86fda670cbf6b"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "6": {
+          "visible_linked_pointers": 64,
+          "printed_number_marks": 64,
+          "validated_pointers": 64,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Check Tire Pressure",
+              "native_text": "Check Tire Pressurel",
+              "printed_page": "280-1",
+              "target_physical_page": 168,
+              "locator_rect": [
+                250.5260009765625,
+                122.4000244140625,
+                275.9809875488281,
+                132.37799072265625
+              ],
+              "number_image_sha256": "ae71a4690697c396ae23f556b58ad978c19ea0e3027df03b7d93ed867f1afaf4"
+            },
+            {
+              "previous_title": "How to Calculate Permissible Mass",
+              "native_text": "How to Calculate Permissible Massi",
+              "printed_page": "400-6",
+              "target_physical_page": 190,
+              "locator_rect": [
+                250.5260009765625,
+                708.4913330078125,
+                275.9809875488281,
+                718.41259765625
+              ],
+              "number_image_sha256": "116ddc486d76e66773e27b50295bbb80157b207e0c484ba6055f75d9af4aaaf8"
+            },
+            {
+              "previous_title": "Product Identification Information",
+              "native_text": "Product Identification Informationi",
+              "printed_page": "400A-1",
+              "target_physical_page": 194,
+              "locator_rect": [
+                513.864990234375,
+                102.5009765625,
+                546.0089721679688,
+                112.47900390625
+              ],
+              "number_image_sha256": "101cc3504515192d18b263fe90e5399834c2b8c47e661a7ca1c27b23d622a76c"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 5,
+          "topic": "Service Interval Charts",
+          "target_page": 117,
+          "target_printed": "200-1",
+          "rendered_title_and_number": [
+            "fdf11f2b1861e82402d92ff6e997cde1b4c3658f9ed76070dd42150ed915a5d5",
+            "3032f49326e2d24bea5a9442e037d5dc79dd732e888375a9122f9ca4c1ab83c4"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  65.9906005859375,
+                  174.21697998046875,
+                  167.8679962158203,
+                  184.19500732421875
+                ]
+              ],
+              "number_rect": [
+                286.5260009765625,
+                174.21697998046875,
+                311.9809875488281,
+                184.19500732421875
+              ],
+              "original_pixel_sha256": "f8e2dc0a4864e770db248fc54c0027341e9bd1da0f2302c34e650950ecb0b906"
+            },
+            {
+              "original": "Service Interval Charts",
+              "title_rects": [
+                [
+                  65.9906005859375,
+                  184.19500732421875,
+                  167.8679962158203,
+                  194.1729736328125
+                ]
+              ],
+              "number_rect": [
+                286.5260009765625,
+                184.19500732421875,
+                311.9809875488281,
+                194.1729736328125
+              ],
+              "original_pixel_sha256": "35df5ce12e62ea33fa829dab6b433faddfa3ea727c699035163e9dd2d1303112"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Change of Ownership",
+          "target_page": 200,
+          "target_printed": "500-4",
+          "rendered_title_and_number": [
+            "1933ea5a8043c7ee3f314c485006276b485bcaa7ac8a1c1cfc85c953c115269f",
+            "b91712b0a680739c0623f220e8b12172a0e0a7a6354014de47e1f5722d8f8347"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  277.90899658203125,
+                  397.4739990234375,
+                  287.8869934082031
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                277.90899658203125,
+                546.0089721679688,
+                287.8869934082031
+              ],
+              "original_pixel_sha256": "8cd4326184cc9b87e6034af48c53e6ed37699002b22f9b7a12db43c91f16dcc0"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  300.0190124511719,
+                  287.8869934082031,
+                  397.4739990234375,
+                  297.864990234375
+                ]
+              ],
+              "number_rect": [
+                520.4979858398438,
+                287.8869934082031,
+                546.0089721679688,
+                297.864990234375
+              ],
+              "original_pixel_sha256": "61bdb5167346b0aeb367e0b60f873f576deaeca5eec6af51ab52a61560a2485e"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMSU60197-F3-NA": {
+      "manual": "OMSU60197",
+      "manual_sha256": "5f2d093b114bf5513a44f26c8dc4f6da405ca29ebea496da9e2c4b49ec25599a",
+      "pages": {
+        "6": {
+          "primary": [
+            "KB-JD-OMSU60197-F3-DIRV-P006-001",
+            "KB-JD-OMSU60197-F3-DIRV-P006-002",
+            "KB-JD-OMSU60197-F3-DIRV-P006-003",
+            "KB-JD-OMSU60197-F3-DIRV-P006-004",
+            "KB-JD-OMSU60197-F3-DIRV-P006-005",
+            "KB-JD-OMSU60197-F3-DIRV-P006-006"
+          ],
+          "alternate": []
+        },
+        "8": {
+          "primary": [
+            "KB-JD-OMSU60197-F3-DIRV-P008-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "6": {
+          "visible_linked_pointers": 87,
+          "printed_number_marks": 87,
+          "validated_pointers": 87,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Diesel Exhaust Fluid (DEF) — Use in Selective Catalytic Reduction (SCR) Equipped Engines",
+              "native_text": "Equipped Engines",
+              "printed_page": "200A-3",
+              "target_physical_page": 181,
+              "locator_rect": [
+                243.89300537109375,
+                141.27899169921875,
+                275.9809875488281,
+                151.25701904296875
+              ],
+              "number_image_sha256": "02dcd430cc2fa05ddfda56d47f5953f66d0a82e33d679f9714807445b2de5fc2"
+            },
+            {
+              "previous_title": "Disposal of Diesel Exhaust Fluid (DEF)",
+              "native_text": "Disposal of Diesel Exhaust Fluid (DEF)i",
+              "printed_page": "200A-4",
+              "target_physical_page": 182,
+              "locator_rect": [
+                243.89300537109375,
+                151.25701904296875,
+                275.9809875488281,
+                161.2349853515625
+              ],
+              "number_image_sha256": "91585c31fcaeecda896d262d55f4c8377b1848682d31ba6895da1032e6ecaacb"
+            },
+            {
+              "previous_title": "Engine Oil and Filter Service Intervals — Interim Tier 4, Final Tier 4, Stage IIIB, Stage IV, and Stage V Engines",
+              "native_text": "Stage IV, and Stage V Engines",
+              "printed_page": "200A-6",
+              "target_physical_page": 184,
+              "locator_rect": [
+                243.89300537109375,
+                250.86602783203125,
+                275.9809875488281,
+                260.843994140625
+              ],
+              "number_image_sha256": "0da8ebef6de4fd4390dae22ffd69b6aa01b2548e570cd6f33f03d0dfbfc95dcd"
+            },
+            {
+              "previous_title": "John Deere Break-In Plus™Engine Oil — Interim Tier 4, Final Tier 4, Stage IIIB, Stage IV, and Stage V",
+              "native_text": "Stage IV, and Stage V",
+              "printed_page": "200A-7",
+              "target_physical_page": 185,
+              "locator_rect": [
+                243.89300537109375,
+                280.79998779296875,
+                275.9809875488281,
+                290.72100830078125
+              ],
+              "number_image_sha256": "6fe702e7c033fb9100b0a777da1a47130675155c97464c25dc5949c2a3e2e335"
+            },
+            {
+              "previous_title": "General Controls and Instruments Maintenance",
+              "native_text": "Controls and Instruments Maintenance General Controls and Instruments Maintenance",
+              "printed_page": "210-1",
+              "target_physical_page": 194,
+              "locator_rect": [
+                250.5260009765625,
+                535.91796875,
+                275.9809875488281,
+                545.89599609375
+              ],
+              "number_image_sha256": "9f8305b44739214107e72e4893bb44eb14a0150d92e8d0a79efb6efa1e8db60b"
+            },
+            {
+              "previous_title": "Change Transmission/Hydraulic Oil and Filter",
+              "native_text": "Transmission Maintenance Change Transmission/Hydraulic Oil and Filter",
+              "printed_page": "250A-1",
+              "target_physical_page": 227,
+              "locator_rect": [
+                513.864990234375,
+                538.9229736328125,
+                546.0089721679688,
+                548.9010009765625
+              ],
+              "number_image_sha256": "edb8be734af0315180a073a3a451728e5ee0bc0093d602a7c16b2b772e433399"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "8": {
+          "visible_linked_pointers": 13,
+          "printed_number_marks": 13,
+          "validated_pointers": 13,
+          "reused_geometric_anchors": [],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 6,
+          "topic": "Minimizing the Effect of Cold Weather on Diesel Engines",
+          "target_page": 188,
+          "target_printed": "200A-10",
+          "rendered_title_and_number": [
+            "9eda336148e432a1630d8b5763c0fae8a57266499c316c415af70ade9e57193c",
+            "cd71c014f2dd2fcd7e5b0c83bfea85cec8babc475d707fb317d7a7b1896ce5b0",
+            "3a0b4942fe754e8bd695066fb07a0945c9790f61d33c39f3af4209b763944083"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Minimizing the Effect of Cold Weather on Diesel Engines",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  360.510009765625,
+                  213.50599670410156,
+                  370.4309997558594
+                ],
+                [
+                  41.95280075073242,
+                  370.4309997558594,
+                  108.96399688720703,
+                  380.40899658203125
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                370.4309997558594,
+                275.9809875488281,
+                380.40899658203125
+              ],
+              "original_pixel_sha256": "8c87f8193335c9b12936ba5a048af945a5ce0f19cc4014f78006c263cb6db386"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Multipurpose Extreme Pressure (EP) Grease",
+          "target_page": 190,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "b22fecf53bf02752e7412dc0abefc83dac47519c8b3bad25e8eb4c26eb76eab8",
+            "2c1bb4e5eb6b7d44661af8dd2b0d9297542cc0dad47e2c6dfc5a4fde29806ffc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Multipurpose Extreme Pressure (EP) Grease",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  390.3869934082031,
+                  228.0189971923828,
+                  400.3089904785156
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                390.3869934082031,
+                275.9809875488281,
+                400.3089904785156
+              ],
+              "original_pixel_sha256": "35d3f578d7d1f912410bbe24c2ac602e3192830d465570d81172ffe820f03d52"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Mixing of Lubricants",
+          "target_page": 190,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "cda802870c8dbccf79c6aa11459fad315033629a8a3a4ebcd4b54886a9110617",
+            "2c1bb4e5eb6b7d44661af8dd2b0d9297542cc0dad47e2c6dfc5a4fde29806ffc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Mixing of Lubricants",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  400.3089904785156,
+                  119.67900085449219,
+                  410.2869873046875
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                400.3089904785156,
+                275.9809875488281,
+                410.2869873046875
+              ],
+              "original_pixel_sha256": "b7bfb046fbf2d06e80b51969af51d79b4b33e5ca06508ca8e28954dece7080be"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Lubricant Storage",
+          "target_page": 190,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "dce125f510886c44881423c72f173bd125f31e6b831f3b3b5cb5549d8a078f1a",
+            "2c1bb4e5eb6b7d44661af8dd2b0d9297542cc0dad47e2c6dfc5a4fde29806ffc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Lubricant Storage",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  410.2869873046875,
+                  109.19100189208984,
+                  420.2650146484375
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                410.2869873046875,
+                275.9809875488281,
+                420.2650146484375
+              ],
+              "original_pixel_sha256": "f594f600e37e012467e29a80ca9afc5a9420a12ab6af358de7b45b83e09dfa4c"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Oilscan™and CoolScan™",
+          "target_page": 190,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "18228810cc85b9f10bb5e4a16be3af48b081492c531ce0ec27c64cfe05aeacce",
+            "8a2bd5e84c00885384779a7d5bb7772ceb8913fffde69622eed7be7f4d1c2473"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Oilscan™and CoolScan™",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  420.2650146484375,
+                  149.61300659179688,
+                  430.2430114746094
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                420.2650146484375,
+                275.9809875488281,
+                430.2430114746094
+              ],
+              "original_pixel_sha256": "42f760917ce660da7fcd353b9ed530a35839a673b515855501f442b797f02a0b"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Transmission, Steering, Brake, Hydraulic, and Gear Case Oil",
+          "target_page": 191,
+          "target_printed": "200A-13",
+          "rendered_title_and_number": [
+            "b77335bd25d43c410af60b06279811026815191218c7188f6b6786a03ee760ca",
+            "8f39c05504803a66a09332c940ae86d3d278a78c3d419846f0de032ca9da254f",
+            "861e7ece597b14819c9b0f7e7e008b261009b12d0a96c09ee40246522f1a62d7"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Transmission, Steering, Brake, Hydraulic, and Gear Case Oil",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  430.2430114746094,
+                  214.58299255371094,
+                  440.16400146484375
+                ],
+                [
+                  41.95280075073242,
+                  440.16400146484375,
+                  126.08499908447266,
+                  450.1419982910156
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                440.16400146484375,
+                275.9809875488281,
+                450.1419982910156
+              ],
+              "original_pixel_sha256": "00c04a0e6270bf23e0170d0b5b40c18f5d0cb94cb96ce61afbcb3d7102fd832a"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "topic": "Change of Ownership",
+          "target_page": 313,
+          "target_printed": "500-9",
+          "rendered_title_and_number": [
+            "4788057c5faae2091abdbdc51b5f1646b35368bef72feb5ce4d78a6639b9746d",
+            "f8e35e21d5286bcc2e6ab3cb06db83abc45c9daeb553078959e53d0aaede409f"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  202.1099853515625,
+                  127.44599914550781,
+                  212.0880126953125
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                202.1099853515625,
+                275.9809875488281,
+                212.0880126953125
+              ],
+              "original_pixel_sha256": "9eb1aae3808724a80259aa7959bdb15215f9edbc7dd5dbf397963d038852fd99"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  212.0880126953125,
+                  127.44599914550781,
+                  222.06597900390625
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                212.0880126953125,
+                275.9809875488281,
+                222.06597900390625
+              ],
+              "original_pixel_sha256": "147d88a3aac789a56f8a530b85c09c48913786a746417e05b8fa81c743ecb87a"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  222.06597900390625,
+                  127.44599914550781,
+                  231.98699951171875
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                222.06597900390625,
+                275.9809875488281,
+                231.98699951171875
+              ],
+              "original_pixel_sha256": "e0bf0d8db2f92220b5653aab6b587edeb4d0c109fe28d81d5c472cd2f00cf3f3"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR124423-F3-NA": {
+      "manual": "OMTR124423",
+      "manual_sha256": "7cb4c0f0166228253a30f822da48d514738c7c395ca9fc4a513a401be4202573",
+      "pages": {
+        "6": {
+          "primary": [
+            "KB-JD-OMTR124423-F3-DIRV-P006-001",
+            "KB-JD-OMTR124423-F3-DIRV-P006-002",
+            "KB-JD-OMTR124423-F3-DIRV-P006-003",
+            "KB-JD-OMTR124423-F3-DIRV-P006-004",
+            "KB-JD-OMTR124423-F3-DIRV-P006-005",
+            "KB-JD-OMTR124423-F3-DIRV-P006-006"
+          ],
+          "alternate": []
+        },
+        "8": {
+          "primary": [
+            "KB-JD-OMTR124423-F3-DIRV-P008-001"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "6": {
+          "visible_linked_pointers": 86,
+          "printed_number_marks": 86,
+          "validated_pointers": 86,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Diesel Exhaust Fluid (DEF) — Use in Selective Catalytic Reduction (SCR) Equipped Engines",
+              "native_text": "Equipped Engines",
+              "printed_page": "200A-3",
+              "target_physical_page": 180,
+              "locator_rect": [
+                243.89300537109375,
+                141.27899169921875,
+                275.9809875488281,
+                151.25701904296875
+              ],
+              "number_image_sha256": "02dcd430cc2fa05ddfda56d47f5953f66d0a82e33d679f9714807445b2de5fc2"
+            },
+            {
+              "previous_title": "Disposal of Diesel Exhaust Fluid (DEF)",
+              "native_text": "Disposal of Diesel Exhaust Fluid (DEF)i",
+              "printed_page": "200A-4",
+              "target_physical_page": 181,
+              "locator_rect": [
+                243.89300537109375,
+                151.25701904296875,
+                275.9809875488281,
+                161.2349853515625
+              ],
+              "number_image_sha256": "91585c31fcaeecda896d262d55f4c8377b1848682d31ba6895da1032e6ecaacb"
+            },
+            {
+              "previous_title": "Engine Oil and Filter Service Intervals — Interim Tier 4, Final Tier 4, Stage IIIB, Stage IV, and Stage V Engines",
+              "native_text": "Stage IV, and Stage V Engines",
+              "printed_page": "200A-6",
+              "target_physical_page": 183,
+              "locator_rect": [
+                243.89300537109375,
+                250.86602783203125,
+                275.9809875488281,
+                260.843994140625
+              ],
+              "number_image_sha256": "0da8ebef6de4fd4390dae22ffd69b6aa01b2548e570cd6f33f03d0dfbfc95dcd"
+            },
+            {
+              "previous_title": "John Deere Break-In Plus™Engine Oil — Interim Tier 4, Final Tier 4, Stage IIIB, Stage IV, and Stage V",
+              "native_text": "Stage IV, and Stage V",
+              "printed_page": "200A-7",
+              "target_physical_page": 184,
+              "locator_rect": [
+                243.89300537109375,
+                280.79998779296875,
+                275.9809875488281,
+                290.72100830078125
+              ],
+              "number_image_sha256": "6fe702e7c033fb9100b0a777da1a47130675155c97464c25dc5949c2a3e2e335"
+            },
+            {
+              "previous_title": "General Controls and Instruments Maintenance",
+              "native_text": "Controls and Instruments Maintenance General Controls and Instruments Maintenance",
+              "printed_page": "210-1",
+              "target_physical_page": 193,
+              "locator_rect": [
+                250.5260009765625,
+                535.91796875,
+                275.9809875488281,
+                545.89599609375
+              ],
+              "number_image_sha256": "9f8305b44739214107e72e4893bb44eb14a0150d92e8d0a79efb6efa1e8db60b"
+            },
+            {
+              "previous_title": "Change Transmission/Hydraulic Oil and Filter",
+              "native_text": "Transmission Maintenance Change Transmission/Hydraulic Oil and Filter",
+              "printed_page": "250A-1",
+              "target_physical_page": 228,
+              "locator_rect": [
+                513.864990234375,
+                538.9229736328125,
+                546.0089721679688,
+                548.9010009765625
+              ],
+              "number_image_sha256": "edb8be734af0315180a073a3a451728e5ee0bc0093d602a7c16b2b772e433399"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "8": {
+          "visible_linked_pointers": 13,
+          "printed_number_marks": 13,
+          "validated_pointers": 13,
+          "reused_geometric_anchors": [],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 6,
+          "topic": "Minimizing the Effect of Cold Weather on Diesel Engines",
+          "target_page": 187,
+          "target_printed": "200A-10",
+          "rendered_title_and_number": [
+            "9eda336148e432a1630d8b5763c0fae8a57266499c316c415af70ade9e57193c",
+            "cd71c014f2dd2fcd7e5b0c83bfea85cec8babc475d707fb317d7a7b1896ce5b0",
+            "3a0b4942fe754e8bd695066fb07a0945c9790f61d33c39f3af4209b763944083"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Minimizing the Effect of Cold Weather on Diesel Engines",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  360.510009765625,
+                  213.50599670410156,
+                  370.4309997558594
+                ],
+                [
+                  41.95280075073242,
+                  370.4309997558594,
+                  108.96399688720703,
+                  380.40899658203125
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                370.4309997558594,
+                275.9809875488281,
+                380.40899658203125
+              ],
+              "original_pixel_sha256": "8c87f8193335c9b12936ba5a048af945a5ce0f19cc4014f78006c263cb6db386"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Multipurpose Extreme Pressure (EP) Grease",
+          "target_page": 189,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "b22fecf53bf02752e7412dc0abefc83dac47519c8b3bad25e8eb4c26eb76eab8",
+            "2c1bb4e5eb6b7d44661af8dd2b0d9297542cc0dad47e2c6dfc5a4fde29806ffc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Multipurpose Extreme Pressure (EP) Grease",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  390.3869934082031,
+                  228.0189971923828,
+                  400.3089904785156
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                390.3869934082031,
+                275.9809875488281,
+                400.3089904785156
+              ],
+              "original_pixel_sha256": "35d3f578d7d1f912410bbe24c2ac602e3192830d465570d81172ffe820f03d52"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Mixing of Lubricants",
+          "target_page": 189,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "cda802870c8dbccf79c6aa11459fad315033629a8a3a4ebcd4b54886a9110617",
+            "2c1bb4e5eb6b7d44661af8dd2b0d9297542cc0dad47e2c6dfc5a4fde29806ffc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Mixing of Lubricants",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  400.3089904785156,
+                  119.67900085449219,
+                  410.2869873046875
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                400.3089904785156,
+                275.9809875488281,
+                410.2869873046875
+              ],
+              "original_pixel_sha256": "b7bfb046fbf2d06e80b51969af51d79b4b33e5ca06508ca8e28954dece7080be"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Lubricant Storage",
+          "target_page": 189,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "dce125f510886c44881423c72f173bd125f31e6b831f3b3b5cb5549d8a078f1a",
+            "2c1bb4e5eb6b7d44661af8dd2b0d9297542cc0dad47e2c6dfc5a4fde29806ffc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Lubricant Storage",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  410.2869873046875,
+                  109.19100189208984,
+                  420.2650146484375
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                410.2869873046875,
+                275.9809875488281,
+                420.2650146484375
+              ],
+              "original_pixel_sha256": "f594f600e37e012467e29a80ca9afc5a9420a12ab6af358de7b45b83e09dfa4c"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Oilscan™and CoolScan™",
+          "target_page": 189,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "18228810cc85b9f10bb5e4a16be3af48b081492c531ce0ec27c64cfe05aeacce",
+            "8a2bd5e84c00885384779a7d5bb7772ceb8913fffde69622eed7be7f4d1c2473"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Oilscan™and CoolScan™",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  420.2650146484375,
+                  149.61300659179688,
+                  430.2430114746094
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                420.2650146484375,
+                275.9809875488281,
+                430.2430114746094
+              ],
+              "original_pixel_sha256": "42f760917ce660da7fcd353b9ed530a35839a673b515855501f442b797f02a0b"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Transmission, Steering, Brake, Hydraulic, and Gear Case Oil",
+          "target_page": 190,
+          "target_printed": "200A-13",
+          "rendered_title_and_number": [
+            "b77335bd25d43c410af60b06279811026815191218c7188f6b6786a03ee760ca",
+            "8f39c05504803a66a09332c940ae86d3d278a78c3d419846f0de032ca9da254f",
+            "861e7ece597b14819c9b0f7e7e008b261009b12d0a96c09ee40246522f1a62d7"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Transmission, Steering, Brake, Hydraulic, and Gear Case Oil",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  430.2430114746094,
+                  214.58299255371094,
+                  440.16400146484375
+                ],
+                [
+                  41.95280075073242,
+                  440.16400146484375,
+                  126.08499908447266,
+                  450.1419982910156
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                440.16400146484375,
+                275.9809875488281,
+                450.1419982910156
+              ],
+              "original_pixel_sha256": "00c04a0e6270bf23e0170d0b5b40c18f5d0cb94cb96ce61afbcb3d7102fd832a"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "topic": "Change of Ownership",
+          "target_page": 314,
+          "target_printed": "500-9",
+          "rendered_title_and_number": [
+            "4788057c5faae2091abdbdc51b5f1646b35368bef72feb5ce4d78a6639b9746d",
+            "f8e35e21d5286bcc2e6ab3cb06db83abc45c9daeb553078959e53d0aaede409f"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  202.1099853515625,
+                  127.44599914550781,
+                  212.0880126953125
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                202.1099853515625,
+                275.9809875488281,
+                212.0880126953125
+              ],
+              "original_pixel_sha256": "9eb1aae3808724a80259aa7959bdb15215f9edbc7dd5dbf397963d038852fd99"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  212.0880126953125,
+                  127.44599914550781,
+                  222.06597900390625
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                212.0880126953125,
+                275.9809875488281,
+                222.06597900390625
+              ],
+              "original_pixel_sha256": "147d88a3aac789a56f8a530b85c09c48913786a746417e05b8fa81c743ecb87a"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  222.06597900390625,
+                  127.44599914550781,
+                  231.98699951171875
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                222.06597900390625,
+                275.9809875488281,
+                231.98699951171875
+              ],
+              "original_pixel_sha256": "e0bf0d8db2f92220b5653aab6b587edeb4d0c109fe28d81d5c472cd2f00cf3f3"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    },
+    "SRC-JD-OMTR129310-G5-NA": {
+      "manual": "OMTR129310",
+      "manual_sha256": "62b00211ea670073625304cfba1ea50bbd9120aea9c56b427c6a2979217b4cf2",
+      "pages": {
+        "6": {
+          "primary": [
+            "KB-JD-OMTR129310-G5-DIRV-P006-001",
+            "KB-JD-OMTR129310-G5-DIRV-P006-002",
+            "KB-JD-OMTR129310-G5-DIRV-P006-003",
+            "KB-JD-OMTR129310-G5-DIRV-P006-004",
+            "KB-JD-OMTR129310-G5-DIRV-P006-005",
+            "KB-JD-OMTR129310-G5-DIRV-P006-006"
+          ],
+          "alternate": []
+        },
+        "8": {
+          "primary": [
+            "KB-JD-OMTR129310-G5-DIRV-P008-001",
+            "KB-JD-OMTR129310-G5-DIRV-P008-002"
+          ],
+          "alternate": []
+        }
+      },
+      "full": {
+        "6": {
+          "visible_linked_pointers": 86,
+          "printed_number_marks": 86,
+          "validated_pointers": 86,
+          "reused_geometric_anchors": [
+            {
+              "previous_title": "Diesel Exhaust Fluid (DEF) — Use in Selective Catalytic Reduction (SCR) Equipped Engines",
+              "native_text": "Equipped Engines",
+              "printed_page": "200A-3",
+              "target_physical_page": 180,
+              "locator_rect": [
+                243.89300537109375,
+                121.3800048828125,
+                275.9809875488281,
+                131.35699462890625
+              ],
+              "number_image_sha256": "6fdd2759f9220ba3412e1fa153b0a29295f465f4414e6085026461d834f78cb5"
+            },
+            {
+              "previous_title": "Disposal of Diesel Exhaust Fluid (DEF)",
+              "native_text": "Disposal of Diesel Exhaust Fluid (DEF)i",
+              "printed_page": "200A-4",
+              "target_physical_page": 181,
+              "locator_rect": [
+                243.89300537109375,
+                131.35699462890625,
+                275.9809875488281,
+                141.27899169921875
+              ],
+              "number_image_sha256": "91585c31fcaeecda896d262d55f4c8377b1848682d31ba6895da1032e6ecaacb"
+            },
+            {
+              "previous_title": "Engine Oil and Filter Service Intervals — Interim Tier 4, Final Tier 4, Stage IIIB, Stage IV, and Stage V Engines",
+              "native_text": "Stage IV, and Stage V Engines",
+              "printed_page": "200A-6",
+              "target_physical_page": 183,
+              "locator_rect": [
+                243.89300537109375,
+                230.96697998046875,
+                275.9809875488281,
+                240.94500732421875
+              ],
+              "number_image_sha256": "54d1a010e6758a905d40b8fc7b514780da5b83149778da6add3a86854acfc8db"
+            },
+            {
+              "previous_title": "John Deere Break-In Plus™Engine Oil — Interim Tier 4, Final Tier 4, Stage IIIB, Stage IV, and Stage V",
+              "native_text": "Stage IV, and Stage V",
+              "printed_page": "200A-7",
+              "target_physical_page": 184,
+              "locator_rect": [
+                243.89300537109375,
+                260.843994140625,
+                275.9809875488281,
+                270.822021484375
+              ],
+              "number_image_sha256": "b3653192daa7c8270734aa5357970d990b193a8ae23523acbd7cd202ddbbc5a1"
+            },
+            {
+              "previous_title": "General Controls and Instruments Maintenance",
+              "native_text": "Controls and Instruments Maintenance General Controls and Instruments Maintenance",
+              "printed_page": "210-1",
+              "target_physical_page": 193,
+              "locator_rect": [
+                250.5260009765625,
+                515.9620361328125,
+                275.9809875488281,
+                525.9400024414062
+              ],
+              "number_image_sha256": "a91a66bfb01e8f4b9df90c468e3097754e363dc5694bae9131eddfab7a3362c8"
+            },
+            {
+              "previous_title": "Change Transmission/Hydraulic Oil and Filter",
+              "native_text": "Transmission Maintenance Change Transmission/Hydraulic Oil and Filter",
+              "printed_page": "250A-1",
+              "target_physical_page": 228,
+              "locator_rect": [
+                513.864990234375,
+                519.0239868164062,
+                546.0089721679688,
+                529.0020141601562
+              ],
+              "number_image_sha256": "0879b3f9db0afc0650a37d0fee47da121809ecd0080b88cd625e39b22ef31797"
+            }
+          ],
+          "unresolved_title_keys": [],
+          "full": true
+        },
+        "8": {
+          "visible_linked_pointers": 18,
+          "printed_number_marks": 18,
+          "validated_pointers": 18,
+          "reused_geometric_anchors": [],
+          "unresolved_title_keys": [],
+          "full": true
+        }
+      },
+      "original_heading_render_hashes": [
+        {
+          "page": 6,
+          "topic": "Minimizing the Effect of Cold Weather on Diesel Engines",
+          "target_page": 187,
+          "target_printed": "200A-10",
+          "rendered_title_and_number": [
+            "9eda336148e432a1630d8b5763c0fae8a57266499c316c415af70ade9e57193c",
+            "cd71c014f2dd2fcd7e5b0c83bfea85cec8babc475d707fb317d7a7b1896ce5b0",
+            "3a0b4942fe754e8bd695066fb07a0945c9790f61d33c39f3af4209b763944083"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Minimizing the Effect of Cold Weather on Diesel Engines",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  340.5539855957031,
+                  213.50599670410156,
+                  350.5320129394531
+                ],
+                [
+                  41.95280075073242,
+                  350.5320129394531,
+                  108.96399688720703,
+                  360.510009765625
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                350.5320129394531,
+                275.9809875488281,
+                360.510009765625
+              ],
+              "original_pixel_sha256": "17038490abc82974b2dbb0ce71be736888a89d8325cc6f68cedfdb6e6d183734"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Multipurpose Extreme Pressure (EP) Grease",
+          "target_page": 188,
+          "target_printed": "200A-11",
+          "rendered_title_and_number": [
+            "2a1edf0b7465893ce3a39a9ff3d839f4253c7f7f22ee4c5fe403b7c28f3b6ac4",
+            "eddfaa213ad78231a86fdd6fbbd7983b699260e1ea8f59ffa447c245a9eb2a72"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Multipurpose Extreme Pressure (EP) Grease",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  370.4309997558594,
+                  228.0189971923828,
+                  380.40899658203125
+                ]
+              ],
+              "number_rect": [
+                239.07400512695312,
+                370.4309997558594,
+                275.9809875488281,
+                380.40899658203125
+              ],
+              "original_pixel_sha256": "31351c3f844dab8825a1ba0aebd0a08b4564953044a056659d8b5759688b7be2"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Mixing of Lubricants",
+          "target_page": 189,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "0f2ad400acc0b6ceb80f798fcecc66839d87fb37c24979c21a099ad2db474af6",
+            "5757fc94b85898881aa48d0b6aec1697fcad1e944bcbcfb5577180096a49bc93"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Mixing of Lubricants",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  380.40899658203125,
+                  119.67900085449219,
+                  390.3869934082031
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                380.40899658203125,
+                275.9809875488281,
+                390.3869934082031
+              ],
+              "original_pixel_sha256": "473da1b2aac11257be0345cd3149a796c1308905cd7b21953dcfc33b66e83874"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Lubricant Storage",
+          "target_page": 189,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "04215e09c73765faf61c0f3823935563474006b5f0f8eaa12ec016df2cefcab0",
+            "2c1bb4e5eb6b7d44661af8dd2b0d9297542cc0dad47e2c6dfc5a4fde29806ffc"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Lubricant Storage",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  390.3869934082031,
+                  109.19100189208984,
+                  400.3089904785156
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                390.3869934082031,
+                275.9809875488281,
+                400.3089904785156
+              ],
+              "original_pixel_sha256": "b2e6cc23bd58239e367ccf0959ae15114963d9837580c568a3a90bcd207901bd"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Oilscan™and CoolScan™",
+          "target_page": 189,
+          "target_printed": "200A-12",
+          "rendered_title_and_number": [
+            "18228810cc85b9f10bb5e4a16be3af48b081492c531ce0ec27c64cfe05aeacce",
+            "8a2bd5e84c00885384779a7d5bb7772ceb8913fffde69622eed7be7f4d1c2473"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Oilscan™and CoolScan™",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  400.3089904785156,
+                  149.61300659179688,
+                  410.2869873046875
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                400.3089904785156,
+                275.9809875488281,
+                410.2869873046875
+              ],
+              "original_pixel_sha256": "e3a32e48abb80eae267d575086ed2f113fd5b5858cfa3e795b9b93f2e585fef1"
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "topic": "Transmission, Steering, Brake, Hydraulic, and Gear Case Oil",
+          "target_page": 190,
+          "target_printed": "200A-13",
+          "rendered_title_and_number": [
+            "b77335bd25d43c410af60b06279811026815191218c7188f6b6786a03ee760ca",
+            "f748b2594c69d5072c56ff26ee833b61e21582af1c27131d60d6113b698204f4",
+            "ddd35db801d20446bc8c1f3bcc6be566926612102670ebdd928d503892ed5b0a"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Transmission, Steering, Brake, Hydraulic, and Gear Case Oil",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  410.2869873046875,
+                  214.58299255371094,
+                  420.2650146484375
+                ],
+                [
+                  41.95280075073242,
+                  420.2650146484375,
+                  126.08499908447266,
+                  430.2430114746094
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                420.2650146484375,
+                275.9809875488281,
+                430.2430114746094
+              ],
+              "original_pixel_sha256": "5ae2b7075ecda9a4c7dd30bebd0163cdb4e2d232a5f5bcfeeabca34a6ad6ac4c"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "topic": "EPA Non-road Emissions Control Warranty Statement—Compression Ignition",
+          "target_page": 308,
+          "target_printed": "400B-10",
+          "rendered_title_and_number": [
+            "6eaca47a0e7541f0c6edf847f2a9e5e96148d99b9be350d924a3ec9578554710",
+            "f2b2548b6a38881833580440cec659b4211e864482271b36d0b7b85c9f46fab4",
+            "3cd5df1ee7770684e68b6f13ca99c2691a8159ee32de200d0cdd0dbf328d1528"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "EPA Non-road Emissions Control Warranty Statement—Compression Ignition",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  141.27899169921875,
+                  221.61300659179688,
+                  151.25701904296875
+                ],
+                [
+                  41.95280075073242,
+                  151.25701904296875,
+                  191.45199584960938,
+                  161.2349853515625
+                ]
+              ],
+              "number_rect": [
+                238.33700561523438,
+                151.25701904296875,
+                275.9809875488281,
+                161.2349853515625
+              ],
+              "original_pixel_sha256": "ae330292e0bedff9bdadc19dfb4f5e0c6afca8720ad61ef16518a771388461d9"
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "topic": "Change of Ownership",
+          "target_page": 318,
+          "target_printed": "500-9",
+          "rendered_title_and_number": [
+            "66b170c03223cd554fcf2cb834922a21d96d8c79ac78d5c0afebaa624ea1d2fe",
+            "9bd3f379ffacbdc31a9a0be15c53d1118bd245ffee9ba1ae269073a88ee585e6"
+          ],
+          "original_repeated_rows": [
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  283.80499267578125,
+                  127.44599914550781,
+                  293.7829895019531
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                283.80499267578125,
+                275.9809875488281,
+                293.7829895019531
+              ],
+              "original_pixel_sha256": "bd9237f357e70813194138607689f6c3e1d499748df083dc9ac2b0bfbbb3c4d2"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  293.7829895019531,
+                  127.44599914550781,
+                  303.760986328125
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                293.7829895019531,
+                275.9809875488281,
+                303.760986328125
+              ],
+              "original_pixel_sha256": "78cf3035897be02643329919924dfc9b7e0d6733cda5a109138856bcca0ae15a"
+            },
+            {
+              "original": "Change of Ownership",
+              "title_rects": [
+                [
+                  29.9906005859375,
+                  303.760986328125,
+                  127.44599914550781,
+                  313.6820068359375
+                ]
+              ],
+              "number_rect": [
+                250.5260009765625,
+                303.760986328125,
+                275.9809875488281,
+                313.6820068359375
+              ],
+              "original_pixel_sha256": "ff580b9aa44e502d917cca62b0e3424adad6bf2f1fbac4aa61b8e51675617340"
+            }
+          ]
+        }
+      ],
+      "unresolved": 0
+    }
+  },
+  "adjacent_directory_views": 2,
+  "full_page_count": 29,
+  "agent_checks": {
+    "entries": 49,
+    "tests": 199,
+    "marketCases": 185,
+    "serialCases": 74,
+    "negativeRuntimeScopes": 54,
+    "counts": {
+      "natural": 199,
+      "exact": 199,
+      "wrongBook": 199,
+      "wrongModel": 199,
+      "wrongEdition": 199,
+      "wrongMarket": 185,
+      "tooEarlySerial": 74
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMTR117482",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第81页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 2025R 北美英文 OMTR117482 I0，原厂第 142 物理页登记 HH100001 起，并须满足所引部件的原册配装条件。 限约翰迪尔 2025R 北美英文 OMTR117482 I0，原厂第 142 物理页登记 HH100001 起，并须满足所引部件的原册配装条件。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR117482-I0-DIRV-P004-001"
+    },
+    {
+      "manual": "OMTR117482",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-4页（PDF物理第149页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 2025R 北美英文 OMTR117482 I0，原厂第 142 物理页登记 HH100001 起，并须满足所引部件的原册配装条件。 限约翰迪尔 2025R 北美英文 OMTR117482 I0，原厂第 142 物理页登记 HH100001 起，并须满足所引部件的原册配装条件。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 2025R Compact Utility Tractors Operator’s Manual PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR117482-I0-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR146366",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第94页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR146366-F6-DIRV-P004-001"
+    },
+    {
+      "manual": "OMTR146366",
+      "matched": true,
+      "question": "USB Type C 接口在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「USB Type C Port」（USB Type C 接口）指向印刷第40-1页（PDF物理第53页）。目录章节 Electrical and Lighting Operation.",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第4页，印刷第ii页，原厂目录 USB Type C Port。 KB-JD-OMTR146366-F6-DIRV-P004-002"
+    },
+    {
+      "manual": "OMTR146366",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-4页（PDF物理第166页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 限约翰迪尔 1R 25 的 北美版操作手册 OMTR146366 F6。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1R 25 Operator’s Manual, OMTR146366 F6 PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR146366-F6-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR146284",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第96页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR146284-F6-DIRV-P004-001"
+    },
+    {
+      "manual": "OMTR146284",
+      "matched": true,
+      "question": "USB Type C 接口在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「USB Type C Port」（USB Type C 接口）指向印刷第40-1页（PDF物理第57页）。目录章节 Electrical and Lighting Operation.",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第4页，印刷第ii页，原厂目录 USB Type C Port。 KB-JD-OMTR146284-F6-DIRV-P004-002"
+    },
+    {
+      "manual": "OMTR146284",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-4页（PDF物理第169页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 限约翰迪尔 1E 23、1M 25 的 北美版操作手册 OMTR146284 F6。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146284 F6 PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR146284-F6-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR146372",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第80页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 1R 25 的 英文出口版操作手册 OMTR146372 20JUL2026。原书封面未列整机序列号。 限约翰迪尔 1R 25 的 英文出口版操作手册 OMTR146372 20JUL2026。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1R 25 Operator’s Manual, OMTR146372 20JUL2026 PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR146372-20JUL2026-DIRV-P004-001"
+    },
+    {
+      "manual": "OMTR146372",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-4页（PDF物理第146页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 1R 25 的 英文出口版操作手册 OMTR146372 20JUL2026。原书封面未列整机序列号。 限约翰迪尔 1R 25 的 英文出口版操作手册 OMTR146372 20JUL2026。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1R 25 Operator’s Manual, OMTR146372 20JUL2026 PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR146372-20JUL2026-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR146363",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第83页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 1E 23、1M 25 的 英文出口版操作手册 OMTR146363 20JUL2026。原书封面未列整机序列号。 限约翰迪尔 1E 23、1M 25 的 英文出口版操作手册 OMTR146363 20JUL2026。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146363 20JUL2026 PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR146363-20JUL2026-DIRV-P004-001"
+    },
+    {
+      "manual": "OMTR146363",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-4页（PDF物理第151页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 1E 23、1M 25 的 英文出口版操作手册 OMTR146363 20JUL2026。原书封面未列整机序列号。 限约翰迪尔 1E 23、1M 25 的 英文出口版操作手册 OMTR146363 20JUL2026。原书封面未列整机序列号。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 1E 23, 1M 25 Operator’s Manual, OMTR146363 20JUL2026 PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR146363-20JUL2026-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR154036",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第120页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR154036 01OCT2026。原书封面列整机序列号从 V000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR154036 01OCT2026。原书封面列整机序列号从 V000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R, 4075R Operator’s Manual, OMTR154036 01OCT2026 PDF物理第6页，印刷第iii页，原厂目录 Service Interval Charts。 KB-JD-OMTR154036-01OCT2026-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR154036",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-5页（PDF物理第214页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR154036 01OCT2026。原书封面列整机序列号从 V000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR154036 01OCT2026。原书封面列整机序列号从 V000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R, 4075R Operator’s Manual, OMTR154036 01OCT2026 PDF物理第7页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR154036-01OCT2026-DIRV-P007-001"
+    },
+    {
+      "manual": "OMTR144558",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第118页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR144558 J5。原书封面列整机序列号从 PR000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR144558 J5。原书封面列整机序列号从 PR000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R, 4075R Operator’s Manual, OMTR144558 J5 PDF物理第6页，印刷第iii页，原厂目录 Service Interval Charts。 KB-JD-OMTR144558-J5-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR144558",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-5页（PDF物理第208页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR144558 J5。原书封面列整机序列号从 PR000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R、4075R 的 北美版操作手册 OMTR144558 J5。原书封面列整机序列号从 PR000001 起。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R, 4075R Operator’s Manual, OMTR144558 J5 PDF物理第7页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR144558-J5-DIRV-P007-001"
+    },
+    {
+      "manual": "OMTR112287",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第112页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR112287 I0。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR112287 I0。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R Operator’s Manual, OMTR112287 I0 PDF物理第5页，印刷第iii页，原厂目录 Service Interval Charts。 KB-JD-OMTR112287-I0-DIRV-P005-001"
+    },
+    {
+      "manual": "OMTR112287",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-5页（PDF物理第200页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR112287 I0。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR112287 I0。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R Operator’s Manual, OMTR112287 I0 PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR112287-I0-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR114542",
+      "matched": true,
+      "question": "危险级警示在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「DANGER」（危险级警示）指向印刷第00B-1页（PDF物理第31页）。目录章节 Safety Signs.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R Operator’s Manual, OMTR114542 K9 PDF物理第3页，印刷第i页，原厂目录 DANGER。 KB-JD-OMTR114542-K9-DIRV-P003-001"
+    },
+    {
+      "manual": "OMTR114542",
+      "matched": true,
+      "question": "警告级警示在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「WARNING」（警告级警示）指向印刷第00B-3页（PDF物理第33页）。目录章节 Safety Signs.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R Operator’s Manual, OMTR114542 K9 PDF物理第3页，印刷第i页，原厂目录 WARNING。 KB-JD-OMTR114542-K9-DIRV-P003-002"
+    },
+    {
+      "manual": "OMTR114542",
+      "matched": true,
+      "question": "Maintenance Intervals 200-1 保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第109页）。目录章节 Maintenance Intervals. 目标页表题为每日到每400小时。",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R Operator’s Manual, OMTR114542 K9 PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR114542-K9-DIRV-P004-001"
+    },
+    {
+      "manual": "OMTR114542",
+      "matched": true,
+      "question": "Maintenance Intervals 200-2 保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-2页（PDF物理第110页）。目录章节 Maintenance Intervals. 目标页表题为每400小时或每年到每6000小时。",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R Operator’s Manual, OMTR114542 K9 PDF物理第4页，印刷第ii页，原厂目录 Service Interval Charts。 KB-JD-OMTR114542-K9-DIRV-P004-002"
+    },
+    {
+      "manual": "OMTR114542",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-5页（PDF物理第194页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 限约翰迪尔 4044M、4044R、4052M、4052R、4066M、4066R 的 北美版操作手册 OMTR114542 K9。原书封面未列整机序列号。封面同时列 4052M、4066M Heavy Duty 型；从目录定位后须核对普通型或重载型的正文分栏。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4052M, 4052R, 4066M, 4066R Operator’s Manual, OMTR114542 K9 PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR114542-K9-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR154039",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第117页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 4044M、4044R、4066M、4066R 的 澳大利亚版操作手册 OMTR154039 01OCT2026。原书封面列整机序列号从 V000001 起。 限约翰迪尔 4044M、4044R、4066M、4066R 的 澳大利亚版操作手册 OMTR154039 01OCT2026。原书封面列整机序列号从 V000001 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4066M, 4066R Operator’s Manual, OMTR154039 01OCT2026 PDF物理第5页，印刷第iii页，原厂目录 Service Interval Charts。 KB-JD-OMTR154039-01OCT2026-DIRV-P005-001"
+    },
+    {
+      "manual": "OMTR154039",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-4页（PDF物理第200页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 4044M、4044R、4066M、4066R 的 澳大利亚版操作手册 OMTR154039 01OCT2026。原书封面列整机序列号从 V000001 起。 限约翰迪尔 4044M、4044R、4066M、4066R 的 澳大利亚版操作手册 OMTR154039 01OCT2026。原书封面列整机序列号从 V000001 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4066M, 4066R Operator’s Manual, OMTR154039 01OCT2026 PDF物理第6页，印刷第iv页，原厂目录 Change of Ownership。 KB-JD-OMTR154039-01OCT2026-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR154040",
+      "matched": true,
+      "question": "保养周期表在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Service Interval Charts」（保养周期表）指向印刷第200-1页（PDF物理第117页）。目录章节 Maintenance Intervals.",
+      "source": "限约翰迪尔 4044M、4044R、4066M、4066R 的 英文出口版操作手册 OMTR154040 01OCT2026。原书封面列整机序列号从 V000001 起。 限约翰迪尔 4044M、4044R、4066M、4066R 的 英文出口版操作手册 OMTR154040 01OCT2026。原书封面列整机序列号从 V000001 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4066M, 4066R Operator’s Manual, OMTR154040 01OCT2026 PDF物理第5页，印刷第III页 KB-JD-OMTR154039-01OCT2026-DIRV-P005-001"
+    },
+    {
+      "manual": "OMTR154040",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-4页（PDF物理第200页）。目录章节 Service Records.",
+      "source": "限约翰迪尔 4044M、4044R、4066M、4066R 的 英文出口版操作手册 OMTR154040 01OCT2026。原书封面列整机序列号从 V000001 起。 限约翰迪尔 4044M、4044R、4066M、4066R 的 英文出口版操作手册 OMTR154040 01OCT2026。原书封面列整机序列号从 V000001 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 4044M, 4044R, 4066M, 4066R Operator’s Manual, OMTR154040 01OCT2026 PDF物理第6页，印刷第IV页 KB-JD-OMTR154039-01OCT2026-DIRV-P006-001"
+    },
+    {
+      "manual": "OMSU60197",
+      "matched": true,
+      "question": "减少寒冷天气对柴油机的影响在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Minimizing the Effect of Cold Weather on Diesel Engines」（减少寒冷天气对柴油机的影响）指向印刷第200A-10页（PDF物理第188页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5090M, 5100M, 5115M, 5125M Operator’s Manual, OMSU60197 F3 PDF物理第6页，印刷第iv页，原厂目录 Minimizing the Effect of Cold Weather on Diesel Engines。 KB-JD-OMSU60197-F3-DIRV-P006-001"
+    },
+    {
+      "manual": "OMSU60197",
+      "matched": true,
+      "question": "多用途极压润滑脂在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Multipurpose Extreme Pressure (EP) Grease」（多用途极压润滑脂）指向印刷第200A-12页（PDF物理第190页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5090M, 5100M, 5115M, 5125M Operator’s Manual, OMSU60197 F3 PDF物理第6页，印刷第iv页，原厂目录 Multipurpose Extreme Pressure (EP) Grease。 KB-JD-OMSU60197-F3-DIRV-P006-002"
+    },
+    {
+      "manual": "OMSU60197",
+      "matched": true,
+      "question": "润滑剂混用在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Mixing of Lubricants」（润滑剂混用）指向印刷第200A-12页（PDF物理第190页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5090M, 5100M, 5115M, 5125M Operator’s Manual, OMSU60197 F3 PDF物理第6页，印刷第iv页，原厂目录 Mixing of Lubricants。 KB-JD-OMSU60197-F3-DIRV-P006-003"
+    },
+    {
+      "manual": "OMSU60197",
+      "matched": true,
+      "question": "润滑剂存放在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Lubricant Storage」（润滑剂存放）指向印刷第200A-12页（PDF物理第190页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5090M, 5100M, 5115M, 5125M Operator’s Manual, OMSU60197 F3 PDF物理第6页，印刷第iv页，原厂目录 Lubricant Storage。 KB-JD-OMSU60197-F3-DIRV-P006-004"
+    },
+    {
+      "manual": "OMSU60197",
+      "matched": true,
+      "question": "Oilscan 与 CoolScan 油液检测在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Oilscan™and CoolScan™」（Oilscan 与 CoolScan 油液检测）指向印刷第200A-12页（PDF物理第190页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5090M, 5100M, 5115M, 5125M Operator’s Manual, OMSU60197 F3 PDF物理第6页，印刷第iv页，原厂目录 Oilscan™and CoolScan™。 KB-JD-OMSU60197-F3-DIRV-P006-005"
+    },
+    {
+      "manual": "OMSU60197",
+      "matched": true,
+      "question": "变速、转向、制动、液压及齿轮箱用油在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Transmission, Steering, Brake, Hydraulic, and Gear Case Oil」（变速、转向、制动、液压及齿轮箱用油）指向印刷第200A-13页（PDF物理第191页）。目录章节 Fuels, Lubricants, and Coolants.\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5090M, 5100M, 5115M, 5125M Operator’s Manual, OMSU60197 F3 PDF物理第6页，印刷第iv页，原厂目录 Transmission, Steering, Brake, Hydraulic, and Gear Case Oil。 KB-JD-OMSU60197-F3-DIRV-P006-006"
+    },
+    {
+      "manual": "OMSU60197",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-9页（PDF物理第313页）。目录章节 Maintenance Records.",
+      "source": "限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5090M、5100M、5115M、5125M 的 北美版操作手册 OMSU60197 F3。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5090M, 5100M, 5115M, 5125M Operator’s Manual, OMSU60197 F3 PDF物理第8页，印刷第vi页，原厂目录 Change of Ownership。 KB-JD-OMSU60197-F3-DIRV-P008-001"
+    },
+    {
+      "manual": "OMTR124423",
+      "matched": true,
+      "question": "减少寒冷天气对柴油机的影响在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Minimizing the Effect of Cold Weather on Diesel Engines」（减少寒冷天气对柴油机的影响）指向印刷第200A-10页（PDF物理第187页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR124423 F3 PDF物理第6页，印刷第iv页，原厂目录 Minimizing the Effect of Cold Weather on Diesel Engines。 KB-JD-OMTR124423-F3-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR124423",
+      "matched": true,
+      "question": "多用途极压润滑脂在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Multipurpose Extreme Pressure (EP) Grease」（多用途极压润滑脂）指向印刷第200A-12页（PDF物理第189页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR124423 F3 PDF物理第6页，印刷第iv页，原厂目录 Multipurpose Extreme Pressure (EP) Grease。 KB-JD-OMTR124423-F3-DIRV-P006-002"
+    },
+    {
+      "manual": "OMTR124423",
+      "matched": true,
+      "question": "润滑剂混用在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Mixing of Lubricants」（润滑剂混用）指向印刷第200A-12页（PDF物理第189页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR124423 F3 PDF物理第6页，印刷第iv页，原厂目录 Mixing of Lubricants。 KB-JD-OMTR124423-F3-DIRV-P006-003"
+    },
+    {
+      "manual": "OMTR124423",
+      "matched": true,
+      "question": "润滑剂存放在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Lubricant Storage」（润滑剂存放）指向印刷第200A-12页（PDF物理第189页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR124423 F3 PDF物理第6页，印刷第iv页，原厂目录 Lubricant Storage。 KB-JD-OMTR124423-F3-DIRV-P006-004"
+    },
+    {
+      "manual": "OMTR124423",
+      "matched": true,
+      "question": "Oilscan 与 CoolScan 油液检测在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Oilscan™and CoolScan™」（Oilscan 与 CoolScan 油液检测）指向印刷第200A-12页（PDF物理第189页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR124423 F3 PDF物理第6页，印刷第iv页，原厂目录 Oilscan™and CoolScan™。 KB-JD-OMTR124423-F3-DIRV-P006-005"
+    },
+    {
+      "manual": "OMTR124423",
+      "matched": true,
+      "question": "变速、转向、制动、液压及齿轮箱用油在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Transmission, Steering, Brake, Hydraulic, and Gear Case Oil」（变速、转向、制动、液压及齿轮箱用油）指向印刷第200A-13页（PDF物理第190页）。目录章节 Fuels, Lubricants, and Coolants.\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR124423 F3 PDF物理第6页，印刷第iv页，原厂目录 Transmission, Steering, Brake, Hydraulic, and Gear Case Oil。 KB-JD-OMTR124423-F3-DIRV-P006-006"
+    },
+    {
+      "manual": "OMTR124423",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-9页（PDF物理第314页）。目录章节 Maintenance Records.",
+      "source": "限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 限约翰迪尔 5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR124423 F3。原书封面列整机序列号从 NP400001 起。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR124423 F3 PDF物理第8页，印刷第vi页，原厂目录 Change of Ownership。 KB-JD-OMTR124423-F3-DIRV-P008-001"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "减少寒冷天气对柴油机的影响在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Minimizing the Effect of Cold Weather on Diesel Engines」（减少寒冷天气对柴油机的影响）指向印刷第200A-10页（PDF物理第187页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第6页，印刷第iv页，原厂目录 Minimizing the Effect of Cold Weather on Diesel Engines。 KB-JD-OMTR129310-G5-DIRV-P006-001"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "多用途极压润滑脂在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Multipurpose Extreme Pressure (EP) Grease」（多用途极压润滑脂）指向印刷第200A-11页（PDF物理第188页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第6页，印刷第iv页，原厂目录 Multipurpose Extreme Pressure (EP) Grease。 KB-JD-OMTR129310-G5-DIRV-P006-002"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "润滑剂混用在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Mixing of Lubricants」（润滑剂混用）指向印刷第200A-12页（PDF物理第189页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第6页，印刷第iv页，原厂目录 Mixing of Lubricants。 KB-JD-OMTR129310-G5-DIRV-P006-003"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "润滑剂存放在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Lubricant Storage」（润滑剂存放）指向印刷第200A-12页（PDF物理第189页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第6页，印刷第iv页，原厂目录 Lubricant Storage。 KB-JD-OMTR129310-G5-DIRV-P006-004"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "Oilscan 与 CoolScan 油液检测在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Oilscan™and CoolScan™」（Oilscan 与 CoolScan 油液检测）指向印刷第200A-12页（PDF物理第189页）。目录章节 Fuels, Lubricants, and Coolants.",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第6页，印刷第iv页，原厂目录 Oilscan™and CoolScan™。 KB-JD-OMTR129310-G5-DIRV-P006-005"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "变速、转向、制动、液压及齿轮箱用油在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Transmission, Steering, Brake, Hydraulic, and Gear Case Oil」（变速、转向、制动、液压及齿轮箱用油）指向印刷第200A-13页（PDF物理第190页）。目录章节 Fuels, Lubricants, and Coolants.\n制动异常会影响安全停车。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第6页，印刷第iv页，原厂目录 Transmission, Steering, Brake, Hydraulic, and Gear Case Oil。 KB-JD-OMTR129310-G5-DIRV-P006-006"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "美国 EPA 压燃式非道路发动机排放控制保修声明在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「EPA Non-road Emissions Control Warranty Statement—Compression Ignition」（美国 EPA 压燃式非道路发动机排放控制保修声明）指向印刷第400B-10页（PDF物理第308页）。目录章节 Certification and Warranty.",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第8页，印刷第vi页，原厂目录 EPA Non-road Emissions Control Warranty Statement—Compression Ignition。 KB-JD-OMTR129310-G5-DIRV-P008-001"
+    },
+    {
+      "manual": "OMTR129310",
+      "matched": true,
+      "question": "所有权变更登记在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Change of Ownership」（所有权变更登记）指向印刷第500-9页（PDF物理第318页）。目录章节 Maintenance Records.",
+      "source": "限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 限约翰迪尔 5085M、5095M、5105M、5120M、5130M 的 北美版操作手册 OMTR129310 G5。原书封面未列整机序列号。封面原文标注 FT4。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。 John Deere 5085M, 5095M, 5105M, 5120M, 5130M Operator’s Manual, OMTR129310 G5 PDF物理第8页，印刷第vi页，原厂目录 Change of Ownership。 KB-JD-OMTR129310-G5-DIRV-P008-002"
+    }
+  ],
+  "review_status": "按2026-12-07授权自动复核通过"
+}

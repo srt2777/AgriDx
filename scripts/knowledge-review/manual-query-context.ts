@@ -68,6 +68,8 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_mechanical_pto_cover: '双速机械动力输出',
   mf300_front_wheel_2wd: '两驱前轮',
   mf300_front_wheel_4wd: '四驱前轮',
+  mf300_front_autolock: '四驱 Autolock 前差速器',
+  mf300_front_hydralock: '四驱 Hydralock 前差速器',
   mf300_pressed_front_wheel_disc: '两驱前轮冲压轮盘',
   mf300_flat_front_wheel_disc: '两驱前轮平式轮盘',
   mf300_standard_rear_wheels: '标准型后轮',

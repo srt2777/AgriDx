@@ -2331,6 +2331,62 @@
       "base": "4.1.186",
       "version": "4.1.187",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-fourteen-printings-1701-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.187",
+      "version": "4.1.188",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-front-10b-143-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.188",
+      "version": "4.1.189",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-fourteen-wrapped-2112-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.189",
+      "version": "4.1.190",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "graph-snapshot-ci-bounded-pagination-20261207",
+      "kind": "maintenance",
+      "base": "4.1.190",
+      "version": "4.1.191",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-front-10c-184-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.191",
+      "version": "4.1.192",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-fourteen-directory-last-47-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.192",
+      "version": "4.1.193",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "graph-full-streaming-ci-20261207",
+      "kind": "maintenance",
+      "base": "4.1.193",
+      "version": "4.1.194",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-front-drive-and-differential-202-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.194",
+      "version": "4.1.195",
+      "date": "2026-12-08"
     }
   ]
 }
