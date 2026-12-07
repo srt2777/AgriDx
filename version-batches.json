@@ -2415,6 +2415,20 @@
       "base": "4.1.198",
       "version": "4.1.199",
       "date": "2026-12-08"
+    },
+    {
+      "id": "deere-regional-directory-final-204-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.199",
+      "version": "4.1.200",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "deere-6e-hydraulic-valves-47-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.200",
+      "version": "4.1.201",
+      "date": "2026-12-08"
     }
   ]
 }

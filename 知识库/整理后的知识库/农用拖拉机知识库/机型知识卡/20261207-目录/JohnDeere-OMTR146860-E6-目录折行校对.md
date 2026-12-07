@@ -1416,71 +1416,71 @@
 
 ## KB-JD-OMTR146860-E6-DIRX-P007-081｜OMTR146860 E6 目录补证 带负荷传感的 Power Beyond 液压使用示例
 
-- 手册要点：原厂目录的「Examples of Use Hydraulic System with Load Sensor—Power Beyond」（带负荷传感的 Power Beyond 液压使用示例）指向印刷第70-11页（PDF物理第162页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：带负荷传感的 Power Beyond 液压使用示例、Examples of Use Hydraulic System with Load Sensor—Power Beyond＋目录、索引、页码、在哪、哪一页｜原厂目录的「Examples of Use Hydraulic System with Load Sensor—Power Beyond」（带负荷传感的 Power Beyond 液压使用示例）指向印刷第70-11页（PDF物理第162页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Examples of Use Hydraulic System with Load Sensor—Power Beyond」（带负荷传感的 Power Beyond 液压使用示例）指向印刷第70-11页（PDF物理第162页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：带负荷传感的 Power Beyond 液压使用示例、Examples of Use Hydraulic System with Load Sensor—Power Beyond＋目录、索引、页码、在哪、哪一页｜原厂目录的「Examples of Use Hydraulic System with Load Sensor—Power Beyond」（带负荷传感的 Power Beyond 液压使用示例）指向印刷第70-11页（PDF物理第162页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第7页，印刷第iii页，原厂目录 Examples of Use Hydraulic System with Load Sensor—Power Beyond。
 
 ## KB-JD-OMTR146860-E6-DIRX-P007-082｜OMTR146860 E6 目录补证 使用液压喷雾泵
 
-- 手册要点：原厂目录的「Use Hydraulic Spray Pumps」（使用液压喷雾泵）指向印刷第70-12页（PDF物理第163页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：使用液压喷雾泵、Use Hydraulic Spray Pumps＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Hydraulic Spray Pumps」（使用液压喷雾泵）指向印刷第70-12页（PDF物理第163页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Use Hydraulic Spray Pumps」（使用液压喷雾泵）指向印刷第70-12页（PDF物理第163页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：使用液压喷雾泵、Use Hydraulic Spray Pumps＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Hydraulic Spray Pumps」（使用液压喷雾泵）指向印刷第70-12页（PDF物理第163页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第7页，印刷第iii页，原厂目录 Use Hydraulic Spray Pumps。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-001｜OMTR146860 E6 目录补证 机具连接例 2：使用马达壳体泄油的马达接法
 
-- 手册要点：原厂目录的「Implement Connection, Example 2—Motor Application Using Motor Case Drain」（机具连接例 2：使用马达壳体泄油的马达接法）指向印刷第70-14页（PDF物理第165页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：机具连接例 2：使用马达壳体泄油的马达接法、Implement Connection, Example 2—Motor Application Using Motor Case Drain＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 2—Motor Application Using Motor Case Drain」（机具连接例 2：使用马达壳体泄油的马达接法）指向印刷第70-14页（PDF物理第165页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Implement Connection, Example 2—Motor Application Using Motor Case Drain」（机具连接例 2：使用马达壳体泄油的马达接法）指向印刷第70-14页（PDF物理第165页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：机具连接例 2：使用马达壳体泄油的马达接法、Implement Connection, Example 2—Motor Application Using Motor Case Drain＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 2—Motor Application Using Motor Case Drain」（机具连接例 2：使用马达壳体泄油的马达接法）指向印刷第70-14页（PDF物理第165页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Implement Connection, Example 2—Motor Application Using Motor Case Drain。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-002｜OMTR146860 E6 目录补证 机具连接例 3：使用 SCV 缩回口和辅助马达回油
 
-- 手册要点：原厂目录的「Implement Connection, Example 3—Motor Application Using SCV Retract and Auxiliary Motor Return」（机具连接例 3：使用 SCV 缩回口和辅助马达回油）指向印刷第70-15页（PDF物理第166页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：机具连接例 3：使用 SCV 缩回口和辅助马达回油、Implement Connection, Example 3—Motor Application Using SCV Retract and Auxiliary Motor Return＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 3—Motor Application Using SCV Retract and Auxiliary Motor Return」（机具连接例 3：使用 SCV 缩回口和辅助马达回油）指向印刷第70-15页（PDF物理第166页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Implement Connection, Example 3—Motor Application Using SCV Retract and Auxiliary Motor Return」（机具连接例 3：使用 SCV 缩回口和辅助马达回油）指向印刷第70-15页（PDF物理第166页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：机具连接例 3：使用 SCV 缩回口和辅助马达回油、Implement Connection, Example 3—Motor Application Using SCV Retract and Auxiliary Motor Return＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 3—Motor Application Using SCV Retract and Auxiliary Motor Return」（机具连接例 3：使用 SCV 缩回口和辅助马达回油）指向印刷第70-15页（PDF物理第166页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Implement Connection, Example 3—Motor Application Using SCV Retract and Auxiliary Motor Return。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-003｜OMTR146860 E6 目录补证 机具连接例 4：真空马达播种机通过马达回油接头回到 SCV
 
-- 手册要点：原厂目录的「Implement Connection, Example 4—Planter with Vacuum Motor and Return Line to SCV Using Motor Return Tip」（机具连接例 4：真空马达播种机通过马达回油接头回到 SCV）指向印刷第70-16页（PDF物理第167页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：机具连接例 4：真空马达播种机通过马达回油接头回到 SCV、Implement Connection, Example 4—Planter with Vacuum Motor and Return Line to SCV Using Motor Return Tip＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 4—Planter with Vacuum Motor and Return Line to SCV Using Motor Return Tip」（机具连接例 4：真空马达播种机通过马达回油接头回到 SCV）指向印刷第70-16页（PDF物理第167页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Implement Connection, Example 4—Planter with Vacuum Motor and Return Line to SCV Using Motor Return Tip」（机具连接例 4：真空马达播种机通过马达回油接头回到 SCV）指向印刷第70-16页（PDF物理第167页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：机具连接例 4：真空马达播种机通过马达回油接头回到 SCV、Implement Connection, Example 4—Planter with Vacuum Motor and Return Line to SCV Using Motor Return Tip＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 4—Planter with Vacuum Motor and Return Line to SCV Using Motor Return Tip」（机具连接例 4：真空马达播种机通过马达回油接头回到 SCV）指向印刷第70-16页（PDF物理第167页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Implement Connection, Example 4—Planter with Vacuum Motor and Return Line to SCV Using Motor Return Tip。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-004｜OMTR146860 E6 目录补证 机具连接例 5：真空马达播种机用马达回油及升起辅助
 
-- 手册要点：原厂目录的「Implement Connection, Example 5—Planter with Vacuum Motor, Return Line to Motor Return and Lift Assist」（机具连接例 5：真空马达播种机用马达回油及升起辅助）指向印刷第70-17页（PDF物理第168页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：机具连接例 5：真空马达播种机用马达回油及升起辅助、Implement Connection, Example 5—Planter with Vacuum Motor, Return Line to Motor Return and Lift Assist＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 5—Planter with Vacuum Motor, Return Line to Motor Return and Lift Assist」（机具连接例 5：真空马达播种机用马达回油及升起辅助）指向印刷第70-17页（PDF物理第168页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Implement Connection, Example 5—Planter with Vacuum Motor, Return Line to Motor Return and Lift Assist」（机具连接例 5：真空马达播种机用马达回油及升起辅助）指向印刷第70-17页（PDF物理第168页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：机具连接例 5：真空马达播种机用马达回油及升起辅助、Implement Connection, Example 5—Planter with Vacuum Motor, Return Line to Motor Return and Lift Assist＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 5—Planter with Vacuum Motor, Return Line to Motor Return and Lift Assist」（机具连接例 5：真空马达播种机用马达回油及升起辅助）指向印刷第70-17页（PDF物理第168页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Implement Connection, Example 5—Planter with Vacuum Motor, Return Line to Motor Return and Lift Assist。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-005｜OMTR146860 E6 目录补证 机具连接例 6：真空马达播种机接至马达回油口
 
-- 手册要点：原厂目录的「Implement Connection, Example 6—Planter with Vacuum Motor and Return Line to Motor Return」（机具连接例 6：真空马达播种机接至马达回油口）指向印刷第70-18页（PDF物理第169页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：机具连接例 6：真空马达播种机接至马达回油口、Implement Connection, Example 6—Planter with Vacuum Motor and Return Line to Motor Return＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 6—Planter with Vacuum Motor and Return Line to Motor Return」（机具连接例 6：真空马达播种机接至马达回油口）指向印刷第70-18页（PDF物理第169页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Implement Connection, Example 6—Planter with Vacuum Motor and Return Line to Motor Return」（机具连接例 6：真空马达播种机接至马达回油口）指向印刷第70-18页（PDF物理第169页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：机具连接例 6：真空马达播种机接至马达回油口、Implement Connection, Example 6—Planter with Vacuum Motor and Return Line to Motor Return＋目录、索引、页码、在哪、哪一页｜原厂目录的「Implement Connection, Example 6—Planter with Vacuum Motor and Return Line to Motor Return」（机具连接例 6：真空马达播种机接至马达回油口）指向印刷第70-18页（PDF物理第169页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Implement Connection, Example 6—Planter with Vacuum Motor and Return Line to Motor Return。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-006｜OMTR146860 E6 目录补证 使用液压马达回油口
 
-- 手册要点：原厂目录的「Use Hydraulic Motor Return」（使用液压马达回油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：使用液压马达回油口、Use Hydraulic Motor Return＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Hydraulic Motor Return」（使用液压马达回油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Use Hydraulic Motor Return」（使用液压马达回油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：使用液压马达回油口、Use Hydraulic Motor Return＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Hydraulic Motor Return」（使用液压马达回油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Use Hydraulic Motor Return。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-007｜OMTR146860 E6 目录补证 使用液压马达壳体泄油口
 
-- 手册要点：原厂目录的「Use Hydraulic Motor Case Drain」（使用液压马达壳体泄油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：使用液压马达壳体泄油口、Use Hydraulic Motor Case Drain＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Hydraulic Motor Case Drain」（使用液压马达壳体泄油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Use Hydraulic Motor Case Drain」（使用液压马达壳体泄油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：使用液压马达壳体泄油口、Use Hydraulic Motor Case Drain＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Hydraulic Motor Case Drain」（使用液压马达壳体泄油口）指向印刷第70-19页（PDF物理第170页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Use Hydraulic Motor Case Drain。
 
 ## KB-JD-OMTR146860-E6-DIRX-P008-008｜OMTR146860 E6 目录补证 使用需要大量液压油的机具
 
-- 手册要点：原厂目录的「Use Implement Requiring Large Volumes of Oil」（使用需要大量液压油的机具）指向印刷第70-19页（PDF物理第170页）。目录章节 Power-Beyond .................................... 70-10.
-- 图表查值：使用需要大量液压油的机具、Use Implement Requiring Large Volumes of Oil＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Implement Requiring Large Volumes of Oil」（使用需要大量液压油的机具）指向印刷第70-19页（PDF物理第170页）。目录章节 Power-Beyond .................................... 70-10.
+- 手册要点：原厂目录的「Use Implement Requiring Large Volumes of Oil」（使用需要大量液压油的机具）指向印刷第70-19页（PDF物理第170页）。目录章节 Selective Control Valves (SCV).
+- 图表查值：使用需要大量液压油的机具、Use Implement Requiring Large Volumes of Oil＋目录、索引、页码、在哪、哪一页｜原厂目录的「Use Implement Requiring Large Volumes of Oil」（使用需要大量液压油的机具）指向印刷第70-19页（PDF物理第170页）。目录章节 Selective Control Valves (SCV).
 - 适用范围：限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 此条用于定位原厂目录；实车仍按目标页所列配置及序列范围。
 - 证据：SRC-JD-OMTR146860-E6-SA。PDF物理第8页，印刷第iv页，原厂目录 Use Implement Requiring Large Volumes of Oil。
 
