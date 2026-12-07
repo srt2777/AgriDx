@@ -1,0 +1,910 @@
+[
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 5,
+    "printed_page": "1A-2",
+    "original_render_sha256": "ddaca0261a00a127a14bf97906f0e9ccd834673b218041ea2d07ff173b53521f",
+    "issue": null,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P005-001",
+      "KB-MF-300-1856559M1-FR-P005-002",
+      "KB-MF-300-1856559M1-FR-P005-003",
+      "KB-MF-300-1856559M1-FR-P005-004",
+      "KB-MF-300-1856559M1-FR-P005-005",
+      "KB-MF-300-1856559M1-FR-P005-006",
+      "KB-MF-300-1856559M1-FR-P005-007",
+      "KB-MF-300-1856559M1-FR-P005-008",
+      "KB-MF-300-1856559M1-FR-P005-009",
+      "KB-MF-300-1856559M1-FR-P005-010",
+      "KB-MF-300-1856559M1-FR-P005-011",
+      "KB-MF-300-1856559M1-FR-P005-012",
+      "KB-MF-300-1856559M1-FR-P005-013",
+      "KB-MF-300-1856559M1-FR-P005-014",
+      "KB-MF-300-1856559M1-FR-P005-015",
+      "KB-MF-300-1856559M1-FR-P005-016",
+      "KB-MF-300-1856559M1-FR-P005-017",
+      "KB-MF-300-1856559M1-FR-P005-018",
+      "KB-MF-300-1856559M1-FR-P005-019",
+      "KB-MF-300-1856559M1-FR-P005-020"
+    ],
+    "reuse": []
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 6,
+    "printed_page": "1A-3",
+    "original_render_sha256": "dfccaabcc59246c8c3bcf373f64baa6200b62ef057ec581ae226f9335be1ef70",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P006-001",
+      "KB-MF-300-1856559M1-FR-P006-002",
+      "KB-MF-300-1856559M1-FR-P006-003",
+      "KB-MF-300-1856559M1-FR-P006-004",
+      "KB-MF-300-1856559M1-FR-P006-005",
+      "KB-MF-300-1856559M1-FR-P006-006",
+      "KB-MF-300-1856559M1-FR-P006-007",
+      "KB-MF-300-1856559M1-FR-P006-008",
+      "KB-MF-300-1856559M1-FR-P006-009",
+      "KB-MF-300-1856559M1-FR-P006-010",
+      "KB-MF-300-1856559M1-FR-P006-011",
+      "KB-MF-300-1856559M1-FR-P006-012",
+      "KB-MF-300-1856559M1-FR-P006-013",
+      "KB-MF-300-1856559M1-FR-P006-014",
+      "KB-MF-300-1856559M1-FR-P006-015",
+      "KB-MF-300-1856559M1-FR-P006-016",
+      "KB-MF-300-1856559M1-FR-P006-017",
+      "KB-MF-300-1856559M1-FR-P006-018",
+      "KB-MF-300-1856559M1-FR-P006-019",
+      "KB-MF-300-1856559M1-FR-P006-020",
+      "KB-MF-300-1856559M1-FR-P006-021",
+      "KB-MF-300-1856559M1-FR-P006-022",
+      "KB-MF-300-1856559M1-FR-P006-023",
+      "KB-MF-300-1856559M1-FR-P006-024",
+      "KB-MF-300-1856559M1-FR-P006-025",
+      "KB-MF-300-1856559M1-FR-P006-026",
+      "KB-MF-300-1856559M1-FR-P006-027",
+      "KB-MF-300-1856559M1-FR-P006-028",
+      "KB-MF-300-1856559M1-FR-P006-029",
+      "KB-MF-300-1856559M1-FR-P006-030",
+      "KB-MF-300-1856559M1-FR-P006-031",
+      "KB-MF-300-1856559M1-FR-P006-032",
+      "KB-MF-300-1856559M1-FR-P006-033",
+      "KB-MF-300-1856559M1-FR-P006-034",
+      "KB-MF-300-1856559M1-FR-P006-035",
+      "KB-MF-300-1856559M1-FR-P006-036",
+      "KB-MF-300-1856559M1-FR-P006-037",
+      "KB-MF-300-1856559M1-FR-P006-038",
+      "KB-MF-300-1856559M1-FR-P006-039",
+      "KB-MF-300-1856559M1-FR-P006-040"
+    ],
+    "reuse": [],
+    "unresolved": [
+      {
+        "row": "Alternateur",
+        "original": "45Ah",
+        "reason": "发电机栏容量单位原印 45Ah，未据此认定额定电流或蓄电池容量。"
+      },
+      {
+        "row": "Embrayage dimensions",
+        "original": "309 x 354 mm (12 x 10 in)",
+        "reason": "原印公英制的第二尺寸有冲突，暂留疑点。"
+      }
+    ]
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 7,
+    "printed_page": "1A-4",
+    "original_render_sha256": "6e41c20fff2f3475968e1344b521f6d53ec56623199184a5d99ac81857e34513",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P007-001",
+      "KB-MF-300-1856559M1-FR-P007-002",
+      "KB-MF-300-1856559M1-FR-P007-003",
+      "KB-MF-300-1856559M1-FR-P007-004",
+      "KB-MF-300-1856559M1-FR-P007-005",
+      "KB-MF-300-1856559M1-FR-P007-006",
+      "KB-MF-300-1856559M1-FR-P007-007",
+      "KB-MF-300-1856559M1-FR-P007-008",
+      "KB-MF-300-1856559M1-FR-P007-009",
+      "KB-MF-300-1856559M1-FR-P007-010",
+      "KB-MF-300-1856559M1-FR-P007-011",
+      "KB-MF-300-1856559M1-FR-P007-012",
+      "KB-MF-300-1856559M1-FR-P007-013",
+      "KB-MF-300-1856559M1-FR-P007-014",
+      "KB-MF-300-1856559M1-FR-P007-015",
+      "KB-MF-300-1856559M1-FR-P007-016",
+      "KB-MF-300-1856559M1-FR-P007-017",
+      "KB-MF-300-1856559M1-FR-P007-018",
+      "KB-MF-300-1856559M1-FR-P007-019",
+      "KB-MF-300-1856559M1-FR-P007-020",
+      "KB-MF-300-1856559M1-FR-P007-021",
+      "KB-MF-300-1856559M1-FR-P007-022",
+      "KB-MF-300-1856559M1-FR-P007-023",
+      "KB-MF-300-1856559M1-FR-P007-024",
+      "KB-MF-300-1856559M1-FR-P007-025",
+      "KB-MF-300-1856559M1-FR-P007-026",
+      "KB-MF-300-1856559M1-FR-P007-027",
+      "KB-MF-300-1856559M1-FR-P007-028",
+      "KB-MF-300-1856559M1-FR-P007-029",
+      "KB-MF-300-1856559M1-FR-P007-030"
+    ],
+    "reuse": []
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 8,
+    "printed_page": "1A-5",
+    "original_render_sha256": "60c9fc30fa6efd4fbcff7f04ec664644503238f6539782e9827f577198cdebe1",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P008-001",
+      "KB-MF-300-1856559M1-FR-P008-002",
+      "KB-MF-300-1856559M1-FR-P008-003",
+      "KB-MF-300-1856559M1-FR-P008-004",
+      "KB-MF-300-1856559M1-FR-P008-005",
+      "KB-MF-300-1856559M1-FR-P008-006",
+      "KB-MF-300-1856559M1-FR-P008-007",
+      "KB-MF-300-1856559M1-FR-P008-008",
+      "KB-MF-300-1856559M1-FR-P008-009",
+      "KB-MF-300-1856559M1-FR-P008-010",
+      "KB-MF-300-1856559M1-FR-P008-011",
+      "KB-MF-300-1856559M1-FR-P008-012",
+      "KB-MF-300-1856559M1-FR-P008-013",
+      "KB-MF-300-1856559M1-FR-P008-014",
+      "KB-MF-300-1856559M1-FR-P008-015",
+      "KB-MF-300-1856559M1-FR-P008-016",
+      "KB-MF-300-1856559M1-FR-P008-017",
+      "KB-MF-300-1856559M1-FR-P008-018",
+      "KB-MF-300-1856559M1-FR-P008-019",
+      "KB-MF-300-1856559M1-FR-P008-020",
+      "KB-MF-300-1856559M1-FR-P008-021",
+      "KB-MF-300-1856559M1-FR-P008-022",
+      "KB-MF-300-1856559M1-FR-P008-023",
+      "KB-MF-300-1856559M1-FR-P008-024",
+      "KB-MF-300-1856559M1-FR-P008-025",
+      "KB-MF-300-1856559M1-FR-P008-026",
+      "KB-MF-300-1856559M1-FR-P008-027",
+      "KB-MF-300-1856559M1-FR-P008-028",
+      "KB-MF-300-1856559M1-FR-P008-029",
+      "KB-MF-300-1856559M1-FR-P008-030",
+      "KB-MF-300-1856559M1-FR-P008-031",
+      "KB-MF-300-1856559M1-FR-P008-032",
+      "KB-MF-300-1856559M1-FR-P008-033",
+      "KB-MF-300-1856559M1-FR-P008-034",
+      "KB-MF-300-1856559M1-FR-P008-035",
+      "KB-MF-300-1856559M1-FR-P008-036",
+      "KB-MF-300-1856559M1-FR-P008-037"
+    ],
+    "reuse": [
+      "KB-MF-300-1856559M1-FR-001"
+    ],
+    "unresolved": [
+      {
+        "row": "Rapport",
+        "original": "13.816:1",
+        "reason": "保留原印值作为资料核验，原表未在同一行说明与转速行的换算依据。"
+      },
+      {
+        "row": "Sans entretoise",
+        "original": "47,4 litre (10,9 gal) (12,5 US gal)",
+        "reason": "公制和美国加仑一致到原册取整范围，英国加仑存在差异，容量条目引用公制值。"
+      }
+    ]
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 9,
+    "printed_page": "1A-6",
+    "original_render_sha256": "8a59bd94d4cf7277ef8106252480c8bfe05d272d1ebb817dad8f9af95b6b7359",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P009-001",
+      "KB-MF-300-1856559M1-FR-P009-002",
+      "KB-MF-300-1856559M1-FR-P009-003",
+      "KB-MF-300-1856559M1-FR-P009-004",
+      "KB-MF-300-1856559M1-FR-P009-005",
+      "KB-MF-300-1856559M1-FR-P009-006",
+      "KB-MF-300-1856559M1-FR-P009-007",
+      "KB-MF-300-1856559M1-FR-P009-008",
+      "KB-MF-300-1856559M1-FR-P009-009",
+      "KB-MF-300-1856559M1-FR-P009-010",
+      "KB-MF-300-1856559M1-FR-P009-011",
+      "KB-MF-300-1856559M1-FR-P009-012",
+      "KB-MF-300-1856559M1-FR-P009-013",
+      "KB-MF-300-1856559M1-FR-P009-014",
+      "KB-MF-300-1856559M1-FR-P009-015",
+      "KB-MF-300-1856559M1-FR-P009-016",
+      "KB-MF-300-1856559M1-FR-P009-017",
+      "KB-MF-300-1856559M1-FR-P009-018",
+      "KB-MF-300-1856559M1-FR-P009-019",
+      "KB-MF-300-1856559M1-FR-P009-020",
+      "KB-MF-300-1856559M1-FR-P009-021",
+      "KB-MF-300-1856559M1-FR-P009-022"
+    ],
+    "reuse": []
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 10,
+    "printed_page": "1A-07",
+    "original_render_sha256": "44350d5538e0f43f3d9e137637b20ff03da8170647c3d400a05143e50e67b7a8",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P010-001",
+      "KB-MF-300-1856559M1-FR-P010-002",
+      "KB-MF-300-1856559M1-FR-P010-003",
+      "KB-MF-300-1856559M1-FR-P010-004",
+      "KB-MF-300-1856559M1-FR-P010-005",
+      "KB-MF-300-1856559M1-FR-P010-006",
+      "KB-MF-300-1856559M1-FR-P010-007",
+      "KB-MF-300-1856559M1-FR-P010-008",
+      "KB-MF-300-1856559M1-FR-P010-009",
+      "KB-MF-300-1856559M1-FR-P010-010"
+    ],
+    "reuse": [
+      "KB-MF-300-1856559M1-FR-P005-001",
+      "KB-MF-300-1856559M1-FR-P005-002",
+      "KB-MF-300-1856559M1-FR-P005-003",
+      "KB-MF-300-1856559M1-FR-P005-004",
+      "KB-MF-300-1856559M1-FR-P005-008",
+      "KB-MF-300-1856559M1-FR-P005-011",
+      "KB-MF-300-1856559M1-FR-P005-012",
+      "KB-MF-300-1856559M1-FR-P005-013",
+      "KB-MF-300-1856559M1-FR-P005-014",
+      "KB-MF-300-1856559M1-FR-P005-015",
+      "KB-MF-300-1856559M1-FR-P005-017",
+      "KB-MF-300-1856559M1-FR-P005-019",
+      "KB-MF-300-1856559M1-FR-P005-020"
+    ],
+    "same_fact_proof": [
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-001",
+        "prior_page": 5,
+        "original_label": "Marque",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-002",
+        "prior_page": 5,
+        "original_label": "Type",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-003",
+        "prior_page": 5,
+        "original_label": "Type",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-004",
+        "prior_page": 5,
+        "original_label": "Type",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-008",
+        "prior_page": 5,
+        "original_label": "Course",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-011",
+        "prior_page": 5,
+        "original_label": "Lubrification",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-012",
+        "prior_page": 5,
+        "original_label": "Soupapes",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-013",
+        "prior_page": 5,
+        "original_label": "Soupapes",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-014",
+        "prior_page": 5,
+        "original_label": "Refroidissement Type",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-015",
+        "prior_page": 5,
+        "original_label": "Refroidissement Type",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-017",
+        "prior_page": 5,
+        "original_label": "Pompe d'alimentation",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-019",
+        "prior_page": 5,
+        "original_label": "Pompe d'injection",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P005-020",
+        "prior_page": 5,
+        "original_label": "Injecteurs",
+        "models": "365-375-383-390-398"
+      }
+    ]
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 11,
+    "printed_page": "1A-8",
+    "original_render_sha256": "55ac24eec74c77353e73d0d4f477c1791fef9e5fac1642e180f65d92f13a0276",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P011-001",
+      "KB-MF-300-1856559M1-FR-P011-002",
+      "KB-MF-300-1856559M1-FR-P011-003",
+      "KB-MF-300-1856559M1-FR-P011-004",
+      "KB-MF-300-1856559M1-FR-P011-005",
+      "KB-MF-300-1856559M1-FR-P011-006",
+      "KB-MF-300-1856559M1-FR-P011-007",
+      "KB-MF-300-1856559M1-FR-P011-008",
+      "KB-MF-300-1856559M1-FR-P011-009"
+    ],
+    "reuse": [
+      "KB-MF-300-1856559M1-FR-P006-001",
+      "KB-MF-300-1856559M1-FR-P006-002",
+      "KB-MF-300-1856559M1-FR-P006-003",
+      "KB-MF-300-1856559M1-FR-P006-004",
+      "KB-MF-300-1856559M1-FR-P006-026",
+      "KB-MF-300-1856559M1-FR-P006-027",
+      "KB-MF-300-1856559M1-FR-P006-028",
+      "KB-MF-300-1856559M1-FR-P006-030",
+      "KB-MF-300-1856559M1-FR-P006-031",
+      "KB-MF-300-1856559M1-FR-P006-032",
+      "KB-MF-300-1856559M1-FR-P006-035"
+    ],
+    "same_fact_proof": [
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-001",
+        "prior_page": 6,
+        "original_label": "Thermostart CAV",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-002",
+        "prior_page": 6,
+        "original_label": "Filtre à air sec ou à bain d'huile",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-003",
+        "prior_page": 6,
+        "original_label": "Éléments principal et de sécurité amovibles",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-004",
+        "prior_page": 6,
+        "original_label": "Pré-filtre type à cuve, monté sur le capot",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-026",
+        "prior_page": 6,
+        "original_label": "Commandes hydrauliques simultanées ou indépendantes",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-027",
+        "prior_page": 6,
+        "original_label": "Frein de stationnement",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-028",
+        "prior_page": 6,
+        "original_label": "Freins de remorque",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-030",
+        "prior_page": 6,
+        "original_label": "Boîte à 8 vitesses",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-031",
+        "prior_page": 6,
+        "original_label": "Boîte à 12 vitesses synchronisées",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-032",
+        "prior_page": 6,
+        "original_label": "Deuxième et troisième rapports synchronisés",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-035",
+        "prior_page": 6,
+        "original_label": "Assistée hydrostatique Orbitrol",
+        "models": "365-375-383-390-398"
+      }
+    ]
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 12,
+    "printed_page": "1A-9",
+    "original_render_sha256": "61cdeece691a3fba31f54b6b00db626ebd693521b0bfdb9535ff45bef9a348ea",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P012-001",
+      "KB-MF-300-1856559M1-FR-P012-002",
+      "KB-MF-300-1856559M1-FR-P012-003",
+      "KB-MF-300-1856559M1-FR-P012-004",
+      "KB-MF-300-1856559M1-FR-P012-005",
+      "KB-MF-300-1856559M1-FR-P012-006",
+      "KB-MF-300-1856559M1-FR-P012-007",
+      "KB-MF-300-1856559M1-FR-P012-008",
+      "KB-MF-300-1856559M1-FR-P012-009",
+      "KB-MF-300-1856559M1-FR-P012-010",
+      "KB-MF-300-1856559M1-FR-P012-011",
+      "KB-MF-300-1856559M1-FR-P012-012",
+      "KB-MF-300-1856559M1-FR-P012-013",
+      "KB-MF-300-1856559M1-FR-P012-014",
+      "KB-MF-300-1856559M1-FR-P012-015",
+      "KB-MF-300-1856559M1-FR-P012-016",
+      "KB-MF-300-1856559M1-FR-P012-017",
+      "KB-MF-300-1856559M1-FR-P012-018",
+      "KB-MF-300-1856559M1-FR-P012-019",
+      "KB-MF-300-1856559M1-FR-P012-020",
+      "KB-MF-300-1856559M1-FR-P012-021",
+      "KB-MF-300-1856559M1-FR-P012-022",
+      "KB-MF-300-1856559M1-FR-P012-023",
+      "KB-MF-300-1856559M1-FR-P012-024",
+      "KB-MF-300-1856559M1-FR-P012-025",
+      "KB-MF-300-1856559M1-FR-P012-026"
+    ],
+    "reuse": [
+      "KB-MF-300-1856559M1-FR-P006-005",
+      "KB-MF-300-1856559M1-FR-P006-006",
+      "KB-MF-300-1856559M1-FR-P006-010",
+      "KB-MF-300-1856559M1-FR-P006-011",
+      "KB-MF-300-1856559M1-FR-P006-037",
+      "KB-MF-300-1856559M1-FR-P006-039",
+      "KB-MF-300-1856559M1-FR-P007-009",
+      "KB-MF-300-1856559M1-FR-P007-010",
+      "KB-MF-300-1856559M1-FR-P007-012",
+      "KB-MF-300-1856559M1-FR-P007-014"
+    ],
+    "unresolved": [
+      {
+        "row": "Alternateur",
+        "original": "45 Ah",
+        "reason": "原印容量单位，未将该数值写成额定电流。"
+      }
+    ],
+    "same_fact_proof": [
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-005",
+        "prior_page": 6,
+        "original_label": "12 volt",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-006",
+        "prior_page": 6,
+        "original_label": "Négatif à la masse",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-010",
+        "prior_page": 6,
+        "original_label": "Pignon enclenché par solénoïde",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-011",
+        "prior_page": 6,
+        "original_label": "Dispositif de sécurité actionné par le levier sélecteur de gamme et le levier PDF",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-037",
+        "prior_page": 6,
+        "original_label": "Pincement 0–5 mm",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-039",
+        "prior_page": 6,
+        "original_label": "M-F 365, 375, 383, 390 4,1",
+        "models": "365-375-383-390"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-009",
+        "prior_page": 7,
+        "original_label": "Commande latérale à enclenchement mécanique",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-010",
+        "prior_page": 7,
+        "original_label": "50° (butée réglable donnant des angles de braquage de 40° et 50°)",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-012",
+        "prior_page": 7,
+        "original_label": "Capacité de charge statique maxi 3923 kg",
+        "models": "365-375-383"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-014",
+        "prior_page": 7,
+        "original_label": "Valeurs en millimètres exactes et conversions impériales arrondies",
+        "models": "365-375-383-390-398"
+      }
+    ]
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 13,
+    "printed_page": "1A-10",
+    "original_render_sha256": "a9b8c59a654d618d8903b6de9adaad06c6f0557ec6018b284d8c2e80f21d5bdc",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P013-001",
+      "KB-MF-300-1856559M1-FR-P013-002",
+      "KB-MF-300-1856559M1-FR-P013-003",
+      "KB-MF-300-1856559M1-FR-P013-004",
+      "KB-MF-300-1856559M1-FR-P013-005",
+      "KB-MF-300-1856559M1-FR-P013-006",
+      "KB-MF-300-1856559M1-FR-P013-007",
+      "KB-MF-300-1856559M1-FR-P013-008",
+      "KB-MF-300-1856559M1-FR-P013-009",
+      "KB-MF-300-1856559M1-FR-P013-010",
+      "KB-MF-300-1856559M1-FR-P013-011",
+      "KB-MF-300-1856559M1-FR-P013-012",
+      "KB-MF-300-1856559M1-FR-P013-013",
+      "KB-MF-300-1856559M1-FR-P013-014",
+      "KB-MF-300-1856559M1-FR-P013-015"
+    ],
+    "reuse": [
+      "KB-MF-300-1856559M1-FR-P006-012",
+      "KB-MF-300-1856559M1-FR-P006-013",
+      "KB-MF-300-1856559M1-FR-P006-014",
+      "KB-MF-300-1856559M1-FR-P006-015",
+      "KB-MF-300-1856559M1-FR-P006-016",
+      "KB-MF-300-1856559M1-FR-P006-017",
+      "KB-MF-300-1856559M1-FR-P006-018",
+      "KB-MF-300-1856559M1-FR-P006-019",
+      "KB-MF-300-1856559M1-FR-P006-020",
+      "KB-MF-300-1856559M1-FR-P006-021",
+      "KB-MF-300-1856559M1-FR-P006-022",
+      "KB-MF-300-1856559M1-FR-P006-023",
+      "KB-MF-300-1856559M1-FR-P006-024",
+      "KB-MF-300-1856559M1-FR-P007-023",
+      "KB-MF-300-1856559M1-FR-P007-024",
+      "KB-MF-300-1856559M1-FR-P007-027",
+      "KB-MF-300-1856559M1-FR-P007-028",
+      "KB-MF-300-1856559M1-FR-P007-030",
+      "KB-MF-300-1856559M1-FR-P008-002",
+      "KB-MF-300-1856559M1-FR-P008-004",
+      "KB-MF-300-1856559M1-FR-P008-005",
+      "KB-MF-300-1856559M1-FR-P008-011"
+    ],
+    "same_fact_proof": [
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-012",
+        "prior_page": 6,
+        "original_label": "Phares",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-013",
+        "prior_page": 6,
+        "original_label": "Deux lignes Feux de position AV",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-014",
+        "prior_page": 6,
+        "original_label": "Clignotants",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-015",
+        "prior_page": 6,
+        "original_label": "Feux stop",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-016",
+        "prior_page": 6,
+        "original_label": "Éclaireur de plaque",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-017",
+        "prior_page": 6,
+        "original_label": "Éclaireurs de cadrans",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-018",
+        "prior_page": 6,
+        "original_label": "Lampes témoins batterie",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-019",
+        "prior_page": 6,
+        "original_label": "Toutes les autres",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-020",
+        "prior_page": 6,
+        "original_label": "Plafonnier",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-021",
+        "prior_page": 6,
+        "original_label": "Éclaireurs de commutateurs",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-022",
+        "prior_page": 6,
+        "original_label": "Prise de courant de remorque",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-023",
+        "prior_page": 6,
+        "original_label": "Ventilateur de cabine à deux vitesses",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P006-024",
+        "prior_page": 6,
+        "original_label": "Aspirant l'air par un filtre",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-023",
+        "prior_page": 7,
+        "original_label": "Pompe à cadres à quatre cylindres",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-024",
+        "prior_page": 7,
+        "original_label": "Cylindre de relevage et les 4 prises d'huile extérieures",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-027",
+        "prior_page": 7,
+        "original_label": "Pression maxi de la pompe 221–231 bar",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-028",
+        "prior_page": 7,
+        "original_label": "Faible débit 4.7 kW",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P007-030",
+        "prior_page": 7,
+        "original_label": "Crépine lavable de 140 microns",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-002",
+        "prior_page": 8,
+        "original_label": "Pression de la pompe auxiliaire 175 bar",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-004",
+        "prior_page": 8,
+        "original_label": "Crépine lavable de 140 microns sur l'aspiration",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-005",
+        "prior_page": 8,
+        "original_label": "Filtre vissé à cartouche de 20 microns côté sortie",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-011",
+        "prior_page": 8,
+        "original_label": "Valve sélectrice",
+        "models": "365-375-383-390-398"
+      }
+    ]
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 14,
+    "printed_page": "1A-11",
+    "original_render_sha256": "cbbc3f8a9f88b89678d8917e6a44a4d25c46177b94b8d08b08ee02685154a73d",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P014-001",
+      "KB-MF-300-1856559M1-FR-P014-002",
+      "KB-MF-300-1856559M1-FR-P014-003",
+      "KB-MF-300-1856559M1-FR-P014-004",
+      "KB-MF-300-1856559M1-FR-P014-005",
+      "KB-MF-300-1856559M1-FR-P014-006",
+      "KB-MF-300-1856559M1-FR-P014-007",
+      "KB-MF-300-1856559M1-FR-P014-008",
+      "KB-MF-300-1856559M1-FR-P014-009",
+      "KB-MF-300-1856559M1-FR-P014-010",
+      "KB-MF-300-1856559M1-FR-P014-011",
+      "KB-MF-300-1856559M1-FR-P014-012",
+      "KB-MF-300-1856559M1-FR-P014-013",
+      "KB-MF-300-1856559M1-FR-P014-014",
+      "KB-MF-300-1856559M1-FR-P014-015",
+      "KB-MF-300-1856559M1-FR-P014-016",
+      "KB-MF-300-1856559M1-FR-P014-017",
+      "KB-MF-300-1856559M1-FR-P014-018",
+      "KB-MF-300-1856559M1-FR-P014-019",
+      "KB-MF-300-1856559M1-FR-P014-020",
+      "KB-MF-300-1856559M1-FR-P014-021",
+      "KB-MF-300-1856559M1-FR-P014-022",
+      "KB-MF-300-1856559M1-FR-P014-023",
+      "KB-MF-300-1856559M1-FR-P014-024"
+    ],
+    "reuse": [
+      "KB-MF-300-1856559M1-FR-002",
+      "KB-MF-300-1856559M1-FR-003",
+      "KB-MF-300-1856559M1-FR-P008-013",
+      "KB-MF-300-1856559M1-FR-P008-020",
+      "KB-MF-300-1856559M1-FR-P008-024",
+      "KB-MF-300-1856559M1-FR-P008-025",
+      "KB-MF-300-1856559M1-FR-P008-026",
+      "KB-MF-300-1856559M1-FR-P008-027",
+      "KB-MF-300-1856559M1-FR-P008-028"
+    ],
+    "unresolved": [
+      {
+        "row": "Huile moteur",
+        "original": "M-F 365, 3675, 383, 390",
+        "reason": "齿号式排字 3675 与本页其他 MF375 行不同。容量仅应用到该行明确可见的 365、383、390。"
+      }
+    ],
+    "same_fact_proof": [
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-013",
+        "prior_page": 8,
+        "original_label": "Rotules interchangeables Cat 1 et 2, 2145 kg",
+        "models": "365-375"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-020",
+        "prior_page": 8,
+        "original_label": "Réductions épicycloïdales du pont avant 4RM 1,4 litre par côté",
+        "models": "365-375"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-024",
+        "prior_page": 8,
+        "original_label": "PDF directe",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-025",
+        "prior_page": 8,
+        "original_label": "PDF indépendante",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-026",
+        "prior_page": 8,
+        "original_label": "Embrayage multidisques à bain d'huile",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-027",
+        "prior_page": 8,
+        "original_label": "PDF directe mécanique",
+        "models": "365-375-383-390"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-028",
+        "prior_page": 8,
+        "original_label": "PDF indépendante hydraulique",
+        "models": "365-375-383-398"
+      }
+    ]
+  },
+  {
+    "sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+    "physical_page": 15,
+    "printed_page": "1A-12",
+    "original_render_sha256": "08adf242937829262b03345fd3491313d5ca1ac9426b44872a326c6ebfc4a4ea",
+    "issue": 2,
+    "new": [
+      "KB-MF-300-1856559M1-FR-P015-001",
+      "KB-MF-300-1856559M1-FR-P015-002",
+      "KB-MF-300-1856559M1-FR-P015-003",
+      "KB-MF-300-1856559M1-FR-P015-004",
+      "KB-MF-300-1856559M1-FR-P015-005",
+      "KB-MF-300-1856559M1-FR-P015-006",
+      "KB-MF-300-1856559M1-FR-P015-007",
+      "KB-MF-300-1856559M1-FR-P015-008"
+    ],
+    "reuse": [
+      "KB-MF-300-1856559M1-FR-P008-030",
+      "KB-MF-300-1856559M1-FR-P008-031",
+      "KB-MF-300-1856559M1-FR-P008-032",
+      "KB-MF-300-1856559M1-FR-P009-001",
+      "KB-MF-300-1856559M1-FR-P009-002",
+      "KB-MF-300-1856559M1-FR-P009-003",
+      "KB-MF-300-1856559M1-FR-P009-004",
+      "KB-MF-300-1856559M1-FR-P009-005"
+    ],
+    "same_fact_proof": [
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-030",
+        "prior_page": 8,
+        "original_label": "Pompe standard 540 tr/min à 1789 tr/min moteur",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-031",
+        "prior_page": 8,
+        "original_label": "Pompe à débit élevé 540 tr/min à 1893 tr/min moteur",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P008-032",
+        "prior_page": 8,
+        "original_label": "Pompe à débit élevé 1000 tr/min à 1900 tr/min moteur",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P009-001",
+        "prior_page": 9,
+        "original_label": "Six cannelures (540 tr/min)",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P009-002",
+        "prior_page": 9,
+        "original_label": "21 cannelures (1000 tr/min)",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P009-003",
+        "prior_page": 9,
+        "original_label": "Diamètre 35 mm",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P009-004",
+        "prior_page": 9,
+        "original_label": "Gorge annulaire de fixation",
+        "models": "365-375-383-390-398"
+      },
+      {
+        "entry_id": "KB-MF-300-1856559M1-FR-P009-005",
+        "prior_page": 9,
+        "original_label": "Sens horaire en marche avant et sens inverse horaire en marche arrière",
+        "models": "365-375-383-390-398"
+      }
+    ]
+  }
+]

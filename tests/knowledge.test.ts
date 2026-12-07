@@ -776,3 +776,23 @@ test('Deere 2030 H1 archive retains the approved book and matching fuel configur
       .some(chunk => chunk.entryId === id));
   }
 });
+
+test('French workshop table uses its printed publication number and correct model group', () => {
+  const mf398 = { ...tractor, brand: '麦赛福格森', model: 'MF398' };
+  const lookup = 'MF398 法语维修手册 1856 559 M1，四驱前桥的桥壳油容量是多少？';
+  const hit = expectEntry(retrieve(lookup, 8, mf398), 'KB-MF-300-1856559M1-FR-P014-016');
+  assert.match(hit.text, /6\.5 L/);
+  assert.match(hit.locator ?? '', /PDF物理第14页/);
+  assert.ok(!retrieve(lookup.replace('1856 559 M1', '1856 560 M1'), 8, mf398)
+    .some(entry => entry.entryId === hit.entryId));
+});
+
+test('European 6R citation excludes an explicitly different installed engine', () => {
+  const model = { ...tractor, brand: '约翰迪尔', model: '6R 110' };
+  const id = 'KB-JD-6R-OMAL234790-P044-01';
+  const query = '约翰迪尔 6R 110 欧洲版原厂操作手册 OMAL234790。';
+  const match = expectEntry(retrieve(query + '查阅 ' + id, 4, model), id);
+  assert.match(match.text, /MX16/);
+  assert.ok(!retrieve(query + '本车装的是 4045L 发动机。查阅 ' + id, 4, model)
+    .some(entry => entry.entryId === id));
+});

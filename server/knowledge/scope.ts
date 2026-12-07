@@ -127,10 +127,12 @@ export function archiveModelKey(model: string): string {
 
 /** Published manual identifiers are distinct from tractor models and serial numbers. */
 export function manualNumbersIn(text: string): string[] {
-  return [...new Set(text.normalize('NFKC').toUpperCase().match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
+  const normalized = text.normalize('NFKC').toUpperCase()
+    .replace(/\b(\d{4})[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b/g, '$1-$2-$3');
+  return [...new Set(normalized.match(/\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|\d{4}-\d{3}-M\d{1,2}|\d{4}-\d{3}-\d{3}-\d[A-Z]?-[A-Z]{2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b/g) ?? [])];
 }
 
-function publicationIdsIn(text: string): string[] {
+export function publicationIdsIn(text: string): string[] {
   const numbered = manualNumbersIn(text);
   // The Dongfeng G2 distributor edition is identified by the name on its cover.
   return /\bDEVONN\b/i.test(text) ? [...numbered, 'DEVONN'] : numbered;
@@ -206,7 +208,9 @@ export function configureIndexedModels(chunks: KnowledgeChunk[], sources: readon
     ...manualNumbersIn(chunk.version ?? ''),
     ...(chunk.version?.match(/\b(?:SM-[A-Z0-9]+(?:[.-][A-Z0-9]+)+|OM[A-Z]+\d+[A-Z]|TD\d{3}-\d{4}-\d)\b|(?<![a-z0-9\p{Script=Cyrillic}])\d+[\p{Script=Cyrillic}]+\.\d+-\d+(?:-\d+)?\s+РЭ(?!\p{Script=Cyrillic})/giu) ?? []),
   ]))];
-  const alternatives = manualReferences.sort((a, b) => b.length - a.length).map(escapeRegex).join('|');
+  const alternatives = manualReferences.sort((a, b) => b.length - a.length).map(number =>
+    /^\d{4}-\d{3}-M\d{1,2}$/.test(number) ? escapeRegex(number).replace(/-/g, '[ \\t-]+') : escapeRegex(number)
+  ).join('|');
   indexedManualReference = alternatives ? new RegExp(`${MODEL_TOKEN_START}(?:${alternatives})(?![a-z0-9.\\p{Script=Cyrillic}-])`, 'giu') : undefined;
   const declared = new Set([...chunks.flatMap(declaredModels), ...MODEL_ALIASES.keys(), ...MODEL_ALIASES.values()]);
   indexedModels = [...declared].filter((model) => /^[a-z0-9.]+$/.test(model)).sort((a, b) => b.length - a.length);
@@ -331,7 +335,7 @@ function withoutFastenerSizes(text: string): string {
 function readInstalledEngines(text: string) {
   const names: string[] = [];
   if (!/配|搭载|装用|换装|发动机|柴油机/.test(text)) return { names, identity: text };
-  const identity = text.replace(/(?<![a-z0-9._/-])[a-z][a-z0-9]*(?:[./-][a-z0-9]+)*(?![a-z0-9._/-])/gi,
+  const identity = text.replace(/(?<![a-z0-9._/-])(?:[a-z]|\d+[a-z])[a-z0-9]*(?:[./-][a-z0-9]+)*(?![a-z0-9._/-])/gi,
     (token: string, start: number) => {
       if (!/\d/.test(token)) return token;
       const name = token.toUpperCase();
@@ -339,7 +343,7 @@ function readInstalledEngines(text: string) {
       const before = text.slice(0, start);
       const after = text.slice(start + token.length);
       const labelled = /(?:发动机|柴油机)(?:型号|机型|代号)?\s*[:：=]?\s*(?:为|是|采用)?\s*$/.test(before);
-      const equipped = /(?:配(?:套|备|装|有)?|搭载|装用|换装)\s*$/.test(before);
+      const equipped = /(?:配(?:套|备|装|有)?|搭载|装(?:用|有|配|的是)|换装)\s*$/.test(before);
       const engineAfter = /^\s*(?:型|系列)?(?:柴油机|发动机)/.test(after);
       if (!labelled && !(known && engineAfter) &&
           !(equipped && (engineAfter || known && !/^\s*(?:整机|拖拉机|变速箱|农具)/.test(after)))) return token;

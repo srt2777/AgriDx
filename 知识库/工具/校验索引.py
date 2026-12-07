@@ -181,7 +181,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 
-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y\d{3}-\d{5}|(?:3[BCJNS]|6F|TC)\d{3}-\d{4}-\d|32821-1957-8|TD\d{3}-\d{4}-\d|\d{4}-\d{3}-M\d{1,2}|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
 
 
 def check_single_row(view, point):
@@ -196,7 +196,9 @@ def check_single_row(view, point):
 
 
 def manual_numbers(source):
-    return set(MANUAL_NUMBER_RE.findall(unicodedata.normalize('NFKC', source.get('version', '')).upper()))
+    normalized = unicodedata.normalize('NFKC', source.get('version', '')).upper()
+    normalized = re.sub(r'\b(\d{4})[ \t-]+(\d{3})[ \t-]+(M\d{1,2})\b', r'\1-\2-\3', normalized)
+    return set(MANUAL_NUMBER_RE.findall(normalized))
 
 
 def edition_model_key(model):
