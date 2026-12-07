@@ -3,7 +3,7 @@ import type { DiagnosticCoverageKey, ReferenceVerification } from '../../shared/
 
 /** Deere component illustrations carry a distinct family number in the handbook. */
 export function deereFigureNumbers(text: string): string[] {
-  return [...new Set([...text.matchAll(/(?<![a-z0-9-])(?:LVAL|LVP|LV)\d{5}(?![a-z0-9-])/gi)]
+  return [...new Set([...text.matchAll(/(?<![a-z0-9-])(?:(?:LVAL|LVP|LV)\d{5}|R\d{4})(?![a-z0-9-])/gi)]
     .map(match => match[0].toUpperCase()))];
 }
 

@@ -1,0 +1,111 @@
+[
+  {
+    "sha256": "78616ce155596e9e9319dee862eb72313c314ac3ec71dd95a36ff44ed62db94c",
+    "physical_page": 6,
+    "printed_page": "原件未印页码，目录及续页编号对应印刷第4页",
+    "original_render_sha256": "a5cd68f7d17b432b4e5c23f78848c44f36551a0eaee63d4debefba3ae723f163",
+    "draft_entry_ids": [
+      "KB-JD-3010-OMR28873R-CONT-P006-001",
+      "KB-JD-3010-OMR28873R-CONT-P006-002",
+      "KB-JD-3010-OMR28873R-CONT-P006-003",
+      "KB-JD-3010-OMR28873R-CONT-P006-004",
+      "KB-JD-3010-OMR28873R-CONT-P006-005",
+      "KB-JD-3010-OMR28873R-CONT-P006-006",
+      "KB-JD-3010-OMR28873R-CONT-P006-007",
+      "KB-JD-3010-OMR28873R-CONT-P006-008",
+      "KB-JD-3010-OMR28873R-CONT-P006-009"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-3010-OMR28873R-035"
+    ],
+    "review_note": "R2140 全景 A–I，文字总述沿用035。"
+  },
+  {
+    "sha256": "78616ce155596e9e9319dee862eb72313c314ac3ec71dd95a36ff44ed62db94c",
+    "physical_page": 7,
+    "printed_page": "印刷第5页",
+    "original_render_sha256": "f1ed710afc93971439a78da85aee3afb4832103fe0eb0b135f70d15bcda5f752",
+    "draft_entry_ids": [
+      "KB-JD-3010-OMR28873R-CONT-P007-001",
+      "KB-JD-3010-OMR28873R-CONT-P007-002",
+      "KB-JD-3010-OMR28873R-CONT-P007-003",
+      "KB-JD-3010-OMR28873R-CONT-P007-004"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-3010-OMR28873R-036",
+      "KB-JD-3010-OMR28873R-037",
+      "KB-JD-3010-OMR28873R-038",
+      "KB-JD-3010-OMR28873R-039",
+      "KB-JD-3010-OMR28873R-040",
+      "KB-JD-3010-OMR28873R-041",
+      "KB-JD-3010-OMR28873R-042",
+      "KB-JD-3010-OMR28873R-043",
+      "KB-JD-3010-OMR28873R-044",
+      "KB-JD-3010-OMR28873R-045",
+      "KB-JD-3010-OMR28873R-046",
+      "KB-JD-3010-OMR28873R-047",
+      "KB-JD-3010-OMR28873R-048"
+    ],
+    "review_note": "A–I 操作与用途沿用036–044；J–M 独立补图号和位置。"
+  },
+  {
+    "sha256": "78616ce155596e9e9319dee862eb72313c314ac3ec71dd95a36ff44ed62db94c",
+    "physical_page": 8,
+    "printed_page": "印刷第6页",
+    "original_render_sha256": "1002dc3d70eed1aa71fec51a900afdf00119b09256e05052fc706dec2bbf6d75",
+    "draft_entry_ids": [
+      "KB-JD-3010-OMR28873R-CONT-P008-001",
+      "KB-JD-3010-OMR28873R-CONT-P008-002",
+      "KB-JD-3010-OMR28873R-CONT-P008-003",
+      "KB-JD-3010-OMR28873R-CONT-P008-004",
+      "KB-JD-3010-OMR28873R-CONT-P008-005",
+      "KB-JD-3010-OMR28873R-CONT-P008-006"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-3010-OMR28873R-049",
+      "KB-JD-3010-OMR28873R-050",
+      "KB-JD-3010-OMR28873R-051",
+      "KB-JD-3010-OMR28873R-052",
+      "KB-JD-3010-OMR28873R-053",
+      "KB-JD-3010-OMR28873R-054",
+      "KB-JD-3010-OMR28873R-055"
+    ],
+    "review_note": "依 R2143 逐个登记 A–F 的原图索引。暖机、水温、充电、工时、油压及燃油读数沿用已审条目。"
+  },
+  {
+    "sha256": "78616ce155596e9e9319dee862eb72313c314ac3ec71dd95a36ff44ed62db94c",
+    "physical_page": 9,
+    "printed_page": "印刷第7页",
+    "original_render_sha256": "23cf7271a0f47cc207f8908f77f815c5f6ebf6162c6aa1b5fef56bdf93cbb4be",
+    "draft_entry_ids": [
+      "KB-JD-3010-OMR28873R-CONT-P009-001",
+      "KB-JD-3010-OMR28873R-CONT-P009-002",
+      "KB-JD-3010-OMR28873R-CONT-P009-003",
+      "KB-JD-3010-OMR28873R-060"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-3010-OMR28873R-056",
+      "KB-JD-3010-OMR28873R-057",
+      "KB-JD-3010-OMR28873R-058",
+      "KB-JD-3010-OMR28873R-059"
+    ],
+    "review_note": "R2144 与 R2145 各按图片标签，沿用已有的配置、清洁、移位和身高调整事实。原待审060按原件补录。"
+  },
+  {
+    "sha256": "78616ce155596e9e9319dee862eb72313c314ac3ec71dd95a36ff44ed62db94c",
+    "physical_page": 10,
+    "printed_page": "印刷第8页",
+    "original_render_sha256": "69fb8058a024264a7259ad76595e5198d87e8581216f9e05cb3be291abab58a1",
+    "draft_entry_ids": [
+      "KB-JD-3010-OMR28873R-CONT-P010-001",
+      "KB-JD-3010-OMR28873R-CONT-P010-002",
+      "KB-JD-3010-OMR28873R-061",
+      "KB-JD-3010-OMR28873R-062"
+    ],
+    "linked_prior_entry_ids": [
+      "KB-JD-3010-OMR28873R-063",
+      "KB-JD-3010-OMR28873R-064"
+    ],
+    "review_note": "R2146 和 R2147 原图，普通/豪华座椅操作来源分开。原已审海报和起动通风沿用。"
+  }
+]

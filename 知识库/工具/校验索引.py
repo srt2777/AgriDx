@@ -126,7 +126,7 @@ def require(condition, rule, message, field=''):
 
 def check_conditions(record):
     if 'required_service_option' in record:
-        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift') and check_models(record.get('models')),
+        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst') and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),
@@ -181,7 +181,7 @@ EDITION_FIELDS = {'source_id', 'models', 'locator', 'summary', 'scope_boundary',
                   'required_attachment', 'required_brake_system', 'required_service_option', 'required_manual_number', 'same_row_codes', 'corroborates_web_source'}
 
 
-MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
+MANUAL_NUMBER_RE = re.compile(r'\b(?:OM[A-Z]+\d+[A-Z]?|9Y111-\d{5}|3[JC]\d{3}-\d{4}-\d|[A-Z][A-Z0-9]*-SM-\d+(?:[.-][A-Z0-9]+)*)\b', re.ASCII)
 
 
 def check_single_row(view, point):

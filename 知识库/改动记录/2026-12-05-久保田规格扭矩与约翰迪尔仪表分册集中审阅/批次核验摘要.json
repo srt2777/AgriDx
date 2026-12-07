@@ -1,0 +1,32 @@
+{
+  "source_archive_base": "e408e699cad377b1bdd436e699a8934a16731cef",
+  "total_proposed": 306,
+  "additional_I0_references": 4,
+  "proposals": [
+    {
+      "directory": "2026-12-05-久保田L2501和B2301B2601维修手册扭矩原表",
+      "independent_entries": 88,
+      "original_pages": 4,
+      "service_QA": 8
+    },
+    {
+      "directory": "2026-12-05-久保田L2501与B2301B2601规格速度和保养周期",
+      "independent_entries": 191,
+      "original_pages": 8,
+      "service_QA": 12
+    },
+    {
+      "directory": "2026-12-05-约翰迪尔3010柴油型操纵仪表和座椅6至10页",
+      "independent_entries": 27,
+      "original_pages": 5,
+      "service_QA": 6
+    },
+    {
+      "directory": "2026-12-05-约翰迪尔2025R-I0四处跨页原件补证",
+      "independent_entries": 0,
+      "original_pages": 7,
+      "service_QA": 4
+    }
+  ],
+  "reviewed": false
+}
