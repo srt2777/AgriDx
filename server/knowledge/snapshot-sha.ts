@@ -9,12 +9,17 @@ import { sha256Hex } from '../../shared/sha256';
  * built from an older snapshot can never pass as current. Mirrors the
  * semantic-report digest style: SHA-256 over a sorted {path: fileSha256} map.
  *
- * Hashing uses the pure-JS `shared/sha256` (no `node:crypto`): the dev-preview
- * browser bundle imports this module through the causal loader, and Rollup
- * externalises `node:crypto` without the `createHash` named export.
+ * The dev-preview browser bundle imports this module through the causal
+ * loader. Resolve Node's built-in hash at runtime and use the same pure
+ * implementation for previews without the built-in module.
  */
 export const SNAPSHOT_INDEX_FILES = ['hierarchy.json', 'entries.jsonl', 'sources.json'] as const;
 const INDEX_RELATIVE = '知识库/整理后的知识库/农用拖拉机知识库';
+const nativeHash = typeof process !== 'undefined' ? process.getBuiltinModule?.('node:crypto')?.hash : undefined;
+
+export function hashKnowledgeSnapshotInput(content: string | Uint8Array): string {
+  return nativeHash ? nativeHash('sha256', content, 'hex') : sha256Hex(content);
+}
 
 export function computeSnapshotSha256FromContents(contents: Partial<Record<string, string | Buffer>>): string | null {
   try {
@@ -22,10 +27,10 @@ export function computeSnapshotSha256FromContents(contents: Partial<Record<strin
     for (const name of SNAPSHOT_INDEX_FILES) {
       const content = contents[name];
       if (content === undefined) return null;
-      files[`${INDEX_RELATIVE}/${name}`] = sha256Hex(content);
+      files[`${INDEX_RELATIVE}/${name}`] = hashKnowledgeSnapshotInput(content);
     }
     const sorted = Object.fromEntries(Object.entries(files).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
-    return sha256Hex(JSON.stringify(sorted));
+    return hashKnowledgeSnapshotInput(JSON.stringify(sorted));
   } catch {
     return null;
   }
