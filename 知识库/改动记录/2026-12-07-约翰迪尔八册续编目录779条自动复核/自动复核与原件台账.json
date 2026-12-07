@@ -11028,5 +11028,13 @@
       "target": 115,
       "folio": "205-9"
     }
+  ],
+  "newly_fully_split_pages": 0,
+  "existing_fully_split_rechecks": [
+    {
+      "manual": "OMTR133472",
+      "physical_page": 10,
+      "prior_batch": "deere-ten-directory-wave-2592-auto-20261207"
+    }
   ]
 }
