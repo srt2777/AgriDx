@@ -48,6 +48,24 @@ test('an explicit booklet and tractor serial survive construction of the Agent q
   assert.doesNotMatch(other.sourceNote ?? '',/OMTR122882.*PDF物理第34页/);
 });
 
+test('MF300 synchronizer tool captions preserve tractor identity and cite the printed differences', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF375' };
+  const header = '请查维修手册 1856 559 M1。八挡ZF同步变速器';
+  const tool = ' TL249 的工具图注 MF 550 和 MS550 是怎么写的？';
+  assert.equal(resolveScope(header + tool, machine).identityConflict, false);
+  assert.equal(resolveScope(header + ' TL249 工具图注和拖拉机型号 MF 550', machine).identityConflict, true);
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } });
+  const ask = async (text: string) => (await diagnose(parseDiagnosticRequest({ ...machine, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: header + text }],
+  }))).diagnosticReply;
+  const caption = await ask(tool);
+  assert.match(caption.understanding, /图注印MF 550.*均写MS550/);
+  assert.match(caption.sourceNote, /PDF物理第140页.*P140-001/);
+  const needles = await ask('的倒挡惰轮第二组有几支滚针？');
+  assert.match(needles.understanding, /每组28支滚针/);
+  assert.match(needles.sourceNote, /PDF物理第140页.*P140-002/);
+});
+
 test('asking where the handbook records the PIN does not replace the tractor serial', () => {
   const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '2032R' };
   const question = '北美版 OMTR112402 C1，整机序列号 KL100001。想查手册的 PIN 登记段。';
