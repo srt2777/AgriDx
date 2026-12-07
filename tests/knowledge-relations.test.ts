@@ -17,21 +17,32 @@ test('heuristic membership and shared components remain bounded and deterministi
   assert.equal(membershipStrength(20,0),0); assert.equal(membershipStrength(0,0),0);
   const roles={symptom:2,cause:1,check:1,action:0,retest:0,tagged:2,untagged:0};
   assert.ok(componentStrength(4,5,roles,roles,.2,.3) <= .2);
-  const data=buildKnowledgeRelations(getKnowledgeCatalog());
-  assert.ok(data.nodes.length >= 5636); assert.ok(data.nodes.some(id => id.includes('T1254B'))); assert.ok(data.edges.every(e=>Number.isFinite(e.strength) && e.strength>=0 && e.strength<=1));
-  assert.ok(!data.nodes.some(id=>id.includes('千寻位置')));
-  assert.ok(data.edges.filter(e=>e.type==='membership' && e.evidence.childCount===0).every(e=>e.strength===0));
-  assert.deepEqual(buildKnowledgeRelations(getKnowledgeCatalog()),data);
-  let bytes = 0; for (const chunk of relationJsonChunks(data)) bytes += Buffer.byteLength(chunk); console.log(`[relations] ${data.nodes.length} nodes, ${data.edges.length} edges, ${bytes} bytes uncompressed`);
-  assert.equal(parseKnowledgeRelations(data,new Set(data.nodes)),data);
-  const page=pageKnowledgeRelations(data,new URLSearchParams('offset=100&limit=200'));
-  assert.deepEqual(page.edges,data.edges.slice(100,300)); assert.equal(page.page?.total,data.edges.length);
-  assert.equal(parseKnowledgeRelations(page,new Set(data.nodes)),page);
-  const fullWindow = pageKnowledgeRelations(data, new URLSearchParams('offset=42&limit=600'));
-  assert.equal([...relationJsonChunks(fullWindow)].join(''), JSON.stringify(fullWindow));
-  const emptyWindow = pageKnowledgeRelations(data, new URLSearchParams('offset='+data.edges.length));
-  assert.equal([...relationJsonChunks(emptyWindow)].join(''), JSON.stringify(emptyWindow));
-  assert.throws(()=>pageKnowledgeRelations(data,new URLSearchParams('limit=10001')),/分页/);
+  const catalog = getKnowledgeCatalog();
+  const data = readCatalogRelations(catalog, new URLSearchParams());
+  const ids = new Set(data.nodes);
+  assert.ok(data.nodes.length >= 5636);
+  assert.ok(data.nodes.some(id => id.includes('T1254B')));
+  assert.ok(!data.nodes.some(id => id.includes('千寻位置')));
+  assert.equal(ids.size, data.nodes.length);
+  // Visit each edge once. The complete list grows quadratically with the
+  // number of models, so the real archive must stay on the streaming path.
+  let total = 0;
+  for (const edge of data.edges) {
+    assert.ok(ids.has(edge.from) && ids.has(edge.to));
+    assert.ok(Number.isFinite(edge.strength) && edge.strength >= 0 && edge.strength <= 1);
+    if (edge.type === 'membership' && edge.evidence.childCount === 0) assert.equal(edge.strength, 0);
+    total++;
+  }
+  assert.ok(total >= ids.size);
+  for (const [offset, limit] of [[0, 200], [42, 600], [ids.size, 200], [Math.max(0, total - 200), 200], [total, 200]]) {
+    const params = new URLSearchParams({ offset: String(offset), limit: String(limit) });
+    const window = readCatalogRelations(catalog, params);
+    const page = { ...window, edges: [...window.edges] };
+    assert.equal(page.page?.total, total);
+    assert.equal(parseKnowledgeRelations(page, ids), page);
+    assert.equal([...relationJsonChunks(readCatalogRelations(catalog, params))].join(''), JSON.stringify(page));
+  }
+  assert.throws(() => readCatalogRelations(catalog, new URLSearchParams('limit=10001')), /分页/);
 });
 test('streamed windows retain cross-model order, same-name part exclusions and exact page totals', () => {
   const counts = { entryCount: 2, faultCount: 0, sourceCount: 1,

@@ -2373,6 +2373,13 @@
       "base": "4.1.192",
       "version": "4.1.193",
       "date": "2026-12-08"
+    },
+    {
+      "id": "graph-full-streaming-ci-20261207",
+      "kind": "maintenance",
+      "base": "4.1.193",
+      "version": "4.1.194",
+      "date": "2026-12-08"
     }
   ]
 }
