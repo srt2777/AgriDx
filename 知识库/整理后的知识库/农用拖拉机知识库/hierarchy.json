@@ -595939,6 +595939,577 @@
           ]
         }
       ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-001",
+      "components": [
+        {
+          "component_id": "documents",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-006",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-012",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-013",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-014",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-015",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-spring",
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-016",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-017",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-018",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-019",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-020",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-021",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-022",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-023",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-024",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-025",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-026",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-027",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-028",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-029",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-spring",
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P196-030",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-006",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-009",
+      "components": [
+        {
+          "component_id": "documents",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P197-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-001",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-002",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "transfer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-003",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": [
+            "clutch-spring"
+          ]
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-004",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-005",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-006",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-007",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-008",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-009",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-010",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-011",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-012",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-013",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
+    },
+    {
+      "entry_id": "KB-MF-300-1856559M1-FR-P198-014",
+      "components": [
+        {
+          "component_id": "transmission",
+          "part_ids": []
+        }
+      ]
     }
   ]
 }
