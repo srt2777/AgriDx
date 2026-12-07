@@ -132,6 +132,19 @@ test('MF300 pressure-test lookup recognizes the M14 external thread as hardware'
   assert.match(answer.sourceNote ?? '', /PDF物理第177页.*P177-005/);
 });
 
+test('MF300 Multi-Power front shim lookup preserves the printed descending values', async () => {
+  const machine = { machineType: '拖拉机', brand: '麦赛福格森', model: 'MF365' };
+  const question = '请查维修手册 1856 559 M1。十二挡Multi-Power变速器前止推垫片 1661 951 M1 厚度是多少？';
+  assert.equal(resolveScope(question, machine).identityConflict, false);
+  const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
+    { config: { logDecisions: false } });
+  const answer = (await diagnose(parseDiagnosticRequest({
+    ...machine, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content: question }],
+  }))).diagnosticReply;
+  assert.match(answer.understanding, /2\.36–2\.29 mm/);
+  assert.match(answer.sourceNote ?? '', /PDF物理第185页/);
+});
+
 test('MF300 six-speed shuttle selects the named torque row and cross-section figure', async () => {
   const diagnose = createDiagnosticService({ hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); } },
     { config: { logDecisions: false } });

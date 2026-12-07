@@ -419,14 +419,16 @@ function modelMentions(text: string): ModelMention[] {
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return (figureTool || synchronizerTool || shuttleTool) && !namedModel ? ' '.repeat(number.length) : number;
     })
-    .replace(/(?<![a-z0-9])(?:189[ \t-]*901[ \t-]*M2|194[ \t-]*22[4-8][ \t-]*M1|1671[ \t-]*(?:889[ \t-]*M1|(?:888|890|891)[ \t-]*M2))(?![a-z0-9])/gi,
+    .replace(/(?<![a-z0-9])(?:189[ \t-]*901[ \t-]*M2|194[ \t-]*22[4-8][ \t-]*M1|1671[ \t-]*(?:889[ \t-]*M1|(?:888|890|891)[ \t-]*M2)|(?:1661[ \t-]*951|1667[ \t-]*60[78])[ \t-]*M1)(?![a-z0-9])/gi,
       (number, offset: number, query: string) => {
         const shuttleShim = /输入轴(?:的)?止推垫圈/.test(query) && /\b7C-08\b|六挡机械换向/i.test(query);
         const mkiiShim = /^1671/.test(number) && /主轴(?:的)?止推(?:垫圈|垫片)/.test(query) &&
           /\b7D-09\b|(?:十二|12)\s*[挡档速].{0,10}\bMK[ -]*(?:II|2)\b/i.test(query);
+        const multiPowerShim = /^166[17]/.test(number) && /前止推(?:垫圈|垫片)/.test(query) &&
+          /\b7E-10\b|(?:十二|12)\s*[挡档速].{0,12}\bMulti[ \-‐‑–]?Power\b/i.test(query);
         const namedModel = /(?:型号|机型|\bmodel)\s*[:：=]?\s*$/i.test(query.slice(0, offset)) ||
           /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
-        return (shuttleShim || mkiiShim) && !namedModel ? ' '.repeat(number.length) : number;
+        return (shuttleShim || mkiiShim || multiPowerShim) && !namedModel ? ' '.repeat(number.length) : number;
       })
     .replace(/(?<![a-z0-9])(?:(?:189[14]|3405)[ \t-]*\d{3}|180[ \t-]*481)[ \t-]*M\d{1,2}(?![a-z0-9])/gi, match => ' '.repeat(match.length))
     .replace(/\bMF[ \t]+Antigel\b/gi, match => ' '.repeat(match.length))
