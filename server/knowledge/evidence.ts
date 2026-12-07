@@ -31,6 +31,15 @@ export function masseyFigureReferenceMatches(question: string, citation: string)
   return callouts(subject).every(label => printedLabels.has(label));
 }
 
+/** PTO operation numbers have a leading zero; they are distinct from the printed page. */
+export function masseyPtoProcedureMatches(question: string, citation: string): boolean {
+  const operation = /\b9[ABC]-0[1-9](?![0-9-])/gi;
+  const expected = question.normalize('NFKC').match(operation);
+  if (!expected) return true;
+  const documented = new Set(citation.normalize('NFKC').toUpperCase().match(operation));
+  return expected.every(id => documented.has(id.toUpperCase()));
+}
+
 /** Distinguish a table's printed lookup value from longer sizes and grades. */
 export function matchesManualLookupTerm(query: string, compactQuery: string, term: string): boolean {
   const axleHardware = /^(882\s*60[1-9]|894\s*75[7-9]|168\s*054|521\s*401|187\s*689|892\s*17[0-3]|191\s*124)\s*M1$/i.exec(term);

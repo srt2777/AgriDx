@@ -2282,6 +2282,13 @@
       "base": "4.1.179",
       "version": "4.1.180",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mf300-wheel-pto-intro-78-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.180",
+      "version": "4.1.181",
+      "date": "2026-12-08"
     }
   ]
 }

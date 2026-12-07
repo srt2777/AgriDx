@@ -60,6 +60,11 @@ const serviceOptions: Record<ServiceOption, string> = {
   mf300_tangential_brakes: '切向式制动',
   mf300_single_speed_pto: '单速动力输出轴',
   mf300_two_speed_pto: '双速动力输出轴',
+  mf300_front_wheel_2wd: '两驱前轮',
+  mf300_front_wheel_4wd: '四驱前轮',
+  mf300_pressed_front_wheel_disc: '两驱前轮冲压轮盘',
+  mf300_flat_front_wheel_disc: '两驱前轮平式轮盘',
+  mf300_standard_rear_wheels: '标准型后轮',
 };
 
 export function serviceOptionContext(option: ServiceOption | undefined): string {
