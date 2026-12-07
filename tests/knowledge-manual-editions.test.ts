@@ -718,3 +718,25 @@ test('MF300 rear axle preload uses the measured gap and preserves uncovered prin
   const wrongWheel = await ask('不是PAVT后轮，M-F 295B 螺柱套筒装几根螺柱？');
   assert.doesNotMatch(wrongWheel.understanding, /两根车轮螺柱/);
 });
+
+test('MF300 brake equipment and fluid lookups apply the original model range', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (model: string, question: string) => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only',
+    messages: [{ role: 'user', content: '请查维修手册 1856 559 M1。' + question }],
+  }))).diagnosticReply;
+  const early = await ask('MF350', '刹车片每侧应有几片摩擦片和钢片？');
+  assert.match(early.understanding, /3 片摩擦片与 1 片钢片/);
+  assert.match(early.sourceNote, /PDF物理第212页/);
+  const late = await ask('MF399', '刹车片每侧应有几片摩擦片和钢片？');
+  assert.match(late.understanding, /4 片摩擦片与 2 片钢片/);
+  const shell = await ask('MF375', '制动液 Shell Tellus T15 在手册的环境温度范围是多少？');
+  assert.match(shell.understanding, /Tellus T15.*−40 至 60/);
+  assert.match(shell.sourceNote, /PDF物理第212页/);
+  const hydraulic = await ask('MF383', '液压拖车制动阀最高制动压力在手册写多少？');
+  assert.match(hydraulic.understanding, /120–150 bar/);
+  const air = await ask('MF383', '拖车气制动阀最高制动压力在手册写多少？');
+  assert.doesNotMatch(air.understanding, /120–150 bar/);
+});

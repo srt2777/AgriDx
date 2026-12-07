@@ -2247,6 +2247,13 @@
       "base": "4.1.174",
       "version": "4.1.175",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-rear-axle-housing-brakes-98-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.175",
+      "version": "4.1.176",
+      "date": "2026-12-07"
     }
   ]
 }

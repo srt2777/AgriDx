@@ -428,6 +428,11 @@ function modelMentions(text: string): ModelMention[] {
         /^\s*(?:型号|机型|拖拉机|车型|tractors?\b)/i.test(query.slice(offset + number.length));
       return (figureTool || synchronizerTool || shuttleTool) && !namedModel ? ' '.repeat(number.length) : number;
     })
+    .replace(/\bTellus[ \t]*T(?:15|37)\b/gi, (name, offset: number, query: string) =>
+      /制动液|刹车油|制动用油|\b8B-2\b/i.test(query) && !/^\s*(?:拖拉机|车型|机型)/.test(query.slice(offset + name.length))
+        ? ' '.repeat(name.length) : name)
+    .replace(/(?<![a-z0-9])3405[ \t-]*389[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
+      /制动液|刹车油|制动用油|\b8B-2\b|\bPowerpart\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])(?:882[ \t-]*60[1-9]|894[ \t-]*75[7-9])[ \t-]*M1(?![a-z0-9])/gi, (number, _offset: number, query: string) =>
       /后桥|半环|预紧|\b8A-(?:04|05)\b/i.test(query) ? ' '.repeat(number.length) : number)
     .replace(/(?<![a-z0-9])(?:189[ \t-]*901[ \t-]*M2|194[ \t-]*22[4-8][ \t-]*M1|1671[ \t-]*(?:888[ \t-]*M[12]|889[ \t-]*M1|(?:890|891)[ \t-]*M2)|(?:1661[ \t-]*951|1667[ \t-]*60[78]|1693[ \t-]*59[89])[ \t-]*M1)(?![a-z0-9])/gi,
@@ -930,6 +935,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     brand === '麦赛福格森' && !uncertainRearAxle.test(configurationText) && !other.test(configurationText) &&
     !deniedOption(option) && (equipmentMentioned(configurationText, option) ||
       models.length === 1 && catalogModels.test(archiveModelKey(models[0])));
+  const mfHydraulicTrailerBrake = /(?:液压(?:拖车|挂车)|(?:拖车|挂车)(?:的)?液压)(?:制动|刹车)|(?:拖车|挂车)(?:的)?制动分配阀|\b(?:hydraulic trailer brake|trailer brake valve)\b/i;
+  const uncertainMfTrailerBrake = /(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设)[^，。！？]{0,12}(?:拖车|挂车|\btrailer brake)/i;
   const optionSignals: [ServiceOption, boolean][] = [
     ['mf300_single_clutch', clutchScope(singleClutch, dualClutch)],
     ['mf300_dual_clutch', clutchScope(dualClutch, singleClutch)],
@@ -958,6 +965,8 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     ['mf300_pavt_rear_wheels', brand === '麦赛福格森' &&
       equipmentMentioned(configurationText, /\bPAVT\b/i) &&
       !/(?:未确认|没确认|无法确认|不确定|不清楚|可能|假设|不带|没有|未装|不是|并非|非)[^，。！？]{0,10}\bPAVT\b/i.test(configurationText)],
+    ['mf300_hydraulic_trailer_brake', brand === '麦赛福格森' && equipmentMentioned(configurationText, mfHydraulicTrailerBrake) &&
+      !airBrakeMention && !uncertainMfTrailerBrake.test(configurationText) && !deniedOption(mfHydraulicTrailerBrake)],
     ['mf300_dry_air_filter', matchingAirFilter(dryAirFilter, oilBathAirFilter)],
     ['mf300_oil_bath_air_filter', matchingAirFilter(oilBathAirFilter, dryAirFilter)],
     ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
