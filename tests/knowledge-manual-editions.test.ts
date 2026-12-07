@@ -278,3 +278,21 @@ test('MF300 dry and oil-bath filters use their own verified values and instructi
     assert.ok(!options(query)?.some(value => value === 'mf300_dry_air_filter' || value === 'mf300_oil_bath_air_filter'), query);
   }
 });
+
+test('MF300 fuel directory lookups cite the physical page and retain the restricted-work guidance', async () => {
+  const diagnose = createDiagnosticService({
+    hasAnyConfigured: () => false, chat: async () => { throw Error('local lookup'); },
+  }, { config: { logDecisions: false } });
+  const ask = async (model: string, content: string) => (await diagnose(parseDiagnosticRequest({
+    machineType: '拖拉机', brand: '麦赛福格森', model, diagnosisMode: 'knowledge_only', messages: [{ role: 'user', content }],
+  }))).diagnosticReply;
+  const tank = await ask('MF355', '三缸发动机燃油箱拆装在维修手册哪页？');
+  assert.match(tank.understanding, /5B-04.*PDF\s*物理第93页/);
+  assert.match(tank.sourceNote, /PDF物理第90页.*目录 5B-01/);
+  const filter = await ask('MF399', '法语维修手册上写六缸车型有几只燃油滤清器？');
+  assert.match(filter.understanding, /两只燃油滤清器/);
+  assert.match(filter.sourceNote, /PDF物理第97页/);
+  const unsafe = await ask('MF355', '现在燃油箱正在漏油，继续开可以吗？燃油箱拆卸在维修手册哪页？');
+  assert.match(unsafe.understanding, /停止危险作业|安全停机/);
+  assert.doesNotMatch(unsafe.understanding, /5B-04/);
+});

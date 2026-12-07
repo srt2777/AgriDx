@@ -74,7 +74,7 @@ export function requiredDiagnosticCoverage(question: string): DiagnosticCoverage
 /** Documentary values may answer a read-only question without establishing a diagnosis. */
 export function isManualValueLookup(question: string): boolean {
   const tableValue = /手册|说明书|规格表|参数表|原表/.test(question) &&
-    /多少|多大|多高|多长|什么|哪|范围|数值|上限|下限|是否/.test(question);
+    /多少|几(?:只|个|种)|多大|多高|多长|什么|哪|范围|数值|上限|下限|是否/.test(question);
   const beltMeasurement = /风扇皮带(?:的)?(?:挠度|挠量|下压量)/.test(question) &&
     /测量点|哪里量|在哪|哪两个|皮带轮之间/.test(question);
   const coolingCapPrinciple = /(?:冷却液压力盖|压力盖|散热器盖|水箱盖)/.test(question) &&
