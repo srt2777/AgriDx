@@ -30,6 +30,7 @@ const INFORMATION_TYPES = new Set(['资料索引', '资料核验', '机型资料
 const BUNDLED_COUNTS = typeof __AGRIDX_DEV_PREVIEW__ !== 'undefined' && __AGRIDX_DEV_PREVIEW__
   ? { manualCollection: collectedManuals, archivedEntries: knowledgeVersion.counts.archive }
   : undefined;
+const MANUAL_ARCHIVE_TARGET = 500_000;
 
 export default function KnowledgePage() {
   const lang = useLang();
@@ -52,10 +53,11 @@ export default function KnowledgePage() {
   const liveProgress = useLiveManualProgress(Boolean(BUNDLED_COUNTS) && !graphView && !machineView && !literatureView, bundledCollection);
   const collectionStats = liveProgress?.stats ?? bundledCollection;
   const formatCount = (value: number) => value.toLocaleString(lang === 'zh' ? 'zh-CN' : 'en-US');
+  const archivedEntries = catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries;
   const archiveStats = [
     [collectionStats && collectionStats.wholeManuals + collectionStats.completeSplitManuals, t('已核验手册（册）', 'Verified manuals')],
     [collectionStats && collectionStats.wholePhysicalPages + collectionStats.splitPhysicalPages, t('已收集原件（页）', 'Collected PDF pages')],
-    [catalog?.totals.archivedEntries ?? BUNDLED_COUNTS?.archivedEntries, t('全库正式归档（条）', 'Published entries across the archive')],
+    [archivedEntries, t('全库正式归档（条）', 'Published entries across the archive')],
     [collectionStats?.reviewedDrafts, t('本轮已验证待入库（条）', 'Checked entries awaiting publication in this batch')],
   ] as const;
   const brand = catalog?.brands.find(item => item.id === params.get('brand'));
@@ -95,6 +97,11 @@ export default function KnowledgePage() {
         <div className="catalog-stats manual-collection-stats" aria-live="polite">
           {archiveStats.map(([value, label]) => <div key={label}><strong>{value === undefined ? '—' : formatCount(value)}</strong><span>{label}</span></div>)}
         </div>
+        {archivedEntries !== undefined && !machineView && !literatureView && <div className="manual-archive-goal">
+          <div><span id="manual-archive-goal-label">{t('正式归档目标', 'Published archive goal')}</span>
+            <strong>{formatCount(archivedEntries)} / {formatCount(MANUAL_ARCHIVE_TARGET)}</strong></div>
+          <progress aria-labelledby="manual-archive-goal-label" value={Math.min(archivedEntries, MANUAL_ARCHIVE_TARGET)} max={MANUAL_ARCHIVE_TARGET} />
+        </div>}
         {collectionStats?.processing && <p>{t(
           '原件先按页拆分，再从正文逐项提取可独立检索的知识。每条核对机型、适用条件和原页，完成去重、Agent 检索验证和审核后发布。',
           'Original manuals are first split into pages, then into individually searchable facts. Model, applicability, and source pages are checked before deduplication, Agent retrieval tests, review, and publication.',

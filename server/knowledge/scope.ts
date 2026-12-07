@@ -794,8 +794,13 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
   const kubotaMechanical = /机械(?:换挡|换档|传动|变速(?:器|箱)?|档|挡|两驱|四驱)|\bgear[ -](?:drive|transmission)\b/i;
   const kubotaHydrostatic = /静液压(?:变速|传动)|\bHST\b|\bhydrostatic(?: transmission)?\b/i;
   const openPlatform = /(?:有脚踏板的)?踏板平台|脚踏平台|敞开平台|\bopen[ -]platform\b/i;
+  const cabStructure = /(?:带|配有|装有|有)\s*(?:封闭式)?驾驶室|驾驶室(?:型|版|款)|\bcab(?:[ -]equipped|[ -]model)\b/i;
+  const uncertainCab = /(?:不确定|不清楚|未确认|待确认|无法确认|未核对|尚未核实)\s*(?:是否|是不是|有无)?\s*(?:是|带|配有|装有|有)?\s*(?:封闭式)?驾驶室/i;
   const l2501 = brand === '久保田' && models.some(model => archiveModelKey(model) === 'l2501');
   const optionSignals: [ServiceOption, boolean][] = [
+    ['mf300_cab', brand === '麦赛福格森' && configurations.includes('CAB') && !configurations.includes('ROPS') &&
+      equipmentMentioned(configurationText, cabStructure) && !deniedOption(cabStructure) &&
+      !uncertainCab.test(configurationText) && !openPlatform.test(configurationText)],
     ['open_platform', brand === '麦赛福格森' && !configurations.includes('CAB') &&
       (cabExcluded || equipmentMentioned(configurationText, openPlatform) && !deniedOption(openPlatform))],
     ['kubota_wsm_gear', l2501 && equipmentMentioned(configurationText, kubotaMechanical) && !deniedOption(kubotaMechanical) && !kubotaHydrostatic.test(configurationText)],

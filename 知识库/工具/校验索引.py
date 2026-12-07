@@ -126,7 +126,7 @@ def require(condition, rule, message, field=''):
 
 def check_conditions(record):
     if 'required_service_option' in record:
-        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform') and check_models(record.get('models')),
+        require(record['required_service_option'] in ('direct_drive', 'autoquad_plus', 'rated_50_kmh', 'rear_hitch', 'premium_front_hitch', 'e19_powershift', 'kubota_wsm_gear', 'kubota_wsm_hst', 'open_platform', 'mf300_cab') and check_models(record.get('models')),
                 'scope.condition', '手册配置条件须有明确选装项及精确型号', 'required_service_option')
     if 'engine_model' in record:
         require(isinstance(record['engine_model'], str) and record['engine_model'].strip(),

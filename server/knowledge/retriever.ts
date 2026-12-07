@@ -744,7 +744,8 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
   const asksForWebArticle = /厂家网页|厂家商城|商城网页|网页(?:原文|栏目)|东方红e购/i.test(query);
   const asksForPrintedManual = /(?:纸本|纸质|印刷版|PDF(?:版)?)(?:使用保养|使用|维修|操作)?(?:说明书|手册)|(?:说明书|手册)(?:的)?(?:纸本|纸质版|PDF版)/i.test(query);
   const normalizedSourceQuery = query.normalize('NFKC').toLowerCase().replace(/\s/g, '');
-  const manualValueLookup = !!context.model && !context.engineModel && !context.faultCodes?.length && isManualValueLookup(query);
+  const manualValueLookup = !!context.model && !context.faultCodes?.length &&
+    (!context.engineModel || scope.manualNumbers?.length === 1) && isManualValueLookup(query);
   const symptomPhrases = /手册|原表|原因|为何|为什么|怎么回事/.test(symptomText) ? faultSymptomPhrases(symptomText) : [];
   const symptomMatches = organization.symptoms.filter(symptom => symptom.terms.some(term => symptomText.includes(term)));
   const componentIds = new Set(symptomMatches.flatMap(symptom => symptom.componentIds));
@@ -878,6 +879,7 @@ export function retrieve(query: string, k = MAX_CHUNKS_IN_PROMPT, context: Retri
       requestedBoxes.every(box => indexed.tableBoxes!.includes(box));
     const reviewedSpecification = manualValueLookup && applicability === 'matched' && c.entryType === '机型资料' &&
       c.requiresExactModel && hasIndexedReference(c) && referenceVerification(c.status) === 'verified' &&
+      (!context.engineModel || c.engineModel?.trim().toUpperCase() === context.engineModel.trim().toUpperCase()) &&
       figureMatches(indexed, normalizedSourceQuery);
     const score = requestedIds.size ? 100 : scoreChunk(indexed, qTokens, groups, symptomPhrases) +
       termMatch + (figureMatch || namedBox || reviewedSpecification ? 30 : 0);

@@ -51,6 +51,18 @@ test('MF300 installation dimensions and platform procedures stay within their ex
   assert.ok(!retrieve(`${manual}MF398 驾驶室型。查阅 ${procedureId}`, 8, scope('MF398')).some(chunk => chunk.entryId === procedureId));
 });
 
+test('MF300 cab-separation facts require the installed cab and retain both printed procedure citations', () => {
+  const mf399 = { ...tractor, brand: '麦赛福格森', model: 'MF399' };
+  const manual = '麦赛福格森 MF399 法语维修手册 1856 559 M1。';
+  const torque = 'KB-MF-300-1856559M1-FR-P042-024';
+  const answer = expectEntry(retrieve(`${manual}驾驶室型。2B-02 前桥支架固定扭矩是多少？`, 8, mf399), torque);
+  assert.match(answer.text, /280 N·m/);
+  assert.match(answer.locator ?? '', /PDF物理第43页.*2B-02/);
+  for (const platform of ['踏板平台型', '不确定是否是驾驶室型', '']) {
+    assert.ok(!retrieve(`${manual}${platform}。查阅 ${torque}`, 8, mf399).some(chunk => chunk.entryId === torque));
+  }
+});
+
 function expectIdentityConflict(query: string, context: RetrievalContext) {
   const { message, retrieved } = buildSystemPrompt({ query, ...context });
   assert.equal(retrieved.length, 0, query);
