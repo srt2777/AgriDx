@@ -1,0 +1,919 @@
+{
+  "independent_new": 169,
+  "alternate_citations": 191,
+  "resulting_formal": 57635,
+  "sources": {
+    "SRC-JD-OMSU53448-D8-NA": "6ddd58e29e783958489dd32c3daa5fea3ba4deb84688cb5bf3ce21b52a9506de",
+    "SRC-JD-OMSU54538-C1-NA": "890b6d516d45d33c8a10313de9032343a5e0f841d46f4ea2a36a74194a37dd09",
+    "SRC-JD-OMSU56559-C1-EU": "35acd37d49bfbff58bedfa63ede63359e28f1eec5057a7990487f4ef0c0fe664",
+    "SRC-JD-OMSU56808-C1-EU": "4f937f1637647d12568581eed7c95c015441c57cbf3981468522252fbde55f28",
+    "SRC-JD-OMSU56834-C1-EU": "459206f928ee28548402e082dc1b9bbe488bae7ef5251bc571ca7e310369848a",
+    "SRC-JD-OMSU56837-C1-NA": "0abb572aaa9653a3220fbaf8807b26fb27dba3304b3bf26b83828072b0ebe34f",
+    "SRC-JD-OMSU56840-C1-NA": "58680ab713bc1f0de8095d54ece6b097b067e1094daf5850d03d9d63be1d83c8",
+    "SRC-JD-OMSU63188-C1-NA": "64563d426cc426332638b1f5da995560b864911697ff41df37760ec6bc37765e",
+    "SRC-JD-OMSU63221-C1-NA": "0f8e1b465ec58b67afd683996b0ecc936db18e872f351835ce2d05b192a73901",
+    "SRC-JD-OMSU63227-C1-EU": "3eecc91ff82a400405f06db97cc9c31696b99f05017ea061ab6971611ba4cf26",
+    "SRC-JD-OMSU63255-C1-NA": "8e207202eca3d187e53a856046679409a4bad408f8508edcbb4fcbc28387af54",
+    "SRC-JD-OMSU63258-C1-NA": "6cd174c66aaadc3886bfca30fc07d8060c02db81190fc947134514d1d0cbce4d",
+    "SRC-JD-OMSU63301-I1-NA": "50f8f910b9fa95bf3e373a19ff51aa513fe79f4d007a6a5a9602fa9fab72b924",
+    "SRC-JD-OMSU64465-B2-NA": "9cc68191ac6190cbaec86957b02536834314b7610f78ad0d65483009112be0bc",
+    "SRC-JD-OMSU64760-B2-NA": "3967c97deaa25362f8515c030d10a8455b02e5190476e21ee1f52ef88a1864e4",
+    "SRC-JD-OMSU64775-B2-NA": "4c44ade156060bad63ea9624d7bc2250da463fe8ba9e1dc10bab887975938f48",
+    "SRC-JD-OMTR125908-K3-EU": "4207cfd6391f653ac1279d4618e5daa2e210a31052c054b0bc17e60baa7c9963",
+    "SRC-MF-300-1856559M1-FR": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50"
+  },
+  "pages": {
+    "SRC-JD-OMSU53448-D8-NA": {
+      "266": {
+        "folio": "400-2",
+        "raster_sha256": "904f3d1d9adcce7e76ed5b4d840982771bf237b5fc1ecc131181a9bc08735558",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU53448-D8-SPEC-P266-001",
+          "KB-JD-OMSU53448-D8-SPEC-P266-002",
+          "KB-JD-OMSU53448-D8-SPEC-P266-003",
+          "KB-JD-OMSU53448-D8-SPEC-P266-004"
+        ],
+        "alternate": []
+      },
+      "268": {
+        "folio": "400-4",
+        "raster_sha256": "04570f59778094230f1845f8595aed53ca6d4334be6b7212a5a8f2fb766c751c",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU53448-D8-SPEC-P268-001",
+          "KB-JD-OMSU53448-D8-SPEC-P268-002",
+          "KB-JD-OMSU53448-D8-SPEC-P268-003",
+          "KB-JD-OMSU53448-D8-SPEC-P268-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-005",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ],
+        "alternate": []
+      }
+    },
+    "SRC-JD-OMSU54538-C1-NA": {
+      "257": {
+        "folio": "400-3",
+        "raster_sha256": "e73ac40bdca958a0386686105633e802dd54acb001fec952dbf40f8a896757f2",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU54538-C1-SPEC-P257-001",
+          "KB-JD-OMSU54538-C1-SPEC-P257-002",
+          "KB-JD-OMSU54538-C1-SPEC-P257-003",
+          "KB-JD-OMSU54538-C1-SPEC-P257-004"
+        ],
+        "alternate": []
+      }
+    },
+    "SRC-JD-OMSU56559-C1-EU": {
+      "305": {
+        "folio": "400-3",
+        "raster_sha256": "4d32634f8baa348c56b2c26e6d6cc8a8d72d5a151feec0b9012915ac75361214",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU56559-C1-SPEC-P305-001",
+          "KB-JD-OMSU56559-C1-SPEC-P305-002",
+          "KB-JD-OMSU56559-C1-SPEC-P305-003",
+          "KB-JD-OMSU56559-C1-SPEC-P305-004"
+        ],
+        "alternate": [
+          "KB-JD-OMSU53448-D8-SPEC-P266-003",
+          "KB-JD-OMSU53448-D8-SPEC-P266-004"
+        ]
+      },
+      "306": {
+        "folio": "400-4",
+        "raster_sha256": "4ffdc3828e1841567fd345ae996237d6096e8c573bcafdd275872dc2009ea125",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU56559-C1-SPEC-P306-001",
+          "KB-JD-OMSU56559-C1-SPEC-P306-002",
+          "KB-JD-OMSU56559-C1-SPEC-P306-003",
+          "KB-JD-OMSU56559-C1-SPEC-P306-004"
+        ],
+        "alternate": [
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU56808-C1-EU": {
+      "308": {
+        "folio": "400-3",
+        "raster_sha256": "f6598664c3c8809eec08be58728f3e299e5c5d321e99a6e7c3b02056e6748b94",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU56808-C1-SPEC-P308-001",
+          "KB-JD-OMSU56808-C1-SPEC-P308-002"
+        ],
+        "alternate": [
+          "KB-JD-OMSU56559-C1-SPEC-P305-001",
+          "KB-JD-OMSU56559-C1-SPEC-P305-002",
+          "KB-JD-OMSU56559-C1-SPEC-P305-003",
+          "KB-JD-OMSU56559-C1-SPEC-P305-004"
+        ]
+      },
+      "309": {
+        "folio": "400-4",
+        "raster_sha256": "005b9d809c3a113efa0b184929008df3953d05dec0cfee32eb3ae529ebd67dfd",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56559-C1-SPEC-P306-001",
+          "KB-JD-OMSU56559-C1-SPEC-P306-002",
+          "KB-JD-OMSU56559-C1-SPEC-P306-003",
+          "KB-JD-OMSU56559-C1-SPEC-P306-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU56834-C1-EU": {
+      "308": {
+        "folio": "400-3",
+        "raster_sha256": "83ad4c95c1e4ac15a37997c65fc9c94a0c926d6f10d2d631f480fa40381aa45e",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56559-C1-SPEC-P305-001",
+          "KB-JD-OMSU56808-C1-SPEC-P308-001",
+          "KB-JD-OMSU56808-C1-SPEC-P308-002",
+          "KB-JD-OMSU56559-C1-SPEC-P305-002",
+          "KB-JD-OMSU56559-C1-SPEC-P305-003",
+          "KB-JD-OMSU56559-C1-SPEC-P305-004"
+        ]
+      },
+      "309": {
+        "folio": "400-4",
+        "raster_sha256": "ef1cc3e41e8081215bf9d837ba74c10bd3a766acebc25bbe81cf56f2c3a466c3",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56559-C1-SPEC-P306-001",
+          "KB-JD-OMSU56559-C1-SPEC-P306-002",
+          "KB-JD-OMSU56559-C1-SPEC-P306-003",
+          "KB-JD-OMSU56559-C1-SPEC-P306-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU56837-C1-NA": {
+      "291": {
+        "folio": "400-3",
+        "raster_sha256": "e100db3e92823a5b4ac79f75bef45cb77b3a8d3ef70af50163d38b75d6f59dec",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU56837-C1-SPEC-P291-001",
+          "KB-JD-OMSU56837-C1-SPEC-P291-002",
+          "KB-JD-OMSU56837-C1-SPEC-P291-003",
+          "KB-JD-OMSU56837-C1-SPEC-P291-004"
+        ],
+        "alternate": []
+      },
+      "293": {
+        "folio": "400-5",
+        "raster_sha256": "eae7c6862699bb874140208e8e1d4a838dcfe880b1d43f399254d8d7368c6255",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU56837-C1-SPEC-P293-001"
+        ],
+        "alternate": [
+          "KB-JD-OMSU53448-D8-SPEC-P268-002",
+          "KB-JD-OMSU53448-D8-SPEC-P268-003",
+          "KB-JD-OMSU53448-D8-SPEC-P268-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-005",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU56840-C1-NA": {
+      "294": {
+        "folio": "400-3",
+        "raster_sha256": "262ca8343879d22c6537864437bd2b41e935a89ba745d6a3603328e131a39301",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P291-001",
+          "KB-JD-OMSU56837-C1-SPEC-P291-002",
+          "KB-JD-OMSU56837-C1-SPEC-P291-003",
+          "KB-JD-OMSU56837-C1-SPEC-P291-004"
+        ]
+      },
+      "296": {
+        "folio": "400-5",
+        "raster_sha256": "00e143b1bdde8c72a2e7ab1f06bf7b11cae3523d42f95155a2a14d849442714d",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P293-001",
+          "KB-JD-OMSU53448-D8-SPEC-P268-002",
+          "KB-JD-OMSU53448-D8-SPEC-P268-003",
+          "KB-JD-OMSU53448-D8-SPEC-P268-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-005",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU63188-C1-NA": {
+      "321": {
+        "folio": "400-3",
+        "raster_sha256": "2ca62b291bae108d0c61ff821aec05b0ac0bd78d7f1b97faf34424296ff19ff7",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P291-001",
+          "KB-JD-OMSU56837-C1-SPEC-P291-002",
+          "KB-JD-OMSU56837-C1-SPEC-P291-003",
+          "KB-JD-OMSU56837-C1-SPEC-P291-004"
+        ]
+      },
+      "323": {
+        "folio": "400-5",
+        "raster_sha256": "e0f3280e1b0505d12245aeb5f2db560ff7b1b504f7f09ce858433d5f352ba859",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P293-001",
+          "KB-JD-OMSU53448-D8-SPEC-P268-002",
+          "KB-JD-OMSU53448-D8-SPEC-P268-003",
+          "KB-JD-OMSU53448-D8-SPEC-P268-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-005",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU63221-C1-NA": {
+      "320": {
+        "folio": "400-3",
+        "raster_sha256": "5a6cf835d6c07ebed67b4c76ee3f6cec0a6958a696417c08411482ff638c4d57",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P291-001",
+          "KB-JD-OMSU56837-C1-SPEC-P291-002",
+          "KB-JD-OMSU56837-C1-SPEC-P291-003",
+          "KB-JD-OMSU56837-C1-SPEC-P291-004"
+        ]
+      },
+      "322": {
+        "folio": "400-5",
+        "raster_sha256": "547406e5330bad70bb779c8aea357b90b92033b48e8f42df6f3c9bc530d4dc08",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P293-001",
+          "KB-JD-OMSU53448-D8-SPEC-P268-002",
+          "KB-JD-OMSU53448-D8-SPEC-P268-003",
+          "KB-JD-OMSU53448-D8-SPEC-P268-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-005",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU63227-C1-EU": {
+      "299": {
+        "folio": "400-3",
+        "raster_sha256": "e645c38712db26271cdede41d00466b8306049caae01c2b23e7141370199121a",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU63227-C1-SPEC-P299-001"
+        ],
+        "alternate": []
+      },
+      "301": {
+        "folio": "400-5",
+        "raster_sha256": "2d807129a7987f03ca71869ac10d5323df31299bfe9c29a5b248348364690900",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU63227-C1-SPEC-P301-001",
+          "KB-JD-OMSU63227-C1-SPEC-P301-002",
+          "KB-JD-OMSU63227-C1-SPEC-P301-003",
+          "KB-JD-OMSU63227-C1-SPEC-P301-004",
+          "KB-JD-OMSU63227-C1-SPEC-P301-005",
+          "KB-JD-OMSU63227-C1-SPEC-P301-006",
+          "KB-JD-OMSU63227-C1-SPEC-P301-007",
+          "KB-JD-OMSU63227-C1-SPEC-P301-008"
+        ],
+        "alternate": []
+      }
+    },
+    "SRC-JD-OMSU63255-C1-NA": {
+      "285": {
+        "folio": "400-3",
+        "raster_sha256": "b43b1340f383bd03644817f16f8565ac44f635b7e5496a9a80175f00759ac78e",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU63255-C1-SPEC-P285-001",
+          "KB-JD-OMSU63255-C1-SPEC-P285-002",
+          "KB-JD-OMSU63255-C1-SPEC-P285-003"
+        ],
+        "alternate": []
+      },
+      "288": {
+        "folio": "400-6",
+        "raster_sha256": "5ece752dd953ec23f06a9751ab90d5cb78761a9f3e52ce224e84879bc469759a",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU63227-C1-SPEC-P301-001",
+          "KB-JD-OMSU63227-C1-SPEC-P301-002",
+          "KB-JD-OMSU63227-C1-SPEC-P301-003",
+          "KB-JD-OMSU63227-C1-SPEC-P301-004",
+          "KB-JD-OMSU63227-C1-SPEC-P301-005",
+          "KB-JD-OMSU63227-C1-SPEC-P301-006",
+          "KB-JD-OMSU63227-C1-SPEC-P301-007",
+          "KB-JD-OMSU63227-C1-SPEC-P301-008"
+        ]
+      }
+    },
+    "SRC-JD-OMSU63258-C1-NA": {
+      "243": {
+        "folio": "400-3",
+        "raster_sha256": "14817d846f086616c9b65cc245443e41990ec150ea76c85db1c83fcf4617d457",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU63258-C1-SPEC-P243-001",
+          "KB-JD-OMSU63258-C1-SPEC-P243-002",
+          "KB-JD-OMSU63258-C1-SPEC-P243-003",
+          "KB-JD-OMSU63258-C1-SPEC-P243-004"
+        ],
+        "alternate": []
+      }
+    },
+    "SRC-JD-OMSU63301-I1-NA": {
+      "257": {
+        "folio": "400-3",
+        "raster_sha256": "e73ac40bdca958a0386686105633e802dd54acb001fec952dbf40f8a896757f2",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU54538-C1-SPEC-P257-001",
+          "KB-JD-OMSU54538-C1-SPEC-P257-002",
+          "KB-JD-OMSU54538-C1-SPEC-P257-003",
+          "KB-JD-OMSU54538-C1-SPEC-P257-004"
+        ]
+      }
+    },
+    "SRC-JD-OMSU64465-B2-NA": {
+      "238": {
+        "folio": "400-3",
+        "raster_sha256": "69ec6b6cc446d60522e9fdcd0d9fb8dce454231322cb7a98deeb5c47bed5a6fc",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU63258-C1-SPEC-P243-001",
+          "KB-JD-OMSU63258-C1-SPEC-P243-002",
+          "KB-JD-OMSU63258-C1-SPEC-P243-003",
+          "KB-JD-OMSU63258-C1-SPEC-P243-004"
+        ]
+      }
+    },
+    "SRC-JD-OMSU64760-B2-NA": {
+      "316": {
+        "folio": "400-3",
+        "raster_sha256": "cff56ed98555901adca625a35731be1ec609d1fb6c34d1293128ead052a69cb8",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMSU64760-B2-SPEC-P316-001",
+          "KB-JD-OMSU64760-B2-SPEC-P316-002",
+          "KB-JD-OMSU64760-B2-SPEC-P316-003"
+        ],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P291-001",
+          "KB-JD-OMSU56837-C1-SPEC-P291-002",
+          "KB-JD-OMSU56837-C1-SPEC-P291-003",
+          "KB-JD-OMSU56837-C1-SPEC-P291-004"
+        ]
+      },
+      "318": {
+        "folio": "400-5",
+        "raster_sha256": "4f08e3ae94eb44243f25835eb6288ead7f6c5148acf1c683661ab05de58b5a81",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P293-001",
+          "KB-JD-OMSU53448-D8-SPEC-P268-002",
+          "KB-JD-OMSU53448-D8-SPEC-P268-003",
+          "KB-JD-OMSU53448-D8-SPEC-P268-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-005",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMSU64775-B2-NA": {
+      "316": {
+        "folio": "400-3",
+        "raster_sha256": "d7b4b38dfb035bde1c9221f8c46005b677b1e98fabdc3f30df34c1361cbc170e",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P291-001",
+          "KB-JD-OMSU56837-C1-SPEC-P291-002",
+          "KB-JD-OMSU56837-C1-SPEC-P291-003",
+          "KB-JD-OMSU64760-B2-SPEC-P316-001",
+          "KB-JD-OMSU56837-C1-SPEC-P291-004",
+          "KB-JD-OMSU64760-B2-SPEC-P316-002",
+          "KB-JD-OMSU64760-B2-SPEC-P316-003"
+        ]
+      },
+      "318": {
+        "folio": "400-5",
+        "raster_sha256": "e1abfc8a10ddb6fd6235b1493eb57ba2fa3a62f585fd2176e37767744ec948db",
+        "fully_split": false,
+        "entries": [],
+        "alternate": [
+          "KB-JD-OMSU56837-C1-SPEC-P293-001",
+          "KB-JD-OMSU53448-D8-SPEC-P268-002",
+          "KB-JD-OMSU53448-D8-SPEC-P268-003",
+          "KB-JD-OMSU53448-D8-SPEC-P268-004",
+          "KB-JD-OMSU53448-D8-SPEC-P268-005",
+          "KB-JD-OMSU53448-D8-SPEC-P268-006",
+          "KB-JD-OMSU53448-D8-SPEC-P268-007",
+          "KB-JD-OMSU53448-D8-SPEC-P268-008",
+          "KB-JD-OMSU53448-D8-SPEC-P268-009"
+        ]
+      }
+    },
+    "SRC-JD-OMTR125908-K3-EU": {
+      "263": {
+        "folio": "400-3",
+        "raster_sha256": "0f3daf171ab296d16b4c2d0bbd46b3dc33f116adcfb8728ee20261c98f084c4d",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMTR125908-K3-SPEC-P263-001",
+          "KB-JD-OMTR125908-K3-SPEC-P263-002",
+          "KB-JD-OMTR125908-K3-SPEC-P263-003",
+          "KB-JD-OMTR125908-K3-SPEC-P263-004"
+        ],
+        "alternate": []
+      },
+      "264": {
+        "folio": "400-4",
+        "raster_sha256": "c9b571848dc998d1e78ea5120e636393558f23eb2c3d93251dc09147f1a2f9a4",
+        "fully_split": false,
+        "entries": [
+          "KB-JD-OMTR125908-K3-SPEC-P264-001",
+          "KB-JD-OMTR125908-K3-SPEC-P264-002",
+          "KB-JD-OMTR125908-K3-SPEC-P264-003",
+          "KB-JD-OMTR125908-K3-SPEC-P264-004",
+          "KB-JD-OMTR125908-K3-SPEC-P264-005",
+          "KB-JD-OMTR125908-K3-SPEC-P264-006"
+        ],
+        "alternate": []
+      }
+    },
+    "SRC-MF-300-1856559M1-FR": {
+      "56": {
+        "folio": "3A-7",
+        "raster_sha256": "77af47d8829d3c0e4fa8bff3f4bdc2775a6ea092cef8168037738ec67bf127be",
+        "fully_split": true,
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P056-001",
+          "KB-MF-300-1856559M1-FR-P056-002",
+          "KB-MF-300-1856559M1-FR-P056-003",
+          "KB-MF-300-1856559M1-FR-P056-004",
+          "KB-MF-300-1856559M1-FR-P056-005",
+          "KB-MF-300-1856559M1-FR-P056-006",
+          "KB-MF-300-1856559M1-FR-P056-007",
+          "KB-MF-300-1856559M1-FR-P056-008",
+          "KB-MF-300-1856559M1-FR-P056-009",
+          "KB-MF-300-1856559M1-FR-P056-010",
+          "KB-MF-300-1856559M1-FR-P056-011",
+          "KB-MF-300-1856559M1-FR-P056-012",
+          "KB-MF-300-1856559M1-FR-P056-013",
+          "KB-MF-300-1856559M1-FR-P056-014",
+          "KB-MF-300-1856559M1-FR-P056-015",
+          "KB-MF-300-1856559M1-FR-P056-016",
+          "KB-MF-300-1856559M1-FR-P056-017",
+          "KB-MF-300-1856559M1-FR-P056-018",
+          "KB-MF-300-1856559M1-FR-P056-019",
+          "KB-MF-300-1856559M1-FR-P056-020"
+        ],
+        "alternate": [
+          "KB-MF-300-1856559M1-FR-P005-006",
+          "KB-MF-300-1856559M1-FR-P005-009",
+          "KB-MF-300-1856559M1-FR-P005-008",
+          "KB-MF-300-1856559M1-FR-P005-010",
+          "KB-MF-300-1856559M1-FR-P005-007",
+          "KB-MF-300-1856559M1-FR-P053-006",
+          "KB-MF-300-1856559M1-FR-P053-012",
+          "KB-MF-300-1856559M1-FR-P005-019",
+          "KB-MF-300-1856559M1-FR-P005-019",
+          "KB-MF-300-1856559M1-FR-P053-023",
+          "KB-MF-300-1856559M1-FR-P053-024",
+          "KB-MF-300-1856559M1-FR-P053-025",
+          "KB-MF-300-1856559M1-FR-P053-028",
+          "KB-MF-300-1856559M1-FR-P053-039",
+          "KB-MF-300-1856559M1-FR-P053-040",
+          "KB-MF-300-1856559M1-FR-P053-041",
+          "KB-MF-300-1856559M1-FR-P053-042",
+          "KB-MF-300-1856559M1-FR-P053-043",
+          "KB-MF-300-1856559M1-FR-P053-044",
+          "KB-MF-300-1856559M1-FR-P053-046",
+          "KB-MF-300-1856559M1-FR-P053-047"
+        ]
+      },
+      "57": {
+        "folio": "3A-8",
+        "raster_sha256": "7013b419ab82b0c79dfd469a22b461e3a4588409d0ef256897d48ceb42de8e78",
+        "fully_split": true,
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P057-001",
+          "KB-MF-300-1856559M1-FR-P057-002",
+          "KB-MF-300-1856559M1-FR-P057-003"
+        ],
+        "alternate": [
+          "KB-MF-300-1856559M1-FR-P054-001",
+          "KB-MF-300-1856559M1-FR-P054-002",
+          "KB-MF-300-1856559M1-FR-P054-003",
+          "KB-MF-300-1856559M1-FR-P054-004",
+          "KB-MF-300-1856559M1-FR-P054-006",
+          "KB-MF-300-1856559M1-FR-P054-007",
+          "KB-MF-300-1856559M1-FR-P054-008",
+          "KB-MF-300-1856559M1-FR-P054-009",
+          "KB-MF-300-1856559M1-FR-P054-010",
+          "KB-MF-300-1856559M1-FR-P054-011",
+          "KB-MF-300-1856559M1-FR-P054-012",
+          "KB-MF-300-1856559M1-FR-P054-014",
+          "KB-MF-300-1856559M1-FR-P054-015",
+          "KB-MF-300-1856559M1-FR-P054-016",
+          "KB-MF-300-1856559M1-FR-P054-017",
+          "KB-MF-300-1856559M1-FR-P054-018",
+          "KB-MF-300-1856559M1-FR-P054-019",
+          "KB-MF-300-1856559M1-FR-P054-020",
+          "KB-MF-300-1856559M1-FR-P054-021",
+          "KB-MF-300-1856559M1-FR-P054-022",
+          "KB-MF-300-1856559M1-FR-P054-023",
+          "KB-MF-300-1856559M1-FR-P054-024",
+          "KB-MF-300-1856559M1-FR-P054-025",
+          "KB-MF-300-1856559M1-FR-P054-026",
+          "KB-MF-300-1856559M1-FR-P054-027",
+          "KB-MF-300-1856559M1-FR-P054-028",
+          "KB-MF-300-1856559M1-FR-P054-029",
+          "KB-MF-300-1856559M1-FR-P054-030",
+          "KB-MF-300-1856559M1-FR-P054-031",
+          "KB-MF-300-1856559M1-FR-P054-032",
+          "KB-MF-300-1856559M1-FR-P054-033",
+          "KB-MF-300-1856559M1-FR-P054-034",
+          "KB-MF-300-1856559M1-FR-P054-035",
+          "KB-MF-300-1856559M1-FR-P008-014"
+        ]
+      },
+      "58": {
+        "folio": "3A-9",
+        "raster_sha256": "dd04a3605ff4a97e0132cb7bdd55f9696557ed422d61f7fdf3364f8d44754212",
+        "fully_split": false,
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P058-001",
+          "KB-MF-300-1856559M1-FR-P058-002"
+        ],
+        "alternate": [
+          "KB-MF-300-1856559M1-FR-P055-001",
+          "KB-MF-300-1856559M1-FR-P055-002",
+          "KB-MF-300-1856559M1-FR-P055-003",
+          "KB-MF-300-1856559M1-FR-P055-004",
+          "KB-MF-300-1856559M1-FR-P055-006",
+          "KB-MF-300-1856559M1-FR-P055-007",
+          "KB-MF-300-1856559M1-FR-P055-008",
+          "KB-MF-300-1856559M1-FR-P055-009",
+          "KB-MF-300-1856559M1-FR-P055-010"
+        ]
+      },
+      "59": {
+        "folio": "3A-10",
+        "raster_sha256": "8d8e07b162d0c67ac016833f12431a2bb0a9fe110a94a6fb72e746a25e5735be",
+        "fully_split": true,
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P059-001",
+          "KB-MF-300-1856559M1-FR-P059-002",
+          "KB-MF-300-1856559M1-FR-P059-003",
+          "KB-MF-300-1856559M1-FR-P059-004",
+          "KB-MF-300-1856559M1-FR-P059-005",
+          "KB-MF-300-1856559M1-FR-P059-006",
+          "KB-MF-300-1856559M1-FR-P059-007",
+          "KB-MF-300-1856559M1-FR-P059-008",
+          "KB-MF-300-1856559M1-FR-P059-009",
+          "KB-MF-300-1856559M1-FR-P059-010",
+          "KB-MF-300-1856559M1-FR-P059-011",
+          "KB-MF-300-1856559M1-FR-P059-012",
+          "KB-MF-300-1856559M1-FR-P059-013",
+          "KB-MF-300-1856559M1-FR-P059-014",
+          "KB-MF-300-1856559M1-FR-P059-015",
+          "KB-MF-300-1856559M1-FR-P059-016",
+          "KB-MF-300-1856559M1-FR-P059-017",
+          "KB-MF-300-1856559M1-FR-P059-018",
+          "KB-MF-300-1856559M1-FR-P059-019",
+          "KB-MF-300-1856559M1-FR-P059-020",
+          "KB-MF-300-1856559M1-FR-P059-021",
+          "KB-MF-300-1856559M1-FR-P059-022",
+          "KB-MF-300-1856559M1-FR-P059-023",
+          "KB-MF-300-1856559M1-FR-P059-024",
+          "KB-MF-300-1856559M1-FR-P059-025",
+          "KB-MF-300-1856559M1-FR-P059-026",
+          "KB-MF-300-1856559M1-FR-P059-027",
+          "KB-MF-300-1856559M1-FR-P059-028",
+          "KB-MF-300-1856559M1-FR-P059-029",
+          "KB-MF-300-1856559M1-FR-P059-030",
+          "KB-MF-300-1856559M1-FR-P059-031",
+          "KB-MF-300-1856559M1-FR-P059-032",
+          "KB-MF-300-1856559M1-FR-P059-033",
+          "KB-MF-300-1856559M1-FR-P059-034",
+          "KB-MF-300-1856559M1-FR-P059-035",
+          "KB-MF-300-1856559M1-FR-P059-036",
+          "KB-MF-300-1856559M1-FR-P059-037",
+          "KB-MF-300-1856559M1-FR-P059-038",
+          "KB-MF-300-1856559M1-FR-P059-039",
+          "KB-MF-300-1856559M1-FR-P059-040"
+        ],
+        "alternate": [
+          "KB-MF-300-1856559M1-FR-P005-008",
+          "KB-MF-300-1856559M1-FR-P005-019",
+          "KB-MF-300-1856559M1-FR-P005-019"
+        ]
+      },
+      "60": {
+        "folio": "3A-11",
+        "raster_sha256": "13f3f8ca86c9ec55c5e9f663d32671d61b012c455f04b8cd0993363c8318d489",
+        "fully_split": true,
+        "entries": [
+          "KB-MF-300-1856559M1-FR-P060-001",
+          "KB-MF-300-1856559M1-FR-P060-002",
+          "KB-MF-300-1856559M1-FR-P060-003",
+          "KB-MF-300-1856559M1-FR-P060-004",
+          "KB-MF-300-1856559M1-FR-P060-005",
+          "KB-MF-300-1856559M1-FR-P060-006",
+          "KB-MF-300-1856559M1-FR-P060-007",
+          "KB-MF-300-1856559M1-FR-P060-008",
+          "KB-MF-300-1856559M1-FR-P060-009",
+          "KB-MF-300-1856559M1-FR-P060-010",
+          "KB-MF-300-1856559M1-FR-P060-011",
+          "KB-MF-300-1856559M1-FR-P060-012",
+          "KB-MF-300-1856559M1-FR-P060-013",
+          "KB-MF-300-1856559M1-FR-P060-014",
+          "KB-MF-300-1856559M1-FR-P060-015",
+          "KB-MF-300-1856559M1-FR-P060-016",
+          "KB-MF-300-1856559M1-FR-P060-017",
+          "KB-MF-300-1856559M1-FR-P060-018",
+          "KB-MF-300-1856559M1-FR-P060-019",
+          "KB-MF-300-1856559M1-FR-P060-020",
+          "KB-MF-300-1856559M1-FR-P060-021",
+          "KB-MF-300-1856559M1-FR-P060-022",
+          "KB-MF-300-1856559M1-FR-P060-023",
+          "KB-MF-300-1856559M1-FR-P060-024",
+          "KB-MF-300-1856559M1-FR-P060-025",
+          "KB-MF-300-1856559M1-FR-P060-026",
+          "KB-MF-300-1856559M1-FR-P060-027",
+          "KB-MF-300-1856559M1-FR-P060-028",
+          "KB-MF-300-1856559M1-FR-P060-029",
+          "KB-MF-300-1856559M1-FR-P060-030",
+          "KB-MF-300-1856559M1-FR-P060-031",
+          "KB-MF-300-1856559M1-FR-P060-032",
+          "KB-MF-300-1856559M1-FR-P060-033",
+          "KB-MF-300-1856559M1-FR-P060-034",
+          "KB-MF-300-1856559M1-FR-P060-035",
+          "KB-MF-300-1856559M1-FR-P060-036",
+          "KB-MF-300-1856559M1-FR-P060-037",
+          "KB-MF-300-1856559M1-FR-P060-038",
+          "KB-MF-300-1856559M1-FR-P060-039",
+          "KB-MF-300-1856559M1-FR-P060-040",
+          "KB-MF-300-1856559M1-FR-P060-041",
+          "KB-MF-300-1856559M1-FR-P060-042",
+          "KB-MF-300-1856559M1-FR-P060-043"
+        ],
+        "alternate": []
+      }
+    }
+  },
+  "held": [
+    {
+      "physical_page": 58,
+      "topic": "CN31187 喷油泵 ISO 代码",
+      "reason": "需按北美和实际发动机制造代码选择原印附注，不使用重复年月作为区间"
+    },
+    {
+      "physical_page": 58,
+      "topic": "CN31187 进排气镶座记载",
+      "reason": "需按北美和实际发动机制造代码选择原印附注，不使用重复年月作为区间"
+    },
+    {
+      "physical_page": 58,
+      "topic": "CN31185 喷油泵 ISO 代码",
+      "reason": "需按北美和实际发动机制造代码选择原印附注，不使用重复年月作为区间"
+    },
+    {
+      "physical_page": 58,
+      "topic": "CN31185 进排气气门角度",
+      "reason": "需按北美和实际发动机制造代码选择原印附注，不使用重复年月作为区间"
+    }
+  ],
+  "agent_scope_cases": {
+    "deere": {
+      "rows": 185,
+      "slot": -1,
+      "counts": {
+        "natural": 185,
+        "exact": 185,
+        "wrongModel": 185,
+        "wrongBook": 185,
+        "wrongIssue": 185,
+        "wrongMarket": 185,
+        "missingAttachment": 13,
+        "deniedAttachment": 13,
+        "differentAttachment": 13
+      },
+      "failures": 0,
+      "duplicateViews": 0,
+      "duplicateFacts": 0
+    },
+    "massey_ferguson": {
+      "entries": 108,
+      "references": 67,
+      "counts": {
+        "natural": 108,
+        "exact": 108,
+        "wrongModel": 108,
+        "wrongBook": 108,
+        "wrongEngine": 108,
+        "sameBookCites": 67
+      },
+      "failures": 0
+    }
+  },
+  "agent_answers": {
+    "deere": [
+      {
+        "book": "OMSU53448",
+        "model": "5090R",
+        "name": "燃油箱容量",
+        "question": "油箱能装多少升？",
+        "pass": true,
+        "answer": "这本手册的图表记载，燃油箱容量原表列 143.9 L（原印 38 gal）。加仑按原表 Gallons 栏的原印值并列。"
+      },
+      {
+        "book": "OMSU56559",
+        "model": "5090R",
+        "name": "燃油箱容量",
+        "question": "油箱有多少升？",
+        "pass": true,
+        "answer": "这本手册的图表记载，燃油箱容量原表列 178 L（原印 47 gal）。加仑按原表 Gallons 栏的原印值并列。"
+      },
+      {
+        "book": "OMSU53448",
+        "model": "5115R",
+        "name": "发动机 2200 rpm 时的发动机功率",
+        "question": "发动机2200转时，发动机马力有多大？",
+        "pass": true,
+        "answer": "这本手册的图表记载，发动机 2200 rpm 时的发动机功率原表列 86.2 kW 115.6 hp。原册按 ISO 97/68/EC 条件记录，原印公差 ±3%。"
+      },
+      {
+        "book": "OMSU53448",
+        "model": "5115R",
+        "name": "发动机 2200 rpm 时的动力输出轴功率",
+        "question": "发动机2200转时，PTO功率有多大？",
+        "pass": true,
+        "answer": "这本手册的图表记载，发动机 2200 rpm 时的动力输出轴功率原表列 76.5 kW 102.6 hp。原册按 SAE 条件记录，原印公差 ±5%。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      },
+      {
+        "book": "OMSU53448",
+        "model": "5090R",
+        "name": "冷却系统容量原印单位核对",
+        "question": "冷却液容量原表是多少？",
+        "pass": true,
+        "answer": "这本手册的图表记载，冷却系统容量原印单位核对原表列 16.1 L（原印 4.5 gal）。加仑按原表 Gallons 栏的原印值并列。原印两列换算差超出各自显示精度，保留原印值待核。"
+      },
+      {
+        "book": "OMSU56559",
+        "model": "5090R",
+        "name": "前置动力输出装置油液容量",
+        "question": "前置动力输出轴的油量是多少升？",
+        "pass": true,
+        "answer": "这本手册的图表记载，前置动力输出装置油液容量原表列 3.1 L（原印 0.8 gal）。加仑按原表 Gallons 栏的原印值并列。\n动力输出或传动部件异常有卷入和意外运动风险。先停止危险作业，按本机安全规程安全停机；现在不安排试车、拆检或调压。"
+      },
+      {
+        "book": "OMSU56559",
+        "model": "5090R",
+        "name": "悬架前桥单侧轮毂油液容量",
+        "question": "前桥轮毂的单侧油量是多少？",
+        "pass": true,
+        "answer": "这本手册的图表记载，悬架前桥单侧轮毂油液容量原表列 0.6 L（原印 0.16 gal）。加仑按原表 Gallons 栏的原印值并列。"
+      },
+      {
+        "book": "OMSU54538",
+        "model": "5090E",
+        "name": "变速箱和液压系统容量",
+        "question": "变速箱与液压系统容量有多少升？",
+        "pass": true,
+        "answer": "这本手册的图表记载，变速箱和液压系统容量原表列 43.5 L（原印 11.5 gal）。加仑按原表 Gallons 栏的原印值并列。"
+      },
+      {
+        "case": "nonFuelTank",
+        "question": "液压油箱能装多少升？",
+        "pass": true,
+        "answer": "你咨询的是约翰迪尔 5090R。你描述的是“北美版，随车手册             。液压油箱能装多少升？”。目前还不能只凭这一现象确定具体故障。"
+      },
+      {
+        "case": "nonFuelTank",
+        "question": "机油箱有多少升？",
+        "pass": true,
+        "answer": "你咨询的是约翰迪尔 5090R。你描述的是“北美版，随车手册             。机油箱有多少升？”。目前还不能只凭这一现象确定具体故障。"
+      },
+      {
+        "case": "nonFuelTank",
+        "question": "尿素油箱的容量是多少？",
+        "pass": true,
+        "answer": "你咨询的是约翰迪尔 5090R。你描述的是“北美版，随车手册             。尿素油箱的容量是多少？”。目前还不能只凭这一现象确定具体故障。"
+      }
+    ],
+    "massey_ferguson": [
+      {
+        "model": "MF360",
+        "key": "曲轴带轮紧固扭矩双单位冲突",
+        "question": "曲轴皮带轮紧固扭矩原表怎样写？",
+        "page": 58,
+        "matched": true,
+        "answer": "这本手册的图表记载，曲轴带轮紧固扭矩双单位冲突原表列 原印 250 N·m 与 110 lbf·ft。同一行数值不等价，仅用于原件核对。"
+      },
+      {
+        "model": "MF360",
+        "key": "压缩比",
+        "question": "发动机压缩比是多少？",
+        "page": 56,
+        "matched": true,
+        "answer": "这本手册的图表记载，压缩比原表列 15.5:1。"
+      },
+      {
+        "model": "MF360",
+        "key": "进气气门座角度",
+        "question": "进气气门座角度原表是多少度？",
+        "page": 56,
+        "matched": true,
+        "answer": "这本手册的图表记载，进气气门座角度原表列 36°。进气栏。"
+      },
+      {
+        "model": "MF360",
+        "key": "新排气气门下沉量",
+        "question": "新排气气门下沉量是多少？",
+        "page": 57,
+        "matched": true,
+        "answer": "这本手册的图表记载，新排气气门下沉量原表列 1.60–1.92 mm（0.063–0.075 in）。新件。"
+      },
+      {
+        "model": "MF365",
+        "key": "气缸工作顺序",
+        "question": "气缸工作顺序是多少？",
+        "page": 59,
+        "matched": true,
+        "answer": "这本手册的图表记载，气缸工作顺序原表列 1、3、4、2。原文 Ordre d’allumage。"
+      },
+      {
+        "model": "MF365",
+        "key": "喷油器工作压力",
+        "question": "喷油器工作压力是多少？",
+        "page": 59,
+        "matched": true,
+        "answer": "这本手册的图表记载，喷油器工作压力原表列 171 bar（170 Atm，2466 lbf/in²）。"
+      },
+      {
+        "model": "MF365",
+        "key": "曲轴主轴承数量",
+        "question": "曲轴主轴承的数量是多少？",
+        "page": 60,
+        "matched": true,
+        "answer": "这本手册的图表记载，曲轴主轴承数量原表列 5。"
+      },
+      {
+        "model": "MF365",
+        "key": "缸盖紧固扭矩",
+        "question": "原厂表说缸盖紧固扭矩是多少？",
+        "page": 60,
+        "matched": true,
+        "answer": "这本手册的图表记载，缸盖紧固扭矩原表列 136 N·m（100 lbf·ft）。该行未印冷、热态。"
+      }
+    ]
+  }
+}
