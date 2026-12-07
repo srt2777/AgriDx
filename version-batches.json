@@ -2191,6 +2191,13 @@
       "base": "4.1.166",
       "version": "4.1.167",
       "date": "2026-12-07"
+    },
+    {
+      "id": "mf300-multi-power-pressure-and-controls-70-auto-20261207",
+      "kind": "knowledge",
+      "base": "4.1.167",
+      "version": "4.1.168",
+      "date": "2026-12-07"
     }
   ]
 }
