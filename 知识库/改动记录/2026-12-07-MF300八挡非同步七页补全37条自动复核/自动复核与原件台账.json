@@ -1,0 +1,216 @@
+{
+  "independent_new": 37,
+  "resulting_formal": 61659,
+  "source_id": "SRC-MF-300-1856559M1-FR",
+  "manual_sha256": "9adcaa2b474b953b5a5ffdde84217b361f0d4f1853c60c8209437bfd06266b50",
+  "originals": {
+    "119": {
+      "physical_page": 119,
+      "printed_page": "7A-4",
+      "render_sha256": "d6c92f9b64e633cb89d43c448bdce32a9b910f2c8a0cad583b4dde29f5dfafa9",
+      "edition": "Émission 1"
+    },
+    "120": {
+      "physical_page": 120,
+      "printed_page": "7A-5",
+      "render_sha256": "27d7c6d54fb619ff03aaf3f4a90e6a70c371fb3bf4ce8f561746a7dbb75cea22",
+      "edition": "Émission 1"
+    },
+    "121": {
+      "physical_page": 121,
+      "printed_page": "7A-6",
+      "render_sha256": "6b17a26a187b753fd1000c4823d7afa00554c7dad3bc72dd73023dc3bc3420ca",
+      "edition": "Émission 1"
+    },
+    "122": {
+      "physical_page": 122,
+      "printed_page": "7A-7",
+      "render_sha256": "d40801a9baaa273f0b64e53dcdf8c68d13dfc9134380d3356f84488b21c9da38",
+      "edition": "Émission 1"
+    },
+    "123": {
+      "physical_page": 123,
+      "printed_page": "7A-8",
+      "render_sha256": "fa619bd1fa55b95c2a2e9c76abf1d2b6f4bc5803b0c3f8991c7cab12772ce797",
+      "edition": "Émission 1"
+    },
+    "124": {
+      "physical_page": 124,
+      "printed_page": "7A-9",
+      "render_sha256": "334b90fb026ad93be0e565cc6ddc91d8837e3b38fe32b988a1a3f546c705acfd",
+      "edition": "Émission 1"
+    },
+    "126": {
+      "physical_page": 126,
+      "printed_page": "7A-11",
+      "render_sha256": "ca5720b5f2c8ecba954c725a836cd2ec952ffbf2264b6e99f451e01c47d829d4",
+      "edition": "Émission 1"
+    }
+  },
+  "pages": {
+    "119": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P119-017",
+        "KB-MF-300-1856559M1-FR-P119-018",
+        "KB-MF-300-1856559M1-FR-P119-019"
+      ],
+      "fully_split": true
+    },
+    "120": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P120-012",
+        "KB-MF-300-1856559M1-FR-P120-013",
+        "KB-MF-300-1856559M1-FR-P120-014",
+        "KB-MF-300-1856559M1-FR-P120-015",
+        "KB-MF-300-1856559M1-FR-P120-016",
+        "KB-MF-300-1856559M1-FR-P120-017",
+        "KB-MF-300-1856559M1-FR-P120-018",
+        "KB-MF-300-1856559M1-FR-P120-019",
+        "KB-MF-300-1856559M1-FR-P120-020",
+        "KB-MF-300-1856559M1-FR-P120-021",
+        "KB-MF-300-1856559M1-FR-P120-022",
+        "KB-MF-300-1856559M1-FR-P120-023",
+        "KB-MF-300-1856559M1-FR-P120-024"
+      ],
+      "fully_split": true
+    },
+    "121": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P121-018",
+        "KB-MF-300-1856559M1-FR-P121-019",
+        "KB-MF-300-1856559M1-FR-P121-020",
+        "KB-MF-300-1856559M1-FR-P121-021",
+        "KB-MF-300-1856559M1-FR-P121-022",
+        "KB-MF-300-1856559M1-FR-P121-023",
+        "KB-MF-300-1856559M1-FR-P121-024",
+        "KB-MF-300-1856559M1-FR-P121-025"
+      ],
+      "fully_split": true
+    },
+    "122": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P122-020",
+        "KB-MF-300-1856559M1-FR-P122-021",
+        "KB-MF-300-1856559M1-FR-P122-022"
+      ],
+      "fully_split": true
+    },
+    "123": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P123-016",
+        "KB-MF-300-1856559M1-FR-P123-017",
+        "KB-MF-300-1856559M1-FR-P123-018",
+        "KB-MF-300-1856559M1-FR-P123-019"
+      ],
+      "fully_split": true
+    },
+    "124": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P124-013",
+        "KB-MF-300-1856559M1-FR-P124-014",
+        "KB-MF-300-1856559M1-FR-P124-015"
+      ],
+      "fully_split": true
+    },
+    "126": {
+      "entries": [
+        "KB-MF-300-1856559M1-FR-P126-025",
+        "KB-MF-300-1856559M1-FR-P126-026",
+        "KB-MF-300-1856559M1-FR-P126-027"
+      ],
+      "fully_split": true
+    }
+  },
+  "previous_and_duplicate_citations": {
+    "119": [],
+    "120": [
+      "P119-009",
+      "P119-010",
+      "P119-015"
+    ],
+    "121": [],
+    "122": [],
+    "123": [],
+    "124": [],
+    "126": [
+      "P125-007",
+      "P125-008",
+      "P125-009",
+      "P125-010",
+      "P125-011"
+    ]
+  },
+  "agent_scope_cases": {
+    "rows": 37,
+    "modelTests": 235,
+    "restricted": 235,
+    "counts": {
+      "natural": 235,
+      "exact": 235,
+      "wrongModel": 235,
+      "wrongManual": 235,
+      "wrongDesign": 235,
+      "unknownDesign": 235
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL230 编号10指的是哪里？",
+      "pass": true,
+      "answer": "这本手册的图表记载，图 TL230 的标号 10 引线落在高低范围杆座杯下方截面。正文第9步提座杯可以按需拆下，第10步提旋下固定螺母再推出座杯。原厂图中标号与步骤号码分别引用。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第119页，印刷第7A-4页，7A-4 所载 7A-02 步骤9、10 及 TL230。 KB-MF-300-1856559M1-FR-P119-017"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL231 标号12是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，TL231 编号 12 的指位，对应工步12三挡接合爪紧定螺钉。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第120页，印刷第7A-5页，7A-5 所载 7A-03 步骤12 及 TL231。 KB-MF-300-1856559M1-FR-P120-019"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL231 标号15是哪个位置？",
+      "pass": true,
+      "answer": "这本手册的图表记载，TL231 编号 15 及对应文字列出的高低范围导杆原印角度为 90°。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第120页，印刷第7A-5页，7A-5 所载 7A-03 步骤15 及 TL231。 KB-MF-300-1856559M1-FR-P120-021"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL232 标号2是哪一件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，TL232 编号 2 指图上变速箱行星减速器换挡机构处的防松铁丝。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第121页，印刷第7A-6页，7A-6 所载 7A-04 步骤2 及 TL232。 KB-MF-300-1856559M1-FR-P121-018"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL235 的两个14标在哪？",
+      "pass": true,
+      "answer": "这本手册的图表记载，原件 TL235 的上部有两幅各自标 14 的操作小图。步骤14的文字配用 MF331 并给新油封唇朝工具的方向；图像标号和值一并按此原页核对。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第123页，印刷第7A-8页，7A-8 所载 7A-07 步骤14 及 TL235 两幅标14插图。 KB-MF-300-1856559M1-FR-P123-019"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL238 编号13标的是哪个零件？",
+      "pass": true,
+      "answer": "这本手册的图表记载，TL238 是步骤13的轴部剖视图，原文要求该外挡圈和垫圈均换新。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第124页，印刷第7A-9页，7A-9 所载 7A-08 步骤13 及 TL238。 KB-MF-300-1856559M1-FR-P124-015"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL242 标号23是什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，TL242 标号 23 指图左侧外端的隔套。回装步骤23列将隔套装到已装滚针的齿轮端。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第126页，印刷第7A-11页，7A-11 步骤23 及 TL242。 KB-MF-300-1856559M1-FR-P126-026"
+    },
+    {
+      "model": "MF375",
+      "text": "八挡非同步变速箱 TL242 图中编号24指什么？",
+      "pass": true,
+      "answer": "这本手册的图表记载，正文回装第24步列第一片止推垫圈，TL242 原印在图左侧重复标 22。核对具体位置时以原厂零件目录和图文两处相互印证。",
+      "source": "法国法语维修手册 1856 559 M1 所列九款机型，原册各页发行次号不同，以每条引用的印刷页和实际配置为准。 限法语 1856 559 M1 第7A节八挡非同步 MK I及所列机型。此页原印 Émission 1。按实车八挡非同步变速器配置引用。 TRACTEURS M-F SERIE 300 MANUEL D’ATELIER, 1856 559 M1 PDF物理第126页，印刷第7A-11页，7A-11 步骤24 及 TL242。 KB-MF-300-1856559M1-FR-P126-027"
+    }
+  ],
+  "index_errors": 0
+}

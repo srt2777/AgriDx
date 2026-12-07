@@ -101,7 +101,7 @@ export function isManualValueLookup(question: string): boolean {
     /沸点/.test(question) && /为什么|为何|有什么作用|如何影响/.test(question);
   const normalized = question.normalize('NFKC');
   const manualFigure = /\bTL\d{3,4}\b/i.test(normalized) &&
-    /图|编号|标号|序号|部件|零件|(?<![a-z0-9.])\d{1,2}[a-z]?\s*号/i.test(normalized);
+    /图|编号|标号|序号|部件|零件|(?<![a-z0-9.])\d{1,2}[a-z]?\s*号|(?:两个|两处|重复)\s*\d{1,2}[a-z]?(?![a-z0-9.])/i.test(normalized);
   const clutchSpecification = /离合器?|分离指/.test(question) &&
     /(?:螺旋弹簧|弹簧).*(?:几根|多少根|数量)|分离指.*高度/.test(question);
   const workshopTool = /(?:专用工具|工具编号|工装代号)\s*(?:M-?F\s*\d{3}[A-Z]?|KM-F\d{4})\b/i.test(question) &&
