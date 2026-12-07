@@ -1,0 +1,2046 @@
+{
+  "summary": {
+    "OMSU65846": {
+      "source_id": "SRC-JD-OMSU65846-B2-AR",
+      "sha256": "414edfad77975b4d86a6acc545e47935cc72266fb7ccf84a56ffe8934a18e80f",
+      "rows": 80,
+      "directory_rows": 74,
+      "cover_and_pin": 6
+    },
+    "OMSU65868": {
+      "source_id": "SRC-JD-OMSU65868-C2-AR",
+      "sha256": "5952b2031a87de4dbff683e1e64b21a18c24579f85f6afd7807b459e0e82019d",
+      "rows": 82,
+      "directory_rows": 75,
+      "cover_and_pin": 7
+    },
+    "OMTR134964": {
+      "source_id": "SRC-JD-OMTR134964-F3-MX",
+      "sha256": "6118fc63b37b5d52af9c1cc6913ca85f059853790e482fd7dfa9d9b6504b6d30",
+      "rows": 84,
+      "directory_rows": 74,
+      "cover_and_pin": 10
+    },
+    "OMTR134974": {
+      "source_id": "SRC-JD-OMTR134974-F3-AR",
+      "sha256": "1369beaac0a1e5f281cb2ca95a4f095f87e2d88eb5ba119d6f95bd23d4646f09",
+      "rows": 80,
+      "directory_rows": 74,
+      "cover_and_pin": 6
+    },
+    "OMTR146860": {
+      "source_id": "SRC-JD-OMTR146860-E6-SA",
+      "sha256": "326ded3952dcdafa5952c959ea58afb422a443f045b707a6615ff7ffd41d262d",
+      "rows": 82,
+      "directory_rows": 76,
+      "cover_and_pin": 6
+    },
+    "OMTR148033": {
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "sha256": "9ef2e324776707156fe4837688d1ca8b3e8afc38ebbb7d1d24b3cd5e30ab959a",
+      "rows": 20,
+      "directory_rows": 75,
+      "cover_and_pin": 5
+    },
+    "OMTR150094": {
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "sha256": "257cf7bca3ae58acf78caa50550fa9baed16ac339be19187517ef8bf257a63fe",
+      "rows": 56,
+      "directory_rows": 77,
+      "cover_and_pin": 8
+    },
+    "OMTR153505": {
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "sha256": "4e42f79219b717d66a48d6cb28e7253fd668da0ca575cac90e0a4923963da947",
+      "rows": 12,
+      "directory_rows": 74,
+      "cover_and_pin": 5
+    }
+  },
+  "entries": 496,
+  "proof": {
+    "SRC-JD-OMSU65846-B2-AR": {
+      "manual": "OMSU65846",
+      "sha256": "414edfad77975b4d86a6acc545e47935cc72266fb7ccf84a56ffe8934a18e80f",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 5082E、5090E、5090EL、5090EH 的 阿根廷版操作手册 OMSU65846 B2。原印封面未提供序列起点。",
+      "raster": {
+        "1": "3d4c043c3b00a9156f2c124d9ce7dc5fbb47ec26e75ee74f98604303225a36d6",
+        "3": "f20136afd10047e2cd35ac4d10f51b0eef3edd31ecaae53bbc3c32b63a870ced",
+        "4": "567c6dff21f14a1a866bbd35194c8bfdc48029cfb4da914c3fcec65632bd041b",
+        "5": "25a63d565af21c3111cfe1f44803991c3b1d19504931a35691e07ff21c6cd3da",
+        "6": "773a80704971bf2acf5dc59e1f49e6c27723b1f15b8ff61afe3adabab5e8992c",
+        "7": "ff3bf588cf49927ecb602ed8b3ad6f0993644f6c1542e169dfbdb34cfde200b4"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMSU65846-B2-DIR-INFO-P001-001",
+          "KB-JD-OMSU65846-B2-DIR-INFO-P001-002",
+          "KB-JD-OMSU65846-B2-DIR-INFO-P001-003",
+          "KB-JD-OMSU65846-B2-DIR-INFO-P001-004",
+          "KB-JD-OMSU65846-B2-DIR-INFO-P001-005",
+          "KB-JD-OMSU65846-B2-DIR-INFO-P001-006"
+        ],
+        "3": [
+          "KB-JD-OMSU65846-B2-DIR-P003-001",
+          "KB-JD-OMSU65846-B2-DIR-P003-002",
+          "KB-JD-OMSU65846-B2-DIR-P003-003",
+          "KB-JD-OMSU65846-B2-DIR-P003-004",
+          "KB-JD-OMSU65846-B2-DIR-P003-005",
+          "KB-JD-OMSU65846-B2-DIR-P003-006",
+          "KB-JD-OMSU65846-B2-DIR-P003-007",
+          "KB-JD-OMSU65846-B2-DIR-P003-008",
+          "KB-JD-OMSU65846-B2-DIR-P003-009",
+          "KB-JD-OMSU65846-B2-DIR-P003-010",
+          "KB-JD-OMSU65846-B2-DIR-P003-011",
+          "KB-JD-OMSU65846-B2-DIR-P003-012",
+          "KB-JD-OMSU65846-B2-DIR-P003-013",
+          "KB-JD-OMSU65846-B2-DIR-P003-014",
+          "KB-JD-OMSU65846-B2-DIR-P003-015",
+          "KB-JD-OMSU65846-B2-DIR-P003-016",
+          "KB-JD-OMSU65846-B2-DIR-P003-017",
+          "KB-JD-OMSU65846-B2-DIR-P003-018",
+          "KB-JD-OMSU65846-B2-DIR-P003-019",
+          "KB-JD-OMSU65846-B2-DIR-P003-020",
+          "KB-JD-OMSU65846-B2-DIR-P003-021",
+          "KB-JD-OMSU65846-B2-DIR-P003-022",
+          "KB-JD-OMSU65846-B2-DIR-P003-023",
+          "KB-JD-OMSU65846-B2-DIR-P003-024",
+          "KB-JD-OMSU65846-B2-DIR-P003-025",
+          "KB-JD-OMSU65846-B2-DIR-P003-026",
+          "KB-JD-OMSU65846-B2-DIR-P003-027",
+          "KB-JD-OMSU65846-B2-DIR-P003-028",
+          "KB-JD-OMSU65846-B2-DIR-P003-029",
+          "KB-JD-OMSU65846-B2-DIR-P003-030",
+          "KB-JD-OMSU65846-B2-DIR-P003-031",
+          "KB-JD-OMSU65846-B2-DIR-P003-032",
+          "KB-JD-OMSU65846-B2-DIR-P003-033",
+          "KB-JD-OMSU65846-B2-DIR-P003-034",
+          "KB-JD-OMSU65846-B2-DIR-P003-035",
+          "KB-JD-OMSU65846-B2-DIR-P003-036",
+          "KB-JD-OMSU65846-B2-DIR-P003-037",
+          "KB-JD-OMSU65846-B2-DIR-P003-038",
+          "KB-JD-OMSU65846-B2-DIR-P003-039",
+          "KB-JD-OMSU65846-B2-DIR-P003-040",
+          "KB-JD-OMSU65846-B2-DIR-P003-041",
+          "KB-JD-OMSU65846-B2-DIR-P003-042",
+          "KB-JD-OMSU65846-B2-DIR-P003-043",
+          "KB-JD-OMSU65846-B2-DIR-P003-044",
+          "KB-JD-OMSU65846-B2-DIR-P003-045",
+          "KB-JD-OMSU65846-B2-DIR-P003-046",
+          "KB-JD-OMSU65846-B2-DIR-P003-047",
+          "KB-JD-OMSU65846-B2-DIR-P003-048",
+          "KB-JD-OMSU65846-B2-DIR-P003-049",
+          "KB-JD-OMSU65846-B2-DIR-P003-050",
+          "KB-JD-OMSU65846-B2-DIR-P003-051",
+          "KB-JD-OMSU65846-B2-DIR-P003-052",
+          "KB-JD-OMSU65846-B2-DIR-P003-053"
+        ],
+        "4": [
+          "KB-JD-OMSU65846-B2-DIR-P004-001",
+          "KB-JD-OMSU65846-B2-DIR-P004-002",
+          "KB-JD-OMSU65846-B2-DIR-P004-003",
+          "KB-JD-OMSU65846-B2-DIR-P004-004",
+          "KB-JD-OMSU65846-B2-DIR-P004-005"
+        ],
+        "5": [
+          "KB-JD-OMSU65846-B2-DIR-P005-001",
+          "KB-JD-OMSU65846-B2-DIR-P005-002",
+          "KB-JD-OMSU65846-B2-DIR-P005-003",
+          "KB-JD-OMSU65846-B2-DIR-P005-004",
+          "KB-JD-OMSU65846-B2-DIR-P005-005",
+          "KB-JD-OMSU65846-B2-DIR-P005-006",
+          "KB-JD-OMSU65846-B2-DIR-P005-007",
+          "KB-JD-OMSU65846-B2-DIR-P005-008",
+          "KB-JD-OMSU65846-B2-DIR-P005-009"
+        ],
+        "6": [
+          "KB-JD-OMSU65846-B2-DIR-P006-001",
+          "KB-JD-OMSU65846-B2-DIR-P006-002",
+          "KB-JD-OMSU65846-B2-DIR-P006-003",
+          "KB-JD-OMSU65846-B2-DIR-P006-004",
+          "KB-JD-OMSU65846-B2-DIR-P006-005"
+        ],
+        "7": [
+          "KB-JD-OMSU65846-B2-DIR-P007-001",
+          "KB-JD-OMSU65846-B2-DIR-P007-002"
+        ]
+      },
+      "anchor_checks": {
+        "3": 53,
+        "4": 5,
+        "5": 9,
+        "6": 5,
+        "7": 2
+      }
+    },
+    "SRC-JD-OMSU65868-C2-AR": {
+      "manual": "OMSU65868",
+      "sha256": "5952b2031a87de4dbff683e1e64b21a18c24579f85f6afd7807b459e0e82019d",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。",
+      "raster": {
+        "1": "d22c9d6a734ca109642a4a5b1a7f57a7cb403a7be7f0ebc21cac8ee468ac3658",
+        "3": "b048004acba4c357dc09fb64ad4bf02ce418829d0f0776442451a6c71bfca122",
+        "4": "058a1dc4b4b6e25a1806241910efc565a05d81dd5d14406c91640ca0f3f118cd",
+        "5": "c19d43d08371773d99f07591813c2ea54e2962a06871f284fac48ad4fe203426",
+        "6": "e08cf86b2912e0881035709a96ec253a698037f37cacbc78aab0862b88d3a3aa",
+        "7": "08110a4bc911bee86413fc8b88165eda690dea8bd876a43112d47cb064f648ce"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMSU65868-C2-DIR-INFO-P001-001",
+          "KB-JD-OMSU65868-C2-DIR-INFO-P001-002",
+          "KB-JD-OMSU65868-C2-DIR-INFO-P001-003",
+          "KB-JD-OMSU65868-C2-DIR-INFO-P001-004",
+          "KB-JD-OMSU65868-C2-DIR-INFO-P001-005",
+          "KB-JD-OMSU65868-C2-DIR-INFO-P001-006",
+          "KB-JD-OMSU65868-C2-DIR-INFO-P001-007"
+        ],
+        "3": [
+          "KB-JD-OMSU65868-C2-DIR-P003-001",
+          "KB-JD-OMSU65868-C2-DIR-P003-002",
+          "KB-JD-OMSU65868-C2-DIR-P003-003",
+          "KB-JD-OMSU65868-C2-DIR-P003-004",
+          "KB-JD-OMSU65868-C2-DIR-P003-005",
+          "KB-JD-OMSU65868-C2-DIR-P003-006",
+          "KB-JD-OMSU65868-C2-DIR-P003-007",
+          "KB-JD-OMSU65868-C2-DIR-P003-008",
+          "KB-JD-OMSU65868-C2-DIR-P003-009",
+          "KB-JD-OMSU65868-C2-DIR-P003-010",
+          "KB-JD-OMSU65868-C2-DIR-P003-011",
+          "KB-JD-OMSU65868-C2-DIR-P003-012",
+          "KB-JD-OMSU65868-C2-DIR-P003-013",
+          "KB-JD-OMSU65868-C2-DIR-P003-014",
+          "KB-JD-OMSU65868-C2-DIR-P003-015",
+          "KB-JD-OMSU65868-C2-DIR-P003-016",
+          "KB-JD-OMSU65868-C2-DIR-P003-017",
+          "KB-JD-OMSU65868-C2-DIR-P003-018",
+          "KB-JD-OMSU65868-C2-DIR-P003-019",
+          "KB-JD-OMSU65868-C2-DIR-P003-020",
+          "KB-JD-OMSU65868-C2-DIR-P003-021",
+          "KB-JD-OMSU65868-C2-DIR-P003-022",
+          "KB-JD-OMSU65868-C2-DIR-P003-023",
+          "KB-JD-OMSU65868-C2-DIR-P003-024",
+          "KB-JD-OMSU65868-C2-DIR-P003-025",
+          "KB-JD-OMSU65868-C2-DIR-P003-026",
+          "KB-JD-OMSU65868-C2-DIR-P003-027",
+          "KB-JD-OMSU65868-C2-DIR-P003-028",
+          "KB-JD-OMSU65868-C2-DIR-P003-029",
+          "KB-JD-OMSU65868-C2-DIR-P003-030",
+          "KB-JD-OMSU65868-C2-DIR-P003-031",
+          "KB-JD-OMSU65868-C2-DIR-P003-032",
+          "KB-JD-OMSU65868-C2-DIR-P003-033",
+          "KB-JD-OMSU65868-C2-DIR-P003-034",
+          "KB-JD-OMSU65868-C2-DIR-P003-035",
+          "KB-JD-OMSU65868-C2-DIR-P003-036",
+          "KB-JD-OMSU65868-C2-DIR-P003-037",
+          "KB-JD-OMSU65868-C2-DIR-P003-038",
+          "KB-JD-OMSU65868-C2-DIR-P003-039",
+          "KB-JD-OMSU65868-C2-DIR-P003-040",
+          "KB-JD-OMSU65868-C2-DIR-P003-041",
+          "KB-JD-OMSU65868-C2-DIR-P003-042",
+          "KB-JD-OMSU65868-C2-DIR-P003-043",
+          "KB-JD-OMSU65868-C2-DIR-P003-044",
+          "KB-JD-OMSU65868-C2-DIR-P003-045",
+          "KB-JD-OMSU65868-C2-DIR-P003-046",
+          "KB-JD-OMSU65868-C2-DIR-P003-047",
+          "KB-JD-OMSU65868-C2-DIR-P003-048",
+          "KB-JD-OMSU65868-C2-DIR-P003-049",
+          "KB-JD-OMSU65868-C2-DIR-P003-050",
+          "KB-JD-OMSU65868-C2-DIR-P003-051",
+          "KB-JD-OMSU65868-C2-DIR-P003-052",
+          "KB-JD-OMSU65868-C2-DIR-P003-053"
+        ],
+        "4": [
+          "KB-JD-OMSU65868-C2-DIR-P004-001",
+          "KB-JD-OMSU65868-C2-DIR-P004-002",
+          "KB-JD-OMSU65868-C2-DIR-P004-003"
+        ],
+        "5": [
+          "KB-JD-OMSU65868-C2-DIR-P005-001",
+          "KB-JD-OMSU65868-C2-DIR-P005-002",
+          "KB-JD-OMSU65868-C2-DIR-P005-003",
+          "KB-JD-OMSU65868-C2-DIR-P005-004",
+          "KB-JD-OMSU65868-C2-DIR-P005-005",
+          "KB-JD-OMSU65868-C2-DIR-P005-006",
+          "KB-JD-OMSU65868-C2-DIR-P005-007"
+        ],
+        "6": [
+          "KB-JD-OMSU65868-C2-DIR-P006-001",
+          "KB-JD-OMSU65868-C2-DIR-P006-002",
+          "KB-JD-OMSU65868-C2-DIR-P006-003",
+          "KB-JD-OMSU65868-C2-DIR-P006-004",
+          "KB-JD-OMSU65868-C2-DIR-P006-005",
+          "KB-JD-OMSU65868-C2-DIR-P006-006",
+          "KB-JD-OMSU65868-C2-DIR-P006-007",
+          "KB-JD-OMSU65868-C2-DIR-P006-008",
+          "KB-JD-OMSU65868-C2-DIR-P006-009"
+        ],
+        "7": [
+          "KB-JD-OMSU65868-C2-DIR-P007-001",
+          "KB-JD-OMSU65868-C2-DIR-P007-002",
+          "KB-JD-OMSU65868-C2-DIR-P007-003"
+        ]
+      },
+      "anchor_checks": {
+        "3": 53,
+        "4": 3,
+        "5": 7,
+        "6": 9,
+        "7": 3
+      }
+    },
+    "SRC-JD-OMTR134964-F3-MX": {
+      "manual": "OMTR134964",
+      "sha256": "6118fc63b37b5d52af9c1cc6913ca85f059853790e482fd7dfa9d9b6504b6d30",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。",
+      "raster": {
+        "1": "6e239605706be4385e9795b1b3bbcc68be83b6da68d8596f8ffdaead042f0630",
+        "3": "f4243eb5eec98331fc5e948d960263daef388d958693c08b37477ff52c8a4a65",
+        "4": "cd2d181c93f5dc1f0982e402ed92c72e110a89060e1493a2ff97d9e015f75c01",
+        "5": "1b7ada51f7814e1688a4e7477fe084ee7483f14ce2cd77d7568df20b1917412d",
+        "6": "24be0aab0a59144930f7959291361087acd0baef40240507ba665ea53fcfc3e9",
+        "7": "a329966c48e147cd9559cbd1790043265a4646dba54b416a1d1fb66fe9a40dae"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-001",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-002",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-003",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-004",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-005",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-006",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-007",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-008",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-009",
+          "KB-JD-OMTR134964-F3-DIR-INFO-P001-010"
+        ],
+        "3": [
+          "KB-JD-OMTR134964-F3-DIR-P003-001",
+          "KB-JD-OMTR134964-F3-DIR-P003-002",
+          "KB-JD-OMTR134964-F3-DIR-P003-003",
+          "KB-JD-OMTR134964-F3-DIR-P003-004",
+          "KB-JD-OMTR134964-F3-DIR-P003-005",
+          "KB-JD-OMTR134964-F3-DIR-P003-006",
+          "KB-JD-OMTR134964-F3-DIR-P003-007",
+          "KB-JD-OMTR134964-F3-DIR-P003-008",
+          "KB-JD-OMTR134964-F3-DIR-P003-009",
+          "KB-JD-OMTR134964-F3-DIR-P003-010",
+          "KB-JD-OMTR134964-F3-DIR-P003-011",
+          "KB-JD-OMTR134964-F3-DIR-P003-012",
+          "KB-JD-OMTR134964-F3-DIR-P003-013",
+          "KB-JD-OMTR134964-F3-DIR-P003-014",
+          "KB-JD-OMTR134964-F3-DIR-P003-015",
+          "KB-JD-OMTR134964-F3-DIR-P003-016",
+          "KB-JD-OMTR134964-F3-DIR-P003-017",
+          "KB-JD-OMTR134964-F3-DIR-P003-018",
+          "KB-JD-OMTR134964-F3-DIR-P003-019",
+          "KB-JD-OMTR134964-F3-DIR-P003-020",
+          "KB-JD-OMTR134964-F3-DIR-P003-021",
+          "KB-JD-OMTR134964-F3-DIR-P003-022",
+          "KB-JD-OMTR134964-F3-DIR-P003-023",
+          "KB-JD-OMTR134964-F3-DIR-P003-024",
+          "KB-JD-OMTR134964-F3-DIR-P003-025",
+          "KB-JD-OMTR134964-F3-DIR-P003-026",
+          "KB-JD-OMTR134964-F3-DIR-P003-027",
+          "KB-JD-OMTR134964-F3-DIR-P003-028",
+          "KB-JD-OMTR134964-F3-DIR-P003-029",
+          "KB-JD-OMTR134964-F3-DIR-P003-030",
+          "KB-JD-OMTR134964-F3-DIR-P003-031",
+          "KB-JD-OMTR134964-F3-DIR-P003-032",
+          "KB-JD-OMTR134964-F3-DIR-P003-033",
+          "KB-JD-OMTR134964-F3-DIR-P003-034",
+          "KB-JD-OMTR134964-F3-DIR-P003-035",
+          "KB-JD-OMTR134964-F3-DIR-P003-036",
+          "KB-JD-OMTR134964-F3-DIR-P003-037",
+          "KB-JD-OMTR134964-F3-DIR-P003-038",
+          "KB-JD-OMTR134964-F3-DIR-P003-039",
+          "KB-JD-OMTR134964-F3-DIR-P003-040",
+          "KB-JD-OMTR134964-F3-DIR-P003-041",
+          "KB-JD-OMTR134964-F3-DIR-P003-042",
+          "KB-JD-OMTR134964-F3-DIR-P003-043",
+          "KB-JD-OMTR134964-F3-DIR-P003-044",
+          "KB-JD-OMTR134964-F3-DIR-P003-045",
+          "KB-JD-OMTR134964-F3-DIR-P003-046",
+          "KB-JD-OMTR134964-F3-DIR-P003-047",
+          "KB-JD-OMTR134964-F3-DIR-P003-048",
+          "KB-JD-OMTR134964-F3-DIR-P003-049",
+          "KB-JD-OMTR134964-F3-DIR-P003-050",
+          "KB-JD-OMTR134964-F3-DIR-P003-051",
+          "KB-JD-OMTR134964-F3-DIR-P003-052",
+          "KB-JD-OMTR134964-F3-DIR-P003-053"
+        ],
+        "4": [
+          "KB-JD-OMTR134964-F3-DIR-P004-001",
+          "KB-JD-OMTR134964-F3-DIR-P004-002",
+          "KB-JD-OMTR134964-F3-DIR-P004-003"
+        ],
+        "5": [
+          "KB-JD-OMTR134964-F3-DIR-P005-001",
+          "KB-JD-OMTR134964-F3-DIR-P005-002",
+          "KB-JD-OMTR134964-F3-DIR-P005-003",
+          "KB-JD-OMTR134964-F3-DIR-P005-004",
+          "KB-JD-OMTR134964-F3-DIR-P005-005",
+          "KB-JD-OMTR134964-F3-DIR-P005-006"
+        ],
+        "6": [
+          "KB-JD-OMTR134964-F3-DIR-P006-001",
+          "KB-JD-OMTR134964-F3-DIR-P006-002",
+          "KB-JD-OMTR134964-F3-DIR-P006-003",
+          "KB-JD-OMTR134964-F3-DIR-P006-004",
+          "KB-JD-OMTR134964-F3-DIR-P006-005",
+          "KB-JD-OMTR134964-F3-DIR-P006-006",
+          "KB-JD-OMTR134964-F3-DIR-P006-007",
+          "KB-JD-OMTR134964-F3-DIR-P006-008"
+        ],
+        "7": [
+          "KB-JD-OMTR134964-F3-DIR-P007-001",
+          "KB-JD-OMTR134964-F3-DIR-P007-002",
+          "KB-JD-OMTR134964-F3-DIR-P007-003",
+          "KB-JD-OMTR134964-F3-DIR-P007-004"
+        ]
+      },
+      "anchor_checks": {
+        "3": 53,
+        "4": 3,
+        "5": 6,
+        "6": 8,
+        "7": 4
+      }
+    },
+    "SRC-JD-OMTR134974-F3-AR": {
+      "manual": "OMTR134974",
+      "sha256": "1369beaac0a1e5f281cb2ca95a4f095f87e2d88eb5ba119d6f95bd23d4646f09",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。",
+      "raster": {
+        "1": "8602acff302089cab7069dbd646b446c0e9406e83c670b1f0ffc5f4d9431489a",
+        "3": "b0f15fd14d03396c2e34b012134c7ca99385f7e6c7cee449b8a091138690df95",
+        "4": "3cd2997b1ff8e3c6994dd54b71a8ad32a2c8d39bface658f300c84f528d8eb1b",
+        "5": "453490d38f8356ec1a6f3614732e2367dd77e93bfccb85f9810ae8ff3adb2e4f",
+        "6": "bb0b52f6bd62f27c39a5a25e58f613be2bb9a7b04d9f812da164201c6bd7ee28",
+        "7": "5ff0130d9f1fa19f73bcead621fba83ac8376b43f8f8bd020473fe332641c4a7"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR134974-F3-DIR-INFO-P001-001",
+          "KB-JD-OMTR134974-F3-DIR-INFO-P001-002",
+          "KB-JD-OMTR134974-F3-DIR-INFO-P001-003",
+          "KB-JD-OMTR134974-F3-DIR-INFO-P001-004",
+          "KB-JD-OMTR134974-F3-DIR-INFO-P001-005",
+          "KB-JD-OMTR134974-F3-DIR-INFO-P001-006"
+        ],
+        "3": [
+          "KB-JD-OMTR134974-F3-DIR-P003-001",
+          "KB-JD-OMTR134974-F3-DIR-P003-002",
+          "KB-JD-OMTR134974-F3-DIR-P003-003",
+          "KB-JD-OMTR134974-F3-DIR-P003-004",
+          "KB-JD-OMTR134974-F3-DIR-P003-005",
+          "KB-JD-OMTR134974-F3-DIR-P003-006",
+          "KB-JD-OMTR134974-F3-DIR-P003-007",
+          "KB-JD-OMTR134974-F3-DIR-P003-008",
+          "KB-JD-OMTR134974-F3-DIR-P003-009",
+          "KB-JD-OMTR134974-F3-DIR-P003-010",
+          "KB-JD-OMTR134974-F3-DIR-P003-011",
+          "KB-JD-OMTR134974-F3-DIR-P003-012",
+          "KB-JD-OMTR134974-F3-DIR-P003-013",
+          "KB-JD-OMTR134974-F3-DIR-P003-014",
+          "KB-JD-OMTR134974-F3-DIR-P003-015",
+          "KB-JD-OMTR134974-F3-DIR-P003-016",
+          "KB-JD-OMTR134974-F3-DIR-P003-017",
+          "KB-JD-OMTR134974-F3-DIR-P003-018",
+          "KB-JD-OMTR134974-F3-DIR-P003-019",
+          "KB-JD-OMTR134974-F3-DIR-P003-020",
+          "KB-JD-OMTR134974-F3-DIR-P003-021",
+          "KB-JD-OMTR134974-F3-DIR-P003-022",
+          "KB-JD-OMTR134974-F3-DIR-P003-023",
+          "KB-JD-OMTR134974-F3-DIR-P003-024",
+          "KB-JD-OMTR134974-F3-DIR-P003-025",
+          "KB-JD-OMTR134974-F3-DIR-P003-026",
+          "KB-JD-OMTR134974-F3-DIR-P003-027",
+          "KB-JD-OMTR134974-F3-DIR-P003-028",
+          "KB-JD-OMTR134974-F3-DIR-P003-029",
+          "KB-JD-OMTR134974-F3-DIR-P003-030",
+          "KB-JD-OMTR134974-F3-DIR-P003-031",
+          "KB-JD-OMTR134974-F3-DIR-P003-032",
+          "KB-JD-OMTR134974-F3-DIR-P003-033",
+          "KB-JD-OMTR134974-F3-DIR-P003-034",
+          "KB-JD-OMTR134974-F3-DIR-P003-035",
+          "KB-JD-OMTR134974-F3-DIR-P003-036",
+          "KB-JD-OMTR134974-F3-DIR-P003-037",
+          "KB-JD-OMTR134974-F3-DIR-P003-038",
+          "KB-JD-OMTR134974-F3-DIR-P003-039",
+          "KB-JD-OMTR134974-F3-DIR-P003-040",
+          "KB-JD-OMTR134974-F3-DIR-P003-041",
+          "KB-JD-OMTR134974-F3-DIR-P003-042",
+          "KB-JD-OMTR134974-F3-DIR-P003-043",
+          "KB-JD-OMTR134974-F3-DIR-P003-044",
+          "KB-JD-OMTR134974-F3-DIR-P003-045",
+          "KB-JD-OMTR134974-F3-DIR-P003-046",
+          "KB-JD-OMTR134974-F3-DIR-P003-047",
+          "KB-JD-OMTR134974-F3-DIR-P003-048",
+          "KB-JD-OMTR134974-F3-DIR-P003-049",
+          "KB-JD-OMTR134974-F3-DIR-P003-050",
+          "KB-JD-OMTR134974-F3-DIR-P003-051",
+          "KB-JD-OMTR134974-F3-DIR-P003-052",
+          "KB-JD-OMTR134974-F3-DIR-P003-053"
+        ],
+        "4": [
+          "KB-JD-OMTR134974-F3-DIR-P004-001",
+          "KB-JD-OMTR134974-F3-DIR-P004-002"
+        ],
+        "5": [
+          "KB-JD-OMTR134974-F3-DIR-P005-001",
+          "KB-JD-OMTR134974-F3-DIR-P005-002",
+          "KB-JD-OMTR134974-F3-DIR-P005-003",
+          "KB-JD-OMTR134974-F3-DIR-P005-004",
+          "KB-JD-OMTR134974-F3-DIR-P005-005",
+          "KB-JD-OMTR134974-F3-DIR-P005-006",
+          "KB-JD-OMTR134974-F3-DIR-P005-007"
+        ],
+        "6": [
+          "KB-JD-OMTR134974-F3-DIR-P006-001",
+          "KB-JD-OMTR134974-F3-DIR-P006-002",
+          "KB-JD-OMTR134974-F3-DIR-P006-003",
+          "KB-JD-OMTR134974-F3-DIR-P006-004",
+          "KB-JD-OMTR134974-F3-DIR-P006-005",
+          "KB-JD-OMTR134974-F3-DIR-P006-006",
+          "KB-JD-OMTR134974-F3-DIR-P006-007",
+          "KB-JD-OMTR134974-F3-DIR-P006-008"
+        ],
+        "7": [
+          "KB-JD-OMTR134974-F3-DIR-P007-001",
+          "KB-JD-OMTR134974-F3-DIR-P007-002",
+          "KB-JD-OMTR134974-F3-DIR-P007-003",
+          "KB-JD-OMTR134974-F3-DIR-P007-004"
+        ]
+      },
+      "anchor_checks": {
+        "3": 53,
+        "4": 2,
+        "5": 7,
+        "6": 8,
+        "7": 4
+      }
+    },
+    "SRC-JD-OMTR146860-E6-SA": {
+      "manual": "OMTR146860",
+      "sha256": "326ded3952dcdafa5952c959ea58afb422a443f045b707a6615ff7ffd41d262d",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。",
+      "raster": {
+        "1": "6184cde84bb60a2722ca037ff9da39e81cf3e4c54558c2755ce16c1674a5d7fc",
+        "5": "1547b530e02f260b0ef19bcb542dc85b7df08a7fec5089e4b8e398fb4b025600",
+        "6": "0c54cc9cfbdc010cf24c2c539aa3e237d0718a386ee6a3860b3516013b4aa059",
+        "7": "1db3d6d606af2e83672455e6c078f4ed315a08c9cc60507f05dae7c9cc2ac651",
+        "8": "6c5489fac44dfbe84447bb48ce29c502c7f9016e324ed887632ae9f779feadad",
+        "9": "a60b2641cf2a64d431072c69fbd2c766415e27bf5a22101ce810dce184d2f04b",
+        "10": "a6a861f99b94d96bad56b29aabe6a7968d82040458a86da27db13a5802078aa4",
+        "11": "746c1d9372087ec43ccad4dbea8d2c266c630ecb0013018314d34f16e4ce79d0",
+        "12": "53a80b06253005d4d3105f0e81568e35722e600327e2ca246982fb1a4d4ec793"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR146860-E6-DIR-INFO-P001-001",
+          "KB-JD-OMTR146860-E6-DIR-INFO-P001-002",
+          "KB-JD-OMTR146860-E6-DIR-INFO-P001-003",
+          "KB-JD-OMTR146860-E6-DIR-INFO-P001-004",
+          "KB-JD-OMTR146860-E6-DIR-INFO-P001-005",
+          "KB-JD-OMTR146860-E6-DIR-INFO-P001-006"
+        ],
+        "5": [
+          "KB-JD-OMTR146860-E6-DIR-P005-001",
+          "KB-JD-OMTR146860-E6-DIR-P005-002",
+          "KB-JD-OMTR146860-E6-DIR-P005-003",
+          "KB-JD-OMTR146860-E6-DIR-P005-004",
+          "KB-JD-OMTR146860-E6-DIR-P005-005",
+          "KB-JD-OMTR146860-E6-DIR-P005-006",
+          "KB-JD-OMTR146860-E6-DIR-P005-007",
+          "KB-JD-OMTR146860-E6-DIR-P005-008",
+          "KB-JD-OMTR146860-E6-DIR-P005-009",
+          "KB-JD-OMTR146860-E6-DIR-P005-010",
+          "KB-JD-OMTR146860-E6-DIR-P005-011",
+          "KB-JD-OMTR146860-E6-DIR-P005-012",
+          "KB-JD-OMTR146860-E6-DIR-P005-013",
+          "KB-JD-OMTR146860-E6-DIR-P005-014",
+          "KB-JD-OMTR146860-E6-DIR-P005-015",
+          "KB-JD-OMTR146860-E6-DIR-P005-016",
+          "KB-JD-OMTR146860-E6-DIR-P005-017",
+          "KB-JD-OMTR146860-E6-DIR-P005-018",
+          "KB-JD-OMTR146860-E6-DIR-P005-019",
+          "KB-JD-OMTR146860-E6-DIR-P005-020",
+          "KB-JD-OMTR146860-E6-DIR-P005-021",
+          "KB-JD-OMTR146860-E6-DIR-P005-022",
+          "KB-JD-OMTR146860-E6-DIR-P005-023",
+          "KB-JD-OMTR146860-E6-DIR-P005-024",
+          "KB-JD-OMTR146860-E6-DIR-P005-025",
+          "KB-JD-OMTR146860-E6-DIR-P005-026",
+          "KB-JD-OMTR146860-E6-DIR-P005-027",
+          "KB-JD-OMTR146860-E6-DIR-P005-028",
+          "KB-JD-OMTR146860-E6-DIR-P005-029",
+          "KB-JD-OMTR146860-E6-DIR-P005-030",
+          "KB-JD-OMTR146860-E6-DIR-P005-031",
+          "KB-JD-OMTR146860-E6-DIR-P005-032",
+          "KB-JD-OMTR146860-E6-DIR-P005-033",
+          "KB-JD-OMTR146860-E6-DIR-P005-034",
+          "KB-JD-OMTR146860-E6-DIR-P005-035",
+          "KB-JD-OMTR146860-E6-DIR-P005-036",
+          "KB-JD-OMTR146860-E6-DIR-P005-037",
+          "KB-JD-OMTR146860-E6-DIR-P005-038",
+          "KB-JD-OMTR146860-E6-DIR-P005-039",
+          "KB-JD-OMTR146860-E6-DIR-P005-040",
+          "KB-JD-OMTR146860-E6-DIR-P005-041",
+          "KB-JD-OMTR146860-E6-DIR-P005-042",
+          "KB-JD-OMTR146860-E6-DIR-P005-043",
+          "KB-JD-OMTR146860-E6-DIR-P005-044",
+          "KB-JD-OMTR146860-E6-DIR-P005-045",
+          "KB-JD-OMTR146860-E6-DIR-P005-046",
+          "KB-JD-OMTR146860-E6-DIR-P005-047"
+        ],
+        "6": [
+          "KB-JD-OMTR146860-E6-DIR-P006-001",
+          "KB-JD-OMTR146860-E6-DIR-P006-002",
+          "KB-JD-OMTR146860-E6-DIR-P006-003",
+          "KB-JD-OMTR146860-E6-DIR-P006-004"
+        ],
+        "7": [
+          "KB-JD-OMTR146860-E6-DIR-P007-001",
+          "KB-JD-OMTR146860-E6-DIR-P007-002"
+        ],
+        "8": [
+          "KB-JD-OMTR146860-E6-DIR-P008-001",
+          "KB-JD-OMTR146860-E6-DIR-P008-002"
+        ],
+        "9": [
+          "KB-JD-OMTR146860-E6-DIR-P009-001",
+          "KB-JD-OMTR146860-E6-DIR-P009-002",
+          "KB-JD-OMTR146860-E6-DIR-P009-003",
+          "KB-JD-OMTR146860-E6-DIR-P009-004",
+          "KB-JD-OMTR146860-E6-DIR-P009-005",
+          "KB-JD-OMTR146860-E6-DIR-P009-006",
+          "KB-JD-OMTR146860-E6-DIR-P009-007",
+          "KB-JD-OMTR146860-E6-DIR-P009-008",
+          "KB-JD-OMTR146860-E6-DIR-P009-009",
+          "KB-JD-OMTR146860-E6-DIR-P009-010",
+          "KB-JD-OMTR146860-E6-DIR-P009-011"
+        ],
+        "10": [
+          "KB-JD-OMTR146860-E6-DIR-P010-001",
+          "KB-JD-OMTR146860-E6-DIR-P010-002",
+          "KB-JD-OMTR146860-E6-DIR-P010-003",
+          "KB-JD-OMTR146860-E6-DIR-P010-004",
+          "KB-JD-OMTR146860-E6-DIR-P010-005"
+        ],
+        "11": [
+          "KB-JD-OMTR146860-E6-DIR-P011-001",
+          "KB-JD-OMTR146860-E6-DIR-P011-002"
+        ],
+        "12": [
+          "KB-JD-OMTR146860-E6-DIR-P012-001",
+          "KB-JD-OMTR146860-E6-DIR-P012-002",
+          "KB-JD-OMTR146860-E6-DIR-P012-003"
+        ]
+      },
+      "anchor_checks": {
+        "5": 47,
+        "6": 4,
+        "7": 2,
+        "8": 2,
+        "9": 11,
+        "10": 5,
+        "11": 2,
+        "12": 3
+      }
+    },
+    "SRC-JD-OMTR148033-F5-EXPORT": {
+      "manual": "OMTR148033",
+      "sha256": "9ef2e324776707156fe4837688d1ca8b3e8afc38ebbb7d1d24b3cd5e30ab959a",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 5076E、5076EL、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR148033 F5。原印封面未提供序列起点。",
+      "raster": {
+        "1": "b7fc394f72b85d8753a76fed6cda8a14232e2e23496fbfae145acfa444a867d3",
+        "3": "d6a17f605600c251a3ba032d3d0cc6803768792ba7c7566803894f2d2810f25d",
+        "4": "e0689cb669af7016f3a15ae697c61a7e77545d3f9163a7f141575d0f8762db7e",
+        "5": "60c0b475d268711fce73924c60a8c2577c53e09fb606e884e600f2be078ddd42",
+        "6": "11b68dfe20fdc2291f1be51bf48f4193b2d31a12337ee9a9a6cb78abc1e13224",
+        "7": "2123278ed807905dffbc0390238cd1b987d9db60579d09832a2cc38ad4d3a635"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR148033-F5-DIR-INFO-P001-001",
+          "KB-JD-OMTR148033-F5-DIR-INFO-P001-002",
+          "KB-JD-OMTR148033-F5-DIR-INFO-P001-003",
+          "KB-JD-OMTR148033-F5-DIR-INFO-P001-004",
+          "KB-JD-OMTR148033-F5-DIR-INFO-P001-005"
+        ],
+        "5": [
+          "KB-JD-OMTR148033-F5-DIR-P005-004",
+          "KB-JD-OMTR148033-F5-DIR-P005-005",
+          "KB-JD-OMTR148033-F5-DIR-P005-006",
+          "KB-JD-OMTR148033-F5-DIR-P005-007",
+          "KB-JD-OMTR148033-F5-DIR-P005-008",
+          "KB-JD-OMTR148033-F5-DIR-P005-009",
+          "KB-JD-OMTR148033-F5-DIR-P005-010",
+          "KB-JD-OMTR148033-F5-DIR-P005-011"
+        ],
+        "6": [
+          "KB-JD-OMTR148033-F5-DIR-P006-001",
+          "KB-JD-OMTR148033-F5-DIR-P006-002",
+          "KB-JD-OMTR148033-F5-DIR-P006-003",
+          "KB-JD-OMTR148033-F5-DIR-P006-004",
+          "KB-JD-OMTR148033-F5-DIR-P006-005"
+        ],
+        "7": [
+          "KB-JD-OMTR148033-F5-DIR-P007-001",
+          "KB-JD-OMTR148033-F5-DIR-P007-002"
+        ]
+      },
+      "anchor_checks": {
+        "3": 53,
+        "4": 4,
+        "5": 11,
+        "6": 5,
+        "7": 2
+      }
+    },
+    "SRC-JD-OMTR150094-K5-EXPORT": {
+      "manual": "OMTR150094",
+      "sha256": "257cf7bca3ae58acf78caa50550fa9baed16ac339be19187517ef8bf257a63fe",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。",
+      "raster": {
+        "1": "178e396dadc4f07bd3e7cbaa0e5ce619ceb4b43791ed9a90fa25c43d4c0fa256",
+        "4": "5c6debd1b862f8a356f3329dc1ea333e3387869b5184843e76f66eab503993fb",
+        "5": "d86a508bca69c1d3d1c9bb677cabab81d237c3340d79901357779d02f6dcf565",
+        "6": "7edb7e75f45624249960eedd00761152ef9672d6620ab835d59b88661d46518f",
+        "7": "45181c0f8b3ac9a62a9d109fa695406a57f09592d3772be37c89b2d6973a0958",
+        "8": "b20373aee5ecad0aaba74de7f03209cf09035b1e5f1ce82fe59e016b335c921f"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-001",
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-002",
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-003",
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-004",
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-005",
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-006",
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-007",
+          "KB-JD-OMTR150094-K5-DIR-INFO-P001-008"
+        ],
+        "4": [
+          "KB-JD-OMTR150094-K5-DIR-P004-012",
+          "KB-JD-OMTR150094-K5-DIR-P004-013",
+          "KB-JD-OMTR150094-K5-DIR-P004-015",
+          "KB-JD-OMTR150094-K5-DIR-P004-018",
+          "KB-JD-OMTR150094-K5-DIR-P004-022",
+          "KB-JD-OMTR150094-K5-DIR-P004-024",
+          "KB-JD-OMTR150094-K5-DIR-P004-025",
+          "KB-JD-OMTR150094-K5-DIR-P004-026",
+          "KB-JD-OMTR150094-K5-DIR-P004-027",
+          "KB-JD-OMTR150094-K5-DIR-P004-028",
+          "KB-JD-OMTR150094-K5-DIR-P004-029",
+          "KB-JD-OMTR150094-K5-DIR-P004-031",
+          "KB-JD-OMTR150094-K5-DIR-P004-033",
+          "KB-JD-OMTR150094-K5-DIR-P004-034",
+          "KB-JD-OMTR150094-K5-DIR-P004-035",
+          "KB-JD-OMTR150094-K5-DIR-P004-036",
+          "KB-JD-OMTR150094-K5-DIR-P004-038",
+          "KB-JD-OMTR150094-K5-DIR-P004-039",
+          "KB-JD-OMTR150094-K5-DIR-P004-040",
+          "KB-JD-OMTR150094-K5-DIR-P004-042",
+          "KB-JD-OMTR150094-K5-DIR-P004-043",
+          "KB-JD-OMTR150094-K5-DIR-P004-044",
+          "KB-JD-OMTR150094-K5-DIR-P004-045",
+          "KB-JD-OMTR150094-K5-DIR-P004-046",
+          "KB-JD-OMTR150094-K5-DIR-P004-047"
+        ],
+        "5": [
+          "KB-JD-OMTR150094-K5-DIR-P005-002",
+          "KB-JD-OMTR150094-K5-DIR-P005-003",
+          "KB-JD-OMTR150094-K5-DIR-P005-004"
+        ],
+        "6": [
+          "KB-JD-OMTR150094-K5-DIR-P006-001",
+          "KB-JD-OMTR150094-K5-DIR-P006-002",
+          "KB-JD-OMTR150094-K5-DIR-P006-003",
+          "KB-JD-OMTR150094-K5-DIR-P006-004",
+          "KB-JD-OMTR150094-K5-DIR-P006-005",
+          "KB-JD-OMTR150094-K5-DIR-P006-006",
+          "KB-JD-OMTR150094-K5-DIR-P006-007",
+          "KB-JD-OMTR150094-K5-DIR-P006-008"
+        ],
+        "7": [
+          "KB-JD-OMTR150094-K5-DIR-P007-001",
+          "KB-JD-OMTR150094-K5-DIR-P007-002",
+          "KB-JD-OMTR150094-K5-DIR-P007-003",
+          "KB-JD-OMTR150094-K5-DIR-P007-004",
+          "KB-JD-OMTR150094-K5-DIR-P007-005",
+          "KB-JD-OMTR150094-K5-DIR-P007-006",
+          "KB-JD-OMTR150094-K5-DIR-P007-007"
+        ],
+        "8": [
+          "KB-JD-OMTR150094-K5-DIR-P008-001",
+          "KB-JD-OMTR150094-K5-DIR-P008-002",
+          "KB-JD-OMTR150094-K5-DIR-P008-003",
+          "KB-JD-OMTR150094-K5-DIR-P008-004",
+          "KB-JD-OMTR150094-K5-DIR-P008-005"
+        ]
+      },
+      "anchor_checks": {
+        "4": 53,
+        "5": 4,
+        "6": 8,
+        "7": 7,
+        "8": 5
+      }
+    },
+    "SRC-JD-OMTR153505-K5-EXPORT": {
+      "manual": "OMTR153505",
+      "sha256": "4e42f79219b717d66a48d6cb28e7253fd668da0ca575cac90e0a4923963da947",
+      "cover_existing": false,
+      "scope": "限约翰迪尔 5076E、5076EL、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR153505 K5。原印封面未提供序列起点。",
+      "raster": {
+        "1": "af199bf862ab00caac36fe2ce1b457b03abf1a31e1b6558d7a287501636d8695",
+        "3": "d6a17f605600c251a3ba032d3d0cc6803768792ba7c7566803894f2d2810f25d",
+        "4": "e0689cb669af7016f3a15ae697c61a7e77545d3f9163a7f141575d0f8762db7e",
+        "5": "7dc61401b636c49be70e82181193d9ee4848f2232809c6b0f81403eb9ed0dda4",
+        "6": "fced5745a7b873aa0ba67b811b2885c9d3c8f3875366a0926541b4e0f6c74d65",
+        "7": "37f14b94c5866dfe48ef8c568bdbb1c856a07dd97389523afac77664b8d20ff3"
+      },
+      "page_entry_ids": {
+        "1": [
+          "KB-JD-OMTR153505-K5-DIR-INFO-P001-001",
+          "KB-JD-OMTR153505-K5-DIR-INFO-P001-002",
+          "KB-JD-OMTR153505-K5-DIR-INFO-P001-003",
+          "KB-JD-OMTR153505-K5-DIR-INFO-P001-004",
+          "KB-JD-OMTR153505-K5-DIR-INFO-P001-005"
+        ],
+        "6": [
+          "KB-JD-OMTR153505-K5-DIR-P006-001",
+          "KB-JD-OMTR153505-K5-DIR-P006-002",
+          "KB-JD-OMTR153505-K5-DIR-P006-003",
+          "KB-JD-OMTR153505-K5-DIR-P006-004",
+          "KB-JD-OMTR153505-K5-DIR-P006-005"
+        ],
+        "7": [
+          "KB-JD-OMTR153505-K5-DIR-P007-001",
+          "KB-JD-OMTR153505-K5-DIR-P007-002"
+        ]
+      },
+      "anchor_checks": {
+        "3": 53,
+        "4": 4,
+        "5": 10,
+        "6": 5,
+        "7": 2
+      }
+    }
+  },
+  "shared_references": [
+    {
+      "entry_id": "KB-JD-OMSU57587-H9-DIR-P003-003",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU57587-H9-DIR-P003-001",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-003",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-004",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-005",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-006",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-007",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-008",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-009",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-010",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-011",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-012",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-013",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-014",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-015",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-016",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-017",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-018",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-019",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-020",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-021",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-022",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-023",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-024",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-025",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-026",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-027",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-028",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-029",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-030",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-031",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-032",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-033",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-034",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-035",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-036",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-037",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-038",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-039",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-040",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-041",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-042",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-043",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-044",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-045",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-046",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-047",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-048",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-049",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-050",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-051",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-052",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-053",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-001",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-002",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-003",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-004",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-001",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-002",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-003",
+      "source_id": "SRC-JD-OMTR148033-F5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-001",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-002",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-003",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-004",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-005",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-006",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-007",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-008",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-010",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-009",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-011",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-013",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-014",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-015",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-017",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-018",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-019",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-021",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-027",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-029",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-034",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-038",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-045",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-046",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-047",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-048",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-049",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P004-050",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR145064-L5-DIR-P005-001",
+      "source_id": "SRC-JD-OMTR150094-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU57587-H9-DIR-P003-003",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU57587-H9-DIR-P003-001",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-003",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-004",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-005",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-006",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-007",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-008",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-009",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-010",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-011",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-012",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-013",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-014",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-015",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-016",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-017",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-018",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-019",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-020",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-021",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-022",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-023",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-024",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-025",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-026",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-027",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-028",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-029",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-030",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-031",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-032",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-033",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-034",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-035",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-036",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-037",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-038",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-039",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-040",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-041",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-042",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-043",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-044",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-045",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-046",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-047",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-048",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-049",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-050",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-051",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-052",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P003-053",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 3,
+      "locator": "PDF物理第3页，印刷第I页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-001",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-002",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-003",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P004-004",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 4,
+      "locator": "PDF物理第4页，印刷第II页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-001",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-002",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-003",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR148033-F5-DIR-P005-004",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR148033-F5-DIR-P005-005",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR148033-F5-DIR-P005-006",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMTR148033-F5-DIR-P005-007",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-008",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-009",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    },
+    {
+      "entry_id": "KB-JD-OMSU62429-F0-DIR-P005-010",
+      "source_id": "SRC-JD-OMTR153505-K5-EXPORT",
+      "page": 5,
+      "locator": "PDF物理第5页，印刷第III页"
+    }
+  ],
+  "resulting_formal": 70087,
+  "scope_checks": [
+    {
+      "entries": 652,
+      "tests": 1024,
+      "marketCases": 650,
+      "serialCases": 0,
+      "negativeRuntimeScopes": 54,
+      "counts": {
+        "natural": 1019,
+        "exact": 1024,
+        "wrongBook": 1024,
+        "wrongModel": 1024,
+        "wrongEdition": 1024,
+        "wrongMarket": 650,
+        "tooEarlySerial": 0
+      },
+      "failures": 5
+    },
+    {
+      "entries": 652,
+      "tests": 1024,
+      "marketCases": 650,
+      "serialCases": 0,
+      "negativeRuntimeScopes": 53,
+      "counts": {
+        "natural": 1017,
+        "exact": 1024,
+        "wrongBook": 1024,
+        "wrongModel": 1024,
+        "wrongEdition": 1024,
+        "wrongMarket": 650,
+        "tooEarlySerial": 0
+      },
+      "failures": 7
+    },
+    {
+      "entries": 652,
+      "tests": 1024,
+      "marketCases": 650,
+      "serialCases": 0,
+      "negativeRuntimeScopes": 53,
+      "counts": {
+        "natural": 1020,
+        "exact": 1024,
+        "wrongBook": 1024,
+        "wrongModel": 1024,
+        "wrongEdition": 1024,
+        "wrongMarket": 650,
+        "tooEarlySerial": 0
+      },
+      "failures": 4
+    }
+  ],
+  "serial_question_rechecks": {
+    "entries": 8,
+    "tests": 20,
+    "marketCases": 18,
+    "serialCases": 0,
+    "negativeRuntimeScopes": 20,
+    "counts": {
+      "natural": 20,
+      "exact": 20,
+      "wrongBook": 20,
+      "wrongModel": 20,
+      "wrongEdition": 20,
+      "wrongMarket": 18,
+      "tooEarlySerial": 0
+    },
+    "failures": 0
+  },
+  "agent_answers": [
+    {
+      "manual": "OMSU65846",
+      "matched": true,
+      "question": "整机外观图在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。",
+      "source": "限约翰迪尔 5082E、5090E、5090EL、5090EH 的 阿根廷版操作手册 OMSU65846 B2。原印封面未提供序列起点。 限约翰迪尔 5082E、5090E、5090EL、5090EH 的 阿根廷版操作手册 OMSU65846 B2。原印封面未提供序列起点。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMSU65846 B2 PDF物理第3页，印刷第i页，原厂目录 Product View。 KB-JD-OMSU65846-B2-DIR-P003-001"
+    },
+    {
+      "manual": "OMSU65868",
+      "matched": true,
+      "question": "整机外观图在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。",
+      "source": "限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 限约翰迪尔 6100E、6110E、6115E、6125E、6130E 的 阿根廷版操作手册 OMSU65868 C2。封面序列范围 6100E、6110E、6115E、6125E、6130E从 0000001 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 6100E, 6110E, 6115E, 6125E, 6130E Operator’s Manual, OMSU65868 C2 PDF物理第3页，印刷第i页，原厂目录 Product View。 KB-JD-OMSU65868-C2-DIR-P003-001"
+    },
+    {
+      "manual": "OMTR134964",
+      "matched": true,
+      "question": "整机外观图在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。",
+      "source": "限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 限约翰迪尔 6105E、6120E、6125E、6140E、6105EH、6120EH 的 墨西哥及出口版操作手册 OMTR134964 F3。封面序列范围 6105E、6105EH从 300000 起；6120E、6120EH从 260000 起；6125E从 002000 起；6140E从 000001 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 6105E, 6120E, 6125E, 6140E, 6105EH, 6120EH Operator’s Manual, OMTR134964 F3 PDF物理第3页，印刷第i页，原厂目录 Product View。 KB-JD-OMTR134964-F3-DIR-P003-001"
+    },
+    {
+      "manual": "OMTR134974",
+      "matched": true,
+      "question": "整机外观图在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。",
+      "source": "限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 限约翰迪尔 6105E、6120E 的 阿根廷版操作手册 OMTR134974 F3。原印封面未提供序列起点。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 6105E, 6120E Operator’s Manual, OMTR134974 F3 PDF物理第3页，印刷第i页，原厂目录 Product View。 KB-JD-OMTR134974-F3-DIR-P003-001"
+    },
+    {
+      "manual": "OMTR146860",
+      "matched": true,
+      "question": "识别安全信息在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Recognize Safety Information」（识别安全信息）指向印刷第05-1页（PDF物理第14页）。目录章节 Safety。",
+      "source": "限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 限约翰迪尔 8250R、8270R、8295R、8320R、8345R、8370R、8400R 的 南美洲版操作手册 OMTR146860 E6。封面序列范围 8250R、8270R、8295R、8320R、8345R、8370R、8400R从 100000 起。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 8250R, 8270R, 8295R, 8320R, 8345R, 8370R, 8400R Operator’s Manual, OMTR146860 E6 PDF物理第5页，印刷第i页，原厂目录 Recognize Safety Information。 KB-JD-OMTR146860-E6-DIR-P005-001"
+    },
+    {
+      "manual": "OMTR148033",
+      "matched": true,
+      "question": "整机外观图在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。",
+      "source": "限约翰迪尔 5076E、5076EL、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR148033 F5。原印封面未提供序列起点。 限约翰迪尔 5076E、5076EL、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR148033 F5。原印封面未提供序列起点。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 5076E, 5076EL, 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMTR148033 F5 PDF物理第3页，印刷第I页 KB-JD-OMSU57587-H9-DIR-P003-003"
+    },
+    {
+      "manual": "OMTR150094",
+      "matched": true,
+      "question": "整机外观图在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第9页）。目录章节 General Information。",
+      "source": "限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 限约翰迪尔 5090EN、5105EN 的 英文出口版操作手册 OMTR150094 K5。封面序列范围 5090EN从 087000 起；5105EN从 000002 起。原印范围为驾驶室版。封面原文标注 FT4。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 5090EN, 5105EN Operator’s Manual, OMTR150094 K5 PDF物理第4页，印刷第I页 KB-JD-OMTR145064-L5-DIR-P004-001"
+    },
+    {
+      "manual": "OMTR153505",
+      "matched": true,
+      "question": "整机外观图在原厂目录哪一页？",
+      "answer": "这本手册的图表记载，原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。",
+      "source": "限约翰迪尔 5076E、5076EL、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR153505 K5。原印封面未提供序列起点。 限约翰迪尔 5076E、5076EL、5082E、5090E、5090EL、5090EH 的 英文出口版操作手册 OMTR153505 K5。原印封面未提供序列起点。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。 John Deere 5076E, 5076EL, 5082E, 5090E, 5090EL, 5090EH Operator’s Manual, OMTR153505 K5 PDF物理第3页，印刷第I页 KB-JD-OMSU57587-H9-DIR-P003-003"
+    }
+  ],
+  "cover_proof": {
+    "OMTR134974": {
+      "verified_document_issue": "F3",
+      "cover_exact_models": [
+        "6105E",
+        "6120E"
+      ],
+      "cover_market_label": "Argentina",
+      "cover_emission_label": "Tier 0",
+      "cover_serial_lower_by_model": {},
+      "cover_render_sha256": "bfd60f47d2a248c8f59dbf8b95a300af1d830b2400b305311fc4155c78b26967"
+    },
+    "OMSU65868": {
+      "verified_document_issue": "C2",
+      "cover_exact_models": [
+        "6100E",
+        "6110E",
+        "6115E",
+        "6125E",
+        "6130E"
+      ],
+      "cover_market_label": "Argentina",
+      "cover_emission_label": "Tier 0–Tier III",
+      "cover_serial_lower_by_model": {
+        "6100E": "0000001",
+        "6110E": "0000001",
+        "6115E": "0000001",
+        "6125E": "0000001",
+        "6130E": "0000001"
+      },
+      "cover_render_sha256": "8c6bde2ef52d132b5efaf5e112ddbe595de18de3db681eb23f12ac12470c7f6c"
+    },
+    "OMSU65846": {
+      "verified_document_issue": "B2",
+      "cover_exact_models": [
+        "5082E",
+        "5090E",
+        "5090EL",
+        "5090EH"
+      ],
+      "cover_market_label": "Argentina",
+      "cover_emission_label": null,
+      "cover_serial_lower_by_model": {},
+      "cover_render_sha256": "75ed2f0cf86661fa8ca85d642b69bc7c39e87101a89cf50ee9787e8b3de26199"
+    },
+    "OMTR134964": {
+      "verified_document_issue": "F3",
+      "cover_exact_models": [
+        "6105E",
+        "6120E",
+        "6125E",
+        "6140E",
+        "6105EH",
+        "6120EH"
+      ],
+      "cover_market_label": "Mexico and Export",
+      "cover_emission_label": "Tier 0",
+      "cover_serial_lower_by_model": {
+        "6105E": "300000",
+        "6105EH": "300000",
+        "6120E": "260000",
+        "6120EH": "260000",
+        "6125E": "002000",
+        "6140E": "000001"
+      },
+      "cover_render_sha256": "f60fbe23caa595f2469a25864221345706045cf7400b58bb4e8f776d2f6f3f99"
+    },
+    "OMTR153505": {
+      "verified_document_issue": "K5",
+      "cover_exact_models": [
+        "5076E",
+        "5076EL",
+        "5082E",
+        "5090E",
+        "5090EL",
+        "5090EH"
+      ],
+      "cover_market_label": "Export Edition",
+      "cover_emission_label": null,
+      "cover_serial_lower_by_model": {},
+      "cover_render_sha256": "084a9dcb4c242002113fe8b5cf1003b2949c7c648bc558ae735fd7875df42054"
+    },
+    "OMTR148033": {
+      "verified_document_issue": "F5",
+      "cover_exact_models": [
+        "5076E",
+        "5076EL",
+        "5082E",
+        "5090E",
+        "5090EL",
+        "5090EH"
+      ],
+      "cover_market_label": "Export Edition",
+      "cover_emission_label": null,
+      "cover_serial_lower_by_model": {},
+      "cover_render_sha256": "54c37aaae70e4fb8d2ef9f95eeeb29acf89921736f2fab9644e4d047ab7b56d9"
+    },
+    "OMTR146860": {
+      "verified_document_issue": "E6",
+      "cover_exact_models": [
+        "8250R",
+        "8270R",
+        "8295R",
+        "8320R",
+        "8345R",
+        "8370R",
+        "8400R"
+      ],
+      "cover_market_label": "South American Edition",
+      "cover_emission_label": null,
+      "cover_serial_lower_by_model": {
+        "8250R": "100000",
+        "8270R": "100000",
+        "8295R": "100000",
+        "8320R": "100000",
+        "8345R": "100000",
+        "8370R": "100000",
+        "8400R": "100000"
+      },
+      "cover_render_sha256": "484eb7d0bd88e619b2251370cc982bf9b72361c22df27a8fb0b1c8d15ec316f1"
+    },
+    "OMTR150094": {
+      "verified_document_issue": "K5",
+      "cover_exact_models": [
+        "5090EN",
+        "5105EN"
+      ],
+      "cover_market_label": "Export Edition",
+      "cover_emission_label": "FT4",
+      "cover_serial_lower_by_model": {
+        "5090EN": "087000",
+        "5105EN": "000002"
+      },
+      "cover_render_sha256": "b76263bde474db455d519933c63515c30fd99ae5a9d96236a6428b27f6770161"
+    }
+  },
+  "reviewed_catalog_anchors": 599,
+  "review_status": "按2026-12-07授权自动复核通过"
+}

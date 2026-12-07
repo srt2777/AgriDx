@@ -168,7 +168,7 @@ def check_conditions(record):
 def check_evidence_market(record, source):
     if 'required_market' in record:
         market = record['required_market']
-        require(market in ('AU', 'EU', 'JP', 'NA', 'US') and check_models(record.get('models')) and
+        require(market in ('AU', 'EU', 'JP', 'NA', 'US', 'AR', 'MX', 'SA') and check_models(record.get('models')) and
                 record.get('required_manual_number') and source.get('required_market', market) == market,
                 'scope.condition', '条目市场限定须注明精确机型、手册编号并符合来源范围', 'required_market')
 
@@ -479,6 +479,9 @@ class ArchiveAudit:
                 pattern = patterns.get(market) if isinstance(market, str) else None
                 if market == 'AU':
                     identifiable = '澳大利亚版' in source['version']
+                elif market in ('AR', 'MX', 'SA'):
+                    label = {'AR': '阿根廷版', 'MX': '墨西哥及出口版', 'SA': '南美洲版'}[market]
+                    identifiable = label in source['version'] and any(re.fullmatch(r'OM[A-Z]+[0-9]+', n) for n in manual_numbers(source))
                 elif market == 'NA':
                     identifiable = (re.search(r'北美(?:出口)?版', source['version']) and
                                     any(re.fullmatch(r'OM[A-Z]+[0-9]+', n) for n in manual_numbers(source)))

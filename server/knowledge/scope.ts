@@ -644,6 +644,12 @@ export function queryWithoutIdentity(query: string): string {
   return text.replace(/欧豹|系列|平台|国三|国四/g, ' ');
 }
 
+const regionalManualLabels = {
+  AR: /阿根廷(?:版|市场|规格)|\bArgentin(?:a|ian)\s+(?:edition|market)\b/i,
+  MX: /墨西哥(?:及出口)?(?:版|市场|规格)|\bMexic(?:o|an)\s+(?:and export|edition|market)\b/i,
+  SA: /南美(?:洲)?(?:版|市场|规格)|\bSouth American\s+(?:edition|market)\b/i,
+};
+
 export interface ResolvedScope {
   trial?: TrialScope;
   brand?: string;
@@ -677,6 +683,7 @@ export interface ResolvedScope {
   manualIssues?: string[];
   matchedOnboardManual?: boolean;
   otherMarketEdition?: boolean;
+  regionalManualMarket?: keyof typeof regionalManualLabels | 'conflict';
   nonEnglishManual?: boolean;
   ambiguous: boolean;
   identityConflict: boolean;
@@ -802,6 +809,7 @@ const manualRevisionToken = '(?:[A-Z]\\d{1,2}|(?:0?[1-9]|[12][0-9]|3[01])(?:JAN|
 export function resolveScope(query: string, context: RetrievalContext): ResolvedScope {
   const { identity: queryIdentity, trial } = trialScopeForQuery(query);
   const documentQuery = withoutReferences(query, true);
+  const manualNumbers = publicationIdsIn(documentQuery);
   // The full LR nameplate includes its slash suffix. Keep variants distinct.
   const namedEngines = queryIdentity.match(/\bLR[A-Z0-9-]*\d[A-Z0-9-]*\/\d+\b/gi) ?? [];
   const engineModels = [context.engineModel, ...namedEngines, ...readInstalledEngines(queryIdentity).names].map(value => value?.trim().toUpperCase()).filter((value): value is string => Boolean(value));
@@ -944,6 +952,12 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
     /(?:中国|国内|欧洲|欧盟|日本|澳洲|澳大利亚|新西兰|俄罗斯)(?:版|市场|交付)|国行|日版|欧版|澳版|\b(?:Chinese|European|Japanese|Australian|New Zealand|Russian)\s+(?:edition|market|export)\b/i.test(queryIdentity) ||
     /(?:并非|不是|非|不属于|无法确认|不确定|未(?:确认|核对)|没(?:有)?(?:确认|核对)|可能|假设)\s*(?:(?:是否是|是不是|是否|是)\s*)?(?:(?:北美(?:出口)?|美国|加拿大)(?:版|市场|规格)|美版)|\b(?:not|possibly)\s+(?:an?\s+)?(?:North American|US|American|Canadian)\s+(?:edition|market|export)\b/i.test(queryIdentity);
   const northAmericanEdition = equipmentMentioned(queryIdentity, northAmericanMarket);
+  const regionalCandidates = (Object.keys(regionalManualLabels) as (keyof typeof regionalManualLabels)[])
+    .filter(market => regionalManualLabels[market].test(queryIdentity));
+  const regionalMarketWithoutConfirmation = /(?:并非|不是|未确认|没确认|尚未核对|不确定|可能|假设)\s*(?:是否是|是否|是不是|是)?\s*(?:阿根廷|墨西哥|南美)|\b(?:not|possibly|unsure about)\s+(?:(?:an?|the)\s+)?(?:Argentin|Mexic|South American)/i;
+  const namedDifferentRegion = /(?:北美|美国|欧洲|欧盟|加拿大|日本|澳大利亚|澳洲|新西兰|俄罗斯|中国|国内)(?:版|市场|交付|规格)|国行|欧版|日版|澳版|\b(?:North American|US|European|Canadian|Japanese|Australian|New Zealand|Russian|Chinese)\s+(?:edition|market)\b/i;
+  const regionalManualMarket = regionalCandidates.length > 1 || regionalMarketWithoutConfirmation.test(queryIdentity) ||
+    namedDifferentRegion.test(queryIdentity) || nonEnglishManual ? 'conflict' : regionalCandidates[0];
   const airConditioning = equipmentMentioned(configurationText, /空调(?:系统)?|\bair[ -]condition(?:er|ing)\b/i);
   const airBrakeMention = /气刹|气制动|气压制动|断气刹|制动气压|刹车气压|制动储气筒|\bair brakes?\b/i.test(configurationText);
   // No pressure is a symptom on an equipped machine. Explicit absence of the hardware excludes the table.
@@ -1119,7 +1133,7 @@ export function resolveScope(query: string, context: RetrievalContext): Resolved
       !/只(?:配|装|有|带)(?:置|备)?后(?:部|置)?悬挂|没有前(?:部|置)?悬挂/i.test(configurationText)],
   ];
   const serviceOptions = optionSignals.filter(([, present]) => present).map(([option]) => option);
-  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(publicationIdsIn(documentQuery).length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, manualNumbers: publicationIdsIn(documentQuery), ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
+  return { ...(trial && { trial }), brand, models, emissions, configurations, cabExcluded, driveConfigurations, excludedPowershiftEditions: [...excludedPowershiftEditions], engineModels, engineSerial: readEngineSerial(documentQuery), engineBrand, engineFuels, frontLoader, frontPto, frontAxleSuspension, airConditioning, frontHitch, categoryThreeDrawbar, airBrakes, serviceOptions, machineSerial: explicitMachineSerial(manualNumbers.length ? documentQuery : queryIdentity), europeanEdition, otherMarketEdition, nonEnglishManual, japaneseEdition, incompatibleJapaneseMarket, australianEdition, unitedStatesEdition, northAmericanEdition, incompatibleNorthAmericanMarket, manualIssues, matchedOnboardManual, ...(regionalManualMarket && manualNumbers.length && { regionalManualMarket }), manualNumbers, ambiguous, identityConflict, tractorArchive, electric, genericKnowledge: tractorArchive && !identityConflict && !electric && !brand && models.length === 0 && emissions.length === 0 && !ambiguous,
     openArchive: tractorArchive && !identityConflict && !electric && !ambiguous && !brand && models.every((model) => model === '国三' || model === '国四') };
 }
 
@@ -1131,6 +1145,10 @@ export function archiveApplicability(chunk: KnowledgeChunk, scope: ResolvedScope
   if (chunk.requiredManualIssue && (!scope.manualIssues?.length || scope.manualIssues.some(issue => issue !== chunk.requiredManualIssue))) return undefined;
   if (chunk.requiredEngineBrand && chunk.requiredEngineBrand !== scope.engineBrand) return undefined;
   if (chunk.requiredEngineFuel && scope.engineFuels?.length && !scope.engineFuels.includes(chunk.requiredEngineFuel)) return undefined;
+  const market = chunk.requiredMarket;
+  if ((market === 'AR' || market === 'MX' || market === 'SA') &&
+      (!chunk.requiredManualNumber || !scope.manualNumbers?.includes(chunk.requiredManualNumber) ||
+        scope.regionalManualMarket && scope.regionalManualMarket !== market)) return undefined;
   if (chunk.requiredMarket === 'EU' && (scope.otherMarketEdition || !scope.europeanEdition && !(scope.matchedOnboardManual && scope.manualNumbers?.some(id => manualNumbersIn(chunk.version ?? '').includes(id))))) return undefined;
   if (chunk.requiredMarket === 'AU' && !scope.australianEdition) return undefined;
   if (chunk.requiredMarket === 'US' && !scope.unitedStatesEdition) return undefined;
