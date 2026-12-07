@@ -449,6 +449,8 @@ class ArchiveAudit:
             if 'required_market' in source:
                 patterns = {'EU': r'OM[A-Z]+\d+', 'JP': r'3J\d{3}-\d{4}-\d'}
                 market = source['required_market']
+                if market == 'JP' and source['brand'] == '约翰迪尔' and '日本出口版' in source['version']:
+                    patterns['JP'] = r'OM[A-Z]+\d+'
                 pattern = patterns.get(market) if isinstance(market, str) else None
                 if market == 'AU':
                     identifiable = '澳大利亚版' in source['version']

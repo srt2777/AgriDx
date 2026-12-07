@@ -48,6 +48,8 @@
 - 图表查值：识别安全信息、Recognize Safety Information＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Recognize Safety Information」（识别安全信息）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Recognize Safety Information。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Recognize Safety Information。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜识别安全信息、Recognize Safety Information＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Recognize Safety Information」（识别安全信息）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-002｜OMER525732 F1 目录：安全信号词含义
 
@@ -55,6 +57,8 @@
 - 图表查值：安全信号词含义、Understand Signal Words＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Understand Signal Words」（安全信号词含义）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Understand Signal Words。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Understand Signal Words。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜安全信号词含义、Understand Signal Words＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Understand Signal Words」（安全信号词含义）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-003｜OMER525732 F1 目录：遵循安全说明
 
@@ -62,6 +66,8 @@
 - 图表查值：遵循安全说明、Follow Safety Instructions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Follow Safety Instructions」（遵循安全说明）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Follow Safety Instructions。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Follow Safety Instructions。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜遵循安全说明、Follow Safety Instructions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Follow Safety Instructions」（遵循安全说明）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-004｜OMER525732 F1 目录：应急准备
 
@@ -69,6 +75,8 @@
 - 图表查值：应急准备、Prepare for Emergencies＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prepare for Emergencies」（应急准备）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Prepare for Emergencies。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Prepare for Emergencies。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜应急准备、Prepare for Emergencies＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prepare for Emergencies」（应急准备）指向印刷第05-1页（PDF物理第11页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-005｜OMER525732 F1 目录：穿戴防护服
 
@@ -76,6 +84,8 @@
 - 图表查值：穿戴防护服、Wear Protective Clothing＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Wear Protective Clothing」（穿戴防护服）指向印刷第05-2页（PDF物理第12页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Wear Protective Clothing。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Wear Protective Clothing。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜穿戴防护服、Wear Protective Clothing＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Wear Protective Clothing」（穿戴防护服）指向印刷第05-2页（PDF物理第12页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-006｜OMER525732 F1 目录：防护噪声
 
@@ -83,6 +93,8 @@
 - 图表查值：防护噪声、Protect Against Noise＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Protect Against Noise」（防护噪声）指向印刷第05-2页（PDF物理第12页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Protect Against Noise。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Protect Against Noise。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜防护噪声、Protect Against Noise＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Protect Against Noise」（防护噪声）指向印刷第05-2页（PDF物理第12页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-007｜OMER525732 F1 目录：燃油安全与防火
 
@@ -90,6 +102,8 @@
 - 图表查值：燃油安全与防火、Handle Fuel Safely—Avoid Fires＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Handle Fuel Safely—Avoid Fires」（燃油安全与防火）指向印刷第05-2页（PDF物理第12页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Handle Fuel Safely—Avoid Fires。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Handle Fuel Safely—Avoid Fires。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜燃油安全与防火、Handle Fuel Safely—Avoid Fires＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Handle Fuel Safely—Avoid Fires」（燃油安全与防火）指向印刷第05-2页（PDF物理第12页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-008｜OMER525732 F1 目录：火灾预防
 
@@ -104,6 +118,8 @@
 - 图表查值：发生火灾时的处理、In Case of Fire＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「In Case of Fire」（发生火灾时的处理）指向印刷第05-3页（PDF物理第13页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 In Case of Fire。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 In Case of Fire。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜发生火灾时的处理、In Case of Fire＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「In Case of Fire」（发生火灾时的处理）指向印刷第05-3页（PDF物理第13页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-010｜OMER525732 F1 目录：折叠式防翻架和安全带
 
@@ -111,6 +127,8 @@
 - 图表查值：折叠式防翻架和安全带、Use Foldable ROPS and Seat Belt Properly＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Foldable ROPS and Seat Belt Properly」（折叠式防翻架和安全带）指向印刷第05-4页（PDF物理第14页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Use Foldable ROPS and Seat Belt Properly。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Use Foldable ROPS and Seat Belt Properly。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜折叠式防翻架和安全带、Use Foldable ROPS and Seat Belt Properly＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Foldable ROPS and Seat Belt Properly」（折叠式防翻架和安全带）指向印刷第05-4页（PDF物理第14页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-011｜OMER525732 F1 目录：远离旋转传动轴
 
@@ -125,6 +143,8 @@
 - 图表查值：踏板和扶手的正确使用、Use Steps and Handholds Correctly＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Steps and Handholds Correctly」（踏板和扶手的正确使用）指向印刷第05-5页（PDF物理第15页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Use Steps and Handholds Correctly。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Use Steps and Handholds Correctly。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜踏板和扶手的正确使用、Use Steps and Handholds Correctly＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Use Steps and Handholds Correctly」（踏板和扶手的正确使用）指向印刷第05-5页（PDF物理第15页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-013｜OMER525732 F1 目录：正确使用安全带
 
@@ -139,6 +159,8 @@
 - 图表查值：拖拉机安全操作、Operating the Tractor Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operating the Tractor Safely」（拖拉机安全操作）指向印刷第05-6页（PDF物理第16页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Operating the Tractor Safely。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Operating the Tractor Safely。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜拖拉机安全操作、Operating the Tractor Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Operating the Tractor Safely」（拖拉机安全操作）指向印刷第05-6页（PDF物理第16页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-015｜OMER525732 F1 目录：预防倒车碾压
 
@@ -146,6 +168,8 @@
 - 图表查值：预防倒车碾压、Avoid Backover Accidents＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Backover Accidents」（预防倒车碾压）指向印刷第05-7页（PDF物理第17页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Avoid Backover Accidents。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Avoid Backover Accidents。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜预防倒车碾压、Avoid Backover Accidents＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Backover Accidents」（预防倒车碾压）指向印刷第05-7页（PDF物理第17页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-016｜OMER525732 F1 目录：林业作业的适用限制
 
@@ -153,6 +177,8 @@
 - 图表查值：林业作业的适用限制、Limited Use in Forestry Operation＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Limited Use in Forestry Operation」（林业作业的适用限制）指向印刷第05-7页（PDF物理第17页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Limited Use in Forestry Operation。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Limited Use in Forestry Operation。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜林业作业的适用限制、Limited Use in Forestry Operation＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Limited Use in Forestry Operation」（林业作业的适用限制）指向印刷第05-7页（PDF物理第17页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-017｜OMER525732 F1 目录：装载机拖拉机的安全操作
 
@@ -167,6 +193,8 @@
 - 图表查值：禁止无关人员搭乘、Keep Riders Off Machine＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Keep Riders Off Machine」（禁止无关人员搭乘）指向印刷第05-8页（PDF物理第18页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Keep Riders Off Machine。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Keep Riders Off Machine。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜禁止无关人员搭乘、Keep Riders Off Machine＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Keep Riders Off Machine」（禁止无关人员搭乘）指向印刷第05-8页（PDF物理第18页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-019｜OMER525732 F1 目录：安全灯与安全装置
 
@@ -209,6 +237,8 @@
 - 图表查值：远离带压管路的加热作业、Avoid Heating Near Pressurized Fluid Lines＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Heating Near Pressurized Fluid Lines」（远离带压管路的加热作业）指向印刷第05-12页（PDF物理第22页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Avoid Heating Near Pressurized Fluid Lines。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Avoid Heating Near Pressurized Fluid Lines。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜远离带压管路的加热作业、Avoid Heating Near Pressurized Fluid Lines＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid Heating Near Pressurized Fluid Lines」（远离带压管路的加热作业）指向印刷第05-12页（PDF物理第22页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-025｜OMER525732 F1 目录：焊接或加热前的涂层处理
 
@@ -223,6 +253,8 @@
 - 图表查值：维护作业安全、Practice Safe Maintenance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Practice Safe Maintenance」（维护作业安全）指向印刷第05-13页（PDF物理第23页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Practice Safe Maintenance。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Practice Safe Maintenance。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜维护作业安全、Practice Safe Maintenance＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Practice Safe Maintenance」（维护作业安全）指向印刷第05-13页（PDF物理第23页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-027｜OMER525732 F1 目录：防范热排气
 
@@ -258,6 +290,8 @@
 - 图表查值：防止机器失控滑行、Prevent Machine Runaway＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prevent Machine Runaway」（防止机器失控滑行）指向印刷第05-15页（PDF物理第25页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Prevent Machine Runaway。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Prevent Machine Runaway。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜防止机器失控滑行、Prevent Machine Runaway＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Prevent Machine Runaway」（防止机器失控滑行）指向印刷第05-15页（PDF物理第25页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-032｜OMER525732 F1 目录：安全停车
 
@@ -286,6 +320,8 @@
 - 图表查值：蓄能器系统维护安全、Service Accumulator Systems Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Accumulator Systems Safely」（蓄能器系统维护安全）指向印刷第05-16页（PDF物理第26页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Service Accumulator Systems Safely。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Service Accumulator Systems Safely。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜蓄能器系统维护安全、Service Accumulator Systems Safely＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Service Accumulator Systems Safely」（蓄能器系统维护安全）指向印刷第05-16页（PDF物理第26页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-036｜OMER525732 F1 目录：轮胎维护安全（Safety）
 
@@ -314,6 +350,8 @@
 - 图表查值：防范高压液体、Avoid High-Pressure Fluids＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid High-Pressure Fluids」（防范高压液体）指向印刷第05-17页（PDF物理第27页）。目录章节 Safety。
 - 适用范围：限约翰迪尔 5075GV、5075GN、5075GF、5075GL、5090GV、5090GN、5090GF、5090GL、5100GL、5105GN、5105GF 的 欧洲版英文操作手册 OMER525732 F1。封面未列序列号。原厂封面机型年份标注 MY20-。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMER525732-F1-EU。PDF物理第3页，印刷第i页，原厂目录 Avoid High-Pressure Fluids。
+- 分册依据：SRC-JD-OMER525753-J9-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Avoid High-Pressure Fluids。
+- 分册图表查值：SRC-JD-OMER525753-J9-EXPORT｜防范高压液体、Avoid High-Pressure Fluids＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Avoid High-Pressure Fluids」（防范高压液体）指向印刷第05-17页（PDF物理第27页）。目录章节 Safety。
 
 ## KB-JD-OMER525732-F1-DIR-P003-040｜OMER525732 F1 目录：高压燃油系统禁止开启
 

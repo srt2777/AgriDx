@@ -934,6 +934,10 @@
 - 证据：SRC-JD-OMTR111942-I0-EU。PDF物理第4页，印刷第ii页，原厂目录 Clean Plastic Surfaces。
 - 分册依据：SRC-JD-OMTR123267-F2-EU｜PDF物理第4页，印刷第II页｜原厂目录 Clean Plastic Surfaces。
 - 分册图表查值：SRC-JD-OMTR123267-F2-EU｜清洁塑料表面、Clean Plastic Surfaces＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Clean Plastic Surfaces」（清洁塑料表面）指向印刷第200-3页（PDF物理第78页）。目录章节 Maintenance Intervals。
+- 分册依据：SRC-JD-OMTR111962-I0-EXPORT｜PDF物理第4页，印刷第II页｜原厂目录 Clean Plastic Surfaces。
+- 分册图表查值：SRC-JD-OMTR111962-I0-EXPORT｜清洁塑料表面、Clean Plastic Surfaces＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Clean Plastic Surfaces」（清洁塑料表面）指向印刷第200-3页（PDF物理第78页）。目录章节 Maintenance Intervals。
+- 分册依据：SRC-JD-OMTR123270-F2-EXPORT｜PDF物理第4页，印刷第II页｜原厂目录 Clean Plastic Surfaces。
+- 分册图表查值：SRC-JD-OMTR123270-F2-EXPORT｜清洁塑料表面、Clean Plastic Surfaces＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Clean Plastic Surfaces」（清洁塑料表面）指向印刷第200-3页（PDF物理第78页）。目录章节 Maintenance Intervals。
 
 ## KB-JD-OMTR111942-I0-DIR-P004-038｜OMTR111942 I0 目录：清洁修复金属表面
 

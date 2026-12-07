@@ -48,6 +48,8 @@
 - 图表查值：整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。
 - 适用范围：限约翰迪尔 5105ML、5120ML、5130ML 的 欧洲出口版英文操作手册 OMTR125908 K3。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR125908-K3-EU。PDF物理第3页，印刷第i页，原厂目录 Product View。
+- 分册依据：SRC-JD-OMTR138236-H3-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Product View。
+- 分册图表查值：SRC-JD-OMTR138236-H3-EXPORT｜整机外观图、Product View＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Product View」（整机外观图）指向印刷第00-1页（PDF物理第8页）。目录章节 General Information。
 
 ## KB-JD-OMTR125908-K3-DIR-P003-002｜OMTR125908 K3 目录：原厂商标
 
@@ -62,6 +64,8 @@
 - 图表查值：术语缩写表、Glossary of Terms＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Glossary of Terms」（术语缩写表）指向印刷第00-2页（PDF物理第9页）。目录章节 General Information。
 - 适用范围：限约翰迪尔 5105ML、5120ML、5130ML 的 欧洲出口版英文操作手册 OMTR125908 K3。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR125908-K3-EU。PDF物理第3页，印刷第i页，原厂目录 Glossary of Terms。
+- 分册依据：SRC-JD-OMTR138236-H3-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Glossary of Terms。
+- 分册图表查值：SRC-JD-OMTR138236-H3-EXPORT｜术语缩写表、Glossary of Terms＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Glossary of Terms」（术语缩写表）指向印刷第00-2页（PDF物理第9页）。目录章节 General Information。
 
 ## KB-JD-OMTR125908-K3-DIR-P003-004｜OMTR125908 K3 目录：地区代码与国家版本
 
@@ -69,6 +73,8 @@
 - 图表查值：地区代码与国家版本、Regions and Country Versions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Regions and Country Versions」（地区代码与国家版本）指向印刷第00-4页（PDF物理第11页）。目录章节 General Information。
 - 适用范围：限约翰迪尔 5105ML、5120ML、5130ML 的 欧洲出口版英文操作手册 OMTR125908 K3。封面未列序列号。 本条用于查阅本册正文，按原件章节及实车配置核对操作条件。
 - 证据：SRC-JD-OMTR125908-K3-EU。PDF物理第3页，印刷第i页，原厂目录 Regions and Country Versions。
+- 分册依据：SRC-JD-OMTR138236-H3-EXPORT｜PDF物理第3页，印刷第I页｜原厂目录 Regions and Country Versions。
+- 分册图表查值：SRC-JD-OMTR138236-H3-EXPORT｜地区代码与国家版本、Regions and Country Versions＋目录、索引、页码、在哪、哪一页、哪页｜原厂目录的「Regions and Country Versions」（地区代码与国家版本）指向印刷第00-4页（PDF物理第11页）。目录章节 General Information。
 
 ## KB-JD-OMTR125908-K3-DIR-P003-005｜OMTR125908 K3 目录：识别安全信息
 

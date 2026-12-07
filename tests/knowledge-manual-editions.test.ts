@@ -54,6 +54,11 @@ test('asking where the handbook records the PIN does not replace the tractor ser
   assert.equal(resolveScope(question, machine).machineSerial, 'KL100001');
   assert.equal(resolveScope(question.replace('整机序列号 KL100001。',''), machine).machineSerial, undefined);
   assert.equal(resolveScope(question.replace('PIN 登记段','PIN KL100002'), machine).machineSerial, undefined);
+  const serialHeader = '英文出口手册 OMTR123270 F2，整机序列号 NP000001。';
+  const coverQuestion = '手册封面整机序列号起点是多少？';
+  const exportMachine = { ...machine, model: '3025E' };
+  assert.equal(resolveScope(serialHeader + coverQuestion, exportMachine).machineSerial, 'NP000001');
+  assert.equal(resolveScope(coverQuestion, exportMachine).machineSerial, undefined);
 });
 
 test('2025R I0 quotes the applicable printed fuel and coolant guidance in natural questions', async () => {
@@ -125,6 +130,16 @@ test('MF355 engine specifications use the engine plate with inclusive serial bou
   }))).diagnosticReply;
   assert.match(reply.understanding, /2470 tr\/min/);
   assert.match(reply.sourceNote ?? '', /PDF物理第53页/);
+});
+
+test('a Deere Japan export booklet accepts its printed market name and rejects conflicting identification', () => {
+  const machine = { machineType: '拖拉机', brand: '约翰迪尔', model: '3039R' };
+  const id = 'KB-JD-OMLVU35706-F8-DIR-INFO-P001-003';
+  const request = '原厂手册 OMLVU35706 F8，查阅 ' + id;
+  const usesJapan = (market: string) => retrieve(market + '，' + request, 6, machine)
+    .some(hit => hit.entryId === id && hit.sourceId === 'SRC-JD-OMLVU35706-F8-JP' && hit.applicability === 'matched');
+  for (const market of ['日本出口版', 'Export—Japan']) assert.ok(usesJapan(market), market);
+  for (const market of ['中国版', '未确认是日本出口版', 'possibly Export—Japan']) assert.ok(!usesJapan(market), market);
 });
 
 test('North American booklet lookups cite the requested publication and reject conflicting markets', () => {
